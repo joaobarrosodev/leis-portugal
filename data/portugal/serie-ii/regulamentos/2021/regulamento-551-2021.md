@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Regulamento das Feiras e Mercados
 
 Preâmbulo
 
-Após um período experimental com a realização de um Mercado semanal, denominado «Mercadinho Saloio», entendeu-se reformular e readaptar o regulamento das Feiras com a introdução dos mercados.
+Após um período experimental com a realização de um Mercado semanal, denominado «[nome]», entendeu-se reformular e readaptar o regulamento das Feiras com a introdução dos mercados.
 
-Com a pavimentação e organização do Recinto Polivalente João Sousa Leitão, na Terrugem, entendeu-se que os pressupostos que justificaram a existência de capítulos diferentes no Regulamento deixaram de existir.
+Com a pavimentação e organização do Recinto Polivalente [nome], na Terrugem, entendeu-se que os pressupostos que justificaram a existência de capítulos diferentes no Regulamento deixaram de existir.
 
 Também a existência de penalidades diferentes para o mesmo tipo de infração deixou de fazer sentido.
 
@@ -128,7 +130,7 @@ Regulamento das Feiras e Mercados
 
 1 - A Feira de São João das Lampas tem lugar no Espaço Multiusos, sito na Rua do Campo da Bola, em São João das Lampas.
 
-2 - A Feira da Terrugem realiza-se no Recinto Polivalente João de Sousa Leitão, na Terrugem.
+2 - A Feira da Terrugem realiza-se no Recinto Polivalente [nome], na Terrugem.
 
 3 - Os «Mercadinhos Saloios», desde que devidamente autorizados pela Câmara Municipal de Sintra e comunicados à Assembleia de Freguesia realizam-se nos mesmos espaços das respetivas Feiras Mensais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,15 +110,15 @@ Assim:
 
 Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear presidente do conselho de administração do IEP o engenheiro José Luís Ribeiro dos Santos, assessor do quadro da ex-Junta Autónoma das Estradas.
+1 - Nomear presidente do conselho de administração do IEP o engenheiro [nome], assessor do quadro da ex-Junta Autónoma das Estradas.
 
-2 - Nomear vice-presidente do conselho de administração do IEP o engenheiro João Manuel de Sousa Marques.
+2 - Nomear vice-presidente do conselho de administração do IEP o engenheiro [nome].
 
-3 - Nomear vogais do conselho de administração do IEP o licenciado Rui Filipe Moura Gomes e a engenheira Maria Cristina da Cunha Onório Paulino Resende Elvas.
+3 - Nomear vogais do conselho de administração do IEP o licenciado [nome] e a engenheira [nome].
 
-4 - Nomear, sob proposta da Associação Nacional de Municípios Portugueses, vogal não executivo do IEP o licenciado Artur José Pontvianne Homem de Trindade.
+4 - Nomear, sob proposta da Associação Nacional de Municípios Portugueses, vogal não executivo do IEP o licenciado [nome].
 
-5 - Para efeitos dos números anteriores, são requisitados o engenheiro João Manuel de Sousa Marques, ao Conselho Superior de Obras Públicas, o licenciado Rui Filipe Moura Gomes, aos CTT - Correios de Portugal, S. A., e a engenheira Maria Cristina da Cunha Onório Paulino Resende Elvas, ao Instituto Nacional do Transporte Ferroviário.
+5 - Para efeitos dos números anteriores, são requisitados o engenheiro [nome], ao Conselho Superior de Obras Públicas, o licenciado [nome], aos CTT - Correios de Portugal, S. A., e a engenheira [nome], ao Instituto Nacional do Transporte Ferroviário.
 
 6 - A presente resolução produz efeitos à data de 8 de Novembro de 2002.
 

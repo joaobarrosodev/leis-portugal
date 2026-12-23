@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, retifica-se o [Aviso n.º 13924/2023](https://diariodar
 
 Assim, onde se lê:
 
-«Ivone Maria Santos Oliveira (área funcional de Psicologia);»
+«[nome] (área funcional de Psicologia);»
 
 deve ler-se:
 
-«Ivone Maria Santos Oliveira (área funcional de Serviço Social);»
+«[nome] (área funcional de Serviço Social);»
 
 21 de julho de 2023. - A Vereadora dos Recursos Humanos, Dr.ª Ana Luísa Machado Gomes.
 

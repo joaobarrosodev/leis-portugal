@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ validation:
 
 # Regulamento n.º 831/2010
 
-Define o Perfil do Administrador Responsável (Accountable Manager) e as Habilitações Académicas, a Formação e Experiência Profissionais dos Responsáveis pelas Áreas Operacionais (Nominated Postholders), dos Gestores Sectoriais e do Supervisor ao Serviço dos Operadores de Transporte Aéreo Comercial
+Define o Perfil do Administrador Responsável (Accountable Manager) e as Habilitações Académicas, a Formação e Experiência Profissionais dos Responsáveis pelas Áreas Operacionais ([nome]), dos Gestores Sectoriais e do Supervisor ao Serviço dos Operadores de Transporte Aéreo Comercial
 
 O [Decreto-Lei n.º 289/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2003-445970), de 14 de Novembro, que define os requisitos formais e materiais para a emissão do certificado de operador aéreo, fixa as competências do respectivo titular e regula, ainda, os requisitos relativos à exploração de aeronaves civis utilizadas em transporte aéreo comercial, prevê, na alínea b) do n.º 5 do seu artigo 8.º, que uma organização requerente de um certificado de operador aéreo para transporte aéreo comercial deve assegurar que os candidatos ao exercício de funções dirigentes - nominated postholders - das áreas definidas nas alíneas a) a e) do n.º 2 daquele mesmo preceito legal, possuem as habilitações académicas, a formação e experiência profissionais adequadas às funções para que são propostos, a definir em regulamentação complementar.
 
@@ -161,7 +163,7 @@ a) «Operador», entidade titular de uma licença válida de transporte aéreo c
 
 a) «COA», certificado de operador aéreo;
 
-b) «CRE» (Class Rating Examiner), examinador de qualificação de classe;
+b) «CRE» ([nome]), examinador de qualificação de classe;
 
 c) «CRI» (Class Rating Instructor), instrutor de qualificação de classe;
 
@@ -175,7 +177,7 @@ g) «OPS 1», transporte aéreo comercial (Aviões);
 
 h) «OACI», a Organização da Aviação Civil Internacional;
 
-i) «TRE» (Type Rating Examiner), examinador de qualificação de tipo;
+i) «TRE» (Type [nome]), examinador de qualificação de tipo;
 
 j) «TRI» (Type Rating Instructor), instrutor de qualificação de tipo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Ao abrigo do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação d
 
 Na alínea f) do n.º 1, onde se lê:
 
-«Professor Doutor Pedro Ricardo Morais Inácio, área de ação - Estratégia Digital, Gestão da Informação e Capacitação de Recursos Humanos;»
+«Professor Doutor [nome], área de ação - Estratégia Digital, Gestão da Informação e Capacitação de Recursos Humanos;»
 
 deve ler-se:
 
-«Professor Doutor Pedro Ricardo Morais Inácio, área de ação - Estratégia Digital, Gestão da Informação e dos Recursos Humanos;»
+«Professor Doutor [nome], área de ação - Estratégia Digital, Gestão da Informação e dos Recursos Humanos;»
 
 8 de agosto de 2025. - A Reitora, Ana Paula Duarte.
 

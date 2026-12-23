@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1243/2000 - AP. - Por deliberação de 8 de Junho de 2000 do 
 
 Autorizado o regime de horário acrescido de 42 horas semanais, a partir de 1 de Julho de 2000, por um período de seis meses, eventualmente renováveis, aos técnicos superiores de saúde, área de farmácia, a seguir designados:
 
-Adriano Nélson Fernandes Castro Gomes - assistente principal.
+[nome] - assistente principal.
 
-Celeste da Conceição Marques Oliveira Melo e Silva - assistente principal.
+[nome] - assistente principal.
 
-Maria Paula Pinto Martins Salazar Costa Reis - assistente principal.
+[nome] - assistente principal.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

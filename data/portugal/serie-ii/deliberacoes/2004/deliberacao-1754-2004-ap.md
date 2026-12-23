@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1754/2004 - AP. - Por deliberação de 14 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Ivone Maria Oliveira, assistente de clínica geral - ratificada a celebração do contrato de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Arcozelo e Boa Nova, Unidade de Saúde de Arcozelo, com início em 24 de Março de 2004.
+[nome], assistente de clínica geral - ratificada a celebração do contrato de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Arcozelo e Boa Nova, Unidade de Saúde de Arcozelo, com início em 24 de Março de 2004.
 
 5 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

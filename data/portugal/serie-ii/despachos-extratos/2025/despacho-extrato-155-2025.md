@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Assim, considerando a conclusão do processo de avaliação de desempenho, relat
 
 | Nome | Categoria | PR 31/12/2020 | NR 31/12/2020 | PR 01/01/2021 | NR 01/01/2021 |
 | --- | --- | --- | --- | --- | --- |
-| Aura Maria Duarte Jesus | Técnico superior | 10 | 46 | 11 | 49 |
-| Carla Alexandra Brites | Técnico superior | 3 | 19 | 4 | 24 |
-| Margarida Glória Silva | Técnico superior | 2 | 16 | 3 | 20 |
-| Hermínia Natal Miranda | Especialista inf. | I 640 | [30 e 35] | I 680 | 37 |
-| Lia Isabel Coelho Ribeiro | Técnico superior | 6 | 32 | 7 | 36 |
-| Laura Aguiar Saleiro | Técnico superior | 5 | 28 | 6 | 32 |
-| Rita Susana Silva Romão | Técnico superior | 4 | 24 | 5 | 28 |
-| Sara Maria Abreu Romão | Técnico superior | 5 | 28 | 6 | 32 |
-| Teresa Mafalda Ferreira | Técnico superior | 6 | 32 | 7 | 36 |
+| [nome] | Técnico superior | 10 | 46 | 11 | 49 |
+| [nome] | Técnico superior | 3 | 19 | 4 | 24 |
+| [nome] | Técnico superior | 2 | 16 | 3 | 20 |
+| [nome] | Especialista inf. | I 640 | [30 e 35] | I 680 | 37 |
+| [nome] | Técnico superior | 6 | 32 | 7 | 36 |
+| [nome] | Técnico superior | 5 | 28 | 6 | 32 |
+| [nome] | Técnico superior | 4 | 24 | 5 | 28 |
+| [nome] | Técnico superior | 5 | 28 | 6 | 32 |
+| [nome] | Técnico superior | 6 | 32 | 7 | 36 |
 
 18 de dezembro de 2024. - A Diretora-Geral, Maria Fernanda Soares Rebelo Heitor.
 

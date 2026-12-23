@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 21/2002 - AP. - Por deliberação do conselho de administração de 21 de Junho de 2001:
 
-Maria Cecília Barreiro Benzinho, assistente graduada de radiologia, com o regime de trabalho de tempo completo - autorizada a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Julho de 2001.
+[nome], assistente graduada de radiologia, com o regime de trabalho de tempo completo - autorizada a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Julho de 2001.
 
 21 de Novembro de 2001. - A Administradora-Delegada, Isabel Neves.

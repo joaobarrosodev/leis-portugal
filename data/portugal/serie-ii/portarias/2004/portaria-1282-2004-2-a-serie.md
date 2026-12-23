@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PIL:
 
 Tenente-coronel:
 
-MAJ PIL Q 032732-J, José António Ruaz das Dores, BA 6.
+MAJ PIL Q [número], [nome], BA 6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR PIL 042127-J, Mário Jorge Moura Correia, verificada em 1 de Agosto de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR PIL [número], [nome], verificada em 1 de Agosto de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Agosto de 2004.
 

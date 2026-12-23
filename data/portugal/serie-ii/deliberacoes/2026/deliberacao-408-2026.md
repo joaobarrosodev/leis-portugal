@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ A delegação e a subdelegação de competências constituem instrumentos privil
 
 Assim, no âmbito das competências em mim delegadas através da [Deliberação n.º 264/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/264-2026-1070761682), de 11 de março, do Conselho de Administração da AMT, publicada no Diário da República, II Serie, n.º 49/2026, de 2026-03-11:
 
-1 - Nos termos do artigo 46.º do Código do Procedimento Administrativo e do n.º 1 do artigo 17.º do [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, subdelego na Diretora do Gabinete de Contratação Pública, Sónia Alexandra Mendes Ramalhinho, com possibilidade de subdelegação das alíneas a) e h), as competências para no âmbito dos procedimentos pré-contratuais para a formação de contratos até ao limite de 250.000,00 € (duzentos e cinquenta mil euros), acrescido de IVA à taxa legal em vigor:
+1 - Nos termos do artigo 46.º do Código do Procedimento Administrativo e do n.º 1 do artigo 17.º do [Decreto-Lei n.º 78/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768), de 14 de maio, subdelego na Diretora do Gabinete de Contratação Pública, [nome], com possibilidade de subdelegação das alíneas a) e h), as competências para no âmbito dos procedimentos pré-contratuais para a formação de contratos até ao limite de 250.000,00 € (duzentos e cinquenta mil euros), acrescido de IVA à taxa legal em vigor:
 
 a) Praticar todos os atos que se revelem necessários à tramitação dos procedimentos pré-contratuais na plataforma eletrónica de contratação pública em uso na AMT, na qualidade de representante da entidade adjudicante;
 
@@ -114,7 +116,7 @@ g) Decidir quanto a reclamações ou ajustamentos ao conteúdo da minuta do cont
 
 h) Proceder às notificações inerentes à decisão de adjudicação, nos termos previstos no artigo 77.º do Código dos Contratos Públicos.
 
-2 - Nos termos conjugados dos artigos 46.º e n.º 3 e 5 do 164.º do Código do Procedimento Administrativo, ratifico todos os atos praticados pela Diretora do Gabinete de Contratação Pública, Sónia Alexandra Mendes Ramalhinho, relativamente às competências ora subdelegadas, no período de 11 de março de 2026 até à data da publicação do presente despacho.
+2 - Nos termos conjugados dos artigos 46.º e n.º 3 e 5 do 164.º do Código do Procedimento Administrativo, ratifico todos os atos praticados pela Diretora do Gabinete de Contratação Pública, [nome], relativamente às competências ora subdelegadas, no período de 11 de março de 2026 até à data da publicação do presente despacho.
 
 19 de março de 2026. - A Vogal do Conselho de Administração da AMT, Paula Braz Machado.
 

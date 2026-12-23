@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ O presente Regulamento é elaborado ao abrigo do disposto no Artigo 241.º da Co
 
 4 - São Praias Fluviais do concelho de Mação, nomeadamente:
 
-a) Praia Fluvial de Cardigos;
+a) [nome];
 
 b) Praia Fluvial de Carvoeiro;
 

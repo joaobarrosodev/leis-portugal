@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 208/2006. - Por deliberação do conselho de administração de 15 de Dezembro de 2005:
 
-João Paulo Maia Coelho Silva - autorizada a progressão a assistente hospitalar graduado de psiquiatria, após concurso de avaliação curricular. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a progressão a assistente hospitalar graduado de psiquiatria, após concurso de avaliação curricular. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Janeiro de 2006. - A Vogal do Conselho de Administração, Anabela Rêgo.

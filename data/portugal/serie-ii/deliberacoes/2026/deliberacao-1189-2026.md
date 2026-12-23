@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ g) O disposto no Regulamento do uso de veículos, aprovado pelo Despacho n.º 24
 
 Ao abrigo do disposto no n.º 4 do artigo 95.º do RJIES, no n.º 4 do artigo 26.º dos Estatutos provisórios da ULO, no n.º 1 do artigo 4.º do [Regulamento n.º 297/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/297-2018-115368731), publicado no Diário da República, 2.ª série, n.º 98, em 22 de maio de 2018 e no Regulamento de Uso de Veículos, e das normas constantes dos artigos 44.º a 50.º do Código do Procedimento Administrativo, o conselho de gestão da Universidade de Leiria e Oeste, reunido em 21 de agosto de 2026, delibera:
 
-1 - Delegar as competências constantes das alíneas seguintes na administradora da ULO, Paula Marisa Lopes Gomes, relativamente aos espaços e bens móveis da ULO que não se encontrem afetos às escolas e às unidades de investigação a estas associadas ou aos serviços de ação social escolar (SASE) da universidade, na administradora dos SASE, Cláudia Andreia da Cunha Belém Toneca, relativamente aos espaços e bens móveis afetos a estes serviços, bem como no diretor da Escola de Artes e Design, de Caldas da Rainha, Paulo Jorge Soares da Silva, no diretor da Escola de Educação e Ciências Sociais, de Leiria, José Carlos Laranjo Marques, no diretor da Escola de Tecnologia e Gestão, de Leiria, Mário João Gonçalves Antunes, na diretora da Escola de Turismo e Tecnologia do Mar, Teresa Margarida Lopes da Silva Mouga, e no diretor da Escola Superior de Saúde, de Leiria, Rui Manuel da Fonseca Pinto, relativamente aos espaços e bens móveis afetos à respetiva escola e às unidades de investigação a esta associadas:
+1 - Delegar as competências constantes das alíneas seguintes na administradora da ULO, [nome], relativamente aos espaços e bens móveis da ULO que não se encontrem afetos às escolas e às unidades de investigação a estas associadas ou aos serviços de ação social escolar (SASE) da universidade, na administradora dos SASE, [nome], relativamente aos espaços e bens móveis afetos a estes serviços, bem como no diretor da Escola de Artes e Design, de Caldas da Rainha, [nome], no diretor da Escola de Educação e Ciências Sociais, de Leiria, [nome], no diretor da Escola de Tecnologia e Gestão, de Leiria, [nome], na diretora da Escola de Turismo e Tecnologia do Mar, [nome], e no diretor da Escola Superior de Saúde, de Leiria, [nome], relativamente aos espaços e bens móveis afetos à respetiva escola e às unidades de investigação a esta associadas:
 
 a) Autorizar a cedência temporária de espaços a entidades terceiras para a realização de eventos ou outras iniciativas, mediante compensação monetária, nos termos da tabela em vigor;
 
@@ -146,7 +148,7 @@ g) Autorizar a saída de bens, equipamentos ou materiais da ULO, para utilizaç�
 
 h) Aceitar doações de bens móveis, até ao valor de (euro) 35.000,00, desde que não envolvam encargos, condições ou obrigações para a ULO além dos inerentes à normal utilização, conservação e manutenção dos bens.
 
-2 - Delegar as competências constantes das alíneas seguintes na administradora da ULO, Paula Marisa Lopes Gomes, relativamente aos veículos afetos à Universidade de Leiria e Oeste:
+2 - Delegar as competências constantes das alíneas seguintes na administradora da ULO, [nome], relativamente aos veículos afetos à Universidade de Leiria e Oeste:
 
 a) Autorizar a utilização dos veículos durante os fins de semana e dias feriados, quando justificada pelas necessidades do serviço, nos termos do n.º 2 do artigo 5.º do Regulamento de Uso de Veículos;
 
@@ -160,6 +162,6 @@ c) Designar os responsáveis pelo acesso ao Sistema de Gestão do Parque de Veí
 
 5 - Consideram-se ratificados, nos termos do artigo 164.º do CPA, todos os atos praticados pelos delegados, no âmbito das competências ora delegadas, desde as respetivas tomadas de posse, até à publicação da presente deliberação no Diário da República.
 
-21 de agosto de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, reitor - Pedro António Amado de Assunção, vice-reitor - Paula Marisa Lopes Gomes, administradora.
+21 de agosto de 2026. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, reitor - [nome], vice-reitor - Paula Marisa Lopes Gomes, administradora.
 
 320054393

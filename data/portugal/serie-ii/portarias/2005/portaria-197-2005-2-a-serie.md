@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 197/2005 (2.ª série)
 
-Portaria n.º 197/2005 (2.ª série). - Louvo o tenente-coronel de infantaria, NIM 00056384, Ludovico Jara Franco, director do Departamento de Apoio aos Antigos Combatentes da Direcção-Geral de Pessoal e Recrutamento Militar, pela excepcional competência e elevada dedicação com que tem desempenhado as funções neste Ministério.
+Portaria n.º 197/2005 (2.ª série). - Louvo o tenente-coronel de infantaria, NIM [número], [nome], director do Departamento de Apoio aos Antigos Combatentes da Direcção-Geral de Pessoal e Recrutamento Militar, pela excepcional competência e elevada dedicação com que tem desempenhado as funções neste Ministério.
 
 Inicialmente, como chefe da Divisão de Assuntos do Serviço Militar, empenhou-se de forma ímpar no processo de transição do anterior modelo de serviço militar, baseado na conscrição, para o novo modelo, baseado no voluntariado, mercê de uma enorme perseverança e de um profundo saber na área do recrutamento e do serviço militar.
 
@@ -100,8 +102,8 @@ A sua vincada lealdade, o sentido do bem comum, a sua iniciativa e a permanente 
 
 É ainda de salientar a forma como conduziu, com distinção, os trabalhos necessários à criação das novas medalhas da defesa nacional e de reconhecimento e do projecto que deu origem ao novo Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro.
 
-Por tudo isto, é da mais elementar justiça louvar o tenente-coronel Ludovico Jara Franco pela sua elevada competência, que, associada a uma exemplar capacidade de relacionamento com os seus mais diversos interlocutores, bem como a uma elevada capacidade de gestão, iniciativa, organização e inovação, permitiram obter resultados muito importantes dos quais resultaram honra e lustre para a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintos.
+Por tudo isto, é da mais elementar justiça louvar o tenente-coronel [nome] pela sua elevada competência, que, associada a uma exemplar capacidade de relacionamento com os seus mais diversos interlocutores, bem como a uma elevada capacidade de gestão, iniciativa, organização e inovação, permitiram obter resultados muito importantes dos quais resultaram honra e lustre para a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintos.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 13.º e 16.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o tenente-coronel de infantaria Ludovico Jara Franco com a medalha de prata de serviços distintos.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 13.º e 16.º e do n.º 2 do artigo 38.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o tenente-coronel de infantaria [nome] com a medalha de prata de serviços distintos.
 
 21 de Janeiro de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

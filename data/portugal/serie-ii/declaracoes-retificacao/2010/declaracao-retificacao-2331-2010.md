@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Rectificação do aviso n.º 22574/2010, publicado no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2010, referente ao procedimento concursal comum para constituição de relação jurídica de emprego público, por tempo indeterminado, para contratação de três assistentes operacionais - Referência C.
 
-Para efeitos do artigo 32.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401) de 22 de Janeiro, notificam-se todos os candidatos ao procedimento concursal para constituição de relação jurídica de emprego público, por tempo indeterminado, para contratação de três assistentes operacionais para vigilantes de transportes colectivos de crianças - referência C, publicitado no Diário da República, 2.ª série, n.º 179, de 14 de Setembro de 2010, que a prova de conhecimentos realiza-se no Agrupamento de Escolas Dr. Alberto Iria, Rotunda do Estabelecimento Prisional, em Olhão, no dia 20 de Novembro de 2010, às 14 horas e 30 minutos, conforme as listagens afixadas na sede do Município (Largo de Sebastião Martins Mestre, 8700-349 Olhão) e publicadas na página electrónica do Município.
+Para efeitos do artigo 32.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401) de 22 de Janeiro, notificam-se todos os candidatos ao procedimento concursal para constituição de relação jurídica de emprego público, por tempo indeterminado, para contratação de três assistentes operacionais para vigilantes de transportes colectivos de crianças - referência C, publicitado no Diário da República, 2.ª série, n.º 179, de 14 de Setembro de 2010, que a prova de conhecimentos realiza-se no Agrupamento de Escolas Dr. [nome], Rotunda do Estabelecimento Prisional, em Olhão, no dia 20 de Novembro de 2010, às 14 horas e 30 minutos, conforme as listagens afixadas na sede do Município (Largo de Sebastião Martins Mestre, 8700-349 Olhão) e publicadas na página electrónica do Município.
 
 5 de Novembro de 2010. - O Presidente da Câmara, Francisco José Fernandes Leal.
 

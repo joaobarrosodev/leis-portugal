@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Deliberação n.º 1782/2000 - AP. - Por deliberação do conselho de administra
 
 Os enfermeiros em regime de contratos administrativo de provimento a seguir indicados foram nomeados, precedendo concurso, por urgente conveniência de serviço, desde 1 de Julho de 2000, enfermeiros do nível 1, escalão 1, índice 104, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de horário acrescido de quarenta e duas horas:
 
-Alzira Lima do Rosário Trindade d'Alva.
+[nome].
 
-Ama Alexandra Almeida Vieira Gonçalves.
+[nome].
 
-Ana Raquel de Magalhães Rodrigues.
+[nome].
 
-Ana Sofia Oliveira Roldão Dias.
+[nome].
 
-Florindo Zambujo Cardoso.
+[nome].
 
-João Luís Marques Pêla.
+[nome].
 
-Maria da Conceição Trindade Seca Rocha.
+[nome].
 
-Mónica Oliveira Beja Adrião Rodrigues.
+[nome].
 
-Sandra Marina Trindade Gonçalves Cardoso.
+[nome].
 
 (Não carece de fiscalização do Tribunal de Contas.)
 

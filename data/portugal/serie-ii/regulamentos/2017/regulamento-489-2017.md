@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108152293:por
 title: Regulamento n.º 489/2017
 short_title: null
-summary: Regulamento do Prémio de Apoio para Micro, Pequenas e Médias Empresas em Manteigas - Manteigas Empreende +
+summary: Regulamento do Prémio de Apoio para Micro, Pequenas e Médias Empresas em Manteigas - [nome] +
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 489/2017
 
-Regulamento do Prémio de Apoio para Micro, Pequenas e Médias Empresas em Manteigas "Manteigas Empreende +"
+Regulamento do Prémio de Apoio para Micro, Pequenas e Médias Empresas em Manteigas "[nome] +"
 
 Preâmbulo
 
@@ -121,11 +123,11 @@ Nos termos e para os efeitos previstos no artigo 99.º do [Decreto-Lei n.º 4/20
 
 Assim, ao abrigo das atribuições legalmente consagradas no artigo 23.º, n.º 2, alínea m) da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em matéria de promoção do desenvolvimento, e com fundamento na competência da Câmara Municipal consagrada no artigo 33.º, n.º 1, alínea ff) da referida lei, para promover e apoiar o desenvolvimento de atividades e a realização de eventos relacionados com a atividade económica de interesse municipal, elaborou-se o presente regulamento.
 
-Neste contexto, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, da alínea d) do artigo 15.º e n.os 2 e 3 do artigo 16.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), conjugado com as alíneas m) do n.º 2 do artigo 23.º, g) do n.º 1 do artigo 25.º, e na alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Câmara Municipal de Manteigas, nos termos dos artigos 100.º, 101.º e 139.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, submeteu a apreciação pública e a posterior aprovação da Assembleia Municipal de 30/06/2017, o Regulamento do Prémio de Apoio para Micro, Pequenas e Médias Empresas em Manteigas «Manteigas Empreende +».
+Neste contexto, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, da alínea d) do artigo 15.º e n.os 2 e 3 do artigo 16.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), conjugado com as alíneas m) do n.º 2 do artigo 23.º, g) do n.º 1 do artigo 25.º, e na alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Câmara Municipal de Manteigas, nos termos dos artigos 100.º, 101.º e 139.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, submeteu a apreciação pública e a posterior aprovação da Assembleia Municipal de 30/06/2017, o Regulamento do Prémio de Apoio para Micro, Pequenas e Médias Empresas em Manteigas «[nome] +».
 
 ###### Artigo 1.º — Objeto
 
-O doravante designado "Manteigas Empreende +" estabelece as condições materiais e formais para a atribuição de um conjunto de vantagens de natureza financeira a atribuir às empresas, incluindo as unipessoais e os empresários em nome individual, que nos termos regulamentares evidenciarem, cumulativamente:
+O doravante designado "[nome] +" estabelece as condições materiais e formais para a atribuição de um conjunto de vantagens de natureza financeira a atribuir às empresas, incluindo as unipessoais e os empresários em nome individual, que nos termos regulamentares evidenciarem, cumulativamente:
 
 a) "Fixação de atividade" e de domicílio fiscal no concelho de Manteigas;
 
@@ -167,9 +169,9 @@ b) 30.000,00(euro) (trinta mil euros), correspondentes a cinco postos de trabalh
 
 c) Um limite máximo de 130.000,00(euro) (cento e trinta mil euros) por cada empresa.
 
-3 - Os incentivos previstos no presente artigo não são cumuláveis com apoios concedidos pelo Município ao abrigo do incentivo à criação do emprego em Manteigas designado por "Manteigas Pró-Emprego".
+3 - Os incentivos previstos no presente artigo não são cumuláveis com apoios concedidos pelo Município ao abrigo do incentivo à criação do emprego em Manteigas designado por "[nome]".
 
-4 - Não podem beneficiar dos incentivos previstos no presente regulamento as candidaturas que integrem pessoas singulares que tenham anteriormente sido abrangidas pelos incentivos previstos no "Manteigas Pró-Emprego", independentemente de se tratar de criação do próprio emprego ou de emprego por conta de outrem.
+4 - Não podem beneficiar dos incentivos previstos no presente regulamento as candidaturas que integrem pessoas singulares que tenham anteriormente sido abrangidas pelos incentivos previstos no "[nome]", independentemente de se tratar de criação do próprio emprego ou de emprego por conta de outrem.
 
 5 - A obrigação de manter os postos de trabalho pelo período de, pelo menos, três anos, não é afastada por nenhuma causa de cessação do contrato, designadamente pelo despedimento com ou sem justa causa, pela resolução do contrato de trabalho por iniciativa do trabalhador ou por morte ou doença do trabalhador.
 

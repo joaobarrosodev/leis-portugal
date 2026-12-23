@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ b) Subunidade orgânica de carácter transversal: Unidade de Avaliação Cientí
 
 a) Assegurar as actividades necessárias à autorização da realização de ensaios clínicos com medicamentos, bem como à autorização das alterações substanciais a esses ensaios;
 
-b) Garantir o acompanhamento da realização dos ensaios clínicos, de acordo com os termos das autorizações, sem prejuízo das competências da DIL e da DGRM.
+b) Garantir o acompanhamento da realização dos ensaios clínicos, de acordo com os termos das autorizações, sem prejuízo das competências da [nome].
 
 3 - À UIM compete:
 

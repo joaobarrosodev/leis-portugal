@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1465/2000. - Por deliberação do Conselho Superior do Ministério Público de 15 de Novembro de 2000:
 
-Licenciado António Pais Agostinho Homem, procurador-geral-adjunto, em comissão de serviço nos Supremos Tribunais - nomeado, em comissão de serviço, Vice-Procurador-Geral da República. (Prazo para aceitação de nomeação: cinco dias.) (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto, em comissão de serviço nos Supremos Tribunais - nomeado, em comissão de serviço, Vice-Procurador-Geral da República. (Prazo para aceitação de nomeação: cinco dias.) (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Novembro de 2000. - O Secretário da Procuradoria-Geral da República, José Luís Lopes da Mota.

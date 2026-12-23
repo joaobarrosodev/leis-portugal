@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 591/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia datada de 14 de Fevereiro de 2001:
 
-Deonilde Silva Rodrigues Espírito Santo, assistente hospitalar graduada de imuno-hemoterapia do quadro do Hospital de D. Estefânia - renovada a comissão de serviço por novo período de três anos como directora de serviço de imuno-hemoterapia, com efeitos a 25 de Setembro de 2000.
+[nome], assistente hospitalar graduada de imuno-hemoterapia do quadro do Hospital de D. Estefânia - renovada a comissão de serviço por novo período de três anos como directora de serviço de imuno-hemoterapia, com efeitos a 25 de Setembro de 2000.
 
 28 de Fevereiro de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 484/2023
 
-Na sequência da publicação do [Aviso n.º 10701/2023](https://diariodarepublica.pt/dr/detalhe/aviso/10701-2023-213760971), no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2023, com a conclusão com sucesso do período experimental das assistentes técnicas Ângela Miguela Lourenço dos Santos e Lisete Maria Luís Simões, publica-se o seguinte aviso retificativo:
+Na sequência da publicação do [Aviso n.º 10701/2023](https://diariodarepublica.pt/dr/detalhe/aviso/10701-2023-213760971), no Diário da República, 2.ª série, n.º 105, de 31 de maio de 2023, com a conclusão com sucesso do período experimental das assistentes técnicas [nome], publica-se o seguinte aviso retificativo:
 
 Assim, onde se lê «transitados para o Município de Alvaiázere, a 01/04/2023» deve ler-se «transitados para o Município de Alvaiázere, a 01/04/2022».
 

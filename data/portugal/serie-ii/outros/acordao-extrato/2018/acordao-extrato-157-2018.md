@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ a) Não declarar a inconstitucionalidade, com força obrigatória geral, da norm
 
 b) Não declarar a ilegalidade da norma referida.
 
-Lisboa, 20 de março de 2018. - Joana Fernandes Costa - Catarina Sarmento e Castro (com declaração) - Pedro Machete - João Pedro Caupers - Fernando Vaz Ventura - Maria Clara Sottomayor (com declaração) - Gonçalo Almeida Ribeiro - Maria José Rangel de Mesquita - Cláudio Monteiro - José Teles Pereira - Maria de Fátima Mata-Mouros - Manuel da Costa Andrade - Tem voto de conformidade do Exmo. Sr. Conselheiro Lino Ribeiro, que não assina por não estar presente, Joana Fernandes Costa.
+Lisboa, 20 de março de 2018. - [nome] - [nome] (com declaração) - [nome] - [nome] - [nome] - [nome] (com declaração) - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - Tem voto de conformidade do Exmo. Sr. [nome], que não assina por não estar presente, [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

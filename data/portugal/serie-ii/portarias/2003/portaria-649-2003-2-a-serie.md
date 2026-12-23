@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 649/2003 (2.ª série)
 
-Portaria n.º 649/2003 (2.ª série). - Manda o Governo, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por escolha ao posto de coronel, em conformidade com o previsto na alínea d) do n.º 1 do artigo 108.º e na alínea f) do artigo 198.º do mesmo Estatuto, o tenente-coronel de SS/Med. (710237) Armindo Ribeiro Santo (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 205.º do mencionado Estatuto, a contar de 1 de Agosto de 2002, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto na alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência de vacatura resultante do regresso ao Exército do coronel engenheiro (2000003) Samuel Marques Mota.
+Portaria n.º 649/2003 (2.ª série). - Manda o Governo, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212.º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, promover por escolha ao posto de coronel, em conformidade com o previsto na alínea d) do n.º 1 do artigo 108.º e na alínea f) do artigo 198.º do mesmo Estatuto, o tenente-coronel de SS/Med. ([número]) [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116.º e 205.º do mencionado Estatuto, a contar de 1 de Agosto de 2002, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto na alínea b) do n.º 1 do artigo 125.º do EMGNR, em consequência de vacatura resultante do regresso ao Exército do coronel engenheiro ([número]) [nome].
 
 30 de Abril de 2003. - O Ministro da Administração Interna, António Jorge de Figueiredo Lopes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1667/2002 (2.ª série)
 
-Portaria n.º 1667/2002 (2.ª série). - Considerando que a licenciada Elsa Maria Dinis Jerónimo da Silva Benito Garcia, técnica superior principal do quadro de pessoal da Direcção-Geral da Administração da Justiça, a exercer funções de chefe da Divisão de Planeamento, Organização e Informática dos Serviços de Apoio Técnico da Procuradoria-Geral da República, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
+Portaria n.º 1667/2002 (2.ª série). - Considerando que a licenciada [nome], técnica superior principal do quadro de pessoal da Direcção-Geral da Administração da Justiça, a exercer funções de chefe da Divisão de Planeamento, Organização e Informática dos Serviços de Apoio Técnico da Procuradoria-Geral da República, reúne os requisitos necessários para acesso à categoria de assessor principal e requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do respectivo lugar;
 
 Considerando que foi acordada a criação do lugar no quadro de pessoal dos Serviços de Apoio Técnico e Administrativo da Procuradoria-Geral da República;
 

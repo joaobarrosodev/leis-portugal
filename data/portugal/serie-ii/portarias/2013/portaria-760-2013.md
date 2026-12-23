@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,35 +100,35 @@ Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.
 
 Da classe de Marinha:
 
-20107 Diogo Alexandre Pacheco Ricardo.
+[número] [nome].
 
-24407 David Samuel Martins Morgado.
+[número] [nome].
 
-22807 João Paulo Vinagre Pedro Janicas.
+[número] [nome].
 
-20307 Daniel Filipe da Conceição João Roxo.
+[número] [nome].
 
-22206 João de Sousa Trabula.
+[número] [nome].
 
-23607 Pedro Filipe Figueira Saial.
+[número] [nome].
 
-23506 Carlos Amadeu Andrade Gomes.
+[número] [nome].
 
-24307 Artur Alexandre Fernandes Nunes.
+[número] [nome].
 
-21206 Miguel Filipe Dias Nobre Navalhas.
+[número] [nome].
 
-20707 Tiago Martinho Areias Ferreira.
+[número] [nome].
 
-23406 Daniel Filipe Cesário Benitez Cunha.
+[número] [nome].
 
-9321506 Daniel Marques Barreiros.
+[número] [nome].
 
-25406 Daniel Pais Berardinelli.
+[número] [nome].
 
 Da classe de Fuzileiros:
 
-20807 André Filipe da Silva Caseira.
+[número] [nome].
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de outubro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. As promoções são efetuadas ao abrigo da faculdade prevista no n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfação de necessidades de carácter operacional da Marinha, designadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional. Após efetuadas as promoções, continuará a existir uma carência de 13,2 % de efetivos nos postos de primeiro e segundo-tenente. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
@@ -134,11 +136,11 @@ Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser coloc
 
 Na classe de Marinha:
 
-Do 23906 segundo-tenente da classe de Marinha Marta Filipa Gonçalves Simões.
+Do [número] segundo-tenente da classe de Marinha [nome].
 
 Na classe de Fuzileiros:
 
-Do 25306 segundo-tenente da classe de Fuzileiros Carlos Manuel de Jesus Silva.
+Do [número] segundo-tenente da classe de Fuzileiros [nome].
 
 30-10-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

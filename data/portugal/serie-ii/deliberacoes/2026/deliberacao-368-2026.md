@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,39 +113,39 @@ O Conselho Diretivo, ao abrigo do n.º 2 do artigo 9.º do Regulamento Interno d
 
 | Responsável Clínico | Nome |
 | --- | --- |
-| CRI Alentejo Central | Inês Filipa Nunes Roma |
-| CRI Algarve | Constança Maria Cabrita Marques Fernandes |
-| CRI Aveiro | Maria João Correia Vargas Pinheiro |
-| CRI Baixo Alentejo | Virgínia Maria Vinagre dos Santos |
-| CRI Braga | Maria João Vieira de Castro |
-| CRI Bragança | Inês Maria Almeida Machado |
-| CRI Castelo Branco | João Maria Fatela Davide |
-| CRI Coimbra | Paula Marisa Cerveira Alves Carriço |
-| CRI Guarda | João Pedro Silva |
-| CRI Leiria | Esmeralda Fátima Correia Alves Teixeira Andrade |
-| CRI Litoral Alentejano | Joana de Almeida Caçador Teixeira Carvalho Guerra |
-| CRI Lx Ocidental | Guilherme Nuno Tomé Vicente Bastos Martins |
-| CRI Lx Oriental | Cristina Maria Gil Polónia |
-| CRI Norte Alentejano | Pedro Sales Crespo Couto |
-| CRI Oeste | Aurora Moura de Pinho Monteiro |
-| CRI Península de Setúbal | Dione Margarida Padre-Santo Pereira |
-| CRI Porto Central | Cátia Priscila Martins Silva |
-| CRI Porto Ocidental | João Carlos Ribeiro Lino Feliz |
-| CRI Porto Oriental | Alexandre Pertega Gomes |
-| CRI Ribatejo | Maria Manuela Bentes Graça |
-| CRI Viana do Castelo | Ricardo Vieira da Silva |
-| CRI Vila Real | Ana Catarina Barbosa Pinho |
-| CRI Viseu | Maria da Conceição Pinto Casimiro |
-| CT Arco-Íris | João Nunes Lopes Curto |
-| CT Ponte Pedra | Carlos Jorge Vasques Carvalho de Sousa |
-| CT Restelo | José Manuel Pinto de Pádua |
-| UA Coimbra | Alexandra Isabel Pinho de Almeida |
-| UA Lisboa | Joana de Almeida Caçador Teixeira Carvalho Guerra |
-| UA Porto | Diana Andreia Trindade Silva Faria |
-| UD Algarve | Constança Maria Cabrita Marques Fernandes |
-| UD Coimbra | Elisabete Carina Lopes Albuquerque |
-| UD Norte | Susana Georgina Ribeiro de Abreu Marques Rodrigues |
-| UD Taipas | João Tavares |
+| CRI Alentejo Central | [nome] |
+| CRI Algarve | [nome] |
+| CRI Aveiro | [nome] |
+| CRI Baixo Alentejo | [nome] |
+| CRI Braga | [nome] |
+| CRI Bragança | [nome] |
+| CRI Castelo Branco | [nome] |
+| CRI Coimbra | [nome] |
+| CRI Guarda | [nome] |
+| CRI Leiria | [nome] |
+| CRI Litoral Alentejano | [nome] |
+| CRI Lx Ocidental | [nome] |
+| CRI Lx Oriental | [nome] |
+| CRI Norte Alentejano | [nome] |
+| CRI Oeste | [nome] |
+| CRI Península de Setúbal | [nome] |
+| CRI Porto Central | [nome] |
+| CRI Porto Ocidental | [nome] |
+| CRI Porto Oriental | [nome] |
+| CRI Ribatejo | [nome] |
+| CRI Viana do Castelo | [nome] |
+| CRI Vila Real | [nome] |
+| CRI Viseu | [nome] |
+| CT Arco-Íris | [nome] |
+| CT Ponte Pedra | [nome] |
+| CT Restelo | [nome] |
+| UA Coimbra | [nome] |
+| UA Lisboa | [nome] |
+| UA Porto | [nome] |
+| UD Algarve | [nome] |
+| UD Coimbra | [nome] |
+| UD Norte | [nome] |
+| UD Taipas | [nome] |
 
 Os responsáveis clínicos das Unidades de Alcoologia e Unidades de Desabituação ora designados, são os coordenadores destas Unidades, por inerência;
 

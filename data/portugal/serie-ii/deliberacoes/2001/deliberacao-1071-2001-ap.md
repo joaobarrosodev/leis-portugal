@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Deliberação n.º 1071/2001 - AP. - Por deliberação do conselho de administra
 
 Celebrados contratos de trabalho a termo certo, ao abrigo dos n.os 2 e 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, alterado pelo [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, pelo prazo de três meses, eventualmente renovável por um único e igual período, com o vencimento correspondente ao índice 134 do anexo I ao [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, e dos artigos 49.º e 51.º do decreto-lei da execução orçamental, com as auxiliares de acção médica abaixo mencionadas, a partir de 20 de Abril de 2001:
 
-Ana Margarida Ramos Sousa.
+[nome].
 
-Marta Maria Lopes Soares.
+[nome].
 
-Maria da Conceição Baptista Tavares.
+[nome].
 
 15 de Maio de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

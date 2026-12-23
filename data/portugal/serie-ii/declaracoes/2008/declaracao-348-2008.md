@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1218902:por
 title: Declaração n.º 348/2008
 short_title: null
-summary: Punição aplicada ao militar da GNR, cabo n.º 1780309 - Amândio José Machado da Silva, da Brigada de Trânsito
+summary: Punição aplicada ao militar da GNR, cabo n.º [número] - [nome], da Brigada de Trânsito
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 348/2008
 
-Por despacho do Secretário de Estado Adjunto e da Administração Interna, de 10 de Outubro de 2007, foi punido com a pena disciplinar de Separação de Serviço, prevista nos artigos 27.º, alínea f), 33.º ambos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º 1780309 - Amândio José Machado da Silva, da Brigada de Trânsito da Guarda Nacional Republicana.
+Por despacho do Secretário de Estado Adjunto e da Administração Interna, de 10 de Outubro de 2007, foi punido com a pena disciplinar de Separação de Serviço, prevista nos artigos 27.º, alínea f), 33.º ambos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, o Cabo n.º [número] - [nome], da Brigada de Trânsito da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do n.º 2 do artigo 36.º do referido Regulamento).
 

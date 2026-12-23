@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ António Luís Monteiro Ruas, Presidente da Câmara Municipal de Pinhel, torna p
 
 Assim, os interessados deverão no prazo de 30 dias a contar da data da publicação do presente Edital no Diário da República, dirigir as suas sugestões ao referido projecto.
 
-O Projecto de Regulamento de Implementação de Actividades de Enriquecimento Curricular, encontra-se disponível para consulta na Loja do Munícipe de Pinhel, todos os dias úteis, nas horas normais de expediente.
+O Projecto de Regulamento de Implementação de Actividades de Enriquecimento Curricular, encontra-se disponível para consulta na [nome], todos os dias úteis, nas horas normais de expediente.
 
 Preâmbulo
 
@@ -114,7 +116,7 @@ Considerando a urgência de adaptar os tempos de permanência das crianças na e
 
 Considerando ainda, a necessidade de adoptar procedimentos que regulem as actividades, atitudes e comportamentos dos intervenientes nas mesmas, desde as crianças aos docentes e professores/dinamizadores das actividades, do pessoal auxiliar de acção educativa aos pais e encarregados de educação, através da adopção de uma cultura de responsabilidade;
 
-Elaborou-se o presente regulamento que se aplicará a todos os elementos da comunidade educativa do Agrupamento de Escolas de Pinhel.
+Elaborou-se o presente regulamento que se aplicará a todos os elementos da comunidade educativa do Agrupamento de Escolas [nome].
 
 ###### Artigo 1.º — Âmbito de aplicação
 
@@ -122,7 +124,7 @@ Elaborou-se o presente regulamento que se aplicará a todos os elementos da comu
 
 2 - Entende-se por Actividades de Enriquecimento Curricular aquelas que incidem nos domínios, desportivo, artístico, científico, tecnológico, nas tecnologias de informação e comunicação, na ligação da escola com o meio, na solidariedade e voluntariado e na dimensão europeia da educação.
 
-3 - As actividades a desenvolver neste programa, encontram-se definidas no [Despacho n.º 14460/2008](https://diariodarepublica.pt/dr/detalhe/despacho/14460-2008-1179736), de 26 de Maio e objecto de protocolo de parceria celebrado entre a Câmara Municipal de Pinhel (Entidade Promotora) e o Agrupamento de Escolas de Pinhel.
+3 - As actividades a desenvolver neste programa, encontram-se definidas no [Despacho n.º 14460/2008](https://diariodarepublica.pt/dr/detalhe/despacho/14460-2008-1179736), de 26 de Maio e objecto de protocolo de parceria celebrado entre a Câmara Municipal de Pinhel (Entidade Promotora) e o Agrupamento de Escolas [nome].
 
 ###### Artigo 2.º — AEC's
 
@@ -150,7 +152,7 @@ Elaborou-se o presente regulamento que se aplicará a todos os elementos da comu
 
 ###### Artigo 5.º — Faltas e desistências dos alunos
 
-1 - Os pais/encarregados de educação devem comunicar por escrito as eventuais desistências/abandono de participação no programa de actividades de enriquecimento curricular, ao professor titular de turma e este ao Coordenador de Estabelecimento que por sua vez comunicará ao Órgão de Gestão do Agrupamento de Escolas de Pinhel.
+1 - Os pais/encarregados de educação devem comunicar por escrito as eventuais desistências/abandono de participação no programa de actividades de enriquecimento curricular, ao professor titular de turma e este ao Coordenador de Estabelecimento que por sua vez comunicará ao Órgão de Gestão do Agrupamento de Escolas [nome].
 
 2 - As faltas dos alunos devem ser comunicadas com antecedência pelos encarregados de educação ao professor titular de turma, utilizando preferencialmente para o efeito, a caderneta do aluno. As faltas deverão ser ainda justificadas por escrito, no prazo de cinco dias após a sua ocorrência.
 
@@ -178,9 +180,9 @@ Elaborou-se o presente regulamento que se aplicará a todos os elementos da comu
 
 5 - No caso das condições climatéricas não permitirem a realização das actividades no exterior, devem existir actividades de substituição (previstas pelo professor/dinamizador) para serem realizadas em espaços protegidos).
 
-6 - Sempre que um professor/dinamizador necessitar de faltar em período que possa afectar a sua actividade, deverá comunicar por escrito com 48 horas de antecedência à Câmara Municipal de Pinhel e Agrupamento de Escolas de Pinhel.
+6 - Sempre que um professor/dinamizador necessitar de faltar em período que possa afectar a sua actividade, deverá comunicar por escrito com 48 horas de antecedência à Câmara Municipal de [nome].
 
-7 - O professor/dinamizador deverá produzir um relatório trimestral sobre as actividades realizadas, a entregar na Câmara Municipal de Pinhel e no conselho executivo do Agrupamento de Escolas de Pinhel.
+7 - O professor/dinamizador deverá produzir um relatório trimestral sobre as actividades realizadas, a entregar na Câmara Municipal de Pinhel e no conselho executivo do Agrupamento de Escolas [nome].
 
 8 - O professor/dinamizador deverá elaborar informação de avaliação a ser distribuída aos encarregados de educação no final de cada período.
 
@@ -270,7 +272,7 @@ xvii) Actas das reuniões trimestrais entre os docentes com funções de supervi
 
 ###### Artigo 11.º — Disposições Finais
 
-A decisão sobre matérias que não estejam previstas no presente regulamento, designadamente aquelas de natureza pedagógica, serão da responsabilidade do Agrupamento de Escolas de Pinhel.
+A decisão sobre matérias que não estejam previstas no presente regulamento, designadamente aquelas de natureza pedagógica, serão da responsabilidade do Agrupamento de Escolas [nome].
 
 Aprovado em 3 de Abril de 2009
 

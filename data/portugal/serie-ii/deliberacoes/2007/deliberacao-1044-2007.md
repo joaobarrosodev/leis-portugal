@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1183118:por
 title: Deliberação n.º 1044/2007
 short_title: null
-summary: Nomeação da técnica de cardiopneumologia Maria Paula Gonçalves de Castro
+summary: Nomeação da técnica de cardiopneumologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1044/2007
 
-Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 10 de Maio de 2007, foi Maria Paula Gonçalves de Castro nomeada técnica principal de cardiopneumologia, 1.º escalão, índice 255.
+Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 10 de Maio de 2007, foi [nome] nomeada técnica principal de cardiopneumologia, 1.º escalão, índice 255.
 
 15 de Maio de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

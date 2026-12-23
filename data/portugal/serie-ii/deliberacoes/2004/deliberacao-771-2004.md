@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 771/2004
 
-Deliberação n.º 771/2004. - Pedido de revisão de especialidade farmacêutica, nos termos da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, requerida pela empresa HOEPORT - Produtos Farmacêuticos Lda. - Promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo, é o processo concluso para decisão final.
+Deliberação n.º 771/2004. - Pedido de revisão de especialidade farmacêutica, nos termos da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, requerida pela empresa HOEPORT - Produtos [nome]. - Promovida a audiência do requerente nos termos do artigo 100.º do Código do Procedimento Administrativo, é o processo concluso para decisão final.
 
 Assim, ao abrigo da alínea a) do n.º 1 do n.º 5.º da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, o conselho de administração, ao abrigo do disposto no artigo 10.º, n.º 2, alínea h), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, publicado no Diário da República, 2.ª série, n.º 215, de 17 de Setembro de 2002, delibera:
 

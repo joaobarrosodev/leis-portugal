@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ GEOTA - Grupo de Estudos de Ordenamento do Território e Ambiente, com sede em L
 
 Grupo Recreativo Independente Brandoense, com sede em Paços de Brandão, Santa Maria da Feira;
 
-Olá Mouriz - Associação Cultural, Desportiva e Recreativa, com sede em Mouriz, Paredes;
+[nome] - Associação Cultural, Desportiva e Recreativa, com sede em Mouriz, Paredes;
 
 União Futebol Clube, com sede em Figueira de Lorvão, Penacova.
 

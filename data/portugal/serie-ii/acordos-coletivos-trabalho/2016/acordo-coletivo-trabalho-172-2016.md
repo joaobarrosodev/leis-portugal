@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ Considerando que a Freguesia de Rio Tinto, empenhada na maior eficácia e efici�
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, entre:
 
-Junta de Freguesia de Rio Tinto, representada por Nuno Filipe Brito Fonseca, Presidente da Junta de Freguesia de Rio Tinto e
+Junta de Freguesia de Rio Tinto, representada por [nome], Presidente da Junta de Freguesia de Rio Tinto e
 
-STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representada por João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, Membros da Direção Nacional e Mandatários nos termos conjugados dos artigo 48.º e 45.º n.º 2, alínea e) dos Estatutos do STAL.
+STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representada por [nome], Membros da Direção Nacional e Mandatários nos termos conjugados dos artigo 48.º e 45.º n.º 2, alínea e) dos Estatutos do STAL.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -551,14 +553,14 @@ Rio Tinto, 29 de dezembro de 2015.
 
 Pelo Empregador Público:
 
-Nuno Filipe Brito da Fonseca, na qualidade de Presidente da Junta de Freguesia de Rio Tinto.
+[nome], na qualidade de Presidente da Junta de Freguesia de Rio Tinto.
 
 Pela Associação Sindical:
 
-João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira (na qualidade de Membros da Direção nacional e mandatários nos termos conjugados dos arts. 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL)
+[nome] (na qualidade de Membros da Direção nacional e mandatários nos termos conjugados dos arts. 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL)
 
 Depositado em 11 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 29/2016, a fl. 6 do livro n.º 2.
 
-11 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+11 de janeiro de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), [nome].
 
 209308231

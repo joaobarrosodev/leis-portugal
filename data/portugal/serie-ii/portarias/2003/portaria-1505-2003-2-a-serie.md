@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Portaria n.º 1505/2003 (2.ª série)
 
-Portaria n.º 1505/2003 (2.ª série). - 1 - Declaro a classificação de interesse público do conjunto de jóias dos séculos XV a XIX, conforme lista em anexo, correspondente ao essencial da colecção do falecido comendador Américo Duarte de Almeida Barreto, nos termos do disposto no n.º 5 do artigo 15.º, alíneas e), h) e i) do artigo 17.º, nos n.os 1 e 3 do artigo 18.º e no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, e considerando o reconhecimento público devido a este coleccionador pela colaboração prestada ao longo de vários anos ao Museu Nacional de Arte Antiga;
+Portaria n.º 1505/2003 (2.ª série). - 1 - Declaro a classificação de interesse público do conjunto de jóias dos séculos XV a XIX, conforme lista em anexo, correspondente ao essencial da colecção do falecido comendador [nome], nos termos do disposto no n.º 5 do artigo 15.º, alíneas e), h) e i) do artigo 17.º, nos n.os 1 e 3 do artigo 18.º e no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, e considerando o reconhecimento público devido a este coleccionador pela colaboração prestada ao longo de vários anos ao Museu Nacional de Arte Antiga;
 
 2 - Nos termos do disposto nos artigos 36.º, 37.º, 60.º e 66.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, estes bens culturais não poderão ser alienados nem enviados para fora do País nem poderão ser objecto de quaisquer trabalhos de conservação, reparação, restauro ou modificação sem a prévia autorização do serviço competente do Ministério da Cultura.
 
@@ -97,7 +99,7 @@ Portaria n.º 1505/2003 (2.ª série). - 1 - Declaro a classificação de intere
 
 4 de Novembro de 2003. - O Ministro da Cultura, Pedro Manuel da Cruz Roseta.
 
-Conjunto de jóias da colecção do falecido comendador Américo Barreto a classificar como bens de interesse público
+Conjunto de jóias da colecção do falecido comendador [nome] a classificar como bens de interesse público
 
 Descrição dos bens
 
@@ -291,7 +293,7 @@ Medalhão:
 
 Portugal, início do século XVIII;
 
-Prata, ouro, cristal de rocha, granadas; pintura sobre cobre (Virgem/Menino Jesus, Salvador do Mundo);
+Prata, ouro, cristal de rocha, granadas; pintura sobre cobre (Virgem/[nome], Salvador do Mundo);
 
 Peso: 77 g;
 
@@ -417,7 +419,7 @@ Relicário:
 
 Portugal, 2.ª metade do século XVIII;
 
-Ouro cinzelado (Anunciação/Assunção da Virgem);
+Ouro cinzelado (Anunciação/[nome]);
 
 Dimensões: 113x61 mm;
 
@@ -649,7 +651,7 @@ Medalhão:
 
 Portugal, finais do século XVIII;
 
-Ouro, prata, águas-marinhas; miniatura sobre marfim (retrato de D. João VI menino);
+Ouro, prata, águas-marinhas; miniatura sobre marfim (retrato de [nome] menino);
 
 Dimensões: 96x59 mm;
 

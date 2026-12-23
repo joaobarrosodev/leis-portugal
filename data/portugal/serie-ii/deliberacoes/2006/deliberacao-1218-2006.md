@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1218/2006
 
-Por deliberações do conselho de administração da Administração Regional de Saúde do Centro de 1 de Junho de 2006 e do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 10 de Agosto de 2006, foi autorizada a transferência da auxiliar de acção médica principal Maria de Jesus Borrego Esteves do quadro de pessoal do Hospital de Reynaldo dos Santos, Vila Franca de Xira, para o quadro de pessoal do Hospital Amato Lusitano, com efeitos a partir de 11 de Setembro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberações do conselho de administração da Administração Regional de Saúde do Centro de 1 de Junho de 2006 e do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 10 de Agosto de 2006, foi autorizada a transferência da auxiliar de acção médica principal [nome] do quadro de pessoal do Hospital de Reynaldo dos Santos, Vila Franca de Xira, para o quadro de pessoal do Hospital Amato Lusitano, com efeitos a partir de 11 de Setembro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Agosto de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

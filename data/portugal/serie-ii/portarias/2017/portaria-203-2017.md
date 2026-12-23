@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A Pastelaria Mexicana, em Lisboa, encontra-se classificada como monumento de interesse público, conforme Portaria n.º 262/2014, publicada no Diário da República, 2.ª série, n.º 71, de 10 de abril.
 
-A Pastelaria Mexicana, cuja feição atual resulta de uma remodelação integral projetada por Jorge Ferreira Chaves, constitui, tanto pela sua conceção espacial como pelos elementos decorativos integrados, um notável testemunho das tendências expressionistas do movimento da Arquitetura Moderna em Portugal, traduzindo exemplarmente a adaptação das linguagens internacionais e do organicismo típico da década de 1960.
+A Pastelaria Mexicana, cuja feição atual resulta de uma remodelação integral projetada por [nome], constitui, tanto pela sua conceção espacial como pelos elementos decorativos integrados, um notável testemunho das tendências expressionistas do movimento da Arquitetura Moderna em Portugal, traduzindo exemplarmente a adaptação das linguagens internacionais e do organicismo típico da década de 1960.
 
 O presente diploma define uma zona especial de proteção (ZEP) cuja extensão tem em consideração o facto de se tratar de um estabelecimento comercial caracterizado pela continuidade formal entre fachada e interiores, prolongando-se na ampla esplanada, coberta por pala de betão, que estabelece uma relação inovadora com a rua.
 

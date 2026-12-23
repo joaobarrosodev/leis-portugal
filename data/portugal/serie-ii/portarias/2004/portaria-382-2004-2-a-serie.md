@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 382/2004 (2.ª série)
 
-Portaria n.º 382/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente das Forças Armadas, nos termos do n.º 6 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com redacção, renumeração e republicação do [Decreto-Lei n.º 197-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2001-571969), de 30 de Agosto, o CAP TM (NIM 04743483) Luís Manuel de São Pedro Gaspar da Rosa, apresentado no Quartel-General da Região Militar do Norte, por não ter efectuado a sua apresentação da situação de licença ilimitada.
+Portaria n.º 382/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército abater ao quadro permanente das Forças Armadas, nos termos do n.º 6 do artigo 206.º conjugado com a alínea e) do n.º 1 do artigo 170.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com redacção, renumeração e republicação do [Decreto-Lei n.º 197-A/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2001-571969), de 30 de Agosto, o CAP TM (NIM [número]) [nome], apresentado no Quartel-General da Região Militar do Norte, por não ter efectuado a sua apresentação da situação de licença ilimitada.
 
 Deve ser considerado nesta situação desde 26 de Janeiro de 2004.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 968/2002
 
-Deliberação n.º 968/2002. - Delegação de competências. - Nos termos do despacho n.º 12 095/99, de 27 de Maio, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 145, de 24 de Junho de 1999, e ao abrigo e nos termos dos artigos 25.º a 30.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, em reunião de 14 de Maio de 2002, deliberou delegar na coordenadora do internato complementar de clínica geral da zona sul, Dr.ª Maria Ricardina Ribeiro dos Santos Barroso, as seguintes competências:
+Deliberação n.º 968/2002. - Delegação de competências. - Nos termos do despacho n.º 12 095/99, de 27 de Maio, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 145, de 24 de Junho de 1999, e ao abrigo e nos termos dos artigos 25.º a 30.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, em reunião de 14 de Maio de 2002, deliberou delegar na coordenadora do internato complementar de clínica geral da zona sul, Dr.ª [nome], as seguintes competências:
 
 1 - No âmbito da gestão de recursos humanos, e nos termos do disposto na alínea a) do n.º 1 do artigo 21.º da [Portaria n.º 288/99](https://diariodarepublica.pt/dr/detalhe/portaria/288-1999-531410), de 27 de Abril:
 
@@ -140,6 +142,6 @@ Deliberação n.º 968/2002. - Delegação de competências. - Nos termos do des
 
 3.2 - Assinar a correspondência e expediente necessários à instrução dos processos mencionados no ponto anterior.
 
-4 - Disposições finais - ficam por este meio ratificados todos os actos praticados, desde 4 de Dezembro de 2001, pela coordenadora do internato complementar de clínica geral da zona sul, Dr.ª Maria Ricardina Ribeiro dos Santos Barroso, no âmbito dos poderes agora delegados.
+4 - Disposições finais - ficam por este meio ratificados todos os actos praticados, desde 4 de Dezembro de 2001, pela coordenadora do internato complementar de clínica geral da zona sul, Dr.ª [nome], no âmbito dos poderes agora delegados.
 
 13 de Maio de 2002. - O Conselho de Administração: Margarida Eugénia Alves Garcia Bentes, presidente - Maria Helena Martins Alves, vogal - Luís Anastácio Ferreira Afonso, vogal - Manuel Sousa Ligeiro, vogal.

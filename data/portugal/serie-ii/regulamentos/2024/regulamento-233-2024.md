@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -279,7 +281,7 @@ f) Divulgar, por edital, toda a informação necessária para a candidatura de p
 
 ###### Artigo 10.º — Candidatura
 
-A candidatura para participação no mercado local de produtores será formalizada mediante o preenchimento da respetiva ficha de inscrição, conforme modelo anexo, a qual deverá ser remetida para a Junta de Freguesia de Aguiar de Sousa, sita na Rua Padre Rego, 36, 4581-001 Aguiar de Sousa, através de carta registada com aviso de receção, por e-mail: jf.aguiarsousa@gmail.com ou entregue pessoalmente junto dos serviços de atendimento da Junta de Freguesia de Aguiar de Sousa no prazo designado pela Freguesia de Aguiar de Sousa e publicado através de edital.
+A candidatura para participação no mercado local de produtores será formalizada mediante o preenchimento da respetiva ficha de inscrição, conforme modelo anexo, a qual deverá ser remetida para a Junta de Freguesia de Aguiar de Sousa, sita na Rua Padre Rego, 36, 4581-001 Aguiar de Sousa, através de carta registada com aviso de receção, por e-mail: [número] ou entregue pessoalmente junto dos serviços de atendimento da Junta de Freguesia de Aguiar de Sousa no prazo designado pela Freguesia de Aguiar de Sousa e publicado através de edital.
 
 ###### Artigo 11.º — Documentos
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:159706550:por
 title: Regulamento n.º 254/2021
 short_title: null
-summary: Alteração do Regulamento para Atribuição do Prémio de Mérito Escolar Joaquim Pestana
+summary: Alteração do Regulamento para Atribuição do Prémio de Mérito Escolar [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Regulamento n.º 254/2021
 
-Alteração do Regulamento para Atribuição do Prémio de Mérito Escolar Joaquim Pestana
+Alteração do Regulamento para Atribuição do Prémio de Mérito Escolar [nome]
 
-Sónia Maria de Faria Pereira, Vice-presidente da Câmara Municipal de Câmara Lobos, torna público que, a Assembleia Municipal, em sessão ordinária realizada em 26 de fevereiro de 2021, ao abrigo do artigo 241.º, da Constituição da República Portuguesa, e no uso da competência conferida pela alínea g), do n.º 1, do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, aprovou a alteração ao Regulamento para Atribuição de Prémio de Mérito Escolar "Joaquim Pestana", cujo projeto e proposta, foram aprovados pela Câmara Municipal, em reuniões realizadas em 10 de dezembro de 2020 e 15 de fevereiro de 2021, respetivamente.
+Sónia Maria de Faria Pereira, Vice-presidente da Câmara Municipal de Câmara Lobos, torna público que, a Assembleia Municipal, em sessão ordinária realizada em 26 de fevereiro de 2021, ao abrigo do artigo 241.º, da Constituição da República Portuguesa, e no uso da competência conferida pela alínea g), do n.º 1, do artigo 25.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação, aprovou a alteração ao Regulamento para Atribuição de Prémio de Mérito Escolar "[nome]", cujo projeto e proposta, foram aprovados pela Câmara Municipal, em reuniões realizadas em 10 de dezembro de 2020 e 15 de fevereiro de 2021, respetivamente.
 
 Preâmbulo
 
@@ -109,7 +111,7 @@ A Educação é uma área prioritária e fundamental para o desenvolvimento do c
 
 Justifica-se, por isso, a criação de um prémio ao melhor aluno de cada um dos anos de escolaridade do ensino básico e do ensino secundário; cursos de educação e formação (CEF), cursos profissionais (CP), percursos curriculares alternativos (PCA), alunos acompanhados pela educação inclusiva, integrados em unidades especializadas e em turmas de projetos promotores de sucesso escolar, contemplando todas as escolas básicas e secundária do município.
 
-Sendo assim, considera-se relevante atribuir o nome de Joaquim Pestana, ao Prémio de Mérito, um autodidata assumido. Este poeta nasceu na freguesia de Câmara de Lobos a 24 de dezembro de 1840, localidade onde viveu a maior parte da sua vida, numa moradia contígua ao adro da histórica Capela do Espírito Santo. Segundo José António Gonçalves, escritor madeirense, "parece ser indiscutível a sua fama de poeta, disputado por publicações nacionais e estrangeiras, com realce para as brasileiras, colocando-o num patamar de glória até hoje sem seguidor nas letras madeirenses...". Importa referir que, em termos políticos, Joaquim Pestana foi Vereador da Câmara Municipal de Câmara de Lobos e, citando o Padre Eduardo Pereira, "ajudou a dotar o concelho de alguns melhoramentos importantes".
+Sendo assim, considera-se relevante atribuir o nome de [nome], ao Prémio de Mérito, um autodidata assumido. Este poeta nasceu na freguesia de Câmara de Lobos a 24 de dezembro de 1840, localidade onde viveu a maior parte da sua vida, numa moradia contígua ao adro da histórica Capela do Espírito Santo. Segundo [nome], escritor madeirense, "parece ser indiscutível a sua fama de poeta, disputado por publicações nacionais e estrangeiras, com realce para as brasileiras, colocando-o num patamar de glória até hoje sem seguidor nas letras madeirenses...". Importa referir que, em termos políticos, [nome] foi Vereador da Câmara Municipal de Câmara de Lobos e, citando o [nome], "ajudou a dotar o concelho de alguns melhoramentos importantes".
 
 De entre as atribuições cometidas às Autarquias Locais, encontramos no artigo 33.º, n.º 1, alínea u), conjugado com a alínea k), da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e respetivas alterações, a educação e elaboração de projetos de regulamentos externos do município, bem como aprovação de regulamentos internos.
 
@@ -127,7 +129,7 @@ O presente regulamento tem como leis habilitantes:
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece as normas de atribuição do Prémio de Mérito Escolar, denominado Joaquim Pestana, por parte da Câmara Municipal de Câmara de Lobos, sem prejuízo da colaboração de outras instituições públicas e privadas, aos melhores alunos de cada estabelecimento de ensino público do concelho de Câmara de Lobos, nomeadamente:
+O presente Regulamento estabelece as normas de atribuição do Prémio de Mérito Escolar, denominado [nome], por parte da Câmara Municipal de Câmara de Lobos, sem prejuízo da colaboração de outras instituições públicas e privadas, aos melhores alunos de cada estabelecimento de ensino público do concelho de Câmara de Lobos, nomeadamente:
 
 1 - Alunos que frequentam o ensino básico e secundário (do 1.º ao 12.º ano);
 
@@ -145,7 +147,7 @@ O presente Regulamento estabelece as normas de atribuição do Prémio de Mérit
 
 ###### Artigo 3.º — Candidatos
 
-São considerados candidatos ao Prémio de Mérito Escolar Joaquim Pestana todos os alunos que frequentem estabelecimentos de ensino sediados no concelho.
+São considerados candidatos ao Prémio de Mérito Escolar [nome] todos os alunos que frequentem estabelecimentos de ensino sediados no concelho.
 
 ###### Artigo 4.º — Seleção dos candidatos
 

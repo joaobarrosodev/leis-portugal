@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 874/2023
 
-No Diário da República, 2.ª série, n.º 150, de 3 de agosto de 2023, a p. 415, foi publicado com inexatidão o [Aviso n.º 14616/2023](https://diariodarepublica.pt/dr/detalhe/aviso/14616-2023-216673767), relativo a renovação de contrato de trabalho em funções públicas a termo resolutivo certo celebrado com os assistentes operacionais Indalécio Manuel Brito Malveiro e Heliodoro Manuel Inácio Martins.
+No Diário da República, 2.ª série, n.º 150, de 3 de agosto de 2023, a p. 415, foi publicado com inexatidão o [Aviso n.º 14616/2023](https://diariodarepublica.pt/dr/detalhe/aviso/14616-2023-216673767), relativo a renovação de contrato de trabalho em funções públicas a termo resolutivo certo celebrado com os assistentes operacionais [nome].
 
 Assim, onde se lê «a contar de 01/07/2022 (2.ª renovação)» deve ler-se «a contar de 01/07/2023 (2.ª renovação)».
 

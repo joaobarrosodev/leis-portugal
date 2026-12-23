@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Renovação da comissão de serviço
 
 Rectifica o aviso n.º 10336/2011, publicado no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2011, a p. 19606.
 
-Faz-se público que, na parte final do respectivo aviso, onde se lê «do Eng. Rui Manuel Nunes Pinto» deve ler-se «do técnico superior Rui Manuel Nunes Pinto, licenciado em Engenharia e Gestão Industrial - ramo de Electrotécnica».
+Faz-se público que, na parte final do respectivo aviso, onde se lê «do Eng. [nome]» deve ler-se «do técnico superior [nome], licenciado em Engenharia e Gestão Industrial - ramo de Electrotécnica».
 
 12 de Maio de 2011. - A Presidente do Conselho de Administração, Ana Cristina Carrilho Manteiga.
 

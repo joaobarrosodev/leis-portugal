@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 587/2023
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 125, de 29 de junho de 2023, o [Aviso (extrato) n.º 12389/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12389-2023-214957149), referente à consolidação da mobilidade de Maria Margarida da Silva Pereira Sardinha Guerreiro, retifica-se como se segue:
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 125, de 29 de junho de 2023, o [Aviso (extrato) n.º 12389/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12389-2023-214957149), referente à consolidação da mobilidade de [nome], retifica-se como se segue:
 
 Onde se lê:
 
-«[...] da técnica superior Maria Margarida da Silva Pereira Sardinha Guerreiro [...]»
+«[...] da técnica superior [nome] [...]»
 
 deve ler-se:
 
-«[...] da assistente técnica Maria Margarida da Silva Pereira Sardinha Guerreiro [...]»
+«[...] da assistente técnica [nome] [...]»
 
 30-06-2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

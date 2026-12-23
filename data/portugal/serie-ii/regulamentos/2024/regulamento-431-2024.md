@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -190,7 +192,7 @@ b) Transportes Escolares.
 
 a) Os serviços, não podem ser prestados por períodos interpolados ao longo do ano letivo, tendo necessariamente carácter mensal, sem prejuízo no disposto nos números seguintes;
 
-b) Os referidos serviços funcionarão de acordo com o calendário escolar previamente estabelecido pelo Ministério da Educação, com prévio acordo do Agrupamento de Escolas Fernão do Pó, podendo algumas das valências serem realizadas nas interrupções letivas. Nas interrupções letivas a frequência nas AAAF e nas CAF terá um valor fixo, conforme os n.os5 e 6 do artigo 10.º deste regulamento.
+b) Os referidos serviços funcionarão de acordo com o calendário escolar previamente estabelecido pelo Ministério da Educação, com prévio acordo do Agrupamento de Escolas [nome], podendo algumas das valências serem realizadas nas interrupções letivas. Nas interrupções letivas a frequência nas AAAF e nas CAF terá um valor fixo, conforme os n.os5 e 6 do artigo 10.º deste regulamento.
 
 c) Nos dias em que a/o docente titular falte não serão assegurados os serviços de AAAF e CAF.
 
@@ -208,7 +210,7 @@ c) Nos estabelecimentos de educação e de ensino do concelho pode existir ainda
 
 d) Nas interrupções letivas a frequência nas AAAF e CAF será compreendido entre as 8h00 as 18h00;
 
-e) O serviço de refeição (almoço) decorrerá durante o horário estipulado pelo Agrupamento de Escolas Fernão do Pó;
+e) O serviço de refeição (almoço) decorrerá durante o horário estipulado pelo Agrupamento de Escolas [nome];
 
 f) O horário dos Transportes Escolares é definido no início do ano letivo, podendo ser consultado pelos Encarregados de Educação, no Setor da Educação do Município ou na página do Município de Bombarral em www.cm-bombarral.pt, no separador Educação/Transportes.
 
@@ -228,7 +230,7 @@ d) As refeições serão previamente reservadas para todas as crianças e alunos
 
 a) Os almoços serão confecionados na cozinha da Escola Básica e Secundária Fernão do Pó por uma empresa contratada pelo Município;
 
-b) As ementas serão previamente publicitadas, no site do Agrupamento de Escolas Fernão do Pó.
+b) As ementas serão previamente publicitadas, no site do Agrupamento de Escolas [nome].
 
 3.3) A aquisição das refeições é efetuada exclusivamente através da plataforma GIAE. Caso a aquisição da refeição seja efetuada no próprio dia é devido o pagamento de valor adicional, nos termos da legislação aplicável, para os alunos a frequentar a Escola Básica e Secundária Fernão do Pó, pessoal docente e não docente;
 
@@ -256,7 +258,7 @@ g) Os Transportes Escolares dos 2.º, 3.º Ciclos do Ensino Básico e do Ensino 
 
 a) As AAAF decorrem nos estabelecimentos de ensino e têm um carácter lúdico, cultural e desportivo;
 
-b) Na Educação Pré-escolar, as atividades a desenvolver nas AAAF e no 1.º Ciclo do Ensino Básico, as atividades a desenvolver na CAF, serão definidas no início do ano letivo, em articulação com o Agrupamento de Escolas Fernão do Pó;
+b) Na Educação Pré-escolar, as atividades a desenvolver nas AAAF e no 1.º Ciclo do Ensino Básico, as atividades a desenvolver na CAF, serão definidas no início do ano letivo, em articulação com o Agrupamento de Escolas [nome];
 
 c) As AAAF funcionam com um número mínimo de 15 alunos, sendo anualmente definido o número de turmas a abrir;
 
@@ -272,15 +274,15 @@ e) No período de férias de Natal e da Páscoa o pagamento mensal das AAAF e CA
 
 a) Têm direito a beneficiar dos auxílios económicos, os alunos que frequentam o 1.º Ciclo do Ensino Básico pertencentes aos agregados familiares integrados nos escalões 1 e 2 do abono de família, correspondente aos Escalões A e B;
 
-b) O pedido de auxílio económico do 1.º Ciclo do Ensino Básico é apresentado aquando da inscrição do aluno na Plataforma GIAE, sendo a verba posteriormente enviada ao Agrupamento de Escolas Fernão do Pó para carregamento na referida plataforma;
+b) O pedido de auxílio económico do 1.º Ciclo do Ensino Básico é apresentado aquando da inscrição do aluno na Plataforma GIAE, sendo a verba posteriormente enviada ao Agrupamento de Escolas [nome] para carregamento na referida plataforma;
 
 c) O apoio referido alínea a) resulta do valor anualmente fixado por despacho do Membro do Governo, para a aquisição de material escolar existente na Loja Escolar da Escola Básica e Secundária Fernão do Pó;
 
-d) Os alunos do 1.º Ciclo do Ensino Básico tem ainda direito a uma comparticipação nas visitas de estudo programadas no âmbito das atividades curriculares, nos termos do artigo 15.º-A do Despacho n.º 8452-A/2015, de 31 de julho, aditado pelo Despacho n.º 5296/2017, de 16 de junho. Para o efeito o Agrupamento de Escolas Fernão do Pó deve enviar a indicação dos alunos que participam em visitas de estudo, bem como o valor associado à visita de estudo no início de cada período letivo de forma a possibilitar que o Município efetue a comparticipação, a qual será remetida ao Agrupamento de Escolas Fernão do Pó.
+d) Os alunos do 1.º Ciclo do Ensino Básico tem ainda direito a uma comparticipação nas visitas de estudo programadas no âmbito das atividades curriculares, nos termos do artigo 15.º-A do Despacho n.º 8452-A/2015, de 31 de julho, aditado pelo Despacho n.º 5296/2017, de 16 de junho. Para o efeito o Agrupamento de Escolas [nome] deve enviar a indicação dos alunos que participam em visitas de estudo, bem como o valor associado à visita de estudo no início de cada período letivo de forma a possibilitar que o Município efetue a comparticipação, a qual será remetida ao Agrupamento de Escolas [nome].
 
 7) Atribuição de livros de fichas aos alunos do 1.º Ciclo
 
-a) Como medida de reforço de política municipal de apoio às famílias no âmbito socioeducativo, o Município complementa a cedência de manuais escolares aos alunos do 1.º Ciclo do Agrupamento de Escolas Fernão do Pó, com a oferta dos livros de fichas das diferentes áreas disciplinares, os quais serão adquiridos pela autarquia e entregues no início do ano letivo aos alunos na respetiva escola;
+a) Como medida de reforço de política municipal de apoio às famílias no âmbito socioeducativo, o Município complementa a cedência de manuais escolares aos alunos do 1.º Ciclo do Agrupamento de Escolas [nome], com a oferta dos livros de fichas das diferentes áreas disciplinares, os quais serão adquiridos pela autarquia e entregues no início do ano letivo aos alunos na respetiva escola;
 
 b) Os alunos que solicitarem a transferência para outro Agrupamento no decurso do ano letivo devem entregar os respetivos livros de fichas (ao) à professor(a) Titular.
 
@@ -294,7 +296,7 @@ b) Os alunos que solicitarem a transferência para outro Agrupamento no decurso 
 
 4) As AEC são de oferta obrigatória e de frequência gratuita, sendo a inscrição facultativa. Contudo, uma vez inscrito, deverá o aluno cumprir com os deveres de assiduidade e pontualidade previstos no estatuto do aluno e da ética escolar. Por regra, salvo devida justificação, não serão admitidas desistências ao longo do ano letivo.
 
-5) É aplicado o regime de faltas definido no Regulamento Interno do Agrupamento de Escolas Fernão do Pó e na legislação em vigor, nomeadamente no Estatuto do Aluno e Ética Escolar.
+5) É aplicado o regime de faltas definido no Regulamento Interno do Agrupamento de Escolas [nome] e na legislação em vigor, nomeadamente no Estatuto do Aluno e Ética Escolar.
 
 6) No ato de inscrição será dado conhecimento aos encarregados de educação das ofertas de AEC disponibilizadas pelo agrupamento/município.
 
@@ -324,9 +326,9 @@ b) Os alunos que solicitarem a transferência para outro Agrupamento no decurso 
 
 ###### Artigo 5.º — Inscrições
 
-1) As inscrições nos serviços complementares para as crianças da Educação Pré-escolar e alunos do 1.º Ciclo do Ensino Básico efetuam-se nos meses de maio e julho, devendo as mesmas serem realizadas na plataforma GIAE, acessível através das páginas eletrónicas do Município do Bombarral e do Agrupamento de Escolas Fernão do Pó. Para esclarecimento de dúvidas deverá ser usado o seguinte endereço de correio eletrónico: inscricoes.educacao@cm-bombarral.pt.
+1) As inscrições nos serviços complementares para as crianças da Educação Pré-escolar e alunos do 1.º Ciclo do Ensino Básico efetuam-se nos meses de maio e julho, devendo as mesmas serem realizadas na plataforma GIAE, acessível através das páginas eletrónicas do Município do Bombarral e do Agrupamento de Escolas [nome]. Para esclarecimento de dúvidas deverá ser usado o seguinte endereço de correio eletrónico: inscricoes.educacao@cm-bombarral.pt.
 
-2) As datas serão publicitadas em Edital e no aviso de abertura de matrícula divulgado nas páginas do Município e do Agrupamento de Escolas Fernão do Pó.
+2) As datas serão publicitadas em Edital e no aviso de abertura de matrícula divulgado nas páginas do Município e do Agrupamento de Escolas [nome].
 
 3) No caso de existirem pagamentos por regularizar à data da candidatura, a mesma será aceite condicionalmente, devendo ser regularizados até ao dia 31 de julho. O pagamento deverá ser feito na totalidade ou ser efetuado um requerimento com o pedido de acordo de pagamento, sob pena do aluno não ser admitido nos serviços.
 
@@ -350,7 +352,7 @@ b) Os alunos que solicitarem a transferência para outro Agrupamento no decurso 
 
 1) Regras Gerais
 
-a) As inscrições são apresentadas na plataforma GIAE, acessível através das páginas eletrónicas do Município do Bombarral e do Agrupamento de Escolas Fernão do Pó. Para esclarecimento de dúvidas deverá ser usado o seguinte endereço de correio eletrónico: inscricoes.educacao@cm-bombarral.pt.
+a) As inscrições são apresentadas na plataforma GIAE, acessível através das páginas eletrónicas do Município do Bombarral e do Agrupamento de Escolas [nome]. Para esclarecimento de dúvidas deverá ser usado o seguinte endereço de correio eletrónico: inscricoes.educacao@cm-bombarral.pt.
 
 b) Para completar a inscrição os Encarregados de Educação devem ainda fazer o upload dos documentos necessários para instruir a inscrição das crianças e alunos, quando aplicável:
 
@@ -464,7 +466,7 @@ e) Crianças/alunos sem escalão - 52,50 €.
 
 ###### Artigo 12.º — Formas de pagamento dos serviços
 
-1) Os Encarregados de Educação devem proceder ao carregamento do cartão do seu educando através dos meios eletrónicos disponíveis na plataforma GIAE ou na loja escolar na sede do Agrupamento de Escolas Fernão do Pó.
+1) Os Encarregados de Educação devem proceder ao carregamento do cartão do seu educando através dos meios eletrónicos disponíveis na plataforma GIAE ou na loja escolar na sede do Agrupamento de Escolas [nome].
 
 2) O Encarregado de Educação poderá solicitar por escrito, um acordo de pagamento devidamente fundamentado, de forma a liquidar dívidas existentes em prestações.
 
@@ -500,7 +502,7 @@ A família que tenha mais do que um educando na Educação Pré-escolar e/ou 1.�
 
 ###### Artigo 17.º — Avaliação
 
-No final de cada período letivo deverá ser realizada, pelo Setor da Educação, a avaliação dos serviços prestados, com os contributos do Agrupamento de Escolas Fernão do Pó e da Associação de Pais.
+No final de cada período letivo deverá ser realizada, pelo Setor da Educação, a avaliação dos serviços prestados, com os contributos do Agrupamento de Escolas [nome] e da Associação de Pais.
 
 ###### Artigo 18.º — Casos omissos
 

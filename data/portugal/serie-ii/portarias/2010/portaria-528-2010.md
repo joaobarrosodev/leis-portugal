@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2431643:por
 title: Portaria n.º 528/2010
 short_title: null
-summary: Passagem à situação de reserva do TCOR SGE NIM 16236678 Ricardo Augusto Correia
+summary: Passagem à situação de reserva do TCOR SGE NIM [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 528/2010
 
-Manda o Chefe do Estado-Maior do Exército que o TCOR SGE NIM 16236678 Ricardo Augusto Correia, transite para a situação de reserva nos termos da alínea c) do n.º 1 do artigo 152º do EMFAR, conjugado com o n.º 3 do artigo 3º do decreto-lei 166/05 de 23Set., devendo ser considerado nesta situação desde 06 de Agosto de 2009.
+Manda o Chefe do Estado-Maior do Exército que o TCOR SGE NIM [número] [nome], transite para a situação de reserva nos termos da alínea c) do n.º 1 do artigo 152º do EMFAR, conjugado com o n.º 3 do artigo 3º do decreto-lei 166/05 de 23Set., devendo ser considerado nesta situação desde 06 de Agosto de 2009.
 
-05 de Julho de 2010. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Luís Filipe Tavares Nunes, COR TIR INF.
+05 de Julho de 2010. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, [nome], COR TIR INF.
 
 203492959

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1281305:por
 title: Portaria n.º 912/2008
 short_title: null
-summary: Promoção a Alferes RC de 9 Aspirantes RC
+summary: Promoção a [nome] de 9 Aspirantes RC
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 08Out08, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC - NIM 00870501 - Liliane Amaral CláudioI - GCSel Lisboa;
+ASP RC - NIM [número] - [nome] CláudioI - GCSel Lisboa;
 
-ASP RC - NIM 06472298 - Guilhermina Maria Ribeiro Barbosa - GCSel Lisboa;
+ASP RC - NIM [número] - [nome] - GCSel Lisboa;
 
-ASP RC - NIM 15979202 - José Miguel da Silva Neves - CFG;
+ASP RC - NIM [número] - [nome] - CFG;
 
-ASP RC - NIM 09286900 - Cristina Fernandes da Silva- EPM;
+ASP RC - NIM [número] - [nome]- EPM;
 
-ASP RC - NIM 13037198 - Filipe Xavier Rosa de Oliveira - DIE;
+ASP RC - NIM [número] - [nome] - DIE;
 
-ASP RC - NIM 04609097 - Renato Ercilio de Pinho e Sá - DIE;
+ASP RC - NIM [número] - [nome] - DIE;
 
-ASP RC - NIM 01712501 - Sandra Susete Viamontes Lopes -1BIMec/BrigMec;
+ASP RC - NIM [número] - [nome] -1BIMec/BrigMec;
 
-ASP RC - NIM 00512998 - Vanda Cristina Lourenço Farinha - DJD;
+ASP RC - NIM [número] - [nome] - DJD;
 
-ASP RC - NIM 01374901 - Sandra Catarina da Silva Simões - CR Coimbra.
+ASP RC - NIM [número] - [nome] - CR Coimbra.
 
-10 de Outubro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+10 de Outubro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

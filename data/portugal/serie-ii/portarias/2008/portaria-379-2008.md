@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Quadro de Oficiais TOCC
 
 ALF, o:
 
-1SAR MELECT 078624-B Manuel José Fernandes - COFA
+1SAR MELECT [número] [nome] - COFA
 
 ALF GRAD TEN, o:
 
-TEN TMMA 120306-B Maria Goreti da Cruz Pereira - CFMTFA (*)
+TEN TMMA [número] [nome] - CFMTFA (*)
 
 ALF, o:
 
-CADJ SAS 130415-B Bruno da Silva Justino - COFA
+CADJ SAS [número] [nome] - COFA
 
 Contam a antiguidade e os efeitos administrativos desde 01 Out 07.
 

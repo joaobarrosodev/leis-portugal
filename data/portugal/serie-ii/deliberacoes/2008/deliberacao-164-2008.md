@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E. de, 20/12/2007, dadas por findas, com efeitos a 01/01/2008, as seguintes comissões de serviço:
 
-Ilda Ferro Santos Alves, Directora do Serviço de Cuidados Intensivos Polivalentes;
+[nome], Directora do Serviço de Cuidados Intensivos Polivalentes;
 
-Maria de Fátima Moía Praça Matos, Directora do Serviço de Pediatria;
+[nome], Directora do Serviço de Pediatria;
 
-Maria Hermínia Marques da Costa Ferreira da Silva, Directora do Serviço de Patologia Clínica, nomeadas por deliberação de 26/05/2007;
+[nome], Directora do Serviço de Patologia Clínica, nomeadas por deliberação de 26/05/2007;
 
-Alcino Sérgio Silva Branco, Director do Serviço de Medicina Interna, nomeado por deliberação de 10/05/2007.
+[nome], Director do Serviço de Medicina Interna, nomeado por deliberação de 10/05/2007.
 
 7 de Janeiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

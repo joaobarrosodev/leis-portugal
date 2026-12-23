@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1551/2005. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 2 de Novembro de 2005:
 
-Ana Paula Pinto Morais, Luísa Marília Carvalho Cavaco, Maria Celeste Mendes Duarte, Maria Luísa Boné Matos, Amarilis Lúcia Rita Bernardo Dias, Estela Fernandes Borges, Isaura Maria Borges Barreira Gonçalves, Arminda Maria das Neves Canudo Basílio, Isabel Maria Matos Dias da Costa, Maria Orlanda Rosa Pinheiro Baia, José Leonel Esteves, José Alberto Lourenço Correia, Olga Maria Pinto Penelas Antunes, Maria do Céu Ramos Rianço Costa, Conceição Ramos Geraldes Grunho, Paula Alexandra Vieira de Assunção Castanha Pires, Cristina Maria dos Santos Bonfim da Costa, Joana Maria Carrilho Baptista da Silva, Maria Clara Ferreira Trindade Lopes, Maria Adelaide Rodrigues Gomes, Maria Fernanda Candieiro Pardal Oliveira, José António Picareta Prates, Elsa Maria dos Santos, Maria Rosa António, Francisco Eduardo Ferreira Cascalho, Carolina Augusta Gonçalves Andrade Santos, Dora Cristina Maia Antunes, Patrícia Alexandra Pinto Fialho, Maria Manuela Santos Lopes, Maria de Lurdes Martins Vinagre Rocha, Maria das Dores Fernandes da Silva Valentim, Maria Manuela Martins Monteiro Pinto, Carla Cristina Gomes Cardoso, Sílvia Cristina Marques Borges Dias, Carla Cristina Saragoça Magoito Costa, Ana Isabel Mendes Pereira, Ana Sofia Peixoto dos Santos Rodrigues, António Jorge Alves Mendes, Lucinda Isabel de Jesus Martins Carreira, Maria Isabel Rodrigues Lopes Santos Matos, Felisbela Rodrigues dos Santos Leal e Maria Zélia Ferreira Lourenço, auxiliares de acção médica do quadro do Hospital de Santa Marta, S. A. - promovidos a auxiliares de acção médica principais do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], auxiliares de acção médica do quadro do Hospital de Santa Marta, S. A. - promovidos a auxiliares de acção médica principais do quadro do mesmo Hospital, considerando-se exonerados da anterior categoria a partir da data de aceitação da nomeação.
 
 8 de Novembro de 2005. - Pelo Conselho de Administração, a Presidente, Teresa Sustelo.

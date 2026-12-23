@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,51 +90,51 @@ Declaração de rectificação n.º 2894/2009
 
 Nos termos da lei, rectifica-se o aviso n.º 18407/2009, publicado no Diário da República, 2.ª série, n.º 202, de 19 de Outubro de 2009, no que concerne à composição do júri, em virtude de, nos termos legais, se ter procedido à sua alteração e passando a ser constituído da seguinte forma: no procedimento concursal com referência A) educador de infância, onde se lê:
 
-«Presidente: Adelaide Maria Sampaio Mariz, vogal do executivo.
+«Presidente: [nome], vogal do executivo.
 
-Vogais efectivos: Maria Cândida Pinto Paiva Alves Sousa, vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e Irma Isabel Andrade de Sousa, técnica superior de psicologia.
+Vogais efectivos: [nome], vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e [nome], técnica superior de psicologia.
 
-Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social, e Maria Augusta Mesquita Mendes, coordenadora técnica.»
+Vogais suplentes: [nome], técnica superior de serviço social, e [nome], coordenadora técnica.»
 
 deve ler-se:
 
-«Presidente: Irma Isabel Andrade de Sousa, técnica superior de psicologia.
+«Presidente: [nome], técnica superior de psicologia.
 
-Vogais efectivos: Luísa Maria Vaz Pereira Silva Rodrigues, educadora de infância, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e Susana Cláudia Cruz Alfredo, vogal do executivo.
+Vogais efectivos: [nome], educadora de infância, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e [nome], vogal do executivo.
 
-Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social, e Maria Augusta Mesquita Mendes, coordenadora técnica.»
+Vogais suplentes: [nome], técnica superior de serviço social, e [nome], coordenadora técnica.»
 
 No procedimento concursal com a referência B) técnico superior de psicologia, onde se lê:
 
-«Presidente: Adelaide Maria Sampaio Mariz, vogal do executivo.
+«Presidente: [nome], vogal do executivo.
 
-Vogais efectivos: Maria Cândida Pinto Paiva Alves Sousa, vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e Irma Isabel Andrade de Sousa, técnica superior de psicologia.
+Vogais efectivos: [nome], vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e [nome], técnica superior de psicologia.
 
-Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social, e Maria Augusta Mesquita Mendes, coordenadora técnica.»
+Vogais suplentes: [nome], técnica superior de serviço social, e [nome], coordenadora técnica.»
 
 deve ler-se:
 
-«Presidente: Irma Isabel Andrade de Sousa, técnica superior de psicologia.
+«Presidente: [nome], técnica superior de psicologia.
 
-Vogais efectivos: Susana Cláudia Cruz Alfredo, vogal do executivo, e João Paulo Cordeiro Meireles, vogal do executivo.
+Vogais efectivos: [nome], vogal do executivo, e [nome], vogal do executivo.
 
-Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social, e Maria Augusta Mesquita Mendes, coordenadora técnica.»
+Vogais suplentes: [nome], técnica superior de serviço social, e [nome], coordenadora técnica.»
 
 No procedimento concursal com a referência C) assistente operacional, onde se lê:
 
-«Presidente: Adelaide Maria Sampaio Mariz, vogal do executivo.
+«Presidente: [nome], vogal do executivo.
 
-Vogais efectivos: Maria Cândida Pinto Paiva Alves Sousa, vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e Irma Isabel Andrade de Sousa, técnica superior de psicologia.
+Vogais efectivos: [nome], vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e [nome], técnica superior de psicologia.
 
-Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social, e Maria Augusta Mesquita Mendes, coordenadora técnica.»
+Vogais suplentes: [nome], técnica superior de serviço social, e [nome], coordenadora técnica.»
 
 deve ler-se:
 
-«Presidente: Maria Augusta Mesquita Mendes, coordenadora técnica.
+«Presidente: [nome], coordenadora técnica.
 
-Vogais efectivos: Susana Cláudia Cruz Alfredo, vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e Irma Isabel Andrade de Sousa, técnica superior de psicologia.
+Vogais efectivos: [nome], vogal do executivo, a qual substituirá a presidente do júri nas suas faltas e impedimentos, e [nome], técnica superior de psicologia.
 
-Vogais suplentes: Maria Margarida Moreira Dias Loureiro, técnica superior de serviço social, e André Manuel de Sá e Rocha Pinho, vogal do executivo.»
+Vogais suplentes: [nome], técnica superior de serviço social, e [nome], vogal do executivo.»
 
 13 de Novembro de 2009. - O Presidente, Sérgio do Nascimento Alves Martins.
 

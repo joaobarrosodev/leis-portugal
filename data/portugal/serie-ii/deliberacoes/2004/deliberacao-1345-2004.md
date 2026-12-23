@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1345/2004. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 28 de Outubro de 2004:
 
-Doutora Maria Helena Silva Rodrigues Lopes Martins, técnica superior, assessora do ramo de farmácia - nomeada directora dos Serviços Farmacêuticos do Hospital de São Teotónio, S. A., com efeitos a partir de 29 de Outubro de 2004.
+Doutora [nome], técnica superior, assessora do ramo de farmácia - nomeada directora dos Serviços Farmacêuticos do Hospital de São Teotónio, S. A., com efeitos a partir de 29 de Outubro de 2004.
 
 3 de Novembro de 2004. - O Administrador de Recursos Humanos, Luís Botelho.

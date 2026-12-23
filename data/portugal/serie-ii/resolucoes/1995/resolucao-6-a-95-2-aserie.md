@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,14 +74,12 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:914779:por
-  label: "Exonerados Álvaro Cordeiro Dâmaso e José da Cunha Nunes Pereira, pela RES.7/96IIS.03.02.1996.PCM, DR.IIS [29] de\
-    \ 03.02.1996\0\0"
+  label: "Exonerados [nome], pela RES.7/96IIS.03.02.1996.PCM, DR.IIS [29] de 03.02.1996\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/7-1996-914779
   date: '1996-02-03'
 - type: amended_by
   target: pt:dre:2046011:por
-  label: "Exonerado o Dr. João Carlos Correia de Matos, pela RES.77/98(2ªSÉRIE).1998.05.14.PCM, DR.IIS [132] de 08/Jun/1998E\0\
-    \0"
+  label: "Exonerado o Dr. [nome], pela RES.77/98(2ªSÉRIE).1998.05.14.PCM, DR.IIS [132] de 08/Jun/1998E\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/77-1998-2046011
   date: '1998-05-14'
 article_structure:

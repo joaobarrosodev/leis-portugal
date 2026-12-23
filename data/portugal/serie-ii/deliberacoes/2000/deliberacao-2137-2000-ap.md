@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 2137/2000 - AP
 
-Deliberação n.º 2137/2000 - AP. - Por deliberação do conselho de administração de 9 de Novembro de 2000, foi autorizada a designação como adjunto do director clínico para a área do internato médico e formação, com efeitos a 1 de Novembro de 2000, do Dr. Fernando Ferraz e Sousa, assistente de medicina interna.
+Deliberação n.º 2137/2000 - AP. - Por deliberação do conselho de administração de 9 de Novembro de 2000, foi autorizada a designação como adjunto do director clínico para a área do internato médico e formação, com efeitos a 1 de Novembro de 2000, do Dr. [nome], assistente de medicina interna.
 
-Cessa funções de adjunto do director clínico para a área do internato médico, com efeitos a 31 de Outubro de 2000, a Dr.ª Maria Amélia Fonseca Pereira, chefe de serviço de medicina interna, mantendo funções de adjunto da direcção clínica e de director do Serviço de Urgência.
+Cessa funções de adjunto do director clínico para a área do internato médico, com efeitos a 31 de Outubro de 2000, a Dr.ª [nome], chefe de serviço de medicina interna, mantendo funções de adjunto da direcção clínica e de director do Serviço de Urgência.
 
 15 de Novembro de 2000. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2548445:por
 title: Portaria n.º 986/2007
 short_title: null
-summary: Passagem à situação de reforma do MGEN MED 018588-E, João Pedro Azevedo de Oliveira
+summary: Passagem à situação de reforma do MGEN MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de oficiais MED:
 
-MGEN MED Q 018588-E, João Pedro Azevedo de Oliveira - DS.
+MGEN MED Q [número], [nome] - DS.
 
 Conta esta situação desde 1 de Outubro de 2007.
 

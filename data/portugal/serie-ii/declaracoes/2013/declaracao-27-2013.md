@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2459951:por
 title: Declaração n.º 27/2013
 short_title: null
-summary: Exonera a Dr.ª Dulce Maria Martins do Nascimento de juíza de paz do Julgado de Paz de Santa Maria da Feira
+summary: Exonera a Dr.ª [nome] de juíza de paz do Julgado de Paz de Santa Maria da Feira
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração n.º 27/2013
 
-Dr.ª Dulce Maria Martins do Nascimento, Juíza de Paz do Julgado de Paz de Santa Maria da Feira - exonerada de Juíza de Paz, conforme requereu, por Deliberação do Conselho de Acompanhamento dos Julgados de Paz de 22 de janeiro de 2013, a partir de 22 de fevereiro de 2013.
+Dr.ª [nome], Juíza de Paz do Julgado de Paz de Santa Maria da Feira - exonerada de Juíza de Paz, conforme requereu, por Deliberação do Conselho de Acompanhamento dos Julgados de Paz de 22 de janeiro de 2013, a partir de 22 de fevereiro de 2013.
 
-01 de fevereiro de 2013. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+01 de fevereiro de 2013. - O Presidente, [nome], juiz conselheiro.
 
 206728682

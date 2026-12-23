@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2114/2002 - AP. - Por deliberação do conselho de administração do Hopsital de Santa Marta de 5 de Junho de 2002 e por despacho do director-geral das Instalações e Equipamentos da Saúde de 6 de Agosto de 2002:
 
-Magda Maria Guerra de Miranda, assessora principal do quadro de pessoal da Direcção-Geral das Instalações e Equipamentos da Saúde - autorizada a requisição para este Hospital, nos termos do disposto no artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Outubro de 2002.
+[nome], assessora principal do quadro de pessoal da Direcção-Geral das Instalações e Equipamentos da Saúde - autorizada a requisição para este Hospital, nos termos do disposto no artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Outubro de 2002.
 
 2 de Outubro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

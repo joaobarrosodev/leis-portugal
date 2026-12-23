@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2597/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 25082/2010, publicado no Diário da República, 2.ª série, n.º 233, p. 58 643, referente à composição do júri do procedimento concursal de selecção para o provimento do cargo de chefe de divisão de Gestão de Recursos Humanos, rectifica-se que onde se lê «Licenciada Paula Alexandra Morais Barrada da Costa» deve ler-se «Licenciada Paula Alexandra Brás Barradas da Costa».
+Por ter sido publicado com inexactidão o aviso n.º 25082/2010, publicado no Diário da República, 2.ª série, n.º 233, p. 58 643, referente à composição do júri do procedimento concursal de selecção para o provimento do cargo de chefe de divisão de Gestão de Recursos Humanos, rectifica-se que onde se lê «Licenciada [nome]» deve ler-se «Licenciada [nome]».
 
 6 de Dezembro de 2010. - A Administradora, Isabel Antunes.
 

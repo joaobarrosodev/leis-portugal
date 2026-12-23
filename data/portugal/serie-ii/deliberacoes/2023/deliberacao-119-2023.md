@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Delegação de poderes do Conselho de Direção no presidente e no vice-presiden
 
 O Conselho de Direção dos Serviços Sociais da Guarda Nacional Republicana, na sua sessão de 24 de novembro de 2022, deliberou:
 
-I - Delegar, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4 /2015, de 7 de janeiro e nos termos da alínea d) do n.º 1 do artigo 9.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana (SSGNR), aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 8 de julho, no Presidente, Tenente-General José Manuel Lopes dos Santos Correia, com a faculdade de subdelegar no Vice-Presidente, competências para decidir e autorizar:
+I - Delegar, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4 /2015, de 7 de janeiro e nos termos da alínea d) do n.º 1 do artigo 9.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana (SSGNR), aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 8 de julho, no Presidente, Tenente-General [nome], com a faculdade de subdelegar no Vice-Presidente, competências para decidir e autorizar:
 
 1 - Em matéria de gestão, direção de pessoal, designadamente:
 
@@ -163,7 +165,7 @@ h) A libertação de garantias bancárias ou depósitos de garantia respeitantes
 
 i) A análise, instrução e decisão sobre todos os requerimentos, reclamações e outras situações, no âmbito do contencioso administrativo, relacionadas com as competências ora delegadas.
 
-II - Delegar, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e nos termos da alínea a) do artigo 10.º do Estatuto, no Vice-Presidente, Coronel de Infantaria Arménio Timóteo Pedroso, com a faculdade de subdelegar nos chefes de repartição, competências para:
+II - Delegar, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e nos termos da alínea a) do artigo 10.º do Estatuto, no Vice-Presidente, Coronel de [nome], com a faculdade de subdelegar nos chefes de repartição, competências para:
 
 1 - Despachar os processos relativos às prestações sociais, designadamente subsídios, mútuos e demais modalidades de proteção social previstas no artigo 44.º do Estatuto, bem como todo o expediente relativo aos serviços, autorizando as despesas inerentes àquelas prestações e as despesas correntes inerentes ao funcionamento dos serviços, outorgando os respetivos contratos ou escrituras ou nomeando para o efeito um representante;
 
@@ -185,6 +187,6 @@ II - Delegar, ao abrigo do disposto nos artigos 44.º a 50.º do Código do Proc
 
 III - Nos termos do n.º 3 do artigo 164.º do Código do Procedimento Administrativo, ratificar todos os atos praticados e a praticar pelos ora delegados no âmbito das competências previstas nos n.os I e II desta deliberação, até à sua publicação no Diário da República.
 
-21 de dezembro de 2022. - O Conselho de Direção: José Manuel Lopes dos Santos Correia, Tenente-General, presidente - Arménio Timóteo Pedroso, Coronel, vice-presidente - José Augusto da Silva Borges, Tenente-Coronel, vogal - David Trinta Morais, Major, vogal.
+21 de dezembro de 2022. - O Conselho de Direção: [nome], Tenente-General, presidente - [nome], Coronel, vice-presidente - [nome], Tenente-Coronel, vogal - [nome], Major, vogal.
 
 316000231

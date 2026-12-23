@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ b) Em matéria de gestão de recursos humanos, individualmente, decidir sobre to
 
 1.1.2 - No Vice-Reitor e Vogal do Conselho de Gestão, Professor Doutor José Manuel Castro Lopes, em matéria de gestão administrativa, financeira e patrimonial, autorizar a realização de despesas e pagamentos com contratos de locação e aquisição de bens móveis e de serviços até ao montante máximo de cinquenta mil euros por cada ato, assinar cheques, ordens de transferência bancária, incluindo por via eletrónica, celebrar contratos com fornecedores de bens e serviços e empreitadas, praticando tudo quanto se mostre necessário àqueles indicados fins;
 
-1.1.3 - Na Diretora da Faculdade de Ciências e Vogal do Conselho de Gestão, Professora Doutora Ana Cristina Moreira Freire, em matéria de gestão administrativa, financeira e patrimonial, autorizar a realização de despesas e pagamentos com contratos de locação e aquisição de bens móveis e de serviços até ao montante máximo de cinquenta mil euros por cada ato, assinar cheques, ordens de transferência bancária, incluindo por via eletrónica, celebrar contratos com fornecedores de bens e serviços e empreitadas, praticando tudo quanto se mostre necessário àqueles indicados fins;
+1.1.3 - Na Diretora da Faculdade de Ciências e Vogal do Conselho de Gestão, Professora [nome], em matéria de gestão administrativa, financeira e patrimonial, autorizar a realização de despesas e pagamentos com contratos de locação e aquisição de bens móveis e de serviços até ao montante máximo de cinquenta mil euros por cada ato, assinar cheques, ordens de transferência bancária, incluindo por via eletrónica, celebrar contratos com fornecedores de bens e serviços e empreitadas, praticando tudo quanto se mostre necessário àqueles indicados fins;
 
-1.1.4 - No Administrador da Universidade e Vogal do Conselho de Gestão, Dr. João Carlos Ferreira Ribeiro:
+1.1.4 - No Administrador da Universidade e Vogal do Conselho de Gestão, Dr. [nome]:
 
 a) Em matéria de gestão administrativa, financeira e patrimonial:
 
@@ -140,7 +142,7 @@ x) Assegurar as condições necessárias ao exercício do controlo financeiro e 
 
 b) Em matéria de gestão de recursos humanos, para os dirigentes e pessoal técnico, especialista e de gestão, individualmente, deliberar sobre todos os atos da competência do Conselho de Gestão e previstos nos regimes jurídicos correspondentes.
 
-1.2 - No Vice-Reitor Professor Doutor Pedro Miguel Barbosa Alves Costa:
+1.2 - No Vice-Reitor Professor Doutor [nome]:
 
 a) Autorizar a despesa inerente a atos relacionados com a gestão de operações relacionadas com contratos de empreitada, locação e aquisição de bens móveis e serviços acompanhados pelo Serviço de Instalações e Infraestruturas da Reitoria da U.Porto, até ao montante máximo de cinquenta mil euros, por cada ato;
 

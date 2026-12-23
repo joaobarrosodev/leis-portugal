@@ -4,7 +4,7 @@ id: pt:dre:2400614:por
 title: Deliberação n.º 1166/2011
 short_title: null
 summary: Autorização para acumulação de funções em regime de prestação de serviços da técnica de análises clínicas e saúde
-  pública Telma Alexandra de Almeida Correia
+  pública [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 26-04-2011, proferida por competência própria:
 
-Telma Alexandra de Almeida Correia, Técnica de Diagnóstico e Terapêutica de 2.ª Classe - área de ACSP do Mapa de Pessoal desta Maternidade, autorizada a acumular funções em regime de prestação de serviços no Hospital Fernando da Fonseca, E. P. E., nos termos do disposto no artigo 25.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
+[nome], Técnica de Diagnóstico e Terapêutica de 2.ª Classe - área de ACSP do Mapa de Pessoal desta Maternidade, autorizada a acumular funções em regime de prestação de serviços no Hospital Fernando da Fonseca, E. P. E., nos termos do disposto no artigo 25.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro.
 
 10 de Maio de 2011. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, mestre.
 

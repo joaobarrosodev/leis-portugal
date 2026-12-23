@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 669/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 5 de Março de 2001:
 
-Graça Lucília Dias de Almeida, enfermeira graduada (nível 1), do quadro de pessoal do Hospital de Santa Maria - nomeada definitivamente, precedendo concurso público, enfermeira graduada (nível 1), da carreira de enfermagem do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela, ficando exonerada das funções que exercia anteriormente a partir da data da assinatura do termo de aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada (nível 1), do quadro de pessoal do Hospital de Santa Maria - nomeada definitivamente, precedendo concurso público, enfermeira graduada (nível 1), da carreira de enfermagem do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela, ficando exonerada das funções que exercia anteriormente a partir da data da assinatura do termo de aceitação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Março de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,17 +103,17 @@ Por ter saído com inexactidão o despacho n.º 3143/2010, publicado no Diário 
 
 1 - No âmbito da gestão financeira:
 
-1.1 - Que relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas dos membros que integram o Conselho de Gestão à data da realização do acto, sendo uma obrigatoriamente do Presidente ou do Vice-Presidente, José de Freitas Santos ou Vice-Presidente Marina Amélia Amorim de Sousa Ferreira.
+1.1 - Que relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas dos membros que integram o Conselho de Gestão à data da realização do acto, sendo uma obrigatoriamente do Presidente ou do Vice-Presidente, [nome] ou Vice-Presidente [nome].
 
 2 - Que os pagamentos por transferência bancária no sistema homebanking, são efectuados, após autorização da respectiva ordem de pagamento:
 
 2.1 - Pela tesouraria, no que se refere ao carregamento de dados no sistema;
 
-2.2 - Pela Chefe de Divisão Teresa Paula Ferreira Teixeira, da Divisão dos Serviços de Contabilidade, ou na sua ausência, pelo Vice-Presidente José de Freitas Santos, ou pela Vice-Presidente Marina Amélia Amorim de Sousa Ferreira, ou na ausência desta pela Administradora Maria do Rosário Silva Fernandes, no que se refere à validação dos pagamentos previamente inseridas no sistema pela Tesouraria.
+2.2 - Pela Chefe de Divisão [nome], da Divisão dos Serviços de Contabilidade, ou na sua ausência, pelo Vice-Presidente [nome], ou pela Vice-Presidente [nome], ou na ausência desta pela Administradora [nome], no que se refere à validação dos pagamentos previamente inseridas no sistema pela Tesouraria.
 
 3 - Ratificar os actos praticados pelos membros do Conselho de Gestão, desde a entrada em vigor dos Estatutos do Instituto Politécnico do Porto.
 
-4 - Ratificar os actos praticados pela Vice-Presidente Marina Amélia Amorim de Sousa Ferreira, pela Administradora, Maria do Rosário Silva Fernandes e da Chefe de Divisão de Contabilidade Teresa Paula Ferreira Teixeira, desde a data das suas nomeações nos cargos de dirigentes que ocupam.»
+4 - Ratificar os actos praticados pela Vice-Presidente [nome], pela Administradora, [nome] de Divisão de Contabilidade [nome], desde a data das suas nomeações nos cargos de dirigentes que ocupam.»
 
 deve ler-se:
 
@@ -123,9 +125,9 @@ deve ler-se:
 
 Vítor Correia Santos, presidente do Instituto Politécnico do Porto;
 
-José Freitas Santos, vice-presidente do Instituto Politécnico do Porto;
+[nome], vice-presidente do Instituto Politécnico do Porto;
 
-Marina Amorim de Sousa Ferreira, vice-presidente do Instituto Politécnico do Porto;
+[nome], vice-presidente do Instituto Politécnico do Porto;
 
 a competência para:
 
@@ -135,13 +137,13 @@ b) Autorizar a realização de outras despesa não enquadráveis no regime legal
 
 c) Requisitar as verbas inscritas no Orçamento Geral do Estado a favor do Instituto;
 
-d) Que relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas dos membros que integram o conselho de gestão à data da realização do acto, sendo uma obrigatoriamente do presidente ou do vice-presidente José de Freitas Santos ou da vice-presidente Marina Amélia Amorim de Sousa Ferreira;
+d) Que relativamente à emissão de meios de pagamento, abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, não existindo disposição legal ou estatutária que estabeleça a forma de vinculação externa, que estes procedimentos exigem sempre duas assinaturas dos membros que integram o conselho de gestão à data da realização do acto, sendo uma obrigatoriamente do presidente ou do vice-presidente [nome] ou da vice-presidente [nome];
 
 e) Que os pagamentos por transferência bancária no sistema homebanking são efectuados, após autorização da respectiva ordem de pagamento:
 
 Pela tesouraria, no que se refere ao carregamento de dados no sistema;
 
-Pela chefe de divisão Teresa Paula Ferreira Teixeira, da Divisão dos Serviços de Contabilidade, ou na sua ausência pelo vice-presidente José de Freitas Santos ou pela vice-presidente Marina Amélia Amorim de Sousa Ferreira ou na ausência desta pela administradora Maria do Rosário Silva Fernandes, no que se refere à validação dos pagamentos previamente inseridas no sistema pela tesouraria.
+Pela chefe de divisão [nome], da Divisão dos Serviços de Contabilidade, ou na sua ausência pelo vice-presidente [nome] ou pela vice-presidente [nome] ou na ausência desta pela administradora [nome], no que se refere à validação dos pagamentos previamente inseridas no sistema pela tesouraria.
 
 2 - No âmbito da gestão patrimonial:
 
@@ -149,9 +151,9 @@ Pela chefe de divisão Teresa Paula Ferreira Teixeira, da Divisão dos Serviços
 
 Vítor Correia Santos, presidente do Instituto Politécnico do Porto;
 
-José Freitas Santos, vice-presidente do Instituto Politécnico do Porto;
+[nome], vice-presidente do Instituto Politécnico do Porto;
 
-Marina Amorim de Sousa Ferreira, vice-presidente do Instituto Politécnico do Porto;
+[nome], vice-presidente do Instituto Politécnico do Porto;
 
 a competência para:
 
@@ -163,7 +165,7 @@ c) Arrecadar a receita proveniente das cedências referidas nas alíneas anterio
 
 3 - Ratificar os actos praticados pelos membros do conselho de gestão, desde a entrada em vigor dos estatutos do Instituto Politécnico do Porto.
 
-4 - Ratificar os actos praticados pela vice-presidente Marina Amélia Amorim de Sousa Ferreira, pela administradora Maria do Rosário Silva Fernandes e pela chefe de divisão de Contabilidade Teresa Paula Ferreira Teixeira desde a data das suas nomeações nos cargos de dirigentes que ocupam.»
+4 - Ratificar os actos praticados pela vice-presidente [nome], pela administradora [nome] e pela chefe de divisão de Contabilidade [nome] desde a data das suas nomeações nos cargos de dirigentes que ocupam.»
 
 5 de Fevereiro de 2010. - O Presidente, Vítor Correia Santos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,22 +92,22 @@ Em cumprimento do disposto na alínea b) do n.º 1 e do n.º 2 do artigo 4.º, e
 
 | Nome | Carreira/Categoria | Posição/Nível remuneratório | Produção de efeitos |
 | --- | --- | --- | --- |
-| Marta Filipa Dores Martins Gonçalves | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Francisco Alexandre Magalhães Martinho | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Paulo Sérgio Ramalho de Matos | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| José Tomás Baião Véstia | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Flávia Sofia Galão Reis | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| João Filipe Domingos Vieira | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Rute Vanessa Novais Ferreira | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Mariana Sousa Ferreira | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Flávia de Fátima da Cunha Rodrigues | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Eva Margarida Amaral Brandão | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Inês Maria Amorim Tavares | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
-| Stéphanie Pereira Reis | Técnico superior | 1.ª posição, nível 16 | 01/10/2025 |
-| João David Guimarães Teixeira | Técnico superior | 1.ª posição, nível 16 | 01/10/2025 |
-| Rui Miguel Costa dos Santos Condado | Técnico superior | 1.ª posição, nível 16 | 01/10/2025 |
-| Isabel Maria da Silva Nunes | Técnico superior | 4.ª posição, nível 30 | 01/10/2025 |
-| Carlos Miguel Jordão Fernandes | Assistente técnico | 1.ª posição, nível 7 | 01/10/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/09/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/10/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/10/2025 |
+| [nome] | Técnico superior | 1.ª posição, nível 16 | 01/10/2025 |
+| [nome] | Técnico superior | 4.ª posição, nível 30 | 01/10/2025 |
+| [nome] | Assistente técnico | 1.ª posição, nível 7 | 01/10/2025 |
 
 6 de outubro de 2025. - O Presidente do Conselho Diretivo, Nuno Canada.
 

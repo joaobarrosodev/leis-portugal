@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,37 +86,37 @@ validation:
 
 Deliberação n.º 1058/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 9 de Abril de 2001, foi autorizada a prorrogação, por mais um ano, do regime de horário acrescido aos seguintes enfermeiros, a partir de 2 de Maio de 2001:
 
-Ana Maria Ferreira Silva.
+[nome].
 
-Adelino Manuel Costa Pinto.
+[nome].
 
-Alcino Ribeiro Martins.
+[nome].
 
-Almerinda Maria Ferreira Silva.
+[nome].
 
-António Gomes Resende.
+[nome].
 
-Armando Jorge Mucha Carvalho.
+[nome].
 
-Georgina Maria Paiva S. Costa.
+[nome].
 
-Irene Maria Ferreira Colaço.
+[nome].
 
-Laura Maria Pinto Barros Pereira Oliveira.
+[nome].
 
-Maria Conceição Magalhães Sousa Braga.
+[nome].
 
-Maria Emília Tavares Gomes.
+[nome].
 
-Maria Gabriela Lima Santos.
+[nome].
 
-Maria Joaquina Pelicano Alves Silva.
+[nome].
 
-Paula Cristina Pelicano Rodrigues Silva.
+[nome].
 
-Paula Maria C. Silva Topa.
+[nome].
 
-Rosa Sandra Souto Carvalho.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

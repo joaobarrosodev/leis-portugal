@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ O regime jurídico constante do presente regulamento visa definir as regras de u
 
 a) Serviço de atendimento da Juventude e Desporto, sito em Av. António Granjo, 5400-231 Chaves;
 
-b) Posto de Turismo de Chaves, sito em Paço dos Duques de Bragança, Praça de Camões, 5400-150 Chaves;
+b) Posto de Turismo de Chaves, sito em [nome], Praça [morada]-150 Chaves;
 
 c) Biblioteca Municipal de Chaves, sito em Largo General Silveira - 5400-516 Chaves;
 

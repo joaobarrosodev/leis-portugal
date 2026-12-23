@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1788/2001 - AP. - Por deliberação de 10 de Julho de 2001 do conselho de administração deste Centro:
 
-José Eduardo Fadigas Leão, assistente graduado de radiologia do quadro deste Centro de nomeação definitiva - autorizado o gozo de licença especial para assistência a filhos menores de seis anos, pro dois anos, com efeitos a partir de 3 de Setembro de 2001, nos termos do artigos 13.º e 14.º do [Decreto-Lei n.º 239/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2000-560269), de 23 de Setembro.
+[nome], assistente graduado de radiologia do quadro deste Centro de nomeação definitiva - autorizado o gozo de licença especial para assistência a filhos menores de seis anos, pro dois anos, com efeitos a partir de 3 de Setembro de 2001, nos termos do artigos 13.º e 14.º do [Decreto-Lei n.º 239/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2000-560269), de 23 de Setembro.
 
 20 de Agosto de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira Sousa.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1637404:por
 title: Declaração de Rectificação n.º 164/2009
 short_title: null
-summary: Rectificação de publicação de nomeação de Jorge Humberto Ferreira Martins e Graça Cristina Cardoso de Oliveira
+summary: Rectificação de publicação de nomeação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ A publicação inserta no Diário da República n.º 10, 2.ª série, de 15.01.2
 
 Onde se lê:
 
-"Jorge Humberto Ferreira Martins e Graça Cristina Cardoso de Oliveira - nomeados definitivamente, precedendo concurso, para a categoria de técnico principal (audiologia) da carreira técnico de diagnóstico e terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E., nos termos do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07.12, com efeitos a 16.10.2008, a remunerar nos termos do estabelecido no mapa ii do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21.12, considerando-se exonerados do anterior lugar que detinham à data da nomeação."
+"[nome] - nomeados definitivamente, precedendo concurso, para a categoria de técnico principal (audiologia) da carreira técnico de diagnóstico e terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E., nos termos do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07.12, com efeitos a 16.10.2008, a remunerar nos termos do estabelecido no mapa ii do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21.12, considerando-se exonerados do anterior lugar que detinham à data da nomeação."
 
 deve ler-se:
 
-"Jorge Humberto Ferreira Martins e Graça Cristina Cardoso de Oliveira - nomeados definitivamente, precedendo concurso, para a categoria de técnico principal (audiologia) da carreira técnico de diagnóstico e terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E., nos termos do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07.12, com efeitos a 01.12.2008, a remunerar nos termos do estabelecido no mapa ii do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21.12, considerando-se exonerados do anterior lugar que detinham à data da nomeação."
+"[nome] - nomeados definitivamente, precedendo concurso, para a categoria de técnico principal (audiologia) da carreira técnico de diagnóstico e terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E., nos termos do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586) de 07.12, com efeitos a 01.12.2008, a remunerar nos termos do estabelecido no mapa ii do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768) de 21.12, considerando-se exonerados do anterior lugar que detinham à data da nomeação."
 
 15 de Janeiro de 2009. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.

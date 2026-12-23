@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,19 +180,19 @@ CF=(CDC+CDA+CEH+2xEI)/5
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria José Garoupa Albergaria Bicudo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
 Vogais efectivos:
 
-Maria Lúcia de Leite Mota Vasconcelos Medeiros, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
-Maria Susana França e Sousa Pacheco, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
 Vogais suplentes:
 
-Maria Manuela Dias Silva Raposo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Elsa da Conceição Rebelo Rodrigues Pedro, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

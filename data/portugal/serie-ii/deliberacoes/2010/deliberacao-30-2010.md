@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1997470:por
 title: Deliberação n.º 30/2010
 short_title: null
-summary: Prorrogação de licença sem vencimento - Humberto Oliveira
+summary: Prorrogação de licença sem vencimento - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 30/2010
 
-Por deliberação do Conselho de Administração deste Hospital de 30.07.2009: autorizada a prorrogação de licença sem vencimento de 15/08/2009 até 01/01/2010, ao Técnico de 1.ª Classe de Terapia Ocupacional, Humberto de Oliveira, ao abrigo do artº. 234.º Da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/08.
+Por deliberação do Conselho de Administração deste Hospital de 30.07.2009: autorizada a prorrogação de licença sem vencimento de 15/08/2009 até 01/01/2010, ao Técnico de 1.ª Classe de Terapia Ocupacional, [nome], ao abrigo do artº. 234.º Da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/08.
 
 18.12.2009 - A Coordenadora de Administração de Pessoal, Maria Noémia R. S. Santos.
 

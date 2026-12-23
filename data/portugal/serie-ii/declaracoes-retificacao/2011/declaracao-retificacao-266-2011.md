@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 266/2011
 
 Por ter sido publicado com inexactidão o aviso n.º 2417/2011, no Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2011, rectifica-se que onde se lê:
 
-«Carla da Conceição Barbosa Avelino - assistente operacional - 1.º escalão;
+«[nome] - assistente operacional - 1.º escalão;
 
-Maria da Glória Cardoso Teixeira - assistente operacional - 1.º escalão;
+[nome] - assistente operacional - 1.º escalão;
 
-Pedro Manuel Lima de Figueiredo - assistente técnico - 1.º escalão.»
+[nome] - assistente técnico - 1.º escalão.»
 
 deve ler-se:
 
-«Carla da Conceição Barbosa Avelino - assistente operacional - 1.ª posição remuneratória e o nível remuneratório 1;
+«[nome] - assistente operacional - 1.ª posição remuneratória e o nível remuneratório 1;
 
-Maria da Glória Cardoso Teixeira - assistente operacional - 1.ª posição remuneratória e o nível remuneratório 1;
+[nome] - assistente operacional - 1.ª posição remuneratória e o nível remuneratório 1;
 
-Pedro Manuel Lima de Figueiredo - assistente técnico - 1.ª posição remuneratória e o 5.º nível remuneratório.»
+[nome] - assistente técnico - 1.ª posição remuneratória e o 5.º nível remuneratório.»
 
 27 de Janeiro de 2011. - O Director, Manuel Carneiro Ferreira.
 

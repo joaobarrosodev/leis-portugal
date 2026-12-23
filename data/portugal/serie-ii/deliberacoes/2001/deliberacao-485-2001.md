@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Deliberação n.º 485/2001. - O [Decreto-Lei n.º 72/91](https://diariodarepubl
 
 O facto de o requerimento não ter sido apresentado no prazo referido tem como cominação legal a caducidade da respectiva autorização.
 
-Assim, com base no n.º 1 do artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e ao abrigo do n.º 3.1 do despacho n.º 6099/2000 (2.ª série), de 8 de Fevereiro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, o conselho de administração do INFARMED delibera anular a respectiva autorização de introdução no mercado para o medicamento, cujo titular é a Fresenius Kabi, com as formas farmacêuticas e números de registo a seguir mencionados:
+Assim, com base no n.º 1 do artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e ao abrigo do n.º 3.1 do despacho n.º 6099/2000 (2.ª série), de 8 de Fevereiro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, o conselho de administração do INFARMED delibera anular a respectiva autorização de introdução no mercado para o medicamento, cujo titular é a [nome], com as formas farmacêuticas e números de registo a seguir mencionados:
 
-Aminoven Nefro s, solução para perfusão intravenosa, número de registo 2054690; data da AIM - 31 de Janeiro de 1992;
+[nome] s, solução para perfusão intravenosa, número de registo [número]; data da AIM - 31 de Janeiro de 1992;
 
 Aminoven 3 s, solução para perfusão intravenosa, números de registo 2054096 e 2053999; data da AIM - 31 de Janeiro de 1992;
 
@@ -104,9 +106,9 @@ Aminoven 3 s, com glucose, solução para perfusão intravenosa, número de regi
 
 Aminoven 10 s, solução para perfusão intravenosa, números de registo 2054393 e 2054294; data da AIM - 31 de Janeiro de 1992;
 
-Aminoven Ped s, solução para perfusão intravenosa, números de registo 2054591 e 2054492; data da AIM - 31 de Janeiro de 1992;
+[nome] s, solução para perfusão intravenosa, números de registo [número] e [número]; data da AIM - 31 de Janeiro de 1992;
 
-Aminoven Hepa s, solução para perfusão intravenosa, número de registo 2054799; data da AIM - 31 de Janeiro de 1992;
+[nome] s, solução para perfusão intravenosa, número de registo [número]; data da AIM - 31 de Janeiro de 1992;
 
 Aminoven s, solução para perfusão intravenosa, número de registo 2053890; data da AIM - 31 de Janeiro de 1992.
 

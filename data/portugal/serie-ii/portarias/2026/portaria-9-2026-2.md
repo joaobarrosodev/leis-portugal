@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993790166:por
 title: Portaria n.º 9/2026/2
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 1.ª classe, ao 091816-E, Coronel Carlos Nuno Cruz Branco Lourenço.
+summary: Louva e concede a Medalha da Defesa Nacional, 1.ª classe, ao [número], Coronel [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 9/2026/2
 
-Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional, o 091816-E, Coronel Carlos Nuno Cruz Branco Lourenço, pelas elevadas qualidades profissionais e pela forma extremamente competente como desempenhou as funções de Assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos dois anos.
+Louvo, por proposta do Diretor-Geral de Política de Defesa Nacional, o [número], Coronel [nome], pelas elevadas qualidades profissionais e pela forma extremamente competente como desempenhou as funções de Assessor na Direção de Serviços de Planeamento Estratégico de Defesa (DPED) da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos dois anos.
 
-O Coronel Carlos Lourenço revelou elevada competência no âmbito do planeamento estratégico de defesa e da edificação de capacidades, áreas de elevada complexidade, em que demonstrou conhecimentos técnicos excecionais. Neste âmbito, contribuiu, de forma muito relevante, para um maior alinhamento e sincronização entre os ciclos de planeamento nacional e os da Organização do Tratado do Atlântico Norte (OTAN).
+O Coronel [nome] revelou elevada competência no âmbito do planeamento estratégico de defesa e da edificação de capacidades, áreas de elevada complexidade, em que demonstrou conhecimentos técnicos excecionais. Neste âmbito, contribuiu, de forma muito relevante, para um maior alinhamento e sincronização entre os ciclos de planeamento nacional e os da Organização do Tratado do Atlântico Norte (OTAN).
 
-Ainda no âmbito da Aliança, importa destacar o excelente desempenho do Coronel Carlos Lourenço no processo de atribuição dos objetivos de capacidades, incrementando a transparência, coerência e eficácia na definição da posição nacional, tanto em fóruns bilaterais como multilaterais - contribuindo para a definição de prioridades e exponenciando o potencial nacional.
+Ainda no âmbito da Aliança, importa destacar o excelente desempenho do Coronel [nome] no processo de atribuição dos objetivos de capacidades, incrementando a transparência, coerência e eficácia na definição da posição nacional, tanto em fóruns bilaterais como multilaterais - contribuindo para a definição de prioridades e exponenciando o potencial nacional.
 
-Militar dotado de elevado espírito de missão e inexcedível dedicação, pautado por extrema disciplina e profunda lealdade, O Coronel Carlos Lourenço demonstrou exemplar sentido do dever e constante orientação para a excelência no cumprimento das missões que lhe foram superiormente confiadas. O seu desempenho, de mérito ímpar, traduziu um compromisso profundo e inabalável com o bem servir, sendo amplamente reconhecido pelas entidades com quem se relacionou e pelos seus superiores hierárquicos.
+Militar dotado de elevado espírito de missão e inexcedível dedicação, pautado por extrema disciplina e profunda lealdade, O Coronel [nome] demonstrou exemplar sentido do dever e constante orientação para a excelência no cumprimento das missões que lhe foram superiormente confiadas. O seu desempenho, de mérito ímpar, traduziu um compromisso profundo e inabalável com o bem servir, sendo amplamente reconhecido pelas entidades com quem se relacionou e pelos seus superiores hierárquicos.
 
-Pelas relevantes qualidades militares e pessoais, constante afirmação de elevados dotes de carácter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Coronel Carlos Lourenço desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas relevantes qualidades militares e pessoais, constante afirmação de elevados dotes de carácter e extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o Coronel [nome] desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 1.ª classe, ao 091816-E, Coronel Carlos Nuno Cruz Branco Lourenço.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 1.ª classe, ao [número], Coronel [nome].
 
 18 de dezembro de 2025. - O Ministro da Defesa Nacional, Nuno Melo.
 

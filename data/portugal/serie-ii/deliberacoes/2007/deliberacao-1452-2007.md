@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:924272:por
 title: Deliberação n.º 1452/2007
 short_title: null
-summary: Nomeação de Isabel Alexandra Morais Sevinate Pontes Brito Lança, assistente de pediatria, como directora do internato
-  médico
+summary: Nomeação de [nome], assistente de pediatria, como directora do internato médico
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 1452/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 31 de Maio de 2007, foi Isabel Alexandra Morais Sevinate Pontes Brito Lança, assistente de pediatria do quadro de pessoal do Hospital José Joaquim Fernandes, Beja, nomeada, em comissão de serviço, directora do internato médico. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 31 de Maio de 2007, foi [nome], assistente de pediatria do quadro de pessoal do Hospital José [nome], Beja, nomeada, em comissão de serviço, directora do internato médico. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Junho de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1310/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 15 de Maio de 2002:
 
-Ana Cristina Teixeira Conceição, Ana Maria Nascimento dos Santos, Ana Patrícia Garcia Jorge dos Santos Silva, Ana Rosa Torres Cabeça Silva, Carla Maria Domingos Videira, Celeste Piteira Valente Teixeira, Didiério Moreira Valente, Esperança Ramos da Conceição Neto da Vera Cruz, Francisco Manuel de Figueiredo Santos, Ivete Rosária Almeida dos Milagres Monteiro, Maria Adelaide Duarte Abreu Pereira, Maria Augusta Almeida Mendes Borga, Maria de Jesus Lúcio Pires, Maria de Lurdes Ruivo Oliveira Alonso, Maria Filomena Baptista Ferreira Martins, Maria Helena Figueiredo Lopes, Margarida Alexandra Lucas Brito, Margarida Isabel Lopes Fantasia da Costa, Mónica Pazos Rafael, Paula Cristina Godinho Lopes, Paula Cristina Rodrigues Miranda, Rosa Maria dos Santos Franco, Sandra Isabel Lages Madeira Gomes, Elsiabete Baptista Capucho, Elisabete Francisco Brito Garcia, Elsa Augusta Rodrigues Jesus Francisco, Timóteo António Monteiro de Lima, Anabel Borges Simões Albergaria Dias, Anabela Barata da Silva Santos, Maria Cristina Pinto da Rocha Dias e Maria Nazaré Serrão Morgado, enfermeiras graduadas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 5 e 7 de Junho e 1 e 31 de Julho de 2002, respectivamente.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras graduadas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 5 e 7 de Junho e 1 e 31 de Julho de 2002, respectivamente.
 
 23 de Maio de 2002. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

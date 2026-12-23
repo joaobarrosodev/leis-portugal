@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2139551:por
 title: Deliberação n.º 379/2013
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Álvaro Eduardo da Costa Amaral como diretor do Departamento
-  de Serviços Partilhados
+summary: Designação, em regime de substituição, do licenciado [nome] como diretor do Departamento de Serviços Partilhados
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,27 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento, os serviços centrais e o Centro Cultural Casapiano.Os serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as Unidades de Recursos Humanos, de Auditoria e Qualidade e de Assuntos Jurídicos e Contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, delibera proceder à designação em regime de substituição do Licenciado Álvaro Eduardo da Costa Amaral, como diretor do Departamento de Serviços Partilhados, cargo de direção intermédia de 1.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, delibera proceder à designação em regime de substituição do Licenciado [nome], como diretor do Departamento de Serviços Partilhados, cargo de direção intermédia de 1.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota curricular
 
-Álvaro Eduardo da Costa Amaral
-
-Nascido em Moçambique, em [data], Licenciado em Organização e Gestão de Empresas, exerce, desde fevereiro de 2008, as funções inerentes ao cargo de Diretor de Serviços Partilhados da Casa Pia de Lisboa, I. P., até janeiro de 2011, em contrato de comissão de serviço, de fevereiro a junho de 2011, em regime de substituição e, desde junho de 2011, mediante procedimento concursal, em regime de comissão de serviços.
-
-Em fevereiro de 2001 iniciou o exercício das funções inerentes ao cargo de Diretor de Serviços de Gestão e Administração da Casa Pia de Lisboa, tendo sido renovada a respetiva comissão de serviço em junho de 2002 e Junho de 2005, cargo que desempenhou até janeiro de 2008.
-
-Em junho de 1999 foi nomeado, mediante concurso, Diretor de Serviços Administrativos da Casa Pia de Lisboa, cargo que desempenhou até fevereiro de 2001.
-
-De setembro de 1992 a junho de 1999 exerceu funções de Técnico Superior, designadamente nas áreas de recursos humanos e financeiros, na Casa Pia de Lisboa.
-
-De setembro de 1991 a agosto de 1992, enquanto docente, lecionou diversas disciplinas curriculares no 2.º e 3.º Ciclos e ensino técnico-profissional.
-
-Contribuiu para a cooperação portuguesa com os PALOP's, enquanto membro da Comissão Coordenadora responsável pelo apoio à reorganização do Instituto Caboverdiano de Menores, designada no âmbito do Programa de Cooperação Técnica entre o Ministério do Trabalho e da Solidariedade de Portugal e o Ministério do Emprego, Formação e Integração Social da República de Cabo Verde.
-
-Frequentou diversas ações de formação contínua, tendo realizado, com aproveitamento, o Programa de Formação em Gestão Pública (FORGEP).
-
-Técnico Oficial de Contas, com inscrição suspensa, a seu pedido, na respetiva Ordem.
+[…]
 
 11 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

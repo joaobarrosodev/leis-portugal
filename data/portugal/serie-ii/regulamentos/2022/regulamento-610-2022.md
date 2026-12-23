@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Nos termos do n.º 4 do artigo 40.º-F do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual e tendo sido aprovado pelo Senhor Presidente do ISAVE - Instituto Superior de Saúde o Regulamento do Concurso Especial de Acesso e Ingresso nos Cursos Técnicos Superiores Profissionais, vem a SINTDEI - Sociedade Internacional de Desenvolvimento, Ensino e Investigação, Lda., entidade instituidora do ISAVE - Instituto Superior de Saúde, proceder à respetiva publicação.
 
-20 de junho de 2022. - O Gerente da SINTDEI, Fausto José Robalo Amaro.
+20 de junho de 2022. - O Gerente da SINTDEI, [nome].
 
 Regulamento de Acesso e Ingresso nos Cursos Técnicos Superiores Profissionais
 

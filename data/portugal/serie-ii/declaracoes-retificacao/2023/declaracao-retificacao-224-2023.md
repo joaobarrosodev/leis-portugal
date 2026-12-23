@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 224/2023
 
-Para os devidos efeitos, retifica-se o [Aviso n.º 3523/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3523-2023-207540650), publicado no Diário da República, 2.ª série, n.º 34, de 16 de fevereiro de 2023, deste Município, pelo que onde se lê «pelo disposto no n.º 4 do artigo 43.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, foi nomeada para o exercício de funções de Secretária do Gabinete de Apoio à Presidência, a licenciada Olga Marina Peixoto Cardoso.» deve ler-se «pelo disposto no n.º 4 do artigo 43.º conjugado com a alínea b) do n.º 2 do artigo 42.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi nomeada para o exercício de funções de Secretária do Gabinete de Apoio à Vereação, a licenciada Olga Marina Peixoto Cardoso.»
+Para os devidos efeitos, retifica-se o [Aviso n.º 3523/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3523-2023-207540650), publicado no Diário da República, 2.ª série, n.º 34, de 16 de fevereiro de 2023, deste Município, pelo que onde se lê «pelo disposto no n.º 4 do artigo 43.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, foi nomeada para o exercício de funções de Secretária do Gabinete de Apoio à Presidência, a licenciada [nome].» deve ler-se «pelo disposto no n.º 4 do artigo 43.º conjugado com a alínea b) do n.º 2 do artigo 42.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi nomeada para o exercício de funções de Secretária do Gabinete de Apoio à Vereação, a licenciada [nome].»
 
 06/03/2023. - O Presidente da Câmara, Rui Jorge Cordeiro Gonçalves dos Santos.
 

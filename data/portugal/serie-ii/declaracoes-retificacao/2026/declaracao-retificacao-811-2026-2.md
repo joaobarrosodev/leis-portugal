@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ Por ter saído com inexatidão o Edital n.º 758/2026, publicado no Diário da R
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal da Universidade de Évora;
+Doutor [nome], Professor Coordenador Principal da Universidade de Évora;
 
-Doutora Maria Alice Gois Ruivo, Professora Coordenadora do Instituto Politécnico de Setúbal;
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Setúbal;
 
-Doutora Maria do Céu Pinto Marques, Professora Coordenadora da Universidade de Évora;
+Doutora [nome], Professora Coordenadora da Universidade de Évora;
 
-Doutora Maria dos Anjos Dixe, Professora Coordenadora do Instituto Politécnico de Leiria;
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Leiria;
 
-Doutor Adriano de Jesus Miguel Dias Pedro, Professor Coordenador do Instituto Politécnico de Portalegre; Doutor Pedro Miguel Lopes de Sousa, Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
+Doutor [nome], Professor Coordenador do Instituto Politécnico de Portalegre; Doutor [nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra;
 
-Doutora Anabela da Graça Amaro Pereira Mendes, Professora Coordenadora da Universidade de Lisboa.»
+Doutora [nome], Professora Coordenadora da Universidade de Lisboa.»
 
 deve ler-se:
 
@@ -110,15 +112,15 @@ deve ler-se:
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal da Universidade de Évora.
+Doutor [nome], Professor Coordenador Principal da Universidade de Évora.
 
-Doutora Maria Alice Gois Ruivo, Professora Coordenadora do Instituto Politécnico de Setúbal.
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Setúbal.
 
-Doutora Maria do Céu Mendes Pinto Marques, Professora Coordenadora da Universidade de Évora.
+Doutora [nome], Professora Coordenadora da Universidade de Évora.
 
-Doutora Maria dos Anjos Dixe, Professora Coordenadora do Instituto Politécnico de Leiria.
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Leiria.
 
-Doutor Adriano de Jesus Miguel Dias Pedro, Professor Coordenador do Instituto Politécnico de Portalegre. Doutor Pedro Miguel Lopes de Sousa, Professor Coordenador da Escola Superior de Enfermagem de Coimbra.»
+Doutor [nome], Professor Coordenador do Instituto Politécnico de Portalegre. Doutor [nome], Professor Coordenador da Escola Superior de Enfermagem de Coimbra.»
 
 9 de setembro de 2026. - O Administrador da Universidade de Évora, José Biléu Ventura.
 

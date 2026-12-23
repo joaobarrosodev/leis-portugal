@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,7 +232,7 @@ c) Ter deficiência ou incapacidade e encontrar-se em situação de carência ec
 
 ###### Artigo 10.º — Instrução da candidatura
 
-1 - A candidatura deverá ser instruída com os documentos abaixo indicados e entregue nas instalações da Loja do Munícipe, sita na praça Bartolomeu Dias, n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira:
+1 - A candidatura deverá ser instruída com os documentos abaixo indicados e entregue nas instalações da Loja do Munícipe, sita na praça [nome], n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira:
 
 a) Ficha de candidatura/pedido de apoio, a fornecer pelos serviços;
 

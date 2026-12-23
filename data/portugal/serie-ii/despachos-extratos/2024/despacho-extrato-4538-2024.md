@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:862906337:por
 title: Despacho (extrato) n.º 4538/2024
 short_title: null
-summary: Consolidação da mobilidade na categoria da técnica superior Anabela Fernanda Alves no Agrupamento de Escolas Carlos
-  Amarante, Braga.
+summary: Consolidação da mobilidade na categoria da técnica superior [nome] no Agrupamento de Escolas [nome], Braga.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Despacho (extrato) n.º 4538/2024
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 26 de abri de 2024 (no uso de competência delegada pelo [Despacho n.º 513/2024](https://diariodarepublica.pt/dr/detalhe/despacho/513-2024-837096613), de 18 de janeiro), foi autorizada a consolidação da mobilidade na categoria da técnica superior Anabela Fernanda Alves, no Agrupamento de Escolas Carlos Amarante, Braga, nos termos do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, mantendo a posição remuneratória.
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, por meu despacho de 26 de abri de 2024 (no uso de competência delegada pelo [Despacho n.º 513/2024](https://diariodarepublica.pt/dr/detalhe/despacho/513-2024-837096613), de 18 de janeiro), foi autorizada a consolidação da mobilidade na categoria da técnica superior [nome], no Agrupamento de Escolas [nome], Braga, nos termos do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, mantendo a posição remuneratória.
 
 3 de abril de 2024 - A Subdiretora-Geral da Administração Escolar, Joana Maria Cachopas Fialho Gião.
 

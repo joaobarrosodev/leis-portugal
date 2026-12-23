@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,27 +109,27 @@ Assim, procede-se à retificação e republicação do mesmo e onde se lê:
 
 «6 - O grupo de trabalho integra os seguintes elementos:
 
-a) Dr.ª Fernanda Esteves, juíza desembargadora, presidente do Tribunal Central Administrativo Norte, que coordena;
+a) Dr.ª [nome], juíza desembargadora, presidente do Tribunal Central Administrativo Norte, que coordena;
 
-b) Dr. António Tomás Ribeiro, procurador-geral adjunto, coordenador do Ministério Público no Tribunal Central Administrativo Sul;
+b) Dr. [nome], procurador-geral adjunto, coordenador do Ministério Público no Tribunal Central Administrativo Sul;
 
-c) Dr.ª Carolina Duarte, juíza de direito no Tribunal Administrativo de Círculo de Lisboa;
+c) Dr.ª [nome], juíza de direito no Tribunal Administrativo de Círculo de Lisboa;
 
-d) Dr.ª Célia Coutinho, juíza de direito no Tribunal Administrativo e Fiscal de Sintra;
+d) Dr.ª [nome], juíza de direito no Tribunal Administrativo e Fiscal de Sintra;
 
-e) Dr. António Mendes de Oliveira, juiz de direito no Tribunal Administrativo e Fiscal de Almada;
+e) Dr. [nome], juiz de direito no Tribunal Administrativo e Fiscal de Almada;
 
-f) Dr.ª Ana Cláudia Figueiredo dos Santos de Cáceres Pires, subdiretora-geral da Direção-Geral da Administração da Justiça;
+f) Dr.ª [nome], subdiretora-geral da Direção-Geral da Administração da Justiça;
 
-g) Dr.ª Maria João Costa, diretora de serviços de Estatísticas da Justiça e Informática da Direção-Geral da Política de Justiça;
+g) Dr.ª [nome], diretora de serviços de Estatísticas da Justiça e Informática da Direção-Geral da Política de Justiça;
 
-h) Mestre Vasco Pinto da Rocha, consultor de política legislativa na Direção-Geral da Política de Justiça;
+h) Mestre [nome], consultor de política legislativa na Direção-Geral da Política de Justiça;
 
-i) Dr.ª Teresa de Jesus Sousa Mingates Rodrigues, especialista de informática do Núcleo de Arquitetura de Sistemas de Informação para a Área dos Tribunais do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
+i) Dr.ª [nome], especialista de informática do Núcleo de Arquitetura de Sistemas de Informação para a Área dos Tribunais do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
 
-j) Dr.ª Filipa Lemos Caldas, técnica especialista do Gabinete do Secretário de Estado Adjunto e da Justiça, que substitui a coordenadora em caso de falta ou impedimento da mesma;
+j) Dr.ª [nome], técnica especialista do Gabinete do Secretário de Estado Adjunto e da Justiça, que substitui a coordenadora em caso de falta ou impedimento da mesma;
 
-k) Dr. Pedro Miguel Ferreira Viana, adjunto do Gabinete do Secretário de Estado da Justiça.
+k) Dr. [nome], adjunto do Gabinete do Secretário de Estado da Justiça.
 
 7 - Um membro do meu Gabinete acompanhará as reuniões do presente grupo de trabalho.»
 
@@ -157,11 +159,11 @@ j) ...
 
 k) ...
 
-l) Dr. Alexandre Ferreira, adjunto do Gabinete do Secretário de Estado dos Assuntos Fiscais;
+l) Dr. [nome], adjunto do Gabinete do Secretário de Estado dos Assuntos Fiscais;
 
-m) Dr. Serafim Rodrigues Pereira, diretor de serviços de Consultadoria Jurídica e Contencioso da Autoridade Tributária e Aduaneira; e
+m) Dr. [nome], diretor de serviços de Consultadoria Jurídica e Contencioso da Autoridade Tributária e Aduaneira; e
 
-n) Dr.ª Carla Trigueiro Martins, representante da Fazenda Pública junto do Supremo Tribunal Administrativo e dos Tribunais Centrais Administrativos.
+n) Dr.ª [nome], representante da Fazenda Pública junto do Supremo Tribunal Administrativo e dos Tribunais Centrais Administrativos.
 
 7 - ...»
 
@@ -191,33 +193,33 @@ Assim, determino:
 
 6 - O grupo de trabalho integra os seguintes elementos:
 
-a) Dr.ª Fernanda Esteves, juíza desembargadora, presidente do Tribunal Central Administrativo Norte, que coordena;
+a) Dr.ª [nome], juíza desembargadora, presidente do Tribunal Central Administrativo Norte, que coordena;
 
-b) Dr. António Tomás Ribeiro, procurador-geral adjunto, coordenador do Ministério Público no Tribunal Central Administrativo Sul;
+b) Dr. [nome], procurador-geral adjunto, coordenador do Ministério Público no Tribunal Central Administrativo Sul;
 
-c) Dr.ª Carolina Duarte, juíza de direito no Tribunal Administrativo de Círculo de Lisboa;
+c) Dr.ª [nome], juíza de direito no Tribunal Administrativo de Círculo de Lisboa;
 
-d) Dr.ª Célia Coutinho, juíza de direito no Tribunal Administrativo e Fiscal de Sintra;
+d) Dr.ª [nome], juíza de direito no Tribunal Administrativo e Fiscal de Sintra;
 
-e) Dr. António Mendes de Oliveira, juiz de direito no Tribunal Administrativo e Fiscal de Almada;
+e) Dr. [nome], juiz de direito no Tribunal Administrativo e Fiscal de Almada;
 
-f) Dr.ª Ana Cláudia Figueiredo dos Santos de Cáceres Pires, subdiretora-geral da Direção-Geral da Administração da Justiça;
+f) Dr.ª [nome], subdiretora-geral da Direção-Geral da Administração da Justiça;
 
-g) Dr.ª Maria João Costa, diretora de serviços de Estatísticas da Justiça e Informática da Direção-Geral da Política de Justiça;
+g) Dr.ª [nome], diretora de serviços de Estatísticas da Justiça e Informática da Direção-Geral da Política de Justiça;
 
-h) Mestre Vasco Pinto da Rocha, consultor de política legislativa na Direção-Geral da Política de Justiça;
+h) Mestre [nome], consultor de política legislativa na Direção-Geral da Política de Justiça;
 
-i) Dr.ª Teresa de Jesus Sousa Mingates Rodrigues, especialista de informática do Núcleo de Arquitetura de Sistemas de Informação para a Área dos Tribunais do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
+i) Dr.ª [nome], especialista de informática do Núcleo de Arquitetura de Sistemas de Informação para a Área dos Tribunais do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.;
 
-j) Dr.ª Filipa Lemos Caldas, técnica especialista do Gabinete do Secretário de Estado Adjunto e da Justiça, que substitui a coordenadora em caso de falta ou impedimento da mesma;
+j) Dr.ª [nome], técnica especialista do Gabinete do Secretário de Estado Adjunto e da Justiça, que substitui a coordenadora em caso de falta ou impedimento da mesma;
 
-k) Dr. Pedro Miguel Ferreira Viana, adjunto do Gabinete do Secretário de Estado da Justiça;
+k) Dr. [nome], adjunto do Gabinete do Secretário de Estado da Justiça;
 
-l) Dr. Alexandre Ferreira, adjunto do Gabinete do Secretário de Estado dos Assuntos Fiscais;
+l) Dr. [nome], adjunto do Gabinete do Secretário de Estado dos Assuntos Fiscais;
 
-m) Dr. Serafim Rodrigues Pereira, diretor de serviços de Consultadoria Jurídica e Contencioso da Autoridade Tributária e Aduaneira; e
+m) Dr. [nome], diretor de serviços de Consultadoria Jurídica e Contencioso da Autoridade Tributária e Aduaneira; e
 
-n) Dr.ª Carla Trigueiro Martins, representante da Fazenda Pública junto do Supremo Tribunal Administrativo e dos Tribunais Centrais Administrativos.
+n) Dr.ª [nome], representante da Fazenda Pública junto do Supremo Tribunal Administrativo e dos Tribunais Centrais Administrativos.
 
 7 - Um membro do meu Gabinete acompanhará as reuniões do presente grupo de trabalho.
 

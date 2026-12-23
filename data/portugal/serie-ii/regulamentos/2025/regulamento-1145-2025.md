@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -423,7 +425,7 @@ a) Inclui emissão de alvará de concessão
 
 (*) Isentos: Residente na União das Freguesias de Arentim e Cunha
 
-(**) Isentos: Crianças até aos 6 anos, desde que acompanhadas; e Reformados de Arentim e Cunha
+(**) Isentos: Crianças até aos 6 anos, desde que acompanhadas; e Reformados de [nome]
 
 (***) Entrada depois das 18h00, para não residentes, será cobrada a taxa de 1,50 €
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Que, o Município de Montemor-o-Velho, empenhado na maior eficácia e eficiênci
 
 Município de Montemor-o-Velho, aqui representado por Emílio Augusto Ferreira Torrão, na qualidade de Presidente da Câmara Municipal.
 
-STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, neste ato representado pelos membros da Direção Nacional - mandatados para o efeito conforme doc.1 que se anexa, José Joaquim Miranda Correia e Aníbal Eduardo Silvério Pinto Martins.; e
+STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, neste ato representado pelos membros da Direção Nacional - mandatados para o efeito conforme doc.1 que se anexa, [nome].; e
 
-SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado pelo Secretário Nacional e mandatário José Ribeiro Jacinto dos Santos.
+SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado pelo Secretário Nacional e mandatário [nome].
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -601,13 +603,13 @@ Pelas Associações Sindicais:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Joaquim Miranda Correia, membro da Direção Nacional, mandatado para o efeito.
+[nome], membro da Direção Nacional, mandatado para o efeito.
 
-Aníbal Eduardo Silvério Pinto Martins, membro da Direção Nacional, mandatado para o efeito.
+[nome], membro da Direção Nacional, mandatado para o efeito.
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
-José Ribeiro Jacinto dos Santos, Secretário Nacional e mandatário.
+[nome], Secretário Nacional e mandatário.
 
 Depositado em 11 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 408/2015, a fls. 89 do Livro n.º 1.
 

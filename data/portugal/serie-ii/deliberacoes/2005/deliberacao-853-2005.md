@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 853/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 26 de Maio de 2005:
 
-Maria Olinda Lurdes Fernandes, assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeada, na sequência de concurso de provimento para o mesmo quadro de pessoal, para a categoria de assistente administrativa especialista, escalão 4, índice 316, com efeitos reportados a 1 de Junho de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal, escalão 6, índice 290, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P. - nomeada, na sequência de concurso de provimento para o mesmo quadro de pessoal, para a categoria de assistente administrativa especialista, escalão 4, índice 316, com efeitos reportados a 1 de Junho de 2005, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Junho de 2005. - A Directora de Carreiras e de Desenvolvimento, Isabel Rodrigues.

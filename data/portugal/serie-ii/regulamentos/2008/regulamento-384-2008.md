@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ validation:
 
 Regulamento Municipal da Urbanização e da Edificação - 2.ª Alteração
 
-Francisco José Silvério Casimiro, Licenciado em Engenharia Química e Vice-Presidente da Câmara Municipal do Cartaxo:
+[nome], Licenciado em Engenharia Química e Vice-Presidente da Câmara Municipal do Cartaxo:
 
 Torna público que, em reunião realizada no dia 30 de Junho do corrente ano, a Assembleia Municipal do Cartaxo aprovou a 2.ª Alteração ao Regulamento Municipal da Urbanização e da Edificação, que a seguir se transcreve na íntegra e que entrará em vigor no 10.º dia posterior ao da respectiva publicação na 2.ª série do Diário da República.
 

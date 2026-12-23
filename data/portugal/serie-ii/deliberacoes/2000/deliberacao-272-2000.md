@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 272/2000. - Classificação final do internato complementar de anatomia patológica. - Devidamente homologada por deliberação do conselho de administração de 29 de Fevereiro de 2000, publica-se a classificação final do internato complementar que confere à referenciada o grau de assistente na respectiva especialidade:
 
-Dr.ª Ana Paula Vindima Moniz - 18 valores.
+Dr.ª [nome] - 18 valores.
 
 3 de Março de 2000. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

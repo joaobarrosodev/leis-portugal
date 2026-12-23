@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ c) Escalão 3 - Comparticipação de 100 %.
 
 2 - Os Serviços das Atividades de Animação e de Apoio à Família englobam as Vertentes de Refeições e de Prolongamento de Horário;
 
-3 - Por Prolongamento de Horário entende-se o Acolhimento das crianças antes e após o período da atividade letiva, que decorre nos períodos da manhã e da tarde e durante as interrupções letivas (Natal, Carnaval, Páscoa e Férias de Verão - julho e setembro);
+3 - Por Prolongamento de Horário entende-se o Acolhimento das crianças antes e após o período da atividade letiva, que decorre nos períodos da manhã e da tarde e durante as interrupções letivas (Natal, Carnaval, [nome] - julho e setembro);
 
 4 - Este serviço é assegurado diretamente ou através de protocolo com instituições particulares de solidariedade social, com experiência comprovada nesta área, designadamente nos seguintes locais/entidade executora:
 
@@ -257,7 +259,7 @@ f) Escalão 6 - 30,00(euro)/mês.
 
 6 - O pagamento da comparticipação familiar poderá ser reduzido ou suspenso, caso se conclua pela especial onerosidade do encargo, designadamente no caso de famílias abrangidas pelo regime de rendimento social de inserção, mediante aprovação da Câmara Municipal, apoiado em informação técnica do Serviço de Ação Social do Município;
 
-7 - Após a admissão é automaticamente assegurada a frequência das crianças nos períodos de interrupção letiva (Natal, Carnaval, Páscoa e Férias de Verão - julho e setembro), salvo manifestação em contrário pelo encarregado de educação, através de comunicação escrita, com a antecedência mínima de 8 dias do início da interrupção letiva;
+7 - Após a admissão é automaticamente assegurada a frequência das crianças nos períodos de interrupção letiva (Natal, Carnaval, [nome] - julho e setembro), salvo manifestação em contrário pelo encarregado de educação, através de comunicação escrita, com a antecedência mínima de 8 dias do início da interrupção letiva;
 
 8 - Poderão ser admitidas crianças nas atividades de animação e apoio à família, apenas para frequência das Atividades na Piscina Municipal, caso estas ocorram em horário pós atividades letivas, devendo referir isso no Formulário de Inscrição/Candidatura.
 

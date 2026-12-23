@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1270/2023
 
-Na sequência do Procedimento de recrutamento - manifestação de interesse individual para nomeação de Gestor do Departamento de Cuidados de Saúde Primários, aberto pelo [Aviso n.º 17022/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17022-2023-221326278), publicado no Diário da República, 2.ª série, n.º 173, de 6 de setembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 11 de dezembro de 2023, é nomeada Gestora do Departamento de Cuidados de Saúde Primários, a candidata selecionada, Dr.ª Maria Imaculada Conceição Ponciano, em regime de contrato de trabalho em comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, com efeitos a 30 de novembro de 2023.
+Na sequência do Procedimento de recrutamento - manifestação de interesse individual para nomeação de Gestor do Departamento de Cuidados de Saúde Primários, aberto pelo [Aviso n.º 17022/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17022-2023-221326278), publicado no Diário da República, 2.ª série, n.º 173, de 6 de setembro e, por deliberação do Conselho de Administração da Unidade Local de Saúde da Guarda, E. P. E. de 11 de dezembro de 2023, é nomeada Gestora do Departamento de Cuidados de Saúde Primários, a candidata selecionada, Dr.ª [nome], em regime de contrato de trabalho em comissão de serviço, pelo período de 3 (três) anos, renovável por iguais períodos de tempo, com efeitos a 30 de novembro de 2023.
 
 12 de dezembro de 2023. - A Diretora do Serviço de Recursos Humanos, Dr.ª Isabel Lobão.
 

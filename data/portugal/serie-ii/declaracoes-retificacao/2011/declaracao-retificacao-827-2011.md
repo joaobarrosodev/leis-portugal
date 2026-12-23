@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 827/2011
 
-Por ter saído com inexactidão o aviso n.º 9539/2011, publicado no Diário da República, 2.ª série n.º 80, de 26 de Abril de 2011, a p. 18244, onde se lê «Presidente - Dr.ª Maria José Cabral Gamito Costa, responsável pelo Serviço de Acção Social, Educação e Formação» deve ler-se «Presidente - Dr.ª Maria José Cabral Gamito Costa, chefe da Divisão de Acção Social, Educação e Formação» e onde se lê «Dr.ª Maria João Augusto Pina, chefe da Divisão Sócio-Cultural e Desportiva» e «Dr.ª Maria João Augusto Pina, chefe da Divisão Sócio de Cultura e Desporto» deve ler-se «Dr.ª Maria João Augusto Pina, chefe da Divisão de Cultura e Desporto.»
+Por ter saído com inexactidão o aviso n.º 9539/2011, publicado no Diário da República, 2.ª série n.º 80, de 26 de Abril de 2011, a p. [número], onde se lê «Presidente - Dr.ª [nome], responsável pelo Serviço de Acção Social, Educação e Formação» deve ler-se «Presidente - Dr.ª [nome], chefe da Divisão de Acção Social, Educação e Formação» e onde se lê «Dr.ª [nome], chefe da Divisão Sócio-Cultural e Desportiva» e «Dr.ª [nome], chefe da Divisão Sócio de Cultura e Desporto» deve ler-se «Dr.ª [nome], chefe da Divisão de Cultura e Desporto.»
 
 27 de Abril de 2011. - O Presidente da Câmara, Dr. Aníbal Sousa Reis Coelho da Costa.
 

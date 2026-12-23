@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1235/2003. - Delegação de competências para a execução e
 
 1) O projecto "Caminhar", no âmbito do programa, eixo e medida acima referidos, prevê a realização de um conjunto de acções tendentes à criação de uma rede transfronteiriça de cuidados integrados de pessoas portadoras de deficiência, relativo ao sub-programa Castilla e Léon - Norte de Portugal;
 
-2) O ISSS/CDSSS de Bragança, através do estabelecimento integrado Centro de Educação Especial de Bragança, aderiu ao projecto na qualidade de 1.º sócio, sendo a Asociación Protectora de Minusválidos Psiquicos - ASPROSUB de Zamora, o chefe de projecto e por consequência a entidade responsável pela gestão financeira, técnica e administrativa do projecto;
+2) O ISSS/CDSSS de Bragança, através do estabelecimento integrado Centro de Educação Especial de Bragança, aderiu ao projecto na qualidade de 1.º sócio, sendo a [nome] - ASPROSUB de Zamora, o chefe de projecto e por consequência a entidade responsável pela gestão financeira, técnica e administrativa do projecto;
 
 3) A condução do processo de execução das acções aprovadas, exige celeridade, nos seus procedimentos, nas vertentes técnica, financeira e administrativa:
 
-O conselho directivo delibera delegar todas as competências necessárias à execução e gestão operativa do projectos no director do CDSSS de Bragança, arquitecto Domingos Alberto Doutel.
+O conselho directivo delibera delegar todas as competências necessárias à execução e gestão operativa do projectos no director do CDSSS de Bragança, arquitecto [nome].
 
 4 de Julho de 2003. - O Conselho Directivo: (Assinaturas ilegíveis.)

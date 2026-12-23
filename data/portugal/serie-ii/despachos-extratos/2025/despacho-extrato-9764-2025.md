@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 29.07.2025, foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo na categoria de Professor Adjunto Convidado para a Escola Superior de Comunicação Social, auferindo o vencimento correspondente ao escalão 1 índice 185 da tabela do pessoal docente do ensino superior politécnico dos seguintes docentes:
 
-João André Ferreira Alcobia, em regime de tempo parcial 60 % no período de 01.09.2025 a 31.08.2026,
+[nome], em regime de tempo parcial 60 % no período de 01.09.2025 a 31.08.2026,
 
-Joana Filipa Costa Rodrigues, em regime de tempo parcial 55 % no período de 01.09.2025 a 31.08.2026,
+[nome], em regime de tempo parcial 55 % no período de 01.09.2025 a 31.08.2026,
 
-Rúben Manuel Ferreira Duarte, em regime de tempo parcial 25 % no período de 01.09.2025 a 31.08.2026.
+[nome], em regime de tempo parcial 25 % no período de 01.09.2025 a 31.08.2026.
 
 11.08.2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

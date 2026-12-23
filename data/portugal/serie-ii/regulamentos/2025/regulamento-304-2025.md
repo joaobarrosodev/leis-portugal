@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 Preâmbulo
 
-Acreditamos que o movimento associativo constitui um auxiliar importante na promoção do bem-estar, da qualidade de vida das populações e até do desenvolvimento local. Consideramos as associações e outras entidades sem fins lucrativos, como parceiros importantes na prossecução do interesse público, através da dinamização de atividades culturais, recreativas, desportivas e humanitárias, pelo que a União das Freguesias de Glória e Vera Cruz reconhece a importância e a necessidade de serem concedidos apoios financeiros e logísticos a estas entidades. Assim, com o objetivo de incentivar, fortalecer e apoiar as associações e de modo a garantir o princípio de igualdade e transparência, elaboramos o “Regulamento de Apoio ao Associativismo”, de acordo com o disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com o n.º 1 do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+Acreditamos que o movimento associativo constitui um auxiliar importante na promoção do bem-estar, da qualidade de vida das populações e até do desenvolvimento local. Consideramos as associações e outras entidades sem fins lucrativos, como parceiros importantes na prossecução do interesse público, através da dinamização de atividades culturais, recreativas, desportivas e humanitárias, pelo que a União das Freguesias de Glória e [nome] reconhece a importância e a necessidade de serem concedidos apoios financeiros e logísticos a estas entidades. Assim, com o objetivo de incentivar, fortalecer e apoiar as associações e de modo a garantir o princípio de igualdade e transparência, elaboramos o “Regulamento de Apoio ao Associativismo”, de acordo com o disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com o n.º 1 do artigo 9.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 1.º — Âmbito de aplicação, natureza e objetivos
 
-O presente Regulamento define a natureza e objetivos do apoio da União das Freguesias de Glória e Vera Cruz ao desenvolvimento associativo. Podem candidatar-se a apoios, ao abrigo do presente regulamento, as associações legalmente constituídas com sede na União das Freguesias de Glória e Vera Cruz que promovem atividades sociais, culturais, desportivas e recreativas de manifesto interesse para a mesma:
+O presente Regulamento define a natureza e objetivos do apoio da União das Freguesias de Glória e [nome] ao desenvolvimento associativo. Podem candidatar-se a apoios, ao abrigo do presente regulamento, as associações legalmente constituídas com sede na União das Freguesias de Glória e [nome] que promovem atividades sociais, culturais, desportivas e recreativas de manifesto interesse para a mesma:
 
 a) Os apoios previstos no presente regulamento são constituídos por atribuições de subsídios a candidaturas nas seguintes áreas: juventude, educação, cultura, desporto, intervenção social e defesa do meio ambiente, abrangendo designadamente, os estratos da população da Freguesia como sejam, crianças, jovens, idosos e pessoas com necessidades especiais.
 
@@ -120,7 +122,7 @@ Os apoios definidos no presente regulamento destinam-se a contribuir para a conc
 
 Podem candidatar-se a estes apoios as associações que reúnam as seguintes condições:
 
-a) Possuam sede ou que tenha pelo menos uma atividade nesse ano de relação direta com a União das Freguesias de Glória e Vera Cruz;
+a) Possuam sede ou que tenha pelo menos uma atividade nesse ano de relação direta com a União das Freguesias de Glória e [nome];
 
 b) Quando não sediadas nesta área geográfica, apoiem efetivamente, a sua população ou, para a mesma contribuam de forma plena e inequívoca;
 
@@ -130,23 +132,23 @@ d) Tenham a situação dos órgãos sociais regularizada de acordo com os seus e
 
 e) Sejam titulares de declaração de situação devidamente regularizada junto do Instituto de Segurança Social e Autoridade Tributária e Aduaneira, conforme artigo 3.º do [Decreto-Lei n.º 236/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1995-563036) de 13 de setembro e n.º 1 do artigo 14.º do [Decreto-Lei n.º 411/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1991-288977) de 17 de outubro;
 
-f) Não tenham dívidas à União das Freguesias de Glória e Vera Cruz;
+f) Não tenham dívidas à União das Freguesias de Glória e [nome];
 
 g) Apresentem Plano de atividades e orçamento anual nos prazos definidos no presente Regulamento.
 
 ###### Artigo 3.º — Prazos de candidatura
 
-1 - As candidaturas a apoios financeiros deverão ser apresentadas anualmente à União das Freguesias de Glória e Vera Cruz até outubro de cada ano, através de requerimento próprio, conforme Anexo ao presente regulamento;
+1 - As candidaturas a apoios financeiros deverão ser apresentadas anualmente à União das Freguesias de Glória e [nome] até outubro de cada ano, através de requerimento próprio, conforme Anexo ao presente regulamento;
 
-2 - A União das Freguesias de Glória e Vera Cruz poderá, fora do prazo definido no número anterior, apoiar projetos e ações pontuais não inscritas no plano de atividades que as associações levem a efeito, no máximo de 3 por Associação/ano.
+2 - A União das Freguesias de Glória e [nome] poderá, fora do prazo definido no número anterior, apoiar projetos e ações pontuais não inscritas no plano de atividades que as associações levem a efeito, no máximo de 3 por Associação/ano.
 
-3 - As candidaturas a apoios à realização de projetos e ações pontuais deverão ser apresentadas à União das Freguesias de Glória e Vera Cruz com uma antecedência mínima de 60 dias relativamente à data prevista de realização do projeto ou ação através de requerimento (conforme anexo).
+3 - As candidaturas a apoios à realização de projetos e ações pontuais deverão ser apresentadas à União das Freguesias de Glória e [nome] com uma antecedência mínima de 60 dias relativamente à data prevista de realização do projeto ou ação através de requerimento (conforme anexo).
 
 ###### Artigo 4.º — Critérios de avaliação das Candidaturas
 
-De acordo com a importância que o plano de atividades de cada associação possa ter para o seu desenvolvimento, a União das Freguesias de Glória e Vera Cruz, poderá atribuir um subsídio cuja percentagem em relação ao plano referido será ponderada, tendo em conta, nomeadamente:
+De acordo com a importância que o plano de atividades de cada associação possa ter para o seu desenvolvimento, a União das Freguesias de Glória e [nome], poderá atribuir um subsídio cuja percentagem em relação ao plano referido será ponderada, tendo em conta, nomeadamente:
 
-a) Importância das atividades para o desenvolvimento da União das Freguesias de Glória e Vera Cruz;
+a) Importância das atividades para o desenvolvimento da União das Freguesias de Glória e [nome];
 
 b) Ações com crianças, jovens, idosos e grupos sociais vulneráveis;
 
@@ -190,7 +192,7 @@ f) Orçamento das casas fornecedoras, no mínimo de três, quando os apoios fina
 
 3 - Excetuam-se do disposto nas alíneas a), c), d) e e) do n.º 1, as escolas públicas do 1.º Ciclo do Ensino Básico e estabelecimentos de Educação Pré-Escolar.
 
-4 - A candidatura aos apoios previstos, não vincula a União das Freguesias de Glória e Vera Cruz, estando condicionada ao seu orçamento, à sua disponibilidade financeira e à sua avaliação do interesse das atividades ou projetos para a comunidade local.
+4 - A candidatura aos apoios previstos, não vincula a União das Freguesias de Glória e [nome], estando condicionada ao seu orçamento, à sua disponibilidade financeira e à sua avaliação do interesse das atividades ou projetos para a comunidade local.
 
 ###### Artigo 6.º — Avaliação do pedido de atribuição
 
@@ -264,7 +266,7 @@ Os apoios financeiros poderão ser atribuídos de uma só vez ou de acordo com o
 
 1 - As entidades beneficiárias devem apresentar o relatório de contas, até 30 de abril do ano seguinte, com particular incidência nos aspetos de natureza financeira e com explicitação das execuções e resultados alcançados.
 
-2 - À União das Freguesias Freguesia de Glória e Vera Cruz reserva-se o direito de, a todo o tempo, solicitar a apresentação da documentação referida, no número anterior, para comprovar da correta aplicação dos apoios financeiros.
+2 - À União das Freguesias Freguesia de Glória e [nome] reserva-se o direito de, a todo o tempo, solicitar a apresentação da documentação referida, no número anterior, para comprovar da correta aplicação dos apoios financeiros.
 
 3 - As entidades beneficiárias de apoios financeiros devem obrigatoriamente, entregar o respetivo recibo, no prazo de 10 dias após a transferência da verba atribuída de acordo com o cronograma financeiro conforme artigo 10.º
 
@@ -280,17 +282,17 @@ Os apoios financeiros serão comunicados por escrito à entidade requerente logo
 
 ###### Artigo 14.º — Publicidade das ações
 
-As ações apoiadas ao abrigo do presente regulamento, quando publicitadas ou divulgadas por qualquer forma, devem, obrigatoriamente, fazer referência à comparticipação assumida, pela União das Freguesias de Glória e Vera Cruz no seu desenvolvimento, fazendo menção «Com o apoio da União das Freguesias de Glória e Vera Cruz» e respetivo brasão.
+As ações apoiadas ao abrigo do presente regulamento, quando publicitadas ou divulgadas por qualquer forma, devem, obrigatoriamente, fazer referência à comparticipação assumida, pela União das Freguesias de Glória e [nome] no seu desenvolvimento, fazendo menção «Com o apoio da União das Freguesias de Glória e [nome]» e respetivo brasão.
 
 ###### Artigo 15.º — Omissões
 
-Os casos omissos no presente Regulamento serão decididos por deliberação do Executivo da União das Freguesias de Glória e Vera Cruz.
+Os casos omissos no presente Regulamento serão decididos por deliberação do Executivo da União das Freguesias de Glória e [nome].
 
 ###### Artigo 16.º — Entrada em vigor
 
-O presente Regulamento entra em vigor após a sua aprovação pelo Executivo da Junta de Freguesia e pela aprovação da Assembleia de Freguesia de Glória e Vera Cruz 30 dias após a sua publicitação nos termos legais.
+O presente Regulamento entra em vigor após a sua aprovação pelo Executivo da Junta de Freguesia e pela aprovação da Assembleia de Freguesia de Glória e [nome] 30 dias após a sua publicitação nos termos legais.
 
-Aprovado em reunião do Executivo da União das Freguesias de Glória e Vera Cruz em 04 de dezembro de 2024.
+Aprovado em reunião do Executivo da União das Freguesias de Glória e [nome] em 04 de dezembro de 2024.
 
 Aprovado em reunião de Assembleia Freguesia em 24 de janeiro de 2025.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 799/2008
 
-Por deliberação do Conselho de Administração deste Centro Hospitalar, datada de, 20 de Fevereiro de 2008, foram: Isaltina Maria França da Silva; Carla Manuela Ferreira de Sá e Marta Maria Bezerra Valadas, nomeadas definitivamente, precedendo concurso interno de acesso limitado, na categoria de Técnico de 1.ª Classe de Análises Clínicas e Saúde Pública, da carreira de pessoal Técnico Diagnóstico e Terapêutica, nos termos dos artigos 15.º e 63.º do Decreto - Lei n.º 564/99, de 21 de Dezembro, conjugado com o n.º 8 do artigo 6.º do Decreto - Lei n.º 427/89, de 7 de Dezembro, em lugares do quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde. O prazo para a tomada de posse é de 20 dias contados a partir da publicação do presente aviso no Diário da República. (Não carece de declaração prévia de conformidade do Tribunal de Contas)
+Por deliberação do Conselho de Administração deste Centro Hospitalar, datada de, 20 de Fevereiro de 2008, foram: [nome]; [nome], nomeadas definitivamente, precedendo concurso interno de acesso limitado, na categoria de Técnico de 1.ª Classe de Análises Clínicas e Saúde Pública, da carreira de pessoal Técnico Diagnóstico e Terapêutica, nos termos dos artigos 15.º e 63.º do Decreto - Lei n.º 564/99, de 21 de Dezembro, conjugado com o n.º 8 do artigo 6.º do Decreto - Lei n.º 427/89, de 7 de Dezembro, em lugares do quadro de pessoal do Centro Hospitalar da Póvoa de Varzim/Vila do Conde. O prazo para a tomada de posse é de 20 dias contados a partir da publicação do presente aviso no Diário da República. (Não carece de declaração prévia de conformidade do Tribunal de Contas)
 
 3 de Março de 2008. - O Presidente do Conselho de Administração, Torcato José Soares Santos.

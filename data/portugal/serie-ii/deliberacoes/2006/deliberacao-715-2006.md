@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,23 +96,23 @@ Deliberação n.º 715/2006. - Nos termos do disposto no artigo 38.º do [Decret
 
 ... Valores
 
-1.º Maria Manuela Carrilho Pastor ... 18,55
+1.º [nome] ... 18,55
 
-2.º Maria Lisete Cruz Carreiras (ver nota *) ... 18,50
+2.º [nome] (ver nota *) ... 18,50
 
-3.º Ana Paula Pinto Lopes Tavares (ver nota *) ... 18,50
+3.º [nome] (ver nota *) ... 18,50
 
-4.º Teresa Isabel Palma Rodrigues (ver nota *) ... 18,50
+4.º [nome] (ver nota *) ... 18,50
 
-5.º Conceição de Jesus Rodrigues Leal Batista ... 18,35
+5.º [nome] ... 18,35
 
-6.º Sara Elisabete Cavaco Palma ... 16,92
+6.º [nome] ... 16,92
 
-7.º Maria Manuela Pires Nascimento ... 16,35
+7.º [nome] ... 16,35
 
-8.º Manuela Leonor Borreicho Prates Repas ... 16,07
+8.º [nome] ... 16,07
 
-9.º Carlos Antero Guerra Monteiro Rodrigues ... 15,82
+9.º [nome] ... 15,82
 
 (nota *) Aplicados os critérios de desempate previstos nos n.os 6 e 9 do artigo 37.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
 

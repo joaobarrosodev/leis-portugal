@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 281/2002. - Por deliberação do conselho científico da Escola Superior de Enfermagem de Ponta Delgada de 22 de Fevereiro de 2002:
 
-Lúcia de Fátima Mota Ferreira Freitas, professora-adjunta - autorizada a dispensa de serviço docente no período de 4 de Março a 31 de Julho de 2002, ao abrigo do n.º 1 do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
+[nome], professora-adjunta - autorizada a dispensa de serviço docente no período de 4 de Março a 31 de Julho de 2002, ao abrigo do n.º 1 do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-Hélder José Alves da Rocha Pereira, assistente do 1.º triénio - autorizada a dispensa de serviço docente nos períodos de 4 de Março a 3 de Maio e de 17 de Junho a 26 de Julho de 2002, ao abrigo do n.º 5 do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
+[nome], assistente do 1.º triénio - autorizada a dispensa de serviço docente nos períodos de 4 de Março a 3 de Maio e de 17 de Junho a 26 de Julho de 2002, ao abrigo do n.º 5 do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-Cármen Maria da Silva Maciel Andrade, assistente do 1.º triénio - autorizada a dispensa de serviço docente nos períodos de 4 de Março a 3 de Maio e de 6 de Maio a 14 de Junho de 2002, ao abrigo do n.º 5 do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
+[nome], assistente do 1.º triénio - autorizada a dispensa de serviço docente nos períodos de 4 de Março a 3 de Maio e de 6 de Maio a 14 de Junho de 2002, ao abrigo do n.º 5 do artigo 36.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
 4 de Março de 2002. - A Presidente do Conselho Directivo, Maria da Graça Carvalho da Silva Machado.

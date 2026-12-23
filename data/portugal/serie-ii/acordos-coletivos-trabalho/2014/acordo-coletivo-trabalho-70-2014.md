@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -349,13 +351,13 @@ Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional dos Açore
 
 Luiz Manuel Fagundes Duarte, Secretário Regional da Educação, Ciência e Cultura.
 
-Maria da Graça Lopes Teixeira, Diretora Regional da Educação.
+[nome], Diretora Regional da Educação.
 
 Pela Associação Sindical:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Helena da Conceição Costa de Brito, na qualidade de mandatária pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de mandatária pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 22 de maio de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 75/2014, a fl. 18 do livro n.º 1.
 

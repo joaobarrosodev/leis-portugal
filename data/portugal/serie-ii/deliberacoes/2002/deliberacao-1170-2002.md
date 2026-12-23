@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Deliberação n.º 1170/2002:
 
-Fernando José Ribeiro de Melo Gomes, capitão-de-mar-e-guerra da classe de marinha (no quadro) - promovido ao posto de contra-almirante, conforme deliberação do Conselho de Chefes de Estado-Maior em sua reunião de 24 de Maio de 2002, confirmada pelo Conselho Superior de Defesa Nacional em 4 de Julho de 2002, de harmonia com os n.os 2 e 3 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, alterada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, contando a sua antiguidade desde 24 de Maio de 2002, nos termos do n.º 4 do artigo 215.º do Estatuto dos Militares das Forças Armadas, data a partir da qual lhe são devidos os respectivos vencimentos, nos termos do n.º 2 do artigo 68.º do referido Estatuto, ficando colocado no 1.º escalão do novo posto, ocupando a vacatura resultante da promoção ao posto imediato do contra-almirante da classe de marinha António Carlos Rebelo Duarte.
+[nome], capitão-de-mar-e-guerra da classe de marinha (no quadro) - promovido ao posto de contra-almirante, conforme deliberação do Conselho de Chefes de Estado-Maior em sua reunião de 24 de Maio de 2002, confirmada pelo Conselho Superior de Defesa Nacional em 4 de Julho de 2002, de harmonia com os n.os 2 e 3 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, alterada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, contando a sua antiguidade desde 24 de Maio de 2002, nos termos do n.º 4 do artigo 215.º do Estatuto dos Militares das Forças Armadas, data a partir da qual lhe são devidos os respectivos vencimentos, nos termos do n.º 2 do artigo 68.º do referido Estatuto, ficando colocado no 1.º escalão do novo posto, ocupando a vacatura resultante da promoção ao posto imediato do contra-almirante da classe de marinha [nome].
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidades do seu posto e classe à esquerda do contra-almirante da classe de marinha Fernando Manuel de Oliveira Vargas de Matos.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidades do seu posto e classe à esquerda do contra-almirante da classe de marinha [nome].
 
 5 de Julho de 2002. - O Chefe do Gabinete, António Manuel Abrantes Lopes, CALM.

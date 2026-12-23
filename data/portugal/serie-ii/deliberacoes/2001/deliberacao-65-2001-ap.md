@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 65/2001 - AP. - Por despacho do conselho de administração deste Centro Hospitalar de 23 de Novembro de 2000, foram nomeados os seguintes enfermeiros especialistas da área médico-cirúrgica:
 
-Adelino Manuel Costa Pinto - 1.º escalão, índice 147.
+[nome] - 1.º escalão, índice 147.
 
-Alcino Ribeiro Martins - 1.º escalão, índice 147.
+[nome] - 1.º escalão, índice 147.
 
-Ana Maria Pinto Saraiva - 7.º escalão, índice 230.
+[nome] - 7.º escalão, índice 230.
 
-Isabel Maria Magina da Silva Jorge - 2.º escalão, índice 157.
+[nome] - 2.º escalão, índice 157.
 
-Isabel Maria Prata Leal - 8.º escalão, índice 250.
+[nome] - 8.º escalão, índice 250.
 
-Joaquim Correia Oliveira - 2.º escalão, índice 157.
+[nome] - 2.º escalão, índice 157.
 
-Rosa Maria de Sousa Carvalho Monteiro - 1.º escalão, índice 147.
+[nome] - 1.º escalão, índice 147.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

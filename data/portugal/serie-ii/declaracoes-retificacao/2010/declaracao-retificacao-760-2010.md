@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 760/2010
 
 Para os devidos efeitos se declara que o despacho n.º 2407/2010, publicado no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2010, cujo original se encontra arquivado nesta Direcção-Geral, saiu com a seguinte inexactidão, que assim se rectifica:
 
-No 3.º parágrafo, onde se lê «que optaram pela colocação em mobilidade especial» deve ler-se «que optaram pela colocação em mobilidade especial, sendo que a produção de efeitos para a trabalhadora Maria José Encarnação Águas reporta a 12 de Janeiro de 2010 e para a trabalhadora Anabela Alexandrino Fernandes Duarte Machado Correia Ribeiro reporta a 1 de Fevereiro de 2010.
+No 3.º parágrafo, onde se lê «que optaram pela colocação em mobilidade especial» deve ler-se «que optaram pela colocação em mobilidade especial, sendo que a produção de efeitos para a trabalhadora [nome] reporta a 12 de Janeiro de 2010 e para a trabalhadora [nome] reporta a 1 de Fevereiro de 2010.
 
 31 de Março de 2010. - O Director-Geral, Alberto Rodrigues Coelho.
 

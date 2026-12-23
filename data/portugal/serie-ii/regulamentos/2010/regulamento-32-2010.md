@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -564,6 +566,6 @@ Coima: de 50 a 3740 ou 44890 euros, consoante se trate de pessoa singular ou col
 
 3.6 - Utilização do cemitério fora do horário normal de funcionamento, aos Sábados, Domingos e Feriados - 20,00 (euro).
 
-Data: 07 de Dezembro de 2009. - Nome: Filipe Manuel Pedro Bento, Cargo: Presidente da Junta de Freguesia.
+Data: 07 de Dezembro de 2009. - Nome: [nome]: Presidente da Junta de Freguesia.
 
 202766153

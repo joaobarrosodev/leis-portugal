@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 740/2002 - AP. - Por deliberação de 27 de Fevereiro de 2002 do conselho de administração:
 
-Ana Cristina dos Santos Rodrigues Ferreira, enfermeira graduada deste Hospital - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada deste Hospital - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Abril de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Fevereiro de 2002. - O Director, Alfredo Lacerda Cabral.

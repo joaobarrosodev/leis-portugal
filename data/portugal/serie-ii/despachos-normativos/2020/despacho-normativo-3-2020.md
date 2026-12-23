@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Ao abrigo do disposto no n.º 2 do artigo 3.º do [Decreto-Lei n.º 20/2017](htt
 
 1 - A Universidade Nova de Lisboa é uma fundação pública com regime de direito privado, dotada de autonomia estatutária, científica, cultural, pedagógica, administrativa, financeira, patrimonial e disciplinar, nos termos da Constituição e da lei.
 
-2 - A Universidade Nova de Lisboa adota a designação de «Universidade NOVA de Lisboa» em língua portuguesa e de «NOVA University Lisbon» em língua inglesa.
+2 - A Universidade Nova de Lisboa adota a designação de «Universidade NOVA de Lisboa» em língua portuguesa e de «NOVA [nome]» em língua inglesa.
 
 3 - A Universidade NOVA de Lisboa tem sede em Lisboa.
 
@@ -1158,7 +1160,7 @@ f) Instituto de Higiene e Medicina Tropical/NOVA Institute of Hygiene and Tropic
 
 g) Instituto Superior de Estatística e Gestão da Informação/NOVA IMS - Information Management School;
 
-h) ITQB NOVA - Instituto de Tecnologia Química e Biológica António Xavier/ITQB NOVA - Institute of Chemical and Biological Technology António Xavier;
+h) ITQB NOVA - Instituto de Tecnologia Química e Biológica [nome]/ITQB NOVA - Institute of Chemical and [nome];
 
 i) Escola Nacional de Saúde Pública/NOVA National School of Public Health.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 932/2002. - Devidamente homologada por despacho de 5 de Março de 2002 do conselho de administração deste Centro, publica-se, para os devidos efeitos, a classificação da prova de avaliação final global do internato complementar realizada neste Centro na época de Janeiro de 2002 na área de radioterapia, concluída em 27 de Fevereiro de 2002, tendo os candidatos adquirido o grau de assistente:
 
-Cristina Miranda Suarez - 17,1 valores.
+[nome] - 17,1 valores.
 
-Maria de la Asuncion Corbal Mosteiro - 16,7 valores.
+[nome] - 16,7 valores.
 
 9 de Maio de 2002. - O Administrador-Delegado, Carlos Manuel Gregório Santos.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:859921957:por
 title: Despacho (extrato) n.º 3904/2024
 short_title: null
-summary: Conclusão com sucesso do período de estágio de William Tiago da Silveira Galbraith Soares dos Reis Soares.
+summary: Conclusão com sucesso do período de estágio de [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 3904/2024
 
-Torna-se público que, nos termos do disposto na alínea a) do n.º 2 do artigo 8.º e do artigo 10.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março, conjugado com os artigos 45.º e 46.º da LTFP, de 20 de junho, que o Técnico de Sistemas e Tecnologias de Informação, William Tiago da Silveira Galbraith Soares dos Reis Soares, concluiu com sucesso o período de estágio na categoria Técnico de informática de Grau 1, Nível 1, na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto Politécnico de Lisboa. O resultado deste período de estágio foi homologado por despacho do Presidente do Instituto Politécnico de Lisboa, em 26.10.2023.
+Torna-se público que, nos termos do disposto na alínea a) do n.º 2 do artigo 8.º e do artigo 10.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de março, conjugado com os artigos 45.º e 46.º da LTFP, de 20 de junho, que o Técnico de Sistemas e Tecnologias de Informação, [nome], concluiu com sucesso o período de estágio na categoria Técnico de informática de Grau 1, Nível 1, na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto Politécnico de Lisboa. O resultado deste período de estágio foi homologado por despacho do Presidente do Instituto Politécnico de Lisboa, em 26.10.2023.
 
 03.11.2023. - O Vice-Presidente, Prof. Doutor Manuel Matos.
 

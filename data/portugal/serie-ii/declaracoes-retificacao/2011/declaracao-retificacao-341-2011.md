@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2913354:por
 title: Declaração de Rectificação n.º 341/2011
 short_title: null
-summary: Rectifica o contrato de trabalho em funções públicas por tempo indeterminado celebrado com o Prof. Doutor José Luís
-  da Silva Pereira, da Escola Superior Agrária
+summary: Rectifica o contrato de trabalho em funções públicas por tempo indeterminado celebrado com o Prof. [nome], da Escola
+  Superior Agrária
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 341/2011
 
-Relativamente ao despacho (extracto) n.º 2065/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, a p. 5525, rectifica-se, onde se lê «autorizada a celebração de contrato de Trabalho em Funções Públicas por tempo Indeterminado em Período Experimental de cinco anos, com o Prof. Doutor José Luís da Silva Pereira, como professor adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior Agrária, com efeitos a 22-11-2010» deve ler-se «autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental de cinco anos com o Prof. Doutor José Luís da Silva Pereira, como professor-adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior Agrária, com efeitos desde 19 de Novembro de 2010».
+Relativamente ao despacho (extracto) n.º 2065/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, a p. 5525, rectifica-se, onde se lê «autorizada a celebração de contrato de Trabalho em Funções Públicas por tempo Indeterminado em Período Experimental de cinco anos, com o Prof. [nome], como professor adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior Agrária, com efeitos a 22-11-2010» deve ler-se «autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental de cinco anos com o Prof. [nome], como professor-adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior Agrária, com efeitos desde 19 de Novembro de 2010».
 
 2 de Fevereiro de 2011. - O Administrador, Mário Luís Guerra Sequeira e Cunha.
 

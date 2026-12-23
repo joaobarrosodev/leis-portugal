@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ validation:
 
 # Deliberação n.º 36/2013
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 13 de dezembro de 2012, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º e do n.º 1, do artigo 36.º, ambos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, da alínea d), do n.º 1 e do n.º 2, do artigo 45.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, deliberou, delegar, na Senhora 1.ª Vice-Presidente do Conselho Geral, Dra. Elina Fraga, e na Senhora Vogal do Conselho Geral, Dra. Cristina Soares Mineiro, com autorização para subdelegar, a competência prevista no n.º 3, do artigo 7.º do Regulamento de Organização e Funcionamento do Sistema de Acesso ao Direito e aos Tribunais na Ordem dos Advogados - [Regulamento n.º 330-A/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/330-a-2008-2289659), de 24 de junho, com a redação que lhe foi conferida pela deliberação n.º 1733/2010, de 27 de setembro.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 13 de dezembro de 2012, ao abrigo das disposições conjugadas do n.º 1, do artigo 35.º e do n.º 1, do artigo 36.º, ambos do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, da alínea d), do n.º 1 e do n.º 2, do artigo 45.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de janeiro, deliberou, delegar, na Senhora 1.ª Vice-Presidente do Conselho Geral, Dra. Elina Fraga, e na Senhora Vogal do Conselho Geral, Dra. [nome], com autorização para subdelegar, a competência prevista no n.º 3, do artigo 7.º do Regulamento de Organização e Funcionamento do Sistema de Acesso ao Direito e aos Tribunais na Ordem dos Advogados - [Regulamento n.º 330-A/2008](https://diariodarepublica.pt/dr/detalhe/regulamento/330-a-2008-2289659), de 24 de junho, com a redação que lhe foi conferida pela deliberação n.º 1733/2010, de 27 de setembro.
 
-Mais deliberou ratificar todos os atos praticados pela Senhora 1.ª Vice-Presidente do Conselho Geral, Dra. Elina Fraga, e pela Senhora Vogal do Conselho Geral, Dra. Cristina Soares Mineiro, no âmbito da competência supra referida, desde 24 de janeiro de 2011 e até à publicação da presente Deliberação.
+Mais deliberou ratificar todos os atos praticados pela Senhora 1.ª Vice-Presidente do Conselho Geral, Dra. Elina Fraga, e pela Senhora Vogal do Conselho Geral, Dra. [nome], no âmbito da competência supra referida, desde 24 de janeiro de 2011 e até à publicação da presente Deliberação.
 
 2 de janeiro de 2013. - O Presidente do Conselho Geral, António Marinho e Pinto.
 

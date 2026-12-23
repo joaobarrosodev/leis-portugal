@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,57 +93,57 @@ Tornando-se necessário preencher 16 lugares do quadro de infantaria, 5 de caval
 
 Infantaria:
 
-Aspirante (2010977) José Manuel Ferreira Lopes.
+Aspirante ([número]) [nome].
 
-Aspirante (2010981) Hélio José da Silva Miranda.
+Aspirante ([número]) [nome].
 
-Aspirante (2010983) Ricardo Alexandre Rodrigues Caiado.
+Aspirante ([número]) [nome].
 
-Aspirante (2010975) João Pedro Fazenda dos Reis.
+Aspirante ([número]) [nome].
 
-Aspirante (2010993) Sara Isabel dos Santos Quinta.
+Aspirante ([número]) [nome].
 
-Aspirante (2010985) Carlos Manuel Gonçalves Fernandes.
+Aspirante ([número]) [nome].
 
-Aspirante (2010994) Tiago Manuel Alves Pombo.
+Aspirante ([número]) [nome].
 
-Aspirante (2010984) Rui Ângelo Rosa de Brito.
+Aspirante ([número]) [nome].
 
-Aspirante (2010976) Patrícia Loureiro Almeida.
+Aspirante ([número]) [nome].
 
-Aspirante (2010995) Paulo Jorge Leite Melo.
+Aspirante ([número]) [nome].
 
-Aspirante (2010989) Hugo Miguel Grave Carneiro.
+Aspirante ([número]) [nome].
 
-Aspirante (2010992) Hugo Renato Rosa Moita.
+Aspirante ([número]) [nome].
 
-Aspirante (2010991) Rui Manuel Lanita Fernandes.
+Aspirante ([número]) [nome].
 
-Aspirante (2010987) Ricardo Jorge Graça Monteiro.
+Aspirante ([número]) [nome].
 
-Aspirante (2010996) Ricardo de Jesus Ramalho Charrua.
+Aspirante ([número]) [nome].
 
-Aspirante (2010978) José Emanuel Quintela Cardoso.
+Aspirante ([número]) [nome].
 
 Cavalaria:
 
-Aspirante (2010980) Filipe Abreu Duarte Ferreira.
+Aspirante ([número]) [nome].
 
-Aspirante (2010982) Cláudio António Maroco Ribeiro Quelhas.
+Aspirante ([número]) [nome].
 
-Aspirante (2010979) Bruno Miguel da Silva Carvalho.
+Aspirante ([número]) [nome].
 
-Aspirante (2010997) Eduardo Nuno Henriques Mendes.
+Aspirante ([número]) [nome].
 
-Aspirante (2010988) José Maria Piteira Amaral.
+Aspirante ([número]) [nome].
 
 Serviço de administração militar:
 
-Aspirante (2010999) Alberto Filipe Duarte Gonçalves.
+Aspirante ([número]) [nome].
 
-Aspirante (2011000) Isidro Dias Pinheiro.
+Aspirante ([número]) [nome].
 
-Aspirante (2010998) Pedro Anselmo Correia.
+Aspirante ([número]) [nome].
 
 Estes militares são inscritos na lista de antiguidade no posto e quadro por ordem decrescente da classificação no respectivo curso de ingresso, nos termos do n.º 2, contando a antiguidade desde 1 de Outubro de 2006, nos termos do n.º 3, ambos do artigo 195.º do Estatuto dos Militares da Guarda Nacional Republicana, data a partir da qual lhes são devidos os vencimentos do novo posto, por força do n.º 2 do artigo 133.º do mesmo Estatuto.
 

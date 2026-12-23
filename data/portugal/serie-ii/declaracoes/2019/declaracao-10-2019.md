@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:119305659:por
 title: Declaração n.º 10/2019
 short_title: null
-summary: Declaração de utilidade pública da expropriação, com caráter de urgência, da parcela de terreno, propriedade de Luísa
-  Maria Marques Ribeiro Lima, necessária à execução da obra «Eixo de Ligação da EN 15 à Rua da Passagem, em Valongo»
+summary: Declaração de utilidade pública da expropriação, com caráter de urgência, da parcela de terreno, propriedade de [nome],
+  necessária à execução da obra «Eixo de Ligação da EN 15 à Rua da Passagem, em Valongo»
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -818,7 +820,7 @@ Taxa devida pelo licenciamento de instalações de armazenamento de produtos de 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/01/008000000/0129601338.pdf)
 
-#### Secção II — Complexo Desportivo de Valbom
+#### Secção II — Complexo Desportivo [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/01/008000000/0129601338.pdf)
 
@@ -832,7 +834,7 @@ Taxa devida pelo licenciamento de instalações de armazenamento de produtos de 
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/01/008000000/0129601338.pdf)
 
-#### Secção II — Centro Cultural de Rio Tinto Amália Rodrigues
+#### Secção II — Centro Cultural de Rio Tinto [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/01/008000000/0129601338.pdf)
 

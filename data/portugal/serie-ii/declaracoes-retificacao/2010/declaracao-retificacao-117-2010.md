@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,15 +181,15 @@ d) Os candidatos pertencentes aos diversos serviços da ARS do Centro, IP são d
 
 12 - O júri terá a seguinte composição:
 
-Presidente: Mário Guilherme Soares Magalhães Valdez, Técnico Principal de Higiene Oral do Centro de Saúde de Aveiro do ACES do Baixo Vouga II.
+Presidente: [nome], Técnico Principal de Higiene Oral do Centro de Saúde de Aveiro do ACES do Baixo Vouga II.
 
-Vogais Efectivos: Cláudia Sofia Martins Alegre Jorge, Técnica Principal de Higiene Oral do Centro de Saúde de Albergaria-a-Velha do ACES do Baixo Vouga II, que substituirá o presidente nas suas faltas e impedimentos.
+Vogais Efectivos: [nome], Técnica Principal de Higiene Oral do Centro de Saúde de Albergaria-a-Velha do ACES do Baixo Vouga II, que substituirá o presidente nas suas faltas e impedimentos.
 
-José Manuel Santos Relvas, Técnico de 1.ª Classe de Higiene Oral do Centro de Saúde de Cantanhede do ACES do Baixo Mondego III.
+[nome], Técnico de 1.ª Classe de Higiene Oral do Centro de Saúde de Cantanhede do ACES do Baixo Mondego III.
 
-Vogais Suplentes: Graça Maria Gonçalves David Coelho e de Azevedo Moura, Técnica Especialista de 1.ª Classe de Higiene Oral do Centro de Saúde de Castelo Branco do ACES da Beira Interior Sul.
+Vogais Suplentes: [nome], Técnica Especialista de 1.ª Classe de Higiene Oral do Centro de Saúde de Castelo Branco do ACES da Beira Interior Sul.
 
-Olga Maria de Jesus Alves, Técnica Principal de Higiene Oral do Centro de Saúde de São Martinho do Bispo do ACES do Baixo Mondego I.
+[nome], Técnica Principal de Higiene Oral do Centro de Saúde de São Martinho do Bispo do ACES do Baixo Mondego I.
 
 30 de Dezembro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.»
 

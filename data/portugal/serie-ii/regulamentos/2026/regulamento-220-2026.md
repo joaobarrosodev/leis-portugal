@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1072,7 +1074,7 @@ a) Todas as peladas existentes no prado, mesmo que resultem de obras, deverão s
 
 b) O processo de ressementeira é idêntico ao dos relvados;
 
-c) Todos os trabalhos de ressementeira dos prados deverão efetuar-se em condições climatéricas frescas e húmidas, naturais (Primavera e Outono) ou artificiais (rega), para que possa recuperar rapidamente.
+c) Todos os trabalhos de ressementeira dos prados deverão efetuar-se em condições climatéricas frescas e húmidas, naturais ([nome]) ou artificiais (rega), para que possa recuperar rapidamente.
 
 3.7 - Substituição de espécies mortas ou em mau estado
 

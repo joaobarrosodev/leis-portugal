@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,40 +90,40 @@ validation:
 
 Portaria n.º 1139/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o estipulado na alínea a) do n.º 4 do artigo 222.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar no quadro especial da classe de oficiais do serviço técnico, nos ramos indicados, no posto de subtenente:
 
-905989, 1SAR ETC Aristóteles António Ronda Branca - STP.
+[número], 1SAR ETC [nome] - STP.
 
-916288, cabo CCT José António Tusto Chachucho - STP.
+[número], cabo CCT [nome] - STP.
 
-152287, 1SAR ETC Luís Manuel Fernandes Semedo Silva - STP.
+[número], 1SAR ETC [nome] - STP.
 
-259089, cabo M Silvério Augusto Figueiredo Correia - STL.
+[número], cabo M [nome] - STL.
 
-408587, 1SAR ETI Virgílio da Conceição Serol Vinagre - STP.
+[número], 1SAR [nome] - STP.
 
-702488, cabo FZM José António Mira Peres Rebola - STFZ.
+[número], cabo FZM [nome] - STFZ.
 
-500986, 1SAR ETA Jorge Manuel Reis Neto - STAEL.
+[número], 1SAR ETA [nome] - STAEL.
 
-412684, 1SAR C José Mário Ribeiro Brás - STP.
+[número], 1SAR C [nome] - STP.
 
-778984, 1SAR FZ Leonel Duarte Pedro - STFZ.
+[número], 1SAR FZ [nome] - STFZ.
 
-401083, cabo A Vítor Manuel Pires Fernandes - STL.
+[número], cabo A [nome] - STL.
 
-851489, 1SAR MQ João Manuel Rito Martins - STMEC.
+[número], 1SAR MQ [nome] - STMEC.
 
-715890, cabo FZ António Costa Mestre - STFZ.
+[número], cabo FZ [nome] - STFZ.
 
-254888, cabo L José Roberto Pedras Paulino - STL.
+[número], cabo L [nome] - STL.
 
-501085, 1SAR ETC Nuno Miguel Martins - STAEL.
+[número], 1SAR ETC [nome] - STAEL.
 
-900588, 1SAR ETS Roberto Carlos Cançado Bito - STAEL.
+[número], 1SAR ETS [nome] - STAEL.
 
-404685, 1SAR MQ João Domingos da Silva Jorge - STMEC.
+[número], 1SAR MQ [nome] - STMEC.
 
 a contar de 1 de Outubro de 2004, data a partir da qual contam a respectiva antiguidade e lhes são devidos os respectivos vencimentos, de acordo com o n.º 2 do artigo 213.º e para efeitos do disposto no n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório previsto no n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes militares, após o seu ingresso e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 779184, subtenente da classe do serviço técnico Paulo Filipe da Silva Oliveira.
+Estes militares, após o seu ingresso e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe do serviço técnico [nome].
 
 19 de Outubro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

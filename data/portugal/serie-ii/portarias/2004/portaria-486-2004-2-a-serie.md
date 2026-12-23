@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 486/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-TGEN (50435511) Alexandre Maria de Castro Sousa Pinto - passagem à situação de reserva, nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 17 de Novembro de 2003. Fica com a remuneração mensal de Euro 4220,92. Conta 55 anos, 4 meses e 29 dias de serviço, nos termos do artigo 45.º do EMFAR.
+TGEN ([número]) [nome] - passagem à situação de reserva, nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 17 de Novembro de 2003. Fica com a remuneração mensal de Euro 4220,92. Conta 55 anos, 4 meses e 29 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
-18 de Março de 2004. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, Jorge Manuel Silvério, tenente-general.
+18 de Março de 2004. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

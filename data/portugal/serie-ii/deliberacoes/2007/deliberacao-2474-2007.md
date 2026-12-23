@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2474/2007
 
-Nos termos do artigo 9.º da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto, que regula o acesso aos documentos administrativos e a sua reutilização, o Conselho Directivo delibera designar responsável pelo cumprimento das disposições da referida lei o Senhor Dr. António Pinheiro Ramos, a quem são delegados poderes para:
+Nos termos do artigo 9.º da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto, que regula o acesso aos documentos administrativos e a sua reutilização, o Conselho Directivo delibera designar responsável pelo cumprimento das disposições da referida lei o Senhor Dr. [nome], a quem são delegados poderes para:
 
 a) Sancionar entendimentos sobre o regime de acesso a documentos administrativos do ISP e sua reutilização;
 

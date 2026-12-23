@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ C) Cursos de habilitação de acesso:
 
 1 - Satisfação de uma das duas condições legalmente definidas:
 
-1.1 - Licenciatura nas áreas de Linguística, Língua e Cultura Inglesas e Língua e Literatura Inglesas com a classificação mínima de 14 valores.
+1.1 - Licenciatura nas áreas de Linguística, Língua e Cultura [nome] com a classificação mínima de 14 valores.
 
 1.2 - Licenciatura nas áreas referidas em 1.1 com classificação final mínima inferior a 14 valores desde que os candidatos possuam currículo relevante na área em que é aberto o curso.
 

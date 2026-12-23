@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão, retifica-se o [Aviso n.º 17679/2023](ht
 
 Onde se lê:
 
-«Fernanda dos Santos Almeida Guedes - 5.ª P. R. - CTFPTI, Tânia Filipa Ribeiro Fernandes - 5.ª P. R. - CTFPTI.»
+«[nome] - 5.ª P. R. - CTFPTI, [nome] - 5.ª P. R. - CTFPTI.»
 
 deve ler-se
 
-«Fernanda dos Santos Almeida Guedes - 5.ª P.R. - CTFPTI, Tânia Filipa Ribeiro Fernandes - 5.ª P. R. - CTFPTRI.».
+«[nome] - 5.ª P.R. - CTFPTI, [nome] - 5.ª P. R. - CTFPTRI.».
 
 27 de setembro de 2023. - A Presidente do Conselho Diretivo da ARSC, I. P., Rosa Maria dos Reis Marques Furtado de Oliveira.
 

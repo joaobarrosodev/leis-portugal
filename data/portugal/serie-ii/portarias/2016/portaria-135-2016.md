@@ -4,8 +4,8 @@ id: pt:dre:74284652:por
 title: Portaria n.º 135/2016
 short_title: null
 summary: Autoriza a ARS de Lisboa e Vale do Tejo, I. P., a proceder à repartição de encargos decorrentes da celebração do
-  contrato-programa visando a instalação da Unidade de Saúde de Algueirão-Mem Martins, até ao montante de 2.083.490,57 EUR,
-  a que acresce IVA à taxa legal em vigor
+  contrato-programa visando a instalação da Unidade de Saúde de [nome], até ao montante de 2.083.490,57 EUR, a que acresce
+  IVA à taxa legal em vigor
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,9 +120,9 @@ validation:
 
 A Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., no âmbito da sua missão de garantir à população da respetiva área geográfica de intervenção o acesso à prestação de cuidados de saúde de qualidade, adequando os recursos disponíveis às necessidades crescentes das populações, necessita de proceder à substituição e instalação de diversas infraestruturas de cuidados de saúde primários.
 
-A satisfação das necessidades ao nível da prestação de cuidados à população do Município de Sintra pressupõe a celebração do contrato-programa visando a instalação da Unidade de Saúde de Algueirão-Mem Martins.
+A satisfação das necessidades ao nível da prestação de cuidados à população do Município de Sintra pressupõe a celebração do contrato-programa visando a instalação da Unidade de Saúde de [nome].
 
-Considerando que os encargos orçamentais decorrentes da celebração do contrato-programa visando a instalação da Unidade de Saúde de Algueirão-Mem Martins se estimam, para a administração central, em (euro)2.208.500,00 incluindo IVA, encargos esses a repartir pelos anos económicos de 2016 e 2017.
+Considerando que os encargos orçamentais decorrentes da celebração do contrato-programa visando a instalação da Unidade de Saúde de [nome] se estimam, para a administração central, em (euro)2.208.500,00 incluindo IVA, encargos esses a repartir pelos anos económicos de 2016 e 2017.
 
 Considerando que há lugar a encargo orçamental em mais de um ano económico, o que obriga a autorização prévia conferida em portaria.
 
@@ -128,9 +130,9 @@ Assim:
 
 Manda o Governo pelos Secretários de Estado do Orçamento e Adjunto e da Saúde, ao abrigo do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada pelas Leis n.os [20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, [64/2012](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), de 20 de dezembro, [66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, e [22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1, do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de julho, alterado pelas Leis n.os [64/2012](https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201), de 20 de dezembro, e [66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro e pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
 
-1 - Fica a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., autorizada a proceder à repartição de encargos decorrentes da celebração do contrato programa visando a instalação da Unidade de Saúde de Algueirão-Mem Martins, até ao montante de 2.083.490,57 (euro) (dois milhões, oitenta e três mil quatrocentos e noventa euros e cinquenta e sete cêntimos), a que acresce IVA à taxa legal em vigor.
+1 - Fica a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., autorizada a proceder à repartição de encargos decorrentes da celebração do contrato programa visando a instalação da Unidade de Saúde de [nome], até ao montante de 2.083.490,57 (euro) (dois milhões, oitenta e três mil quatrocentos e noventa euros e cinquenta e sete cêntimos), a que acresce IVA à taxa legal em vigor.
 
-2 - Os encargos resultantes da celebração do contrato-programa visando a instalação da Unidade de Saúde de Algueirão-Mem Martins são repartidos da seguinte forma:
+2 - Os encargos resultantes da celebração do contrato-programa visando a instalação da Unidade de Saúde de [nome] são repartidos da seguinte forma:
 
 a) Ano de 2016 - 625.047,17 EUR;
 

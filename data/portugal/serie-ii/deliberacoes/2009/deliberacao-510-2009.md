@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135161:por
 title: Deliberação n.º 510/2009
 short_title: null
-summary: Nomeação na categoria técnico superior principal, área de engenharia mecânica, de Vítor Manuel Lourenço Henriques
+summary: Nomeação na categoria técnico superior principal, área de engenharia mecânica, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Por deliberação do Conselho Directivo da Administração Regional de Saúde do
 
 Nomeado, na sequência de concurso interno de acesso limitado, para a categoria de Técnico Superior Principal - área de Engenharia Mecânica do quadro de pessoal da Administração Regional de Saúde do Centro, I. P., e após confirmação de cabimento orçamental, o Técnicos Superior de 1.ª classe - área de Engenharia Mecânica abaixo mencionado (isento de fiscalização prévia do Tribunal de Contas):
 
-Vítor Manuel Lourenço Henriques.
+[nome].
 
 5 de Fevereiro de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 926/2002. - Por deliberação de 13 de Maio de 2002 do conselho de administração do Instituto Marítimo-Portuário:
 
-Rui Manuel da Costa Garcia de Aguiar - nomeado, precedendo concurso, assessor da carreira de engenheiro civil, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, assessor da carreira de engenheiro civil, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Marina Gomes Matias - nomeada, precedendo concurso, técnica superior principal, da carreira de consultor jurídico, do quadro transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica superior principal, da carreira de consultor jurídico, do quadro transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-José Manuel dos Santos Sousa Magalhães - nomeado, precedendo concurso, técnico profissional especialista, da carreira de topógrafo, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, técnico profissional especialista, da carreira de topógrafo, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-Jorge Alberto de Jesus Augusto - nomeado, precedendo concurso, operário principal, da carreira de sondador de geologia, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso, operário principal, da carreira de sondador de geologia, do quadro especial transitório, constante do anexo I, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Maio de 2002. - O Presidente do Conselho de Administração, Eduardo da Silva Martins.

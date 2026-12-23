@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 2076/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 14 de Novembro de 2001:
 
-Maria Luísa Dupont da Silva, chefe de secção do quadro do Instituto Nacional de Saúde Dr. Ricardo Jorge - nomeada chefe de secção da área de aprovisionamento do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação.
+[nome], chefe de secção do quadro do Instituto Nacional de Saúde Dr. Ricardo Jorge - nomeada chefe de secção da área de aprovisionamento do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação.
 
-Armandina Serrão Cantante, chefe de secção do quadro do Hospital de São José - nomeada chefe de secção da área financeira do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação.
+[nome], chefe de secção do quadro do Hospital de São José - nomeada chefe de secção da área financeira do quadro do Hospital de Santa Marta, considerando-se exonerada do anterior lugar a partir da data de aceitação da nomeação.
 
-Isabel Maria Pichel Viegas Brito Mendes, assistente administrativa especialista do quadro do Hospital de Santa Marta - promovida a chefe de Secção, área de pessoal, do quadro do Hospital de Santa Marta, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
+[nome], assistente administrativa especialista do quadro do Hospital de Santa Marta - promovida a chefe de Secção, área de pessoal, do quadro do Hospital de Santa Marta, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

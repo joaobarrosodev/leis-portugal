@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ h) Entidades públicas ou privadas cuja participação seja considerada relevant
 
 ###### Artigo 4.º — Local
 
-A Feira do Granito e das Atividades Económicas do Concelho Aguiarense realizar-se-á no Pavilhão Gimnodesportivo Dr. Francisco Gomes da Costa, no Parque de Estacionamento adjacente ao mesmo e na Zona Desportiva da Escola Secundária, ou noutros locais a definir pela organização.
+A Feira do Granito e das Atividades Económicas do Concelho Aguiarense realizar-se-á no Pavilhão Gimnodesportivo Dr. [nome], no Parque de Estacionamento adjacente ao mesmo e na Zona Desportiva da Escola Secundária, ou noutros locais a definir pela organização.
 
 ###### Artigo 5.º — Horário DE Funcionamento
 

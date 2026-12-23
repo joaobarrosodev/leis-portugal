@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 30/2002 (2.ª série) - AP
 
-Declaração n.º 30/2002 (2.ª série) - AP. - Nomeio ao abrigo do artigo 41.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, o auxiliar de acção educativa deste estabelecimento de ensino António Caldeira Maurício, para exercer as funções de encarregado do pessoal auxiliar de acção educativa, em regime de substituição, a partir de 1 de Junho de 2002.
+Declaração n.º 30/2002 (2.ª série) - AP. - Nomeio ao abrigo do artigo 41.º do [Decreto-Lei n.º 515/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/515-1999-643091), de 24 de Novembro, o auxiliar de acção educativa deste estabelecimento de ensino [nome], para exercer as funções de encarregado do pessoal auxiliar de acção educativa, em regime de substituição, a partir de 1 de Junho de 2002.
 
 1 de Junho de 2002. - A Presidente do Conselho Executivo, Maria da Conceição Ferrão Mascarenhas Loureiro e Graça.

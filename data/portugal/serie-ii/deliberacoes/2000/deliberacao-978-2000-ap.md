@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 978/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizada renovação dos contratos a termo certo, por mais seis meses, com os seguintes trabalhadores:
 
-Flor Dalila Soares Ribeiro, assistente administrativa - com efeitos a 19 de Abril de 2000.
+[nome], assistente administrativa - com efeitos a 19 de Abril de 2000.
 
-Maria Cristina Marques Gomes, auxiliar de acção médica - com efeitos a 1 de Abril de 2000.
+[nome], auxiliar de acção médica - com efeitos a 1 de Abril de 2000.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

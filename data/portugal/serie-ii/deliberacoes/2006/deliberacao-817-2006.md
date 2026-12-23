@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 817/2006. - Por deliberação do conselho de administração do Hospital de São Teotónio, E. P. E., de 25 de Maio de 2006:
 
-Dr. Luís Carlos dos Santos Ferreira Matias, técnico superior de saúde, ramo de farmácia - autorizada a licença sem vencimento de longa duração, com efeitos a partir de 1 de Agosto de 2006. (Isento de visto do Tribunal de Contas.)
+Dr. [nome], técnico superior de saúde, ramo de farmácia - autorizada a licença sem vencimento de longa duração, com efeitos a partir de 1 de Agosto de 2006. (Isento de visto do Tribunal de Contas.)
 
 31 de Maio de 2006. - O Director de Recursos Humanos, Fernando Almeida.

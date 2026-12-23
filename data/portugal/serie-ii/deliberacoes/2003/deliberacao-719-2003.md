@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Deliberação n.º 719/2003. - Por deliberação do conselho de administração 
 
 ... Valores
 
-1.º Elisabete Reis da Silva ... 16,25
+1.º [nome] ... 16,25
 
-2.º Maria Inês de Sousa Ramos ... 14,20
+2.º [nome] ... 14,20
 
-3.º Teresa Alexandra Malta Graça ... 12,7
+3.º [nome] ... 12,7
 
-4.º Ana Pereira Costa Almeida ... 12,55
+4.º [nome] ... 12,55
 
-5.º Susana Cristina Santos Matos ... 12,3
+5.º [nome] ... 12,3
 
-6.º Sónia Maria Barbosa Soares ... 12,15
+6.º [nome] ... 12,15
 
-7.º Marisa Carvalho Silva ... 11,25
+7.º [nome] ... 11,25
 
-8.º Ana Lúcia Miranda Leitão ... 10,65
+8.º [nome] ... 10,65
 
-9.º Miguel Sérgio Alves Venâncio ... 10,05
+9.º [nome] ... 10,05
 
 Da presente homologação cabe recurso hierárquico, a interpor nos termos do artigo 39.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
 

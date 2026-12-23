@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Minuta de parte da acta:
 
 Deliberação n.º 44/99
 
-Proposta CMO/53736-99.11.26 - Plano de Pormenor do Almarjão Req. 5478-PV/99, apenso ao S.P.10/93 - Algés-Miraflores
+Proposta CMO/53736-99.11.26 - Plano de Pormenor do [nome]. 5478-PV/99, apenso ao S.P.10/93 - Algés-Miraflores
 
 A Assembleia Municipal de Oeiras tomou conhecimento da proposta a que se refere a deliberação n.º 51 da reunião da Câmara Municipal, realizada em 27 de Outubro último, e deliberou, por unanimidade de votos, aprovar as rectificações ao Plano de Pormenor do Almarjão, Algés-Miraflores, nomeadamente à versão do regulamento publicado no Diário da República, 2.ª série, de 28 de Janeiro de 1999, nos termos e condições propostos pelo órgão executivo do município, traduzidos naquela deliberação.
 

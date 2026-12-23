@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1714/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 17 de Julho de 2004, por delegação:
 
-Sónia Marisa Capelo Alves de Matos - contratada, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de assistente administrativa, para o Centro de Saúde de Sernancelhe, com efeitos a partir de 9 de Agosto de 2004.
+[nome] - contratada, em regime de contrato de trabalho a termo certo, pelo período de três meses, com a categoria de assistente administrativa, para o Centro de Saúde de Sernancelhe, com efeitos a partir de 9 de Agosto de 2004.
 
 17 de Agosto de 2004. - Pelo Coordenador, o Director de Serviços de Saúde, José Carlos C. F. Almeida.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2525716:por
 title: Deliberação n.º 682/2008
 short_title: null
-summary: Redução de uma hora semanal no horário de Teresa Maria Lopes Veloso Ribeiro da Silva
+summary: Redução de uma hora semanal no horário de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 682/2008
 
-Por deliberação do conselho de administração do Instituto de Oftalmologia Dr. Gama Pinto de 16 de Janeiro de 2008:
+Por deliberação do conselho de administração do Instituto de Oftalmologia Dr. [nome] de 16 de Janeiro de 2008:
 
-Teresa Maria Lopes Veloso Ribeiro da Silva, assistente de anestesiologia do quadro de pessoal deste Instituto - autorizada a redução de uma hora no horário semanal, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, produzindo efeitos desde 16 de Janeiro de 2008.
+[nome], assistente de anestesiologia do quadro de pessoal deste Instituto - autorizada a redução de uma hora no horário semanal, ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, produzindo efeitos desde 16 de Janeiro de 2008.
 
 15 de Fevereiro de 2008. - O Administrador-Delegado, J. Pereira Né.

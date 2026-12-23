@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 865/2010
 
 Tendo-se constatado que o texto publicado no Diário da República, 2.ª série, n.º 76, de 20 de Abril de 2010, a p. 20554, despacho (extracto) n.º 6972/2010, não corresponde na sua íntegra ao despacho efectivamente proferido, vem por este meio proceder-se à respectiva rectificação:
 
-«a coordenadora técnica Maria da Conceição Milhinhos da Silva Santos pela coordenação e gestão das pós-graduações, que se verificou ser uma substancial mais-valia para o Instituto, pela sua conduta de empenhamento e dedicação que contribuiu significativamente para um aumento da oferta nesta área, facultando assim de forma exponencial a sua procura, pelo elevado sentido de responsabilidade e pelos resultados alcançados a benefício do Instituto, é merecedora da alteração da posição remuneratória.»
+«a coordenadora técnica [nome] pela coordenação e gestão das pós-graduações, que se verificou ser uma substancial mais-valia para o Instituto, pela sua conduta de empenhamento e dedicação que contribuiu significativamente para um aumento da oferta nesta área, facultando assim de forma exponencial a sua procura, pelo elevado sentido de responsabilidade e pelos resultados alcançados a benefício do Instituto, é merecedora da alteração da posição remuneratória.»
 
 20 de Abril de 2010. - O Presidente, João Abreu de Faria Bilhim.
 

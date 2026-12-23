@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -5193,7 +5195,7 @@ d ) Nos separadores de trânsito, o material vegetal a utilizar deverá ser devi
 
 6 - O cabeçal de rega deverá ser alojado em caixa de alvenaria rebocada em ambas as faces, com tampa ou portinhola metálica, visor para leitura exterior da contagem do contador e preparada para ser fechada a cadeado. A caixa deverá apresentar drenagem de fundo e dimensão suficiente para a correta manutenção dos elementos nela inseridos - dimensão indicativa 1,0 x 0,5 x 0,5 m. A construção da caixa é da responsabilidade do loteador e a sua localização deverá ser aferida com os serviços técnicos da Autarquia.
 
-7 - As eletroválvulas deverão apresentar a montante válvulas de seccionamento em PVC de roscar e selenoides compatíveis com o sistema TBOSTM da RAIN BIRD, ou equivalente. Deverão, sempre que possível, ser agrupadas em caixas próprias, com dimensão suficiente para o número de válvulas a instalar e com horizonte de fundo em brita lavada. Nas caixas de válvulas serão instaladas também as caixas de comando. O sistema de controlo e programação da rede de rega a adotar deverá ser compatível com o sistema tipo TBOSTM RADIO + da RAIN BIRD, ou equivalente, em uso na Autarquia, sendo composto por caixas de comando equipadas com módulos rádio.
+7 - As eletroválvulas deverão apresentar a montante válvulas de seccionamento em PVC de roscar e selenoides compatíveis com o sistema [nome], ou equivalente. Deverão, sempre que possível, ser agrupadas em caixas próprias, com dimensão suficiente para o número de válvulas a instalar e com horizonte de fundo em brita lavada. Nas caixas de válvulas serão instaladas também as caixas de comando. O sistema de controlo e programação da rede de rega a adotar deverá ser compatível com o sistema tipo TBOSTM RADIO + da [nome], ou equivalente, em uso na Autarquia, sendo composto por caixas de comando equipadas com módulos rádio.
 
 8 - Nas árvores em caldeira deverá ser instalada rega, utilizando para o efeito, de preferência, brotadores escamoteáveis.
 

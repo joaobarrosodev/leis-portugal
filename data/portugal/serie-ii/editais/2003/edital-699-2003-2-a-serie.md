@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,12 +148,12 @@ g) Um exemplar das publicações e trabalhos citados no curriculum vitae e de ou
 
 13 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal:
 
-Presidente - Luís do Rosário Dias da Costa, professor coordenador da ESE, IPCB.
+Presidente - [nome], professor coordenador da ESE, IPCB.
 
 Vogais:
 
-José Dias dos Santos Pires, professor-adjunto, director da ESE, IPCB.
+[nome], professor-adjunto, director da ESE, IPCB.
 
-Maria Helena Ferreira de Pedro Mesquita, professora-adjunta da ESE, IPCB.
+[nome], professora-adjunta da ESE, IPCB.
 
 8 de Maio de 2003. - O Presidente, Válter Victorino Lemos.

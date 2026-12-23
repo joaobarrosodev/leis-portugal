@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 440/2004 (2.ª série)
 
-Portaria n.º 440/2004 (2.ª série). - Considerando que a licenciada Ana Isabel Burke de Lara Alegre, inspectora de nível 1 da carreira de investigação e fiscalização do quadro de pessoal do Serviço de Estrangeiros e Fronteiras, cessou, em 13 de Julho de 2000, as funções de chefe de divisão de Pesquisa do Serviço de Estrangeiros e Fronteiras e reúne os requisitos necessários para acesso à categoria de inspector superior de nível 2 da mesma carreira;
+Portaria n.º 440/2004 (2.ª série). - Considerando que a licenciada [nome], inspectora de nível 1 da carreira de investigação e fiscalização do quadro de pessoal do Serviço de Estrangeiros e Fronteiras, cessou, em 13 de Julho de 2000, as funções de chefe de divisão de Pesquisa do Serviço de Estrangeiros e Fronteiras e reúne os requisitos necessários para acesso à categoria de inspector superior de nível 2 da mesma carreira;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

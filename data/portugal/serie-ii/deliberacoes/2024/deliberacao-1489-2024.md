@@ -32,7 +32,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:918308222:por#n-5'
     detail: 11 - É revogada a [Deliberação n.º 1489/2024], publicada no Diário da República, 2.ª série, n.º 220, de 13 de
       novembro, alterada pela [Deliberação n.º 232/2025], publicada no Diário da República, 2.ª série, n.º 34, de 18 de fevereiro.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ iv) Serviços Sub-Regionais do Minho, Trás-os-Montes edo Porto eDouro;
 
 b) Praticar todos os atos no domínio das seguintes temáticas, no âmbito dos correspondentes regimes jurídicos aplicáveis:
 
-i) Sistema Importante do Património Agrícola Mundial - Património Alimentar do Barroso.
+i) Sistema Importante do Património Agrícola Mundial - Património Alimentar [nome].
 
 c) Representar aCCDR Norte, I. P. na Comissão de Gestão eno Comité de Acompanhamento do Programa de Desenvolvimento Rural 2014-2020 edo Plano Estratégico da Política Agrícola Comum 2021-2027, na Comissão de Acompanhamento do Mar 2020 edo Mar 2030, ou em outros órgãos efóruns regionais ou nacionais que decorram dos âmbitos de competência eresponsabilidade supra atribuídos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,19 +107,19 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](
 
 No sumário, onde se lê:
 
-«Designa Sandra Raquel Sandra Raquel Garcia Ramos como adjunta do Gabinete da Secretária de Estado da Habitação.»
+«Designa [nome] como adjunta do Gabinete da Secretária de Estado da Habitação.»
 
 deve ler-se:
 
-«Designa Sandra Raquel Garcia Ramos como adjunta do Gabinete da Secretária de Estado da Habitação.»
+«Designa [nome] como adjunta do Gabinete da Secretária de Estado da Habitação.»
 
 No n.º 1, onde se lê:
 
-«Sandra Raquel Sandra Raquel Garcia Ramos»
+«[nome]»
 
 deve ler-se:
 
-«Sandra Raquel Garcia Ramos»
+«[nome]»
 
 16 de maio de 2022. - A Secretária-Geral Adjunta, Catarina Romão Gonçalves.
 

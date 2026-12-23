@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ A Igreja Matriz de Besteiros está integrada numa das localidades do Caminho de 
 
 A igreja, de amplas dimensões, destaca-se pela imponência da sua fachada tardo-barroca com molduras recortadas e contracurvadas, onde a imagem quinhentista de São Tiago e uma vieira de grandes dimensões dão testemunho da relevância do templo nos caminhos de peregrinação compostelanos.
 
-No interior, de nave única, evidenciam-se a capela-mor, rasgada por arco triunfal revestido por exuberante talha rococó e neoclássica e ornada com retábulos da mesma tipologia, bem como os dois púlpitos e os altares colaterais, estes últimos provenientes do antigo edifício. Merecem igualmente referência a pia manuelina da capela batismal e o lavabo e arcaz da sacristia, e ainda o raro conjunto de imaginária dos séculos xv a xviii, onde se incluem peças em calcário da região de Coimbra, nomeadamente uma Virgem com o Menino atribuída às oficinas de João de Ruão.
+No interior, de nave única, evidenciam-se a capela-mor, rasgada por arco triunfal revestido por exuberante talha rococó e neoclássica e ornada com retábulos da mesma tipologia, bem como os dois púlpitos e os altares colaterais, estes últimos provenientes do antigo edifício. Merecem igualmente referência a pia manuelina da capela batismal e o lavabo e arcaz da sacristia, e ainda o raro conjunto de imaginária dos séculos xv a xviii, onde se incluem peças em calcário da região de Coimbra, nomeadamente uma Virgem com o Menino atribuída às oficinas de [nome].
 
 A classificação da Igreja de São Tiago, matriz de Santiago de Besteiros, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

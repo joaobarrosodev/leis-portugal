@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Aurélio José Lourenço Oliveira Silva, Assistente Graduado Hosp. - Urologia, exercendo funções no serviço de Urologia, acumulando funções na empresa ULSSM, E. P. E.
+[nome], Assistente Graduado Hosp. - Urologia, exercendo funções no serviço de Urologia, acumulando funções na empresa ULSSM, E. P. E.
 
-Sónia da Conceição Mestre Jacob, Enfermeira, exercendo funções na UCC de Beja, acumulando funções no Serviço de Hemodialise-Clinica Davita Beja.
+[nome], Enfermeira, exercendo funções na UCC de Beja, acumulando funções no Serviço de Hemodialise-Clinica Davita Beja.
 
-Kateryna Shvadchenko, Internato Médico de Especialização, exercendo funções na USF Alfa Beja, acumulando funções no HPA Alvor.
+[nome], Internato Médico de Especialização, exercendo funções na USF Alfa Beja, acumulando funções no HPA Alvor.
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduado Sénior MGF, exercendo funções na Equipa C.S.C Paliativos, acumulando funções no Instituto Politécnico de Setúbal, Escola Superior de Saúde.
+[nome], Assistente Graduado Sénior MGF, exercendo funções na Equipa C.S.C Paliativos, acumulando funções no Instituto Politécnico de Setúbal, Escola Superior de Saúde.
 
-Daniela Alexandra Paixão Fernandes, Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções no Serviço de Hemodialise-Clinica Davita Beja.
+[nome], Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções no Serviço de Hemodialise-Clinica Davita Beja.
 
-Andreia Sofia Vieira Cravo, Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções no Estabelecimento Prisional de Beja e em empresa privada de exames de medicina desportiva.
+[nome], Interna de MGF - Carreira Médica, exercendo funções na USF Alfa Beja, acumulando funções no Estabelecimento Prisional de Beja e em empresa privada de exames de medicina desportiva.
 
-António Manuel Marques Cavaco, Médico na UCSP Ourique, acumulando funções na ULS do Litoral Alentejano.
+[nome], Médico na UCSP Ourique, acumulando funções na ULS do Litoral Alentejano.
 
-Maria Carmo Coelho Cachapim Ramalho Lampreia, Enfermeira Especialista, desempenhando funções na CRI-Agudos, acumulando funções no Instituto Politécnico de Beja.
+[nome], Enfermeira Especialista, desempenhando funções na CRI-Agudos, acumulando funções no Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

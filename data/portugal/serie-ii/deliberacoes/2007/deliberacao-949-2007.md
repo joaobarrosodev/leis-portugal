@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2383368:por
 title: Deliberação n.º 949/2007
 short_title: null
-summary: Autorização de licença sem vencimento por um ano do profissional António José Alegre Sarmento, do Centro de Saúde
-  de Braga
+summary: Autorização de licença sem vencimento por um ano do profissional [nome], do Centro de Saúde de Braga
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 949/2007
 
-Por deliberação de 6 de Dezembro de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi a António José Alegre Sarmento, chefe de serviço da carreira médica de saúde pública do Centro de Saúde de Braga, autorizado o pedido de licença sem vencimento por um ano, com efeitos a 15 de Janeiro de 2007. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Por deliberação de 6 de Dezembro de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi a [nome], chefe de serviço da carreira médica de saúde pública do Centro de Saúde de Braga, autorizado o pedido de licença sem vencimento por um ano, com efeitos a 15 de Janeiro de 2007. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 7 de Maio de 2007. - O Coordenador, José Agostinho Dias de Castro e Freitas.

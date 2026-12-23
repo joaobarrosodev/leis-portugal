@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,4 +172,4 @@ B) Tarifas de aluguer de contadores
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2000/11/270159000/0003000031.pdf)
 
-O Chefe de Divisão de Águas e Saneamento, Artur de Jesus Campos Mendes. - O Director do Departamento dos Serviços Técnicos e Ambiente, Carlos Alberto Conceição Lopes.
+O Chefe de Divisão de Águas e Saneamento, [nome]. - O Director do Departamento dos Serviços Técnicos e Ambiente, [nome].

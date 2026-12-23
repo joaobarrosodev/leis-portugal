@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -74,7 +76,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2171054:por
-  label: "Exonerado com efeitos a 1 de Outubro de 2000 o coronel de cavalaria Rogério da Silva Guilherme, pela PORT.1256/2000(2ªSÉRIE).2000.08.11.MNE,\
+  label: "Exonerado com efeitos a 1 de Outubro de 2000 o coronel de cavalaria [nome], pela PORT.1256/2000(2ªSÉRIE).2000.08.11.MNE,\
     \ DR.IIS [198] de 28/Ago/2000\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1256-2000-2171054
   date: '2000-08-11'

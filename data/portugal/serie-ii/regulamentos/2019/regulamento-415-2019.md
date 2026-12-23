@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122263866:por
 title: Regulamento n.º 415/2019
 short_title: null
-summary: Regulamento do Mercado Retalhista Casal dos Marcos
+summary: Regulamento do Mercado Retalhista [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,13 +171,13 @@ validation:
 
 # Regulamento n.º 415/2019
 
-Regulamento do Mercado Retalhista Casal dos Marcos
+Regulamento do Mercado Retalhista [nome]
 
 Ricardo Jorge Monteiro Lima, presidente da Junta de Freguesia da União de Freguesias de Moscavide e Portela, torna público para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, torna público para efeitos do disposto na alínea h) do n.º 1, do artigo 16.º e alínea f) do n.º 1 do artigo 9.º, ambos da [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16/08 que procede à oitava versão à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, conjugado com o disposto no artigo 139.º do Código de Procedimento Administrativo, aprovado pelo anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia de Freguesia de Moscavide e Portela, sob proposta da Junta de Freguesia aprovada na reunião ordinária realizada em 18 de janeiro de 2019, deliberou em sessão extraordinária realizada a 20 de março de 2019, aprovar o Regulamento do Mercado Retalhista "Casal do Marco" em anexo.
 
 10 de abril de 2019. - O Presidente da União de Freguesias de Moscavide e Portela, Ricardo Jorge Monteiro Lima.
 
-Regulamento do Mercado Retalhista Casal dos Marcos
+Regulamento do Mercado Retalhista [nome]
 
 Nota Justificativa
 
@@ -193,7 +195,7 @@ O presente projeto de regulamento, nos termos do artigo 100.º do Código de Pro
 
 Preâmbulo
 
-No âmbito das suas competências próprias, atribuídas pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que constitui o Regime Jurídico das Autarquias Locais, na atual redação a [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto, bem como daquelas que lhe foram delegadas por Acordo de Execução como previsto nos n.º 1 e 2 do artigo 132.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Junta de Freguesia da União das Freguesias de Moscavide e Portela, doravante abreviado para JFMP, considerando o disposto no artigo 70.º do Regime Jurídico de Acesso e Exercício de Atividades de Comércio, Serviços e Restauração, estabelecido pelo [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, com as alterações dadas pelo [Decreto-Lei n.º 102/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2017-108041482) de 23 de agosto e pela [Lei n.º 15/2018](https://diariodarepublica.pt/dr/detalhe/lei/15-2018-114913768) de 27 de março, apresenta o projeto de Regulamento do Mercado Retalhista do Casal dos Marcos, a aplicar pelas utilidades prestadas aos particulares no domínio da gestão e manutenção corrente destes equipamentos.
+No âmbito das suas competências próprias, atribuídas pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que constitui o Regime Jurídico das Autarquias Locais, na atual redação a [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto, bem como daquelas que lhe foram delegadas por Acordo de Execução como previsto nos n.º 1 e 2 do artigo 132.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Junta de Freguesia da União das Freguesias de Moscavide e Portela, doravante abreviado para JFMP, considerando o disposto no artigo 70.º do Regime Jurídico de Acesso e Exercício de Atividades de Comércio, Serviços e Restauração, estabelecido pelo [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), de 16 de janeiro, com as alterações dadas pelo [Decreto-Lei n.º 102/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2017-108041482) de 23 de agosto e pela [Lei n.º 15/2018](https://diariodarepublica.pt/dr/detalhe/lei/15-2018-114913768) de 27 de março, apresenta o projeto de Regulamento do Mercado Retalhista do [nome], a aplicar pelas utilidades prestadas aos particulares no domínio da gestão e manutenção corrente destes equipamentos.
 
 Esta medida resulta da necessidade de adaptação do regulamento em vigor, que dotando a última revisão de 2003 apresenta-se desatualizada e descontextualizada do atual enquadramento jurídico visando a JFMP assim coadunar a regulação do Mercado, por forma a cumprir com as atuais disposições jurídico-administrativas, que se consubstanciam neste novo Regulamento.
 
@@ -219,7 +221,7 @@ g) [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 ###### Artigo 2.º — Âmbito da aplicação
 
-O presente Regulamento fixa as regras relativas à organização e funcionamento do Mercado Retalhista do Casal dos Marcos, que se encontram sob gestão e manutenção corrente da JFMP.
+O presente Regulamento fixa as regras relativas à organização e funcionamento do Mercado Retalhista do [nome], que se encontram sob gestão e manutenção corrente da JFMP.
 
 ###### Artigo 3.º — Noção de mercado retalhista
 
@@ -235,7 +237,7 @@ O presente Regulamento fixa as regras relativas à organização e funcionamento
 
 ###### Artigo 4.º — Competências da JFMP
 
-1 - Compete à JFMP gerir e assegurar a manutenção do Mercado Retalhista Casal dos Marcos e exercer os poderes de fiscalização, cabendo-lhe nomeadamente:
+1 - Compete à JFMP gerir e assegurar a manutenção do Mercado Retalhista [nome] e exercer os poderes de fiscalização, cabendo-lhe nomeadamente:
 
 a) Fiscalizar as atividades exercidas no mercado e fazer cumprir o disposto no presente Regulamento;
 

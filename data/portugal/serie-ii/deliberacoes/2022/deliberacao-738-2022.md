@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Relativamente às áreas e serviços sob a sua gestão:
 
 1.6 - Autorizar a participação de trabalhadores em júris de concursos noutras instituições.
 
-2 - No Vogal, Dr. Pedro de Andrade Pais Pinto dos Reis, as competências de gestão corrente dos serviços sob a sua direção, gestão e coordenação, incluindo a competência para:
+2 - No Vogal, Dr. [nome], as competências de gestão corrente dos serviços sob a sua direção, gestão e coordenação, incluindo a competência para:
 
 No âmbito dos recursos humanos, com exceção das competências específicas delegadas no Diretor Clínico e na Enfermeira Diretora:
 
@@ -190,9 +192,9 @@ Relativamente às áreas e serviços sob a sua gestão:
 
 2.32 - Assegurar a correspondência e expediente necessário;
 
-2.33 - Substituir a Vogal Dr.ª Maria de Lourdes Caixaria Bastos, nas suas ausências e impedimentos.
+2.33 - Substituir a Vogal Dr.ª [nome], nas suas ausências e impedimentos.
 
-3 - Na Vogal, Dr.ª Maria de Lourdes Caixaria Bastos, as competências de gestão corrente dos serviços sob a sua direção, gestão e coordenação, incluindo a competência para:
+3 - Na Vogal, Dr.ª [nome], as competências de gestão corrente dos serviços sob a sua direção, gestão e coordenação, incluindo a competência para:
 
 3.1 - Autorizar a constituição de fundos permanentes das dotações do orçamento, com exceção das rubricas referentes a pessoal, até ao limite de um duodécimo;
 
@@ -222,7 +224,7 @@ Relativamente às áreas e serviços sob a sua gestão:
 
 3.14 - Autorizar a assistência médica de grande especialização no estrangeiro, nos termos da legislação em vigor;
 
-3.15 - Substituir o Vogal Dr. Pedro de Andrade Pais Pinto dos Reis, nas suas ausências e impedimentos.
+3.15 - Substituir o Vogal Dr. [nome], nas suas ausências e impedimentos.
 
 Relativamente às áreas e serviços sob a sua gestão:
 
@@ -238,7 +240,7 @@ Relativamente às áreas e serviços sob a sua gestão:
 
 3.21 - Assegurar a correspondência e expediente necessário.
 
-4 - No Vogal e Diretor Clínico, Dr. Luís Filipe Pereira dos Santos Pinheiro, as competências de gestão e coordenação das áreas clínicas, incluindo relativamente à carreira médica, técnica superior de saúde e técnica superior de diagnóstico e terapêutica, a competência para:
+4 - No Vogal e Diretor Clínico, Dr. [nome], as competências de gestão e coordenação das áreas clínicas, incluindo relativamente à carreira médica, técnica superior de saúde e técnica superior de diagnóstico e terapêutica, a competência para:
 
 4.1 - Praticar todos os atos subsequentes à abertura de concursos, exceto a decisão de recursos hierárquicos e a homologação de listas classificativas;
 
@@ -272,7 +274,7 @@ Relativamente às áreas e serviços sob a sua gestão:
 
 4.16 - Substituir o Presidente do Conselho de Administração, Dr. Joaquim Daniel Lopes Ferro, nas suas ausências e impedimentos.
 
-5 - Na Vogal e Enfermeira Diretora, Enf.ª Ana Paula Dias Costa Fernandes, as competências da gestão corrente no âmbito da enfermagem nas áreas clínicas, bem como as competências relativas à promoção de boas práticas, protocolos e melhoria contínua dos cuidados de enfermagem, incluindo, relativamente aos profissionais da carreira de enfermagem e aos assistentes operacionais afetos às áreas clínicas, a competência para:
+5 - Na Vogal e Enfermeira Diretora, Enf.ª [nome], as competências da gestão corrente no âmbito da enfermagem nas áreas clínicas, bem como as competências relativas à promoção de boas práticas, protocolos e melhoria contínua dos cuidados de enfermagem, incluindo, relativamente aos profissionais da carreira de enfermagem e aos assistentes operacionais afetos às áreas clínicas, a competência para:
 
 5.1 - Praticar todos os atos subsequentes à abertura de concursos, exceto a decisão de recursos hierárquicos e à homologação de listas classificativas;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 134/2002 (2.ª série)
 
-Declaração n.º 134/2002 (2.ª série). - Nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, é convertida em definitiva a nomeação em comissão de serviço que Maria das Dores Lopes Carneiro vinha exercendo como chefe de repartição, com efeitos reportados a 1 de Março de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 134/2002 (2.ª série). - Nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, é convertida em definitiva a nomeação em comissão de serviço que [nome] vinha exercendo como chefe de repartição, com efeitos reportados a 1 de Março de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Abril de 2002. - A Chefe de Divisão de Formação e Gestão dos Recursos Humanos, Teresa C. Paiva de Almeida.

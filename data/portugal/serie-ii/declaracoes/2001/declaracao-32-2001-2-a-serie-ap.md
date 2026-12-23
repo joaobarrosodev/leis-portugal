@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração n.º 32/2001 (2.ª série) - AP. - Por deliberação do conselho de administração deste Hospital de 10 de Outubro de 2001:
 
-Nuno Fernando Matos Damas Areias Avidago, técnico principal de radiologia - autorizada a prorrogação pelo período de mais dois anos das funções de coordenador, com efeitos a 25 de Setembro de 2001.
+[nome], técnico principal de radiologia - autorizada a prorrogação pelo período de mais dois anos das funções de coordenador, com efeitos a 25 de Setembro de 2001.
 
-Nuno Fernando Matos Damas Areias Avidago, técnico principal de radiologia - autorizada a prorrogação de horário acrescido de quarenta e duas horas semanais por mais um ano, com efeitos a 2 de Outubro de 2001.
+[nome], técnico principal de radiologia - autorizada a prorrogação de horário acrescido de quarenta e duas horas semanais por mais um ano, com efeitos a 2 de Outubro de 2001.
 
 12 de Outubro de 2001. - O Administrador-Delegado, José Manuel Lopes Martins.

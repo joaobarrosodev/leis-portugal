@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1230/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 16 de Maio de 2002, por três meses, aos seguintes enfermeiros:
 
-Maria José Esteves da Silva Alves.
+[nome].
 
-Maria da Graça Santos Saloio.
+[nome].
 
-Zélia Maria Pereira da Costa Pisoeiro.
+[nome].
 
-Maria João Sobral Silva.
+[nome].
 
 9 de Maio de 2002. - A Administradora-Delegada, Maria do Rosário Sabino.

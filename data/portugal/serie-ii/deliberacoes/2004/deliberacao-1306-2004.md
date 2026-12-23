@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,37 +88,37 @@ Deliberação n.º 1306/2004. - Por deliberação de 22 de Setembro de 2004 do c
 
 26 de Outubro de 2004:
 
-Ana Paula Feliz Branco, enfermeira graduada.
+[nome], enfermeira graduada.
 
 28 de Outubro de 2004:
 
-Maria Fátima Oliveira Martins Fangueiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Rosa Tavares Jesus Costa Resende, enfermeira graduada.
+[nome], enfermeira graduada.
 
 1 de Novembro de 2004:
 
-Maria Amélia Maia Pereira Carvalho Tomás, enfermeira-chefe.
+[nome], enfermeira-chefe.
 
-Alda Rosa Alves Rodrigues, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Ângela Maria Rabumba Santos Monteiro, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Fátima Carvalho Silva Terra, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Graça Magalhães Farelo, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Manuela Valente Pereira Oliveira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Maria Judite Fernandes Castro, enfermeira graduada.
+[nome], enfermeira graduada.
 
 2 de Novembro de 2004:
 
-Maria Conceição Oliveira Osório, enfermeira graduada.
+[nome], enfermeira graduada.
 
 3 de Novembro de 2004:
 
-Cristina Isabel Nunes Almeida Teixeira, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

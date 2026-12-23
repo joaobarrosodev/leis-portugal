@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Mais torna público que este regulamento municipal entra em vigor no dia seguint
 
 12 de maio de 2026. - O Presidente da Câmara Municipal de Sernancelhe, Carlos Manuel Ramos dos Santos.
 
-Regulamento do Prémio Municipal de Mérito e Excelência Escolar do Concelho de Sernancelhe - Prémio Municipal de Mérito e Excelência Escolar Padre João Rodrigues
+Regulamento do Prémio Municipal de Mérito e Excelência Escolar do Concelho de Sernancelhe - Prémio Municipal de Mérito e Excelência Escolar [nome]
 
 A Educação está na base do desenvolvimento humano e constitui uma condição determinante para a valorização, o respeito e o desenvolvimento sustentável de todos os cidadãos. A Educação, sendo uma das atribuições conferidas às Autarquias Locais, é hoje unanimemente reconhecida como um dos principais fatores de desenvolvimento das sociedades num mundo que, ao ser cada vez mais global, exige uma crescente diferenciação positiva ao nível das competências, por forma a que todos disponham das ferramentas que permitam pensar e agir em coerência com a velocidade a que o conhecimento e a comunicação se propagam.
 
@@ -112,7 +114,7 @@ Nos termos do disposto no artigo 23.º, n.º 2, alínea d) e no artigo 33.º, n.
 
 Nesse sentido, apresentamos a seguinte proposta de regulamento:
 
-1 - O presente regulamento destina-se a regular a atribuição do Prémio Municipal de Mérito e Excelência Escolar Padre João Rodrigues no âmbito do Quadro de Excelência do Concelho de Sernancelhe, instituído a partir do ano letivo 2025/2026.
+1 - O presente regulamento destina-se a regular a atribuição do Prémio Municipal de Mérito e Excelência Escolar [nome] no âmbito do Quadro de Excelência do Concelho de Sernancelhe, instituído a partir do ano letivo 2025/2026.
 
 2 - Para que esta Meritória Distinção tenha cumprimento é necessário a estreita colaboração dos estabelecimentos de ensino sobretudo na divulgação pela comunidade escolar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 387/2005 (2.ª série)
 
-Portaria n.º 387/2005 (2.ª série). - Louvo o capitão-de-fragata 264173, José Manuel Lopes Pires, que desempenhou durante três anos, de forma altamente competente, excepcionalmente dedicada e responsável, todas as suas funções como adjunto no Departamento de Cooperação Técnico-Militar da Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 387/2005 (2.ª série). - Louvo o capitão-de-fragata [número], [nome], que desempenhou durante três anos, de forma altamente competente, excepcionalmente dedicada e responsável, todas as suas funções como adjunto no Departamento de Cooperação Técnico-Militar da Direcção-Geral de Política de Defesa Nacional.
 
 O excepcional conjunto de qualidades militares e pessoais, as capacidades evidenciadas e a forma altamente honrosa e brilhante como vinha desempenhando todas as missões foram recentemente reconhecidas através de público louvor do director-geral de Política de Defesa Nacional.
 
@@ -94,6 +96,6 @@ Neste momento, em que por razões do desenvolvimento da sua carreira, conjugadas
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-fragata José Manuel Lopes Pires.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o capitão-de-fragata [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

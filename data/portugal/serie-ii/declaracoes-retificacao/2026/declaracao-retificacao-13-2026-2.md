@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,17 +95,17 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 | Nome | Carreira/categoria | Início de contrato |
 | --- | --- | --- |
-| Miguel Luís Gonçalves Dias | Técnico superior | 04/06/2025 |
-| Emília do Carmo de Matos Veríssimo | Assistente técnico | 01/07/2025 |
-| Alexandre Miguel Moreira Alves | Assistente operacional | 01/08/2025 |
-| Ana Catarina da Silva Antunes | Técnico superior | 01/08/2025 |
-| Marta Isabel Marques Pedro Garcia | Assistente técnico | 06/08/2025 |
-| Paulo Alexandre da Silva Montes | Assistente operacional | 14/08/2025 |
-| João Pedro Anjos Catarino | Assistente operacional | 14/08/2025 |
-| Joana Rute Silva Abrantes | Assistente operacional | 01/09/2025 |
-| Sónia Cristina Monteiro Fernandes | Assistente operacional | 01/09/2025 |
-| Nuno Eduardo Reis dos Santos | Assistente operacional | 01/09/2025 |
-| Miguel Alexandre Henriques Soares | Assistente técnico | 01/09/2025 |
+| [nome] | Técnico superior | 04/06/2025 |
+| [nome] | Assistente técnico | 01/07/2025 |
+| [nome] | Assistente operacional | 01/08/2025 |
+| [nome] | Técnico superior | 01/08/2025 |
+| [nome] | Assistente técnico | 06/08/2025 |
+| [nome] | Assistente operacional | 14/08/2025 |
+| [nome] | Assistente operacional | 14/08/2025 |
+| [nome] | Assistente operacional | 01/09/2025 |
+| [nome] | Assistente operacional | 01/09/2025 |
+| [nome] | Assistente operacional | 01/09/2025 |
+| [nome] | Assistente técnico | 01/09/2025 |
 
 22 de dezembro de 2025. - O Presidente da Câmara Municipal, Nelson José Estrela Lopes Cunha.
 

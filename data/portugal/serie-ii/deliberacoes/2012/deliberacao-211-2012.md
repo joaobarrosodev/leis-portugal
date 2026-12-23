@@ -5,8 +5,8 @@ title: Deliberação n.º 211/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de dois postos de trabalho de assistente operacional, da carreira
   de assistente operacional, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com
-  Nuno Miguel Gouveia Salvado, na categoria de assistente operacional da carreira de assistente operacional, do mapa de pessoal
-  do ACES Cova da Beira
+  [nome], na categoria de assistente operacional da carreira de assistente operacional, do mapa de pessoal do ACES Cova da
+  Beira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 19 de janeiro de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 2 postos de trabalho de Assistente Operacional, da carreira de Assistente Operacional, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Nuno Miguel Gouveia Salvado, na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Cova Da Beira da Administração Regional do Centro, IP, posicionado na 2.ª/3 posições remuneratórias da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 549,25 (euro), com efeitos a 1 de fevereiro de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 2 postos de trabalho de Assistente Operacional, da carreira de Assistente Operacional, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Cova Da Beira da Administração Regional do Centro, IP, posicionado na 2.ª/3 posições remuneratórias da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 549,25 (euro), com efeitos a 1 de fevereiro de 2012.
 
 14 de fevereiro de 2012. - O Presidente do Conselho de Diretivo da ARSC, IP, Dr. José Manuel Azenha Tereso.
 

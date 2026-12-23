@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Por ter saído com inexactidão a [Deliberação (extracto) n.º 2638/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao-extracto/2638-2008-2809697), publicada no Diário da República, 2.ª série, n.º 191, de 02.10.2008 rectifica-se que onde se lê:
 
-«Pedro Manuel Aires de Sousa, técnico de 1.ª classe de terapia da fala, nomeado definitivamente, precedendo concurso, técnico principal de terapia da fala, escalão 1, índice 175, do quadro de pessoal do Hospital Pulido Valente, ficando exonerado da anterior situação à data da aceitação da nomeação. (...)»
+«[nome], técnico de 1.ª classe de terapia da fala, nomeado definitivamente, precedendo concurso, técnico principal de terapia da fala, escalão 1, índice 175, do quadro de pessoal do Hospital Pulido Valente, ficando exonerado da anterior situação à data da aceitação da nomeação. (...)»
 
 deve ler-se:
 
-«Pedro Manuel Aires de Sousa, técnico principal de terapia da fala, nomeado definitivamente, precedendo concurso, técnico especialista de terapia da fala, escalão 1, índice 175, do quadro de pessoal do Hospital Pulido Valente, ficando exonerado da anterior situação à data da aceitação da nomeação. (...)»
+«[nome], técnico principal de terapia da fala, nomeado definitivamente, precedendo concurso, técnico especialista de terapia da fala, escalão 1, índice 175, do quadro de pessoal do Hospital Pulido Valente, ficando exonerado da anterior situação à data da aceitação da nomeação. (...)»
 
 14 de Janeiro de 2009. - O Director do Serviço de Recursos Humanos, Jorge Alves.

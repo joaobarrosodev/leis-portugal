@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201751353:por
 title: Deliberação n.º 1059/2022
 short_title: null
-summary: Torna público que as trabalhadoras Inês Simões Farinha, Marília Silva Barreto de Lara e Tatiana Neto de Figueiredo
-  concluíram com sucesso o período experimental
+summary: Torna público que as trabalhadoras [nome], [nome] concluíram com sucesso o período experimental
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +92,11 @@ Conclusão com sucesso do período experimental
 
 Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que concluíram com sucesso o período experimental, conforme descrição abaixo e cuja classificação final homologuei em 13 de julho, no âmbito do procedimento de recrutamento centralizado, para preenchimento de 8 postos de trabalho, na carreira e categoria de técnico superior do mapa de pessoal do Alto Comissariado para as Migrações, I. P.:
 
-Inês Simões Farinha - 18 valores.
+[nome] - 18 valores.
 
-Marília Silva Barreto de Lara - 18 valores.
+[nome] - 18 valores.
 
-Tatiana Neto de Figueiredo - 18 valores.
+[nome] - 18 valores.
 
 18-07-2022. - O Vogal do Conselho Diretivo, José Reis.
 

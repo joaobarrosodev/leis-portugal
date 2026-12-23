@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1392/2003 (2.ª série). - Por portaria do GEN CEME de 15 de Outubro de 2003, foi promovido ao posto de capitão, nos termos do n.º 1 do artigo 183.º e da alínea d) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea b), e 239.º do referido Estatuto, o seguinte militar:
 
-TEN SGE 07808579, Carlos Alberto do Nascimento Nunes.
+TEN SGE [número], [nome].
 
 De acordo com o acórdão de 28 de Maio de 1999 do Tribunal Administrativo do Círculo de Lisboa:
 
@@ -105,6 +107,6 @@ Transita para o 3.º escalão em 1 de Outubro de 2001 (índice 320), nos termos 
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do CAP SGE 07215073, Luís Filipe Tomás do Vale.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do CAP SGE [número], [nome].
 
 20 de Outubro de 2003. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

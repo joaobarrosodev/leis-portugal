@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Edital n.º 322/2001 (2.ª série) - AP. - Vladimiro das Neves Rodrigues da Silva, presidente da Câmara Municipal de Estarreja:
 
-Torno público que o Regulamento do Prémio Manuel Andrade foi aprovado em reunião camarária de 5 de Fevereiro de 2001 e em reunião da Assembleia Municipal de 9 de Março de 2001, em conformidade com a versão definitiva que a seguir se reproduz na íntegra.
+Torno público que o Regulamento do Prémio [nome] foi aprovado em reunião camarária de 5 de Fevereiro de 2001 e em reunião da Assembleia Municipal de 9 de Março de 2001, em conformidade com a versão definitiva que a seguir se reproduz na íntegra.
 
 3 de Julho de 2001. - O Presidente da Câmara, Vladimiro das Neves Rodrigues da Silva.
 
-Regulamento do Prémio Manuel de Andrade
+Regulamento do Prémio [nome]
 
 1.º
 
 Fins do prémio
 
-Para perpetuar o nome e a obra do Prof. Doutor Manuel de Andrade, a Câmara Municipal de Estarreja obriga-se anualmente a instituir um prémio sobre uma tese de direito civil ou processual civil, matérias a que este insigne professor dedicou a sua actividade científica e a sua docência.
+Para perpetuar o nome e a obra do Prof. [nome], a Câmara Municipal de Estarreja obriga-se anualmente a instituir um prémio sobre uma tese de direito civil ou processual civil, matérias a que este insigne professor dedicou a sua actividade científica e a sua docência.
 
 2.º
 
@@ -140,7 +142,7 @@ O júri receberá as teses na primeira semana de Abril e terá de comunicar o re
 
 Prémio
 
-Será entregue o prémio de 800 000$ à tese vencedora, em cerimónia pública na data de nascimento do Prof. Manuel de Andrade, dia 11 de Novembro.
+Será entregue o prémio de 800 000$ à tese vencedora, em cerimónia pública na data de nascimento do Prof. [nome], dia 11 de Novembro.
 
 9.º
 

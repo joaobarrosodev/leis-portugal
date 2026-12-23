@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1831/2010
 
-Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da ERC - Entidade Reguladora para a Comunicação Social, adoptados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de Novembro, o Conselho Regulador da ERC delega na licenciada Ana Cristina Teixeira de Mira Godinho as competências previstas na alínea g) do n.º 3 do artigo 24.º dos Estatutos da ERC, relativas à prática dos actos de registo enunciados na lei.
+Nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da ERC - Entidade Reguladora para a Comunicação Social, adoptados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de Novembro, o Conselho Regulador da ERC delega na licenciada [nome] as competências previstas na alínea g) do n.º 3 do artigo 24.º dos Estatutos da ERC, relativas à prática dos actos de registo enunciados na lei.
 
-Lisboa, 08 de Setembro de 2010. - O Conselho Regulador: José Alberto de Azeredo Lopes - Maria Estrela Serrano - Rui Assis Ferreira.
+Lisboa, 08 de Setembro de 2010. - O Conselho Regulador: [nome] - [nome] - [nome].
 
 203765142

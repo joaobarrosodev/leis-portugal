@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,29 +110,29 @@ Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decr
 
 De harmonia com o disposto no n.º 3 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 18 de janeiro de 2024, deliberou delegar nos Presidentes das Unidades Orgânicas de Investigação e Ensino e Investigação (UO), a seguir indicados:
 
-Doutor José Manuel González-Méijome - Presidente da Escola de Ciências;
+Doutor [nome] - Presidente da Escola de Ciências;
 
-Doutor Pedro Miguel Ferreira Martins Arezes - Presidente da Escola de Engenharia;
+Doutor [nome] - Presidente da Escola de Engenharia;
 
-Doutora Maria Beatriz Ferreira Leite Oliveira Pereira - Presidente do Instituto de Educação;
+Doutora [nome] - Presidente do Instituto de Educação;
 
-Doutor João Manuel Cardoso Rosas - Presidente da Escola de Letras, Artes e Ciências Humanas;
+Doutor [nome] - Presidente da Escola de Letras, Artes e Ciências Humanas;
 
-Doutora Paula Cristina Almeida Cadima Remoaldo - Presidente do Instituto de Ciências Sociais;
+Doutora [nome] - Presidente do Instituto de Ciências Sociais;
 
-Doutor Luís Francisco Gomes Dias Aguiar Conraria - Presidente da Escola de Economia e Gestão;
+Doutor [nome] - Presidente da Escola de Economia e Gestão;
 
-Doutora Cristina Manuela Araújo Dias - Presidente da Escola de Direito;
+Doutora [nome] - Presidente da Escola de Direito;
 
-Doutor Jorge Manuel Nunes Correia Pinto - Presidente da Escola de Medicina;
+Doutor [nome] - Presidente da Escola de Medicina;
 
-Doutor Paulo Jorge Sousa Cruz - Presidente da Escola de Arquitetura, Arte e Design;
+Doutor [nome] - Presidente da Escola de Arquitetura, Arte e Design;
 
-Doutor Mário Miguel Machado Osório Gonçalves - Presidente da Escola de Psicologia;
+Doutor [nome] - Presidente da Escola de Psicologia;
 
-Doutora Esperança Gago Alves Pereira - Presidente da Escola Superior de Enfermagem;
+Doutora [nome] - Presidente da Escola Superior de Enfermagem;
 
-Doutor Rui Luís Gonçalves Reis - Presidente do Instituto de Investigação em Biomateriais, Biodegradáveis e Biomiméticos;
+Doutor [nome] - Presidente do Instituto de Investigação em Biomateriais, Biodegradáveis e Biomiméticos;
 
 no âmbito da competência administrativa e competência de gestão da respetiva UO, a competência para a prática dos atos a seguir indicados:
 

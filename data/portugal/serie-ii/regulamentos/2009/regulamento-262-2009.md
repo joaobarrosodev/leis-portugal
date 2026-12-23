@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -356,7 +358,7 @@ Sem prejuízo do disposto na Lei, para efeitos do presente Regulamento considera
 
 "Cão de caça", o cão cujo dono possui carta de caçador válida e actualizada;
 
-"Cão de Assistência", todo o cão, devidamente treinado através de ensino especializado ministrado por entidade reconhecida para o efeito, para acompanhar pessoas com deficiência, nos termos fixados pelo [Decreto-Lei n.º 74/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2007-520261), de 27 de Março.
+"[nome]", todo o cão, devidamente treinado através de ensino especializado ministrado por entidade reconhecida para o efeito, para acompanhar pessoas com deficiência, nos termos fixados pelo [Decreto-Lei n.º 74/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2007-520261), de 27 de Março.
 
 "Cão ou gato vadio ou errante", qualquer animal de companhia que seja encontrado na via pública ou em quaisquer lugares públicos fora do controlo ou da vigilância directa do respectivo detentor, que não tenha lar ou que se encontre fora dos limites do lar do seu detentor.
 
@@ -1132,17 +1134,17 @@ CITES - International Legislation
 
 CITES - Links and Resources
 
-CITES - Marketing and Labelling Info
+CITES - Marketing and [nome]
 
 CITES - National Legislation
 
 CITES - Permits, Certificates and Notifications
 
-CITES - Personal Household Effects and Hunting Trophies
+CITES - Personal Household Effects and [nome]
 
-CITES - The Wildlife Souvenirs Guide
+CITES - The [nome]
 
-CITES - Welfare Invasives and Health Issue Related to Exotic Animals and Plants
+CITES - [nome] and Health Issue Related to [nome] and Plants
 
 Convenção de Berna - Anexo 2 (Espécies da fauna estritamente protegidas)
 
@@ -1150,9 +1152,9 @@ Convenção de Berna - Anexo 3 (Espécies da fauna protegidas)
 
 Convenção de Berna - Anexo 4 (Métodos interditos de captura, abate e outras formas de exploração)
 
-Convention on the Conservation of Migratory Species of Wild Animals - Appendix I
+Convention on the Conservation of [nome] of [nome] - Appendix I
 
-Convention on the Conservation of Migratory Species of Wild Animals - Appendix II
+Convention on the Conservation of [nome] of [nome] - Appendix II
 
 Regulamento CE n.º 865/2006 (Estabelece normas de execução do Regulamento n.º 338/1997 relativo à protecção de espécies)
 

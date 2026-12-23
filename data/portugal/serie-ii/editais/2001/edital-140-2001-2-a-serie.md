@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Edital n.º 140/2001 (2.ª série)
 
-Edital n.º 140/2001 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de duas vagas de professor-coordenador do Instituto Superior de Engenharia na área científica de Engenharia Informática, grupo de disciplinas de Informática Industrial, aberto pelo edital n.º 7312/2000, publicado no Diário da República, 2.ª série, n.º 246, 24 de Outubro de 2000, é constituído por:
+Edital n.º 140/2001 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de duas vagas de professor-coordenador do Instituto Superior de Engenharia na área científica de Engenharia Informática, grupo de disciplinas de Informática Industrial, aberto pelo edital n.º 7312/2000, publicado no Diário da República, 2.ª série, n.º 246, 24 de Outubro de 2000, é constituído por:
 
-Presidente - Maria de Fátima Lopes da Silva Ramos Morgado, professora-coordenadora, vice-presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professora-coordenadora, vice-presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-José Carlos Diogo Marques dos Santos, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+[nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Hélder de Jesus Araújo, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+[nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Sílvio do Carmo Silva, professor associado da Escola de Engenharia da Universidade do Minho.
+[nome], professor associado da Escola de Engenharia da Universidade do Minho.
 
-Manuel Martins Barata, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+[nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Carlos Fernando da Silva Ramos, professor-coordenador, com agregação, do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-coordenador, com agregação, do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 19 de Fevereiro de 2001. - O Presidente, Luís J. S. Soares.

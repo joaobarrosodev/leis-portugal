@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 647/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 18 de Fevereiro de 2004:
 
-Susana Maria da Costa Mendes, Idalina Justina Gaspar, Mafalda Sofia Alves Pedro, Cláudia Rodrigues José, Fernanda Maria Góis Cunha, Patrícia Sofia Nunes Lourenço, Paula Cristina Cardoso Diogo Lourenço, Maria Helena Viegas Martins Canhoto, Paula Cristina Dias Paredes Veríssimo, Ana Cristina Fernandes de Freitas Gazul Rocha, Ana Sofia Esteves Fernandes, Manuel António Rodrigues Escaleira, Maria Natália de Gouveia Batina Ferreira, Ana Paula Urbano Moreno Barradas Nunes, Sandra Cristina Graça Nunes Nogueira, Ana Cristina Sobral Almeida Morais, Isabel da Conceição Caseiro Vicente, Belmira Nunes da Costa Gomes, Vanuza Rodrigues Teixeira, Isabel Maria Fernandes Guedes Morais, Natália Paula de Castro Fernando Belchior, Frederico Alberto Rebelo de Sousa, Maria João Caspirro Dias, Alice Maria Correia Machado do Vale, Carla Rita Lourenço Coelho, Maria Isabel Cardoso Sobrinho Frade, Maria Natália Fernandes da Conceição, Sandra Marisa Sebastião de Melo Andrade, Maria Helena de Carvalho Furtado, Anabela Oliveira Rodrigues Duarte Sousa, Sílvia Maria Alves Menezes, Isabel Maria Dias Almeida Marques, Maria Luísa Dias Cardoso, Teresa Paula Soares Padeiro Pinto - nomeados, precedendo concurso, auxiliares de acção médica, escalão 1, índice 139, do quadro do Hospital de D. Estefânia.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados, precedendo concurso, auxiliares de acção médica, escalão 1, índice 139, do quadro do Hospital de D. Estefânia.
 
 As presentes nomeações produzem efeitos à data da posse.
 

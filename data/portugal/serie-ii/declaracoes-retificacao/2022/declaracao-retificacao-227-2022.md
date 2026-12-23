@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,15 +101,15 @@ Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicaç
 
 Assim, onde se lê:
 
-«António Carlos Pereira Martinho - Partido Social Democrata (PPD/PSD);
+«[nome] - Partido Social Democrata (PPD/PSD);
 
-Eduardo José Cristóvão Dias - Bloco de Esquerda (BE).»
+[nome] - Bloco de Esquerda (BE).»
 
 deve ler-se:
 
-«António Carlos Pereira Moutinho - Partido Social Democrata (PPD/PSD);
+«[nome] - Partido Social Democrata (PPD/PSD);
 
-Eduardo Jorge Cristóvão Dias - Bloco de Esquerda (BE).»
+[nome] - Bloco de Esquerda (BE).»
 
 9 de março de 2022. - O Secretário de Estado Adjunto e da Administração Interna, Antero Luís.
 

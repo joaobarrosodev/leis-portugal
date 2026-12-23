@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1218/2002 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 18 de Abril de 2002:
 
-Maria Inês Baldaque Faria Marinho Fernandes Guedes Barbosa, assistente de patologia clínica, em regime de exclusividade com trinta e cinco horas semanais - autorizada a sua passagem ao regime de dedicação exclusiva com quarenta e duas horas semanais. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome], assistente de patologia clínica, em regime de exclusividade com trinta e cinco horas semanais - autorizada a sua passagem ao regime de dedicação exclusiva com quarenta e duas horas semanais. (Isento de declaração de conformidade do Tribunal de Contas.)
 
-30 de Abril de 2002. - O Administrador Hospitalar, J. M. Aguiar Coelho.
+30 de Abril de 2002. - O Administrador Hospitalar, [nome].

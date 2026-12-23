@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 Nos termos e para os efeitos do disposto no n.º 6 do art. 24.º da Portaria n,.º 207/2011 de 24 de maio, torna-se público que se encontra afixada no expositor do Serviço de Recursos Humanos e disponível no site da Unidade Local de Saúde de Castelo Branco, EPE, a lista unitária de ordenação final, homologada pelo Conselho de Administração da Unidade Local de Saúde de Castelo Branco, EPE em 18.07.2025, referente ao procedimento concursal para ingresso na categoria de Assistente Hospitalar da carreira médica na especialidade de Medicina Interna, aberto conforme [Aviso (extrato) n.º 12438/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12438-2025-918124988) publicado no Diário da República, 2.ª série, n.º 93, de 15.05.
 
-18-07-2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, EPE, Dr. José António Basílio.
+18-07-2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, EPE, Dr. [nome].
 
 319329293

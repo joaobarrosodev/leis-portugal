@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Declaração de rectificação n.º 1917/2011
 
-Por constar indevidamente na Lista integrante do [Despacho n.º 3014/2011](https://diariodarepublica.pt/dr/detalhe/despacho/3014-2011-1332330), publicado no Diário da República, 2.ª série, n.º 30, de 11 de Fevereiro de 2011, o Assistente Operacional, José Cândido Mansilha Coutinho Leite, ao qual não assiste o direito à alteração de Posição Remuneratória no ano de 2010, procede-se à sua republicação:
+Por constar indevidamente na Lista integrante do [Despacho n.º 3014/2011](https://diariodarepublica.pt/dr/detalhe/despacho/3014-2011-1332330), publicado no Diário da República, 2.ª série, n.º 30, de 11 de Fevereiro de 2011, o Assistente Operacional, [nome], ao qual não assiste o direito à alteração de Posição Remuneratória no ano de 2010, procede-se à sua republicação:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/12/240000000/4896248963.pdf)
 

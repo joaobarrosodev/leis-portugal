@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ Nos termos do artigo 174.º do [Decreto-Lei n.º 4/2015](https://diariodarepubli
 
 Onde se lê:
 
-«Torna-se público que nos termos dos artigos 45.º a 51.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi considerado concluído, com sucesso, o período experimental dos contratos de trabalho em funções públicas, por tempo indeterminado, celebrados na carreira e categoria de Assistente Operacional - área de ação educativa, com Liliana Sofia Albuquerque de Sousa Amaral, Patrícia Margarida Sousa Tavares, Cátia Sofia Simões de Almeida, Soraia Marisa dos Santos Mateus, Patrícia Esteves Carvalho, Maria Fernanda Soares Nunes e Albino Alves de Oliveira.»
+«Torna-se público que nos termos dos artigos 45.º a 51.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi considerado concluído, com sucesso, o período experimental dos contratos de trabalho em funções públicas, por tempo indeterminado, celebrados na carreira e categoria de Assistente Operacional - área de ação educativa, com [nome], [nome], [nome], [nome], [nome], [nome].»
 
 deve ler-se:
 
-«Torna-se público que, nos termos dos artigos 45.º a 51.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi considerado concluído, com sucesso, o período experimental dos contratos de trabalho em funções públicas, por tempo indeterminado, celebrados na carreira e categoria de assistente operacional - área de ação educativa, com Liliana Sofia Albuquerque de Sousa Amaral, Patrícia Margarida Sousa Tavares, Cátia Sofia Simões de Almeida, Soraia Marisa dos Santos Mateus, Priscilla Esteves Carvalho, Maria Fernanda Soares Nunes e Albino Alves de Oliveira.»
+«Torna-se público que, nos termos dos artigos 45.º a 51.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi considerado concluído, com sucesso, o período experimental dos contratos de trabalho em funções públicas, por tempo indeterminado, celebrados na carreira e categoria de assistente operacional - área de ação educativa, com [nome], [nome], [nome], [nome], [nome], [nome].»
 
 5 de dezembro de 2025. - A Vereadora, Marta Cristina de Oliveira Rodrigues.
 

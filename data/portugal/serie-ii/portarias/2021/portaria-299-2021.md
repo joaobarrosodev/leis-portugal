@@ -4,8 +4,8 @@ id: pt:dre:168186839:por
 title: Portaria n.º 299/2021
 short_title: null
 summary: Autoriza o Instituto Português do Mar e da Atmosfera, I. P., a assumir os compromissos plurianuais relativos à celebração
-  do contrato de aquisição dos equipamentos técnico-científicos para o NI Mário Ruivo, até ao montante máximo global de 1
-  935 000 EUR, ao qual acresce IVA à taxa legal em vigor
+  do contrato de aquisição dos equipamentos técnico-científicos para o NI [nome], até ao montante máximo global de 1 935 000
+  EUR, ao qual acresce IVA à taxa legal em vigor
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ Constitui missão do IPMA, I. P., promover e coordenar a investigação científ
 
 De entre as atribuições do IPMA, I. P., destacam-se as que envolvem a realização de campanhas oceanográficas e, por conseguinte, exigem a operação de Navios de Investigação (NI).
 
-No âmbito do projeto PT-INNOVATION-0003 - Research Vessel Mar Portugal: Hull Mounted Scientific Equipment (PDP3 - EEA), celebrado ao abrigo do Programa Crescimento Azul, do Mecanismo Financeiro do Espaço Económico Europeu (MFEEE 2014-2021), entre o IPMA, I. P., e a Direção-Geral de Política do Mar, prevê-se a aquisição de um conjunto de equipamentos técnico-científicos na área da pesquisa oceanográfica e pesca, por forma a dotar o NI Mário Ruivo com equipamentos de ultima geração e melhorar o seu desempenho.
+No âmbito do projeto PT-INNOVATION-0003 - Research Vessel Mar Portugal: [nome] (PDP3 - EEA), celebrado ao abrigo do Programa Crescimento Azul, do Mecanismo Financeiro do Espaço Económico Europeu (MFEEE 2014-2021), entre o IPMA, I. P., e a Direção-Geral de Política do Mar, prevê-se a aquisição de um conjunto de equipamentos técnico-científicos na área da pesquisa oceanográfica e pesca, por forma a dotar o NI [nome] com equipamentos de ultima geração e melhorar o seu desempenho.
 
-Esta aquisição tem como objetivo dotar o NI Mário Ruivo com maior alcance de pesquisa oceânica, promovendo a otimização de recursos e campanhas de pesquisa multidisciplinares, e conceder à comunidade de pesquisa portuguesa um navio de maiores valências operacionais nas áreas de investigação de diversidade e natureza ultraprofunda dos espaços marítimos nacionais, englobando a Zona Económica Exclusiva portuguesa e as zonas de extensão da plataforma continental. A dotação do NI Mário Ruivo com equipamentos técnico-científicos de última geração promove, ainda, o cumprimento das obrigações de Portugal no quadro do Programa Nacional de Recolha de Dados, bem como das novas responsabilidades de monitorização que decorrem da aplicação da Diretiva-Quadro «Estratégia Marinha».
+Esta aquisição tem como objetivo dotar o NI [nome] com maior alcance de pesquisa oceânica, promovendo a otimização de recursos e campanhas de pesquisa multidisciplinares, e conceder à comunidade de pesquisa portuguesa um navio de maiores valências operacionais nas áreas de investigação de diversidade e natureza ultraprofunda dos espaços marítimos nacionais, englobando a Zona Económica Exclusiva portuguesa e as zonas de extensão da plataforma continental. A dotação do NI [nome] com equipamentos técnico-científicos de última geração promove, ainda, o cumprimento das obrigações de Portugal no quadro do Programa Nacional de Recolha de Dados, bem como das novas responsabilidades de monitorização que decorrem da aplicação da Diretiva-Quadro «Estratégia Marinha».
 
-Neste contexto, pretende o IPMA, I. P., lançar o procedimento necessário à aquisição dos equipamentos para o NI Mário Ruivo, estimando uma despesa no montante de 1 935 000 EUR (um milhão, novecentos e trinta e cinco mil euros), ao qual acresce IVA à taxa legal em vigor.
+Neste contexto, pretende o IPMA, I. P., lançar o procedimento necessário à aquisição dos equipamentos para o NI [nome], estimando uma despesa no montante de 1 935 000 EUR (um milhão, novecentos e trinta e cinco mil euros), ao qual acresce IVA à taxa legal em vigor.
 
 O contrato a celebrar será alvo de fiscalização prévia pelo Tribunal de Contas, nos termos do artigo 48.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua redação atual, produzindo efeitos apenas após o visto ou declaração de conformidade pelo Tribunal de Contas, nos termos do n.º 4 do artigo 45.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na sua redação atual.
 
@@ -134,7 +136,7 @@ Face ao horizonte temporal que se estima para execução do contrato, o qual dar
 
 Nestes termos, ao abrigo do disposto no artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de julho, no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, manda o Governo, pelo Ministro do Mar e pela Secretária de Estado do Orçamento, ao abrigo das competências que lhe foram delegadas, o seguinte:
 
-1 - Fica o Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.), autorizado a assumir os compromissos plurianuais relativos à celebração do contrato de aquisição dos equipamentos técnico-científicos para o NI Mário Ruivo, até ao montante máximo global de 1 935 000 EUR (um milhão, novecentos e trinta e cinco mil euros), ao qual acresce IVA à taxa legal em vigor.
+1 - Fica o Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.), autorizado a assumir os compromissos plurianuais relativos à celebração do contrato de aquisição dos equipamentos técnico-científicos para o NI [nome], até ao montante máximo global de 1 935 000 EUR (um milhão, novecentos e trinta e cinco mil euros), ao qual acresce IVA à taxa legal em vigor.
 
 2 - Os encargos resultantes do contrato não podem exceder, em cada ano económico, os seguintes montantes:
 

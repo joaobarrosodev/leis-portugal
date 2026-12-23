@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,100 +96,100 @@ Portaria n.º 1713/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 a) PIL:
 
-SOLCAD PIL-OFI SEN (130508-F) Edgar Luís Resende de Oliveira Lopes, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130571-K) Rodrigo Manuel Albuquerque Spínola Borges Correia, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130510-H) Carlos Alberto Tavares Carneiro, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130575-B) Eduardo João de Serras Pires Moreira Lopes, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130512-D) Henrique Manuel Gonçalves Ferreira, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130572-H) Nuno Miguel Prata da Silva, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130513-B) Márcio Filipe Pereira Carrasquinho da Silva Roque, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130574-D) Nuno Gonçalo Nogueira da Silva Dias, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130573-F) Pedro Alexandre Coelho Mamede, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130509-D) Tiago Alexandre Pires Valério, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130511-F) Paulo José Mateus Nogueira da Silva, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130338-E) António Carlos Fernandes Ribeiro Gomes, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130588-D) Bernardo José Pereira Veloso, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130514-L) Rúben Ricardo da Silva Bregante, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130570-A) Rui Jorge Alves Fonseca, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
-SOLCAD PIL-OFI SEN (130507-H) Nuno Filipe Moreira Rodrigues da Costa, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
 b) NAV:
 
-SOLCAD NAV SEN (130564-G) Ana Sofia Domingues Alves Mendes, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
-SOLCAD NAV SEN (130566-C) Bruno Duarte Benevides Pamplona de Sousa, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
-SOLCAD NAV SEN (130567-A) Lorindo Adélio Freitas dos Santos Garcia, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
-SOLCAD NAV SEN (130585-K) Nuno Filipe dos Santos Coelho, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
-SOLCAD NAV SEN (130604-K) Pedro Miguel Morais Matos da Costa, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
-SOLCAD NAV SEN (130586-H) José Luís Monteiro Azeitona, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
-SOLCAD NAV SEN (130584-A) Nuno Miguel Alvarez de Esmeriz, CFMTFA.
+SOLCAD NAV SEN ([número]) [nome], CFMTFA.
 
 c) TMMA:
 
-SOLCAD TMMA SEN (130481-L) Paulo Jorge Faria Barros, CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TMMA SEN (130484-E) João Paulo da Silva Pinto, CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TMMA SEN (130483-G) Bruno Miguel Viana Morais, CFMTFA.
+SOLCAD TMMA SEN ([número]) [nome], CFMTFA.
 
 d) TPAA:
 
-SOLCAD TPAA SEN (130498-E) Hugo Emanuel da Cruz Ventura Pais, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130501-J) João Miguel Marques Martins, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130490-K) Sérgio Godinho Brandão Nunes, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130497-G) Paulo José Casimiro Duarte, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130557-D) Andreia Cristina Pinto Monteiro, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130587-F) Joana Gomes Braga de Bastos, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130500-L) Rossana Salomé Gomes Amador, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130492-F) Pedro Henrique da Silva Horta, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130489-F) Gustavo Duarte Simões dos Reis, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130503-E) Luís Filipe Gonçalves de Carvalho, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130502-G) Maria Inês Pinto Santos de Carvalho, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130499-C) Pedro José de Sousa Henriques, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130474-H) Nuno Manuel Vitorino Miranda, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130494-B) Patrícia Raquel Botelho Sousa Brito, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130485-C) Orieta Rosana Dias de Carvalho, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130556-F) João Miguel Rodrigues de Sousa Coelho, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130487-K) Sandra Maria Dias Gonçalves, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
-SOLCAD TPAA SEN (130558-B) Anabela Morais de Matos, CFMTFA.
+SOLCAD TPAA SEN ([número]) [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Setembro de 2001.
 
-20 de Setembro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+20 de Setembro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.

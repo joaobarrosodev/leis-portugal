@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 49, de 11 de março de 2025, retifica-se a [Deliberação (extrato) n.º 360/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/360-2025-910331627), pelo que, assim, onde se lê:
 
-«[...] Procurador-Geral-Adjunto António, Lic. Carlos Tomás Ribeiro, [...]»
+«[...] [nome], Lic. [nome], [...]»
 
 deve ler-se:
 
-«[...] Procurador-Geral-Adjunto António Carlos Tomás Ribeiro, [...]»
+«[...] Procurador-Geral-Adjunto [nome], [...]»
 
 13 de março de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

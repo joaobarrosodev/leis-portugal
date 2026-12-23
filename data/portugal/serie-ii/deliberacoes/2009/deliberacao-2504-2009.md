@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Considerando a informação n.º 37672/2009/DOM, com a qual concordei, proponho 
 
 4.º - O Júri do Concurso seja constituído pelos seguintes elementos:
 
-- Eng.º Jorge Manuel Coelho Gorjão da Mata, Director de Departamento de Obras Municipais, como Presidente; Eng.º Pedro Silveira, Chefe de Divisão das Obras Municipais; Mafalda Maria dos Anjos Pereira, Técnica Superior; Eng.º Fernando Joaquim Batalha Alves, Chefe de Divisão de Logística, (suplente); Maria João Santos Maia Lopes, Técnica Superior, (suplente);
+- Eng.º [nome], Director de Departamento de Obras Municipais, como Presidente; Eng.º [nome], Chefe de Divisão das Obras Municipais; [nome], Técnica Superior; Eng.º [nome], Chefe de Divisão de Logística, (suplente); [nome], Técnica Superior, (suplente);
 
-5.º - Sejam designados como peritos: Arq. Armindo Pombo, Chefe de Divisão de Projectos Municipais; Dr. Aníbal Sardinha, Director de Departamento Administrativo Financeiro, e o Dr. António Escaleira, Assessor Jurídico;
+5.º - Sejam designados como peritos: Arq. [nome], Chefe de Divisão de Projectos Municipais; Dr. [nome], Director de Departamento Administrativo Financeiro, e o Dr. [nome], Assessor Jurídico;
 
 6.º - Que seja nomeado como órgão para prestar esclarecimentos a Divisão de Edifícios e Vias de Comunicações da Zona Oriental;
 
@@ -122,9 +124,9 @@ Considerando a informação n.º 37672/2009/DOM, com a qual concordei, proponho 
 
 A informação do Departamento de Obras Municipais referida na proposta ora transcrita é do teor seguinte:
 
-Tendo em consideração o parecer da Directora de Departamento do DECL, Drª. Luísa Fachada de 05/08/2009 no documento SGD n.º 36591, "Informo que a construção do JI do Pinhal do General (à qual o presente projecto diz respeito) se integra no Programa de Alargamento da Rede de Educação Pré-escolar na área Metropolitana de Lisboa, tendo sido objecto de uma candidatura aprovada, que deu origem a um Contrato de apoio financeiro estabelecido entre a DREL, o ISS e a CMS em 4 de Março do corrente ano, mediante o qual se prevê (cláusula 3.ª) que o prazo máximo para a execução das obras inerentes seja de 18 meses a contar da data de assinatura, ou seja 4 de Setembro de 2010. Trata-se assim de uma obra urgente, pelo que de acordo com instruções da Sra Vice Presidente remeto o processo à sua atenção a fim de que possa ser desenvolvido o processo relativo à concretização da obra. Acrescento que as rubricas de GOP e Orçamento a que se reporta o processo são:
+Tendo em consideração o parecer da Directora de Departamento do DECL, Drª. [nome] de 05/08/2009 no documento SGD n.º 36591, "Informo que a construção do JI do Pinhal do General (à qual o presente projecto diz respeito) se integra no Programa de Alargamento da Rede de Educação Pré-escolar na área Metropolitana de Lisboa, tendo sido objecto de uma candidatura aprovada, que deu origem a um Contrato de apoio financeiro estabelecido entre a DREL, o ISS e a CMS em 4 de Março do corrente ano, mediante o qual se prevê (cláusula 3.ª) que o prazo máximo para a execução das obras inerentes seja de 18 meses a contar da data de assinatura, ou seja 4 de Setembro de 2010. Trata-se assim de uma obra urgente, pelo que de acordo com instruções da Sra Vice Presidente remeto o processo à sua atenção a fim de que possa ser desenvolvido o processo relativo à concretização da obra. Acrescento que as rubricas de GOP e Orçamento a que se reporta o processo são:
 
-GOP - 01 01 2007/2 3 Orç. - 0802 07010305 Luísa Fachada" e considerando que este investimento está previsto no "Plano Plurianual de Investimento e Actividades Mais Relevantes" como acção prioritária a ser executada nos anos de 2009 e 2010, e que a Construção desta escola torna-se essencial para o cumprimento dos objectivos traçados na Carta Escolar, sendo que este equipamento está equipado com: - sala Polivalente - 1 un (198,25 m2); Cozinha - 1 un (45,39 m2); refeitório - 1 un (67,62 m2); zona técnica 1 un (4,68 m2); salas de aulas 3 un (50,08 m2 + 50,08 m2 + 49,59 m2); sala de alunos - 1 un (50,08 m2); sala de professores - 1 un (47,91 m2); secretaria - 1 un (13,56 m2) e espaço exterior com zona de recreio jogos e lazer.
+GOP - 01 01 2007/2 3 Orç. - 0802 [número] [nome]" e considerando que este investimento está previsto no "Plano Plurianual de Investimento e Actividades Mais Relevantes" como acção prioritária a ser executada nos anos de 2009 e 2010, e que a Construção desta escola torna-se essencial para o cumprimento dos objectivos traçados na Carta Escolar, sendo que este equipamento está equipado com: - sala Polivalente - 1 un (198,25 m2); Cozinha - 1 un (45,39 m2); refeitório - 1 un (67,62 m2); zona técnica 1 un (4,68 m2); salas de aulas 3 un (50,08 m2 + 50,08 m2 + 49,59 m2); sala de alunos - 1 un (50,08 m2); sala de professores - 1 un (47,91 m2); secretaria - 1 un (13,56 m2) e espaço exterior com zona de recreio jogos e lazer.
 
 O atrás exposto torna indispensável evitar qualquer atraso na execução da obra, sendo assim de considerá-la como eixo prioritário para a "Modernização do Parque Escolar", contemplado na alínea a) do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, classificação essa que permite a escolha do procedimento nos termos do n.º 5 da citada norma, que no caso se justifica ser o do Ajuste Directo, previsto no artigo 5.º do mesmo diploma.
 
@@ -132,41 +134,41 @@ O Ajuste Directo, que terá por base o Projecto de Execução, elaborado pela fi
 
 Nos termos previstos no artigo 6.º do mesmo diploma, que impõe o convite a pelo menos três entidades distintas para apresentação de propostas, sugiro que sejam convidadas 18 firmas as quais são:
 
-- Sociedade de Construção José Coutinho, S. A.;
+- Sociedade de Construção [nome], S. A.;
 
-- J. Gomes Construções do Cavado;
+- [nome];
 
 - Soenvil Sociedade de Empreitadas Vilarinhos, Lda..;
 
 - Costa e Carvalho, S. A.;
 
-- Teodoro Gomes Alho, S. A.;
+- [nome], S. A.;
 
-- Construtora Udra, Lda..;
+- [nome], Lda..;
 
 - Elvisimbra; Lda..;
 
-- Cobeng Construtora, Lda..;
+- [nome], Lda..;
 
 - Nogueira & Matias, Lda..;
 
 - Tricivil - Obras Públicas e Construção Civil SA
 
-- Os Novos Construtores de Cidalio Soares Ramos, Lda.
+- [nome], Lda.
 
-- Construções Gabriel A. S. Couto, SA
+- Construções [nome], SA
 
 - LUSECA - Soc. de Construções, SA
 
 - Concreto Plano, Soc. De Const. Lda.
 
-- Ramos Catarino SA
+- [nome]
 
 - Ediserra Construções SA
 
-- Sá Machado SA
+- [nome]
 
-- Vitor M. C. Antunes, Lda.
+- [nome], Lda.
 
 Assim proponho que:
 
@@ -178,9 +180,9 @@ Assim proponho que:
 
 4.º - O Júri do Concurso seja constituído pelos seguintes elementos:
 
-- Eng.º Jorge Manuel Coelho Gorjão da Mata, Director de Departamento de Obras Municipais, como Presidente; Eng. Pedro Silveira, Chefe de Divisão das Obras Municipais; Mafalda Maria dos Anjos Pereira, Técnica Superior; Eng.º Fernando Joaquim Batalha Alves, Chefe de Divisão de Logística (suplente); Maria João Santos Maia Lopes, Técnica Superior, (suplente);
+- Eng.º [nome], Director de Departamento de Obras Municipais, como Presidente; Eng. [nome], Chefe de Divisão das Obras Municipais; [nome], Técnica Superior; Eng.º [nome], Chefe de Divisão de Logística (suplente); [nome], Técnica Superior, (suplente);
 
-5.º - Sejam designados como peritos: Arq. Armindo Pombo, Chefe de Divisão de Projectos Municipais; Dr. Aníbal Sardinha, Director de Departamento Administrativo Financeiro, e o Dr. António Escaleira, Assessor Jurídico;
+5.º - Sejam designados como peritos: Arq. [nome], Chefe de Divisão de Projectos Municipais; Dr. [nome], Director de Departamento Administrativo Financeiro, e o Dr. [nome], Assessor Jurídico;
 
 6.º - Que seja nomeado como órgão para prestar esclarecimentos a Divisão de Edifícios e Vias de Comunicações da Zona Oriental;
 

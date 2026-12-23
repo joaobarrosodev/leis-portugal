@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,29 +105,13 @@ Considerando:
 
 Assim, ao abrigo dos artigos 2.º e 3.º dos Estatutos do Instituto do Emprego e Formação Profissional, I. P., aprovados pela [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, o Conselho Diretivo delibera designar, para o Departamento de Administração Geral, em regime de substituição e até à conclusão do respetivo procedimento concursal para recrutamento e provimento, sem prejuízo do direito de opção pelo vencimento ou retribuição base da função, cargo ou categoria de origem, conforme previsto no artigo 31.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, a seguinte trabalhadora, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo:
 
-A licenciada, Simone de Jesus Pereira, no cargo de Coordenadora de Núcleo do Núcleo de Administração de Pessoal e Remunerações, na dependência hierárquica da Unidade de Recursos Humanos.
+A licenciada, [nome], no cargo de Coordenadora de Núcleo do Núcleo de Administração de Pessoal e Remunerações, na dependência hierárquica da Unidade de Recursos Humanos.
 
 A presente deliberação produz efeitos a 12 de novembro de 2026.
 
 Nota Curricular
 
-Simone de Jesus Pereira
-
-Licenciada em Informática e Gestão de Empresas pelo ISCTE, pós-graduada em Economia e Gestão de Ciência e Tecnologia pelo ISEG.
-
-Atualmente exerce funções de apoio técnico na Unidade de Recursos Humanos do Departamento de Administração Geral.
-
-Entre fevereiro 2016 e outubro 2026 exerceu funções de Diretora de Serviços de Planeamento, Gestão e Controlo da Delegação Regional de Lisboa.
-
-Entre novembro 2012 e fevereiro 2016, exerceu funções de Diretora-Adjunta do Centro de Emprego e Formação Profissional de Lisboa - no Serviço de Emprego do Conde Redondo e no Serviço de Emprego de Picoas.
-
-Entre setembro 2010 e novembro 2012, foi Diretora de Serviços de Gestão da Delegação Regional de Lisboa e Vale do Tejo
-
-Entre fevereiro 2009 e setembro 2010 prestou apoio técnico à Comissão de Fiscalização do IEFP, I. P.
-
-Entre janeiro 2005 e fevereiro 2009, foi Coordenadora do Núcleo de Sistemas de Informação do Controlo, na ECGC - POEFDS, unidade onde também desempenhou funções de técnico superior para os Sistemas de Informação e Auditoria Interna entre janeiro 2001 e dezembro 2004.
-
-Ingressou no Instituto de Emprego e Formação Profissional em setembro 1997, como técnica superior, no âmbito do Controlo de 1.º Nível do Programa PESSOA.
+[…]
 
 2026-11-16. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

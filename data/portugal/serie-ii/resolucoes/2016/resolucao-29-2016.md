@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,32 +112,6 @@ Nos termos da alínea a) do n.º 1 do artigo 5.º e do n.º 1 do artigo 6.º do 
 
 ## ANEXO — Notas curriculares
 
-Jorge Manuel Trigo de Almeida Simões
-
-Habilitações Profissionais
-
-Licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, diplomado em Administração Hospitalar pela Escola Nacional de Saúde Pública, diplomado em Estudos Europeus pela Faculdade de Direito da Universidade de Coimbra, diplomado em Application of Industrial Engineering Techniques to Hospital Management, pelo Health Policy Institute, da Universidade de Boston (EUA), doutorado em Ciências da Saúde pela Universidade de Aveiro, agregado (provas de agregação) no ramo de Ciências da Saúde, na Universidade de Aveiro.
-
-Atividade Profissional
-
-É professor catedrático convidado no Instituto de Higiene e Medicina Tropical da Universidade Nova de Lisboa, onde leciona sobre Análise de Sistemas de Saúde; Planeamento e Gestão em Saúde; Sistemas de Saúde em Diferentes Níveis de Desenvolvimento; Economia da Saúde; Politicas, Planeamento e Estratégia em Saúde; Regulação em Saúde.
-
-É, também, professor catedrático convidado na Universidade de Aveiro.
-
-Reconhecimento Externo
-
-Foi presidente do conselho de administração da Entidade Reguladora da Saúde, entre 2010 e 2016; foi um dos dois coordenadores nacionais do Plano Nacional de Saúde, em 2009-2010; foi o coordenador da Equipa de Análise Estratégica sobre o processo de criação e desenvolvimento das parcerias público privadas nos hospitais, em 2008-2009; foi presidente da Comissão para a Sustentabilidade do Financiamento do Serviço Nacional de Saúde, em 2006-2007; foi Consultor para os Assuntos da Saúde, durante os dois mandatos do Presidente da República Dr. Jorge Sampaio, entre 1996 e 2006.
-
-Publicou cinco livros sobre políticas de saúde, coordenou a edição de sete livros, publicou dezoito capítulos de livros e dezenas de artigos em revistas.
-
-Recebeu do Presidente da República a Grã-Cruz da Ordem do Infante D. Henrique.
-
-Maria do Céu Lourinho Soares Machado é Professora Catedrática da Faculdade de Medicina da Universidade de Lisboa (FMUL), Diretora do Departamento de Pediatria do Hospital Santa Maria (Centro Hospitalar Lisboa Norte/CHLN), Membro do Conselho de Escola da Faculdade de Medicina de Lisboa, Membro do Conselho da Universidade de Évora, Vice-Presidente da Academia Portuguesa de Medicina, Vice-presidente da European Federation of the Academies of Medicine, Vogal do Conselho de Diagnóstico Precoce, Professora Convidada de Políticas de Saúde do Instituto Superior de Ciências Sociais e Políticas. Perita da Direção Geral de Saúde para o Plano Nacional de Saúde, Comissária do Projeto Saúde e Bem-estar da Criança da Fundação Calouste Gulbenkian, Presidente da Associação para as Crianças de Santa Maria e Presidente da Associação de Amigos do Hospital Santa Maria, Membro do Conselho Social da Universidade Lusíada e do Conselho Consultivo da SERES.
-
-Foi Alta Comissária para a Saúde (2006-2011), Membro do Conselho Científico da FMUL (2011-2015), Diretora Clínica do CHLN (2013-2014) e do Hospital Fernando Fonseca (2005-2006), Presidente do Conselho Geral da Universidade de Évora (2010-2012), Presidente da Comissão de Saúde da Criança e Adolescente (2004-2009). Integrou o grupo da Health Platform da Fundação Calouste Gulbenkian (2012-2014), a Comissão para a Natalidade (2014) e a Agenda Criança (2012). Foi Presidente do Colégio de Pediatria (1994-1995), Presidente da Distrital de Lisboa da Ordem dos Médicos (1996-1998). Tem Competência em Gestão pela Ordem dos Médicos (2002).
-
-Teve 8 Bolsas de Investigação (3 da Fundação para a Ciência e Tecnologia), 2 Prémios Bial de Medicina Clínica (2002 e 2006), Prémio de Qualidade Amélia de Mello (2005). Tem 153 artigos publicados, 4 livros e 626 comunicações científicas.
-
-Foi agraciada como Grande Oficial da Ordem de Mérito (2010) e Medalha de Ouro do Ministério da Saúde (2012).
+[…]
 
 209929535

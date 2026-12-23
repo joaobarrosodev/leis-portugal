@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1892/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 21 de Junho de 2002:
 
-Maria Antonieta Almeida Cavaca Marcos Lopes, técnica principal de terapia da fala do quadro do Hospital de D. Estefânia - autorizado o regime de trabalho de horário acrescido, ao abrigo do disposto no artigo 75.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a partir de 1 de Julho de 2002.
+[nome], técnica principal de terapia da fala do quadro do Hospital de D. Estefânia - autorizado o regime de trabalho de horário acrescido, ao abrigo do disposto no artigo 75.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, com efeitos a partir de 1 de Julho de 2002.
 
 27 de Agosto de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

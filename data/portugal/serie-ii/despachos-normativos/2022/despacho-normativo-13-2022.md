@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ Declarações fiscais demonstrativas da situação líquida a 31 de dezembro de 
 
 Quadro do serviço da dívida atual que reflita os compromissos financeiros contratualizados à data da candidatura;
 
-Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: número de identificação fiscal 508666236 e número de identificação da segurança social 20003562314;
+Autorização de consulta eletrónica da situação tributária e contributiva tendo em conta os seguintes dados do Turismo de Portugal, I. P., necessários para a autorização: número de identificação fiscal 508666236 e número de identificação da segurança social [número];
 
 Código de acesso à certidão permanente de registo comercial;
 

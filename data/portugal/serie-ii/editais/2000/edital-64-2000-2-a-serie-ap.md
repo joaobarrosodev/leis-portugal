@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Na Avenida do Engenheiro Luís Castro Saraiva (próximo da Cooperativa de Olivic
 
 No Bairro da Casa Branca (junto ao café O Transmontano);
 
-Na Estrada Nacional n.º 213 (junto ao restaurante O Sobreiro).
+Na Estrada [morada] (junto ao restaurante O Sobreiro).
 
 ###### Artigo 3.º — Horário de funcionamento
 

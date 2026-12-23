@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 332/2007
 
-Existindo no quadro de pessoal da Secretaria-Geral do Ministério das Finanças, aprovado pela [Portaria n.º 440-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/440-a-1999-316755), de 17 de Junho, um lugar de Auxiliar Administrativo, da carreira de Auxiliar Administrativo, de dotação global, criado pelo Despacho n.º 5842/97, de 15-07-1997, publicado no D.R. n.º 186, 2.ª série, de 13-08-1997, a extinguir quando vagar, declara-se a sua extinção em virtude de ter ocorrido a sua vacatura por falecimento do respectivo titular, Amândio Jorge Lopes Pereira Rainha.
+Existindo no quadro de pessoal da Secretaria-Geral do Ministério das Finanças, aprovado pela [Portaria n.º 440-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/440-a-1999-316755), de 17 de Junho, um lugar de Auxiliar Administrativo, da carreira de Auxiliar Administrativo, de dotação global, criado pelo Despacho n.º 5842/97, de 15-07-1997, publicado no D.R. n.º 186, 2.ª série, de 13-08-1997, a extinguir quando vagar, declara-se a sua extinção em virtude de ter ocorrido a sua vacatura por falecimento do respectivo titular, [nome].
 
 9 de Novembro de 2007. - O Secretário-Geral, José António de Mendonça Canteiro.

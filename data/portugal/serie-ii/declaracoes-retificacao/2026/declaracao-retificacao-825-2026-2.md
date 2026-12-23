@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Por ter saído com inexatidão o [Aviso n.º 19990/2026/2](https://diariodarepub
 
 Assim, onde se lê:
 
-«Sara Margarida Ribeiro Melo dos Santos Faria - Técnica Superior - posição remuneratória 1, nível remuneratório 5.»
+«[nome] - Técnica Superior - posição remuneratória 1, nível remuneratório 5.»
 
 deve ler-se:
 
-«Sara Margarida Ribeiro Melo dos Santos Faria - Técnica Superior - posição remuneratória 1, nível remuneratório 20.»
+«[nome] - Técnica Superior - posição remuneratória 1, nível remuneratório 20.»
 
 3 de setembro de 2026. - O Diretor do Departamento de Administração, Finanças e Recursos Humanos, Paulo Eduardo Matias Gomes Pacheco.
 

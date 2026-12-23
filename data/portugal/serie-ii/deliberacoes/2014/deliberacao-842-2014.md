@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2621180:por
 title: Deliberação n.º 842/2014
 short_title: null
-summary: Regime parcial da funcionária Rute Reis
+summary: Regime parcial da funcionária [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por despacho da Vogal do Conselho de Administração deste Hospital de 13/03/2014:
 
-Rute Bertine Pinto dos Reis, Assistente Técnica, em regime de contrato de trabalho funções públicas deste Hospital - autorizada o regime de trabalho a tempo parcial, com a duração de 20 Horas semanais ao abrigo do art.º. 55.º da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/2, no período de 09/04/2014 até 04/12/2024.
+[nome], Assistente Técnica, em regime de contrato de trabalho funções públicas deste Hospital - autorizada o regime de trabalho a tempo parcial, com a duração de 20 Horas semanais ao abrigo do art.º. 55.º da [Lei n.º 7/2009](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073) de 12/2, no período de 09/04/2014 até 04/12/2024.
 
-17 de março de 2014. - A Responsável dos RH, Lídia Regala.
+17 de março de 2014. - A Responsável dos RH, [nome].
 
 207709251

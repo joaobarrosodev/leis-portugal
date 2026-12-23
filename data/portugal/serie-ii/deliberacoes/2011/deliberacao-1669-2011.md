@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2026543:por
 title: Deliberação n.º 1669/2011
 short_title: null
-summary: Nomeação, em regime de substituição, do Dr. Luís Cecílio Vidal Gonçalves no cargo de chefe do Gabinete de Administração
-  da Delegação do Sul do INML, I. P.
+summary: Nomeação, em regime de substituição, do Dr. [nome] no cargo de chefe do Gabinete de Administração da Delegação do
+  Sul do INML, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,50 +95,12 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 19 de Abril de 2011:
 
-Dr. Luís Cecílio Vidal Gonçalves - nomeado para o cargo de chefe do Gabinete de Administração da Delegação do Sul, do INML, I. P., em regime de substituição, com efeitos a partir de 1 de Maio de 2011, nos termos das disposições contidas no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Dr. [nome] - nomeado para o cargo de chefe do Gabinete de Administração da Delegação do Sul, do INML, I. P., em regime de substituição, com efeitos a partir de 1 de Maio de 2011, nos termos das disposições contidas no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 11 de Julho de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 
 Nota curricular
 
-Nome - Luís Cecílio Vidal Gonçalves
-
-Data de nascimento - [data]
-
-Naturalidade - Anjos, Lisboa
-
-Categoria actual - Técnico superior assessor (2006)
-
-Habilitações académicas - Licenciado em Direito pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (1986, 14 valores).
-
-Actividade profissional na Administração Pública 2003-2011:
-
-Técnico superior da SGMJ, em mobilidade na DGCI - Direcção de Finanças de Lisboa;
-
-Director de serviços no Departamento de Gestão do Subsistema de Saúde e Acção Social Complementar da Justiça da SGMJ;
-
-Chefe de divisão de Coordenação, Gestão e Administração de Recursos Humanos da Secretaria-Geral do Ministério da Justiça e coordenador da Divisão de Recursos Humanos da Secretaria-Geral do Ministério da Justiça;
-
-Director de Serviços do Gabinete Jurídico da Secretaria-Geral do Ministério da Justiça;
-
-Coordenador da Divisão de Planeamento e Programação de Investimentos da Secretaria-Geral do Ministério da Justiça;
-
-Técnico superior principal da Secretaria-Geral do Ministério da Justiça.
-
-2000-2003:
-
-Técnico superior principal da Direcção-Geral dos Registos e do Notariado.
-
-1990-2000:
-
-Subdirector-geral do Gabinete de Estudos e Planeamento do Ministério da Justiça;
-
-Director de serviços de Planeamento e Coordenação Técnica do Gabinete de Estudos e Planeamento do Ministério da Justiça;
-
-Vogal suplente do Ministério da Justiça no Conselho Superior de Estatística;
-
-Chefe de divisão de Estatísticas da Justiça do Gabinete de Estudos e Planeamento do Ministério da Justiça;
-
-Estagiário da carreira técnica superior, técnico superior de 2.ª classe e técnico superior de 1.ª classe do Gabinete de Estudos e Planeamento do Ministério da Justiça.
+[…]
 
 205046149

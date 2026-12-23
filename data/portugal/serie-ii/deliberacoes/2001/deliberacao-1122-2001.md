@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1122/2001. - Concurso n.º 7/2000 - concurso interno geral para provimento de um lugar de assistente de obstetrícia/ginecologia da carreira médica hospitalar. - O conselho de administração do Centro Hospitalar Póvoa de Varzim/Vila do Conde, reunido em 30 de Maio de 2001, deliberou proceder à nomeação de novo júri do concurso supracitado, na sequência de deliberação anterior de revogação do acto de homologação da lista de classificação final e de nomeação do novo júri de concurso, que terá a constituição que se passa a enunciar:
 
-Presidente - Dr.ª Ana Maria Tengner da Costa Barros, assistente graduada de obstetrícia/ginecologia.
+Presidente - Dr.ª [nome], assistente graduada de obstetrícia/ginecologia.
 
-Vogais efectivos - Dr. Joaquim Alexandre Guerra Rodrigo, assistente graduado de obstetrícia/ginecologia, e Dr. Francisco Assunção Ribeiro da Costa, assistente de obstetrícia/ginecologia, todos do quadro do Centro Hospitalar da Póvoa de Varzim/Vila do Conde.
+Vogais efectivos - Dr. [nome], assistente graduado de obstetrícia/ginecologia, e Dr. [nome], assistente de obstetrícia/ginecologia, todos do quadro do Centro Hospitalar da Póvoa de Varzim/Vila do Conde.
 
-Vogais suplentes - Dr. António Silva Azevedo, assistente graduado de obstetrícia/ginecologia do Hospital Distrital de Oliveira de Azeméis, e Dr. José Paulo Ribas Guimarães dos Santos, assistente de obstetrícia/ginecologia do Instituto Português de Oncologia do Porto.
+Vogais suplentes - Dr. [nome], assistente graduado de obstetrícia/ginecologia do Hospital Distrital de Oliveira de Azeméis, e Dr. [nome], assistente de obstetrícia/ginecologia do Instituto Português de Oncologia do Porto.
 
 26 de Junho de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

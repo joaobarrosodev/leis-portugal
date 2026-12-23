@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,15 +112,15 @@ Regulamento
 
 a) Comissão Constitutiva da especialidade de Cirurgia Oral:
 
-Professor Doutor António Felino; Prof. Doutor Germano Rocha; Dr. Jerónimo Fernandes; Prof. Doutor João Caramês e Dr. Francisco Delille.
+Professor Doutor [nome]; Prof. [nome]; Dr. [nome]; Prof. [nome]. [nome].
 
 b) Comissão Constitutiva da especialidade de Odontopediatria:
 
-Prof.ª Doutora Paula Faria Marques; Prof. Doutor Paulo Rompante e Prof. Doutor Luís Pedro Ferreira.
+Prof.ª [nome]; Prof. [nome]. Doutor [nome].
 
 c) Comissão Constitutiva da especialidade de Periodontologia:
 
-Prof.ª Doutora Susana Noronha; Prof.ª Doutora Cristina Trigo Cabral e Dr. Alexandre Miguel Santos.
+Prof.ª [nome]; Prof.ª [nome]. [nome].
 
 ###### Artigo 2.º — Delegação de poderes
 

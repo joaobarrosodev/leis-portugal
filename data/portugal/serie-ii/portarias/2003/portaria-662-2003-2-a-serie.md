@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais PIL:
 
 Tenente-coronel:
 
-MAJ PIL 019801-D, Mário Leonel Oliveira Ângelo, BA 6.
+MAJ PIL [número], [nome], BA 6.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PIL 012480-L, Carlos Manuel Maurício Ribeiro Macário, verificada em 26 de Março de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PIL [número], [nome], verificada em 26 de Março de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 26 de Março de 2003.
 

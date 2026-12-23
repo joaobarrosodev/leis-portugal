@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 60/2001 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte, datada de 9 de Novembro de 2000:
 
-Maria Zélia Pais Albuquerque Costa, assistente da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 1 de Dezembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Felgueiras.
+[nome], assistente da carreira médica de clínica geral - autorizada a passagem ao regime de trabalho de dedicação exclusiva e horário de quarenta e duas horas semanais, com efeitos a partir de 1 de Dezembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Felgueiras.
 
 30 de Novembro de 2000. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

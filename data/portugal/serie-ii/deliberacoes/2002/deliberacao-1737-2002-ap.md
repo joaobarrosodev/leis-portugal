@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Deliberação n.º 1737/2002 - AP. - Por deliberação do conselho de administração de 30 de Julho de 2002, foi autorizada a prática do regime acrescido, quarenta e duas horas semanais, pelo período de quatro meses, com início em 1 de Agosto de 2002, aos enfermeiros a seguir mencionados:
 
-Alexandra Cristina Duarte Nunes.
+[nome].
 
-Bárbara Filipa Monteiro Anjos.
+[nome].
 
-Carla Alexandra Andrade de Oliveira.
+[nome].
 
-José Manuel Machado Monteiro.
+[nome].
 
-Maria Inês de Oliveira Gonçalves.
+[nome].
 
-Maria João Nascimento Guerra.
+[nome].
 
-Susana Bernardes Vilabril.
+[nome].
 
-Teresa Jesus Fraga Tavares.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

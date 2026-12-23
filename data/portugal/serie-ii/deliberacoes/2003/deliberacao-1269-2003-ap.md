@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1269/2003 - AP. - Por deliberação de 18 de Junho de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Cláudia Maria Vilela de Azevedo, enfermeira graduada - autorizada a transferência do quadro de pessoal do Centro/Serviço Regional de Saúde de Aveiro, para lugar idêntico no quadro da Administração Regional de Saúde do Norte/Serviço Regional de Braga, Centro de Saúde de Barcelos. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], enfermeira graduada - autorizada a transferência do quadro de pessoal do Centro/Serviço Regional de Saúde de Aveiro, para lugar idêntico no quadro da Administração Regional de Saúde do Norte/Serviço Regional de Braga, Centro de Saúde de Barcelos. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 26 de Agosto de 2003. - O Coordenador, Carlos de Carvalho Moreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Preâmbulo
 
 1 - As atividades de formação complementar dos juízes assumem uma importância incontornável na formação integral da magistratura judicial.
 
-Contudo, «a formação complementar e a permanente ou contínua ainda não têm um lugar bem definido na vida profissional dos magistrados, nem na sua avaliação, nem na sua progressão profissional» (Boaventura Sousa Santos, João Pedroso e Patrícia Branco; "O Recrutamento e a Formação de Magistrados: Análise comparada de sistemas em países da União Europeia", OPJP, CES, 2006, p. 135).
+Contudo, «a formação complementar e a permanente ou contínua ainda não têm um lugar bem definido na vida profissional dos magistrados, nem na sua avaliação, nem na sua progressão profissional» ([nome], [nome]; "O Recrutamento e a Formação de Magistrados: Análise comparada de sistemas em países da União Europeia", OPJP, CES, 2006, p. 135).
 
-Independentemente da maior ou menor amplitude dos conhecimentos de base adquiridos previamente ao início de funções, o juiz está «condenado na pena perpétua de estudar e aprender» (Rosa Jansen; "Comment préparer les magistrats à devenir des juges competentes en 2003 ?", Conselho Consultivo dos Juízes Europeus, CCJE-GT (2003) 3 do Conselho da Europa).
+Independentemente da maior ou menor amplitude dos conhecimentos de base adquiridos previamente ao início de funções, o juiz está «condenado na pena perpétua de estudar e aprender» ([nome]; "Comment préparer les magistrats à devenir des juges competentes en 2003 ?", Conselho Consultivo dos Juízes Europeus, CCJE-GT (2003) 3 do Conselho da Europa).
 
 O exercício da judicatura com qualidade e excelência demandam um constante aperfeiçoamento técnico dos juízes, mas também a assunção de uma cultura de valorização pessoal e profissional que incide sobre todas as condicionantes jurídicas imanentes a uma decisão judicial, a qual transcende a estrita juridicidade de apreciação e exige um vasto conhecimento da generalidade das vicissitudes e idiossincrasias da realidade atual, com apelo a várias áreas do saber.
 
@@ -206,7 +208,7 @@ Preconiza-se, assim, o estabelecimento de um regime particular de formação com
 
 10 - Assim, dá-se sem efeito a publicação da versão anterior do Regulamento das Atividades de Formação Complementar dos Magistrados Judiciais, ocorrida por lapso, no Diário da República, 2.ª série, n.º 104, de 29 de maio de 2015 e publica-se agora, como Anexo I, a versão correta, consolidada com as alterações aprovadas por deliberação de 05 de maio de 2015 do Plenário Ordinário do Conselho Superior da Magistratura.
 
-15 de junho de 2015. - O Juiz-Secretário do C.S.M., Joel Timóteo Ramos Pereira.
+15 de junho de 2015. - O Juiz-Secretário do C.S.M., [nome].
 
 ## ANEXO I — Regulamento das Atividades de Formação Complementar dos Magistrados Judiciais
 

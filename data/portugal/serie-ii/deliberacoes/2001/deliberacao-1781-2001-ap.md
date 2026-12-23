@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ Deliberação n.º 1781/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais) por um período de quatro meses, com início em 1 de Setembro de 2001, com os seguintes enfermeiros do serviço de anestesiologia:
 
-Carla Cecília Cerqueira Silva Mendes.
+[nome].
 
-Rosa Maria Gonçalves Correia Natal.
+[nome].
 
-Rosária Maria Amaro Teixeira.
+[nome].
 
-Sandra Maria Paiva Oliveira Fernandes.
+[nome].
 
-Simone Jesus Leite Fernandes.
+[nome].
 
-Marisa João Fernandes.
+[nome].
 
-Américo Peres Marcos.
+[nome].
 
 31 de Agosto de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

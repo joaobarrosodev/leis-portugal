@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371376:por
 title: Declaração de Rectificação n.º 105/2009
 short_title: null
-summary: Nomeação definitiva de Miguel Pedro Tavares da Silva como professor auxiliar
+summary: Nomeação definitiva de [nome] como professor auxiliar
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por não ter sido publicado o relatório junto do despacho, no Diário da República, 2.ª série, n.º 1, de 2 de Janeiro de 2009, na página 281, o despacho (extracto) n.º 101/2009, rectifica-se:
 
-«Relatório final de processo de nomeação definitiva de Miguel Pedro Tavares da Silva
+«Relatório final de processo de nomeação definitiva de [nome]
 
-A Comissão Coordenadora do conselho científico do Instituto Superior Técnico, reunida em 17 de Setembro de 2008, com base no parecer emitido pelos Professores Catedráticos deste Instituto, Doutores Carlos Alberto Mota Soares e Manuel Frederico Oom de Seabra Pereira, nos termos dos n.os 2 e 3 do artigo 20.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, aprovou, por unanimidade, a nomeação definitiva como Professor Auxiliar, do Doutor Miguel Pedro Tavares da Silva, por se encontrarem preenchidos os requisitos do n.º 4 do mesmo artigo.
+A Comissão Coordenadora do conselho científico do Instituto Superior Técnico, reunida em 17 de Setembro de 2008, com base no parecer emitido pelos Professores Catedráticos deste Instituto, Doutores [nome], nos termos dos n.os 2 e 3 do artigo 20.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, aprovou, por unanimidade, a nomeação definitiva como Professor Auxiliar, do Doutor [nome], por se encontrarem preenchidos os requisitos do n.º 4 do mesmo artigo.
 
 17 de Setembro de 2008. - O Presidente-Adjunto para os Assuntos Científicos, Afonso Barbosa.»
 

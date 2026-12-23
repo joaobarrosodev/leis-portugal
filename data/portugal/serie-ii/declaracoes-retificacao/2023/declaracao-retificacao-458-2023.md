@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 458/2023
 
-Tendo sido publicado no Diário da República, 2.ª série, n.º 109, de 6 de junho de 2023, pelo [Aviso n.º 11045/2023](https://diariodarepublica.pt/dr/detalhe/aviso/11045-2023-214042098), p. 278, a composição do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre Hélder Rodrigo Soares Pinto, e tendo-se verificado uma incorreção, procede-se à sua retificação:
+Tendo sido publicado no Diário da República, 2.ª série, n.º 109, de 6 de junho de 2023, pelo [Aviso n.º 11045/2023](https://diariodarepublica.pt/dr/detalhe/aviso/11045-2023-214042098), p. 278, a composição do júri das provas de doutoramento em Ciências da Informação, especialidade Sistemas, Tecnologias e Gestão da Informação, requeridas pelo mestre [nome], e tendo-se verificado uma incorreção, procede-se à sua retificação:
 
 Onde se lê:
 
@@ -94,13 +96,13 @@ Onde se lê:
 
 Vogais:
 
-Doutor Feliz Alberto Ribeiro Gouveia, Professor Catedrático com Agregação da Universidade Fernando Pessoa.
+Doutor [nome], Professor Catedrático com Agregação da Universidade Fernando Pessoa.
 
-Doutora Paula de Fátima Peres Teixeira, Professora Adjunta do Instituto Politécnico do Porto.
+Doutora [nome], Professora Adjunta do Instituto Politécnico do Porto.
 
-Doutor António Abel Vieira de Castro, Professor Adjunto do Instituto Superior de Entre Douro e Vouga.
+Doutor [nome], Professor Adjunto do Instituto Superior de Entre Douro e Vouga.
 
-Doutor Luís Manuel Borges Gouveia, Professor Catedrático com Agregação da Universidade Fernando Pessoa.»
+Doutor [nome], Professor Catedrático com Agregação da Universidade Fernando Pessoa.»
 
 deve ler-se:
 
@@ -108,13 +110,13 @@ deve ler-se:
 
 Vogais:
 
-Doutor Feliz Alberto Ribeiro Gouveia, Professor Catedrático com Agregação da Universidade Fernando Pessoa.
+Doutor [nome], Professor Catedrático com Agregação da Universidade Fernando Pessoa.
 
-Doutora Paula de Fátima Peres Teixeira, Professora Adjunta do Instituto Superior de Contabilidade e Administração do Porto, Instituto Politécnico do Porto.
+Doutora [nome], Professora Adjunta do Instituto Superior de Contabilidade e Administração do Porto, Instituto Politécnico do Porto.
 
-Doutor António Abel Vieira de Castro, Professor Adjunto do Instituto Superior de Engenharia do Porto, Instituto Politécnico do Porto.
+Doutor [nome], Professor Adjunto do Instituto Superior de Engenharia do Porto, Instituto Politécnico do Porto.
 
-Doutor Luís Manuel Borges Gouveia, Professor Catedrático com Agregação da Universidade Fernando Pessoa.»
+Doutor [nome], Professor Catedrático com Agregação da Universidade Fernando Pessoa.»
 
 16 de junho de 2023. - O Reitor, Álvaro José Barrigas do Nascimento.
 

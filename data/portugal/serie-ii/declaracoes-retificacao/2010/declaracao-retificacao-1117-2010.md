@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3131534:por
 title: Declaração de Rectificação n.º 1117/2010
 short_title: null
-summary: Rectificação ao despacho publicado respeitante ao Doutor Rui Manuel Fontes Gonçalves
+summary: Rectificação ao despacho publicado respeitante ao Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1117/2010
 
-Para os devidos efeitos se rectifica que, no despacho (extracto) n.º 9068/2010, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, a p. 29157, respeitante à contratação como professor associado da Faculdade de Medicina do Doutor Rui Manuel Fontes Gonçalves, onde se lê «Relatório sobre a consolidação do contrato por tempo indeterminado como Professor Associado com Agregação do 3.º Grupo» deve ler-se «Relatório sobre a consolidação do contrato por tempo indeterminado como professor associado do 3.º grupo».
+Para os devidos efeitos se rectifica que, no despacho (extracto) n.º 9068/2010, publicado no Diário da República, 2.ª série, n.º 102, de 26 de Maio de 2010, a p. [número], respeitante à contratação como professor associado da Faculdade de Medicina do Doutor [nome], onde se lê «Relatório sobre a consolidação do contrato por tempo indeterminado como Professor Associado com Agregação do 3.º Grupo» deve ler-se «Relatório sobre a consolidação do contrato por tempo indeterminado como professor associado do 3.º grupo».
 
 1 de Junho de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

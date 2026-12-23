@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1372,17 +1374,17 @@ b) Por mês - Euro 14,99;
 
 7) Com ocupação de casas para habitação, por cada 30 m2 ou fracção e por mês - Euro 1,34;
 
-8) Com ocupação do campo de aquecimento e boxes anexas ao Hipódromo Manuel Possolo, por mês - Euro 76,47;
+8) Com ocupação do campo de aquecimento e boxes anexas ao [nome], por mês - Euro 76,47;
 
 9) Com depósito de materiais, maquinarias, produtos acabados e semi-acabados, por metro quadrado ou fracção e por mês - Euro 4,58;
 
-10) Utilização, com celebração de casamentos e baptizados, da Capela de São Sebastião, anexa ao Museu do Conde de Castro Guimarães:
+10) Utilização, com celebração de casamentos e baptizados, da Capela de São Sebastião, anexa ao Museu do [nome]:
 
 a) Por casamento - Euro 166,22;
 
 b) Por baptizado - Euro 83,11;
 
-11) Utilização para celebração de casamentos civis na Sala das Sessões do edifício dos Paços do Concelho, na Sala Vermelha do Museu - Biblioteca do Conde de Castro Guimarães e no Forte dos Oitavos - Euro 166,22;
+11) Utilização para celebração de casamentos civis na Sala das Sessões do edifício dos Paços do Concelho, na Sala Vermelha do Museu - Biblioteca do [nome] e no Forte dos Oitavos - Euro 166,22;
 
 12) Utilização de imóveis municipais:
 

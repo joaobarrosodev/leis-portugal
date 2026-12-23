@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ validation:
 
 # Deliberação n.º 2665/2009
 
-No âmbito das competências conferidas ao Conselho Directivo do Instituto Nacional de Administração, I. P., pelo n.º 2 do artigo 5.º, do [Decreto-Lei n.º 85/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2007-520467), de 29 de Março, artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, alterada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e Despacho 9/2009, de 2 de Janeiro, publicado no Diário da República, 2.ª série, n.º 1, nos termos das disposições conjugadas dos artigos 35.º, 36.º e 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 9/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1996-619736), de 31 de Janeiro, e na sequência da cessação de funções, do Professor António Correia de Campos, em 13 de Julho e subsequente nomeação, como Presidente do Conselho Directivo, em regime de substituição, a partir de 14 de Julho de 2009, do Engenheiro Rui Afonso Lucas, através do [Despacho n.º 18394/2009](https://diariodarepublica.pt/dr/detalhe/despacho/18394-2009-1088013), publicado no Diário da República da 2.ª série de 10 de Agosto, o Conselho Directivo deliberou, em 17 de Agosto de 2009, delegar competências nos respectivos membros, em conformidade com os pontos seguintes:
+No âmbito das competências conferidas ao Conselho Directivo do Instituto Nacional de Administração, I. P., pelo n.º 2 do artigo 5.º, do [Decreto-Lei n.º 85/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2007-520467), de 29 de Março, artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, alterada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e Despacho 9/2009, de 2 de Janeiro, publicado no Diário da República, 2.ª série, n.º 1, nos termos das disposições conjugadas dos artigos 35.º, 36.º e 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 9/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1996-619736), de 31 de Janeiro, e na sequência da cessação de funções, do Professor [nome], em 13 de Julho e subsequente nomeação, como Presidente do Conselho Directivo, em regime de substituição, a partir de 14 de Julho de 2009, do Engenheiro [nome], através do [Despacho n.º 18394/2009](https://diariodarepublica.pt/dr/detalhe/despacho/18394-2009-1088013), publicado no Diário da República da 2.ª série de 10 de Agosto, o Conselho Directivo deliberou, em 17 de Agosto de 2009, delegar competências nos respectivos membros, em conformidade com os pontos seguintes:
 
-a) Delegar no Presidente do Conselho Directivo, em regime de substituição, Eng. Rui Afonso Lucas, a superintendência do Departamento de Administração Geral, do Departamento de Tecnologias da Formação, da Secretaria Académica e das equipas multidisciplinares de Formação em Sistemas e Tecnologias da Informação, Formação em e-Learning, Pedagogia e Comunicação e Investigação e Consultoria, e ainda a competência para a prática dos seguintes actos:
+a) Delegar no Presidente do Conselho Directivo, em regime de substituição, Eng. [nome], a superintendência do Departamento de Administração Geral, do Departamento de Tecnologias da Formação, da Secretaria Académica e das equipas multidisciplinares de Formação em Sistemas e Tecnologias da Informação, Formação em e-Learning, Pedagogia e Comunicação e Investigação e Consultoria, e ainda a competência para a prática dos seguintes actos:
 
 i) Autorizar despesas até Euros 50 000;
 
@@ -121,7 +123,7 @@ ii) Autorizar as férias do pessoal afecto às áreas de actividade que supervis
 
 iii) Autorizar a realização de trabalho extraordinário.
 
-b) Delegar no vogal, Prof. Amílcar Arantes, a superintendência do Centro de Documentação, Núcleo de Marketing e Comunicação, Núcleo de recursos Humanos, Equipas Multidisciplinares de Formação de Quadros Superiores, Formação de Dirigentes e de Formação de Quadros Administrativos e, ainda, a competência para a prática dos seguintes actos:
+b) Delegar no vogal, Prof. [nome], a superintendência do Centro de Documentação, Núcleo de Marketing e Comunicação, Núcleo de recursos Humanos, Equipas Multidisciplinares de Formação de Quadros Superiores, Formação de Dirigentes e de Formação de Quadros Administrativos e, ainda, a competência para a prática dos seguintes actos:
 
 i) Autorizar despesas até Euros 25 000;
 

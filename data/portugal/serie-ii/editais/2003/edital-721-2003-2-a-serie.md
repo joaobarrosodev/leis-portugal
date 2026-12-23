@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,18 +140,18 @@ h) Outros elementos que permitam ajuizar sobre as competências do candidato.
 
 14 - O júri que apreciará as candidaturas foi designado pelo conselho científico da ESEC, tendo a seguinte constituição:
 
-Presidente - Doutor Fernando Pedro Lopes Boavida Fernandes, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Presidente - Doutor [nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais efectivos:
 
-Doutor Jorge Fernandes Rodrigues Bernardino, professor-adjunto do Instituto Superior de Engenharia de Coimbra.
+Doutor [nome], professor-adjunto do Instituto Superior de Engenharia de Coimbra.
 
-Doutor Edmundo Heitor Silva Monteiro, professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 Vogais suplentes:
 
-Mestre Amâncio Carlos Santos, professor-adjunto do instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Maria Armanda Gaspar Marques Correia, professora-adjunta do Instituto Superior de Engenharia de Coimbra.
+Mestre [nome], professora-adjunta do Instituto Superior de Engenharia de Coimbra.
 
 5 de Maio de 2003. - O Presidente, José Manuel Torres Farinha.

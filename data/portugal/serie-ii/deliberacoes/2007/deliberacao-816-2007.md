@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Assim, tendo em conta a competência atribuída ao conselho administrativo da FC
 
 06.02.01 - Taxa de inspecção de elevadores.
 
-3 - De forma a efectuar os pagamentos dentro do prazo, a evitar custos adicionais com juros de mora e coimas, assim como a interrupção do fornecimento contínuo ficam, também, os membros do conselho administrativo, de acordo com as regras de movimentação de contas definidas nas instituições bancárias em que a FCTUC é titular, autorizados a proceder ao pagamento urgente de despesas tais como: consumos de água, electricidade, adiantamento de ajudas de custo, emissão de cheques ao estrangeiro em divisas, comunicações, seguros, publicações no Diário da República, IVA e IRS.
+3 - De forma a efectuar os pagamentos dentro do prazo, a evitar custos adicionais com juros de mora e coimas, assim como a interrupção do fornecimento contínuo ficam, também, os membros do conselho administrativo, de acordo com as regras de movimentação de contas definidas nas instituições bancárias em que a FCTUC é titular, autorizados a proceder ao pagamento urgente de despesas tais como: consumos de água, electricidade, adiantamento de ajudas de custo, emissão de cheques ao estrangeiro em divisas, comunicações, seguros, publicações no Diário da República, [nome].
 
 4 - Os responsáveis pelos fundos de maneio autorizados procederão à sua reconstituição mensal, até ao dia 5 do mês seguinte àquele a que o fundo de maneio diz respeito, mediante a apresentação dos correspondentes documentos de despesa.
 

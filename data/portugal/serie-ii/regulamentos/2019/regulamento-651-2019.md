@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,7 +220,7 @@ f) As cláusulas de rescisão ou exclusão.
 
 ###### Artigo 7.º — Instalações
 
-1 - As instalações disponíveis para incubação no "Empreende +", são um espaço modulado, localizado na rotunda do Ilhéu Mole, anteriormente conhecido como "Mercadinho".
+1 - As instalações disponíveis para incubação no "Empreende +", são um espaço modulado, localizado na rotunda do [nome], anteriormente conhecido como "Mercadinho".
 
 2 - As instalações são cedidas por um período de até dois anos, excecionalmente prorrogável por um período adicional máximo de um ano, em situações devidamente justificadas.
 

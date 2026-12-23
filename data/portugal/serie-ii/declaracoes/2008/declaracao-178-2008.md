@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,11 +118,11 @@ Proprietários: [nome], ambos falecidos:
 
 [nome], contribuinte fiscal n.º [número] e residente na [morada];
 
-[nome], contribuinte fiscal n.º [número], e esposa, Diosa Del Socorro Dirgan de Solipa, residentes na [morada];
+[nome], contribuinte fiscal n.º [número], e esposa, [nome], residentes na [morada];
 
 [nome] (viúva), contribuinte fiscal n.º [número] e residente na [morada] e filhos:
 
-[nome] - Residente em 563, Rue Montevideo, Laval - QUEBEC H7K 3M / [nome] - Residente em 26, Kirkhill Place Woodbridge, ONTÀRIO L4L-7E4, [nome] - Residente em 12660, [nome], QUEBEC - HIE - 328 Canadá.
+[nome] - Residente em [morada] - QUEBEC H7K 3M / [nome] - Residente em [morada], [nome] - Residente em [número], [nome], QUEBEC - HIE - 328 Canadá.
 
 [nome], contribuinte fiscal n.º [número] (falecida)
 

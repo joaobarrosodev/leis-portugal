@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de oficiais JUR:
 
 TEN:
 
-TEN/TPAA 130004-A, Anabela Pereira Brandão, BA 4.
+TEN/TPAA [número], [nome], BA 4.
 
 Nos termos da alínea b) do n.º 1 do artigo 179.º, do mesmo Estatuto, mantém o posto e a antiguidade que possuía como TEN/TPAA (1 de Outubro de 2004).
 
 Preenche a vaga em aberto no respectivo quadro.
 
-Fica colocada imediatamente à esquerda do TEN/JUR 130003-C, Alexandre Miguel Fazendas Borges Leite.
+Fica colocada imediatamente à esquerda do TEN/JUR [número], [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

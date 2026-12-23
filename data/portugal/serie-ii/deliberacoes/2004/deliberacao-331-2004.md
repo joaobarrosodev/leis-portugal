@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 331/2004
 
-Deliberação n.º 331/2004. - A firma NOVARTIS FARMA - Produtos Farmacêuticos, S. A., titular da autorização de introdução no mercado (AIM) do medicamento Cibacalcina, pó e solvente para solução injectável, 0,25 mg/1 ml, concedida em 9 de Dezembro de 1985, consubstanciada na autorização com o registo n.º 8629808, e Cibacalcina, pó e solvente para solução injectável, 0,5 mg/2 ml, concedida em 9 de Dezembro de 1985, consubstanciada na autorização com o registo n.º 8629816, requereu ao INFARMED a revogação dos mesmos.
+Deliberação n.º 331/2004. - A firma [nome] - Produtos Farmacêuticos, S. A., titular da autorização de introdução no mercado (AIM) do medicamento Cibacalcina, pó e solvente para solução injectável, 0,25 mg/1 ml, concedida em 9 de Dezembro de 1985, consubstanciada na autorização com o registo n.º 8629808, e Cibacalcina, pó e solvente para solução injectável, 0,5 mg/2 ml, concedida em 9 de Dezembro de 1985, consubstanciada na autorização com o registo n.º 8629816, requereu ao INFARMED a revogação dos mesmos.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

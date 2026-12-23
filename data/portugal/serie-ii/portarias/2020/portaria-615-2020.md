@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-1 - É classificado como conjunto de interesse público (CIP) o conjunto de imóveis ligados à atividade industrial e à obra social da Companhia União Fabril (CUF): Casa-Museu Alfredo da Silva; antigo Posto da GNR; Edifícios da Primeira Geração Stinville (1907-1917); Edifícios da Antiga Central a Vapor; Armazém de Descarga e Moagem de Pirites; Bairro Operário de Santa Bárbara; antiga sede do Grupo Desportivo da CUF; Mausoléu de Alfredo da Silva; Silo de Sulfato de Amónio (1952); Silo de Enxofre (1960); e Museu Industrial e Centro de Documentação (antiga Central Diesel, 1928-1937), no Barreiro, União das Freguesias de Barreiro e Lavradio, concelho do Barreiro, distrito de Setúbal, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É classificado como conjunto de interesse público (CIP) o conjunto de imóveis ligados à atividade industrial e à obra social da Companhia União Fabril (CUF): Casa-Museu [nome]; antigo Posto da GNR; Edifícios da Primeira Geração Stinville (1907-1917); Edifícios da Antiga Central a Vapor; Armazém de Descarga e Moagem de Pirites; Bairro Operário de Santa Bárbara; antiga sede do Grupo Desportivo da CUF; [nome]; Silo de Sulfato de Amónio (1952); Silo de Enxofre (1960); e Museu Industrial e Centro de Documentação (antiga Central Diesel, 1928-1937), no Barreiro, União das Freguesias de Barreiro e Lavradio, concelho do Barreiro, distrito de Setúbal, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos [Decretos-Leis n.os 115/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2011-145271), de 5 de dezembro, e [265/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-2012-190388), de 28 de dezembro, são fixadas as seguintes restrições:
 
@@ -136,13 +138,13 @@ Face às diferentes realidades que constituem o conjunto ora classificado, são 
 
 Zona 1 - corresponde aos Silos de Sulfato de Amónio (1952) e Enxofre (1960);
 
-Zona 2 - corresponde ao antigo Posto da GNR e à Casa-Museu Alfredo da Silva;
+Zona 2 - corresponde ao antigo Posto da GNR e à Casa-Museu [nome];
 
 Zona 3 - corresponde aos Edifícios da antiga Central a Vapor, Edifícios da Primeira Geração Stinville (1907-1917) e Armazém de Descarga e Moagem de Pirites;
 
 Zona 4 - corresponde ao Bairro Operário de Santa Bárbara e à antiga sede do Grupo Desportivo da CUF;
 
-Zona 5 - corresponde ao Mausoléu de Alfredo da Silva;
+Zona 5 - corresponde ao [nome];
 
 Zona 6 - corresponde ao Museu Industrial e Centro de Documentação (antiga Central Diesel, 1928-1937).
 
@@ -154,7 +156,7 @@ Não são admitidas alterações da fachada que comprometam a expressão visual 
 
 Admitem-se obras de alteração no interior dos edifícios, no sentido de otimizar o seu uso, desde que se recorra a sistemas e materiais compatíveis com o existente, e não se altere, no essencial, o sistema construtivo.
 
-Na Zona 2 - corresponde ao antigo posto da GNR e à Casa-Museu Alfredo da Silva:
+Na Zona 2 - corresponde ao antigo posto da GNR e à Casa-Museu [nome]:
 
 As modificações devem ter em conta a unidade do conjunto e assegurar a manutenção das características essenciais dos imóveis ao nível das fachadas e da cobertura, sem se constituírem como elementos dissonantes ou interferirem na contemplação dos bens classificados;
 
@@ -208,7 +210,7 @@ As intervenções devem considerar a conservação de todos os elementos arquite
 
 Não são admitidas alterações da fachada que comprometam a expressão visual da estrutura tipológica preexistente.
 
-Na Zona 5 - corresponde ao Mausoléu de Alfredo da Silva:
+Na Zona 5 - corresponde ao [nome]:
 
 Qualquer intervenção neste núcleo deve manter o carácter e a essência do espaço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Quadro de Oficiais ENGAER
 
 Tenente:
 
-ALF ENGAER 135422 B Patrícia da Veiga Frade Pereira AFA
+ALF ENGAER [número] B [nome]
 
 Quadro de Oficiais ENGAED
 
 Tenente:
 
-ALF ENGAED 135452 D Ricardo Coutinho Martins Mendes Simões AFA
+ALF ENGAED [número] D [nome]
 
 2 - As presentes promoções são realizadas ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazerem necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -126,6 +128,6 @@ ALF ENGAED 135452 D Ricardo Coutinho Martins Mendes Simões AFA
 
 5 - São integrados na posição 1 da estrutura remuneratória do respetivo posto, de acordo com o n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-31 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+31 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207568336

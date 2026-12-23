@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2379/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 6511/2010, publicado no Diário da República, 2.ª série, n.º 62, de 30 de Março de 2010, a p. 16 395, rectifica-se que onde se lê «Maria Zélia Duarte Ribeiro Mendes, Assistente Operacional» deve ler-se «Maria Zélia Duarte Ribeiro Mendes, Assistente Graduada de Patologia Clínica».
+Por ter saído com inexactidão o aviso (extracto) n.º 6511/2010, publicado no Diário da República, 2.ª série, n.º 62, de 30 de Março de 2010, a p. 16 395, rectifica-se que onde se lê «[nome], Assistente Operacional» deve ler-se «[nome], Assistente Graduada de Patologia Clínica».
 
 12 de Novembro de 2010. - A Chefe de Divisão da Gestão de Recursos Humanos, Ana Maria Correia Lopes.
 

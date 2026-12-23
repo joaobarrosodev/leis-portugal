@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:869609167:por
 title: Deliberação n.º 810/2024
 short_title: null
-summary: Nomeação de diretor do serviço de anestesiologia ― Dr.ª Célia Maria Vitorino Madeira Mendes Xavier.
+summary: Nomeação de diretor do serviço de anestesiologia ― Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Conclusão do processo de recrutamento de diretor de serviço de Anestesiologia
 
-Sob proposta da Comissão de Avaliação designada para o efeito, foi concluído o processo de recrutamento de um diretor de serviço de anestesiologia, aberto no dia 17 de janeiro de 2024, tendo sido nomeada por deliberação do Conselho de Administração de 15/02/2024, a Dr.ª Célia Maria Vitorino Madeira Mendes Xavier, Diretora do Serviço de Anestesiologia, em regime de Comissão de Serviço, com produção de efeitos a 26/02/2024.
+Sob proposta da Comissão de Avaliação designada para o efeito, foi concluído o processo de recrutamento de um diretor de serviço de anestesiologia, aberto no dia 17 de janeiro de 2024, tendo sido nomeada por deliberação do Conselho de Administração de 15/02/2024, a Dr.ª [nome], Diretora do Serviço de Anestesiologia, em regime de Comissão de Serviço, com produção de efeitos a 26/02/2024.
 
 03/06/2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

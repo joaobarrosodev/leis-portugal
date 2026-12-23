@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,37 +86,37 @@ validation:
 
 Deliberação n.º 166/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 5 de Dezembro de 2002, foi autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas, a partir de 5 de Dezembro de 2002, por um ano, aos seguintes enfermeiros:
 
-Manuel Fernando Mota Santos.
+[nome].
 
-Raquel Maria Pires Silva.
+[nome].
 
-Ana Paula Martins da Silva.
+[nome].
 
-Carla Alexandra da Silva Ferreira.
+[nome].
 
-Carla Susana Freitas Costa.
+[nome].
 
-Maria da Luz Andrade Machado.
+[nome].
 
-Sónia Marisa Carvalho Elias.
+[nome].
 
-Sofia Maria Ramos Soares.
+[nome].
 
-Maria de Fátima Morais Caldeira Terêncio Torres.
+[nome].
 
-Edviges Maria Pinto Pereira.
+[nome].
 
-Isménia Fernanda Almeida Esteves.
+[nome].
 
-Marisa Raquel Carvalho Oliveira Soares.
+[nome].
 
-Fernando Sérgio Pereira Afonso.
+[nome].
 
-Maria Leonor Chaves.
+[nome].
 
-Manuela Fernanda Pinto Duarte.
+[nome].
 
-Carla Marina Ribeiro Terceiro.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

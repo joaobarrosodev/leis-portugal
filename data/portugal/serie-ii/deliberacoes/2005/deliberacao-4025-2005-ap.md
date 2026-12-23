@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 4025/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 16 de Novembro de 2005:
 
-Dr. Rui Manuel Metelo Branco, chefe de serviço de oftalmologia - nomeado em comissão de serviço director do serviço de oftalmologia, com efeitos a partir de 21 de Novembro de 2005.
+Dr. [nome], chefe de serviço de oftalmologia - nomeado em comissão de serviço director do serviço de oftalmologia, com efeitos a partir de 21 de Novembro de 2005.
 
 17 de Novembro de 2005. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

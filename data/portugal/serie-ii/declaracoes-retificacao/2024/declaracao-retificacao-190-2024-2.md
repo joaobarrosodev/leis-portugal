@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Retificação do [Aviso n.º 4453/2024](https://diariodarepublica.pt/dr/detalhe/
 
 Por ter saído com inexatidão o [Aviso n.º 4453/2024](https://diariodarepublica.pt/dr/detalhe/aviso/4453-2024-853692203) no Diário da República, 2.ª série, n.º 40, de 26 de fevereiro de 2024, aviso de homologação do procedimento concursal para contratação de um técnico superior (Ensino Básico - variante Português e Inglês), aberto pelo Aviso n.º 5843/2023, referência A, retifica-se que onde se lê:
 
-"Susana Vaz Guimarães - 7,500."
+"[nome] - 7,500."
 
 deve ler-se:
 
-"Susana Vaz Guimarães - 17,500."
+"[nome] - 17,500."
 
 27 de fevereiro de 2024. - A Vereadora, Doutora Mariana Teixeira Baptista Carvalho.
 

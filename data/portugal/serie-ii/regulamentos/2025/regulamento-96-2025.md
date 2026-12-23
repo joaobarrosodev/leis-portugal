@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -899,7 +901,7 @@ Estrutura tarifária
 
 A estrutura tarifária dos Resíduos Sólidos Urbanos (RSU) de Soure para 2025 segue o Regime Geral de Gestão de Resíduos (RGGR), aprovado pelo [Decreto-Lei n.º 102-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), de 10 de dezembro, com a última redação dada pelo [Decreto-Lei n.º 24/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010), de 26 de março, que estipula, no n.º 4 do artigo 107.º, que a partir de 1 de janeiro de 2025 as tarifas para o setor não doméstico (comércio, serviços, restauração) deixem de ser indexadas ao consumo de água, passando a ser aplicadas sobre a quantidade de resíduos recolhidos, medida em unidades de volume.
 
-O “Sistema PAYT” será implementado em todo o Concelho de Soure, abrangendo todos os utilizadores finais progressivamente. Este sistema tarifário, designado por “PAYT” (do inglês Pay As You Throw), estabelece o cálculo da Tarifa do Serviço de Gestão de Resíduos Urbanos (TSGRU) com base no volume de resíduos indiferenciados recolhidos, abandonando a indexação ao consumo de água.
+O “Sistema PAYT” será implementado em todo o Concelho de Soure, abrangendo todos os utilizadores finais progressivamente. Este sistema tarifário, designado por “PAYT” (do inglês [nome]), estabelece o cálculo da Tarifa do Serviço de Gestão de Resíduos Urbanos (TSGRU) com base no volume de resíduos indiferenciados recolhidos, abandonando a indexação ao consumo de água.
 
 Este modelo adota assim, finalmente, o princípio do “poluidor-pagador”, promovendo maior justiça tarifária, uma vez que cada utilizador arcará apenas com os custos correspondentes aos resíduos que efetivamente produz. Tal abordagem incentiva a separação adequada de resíduos e a redução efetiva da quantidade de resíduos depositados nos contentores de resíduos indiferenciados.
 

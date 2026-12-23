@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Renúncia de membro da Comissão de Fiscalização dos Centros Educativos
 
-Para os devidos efeitos, declara-se que Maria Teresa da Silva Morais renunciou ao cargo de membro da Comissão de Fiscalização dos Centros Educativos.
+Para os devidos efeitos, declara-se que [nome] renunciou ao cargo de membro da Comissão de Fiscalização dos Centros Educativos.
 
 1 de Julho de 2011. - Pela Secretária-Geral, a Adjunta, Maria do Rosário Boléo.
 

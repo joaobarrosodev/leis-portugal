@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2587913:por
 title: Declaração n.º 322/2011
 short_title: null
-summary: Desclassificação do Pelourinho da Batalha
+summary: Desclassificação do [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 # Declaração n.º 322/2011
 
-Desclassificação do Pelourinho da Batalha
+Desclassificação do [nome]
 
-Considerando que o Pelourinho da Batalha, sito na Batalha, freguesia e concelho da Batalha, distrito de Leiria, classificado como monumento nacional (MN) pelo Decreto de 16 de Junho de 1910, publicado no Diário do Governo n.º 136, de 23 de Junho de 1910, não existia à data da classificação, por ter sido demolido nos anos 60 do século XIX, e que o pelourinho actualmente existente é uma réplica, construída com base em gravuras do século XIX pelo Mestre Alfredo Neto Ribeiro e por Pedro Coelho Oliveira, e inaugurada em 18 de Março de 2000, declara-se, para os devidos efeitos legais, designadamente para os decorrentes da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, que o Pelourinho da Batalha, sito na Batalha, freguesia e concelho da Batalha, distrito de Leiria, se considera desclassificado, deixando, consequentemente, de ter uma zona de protecção de 50 metros a contar dos seus limites exteriores.
+Considerando que o Pelourinho da Batalha, sito na Batalha, freguesia e concelho da Batalha, distrito de Leiria, classificado como monumento nacional (MN) pelo Decreto de 16 de Junho de 1910, publicado no Diário do Governo n.º 136, de 23 de Junho de 1910, não existia à data da classificação, por ter sido demolido nos anos 60 do século XIX, e que o pelourinho actualmente existente é uma réplica, construída com base em gravuras do século XIX pelo Mestre [nome] e por [nome], e inaugurada em 18 de Março de 2000, declara-se, para os devidos efeitos legais, designadamente para os decorrentes da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, que o Pelourinho da Batalha, sito na Batalha, freguesia e concelho da Batalha, distrito de Leiria, se considera desclassificado, deixando, consequentemente, de ter uma zona de protecção de 50 metros a contar dos seus limites exteriores.
 
 29 de Novembro de 2011. - O Director do IGESPAR, I. P., Luís Filipe Coelho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Nos termos dos estatutos da Resíduos do Nordeste, EIM, S. A., o Conselho de Adm
 
 1 - Que nos termos do disposto na [Lei n.º 50/2012](https://diariodarepublica.pt/dr/detalhe/lei/50-2012-174825), de 31 de agosto e dos estatutos da empresa nenhum membro do Conselho de Administração aufere qualquer remuneração.
 
-2 - Nas suas faltas e impedimentos o Presidente Conselho de Administração será substituído pelo membro do Conselho de Administração Paulo Jorge de Almendra Xavier.
+2 - Nas suas faltas e impedimentos o Presidente Conselho de Administração será substituído pelo membro do Conselho de Administração [nome].
 
 3 - A empresa obriga-se perante terceiros pela assinatura do Presidente do Conselho de Administração, nomeadamente para efeitos de contratação pública, representação em juízo, reportes legais ao Tribunal de Contas e demais obrigações legais, podendo esses poderes ser delegados pelo Conselho de Administração cumprindo-se os necessários trâmites legais e as obrigações de publicidade.
 

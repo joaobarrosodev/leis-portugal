@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 13811/2024
 
-Licenciado José Carlos Serrão Teixeira, Procurador da República nos Juízos Local Cível, Criminal e DIAP de Paredes, Comarca do Porto Este, cessa funções por efeito de aposentação/jubilação.
+Licenciado [nome], Procurador da República nos Juízos Local Cível, Criminal e DIAP de Paredes, Comarca do Porto Este, cessa funções por efeito de aposentação/jubilação.
 
 11 de novembro de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

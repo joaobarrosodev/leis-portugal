@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -364,7 +366,7 @@ ii) Após o preenchimento da ficha, o encarregado de educação deverá digitali
 
 b) Entrega das fichas em formato de papel, na Câmara Municipal de Odivelas/Divisão de Educação:
 
-i) Caso o encarregado de educação não tenha acesso aos meios de divulgação acima referidos, poderá dirigir-se à Divisão de Educação, Rua Laura Alves, n.º 5 - piso 2 - Urbanização da Ribeirada, 2675-608 Odivelas, para preenchimento da ficha e entrega da declaração médica por motivo de saúde ou a declaração de compromisso por motivos étnico-religiosos.
+i) Caso o encarregado de educação não tenha acesso aos meios de divulgação acima referidos, poderá dirigir-se à Divisão de Educação, Rua [morada] - piso 2 - Urbanização [morada] Odivelas, para preenchimento da ficha e entrega da declaração médica por motivo de saúde ou a declaração de compromisso por motivos étnico-religiosos.
 
 3 - A dieta só será fornecida após articulação da Divisão de Educação com a empresa fornecedora de refeições, pelo que o encarregado de educação deverá aguardar o contato telefónico da Divisão de Educação.
 

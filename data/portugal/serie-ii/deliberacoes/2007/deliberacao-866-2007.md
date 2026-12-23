@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1179198:por
 title: Deliberação n.º 866/2007
 short_title: null
-summary: Autorizada a acumulação de funções públicas do enfermeiro graduado Manuel José Pereira Silvestre
+summary: Autorizada a acumulação de funções públicas do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 866/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 8 de Março de 2007, foi autorizada a acumulação de funções públicas no Estabelecimento Prisional Regional de Beja e no VMER/INEM de Manuel José Pereira Silvestre, enfermeiro graduado do quadro de pessoal do Hospital José Joaquim Fernandes, Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 8 de Março de 2007, foi autorizada a acumulação de funções públicas no Estabelecimento Prisional Regional de Beja e no VMER/[nome], enfermeiro graduado do quadro de pessoal do Hospital José [nome], Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Abril de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

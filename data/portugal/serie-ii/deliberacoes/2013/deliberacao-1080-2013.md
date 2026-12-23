@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -406,7 +408,7 @@ a) Propor, programar e executar as políticas de desenvolvimento cultural, museo
 
 b) Gerir o património municipal, criando e mantendo atualizada a respetiva base de dados;
 
-c) Assegurar a gestão dos equipamentos culturais municipais, designadamente o Cinema Teatro Joaquim de Almeida;
+c) Assegurar a gestão dos equipamentos culturais municipais, designadamente o Cinema Teatro [nome];
 
 d) Promover e coordenar as ações culturais municipais e estabelecer parcerias com entidades externas, visando dinamizar e otimizar os meios e os recursos disponíveis;
 

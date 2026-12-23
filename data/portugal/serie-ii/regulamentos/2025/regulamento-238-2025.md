@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -787,7 +789,7 @@ Valores Clínicos
 | 10.1.9 | Alongamentos | 01:00 | 1 | 10.00 € | Mensal |  |
 | 10.1.10 | Pilates | 01:00 | 1/2/3/4 | 10,00 €/18,00 €/ 24,00 €/28,00 € | Mensal |  |
 | 10.1.11 | Tai-Chi | 01:30 | 1 | 20.00 € | Mensal |  |
-| 10.1.12 | Chi Kung | 01:30 | 1/2 | 7,50 €/15,00 € | Mensal |  |
+| 10.1.12 | [nome] | 01:30 | 1/2 | 7,50 €/15,00 € | Mensal |  |
 | 10.1.13 | Yoga | 01:00 | 1 | 15.00 € | Mensal |  |
 | 10.1.14 | Ginástica Aeróbica, Zumba, Hip-Hop, Dança. | 01:00 | 1/2/3 | 10,00 €/18,00 €/ 24,00 € | Mensal |  |
 | 10.1.15 | Ginástica de Manutenção | 01:00 | 1/2 | 10,00 €/18,00 € | Mensal |  |
@@ -880,7 +882,7 @@ d) não sujeito;
 
 e) Acresce à taxa normal.
 
-## ANEXO IX — Verão Penha
+## ANEXO IX — [nome]
 
 | Numeração | Descrição | Valores | Observações |  |  |
 | --- | --- | --- | --- | --- | --- |

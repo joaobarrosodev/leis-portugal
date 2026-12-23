@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Gabinete Jurídico;
 
 Comunicação, no âmbito do Gabinete Coordenador da Qualidade e Comunicação.
 
-b) Na Diretora Clínica, Dr.ª Ana Filipa Horta de Oliveira Cardoso Pais:
+b) Na Diretora Clínica, Dr.ª [nome]:
 
-Serviço de Farmácia Hospitalar, em coordenação com a Dr.ª Catarina Monteiro;
+Serviço de Farmácia Hospitalar, em coordenação com a Dr.ª [nome];
 
 Serviço de Física Médica;
 
@@ -124,19 +126,19 @@ Unidade de Psicologia Clínica;
 
 Qualidade, no âmbito do Gabinete Coordenador da Qualidade e Comunicação.
 
-c) No Enfermeiro Diretor, Enf.º António João Mendes Moreira:
+c) No Enfermeiro Diretor, Enf.º [nome]:
 
 Serviço de Esterilização;
 
 Gabinete de Estomaterapia.
 
-d) No Vogal Executivo, Dr. Luís Miguel Santos Filipe:
+d) No Vogal Executivo, Dr. [nome]:
 
 Serviço de Gestão Financeira;
 
 Serviço de Instalações e Equipamentos.
 
-e) Na Vogal Executiva, Dr.ª Catarina Raquel Jorge Lopes Monteiro:
+e) Na Vogal Executiva, Dr.ª [nome]:
 
 Serviço de Aprovisionamento;
 
@@ -158,15 +160,15 @@ Autorizar o pagamento das despesas do Instituto Português de Oncologia de Coimb
 
 Outorgar contratos em nome do IPOC e assiná-los em representação do Conselho de Administração;
 
-Exercer as responsabilidades e competências inerentes aos pelouros dos vogais Dr. Luís Miguel Santos Filipe e Dr.ª Catarina Raquel Jorge Lopes Monteiro, nas suas ausências e impedimentos.
+Exercer as responsabilidades e competências inerentes aos pelouros dos vogais Dr. [nome].ª [nome], nas suas ausências e impedimentos.
 
-b) Delegar na Diretora Clínica, Dr.ª Ana Filipa Horta de Oliveira Cardoso Pais, no Enfermeiro Diretor, António João Mendes Moreira e nos Vogais, Dr. Luís Miguel Santos Filipe e Dr.ª Catarina Raquel Jorge Lopes Monteiro, competências para:
+b) Delegar na Diretora Clínica, Dr.ª [nome], no Enfermeiro Diretor, [nome] e nos Vogais, Dr. [nome].ª [nome], competências para:
 
 Praticar todos os atos inerentes aos procedimentos concursais, incluindo autorizar despesas, desde que inscritas em rubrica orçamental e devidamente cabimentadas, de locação e aquisição de bens e serviços e empreitadas, até ao montante de 75.000 EUR, sem I.V.A.
 
-c) Delegar na Diretora Clínica, Dr.ª Ana Filipa Horta de Oliveira Cardoso Pais, a competência para autorizar a realização de meios complementares de diagnóstico e terapêutica no exterior;
+c) Delegar na Diretora Clínica, Dr.ª [nome], a competência para autorizar a realização de meios complementares de diagnóstico e terapêutica no exterior;
 
-d) Delegar nos Vogais, Dr. Luís Miguel Santos Filipe e Dr.ª Catarina Raquel Jorge Lopes Monteiro, competências para:
+d) Delegar nos Vogais, Dr. [nome].ª [nome], competências para:
 
 Autorizar o pagamento das despesas do IPOC e movimentar as contas bancárias, através da emissão de cheques ou de outros meios bancários, previamente autorizadas e/ou legalmente devidas, qualquer que seja o seu valor.
 

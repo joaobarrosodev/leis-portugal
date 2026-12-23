@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2013986:por
 title: Portaria n.º 88/2010
 short_title: null
-summary: Prorrogação, por um ano, do exercício de funções do tenente-coronel de transmissões José Augusto dos Santos Rodrigues
-  no cargo de adjunto da Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na
-  Europa (SHAPE), em Mons, Reino da Bélgica
+summary: Prorrogação, por um ano, do exercício de funções do tenente-coronel de transmissões [nome] no cargo de adjunto da
+  Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons,
+  Reino da Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 88/2010
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de Julho, prorrogar, por um ano, o exercício de funções do tenente-coronel de transmissões (09304085) José Augusto dos Santos Rodrigues no cargo de adjunto da Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, nomeado pela Portaria n.º 1279/2006, de 27 de Julho, publicada no Diário da República, 2.ª série, n.º 172, de 6 de Setembro de 2006.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea a), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de Julho, prorrogar, por um ano, o exercício de funções do tenente-coronel de transmissões ([número]) [nome] no cargo de adjunto da Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, nomeado pela Portaria n.º 1279/2006, de 27 de Julho, publicada no Diário da República, 2.ª série, n.º 172, de 6 de Setembro de 2006.
 
 A presente portaria produz efeitos desde 3 de Setembro de 2009. (Isenta de visto do Tribunal de Contas.)
 

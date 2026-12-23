@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter sido publicada com inexatidão a [Deliberação (extrato) n.º 919/2022]
 
 «ACES Loures Odivelas:
 
-Cecília Louise Shinn, por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 114, de 02/12/2014, com efeitos a partir de 01/10/2014.
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., ata n.º 114, de 02/12/2014, com efeitos a partir de 01/10/2014.
 
-Cecília Louise Shinn, por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 112, de 19/12/2019, com efeitos a 01/01/2020 (nomeação como coordenadora).»
+[nome], por deliberação do Conselho Diretivo da ARSLVT, I. P., n.º 112, de 19/12/2019, com efeitos a 01/01/2020 (nomeação como coordenadora).»
 
 deve ler-se:
 
 «ACES Loures Odivelas:
 
-Cecília Louise Shinn, por deliberação do conselho diretivo da ARSLVT, I. P., ata n.º 114, de 02/12/2014, com efeitos a partir de 01/10/2014.»
+[nome], por deliberação do conselho diretivo da ARSLVT, I. P., ata n.º 114, de 02/12/2014, com efeitos a partir de 01/10/2014.»
 
 2 de setembro de 2022. - O Vogal do Conselho Diretivo da ARSLVT, I. P., Nuno Venade.
 

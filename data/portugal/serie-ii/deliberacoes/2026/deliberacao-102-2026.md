@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -231,7 +233,7 @@ O regime de teletrabalho não altera o horário e o período normal de trabalho 
 
 1 - O local da prestação do teletrabalho é indicado pelo trabalhador e estabelecido no Acordo de Teletrabalho.
 
-2 - Alterações temporárias e excecionais do local acordado devem ser solicitadas, por correio eletrónico, ao dirigente da respetiva unidade orgânica, com conhecimento à Divisão de Administração e Recursos Humanos (darh@ccdr-lvt.pt), no prazo mais célere possível, estando sujeitas a autorização prévia.
+2 - Alterações temporárias e excecionais do local acordado devem ser solicitadas, por correio eletrónico, ao dirigente da respetiva unidade orgânica, com conhecimento à Divisão de Administração e Recursos Humanos ([número]), no prazo mais célere possível, estando sujeitas a autorização prévia.
 
 3 - A alteração definitiva do local da prestação de teletrabalho deve ser acordada por escrito entre as partes, mediante adenda ao Acordo de Teletrabalho, produzindo efeitos a partir da sua celebração ou da data em que dela constar.
 

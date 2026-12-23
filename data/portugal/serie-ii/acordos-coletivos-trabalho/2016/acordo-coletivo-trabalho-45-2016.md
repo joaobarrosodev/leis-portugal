@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,13 +122,13 @@ Susana de Carvalho Amador, Presidente da Câmara Municipal de Odivelas,
 
 Pelas Associações Sindicais:
 
-Jorge Manuel Soares Nobre dos Santos, Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos e José Joaquim Abraão, Vice-Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos e [nome], Vice-Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
-Isabel Rosa Amor e Alexandra Rebeca Vital, em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
+[nome], em representação do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
 
-Maria Helena Rodrigues, Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos e Jorge Manuel do Vale Alves Pereira, Vice-Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
+[nome], Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos e [nome], Vice-Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
 
-Paulo Jorge Agostinho Trindade e Maria Francelina Guerra Pereira, em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], em representação do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
 Doravante designadas partes, quando referidas conjuntamente.
 
@@ -514,21 +516,21 @@ Susana de Carvalho Amador, Presidente da Câmara Municipal de Odivelas.
 
 Pelas Associações Sindicais:
 
-Jorge Manuel Soares Nobre dos Santos, Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+[nome], Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
-José Joaquim Abraão, Vice-Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+[nome], Vice-Secretário-Geral da FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
-Isabel Rosa Amor, em representação e na qualidade de mandatária do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
+[nome], em representação e na qualidade de mandatária do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
 
-Alexandra Rebeca Vital, em representação e na qualidade de mandatária do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
+[nome], em representação e na qualidade de mandatária do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional;
 
-Maria Helena Rodrigues, Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
+[nome], Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
 
-Jorge Manuel do Vale Alves Pereira, Vice-Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
+[nome], Vice-Presidente do STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos;
 
-Paulo Jorge Agostinho Trindade, em representação e na qualidade de mandatário do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas;
+[nome], em representação e na qualidade de mandatário do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas;
 
-Maria Francelina Guerra Pereira, em representação e na qualidade de mandatária do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
+[nome], em representação e na qualidade de mandatária do STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas.
 
 Depositado em 4 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 388/2015, a fl. 86 do livro n.º 1.
 

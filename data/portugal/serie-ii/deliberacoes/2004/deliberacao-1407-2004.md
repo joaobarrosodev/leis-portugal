@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -80,50 +82,18 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-11-13T13:16:35Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
 # Deliberação n.º 1407/2004
 
-Deliberação n.º 1407/2004. - Por deliberação de 21 de Outubro de 2004, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) nomeou, em comissão de serviço, a Dr.ª Maria José Pacheco Figueira, técnica superior principal do quadro de pessoal transitório do Hospital de São José, no lugar de directora de serviços de Gestão Financeira do mesmo Centro, do quadro de pessoal transitório do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a partir de 2 de Novembro de 2004, por preencher os requisitos legais de provimento, se enquadrar no perfil pretendido e beneficiar da preferência referida no aviso que publicitou o respectivo procedimento de recrutamento e selecção, nos termos do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, conforme a síntese curricular junta. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
+Deliberação n.º 1407/2004. - Por deliberação de 21 de Outubro de 2004, o conselho de administração do Centro Hospitalar de Lisboa (Zona Central) nomeou, em comissão de serviço, a Dr.ª [nome], técnica superior principal do quadro de pessoal transitório do Hospital de São José, no lugar de directora de serviços de Gestão Financeira do mesmo Centro, do quadro de pessoal transitório do Subgrupo Hospitalar dos Capuchos e Desterro, com efeitos a partir de 2 de Novembro de 2004, por preencher os requisitos legais de provimento, se enquadrar no perfil pretendido e beneficiar da preferência referida no aviso que publicitou o respectivo procedimento de recrutamento e selecção, nos termos do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, conforme a síntese curricular junta. (Não carece de declaração prévia de conformidade do Tribunal de Contas.)
 
 8 de Novembro de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Francisco Oliveira.
 
 Síntese curricular
 
-Nome - Maria José Pacheco Figueira.
-
-Data de nascimento - [data].
-
-Estado civil - solteira.
-
-Morada - [morada].
-
-Telefones - [número] e 912507187.
-
-Habilitações literárias e profissionais - licenciatura em Organização e Gestão de Empresas (ISCTE). Inscrita na Câmara dos Técnicos Oficiais de Contas.
-
-Admissão na função pública - 23 de Março de 1987.
-
-Ingresso na carreira técnica superior - 1 de Abril de 1994.
-
-Cargo actual - responsável pelos Serviços Financeiros no Hospital de São José desde 1 de Fevereiro de 2002.
-
-Categoria e serviço de origem - técnica superior principal, com vínculo definitivo no quadro do Hospital de São José.
-
-Experiência profissional anterior:
-
-Em serviços da área da saúde:
-
-Técnica superior de 1.ª classe do Departamento de Gestão Financeira do Instituto de Gestão Informática e Financeira da Saúde (IGIF) desde 6 de Setembro de 1999 até 31 de Janeiro de 2002;
-
-Técnica superior de 2.ª classe do Hospital de São Francisco Xavier no Serviço de Estatística desde 22 de Junho de 1998 até 5 de Setembro de 1999;
-
-Técnica superior de 2.ª classe do Hospital de São Francisco Xavier, a desempenhar funções nos Serviços Financeiros desde 1 de Abril de 1994 até 21 de Junho de 1998;
-
-Técnica profissional de 2.ª classe do Hospital de São Francisco Xavier, a desempenhar funções nos Serviços Financeiros desde 12 de Junho de 1990 até 31 de Março de 1994;
-
-Terceiro-oficial administrativo do Hospital de São Francisco Xavier, a desempenhar funções nos Serviços Financeiros desde 23 de Março de 1987 até 11 de Junho de 1990;
-
-Em outras entidades privadas - funções em diversas empresas privadas de Janeiro de 1966 a 22 de Março de 1987.
+[…]

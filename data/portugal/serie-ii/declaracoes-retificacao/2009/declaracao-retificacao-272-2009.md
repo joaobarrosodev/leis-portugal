@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Por não ter sido publicado o extracto junto do relatório, no Diário da Repúb
 
 "Despacho (extracto): Por despacho do Presidente do Instituto Superior Técnico de 15 de Setembro de 2008, proferido por delegação de competências:
 
-Bárbara dos Santos Coutinho - autorizado o contrato por conveniência urgente de serviço, para exercer funções de Professora Auxiliar Convidada a 50 %, no Instituto Superior Técnico, com efeitos a partir de 15 de Setembro de 2008 e válido até 14 de Setembro de 2009.
+[nome] - autorizado o contrato por conveniência urgente de serviço, para exercer funções de Professora Auxiliar Convidada a 50 %, no Instituto Superior Técnico, com efeitos a partir de 15 de Setembro de 2008 e válido até 14 de Setembro de 2009.
 
 (Isento de fiscalização prévia do Tribunal de Contas)"
 

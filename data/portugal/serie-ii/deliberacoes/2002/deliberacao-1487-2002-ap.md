@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1487/2002 - AP. - Por deliberação do conselho de administração de 5 de Junho de 2002, os assistentes administrativos principais, escalão 2, índice 225, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, a seguir indicados, foram nomeados, precedendo concurso, assistentes administrativos especialistas, escalão 1, índice 260, do quadro do mesmo Subgrupo Hospitalar, ficando exonerados do anterior lugar desde a data de aceitação da nomeação:
 
-Olga Maria Valente Batista Cardoso.
+[nome].
 
-Elsa Maria Morais Barata Santos.
+[nome].
 
 6 de Junho de 2002. - A Administradora, Teresa Ribeiro.

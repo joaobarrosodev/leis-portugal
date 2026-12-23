@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,7 +236,7 @@ Microsoft Knowledge Base (online);
 
 Microsoft Windows 2000 Server Resource Kit, ISBN 1572318058;
 
-The Switch Book: The Complete Guide to LAN Switching Technology, ISBN 0471345865;
+The Switch Book: The Complete Guide to [nome], ISBN 0471345865;
 
 Ali-in-One CIISP Certification Guide, ISBN 0-07-219353-0;
 
@@ -242,7 +244,7 @@ TPC-IP Network Administration, ISB 0596002971;
 
 The Essencial Guide to Telecommunications, ISBN 0130649074;
 
-Configuring ISA Server 2000, ISBN 1-928994-29-6;
+[nome] 2000, ISBN 1-928994-29-6;
 
 Windows 2000 DNS Server, ISBN 0-07-212432-6;
 
@@ -252,9 +254,9 @@ The Instructional Use of Learning Objects, ISBN 8434426471;
 
 E-Learning, Strategies for Delivering Knowledge in the Digital Age, ISBN 0071362681;
 
-The XML Handbook, ISBN 013055068X;
+The XML Handbook, ISBN [número];
 
-SQL Structure Query Language, ISBN 9727221882;
+SQL [nome], ISBN 9727221882;
 
 PHP Manual (online).
 
@@ -304,19 +306,19 @@ Resultados de frequência de cursos de formação directamente relacionados com 
 
 23 - Composição do júri:
 
-Presidente - Prof.ª Doutora Idalina de Jesus Domingos, vice-presidente do Instituto Politécnico de Viseu.
+Presidente - Prof.ª [nome], vice-presidente do Instituto Politécnico de Viseu.
 
 Vogais efectivos:
 
-Engenheiro João Manuel Miranda Branco, especialista de informática do grau 1, nível 2.
+Engenheiro [nome], especialista de informática do grau 1, nível 2.
 
-Engenheiro José Pedro Mateus Soares de Sousa, técnico superior de 1.ª classe.
+Engenheiro [nome], técnico superior de 1.ª classe.
 
 Vogais suplentes:
 
-Dr.ª Raquel Margarida Neto Martins de Lima Cortez Vaz, chefe de divisão.
+Dr.ª [nome], chefe de divisão.
 
-Dr.ª Ana Isabel Bernardino Rodrigues Medeiros, técnica superior de 1.ª classe.
+Dr.ª [nome], técnica superior de 1.ª classe.
 
 O 1.º vogal efectivo substituirá a presidente do júri nas suas faltas e impedimento.
 

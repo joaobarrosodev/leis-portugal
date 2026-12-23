@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -820,7 +822,7 @@ O presente Regulamento entra em vigor no dia útil seguinte à data da sua publi
 |  | b) | Por mês | 32,65 € | 0,75 € | 33,40 € |  |
 |  |  | Artigo 11.º |  |  |  |  |
 |  |  | Mercado Municipal |  |  |  |  |
-| 1 | Peixaria, Talho e Queijaria: por metro quadrado e por mês | 6,53 € | 0,15 € | 6,68 € |  |  |
+| 1 | Peixaria, [nome]: por metro quadrado e por mês | 6,53 € | 0,15 € | 6,68 € |  |  |
 | 2 | Outras Lojas: por metro quadrado e por mês | 4,35 € | 0,10 € | 4,45 € |  |  |
 |  |  | Artigo 12.º |  |  |  |  |
 |  |  | Canil Municipal |  |  |  |  |
@@ -1723,40 +1725,40 @@ Emissão de certidões de deliberação.
 
 | Designação | Código | Situação | Amortização | Pneus | Combustível | Manutenção | Seguro | Operador | Custo Hora | Custo Minuto |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MAN 18.285 L-KO 42-85-ZC LIXO | 914372 | Automático | 0,00 € | 1,05 € | 0,34 € | 0,67 € | 0,34 € | 0,00 € | 2,400 € | 0,040 € |
-| AUDI A4 57-83-UH | 991000783 | Automático | 0,00 € | 0,12 € | 0,08 € | 0,55 € | 0,08 € | 0,00 € | 0,840 € | 0,014 € |
-| CAMIAO MAN 12.225 LK 61-92-ZB | 991004373 | Normal | 0,00 € | 1,46 € | 3,82 € | 3,08 € | 0,41 € | 0,00 € | 8,760 € | 0,146 € |
-| CAMIAO MAN 22-LA-72 | 991002683 | Normal | 0,00 € | 0,00 € | 2,73 € | 0,91 € | 0,47 € | 0,00 € | 4,120 € | 0,069 € |
-| CITROEN BERLINGO 71-RZ-83 | 5998 | Automático | 10,85 € | 0,00 € | 0,19 € | 0,00 € | 0,40 € | 0,00 € | 11,440 € | 0,191 € |
+| MAN 18.285 L-KO [número] LIXO | 914372 | Automático | 0,00 € | 1,05 € | 0,34 € | 0,67 € | 0,34 € | 0,00 € | 2,400 € | 0,040 € |
+| AUDI A4 [número] | 991000783 | Automático | 0,00 € | 0,12 € | 0,08 € | 0,55 € | 0,08 € | 0,00 € | 0,840 € | 0,014 € |
+| CAMIAO MAN 12.225 LK [número] | 991004373 | Normal | 0,00 € | 1,46 € | 3,82 € | 3,08 € | 0,41 € | 0,00 € | 8,760 € | 0,146 € |
+| CAMIAO MAN [número] | 991002683 | Normal | 0,00 € | 0,00 € | 2,73 € | 0,91 € | 0,47 € | 0,00 € | 4,120 € | 0,069 € |
+| CITROEN BERLINGO [número] | 5998 | Automático | 10,85 € | 0,00 € | 0,19 € | 0,00 € | 0,40 € | 0,00 € | 11,440 € | 0,191 € |
 | Dumper VN-Astel mod.JDV 3000 c/ pá carregadora | 913115 | Automático | 0,00 € | 0,41 € | 0,00 € | 0,74 € | 0,05 € | 0,00 € | 1,190 € | 0,020 € |
-| IVECO DAILY 70C18 25-SR-36 | 991003382 | Normal | 2,60 € | 0,33 € | 2,05 € | 0,73 € | 0,23 € | 0,00 € | 5,940 € | 0,099 € |
-| IVECO EUROCARGO 12E22 57-SN-85 | 991003406 | Automático | 0,00 € | 0,82 € | 4,14 € | 0,76 € | 0,44 € | 0,00 € | 6,160 € | 0,103 € |
+| IVECO DAILY 70C18 [número] | 991003382 | Normal | 2,60 € | 0,33 € | 2,05 € | 0,73 € | 0,23 € | 0,00 € | 5,940 € | 0,099 € |
+| IVECO EUROCARGO 12E22 [número] | 991003406 | Automático | 0,00 € | 0,82 € | 4,14 € | 0,76 € | 0,44 € | 0,00 € | 6,160 € | 0,103 € |
 | IVECO PESADO PASSAGEIROS AB 76 NL | 915869 | Normal | 23,97 € | 0,00 € | 1,05 € | 0,05 € | 0,46 € | 0,00 € | 25,530 € | 0,426 € |
-| LAND ROVER 03-24-LQ | 991000448 | Automático | 0,00 € | 0,28 € | 0,20 € | 0,04 € | 0,14 € | 0,00 € | 0,650 € | 0,011 € |
-| MERCEDES BENZ 28-34-AR | 991000444 | Automático | 0,00 € | 0,00 € | 0,25 € | 0,02 € | 0,11 € | 0,00 € | 0,380 € | 0,006 € |
+| LAND ROVER [número] | 991000448 | Automático | 0,00 € | 0,28 € | 0,20 € | 0,04 € | 0,14 € | 0,00 € | 0,650 € | 0,011 € |
+| [nome] [número] | 991000444 | Automático | 0,00 € | 0,00 € | 0,25 € | 0,02 € | 0,11 € | 0,00 € | 0,380 € | 0,006 € |
 | MINI PÁ CARREGADORA KOMATSU | 991000998 | Automático | 0,00 € | 0,49 € | 0,00 € | 0,11 € | 0,00 € | 0,00 € | 0,610 € | 0,010 € |
 | MINI RETROESCAVADORA JCB 1 CX CAN | 991002690 | Automático | 0,00 € | 0,46 € | 0,00 € | 0,25 € | 0,08 € | 0,00 € | 0,790 € | 0,013 € |
-| MITSUBISHI 7C15 22-SH-64 | 991003405 | Automático | 0,00 € | 0,69 € | 2,19 € | 2,01 € | 0,25 € | 0,00 € | 5,140 € | 0,086 € |
-| MITSUBISHI CANTER 08-94-EV | 991000443 | Normal | 0,00 € | 0,00 € | 1,13 € | 0,12 € | 0,46 € | 0,00 € | 1,710 € | 0,029 € |
-| MITSUBISHI CANTER FE 649 11-04-XX | 991004374 | Automático | 0,00 € | 0,29 € | 1,56 € | 1,21 € | 0,25 € | 0,00 € | 3,310 € | 0,055 € |
-| MITSUBISHI CANTER FEA51C 63-PR-41 | 991003272 | Normal | 5,68 € | 1,10 € | 5,31 € | 4,32 € | 0,68 € | 0,00 € | 17,080 € | 0,285 € |
-| MITSUBISHI L200 87-MP-56 | 991003220 | Automático | 1,46 € | 0,27 € | 0,84 € | 0,38 € | 0,10 € | 0,00 € | 3,050 € | 0,051 € |
-| MITSUBISHI L200 87-MP-57 | 991003221 | Automático | 1,46 € | 0,27 € | 2,37 € | 0,87 € | 0,12 € | 0,00 € | 5,090 € | 0,085 € |
-| MITSUBISHI L200 87-MP-58 | 991003222 | Automático | 1,46 € | 0,27 € | 1,23 € | 0,64 € | 0,12 € | 0,00 € | 3,710 € | 0,062 € |
-| OPEL CORSA 39-HB-93 | 991004543 | Automático | 0,00 € | 0,12 € | 0,12 € | 1,04 € | 0,08 € | 0,00 € | 1,350 € | 0,023 € |
-| RENAULT KANGOO 03-LH-51 | 991003209 | Normal | 0,00 € | 0,28 € | 0,40 € | 0,21 € | 0,10 € | 0,00 € | 1,000 € | 0,017 € |
-| RENAULT KANGOO 03-LH-52 | 991003210 | Automático | 0,00 € | 0,11 € | 0,63 € | 0,99 € | 0,10 € | 0,00 € | 1,830 € | 0,031 € |
-| RENAULT KANGOO 54-TU-22 | 5997 | Automático | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,000 € | 0,000 € |
-| RENAULT KANGOO 67-SF-86 | 991005862 | Automático | 1,03 € | 0,21 € | 2,26 € | 0,48 € | 0,08 € | 0,00 € | 4,060 € | 0,068 € |
-| RENAULT KANGOO 74-GA-09 | 991003310 | Automático | 0,00 € | 0,11 € | 0,28 € | 0,53 € | 0,00 € | 0,00 € | 0,910 € | 0,015 € |
-| RENAULT TRAFIC 19-OQ-95 | 991003407 | Automático | 0,81 € | 0,47 € | 2,35 € | 2,01 € | 0,07 € | 0,00 € | 5,710 € | 0,095 € |
+| MITSUBISHI 7C15 [número] | 991003405 | Automático | 0,00 € | 0,69 € | 2,19 € | 2,01 € | 0,25 € | 0,00 € | 5,140 € | 0,086 € |
+| MITSUBISHI CANTER [número] | 991000443 | Normal | 0,00 € | 0,00 € | 1,13 € | 0,12 € | 0,46 € | 0,00 € | 1,710 € | 0,029 € |
+| MITSUBISHI CANTER FE 649 [número] | 991004374 | Automático | 0,00 € | 0,29 € | 1,56 € | 1,21 € | 0,25 € | 0,00 € | 3,310 € | 0,055 € |
+| MITSUBISHI CANTER FEA51C [número] | 991003272 | Normal | 5,68 € | 1,10 € | 5,31 € | 4,32 € | 0,68 € | 0,00 € | 17,080 € | 0,285 € |
+| MITSUBISHI L200 [número] | 991003220 | Automático | 1,46 € | 0,27 € | 0,84 € | 0,38 € | 0,10 € | 0,00 € | 3,050 € | 0,051 € |
+| MITSUBISHI L200 [número] | 991003221 | Automático | 1,46 € | 0,27 € | 2,37 € | 0,87 € | 0,12 € | 0,00 € | 5,090 € | 0,085 € |
+| MITSUBISHI L200 [número] | 991003222 | Automático | 1,46 € | 0,27 € | 1,23 € | 0,64 € | 0,12 € | 0,00 € | 3,710 € | 0,062 € |
+| OPEL CORSA [número] | 991004543 | Automático | 0,00 € | 0,12 € | 0,12 € | 1,04 € | 0,08 € | 0,00 € | 1,350 € | 0,023 € |
+| RENAULT KANGOO [número] | 991003209 | Normal | 0,00 € | 0,28 € | 0,40 € | 0,21 € | 0,10 € | 0,00 € | 1,000 € | 0,017 € |
+| RENAULT KANGOO [número] | 991003210 | Automático | 0,00 € | 0,11 € | 0,63 € | 0,99 € | 0,10 € | 0,00 € | 1,830 € | 0,031 € |
+| RENAULT KANGOO [número] | 5997 | Automático | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,000 € | 0,000 € |
+| RENAULT KANGOO [número] | 991005862 | Automático | 1,03 € | 0,21 € | 2,26 € | 0,48 € | 0,08 € | 0,00 € | 4,060 € | 0,068 € |
+| RENAULT KANGOO [número] | 991003310 | Automático | 0,00 € | 0,11 € | 0,28 € | 0,53 € | 0,00 € | 0,00 € | 0,910 € | 0,015 € |
+| RENAULT TRAFIC [número] | 991003407 | Automático | 0,81 € | 0,47 € | 2,35 € | 2,01 € | 0,07 € | 0,00 € | 5,710 € | 0,095 € |
 | RETROESCAVADORA HYDROMEK HMK-102B (4x4) | 991001204 | Normal | 3,77 € | 0,00 € | 3,34 € | 4,69 € | 0,13 € | 0,00 € | 11,940 € | 0,199 € |
-| TOYOTA DYNA AL-85-OP | 916560 | Normal | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,000 € | 0,000 € |
-| TOYOTA DYNA 23-CZ-48 | 991003116 | Automático | 0,00 € | 0,13 € | 2,35 € | 1,82 € | 0,33 € | 0,00 € | 4,620 € | 0,077 € |
-| TOYOTA DYNA 23-LE-33 | 991002692 | Normal | 0,00 € | 0,30 € | 2,46 € | 1,50 € | 0,30 € | 0,00 € | 4,540 € | 0,076 € |
-| TRACTOR JOHN DEERE 81-MT-12 | 991003230 | Normal | 4,18 € | 1,93 € | 2,78 € | 0,29 € | 0,10 € | 0,00 € | 9,280 € | 0,155 € |
+| TOYOTA DYNA [número] | 916560 | Normal | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,000 € | 0,000 € |
+| TOYOTA DYNA [número] | 991003116 | Automático | 0,00 € | 0,13 € | 2,35 € | 1,82 € | 0,33 € | 0,00 € | 4,620 € | 0,077 € |
+| TOYOTA DYNA [número] | 991002692 | Normal | 0,00 € | 0,30 € | 2,46 € | 1,50 € | 0,30 € | 0,00 € | 4,540 € | 0,076 € |
+| [nome] [número] | 991003230 | Normal | 4,18 € | 1,93 € | 2,78 € | 0,29 € | 0,10 € | 0,00 € | 9,280 € | 0,155 € |
 | TRICARRO ZUNDAPP 1-VPT-03-74 | 991000450 | Automático | 0,00 € | 0,00 € | 0,00 € | 0,26 € | 0,00 € | 0,00 € | 0,260 € | 0,004 € |
-| YAMAHA DT 50 45-OC-41 | 991003208 | Automático | 0,00 € | 0,00 € | 0,40 € | 0,65 € | 0,05 € | 0,00 € | 1,100 € | 0,018 € |
+| YAMAHA DT 50 [número] | 991003208 | Automático | 0,00 € | 0,00 € | 0,40 € | 0,65 € | 0,05 € | 0,00 € | 1,100 € | 0,018 € |
 
 ## ANEXO 4 — Matriz de Cálculo do Custo de Materiais e Outros Custos
 

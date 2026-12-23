@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ validation:
 
 Deliberação n.º 358/2005 - AP. - Por deliberação de 25 de Novembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foi autorizada a concessão de regimes de horário acrescido para o Centro de Saúde de Grândola, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, tendo o regime de trabalho referido sido atribuído às profissionais a seguir indicados, com efeitos a partir de 7 de Janeiro de 2005:
 
-Adélia Cristina S. V. Vicente, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Ana Paula P. P. Pinto, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Cármen Cecília S. Duarte, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Inmaculada Rodriguez Vilez, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Lisette Francine Deckers, enfermeira.
+[nome], enfermeira.
 
-Maria Duarte Moreira Alexandre, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria João Espada S. Vale, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Lurdes Brás C. Santos, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

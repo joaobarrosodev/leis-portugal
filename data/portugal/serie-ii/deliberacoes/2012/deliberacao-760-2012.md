@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2358092:por
 title: Deliberação n.º 760/2012
 short_title: null
-summary: Nomeação em regime de substituição do diretor executivo do Centro de Educação e Desenvolvimento D. Maria Pia, licenciado
-  Manuel António Ramalho Ventura
+summary: Nomeação em regime de substituição do diretor executivo do Centro de Educação e Desenvolvimento [nome], licenciado
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,21 +101,21 @@ validation:
 
 # Deliberação n.º 760/2012
 
-1 - Considerando a acumulação de funções que a licenciada Ana Mafalda Sardinha Freitas Caetano Nunes tem vindo a realizar, assumindo os cargos de diretora executiva dos CED Nossa Senhora da Conceição e D. Maria Pia;
+1 - Considerando a acumulação de funções que a licenciada [nome] tem vindo a realizar, assumindo os cargos de diretora executiva dos [nome] Senhora da [nome];
 
-2 - Considerando que era expectativa deste Conselho Diretivo que tal acumulação de funções fosse pelo tempo estritamente necessário à conclusão dos procedimentos concursais para provimento dos diferentes cargos de direção dos CED da Casa Pia de Lisboa;
+2 - Considerando que era expectativa deste Conselho Diretivo que tal acumulação de funções fosse pelo tempo estritamente necessário à conclusão dos procedimentos concursais para provimento dos diferentes cargos de direção dos [nome];
 
 3 - Considerando a deliberação deste Conselho Diretivo, de 3 de abril de 2012, de anulação dos referidos procedimentos concursais, atendendo à publicação do [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937) de 26 de março, que aprova a orgânica da CPL e aguardando-se a todo o tempo a publicação dos respetivos estatutos;
 
 4 - Considerando a necessidade de capacitar os CED para as suas concretas respostas socioeducativas, nomeadamente as relativas à preparação do novo ano letivo;
 
-5 - Considerando que o licenciado Manuel António Ramalho Ventura, atual assessor do CED D. Maria Pia apresenta o perfil, experiência e conhecimentos adequados ao desempenho do cargo de direção executiva do mencionado CED;
+5 - Considerando que o licenciado [nome], atual assessor do [nome] apresenta o perfil, experiência e conhecimentos adequados ao desempenho do cargo de direção executiva do mencionado CED;
 
 6 - O Conselho Diretivo deliberou, em 23 de maio de 2012, o seguinte:
 
-a) Dar por finda a acumulação de funções da licenciada Ana Mafalda Sardinha Freitas Caetano Nunes, diretora executiva do CED Nossa Senhora da Conceição, a pedido da própria, no cargo de direção do CED D. Mª Pia;
+a) Dar por finda a acumulação de funções da licenciada [nome], diretora executiva do [nome] Senhora da Conceição, a pedido da própria, no cargo de direção do [nome] Mª Pia;
 
-b) Nomear o licenciado Manuel António Ramalho Ventura Diretor Executivo do CED D. Maria Pia, cargo de direção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela portaria n.º 1637-A72007, de 31 de dezembro com efeitos a partir de 1 de junho de 2012;
+b) Nomear o licenciado [nome], cargo de direção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela portaria n.º 1637-A72007, de 31 de dezembro com efeitos a partir de 1 de junho de 2012;
 
 c) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto e pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
@@ -121,40 +123,6 @@ c) A presente nomeação é feita em regime de substituição, nos termos e para
 
 Nota Curricular
 
-Manuel António Ramalho Ventura
-
-Habilitações Académicas:
-
-Licenciatura em Teologia pela Universidade Católica Portuguesa
-
-Habilitações Profissionais:
-
-Profissionalização em serviço no grupo 290 (EMRC), pela Universidade Católica Portuguesa
-
-Curso de Formação Especializada em Administração e Organização Escolar, pela Universidade Católica Portuguesa.
-
-Formação complementar:
-
-Curso de pintura da Sociedade Nacional de Belas Artes;
-
-Frequência do curso de Licenciatura em Filosofia na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
-
-Curso de Formação de Formadores em Orientação Conjugal e Familiar e Sexualidade Humana, pelo Movimento de Defesa da Vida e apoio do Instituto de Emprego e Formação Profissional e do Fundo Social Europeu;
-
-Certificação de aptidão de formador - IEFP.
-
-Experiência Profissional:
-
-Educador de internato no Centro de Acolhimento da Casa Pia de Lisboa, de 1990 a 1992;
-
-Docente de Educação Moral Religiosa Católica (grupo 290) desde o dia 01 de setembro de 1992;
-
-Desempenho de funções, no âmbito da docência, relacionadas com orientação e coordenação, tais como: orientador educativo; assessor do Departamento Curricular de Ciências Humanas e Sociais; representante dos professores do 2.º CEB; membro do Conselho de Colégio; Coordenador do Departamento Curricular de Ciências Humanas e Sociais; membro do Conselho Pedagógico;
-
-Assessor de direção no CED Santa Clara da Casa Pia de Lisboa, desde o dia 1 de setembro de 2004;
-
-Assessor de direção no CED de D. Maria Pia da Casa Pia de Lisboa, a partir do ano letivo de 2006/2007, até à presente data;
-
-Presidente da Comissão Pedagógica Permanente do CED D. Maria Pia desde janeiro de 2011.
+[…]
 
 206139058

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 536/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 16 de Janeiro de 2002:
 
-Karin Schmidt Dias, chefe de serviço de neurologia pediátrica - autorizada a redução de uma hora ao seu horário de trinta e oito horas semanais, ao abrigo do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 24 de Janeiro de 2002.
+[nome], chefe de serviço de neurologia pediátrica - autorizada a redução de uma hora ao seu horário de trinta e oito horas semanais, ao abrigo do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 24 de Janeiro de 2002.
 
 30 de Janeiro de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

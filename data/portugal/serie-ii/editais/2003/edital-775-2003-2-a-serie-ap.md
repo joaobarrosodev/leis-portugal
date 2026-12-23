@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ No entroncamento da Travessa da Cachada no sentido norte-sul.
 
 Estacionamento de tempo limitado:
 
-No troço entre as ruas do Engenheiro Adelino Amaro da Costa e de Luís de Camões, nos lados nascente e poente;
+No troço entre as ruas do Engenheiro [nome] e de Luís de Camões, nos lados nascente e poente;
 
 No troço entre as ruas de Luís de Camões e de 24 de Outubro, no lado poente;
 
@@ -258,7 +260,7 @@ No troço entre a Praça de Santo António e a Rua dos Bombeiros, nos lados nort
 
 3 (V62) Avenida do Dr. Bernardo Brito Ferreira - início na Praça de 5 de Outubro e termina no Largo do Bom Retiro. Tem como transversais:
 
-Lado nascente - Beco da Oliveira e Travessa do Monte de Baixo;
+Lado nascente - Beco da [nome] do Monte de Baixo;
 
 Lado poente - Rua da Misericórdia.
 
@@ -308,7 +310,7 @@ Estacionamento destinado a deficientes motores:
 
 4 (V64) Avenida de D. João de Aboim - início no Largo do Bom Retiro e termina no limite da área urbana. Tem como transversais:
 
-Lado poente - Rua do Major Henrique Alves, e Caminho Municipal n.º 1202.
+Lado poente - Rua do Major Henrique Alves, e Caminho [morada].
 
 B2:
 
@@ -554,7 +556,7 @@ Pré-sinalização da rotunda do cruzamento da Rua do Professor Luís António O
 
 A 150 m da rotunda do cruzamento da Rua do Professor Luís António Oliveira Ramos e Avenida do Rio Homem, no sentido norte-sul.
 
-8 (V17) Avenida do Dr. Francisco Sá Carneiro - início no cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. António Ribeiro Guimarães e Rua do Engenheiro Adelino Amaro da Costa, e termina no limite da área urbana. Tem como transversais:
+8 (V17) Avenida do Dr. Francisco Sá Carneiro - início no cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. [nome], e termina no limite da área urbana. Tem como transversais:
 
 Lado nascente - Rua do Reguengo e Avenida da Cruz do Reguengo;
 
@@ -564,19 +566,19 @@ B1:
 
 Cedência de passagem:
 
-Na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. António Ribeiro Guimarães e Rua do Engenheiro Adelino Amaro da Costa, no sentido sul-norte.
+Na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. [nome], no sentido sul-norte.
 
 D4:
 
 Sentido obrigatório giratório:
 
-Na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. António Ribeiro Guimarães e Rua do Engenheiro Adelino Amaro da Costa, no sentido sul-norte.
+Na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. [nome], no sentido sul-norte.
 
 B7:
 
 Aproximação de rotunda:
 
-Pré-sinalização da rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. António Ribeiro Guimarães e Rua do Engenheiro Adelino Amaro da Costa, no sentido sul-norte.
+Pré-sinalização da rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. [nome], no sentido sul-norte.
 
 C15:
 
@@ -588,13 +590,13 @@ A16a:
 
 Aproximação de passagem para peões:
 
-Pré-sinalização da passadeira na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. António Ribeiro Guimarães e Rua do Engenheiro Adelino Amaro da Costa, no sentido sul-norte.
+Pré-sinalização da passadeira na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. [nome], no sentido sul-norte.
 
 H7:
 
 Passagem para peões:
 
-Na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. António Ribeiro Guimarães e Rua do Engenheiro Adelino Amaro da Costa.
+Na rotunda do cruzamento das Avenidas do Marechal Humberto Delgado, do Dr. [nome].
 
 H1a:
 
@@ -602,7 +604,7 @@ Estacionamento livre:
 
 Na bainha de estacionamento entre os cruzamentos das transversais do Reguengo e Avenida da Cruz do Reguengo.
 
-9 (V59) Avenida do Autarca - início do lado poente da Rua do Condestável D. Nuno Álvares Pereira, no enfiamento da Rua da Misericórdia, e termina na confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do Ribeiro e Rua de José Feio Soares de Azevedo.
+9 (V59) Avenida do Autarca - início do lado poente da Rua do Condestável D. Nuno Álvares Pereira, no enfiamento da Rua da Misericórdia, e termina na confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do [nome].
 
 B1:
 
@@ -662,7 +664,7 @@ Na Rotunda do Autarca;
 
 Em frente à entrada para a central de camionagem;
 
-Na confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do Ribeiro e Rua de José Feio Soares de Azevedo.
+Na confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do [nome].
 
 C15:
 
@@ -680,7 +682,7 @@ Estacionamento livre:
 
 Na bainha de estacionamento, do lado poente, no troço entre a Rotunda do Autarca e o enfiamento da Rua da Misericórdia;
 
-Na bainha de estacionamento, do lado poente, no troço entre a confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do Ribeiro e Rua de José Feio Soares de Azevedo e a Rotunda do Autarca.
+Na bainha de estacionamento, do lado poente, no troço entre a confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do [nome] e a Rotunda do Autarca.
 
 10 (V42) Avenida dos Combatentes da Guerra Colonial - início na confluência da Avenida do Autarca, Rua de José Feio Soares de Azevedo e Largo do Senhor do Ribeiro e termina do lado norte da Avenida do Professor Machado Vilela.
 
@@ -696,7 +698,7 @@ Passagem para peões:
 
 No entroncamento com a Avenida do Professor Machado Vilela;
 
-Na confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do Ribeiro e Rua de José Feio Soares de Azevedo.
+Na confluência da Avenida dos Combatentes da Guerra Colonial, Largo do Senhor do [nome].
 
 H1a:
 
@@ -874,7 +876,7 @@ No entroncamento com a Avenida do Marechal Humberto Delgado, no lado poente, no 
 
 Lado nascente - Rua do Dr. Domingos Lopes, Travessa de Cagide e Rua do Professor José Bacelar e Oliveira;
 
-Lado poente: Rua de Maria do Céu Vilhena da Cunha, Travessa do Outeirinho e Travessa da Igreja.
+Lado poente: Rua de Maria do Céu Vilhena da Cunha, [nome].
 
 B2:
 
@@ -1028,7 +1030,7 @@ Passagem para peões:
 
 No entroncamento com a Avenida de António Sérgio.
 
-22 (V27) Rua de Chelo - início na Avenida de António Sérgio e termina na Travessa da Cachada e Caminho da Veiga.
+22 (V27) Rua de Chelo - início na Avenida de António Sérgio e termina na [nome].
 
 B2:
 
@@ -1338,13 +1340,13 @@ Estacionamento proibido:
 
 No entroncamento com a Rua do Monsenhor Manuel Gonçalves Diogo, no lado norte, no sentido nascente-poente.
 
-31 (V80) Rua de António Augusto Costa - início nas Ruas de Fáfias e de Abreus de Regalados e termina da Rua do Monsenhor Manuel Gonçalves Diogo. Tem como transversal, do lado norte e sul a Rua do Dr. Manuel Barbosa de Brito
+31 (V80) Rua de António Augusto Costa - início nas Ruas de [nome] e termina da Rua do Monsenhor Manuel Gonçalves Diogo. Tem como transversal, do lado norte e sul a Rua do Dr. Manuel Barbosa de Brito
 
 B2:
 
 Paragem obrigatória:
 
-No entroncamento com as Ruas de Fáfias e de Abreus de Regalados, no lado sul, no sentido poente-nascente;
+No entroncamento com as Ruas de [nome], no lado sul, no sentido poente-nascente;
 
 No entroncamento com a Rua do Dr. Manuel Barbosa de Brito, no lado norte, no sentido nascente-poente;
 
@@ -1502,7 +1504,7 @@ Na bainha de estacionamento, junto à Escola Secundária.
 
 Lado sul - Rua do Professor João Baptista Machado e Rua do Padre Manuel Machado Vilela;
 
-Lado norte - João de Deus.
+Lado norte - [nome].
 
 B2:
 

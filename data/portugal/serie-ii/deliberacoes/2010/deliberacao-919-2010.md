@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ Prof. Doutor Joaquim da Costa Leite, Vice-Reitor, que integra este órgão nos t
 
 Prof. Doutor José Alberto Rafael, Vice-Reitor; que integra este órgão nos termos da alínea d), do n.º 1, do artigo 2.º do Regimento supra-identificado;
 
-Dra. Maria de Fátima Moreira Duarte, Administradora desta Universidade, que integra este órgão nos termos da alínea c), do n.º 1, do artigo 2.º do Regimento supra-identificado; e
+Dra. [nome], Administradora desta Universidade, que integra este órgão nos termos da alínea c), do n.º 1, do artigo 2.º do Regimento supra-identificado; e
 
-Mestre Fernando Ferreira Batista, Director dos Serviços de Gestão de Recursos Humanos e Financeiros, que integra este órgão nos termos da alínea d), do n.º 1, do artigo 2.º do Regimento supra-identificado.
+Mestre [nome], Director dos Serviços de Gestão de Recursos Humanos e Financeiros, que integra este órgão nos termos da alínea d), do n.º 1, do artigo 2.º do Regimento supra-identificado.
 
 2 - A presente designação produz efeitos a partir da data de entrada em funções do Senhor Reitor, Professor Doutor Manuel António Cotão de Assunção, considerando-se ratificados todos os actos entretanto praticados.
 

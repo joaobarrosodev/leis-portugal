@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 A Ensigaia - Educação e Formação, Sociedade Unipessoal, Lda., entidade instituidora do ISLA - Instituto Politécnico de Gestão e Tecnologia, procede nos termos da alínea g) do artigo 3.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, à publicação do Regulamento de Atribuição do Título de Especialista.
 
-4 de junho de 2020. - O Gerente, Manuel de Almeida Damásio.
+4 de junho de 2020. - O Gerente, [nome].
 
 ISLA - Instituto Politécnico de Gestão e Tecnologia
 

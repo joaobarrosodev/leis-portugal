@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75162846:por
 title: Portaria n.º 249/2016
 short_title: null
-summary: Autorização do Município Macedo de Cavaleiros a destinar imóvel inscrito na matriz predial urbana com o artigo 4529,
+summary: Autorização do Município Macedo de Cavaleiros a destinar imóvel inscrito na matriz predial urbana com o artigo [número],
   da freguesia de Macedo de Cavaleiros
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Por Portaria de 22 de junho de 1981, publicada no Diário da República, 2.ª S�
 
 Pela Portaria de 6 de dezembro de 1993, publicada através de Aviso no Diário da República, 2.ª Série, n.º 5, de 7 de janeiro de 1994, foi autorizada a alteração do destino a dar ao conjunto de imóveis denominado "antigo Aeródromo de Macedo de Cavaleiros", para equipamento social de âmbito desportivo.
 
-Do imóvel inscrito na matriz predial com o artigo 874, da freguesia de Macedo de Cavaleiros, descrito na Conservatória do Registo Predial de Macedo de Cavaleiros sob o n.º 3034, da mesma freguesia, foi desanexado o prédio urbano, com a área de 2428 m2, inscrito na matriz predial sob o artigo 4529, da citada freguesia, descrito na Conservatória do Registo Predial de Macedo de Cavaleiros sob o n.º 3892, da mesma freguesia, e aí construído o Edifício Sede Clube Atlético.
+Do imóvel inscrito na matriz predial com o artigo [número], da freguesia de Macedo de Cavaleiros, descrito na Conservatória do Registo Predial de Macedo de Cavaleiros sob o n.º [número], da mesma freguesia, foi desanexado o prédio urbano, com a área de 2428 m2, inscrito na matriz predial sob o artigo [número], da citada freguesia, descrito na Conservatória do Registo Predial de Macedo de Cavaleiros sob o n.º [número], da mesma freguesia, e aí construído o Edifício Sede Clube Atlético.
 
-O Município de Macedo de Cavaleiros pretende que este imóvel, descrito na Conservatória do Registo Predial sob o n.º 3892, da freguesia de Macedo de Cavaleiros, seja destinado à área de serviços, mais especificadamente de contact center, a instalar no edifício, o qual será onerado ou alienado para aquele fim.
+O Município de Macedo de Cavaleiros pretende que este imóvel, descrito na Conservatória do Registo Predial sob o n.º [número], da freguesia de Macedo de Cavaleiros, seja destinado à área de serviços, mais especificadamente de contact center, a instalar no edifício, o qual será onerado ou alienado para aquele fim.
 
 Considerando que o fim que o Município pretende dar ao imóvel reveste interesse público, na medida em que visa combater a desertificação humana daquele concelho do interior do país, através da captação de investimento a sediar no mesmo, com a criação de 200 postos de trabalho:
 
-Manda o Governo, pelo Secretário de Estado Adjunto, do Tesouro e das Finanças, que seja autorizado o Município de Macedo de Cavaleiros a destinar o imóvel inscrito na matriz predial urbana com o artigo 4529, da freguesia de Macedo de Cavaleiros, descrito na Conservatória do Registo Predial de Macedo de Cavaleiros sob o n.º 3892, da mesma freguesia, à área de serviços, continuando a incidir sobre o referido imóvel a cláusula de reversão, nos termos do artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de março.
+Manda o Governo, pelo Secretário de Estado Adjunto, do Tesouro e das Finanças, que seja autorizado o Município de Macedo de Cavaleiros a destinar o imóvel inscrito na matriz predial urbana com o artigo [número], da freguesia de Macedo de Cavaleiros, descrito na Conservatória do Registo Predial de Macedo de Cavaleiros sob o n.º [número], da mesma freguesia, à área de serviços, continuando a incidir sobre o referido imóvel a cláusula de reversão, nos termos do artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de março.
 
 Pela alteração do fim a que se destina a cedência do imóvel acima identificado é devida a compensação de (euro) 13.000,00, a pagar no ato de assinatura do aditamento ao Auto de Cessão de 17 de abril de 1984.
 

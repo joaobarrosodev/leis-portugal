@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1895/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 26 de Setembro de 2001:
 
-Ana Maria Figueiredo Bernardino Lemos, técnica especialista, área de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital - autorizada a exercer funções de coordenadora dos técnicos de farmácia, com efeitos a partir de 1 de Maio de 2001, nos termos do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Isento de visto do Tribunal de Contas.)
+[nome], técnica especialista, área de farmácia, da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal deste Hospital - autorizada a exercer funções de coordenadora dos técnicos de farmácia, com efeitos a partir de 1 de Maio de 2001, nos termos do artigo 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro. (Isento de visto do Tribunal de Contas.)
 
 8 de Outubro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

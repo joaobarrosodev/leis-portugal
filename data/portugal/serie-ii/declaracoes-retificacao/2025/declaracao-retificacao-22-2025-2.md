@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «4 - Delegar a competência para a assinatura e rescisão dos contratos de prestação de serviços a celebrar com os entrevistadores ou recenseadores, nas respetivas áreas geográficas (NUTS II), nos seguintes dirigentes:
 
-a) Paulo de Jesus Saraiva dos Santos, Diretor do Departamento de Recolha e Gestão de Dados (Área Metropolitana de Lisboa, Região Autónoma dos Açores e Região Autónoma da Madeira);»
+a) [nome], Diretor do Departamento de Recolha e Gestão de Dados (Área Metropolitana de Lisboa, Região Autónoma dos Açores e Região Autónoma da Madeira);»
 
 deve ler-se:
 
 «4 - Delegar a competência para a assinatura e rescisão dos contratos de prestação de serviços a celebrar com os entrevistadores ou recenseadores, nas respetivas áreas geográficas (NUTS II), nos seguintes dirigentes:
 
-a) Paulo de Jesus Saraiva dos Santos, Diretor do Departamento de Recolha e Gestão de Dados (Grande Lisboa, Oeste e Vale do Tejo, Península de Setúbal, Região Autónoma dos Açores e Região Autónoma da Madeira);»
+a) [nome], Diretor do Departamento de Recolha e Gestão de Dados (Grande Lisboa, Oeste e Vale do Tejo, Península de Setúbal, Região Autónoma dos Açores e Região Autónoma da Madeira);»
 
 6 de janeiro de 2025. - O Presidente do Conselho Diretivo, António Rua.
 

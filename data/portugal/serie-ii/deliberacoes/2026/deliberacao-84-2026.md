@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Ao abrigo das disposições conjugadas do artigo 95.º, n.º 3, da [Lei n.º 62/
 
 1 - Delegar, desde que, em todos os casos, esteja assegurado o cumprimento das normas legais sobre a autorização e realização da despesa, bem como prévia cabimentação orçamental, a competência para a autorização de pagamentos, sendo necessário, para o efeito, duas assinaturas em conjunto, nos seguintes termos:
 
-As autorizações de pagamento deverão ser assinadas, em conjunto, sempre pelo Vice-Presidente Professor José Agostinho Veloso da Silva e pela Administradora, Dr.ª Helena Isabel Gomes Ferrete;
+As autorizações de pagamento deverão ser assinadas, em conjunto, sempre pelo Vice-Presidente Professor [nome] e pela Administradora, Dr.ª [nome];
 
-No caso de ausência ou impedimento do Vice-Presidente ou da Administradora, assinará a autorização de pagamento, em substituição do elemento em falta, a Dr.ª Carla Maria da Costa Cruz.
+No caso de ausência ou impedimento do Vice-Presidente ou da Administradora, assinará a autorização de pagamento, em substituição do elemento em falta, a Dr.ª [nome].
 
 2 - O presente despacho produz efeitos na data da sua assinatura, considerando-se ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados, desde o dia 19 de dezembro de 2025.
 

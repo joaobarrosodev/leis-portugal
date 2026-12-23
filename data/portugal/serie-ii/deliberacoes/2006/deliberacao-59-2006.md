@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 59/2006. - Por deliberação do conselho de administração deste Hospital de 14 de Dezembro de 2005:
 
-Isabel Maria Mendes Pereira Coelho Pimentel, chefe de serviço de neurologia do quadro de pessoal deste Hospital - autorizada, a seu pedido, a cessação do regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a 1 de Janeiro de 2006, inclusive.
+[nome], chefe de serviço de neurologia do quadro de pessoal deste Hospital - autorizada, a seu pedido, a cessação do regime de dedicação exclusiva (quarenta e duas horas semanais), com efeitos a 1 de Janeiro de 2006, inclusive.
 
 19 de Dezembro de 2005. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

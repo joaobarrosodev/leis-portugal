@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -344,6 +346,6 @@ Notas
 
 I) O resíduo correspondente ao extrato seco total deverá ser incolor, não deverá revelar qualquer anormalidade relativamente ao resíduo típico obtido na evaporação de aguardente de origem vitícola.
 
-II) A proveniência vitícola da aguardente será verificada pela relação 13C/12C, e pelas Razões Isotópicas de Deutério/Hidrogénio.
+II) A proveniência vitícola da aguardente será verificada pela relação 13C/12C, e pelas Razões [nome]/Hidrogénio.
 
 319988452

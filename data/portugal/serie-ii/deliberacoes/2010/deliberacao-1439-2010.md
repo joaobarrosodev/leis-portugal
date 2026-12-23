@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2626306:por
 title: Deliberação n.º 1439/2010
 short_title: null
-summary: Designação do licenciado Pedro Manuel Ribeiro de Carvalho Valério Vília para coordenador de projecto para o exercício
-  de funções de gestão de projectos informáticos
+summary: Designação do licenciado [nome] para coordenador de projecto para o exercício de funções de gestão de projectos informáticos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 1439/2010
 
-No âmbito da autonomia administrativa conferida pelo n.º 1 do artigo 1.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, o Instituto da Mobilidade e dos Transportes Terrestres, I. P. por deliberação do seu Conselho Directivo de 20 de Maio de 2010, designou para Coordenador de Projecto para o exercício de funções de Gestão de Projectos Informáticos, por um período de dois anos, nos termos e para os efeitos do artigo 15.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, o licenciado Pedro Manuel Ribeiro de Carvalho Valério Vília, da carreira de Especialista de Informática (carreira não revista), com a categoria de Especialista de Informática do Grau 3.
+No âmbito da autonomia administrativa conferida pelo n.º 1 do artigo 1.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, o Instituto da Mobilidade e dos Transportes Terrestres, I. P. por deliberação do seu Conselho Directivo de 20 de Maio de 2010, designou para Coordenador de Projecto para o exercício de funções de Gestão de Projectos Informáticos, por um período de dois anos, nos termos e para os efeitos do artigo 15.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, o licenciado [nome], da carreira de Especialista de Informática (carreira não revista), com a categoria de Especialista de Informática do Grau 3.
 
 A designação em causa confere o direito a um acréscimo remuneratório de 60 pontos indiciários, conforme n.º 4 do artigo 15.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março.
 
@@ -99,6 +100,6 @@ A presente designação foi precedida da declaração de confirmação do cabime
 
 A sua designação produz efeitos a 01 de Junho de 2010.
 
-Lisboa, 02/08/2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C.P.A.
+Lisboa, 02/08/2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C.P.A.
 
 203590433

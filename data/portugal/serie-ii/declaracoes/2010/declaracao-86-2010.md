@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 86/2010
 
-Declara-se que fica sem efeito a inclusão de Clarinda Prazeres Martins Rebelo, encarregada de sector do Centro Hospitalar Psiquiátrico de Lisboa, no Diário da República, n.º 4, de 7 de Janeiro de 2010 (aviso n.º 390/2010), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], encarregada de sector do Centro Hospitalar Psiquiátrico de Lisboa, no Diário da República, n.º 4, de 7 de Janeiro de 2010 (aviso n.º 390/2010), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 30 de Março de 2010. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

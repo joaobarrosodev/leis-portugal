@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Considerando o disposto no artigo 47.º e dos Estatutos da Universidade de Lisbo
 
 João Manuel Pardal Barreiros, Vice-Reitor, que preside;
 
-João Fernando Pires Mendes Jacinto, Diretor Executivo dos Serviços Partilhados;
+[nome], Diretor Executivo dos Serviços Partilhados;
 
-Sandra Clara Calheiros Mendes Marques, Diretora Executiva Adjunta dos Serviços Partilhados;
+[nome], Diretora Executiva Adjunta dos Serviços Partilhados;
 
-Margarida Isabel dos Santos Liberato, Diretora dos Serviços Financeiros;
+[nome], Diretora dos Serviços Financeiros;
 
-Sandra Paula Gorgita Meneses, Chefe de Divisão da Área Consolidação e Prestação de Contas dos Serviços Financeiros.
+[nome], Chefe de Divisão da Área Consolidação e Prestação de Contas dos Serviços Financeiros.
 
 3 - Determinar que todas as ordens de pagamento que se enquadrem no âmbito da presente deliberação devem, obrigatoriamente, ser assinadas em conjunto, por dois membros do Conselho de Gerência.
 

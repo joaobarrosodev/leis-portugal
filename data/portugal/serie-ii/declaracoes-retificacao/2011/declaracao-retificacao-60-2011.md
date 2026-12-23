@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 60/2011
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 251, de 29 de Dezembro de 2010, a pp. 63 134 e 63 135, o despacho (extracto) n.º 19 281/2010, rectifica-se que onde se lê «índice 830» deve ler-se «índice 900» e onde se lê «Maria Isabel de Moura Rebelo» deve ler-se «Isabel Maria de Moura Rebelo».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 251, de 29 de Dezembro de 2010, a pp. 63 134 e 63 135, o despacho (extracto) n.º 19 281/2010, rectifica-se que onde se lê «índice 830» deve ler-se «índice 900» e onde se lê «[nome]» deve ler-se «[nome]».
 
 29 de Dezembro de 2010. - A Chefe da Divisão de Recursos Humanos, Teresa Manuela Antunes.
 

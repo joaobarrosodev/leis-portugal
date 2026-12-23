@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração de Saúde do Centro, I.P. de 19 de Março de 2008.
 
-Sónia Maria Henriques da Cunha Leal, Enfermeira Graduada do quadro de pessoal do Hospital do Arcebispo, autorizada a permuta com o Sr. Enfermeiro Graduado Artur Jorge Dias Carvalhinha do quadro de pessoal dos Hospitais da Universidade de Coimbra ao abrigo do artigo 5.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575) de 7 de Dezembro e alínea r) do n.º 2 artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio.
+[nome], Enfermeira Graduada do quadro de pessoal do Hospital do Arcebispo, autorizada a permuta com o Sr. [nome] do quadro de pessoal dos Hospitais da Universidade de Coimbra ao abrigo do artigo 5.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575) de 7 de Dezembro e alínea r) do n.º 2 artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio.
 
 Esta Permuta produz efeitos a 1 de Junho de 2008.
 

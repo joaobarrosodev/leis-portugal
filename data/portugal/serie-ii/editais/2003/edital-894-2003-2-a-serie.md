@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,18 +188,18 @@ ISE - a experiência em institutos superiores de engenharia.
 
 11 - O júri, designado pelo conselho científico do ISEC, terá a seguinte composição:
 
-Presidente - Doutor Joaquim dos Santos Rebelo, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Presidente - Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais efectivos:
 
-Doutor Pedro Nuno Castelo Madeira Afonso, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Doutor [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
-Mestre Carlos Manuel da Cruz Moreira, professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
+Mestre [nome], professor-adjunto do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra.
 
 Vogais suplentes:
 
-Doutor José Daniel da Guerra Pratas, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra
 
-Mestra Alexandra Maria Galvão Ribeiro, professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra
+[nome], professora-adjunta do Instituto Superior de Engenharia do Instituto Politécnico de Coimbra
 
 29 de Julho de 2003. - O Presidente, José Manuel Torres Farinha.

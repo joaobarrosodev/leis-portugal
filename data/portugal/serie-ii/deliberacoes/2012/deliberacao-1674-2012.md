@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1674/2012
 
-Considerando o disposto no artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e o termo da comissão de serviço entretanto ocorrida, foi a seu pedido, aceite a cessação das funções que vinha exercendo, em regime de gestão corrente, como dirigente intermédio de 1.º grau, de Coordenador da Unidade de Investigação de Ambiente e Recursos Naturais do Investigador Auxiliar Pedro Manuel Barbosa Vasconcelos Jordão, a partir de 7 de novembro.
+Considerando o disposto no artigo 24.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e o termo da comissão de serviço entretanto ocorrida, foi a seu pedido, aceite a cessação das funções que vinha exercendo, em regime de gestão corrente, como dirigente intermédio de 1.º grau, de Coordenador da Unidade de Investigação de Ambiente e Recursos Naturais do Investigador Auxiliar [nome], a partir de 7 de novembro.
 
 7 de novembro de 2012. - Pelo Conselho Diretivo, o Vogal, Nuno Canada.
 

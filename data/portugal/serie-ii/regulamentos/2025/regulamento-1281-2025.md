@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -287,8 +289,8 @@ O presente Regulamento entra em vigor no primeiro dia útil seguinte ao da sua p
 
 ## ANEXO I — (Viaturas disponíveis)
 
-1 Citroen 5 lugares - matrícula - 24-69-TO; e
+1 Citroen 5 lugares - matrícula - [número]; e
 
-Carrinha 9 Lugares - Renault Trafic - matrícula - 51-56-HO.
+Carrinha 9 Lugares - Renault Trafic - matrícula - [número].
 
 319831541

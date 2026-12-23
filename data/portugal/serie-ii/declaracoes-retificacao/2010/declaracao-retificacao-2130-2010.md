@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2130/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, o despacho n.º 11682/2010, referente à nomeação, em comissão de serviço, como professora titular de Ana Paula Neto Ferreira Canha, para o exercício das funções de coordenadora do Departamento Curricular de Matemática e Ciências Experimentais, rectifica-se que onde se lê «a partir de 01/09/2009 a 31/8/2010,» deve ler-se «de 1 de Setembro de 2009 a 23 de Junho de 2010».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, o despacho n.º 11682/2010, referente à nomeação, em comissão de serviço, como professora titular de [nome], para o exercício das funções de coordenadora do Departamento Curricular de Matemática e Ciências Experimentais, rectifica-se que onde se lê «a partir de 01/09/2009 a 31/8/2010,» deve ler-se «de 1 de Setembro de 2009 a 23 de Junho de 2010».
 
 15 de Outubro de 2010. - O Director, José Alexandre Seno Luís.
 

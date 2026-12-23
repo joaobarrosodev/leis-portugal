@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,17 +120,17 @@ As normas constantes do presente regulamento e os atos que dele vierem a decorre
 
 São residências do IPP as seguintes:
 
-a) Residência Almeida Valente - Rua Coronel Almeida Valente, 330 - 4200-030 Porto;
+a) Residência [nome] - Rua [morada] - [morada] Porto;
 
-b) Residência Azenha - Rua da Azenha, n.º 245/247 - 4200-113 Porto;
+b) [nome] - Rua [morada]/247 - [morada] Porto;
 
-c) Residência Bainharia - Travessa da Bainharia, n.º 16 - 4050-081 Porto;
+c) Residência Bainharia - Travessa [morada] - [morada] Porto;
 
-d) Residência Coelho Neto - Rua Coelho Neto, 78 - 4000-176 Porto;
+d) Residência [nome] - Rua [morada] - [morada] Porto;
 
-e) Residência Rio Bom - Avenida Rodrigues de Freitas, n.º 14 - 4300-455 Porto;
+e) Residência Rio Bom - Avenida [morada] - [morada] Porto;
 
-f) Residência José Régio - Praça José Régio - 4480-718 Vila do Conde.
+f) Residência [nome] - Praça José Régio - [morada] Vila do Conde.
 
 ###### Artigo 4.º — Âmbito de aplicação
 

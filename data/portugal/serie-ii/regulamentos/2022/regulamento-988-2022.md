@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ As áreas de atuação do GP são as seguintes:
 
 ###### Artigo 5.º — Acesso
 
-1 - A solicitação do apoio disponibilizado pelo GP é feita através de contacto telefónico para o n.º 265 247 026, ou através do e-mail gabinete.psicologia@m-alcacerdosal.pt.
+1 - A solicitação do apoio disponibilizado pelo GP é feita através de contacto telefónico para o n.º [número], ou através do e-mail gabinete.psicologia@m-alcacerdosal.pt.
 
 2 - O referido formulário integra duas versões, podendo ser preenchido pelo próprio ou pelo autor/representante legal do requerimento, se for o caso.
 

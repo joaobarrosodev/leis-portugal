@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:840872571:por
 title: Aviso (extrato) n.º 3465/2024
 short_title: null
-summary: Consolidação de mobilidades intercarreiras na carreira de assistente técnica de Sara Trindade Monteiro e Fabiana
-  Filipa Gonçalves Jorge
+summary: Consolidação de mobilidades intercarreiras na carreira de assistente técnica de [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +90,9 @@ validation:
 
 No uso das competências que me foram delegadas pelo Despacho n.º 88/ PCM/2023, de 26 de julho, em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, torna-se público que, reunidas as condições previstas no artigo 99.º-A do anexo à Lei Geral de Trabalho em Funções Públicas, aditado pelo artigo 270.º da LOE 2017, por despacho do Senhor Presidente da Câmara, datado de 23 de janeiro de 2024, foram autorizadas as consolidações definitivas das mobilidades intercarreiras das seguintes trabalhadoras:
 
-Sara Trindade Monteiro, na carreira/categoria de assistente técnica, com efeitos a 6 de janeiro de 2024, posicionado na 1.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 922,47;
+[nome], na carreira/categoria de assistente técnica, com efeitos a 6 de janeiro de 2024, posicionado na 1.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 922,47;
 
-Fabiana Filipa Gonçalves Jorge, na carreira/categoria de assistente técnica, com efeitos a 27 de dezembro de 2023, posicionado na 1.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 869,84 até 31 de dezembro de 2023 e o valor de (euro) 922,47 a partir de 1 de janeiro de 2024.
+[nome], na carreira/categoria de assistente técnica, com efeitos a 27 de dezembro de 2023, posicionado na 1.ª posição, nível 7 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 869,84 até 31 de dezembro de 2023 e o valor de (euro) 922,47 a partir de 1 de janeiro de 2024.
 
 24 de janeiro de 2024. - A Vereadora, Dr.ª Célia Correia.
 

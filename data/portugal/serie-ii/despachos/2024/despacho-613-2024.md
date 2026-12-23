@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838135402:por
 title: Despacho n.º 613/2024
 short_title: null
-summary: Delegação e subdelegação de competências na subinspetora-geral Helena Alexandra António da Fonseca
+summary: Delegação e subdelegação de competências na subinspetora-geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Despacho n.º 613/2024
 
-1 - Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a alteração introduzida pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, do n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro, no uso de competências próprias e delegadas pelo [Despacho n.º 11906/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11906-2023-224661335), de 23 de novembro, delego/subdelego, sem poderes de subdelegação, na subinspetora-geral, mestre Helena Alexandra António da Fonseca, nas seguintes atividades de inspeção, as competências previstas no n.º 1 do artigo 15.º do [Decreto-Lei n.º 276/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), de 31 de julho, na redação atual e nas alíneas a), b) e c) do n.º 4 do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro:
+1 - Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a alteração introduzida pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, do n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro, no uso de competências próprias e delegadas pelo [Despacho n.º 11906/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11906-2023-224661335), de 23 de novembro, delego/subdelego, sem poderes de subdelegação, na subinspetora-geral, mestre [nome], nas seguintes atividades de inspeção, as competências previstas no n.º 1 do artigo 15.º do [Decreto-Lei n.º 276/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), de 31 de julho, na redação atual e nas alíneas a), b) e c) do n.º 4 do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro:
 
 a) Atividades do Programa de Acompanhamento, realizadas em estabelecimentos de educação pré-escolar e dos ensinos básico e secundário;
 

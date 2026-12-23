@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3322/2005 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 24 de Agosto de 2005:
 
-Luís Carlos Ferreira Pinto Vouga - renovada a comissão de serviço no cargo de director do serviço de cirurgia cardiotorácica, com efeitos a 15 de Novembro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - renovada a comissão de serviço no cargo de director do serviço de cirurgia cardiotorácica, com efeitos a 15 de Novembro de 2004. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Setembro de 2005. - O Chefe de repartição, por competência subdelegada, Domingos Moreira Lopes.

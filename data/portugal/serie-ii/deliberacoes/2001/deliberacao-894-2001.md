@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,12 +100,12 @@ validation:
 
 # Deliberação n.º 894/2001
 
-Deliberação n.º 894/2001. - A firma Laboratório Unitas, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Complexobê Fortíssimo, comprimido, consubstanciada no registo n.º 9950857.
+Deliberação n.º 894/2001. - A firma Laboratório Unitas, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], comprimido, consubstanciada no registo n.º 9950857.
 
 A [Portaria n.º 57/88](https://diariodarepublica.pt/dr/detalhe/portaria/57-1988-282695), de 27 de Janeiro, estipula no seu artigo 1.º que "as especialidades farmacêuticas autorizadas à data da publicação deste diploma têm de ser revistas nos termos do artigo 39.º da Directiva n.º 75/319/CEE, de 20 de Maio, e do artigo 2.º da Directiva n.º 87/21/CEE, de 22 de Dezembro de 1986". Esta portaria foi revogada pela [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, que determina no seu artigo 1.º que "as especialidades farmacêuticas cuja autorização ou renovação de autorização de introdução no mercado tenha sido obtida em data anterior à publicação da [Portaria n.º 57/88](https://diariodarepublica.pt/dr/detalhe/portaria/57-1988-282695), de 27 de Janeiro, têm de ser revistas nos termos deste diploma". A [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, determina, também, no n.º 1 do artigo 3.º que "os titulares de registos de especialidades farmacêuticas devem requerer ao director-geral de Assuntos Farmacêuticos a revisão dos medicamentos abrangidos por este diploma, nos prazos previstos no número seguinte, sob pena de caducidade das respectivas autorizações".
 
 O facto de o requerimento não ter sido apresentado no prazo estabelecido tem como cominação legal a caducidade da respectiva autorização.
 
-Assim, com base no n.º 1 do n.º 3.º da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, que determina a caducidade da autorização, o conselho de administração do INFARMED delibera anular o registo no INFARMED do medicamento Complexobê Fortíssimo, comprimido, registo de AIM n.º 9950857, devendo os serviços competentes actuar em conformidade com a presente decisão, praticando os actos conducentes à sua plena concretização.
+Assim, com base no n.º 1 do n.º 3.º da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, que determina a caducidade da autorização, o conselho de administração do INFARMED delibera anular o registo no INFARMED do medicamento [nome], comprimido, registo de AIM n.º 9950857, devendo os serviços competentes actuar em conformidade com a presente decisão, praticando os actos conducentes à sua plena concretização.
 
 4 de Abril de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

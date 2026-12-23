@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,7 +191,7 @@ b) Possuir registo da atividade comercial;
 
 6 - Do ato público de sorteio é lavrada ata contendo o apuramento do sorteio e tudo o que de relevante se passar;
 
-7 - O sorteio terá lugar em dia e horário a anunciar previamente, no Salão Nobre da Câmara Municipal de Santana, através de edital.
+7 - O sorteio terá lugar em dia e horário a anunciar previamente, no Salão [nome] Municipal de Santana, através de edital.
 
 8 - O valor a pagar relativamente à concessão do espaço incluindo a caução, conforme previsto no artigo n.º 13 do ponto, deverá ser efetuado no dia do sorteio.
 

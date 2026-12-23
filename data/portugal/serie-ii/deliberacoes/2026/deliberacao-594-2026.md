@@ -4,7 +4,7 @@ id: pt:dre:1124492498:por
 title: Deliberação n.º 594/2026
 short_title: null
 summary: Delegação de competências do conselho diretivo da Comissão de Coordenação e Desenvolvimento Regional de Lisboa e
-  Vale do Tejo, I. P., no vice-presidente do conselho diretivo, José Manuel Pereira Alho.
+  Vale do Tejo, I. P., no vice-presidente do conselho diretivo, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 O Conselho Diretivo, da CCDR Lisboa e Vale do Tejo, I. P., no âmbito da delegação de competências conferida pela [Deliberação n.º 367/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/367-2026-1076922883), de 25 de março, publicada no Diário da República, 2.ª série, n.º 59, conjugado com disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, visando uma maior agilização e celeridade dos procedimentos, que não ficam assim dependentes das reuniões quinzenais do referido Órgão, determinou, em reunião de Conselho Diretivo, de 28 de abril de 2026, através da Deliberação 59/2026, delegar, nos termos do artigo 109.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, todas as competências atribuídas para a decisão de contratar, nos termos seguintes:
 
-1 - Delegar, no Vice-Presidente, José Manuel Pereira Alho, todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente ao procedimento de aquisição de empreitada para realização de trabalhos de conservação no edifício de serviços, sito na Rua Cavaleiro de Cristo, União de Freguesias de Tomar, em Tomar.
+1 - Delegar, no Vice-Presidente, [nome], todas as competências atribuídas para a decisão de contratar, sem prejuízo do disposto na parte final no n.º 2 do artigo 69.º do CCP, referente ao procedimento de aquisição de empreitada para realização de trabalhos de conservação no edifício de serviços, sito na Rua Cavaleiro de Cristo, União de Freguesias de Tomar, em Tomar.
 
 2 - A presente deliberação produz efeitos a partir de 28 de abril de 2026.
 

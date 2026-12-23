@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:117821507:por
 title: Portaria n.º 80/2019
 short_title: null
-summary: Classifica como monumento de interesse público o Palacete Ribeiro da Cunha, incluindo o jardim, sito na Praça do
-  Príncipe Real, 26, e na Calçada da Patriarcal, 40, Lisboa, freguesia de Santo António, concelho e distrito de Lisboa
+summary: Classifica como monumento de interesse público o Palacete [nome], incluindo o jardim, sito na Praça do Príncipe Real,
+  26, e na Calçada da Patriarcal, 40, Lisboa, freguesia de Santo António, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Portaria n.º 80/2019
 
-O Palacete Ribeiro da Cunha, tal como muitos dos que compõem a Praça do Príncipe Real, em Lisboa, e que envolvem o seu jardim, resulta das mudanças políticas, económicas e sociais registadas nos séculos XVIII e XIX, que contribuíram para um novo padrão de vida e hábitos urbanos, numa sociedade onde dominava uma burguesia comercial endinheirada.
+O Palacete [nome], tal como muitos dos que compõem a Praça do Príncipe Real, em Lisboa, e que envolvem o seu jardim, resulta das mudanças políticas, económicas e sociais registadas nos séculos XVIII e XIX, que contribuíram para um novo padrão de vida e hábitos urbanos, numa sociedade onde dominava uma burguesia comercial endinheirada.
 
-Em 2 de maio de 1877, José Ribeiro da Cunha, negociante do «Contracto do Tabaco», apresenta uma petição à Câmara Municipal de Lisboa com o pedido de licença para a construção de um palacete na Praça do Príncipe Real, com projeto da autoria de Henrique Carlos Afonso, com risco de inspiração mourisca, ao gosto revivalista e burguês da época, o primeiro do género construído na capital, e um claro exemplo de rutura com a envolvente arquitetónica coetânea, de gramáticas estilísticas menos atrevidas e mais conservadoras, que acabará por marcar toda a Praça do Príncipe Real.
+Em 2 de maio de 1877, [nome], negociante do «Contracto do Tabaco», apresenta uma petição à Câmara Municipal de Lisboa com o pedido de licença para a construção de um palacete na Praça do Príncipe Real, com projeto da autoria de [nome], com risco de inspiração mourisca, ao gosto revivalista e burguês da época, o primeiro do género construído na capital, e um claro exemplo de rutura com a envolvente arquitetónica coetânea, de gramáticas estilísticas menos atrevidas e mais conservadoras, que acabará por marcar toda a Praça do Príncipe Real.
 
 O palacete em gaveto, com frente para a Praça do Príncipe Real e a Calçada da Patriarcal, que se desenvolve em cave, piso térreo, piso nobre e sótão, exibe toda a sua monumentalidade dividida por três frentes, duas delas articuladas, entre si, por meio de corpo com perfil em ângulo boleado, enquanto o alçado posterior articula com o jardim. O exterior é deveras impactante, com os arcos de ferradura, as cúpulas bulbosas e a platibanda com merlões de recorte escalonado, nas fachadas. No interior, igualmente imponente, detentor de uma forte componente cenográfica, os vários pisos organizam-se em torno de um pátio rodeado de colunas que suportam uma arcaria arabizante e encimado por claraboia, plenamente enquadrado no movimento dos revivalismos históricos.
 
 O valor cultural deste imóvel deriva, em primeira instância, da sua importância em termos arquitetónicos e decorativos, como uma peça exemplar de uma determinada tipologia, hoje praticamente única no contexto das obras neo-mouriscas.
 
-A classificação como monumento de interesse público do Palacete Ribeiro da Cunha, incluindo o jardim, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao génio do respetivo criador, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, e à conceção arquitetónica, urbanística e paisagística.
+A classificação como monumento de interesse público do Palacete [nome], incluindo o jardim, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao génio do respetivo criador, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, e à conceção arquitetónica, urbanística e paisagística.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida Lei, de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -113,7 +115,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Palacete Ribeiro da Cunha, incluindo o jardim, sito na Praça do Príncipe Real, 26, e na Calçada da Patriarcal, 40, Lisboa, freguesia de Santo António, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o Palacete [nome], incluindo o jardim, sito na Praça do Príncipe Real, 26, e na Calçada da Patriarcal, 40, Lisboa, freguesia de Santo António, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 19 de dezembro de 2018. - A Secretária de Estado da Cultura, Ângela Carvalho Ferreira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Concurso interno de promoção para provimento de um lugar de professor associad
 
 No seguimento da publicação do edital do concurso interno de promoção para provimento de um lugar de professor associado para a área disciplinar/científica de Gestão em apreço no Diário da República, 2.ª série, n.º 143, de 26 de julho de 2022, venho pelo presente proceder à seguinte retificação:
 
-Onde se lê «Doutora Zélia Maria da Silva Serrasqueiro Teixeira, professora catedrática da Universidade da Beira» deve ler-se «Doutora Zélia Maria da Silva Serrasqueiro Teixeira, professora catedrática da Universidade da Beira Interior».
+Onde se lê «Doutora [nome], professora catedrática da Universidade da Beira» deve ler-se «Doutora [nome], professora catedrática da Universidade da Beira Interior».
 
 29 de julho de 2022. - O Reitor, Emídio Ferreira dos Santos Gomes.
 

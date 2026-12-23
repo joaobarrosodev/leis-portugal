@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1468/2004. - Por deliberação do conselho de administração de 25 de Outubro de 2004:
 
-António Alberto Miraldo Rosa Mota, chefe de divisão - dada por finda a comissão de serviço neste Hospital, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e n.º 5 do artigo 16.º do [Decreto-Lei n.º 272/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2002-438215), de 9 de Dezembro, com efeitos à data da deliberação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de divisão - dada por finda a comissão de serviço neste Hospital, nos termos da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e n.º 5 do artigo 16.º do [Decreto-Lei n.º 272/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2002-438215), de 9 de Dezembro, com efeitos à data da deliberação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 23 de Novembro de 2004. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.

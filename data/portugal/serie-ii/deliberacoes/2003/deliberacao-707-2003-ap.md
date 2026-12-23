@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 707/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 5 de Fevereiro de 2003:
 
-Anabela Fernanda Cerqueira Marques, Carina Isabel Martins Oliveira, Carlos Alberto Silva Pinto, Lara Isabel Novais Lopes, Maria Fátima Pereira Novais Oliveira e Rosa Carina Costa Silva Neves - ratificada a celebração do contrato de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, para o exercício de funções administrativas, com efeitos a 16 de Outubro de 2002, escalão 1, índice 195.
+[nome], [nome], [nome], [nome], [nome] - ratificada a celebração do contrato de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, para o exercício de funções administrativas, com efeitos a 16 de Outubro de 2002, escalão 1, índice 195.
 
 22 de Maio de 2003. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

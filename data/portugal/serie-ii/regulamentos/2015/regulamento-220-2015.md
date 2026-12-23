@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -608,7 +610,7 @@ Dispõe o artigo 117.º do CPA que tratando-se de regulamento que imponha devere
 
 Atendendo a que a legislação a que se alude nos artigos 117.º e 118.º não foi ainda publicada os termos da discussão pública não estão ainda normalizados.
 
-Segundo João Caupers (1) (Caupers 2010, 10.ª Edição) (2) «infelizmente os artigos 117.º e 118.º [do CPA] veem a sua aplicação impossibilitada pela falta de aprovação da legislação própria que se refere a primeira daquelas disposições».
+Segundo [nome] (1) (Caupers 2010, 10.ª Edição) (2) «infelizmente os artigos 117.º e 118.º [do CPA] veem a sua aplicação impossibilitada pela falta de aprovação da legislação própria que se refere a primeira daquelas disposições».
 
 Não obstante, considerando que a presente revisão também versa sobre taxas inerentes a urbanização e edificação e sistema de indústria responsável impõe-se, por força do artigo 3.º do RJUE - [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro - e artigo 81.º do SIR - [Decreto-Lei n.º 169/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2012-179275), de 1 de agosto, respetivamente, os projetos dos regulamentos são submetidos a discussão pública, por prazo não inferior a 30 dias, antes da sua aprovação pelos órgãos municipais.
 
@@ -868,7 +870,7 @@ A fórmula de suporte ao valor das taxas referidas nos dois parágrafos anterior
 
 (1) Juiz conselheiro do Tribunal Constitucional e Professor Catedrático da Faculdade de Direito da Universidade Nova de Lisboa.
 
-(2) Caupers, João. «18. Modo de produção dos regulamentos.» In Introdução ao Direito Administrativo, de João Caupers, 69-70. Lisboa: Âncora Editora, 2010, 10.ª Edição.
+(2) Caupers, João. «18. Modo de produção dos regulamentos.» In Introdução ao Direito Administrativo, de [nome], 69-70. Lisboa: Âncora Editora, 2010, 10.ª Edição.
 
 ## ANEXO I — Tabela de taxas
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Nota Justificativa
 
 O presente regulamento atualiza e uniformiza as regras de acesso e de utilização dos talhões hortícolas em parques hortícolas municipais, considerados equipamentos de serviço à população.
 
-O Município de Almada conta atualmente com 4 (quatro) Hortas Municipais em São João Caparica, na Quinta do Texugo, no Laranjeiro e na Quinta do Almaraz, estando em preparação a abertura da Horta Municipal da Costa de Caparica, integrada no projeto do Agroparque das Terras da Costa e Mar. Outras localizações estão previstas.
+O Município de Almada conta atualmente com 4 (quatro) Hortas Municipais em São João Caparica, na Quinta do Texugo, no Laranjeiro e na Quinta do Almaraz, estando em preparação a abertura da [nome] da Costa de Caparica, integrada no projeto do Agroparque das Terras da Costa e Mar. Outras localizações estão previstas.
 
 No âmbito da administração local, a [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que aprova o Regime Jurídico das Autarquias Locais (RJAL), atribui aos municípios competência para administrar e dispor dos bens integrantes do seu domínio público e do seu domínio privado, bem como para licenciar a respetiva utilização por terceiros. Esta competência abrange a autorização de ocupações e utilizações do espaço público ou de bens municipais para fins diversos, incluindo atividades agrícolas ou de cultivo.
 
@@ -303,7 +305,7 @@ d) O período de receção de propostas, que não pode ser inferior a 20 (vinte)
 
 ###### Artigo 7.º — Critérios de ordenação dos candidatos
 
-1 - A ordenação dos candidatos à atribuição de um talhão hortícola é efetuada unicamente com base numa lista ordenada por ordem crescente (da menor para a maior) da distância linear entre a morada de residência fiscal ou morada da sede no caso de se tratar de pessoa coletiva e o centroide gerado para cada Horta Municipal, medida em software de informação geográfica.
+1 - A ordenação dos candidatos à atribuição de um talhão hortícola é efetuada unicamente com base numa lista ordenada por ordem crescente (da menor para a maior) da distância linear entre a morada de residência fiscal ou morada da sede no caso de se tratar de pessoa coletiva e o centroide gerado para cada [nome], medida em software de informação geográfica.
 
 2 - Em caso de empate, é privilegiado o candidato que se inclua no n.º 2 do artigo 10.º e que tenha submetido juntamente com o formulário os documentos comprovativos da sua condição (constantes no n.º 3 do artigo 10.º).
 
@@ -385,7 +387,7 @@ g) Os candidatos identificados como “pessoas coletivas sem fins lucrativos” 
 
 4 - É da responsabilidade dos candidatos e Utilizadores manter os seus dados pessoais atualizados.
 
-5 - Para efeitos do disposto no número anterior, caso o Utilizador tenha alterado a sua morada de residência fiscal ou tenha alterado o estado da sua situação profissional, deve informar o Município de Almada, até ao dia 31 de janeiro de cada ano civil, com a devida informação e respetivos comprovativos para o email almadainforma@cma.m-almada.pt ou através dos Espaços Cidadão.
+5 - Para efeitos do disposto no número anterior, caso o Utilizador tenha alterado a sua morada de residência fiscal ou tenha alterado o estado da sua situação profissional, deve informar o Município de Almada, até ao dia 31 de janeiro de cada ano civil, com a devida informação e respetivos comprovativos para o email [número] ou através dos Espaços Cidadão.
 
 6 - Para efeitos do disposto no número anterior, o incumprimento do prazo ou dos requisitos previstos determina que o Utilizador seja automaticamente considerado como empregado, sendo-lhe aplicado o valor máximo por metro quadrado previsto na TTCMA, sem qualquer bonificação.
 
@@ -409,7 +411,7 @@ g) Os candidatos identificados como “pessoas coletivas sem fins lucrativos” 
 
 5 - Nas situações em que o pedido de transmissão da posição contratual implique a alteração da situação profissional entre o anterior e o novo titular do talhão, a atualização da situação profissional e respetivo valor de contribuição apenas produzem efeitos no ano seguinte ao da transmissão.
 
-6 - Qualquer pedido para transmissão da posição contratual deve ser efetuado via correio eletrónico para o endereço de correio eletrónico: almadainforma@cma.m-almada.pt ou através de um qualquer espaço de atendimento municipal - Espaço Cidadão.
+6 - Qualquer pedido para transmissão da posição contratual deve ser efetuado via correio eletrónico para o endereço de correio eletrónico: [número] ou através de um qualquer espaço de atendimento municipal - Espaço Cidadão.
 
 ### CAPÍTULO III — DA FORMA DE OCUPAÇÃO DO TALHÃO DE CULTIVO
 
@@ -627,7 +629,7 @@ c) Cada uma destas categorias de dados pessoais é objeto de tratamento adequado
 
 5 - Os dados pessoais objeto de tratamento são conservados numa aplicação informática cujo responsável é o Município de Almada, dados esses a serem utilizados unicamente com a finalidade de planear, gerir e executar o acesso ao direito às parcelas que compõem o conjunto dos Parques Hortícolas Municipais.
 
-6 - Qualquer dúvida sobre gestão de dados deve ser contactado o Gestor da Proteção de Dados através de protecaodados@cma.m-almada.pt.
+6 - Qualquer dúvida sobre gestão de dados deve ser contactado o Gestor da Proteção de Dados através de [número].
 
 ###### Artigo 21.º — Entrada em Vigor
 
@@ -687,7 +689,7 @@ Quais? (Ex: RSI, Complemento Solidário, etc.)
 
 Algum membro do seu agregado familiar oÉ também candidato à atribuição de talhão neste ano? [Sim/Não]
 
-Já tem um talhão atribuído numa qualquer Horta Municipal do Município de Almada? [Sim/Não]
+Já tem um talhão atribuído numa qualquer [nome] do Município de Almada? [Sim/Não]
 
 3 - Candidatura e Experiência Agrícola
 
@@ -763,7 +765,7 @@ O Utilizador,
 
 ___ ___ ___ ___ ___
 
-## ANEXO III — Minuta de Rescisão do Acordo de Utilização de Horta Municipal
+## ANEXO III — Minuta de Rescisão do Acordo de Utilização de [nome]
 
 Assunto: Cessação/Rescisão do Acordo de Utilização de Talhão n.º ___, localizado no Parque Hortícola de ___.
 
@@ -787,9 +789,9 @@ Pelo Município de Almada (conforme deliberado pela proposta ___ em reunião de 
 
 1 - Características do espaço destinado às Hortas/Talhões hortícolas
 
-a) A Horta Municipal do Sítio Arqueológico da Quinta do Almaraz está localizada na Travessa do Castelo, na União de freguesias Almada, Cova da Piedade, Pragal e Cacilhas;
+a) A [nome] está localizada na Travessa do Castelo, na União de freguesias Almada, Cova da Piedade, Pragal e Cacilhas;
 
-b) A Horta Municipal do Sítio Arqueológico da Quinta do Almaraz tem uma área de implantação aproximada de 7200 m2;
+b) A [nome] tem uma área de implantação aproximada de 7200 m2;
 
 c) A área para uso agrícola é aproximadamente de 6000 m2;
 
@@ -836,19 +838,19 @@ A implantação de Hortas Municipais no espaço do Sítio Arqueológico da Quint
 
 3.2.4 - A edificação, instalação ou permanência de quaisquer estruturas fixas ou amovíveis, permanentes ou temporárias, designadamente estufas, estufins, abrigos, roulottes, atrelados, estruturas em plástico, pedra, cartão, chapa, madeira ou outros materiais precários, bem como quaisquer elementos que desqualifiquem o espaço, nos talhões, caminhos ou restantes áreas do sítio arqueológico, salvo autorização expressa da Câmara Municipal de Almada.
 
-3.3 - Deveres específicos adicionais para os utilizadores da Horta Municipal do Sítio Arqueológico da Quinta do Almaraz (acompanhantes, visitantes ou utilizadores das hortas municipais)
+3.3 - Deveres específicos adicionais para os utilizadores da [nome] (acompanhantes, visitantes ou utilizadores das hortas municipais)
 
-3.3.1 - Cumprir uma utilização respeitosa do espaço da Horta Municipal, principalmente no que respeita à relação com os elementos arqueológicos associados à presença histórica de outras culturas na região de Almada e presentes neste espaço;
+3.3.1 - Cumprir uma utilização respeitosa do espaço da [nome], principalmente no que respeita à relação com os elementos arqueológicos associados à presença histórica de outras culturas na região de Almada e presentes neste espaço;
 
-3.3.2 - Não descaracterizar o espaço da Horta Municipal ou o talhão sob qualquer forma com colocação de, por ex., vasos, potes, uso de pedras como ornamentos, blocos de cimento ou tijolo, baldes;
+3.3.2 - Não descaracterizar o espaço da [nome] ou o talhão sob qualquer forma com colocação de, por ex., vasos, potes, uso de pedras como ornamentos, blocos de cimento ou tijolo, baldes;
 
-3.3.3 - Não descaracterizar o espaço da Horta Municipal ou o talhão deixando fardos de palha, pilhas de estrume ensacadas ou a céu aberto durante mais do que 7 dias consecutivos por aplicar;
+3.3.3 - Não descaracterizar o espaço da [nome] ou o talhão deixando fardos de palha, pilhas de estrume ensacadas ou a céu aberto durante mais do que 7 dias consecutivos por aplicar;
 
 3.3.4 - Abster-se de circular fora das áreas designadas ou de aceder a qualquer área técnica ou expositiva, mantendo uma atitude vigilante pela proteção geral deste património comum;
 
 3.3.5 - Quando disponibilizado, frequentar o curso de formação técnica inicial relacionado com a prática agrícola e complementado com o enquadramento para a importância da preservação do património arqueológico da Quinta do Almaraz;
 
-3.3.6 - Avisar imediatamente os responsáveis municipais de qualquer situação relacionada com a descoberta involuntária de materiais que possam configurar eventual património arqueológico, para o endereço de correio eletrónico arqueologia@cma.m-almada.pt;
+3.3.6 - Avisar imediatamente os responsáveis municipais de qualquer situação relacionada com a descoberta involuntária de materiais que possam configurar eventual património arqueológico, para o endereço de correio eletrónico [número];
 
 3.3.7 - Restringir os trabalhos de mobilização do solo até 30 cm de profundidade e manter-se integralmente dentro do perímetro do talhão identificado para o efeito;
 

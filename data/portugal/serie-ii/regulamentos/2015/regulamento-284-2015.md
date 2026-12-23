@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,6 +308,6 @@ b) Possibilidade de substituição atempada do candidato, pelo Conselho Superior
 
 3 - A frequência destas ações de formação releva para os efeitos dos limites impostos no artigo 3.º, n.º 2.
 
-18 de maio de 2015. - O Juiz-Secretário do Conselho Superior da Magistratura, Joel Timóteo Ramos Pereira.
+18 de maio de 2015. - O Juiz-Secretário do Conselho Superior da Magistratura, [nome].
 
 208652748

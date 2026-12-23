@@ -4,7 +4,7 @@ id: pt:dre:3131561:por
 title: Declaração de Rectificação n.º 1123/2010
 short_title: null
 summary: Rectificação do despacho n.º 630/2009, de 8 de Janeiro, rectificado pela declaração de rectificação n.º 290/2009,
-  de 2 de Fevereiro, da trabalhadora Andreia Cristina Santos de Sousa Coelho
+  de 2 de Fevereiro, da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1123/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 5, de 8 de Janeiro de 2009, o despacho n.º 630/2009, rectificado pela declaração de rectificação n.º 290/2009, publicada no Diário da República, 2.ª série,n.º 22, de 2 de Fevereiro, referente à trabalhadora Andreia Cristina Santos de Sousa Coelho, rectifica-se que onde se lê «nomeada em comissão de serviço extraordinária, pelo período de 6 meses, com vista à reclassificação» deve ler-se «nomeada definitivamente, na sequência de reclassificação».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 5, de 8 de Janeiro de 2009, o despacho n.º 630/2009, rectificado pela declaração de rectificação n.º 290/2009, publicada no Diário da República, 2.ª série,n.º 22, de 2 de Fevereiro, referente à trabalhadora [nome], rectifica-se que onde se lê «nomeada em comissão de serviço extraordinária, pelo período de 6 meses, com vista à reclassificação» deve ler-se «nomeada definitivamente, na sequência de reclassificação».
 
 28 de Dezembro de 2009. - A Administradora, Ângela Noiva Gonçalves.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221165862:por
 title: Aviso (extrato) n.º 16803/2023
 short_title: null
-summary: Declaração com avaliação de período experimental de Cátia Cristina Gonçalves Garcia
+summary: Declaração com avaliação de período experimental de [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Nos termos do previsto nos artigos 45.º e seguintes da [Lei n.º 35/2014](https
 | Nome | Classificação |
 | --- | --- |
 |  |  |
-| Cátia Cristina Gonçalves Garcia... | 18 |
+| [nome] | 18 |
 
 19 de junho de 2023. - O Presidente da Freguesia de Bucelas, Hélio António Magalhães Gonçalves dos Santos.
 

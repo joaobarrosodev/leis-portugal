@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,18 +92,18 @@ Portaria n.º 1021/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Oficiais RHL:
 
-SOLCAD RHL-OFI (131382 H) Sílvia Cristina Vítor Rodrigues da Silva - CFMTFA.
+[nome] ([número] H) [nome] - CFMTFA.
 
-SOLCAD RHL-OFI (131383 F) Rúben Miguel Claro Martins - CFMTFA.
+[nome] ([número] F) [nome] - CFMTFA.
 
-SOLCAD RHL-OFI (131381 K) Sandra Lúcia Pereira Maurício - CFMTFA.
+[nome] ([número] K) [nome] - CFMTFA.
 
-SOLCAD RHL-OFI (131384 D) Mário Rui Filipe Santos - CFMTFA.
+[nome] ([número] D) [nome] - CFMTFA.
 
-SOLCAD RHL-OFI (131330 E) Raul de Campos e Lencastre Brito Coelho - CFMTFA.
+[nome] ([número] E) [nome] - CFMTFA.
 
-SOLCAD RHL-OFI (131331 C) Maria Manuela Lopes Fernandes - CFMTFA.
+[nome] ([número] C) [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 8 de Junho de 2002.
 
-7 de Junho de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+7 de Junho de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

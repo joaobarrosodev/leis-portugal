@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 2149/2004 - AP. - Por deliberação de 23 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, exarada por competência subdelegada:
 
-Maria do Rosário Delgado Horta de Jesus - autorizada a renovação do contrato de trabalho a termo certo por três meses, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenhar funções inerentes à categoria de assistente administrativo no Centro de Saúde de Palmela, com a remuneração mensal de Euro 617,56, com efeitos reportados a 23 de Setembro de 2004. (Não carece de fiscalização prévia.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo por três meses, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenhar funções inerentes à categoria de assistente administrativo no Centro de Saúde de Palmela, com a remuneração mensal de Euro 617,56, com efeitos reportados a 23 de Setembro de 2004. (Não carece de fiscalização prévia.)
 
 19 de Outubro de 2004. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

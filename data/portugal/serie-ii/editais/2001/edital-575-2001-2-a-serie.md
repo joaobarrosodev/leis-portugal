@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,19 +156,19 @@ d) A relevância dos trabalhos científicos produzidos.
 
 11 - O júri do concurso tem a seguinte composição:
 
-Presidente - João Viegas Fernandes, professor-coordenador da Escola Superior de Educação da Universidade do Algarve.
+Presidente - [nome], professor-coordenador da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais efectivos:
 
-1.º Maria Leonor Borges Terremoto, professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+1.º [nome], professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
-2.º Maria Santos Silva, professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+2.º [nome], professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais suplentes:
 
-1.º Joaquim Pastagal do Arco, equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+1.º [nome], equiparado a professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-2.º Paulo Jorge Coelho Dias, assistente da Escola Superior de Educação da Universidade do Algarve.
+2.º [nome], assistente da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

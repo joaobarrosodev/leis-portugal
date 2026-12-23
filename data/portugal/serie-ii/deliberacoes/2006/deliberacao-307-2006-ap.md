@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 307/2006 - AP. - Por deliberação do conselho de administração de 1 de Fevereiro de 2006:
 
-Elsa de Araújo Pina, assistente graduada de medicina interna do quadro deste Hospital - autorizada a licença sem vencimento por 31 dias, a decorrer no período de 1 a 31 de Março de 2006.
+[nome], assistente graduada de medicina interna do quadro deste Hospital - autorizada a licença sem vencimento por 31 dias, a decorrer no período de 1 a 31 de Março de 2006.
 
 3 de Fevereiro de 2006. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

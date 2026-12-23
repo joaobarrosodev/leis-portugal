@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 129/2002 - AP
 
-Deliberação n.º 129/2002 - AP. - Por subdelegação de 30 de Outubro de 2001 da administradora-delegada do Hospital de Garcia de Orta, foi autorizada a licença sem vencimento, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 29 de Novembro de 2001, à auxiliar de acção médica Célia Carmo Ganchinho Barradas Espírito Santo.
+Deliberação n.º 129/2002 - AP. - Por subdelegação de 30 de Outubro de 2001 da administradora-delegada do Hospital de Garcia de Orta, foi autorizada a licença sem vencimento, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 29 de Novembro de 2001, à auxiliar de acção médica [nome].
 
 6 de Dezembro de 2001. - Pelo Director de Serviços de Gestão de Recursos Humanos, em regime de substituição, (Assinatura ilegível.)

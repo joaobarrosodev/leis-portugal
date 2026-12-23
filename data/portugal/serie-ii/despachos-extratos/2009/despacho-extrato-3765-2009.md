@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121326:por
 title: Despacho (extracto) n.º 3765/2009
 short_title: null
-summary: Nomeação do licenciado João Pedro Marafusta Bernardo, precedendo curso, como técnico superior de 1.ª classe
+summary: Nomeação do licenciado [nome], precedendo curso, como técnico superior de 1.ª classe
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por meu despacho de 22 de Janeiro de 2009:
 
-João Pedro Marafusta Bernardo - nomeado, precedendo concurso, técnico superior de 1.ª classe - Escalão 2, Índice 475, do quadro de pessoal da Direcção-Geral de Pessoal e Recrutamento Militar do Ministério da Defesa Nacional. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome] - nomeado, precedendo concurso, técnico superior de 1.ª classe - Escalão 2, Índice 475, do quadro de pessoal da Direcção-Geral de Pessoal e Recrutamento Militar do Ministério da Defesa Nacional. (Isento de fiscalização prévia do Tribunal de Contas).
 
 22 de Janeiro de 2009. - O Director-Geral, Alberto Rodrigues Coelho.

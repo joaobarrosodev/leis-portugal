@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,16 +94,16 @@ Autorizadas as seguintes reclassificações profissionais:
 
 De auxiliar de apoio e vigilância para auxiliar de acção médica:
 
-Aurora de Jesus Coelho.
+[nome].
 
-Joaquina Conceição Almeida Cruz.
+[nome].
 
-Maria Albertina Carvalho Alves.
+[nome].
 
-Vitaliano António Castro.
+[nome].
 
 De auxiliar de alimentação para auxiliar de apoio e vigilância:
 
-Laurinda Ribeiro Martins Oliveira.
+[nome].
 
 20 de Junho de 2000. - O Director, António de Sá Leuschner.

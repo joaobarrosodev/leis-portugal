@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de Oficiais TODCI
 
 Alferes, os:
 
-ALF TODCI 135929 A Tiago Ramos Barroso - CA.
+ALF TODCI [número] A [nome] - CA.
 
-ALF TODCI 135926 G Luís Miguel da Silva Fernandes - CA.
+ALF TODCI [número] G [nome] - CA.
 
 Alferes graduada em Tenente, a:
 
-TEN TODCI 133499 K Rita Anatide Barradas Figueiredo Pedrosa - CA.
+TEN TODCI [número] K [nome] - CA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-Os dois primeiros militares são colocados na respetiva lista de antiguidade, pela ordem indicada, imediatamente à esquerda do TEN/TODCI 133505-H Tiago Jorge dos Santos Prudêncio e o terceiro imediatamente à esquerda do TENG/ TODCI 133493-L Ana Elisabete Correia dos Santos.
+Os dois primeiros militares são colocados na respetiva lista de antiguidade, pela ordem indicada, imediatamente à esquerda do TEN/TODCI [número] [nome] e o terceiro imediatamente à esquerda do TENG/ TODCI [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

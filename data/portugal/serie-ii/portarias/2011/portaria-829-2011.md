@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2844900:por
 title: Portaria n.º 829/2011
 short_title: null
-summary: Abate ao quadro permanente o 1SAR MED 06910697, Alberto Miguel Araújo Coutinho
+summary: Abate ao quadro permanente o 1SAR MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 829/2011
 
-Por portaria de 6 de Novembro de 2011 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19JAN11 do GEN CEME, inserto no Diário da República, 2.ª série, n.º 21, de 31JAN11, é abatido aos Quadros Permanentes o 1SAR MED NIM 06910697 Alberto Miguel Araújo Coutinho do HMP, nos termos da alínea e) do n.º 1 do Artigo 170.º, ambos do EMFAR, a partir de 1 de Outubro de 2011, por o ter requerido.
+Por portaria de 6 de Novembro de 2011 do Ajudante General do Exército, no uso da delegação de competências conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19JAN11 do GEN CEME, inserto no Diário da República, 2.ª série, n.º 21, de 31JAN11, é abatido aos Quadros Permanentes o 1SAR [nome] [número] [nome], nos termos da alínea e) do n.º 1 do Artigo 170.º, ambos do EMFAR, a partir de 1 de Outubro de 2011, por o ter requerido.
 
 14 de Novembro de 2011. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

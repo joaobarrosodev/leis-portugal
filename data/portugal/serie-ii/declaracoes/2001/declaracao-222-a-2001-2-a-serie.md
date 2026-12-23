@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Declaração n.º 222-A/2001 (2.ª série)
 
-Declaração n.º 222-A/2001 (2.ª série). - Para os efeitos do disposto no artigo 12.º e nos termos da alínea a) do n.º 1 do artigo 10.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, declara-se que o juiz conselheiro Armando Figueira Torres Paulo foi designado para o cargo de presidente da Alta Autoridade para a Comunicação Social.
+Declaração n.º 222-A/2001 (2.ª série). - Para os efeitos do disposto no artigo 12.º e nos termos da alínea a) do n.º 1 do artigo 10.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, declara-se que o juiz conselheiro [nome] foi designado para o cargo de presidente da Alta Autoridade para a Comunicação Social.
 
 13 de Julho de 2001. - Pela Secretária-Geral, Teresa Fernandes.

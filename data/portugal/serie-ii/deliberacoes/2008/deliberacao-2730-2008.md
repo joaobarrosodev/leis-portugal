@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2474504:por
 title: Deliberação n.º 2730/2008
 short_title: null
-summary: Licença sem vencimento de longa duração da Dr.ª Manuela de Sousa Carvalho
+summary: Licença sem vencimento de longa duração da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2730/2008
 
-Por deliberação de 27/7/2008 do Conselho de Administração do Centro Hospitalar de Lisboa Central, E.P.E. foi autorizada licença sem vencimento de longa duração à Dr.ª Maria Manuela Alves de Sousa Carvalho, assistente graduada de oftalmologia do quadro residual do Centro Hospitalar de Lisboa Central, E.P.E. - Hospital dos Capuchos, com efeitos a 7 de Julho de 2008, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+Por deliberação de 27/7/2008 do Conselho de Administração do Centro Hospitalar de Lisboa Central, E.P.E. foi autorizada licença sem vencimento de longa duração à Dr.ª [nome], assistente graduada de oftalmologia do quadro residual do Centro Hospitalar de Lisboa Central, E.P.E. - Hospital dos Capuchos, com efeitos a 7 de Julho de 2008, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 10 de Outubro de 2008. - O Director da Área Administrativa de Recursos Humanos, J. Matos Mota.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:873783085:por
 title: Regulamento n.º 812/2024
 short_title: null
-summary: Aprova o Regulamento Municipal da Área de Acolhimento Empresarial da Junqueira.
+summary: Aprova o Regulamento Municipal da Área de Acolhimento Empresarial [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 # Regulamento n.º 812/2024
 
-Regulamento Municipal da Área de Acolhimento Empresarial da Junqueira
+Regulamento Municipal da Área de Acolhimento Empresarial [nome]
 
 Define de forma geral e abstrata as regras, objetivos e princípios gerais que disciplinam a instalação, o processo de candidatura à aquisição dos lotes, as condições de aquisição, instalação e transmissão da propriedade, bem como as cláusulas atinentes ao direito de preferência, resolução contratual e reversão do direito de propriedade.
 
-“José Carlos de Sá Meneses, Presidente da Câmara Municipal de Torre de Moncorvo, em regime de substituição, no uso da competência prevista na alínea b) do n.º 1 do artigo 35.º do Regime Jurídico das Autarquias Locais, aprovado pelo [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, torna público que a Assembleia Municipal de Torre de Moncorvo, na sua sessão ordinária de 27 de junho de 2024, aprovou o Regulamento Municipal da Área de Acolhimento Empresarial da Junqueira, que a seguir se publica, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 07 de junho 2024.
+“José Carlos de Sá Meneses, Presidente da Câmara Municipal de Torre de Moncorvo, em regime de substituição, no uso da competência prevista na alínea b) do n.º 1 do artigo 35.º do Regime Jurídico das Autarquias Locais, aprovado pelo [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, torna público que a Assembleia Municipal de Torre de Moncorvo, na sua sessão ordinária de 27 de junho de 2024, aprovou o Regulamento Municipal da Área de Acolhimento Empresarial [nome], que a seguir se publica, sob proposta da Câmara Municipal, aprovada em reunião ordinária de 07 de junho 2024.
 
 O presente regulamento foi objeto de consulta pública, conforme [Aviso n.º 6911/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/6911-2024-857832345), publicado no Diário da República, 2.ª série, n.º 63, de 28 de março de 2024.
 
@@ -116,7 +118,7 @@ O referido regulamento entra em vigor no dia a seguir ao da sua publicação no 
 
 Nota Justificativa
 
-O projeto “Área de Acolhimento Empresarial da Junqueira, Torre de Moncorvo” compreende uma área de 13.183,00 m2 e está localizado em pleno Vale da Vilariça a 500 metros do Nó do IP2 e a 4 km do Nó do IC5 o que permite uma excelente fluidez dos utentes. Assenta numa operação de loteamento contemplando uma componente empresarial constituída por 7 Lotes Industriais/Armazenagem/Comércio; 1 Lote de Habitação/Comercio/Serviços; Zonas para instalação de Equipamentos (ETAR’S e PT); Zonas Verdes;
+O projeto “Área de Acolhimento Empresarial [nome], Torre de Moncorvo” compreende uma área de 13.183,00 m2 e está localizado em pleno Vale da Vilariça a 500 metros do Nó do IP2 e a 4 km do Nó do IC5 o que permite uma excelente fluidez dos utentes. Assenta numa operação de loteamento contemplando uma componente empresarial constituída por 7 Lotes Industriais/Armazenagem/Comércio; 1 Lote de Habitação/Comercio/Serviços; Zonas para instalação de Equipamentos (ETAR’S e PT); Zonas Verdes;
 
 O projeto enquadrando-se nas atribuições do município em matéria de habitação e promoção do desenvolvimento conforme referem as alíneas i) e m) do artigo 23.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na medida em que constitui um fator de atração e um polo de instalação de investimento privado. A aquisição dos terrenos e a construção de todas as infraestruturas materiais necessárias ao respetivo loteamento é custeada substancialmente pelo Município de Torre de Moncorvo. Do ponto de vista do município a comparticipação pública e o consequente interesse na compra/investimento reside na venda dos lotes já dotados de todas as infraestruturas básicas por preço acessível, justificando -se na proporção da qualidade dos benefícios que decorrerão da instalação das unidades produtoras, comerciais ou de serviços privadas e das consequentes dinâmicas económicas que beneficiarão o desenvolvimento sustentado do Concelho de Torre de Moncorvo a médio e a longo prazo.
 
@@ -128,11 +130,11 @@ O presente regulamento é elaborado ao abrigo das competências da Câmara Munic
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente regulamento estabelece as regras que disciplinam a instalação da Área de Acolhimento Industrial da Junqueira (AAE), as condições do seu funcionamento, bem como as condições de alienação, permuta ou cedência dos respetivos lotes.
+O presente regulamento estabelece as regras que disciplinam a instalação da Área de Acolhimento Industrial [nome] (AAE), as condições do seu funcionamento, bem como as condições de alienação, permuta ou cedência dos respetivos lotes.
 
 ###### Artigo 2.º — Princípios gerais
 
-A Câmara Municipal de Torre de Moncorvo promove a alienação dos lotes da Área de Acolhimento Empresarial da Junqueira (AAE), tendo em conta os seguintes objetivos:
+A Câmara Municipal de Torre de Moncorvo promove a alienação dos lotes da Área de Acolhimento Empresarial [nome] (AAE), tendo em conta os seguintes objetivos:
 
 a) A criação de um novo espaço, estrategicamente localizado, para a materialização de unidades industriais, comerciais, armazenagem e serviços;
 
@@ -140,13 +142,13 @@ b) A definição de diversas tipologias de lotes, que vão de encontro às neces
 
 c) A promoção do desenvolvimento local de forma sustentada e harmonizada urbanisticamente, potenciando a criação de novos postos de trabalho;
 
-###### Artigo 3.º — Caracterização da Área de Acolhimento Empresarial da Junqueira
+###### Artigo 3.º — Caracterização da Área de Acolhimento Empresarial [nome]
 
-A Área de Acolhimento Empresarial da Junqueira, situa-se na aldeia da Junqueira, na União de Freguesias Adeganha e Cardanha, no concelho de Torre de Moncorvo, destina-se à instalação de um aglomerado planeado de atividades industriais, comerciais, de armazenagem, habitação, serviços, áreas verdes e infraestruturas de utilização comuns, tais como arruamentos e redes de saneamento básico, captação e redes de abastecimento de água, instalações elétricas e telefónicas, bem como de outras instalações que, pelo seu carácter se insiram nos objetivos deste empreendimento.
+A Área de Acolhimento Empresarial [nome], situa-se na aldeia da Junqueira, na União de Freguesias Adeganha e Cardanha, no concelho de Torre de Moncorvo, destina-se à instalação de um aglomerado planeado de atividades industriais, comerciais, de armazenagem, habitação, serviços, áreas verdes e infraestruturas de utilização comuns, tais como arruamentos e redes de saneamento básico, captação e redes de abastecimento de água, instalações elétricas e telefónicas, bem como de outras instalações que, pelo seu carácter se insiram nos objetivos deste empreendimento.
 
 ###### Artigo 4.º — Edificabilidade e parâmetros urbanísticos
 
-O loteamento da Área de Acolhimento Industrial da Junqueira, contempla a constituição de 7 lotes, destinados a Industria/ Comercio/Armazéns, e 1 lote destinado a Habitação/Comércio/Serviços de acordo com o quadro síntese:
+O loteamento da Área de Acolhimento Industrial [nome], contempla a constituição de 7 lotes, destinados a Industria/ Comercio/Armazéns, e 1 lote destinado a Habitação/Comércio/Serviços de acordo com o quadro síntese:
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/873783085/873782974.png) |
 | --- |
@@ -169,7 +171,7 @@ O loteamento da Área de Acolhimento Industrial da Junqueira, contempla a consti
 
 ###### Artigo 7.º — Candidatura à aquisição dos lotes
 
-1 - O procedimento é aberto pela Câmara Municipal, devendo os interessados formalizar a candidatura para aquisição de lotes da Área de Acolhimento Empresarial da Junqueira, dento do prazo no ato de publicação, nos termos do Anexo I do presente regulamento, acompanhada de uma declaração de conhecimento e aceitação dos termos do presente Regulamento
+1 - O procedimento é aberto pela Câmara Municipal, devendo os interessados formalizar a candidatura para aquisição de lotes da Área de Acolhimento Empresarial [nome], dento do prazo no ato de publicação, nos termos do Anexo I do presente regulamento, acompanhada de uma declaração de conhecimento e aceitação dos termos do presente Regulamento
 
 2 - A Câmara Municipal reserva -se sempre o direito de não selecionar a candidatura ou de não efetuar a atribuição do lote, desde que a atividade a instalar não se insira na política do Município de Torre de Moncorvo, bem como nos critérios definidos no artigo 8.º do presente regulamento.
 
@@ -285,7 +287,7 @@ c) concluídas as obras de edificação e emitida a autorização de utilizaçã
 
 1 - A instalação de unidades industriais e outras na Área de Acolhimento Empresarial está sujeita às normas do presente regulamento.
 
-2 - As edificações a construir, para além de estarem sujeitas ao cumprimento dos parâmetros e condicionalismos referidos no artigo 4.º, bem como ao cumprimento do Loteamento da Área de Acolhimento Empresarial da Junqueira, e devem observar as demais normas legais e regulamentares aplicáveis, bem como as regras de execução, sem prejuízo dos necessários pareceres, autorizações ou aprovações decorrentes dos regimes específicos aplicáveis.
+2 - As edificações a construir, para além de estarem sujeitas ao cumprimento dos parâmetros e condicionalismos referidos no artigo 4.º, bem como ao cumprimento do Loteamento da Área de Acolhimento Empresarial [nome], e devem observar as demais normas legais e regulamentares aplicáveis, bem como as regras de execução, sem prejuízo dos necessários pareceres, autorizações ou aprovações decorrentes dos regimes específicos aplicáveis.
 
 3 - A alteração do uso do lote aprovado no âmbito do projeto de execução, fica condicionada à autorização da Câmara Municipal.
 
@@ -353,7 +355,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 ## ANEXO I — Candidatura à aquisição dos lotes
 
-Ficha de candidatura para a aquisição de lotes na Área de Acolhimento Empresarial da Junqueira
+Ficha de candidatura para a aquisição de lotes na Área de Acolhimento Empresarial [nome]
 
 Ficha A - Ficha de Identificação do candidato
 

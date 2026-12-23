@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Alteração do Posicionamento Remuneratório Por Opção Gestionária
 
 Para os devidos efeitos previstos no n.º 4 do artigo 48.º da lei n.º 12-A, de 27 de Fevereiro, torna-se público que o Executivo da Junta de Freguesia de Santa Cruz, na reunião de 12 de Maio de 2009, deliberou por medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º do diploma supramencionado, ou seja que possam usufruir de uma alteração de posicionamento remuneratório da sua categoria da seguinte forma:
 
-Hortense de Jesus Pereira Candeias, para a posição remuneratória 6 Nível 11.
+[nome], para a posição remuneratória 6 Nível 11.
 
 Fundamentação:
 
-A funcionária Hortense de Jesus Pereira Candeias, do mapa de pessoal desta Junta de Freguesia, com a categoria de Assistente Técnica, tendo sido avaliada no desempenho das suas funções com a classificação de Bons nos últimos cinco anos consecutivos, fruto do reconhecimento do seu notável profissionalismo.
+A funcionária [nome], do mapa de pessoal desta Junta de Freguesia, com a categoria de Assistente Técnica, tendo sido avaliada no desempenho das suas funções com a classificação de Bons nos últimos cinco anos consecutivos, fruto do reconhecimento do seu notável profissionalismo.
 
 A funcionária em causa, com mais de 27 anos de serviço público, desempenhou sempre as suas funções com eficiência e brio profissional, mostrou sempre interesse em melhorar os seus conhecimentos, tendo participado em várias acções de Formação Profissional, procurando sempre manter-se actualizada, mostrou-se disponível sempre que necessário para desempenhar as suas funções para além do horário normal em prejuízo da sua vida privada, mostrando sempre responsabilidade e compromisso com o serviço, condições sempre aliadas à preocupação do melhor desempenho das funções que lhe são cometidas.
 
-Margarida Nunes Pereira, para a posição remuneratória 5 Nível 5.
+[nome], para a posição remuneratória 5 Nível 5.
 
 Fundamentação:
 
-A Funcionária Margarida Nunes Pereira, do quadro de pessoal desta Junta de Freguesia, com a categoria de Assistente Operacional, tendo sido avaliada no desempenho das suas funções com a classificação de Bons nos últimos cinco anos consecutivos, fruto do reconhecimento do seu notável profissionalismo.
+A Funcionária [nome], do quadro de pessoal desta Junta de Freguesia, com a categoria de Assistente Operacional, tendo sido avaliada no desempenho das suas funções com a classificação de Bons nos últimos cinco anos consecutivos, fruto do reconhecimento do seu notável profissionalismo.
 
 A Funcionária em causa com mais de 26 anos de serviço público, demonstrou competência, empenho e disponibilidade para os serviços, no decorrer do seu percurso profissional, exerceu sempre de forma exemplar todas as tarefas que lhe foram surgindo e que lhe foram confiadas e mostrou sempre responsabilidade e compromisso com o serviço.
 
-Benjamim José Pereira, para a posição remuneratória 4 Nível 4.
+[nome], para a posição remuneratória 4 Nível 4.
 
 Fundamentação:
 
-O Funcionário Benjamim José Pereira, do quadro de pessoal desta Junta de Freguesia, com a Categoria de Assistente Operacional, tendo sido avaliado no desempenho das suas funções com a classificação de Bons nos últimos cinco anos consecutivos, fruto do reconhecimento do seu notável profissionalismo.
+O Funcionário [nome], do quadro de pessoal desta Junta de Freguesia, com a Categoria de Assistente Operacional, tendo sido avaliado no desempenho das suas funções com a classificação de Bons nos últimos cinco anos consecutivos, fruto do reconhecimento do seu notável profissionalismo.
 
 O funcionário em causa com mais de 12 anos de serviço público, exerceu sempre as funções que lhe foram confiadas com mérito, mostrou sempre responsabilidade e compromisso com o serviço e com os seus conhecimentos contribuiu de uma forma muito significativa para o melhoramento da qualidade dos serviços.
 

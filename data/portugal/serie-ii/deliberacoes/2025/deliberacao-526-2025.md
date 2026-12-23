@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:914372728:por
 title: Deliberação n.º 526/2025
 short_title: null
-summary: Nomeia Ana Sofia Antunes Moreira no cargo de chefe de divisão da Divisão de Salvaguarda, Gestão e Conhecimento do
-  Património Cultural.
+summary: Nomeia [nome] no cargo de chefe de divisão da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 526/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 1520/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1520-2025-903947680), publicado na 2.ª série do Diário da República n.º 12/2025, de 17 de janeiro de 2025, e na Bolsa de Emprego Público (BEP) com o código OE202501/0661, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, Chefe de Divisão da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata mestre Ana Sofia Antunes Moreira, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n. os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural, a mestre Ana Sofia Antunes Moreira, Técnica Superior do mapa de pessoal da Câmara Municipal de Condeixa-a-Nova, em comissão de serviço, com efeitos a 24 de março de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 1520/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/1520-2025-903947680), publicado na 2.ª série do Diário da República n.º 12/2025, de 17 de janeiro de 2025, e na Bolsa de Emprego Público (BEP) com o código OE202501/0661, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, Chefe de Divisão da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata mestre [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n. os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão da Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural, a mestre [nome], Técnica Superior do mapa de pessoal da Câmara Municipal de Condeixa-a-Nova, em comissão de serviço, com efeitos a 24 de março de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -103,28 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Ana Sofia Antunes Moreira;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciatura em arquitetura, pelo Departamento de Arquitetura, da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, com classificação final de 16 valores (2001);
-
-Curso de especialização em ‘Estudos Avançados em Arquitetura, Território e Memória’, no Departamento de Arquitetura da Faculdade de Ciências e Tecnologia da Universidade de Coimbra (setembro 2003 a setembro 2004);
-
-Mestrado em Arquitetura, na especialidade de Teoria e História da Arquitetura, pelo Departamento de Arquitetura da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, com a classificação final de Muito Bom (2007);
-
-Mestrado em Reabilitação de Edifícios, ramo não estrutural, pelo Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, com a classificação global de 17 valores (2017) - Dissertação de Mestrado subordinada ao tema Reabilitação Urbana, vencedora do Prémio ‘Nuno Teotónio Pereira - IHRU’, na vertente Trabalhos de Produção Científica (2019).
-
-3 - Experiência Profissional:
-
-Inicia sua experiência profissional desempenhando funções de arquiteta em colaboração e coautoria com outros profissionais e gabinetes de arquitetura, em 2002;
-
-Entre fevereiro de 2007 e abril de 2024, desempenhou funções de técnica superior - arquiteta, na Divisão de Planeamento Urbanístico da Câmara Municipal de Condeixa-a-Nova;
-
-Exerce funções de técnica superior - arquiteta, na Divisão de Salvaguarda, Gestão e Conhecimento do Património Cultural, da Unidade de Cultura, da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P., desde maio de 2024.
+[…]
 
 318906651

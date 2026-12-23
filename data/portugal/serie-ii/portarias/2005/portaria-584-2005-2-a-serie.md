@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TODCI:
 
 ALF GRAD TEN:
 
-TEN TOCC 126151 H, Alexandre Miguel da Costa Cardoso Ribeiro, COFA.
+TEN TOCC [número] H, [nome], COFA.
 
 Conta a antiguidade desde 1 de Outubro de 2003 e os efeitos administrativos desde 2 de Dezembro de 2003.
 
 Preenche a vaga em aberto no respectivo quadro.
 
-Fica colocado na lista de antiguidade imediatamente à esquerda do TEN TODCI 066724-C, Jorge Carlos Pocinho dos Santos Rodrigues.
+Fica colocado na lista de antiguidade imediatamente à esquerda do TEN TODCI [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

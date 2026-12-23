@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -526,7 +528,7 @@ Módulo 2: Sistemas baseados no solo - VOR
 
 Módulo 5: Segurança funcional
 
-6 - Navegação - Equipamento de Medição de Distância («Distance Measuring Equipment - DME»)
+6 - Navegação - Equipamento de Medição de Distância («[nome] - DME»)
 
 Módulo 2: Sistemas baseados no solo - DME
 

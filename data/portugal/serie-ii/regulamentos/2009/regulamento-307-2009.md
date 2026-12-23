@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,6 +124,6 @@ Pelo que, a Câmara Municipal pode, ao abrigo do disposto no artigo 118.º n.º 
 
 Findo o processo de apreciação pública, dado tratar-se de um regulamento que tem eficácia externa, é competente para aprová-lo a Assembleia Municipal nos termos da alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
 
-4 de Junho de 2009. - O Jurista, Alberto Laranjeira.
+4 de Junho de 2009. - O Jurista, [nome].
 
 202054349

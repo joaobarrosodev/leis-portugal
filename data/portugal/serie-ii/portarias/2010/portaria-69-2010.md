@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1629430:por
 title: Portaria n.º 69/2010
 short_title: null
-summary: Promove ao posto de primeiro-tenente da classe de médicos navais o segundo-tenente Paulo Sérgio Alves Vera-Cruz Pinto
+summary: Promove ao posto de primeiro-tenente da classe de médicos navais o segundo-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, o segundo-tenente graduado em primeiro-tenente da classe de Médicos Navais:
 
-7100105 Paulo Sérgio Alves Vera-Cruz Pinto
+[número] [nome]
 
 (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 19 de Agosto de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocado no 1.º escalão do novo posto e deixando de estar graduado no posto de primeiro-tenente.
 
-Este oficial uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da 7100904 primeiro-tenente da classe de Médicos Navais Mafalda Beatriz da Silva Miranda e à direita do 20099 primeiro-tenente da classe de Médicos Navais Bruno José Martins Teixeira Canilho.
+Este oficial uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda da [número] primeiro-tenente da classe de Médicos Navais [nome] e à direita do [número] primeiro-tenente da classe de Médicos Navais [nome].
 
 Ministério da Defesa Nacional - Marinha, 08-01-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

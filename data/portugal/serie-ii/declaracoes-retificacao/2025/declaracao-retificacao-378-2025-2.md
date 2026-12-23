@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação 
 
 No n.º 1, onde se lê:
 
-«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, determino a cessação de funções, a seu pedido, com efeitos a 14 de abril de 2025, do coordenador do apoio técnico-administrativo do meu Gabinete, mestre António Paulo Brás dos Santos Sá Baptista, designado pelo Despacho n.º 5236/2024, de 30 de abril, publicado no Diário da República, 2.ª série, n.º 92, de 13 de maio de 2024.»
+«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, determino a cessação de funções, a seu pedido, com efeitos a 14 de abril de 2025, do coordenador do apoio técnico-administrativo do meu Gabinete, mestre [nome], designado pelo Despacho n.º 5236/2024, de 30 de abril, publicado no Diário da República, 2.ª série, n.º 92, de 13 de maio de 2024.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, determino a cessação de funções, a seu pedido, com efeitos a 15 de abril de 2025, do coordenador do apoio técnico-administrativo do meu Gabinete, mestre António Paulo Brás dos Santos Sá Baptista, designado pelo Despacho n.º 5236/2024, de 30 de abril, publicado no Diário da República, 2.ª série, n.º 92, de 13 de maio de 2024.»
+«1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, determino a cessação de funções, a seu pedido, com efeitos a 15 de abril de 2025, do coordenador do apoio técnico-administrativo do meu Gabinete, mestre [nome], designado pelo Despacho n.º 5236/2024, de 30 de abril, publicado no Diário da República, 2.ª série, n.º 92, de 13 de maio de 2024.»
 
 9 de abril de 2025. - A Secretária-Geral, Ana Pedroso.
 

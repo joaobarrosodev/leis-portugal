@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 2144/2005 - AP. - Por deliberação de 29 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Centro, foi autorizada a celebração de contrato de trabalho a termo certo das seguintes profissionais:
 
-Alcinda Ascensão Ferreira, auxiliar de apoio e vigilância - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Abril de 2005, para o Centro de Saúde de Penacova.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Abril de 2005, para o Centro de Saúde de Penacova.
 
-Maria Irene Serra Santos Marcelo, auxiliar de apoio e vigilância - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Abril de 2005, para o Centro de Saúde de Penacova.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Abril de 2005, para o Centro de Saúde de Penacova.
 
-Maria Alexandra Gaspar Dias Santos, auxiliar de acção médica - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 22 de Fevereiro de 2005, para o Centro de Saúde da Pampilhosa da Serra.
+[nome], auxiliar de acção médica - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 22 de Fevereiro de 2005, para o Centro de Saúde da Pampilhosa da Serra.
 
-Josoé Álvaro Rodrigues Santos, assistente administrativo - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 17 de Abril de 2005, para o Centro de Saúde de Fernão de Magalhães.
+[nome], assistente administrativo - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 17 de Abril de 2005, para o Centro de Saúde de Fernão de Magalhães.
 
-Jorge Manuel Garrido Rosário Alexandre, auxiliar de acção médica - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 13 de Abril de 2005, para o Centro de Saúde de Fernão de Magalhães.
+[nome], auxiliar de acção médica - autorizada a renovação de contrato de trabalho a termo certo, por um período de três meses, com início em 13 de Abril de 2005, para o Centro de Saúde de Fernão de Magalhães.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

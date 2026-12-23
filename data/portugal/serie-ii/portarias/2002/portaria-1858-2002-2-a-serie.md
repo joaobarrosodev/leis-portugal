@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1858/2002 (2.ª série)
 
-Portaria n.º 1858/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas no n.º 3 do artigo 69.º e na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente o 20486, primeiro-tenente da classe de engenheiros navais Nuno Miguel Bulcão Sarmento (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas a), c) e d) do n.º 1 do artigo 228.º do EMFAR, a contar de 1 de Outubro de 2002, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado Estatuto.
+Portaria n.º 1858/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas no n.º 3 do artigo 69.º e na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de capitão-tenente o [número], primeiro-tenente da classe de engenheiros navais [nome] (no quadro), que satisfaz as condições gerais de promoção previstas no artigo 56.º e as condições especiais a que se referem as alíneas a), c) e d) do n.º 1 do artigo 228.º do EMFAR, a contar de 1 de Outubro de 2002, data a partir da qual lhe são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado Estatuto.
 
 10 de Dezembro de 2002. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

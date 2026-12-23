@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 54/2004. - Por deliberação do Conselho Superior dos Tribuna
 
 Nomeados, para um mandato de cinco anos, com efeitos reportados a 1 de Janeiro de 2004, presidentes dos tribunais administrativos e fiscais indicados os seguintes juízes de direito:
 
-Dr. Mário João Canelas Brás - Tribunal Administrativo e Fiscal de Beja.
+Dr. [nome] - Tribunal Administrativo e Fiscal de Beja.
 
-Dr. Paulo Heliodoro Pereira Gouveia - Tribunal Administrativo e Fiscal do Funchal.
+Dr. [nome] - Tribunal Administrativo e Fiscal do Funchal.
 
-Dr.ª Paula Fernanda Cadilhe Ribeiro - Tribunal Administrativo e Fiscal de Mirandela.
+Dr.ª [nome] - Tribunal Administrativo e Fiscal de Mirandela.
 
-Dr. José Francisco Moreira das Neves - Tribunal Administrativo e Fiscal de Ponta Delgada.
+Dr. [nome] - Tribunal Administrativo e Fiscal de Ponta Delgada.
 
 (Prazo para a posse: cinco dias.)
 

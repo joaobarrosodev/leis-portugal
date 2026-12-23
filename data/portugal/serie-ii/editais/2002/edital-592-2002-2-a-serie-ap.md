@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Edital n.º 592/2002 (2.ª série) - AP
 
-Edital n.º 592/2002 (2.ª série) - AP. - Plano de Pormenor da Zona Norte dos Assentos - Ribeiro do Baco - Revisão. - José Fernando da Mata Cáceres, presidente da Câmara Municipal do Concelho de Portalegre:
+Edital n.º 592/2002 (2.ª série) - AP. - Plano de Pormenor da Zona Norte dos Assentos - [nome] - Revisão. - José Fernando da Mata Cáceres, presidente da Câmara Municipal do Concelho de Portalegre:
 
-Torna público, que a Câmara Municipal de Portalegre reunida em 30 de Outubro de 2002, aprovou, nos termos do n.º 1 do artigo 98.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a necessidade de revisão do Plano de Pormenor da Zona Norte dos Assentos - Ribeiro do Baco em Portalegre, fixando um prazo de quatro meses para a elaboração da revisão ao plano, não se incluindo no prazo estipulado, o tempo de apreciação das entidades consultadas.
+Torna público, que a Câmara Municipal de Portalegre reunida em 30 de Outubro de 2002, aprovou, nos termos do n.º 1 do artigo 98.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a necessidade de revisão do Plano de Pormenor da Zona Norte dos Assentos - [nome] em Portalegre, fixando um prazo de quatro meses para a elaboração da revisão ao plano, não se incluindo no prazo estipulado, o tempo de apreciação das entidades consultadas.
 
 Para constar se passou o presente e outros de igual teor que vão ser afixados nos lugares de estilo de todo o concelho.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 285/2009
 
-Por ter sido publicado com inexactidão o aviso (extracto) n.º 1337/2009, publicado no Diário da República, 2.ª Série n.º 9 de 14 de Janeiro de 2009, a p. 1665, rectifica-se que onde se lê «240 Joana Margarida Cordeiro Amado» deve ler-se, «530 Joana Margarida Cordeiro Amado» e ainda, onde se lê, «Ricardo Manuel Carrilho Ferreira» deve ler-se «Ricardo Manuel Carrilho Pereira».
+Por ter sido publicado com inexactidão o aviso (extracto) n.º 1337/2009, publicado no Diário da República, 2.ª Série n.º 9 de 14 de Janeiro de 2009, a p. 1665, rectifica-se que onde se lê «240 [nome]» deve ler-se, «530 [nome]» e ainda, onde se lê, «[nome]» deve ler-se «[nome]».
 
 26 de Janeiro de 2009. - A Presidente do Conselho Executivo, Rute Salomé Gonçalves Marques Cordeiro Fernandes.

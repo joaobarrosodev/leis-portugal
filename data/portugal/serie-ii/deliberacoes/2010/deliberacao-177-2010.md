@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ QUADRO N.º 2
 
 b) O segundo ano será inteiramente dedicado à realização da dissertação, à qual correspondem 60 ECTS;
 
-c) o CI será, obrigatoriamente, realizado numa das universidades do consórcio europeu ECOCATCH (Uppsala University, SE; Université Catholique de l'Ouest, Angers, FR; Vrije Universiteit Amsterdam, NL; Universidade do Porto, PT; Universidade Católica Portuguesa, Porto, PT; Umea University, SE; University of Sussex, UK; Universitatea "Alexandru Ioan Cuza", Iasi, Ro), pelo que os alunos terão que ter a disponibilidade para se deslocar, eventualmente, ao estrangeiro no início de cada edição, sendo realizado, rotativamente, numa dessas universidades;
+c) o CI será, obrigatoriamente, realizado numa das universidades do consórcio europeu ECOCATCH (Uppsala University, SE; Université Catholique de l'Ouest, Angers, FR; Vrije Universiteit Amsterdam, NL; Universidade do Porto, PT; Universidade Católica Portuguesa, Porto, PT; Umea University, SE; University of Sussex, UK; Universitatea "[nome]", Iasi, Ro), pelo que os alunos terão que ter a disponibilidade para se deslocar, eventualmente, ao estrangeiro no início de cada edição, sendo realizado, rotativamente, numa dessas universidades;
 
 d) A obtenção do grau pressupõe que pelo menos 30 ECTS (25 % do total) sejam obtidos numa universidade estrangeira do consórcio europeu;
 

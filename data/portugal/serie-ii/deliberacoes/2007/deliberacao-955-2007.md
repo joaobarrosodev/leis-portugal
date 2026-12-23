@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2383482:por
 title: Deliberação n.º 955/2007
 short_title: null
-summary: Autorização de licença sem vencimento até 90 dias da Dr.ª Isabel Maria Lima Martins Andrade
+summary: Autorização de licença sem vencimento até 90 dias da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 955/2007
 
-Por deliberação do conselho de administração deste Hospital de 29 de Março de 2007, foi Isabel Maria Lima Martins Andrade, assistente de ginecologia/obstetrícia do quadro deste Hospital, autorizada a iniciar licença sem vencimento até 90 dias, com efeitos a partir de 1 de Maio de 2007.
+Por deliberação do conselho de administração deste Hospital de 29 de Março de 2007, foi [nome], assistente de ginecologia/obstetrícia do quadro deste Hospital, autorizada a iniciar licença sem vencimento até 90 dias, com efeitos a partir de 1 de Maio de 2007.
 
 2 de Maio de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

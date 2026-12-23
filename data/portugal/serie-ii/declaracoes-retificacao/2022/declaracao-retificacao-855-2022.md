@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ deve ler-se:
 
 Execução de todas as atividades e objetivos contratualizados que lhe estão cometidas durante todo o período de autorização de funcionamento do Gabinete de Inserção Profissional (GIP), de acordo com os procedimentos técnicos e demais orientações definidas pela Junta de Freguesia e IEFP, I. P., nomeadamente, prestar apoio jovens e adultos desempregados inscritos nos serviços de emprego e por estes sinalizados/afetos; pessoas em situação de desfavorecimento face ao mercado de trabalho; jovens NEET ("Not in Employment, Education or Training"), direcionados pela plataforma Garantia Jovem e os cidadãos que se dirijam ao GIP por sua iniciativa; execução de ações de apoio à procura ativa de emprego e desenvolvimento da atitude empreendedora; captação e divulgação de ofertas de emprego e apoio à colocação; divulgação de medidas de apoio ao emprego, formação profissional e empreendedorismo e apoio ao encaminhamento de candidatos; divulgação de programas comunitários que promovam a mobilidade no emprego e na formação profissional no espaço europeu; encaminhamento para ações promotoras do desenvolvimento de competências de empregabilidade e criação do próprio emprego; apoio à inscrição "online" dos candidatos; prestar informação sobre o conteúdo e abrangência de alguns serviços e apoios em matéria de segurança social; ações de informação e encaminhamento previstas na Garantia Jovem e execução de outras atividades complementares consideradas necessárias, pelos serviços de emprego, para apoio à (re)inserção profissional dos cidadãos; Cumprir todos os procedimentos administrativos e técnicos instituídos para o desenvolvimento das atividades de Animador/a do GIP; Observar todas as disposições legais vigentes em matéria de proteção de dados pessoais, entre outras, assegurar a confidencialidade dos dados pessoais a que tenha acesso e não transmitir a informação a terceiros; Assegurar, no desenvolvimento das atividades, o rigor técnico das intervenções; Prestar todas as informações solicitadas relativas à atividade desenvolvida.»
 
-29 de setembro de 2022. - O Presidente da Junta de Freguesia de Vila do Conde, Enf. Isaac Filipe Serrão Braga.
+29 de setembro de 2022. - O Presidente da Junta de Freguesia de Vila do Conde, Enf. [nome].
 
 315735947

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -424,7 +426,7 @@ d) Recolha por centros de transferência, ecopontos ou ecocentros.
 
 2 - É proibido colocar nas vias e outros espaços públicos, monstros, definidos nos termos do número anterior, sem previamente tal ter sido requerido à Câmara Municipal de Oliveira de Azeméis e obtida a confirmação da realização da sua remoção.
 
-3 - O pedido referido no número anterior pode ser efectuado pessoalmente, pelo telefone: 256600647, linha verde 800204215 ou por escrito.
+3 - O pedido referido no número anterior pode ser efectuado pessoalmente, pelo telefone: [número], linha verde [número] ou por escrito.
 
 4 - A remoção efectua-se em data e hora a acordar entre a Câmara Municipal de Oliveira de Azeméis e o munícipe e de acordo com o calendário estipulado para cada freguesia.
 

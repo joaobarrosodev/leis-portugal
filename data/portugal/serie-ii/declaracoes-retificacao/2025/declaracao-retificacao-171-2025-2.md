@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 9397/2024, no Diário da 
 
 Onde se lê:
 
-«Pedro Manuel Costa Ramos, em regime de tempo parcial 15 % no período de 20/02/2023 a 31/07/2024;»
+«[nome], em regime de tempo parcial 15 % no período de 20/02/2023 a 31/07/2024;»
 
 deve ler-se:
 
-«Pedro Manuel Costa Ramos, em regime de tempo parcial 15 % no período de 20/02/2023 a 31/07/2023;»
+«[nome], em regime de tempo parcial 15 % no período de 20/02/2023 a 31/07/2023;»
 
 10 de janeiro de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

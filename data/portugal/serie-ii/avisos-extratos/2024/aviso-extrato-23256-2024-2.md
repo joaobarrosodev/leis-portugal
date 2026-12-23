@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 23256/2024/2
 
-De acordo com o disposto no [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, com as alterações introduzidas pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho e legislação complementar, torna-se público que o Instituto Superior de Agronomia (ISA), vai proceder à abertura, pelo prazo de 10 dias úteis contados a partir do dia seguinte ao da publicação do presente Aviso na Bolsa de Emprego Público (www.bep.gov.pt), de concurso de seleção internacional para um lugar Investigador(a) Doutorado(a), para o exercício de atividades de investigação científica na área de arquitetura paisagista, em regime de contrato de trabalho em funções públicas a termo resolutivo certo, com vista à execução de tarefas no âmbito dos projetos do centro de investigação - Centro de Ecologia Aplicada Professor Baeta Neves, do Instituto Superior de Agronomia.. A indicação dos requisitos formais de provimento, do perfil pretendido, da composição do júri e dos critérios de seleção constam do Aviso integral deste procedimento disponível na Bolsa de Emprego Público (BEP), no portal EURAXESS e no site institucional do Instituto Superior de Agronomia.
+De acordo com o disposto no [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, com as alterações introduzidas pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho e legislação complementar, torna-se público que o Instituto Superior de Agronomia (ISA), vai proceder à abertura, pelo prazo de 10 dias úteis contados a partir do dia seguinte ao da publicação do presente Aviso na Bolsa de Emprego Público (www.bep.gov.pt), de concurso de seleção internacional para um lugar Investigador(a) Doutorado(a), para o exercício de atividades de investigação científica na área de arquitetura paisagista, em regime de contrato de trabalho em funções públicas a termo resolutivo certo, com vista à execução de tarefas no âmbito dos projetos do centro de investigação - Centro de Ecologia Aplicada Professor [nome], do Instituto Superior de Agronomia.. A indicação dos requisitos formais de provimento, do perfil pretendido, da composição do júri e dos critérios de seleção constam do Aviso integral deste procedimento disponível na Bolsa de Emprego Público (BEP), no portal EURAXESS e no site institucional do Instituto Superior de Agronomia.
 
 14 de outubro de 2024. - O Presidente do Instituto Superior de Agronomia, Prof. Doutor António Guerreiro de Brito.
 

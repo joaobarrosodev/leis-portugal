@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,9 +149,9 @@ Por sua vez, na sequência da denúncia do Acordo Coletivo de Trabalho, n.º 241
 
 Neste sentido, ao abrigo do disposto no artigo 13.º, artigo 14.º, artigo 337.º, artigo 338.º, n.º 1, al. a), artigo 347.º, n.º 1, n.º 2 e n.º 3 al. b), artigo 348.º, artigo 349.º, artigo 355.º, artigo 356.º, artigo 359.º a artigo 363.º, artigo 364.º, n.º 4 e n.º 7, artigo 365.º, artigo 366.º, todos da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, alterada pelas Leis n.os [82-B/2014](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), de 31/12, [84/2015](https://diariodarepublica.pt/dr/detalhe/lei/84-2015-69968702), de 07/08, [18/2016](https://diariodarepublica.pt/dr/detalhe/lei/18-2016-74738647), de 20/06, [42/2016](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672) de 20/12, [25/2017](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720) de 30/05, [70/2017](https://diariodarepublica.pt/dr/detalhe/lei/70-2017-108002086), de 14/08 e [73/2017](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), de 16/08, e artºs 2.º, 3.º, 56.º, n.º 3 e n.º 4, 235.º, 238.º e 266.º todos da CRP e artigos 33.º e 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12/09, é estabelecido o presente Acordo Coletivo de Trabalho na modalidade de Acordo Coletivo de Empregador Público, entre:
 
-O Município de Sines, representado por Nuno José Gonçalves Mascarenhas na qualidade de Presidente da Câmara Municipal de Sines, com sede no Largo Ramos da Costa, 7520-159 Sines, contribuinte n.º 502563010;
+O Município de Sines, representado por [nome] na qualidade de Presidente da Câmara Municipal de Sines, com sede no Largo Ramos da Costa, 7520-159 Sines, contribuinte n.º 502563010;
 
-O STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional, representado por Ricardo Jorge Oliveira Balona e José Agostinho Rodrigues Santana.
+O STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional, representado por [nome].
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -651,15 +653,15 @@ Pelo Empregador Público:
 
 Município de Sines:
 
-O Presidente da Câmara Municipal, Nuno José Gonçalves Mascarenhas
+O Presidente da Câmara Municipal, [nome]
 
 Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-Ricardo Jorge Oliveira Balona na Qualidade de membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins
+[nome] na Qualidade de membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins
 
-José Agostinho Rodrigues Santana na Qualidade de membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins
+[nome] na Qualidade de membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins
 
 Depositado em 20 de novembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 171/2018, a fls. 97 do Livro n.º 2.
 

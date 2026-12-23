@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 2 - Nos termos do n.º 4 do artigo 30.º da [Portaria n.º 125-A/2019](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), de 30 de abril, alterada e republicada pela [Portaria n.º 12-A/2021](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), de 11 de janeiro, sempre que a lista de ordenação final contenha um número de candidatos aprovados, superior aos postos de trabalho a ocupar, é sempre constituída uma reserva de recrutamento interna, que pode ser utilizada no prazo máximo de 18 meses.
 
-3 - Nestes termos, por despacho de 02/07/2023 da Reitora da Universidade de Évora, e após consulta à Direção-Geral da Administração e do Emprego Público (DGAEP) tendo a entidade gestora do sistema de requalificação declarado a inexistência de trabalhadores em situação de valorização profissional cujo perfil se adeque às caraterísticas dos postos de trabalho em causa, foi autorizada a ocupação de um posto de trabalho previsto e não ocupado no mapa de pessoal destes Serviços, da carreira e categoria de assistente operacional, em regime de contrato de trabalho em funções públicas por tempo indeterminado, pela candidata ordenada em 12.º lugar - Paula Cristina Antunes Costa, em virtude da candidata posicionada no 11.º lugar - Josefa Maria Galrito Rosado Moreira Ramalho não ter recusado o provimento para o posto de trabalho em 01/09/2023.
+3 - Nestes termos, por despacho de 02/07/2023 da Reitora da Universidade de Évora, e após consulta à Direção-Geral da Administração e do Emprego Público (DGAEP) tendo a entidade gestora do sistema de requalificação declarado a inexistência de trabalhadores em situação de valorização profissional cujo perfil se adeque às caraterísticas dos postos de trabalho em causa, foi autorizada a ocupação de um posto de trabalho previsto e não ocupado no mapa de pessoal destes Serviços, da carreira e categoria de assistente operacional, em regime de contrato de trabalho em funções públicas por tempo indeterminado, pela candidata ordenada em 12.º lugar - [nome], em virtude da candidata posicionada no 11.º lugar - [nome] não ter recusado o provimento para o posto de trabalho em 01/09/2023.
 
 4 de setembro de 2023. - A Diretora de Serviços, Maria José Rosado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,44 +98,44 @@ Alferes:
 
 a) TODCI
 
-ASPOF TODCI 135282-C Pedro Miguel Pereira Tavares COFA
+ASPOF TODCI [número] [nome]
 
-ASPOF TODCI 135274-B Pedro Miguel Campos Couto Cofa
+ASPOF TODCI [número] [nome]
 
-ASPOF TODCI 135104-E Sónia Rodrigues Martins COFA
+ASPOF TODCI [número] [nome]
 
-ASPOF TODCI 134009-D António Moisés dos Santos Freire COFA
+ASPOF TODCI [número] [nome]
 
-ASPOF TODCI 135105-C Francisco Luís Carvalho Ferreira COFA
+ASPOF TODCI [número] [nome]
 
 b) TOCART
 
-ASPOF TOCART 135276-J David Leite Dias BA4
+ASPOF TOCART [número] [nome] BA4
 
-ASPOF TOCART 135278-E Hélio Ramos Cruz BA5
+ASPOF TOCART [número] [nome] BA5
 
-ASPOF TOCART 135272-F Ricardo Daniel Sousa Santos BA5
+ASPOF TOCART [número] [nome] BA5
 
-ASPOF TOCART 135275-L Mónica Patrícia Baião Lopes BA11
+ASPOF TOCART [número] [nome] BA11
 
-ASPOF TOCART 135273-D Nuno Ricardo de Oliveira Dos Santos Assunção BA4
+ASPOF TOCART [número] [nome] BA4
 
-ASPOF TOCART 135270-K Rodrigo Alexandre Marques Ferreira BA1
+ASPOF TOCART [número] [nome] BA1
 
-ASPOF TOCART 135271-H Mafalda Sofia Santos Monteiro BA4
+ASPOF TOCART [número] [nome] BA4
 
-ASPOF TOCART 135106-A Mariana Andreia Lopes Ferreira da Silva BA1
+ASPOF TOCART [número] [nome] BA1
 
 c) TOMET
 
-ASPOF TOMET 135101-L Bruno Miguel de Cardoso Assunção BA4
+ASPOF TOMET [número] [nome] BA4
 
-ASPOF TOMET 135103-G Tiago Miguel Vital dos Santos COFA
+ASPOF TOMET [número] [nome]
 
-ASPOF TOMET 135102-J Sónia Isabel de Cardoso Assunção COFA
+ASPOF TOMET [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 07JUL08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-24 de Novembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato,TGEN/PILAV.
+24 de Novembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome],TGEN/PILAV.

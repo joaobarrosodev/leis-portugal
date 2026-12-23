@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,4 +100,4 @@ Em face do exposto, mediante solicitação da sociedade Sofex Farmacêutica, Lda
 
 A presente deliberação deve ser notificada à sociedade Sofex Farmacêutica, Lda.
 
-30 Julho de 2004. - Pelo Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel Neves Dias, vogal.
+30 Julho de 2004. - Pelo Conselho de Administração: [nome], presidente - [nome], vice-presidente - [nome], vogal.

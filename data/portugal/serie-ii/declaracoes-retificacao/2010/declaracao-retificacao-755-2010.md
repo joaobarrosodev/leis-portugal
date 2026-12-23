@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 755/2010
 
 Para os devidos efeitos, declara-se que o despacho n.º 6433/2010, publicado no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, saiu com a seguinte inexactidão, que agora se rectifica:
 
-Onde se lê «titular do cargo de Direcção Intermédia de 1.º grau (Director do Museu do Abade de Baçal)» deve ler-se «titular do cargo de direcção intermédia de 2.º grau [director (equiparado a chefe de divisão) do Museu do Abade de Baçal]».
+Onde se lê «titular do cargo de Direcção Intermédia de 1.º grau ([nome])» deve ler-se «titular do cargo de direcção intermédia de 2.º grau [director (equiparado a chefe de divisão) do Museu do [nome]]».
 
 12 de Abril de 2010. - A Directora de Serviços, Cláudia Matos Silva.
 

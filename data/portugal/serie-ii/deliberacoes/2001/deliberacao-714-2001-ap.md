@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Deliberação n.º 714/2001 - AP. - Por deliberação de 6 de Dezembro de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Ana Maria Marques Santos Pereira Oliveira - nomeada definitivamente, precedendo concurso, enfermeira do quadro deste Centro, com efeitos a 11 de Dezembro de 2000.
+[nome] - nomeada definitivamente, precedendo concurso, enfermeira do quadro deste Centro, com efeitos a 11 de Dezembro de 2000.
 
-Maria Dalila Madeira Gouveia Coimbra - nomeada definitivamente, precedendo concurso, enfermeira do quadro deste Centro, com efeitos a 14 de Dezembro de 2000.
+[nome] - nomeada definitivamente, precedendo concurso, enfermeira do quadro deste Centro, com efeitos a 14 de Dezembro de 2000.
 
-António Jorge Santos Bento e Sónia Maria Gaspar Caixeirinho Gomes - nomeados definitivamente, precedendo concurso, enfermeiros do quadro deste Centro, com efeitos a 2 de Janeiro de 2001.
+[nome] - nomeados definitivamente, precedendo concurso, enfermeiros do quadro deste Centro, com efeitos a 2 de Janeiro de 2001.
 
-Pedro Miguel Nunes Soares - nomeado definitivamente, precedendo concurso, enfermeiro do quadro deste Centro, com efeitos a 8 de Janeiro de 2001.
+[nome] - nomeado definitivamente, precedendo concurso, enfermeiro do quadro deste Centro, com efeitos a 8 de Janeiro de 2001.
 
-Cristina Maria Silva Madeira de Brito - nomeada definitivamente, precedendo concurso, enfermeira do quadro deste Centro, com efeitos a 1 de Fevereiro de 2001.
+[nome] - nomeada definitivamente, precedendo concurso, enfermeira do quadro deste Centro, com efeitos a 1 de Fevereiro de 2001.
 
 6 de Março de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

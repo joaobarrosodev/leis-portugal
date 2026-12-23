@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Por despacho do reitor da Universidade da Beira Interior de 15 de Outubro de 2008, foram concedidas equiparações a bolseiro fora do País aos seguintes docentes:
 
-Doutor José António da Silva Barata, professor auxiliar - no período compreendido entre 19 e 25 de Outubro de 2008;
+Doutor [nome], professor auxiliar - no período compreendido entre 19 e 25 de Outubro de 2008;
 
-Doutor Jorge Manuel Maia Pereira, professor auxiliar - no período compreendido entre 17 e 25 de Outubro de 2008.
+Doutor [nome], professor auxiliar - no período compreendido entre 17 e 25 de Outubro de 2008.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

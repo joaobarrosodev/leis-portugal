@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3176455:por
 title: Portaria n.º 271/2011
 short_title: null
-summary: Passagem à situação de reserva do MAJ TOCC 037549-H, José Manuel dos Santos Vieira
+summary: Passagem à situação de reserva do MAJ TOCC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TOCC
 
-MAJ TOCCQ-e 037549-H José Manuel dos Santos Vieira - SR
+MAJ TOCCQ-e [número] [nome] - SR
 
 Conta esta situação desde 01ABR10.
 
-6 de Abril de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, em exercício de funções, João Manuel Sebastião Cristo, COR/PIL.
+6 de Abril de 2010. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, em exercício de funções, [nome], COR/PIL.
 
 204269854

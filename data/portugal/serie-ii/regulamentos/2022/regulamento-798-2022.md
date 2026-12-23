@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Projeto de regulamento e tabela geral de taxas e licenças da Freguesia de Penam
 
 António Joaquim Mendes Ferreira Gil, Presidente da Junta de Freguesia de Penamacor, Concelho de Penamacor, torna público, em cumprimento do disposto no artigo 56.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que por deliberação tomada em reunião extraordinária da Junta de Freguesia de Penamacor de 2 de junho de 2022, no uso da competência que lhe confere a alínea h), do n.º 1, do artigo 16.º , do referido diploma, e nos termos do artigo 100.º e 101.º do Anexo do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, é submetido a consulta pública, para recolha de sugestões, o Projeto de Regulamento e Tabela Geral de Taxas e Licenças da Freguesia de Penamacor, pelo período de 30 (trinta) dias a contar da publicação do presente Aviso na 2.ª série do Diário da República. Mais torna público, que os interessados podem consultar o referido Projeto junto do Balcão da Junta de Freguesia de Penamacor, no Edifício da sua Sede, sito no Largo Tenente Coronel Júlio Rodrigues da Silva (ex-Quartel) 6090-545 Penamacor, no horário 09 horas até às 12.30 horas e das 14 horas às 17.30 horas e sobre ele formularem, por escrito, as sugestões tidas como convenientes.
 
-As sugestões devem ser dirigidas ao Presidente da Freguesia de Penamacor, podendo estas serem enviadas por carta normal ou registada com aviso de receção, para a seguinte morada ou aí entregues pessoalmente (Junta de Freguesia de Penamacor, no Edifício da sua Sede, sito no Largo Tenente Coronel Júlio Rodrigues da Silva (ex-Quartel) 6090-545 Penamacor, bem como remetidas para o email: juntafreguesia.penamacor@gmail.com.
+As sugestões devem ser dirigidas ao Presidente da Freguesia de Penamacor, podendo estas serem enviadas por carta normal ou registada com aviso de receção, para a seguinte morada ou aí entregues pessoalmente (Junta de Freguesia de Penamacor, no Edifício da sua Sede, sito no Largo Tenente Coronel Júlio Rodrigues da Silva (ex-Quartel) 6090-545 Penamacor, bem como remetidas para o email: [número].
 
 Para produzir os devidos efeitos, publica-se o presente Aviso, que vai ser publicado no Diário da República, e afixado na sede desta freguesia.
 

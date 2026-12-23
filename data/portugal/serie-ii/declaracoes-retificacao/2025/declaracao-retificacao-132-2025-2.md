@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão no [Aviso n.º 2871/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/2871-2025-905624725), publicado no Diário da República, 2.ª série, n.º 22, de 31 de janeiro de 2025, retifica-se que onde se lê:
 
-«[…] foi autorizada a consolidação definitiva da mobilidade interna na categoria do técnico superior Luís Miguel Sousa Parreira»
+«[…] foi autorizada a consolidação definitiva da mobilidade interna na categoria do técnico superior [nome]»
 
 deve ler-se:
 
-«[…] foi autorizada a consolidação definitiva da mobilidade interna na categoria do técnico superior Luís Miguel Sousa Parreiras»
+«[…] foi autorizada a consolidação definitiva da mobilidade interna na categoria do técnico superior [nome]»
 
 3 de fevereiro de 2025. - A Diretora de Serviços, Maria João Rocha.
 

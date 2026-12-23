@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 531/2000 (2.ª série)
 
-Portaria n.º 531/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 237.º e 233.º, n.º 2, ambos do CJM, nomear o COR TM NIM 08680866, José Florentino Guerreiro, juiz do 1.º TMT do Porto.
+Portaria n.º 531/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, nos termos das disposições conjugadas dos artigos 237.º e 233.º, n.º 2, ambos do CJM, nomear o COR TM NIM [número], [nome], juiz do 1.º TMT do Porto.
 
 Inicia o biénio em 8 de Março de 2000 e termina em 7 de Março de 2002.
 

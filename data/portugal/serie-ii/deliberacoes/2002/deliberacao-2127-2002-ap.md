@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2127/2002 - AP. - Por deliberações de 18 de Julho de 2002 do Hospital Nossa Senhora do Rosário - Barreiro e de 20 de Setembro de 2002 do Hospital Distrital do Montijo:
 
-Isabel Maria Santos de Almeida Faria, técnica de 1.ª classe de radiologia, em regime de acumulação de funções no Hospital Distrital do Montijo - autorizada a redução de horário para dezanove horas semanais com efeitos a 2 de Novembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 1.ª classe de radiologia, em regime de acumulação de funções no Hospital Distrital do Montijo - autorizada a redução de horário para dezanove horas semanais com efeitos a 2 de Novembro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Outubro de 2002. - A Administradora-Delegada, Ana Maria Nunes.

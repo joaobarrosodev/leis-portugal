@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -410,7 +412,7 @@ De acordo com os custos chegamos à seguinte proposta:
 
 Plantas e extractos de plantas
 
-Os custos directos associados ao fornecimento de planta de ordenamento do PDM e extracto de planta da REN e da RAN são a intervenção de um técnico superior (2h x Rbh) e um desenhador (2h x Rbh) e os custos de uma impressão/fotocópia.
+Os custos directos associados ao fornecimento de planta de ordenamento do PDM e extracto de planta da [nome] são a intervenção de um técnico superior (2h x Rbh) e um desenhador (2h x Rbh) e os custos de uma impressão/fotocópia.
 
 Nos casos das Plantas síntese para alvará de loteamento e extracto de PDM aplica-se um coeficiente de 0,25:
 
@@ -654,7 +656,7 @@ Custos correntes indirectos;
 
 Investimentos.
 
-Foram utilizados os valores referentes à conta de gerência de 2006 para os mercados de Almada, Cova da Piedade, Feijó e Torcatas, administrados directamente pela Câmara, das contas de gerência das Juntas de Freguesia no caso dos Mercados da Caparica, Charneca da Caparica, Costa da Caparica e Trafaria, e os custos estimados no caso dos Mercados do Laranjeiro e Sobreda.
+Foram utilizados os valores referentes à conta de gerência de 2006 para os mercados de Almada, Cova da Piedade, Feijó e Torcatas, administrados directamente pela Câmara, das contas de gerência das Juntas de Freguesia no caso dos Mercados da Caparica, Charneca da Caparica, Costa da Caparica e Trafaria, e os custos estimados no caso dos Mercados do [nome].
 
 Para o Mercado Abastecedor e Mercado de Levante foram também utilizados como referência a Conta de Gerência de 2006.
 

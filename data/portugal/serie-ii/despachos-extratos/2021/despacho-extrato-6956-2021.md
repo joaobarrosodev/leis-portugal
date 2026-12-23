@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,29 +88,29 @@ Por despacho do Presidente do Instituto Politécnico de Santarém, proferidos na
 
 05 de abril de 2021
 
-Adriana Rodrigues Silva - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Adjunta, em regime de tempo integral, e exclusividade, para exercer na ESGT deste Instituto, com efeitos reportados a 01-02-2020 e até 31-017-20251, auferindo o vencimento correspondente a 100 % (com dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Adjunta, em regime de tempo integral, e exclusividade, para exercer na ESGT deste Instituto, com efeitos reportados a 01-02-2020 e até 31-017-20251, auferindo o vencimento correspondente a 100 % (com dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
 
 29 de abril de 2021
 
-Joana Moura de Oliveira Parracho - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidada, em regime de tempo parcial 30 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 até 31-07-2021, auferindo o vencimento correspondente a 30 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidada, em regime de tempo parcial 30 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 até 31-07-2021, auferindo o vencimento correspondente a 30 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
 
-Márcio João Carapinha Rosado Martins - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidado, em regime de tempo parcial 25 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 até 31-07-2021, auferindo o vencimento correspondente a 25 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidado, em regime de tempo parcial 25 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 até 31-07-2021, auferindo o vencimento correspondente a 25 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
 
 09 de junho de 2021
 
-Maria Madalena Correia Consciência - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Adjunta Convidada, em regime de tempo parcial 30 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 e até 31-07-2021, auferindo o vencimento correspondente a 30 % (sem dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Adjunta Convidada, em regime de tempo parcial 30 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 e até 31-07-2021, auferindo o vencimento correspondente a 30 % (sem dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
 
 11 de junho de 2021
 
-David José Murteira Mendes - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professor Adjunto Convidado, em regime de tempo parcial 60 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 e até 31-07-2021, auferindo o vencimento correspondente a 60 % (sem dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professor Adjunto Convidado, em regime de tempo parcial 60 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 e até 31-07-2021, auferindo o vencimento correspondente a 60 % (sem dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
 
-Isabel Cristina Gonzalez Fontinhas - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidada, em regime de tempo parcial 25 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22/02/2021 até 31/07/2021, auferindo o vencimento correspondente a 25 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidada, em regime de tempo parcial 25 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22/02/2021 até 31/07/2021, auferindo o vencimento correspondente a 25 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
 
-Jorge Manuel Marques Simões - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professor Adjunto Convidado, em regime de tempo parcial 33 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 01-10-2019 até 28-02-2020, auferindo o vencimento correspondente a 33 % (sem dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professor Adjunto Convidado, em regime de tempo parcial 33 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 01-10-2019 até 28-02-2020, auferindo o vencimento correspondente a 33 % (sem dedicação exclusiva) de escalão 1, índice 185 da tabela do pessoal docente do ensino superior politécnico.
 
-Luís Manuel Jacob Jacinto - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidado, em regime de tempo parcial 30 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 01-03-2021 e até 30-04-2021, auferindo o vencimento correspondente a 30 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Assistente Convidado, em regime de tempo parcial 30 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 01-03-2021 e até 30-04-2021, auferindo o vencimento correspondente a 30 % (sem dedicação exclusiva) de escalão 1, índice 100 da tabela do pessoal docente do ensino superior politécnico.
 
-Maria Leonor Romão Carreiro Fernandes Ferreira da Silva - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Coordenadora Convidada, em regime de tempo parcial 25 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 e até 31-07-2021, auferindo o vencimento correspondente a 25 % (sem dedicação exclusiva) de escalão 1, índice 220 da tabela do pessoal docente do ensino superior politécnico.
+[nome] - foi autorizada a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, como Professora Coordenadora Convidada, em regime de tempo parcial 25 %, e acumulação de funções, para exercer na ESGT deste Instituto, com efeitos reportados a 22-02-2021 e até 31-07-2021, auferindo o vencimento correspondente a 25 % (sem dedicação exclusiva) de escalão 1, índice 220 da tabela do pessoal docente do ensino superior politécnico.
 
 6 de julho de 2021. - O Presidente, João Miguel Raimundo Peres Moutão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1045/2002 (2.ª série)
 
-Portaria n.º 1045/2002 (2.ª série). - Pela portaria n.º 851/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 127, de 1 de Junho de 2000, foi autorizada a cessão ao município de Miranda do Douro, a título definitivo e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, de uma parcela de terreno com a área de 11 000 m2 sita no lugar do Toural, freguesia e concelho de Miranda do Douro, a desanexar do prédio urbano inscrito na matriz predial urbana daquela freguesia sob o n.º 1929, descrito na Conservatória do Registo Predial de Miranda do Douro sob o n.º 718/150198 e registado, a favor do Estado, sob a inscrição G-3. A referida parcela destina-se à construção do centro de saúde de Miranda do Douro.
+Portaria n.º 1045/2002 (2.ª série). - Pela portaria n.º 851/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 127, de 1 de Junho de 2000, foi autorizada a cessão ao município de Miranda do Douro, a título definitivo e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, de uma parcela de terreno com a área de 11 000 m2 sita no lugar do Toural, freguesia e concelho de Miranda do Douro, a desanexar do prédio urbano inscrito na matriz predial urbana daquela freguesia sob o n.º [número], descrito na Conservatória do Registo Predial de Miranda do Douro sob o n.º [número] e registado, a favor do Estado, sob a inscrição G-3. A referida parcela destina-se à construção do centro de saúde de Miranda do Douro.
 
 Pelo n.º 4.º da referida portaria, concedeu-se àquele município o prazo de dois anos para conferir ao prédio o fim de utilidade pública que justifica a cessão, prazo este que aquele município solicitou que fosse prorrogado em virtude de o Ministério da Saúde apenas prever o início da obra para Janeiro de 2003 e a sua conclusão no 1.º trimestre de 2004.
 

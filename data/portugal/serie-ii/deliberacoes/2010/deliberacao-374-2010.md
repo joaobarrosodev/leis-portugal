@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Por deliberação do Conselho de Administração do Hospital Dr. Francisco Zagal
 
 Lista de Classificação Final:
 
-Susana Cristina Gomes Silva - 18,54 Valores
+[nome] - 18,54 Valores
 
 Desta homologação cabe recurso hierárquico nos termos do Artigo 39.º, do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
 

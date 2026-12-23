@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ validation:
 
 Deliberação n.º 499/2001. - Nos termos do disposto no artigo 7.º, n.º 1, alínea b) do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo do Instituto de Solidariedade e Segurança Social delibera o seguinte:
 
-a) Designar o seu vice-presidente Dr. Luís Manuel de Carvalho Carito administrador-delegado regional de Solidariedade e Segurança Social da Região do Algarve;
+a) Designar o seu vice-presidente Dr. [nome] administrador-delegado regional de Solidariedade e Segurança Social da Região do Algarve;
 
-b) Designar o seu vice-presidente Dr. Manuel António Martins Alves administrador-delegado regional de Solidariedade e Segurança Social da Região do Norte;
+b) Designar o seu vice-presidente Dr. [nome] administrador-delegado regional de Solidariedade e Segurança Social da Região do Norte;
 
-c) Designar o seu vogal Dr. José Nuno Rangel Cid Proença, administrador-delegado do Centro Nacional de Pensões;
+c) Designar o seu vogal Dr. [nome], administrador-delegado do Centro Nacional de Pensões;
 
-d) Designar o seu vogal Dr. Manuel da Cruz Pires, administrador-delegado regional de Solidariedade e Segurança Social da Região de Lisboa e Vale do Tejo;
+d) Designar o seu vogal Dr. [nome], administrador-delegado regional de Solidariedade e Segurança Social da Região de Lisboa e Vale do Tejo;
 
-e) Designar o seu vogal Dr. Nuno Augusto Dias Filipe administrador-delegado regional de Solidariedade e Segurança Social da Região do Centro;
+e) Designar o seu vogal Dr. [nome] administrador-delegado regional de Solidariedade e Segurança Social da Região do Centro;
 
-f) Designar o seu vogal Dr. José Manuel Eliseu Pinto administrador-delegado regional de Solidariedade e Segurança Social da Região do Alentejo.
+f) Designar o seu vogal Dr. [nome] administrador-delegado regional de Solidariedade e Segurança Social da Região do Alentejo.
 
 19 de Fevereiro de 2001. - O Conselho Directivo: (Assinaturas ilegíveis.)

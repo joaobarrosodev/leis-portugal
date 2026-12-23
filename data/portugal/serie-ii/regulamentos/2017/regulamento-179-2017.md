@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -225,6 +227,6 @@ Aprovado pela Freguesia de Avintes em reunião de 12 de setembro 2016.
 
 Aprovado pela Assembleia de Freguesia em 22 de setembro de 2016.
 
-14 de março de 2017. - O Presidente da Freguesia de Avintes, Dr. Cipriano Castro.
+14 de março de 2017. - O Presidente da Freguesia de Avintes, Dr. [nome].
 
 310358656

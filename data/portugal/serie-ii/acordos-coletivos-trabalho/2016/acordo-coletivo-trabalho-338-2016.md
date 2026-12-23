@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A Lei Geral do Trabalho em Funções Públicas, doravante abreviadamente designa
 
 A Freguesia da Penha de França, pessoa coletiva de direito público n.º 510.833.454, com sede na Travessa do Calado, n.º 2, 1170-070 Lisboa, através do seu órgão executivo, Junta de Freguesia da Penha de França, neste ato representada pela sua Presidente, Sofia Oliveira Dias, adiante designada por Empregador Público; e
 
-O Sindicato dos Trabalhadores do Município De Lisboa, neste ato representado pelo Presidente da Direção, José Vítor dos Reis, e pelo membro da Comissão Executiva, Delfino Navalho Serras, adiante abreviadamente designado por STML.
+O Sindicato dos Trabalhadores do Município De Lisboa, neste ato representado pelo Presidente da Direção, [nome], e pelo membro da Comissão Executiva, [nome], adiante abreviadamente designado por STML.
 
 ### CAPÍTULO I — Âmbito e vigência
 
@@ -552,12 +554,12 @@ Pela associação sindical:
 
 Pelo Sindicato dos Trabalhadores do Município de Lisboa - STML:
 
-José Vítor Reis, Presidente da Direção do STML.
+[nome], Presidente da Direção do STML.
 
-Delfino Navalha Serras, Membro da Comissão Executiva.
+[nome], Membro da Comissão Executiva.
 
 Depositado em 18 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 202/2016, a fls. 32, do Livro n.º 2.
 
-18 de maio de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+18 de maio de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado em DR 2.ª série, de 30 de outubro), [nome].
 
 209602172

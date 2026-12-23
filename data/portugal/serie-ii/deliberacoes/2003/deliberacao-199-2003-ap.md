@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 199/2003 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 10 de Dezembro de 2002, no uso das competências delegadas, foram nomeados provisoriamente, com efeitos a partir de 1 de Janeiro de 2003, por conveniência de serviço, precedidos de concurso, no lugar de auxiliar de alimentação, da carreira de serviços gerais, do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República:
 
-Maria Regina Oliveira Ribeiro.
+[nome].
 
-Felismina Monteiro da Silva.
+[nome].
 
-José Manuel da Silva Ferreira.
+[nome].
 
-Margarida Moreira da Cunha.
+[nome].
 
-Sónia Maria Pinto Monteiro.
+[nome].
 
-Armandina Celeste Ribeiro Monteiro.
+[nome].
 
-António Américo Neves Pereira da Rocha.
+[nome].
 
 (Isentos de declaração de conformidade do Tribunal de Contas.)
 

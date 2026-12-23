@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1079520:por
 title: Portaria n.º 937/2009
 short_title: null
-summary: Nomeação do TCOR Carlos Manuel Almendra Ferreira
+summary: Nomeação do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 937/2009
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, nomear o tenente-coronel TODCI 042144-J, Carlos Manuel Almendra Ferreira, para o cargo «AGK O2M 0030 tactical director» na NAEW&C FC E3A Component em Geilenkirchen, Alemanha, em substituição do tenente-coronel TODCI 042146-E, José dos Prazeres Vieira de Melo, que fica exonerado do referido cargo.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro, nomear o tenente-coronel TODCI [número], [nome], para o cargo «AGK O2M 0030 tactical director» na NAEW&C FC E3A Component em Geilenkirchen, Alemanha, em substituição do tenente-coronel TODCI [número], [nome], que fica exonerado do referido cargo.
 
 A presente portaria produz efeitos a partir de 1 de Setembro de 2009.
 

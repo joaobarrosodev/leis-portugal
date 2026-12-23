@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1567/2009
 
-Por ter saído com inexactidão o despacho (extracto) n.º 15251/2008 (2.ª série), Diário da República n.º 105, de 2 de Junho de 2008, onde se lê "Maria da Luz Vicente Martins", deve ler-se "Maria da Luz Vicente Afonso".
+Por ter saído com inexactidão o despacho (extracto) n.º 15251/2008 (2.ª série), Diário da República n.º 105, de 2 de Junho de 2008, onde se lê "[nome]", deve ler-se "[nome]".
 
 8 de Junho de 2009. - A Presidente do Conselho Executivo, Maria Emília Abreu Nogueiro Estevinho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 240/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Novembro de 2001, foi autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2002, aos seguintes enfermeiros:
 
-Maria Clara Farinha Pereira.
+[nome].
 
-Nuno Filipe Silvestre Marques Pedro.
+[nome].
 
-Susana Isabel Santos Pereira Gusmão.
+[nome].
 
-Vera Mónica Nunes Valério Batista.
+[nome].
 
 26 de Dezembro de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

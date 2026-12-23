@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Edital n.º 386/2001 (2.ª série)
 
-Edital n.º 386/2001 (2.ª série). - Concurso de provas públicas interno geral para preenchimento de uma vaga de professor-coordenador. - 1 - Faz-se público que, por deliberação do conselho directivo de 27 de Março de 2001, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com a alínea i) do artigo 23.º do [Despacho Normativo n.º 13/2000](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2000-402683), de 16 de Fevereiro, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no seguimento da proposta do conselho científico de 5 de Fevereiro de 2001, se encontra aberto, pelo prazo de 30 dias contínuos a contar da data da publicação do presente edital no Diário da República, concurso de provas públicas interno geral para provimento de uma vaga de professor-coordenador do quadro da Escola Superior de Enfermagem de Artur Ravara, aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
+Edital n.º 386/2001 (2.ª série). - Concurso de provas públicas interno geral para preenchimento de uma vaga de professor-coordenador. - 1 - Faz-se público que, por deliberação do conselho directivo de 27 de Março de 2001, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com a alínea i) do artigo 23.º do [Despacho Normativo n.º 13/2000](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2000-402683), de 16 de Fevereiro, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, no seguimento da proposta do conselho científico de 5 de Fevereiro de 2001, se encontra aberto, pelo prazo de 30 dias contínuos a contar da data da publicação do presente edital no Diário da República, concurso de provas públicas interno geral para provimento de uma vaga de professor-coordenador do quadro da Escola Superior de Enfermagem de [nome], aprovado pela [Portaria n.º 744/98](https://diariodarepublica.pt/dr/detalhe/portaria/744-1998-242183), de 12 de Setembro.
 
 2 - O concurso é aberto para a área das Ciências de Enfermagem, na vertente de Fundamentos de Enfermagem, e serão admitidos os candidatos que se encontrem nas condições previstas no artigo 19.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e caduca com o preenchimento da vaga.
 
 3 - O conteúdo funcional é o descrito no n.º 5 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-4 - O requerimento a solicitar admissão ao concurso é dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem de Artur Ravara, entregue pessoalmente no Serviço de Pessoal desta Escola ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, Alameda de Santo António dos Capuchos, 1169-204 Lisboa, dele constando:
+4 - O requerimento a solicitar admissão ao concurso é dirigido ao presidente do conselho directivo da Escola Superior de Enfermagem de [nome], entregue pessoalmente no Serviço de Pessoal desta Escola ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, Alameda de Santo António dos Capuchos, 1169-204 Lisboa, dele constando:
 
 a) Nome completo;
 
@@ -156,21 +158,21 @@ Os documentos a apresentar devem ser passados pela entidade máxima de institui�
 
 10 - O júri do concurso terá a seguinte constituição:
 
-Presidente - António Victor Azevedo e Silva, presidente do conselho directivo da Escola Superior de Enfermagem de Artur Ravara.
+Presidente - António Victor Azevedo e Silva, presidente do conselho directivo da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Maria Helena Mendes Pedroso, professora-coordenadora e presidente do conselho científico da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-coordenadora e presidente do conselho científico da Escola Superior de Enfermagem de [nome].
 
-Marta Hansen Lima Basto Correia Frade, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Maria Teresa Santos Rebelo, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Maria do Rosário Silvestre Machado, professora-coordenadora da Escola Superior de Enfermagem de Santarém.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Santarém.
 
-Otília Maria Teixeira Fernandes, professora-coordenadora da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

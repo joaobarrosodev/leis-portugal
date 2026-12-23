@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ validation:
 
 Deliberação n.º 578/2000. - O conselho de administração, em suas sessões realizadas em 24 de Março e 6 de Abril de 2000, deliberou, com efeitos a partir de 3 de Abril de 2000, inclusive, nomear, em comissão de serviço, para os seguintes cargos de chefia do Instituto Portuário do Norte, ao abrigo do estabelecido na alínea i) do artigo 16.º dos Estatutos do IPN, aprovados pelo [Decreto-Lei n.º 242/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-1999-392034), de 28 de Junho, e do n.º 1 do artigo 11.º do Estatuto de Pessoal das Administrações Portuárias (EPAP), aprovado pelo [Decreto-Lei n.º 421/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/421-1999-667362), de 21 de Outubro:
 
-a) Chefia II - chefe da Divisão Administrativa, Financeira e de Recursos Humanos: Dr. Carlos Alberto Vieira da Rocha;
+a) Chefia II - chefe da Divisão Administrativa, Financeira e de Recursos Humanos: Dr. [nome];
 
-b) Chefia II - chefe da Divisão de Planeamento e Comunicação: comandante João Manuel Ribeiro Lomba da Costa;
+b) Chefia II - chefe da Divisão de Planeamento e Comunicação: comandante [nome];
 
-c) Chefia III - chefe do Serviço de Exploração: Daniel Fernandes Labandeiro;
+c) Chefia III - chefe do Serviço de Exploração: [nome];
 
-d) Chefia III - chefe do Serviço de Manutenção: José Fernandes Martins Machado;
+d) Chefia III - chefe do Serviço de Manutenção: [nome];
 
-e) Chefia IV - chefe do Sector de Abastecimentos: Avelino Augusto Correia de Matos;
+e) Chefia IV - chefe do Sector de Abastecimentos: [nome];
 
-f) Chefia V - chefe do Sector de Ocupações e Património: Bartolomeu Florindo Ribeiro Lima.
+f) Chefia V - chefe do Sector de Ocupações e Património: [nome].
 
 (Não carece de visto ou anotação do Tribunal de Contas.)
 

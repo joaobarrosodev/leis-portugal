@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1935/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 2 de Julho de 2001 e do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 19 de Setembro de 2001:
 
-Maria Fernanda Barreiro Silva, enfermeira especialista - autorizada a transferência da Sub-Região de Saúde de Lisboa, Centro de Saúde de Cascais, para o Hospital Infante D. Pedro - Aveiro, com efeitos a 5 de Novembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira especialista - autorizada a transferência da Sub-Região de Saúde de Lisboa, Centro de Saúde de Cascais, para o Hospital Infante D. Pedro - Aveiro, com efeitos a 5 de Novembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Outubro de 2001. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

@@ -4,7 +4,7 @@ id: pt:dre:2708294:por
 title: Declaração de Rectificação n.º 501/2011
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 17100/2010, publicado no Diário da República, 2.ª série, n.º 220, de 12 de Novembro
-  de 2010, da enfermeira Adriana Correia dos Santos Taveira
+  de 2010, da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 501/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 220, de 12 de Novembro de 2010, o despacho (extracto) n.º 17100/2010, rectifica-se que onde se lê «Enfermeira graduada [...] Adriana Correia dos Santos Taveira» deve ler-se «Enfermeira [...] Adriana Correia dos Santos Taveira».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 220, de 12 de Novembro de 2010, o despacho (extracto) n.º 17100/2010, rectifica-se que onde se lê «Enfermeira graduada [...] [nome]» deve ler-se «Enfermeira [...] [nome]».
 
 18 de Fevereiro de 2011. - O Presidente do Conselho Directivo, Rui Portugal.
 

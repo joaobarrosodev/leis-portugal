@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Declaração de rectificação n.º 1938/2010
 
-Por ter sido publicado com inexactidão o edital n.º 906/2010 no Diário da República, 2.ª série, n.º 177, de 10 de Setembro de 2010, a p. 46819, relativo à abertura de concurso documental para preenchimento de um posto de trabalho para a carreira de docente do ensino superior politécnico na categoria de professor(a)-adjunto(a) para a área de Educação e Supervisão no 1.º Ciclo do Ensino Básico e Educação Pré-Escolar na Escola Superior de Educação de Santarém, deste Instituto, rectifica-se que onde se lê, no n.º 5, «[p]rofessora Coordenadora com Agregação da Escola Superior de Educação de Lisboa, Doutora Maria Teresa Sena de Vasconcelos» deve ler-se «[p]rofessora-coordenadora com agregação da Escola Superior de Educação de Lisboa Doutora Teresa Maria Sena de Vasconcelos».
+Por ter sido publicado com inexactidão o edital n.º 906/2010 no Diário da República, 2.ª série, n.º 177, de 10 de Setembro de 2010, a p. 46819, relativo à abertura de concurso documental para preenchimento de um posto de trabalho para a carreira de docente do ensino superior politécnico na categoria de professor(a)-adjunto(a) para a área de Educação e Supervisão no 1.º Ciclo do Ensino Básico e Educação Pré-Escolar na Escola Superior de Educação de Santarém, deste Instituto, rectifica-se que onde se lê, no n.º 5, «[p]rofessora Coordenadora com Agregação da Escola Superior de Educação de Lisboa, Doutora [nome]» deve ler-se «[p]rofessora-coordenadora com agregação da Escola Superior de Educação de Lisboa Doutora [nome]».
 
 16 de Setembro de 2010. - O Administrador, Pedro Maria Nogueira Carvalho.
 

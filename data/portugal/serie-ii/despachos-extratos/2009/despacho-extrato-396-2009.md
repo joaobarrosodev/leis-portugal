@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265647:por
 title: Despacho (extracto) n.º 396/2009
 short_title: null
-summary: Reclassificação na categoria de técnico superior de 2.ª classe da carreira de engenheiro de Miguel Jorge Viegas Cardoso
+summary: Reclassificação na categoria de técnico superior de 2.ª classe da carreira de engenheiro de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por despacho do Director Regional Adjunto de Agricultura e Pescas do Alentejo, de 18 de Dezembro de 2008:
 
-Miguel Jorge Viegas Cardoso, Técnico Principal da carreira de Engenheiro Técnico Agrário, reclassificado, nos termos do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de Técnico Superior de 2.ª classe da carreira de Engenheiro do mapa de pessoal da Direcção Regional de Agricultura e Pescas do Alentejo, ficando posicionado no escalão 1, índice 400.
+[nome], Técnico Principal da carreira de Engenheiro Técnico Agrário, reclassificado, nos termos do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na categoria de Técnico Superior de 2.ª classe da carreira de Engenheiro do mapa de pessoal da Direcção Regional de Agricultura e Pescas do Alentejo, ficando posicionado no escalão 1, índice 400.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

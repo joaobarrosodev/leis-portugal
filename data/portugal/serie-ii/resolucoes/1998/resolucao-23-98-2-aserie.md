@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,8 +78,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2811061:por
-  label: "Mantida a nomeação de Vítor Manuel da Silva Santos pela RES.63/99(2ªSÉRIE).1999.07.01.PCM DR.IIS [167] DE 20/JUL/1999\0\
-    \0"
+  label: "Mantida a nomeação de [nome] pela RES.63/99(2ªSÉRIE).1999.07.01.PCM DR.IIS [167] DE 20/JUL/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/63-1999-2811061
   date: '1999-07-01'
 article_structure:

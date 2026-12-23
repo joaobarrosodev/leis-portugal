@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -80,15 +82,13 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2406029:por
-  label: "Exonerado, e substituído, o embaixador Fernando Manuel de Mendonça d'Oliveira Neves, pela RES.37/2008.27.11.2008.PCM,\
-    \ DR.IIS [231] de 27.11.2008\0\0"
+  label: "Exonerado, e substituído, o embaixador [nome], pela RES.37/2008.27.11.2008.PCM, DR.IIS [231] de 27.11.2008\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/37-2008-2406029
   date: '2008-11-27'
 - type: amended_by
   target: pt:dre:2394916:por
-  label: "Substituído o embaixador Filipe Augusto Ruivo Guterres pelo embaixador Joaquim Rafael Caimoto Duarte e mantida a\
-    \ restante composição da comissão bilateral nos termos definidos no presente diploma, pela RES.16/2010.31.05.2010.PCM,\
-    \ DR.IIS [105] de 31.05.2010\0010\0"
+  label: "Substituído o embaixador [nome] pelo embaixador [nome] e mantida a restante composição da comissão bilateral nos\
+    \ termos definidos no presente diploma, pela RES.16/2010.31.05.2010.PCM, DR.IIS [105] de 31.05.2010\0010\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/16-2010-2394916
   date: '2010-05-31'
 - type: cites
@@ -125,11 +125,11 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve o seguinte:
 
-1 - Exonerar o embaixador Pedro José Ribeiro de Menezes das suas funções na comissão paritária a que se refere o artigo 29.º da Concordata.
+1 - Exonerar o embaixador [nome] das suas funções na comissão paritária a que se refere o artigo 29.º da Concordata.
 
-2 - Designar, para integrar a comissão paritária, o embaixador Fernando Manuel de Mendonça d'Oliveira Neves, o director do Departamento de Assuntos Jurídicos do Ministério dos Negócios Estrangeiros e a directora da Direcção-Geral de Política de Justiça do Ministério da Justiça, sendo a delegação portuguesa presidida pelo primeiro.
+2 - Designar, para integrar a comissão paritária, o embaixador [nome], o director do Departamento de Assuntos Jurídicos do Ministério dos Negócios Estrangeiros e a directora da Direcção-Geral de Política de Justiça do Ministério da Justiça, sendo a delegação portuguesa presidida pelo primeiro.
 
-3 - Designar, para integrar a comissão bilateral, a que se refere o artigo 23.º da Concordata, o ministro plenipotenciário de 1.ª classe Filipe Augusto Ruivo Guterres, o director de serviços da Gestão Patrimonial da Direcção-Geral do Tesouro e Finanças do Ministério das Finanças e o director do Instituto dos Museus e da Conservação, I. P., do Ministério da Cultura, sendo a delegação portuguesa presidida pelo primeiro.
+3 - Designar, para integrar a comissão bilateral, a que se refere o artigo 23.º da Concordata, o ministro plenipotenciário de 1.ª classe [nome], o director de serviços da Gestão Patrimonial da Direcção-Geral do Tesouro e Finanças do Ministério das Finanças e o director do Instituto dos Museus e da Conservação, I. P., do Ministério da Cultura, sendo a delegação portuguesa presidida pelo primeiro.
 
 4 - Determinar que ambas as comissões referidas nos números anteriores são apoiadas administrativamente pelos serviços do Ministério dos Negócios Estrangeiros.
 

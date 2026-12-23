@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Autorização de fabrico de medicamentos/Manufacturing authorisation
 
 8 - Responsável pela emissão da autorização/Name of responsible officer of the competent authority granting the manufacture authorization:
 
-Rui Santos Ivo, presidente do conselho de administração (president, executive board), Instituto Nacional da Farmácia e do Medicamento (INFARMED), Parque de Saúde de Lisboa, Avenida do Brasil, 53, P-1749-004 Lisboa, Portugal (telefone: +351217987109/217987241; fax: +351217987120/217987124); e e-mail: rsantos.ivo-infarmed.pt http:www.infarmed.pt.
+[nome], presidente do conselho de administração (president, executive board), Instituto Nacional da Farmácia e do Medicamento (INFARMED), Parque de Saúde de Lisboa, Avenida do Brasil, 53, P-1749-004 Lisboa, Portugal (telefone: +[número]/[número]; fax: +[número]/[número]); e e-mail: rsantos.ivo-infarmed.pt http:www.infarmed.pt.
 
 Assinatura/signature:...
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:933234079:por
 title: Deliberação n.º 1063/2025
 short_title: null
-summary: Designação da licenciada Marta de Jesus Rosado Santos para provimento do cargo de direção intermédia de 2.º grau
-  ― chefe de divisão de Auditoria e Transparência, Comissão de Coordenação e Desenvolvimento Regional do Alentejo, IP, em
-  regime de comissão de serviço.
+summary: Designação da licenciada [nome] para provimento do cargo de direção intermédia de 2.º grau ― chefe de divisão de
+  Auditoria e Transparência, Comissão de Coordenação e Desenvolvimento Regional do Alentejo, IP, em regime de comissão de
+  serviço.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 De acordo com as disposições vertidas nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, foi tornado público, através do [Aviso n.º 5787/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/5787-2025-909334299), no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro, da oferta de emprego OE202502/1260, na Bolsa de Emprego Público, e de aviso no jornal Público, de 03/03/2025, o procedimento concursal destinado à seleção e recrutamento, em regime de comissão de serviço, do cargo de direção intermédia de 2.º grau - Chefe de Divisão de Auditoria e Transparência, unidade orgânica flexível a que se refere o ponto 10.4 da [Deliberação n.º 155/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/155-2024-839655132), publicada no Diário da República, 2.ª série, n.º 21, de 30 de janeiro.
 
-Concluído o referido procedimento concursal, e atenta a proposta fundamentada de designação, elaborada pelo respetivo Júri, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., considerando integralmente cumpridos os requisitos legalmente exigidos, deliberou, em reunião ordinária de 23/07/2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e ao abrigo do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas suas atuais redações, designar a licenciada Marta de Jesus Rosado Santos, para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Auditoria e Transparência, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de setembro de 2025.
+Concluído o referido procedimento concursal, e atenta a proposta fundamentada de designação, elaborada pelo respetivo Júri, o Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., considerando integralmente cumpridos os requisitos legalmente exigidos, deliberou, em reunião ordinária de 23/07/2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e ao abrigo do disposto no n.º 9 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, nas suas atuais redações, designar a licenciada [nome], para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 2.º grau - Chefe de Divisão de Auditoria e Transparência, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de setembro de 2025.
 
 A designada possui perfil, experiência e conhecimentos adequados à prossecução das competências e objetivos da unidade orgânica, conforme resulta da respetiva nota curricular, anexa à presente deliberação, e é dotada de competência técnica e aptidão para o exercício de funções de direção, coordenação e controlo.
 
@@ -112,25 +114,7 @@ Pode ser exercida a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/20
 
 Nota curricular
 
-Marta de Jesus Rosado Santos.
-
-Data de nascimento: [data].
-
-Licenciatura e formação complementar relevante:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade de Lisboa (2002).
-
-Curso de Estágio para o Exercício da Advocacia, pelo Conselho Distrital de Évora da Ordem dos Advogados (2004).
-
-Curso de Gestão Pública na Administração Local (GEPAL), pela Fundação FEFAL - 5.ª Edição 2020.
-
-Pós-Graduação em Gestão Autárquica e Modernização: Os Novos Desafios do Poder Local, pela Universidade Aberta (2024-2025).
-
-Formação profissional relevante:
-
-Participação em diversos cursos, ações de formação, seminários, conferências, colóquios e workshops relacionados com diversas áreas, tais como, Código do Procedimento Administrativo, Código de Processo nos Tribunais Administrativos, Contratação Pública, Finanças Públicas, Regime Jurídico da Urbanização e Edificação, Contraordenações, Execuções fiscais, Auditoria Interna nas Autarquias Locais, Prevenção dos Riscos de Corrupção, Proteção de Dados, Descentralização para os municípios e outras áreas de direito privado.
-
-Experiência profissional:
+[…]
 
 10/11/2004 -30/10/2011 - Exercício da profissão liberal de advogada.
 

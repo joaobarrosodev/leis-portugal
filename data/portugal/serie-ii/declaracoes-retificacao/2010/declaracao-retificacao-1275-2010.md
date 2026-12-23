@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1275/2010
 
-Rectifica-se que, no aviso n.º 10908/2010, publicado no Diário da República, 2.ª série, n.º 106, de 1 de Junho de 2010, onde se lê «com João Manuel Calado Belo, Joaquim Maria Baptista Rodrigues e Luís Manuel de Matos Sabino» deve ler -se «com João Manuel Calado Belo, Joaquim Maria Baptista Rodrigues, Luís Manuel de Matos Sabino e Nelson José Nabiça Martins».
+Rectifica-se que, no aviso n.º 10908/2010, publicado no Diário da República, 2.ª série, n.º 106, de 1 de Junho de 2010, onde se lê «com [nome], [nome]» deve ler -se «com [nome], [nome], [nome]».
 
 17 de Junho de 2010. - O Presidente da Câmara, Joviano Martins Vitorino.
 

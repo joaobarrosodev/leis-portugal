@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2868/2009
 
-Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho (extracto) n.º 20875/2009, no Diário da República, 2.ª série, n.º 181, de 17 de Setembro de 2009, rectifica-se que onde se lê «Gilberto Carlos Pereira de Magalhães (...) pelo período de 10 anos, com início em 1 de Agosto de 2009» deve ler-se «Gilberto Carlos Pereira de Magalhães (...) pelo período de 10 anos, com início em 1 de Agosto de 2008».
+Mediante declaração da entidade emitente e em virtude de ter sido publicado com inexactidão o despacho (extracto) n.º 20875/2009, no Diário da República, 2.ª série, n.º 181, de 17 de Setembro de 2009, rectifica-se que onde se lê «[nome] (...) pelo período de 10 anos, com início em 1 de Agosto de 2009» deve ler-se «[nome] (...) pelo período de 10 anos, com início em 1 de Agosto de 2008».
 
 27 de Outubro de 2009. - O Secretário-Geral, João Nabais.
 

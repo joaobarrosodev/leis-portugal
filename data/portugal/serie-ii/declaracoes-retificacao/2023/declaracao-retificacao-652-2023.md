@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,21 +93,21 @@ No [Aviso (extrato) n.º 13460/2023](https://diariodarepublica.pt/dr/detalhe/avi
 
 «[...]
 
-Ref.ª D) - Em 16/05/2023, do técnico superior Hugo André Ribeiro Vieira, data a partir da qual, por meu despacho de 18 de abril de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]
+Ref.ª D) - Em 16/05/2023, do técnico superior [nome], data a partir da qual, por meu despacho de 18 de abril de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]
 
-Ref.ª E) - Em 16/05/2023, da técnica superior Marina Graziela Soares Mendes, data a partir da qual, por meu despacho de 18 de abril de 2023, determinei a efetiva ocupação do posto de Trabalho da referida trabalhadora, [...]
+Ref.ª E) - Em 16/05/2023, da técnica superior [nome], data a partir da qual, por meu despacho de 18 de abril de 2023, determinei a efetiva ocupação do posto de Trabalho da referida trabalhadora, [...]
 
-Ref.ª F) - Em 16/05/2023, do técnico superior Luís Gabriel Gonçalves Neiva, data a partir da qual, por meu despacho de 18 de abril de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]»
+Ref.ª F) - Em 16/05/2023, do técnico superior [nome], data a partir da qual, por meu despacho de 18 de abril de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]»
 
 deve ler-se:
 
 «[...]
 
-Ref.ª D) - Em 16/05/2023, do técnico superior Hugo André Ribeiro Vieira, data a partir da qual, por meu despacho de 18 de maio de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]
+Ref.ª D) - Em 16/05/2023, do técnico superior [nome], data a partir da qual, por meu despacho de 18 de maio de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]
 
-Ref.ª E) - Em 16/05/2023, da técnica superior Marina Graziela Soares Mendes, data a partir da qual, por meu despacho de 18 de maio de 2023, determinei a efetiva ocupação do posto de Trabalho da referida trabalhadora, [...]
+Ref.ª E) - Em 16/05/2023, da técnica superior [nome], data a partir da qual, por meu despacho de 18 de maio de 2023, determinei a efetiva ocupação do posto de Trabalho da referida trabalhadora, [...]
 
-Ref.ª F) - Em 16/05/2023, do técnico superior Luís Gabriel Gonçalves Neiva, data a partir da qual, por meu despacho de 18 de maio de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]»
+Ref.ª F) - Em 16/05/2023, do técnico superior [nome], data a partir da qual, por meu despacho de 18 de maio de 2023, determinei a efetiva ocupação do posto de Trabalho do referido trabalhador, [...]»
 
 1 de agosto de 2023. - O Presidente da Câmara Municipal, Manuel da Rocha Moreira.
 

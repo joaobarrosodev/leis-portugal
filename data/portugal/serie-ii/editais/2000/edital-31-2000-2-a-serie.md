@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Edital n.º 31/2000 (2.ª série)
 
-Edital n.º 31/2000 (2.ª série). - Concurso documental externo para provimento de duas vagas de assistente do 1.º triénio na área científica de Enfermagem, na vertente de Enfermagem Comunitária. - 1 - Faz-se público que, por despacho do director da Escola Superior de Enfermagem de Artur Ravara de 14 de Dezembro de 1999, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com o n.º 1 do artigo 9.º do [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto, pelo prazo de 30 dias contínuos, a contar da data da publicação do presente edital no Diário da República, concurso documental externo para provimento de duas vagas de assistente do 1.º triénio da Escola Superior de Enfermagem de Artur Ravara.
+Edital n.º 31/2000 (2.ª série). - Concurso documental externo para provimento de duas vagas de assistente do 1.º triénio na área científica de Enfermagem, na vertente de Enfermagem Comunitária. - 1 - Faz-se público que, por despacho do director da Escola Superior de Enfermagem de [nome] de 14 de Dezembro de 1999, no uso de competência própria, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com o n.º 1 do artigo 9.º do [Decreto-Lei n.º 205/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-1995-479387), de 8 de Agosto, e dos artigos 15.º e seguintes do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto, pelo prazo de 30 dias contínuos, a contar da data da publicação do presente edital no Diário da República, concurso documental externo para provimento de duas vagas de assistente do 1.º triénio da Escola Superior de Enfermagem de [nome].
 
 2 - As vagas postas a concurso foram objecto de descongelamento por despacho da Ministra da Saúde de 7 de Setembro de 1999, tendo sido consultada a Direcção-Geral da Administração Publica, em cumprimento do disposto no artigo 19.º do [Decreto-Lei n.º 13/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-1997-533395), de 17 de Janeiro, que se pronunciou no sentido de que não existem disponíveis com o perfil adequado (ofício n.º 14 381/DRRCP/DIV/1999).
 
@@ -124,7 +126,7 @@ Edital n.º 31/2000 (2.ª série). - Concurso documental externo para provimento
 
 Os assinantes são providos por contrato trienal, renovável por igual período, nos termos previstos no artigo 9.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho. No caso dos candidatos já possuírem vínculo definitivo à função pública, serão admitidos em regime de comissão extraordinária de serviço, ao abrigo do disposto no n.º 2 do artigo 24.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho.
 
-7 - O requerimento a solicitar a admissão ao concurso é dirigido ao director da Escola Superior de Enfermagem de Artur Ravara, entregue pessoalmente no Serviço de Pessoal da Escola Superior de Enfermagem de Artur Ravara ou remetido pelo correio, em carta registada, com aviso de recepção, para a referida Escola, Alameda de Santo António dos Capuchos, 1150-314 Lisboa, dele constando:
+7 - O requerimento a solicitar a admissão ao concurso é dirigido ao director da Escola Superior de Enfermagem de [nome], entregue pessoalmente no Serviço de Pessoal da Escola Superior de Enfermagem de [nome] ou remetido pelo correio, em carta registada, com aviso de recepção, para a referida Escola, Alameda de Santo António dos Capuchos, 1150-314 Lisboa, dele constando:
 
 a) Nome completo;
 
@@ -212,19 +214,19 @@ ER=outras experiências relevantes [referenciadas na alínea g) do n.º 11].
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria da Piedade Fortes Carraça, professora-adjunta.
+Presidente - [nome], professora-adjunta.
 
 Vogais efectivos:
 
-Elisa Maria Bernardo Garcia, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria Gabriela Mouga Fernandes Garcia - professora-adjunta.
+[nome] - professora-adjunta.
 
 Vogais suplentes:
 
-Maria Adriana Pereira Henriques, professora-adjunta.
+[nome], professora-adjunta.
 
-Joanna Maria de Sousa e Brito Mertens, professora-adjunta.
+[nome], professora-adjunta.
 
 Todos os membros do júri, efectivos e suplentes, pertencem ao quadro desta Escola.
 

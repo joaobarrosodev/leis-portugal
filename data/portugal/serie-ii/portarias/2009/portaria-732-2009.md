@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao regime de contrato em seguida mencionados, sejam promovidos no posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º, ambos do EMFAR, com a redacção que lhes foi dada pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a Instrução Complementar da respectiva especialidade:
 
-ASPOFG RHL-OFI 136382 E Mónica Sofia Cruz Fonseca, HFA.
+[nome] [número] E [nome], HFA.
 
-ASPOFG RHL-OFI 136390 F Sónia Patrícia Moreira Fernandes, BA6.
+[nome] [número] F [nome], BA6.
 
-ASPOFG RHL-OFI 133002 A Ricardo Botelho Correia, DA.
+[nome] [número] A [nome], DA.
 
-ASPOFG RHL-OFI 136391 D Cédric Oliveira da Costa, CZAA.
+[nome] [número] D [nome], CZAA.
 
-ASPOFG RHL-OFI 133005 F Tiago Miguel Rodrigues Martins, CRFA.
+[nome] [número] F [nome], CRFA.
 
-ASPOFG RHL-OFI 135573 C Lígia Maria Bizarro Fernandes, CFMTFA (*).
+[nome] [número] C [nome], CFMTFA (*).
 
-ASPOFG RHL-OFI 136394 J Eduardo Luís Pereira Tavares, CRFA.
+[nome] [número] J [nome], CRFA.
 
-ASPOFG RHL-OFI 135897 K Ivan Emanuel Lopes dos Santos, CRFA.
+[nome] [número] K [nome], CRFA.
 
-ASPOFG RHL-OFI 133019 F José do Carmo Cândido de Brito, CFMTFA.
+[nome] [número] F [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 20 de Dezembro de 2008 com excepção do militar indicado com (*) que conta a antiguidade desde 20 de Dezembro de 2008 e os efeitos administrativos desde 5 de Janeiro de 2009.
 

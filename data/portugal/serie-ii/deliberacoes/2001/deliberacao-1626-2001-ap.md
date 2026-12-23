@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1626/2001 - AP. - Por deliberação do conselho de administração de 18 de Julho de 2001:
 
-Revogada a decisão da nomeação de Paula Cristina da Cruz Pereira, como técnica profissional de 1.ª classe, a qual foi publicada no Diário da República, 2.ª série, n.º 176, apêndice n.º 93/2001, de 31 de Julho, na sequência das orientações veiculadas na circular n.º 1/DGAP/2001, de 18 de Junho.
+Revogada a decisão da nomeação de [nome], como técnica profissional de 1.ª classe, a qual foi publicada no Diário da República, 2.ª série, n.º 176, apêndice n.º 93/2001, de 31 de Julho, na sequência das orientações veiculadas na circular n.º 1/DGAP/2001, de 18 de Junho.
 
 3 de Agosto de 2001. - A Administradora-Delegada, Isabel Neves.

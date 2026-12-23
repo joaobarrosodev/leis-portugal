@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,11 +146,11 @@ Podem beneficiar do Cartão Municipal Sénior os cidadãos residentes no concelh
 
 1 - O pedido de adesão ao Cartão Municipal Sénior será efetuado nos seguintes serviços municipais:
 
-Loja do Munícipe de Vila Franca de Xira, Praça Bartolomeu Dias, n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira - Telefone: 263285600.
+Loja do Munícipe de Vila Franca de Xira, Praça Bartolomeu Dias, n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira - Telefone: [número].
 
-Delegação da Póvoa de Santa Iria, Palácio da Quinta Municipal de Nossa Senhora da Piedade, Rua Padre Manuel Duarte, 2625-175 Póvoa de Santa Iria - Telefone: 219533050.
+Delegação da Póvoa de Santa Iria, Palácio da Quinta Municipal de Nossa Senhora da Piedade, Rua Padre Manuel Duarte, 2625-175 Póvoa de Santa Iria - Telefone: [número].
 
-Delegação de Alverca do Ribatejo, Avenida Capitão Meleças, n.º 38, 2615-096 Alverca do Ribatejo - Telefone: 219583149/99.
+Delegação de Alverca do Ribatejo, Avenida [morada], [morada] Alverca do Ribatejo - Telefone: [número]/99.
 
 2 - Os documentos necessários à instrução do pedido de adesão do Cartão Municipal Sénior são:
 
@@ -184,7 +186,7 @@ a) Informar, previamente, o município da mudança de residência;
 
 b) O Cartão Municipal Sénior é um título pessoal e intransmissível que não pode, em caso algum, ser vendido ou emprestado;
 
-c) Informar o município da perda, roubo ou extravio do cartão. A responsabilidade do titular só cessará após comunicação da ocorrência, que poderá ser feita presencialmente nos locais onde solicitou o cartão, por escrito através do fax 263 283 028 ou e-mail desenvolvimento.social@cm-vfxira.pt.
+c) Informar o município da perda, roubo ou extravio do cartão. A responsabilidade do titular só cessará após comunicação da ocorrência, que poderá ser feita presencialmente nos locais onde solicitou o cartão, por escrito através do fax [número] ou e-mail desenvolvimento.social@cm-vfxira.pt.
 
 ###### Artigo 9.º — Cessação do direito de utilização do Cartão Municipal Sénior
 

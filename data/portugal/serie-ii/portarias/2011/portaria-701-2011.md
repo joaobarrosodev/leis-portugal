@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3266692:por
 title: Portaria n.º 701/2011
 short_title: null
-summary: Nomeação do capitão-tenente Eduardo Manuel Fernandes Vaqueiro
+summary: Nomeação do capitão-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 701/2011
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o 21592, capitão-tenente FZ Eduardo Manuel Fernandes Vaqueiro, para o cargo de OSO TXE 0020 - Training Planner Instructor (Ground) no Centro de Coordenação de Operações Especiais da OTAN do Quartel-General de Operações Especiais da OTAN (NATO Special Operations Coordination Center - NATO Special Operations Headquarters - NSCC/NSHQ), em Mons, no Reino da Bélgica.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, nomear o [número], capitão-tenente FZ [nome], para o cargo de [nome] 0020 - Training Planner Instructor (Ground) no Centro de Coordenação de Operações Especiais da OTAN do Quartel-General de Operações Especiais da OTAN (NATO Special Operations Coordination Center - NATO Special Operations Headquarters - NSCC/NSHQ), em Mons, no Reino da Bélgica.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

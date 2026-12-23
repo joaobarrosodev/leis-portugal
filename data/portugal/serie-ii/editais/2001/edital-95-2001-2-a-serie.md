@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,19 +178,19 @@ E=entrevista pessoal.
 
 11 - O júri do concurso, aprovado em reunião do dia 2 de Junho de 2000 do conselho científico da Escola Superior de Educação, tem a seguinte composição:
 
-Presidente - Constança Brás, professora-coordenadora da Escola Superior de Educação da Universidade do Algarve.
+Presidente - [nome], professora-coordenadora da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais efectivos:
 
-1.º Jorge Santos, professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+1.º [nome], professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
-2.º Olga Fonseca, professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+2.º [nome], professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
 Vogais suplentes:
 
-1.º Raquel Correia, equiparada a professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
+1.º [nome], equiparada a professora-adjunta da Escola Superior de Educação da Universidade do Algarve.
 
-2.º José Farinha, professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
+2.º [nome], professor-adjunto da Escola Superior de Educação da Universidade do Algarve.
 
 O presidente do júri será substituído, nas suas faltas e impedimentos, pelo 1.º vogal efectivo.
 

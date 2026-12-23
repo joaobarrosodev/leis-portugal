@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:889128087:por
 title: Deliberação n.º 1272/2024
 short_title: null
-summary: Delegação de competências na vogal do conselho de administração Cláudia Teixeira Leite e na técnica Susana Cristina
-  da Rocha Cruz para utilização da plataforma eContas ― Tribunal de Contas.
+summary: Delegação de competências na vogal do conselho de administração [nome] e na técnica [nome] para utilização da plataforma
+  eContas ― Tribunal de Contas.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Considerando que:
 
 5 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, bem como do n.º 2 do artigo 7.º dos Estatutos constantes do Anexo ao [Decreto-Lei n.º 59/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2007-518469), de 27 de abril, o Conselho de Administração do Teatro Nacional de São João, E. P. E., designado para o triénio 2024-2026, através da Resolução de Conselho de Ministros n.º 78/2024, publicada no Diário da República, 2.ª série, n.º 116, de 18 de junho de 2024, deliberou, mediante proposta do Presidente do Conselho de Administração, de 21 de junho de 2024, o seguinte:
 
-a) Delegar em Cláudia Teixeira Leite, Vogal do Conselho de Administração, os poderes de representação necessários para os efeitos da utilização da Plataforma eContas, com o perfil de "Utilizador Autorizado - por Delegação de Competência", para efeitos de acesso e remessa de processos de Fiscalização Prévia e/ou Concomitante e para vinculação do TNSJ, E. P. E. às Condições Gerais de Utilização da plataforma eContas, nos termos e para os efeitos previstos na Resolução n.º 3/2022-PG do Tribunal de Contas;
+a) Delegar em [nome], Vogal do Conselho de Administração, os poderes de representação necessários para os efeitos da utilização da Plataforma eContas, com o perfil de "Utilizador Autorizado - por Delegação de Competência", para efeitos de acesso e remessa de processos de Fiscalização Prévia e/ou Concomitante e para vinculação do TNSJ, E. P. E. às Condições Gerais de Utilização da plataforma eContas, nos termos e para os efeitos previstos na Resolução n.º 3/2022-PG do Tribunal de Contas;
 
-b) Delegar na técnica Susana Cristina da Rocha Cruz os poderes para preparação de requerimentos e instrução de processos de Fiscalização Prévia e/ou Concomitante, correspondentes ao perfil de "Utilizador" previsto na alínea d) do n.º 1 da Cláusula 1.ª das Condições Gerais de Utilização, publicadas no Anexo lI da Resolução n.º 3/2022-PG, do Tribunal de Contas.
+b) Delegar na técnica [nome] os poderes para preparação de requerimentos e instrução de processos de Fiscalização Prévia e/ou Concomitante, correspondentes ao perfil de "Utilizador" previsto na alínea d) do n.º 1 da Cláusula 1.ª das Condições Gerais de Utilização, publicadas no Anexo lI da Resolução n.º 3/2022-PG, do Tribunal de Contas.
 
 21 de junho de 2024. - O Presidente do Conselho de Administração, Pedro Miguel Meleiro.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 632/2012
 
-O Antigo Convento de Corpus Christi, de religiosas dominicanas, foi fundado em 1345. Na segunda metade do século xvii a comunidade religiosa edificou um novo edifício, desenhado pelo padre Pantaleão da Rocha de Magalhães.
+O Antigo Convento de Corpus Christi, de religiosas dominicanas, foi fundado em 1345. Na segunda metade do século xvii a comunidade religiosa edificou um novo edifício, desenhado pelo padre [nome].
 
 A igreja, de planta centralizada octogonal, com capela-mor retangular e profunda, e dois coros sobrepostos, denuncia a conceção centralizada subjacente à edificação das igrejas das religiosas dominicanas entre o início do século xvi e o final do século xvii. O espaço integra as dependências conventuais, o claustro e a fonte.
 

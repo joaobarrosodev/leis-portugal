@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -875,21 +877,21 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 ## ANEXO 1 — Unidades funcionais do ACES do Médio Tejo II - Zêzere
 
-USF de Marmelais - Rua Alfredo da Maia Pereira, 2300-449 Tomar
+USF de Marmelais - Rua [morada]-449 Tomar
 
-USF de Santa Maria - Rua da Nabância, n.º 14, 2300-469 Tomar
+USF de Santa Maria - Rua [morada], [morada] Tomar
 
 UCSP de Abrantes - Largo Engenheiro Bioucas - Edifício do HDA, 3.º Piso Poente, 2200-202 Abrantes
 
 UCSP de Ferreira do Zêzere - Rua Dr. António Godinho, Apartado 13, 2240-377 Ferreira do Zêzere
 
-UCSP de Tomar - Rua da Nabância, n.º 14, 2300-469 Tomar
+UCSP de Tomar - Rua [morada], [morada] Tomar
 
-UCSP de Vila Nova da Barquinha - Rua Dissay, n.º 14, 2260-400 Vila Nova da Barquinha
+UCSP de Vila Nova da Barquinha - Rua [morada], [morada] Vila Nova da Barquinha
 
-USP do ACES do Zêzere - Rua do Bairro Novo, n.º 8, 2250-024 Constância
+USP do ACES do Zêzere - Rua [morada], [morada] Constância
 
-URAP do ACES do Zêzere - Rua do Bairro Novo, n.º 8, 2250-024 Constância
+URAP do ACES do Zêzere - Rua [morada], [morada] Constância
 
 ## ANEXO 2 — Simbologia do ACES do Médio Tejo II - Zêzere
 

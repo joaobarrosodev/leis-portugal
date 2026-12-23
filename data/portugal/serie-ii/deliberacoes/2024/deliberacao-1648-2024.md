@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1176,7 +1178,7 @@ A Reconversão ou Expansão de espaços destinados à instalação de atividades
 
 ###### Artigo 15.º — Espaços agrícolas e florestais
 
-1 - Sem prejuízo do disposto na legislação aplicável, nomeadamente a referente à RAN e REN, poderá ser autorizada a edificação de instalações de apoio e de habitação diretamente ligadas à exploração agrícola ou pecuária.
+1 - Sem prejuízo do disposto na legislação aplicável, nomeadamente a referente à [nome], poderá ser autorizada a edificação de instalações de apoio e de habitação diretamente ligadas à exploração agrícola ou pecuária.
 
 2 - Nos prédios com área inferior a 2.000 m2 apenas poderá autorizar-se a construção de instalações de apoio à atividade agrícola ou pecuária.
 
@@ -1190,7 +1192,7 @@ A Reconversão ou Expansão de espaços destinados à instalação de atividades
 
 ###### Artigo 16.º — Espaços de recreio e de lazer e de proteção e enquadramento
 
-1 - Sem prejuízo do disposto na legislação aplicável, nomeadamente a referente à RAN e REN, poderá ser autorizada a construção de estruturas de apoio à atividade cultural, recreativa e desportiva.
+1 - Sem prejuízo do disposto na legislação aplicável, nomeadamente a referente à [nome], poderá ser autorizada a construção de estruturas de apoio à atividade cultural, recreativa e desportiva.
 
 2 - A ocupação destes espaços será obrigatoriamente precedida pela execução dum projeto específico de conjunto para a respetiva UOPG.
 
@@ -1208,7 +1210,7 @@ A Reconversão ou Expansão de espaços destinados à instalação de atividades
 
 a) Ligação IC 13/EN 10 em Coina e Ligação Barreiro/Seixal: 50 m para cada lado do eixo da estrada e nunca menos de 20 m da plataforma;
 
-b) Variante À EN 11-2 em St.º António da Charneca e Variante à EN 10-3 em Palhais: 15 m para cada lado da plataforma da estrada para fins habitacionais e 50 m para outros fins;
+b) Variante À EN 11-2 em St.º [nome] à EN 10-3 em Palhais: 15 m para cada lado da plataforma da estrada para fins habitacionais e 50 m para outros fins;
 
 c) Via alternativa à EM 510 a Nascente da Cidade Sol: 10 m para cada lado da plataforma da estrada para fins habitacionais e 50 m para outros fins.
 
@@ -1218,7 +1220,7 @@ a) Ligação IC 13/EN 10 em Coina: 100 m para cada lado do eixo.
 
 b) Ligação Barreiro/Seixal: 100 m para cada lado do eixo no troço a poente da EN 10-3; 150 m para Norte e 100 m para sul do eixo, no troço a nascente da EN 10-3.
 
-c) Variante à EN 11-2 em St.º António da Charneca, Variante à EN 10-3 em Palhais, Via alternativa à EM 510 a Nascente da Cidade Sol: 65 m para cada lado do eixo.
+c) Variante à EN 11-2 em St.º [nome], Variante à EN 10-3 em Palhais, Via alternativa à EM 510 a Nascente da Cidade Sol: 65 m para cada lado do eixo.
 
 5 - De modo a manter a viabilidade de ligação do IC 21 a uma nova travessia do Tejo, são definidas faixas onde é interdita a construção, cujas dimensões em relação ao eixo do traçado constante da Planta da Rede Viária Principal Proposta, são as seguintes:
 
@@ -1228,9 +1230,9 @@ a) No troço entre o CM 1019 e o nó da Av. do Bocage: 70 m para Poente do eixo;
 
 b) Entre o nó da Av. do Bocage e a linha de caminho de ferro, para Nascente do eixo do IC 21:
 
-70 m no troço a Sul do limite Norte do Estádio Alfredo da Silva;
+70 m no troço a Sul do limite Norte do Estádio [nome];
 
-100 m no troço a Norte do limite Norte do Estádio Alfredo da Silva.
+100 m no troço a Norte do limite Norte do Estádio [nome].
 
 c) No troço a Norte da linha de caminho de ferro: 75 m para cada lado do eixo
 
@@ -2460,7 +2462,7 @@ Deslocação da lavagem automática existente para o logradouro interior.
 
 Freguesia: Verderena. Classe e categoria: UZH.
 
-Designação: Antiga Corticeira Rúbio.
+Designação: Antiga [nome].
 
 Área parcialmente edificada segundo o alvará de 30 de novembro de 1971, edifícios em banda de 4/9 e 11 pisos.
 
@@ -2519,7 +2521,7 @@ Classe e categoria: UEQ.
 
 Designação: Largo da Igreja de Santa Maria.
 
-Área compreendida entre as Ruas de 5 de outubro, de São Pedro de Alcântara, do Padre Abel Varzim e do 1.º de Dezembro, ocupada parcialmente pela Igreja Católica de Santa Maria e Externato de D. Manuel de Melo, pelo terreno reservado para a construção do novo Tribunal do Barreiro e logradouro público.
+Área compreendida entre as Ruas de 5 de outubro, de São Pedro de Alcântara, do [nome] e do 1.º de Dezembro, ocupada parcialmente pela Igreja Católica de Santa Maria e [nome], pelo terreno reservado para a construção do novo Tribunal do Barreiro e logradouro público.
 
 Uso dominante: equipamentos.
 
@@ -3624,7 +3626,7 @@ Definição de cérceas edifício a edifício, atendendo à cércea predominante
 
 Cércea comum: três pisos;
 
-Reserva de terreno a norte da Escola Preparatória de Álvaro Velho para a construção de uma escola básica do 1.º ciclo;
+Reserva de terreno a norte da Escola Preparatória de [nome] para a construção de uma escola básica do 1.º ciclo;
 
 Ligação pedonal diversificada entre o jardim do Lavradio e a Rua de 6 de Janeiro;
 
@@ -3632,9 +3634,9 @@ Recuperação do edifício do Convento dos Loios para equipamento coletivo.
 
 Freguesia: Lavradio. Classe e categoria: UEQ.
 
-Designação: Escola Preparatória de Álvaro Velho.
+Designação: Escola Preparatória de [nome].
 
-Área ocupada pela Escola Preparatória de Álvaro Velho.
+Área ocupada pela Escola Preparatória de [nome].
 
 Uso dominante: equipamentos. Área total: 3,37 ha.
 
@@ -3801,7 +3803,7 @@ Coletores de águas pluviais de 1,20 m de diâmetro.
 
 Tipo e parâmetros de gestão: gestão através de plano de pormenor, observando os seguintes princípios:
 
-Fecho dos quarteirões delimitados pelos Ruas de Cândido Manuel Pereira e de Cárcamo Lobo;
+Fecho dos quarteirões delimitados pelos Ruas de [nome];
 
 Reserva de terreno para centro de saúde e creche e jardim-de- infância (C + Jl).
 
@@ -5025,7 +5027,7 @@ Tipo e parâmetros de gestão:
 
 Preenchimento das parcelas desocupadas com moradias de dois pisos com logradouros privados e ampliação das habitações existentes para dois pisos.
 
-Freguesia: Santo André /Palhais.
+Freguesia: Santo André /[nome].
 
 Classe e categoria: VPR.
 
@@ -5411,7 +5413,7 @@ Linha dupla de AT, 60 kVA-LCBRFF/LFFQM;
 
 Linha de AT, 150 kVA, L PA SX.
 
-Freguesia: Palhais. Classe e categoria: UZH.
+Freguesia: [nome]. Classe e categoria: UZH.
 
 Designação: Quinta dos Moinhos.
 
@@ -5509,7 +5511,7 @@ pL (percentagem de solo edificado/lote) - 50 % (máx.).
 
 (*) Soma das áreas dos lotes.
 
-Freguesia: Palhais. Classe e categoria: UHR.
+Freguesia: [nome]. Classe e categoria: UHR.
 
 Designação: Quinta do Torrão.
 
@@ -5542,13 +5544,13 @@ Futuro traçado da variante à EN 10-3 em Palhais.
 
 Tipo e parâmetros de gestão: revisão do Plano de Pormenor de Reconversão, observando o disposto no presente Regulamento para habitação em áreas de reconversão.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: UZH.
 
 Designação: Quinta de São João/Norte.
 
-Área livre entre a Quinta do Torrão, a norte, e a bacia da Vala Real de Palhais, a sul.
+Área livre entre a Quinta do Torrão, a norte, e a bacia da [nome], a sul.
 
 Uso dominante: habitação.
 
@@ -5605,7 +5607,7 @@ CESTPU [capitação de áreas para estacionamento público (com./serv.)]: 1 L/30
 
 (*) Assegurado no interior do lote; número de lugares no interior do lote em função da área do fogo.
 
-Freguesia: Palhais. Classe e categoria: AGR.
+Freguesia: [nome]. Classe e categoria: AGR.
 
 Designação: Alto do Torrão.
 
@@ -5628,11 +5630,11 @@ REN;
 
 Faixa de proteção ao IC 21.
 
-Freguesia: Palhais. Classe e categoria: UZH.
+Freguesia: [nome]. Classe e categoria: UZH.
 
 Designação: Alto do Pacheco.
 
-Área livre a sul da Estrada do Dr. Pacheco sobre o vale da Vala Real de Palhais; habitações dispersas e uma área industrial.
+Área livre a sul da Estrada do Dr. Pacheco sobre o vale da [nome]; habitações dispersas e uma área industrial.
 
 Uso dominante: habitação.
 
@@ -5722,7 +5724,7 @@ CESTPU [capitação de áreas para estacionamento público (com./serv.)]: 1 L/30
 
 Freguesia: Santo António. Classe e categoria: UZH.
 
-Designação: Quintas do Marmeladas e do Labaredas.
+Designação: [nome].
 
 Área livre integrando pequenas áreas ocupadas: dois aglomerados de construções remanescentes das propriedades agrícolas abrangendo habitações, duas unidades industriais e um loteamento ilegal.
 
@@ -6049,11 +6051,11 @@ CESTH (capitação de áreas para estacionamento habitacional): 1,5 L/F (min.);
 
 CESTPU [capitação de áreas para estacionamento público (com./serv.)]: 1 L/30 m2 (min.).
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: UZH.
 
-Designação: Palhais/Expansão Norte-Poente.
+Designação: [nome]/Expansão Norte-Poente.
 
 Área livre envolvente do aglomerado de Palhais.
 
@@ -6112,11 +6114,11 @@ CESTH (capitação de áreas para estacionamento habitacional): 1 L/F (min.);
 
 CESTPU [capitação de áreas para estacionamento público (com./serv.)]: 1 L/30 m2 (min.).
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: VPR.
 
-Designação: Pátio de António Pinto da Silva.
+Designação: Pátio de [nome].
 
 Área ocupada com um armazém e um pequeno pátio rodeado de construções habitadas com um e dois pisos, integralmente abrangida pela REN.
 
@@ -6141,11 +6143,11 @@ REN.
 
 Tipo e parâmetros de gestão: desocupação progressiva para integração na estrutura verde, admitindo-se transitoriamente obras de manutenção e melhoria das condições de ocupação existentes.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: UHC.
 
-Designação: Palhais.
+Designação: [nome].
 
 Área habitacional correspondente ao antigo aglomerado de Palhais.
 
@@ -6178,7 +6180,7 @@ Cércea máxima: três pisos;
 
 Reserva de terreno para um lar para a terceira idade.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: IC.
 
@@ -6205,7 +6207,7 @@ Servidão militar do Aeródromo do Montijo;
 
 REN.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: M.
 
@@ -6232,7 +6234,7 @@ REN;
 
 Faixa de proteção à EN 10-3.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: UZH.
 
@@ -6303,7 +6305,7 @@ CESTH (capitação de áreas para estacionamento habitacional): 1,5 L/F (min.);
 
 CESTPU [capitação de áreas para estacionamento público (com./serv.)]: 1 L/30 m2 (min.).
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: UHC.
 
@@ -6365,11 +6367,11 @@ Desenvolvimento de processo de loteamento tendo em vista a emissão de alvará d
 
 Área máxima de ocupação por lote: 50 %.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: IX.
 
-Designação: Loteamento Industrial de Palhais.
+Designação: Loteamento Industrial [nome].
 
 Área livre objeto de um processo de loteamento industrial.
 
@@ -6404,7 +6406,7 @@ pL (percentagem de solo edificado/lote): 35 % (máx.).
 
 (*) Soma das áreas dos lotes.
 
-Freguesia: Palhais. Classe e categoria: UEQ.
+Freguesia: [nome]. Classe e categoria: UEQ.
 
 Designação: Cemitério de Palhais.
 
@@ -6422,7 +6424,7 @@ Linha de AT, 60 kVA, LI 60-03.
 
 Tipo e parâmetros de gestão: execução de projeto de ampliação.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: UHR.
 
@@ -6632,7 +6634,7 @@ Freguesia: Santo António.
 
 Classe e categoria: UZH.
 
-Designação: Quintas do Gerardo e do Catarino.
+Designação: [nome].
 
 Área livre entre o aglomerado de Santo António e o IC 21 a poente, limitada a sul pelo loteamento ilegal da Quinta dos Abrantes; algumas construções ilegais e uma unidade de criação de gado bovino.
 
@@ -6922,7 +6924,7 @@ Freguesia: Santo António.
 
 Classe e categoria: UHR.
 
-Designação: Quintas do Visconde, Amassador e Pinhal do Duque.
+Designação: Quintas do Visconde, [nome].
 
 Área loteada ilegalmente, parcialmente ocupada com moradias de um e dois pisos e logradouros privados, abrangida por três planos de pormenor aprovados pela DGSU em 17 de novembro de 1976, 1 de fevereiro de 1977 e 11 de agosto de 1977.
 
@@ -7079,11 +7081,11 @@ Execução de projetos de equipamento compatível com a classe de uso definida: 
 
 Reserva de terreno para uma escola básica dos 2.º e 3.º ciclos [EB 2, 3 (30)].
 
-Freguesia: Palhais. Classe e categoria: FLR.
+Freguesia: [nome]. Classe e categoria: FLR.
 
 Designação: Mata Nacional da Machada.
 
-Área ocupada pela maior unidade florestal do concelho, constituída pelo antigo Pinhal do Vale do Zebro, pela Quinta da Machada e Quinta da Esperta; propriedade do Estado; por portaria do Ministério da Marinha de 29 de Agosto de 1946, foi incorporada na Administração-Geral das Matas e submetida ao regime florestal.
+Área ocupada pela maior unidade florestal do concelho, constituída pelo antigo [nome] do Vale do Zebro, pela Quinta da Machada e Quinta da Esperta; propriedade do Estado; por portaria do Ministério da Marinha de 29 de Agosto de 1946, foi incorporada na Administração-Geral das Matas e submetida ao regime florestal.
 
 Inclui a Estação Arqueológica dos Fornos de Biscoito.
 
@@ -7120,7 +7122,7 @@ Linhas de AT, 60 kVA, LI 60-03 e LI 60-07;
 
 Linha dupla de AT, 150 kVA, LCBRFF/LFFQM.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: M.
 
@@ -8155,7 +8157,7 @@ Faixa de proteção à linha férrea Pinhal Novo-Siderurgia (projeto de 1981).
 
 Tipo e parâmetros de gestão: elaboração de proposta de alteração dos limites concelhios para integração total no concelho de Palmela.
 
-Freguesia: Palhais. Classe e categoria: AGR.
+Freguesia: [nome]. Classe e categoria: AGR.
 
 Designação: Quinta da Caracusta.
 
@@ -8184,7 +8186,7 @@ Futuro traçado das variantes à EN 10-3 e EN 11-2 em Palhais;
 
 Linha de AT, 60 kVA, LI 60-03 e LI 60-07.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: FLR.
 
@@ -8211,7 +8213,7 @@ Linha de AT, 60 kVA, LI 60-07.
 
 Linha dupla de AT, 60 kVA, LCBRFF/LFFQM.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: FLR.
 
@@ -8244,7 +8246,7 @@ Faixa de proteção à EN 10-3 e EN 11-2;
 
 Futuro traçado da variante à EN 10-3 em Palhais.
 
-Freguesia: Palhais.
+Freguesia: [nome].
 
 Classe e categoria: AGR.
 

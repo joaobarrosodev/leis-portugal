@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ deve ler-se:
 
 Onde se lê:
 
-«Vogais suplentes: Eng.ª. Sandra Isabel Catarina Rodrigues, Técnico Superior e Fernando Jaime dos Santos Marque Branco, Assistente Operacional (mecânico).»
+«Vogais suplentes: Eng.ª. [nome], Técnico Superior e [nome], Assistente Operacional (mecânico).»
 
 deve ler-se:
 
-«Vogais suplentes: Eng.ª Sandra Isabel Catarina Rodrigues, técnica superior, e Dr. Luís António Fernandes Salgueiro, chefe da Divisão Administrativa e Financeira.»
+«Vogais suplentes: Eng.ª [nome], técnica superior, e Dr. [nome], chefe da Divisão Administrativa e Financeira.»
 
 31 de Maio de 2010. - O Presidente do Conselho de Administração, João Carlos Pina da Costa.
 

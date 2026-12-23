@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 1296/2003 (2.ª série)
 
-Edital n.º 1296/2003 (2.ª série). - Nos termos do artigo 45.º e da alínea f) do n.º 1 do artigo 48.º do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, convoco a assembleia distrital ordinária dos advogados inscritos pelo conselho distrital de Lisboa para reunir na Rua dos Anjos, 79-A, em Lisboa, no próximo dia 10 de Dezembro, pelas 17 horas, com a seguinte ordem de trabalhos:
+Edital n.º 1296/2003 (2.ª série). - Nos termos do artigo 45.º e da alínea f) do n.º 1 do artigo 48.º do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, convoco a assembleia distrital ordinária dos advogados inscritos pelo conselho distrital de Lisboa para reunir na Rua [morada], em Lisboa, no próximo dia 10 de Dezembro, pelas 17 horas, com a seguinte ordem de trabalhos:
 
 Aprovação do orçamento para 2004.
 

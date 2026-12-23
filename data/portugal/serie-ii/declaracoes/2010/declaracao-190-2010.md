@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Associação de Estudantes da ESSGuarda - 442,50 (euro)
 
 Associação de Estudantes dos PALOP - 364,00 (euro)
 
-Copituna D'Opidana - 498,00 (euro)
+[nome] - 498,00 (euro)
 
 F Tuna - 215,00 (euro)
 

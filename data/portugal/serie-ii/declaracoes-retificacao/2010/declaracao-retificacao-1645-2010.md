@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3266232:por
 title: Declaração de Rectificação n.º 1645/2010
 short_title: null
-summary: Declaração de rectificação do aviso n.º 14972/2010, de 28 de Julho, referente ao Plano de Urbanização da Unidade
-  Operativa UP4 (PU UP4)
+summary: Declaração de rectificação do aviso n.º 14972/2010, de 28 de Julho, referente ao Plano de Urbanização [morada] (PU
+  UP4)
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ Declaração de rectificação n.º 1645/2010
 
 Declaração de rectificação do aviso n.º 14972/2010, de 28 de Julho
 
-Plano de Urbanização da Unidade Operativa UP4 (PU UP4)
+Plano de Urbanização [morada] (PU UP4)
 
 Torna-se público que o aviso n.º 14972/2010, publicado no Diário da República, 2.ª série, n.º 145, de 28 de Julho de 2010, saiu com as seguintes inexactidões, que assim se rectificam:
 
 1 - Onde se lê:
 
-«Os Termos de Referência do PU UP4 com uma Unidade de Execução associada - SUB UP1 - podem ser consultados na empresa municipal de Portimão URBIS SGRU, durante a hora de expediente, todos os dias úteis e nas páginas da Internet: www.cm-portimao.pt e www.portimaourbis.pt. As participações deverão ser apresentadas por escrito, dirigidas ao Presidente da Câmara Municipal de Portimão, ou entregues na empresa municipal PORTIMÃO URBIS SGRU remetidas por correio ou correio electrónico dep@portimaourbis.pt.»
+«Os Termos de Referência do PU UP4 com uma Unidade de Execução associada - SUB UP1 - podem ser consultados na empresa municipal de Portimão URBIS SGRU, durante a hora de expediente, todos os dias úteis e nas páginas da Internet: www.cm-portimao.pt e www.portimaourbis.pt. As participações deverão ser apresentadas por escrito, dirigidas ao Presidente da Câmara Municipal de Portimão, ou entregues na empresa municipal PORTIMÃO URBIS SGRU remetidas por correio ou correio electrónico [número].»
 
 deve ler-se:
 

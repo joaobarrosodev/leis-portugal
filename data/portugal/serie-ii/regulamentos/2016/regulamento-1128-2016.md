@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O Regulamento que estabelece o regime de atribuição de bolsas de estudo no Con
 
 Pretende-se, assim, com este Regulamento definir um conjunto de critérios cumulativos de acesso às bolsas de estudo, normas criteriosas da sua atribuição e de apreciação das candidaturas, com uma majoração específica para pessoas com necessidades especiais, sem descurar um âmbito mais lato de intervenção quando em causa estejam apenas situações relacionadas com a deslocação (transporte) do estudante, em atenção às razões acima sumariadas.
 
-Finalmente, considerando a ação meritória de D. José Vieira Alvernaz no apoio aos estudantes carenciados do concelho, o executivo propõe que o seu nome continue ligado à atribuição de bolsas de estudo.
+Finalmente, considerando a ação meritória de [nome] no apoio aos estudantes carenciados do concelho, o executivo propõe que o seu nome continue ligado à atribuição de bolsas de estudo.
 
 De referir, ainda, que, apesar de se tratar da aprovação de um regulamento municipal, verifica-se, de resto manifestamente, que o presente regulamento não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; antes pelo contrário, a matéria que visa concretamente disciplinar entronca numa manifesta liberalidade do Município, que, por natureza, não é suscetível de ser ajustada com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos.
 

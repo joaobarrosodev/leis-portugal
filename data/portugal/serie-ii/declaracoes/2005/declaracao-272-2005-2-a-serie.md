@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 272/2005 (2.ª série)
 
-Declaração n.º 272/2005 (2.ª série). - Para os devidos efeitos se declara que Carla Marisa Alves Batista, candidata ao concurso para enfermeiro, aberto por aviso publicado no Diário da República, 2.ª série, n.º 230, de 30 de Novembro de 2005, recusou ser provida no referido lugar pelo que é abatida à lista de classificação final.
+Declaração n.º 272/2005 (2.ª série). - Para os devidos efeitos se declara que [nome], candidata ao concurso para enfermeiro, aberto por aviso publicado no Diário da República, 2.ª série, n.º 230, de 30 de Novembro de 2005, recusou ser provida no referido lugar pelo que é abatida à lista de classificação final.
 
 12 de Novembro de 2005. - O Administrador Executivo, Carlos Oliveira.

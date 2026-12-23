@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,20 +87,20 @@ validation:
 
 Por despacho do Presidente do Instituto Politécnico de Lisboa de 29.07.2025, foram autorizadas as renovações dos contratos de trabalho em funções públicas a termo resolutivo certo na categoria de Assistente Convidado para a Escola Superior de Comunicação Social, auferindo o vencimento correspondente ao escalão 1 índice 100 da tabela do pessoal docente do ensino superior politécnico dos seguintes docentes:
 
-Ana Maria Calado Meireles Martins, em regime de tempo parcial 55 % no período de 01.09.2025 a 31.08.2026,
+[nome], em regime de tempo parcial 55 % no período de 01.09.2025 a 31.08.2026,
 
-Maria Alexandra Luís Mano, em regime de tempo parcial 55 % no período de 01.09.2025 a 31.08.2026.
+[nome], em regime de tempo parcial 55 % no período de 01.09.2025 a 31.08.2026.
 
-Sérgio Paulo Lorga Raposo de Sousa, em regime de tempo parcial 45 % no período de 01.10.2025 a 30.09.2026,
+[nome], em regime de tempo parcial 45 % no período de 01.10.2025 a 30.09.2026,
 
-Ruben David da Gama Martins Caldeira, em regime de tempo parcial 50 % no período de 01.10.2025 a 30.09.2026,
+[nome], em regime de tempo parcial 50 % no período de 01.10.2025 a 30.09.2026,
 
-Ângelo Miguel Guerreiro Vicente, em regime de tempo parcial 50 % no período de 01.10.2025 a 30.09.2026,
+[nome], em regime de tempo parcial 50 % no período de 01.10.2025 a 30.09.2026,
 
-Cláudia Patrícia Spranger Wellenkamp Lamy, em regime de tempo parcial 55 % no período de 01.10.2025 a 30.09.2026,
+[nome], em regime de tempo parcial 55 % no período de 01.10.2025 a 30.09.2026,
 
-Emanuel Chaves Pimenta Cabral Cameira, em regime de tempo parcial 35 % no período de 12.10.2025 a 11.10.2026.
+[nome], em regime de tempo parcial 35 % no período de 12.10.2025 a 11.10.2026.
 
-11.08.2025. - A Administradora do IPL. Dra. Sílvia Sousa Alves.
+11.08.2025. - A Administradora do IPL. Dra. [nome].
 
 319426647

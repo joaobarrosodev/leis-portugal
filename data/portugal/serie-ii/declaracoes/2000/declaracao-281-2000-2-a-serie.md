@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 281/2000 (2.ª série)
 
-Declaração n.º 281/2000 (2.ª série). - Para os devidos efeitos se declara que Francisco José Parreira Pires Figueiredo, 24.º classificado para frequentar o estágio, em regime de contrato administrativo de provimento, para o preenchimento de 19 vagas de engenheiro geógrafo de 2.ª classe, conforme o aviso n.º 8074/99, publicado no Diário da República, 2.ª série, n.º 102/99, de 3 de Maio, é eliminado da lista de classificação final por ter desistido do lugar.
+Declaração n.º 281/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], 24.º classificado para frequentar o estágio, em regime de contrato administrativo de provimento, para o preenchimento de 19 vagas de engenheiro geógrafo de 2.ª classe, conforme o aviso n.º 8074/99, publicado no Diário da República, 2.ª série, n.º 102/99, de 3 de Maio, é eliminado da lista de classificação final por ter desistido do lugar.
 
 18 de Agosto de 2000. - O Director dos Serviços Administrativos e Financeiros, Fernando Simão.

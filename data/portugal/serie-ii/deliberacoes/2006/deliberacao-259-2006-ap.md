@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 259/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 11 de Janeiro de 2006:
 
-José Carlos Monteiro Pedroso - nomeado técnico superior principal, ramo de laboratório, da carreira técnica superior, 1.º escalão, índice 510, com efeitos a 11 de Janeiro de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado técnico superior principal, ramo de laboratório, da carreira técnica superior, 1.º escalão, índice 510, com efeitos a 11 de Janeiro de 2006. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Janeiro de 2006. - O Chefe de Repartição, Domingos Moreira Lopes.

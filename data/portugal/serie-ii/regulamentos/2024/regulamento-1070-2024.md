@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Regulamento da Unidade de Investigação em Ciências da Saúde: Enfermagem - UI
 
 Preâmbulo
 
-A 17 de dezembro de 2001, os representantes das Escolas Superiores de Enfermagem Ângelo da Fonseca (ESEAF) e Bissaya Barreto (ESEBB), assinam protocolo de cooperação com vista à fusão das duas instituições. Nesse contexto, a criação de uma unidade de investigação foi considerada um projeto comum e potenciador do processo de fusão. Em janeiro de 2002, após um período de preparação conjunta, um grupo de docentes das duas escolas submete o formulário de pré-candidatura de unidade de investigação à Fundação para a Ciência e Tecnologia (FCT). Nesse mesmo ano, no âmbito do Programa de Financiamento Plurianual de Unidades de Investigação e Desenvolvimento (I&D), foi submetida à FCT a candidatura da Unidade de Investigação em Ciências da Saúde: Domínio de Enfermagem (UICISA-dE). A denominação da Unidade de Investigação viria, em 2010, a mudar para Unidade de Investigação em Ciências da Saúde: Enfermagem (UICISA: E).
+A 17 de dezembro de 2001, os representantes das Escolas Superiores de Enfermagem [nome] (ESEAF) e Bissaya Barreto (ESEBB), assinam protocolo de cooperação com vista à fusão das duas instituições. Nesse contexto, a criação de uma unidade de investigação foi considerada um projeto comum e potenciador do processo de fusão. Em janeiro de 2002, após um período de preparação conjunta, um grupo de docentes das duas escolas submete o formulário de pré-candidatura de unidade de investigação à Fundação para a Ciência e Tecnologia (FCT). Nesse mesmo ano, no âmbito do Programa de Financiamento Plurianual de Unidades de Investigação e Desenvolvimento (I&D), foi submetida à FCT a candidatura da Unidade de Investigação em Ciências da Saúde: Domínio de Enfermagem (UICISA-dE). A denominação da Unidade de Investigação viria, em 2010, a mudar para Unidade de Investigação em Ciências da Saúde: Enfermagem (UICISA: E).
 
-O termo de Responsabilidade da criada unidade de investigação - foi assinado a 22 de abril de 2002, com data de início da atividade a 4 de março de 2002, pelos representantes das duas instituições de acolhimento, Professores Aníbal Custódio dos Santos e Delmina dos Anjos Moreira, bem como pelo investigador responsável pelo projeto, Professor Manuel Alves Rodrigues.
+O termo de Responsabilidade da criada unidade de investigação - foi assinado a 22 de abril de 2002, com data de início da atividade a 4 de março de 2002, pelos representantes das duas instituições de acolhimento, Professores [nome], bem como pelo investigador responsável pelo projeto, Professor [nome].
 
 Desde 2004, a UICISA: E tem sido avaliada, acreditada e financiada em todos os exercícios de avaliação realizados pela FCT.
 

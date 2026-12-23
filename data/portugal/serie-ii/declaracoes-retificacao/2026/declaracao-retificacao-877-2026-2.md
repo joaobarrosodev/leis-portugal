@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Coronel de Infantaria NM 1962009 Rogério Gil Raposo»
+«Coronel de Infantaria NM [número] [nome]»
 
 deve ler-se:
 
-«Coronel de Infantaria NM 1970329 Rogério Gil Raposo»
+«Coronel de Infantaria NM [número] [nome]»
 
 Onde se lê:
 
-«Major de Infantaria NM 2070042 Luís Miguel Rodrigues Canhoto»
+«Major de Infantaria NM [número] [nome]»
 
 deve ler-se:
 
-«Major de Infantaria NM 2070006 Luís Miguel Rodrigues Canhoto»
+«Major de Infantaria NM [número] [nome]»
 
 Onde se lê:
 
-«Cabo de Infantaria NM 2060330 Sónia Filipa Naves da cunha Folgado»
+«Cabo de Infantaria NM [número] [nome] da cunha [nome]»
 
 deve ler-se:
 
-«Cabo de Infantaria NM 2060336 Sónia Filipa Naves da Cunha Folgado»
+«Cabo de Infantaria NM [número] [nome]»
 
 7 de outubro de 2026. - O Secretário-Geral, Ricardo Alberto Gasiba Carrilho.
 

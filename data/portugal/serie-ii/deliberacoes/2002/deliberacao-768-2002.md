@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 # Deliberação n.º 768/2002
 
-Deliberação n.º 768/2002. - Ao abrigo do disposto no n.º 1 do artigo 7.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, no n.º 1 do artigo 1.º do [Decreto-Lei n.º 155/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1989-611537), de 11 de Maio, e no artigo 21.º, alínea d), do Estatuto da Universidade da Madeira, sob proposta conjunta das Unidades de Gestão e Economia, de Estudos Romanísticos, de Estudos Anglísticos e Germanísticos, de Estudos Clássicos e Humanísticos, de Matemática e de Arte e Design desta Universidade, o senado universitário, em sessão plenária de 23 de Janeiro de 2002, determina o seguinte, através da sua deliberação n.º 4/SU/2002, submetida a registo nos termos legais (R/26/2002):
+Deliberação n.º 768/2002. - Ao abrigo do disposto no n.º 1 do artigo 7.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, no n.º 1 do artigo 1.º do [Decreto-Lei n.º 155/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1989-611537), de 11 de Maio, e no artigo 21.º, alínea d), do Estatuto da Universidade da Madeira, sob proposta conjunta das Unidades de Gestão e Economia, de Estudos Romanísticos, de Estudos [nome] e Germanísticos, de Estudos Clássicos e Humanísticos, de Matemática e de Arte e Design desta Universidade, o senado universitário, em sessão plenária de 23 de Janeiro de 2002, determina o seguinte, através da sua deliberação n.º 4/SU/2002, submetida a registo nos termos legais (R/26/2002):
 
 Preâmbulo
 
-Considerando que, na Universidade da Madeira, a quebra de expectativa em matéria de cursos/empregabilidade, embora se faça já sentir em outras áreas, afectou sobremaneira as Unidades de Estudos Clássicos e Humanísticos, de Estudos Romanísticos e de Estudos Anglísticos e Germanísticos, conduzindo ao esvaziamento de alunos nos cursos respectivos;
+Considerando que, na Universidade da Madeira, a quebra de expectativa em matéria de cursos/empregabilidade, embora se faça já sentir em outras áreas, afectou sobremaneira as Unidades de Estudos Clássicos e Humanísticos, de Estudos [nome], conduzindo ao esvaziamento de alunos nos cursos respectivos;
 
 Considerando que o desenvolvimento da vida económica e empresarial do País/Região, por outro lado, se tem reflectido na continuada definição de novos perfis de profissionais, com a exigência, sempre mais premente, de combinar não só as vertentes tecnológicas mas também a formação cultural no mais amplo sentido do vocábulo, bem como o domínio, cada vez mais necessário, de línguas estrangeiras;
 
@@ -106,7 +108,7 @@ Considerando ainda a análise dos resultados das candidaturas da Região às vag
 
 ###### Artigo 1.º — Criação e designação do curso
 
-É criado na Universidade da Madeira, no âmbito dos Departamentos de Economia e Gestão, de Estudos Romanísticos, de Estudos Anglísticos e Germanísticos, de Matemática e de Ciências da Educação, bem assim no âmbito das Secções Autónomas de Estudos Clássicos e Humanísticos e de Arte e Design, o curso de licenciatura em Comunicação, Cultura e Organizações.
+É criado na Universidade da Madeira, no âmbito dos Departamentos de Economia e Gestão, de Estudos Romanísticos, de Estudos [nome] e Germanísticos, de Matemática e de Ciências da Educação, bem assim no âmbito das Secções Autónomas de Estudos Clássicos e Humanísticos e de Arte e Design, o curso de licenciatura em Comunicação, Cultura e Organizações.
 
 ###### Artigo 2.º — Estrutura curricular
 

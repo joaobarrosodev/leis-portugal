@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Portaria n.º 608/2020
 
-A Quinta da Covilhã é uma propriedade de génese seiscentista, com habitação original datada de meados da centúria, e capela de 1680. A casa foi primeiramente reformulada em 1705, sendo a última intervenção, da responsabilidade do arquiteto Fernando Távora, datada da década de setenta do século XX. O conjunto é composto por casa nobre com capela adossada, envolvida por patamares ajardinados e bosque de carvalhos, e articulada com anexos e estruturas de apoio tradicionais, incluindo adega, lagar, alpendre e eira, para além da zona de mata, moinhos de água e campos de cultivo, onde hoje se destaca, sobretudo, a vinha em socalcos.
+A Quinta da Covilhã é uma propriedade de génese seiscentista, com habitação original datada de meados da centúria, e capela de 1680. A casa foi primeiramente reformulada em 1705, sendo a última intervenção, da responsabilidade do arquiteto [nome], datada da década de setenta do século XX. O conjunto é composto por casa nobre com capela adossada, envolvida por patamares ajardinados e bosque de carvalhos, e articulada com anexos e estruturas de apoio tradicionais, incluindo adega, lagar, alpendre e eira, para além da zona de mata, moinhos de água e campos de cultivo, onde hoje se destaca, sobretudo, a vinha em socalcos.
 
-A Quinta da Covilhã conserva-se na posse da família Távora deste a sua remota fundação, permanecendo, do mesmo modo, como quinta de produção agrícola até à atualidade. As transformações que o edifício principal sofreu, guiadas por uma sensível procura da autenticidade e integridade do edificado, em equilíbrio com a paisagem envolvente, não lhe retiraram o carácter de solar rural e casa de família nem desvirtuaram a sua feição vernacular. Pelo contrário, a intervenção de Fernando Távora tem sido considerada modelar, constituindo caso de estudo e investigação.
+A Quinta da Covilhã conserva-se na posse da família [nome] deste a sua remota fundação, permanecendo, do mesmo modo, como quinta de produção agrícola até à atualidade. As transformações que o edifício principal sofreu, guiadas por uma sensível procura da autenticidade e integridade do edificado, em equilíbrio com a paisagem envolvente, não lhe retiraram o carácter de solar rural e casa de família nem desvirtuaram a sua feição vernacular. Pelo contrário, a intervenção de [nome] tem sido considerada modelar, constituindo caso de estudo e investigação.
 
 À exemplaridade desta intervenção, e ao valor intrínseco do imóvel e da sua história, vem somar-se a condição que este assume enquanto lugar de memória e testemunho perene do destacado arquiteto da «Escola do Porto», evidenciando uma relação de grande cumplicidade e investimento material e afetivo, patente também na constituição do espólio, de grande valor artístico, que se conserva na casa da Quinta da Covilhã.
 

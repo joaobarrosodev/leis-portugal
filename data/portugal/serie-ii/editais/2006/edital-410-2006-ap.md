@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1692,9 +1694,9 @@ a) Área de estudo do Plano de Urbanização da Meia Praia;
 
 b) Área de estudo do Plano de Urbanização da Luz;
 
-c) Cidade de Lagos, a sul da Estrada Nacional n.º 125.
+c) Cidade de Lagos, a sul da Estrada [morada].
 
-4 - A Zona B refere-se à cidade de Lagos, a norte da Estrada Nacional n.º 125.
+4 - A Zona B refere-se à cidade de Lagos, a norte da Estrada [morada].
 
 5 - A Zona C é composta pelas outras zonas urbanas do município de Lagos.
 
@@ -2212,7 +2214,7 @@ Norma 8 - Licenciamento das operações de loteamento
 
 5 - Extractos das plantas de ordenamento e de condicionantes do plano municipal de ordenamento do território vigente, de maior pormenor, assinalando a área objecto da operação.
 
-6 - Planta de localização e enquadramento à escala de 1:25 000 e 1:5000 ou superior, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de RAN e REN.
+6 - Planta de localização e enquadramento à escala de 1:25 000 e 1:5000 ou superior, assinalando devidamente os limites da área objecto da operação, incluindo uma faixa envolvente com dimensão adequada à avaliação da integração da operação na área em que se insere, assinalando os elementos ou valores naturais e construídos, infra-estruturas existentes e as servidões administrativas e restrições de utilidade pública, incluindo os solos abrangidos pelos regimes de [nome].
 
 7 - Declaração conjunta nos termos do disposto no [Decreto-Lei n.º 292/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-1995-689635) de 14 de Novembro, dos técnicos que integram a equipa técnica, com identificação do coordenador técnico do projecto.
 
@@ -3724,7 +3726,7 @@ GRÁFICO 1
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2006/10/192074000/0001800058.pdf)
 
-As zonas predominantemente urbanas aparecem a justificar um valor superior a cerca de 70% dos custos de urbanização do território concelhio, com a cidade a mobilizar mais de 50% do investimento. Não se investiu praticamente nas zonas da Meia Praia, Atalaia e Cama da Vaca. Com o avanço da urbanização da Meia Praia a Câmara ver-se-á confrontada com a necessidade de concretizar um esforço importante de investimento em infra-estruturas, colocando-se a questão do seu financiamento por forma a acautelar a sustentabilidade do próprio plano em curso.
+As zonas predominantemente urbanas aparecem a justificar um valor superior a cerca de 70% dos custos de urbanização do território concelhio, com a cidade a mobilizar mais de 50% do investimento. Não se investiu praticamente nas zonas da Meia Praia, [nome]. Com o avanço da urbanização da Meia Praia a Câmara ver-se-á confrontada com a necessidade de concretizar um esforço importante de investimento em infra-estruturas, colocando-se a questão do seu financiamento por forma a acautelar a sustentabilidade do próprio plano em curso.
 
 5.3 - Arrecadação da receita.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,20 +96,20 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 PA-OFI:
 
-ASPOFG PA-OFI 134460 K Luís Miguel Reis Teixeira AT1
+ASPOFG PA-OFI [número] K [nome] AT1
 
-ASPOFG PA-OFI 134406 E Vasco Rafael Rodrigues Nunes BA6
+ASPOFG PA-OFI [número] E [nome] BA6
 
-ASPOFG PA-OFI 134489 H David Cunha da Silva BA4
+ASPOFG PA-OFI [número] H [nome] BA4
 
-ASPOFG PA-OFI 134455 C Cláudia Patricia Trindade Cruz BA5
+ASPOFG PA-OFI [número] C [nome] BA5
 
-ASPOFG PA-OFI 134452 J Tiago André dos Santos Gomes BA4
+ASPOFG PA-OFI [número] J [nome] BA4
 
-ASPOFG PA-OFI 134457 K Lara Filipa Carvalho Nascimento CFMTFA
+ASPOFG PA-OFI [número] K [nome]
 
-ASPOFG PA-OFI 134454 E Daniel Guímaro de Matos GAEMFA
+ASPOFG PA-OFI [número] E [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 08JUL06.
 
-28 de Maio de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+28 de Maio de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

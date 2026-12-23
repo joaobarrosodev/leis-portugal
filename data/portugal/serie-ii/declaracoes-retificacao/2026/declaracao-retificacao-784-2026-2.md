@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Nos termos do disposto nos n.os2 a 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 9854/2026, publicado no Diário da República, 2.ª série, n.º 150, de 5 de agosto de 2026, saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica:
 
-Na designação de dirigente, em todo o texto, onde se lê «Alexandra Diniz d’Almeida Cardoso» deve ler-se «Alexandra Dinis de Almeida Cardoso».
+Na designação de dirigente, em todo o texto, onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de setembro de 2026. - O Presidente do IST, Prof. Rogério Anacleto Cordeiro Colaço.
 

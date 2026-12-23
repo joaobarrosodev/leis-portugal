@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -242,7 +244,7 @@ Observações:
 
 ###### Artigo 2.º
 
-1 - Pedidos de segunda via de licença de uso e porte de arma de caça e de recreio - 25,50 euros.
+1 - Pedidos de segunda via de licença de uso e porte de arma de caça e de recreio - [número],50 euros.
 
 2 - Cartão de uso e porte de arma de caça e recreio - cada - 1,25 euros.
 

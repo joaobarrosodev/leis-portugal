@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70016985:por
 title: Regulamento n.º 560/2015
 short_title: null
-summary: Regulamento de Utilização do Ninho de Empresas de Manteigas - 1.ª Alteração
+summary: Regulamento de Utilização do [nome] - 1.ª Alteração
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 560/2015
 
-Regulamento de Utilização do Ninho de Empresas de Manteigas - 1.ª Alteração
+Regulamento de Utilização do [nome] - 1.ª Alteração
 
 Preâmbulo
 
@@ -94,9 +96,9 @@ Nos termos do disposto na alínea m) do n.º 2 do artigo 23.º da [Lei n.º 75/2
 
 A Câmara Municipal de Manteigas, no quadro dessa atribuição, pretende apoiar entidades, empresas e empreendedores, com ideias e projetos com potencial económico, de interesse para o desenvolvimento e competitividade local, regional e nacional e que potenciem a criação de postos de trabalho e a fixação de profissionais qualificados.
 
-Inserindo-se numa estratégia de desenvolvimento do Concelho de Manteigas que dá prioridade ao crescimento económico e ao empreendedorismo, a construção do Ninho de Empresas de Manteigas representa uma aposta forte do Município, nas pessoas e no seu capital empreendedor.
+Inserindo-se numa estratégia de desenvolvimento do Concelho de Manteigas que dá prioridade ao crescimento económico e ao empreendedorismo, a construção do [nome] representa uma aposta forte do Município, nas pessoas e no seu capital empreendedor.
 
-Localizado na Vila de Manteigas, nas antigas instalações da SOTAVE, o Ninho de Empresas de Manteigas tem ao dispor de empreendedores/empresários espaços individualizados, espaços de uso comum como sejam salas de reunião/formação, um espaço polivalente com serviço de bar e ainda um serviço geral de apoio administrativo básico.
+Localizado na Vila de Manteigas, nas antigas instalações da SOTAVE, o [nome] tem ao dispor de empreendedores/empresários espaços individualizados, espaços de uso comum como sejam salas de reunião/formação, um espaço polivalente com serviço de bar e ainda um serviço geral de apoio administrativo básico.
 
 Em suma, o principal objetivo do Ninho de Empresas é a promoção e acompanhamento de projetos empresariais, colocando-os num mesmo espaço físico e pondo ao seu dispor um conjunto de serviços e gabinetes com áreas individualizadas, proporcionando-lhes, desta forma, a inserção num ambiente dotado de condições físicas e técnicas facilitadoras da sua atividade.
 
@@ -104,7 +106,7 @@ Assim, ao abrigo do disposto no artigo 241.º da Constituição da República Po
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as normas de acesso e utilização do Ninho de Empresas de Manteigas.
+O presente regulamento estabelece as normas de acesso e utilização do [nome].
 
 ###### Artigo 2.º — Espaços e serviços disponibilizados
 
@@ -112,7 +114,7 @@ O presente regulamento estabelece as normas de acesso e utilização do Ninho de
 
 2 - O Ninho de Empresas possui uma área de construção de 1316,9 m2, é constituído por rés-do-chão e primeiro andar e tem um total de nove espaços cujas áreas variam entre os 32,4 m2 e os 42,6 m2.
 
-3 - O Ninho de Empresas de Manteigas colocará ao dispor das empresas e dos empreendedores, potenciais promotores de projetos empresariais, que aí se vierem a instalar:
+3 - O [nome] colocará ao dispor das empresas e dos empreendedores, potenciais promotores de projetos empresariais, que aí se vierem a instalar:
 
 a) Infraestruturas - cedência do espaço físico para instalação da empresa/pró-empresa, equipado com mobiliário de escritório básico.
 
@@ -120,7 +122,7 @@ b) Serviços de logística - possibilidade de utilização de espaços comuns.
 
 ###### Artigo 3.º — Candidatos
 
-1 - Podem candidatar-se ao Ninho de Empresas de Manteigas, empresas nacionais ou estrangeiras constituídas há menos de dois anos ou em fase de constituição, sob qualquer forma e estrutura jurídica, que possuam projetos adequados ao desenvolvimento económico do Concelho de Manteigas.
+1 - Podem candidatar-se ao [nome], empresas nacionais ou estrangeiras constituídas há menos de dois anos ou em fase de constituição, sob qualquer forma e estrutura jurídica, que possuam projetos adequados ao desenvolvimento económico do Concelho de Manteigas.
 
 2 - Podem também candidatar-se pessoas singulares, maiores de dezoito anos, individualmente ou em grupo, que tenham uma ideia de negócio e que a pretendam concretizar no prazo limite de um ano, através da criação de uma empresa com projeto adequado ao desenvolvimento económico do Concelho de Manteigas.
 
@@ -134,7 +136,7 @@ b) Situação regularizada perante a Administração Fiscal, Segurança Social e
 
 ###### Artigo 5.º — Formalização das candidaturas
 
-1 - As candidaturas ao Ninho de Empresas de Manteigas decorrem de forma permanente e são formalizadas através do preenchimento de um formulário de candidatura solicitado nos serviços da Câmara Municipal de Manteigas ou obtido por download no site com a morada www.cm-manteigas.pt e devidamente acompanhado dos documentos nele referenciados.
+1 - As candidaturas ao [nome] decorrem de forma permanente e são formalizadas através do preenchimento de um formulário de candidatura solicitado nos serviços da Câmara Municipal de Manteigas ou obtido por download no site com a morada www.cm-manteigas.pt e devidamente acompanhado dos documentos nele referenciados.
 
 2 - Poderão ser anexados quaisquer elementos adicionais considerados pertinentes para a análise da candidatura.
 
@@ -198,11 +200,11 @@ g) Localização futura da sede no Concelho de Manteigas.
 
 ## Título de instalação no Ninho de Empresas
 
-A instalação e permanência no Ninho de Empresas de Manteigas será formalizada através de Contrato de Arrendamento, a celebrar até 60 (sessenta) dias após a data da decisão final de acesso, podendo este prazo ser prorrogado a requerimento do interessado, em casos devidamente fundamentados.
+A instalação e permanência no [nome] será formalizada através de Contrato de Arrendamento, a celebrar até 60 (sessenta) dias após a data da decisão final de acesso, podendo este prazo ser prorrogado a requerimento do interessado, em casos devidamente fundamentados.
 
 ###### Artigo 10.º — Prazo de permanência no Ninho de Empresas
 
-1 - Os candidatos podem permanecer no Ninho de Empresas de Manteigas por um prazo até três anos.
+1 - Os candidatos podem permanecer no [nome] por um prazo até três anos.
 
 2 - Com fundamento na análise dos resultados obtidos, o prazo referido no artigo anterior poderá ser prorrogado por períodos sucessivos de um ano, até ao limite máximo de duas prorrogações.
 
@@ -230,7 +232,7 @@ Para além da cedência dos espaços o Município assegurará a gestão dos espa
 
 1 - O Município e o utilizador devem ser considerados entidades completamente autónomas, no que respeita ao funcionamento, gestão e património, não existindo qualquer relação de empregabilidade ou de dependência entre ambos.
 
-2 - O utilizador não pode estabelecer qualquer contrato em nome do Município, nem usar o nome Ninho de Empresas de Manteigas na identificação da sua empresa.
+2 - O utilizador não pode estabelecer qualquer contrato em nome do Município, nem usar o nome [nome] na identificação da sua empresa.
 
 ###### Artigo 15.º — Formas de cessação da ocupação do Ninho de Empresas
 

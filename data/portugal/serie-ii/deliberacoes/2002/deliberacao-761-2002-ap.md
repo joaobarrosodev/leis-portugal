@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 761/2002 - AP. - Por despacho do Secretário de Estado da Saúde de 30 de Julho de 2001:
 
-Arminda de Sousa Moura Pereira, Maria de Fátima Teixeira de Sousa Veloso e Maria Madalena Santos Lopes - autorizada a celebração de contrato de trabalho a termo certo, pelo período de seis meses, renováveis por iguais períodos até ao limite de dois anos, a partir de 16 de Setembro de 2001, para o exercício de funções de auxiliar de acção médica.
+[nome], [nome] - autorizada a celebração de contrato de trabalho a termo certo, pelo período de seis meses, renováveis por iguais períodos até ao limite de dois anos, a partir de 16 de Setembro de 2001, para o exercício de funções de auxiliar de acção médica.
 
 4 de Março de 2002. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

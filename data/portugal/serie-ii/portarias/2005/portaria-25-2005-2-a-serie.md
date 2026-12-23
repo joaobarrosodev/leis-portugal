@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,8 +98,8 @@ Oficial NAV RC:
 
 Aspirante:
 
-ASPOFG NAV 131367-D, Hugo Filipe Pereira Alves - BA 6.
+ASPOFG NAV [número], [nome] - BA 6.
 
 Conta a antiguidade desde 8 de Junho de 2002 e os efeitos administrativos desde 11 de Junho de 2002.
 
-25 de Outubro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, João Manuel Mendes de Oliveira, TGEN/PILAV.
+25 de Outubro de 2004. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

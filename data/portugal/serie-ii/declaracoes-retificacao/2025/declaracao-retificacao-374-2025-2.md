@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Torna-se pública a retificação ao [Aviso n.º 1827/2025/2](https://diariodare
 
 No [Aviso n.º 1827/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/1827-2025-904363683), onde se lê:
 
-«[...] foi celebrado o contrato de trabalho em funções públicas por tempo indeterminado, com Patrícia Susana Duarte Henriques de Carvalho Beato e João Pedro Palhais do Carmo, tendo em vista o preenchimento de um posto de trabalho na carreira/categoria Assistente Operacional, com efeitos a 11/11/2024.»
+«[...] foi celebrado o contrato de trabalho em funções públicas por tempo indeterminado, com [nome], tendo em vista o preenchimento de um posto de trabalho na carreira/categoria Assistente Operacional, com efeitos a 11/11/2024.»
 
 deve ler-se:
 
-«[...] foi celebrado o contrato de trabalho em funções públicas por tempo indeterminado, com Irina Ramos Costa Sérgio Kirton, tendo em vista o preenchimento de um posto de trabalho na carreira/categoria assistente operacional, com efeitos a 11/11/2024.»
+«[...] foi celebrado o contrato de trabalho em funções públicas por tempo indeterminado, com [nome], tendo em vista o preenchimento de um posto de trabalho na carreira/categoria assistente operacional, com efeitos a 11/11/2024.»
 
 7 de abril de 2025. - A Vogal do Conselho de Administração, Maria João Regalo.
 

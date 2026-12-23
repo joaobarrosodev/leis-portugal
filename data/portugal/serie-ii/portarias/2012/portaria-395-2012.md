@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,23 +94,23 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea e) do artigo 216.º do EMFAR, os subtenentes graduados em segundo-tenente da classe de Técnicos Superiores Navais:
 
-9100405 Susana Cristina Pereira da Rocha
+[número] [nome]
 
-9103005 Daniel Fernando Gomes Neto
+[número] [nome]
 
-9100105 Ana Maria Oliveira Vilas Boas Tavares
+[número] [nome]
 
-9101103 Ana Mafalda Pereira Bastião
+[número] [nome]
 
-9100305 Catarina Renata Sepúlveda Tirado Fradique
+[número] [nome]
 
-9103105 Marco Noel Ferreira Monteiro
+[número] [nome]
 
-9102205 Olívia Maria César de Sousa Cafum Boieiro
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 13 de agosto de 2012, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º do EMFAR, cessando a graduação em segundo-tenente nos termos da alínea b) do n.º 1 do artigo 70.º do EMFAR, e para efeitos do n.º 2 do artigo 68.º do EMFAR mantêm a posição remuneratória atualmente detida, nos termos conjugados do n.º 2 do artigo 34.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro, e do n.º 2 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de agosto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9102100 segundo-tenente da classe de Técnicos Superiores Navais Marlene Elisabete Leitão Matos.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] segundo-tenente da classe de Técnicos Superiores Navais [nome].
 
 13-08-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

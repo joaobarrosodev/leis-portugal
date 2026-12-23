@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2607/2010
 
 Rectificação do aviso n.º 24 174/2010, publicado no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010
 
-Faz-se público que, na parte final do aviso, onde se lê «E no dia 1 de Setembro de 2010 com Armando Miguel Freire Rosa Baptista Fernandes» deve ler-se «E no dia 1 de Setembro de 2010 com Armando Miguel Freire Rosa Baptista de Almeida».
+Faz-se público que, na parte final do aviso, onde se lê «E no dia 1 de Setembro de 2010 com [nome]» deve ler-se «E no dia 1 de Setembro de 2010 com [nome]».
 
 25 de Novembro de 2010. - Pelo Presidente, a Directora Municipal de Administração e Desenvolvimento Organizacional, Paula Saraiva.
 

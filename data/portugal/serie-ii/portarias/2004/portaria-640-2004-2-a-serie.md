@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Portaria n.º 640/2004 (2.ª série)
 
-Portaria n.º 640/2004 (2.ª série). - Considerando que o soldado de infantaria n.º 950083, Manuel Fernando Cordas de Deus, da Brigada Territorial n.º 3, da Guarda Nacional Republicana, na sequência de uma intervenção policial, não obstante os graves ferimentos de que foi alvo, logrou impedir a consumação de um assalto à mão armada, a recuperação dos artigos roubados e a salvaguarda da integridade física dos restantes elementos da força policial e de diversos populares;
+Portaria n.º 640/2004 (2.ª série). - Considerando que o soldado de infantaria n.º [número], [nome], da Brigada Territorial n.º 3, da Guarda Nacional Republicana, na sequência de uma intervenção policial, não obstante os graves ferimentos de que foi alvo, logrou impedir a consumação de um assalto à mão armada, a recuperação dos artigos roubados e a salvaguarda da integridade física dos restantes elementos da força policial e de diversos populares;
 
 Considerando que a sua actuação se revestiu de exemplar acto de coragem, excepcional abnegação e valentia, na defesa, com risco da própria vida, de pessoas e bens;
 
 Considerando que a acção desenvolvida o creditam como um modelar agente de autoridade deste corpo especial de tropas, o qual vem servindo com dedicação e competência inexcedíveis:
 
-Ao abrigo das disposições conjugadas do artigo 113.º, n.os 1 e 3, alínea a), e do artigo 270.º, alínea a), do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, manda o Governo, pelo Ministro da Administração Interna, promover, por distinção, ao posto de cabo, para a arma de infantaria, o soldado de infantaria n.º 950083, Manuel Fernando Cordas de Deus, da Brigada Territorial n.º 3, da Guarda Nacional Republicana, contando a antiguidade, para todos os efeitos, desde 6 de Abril de 2004.
+Ao abrigo das disposições conjugadas do artigo 113.º, n.os 1 e 3, alínea a), e do artigo 270.º, alínea a), do Estatuto dos Militares da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, manda o Governo, pelo Ministro da Administração Interna, promover, por distinção, ao posto de cabo, para a arma de infantaria, o soldado de infantaria n.º [número], [nome], da Brigada Territorial n.º 3, da Guarda Nacional Republicana, contando a antiguidade, para todos os efeitos, desde 6 de Abril de 2004.
 
 29 de Abril de 2004. - O Ministro da Administração Interna, António Jorge de Figueiredo Lopes.

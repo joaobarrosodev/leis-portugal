@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ O princípio da dignidade da pessoa humana é um valor moral e social inerente �
 
 A medida Mobilidade para Tod@s, destina-se a possibilitar a acessibilidade, por parte das beneficiárias e beneficiários com mobilidade reduzida ou condicionada, a serviços e atividades promovidas pelo Município, tais como, serviços da Câmara Municipal, Juntas de Freguesia e Loja do Cidadão, Piscina Municipal, Centros de Convívio, Centro Cultural do Morgado, Universidade das Gerações, Pavilhão Multiúsos, Terminal Rodoviário e Farmácias, entre outros, através de um transporte gratuito, seguro e adaptado às suas necessidades.
 
-O programa de apoio social previsto no âmbito do presente Regulamento é complementar ao projeto de mobilidade interfreguesias já existente no Município de Arruda dos Vinhos, nomeadamente o TUA-C.A.S. A. (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda), podendo ser extinto, mediante deliberação da Câmara Municipal, a partir do momento em que o mesmo esteja dotado de condições para transportar em segurança cidadãos ou cidadãs em cadeira de rodas e com mobilidade reduzida ou condicionada.
+O programa de apoio social previsto no âmbito do presente Regulamento é complementar ao projeto de mobilidade interfreguesias já existente no Município de Arruda dos Vinhos, nomeadamente o TUA-C.A.S. A. (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome]), podendo ser extinto, mediante deliberação da Câmara Municipal, a partir do momento em que o mesmo esteja dotado de condições para transportar em segurança cidadãos ou cidadãs em cadeira de rodas e com mobilidade reduzida ou condicionada.
 
 Os custos com a medida não são possíveis de avaliar no momento, por ser o ano do arranque da mesma, pelo que não há experiência anterior que permita ser usada como base, mas, no entanto, é um custo controlado à partida, pela verba inscrita no orçamento municipal que, só excecional e fundamentadamente, poderá vir a ser ultrapassada.
 
@@ -150,7 +152,7 @@ O presente regulamento é aprovado, tendo por base, o poder regulamentar previst
 
 2 - A verba inscrita no orçamento do Município, para este fim, constitui o limite máximo anual a atribuir nestes apoios, podendo ser reforçada, em casos excecionais, devidamente fundamentados.
 
-3 - A medida de apoio social prevista no âmbito do presente Regulamento é complementar ao projeto de mobilidade interfreguesias já existente no Município de Arruda dos Vinhos, nomeadamente o TUA-C.A.S. A. (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda), podendo ser extinta, mediante deliberação fundamentada da Câmara Municipal, a partir do momento em que o projeto TUA-C.A.S. A. esteja dotado de condições para transportar, em segurança, cidadãos ou cidadãs em cadeira de rodas e com mobilidade reduzida ou condicionada.
+3 - A medida de apoio social prevista no âmbito do presente Regulamento é complementar ao projeto de mobilidade interfreguesias já existente no Município de Arruda dos Vinhos, nomeadamente o TUA-C.A.S. A. (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome]), podendo ser extinta, mediante deliberação fundamentada da Câmara Municipal, a partir do momento em que o projeto TUA-C.A.S. A. esteja dotado de condições para transportar, em segurança, cidadãos ou cidadãs em cadeira de rodas e com mobilidade reduzida ou condicionada.
 
 ###### Artigo 3.º — Condições gerais de atribuição
 

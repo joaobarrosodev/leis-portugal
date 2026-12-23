@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,17 +160,17 @@ l) Custo de recuperação economicamente aceitável (BER "beyond economic repair
 
 m) Preço de substituição das Bicas em função do respetivo tipo:
 
-a. Bica Tipo "A" tem o custo de substituição de (euro) 595,00;
+a. [nome] "A" tem o custo de substituição de (euro) 595,00;
 
-[A imagem da Bica Tipo "A", que aqui se dá por reproduzida, consta do sítio na Internet com o endereço http://www.cm-cascais.pt/empresa-municipal/cascais-proxima]
+[A imagem da [nome] "A", que aqui se dá por reproduzida, consta do sítio na Internet com o endereço http://www.cm-cascais.pt/empresa-municipal/cascais-proxima]
 
-b. Bica Tipo "B" tem o custo de substituição de (euro) 250,00;
+b. [nome] "B" tem o custo de substituição de (euro) 250,00;
 
-[A imagem da Bica Tipo "B", que aqui se dá por reproduzida, consta do sítio na Internet com o endereço http://www.cm-cascais.pt/empresa-municipal/cascais-proxima]
+[A imagem da [nome] "B", que aqui se dá por reproduzida, consta do sítio na Internet com o endereço http://www.cm-cascais.pt/empresa-municipal/cascais-proxima]
 
 c. Bica tipo "C" (elétrica) tem o custo de substituição de (euro) 1.350,00.
 
-[A imagem da Bica Tipo "C", que aqui se dá por reproduzida, consta do sítio na Internet com o endereço http://www.cm-cascais.pt/empresa-municipal/cascais-proxima]
+[A imagem da [nome] "C", que aqui se dá por reproduzida, consta do sítio na Internet com o endereço http://www.cm-cascais.pt/empresa-municipal/cascais-proxima]
 
 ###### Artigo 3.º — Horário de funcionamento
 
@@ -314,7 +316,7 @@ c) A descrição completa da bicicleta com a indicação da marca, modelo, cor, 
 
 E-mail: geral@mobicascais.pt.
 
-Carta: Complexo Municipal Multisserviços da Adroana, Estrada de Manique, 1830, 2645-550 Alcabideche.
+Carta: Complexo Municipal Multisserviços da Adroana, Estrada [morada], [morada] Alcabideche.
 
 ###### Artigo 14.º — Dúvidas e omissões
 

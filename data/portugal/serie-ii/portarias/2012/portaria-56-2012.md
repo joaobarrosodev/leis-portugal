@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1765780:por
 title: Portaria n.º 56/2012
 short_title: null
-summary: Nomeação do Tenente-Coronel PILAV João Manuel Cardeiro Caldas, em substituição do Coronel PILAV Rui Pedro Matos Tendeiro
+summary: Nomeação do Tenente-Coronel PILAV [nome], em substituição do Coronel PILAV [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 56/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, alterado pelo [Decreto-Lei n.º 91/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2011-669516), de 26 de julho, e da portaria n.º 580/97, de 1 de agosto, nomear o tenente-coronel piloto-aviador (074398-E) João Manuel Cardeiro Caldas para o cargo de Conselheiro Militar na Delegação Portuguesa junto da Organização do Tratado do Atlântico Norte - DELNATO, em Bruxelas, Reino da Bélgica, em substituição do coronel piloto-aviador (062280-L) Rui Pedro Matos Tendeiro, que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, alterado pelo [Decreto-Lei n.º 91/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2011-669516), de 26 de julho, e da portaria n.º 580/97, de 1 de agosto, nomear o tenente-coronel piloto-aviador ([número]) [nome] para o cargo de Conselheiro Militar na Delegação Portuguesa junto da Organização do Tratado do Atlântico Norte - DELNATO, em Bruxelas, Reino da Bélgica, em substituição do coronel piloto-aviador ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 9.º, n.º 1, do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, a duração normal da comissão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

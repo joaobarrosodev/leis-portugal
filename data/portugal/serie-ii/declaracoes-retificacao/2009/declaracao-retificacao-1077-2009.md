@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Rectifica-se, o [Despacho n.º 20066/2008](https://diariodarepublica.pt/dr/detalhe/despacho/20066-2008-1737773), publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho, que onde se lê:
 
-"... nomeado definitivamente na categoria de assessor da carreira de técnico superior do regime geral, José Teotónio Rangel Rodrigues, para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., com efeitos a 25/08/2007."
+"... nomeado definitivamente na categoria de assessor da carreira de técnico superior do regime geral, [nome], para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., com efeitos a 25/08/2007."
 
 deve ler-se:
 
-"... nomeado definitivamente na categoria de assessor da carreira de técnico superior do regime geral, José Teotónio Rangel Rodrigues, para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., com efeitos a 22/01/2006."
+"... nomeado definitivamente na categoria de assessor da carreira de técnico superior do regime geral, [nome], para o quadro de pessoal da Administração Regional de Saúde do Norte, I. P., com efeitos a 22/01/2006."
 
 6 de Abril de 2009. - O Vice-Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

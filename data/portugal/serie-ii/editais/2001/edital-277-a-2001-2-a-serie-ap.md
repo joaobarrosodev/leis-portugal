@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 277-A/2001 (2.ª série) - AP
 
-Edital n.º 277-A/2001 (2.ª série) - AP. - Plano de pormenor da Augi Casal do Urjal - São João dos Montes. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira, faz saber que, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e nos termos dos n.os 3 e 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a Câmara Municipal de Vila Franca de Xira, nas suas reuniões de 30 de Maio e de 13 de Junho de 2001, aprovou a discussão pública do plano de pormenor da Augi Casal do Urjal - São João dos Montes, a qual decorre no período de 2 de Julho a 24 de Setembro de 2001.
+Edital n.º 277-A/2001 (2.ª série) - AP. - Plano de pormenor da [nome] - São João dos Montes. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira, faz saber que, em cumprimento do disposto no artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e nos termos dos n.os 3 e 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, a Câmara Municipal de Vila Franca de Xira, nas suas reuniões de 30 de Maio e de 13 de Junho de 2001, aprovou a discussão pública do plano de pormenor da [nome] - São João dos Montes, a qual decorre no período de 2 de Julho a 24 de Setembro de 2001.
 
 A proposta encontra-se disponível para consulta na Câmara Municipal de Vila Franca de Xira, sita na Alameda dos Capitães de Abril, 14, subcave, na Junta de Freguesia de São João dos Montes e nas instalações da Direcção do Projecto Municipal das Áreas Urbanas de Génese Ilegal, sita na Rua de Manuel Afonso de Carvalho, 27, desta cidade.
 
@@ -98,6 +100,6 @@ As eventuais reclamações, observações ou sugestões devem ser dirigidas por 
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos locais do costume e publicados no Diário da República, 2.ª série, e num jornal de expansão nacional e regional.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 18 de Junho de 2001. - A Presidente da Câmara Municipal, Maria da Luz Rosinha.

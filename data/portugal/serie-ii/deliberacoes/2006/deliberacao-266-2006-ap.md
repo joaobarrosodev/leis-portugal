@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 266/2006 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 11 de Janeiro de 2006:
 
-Jorge Natalino Ramos Lima, assistente hospitalar de ginecologia/obstetrícia do quadro de pessoal do Hospital de D. Estefânia - autorizado o pedido de exoneração, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início em 12 de Janeiro de 2006.
+[nome], assistente hospitalar de ginecologia/obstetrícia do quadro de pessoal do Hospital de D. Estefânia - autorizado o pedido de exoneração, nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início em 12 de Janeiro de 2006.
 
 16 de Janeiro de 2006. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

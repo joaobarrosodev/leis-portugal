@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,9 +152,9 @@ Assim:
 
 Nos termos do n.º 1 do artigo 3.º e dos artigos 4.º e 5.º do [Decreto-Lei n.º 98/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2012-553385), de 3 de maio, alterado pelo [Decreto-Lei n.º 161/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2014-58644005), de 29 de outubro, do n.º 2 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, sob proposta da Ministra de Estado e das Finanças e do Ministro da Economia, Rui Lopes Loureiro e Pedro Gonçalo de Brito Aleixo Bogas, Tiago Alexandre Carvalho dos Santos, Maria Manuela Bruno de Figueiredo e José Rui Roque, para os cargos de, respetivamente, presidente e vogais do conselho de administração do ML, E.P.E., cujas idoneidade, experiência e competência profissionais são patentes nas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Designar, sob proposta da Ministra de Estado e das Finanças e do Ministro da Economia, Rui Lopes Loureiro e Pedro Gonçalo de Brito Aleixo Bogas, [nome], [nome], para os cargos de, respetivamente, presidente e vogais do conselho de administração do ML, E.P.E., cujas idoneidade, experiência e competência profissionais são patentes nas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Estabelecer que o vogal Tiago Alexandre Carvalho dos Santos tem a competência prevista no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro.
+2 - Estabelecer que o vogal [nome] tem a competência prevista no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, alterado pela [Lei n.º 75-A/2014](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), de 30 de setembro.
 
 3 - Determinar que, nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2012-553385), de 3 de maio, alterado pelo [Decreto-Lei n.º 161/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2014-58644005), de 29 de outubro, os administradores agora designados auferem apenas uma remuneração, não beneficiando de qualquer remuneração adicional em virtude da acumulação de funções.
 
@@ -160,162 +162,8 @@ Nos termos do n.º 1 do artigo 3.º e dos artigos 4.º e 5.º do [Decreto-Lei n.
 
 8 de janeiro de 2015. - O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — Nota curricular Rui Lopes Loureiro
+## ANEXO — Nota curricular [nome]
 
-1) Dados pessoais:
-
-Nome: Rui Lopes Loureiro;
-
-Ano de nascimento: 1951.
-
-2) Formação académica:
-
-Bacharelato em Engenharia Eletromecânica pelo Instituto Industrial de Lisboa (atual ISEL).
-
-Pós-graduação em Engenharia Eletrotécnica pelo Instituto Industrial de Lisboa (atual ISEL).
-
-Licenciatura em Engenharia Eletrotécnica pelo Instituto Superior Técnico, Universidade Técnica de Lisboa.
-
-Mestrado em Engenharia Eletrotécnica e de Computadores, pelo Instituto Superior Técnico, Universidade Técnica de Lisboa.
-
-3) Atividade profissional (últimos 15 anos, simplificada):
-
-De setembro de 2012 até dezembro de 2014: Presidente do Conselho de Administração da Rede Ferroviária Nacional - REFER, E.P.E.
-
-Acumulou, ainda, as funções de Presidente do Conselho de Administração da REFER Engineering (desde dezembro de 2012), da REFER Telecom (desde março de 2013), da REFER Património (desde março de 2013), de Presidente do AEIE AVEP - Alta Velocidade Espanha Portugal (desde dezembro de 2012) e Presidente do AEIE CFM4 - Corredor Ferroviário de Mercadorias n.º 4.
-
-Entre julho de 2010 e agosto de 2012: Administrador residente (Luanda) e CEO do ISQ - Reabilitação, S.A.
-
-Entre fevereiro de 2007 e junho de 2010: Diretor de Projetos Industriais da EGD - Engenharia, Gestão e Desenvolvimento, S.A.
-
-Entre janeiro de 2006 e janeiro de 2007: Diretor-Geral da Sireme, Lda., empresa do setor da Metalomecânica.
-
-Entre maio de 2004 e dezembro de 2005: Administrador da GOM - Gestão e Operações Metalomecânicas, S.A.
-
-Entre dezembro de 2001 e abril de 2004: Diretor de Serviços Técnicos da Bombardier, S.A.. Desempenhou, antes, na mesma empresa, as funções de Diretor Nacional da Unidade de Negócio/Produção de Metros Pesados (entre junho de 1999 e novembro de 2001) e de Diretor dos Projetos Urbanos (entre junho de 1997 e junho de 1999).
-
-Nota curricular Pedro Gonçalo de Brito Aleixo Bogas
-
-1) Dados pessoais:
-
-Nome: Pedro Gonçalo de Brito Aleixo Bogas;
-
-Ano de nascimento: 1973.
-
-2) Formação académica:
-
-Licenciatura em Direito pela Faculdade de Direito da Universidade Católica Portuguesa (Lisboa).
-
-Pós-Graduação em Direito do Consumo, na Faculdade de Direito da Universidade de Lisboa (II curso de pós-graduação);
-
-3) Atividade profissional (últimos 15 anos, simplificada):
-
-De agosto de 2012 até à data: Vogal do Conselho de Administração da Metropolitano de Lisboa, E.P.E., e da Companhia de Carris de Ferro de Lisboa, S.A., em acumulação de funções, nos termos do disposto no [Decreto-Lei n.º 98/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2012-553385), de 3 de maio.
-
-Acumulou, ainda, desde agosto de 2012, as funções de Presidente do Conselho de Administração da FERCONSULT, Consultoria, Estudos e Projetos de Engenharia de Transportes, S.A., Presidente do Conselho de Administração da CARRISBUS - Manutenção, Reparação e Transportes, S.A. e Vogal do Conselho de Administração da METROCOM, Exploração de Espaços Comerciais, S.A.
-
-Entre agosto de 2011 e agosto de 2012: Adjunto do Secretário de Estado das Obras Públicas, Transportes e Comunicações do XIX Governo Constitucional.
-
-Entre setembro de 2009 e julho de 2011: Diretor-Geral de Organização e Desenvolvimento na REFER, E.P.E. A Direção-Geral em causa englobava as direções de: Recursos Humanos; Assuntos Jurídicos; Contratualização, Procurement e Logística; Auditoria; Apoio e Controlo de Gestão; Desenvolvimento Organizacional; Segurança; Sistemas de Informação; Recursos e Desenvolvimento Profissional (Formação Ferroviária).
-
-Entre junho de 2010 a julho de 2011: acumulou o cargo de Diretor-Geral com o de Diretor dos Recursos Humanos, na REFER, E.P.E.
-
-Entre janeiro e julho 2011: acumulou também o cargo de Vogal não executivo do Conselho de Administração da REFER Telecom, S. A.
-
-Entre novembro de 2006 e agosto de 2009: Vogal do Conselho de Gerência/Administração do «Metropolitano de Lisboa, E.P.E.», tendo durante o exercício deste mandato exercido os cargos de Vogal do Conselho de Administração da «PUBLIMETRO, Publicidade em Meios de Transportes e Outros S. A.» (novembro de 2006 a junho de 2008), Vogal do Conselho de Administração da «METROCOM, Exploração de Espaços Comerciais, S. A.» (junho de 2008 a agosto de 2009) e de Presidente da Mesa da Assembleia Geral da «FERCONSULT, Consultoria, Estudos e Projetos de Engenharia de Transportes, S. A.» (de novembro de 2006 a agosto de 2009).
-
-Entre setembro de 1996 e outubro de 2006: Advogado associado e, depois, sócio da Sociedade de Advogados «Ferreira Pinto & Associados» (atualmente, após processo de fusão, «Sérvulo & Associados»).
-
-4) Outra informação relevante:
-
-Foi ainda membro da Comissão de Recursos Humanos da UITP (União Internacional dos Transportes Públicos), de outubro de 2007 a agosto de 2009 e delegado às reuniões do «Policy Board» (órgão diretivo) da UITP realizadas, respetivamente, em novembro de 2007, no Dubai (EAU) e abril de 2009, em Tóquio (Japão).
-
-Nota curricular Tiago Alexandre Carvalho dos Santos
-
-1) Dados pessoais:
-
-Nome: Tiago Alexandre Carvalho dos Santos;
-
-2) Formação académica:
-
-Licenciatura em Economia, pelo Instituto Superior de Economia e Gestão.
-
-Mestrado em Gestão e Estratégia Industrial, pelo Instituto Superior de Economia e Gestão.
-
-Foundation Masterclass March 2008, Partnerships UK, Londres.
-
-PADIS - Programa de Alta Direção de Instituições de Saúde (XVII PADIS), AESE Business School, Lisboa.
-
-3) Atividade profissional (últimos 15 anos, simplificada):
-
-De julho de 2011 até à data: Assessoria Económico-Financeira ao Ministro da Saúde. Neste âmbito acompanhou as áreas do Memorando de Entendimento (liderança da equipa da saúde na avaliação periódica de cumprimento das medidas do MoU com os parceiros internacionais), da Reforma Hospitalar (membro do Grupo de Trabalho da Reforma Hospitalar e da Equipa de Projeto da Reforma Hospitalar), das Parcerias Público-Privadas, do Património do Estado, da Eficiência Energética, das Compras Centralizadas de Bens e Serviços, do Modelo de Convenções, do Clawback Fiscal e da Sustentabilidade.
-
-Entre junho de 2010 e julho de 2011: Assessoria Económico-Financeira ao Secretário de Estado do Tesouro e Finanças. Acompanhou as áreas do Setor Empresarial do estado, das Parcerias público-Privadas, do Património do Estado e das Compras Públicas.
-
-Desde junho de 2010 até à data - Subdiretor da Caixa BI - Caixa Banco de Investimento.
-
-Entre março de 2004 e junho de 2010 - Subdiretor do Banco Português de Investimento.
-
-Entre setembro de 2003 e março de 2004 - Analista no Departamento de Previsões Energéticas das Redes Energéticas Nacionais.
-
-Nota curricular Maria Manuela Bruno de Figueiredo
-
-1) Dados pessoais:
-
-Nome: Maria Manuela Bruno de Figueiredo;
-
-Ano de nascimento: 1963.
-
-2) Formação académica:
-
-Licenciatura em Economia pela Universidade Católica Portuguesa.
-
-Pós-Graduação em Gestão de Recursos Humanos Instituto Superior de Gestão.
-
-3) Atividade profissional (últimos 15 anos, simplificada):
-
-De agosto de 2012 até à data: Vogal do Conselho de Administração da Metropolitano de Lisboa, E.P.E., e da Companhia de Carris de Ferro de Lisboa, S.A., em acumulação de funções, nos termos do disposto no [Decreto-Lei n.º 98/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2012-553385), de 3 de maio.
-
-Acumulou, ainda, desde agosto de 2012, as funções de Vogal do Conselho de Administração da CARRISBUS - Manutenção, Reparação e Transportes, S.A., de Membro do Conselho de Gerência da Carristur - Inovação em Transportes Urbanos e Regionais, Lda. E de Presidente do Conselho de Administração da METROCOM, Exploração de Espaços Comerciais, S.A.
-
-Entre março de 2012 e agosto de 2012: Responsável pelo Apoio de Gestão da Direção-Geral de Desenvolvimento da Rede, da REFER - Rede Ferroviária Nacional, E.P.E. (REFER, E.P.E.).
-
-Entre fevereiro de 2011 e fevereiro de 2012: Responsável pela Gestão de Contratos de Concessão do património imobiliário, da REFER, E.P.E.
-
-Entre novembro de 2009 e janeiro de 2011: Diretora do Departamento de Gestão e Valorização da Direção do Património, da REFER, E.P.E.
-
-Entre setembro de 2004 e novembro de 2009: Diretora-Adjunta de Recursos Humanos na REFER, E.P.E.
-
-Entre novembro de 2000 e setembro de 2004: Responsável pela área administrativa e financeira do Projeto Travessia Norte-Sul, na REFER, E.P.E.
-
-Entre dezembro de 1997 e outubro de 2000: Responsável pela área de planeamento e controlo de custos de Recursos Humanos, na REFER, E.P.E.
-
-Nota curricular José Rui Roque
-
-1) Dados pessoais:
-
-Nome: José Rui Roque.
-
-Ano de nascimento: 1959.
-
-2) Formação académica:
-
-Licenciatura em Gestão e Administração de Empresas pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (Lisboa).
-
-3) Atividade profissional (últimos 15 anos, simplificada):
-
-De agosto de 2012 até à data: Vogal do Conselho de Administração da REFER - Rede Ferroviária Nacional, E.P.E.
-
-Acumula, ainda, desde março de 2013, as funções de Vogal do Conselho de Administração da REFER Património, S.A. e da REFER Telecom, S.A.
-
-Entre setembro de 2007 e agosto de 2012: Rádio Televisão de Portugal, S.A.. Desempenhou funções de Especialista na Direção de Engenharia e Infraestruturas, na Direção de Património, Contabilidade e Finanças e na Direção de Sistemas de Informação.
-
-Entre novembro de 2004 e setembro de 2007: Administrador Executivo da Sim Tejo - Saneamento Integrado dos Municípios do Tejo e Trancão, S.A., empresa do setor do saneamento básico.
-
-Entre junho de 2002 e novembro de 2004: Diretor Financeiro e Administrativo da EMEL - Empresa Municipal de Estacionamento de Lisboa, E.M.
-
-2002: Formador no Instituto de Formação Bancária.
-
-Entre outubro de 1988 e junho de 2002: Radiodifusão Portuguesa e Televisão de Portugal, S.A.. Desempenhou funções de Especialista, Chefe de Departamento Financeiro, Assessor do Diretor Financeiro, Diretor Financeiro e Coordenador do Gabinete de Auditoria Interna.
+[…]
 
 208353566

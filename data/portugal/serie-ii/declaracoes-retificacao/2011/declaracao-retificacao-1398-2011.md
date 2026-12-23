@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1398/2011
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, a deliberação n.º 1438/2011, rectifica-se que onde se lê «ACES Tâmega II - Vale Sousa Norte» deve ler-se «ACES Tâmega III - Vale do Sousa Norte» e onde se lê «ACES Tâmega III - Vale Sousa Sul» deve ler-se «ACES Tâmega II - Vale do Sousa Sul».
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 154, de 11 de Agosto de 2011, a deliberação n.º 1438/2011, rectifica-se que onde se lê «ACES Tâmega II - Vale [nome]» deve ler-se «ACES Tâmega III - Vale do Sousa [nome]» e onde se lê «ACES Tâmega III - Vale Sousa Sul» deve ler-se «ACES Tâmega II - Vale do Sousa Sul».
 
 2 de Setembro de 2011. - O Presidente do Conselho Directivo, Fernando Manuel Ferreira Araújo.
 

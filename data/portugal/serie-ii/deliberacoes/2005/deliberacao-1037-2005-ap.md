@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,15 +104,15 @@ Deliberação n.º 1037/2005 - AP. - Por deliberação do conselho de administra
 
 3 de Novembro de 2004:
 
-Cláudia Vanessa Nunes Leal.
+[nome].
 
-Georgina da Silveira Vasconcelos Moniz.
+[nome].
 
-Mónica Alexandra Ferreira Alves.
+[nome].
 
 10 de Novembro de 2004:
 
-Ricardo Jorge Oliveira do Casal.
+[nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

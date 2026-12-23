@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Portaria n.º 402/2023
 
-Considerando que o Comité de Gestão do INTERREG VA Espanha-Portugal (POCTEP), financiado pelo Fundo Europeu de Desenvolvimento Regional (FEDER), acordou a ajuda FEDER de (euro) 20 499 749,98 (vinte milhões, quatrocentos e noventa e nove mil, setecentos e quarenta e nove euros e noventa e oito cêntimos) ao projeto 0752 Magalhães ICC 5 E, do qual a Direção Regional de Cultura do Alentejo é um dos beneficiários principais.
+Considerando que o Comité de Gestão do INTERREG VA Espanha-Portugal (POCTEP), financiado pelo Fundo Europeu de Desenvolvimento Regional (FEDER), acordou a ajuda FEDER de (euro) 20 499 749,98 (vinte milhões, quatrocentos e noventa e nove mil, setecentos e quarenta e nove euros e noventa e oito cêntimos) ao projeto 0752 [nome] 5 E, do qual a Direção Regional de Cultura do Alentejo é um dos beneficiários principais.
 
 Considerando que a 30 de novembro de 2020 o valor global do projeto foi aumentado para (euro)27 332 999,98, resultando num aumento de dotação para a Direção Regional de Cultura do Alentejo e que com o acordo da Autoridade de Gestão se procedeu a uma reprogramação dos encargos no montante total de (euro) 2 763 278,11 (dois milhões setecentos e sessenta e três mil duzentos e setenta e oito euros e onze cêntimos), nos anos económicos de 2019 e 2020, 2021,2022 e 2023.
 

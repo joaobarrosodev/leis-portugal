@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -425,7 +427,7 @@ O presente Regulamento é aplicável aos factos geradores de obrigação tribut�
 
 As receitas provenientes da cobrança das taxas e preços, previstos na Tabela anexa ao presente Regulamento, constituem receitas do Município, não recaindo qualquer adicional para o Estado, a não ser nos casos legalmente previstos.
 
-###### Artigo 8.º — Aplicação do IVA e do Imposto de Selo
+###### Artigo 8.º — Aplicação do [nome]
 
 Às taxas e outras receitas do Município previstas no presente Regulamento e Tabela de Taxas acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo à taxa legal, quando legalmente devidos.
 
@@ -491,7 +493,7 @@ i) Pela prestação de serviços no domínio da exploração de sistemas municip
 
 a) Desconto de 30 % aplicável ao valor das taxas de Utilização da Piscina Municipal e do Ginásio (Aulas de 45 minutos vocacionadas para o ensino da natação, Hidroginástica, Hidroterapia, Utilização Livre da Piscina e Utilização Livre do Ginásio);
 
-b) Desconto de 30 % em todos os eventos no Cine Teatro Camacho Costa (Compra de bilhetes e todos os eventos);
+b) Desconto de 30 % em todos os eventos no [nome] (Compra de bilhetes e todos os eventos);
 
 c) Redução de 30 % nas tarifas de utilização do serviço de abastecimento de água, prevista no artigo 66.º do Regulamento de Abastecimento de Água do Município de Odemira;
 
@@ -505,7 +507,7 @@ f) Atribuição de baterias solares, a beneficiários de Protocolo de Utilizaç�
 
 a) Desconto de 50 % aplicável ao valor das taxas de Utilização da Piscina Municipal e do Ginásio (Aulas de 45 minutos vocacionadas para o ensino da natação, Hidroginástica, Hidroterapia, Utilização Livre da Piscina e Utilização Livre do Ginásio);
 
-b) Desconto de 50 % em todos os eventos no Cine Teatro Camacho Costa (Compra de bilhetes e todos os eventos).
+b) Desconto de 50 % em todos os eventos no [nome] (Compra de bilhetes e todos os eventos).
 
 2 - Estão isentas, do pagamento de taxas, as pessoas coletivas de utilidade pública administrativa, as instituições particulares de solidariedade social, bem como as de mera utilidade pública, relativamente aos atos e factos que se destinem à direta e imediata realização dos seus fins, desde que se encontrem isentas nos termos, do artigo 10.º do Código do IRC.
 
@@ -2051,7 +2053,7 @@ Isenções e Reduções Gerais
 
 a) Desconto de 30 % aplicável ao valor das taxas de Utilização da Piscina Municipal e do Ginásio (Aulas de 45 minutos vocacionadas para o ensino da natação, Hidroginástica, Hidroterapia, Utilização Livre da Piscina e Utilização Livre do Ginásio);
 
-b) Desconto de 30 % em todos os eventos no Cine Teatro Camacho Costa (Compra de bilhetes e todos os eventos);
+b) Desconto de 30 % em todos os eventos no [nome] (Compra de bilhetes e todos os eventos);
 
 c) Redução de 30 % nas tarifas de utilização do serviço de abastecimento de água, prevista no artigo 66.º do Regulamento de Abastecimento de Água do Município de Odemira;
 
@@ -2065,7 +2067,7 @@ f) Atribuição de baterias solares, a beneficiários de Protocolo de Utilizaç�
 
 a) Desconto de 50 % aplicável ao valor das taxas de Utilização da Piscina Municipal e do Ginásio (Aulas de 45 minutos vocacionadas para o ensino da natação, Hidroginástica, Hidroterapia, Utilização Livre da Piscina e Utilização Livre do Ginásio);
 
-b) Desconto de 50 % em todos os eventos no Cine Teatro Camacho Costa (Compra de bilhetes e todos os eventos).
+b) Desconto de 50 % em todos os eventos no [nome] (Compra de bilhetes e todos os eventos).
 
 Fundamentação: O regulamento para Cartão Social Municipal visa o apoio a agregados familiares economicamente carenciados, através da redução do pagamento de algumas taxas e tarifas que o Município cobra pelo fornecimento de bens e serviços.
 

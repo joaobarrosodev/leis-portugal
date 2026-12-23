@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ Também o RGTAL - Regime Geral das Taxas das Autarquias Locais [[Lei n.º 53-E/2
 
 A um nível mais específico, o artigo 116.º do RJUE - Regime Jurídico de Urbanização e Edificação [[Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16/12, republicado pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30/03], define a aplicação da TMU nos licenciamentos ou comunicações prévias de loteamentos e obras de edificação, quando respeitem a edifícios contíguos e funcionalmente ligados entre si, ou outros, que determinem, em termos urbanísticos, impacto semelhante a uma operação de loteamento. O n.º 5 do artigo 116.º dispõe que relativamente à TMU, os regulamentos municipais devem ser acompanhados da fundamentação da sua fórmula de cálculo, tendo em conta vários elementos, designadamente, o Plano Plurianual de Investimentos municipais [PPI] na execução, manutenção e reforço das infraestruturas gerais, podendo ser definido por áreas geográficas diferenciadas; e ainda a diferenciação da taxa em função do uso e tipologias das edificações e, eventualmente, da respetiva localização e correspondentes infraestruturas locais.
 
-Neste sentido, o Capítulo V do Regulamento de Edificação e Urbanização e Taxas [REUT] para o município de Sernancelhe [[Regulamento n.º 38/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/38-2006-3536397), publicado no DR - 2.ª série - n.º 225/2006, de 22/11] prevê no artigo 36.º o âmbito da aplicação da TMU, e nos artigos seguintes o seu cálculo, que entretanto foi revisto no Regulamento e Tabela de Taxas publicado no DR - 2.ª série - n.º 89/2019, de 07/05.
+Neste sentido, o Capítulo V do Regulamento de Edificação e Urbanização e [nome]] para o município de Sernancelhe [[Regulamento n.º 38/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/38-2006-3536397), publicado no DR - 2.ª série - n.º 225/2006, de 22/11] prevê no artigo 36.º o âmbito da aplicação da TMU, e nos artigos seguintes o seu cálculo, que entretanto foi revisto no Regulamento e Tabela de Taxas publicado no DR - 2.ª série - n.º 89/2019, de 07/05.
 
 O presente estudo tem como objetivo rever e fundamentar as fórmulas de cálculo da TMU, previstas no Regulamento e Tabela de Taxas publicado no DR - 2.ª série - n.º 89/2019, de 07/05], nos termos previstos no n.º 5 do artigo 116.º do RJUE - Regime Jurídico de Urbanização e Edificação.
 
@@ -137,7 +139,7 @@ O presente estudo tem como objetivo rever e fundamentar as fórmulas de cálculo
 
 Para o apuramento da TMU devem ser consideradas as variáveis que permitam adequar o valor da taxa ao impacte das operações urbanísticas nos investimentos da autarquia realizados ou a realizar na execução, manutenção e reforço das infraestruturas urbanísticas.
 
-Assim, no âmbito do Capítulo V do Regulamento de Edificação e Urbanização e Taxas [REUT], a TMU do município de Sernancelhe passa a ser apurada de acordo com a seguinte fórmula:
+Assim, no âmbito do Capítulo V do Regulamento de Edificação e Urbanização e [nome]], a TMU do município de Sernancelhe passa a ser apurada de acordo com a seguinte fórmula:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/07/136000000/1853918541.pdf)
 

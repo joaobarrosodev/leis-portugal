@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 1815/2000 - AP. - Por deliberação do conselho de administração de 27 de Fevereiro de 2000:
 
-Ivone Baião Nunes Rolão Cândido da Silva, enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Março de 2000.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 1 de Março de 2000.
 
 Por deliberação do conselho de administração de 9 de Março de 2000:
 
-Anabela Lourenço Ferreira Lobo e Maria Manuel Coelho Tomé, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 13 de Março de 2000.
+[nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 13 de Março de 2000.
 
-Maria Gabriela Pereira Baptista e Sandra Maria Costa da Silva Isidoro, enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 19 de Março de 2000.
+[nome], enfermeiras do quadro de pessoal deste Centro - autorizadas a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 19 de Março de 2000.
 
 Por deliberação do conselho de administração de 2 de Junho de 2000:
 
-Carina Lopes José e Vasco Miguel Carvalho d'Oliveira, enfermeiros do quadro de pessoal deste Centro - autorizados a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 19 de Junho de 2000.
+[nome], enfermeiros do quadro de pessoal deste Centro - autorizados a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 19 de Junho de 2000.
 
 Por deliberação do conselho de administração de 29 de Junho de 2000:
 
-Francisca Maria de Sousa Teles Covas Lima Coimbra, Isabel Maria Barbosa Beirão e Paulo Jorge Mendes da Cunha, enfermeiros do quadro de pessoal deste Centro - autorizados a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 3 de Julho de 2000.
+[nome], [nome], enfermeiros do quadro de pessoal deste Centro - autorizados a iniciar o regime de horário acrescido de quarenta e duas horas semanais a partir de 3 de Julho de 2000.
 
 15 de Setembro de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

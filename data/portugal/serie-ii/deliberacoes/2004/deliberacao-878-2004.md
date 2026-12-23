@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Deliberação n.º 878/2004
 
-Deliberação n.º 878/2004. - 1 - Ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 8 do artigo 5.º do [Decreto-Lei n.º 188/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1993-283520), de 24 de Maio, o conselho administrativo delega na licenciada Maria Helena Martins da Costa Fernandes, secretária-geral do Ministério das Cidades, Ordenamento do Território e Ambiente, a competência para autorizar despesas no âmbito das atribuições daquele órgão constantes na alínea a) dos n.os 1, 2 e 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+Deliberação n.º 878/2004. - 1 - Ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 8 do artigo 5.º do [Decreto-Lei n.º 188/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1993-283520), de 24 de Maio, o conselho administrativo delega na licenciada [nome], secretária-geral do Ministério das Cidades, Ordenamento do Território e Ambiente, a competência para autorizar despesas no âmbito das atribuições daquele órgão constantes na alínea a) dos n.os 1, 2 e 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-2 - Delega na secretária-geral, licenciada Maria Helena Martins da Costa Fernandes, a competência para autorizar o pagamento dos processos de despesas.
+2 - Delega na secretária-geral, licenciada [nome], a competência para autorizar o pagamento dos processos de despesas.
 
-3 - Delega na secretária-geral, licenciada Maria Helena Martins da Costa Fernandes, a competência para aprovar as minutas de contratos para a realização de obras de aquisição de bens e serviços até ao montante das competências delegadas pelo conselho administrativo.
+3 - Delega na secretária-geral, licenciada [nome], a competência para aprovar as minutas de contratos para a realização de obras de aquisição de bens e serviços até ao montante das competências delegadas pelo conselho administrativo.
 
-4 - Ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 8 do artigo 5.º do [Decreto-Lei n.º 188/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1993-283520), de 24 de Maio, autoriza a licenciada Maria Helena Martins da Costa Fernandes a subdelegar, no todo ou em parte, as competências que, nos termos desta deliberação, lhe são delegadas.
+4 - Ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e do n.º 8 do artigo 5.º do [Decreto-Lei n.º 188/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1993-283520), de 24 de Maio, autoriza a licenciada [nome] a subdelegar, no todo ou em parte, as competências que, nos termos desta deliberação, lhe são delegadas.
 
 5 - O conselho administrativo pode avocar, para reapreciação, qualquer processo despachado ao abrigo das delegações referidas nos números anteriores.
 
@@ -104,4 +106,4 @@ Deliberação n.º 878/2004. - 1 - Ao abrigo do artigo 27.º do [Decreto-Lei n.�
 
 A deliberação exposta produz efeitos a partir da presente data, independentemente da sua publicação no Diário da República, sem prejuízo de se considerarem ratificados os actos já praticados.
 
-13 de Maio de 2004. - O Conselho Administrativo: Maria Helena Fernandes, secretária-geral - Paula Gonçalves, directora de serviços de Administração.
+13 de Maio de 2004. - O Conselho Administrativo: Maria Helena Fernandes, secretária-geral - [nome], directora de serviços de Administração.

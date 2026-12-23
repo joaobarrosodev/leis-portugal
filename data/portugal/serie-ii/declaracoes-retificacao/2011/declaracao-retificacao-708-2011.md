@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 708/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 5938/2011 no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. 15876, rectifica-se que onde se lê «Afonso Henriques Abreu de Azevedo Malheiro» deve ler-se «Afonso Henriques Abreu de Azeredo Malheiro».
+Por ter sido publicado com inexactidão o despacho n.º 5938/2011 no Diário da República, 2.ª série, n.º 68, de 6 de Abril de 2011, a p. [número], rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 6 de Abril de 2011. - O Director do Departamento Geral de Administração, José Augusto Duarte.
 

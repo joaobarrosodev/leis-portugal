@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1603/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 23 de Junho de 2004:
 
-Jonathan Ramos Pacheco (fisioterapeuta) - autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Alfândega da Fé, com início em 10 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] (fisioterapeuta) - autorizada a ratificação do contrato de trabalho a termo certo, celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, Centro de Saúde de Alfândega da Fé, com início em 10 de Maio de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Julho de 2004. - O Coordenador, A. Manuel Subtil.

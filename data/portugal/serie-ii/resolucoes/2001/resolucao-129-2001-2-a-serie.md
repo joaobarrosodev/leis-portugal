@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Resolução n.º 129/2001 (2.ª série). - Nos termos da alínea g) do artigo 199.º da Constituição e do artigo 9.º dos Estatutos do ICEP Portugal - Investimento, Comércio e Turismo, aprovados pelo [Decreto-Lei n.º 264/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2000-532862), de 18 de Outubro, o Conselho de Ministros resolve:
 
-1 - Exonerar, por mera conveniência de serviço, o engenheiro Manuel Augusto Braga Lino do cargo de vogal do conselho de administração do ICEP Portugal - Investimento, Comércio e Turismo.
+1 - Exonerar, por mera conveniência de serviço, o engenheiro [nome] do cargo de vogal do conselho de administração do ICEP Portugal - Investimento, Comércio e Turismo.
 
 2 - A presente resolução produz efeitos a 1 de Outubro de 2001.
 

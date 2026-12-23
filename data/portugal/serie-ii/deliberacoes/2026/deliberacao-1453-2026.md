@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,34 +98,12 @@ validation:
 
 Nos termos conjugados do disposto no n.º 8 do artigo 12.º da Orgânica, do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), aprovados em anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro e na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho na sua redação atual, que aprovou a Lei Geral do Trabalho em Funções Públicas, torna-se pública a deliberação do Conselho Diretivo do IMT, I. P., de 11 de dezembro de 2026, IMT-CD/2026/1934.
 
-“Considerando a necessidade de coordenação e gestão da «Equipa de Projeto de Inovação no Setor dos Transportes», o CD deliberou, designar, em comissão de serviço, por um período de três anos, com efeitos a 1 de janeiro de 2027, o Engenheiro Maurício Orozco-Fontalvo, como coordenador da Equipa de Projeto de Inovação no Setor dos Transportes, atendendo à sua experiência e competências profissionais, conforme nota curricular anexa, de acordo com o previsto nos n.os 2 e 4, alínea b) do n.º 6, e n.os 7 a 15 do artigo 12.º da Orgânica Instituto da Mobilidade e dos Transportes, I. P. aprovada em Anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, e da alínea b) do artigo único do Anexo II da [Portaria n.º 445/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/445-2026-1175177139), de 30 de setembro.”
+“Considerando a necessidade de coordenação e gestão da «Equipa de Projeto de Inovação no Setor dos Transportes», o CD deliberou, designar, em comissão de serviço, por um período de três anos, com efeitos a 1 de janeiro de 2027, o Engenheiro [nome], como coordenador da Equipa de Projeto de Inovação no Setor dos Transportes, atendendo à sua experiência e competências profissionais, conforme nota curricular anexa, de acordo com o previsto nos n.os 2 e 4, alínea b) do n.º 6, e n.os 7 a 15 do artigo 12.º da Orgânica Instituto da Mobilidade e dos Transportes, I. P. aprovada em Anexo ao [Decreto-Lei n.º 179/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460), de 7 de setembro, e da alínea b) do artigo único do Anexo II da [Portaria n.º 445/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/445-2026-1175177139), de 30 de setembro.”
 
 16 de dezembro de 2026. - O Presidente do Conselho Diretivo, Gustavo André Esteves Alves Madeira.
 
 Nota curricular
 
-Habilitações académicas e profissionais:
-
-Doutoramento em Sistemas de Transportes pelo Instituto Superior Técnico, Universidade de Lisboa (2025), aprovado com Distinção e Louvor.
-
-Mestrado em Engenharia Civil (Engenharia de Transportes e Vias) pela Universidad del Norte, Colômbia (2015).
-
-Licenciatura em Engenharia Civil pela Universidad del Norte, Colômbia (2013).
-
-Membro da Ordem dos Engenheiros, Colégio de Engenharia Civil.
-
-Percurso profissional:
-
-Desde dezembro de 2025, Investigador de Pós-Doutoramento no CERIS, Instituto Superior Técnico, Universidade de Lisboa. Desde setembro de 2025, Professor Auxiliar Convidado no Instituto Superior Técnico, no Mestrado em Sistemas de Transportes.
-
-Membro da equipa de consultores do EIT Urban Mobility entre 2023 e 2025.
-
-Autor de 28 publicações científicas em revistas internacionais de referência nas áreas de políticas, digitalização e governação dos transportes. Desenvolveu projetos de investigação sobre a redução da desigualdade nos transportes e a multimodalidade, incluindo o Índice Multidimensional de Pobreza de Transporte para Portugal (programa Science4Policy).
-
-Entre 2018 e 2022, Professor Auxiliar e Coordenador do Mestrado em Engenharia Civil na Universidad Militar Nueva Granada, Bogotá, e, entre 2015 e 2018, Professor Auxiliar na Universidad de la Costa, Barranquilla.
-
-Entre 2015 e 2024, cofundador e Diretor de Operações da M Ingeniería y Planeación SAS, empresa de consultoria em transportes, tendo dirigido mais de 80 projetos para entidades públicas e privadas na Colômbia e no México, incluindo Planos de Mobilidade Urbana Sustentável, Planos Locais de Segurança Rodoviária e a conceção de sistemas BRT.
-
-Foi ainda assessor da Secretaría de Movilidad de Barranquilla (2017) e fiscal técnico de estudos de transportes para a Secretaría de Movilidad de Bogotá (2019).
+[…]
 
 320072492

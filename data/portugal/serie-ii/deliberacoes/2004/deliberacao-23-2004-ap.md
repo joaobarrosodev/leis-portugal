@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 23/2004 - AP
 
-Deliberação n.º 23/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 29 de Outubro de 2003, foi homologada a acta da comissão de avaliação curricular, que concede a progressão à categoria de assistente graduado ao assistente hospitalar da área funcional de otorrinolaringologia do quadro do Hospital de D. Estefânia Dr. José Luís da Cunha Pereira, com efeitos a 1 de Julho de 2002, data em que completou oito anos de antiguidade na categoria de assistente.
+Deliberação n.º 23/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 29 de Outubro de 2003, foi homologada a acta da comissão de avaliação curricular, que concede a progressão à categoria de assistente graduado ao assistente hospitalar da área funcional de otorrinolaringologia do quadro do Hospital de D. Estefânia Dr. [nome], com efeitos a 1 de Julho de 2002, data em que completou oito anos de antiguidade na categoria de assistente.
 
 27 de Novembro de 2003. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

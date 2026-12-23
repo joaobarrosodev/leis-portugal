@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TABST:
 
 Tenente:
 
-ALF TABST Q 066363 J, Joaquim José Paulo Pereira Rolo - DA.
+ALF TABST Q [número] J, [nome] - DA.
 
-TENG TABST Q 095480 C, João Jorge Vieira, DA.
+TENG TABST Q [número] C, [nome], DA.
 
-ALF TABST Q 075905 J, José Paulo Nabais Gonçalves - DGMFA.
+ALF TABST Q [número] J, [nome] - DGMFA.
 
-ALF TABST Q 057425 C, Joaquim Manuel Mendes Antunes - DGMFA.
+ALF TABST Q [número] C, [nome] - DGMFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 1999.
 

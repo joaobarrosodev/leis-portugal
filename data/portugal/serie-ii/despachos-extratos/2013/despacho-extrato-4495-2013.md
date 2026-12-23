@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2621251:por
 title: Despacho (extrato) n.º 4495/2013
 short_title: null
-summary: Nomeação do Licenciado Luís Pedro Alves Caetano Newton Parreira, para exercer funções no Grupo Parlamentar do Partido
-  Social Democrata
+summary: Nomeação do Licenciado [nome], para exercer funções no Grupo Parlamentar do Partido Social Democrata
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -95,4 +96,4 @@ validation:
 
 Por despacho de 8 de março de 2013, do Presidente do Grupo Parlamentar do Partido Social Democrata:
 
-Luís Pedro Alves Caetano Newton Parreira - nomeado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, para a categoria de assessor do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 1 de março de 2013.
+[nome] - nomeado, nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, para a categoria de assessor do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 1 de março de 2013.

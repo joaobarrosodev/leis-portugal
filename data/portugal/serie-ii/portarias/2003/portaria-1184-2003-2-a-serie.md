@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Alferes:
 
 Oficiais PIL RC:
 
-ASPOF PIL 130338-E, António Carlos Fernandes Ribeiro Gomes, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL 130574-D, Nuno Gonçalo Nogueira da Silva Dias, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF PIL 130588-D, Bernardo José Pereira Veloso, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 9 de Junho de 2002.
 

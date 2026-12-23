@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1296,7 +1298,7 @@ Telecentro;
 
 Arquivo Municipal/Centro de Memória;
 
-Nau Quinhentista;
+[nome];
 
 Alfândega Régia.
 
@@ -1346,7 +1348,7 @@ Serviços de Polícia Municipal e Trânsito;
 
 Serviços de Informática;
 
-Parques de Estacionamento José Régio;
+Parques de Estacionamento [nome];
 
 Parque de Estacionamento do Neiva.
 
@@ -1432,7 +1434,7 @@ Com o intuito de estruturar os custos por centro de responsabilidade, tal como f
 
 Após este procedimento, agrupou-se todos os dados com o intuito de imputar os custos, directos e indirectos, aos respectivos centros de custos. Posteriormente, apurou-se a percentagem de cada centro de custos relativamente aos custos totais. Alem disso, definiu-se a materialidade dos custos directos e dos indirectos no somatório do total de custos.
 
-Gráfico n.º 2: Distribuição dos Custos Directos e Indirectos
+Gráfico n.º 2: Distribuição dos Custos [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/05/096000000/2723227265.pdf)
 
@@ -1660,7 +1662,7 @@ Apêndice n.º 2 - Apuramento dos Custos Totais por Centros de Responsabilidade
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/05/096000000/2723227265.pdf)
 
-Apêndice n.º 3 - Repartição Custos Indirectos
+Apêndice n.º 3 - Repartição Custos [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/05/096000000/2723227265.pdf)
 

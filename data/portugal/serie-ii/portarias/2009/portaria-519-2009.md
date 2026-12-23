@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2611393:por
 title: Portaria n.º 519/2009
 short_title: null
-summary: Promoção de Simeão José Barrela Tita
+summary: Promoção de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente da classe de Engenheiros Navais:
 
-21891 Simeão José Barrela Tita
+[número] [nome]
 
 (no quadro) que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Janeiro de 2009, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência do aumento do quadro especial, aprovado pelo Despacho do ALM CEMA n.º 04/09 de 28JAN09, ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do 20990 capitão-tenente da classe de Engenheiros Navais José Paulo Vidinha Ferreira Marques Pires.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe de Engenheiros Navais [nome].
 
 17 de Abril de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

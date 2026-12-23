@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:853137097:por
 title: Despacho (extrato) n.º 1924/2024
 short_title: null
-summary: Delegação de competências na chefe de divisão de Compras e Património da Universidade Aberta, Jesuína Franco, para
-  autorizar a adjudicação das despesas com viagens e alojamentos
+summary: Delegação de competências na chefe de divisão de Compras e Património da Universidade Aberta, [nome], para autorizar
+  a adjudicação das despesas com viagens e alojamentos
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Considerando que a Universidade para a aquisição de viagens e alojamento aderi
 
 Considerando que o processo de contratação envolve um procedimento de consulta aos 10 operadores, que fazem parte do AQ, e que existe um prazo limite para a formalização da adjudicação;
 
-Face à necessidade imperiosa de se proceder à autorização da aquisição da viagem/alojamento, logo que avaliadas as propostas dos operadores, para obviar à sua caducidade; ao abrigo do poder de subdelegação de competências nos dirigentes da Administração que me foi conferido pela Magnífica Reitora da Universidade Aberta, através do Despacho n.º 6930/2020, de 6 de julho, sem prejuízo do exercício dos poderes previstos e que decorrem do artigo 49.º do Código do Procedimento Administrativo (CPA), subdelego na Chefe de Divisão de Compras e Património Jesuína Maria Isidoro Franco, a competência para autorizar a adjudicação das despesas com viagens/alojamentos, adquiridas com recurso ao SIAV, até ao limite de 5.000(euro), cumprindo-se as disposições legais sobre a matéria.
+Face à necessidade imperiosa de se proceder à autorização da aquisição da viagem/alojamento, logo que avaliadas as propostas dos operadores, para obviar à sua caducidade; ao abrigo do poder de subdelegação de competências nos dirigentes da Administração que me foi conferido pela Magnífica Reitora da Universidade Aberta, através do Despacho n.º 6930/2020, de 6 de julho, sem prejuízo do exercício dos poderes previstos e que decorrem do artigo 49.º do Código do Procedimento Administrativo (CPA), subdelego na Chefe de Divisão de Compras e Património [nome], a competência para autorizar a adjudicação das despesas com viagens/alojamentos, adquiridas com recurso ao SIAV, até ao limite de 5.000(euro), cumprindo-se as disposições legais sobre a matéria.
 
 O presente Despacho produz efeitos a partir do dia seguinte ao da sua publicação, considerando-se ratificados os atos praticados desde 3 janeiro 2024.
 

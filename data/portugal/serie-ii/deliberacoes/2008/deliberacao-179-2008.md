@@ -5,8 +5,8 @@ title: Deliberação n.º 179/2008
 short_title: null
 summary: O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do Decreto-Lei n.º 213/2007, de 29
   de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º
-  2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar competências na licenciada Branca Isabel Rodrigues
-  Branco Ferreira para, no âmbito das atribuições que incumbem ao Gabinete de Instalações que dirige
+  2 do artigo 35.º do Código do Procedimento Administrativo, delibera delegar competências na licenciada [nome] para, no âmbito
+  das atribuições que incumbem ao Gabinete de Instalações que dirige
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Deliberação n.º 179/2008
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências na licenciada Branca Isabel Rodrigues Branco Ferreira para, no âmbito das atribuições que incumbem ao Gabinete de Instalações que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências na licenciada [nome] para, no âmbito das atribuições que incumbem ao Gabinete de Instalações que dirige:
 
 a) Assegurar, em articulação com os Serviços competentes, a actualização sistemática do Cadastro dos edifícios e terrenos do IEFP, I. P., ou por este utilizados, elaborando o respectivo Inventário e promovendo as diligências necessárias junto das entidades administrativas competentes, tendo em vista o Registo dos Imóveis;
 

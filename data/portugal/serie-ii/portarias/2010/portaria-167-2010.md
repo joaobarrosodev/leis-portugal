@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ validation:
 
 Por portaria de 01 de Outubro de 2009 de S. Ex.ª o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de Saúde - medicina e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 01228802, João Rui Carvalho Nunes e Silva - 15,40
+Tenente aluno [número], [nome] - 15,40
 
-Tenente aluno 07296500, Maria João Pereira de Oliveira - 15,40
+Tenente aluno [número], [nome] - 15,40
 
-Tenente aluno 01272802, Maria Inês Ribeiro Mourato Nunes - 14,88
+Tenente aluno [número], [nome] - 14,88
 
-Tenente aluno 12806902, Samuel Afonso Lima Ramos - 14,68
+Tenente aluno [número], [nome] - 14,68
 
-Tenente aluno 03649202, João Pedro Luz Niza - 14,25
+Tenente aluno [número], [nome] - 14,25
 
-Tenente aluno 05721002, Sara Filipa Bordelo Dias - 14,20
+Tenente aluno [número], [nome] - 14,20
 
 Contam a antiguidade no posto de alferes desde 01 de Outubro de 2007.
 

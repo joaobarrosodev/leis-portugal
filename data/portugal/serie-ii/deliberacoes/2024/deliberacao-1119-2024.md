@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Considerando o previsto no n.º 4 do artigo 3.º do Regimento do Conselho Técnico-Científico (CTC), aprovado na reunião de 17.05.2023, o CTC delibera:
 
-1 - Delegar no seu presidente, Rui Manuel Neto e Matos, ao abrigo do disposto no n.º 3 e n.º 4 do artigo 44.º do Código de Procedimento Administrativo (CPA), a competência para a prática dos seguintes atos:
+1 - Delegar no seu presidente, [nome], ao abrigo do disposto no n.º 3 e n.º 4 do artigo 44.º do Código de Procedimento Administrativo (CPA), a competência para a prática dos seguintes atos:
 
 a) Emissão de parecer sobre pedidos de participação em eventos científicos de curta duração, designadamente, congressos, seminários, colóquios e eventos análogos;
 

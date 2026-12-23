@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1588/2000 - AP. - Por deliberação do conselho de administração de 4 de Julho de 2000:
 
-Vanessa Saraiva Cesário Borges Costa, enfermeira do quadro de pessoal deste Centro - autorizada a passagem ao regime de tempo completo de trinta e cinco horas semanais, a partir de 1 de Julho de 2000.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a passagem ao regime de tempo completo de trinta e cinco horas semanais, a partir de 1 de Julho de 2000.
 
 Por deliberação do conselho de administração de 25 de Julho de 2000:
 
-Edite Sofia Faísca Bento, enfermeira do quadro de pessoal deste Centro - autorizada a passagem ao regime de tempo completo de trinta e cinco horas semanais, a partir de 7 de Agosto de 2000.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a passagem ao regime de tempo completo de trinta e cinco horas semanais, a partir de 7 de Agosto de 2000.
 
 2 de Agosto de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

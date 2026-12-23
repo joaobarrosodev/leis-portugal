@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extracto) n.º 22049/2009
 
-1 - Nos termos do [Decreto-Lei n.º 45/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072), de 13/02 e do [Despacho n.º 24974/2009](https://diariodarepublica.pt/dr/detalhe/despacho/24974-2009-3068171), de 02/11, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 221, de 13 de Novembro de 2009, faz-se público que, por deliberação do Conselho de Administração do Hospital de Curry Cabral, de 26 de Novembro de 2009, se encontram abertos, pelo prazo de 5 dias úteis a contar da data da publicação deste aviso no Diário da República, processo de recrutamento de médicos, que concluíram o respectivo internato médico na 1.ª época de 2009, para celebração de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Assistente, para as seguintes especialidades:
+1 - Nos termos do [Decreto-Lei n.º 45/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072), de 13/02 e do [Despacho n.º 24974/2009](https://diariodarepublica.pt/dr/detalhe/despacho/24974-2009-3068171), de 02/11, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 221, de 13 de Novembro de 2009, faz-se público que, por deliberação do Conselho de Administração do Hospital de Curry [nome], de 26 de Novembro de 2009, se encontram abertos, pelo prazo de 5 dias úteis a contar da data da publicação deste aviso no Diário da República, processo de recrutamento de médicos, que concluíram o respectivo internato médico na 1.ª época de 2009, para celebração de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de Assistente, para as seguintes especialidades:
 
 Ref. A - Anestesiologia - 2 postos de trabalho
 
@@ -107,7 +109,7 @@ Ref. D - Urologia - 1 posto de trabalho
 
 4 - Formalização das candidaturas:
 
-4.1 - As candidaturas devem ser formalizadas mediante requerimento dirigido ao Presidente do Conselho de Administração do Hospital de Curry Cabral, as quais deverão ser entregues directamente no Serviço de Gestão de Recursos Humanos, Secção de Nomeações e Cadastro, sito na Rua da Beneficência n.º 8, 1069-166 Lisboa, dentro das horas normais de expediente, até ao último dia do prazo estabelecido neste aviso, podendo também ser remetidas pelo correio, para a mesma morada, considerando-se, neste caso, apresentado dentro do prazo, se o mesmo tiver sido expedido até ao termo do prazo fixado neste aviso.
+4.1 - As candidaturas devem ser formalizadas mediante requerimento dirigido ao Presidente do Conselho de Administração do Hospital de Curry [nome], as quais deverão ser entregues directamente no Serviço de Gestão de Recursos Humanos, Secção de Nomeações e Cadastro, sito na Rua da Beneficência n.º 8, 1069-166 Lisboa, dentro das horas normais de expediente, até ao último dia do prazo estabelecido neste aviso, podendo também ser remetidas pelo correio, para a mesma morada, considerando-se, neste caso, apresentado dentro do prazo, se o mesmo tiver sido expedido até ao termo do prazo fixado neste aviso.
 
 4.2 - Do requerimento devem constar os seguintes elementos:
 
@@ -123,54 +125,54 @@ b) Pedido para ser admitido ao concurso, indicando a referência a que se candid
 
 Ref. A - Especialidade de Anestesiologia
 
-Presidente: Dr.ª Maria Manuela Rocha Cabral Botelho, Chefe de Serviço de Anestesiologia do Hospital Curry Cabral.
+Presidente: Dr.ª [nome], Chefe de Serviço de Anestesiologia do Hospital Curry [nome].
 
-1.º Vogal Efectivo: Dra. Helena Maria Pereira Galante, Assistente Graduado de Anestesiologia do Hospital Curry Cabral.
+1.º Vogal Efectivo: Dra. [nome], Assistente Graduado de Anestesiologia do Hospital Curry [nome].
 
-2.º Vogal Efectivo: Dra. Elsa Maria Gomes Dias, Assistente de Anestesiologia do Hospital Curry Cabral.
+2.º Vogal Efectivo: Dra. [nome], Assistente de Anestesiologia do Hospital Curry [nome].
 
-1.º Vogal Suplente: Dra. Sandra Cristina Moreira Carvalho Durand Pereira, Assistente de Anestesiologia do Hospital Curry Cabral.
+1.º Vogal Suplente: Dra. [nome], Assistente de Anestesiologia do Hospital Curry [nome].
 
-2.º Vogal Suplente: Dra. Maria da Conceição Marques Leal da Silva Pedro, Assistente de Anestesiologia do Hospital Curry Cabral.
+2.º Vogal Suplente: Dra. [nome], Assistente de Anestesiologia do Hospital Curry [nome].
 
 Ref. B - Especialidade de Cirurgia Geral
 
-Presidente: Dr. Eduardo Manuel Barroso Garcia Silva, Chefe de Serviço de Cirurgia Geral do Hospital Curry Cabral.
+Presidente: Dr. [nome], Chefe de Serviço de Cirurgia Geral do Hospital Curry [nome].
 
-1.º Vogal Efectivo: Dr. Américo Rodrigues Martins, Chefe de Serviço de Cirurgia Geral do Hospital Curry Cabral.
+1.º Vogal Efectivo: Dr. [nome], Chefe de Serviço de Cirurgia Geral do Hospital Curry [nome].
 
-2.º Vogal Efectivo: Dr. Jorge Alberto Caetano Paulino Pereira, Assistente Graduado de Cirurgia Geral do Hospital Curry.
+2.º Vogal Efectivo: Dr. [nome], Assistente Graduado de Cirurgia Geral do Hospital Curry.
 
-1.º Vogal Suplente: Dr. Hugo Silva Carvalho Pinto Marques, Assistente de Cirurgia Geral do Hospital Curry.
+1.º Vogal Suplente: Dr. [nome], Assistente de Cirurgia Geral do Hospital Curry.
 
-2.º Vogal Suplente: Dr. José António Fernandes Pereira, Assistente de Cirurgia Geral do Hospital Curry.
+2.º Vogal Suplente: Dr. [nome], Assistente de Cirurgia Geral do Hospital Curry.
 
 Ref. C - Especialidade de Nefrologia
 
-Presidente: Dr. João Carlos Ribeiro Santos, Chefe de Serviço de Urologia do Hospital Curry Cabral
+Presidente: Dr. [nome], Chefe de Serviço de Urologia do Hospital Curry [nome]
 
-1.º Vogal Efectivo: Dr. Fernando Eduardo Barbosa Nolasco, Chefe de Serviço (supranumerário) de Nefrologia do Hospital Curry Cabral.
+1.º Vogal Efectivo: Dr. [nome], Chefe de Serviço (supranumerário) de Nefrologia do Hospital Curry [nome].
 
-2.º Vogal Efectivo: Dr. Francisco José Campos Duarte Ribeiro, Assistente Graduado de Nefrologia do Hospital Curry Cabral.
+2.º Vogal Efectivo: Dr. [nome], Assistente Graduado de Nefrologia do Hospital Curry [nome].
 
-1.º Vogal Suplente: Dr. Joaquim Fernando Tomaz Rodrigues Moita Calado, Assistente de Nefrologia do Hospital Curry Cabral.
+1.º Vogal Suplente: Dr. [nome], Assistente de Nefrologia do Hospital Curry [nome].
 
-2.º Vogal Suplente: Dra. Maria Dulce Ribeiro de Carvalho, Assistente de Nefrologia do Hospital Curry Cabral.
+2.º Vogal Suplente: Dra. [nome], Assistente de Nefrologia do Hospital Curry [nome].
 
 Ref. D - Especialidade de Urologia
 
-Presidente: Dr. Jorge Barbosa Rocha Mendes, Chefe de Serviço de Urologia do Hospital Curry Cabral
+Presidente: Dr. [nome], Chefe de Serviço de Urologia do Hospital Curry [nome]
 
-1.º Vogal Efectivo: Dr. Ricardo Rodrigues Correia, Assistente Graduado de Urologia do Hospital Curry Cabral.
+1.º Vogal Efectivo: Dr. [nome], Assistente Graduado de Urologia do Hospital Curry [nome].
 
-2.º Vogal Efectivo: Dr. Hélder Albino Soares Coelho, Assistente Graduado de Urologia do Hospital Curry Cabral.
+2.º Vogal Efectivo: Dr. [nome], Assistente Graduado de Urologia do Hospital Curry [nome].
 
-1.º Vogal Suplente: Dr. Adolfo José Rommel Rangel, Assistente Graduado de Urologia do Hospital Curry Cabral.
+1.º Vogal Suplente: Dr. [nome], Assistente Graduado de Urologia do Hospital Curry [nome].
 
-2.º Vogal Suplente: Dr. Luís Miguel Cruz Abranches Monteiro, Assistente Graduado de Urologia do Hospital Curry Cabral.
+2.º Vogal Suplente: Dr. [nome], Assistente Graduado de Urologia do Hospital Curry [nome].
 
 6.1 - Os Presidentes serão substituídos, nas suas faltas ou impedimentos, pelos primeiros vogais efectivos.
 
-Data: 30 de Novembro de 2009. - Nome: Ana Maria Correia Lopes, Cargo: Chefe de Divisão da Gestão de Recursos Humanos.
+Data: 30 de Novembro de 2009. - Nome: [nome]: Chefe de Divisão da Gestão de Recursos Humanos.
 
 202642985

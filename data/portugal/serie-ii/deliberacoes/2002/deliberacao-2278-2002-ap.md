@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2278/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 13 de Novembro de 2002, foram nomeados, precedendo concurso, na categoria de assistente administrativo principal, os funcionários abaixo indicados, ficando exonerados da categoria de que eram detentores a partir da data de aceitação:
 
-António José Valeixo Lopes Anjo, Beleza Maria Eusébio Brás, Celeste Azevedo Pereira Miguel, Ermelinda Maria Fernandes Milhazes Marques, Felisbela Santos Soares Pinheiro Lima, Jorge Manuel Santos Vieira, Maria Audemara Maia Lima Sousa, Maria Beatriz Ribeiro Silva, Maria Fátima Fernandes Silva Cruz, Maria Fátima Ferreira Batista Costa, Maria Fátima Simões Costa, Maria Graça Costa Oliveira Pires, Maria Helena Miranda Nunes Matos, Paulo Maria Santos Vieira, Paula Marques Cereja e Sónia Cristina Neves Dias.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 18 de Novembro de 2002. - O Director, Pedro dos Reis Pedroso Lima.

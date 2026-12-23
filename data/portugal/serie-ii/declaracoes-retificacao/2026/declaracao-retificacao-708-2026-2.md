@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Sendo necessária a correção de instituição no júri publicado pelo [Aviso n.º 10883/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/10883-2026-1119817558) no Diário da República, 2.ª série, n.º 91, de 12 de maio de 2026, retifica-se que onde se lê:
 
-«Doutora Ana Maria Félix de Campos Pinto, Professora Catedrática da Faculdade de Medicina da Universidade de Lisboa;»
+«Doutora [nome], Professora Catedrática da Faculdade de Medicina da Universidade de Lisboa;»
 
 deve ler-se:
 
-«Doutora Ana Maria Félix de Campos Pinto, Professora Catedrática da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;»
+«Doutora [nome], Professora Catedrática da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;»
 
 3 de agosto de 2026. - A Vice-Reitora para o Ensino e Inovação Pedagógica, Cristina Maria Barrocas Dias.
 

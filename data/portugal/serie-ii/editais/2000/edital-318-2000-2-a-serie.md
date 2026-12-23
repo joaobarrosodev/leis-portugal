@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 # Edital n.º 318/2000 (2.ª série)
 
-Edital n.º 318/2000 (2.ª série). - Por despacho de 26 de Abril de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 5/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2000, para provimento de um lugar de professor associado do grupo de disciplinas de Educação Especial e Reabilitação da Faculdade de Motricidade Humana, nos seguintes termos:
+Edital n.º 318/2000 (2.ª série). - Por despacho de 26 de Abril de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo edital n.º 5/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2000, para provimento de um lugar de professor associado do grupo de disciplinas de Educação Especial e Reabilitação da Faculdade de Motricidade Humana, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Joaquim Belo Bairrão Ruivo, professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
 
-Doutor Leandro da Silva Almeida, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Vítor Manuel Ferreira da Fonseca, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria Leonor Frazão Moniz Pereira da Silva, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor David António Rodrigues, professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Ferreira Neto, professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

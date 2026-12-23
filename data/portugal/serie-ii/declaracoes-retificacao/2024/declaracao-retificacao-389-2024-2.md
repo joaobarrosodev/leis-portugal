@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 389/2024/2
 
-Por terem sido publicados com inexatidão dados relativos à continuidade de funções da docente Maria de Fátima Pereira Cirne Grais, do Agrupamento de Escolas Quinta de Marrocos, Lisboa, nos termos do n.º 7 do artigo 294.º-A da Lei Geral do Trabalho em Funções Públicas, publicada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, retifica-se que onde se lê "foi autorizada a continuidade de funções da docente Maria de Fátima Pereira Cirne Grais, do Agrupamento de Escolas Quinta de Marrocos, Lisboa, com produção de efeitos à data de 22 de março de 2024" deve ler-se "foi autorizada a continuidade de funções da docente Maria de Fátima Pereira Cirne Grais, do Agrupamento de Escolas Quinta de Marrocos, Lisboa, com produção de efeitos à data de 13 de maio de 2024".
+Por terem sido publicados com inexatidão dados relativos à continuidade de funções da docente [nome], do Agrupamento de Escolas Quinta de Marrocos, Lisboa, nos termos do n.º 7 do artigo 294.º-A da Lei Geral do Trabalho em Funções Públicas, publicada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, retifica-se que onde se lê "foi autorizada a continuidade de funções da docente [nome], do Agrupamento de Escolas Quinta de Marrocos, Lisboa, com produção de efeitos à data de 22 de março de 2024" deve ler-se "foi autorizada a continuidade de funções da docente [nome], do Agrupamento de Escolas Quinta de Marrocos, Lisboa, com produção de efeitos à data de 13 de maio de 2024".
 
 3 de maio de 2024. - A Subdiretora-Geral da Administração Escolar, Joana Maria Cachopas Fialho Gião.
 

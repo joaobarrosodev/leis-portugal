@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -229,7 +231,7 @@ a) Presencialmente, nas instalações da Junta de Freguesia, em Santa Iria de Az
 
 b) Por via eletrónica, através do endereço geral@uf-ssb.pt;
 
-c) Por correio, para Praceta Aviador Plácido de Abreu, n.º 7-A 2690-521 Santa Iria de Azóia.
+c) Por correio, para Praceta [morada] [morada] Santa Iria de Azóia.
 
 2 - A candidatura deverá ser efetuada de acordo com as orientações disponibilizadas pelos Serviços de Atendimento da Junta de Freguesia e mediante o preenchimento integral e legível do formulário de candidatura à atribuição de fogo da JFSSB, devidamente assinado pelo candidato (Anexo I).
 
@@ -705,7 +707,7 @@ b) Filho ou enteado, que com ele convivesse há mais de um ano.
 
 1 - A transferência de um agregado familiar para fogo habitacional distinto do atribuído pela UFSSB, no mesmo ou noutro bairro, podem ser realizadas por iniciativa da Freguesia ou mediante requerimento dos titulares da ocupação do fogo, em casos devidamente fundamentados, nomeadamente por necessidade de reajustamento tipológico.
 
-2 - As transferências são decididas por despacho do Presidente da Juntada UFSSB, ou do vogal em quem se encontre delegada a respetiva competência, mediante proposta técnica dos serviços devidamente fundamentada e com indicação da habitação de destino, respetiva tipologia e do valor da renda a aplicar, sendo posteriormente a respetiva decisão notificada aos interessados por escrito.
+2 - As transferências são decididas por despacho do Presidente da [nome], ou do vogal em quem se encontre delegada a respetiva competência, mediante proposta técnica dos serviços devidamente fundamentada e com indicação da habitação de destino, respetiva tipologia e do valor da renda a aplicar, sendo posteriormente a respetiva decisão notificada aos interessados por escrito.
 
 3 - A transferência formaliza-se mediante a outorga entre a Freguesia e os representantes do agregado familiar do respetivo contrato relativo ao novo fogo de habitação de arrendamento apoiado da Autarquia, objeto da transferência.
 

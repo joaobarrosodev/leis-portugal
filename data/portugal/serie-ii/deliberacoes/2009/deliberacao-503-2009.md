@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração, de 05 de Fevereiro de 2009:
 
-Margarida Isabel Rolland de Lima Sobral, Maria João da Conceição Moreira, Cláudia Celeste Sá Barbosa Milheiro Baldaque Marinho e Maria Teresa Campos da Silva, assistentes principais (ramo de psicologia clínica), da carreira técnica superior de saúde - nomeadas, precedendo concurso, assessoras (ramo de psicologia clínica), da carreira técnica superior de saúde, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome], [nome], [nome], assistentes principais (ramo de psicologia clínica), da carreira técnica superior de saúde - nomeadas, precedendo concurso, assessoras (ramo de psicologia clínica), da carreira técnica superior de saúde, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
 
 10 de Fevereiro de 2009. - A Vogal Executiva, Margarida Madalena Martins França.

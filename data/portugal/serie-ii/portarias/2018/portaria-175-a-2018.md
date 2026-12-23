@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,11 +144,11 @@ Considerando que a concretização deste empreendimento se revela estratégica p
 
 Considerando que a operacionalidade dos carrilhões devolverá ao Palácio Nacional de Mafra o seu papel ímpar a nível mundial no campo dos instrumentos musicais integrados em património arquitetónico, não existindo, em nenhuma parte do mundo, uma basílica com seis órgãos de elevado valor artístico e histórico e com dois carrilhões, para além da sua dimensão e importância histórica;
 
-Considerando que a DGPC pretende concretizar a empreitada de Reabilitação dos Carrilhões e Torres Sineiras, na sequência de realização de concurso limitado por prévia qualificação, intervenção que orça em (euro) 1.549.025,33, IVA incluído à taxa reduzida de 6 %, distribuindo-se por 2 anos económicos;
+Considerando que a DGPC pretende concretizar a empreitada de Reabilitação dos [nome], na sequência de realização de concurso limitado por prévia qualificação, intervenção que orça em (euro) 1.549.025,33, IVA incluído à taxa reduzida de 6 %, distribuindo-se por 2 anos económicos;
 
 Considerando que se prevê que o período de execução das obras decorra entre 2018 e 2019 e que dará origem a encargos orçamentais, para a Direção-Geral do Património Cultural, em mais do que um ano económico (2018 e 2019), torna-se necessário proceder à repartição plurianual dos encargos financeiros resultantes do contrato a celebrar;
 
-Considerando que a Direção-Geral do Património Cultural apresentou uma candidatura ao abrigo do Fundo de Salvaguarda do Património Cultural para a Reabilitação dos Carrilhões e Torres Sineiras do Palácio Nacional de Mafra;
+Considerando que a Direção-Geral do Património Cultural apresentou uma candidatura ao abrigo do Fundo de Salvaguarda do Património Cultural para a Reabilitação dos [nome] Nacional de Mafra;
 
 Considerando que as condições de atribuição do financiamento são definidas nos contratos de financiamento a celebrar entre o Fundo de Salvaguarda e a entidade beneficiária, nos termos do [Decreto-Lei n.º 138/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2009-494545), de 15 de junho e da [Portaria n.º 1387/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1387-2009-483428) de 11 de novembro, que estabelece as condições relativas à atribuição a ações a financiar e aprova o Regulamento de Gestão do Património Cultural e de Funcionamento da Comissão Diretiva;
 

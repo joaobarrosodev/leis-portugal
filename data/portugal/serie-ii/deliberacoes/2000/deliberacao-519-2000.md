@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 519/2000
 
-Deliberação n.º 519/2000. - Nos termos do [Decreto-Lei n.º 40/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1998-211816), de 27 de Fevereiro, foi prorrogado por mais um ano o contrato de trabalho a termo certo, no âmbito do rendimento mínimo garantido, celebrado com a técnica de serviço social Lélia dos Santos, com efeitos reportados a 12 de Fevereiro de 2000.
+Deliberação n.º 519/2000. - Nos termos do [Decreto-Lei n.º 40/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1998-211816), de 27 de Fevereiro, foi prorrogado por mais um ano o contrato de trabalho a termo certo, no âmbito do rendimento mínimo garantido, celebrado com a técnica de serviço social [nome], com efeitos reportados a 12 de Fevereiro de 2000.
 
 3 de Abril de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

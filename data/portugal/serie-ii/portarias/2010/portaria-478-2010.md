@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Portaria n.º 478/2010
 
-A Praça do Marquês de Pombal, em Porto Covo, foi fundada em finais do século xviii por vontade expressa de um particular, Jacinto Fernandes Bandeira, comerciante cuja rápida ascensão social se traduziu na concessão do título de Barão de Porto Covo O plano da vila é da autoria do arquitecto Henrique Guilherme de Oliveira (filho e sucessor de Joaquim de Oliveira, arquitecto da Casa do Risco), constituindo um eloquente testemunho da filiação iluminista do seu autor, pela regularidade do traçado e pela disposição em H, com duas praças centrais onde se distribuíram a igreja e o hospital para inválidos - nunca construído - ladeadas simetricamente por blocos de habitação dispostos segundo arruamentos rigorosos. O projecto, erudito, traduz as preocupações de funcionalidade inerentes à reconstrução de Lisboa após o terramoto de 1755 e a utopia e a racionalidade característicos das Luzes. No entanto, a construção efectiva da vila acabou por não corresponder, senão parcialmente, ao traçado desenhado pelo arquitecto. Sem deixar de traduzir as influências pombalinas inerentes à sua criação, particularmente expressas na Praça Marquês de Pombal e visíveis na planta quadrada, na simetria e regularidade do desenho, na localização da igreja ao centro da Praça, acaba por se revelar como um elucidativo exemplo de simbiose entre a arquitectura vernácula e a cultura erudita que presidiu à formulação do projecto.
+A Praça do Marquês de Pombal, em Porto Covo, foi fundada em finais do século xviii por vontade expressa de um particular, [nome], comerciante cuja rápida ascensão social se traduziu na concessão do título de Barão de Porto Covo O plano da vila é da autoria do arquitecto [nome] (filho e sucessor de [nome], arquitecto da Casa do Risco), constituindo um eloquente testemunho da filiação iluminista do seu autor, pela regularidade do traçado e pela disposição em H, com duas praças centrais onde se distribuíram a igreja e o hospital para inválidos - nunca construído - ladeadas simetricamente por blocos de habitação dispostos segundo arruamentos rigorosos. O projecto, erudito, traduz as preocupações de funcionalidade inerentes à reconstrução de Lisboa após o terramoto de 1755 e a utopia e a racionalidade característicos das Luzes. No entanto, a construção efectiva da vila acabou por não corresponder, senão parcialmente, ao traçado desenhado pelo arquitecto. Sem deixar de traduzir as influências pombalinas inerentes à sua criação, particularmente expressas na Praça Marquês de Pombal e visíveis na planta quadrada, na simetria e regularidade do desenho, na localização da igreja ao centro da Praça, acaba por se revelar como um elucidativo exemplo de simbiose entre a arquitectura vernácula e a cultura erudita que presidiu à formulação do projecto.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo;
 

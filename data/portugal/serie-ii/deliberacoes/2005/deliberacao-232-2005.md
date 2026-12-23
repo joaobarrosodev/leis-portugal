@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 232/2005
 
-Deliberação n.º 232/2005. - A empresa Aventis Pharma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cefromb, pó para solução injectável a 250 mg, 500 mg, 1000 mg e 2000 mg, pó e solvente para solução para perfusão a 10 mg/ml e pó e solvente para solução injectável a 250 mg/2 ml, consubstanciada nas autorizações com os registos n.os 2905081, 2905180, 2905586, 2905487, 2903987, 2903888, 2904381, 2904282, 2904688, 2904787, 2904886 e 2904985, concedida em 23 de Abril de 1999.
+Deliberação n.º 232/2005. - A empresa [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Cefromb, pó para solução injectável a 250 mg, 500 mg, 1000 mg e 2000 mg, pó e solvente para solução para perfusão a 10 mg/ml e pó e solvente para solução injectável a 250 mg/2 ml, consubstanciada nas autorizações com os registos n.os 2905081, 2905180, 2905586, 2905487, 2903987, 2903888, 2904381, 2904282, 2904688, 2904787, 2904886 e 2904985, concedida em 23 de Abril de 1999.
 
 O [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, prevê no seu artigo 12.º que a AIM é válida por cinco anos, renováveis por iguais períodos, determinando o artigo 13.º, n.º 2, que o pedido de renovação deve descrever a situação respeitante aos dados de farmacovigilância do medicamento e, quando for caso disso, ser acompanhado de documentação actualizada que demonstre a adaptação ao progresso técnico e científico do medicamento anteriormente autorizado.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1520,7 +1522,7 @@ e) Programar, acompanhar e ou executar as ações municipais de intervenção ou
 
 f) Zelar pela manutenção e gestão adequada do Museu Casa do Assento e outros espaços museológicos e centros interpretativos municipais;
 
-g) Zelar pela manutenção e gestão adequada da Villa Romana de Sendim e outros locais arqueológicos;
+g) Zelar pela manutenção e gestão adequada da [nome] e outros locais arqueológicos;
 
 h) Conservar o património integrado nas coleções municipais dos espaços museológicos sob sua responsabilidade, nomeadamente no que respeita à conservação passiva e ativa, garantindo a sua fruição pelo público;
 

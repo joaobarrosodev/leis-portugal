@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,99 +106,99 @@ Tenente
 
 Quadro de Oficiais NAV
 
-ALF NAV 131364 K Marco António Nunes da Silva, BA6
+ALF NAV [número] K [nome], BA6
 
 Quadro de Oficiais TINF
 
-ALF TINF 135934 H Ana Filipa Barata Marques, DCSI
+ALF TINF [número] H [nome], DCSI
 
-ALF TINF 135935 F Nelson José Vieira Afonso, AFA
+ALF TINF [número] F [nome], AFA
 
 Quadro de Oficiais TOCC
 
-ALF TOCC 134484 G Carla Sofia Fialho Sebastião, CFMTFA
+ALF TOCC [número] G [nome], CFMTFA
 
 Quadro de Oficiais TOCART
 
-ALF TOCART 133508 B Marcos Pacheco Rodrigues, BA5
+ALF TOCART [número] B [nome], BA5
 
-ALF TOCART 134432 D Nuno Alexandre Tampinhas Oriola, BA6
+ALF TOCART [número] D [nome], BA6
 
-ALF TOCART 134430 H Cristina Colaço Ferreira Cardoso Ribeiro, BA6
+ALF TOCART [número] H [nome], BA6
 
-ALF TOCART 135682 J Irina Moniz da Silva, BA5
+ALF TOCART [número] J [nome], BA5
 
-ALF TOCART 135106 A Mariana Andreia Lopes Ferreira da Silva, BA11
+ALF TOCART [número] A [nome], BA11
 
-ALF TOCART 126224 G Reinaldo Augusto Mendes Peres Baptista da Costa, BA11
+ALF TOCART [número] G [nome], BA11
 
 Quadro de Oficiais TOMET
 
-ALF TOMET 135101 L Bruno Miguel de Cardoso Assunção, BA4
+ALF TOMET [número] L [nome], BA4
 
 Quadro de Oficiais TODCI
 
-ALF TODCI 135929 A Tiago Ramos Barroso, CA
+ALF TODCI [número] A [nome], CA
 
-ALF TODCI 135926 G Luís Miguel da Silva Fernandes, CA
+ALF TODCI [número] G [nome], CA
 
-ALF TODCI 133493 L Ana Elisabete Correia dos Santos, CA
+ALF TODCI [número] L [nome], CA
 
-ALF TODCI 133499 K Rita Anatilde Barradas Figueiredo Pedrosa, CA
+ALF TODCI [número] K [nome], CA
 
-ALF TODCI 131755 F Bruno Miguel Rodrigues Pereira, CA
+ALF TODCI [número] F [nome], CA
 
-ALF TODCI 112301 H Carlos Manuel Pereira Capela Bernardino, CA
+ALF TODCI [número] H [nome], CA
 
 Quadro de Oficiais TMMA
 
-ALF TMMA 135591 A Tiago João Vieira Duarte Silva, DMSA
+ALF TMMA [número] A [nome], DMSA
 
-ALF TMMA 133929 L Rute Margarida Ferreira Leal, DMSA
+ALF TMMA [número] L [nome], DMSA
 
-ALF TMMA 100916 J Vitalina Maria Martins Rosa Martins, BA5
+ALF TMMA [número] J [nome], BA5
 
 Quadro de Oficiais TMMEL
 
-ALF TMMEL 133986 K Pedro Jorge Teixeira Nabuco, CFMTFA
+ALF TMMEL [número] K [nome], CFMTFA
 
 Quadro de Oficiais TMAEQ
 
-ALF TMAEQ 133948 G Ricardo Daniel dos Santos Pimentel, CFMTFA
+ALF TMAEQ [número] G [nome], CFMTFA
 
-ALF TMAEQ 134729 C Rui Miguel Amaral Cardoso Farias, BA11
+ALF TMAEQ [número] C [nome], BA11
 
 Quadro de Oficiais TMI
 
-ALF TMI 133933 J David Jorge Carvalho Inácio, DI
+ALF TMI [número] J [nome], DI
 
 Quadro de Oficiais TABST
 
-ALF TABST 133180 K Vanessa Inocência Vilela Duarte, GAEMFA
+ALF TABST [número] K [nome], GAEMFA
 
 Quadro de Oficiais TPAA
 
-ALF TPAA 133528 G Nuno Rodrigo Sebastião da Cruz, DP
+ALF TPAA [número] G [nome], DP
 
-ALF TPAA 133181 H Andreia Cecília Gonçalves Costa, AFA
+ALF TPAA [número] H [nome], AFA
 
-ALF TPAA 134428 F Bruno Alexandre Cardoso Ribeiro, CA
+ALF TPAA [número] F [nome], CA
 
-ALF TPAA 135042 A Ana Célia Rodrigues de Jesus, AFA
+ALF TPAA [número] A [nome], AFA
 
 Quadro de Oficiais TS
 
-ALF TS 123562 B Carla Alexandra Torres Machado, DS
+ALF TS [número] B [nome], DS
 
 Quadro de Oficiais PA-OFI
 
-ALF PA-OFI 135186 K Filipe Joaquim Trindade Veiga, CFMTFA
+ALF PA-OFI [número] K [nome], CFMTFA
 
-ALF PA-OFI 131734 C Helder Duarte Amorim Lima, BA5
+ALF PA-OFI [número] C [nome], BA5
 
-ALF PA-OFI 135111 H Daniel Filipe dos Santos Correia, BA6
+ALF PA-OFI [número] H [nome], BA6
 
-ALF PA-OFI 134485 E Pedro Alexandre Tavares Gonçalves Ventura, BA11
+ALF PA-OFI [número] E [nome], BA11
 
 Contam a antiguidade desde 1 de janeiro de 2013.
 
@@ -204,6 +206,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207081703

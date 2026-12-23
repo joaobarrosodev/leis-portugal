@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 712/2001 - AP. - Por deliberação do conselho de Administração da Maternidade do Dr. Alfredo da Costa, de 12 de Março de 2001, proferida por competência própria:
 
-Celebrado contrato de trabalho a termo certo com Carla Isabel Esteves Baleiras Duarte Reis, e Sandra dos Santos Franco de Sousa ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médica com grau de assistente de ginecologia/obstetrícia, com efeitos a partir de 12 de Março de 2001. (Processo isento de visto do Tribunal de Contas, nos termos do disposto na alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+Celebrado contrato de trabalho a termo certo com [nome], e [nome] ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médica com grau de assistente de ginecologia/obstetrícia, com efeitos a partir de 12 de Março de 2001. (Processo isento de visto do Tribunal de Contas, nos termos do disposto na alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 13 de Março de 2001. - O Administrador-Delegado, Leonel Rodrigues.

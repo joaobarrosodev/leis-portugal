@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:988914:por
 title: Declaração de Rectificação n.º 511/2010
 short_title: null
-summary: Rectifica o grau académico de António Manuel Bernardo Lopes
+summary: Rectifica o grau académico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 511/2010
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2010 [despacho (extracto) n.º 4193/2010], rectifica-se que onde se lê «Mestre António Manuel Bernardo Lopes» deve ler-se «Doutor António Manuel Bernardo Lopes».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2010 [despacho (extracto) n.º 4193/2010], rectifica-se que onde se lê «Mestre [nome]» deve ler-se «Doutor [nome]».
 
 9 de Março de 2010. - A Directora de Serviços de Recursos Humanos, Mariana Farrusco.
 

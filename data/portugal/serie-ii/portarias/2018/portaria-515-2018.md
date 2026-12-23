@@ -5,8 +5,8 @@ title: Portaria n.º 515/2018
 short_title: null
 summary: Alterados os n.os 1 a 3 da Portaria n.º 135/2016, publicada no Diário da República, 2.ª Série, n.º 82, de 28 de abril
   (Autoriza a ARS de Lisboa e Vale do Tejo, I. P., a proceder à repartição de encargos decorrentes da celebração do contrato-programa
-  visando a instalação da Unidade de Saúde de Algueirão-Mem Martins, até ao montante de 2.083.490,57 EUR, a que acresce IVA
-  à taxa legal em vigor)
+  visando a instalação da Unidade de Saúde de [nome], até ao montante de 2.083.490,57 EUR, a que acresce IVA à taxa legal
+  em vigor)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 # Portaria n.º 515/2018
 
-Através da [Portaria n.º 135/2016](https://diariodarepublica.pt/dr/detalhe/portaria/135-2016-74284652), publicada no Diário da República, 2.ª série, n.º 82, de 28 de abril, a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a assumir um encargo plurianual decorrente da empreitada de construção, visando a instalação da Unidade de Saúde de Algueirão-Mem Martins.
+Através da [Portaria n.º 135/2016](https://diariodarepublica.pt/dr/detalhe/portaria/135-2016-74284652), publicada no Diário da República, 2.ª série, n.º 82, de 28 de abril, a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a assumir um encargo plurianual decorrente da empreitada de construção, visando a instalação da Unidade de Saúde de [nome].
 
 A elaboração dos projetos necessários à realização da obra e os subsequentes procedimentos relativos ao contrato de empreitada determinaram a impossibilidade de se iniciar a obra de construção da unidade de saúde e em consequência a impossibilidade de cumprimento do escalonamento previsto.
 
@@ -123,9 +125,9 @@ Manda o Governo, pelo Secretário de Estado do Orçamento e pela Secretária de 
 
 1 - São alterados os n.os 1 a 3 da [Portaria n.º 135/2016](https://diariodarepublica.pt/dr/detalhe/portaria/135-2016-74284652), publicada no Diário da República, 2.ª série, n.º 82, de 28 de abril, que passam a ter a seguinte redação:
 
-«1 - Fica a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., autorizada a proceder à repartição de encargos decorrentes da empreitada de instalação da Unidade de Saúde de Algueirão-Mem Martins até ao montante de 2.083.490,57 EUR (dois milhões, oitenta e três mil, quatrocentos e noventa euros e cinquenta e sete cêntimos), a que acresce IVA à taxa legal em vigor.
+«1 - Fica a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., autorizada a proceder à repartição de encargos decorrentes da empreitada de instalação da Unidade de Saúde de [nome] até ao montante de 2.083.490,57 EUR (dois milhões, oitenta e três mil, quatrocentos e noventa euros e cinquenta e sete cêntimos), a que acresce IVA à taxa legal em vigor.
 
-2 - Os encargos decorrentes da empreitada de instalação da Unidade de Saúde de Algueirão-Mem Martins são repartidos da seguinte forma:
+2 - Os encargos decorrentes da empreitada de instalação da Unidade de Saúde de [nome] são repartidos da seguinte forma:
 
 2018 - 471.698,11 EUR, a que acresce IVA à taxa legal em vigor;
 

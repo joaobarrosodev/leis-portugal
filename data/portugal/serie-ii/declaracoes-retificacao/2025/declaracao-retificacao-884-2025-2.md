@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 884/2025/2
 
-Por ter sido publicado, com inexatidão, no Despacho n.º 10392/2025, inserto no Diário da República, 2.ª série, n.º 169, de 3 setembro de 2025, dado referente à homologação da classificação profissional da docente Manuela Vitória Rocha da Cruz na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que, na coluna «Classificação Profissional», onde se lê «14,5 (catorze, cinco) valor» deve ler-se «14,6 (catorze, seis) valores».
+Por ter sido publicado, com inexatidão, no Despacho n.º 10392/2025, inserto no Diário da República, 2.ª série, n.º 169, de 3 setembro de 2025, dado referente à homologação da classificação profissional da docente [nome] na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que, na coluna «Classificação Profissional», onde se lê «14,5 (catorze, cinco) valor» deve ler-se «14,6 (catorze, seis) valores».
 
 12 de setembro de 2025. - O Diretor-Geral da Administração Escolar, Luís Fernandes.
 

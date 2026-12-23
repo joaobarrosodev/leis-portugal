@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3335874:por
 title: Regulamento n.º 247/2009
 short_title: null
-summary: Projecto de Regulamento da Biblioteca Municipal de Faro - António Ramos Rosa
+summary: Projecto de Regulamento da Biblioteca Municipal de Faro - [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,17 +124,17 @@ E para constar e legais efeitos se lavrou o presente edital e outros de igual te
 
 Projecto de Regulamento da Biblioteca Municipal de Faro
 
-António Ramos Rosa
+[nome]
 
 Nota Justificativa
 
-Construída junto ao Jardim da Alameda, a partir do edifício do antigo Matadouro de Faro, e inaugurada no Dia Mundial do Livro, em 23 de Abril de 2001, a Biblioteca Municipal de Faro António Ramos Rosa, apresenta-se como uma das maiores bibliotecas do Algarve.
+Construída junto ao Jardim da Alameda, a partir do edifício do antigo Matadouro de Faro, e inaugurada no Dia Mundial do Livro, em 23 de Abril de 2001, a Biblioteca Municipal de Faro [nome], apresenta-se como uma das maiores bibliotecas do Algarve.
 
-Dotada de um fundo documental superior a 50.000 títulos, abrangendo um vasto leque temático, em diferentes tipos de suporte, do qual se destaca o Fundo Antigo, com cerca de 3500 volumes impressos entre os séculos XVI e XVIII, a Biblioteca Municipal de Faro António Ramos Rosa, integrada na Rede
+Dotada de um fundo documental superior a 50.000 títulos, abrangendo um vasto leque temático, em diferentes tipos de suporte, do qual se destaca o Fundo Antigo, com cerca de 3500 volumes impressos entre os séculos XVI e XVIII, a Biblioteca Municipal de Faro [nome], integrada na Rede
 
 Nacional de Bibliotecas Públicas, proporciona um espaço público aberto ao diálogo, ao conhecimento, à cultura e à informação, garantindo o acesso, igualitário e gratuito, a um grande número de meios de informação e de entretenimento, aproveitando, para tal, as mais recentes tecnologias.
 
-Por constituir, no contexto actual da sociedade de informação e do conhecimento, um importante pólo de interesse na vida social, cultural e educativa do Município, urge criar um conjunto de normas que regulem o funcionamento da Biblioteca Municipal de Faro António Ramos Rosa, tendo por base as directrizes emanadas pelo manifesto da UNESCO sobre bibliotecas públicas.
+Por constituir, no contexto actual da sociedade de informação e do conhecimento, um importante pólo de interesse na vida social, cultural e educativa do Município, urge criar um conjunto de normas que regulem o funcionamento da Biblioteca Municipal de Faro [nome], tendo por base as directrizes emanadas pelo manifesto da UNESCO sobre bibliotecas públicas.
 
 Assim, no uso do poder regulamentar conferido às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, do previsto no artigo 13.º, n.º 1, alíneas d) e e), bem como no artigo 20.º, n.º 1, alínea a), ambos da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro e, ainda, nos termos do artigo 64.º, n.º 6, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, se elabora o presente projecto de Regulamento, que a Câmara Municipal de Faro propõe à aprovação da Assembleia Municipal, nos termos do artigo 53.º, n.º 2, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, após terem sido cumpridas as formalidades previstas no artigo 118.º do Código do Procedimento Administrativo.
 
@@ -144,7 +146,7 @@ Ao abrigo do disposto no artigo 241.º da Constituição da República Portugues
 
 ###### Artigo 2.º — Âmbito
 
-O presente Regulamento aplica-se à Biblioteca Municipal de Faro António Ramos Rosa, localizada na Rua Carlos Porfírio, na cidade de Faro, doravante designada apenas por Biblioteca, bem como a todos os leitores ou utilizadores que dela usufruem.
+O presente Regulamento aplica-se à Biblioteca Municipal de Faro [nome], localizada na Rua Carlos Porfírio, na cidade de Faro, doravante designada apenas por Biblioteca, bem como a todos os leitores ou utilizadores que dela usufruem.
 
 ###### Artigo 3.º — Definição e estrutura
 

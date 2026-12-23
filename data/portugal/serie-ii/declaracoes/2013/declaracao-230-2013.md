@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,6 +191,6 @@ Qualquer nomeação é passível de impugnação nos termos previstos no Regulam
 
 Este Regulamento revoga o Regulamento publicado no Diário da República, 2.ª série, de 14.07.2006, e entra em vigor no dia seguinte ao da publicação.
 
-15 de outubro de 2013. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+15 de outubro de 2013. - O Presidente, [nome], juiz conselheiro.
 
 207323829

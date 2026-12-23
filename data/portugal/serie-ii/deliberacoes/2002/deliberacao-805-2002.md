@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,22 +94,22 @@ Deliberação n.º 805/2002. - Por deliberações do conselho de administração
 
 2 - De acordo com o disposto no n.º 3 do mesmo preceito legal, torna-se pública a constituição do aludido júri:
 
-Presidente - Prof. Doutor Arsélio Pato de Carvalho, do Centro de Neurociência e Biologia Celular da Universidade de Coimbra.
+Presidente - Prof. [nome], do Centro de Neurociência e Biologia Celular da Universidade de Coimbra.
 
 Vogais efectivos:
 
-Prof.ª Doutora Catarina Isabel Resende de Oliveira da Faculdade de Medicina da Universidade de Coimbra.
+Prof.ª Doutora [nome] da Faculdade de Medicina da Universidade de Coimbra.
 
-Prof. Doutor Manuel João Rua Vilanova, do Departamento de Imunofisiologia e Farmacologia do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Prof. Doutor [nome], do Departamento de Imunofisiologia e Farmacologia do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
-Prof. Doutor Euclides Manuel Vieira Pires, do Centro de Neurociência e Biologia Celular da Universidade de Coimbra.
+Prof. [nome], do Centro de Neurociência e Biologia Celular da Universidade de Coimbra.
 
-Prof. Doutor Artur Manuel Perez Águas, do Instituto de Biologia Molecular e Celular do Porto.
+Prof. [nome], do Instituto de Biologia Molecular e Celular do Porto.
 
 Vogais suplentes:
 
-Prof. Doutor Carlos Faro, do Centro de Neurociência e Biologia Celular da Universidade de Coimbra.
+Prof. Doutor [nome], do Centro de Neurociência e Biologia Celular da Universidade de Coimbra.
 
-Prof. Doutor António Sousa Pereira, do Instituto de Biologia Molecular e Celular do Porto.
+Prof. [nome], do Instituto de Biologia Molecular e Celular do Porto.
 
 12 de Abril de 2002. - Pelo Conselho de Administração, o Administrador-Delegado, Carlos Manuel Gregório Santos.

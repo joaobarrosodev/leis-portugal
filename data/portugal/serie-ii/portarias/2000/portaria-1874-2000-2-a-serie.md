@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ validation:
 
 # Portaria n.º 1874/2000 (2.ª série)
 
-Portaria n.º 1874/2000 (2.ª série). - Considerando que Maria Manuela Gomes de Sena de Oliveira Rato é chefe de repartição, em lugar a extinguir quando vagar, do quadro de pessoal da Secretaria-Geral do Ministério do Ambiente e do Ordenamento do Território e se pretende efectuar a sua transferência para a Secretaria-Geral do ex-Ministério do Equipamento, do Planeamento e da Administração do Território;
+Portaria n.º 1874/2000 (2.ª série). - Considerando que [nome] é chefe de repartição, em lugar a extinguir quando vagar, do quadro de pessoal da Secretaria-Geral do Ministério do Ambiente e do Ordenamento do Território e se pretende efectuar a sua transferência para a Secretaria-Geral do ex-Ministério do Equipamento, do Planeamento e da Administração do Território;
 
 Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 

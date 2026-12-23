@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 70/2010
 
-Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 22 de Setembro de 2009, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais Prof. Doutor António Emílio Peixoto Vasconcelos Tavares, Vice-Reitor, e da Doutora Maria Luísa Machado Cerdeira, Administradora, deliberou delegar nos Presidentes das Comissões Instaladoras da Faculdade de Psicologia, dos Institutos de Geografia e Ordenamento do Território e de Educação, respectivamente Prof.ª Doutora Maria Luísa Torres Queirós de Barros, Prof.ª Doutora Teresa Barata Salgueiro e Prof. Doutor João Pedro da Ponte, a competência para fixar o valor dos emolumentos das creditações das formações obtidas em estabelecimentos do ensino superior.
+Ao abrigo do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e em harmonia com os artigos 43.º e 45.º dos Estatutos da Universidade de Lisboa, constantes de anexo ao [Despacho Normativo n.º 36/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/36-2008-2658980), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 148, de 1 de Agosto de 2008, o Conselho de Gestão da Universidade de Lisboa, em reunião realizada no dia 22 de Setembro de 2009, sob a presidência do Reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, e com a presença dos vogais Prof. Doutor António Emílio Peixoto Vasconcelos Tavares, Vice-Reitor, e da Doutora [nome], Administradora, deliberou delegar nos Presidentes das Comissões Instaladoras da Faculdade de Psicologia, dos Institutos de Geografia e Ordenamento do Território e de Educação, respectivamente Prof.ª [nome], Prof.ª [nome]. Doutor [nome], a competência para fixar o valor dos emolumentos das creditações das formações obtidas em estabelecimentos do ensino superior.
 
 Lisboa, 22 de Setembro de 2009. - O Presidente do Conselho de Gestão, Professor Doutor António Sampaio da Nóvoa.
 

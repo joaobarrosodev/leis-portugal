@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 416/2004 (2.ª série) - AP
 
-Edital n.º 416/2004 (2.ª série) - AP. - Projecto de Regulamento de Taxas para Inspecção de Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes. - Pedro Manuel Brilha Barrena, vice-presidente da Câmara Municipal de Elvas:
+Edital n.º 416/2004 (2.ª série) - AP. - Projecto de Regulamento de Taxas para Inspecção de Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes. - [nome], vice-presidente da Câmara Municipal de Elvas:
 
 Torna público que nos termos do artigo 118.º do Código de Procedimento Administrativo, se encontra em fase de inquérito público, pelo prazo de 30 dias, a contar da data de publicação do presente edital no Diário da República, 2.ª série, o projecto de Regulamento de Taxas para Inspecção de Ascensores, Monta-Cargas, Escadas Mecânicas e Tapetes Rolantes, aprovado em reunião de Câmara realizada no dia 14 de Abril de 2004.
 
@@ -224,7 +226,7 @@ c) Monta-cargas, seis anos.
 
 ###### Artigo 8.º — Acidentes
 
-1 - As EMA e os proprietários das instalações directamente ou através daqueles, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vitimas mortais.
+1 - [nome] e os proprietários das instalações directamente ou através daqueles, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vitimas mortais.
 
 2 - Sempre que dos acidentes resultem mortos, ferimentos graves ou prejuízos materiais importantes deve a instalação ser imobilizada e selada, até ser feita uma reinspecção a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -314,4 +316,4 @@ b) Reportando-se a alínea c) do mesmo n.º 1, a Câmara Municipal cobrará uma 
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste diploma compete às câmaras municipais, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI no âmbito das competências atribuídas à DGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome] no âmbito das competências atribuídas à DGE.

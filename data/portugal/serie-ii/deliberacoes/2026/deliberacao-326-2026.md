@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1073671882:por
 title: Deliberação n.º 326/2026
 short_title: null
-summary: Nomeação em regime de substituição do mestre Nelson Alexandre Catarro Costa no cargo de dirigente intermédio do 2.º
-  grau.
+summary: Nomeação em regime de substituição do mestre [nome] no cargo de dirigente intermédio do 2.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,73 +92,11 @@ validation:
 
 # Deliberação n.º 326/2026
 
-Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna -se público que o Conselho Diretivo, na sua reunião de 10 de fevereiro de 2026, deliberou proceder à nomeação, em regime de substituição, do Mestre Nelson Alexandre Catarro Costa, no cargo de Dirigente Intermédio do 2.º Grau, para o exercício do cargo de Chefe da Divisão de Sistemas de Informação e Comunicações, ao abrigo do n.º 1, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, com efeitos a 1 de março de 2026.
+Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna -se público que o Conselho Diretivo, na sua reunião de 10 de fevereiro de 2026, deliberou proceder à nomeação, em regime de substituição, do Mestre [nome], no cargo de Dirigente Intermédio do 2.º Grau, para o exercício do cargo de Chefe da Divisão de Sistemas de Informação e Comunicações, ao abrigo do n.º 1, do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, com efeitos a 1 de março de 2026.
 
 Síntese Curricular
 
-Dados pessoais:
-
-Nome: Nelson Alexandre Catarro Costa.
-
-Data de nascimento: [data]
-
-Naturalidade: Lisboa
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas e profissionais:
-
-Mestrado (Pré-Bolonha) em Engenharia Eletrotécnica e de Computadores (MEEC) pelo Instituto Superior Técnico (IST), concluído em 2008;
-
-Licenciatura (Pré-Bolonha) em Engenharia Informática e de Computadores (LEIC) pelo Instituto Superior de Engenharia de Lisboa (ISEL), concluído em 2004;
-
-Bacharelato (Pré-Bolonha) em Engenharia Informática e de Computadores (BEIC) pelo Instituto Superior de Engenharia de Lisboa (ISEL), concluído em 2002.
-
-Formação Complementar Relevante:
-
-Janeiro de 2026 - Pós-Graduação em Direção Intermédia na Administração Pública
-
-Dezembro de 2024 - Check Point Security Administration (CCSA) R81.10 Edition
-
-Julho de 2024 - Responsável de (Ciber) Segurança
-
-Abril de 2024 - AZ-104: Microsoft Azure Administrator
-
-Outubro de 2023 - Introdução à Segurança da Informação Classificada, Gabinete Nacional de Segurança (GNS);
-
-Setembro de 2023 - Threat Visualizer Part 2: Investigation, Darktrace Academy;
-
-Setembro de 2023 - Threat Visualizer Part 1: Familiarization, Darktrace Academy;
-
-Julho de 2022 - Informação: Classificação e Medidas de Proteção, MetaRed;
-
-Julho de 2019 - Programa de Sensibilização e Treino em Cibersegurança, Centro Nacional de Cibersegurança (CNCS);
-
-Maio de 2019 - MikroTik Certified Wireless Engineer (MTCWE), Mikrotik;
-
-Março de 2018 - MikroTik Certified Routing Engineer (MTCRE), Mikrotik;
-
-Novembro de 2017 - MikroTik Certified Network Associate (MTCNA), Mikrotik;
-
-Fevereiro de 2011 - Implementing Cisco IP Switched Networks (SWITCH), Rumos;
-
-Julho de 2010 - Building Scalable Cisco Internetworks (BSCI), Galileu;
-
-Outubro de 2008 - Cisco Certified Network Associate (CCNA), Rumos
-
-Experiência profissional:
-
-Abril de 2024 a fevereiro de 2026 - Chefe da Divisão de Informática, do Gabinete de Planeamento, Políticas e Administração Geral (GPP) do Ministério da Agricultura e Mar (MAGRIM);
-
-Setembro de 2023 a março de 2024 - Responsável de Segurança da Secretaria-Geral do Ministério da Defesa Nacional (SGMDN);
-
-Setembro de 2023 a março de 2024 - Coordenador Funcional da Área Técnica de Administração de Comunicações e Segurança (ATACS) da Direção de Serviços do Centro de Dados da Defesa (DSCDD) da Secretária-Geral do Ministério da Defesa Nacional (SGMDN);
-
-Desde setembro de 2016 - Professor Assistente Convidado no Instituto Superior de Engenharia de Lisboa (ISEL), onde leciona seguintes unidades curriculares: Redes de Computadores (RCP), Redes de Serviços e Comunicações (RSCM) e Tecnologias Avançadas de Redes (TAR);
-
-Outubro de 2007 a agosto de 2023 - Especialista de Informática no Instituto Politécnico de Lisboa (IPL);
-
-Fevereiro de 2003 a setembro de 2007 - Monitor da Secção de Redes de Comunicação de Dados (SRCD) do Departamento de Engenharia de Eletrónica e Telecomunicações e de Computadores (DEETC) do Instituto Superior de Engenharia de Lisboa (ISEL).
+[…]
 
 11 de março de 2026. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

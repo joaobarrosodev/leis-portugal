@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 950/2000 (2.ª série)
 
-Portaria n.º 950/2000 (2.ª série). - Considerando que em 14 de Junho de 1999 a licenciada Maria de Lurdes Paiva Fernandes Rebelo perfez um total de três anos de exercício efectivo de funções como directora do Serviço Sub-Regional de Loures, cargo equiparado, para todos os efeitos legais, a subdirector-geral do quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo;
+Portaria n.º 950/2000 (2.ª série). - Considerando que em 14 de Junho de 1999 a licenciada [nome] perfez um total de três anos de exercício efectivo de funções como directora do Serviço Sub-Regional de Loures, cargo equiparado, para todos os efeitos legais, a subdirector-geral do quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo;
 
 Considerando que a funcionária reúne os requisitos legais para provimento na categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar;
 

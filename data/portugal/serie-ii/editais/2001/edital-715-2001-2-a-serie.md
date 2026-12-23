@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 715/2001 (2.ª série)
 
-Edital n.º 715/2001 (2.ª série). - O Doutor José Manuel Gaspar Torres Pereira, professor catedrático e reitor da Universidade de Trás-os-Montes e Alto Douro, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de professor associado na área de Literatura Infanto-Juvenil/Imaginário e Fantástico da Universidade de Trás-os-Montes e Alto Douro.
+Edital n.º 715/2001 (2.ª série). - O Doutor [nome], professor catedrático e reitor da Universidade de Trás-os-Montes e Alto Douro, faz saber que, pelo prazo de 30 dias contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de professor associado na área de Literatura Infanto-Juvenil/Imaginário e Fantástico da Universidade de Trás-os-Montes e Alto Douro.
 
 Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,16 +158,16 @@ c) Possuir experiência profissional na leccionação da disciplina de Desenvolv
 
 Júri do concurso:
 
-Presidente - Mestre Maria de Jesus Martins Fonseca (professora-adjunta da ESEV).
+Presidente - Mestre [nome] (professora-adjunta da ESEV).
 
 Vogais efectivos:
 
-Mestre Maria Fernanda Martins Gonçalves (professora-coordenadora da ESEV).
+Mestre [nome] (professora-coordenadora da ESEV).
 
-Prof.ª Doutora Ana Paula de Oliveira Cardoso (professora-adjunta da ESEV).
+Prof.ª [nome] (professora-adjunta da ESEV).
 
 Vogal suplente:
 
-Mestre Jorge António Matos Correia (professor-adjunto da ESEV).
+Mestre [nome] (professor-adjunto da ESEV).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

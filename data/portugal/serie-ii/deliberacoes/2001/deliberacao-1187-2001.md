@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1187/2001
 
-Deliberação n.º 1187/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/GJU/171, de 21 de Maio de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Rualto, sita na Rua do Alto do Carvalhão, 5-A-B, na freguesia de Campolide, concelho de Lisboa, distrito de Lisboa, formulado em 16 de Outubro de 2000, ao abrigo dos n.os 4 e 5 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera deferir o pedido de transferência da Farmácia Rualto, para a loja B, bloco B-4, Edifício Topázio, Urbanização Alto do Lumiar, concelho e distrito de Lisboa, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
+Deliberação n.º 1187/2001. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento, analisada a proposta/GJU/171, de 21 de Maio de 2001, da Comissão de Avaliação de Transferências, relativa ao pedido de transferência da Farmácia Rualto, sita na Rua [morada]-B, na freguesia de Campolide, concelho de Lisboa, distrito de Lisboa, formulado em 16 de Outubro de 2000, ao abrigo dos n.os 4 e 5 do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, delibera deferir o pedido de transferência da Farmácia Rualto, para a loja B, bloco B-4, Edifício Topázio, Urbanização Alto do Lumiar, concelho e distrito de Lisboa, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro.
 
 2 de Julho de 2001. - Pelo Conselho de Administração, o Presidente, Miguel Andrade.

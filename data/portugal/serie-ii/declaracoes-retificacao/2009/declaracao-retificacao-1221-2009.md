@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1221/2009
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 14 106/2008, publicado no Diário da República, 2.ª Série, n.º 88, de 7 de Maio de 2008, rectifica-se que, a pág. 20 476, onde se lê «Fernando Ponte Lourenço, vice-reitor,» deve ler-se «Fernando Ponte Lourenço, professor associado,».
+Por ter saído com inexactidão o aviso n.º 14 106/2008, publicado no Diário da República, 2.ª Série, n.º 88, de 7 de Maio de 2008, rectifica-se que, a pág. 20 476, onde se lê «[nome], vice-reitor,» deve ler-se «[nome], professor associado,».
 
 28 de Abril de 2009. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

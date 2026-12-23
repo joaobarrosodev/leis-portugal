@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,33 +88,33 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 «1 - São autorizados a conduzir as viaturas afetas aos Serviços de Ação Social do Instituto Politécnico de Lisboa (SAS/IPL), os seguintes trabalhadores:
 
-a) Fernando Manuel Baptista Cardoso do Carmo, Administrador;
+a) [nome], Administrador;
 
-b) Leonor Maria Silva Santos, Técnica Superior;
+b) [nome], Técnica Superior;
 
-c) Carla Isabel Amaral Marques, Técnica Superior;
+c) [nome], Técnica Superior;
 
-d) Paula Alexandra de Campos Rodrigues, Assistente Operacional;
+d) [nome], Assistente Operacional;
 
-e) Rafael Fernando Aranha Domingues Rodrigues dos Santos, Assistente Operacional;
+e) [nome], Assistente Operacional;
 
-f) Justino Paulo de Jesus Cameijo Neto, Técnico Superior.»
+f) [nome], Técnico Superior.»
 
 deve ler-se:
 
 «1 - São autorizados a conduzir as viaturas afetas aos Serviços de Ação Social do Instituto Politécnico de Lisboa (SAS/IPL), os seguintes trabalhadores:
 
-a) Fernando Manuel Baptista Cardoso do Carmo, Administrador;
+a) [nome], Administrador;
 
-b) Heitor Alexandre Guerreiro Oliveira, Dirigente Intermédio;
+b) [nome], Dirigente Intermédio;
 
-c) Leonor Maria Silva Santos, Técnica Superior;
+c) [nome], Técnica Superior;
 
-d) Carla Isabel Amaral Marques, Técnica Superior;
+d) [nome], Técnica Superior;
 
-e) Paula Alexandra de Campos Rodrigues, Assistente Operacional;
+e) [nome], Assistente Operacional;
 
-f) Justino Paulo de Jesus Cameijo Neto, Técnico Superior.»
+f) [nome], Técnico Superior.»
 
 24 de abril de 2025. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor António José da Cruz Belo.
 

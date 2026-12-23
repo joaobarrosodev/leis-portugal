@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter sido publicado com inexatidão o [Aviso n.º 23236/2023](https://diariod
 
 Onde se lê:
 
-«Andreia Catarina Morgado Riscado, Inês Alexandra Rebelo Rijo, João Lopes da Silva, Márcio Manuel Margarido Costa, Manuela Bebiana Plácido Lourenço, Maria Teresa Leça Pereira Umbelino, Ricardo David Tomás de Oliveira, Rui Jorge Batista Martelo, Rui Telmo Romão Veres Machado, Susana Pelúcio Pimenta, Tânia Salomé Dias Lagoa, Telmo Luís Garção Lopes e Vitor Hugo Cruz Gomes - Assistentes Convidados, a Termo Resolutivo Certo, regime de tempo parcial (59 %), início em 01 de setembro de 2023 e término em 31 de agosto de 2024;»
+«[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - Assistentes Convidados, a Termo Resolutivo Certo, regime de tempo parcial (59 %), início em 01 de setembro de 2023 e término em 31 de agosto de 2024;»
 
 deve ler-se:
 
-«Andreia Catarina Morgado Riscado, Inês Alexandra Rebelo Rijo, João Lopes da Silva, Márcio Manuel Margarido Costa, Manuela Bebiana Plácido Lourenço, Ricardo David Tomás de Oliveira, Rui Jorge Batista Martelo, Rui Telmo Romão Veres Machado, Susana Pelúcio Pimenta, Tânia Salomé Dias Lagoa, Telmo Luís Garção Lopes e Vitor Hugo Cruz Gomes - assistentes convidados, a termo resolutivo certo, regime de tempo parcial (59 %), início em 1 de setembro de 2023 e término em 31 de agosto de 2024;
+«[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - assistentes convidados, a termo resolutivo certo, regime de tempo parcial (59 %), início em 1 de setembro de 2023 e término em 31 de agosto de 2024;
 
-Maria Teresa Leça Pereira Umbelino - assistente convidada, a termo resolutivo certo, regime de tempo parcial (59 %), início em 1 de setembro de 2023 e término em 31 de janeiro de 2024;»
+[nome] - assistente convidada, a termo resolutivo certo, regime de tempo parcial (59 %), início em 1 de setembro de 2023 e término em 31 de janeiro de 2024;»
 
 6 de dezembro de 2023. - O Administrador, José Manuel Gomes.
 

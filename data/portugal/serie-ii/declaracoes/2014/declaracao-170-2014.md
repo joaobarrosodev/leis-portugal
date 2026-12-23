@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 170/2014
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 24 de julho de 2014, o Cabo de Cavalaria n.º 1960034 Carlos Pedro Pires da Silva, do Comando Territorial de Portalegre, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Assiduidade Grau, Cobre, Prata e Ouro com que foi agraciado pela Liga dos Bombeiros Portugueses.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 24 de julho de 2014, o Cabo de Cavalaria n.º [número] [nome], do Comando Territorial de Portalegre, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Assiduidade Grau, Cobre, Prata e Ouro com que foi agraciado pela Liga dos Bombeiros Portugueses.
 
 2 de setembro de 2014. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

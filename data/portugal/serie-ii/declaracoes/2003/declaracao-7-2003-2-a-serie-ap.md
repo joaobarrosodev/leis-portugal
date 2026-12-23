@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração n.º 7/2003 (2.ª série) - AP. - Por se ter verificado lapso no de
 
 "Por despacho de 31 de Janeiro de 2003 do coordenador da Sub-Região de Saúde, por delegação:
 
-Maria Isménia Ribeiro Figueiredo Castro da Mota Soares - autorizo o regresso, após licença de longa duração, com a categoria de assistente administrativa principal, para os serviços de âmbito sub-regional, com efeitos a partir de 2 de Janeiro de 2003. (Isento de fiscalização prévia. Não são devidos emolumentos.)"
+[nome] - autorizo o regresso, após licença de longa duração, com a categoria de assistente administrativa principal, para os serviços de âmbito sub-regional, com efeitos a partir de 2 de Janeiro de 2003. (Isento de fiscalização prévia. Não são devidos emolumentos.)"
 
 24 de Fevereiro de 2003. - O Coordenador, Carlos de Carvalho Moreira.

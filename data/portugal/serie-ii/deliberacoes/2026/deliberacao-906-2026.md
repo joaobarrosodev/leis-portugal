@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ d) Autorizar despesas de conservação, reparação e beneficiação de instala�
 
 e) Poderes como responsável máximo da ULSNE, para acesso e registo de informação na plataforma de serviços online do Tribunal de Contas.
 
-III) No Vogal Executivo com funções de Diretor Clínico para a área dos cuidados de saúde hospitalares, Rui Mário do Nascimento e Terras Alexandre, além das competências previstas no artigo 73.º do Estatuto do serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delegam-se as seguintes competências:
+III) No Vogal Executivo com funções de Diretor Clínico para a área dos cuidados de saúde hospitalares, [nome], além das competências previstas no artigo 73.º do Estatuto do serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delegam-se as seguintes competências:
 
 a) Autorizar as escalas de urgência e as substituições pontuais dos elementos das equipas médicas;
 
@@ -138,7 +140,7 @@ f) Autorizar a disponibilização de dados clínicos às entidades competentes q
 
 g) Autorizar a referenciação de doentes no âmbito da Rede Nacional de Cuidados Continuados Integrados.
 
-IV) Na Vogal Executivo com funções de Diretora Clínica para a área dos cuidados de saúde primários, Filipa Sofia Guedes Faria, além das competências previstas no artigo 73.º do Estatuto do serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delegam-se as seguintes competências:
+IV) Na Vogal Executivo com funções de Diretora Clínica para a área dos cuidados de saúde primários, [nome], além das competências previstas no artigo 73.º do Estatuto do serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delegam-se as seguintes competências:
 
 a) Autorizar as reduções de horários médicos (dispensa de urgência ou redução de jornada), nos termos da lei aplicável à carreira médica nos CSP;
 
@@ -150,13 +152,13 @@ d) Autorizar a despesa associada a pedidos de assistência médica no estrangeir
 
 e) Autorizar a disponibilização de dados clínicos às entidades competentes que os solicitar, bem como informações clínicas relativas aos cuidados primários.
 
-V) Na Vogal Executiva com funções de Enfermeira Diretora, Anabela Paula Seixas Gonçalves Martins, além das competências previstas no artigo 74.º do Estatuto do serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delegam-se as seguintes competências:
+V) Na Vogal Executiva com funções de Enfermeira Diretora, [nome], além das competências previstas no artigo 74.º do Estatuto do serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delegam-se as seguintes competências:
 
 a) Executar e homologar o sistema de avaliação de desempenho (SIADAP) da carreira de enfermagem;
 
 b) Decidir sobre propostas de constituição de grupos de trabalho para a melhoria dos cuidados e humanização hospitalar.
 
-VI) No Vogal Executivo, Lino André Meireles Olmo, delegam-se as seguintes competências:
+VI) No Vogal Executivo, [nome], delegam-se as seguintes competências:
 
 a) Autorizar pagamentos a fornecedores até ao limite de € 350.000;
 

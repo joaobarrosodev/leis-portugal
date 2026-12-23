@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,7 +211,7 @@ c) Remoção de um obstáculo jurídico ao comportamento dos particulares.
 
 ###### Artigo 8.º — Isenções e reduções de natureza específica
 
-1 - Para além das isenções previstas no artigo anterior, consagram-se ainda, com vista ao apoio social dos vários estratos da população, isenções e reduções específicas definidas nos vários regulamentos municipais, nomeadamente no Regulamento do Cartão Municipal do Idoso, no Regulamento do Cartão Júnior Municipal, no Regulamento de Apoio Social e Incentivo à Fixação de Pessoas e Famílias e no Regulamento de Urbanização e Edificação, Tabela de Taxas.
+1 - Para além das isenções previstas no artigo anterior, consagram-se ainda, com vista ao apoio social dos vários estratos da população, isenções e reduções específicas definidas nos vários regulamentos municipais, nomeadamente no Regulamento do Cartão Municipal do Idoso, no Regulamento do Cartão [nome], no Regulamento de Apoio Social e Incentivo à Fixação de Pessoas e Famílias e no Regulamento de Urbanização e Edificação, Tabela de Taxas.
 
 2 - Beneficiam ainda de isenção das taxas previstas no Capítulo I, Secção VIII, artigo 30.º da Tabela de Taxas anexa ao presente Regulamento, devidas por estacionamento condicionado apenas para efeitos habitacionais e ou profissionais, os cidadãos portadores do cartão de estacionamento para pessoas com deficiência.
 

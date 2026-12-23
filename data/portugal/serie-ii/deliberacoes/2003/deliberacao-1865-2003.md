@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1865/2003. - Por deliberação do Conselho Superior do Ministério Público de 21 de Novembro de 2003:
 
-Licenciado João Fernando Fevereiro d'Oliveira Mendes, procurador-adjunto - colocado na comarca de Almada. Prazo para aceitação da nomeação: cinco dias. (Isento de fiscalização do Tribunal de Contas.)
+Licenciado [nome], procurador-adjunto - colocado na comarca de Almada. Prazo para aceitação da nomeação: cinco dias. (Isento de fiscalização do Tribunal de Contas.)
 
 27 de Novembro de 2003. - O Secretário, Jorge Albino Alves Costa.

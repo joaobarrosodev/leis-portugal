@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 447/2001 - AP. - Por deliberação de 6 de Novembro de 2000 do conselho de administração:
 
-Paulo Jorge Quintela Pimenta Fonseca, técnico de diagnóstico e terapêutica principal, área de audiologia, do quadro de pessoal do Hospital de Padre Américo - Vale do Sousa - celebrado contrato de exercício de funções em regime de acumulação com o Hospital da Senhora da Oliveira - Guimarães, ao abrigo do artigo 31.º e dos n.os 1 e seguintes do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do artigo 10.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, da base XXXI da [Lei n.º 48/90](https://diariodarepublica.pt/dr/detalhe/lei/48-1990-574127), de 24 de Agosto, e da circular normativa n.º 16/94 do DRHS, para exercer funções de técnico de diagnóstico e terapêutica, área de audiologia, com o horário semanal de doze horas.
+[nome], técnico de diagnóstico e terapêutica principal, área de audiologia, do quadro de pessoal do Hospital de Padre Américo - Vale do Sousa - celebrado contrato de exercício de funções em regime de acumulação com o Hospital da Senhora da Oliveira - Guimarães, ao abrigo do artigo 31.º e dos n.os 1 e seguintes do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, do artigo 10.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, da base XXXI da [Lei n.º 48/90](https://diariodarepublica.pt/dr/detalhe/lei/48-1990-574127), de 24 de Agosto, e da circular normativa n.º 16/94 do DRHS, para exercer funções de técnico de diagnóstico e terapêutica, área de audiologia, com o horário semanal de doze horas.
 
 24 de Janeiro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

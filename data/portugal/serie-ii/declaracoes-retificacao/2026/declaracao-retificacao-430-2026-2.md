@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de retificação do Despacho n.º 5853/2026
 
 Por ter saído com inexatidão o Despacho n.º 5853/2026, publicado no Diário da República, 2.ª série, n.º 88, de 7 de maio de 2026, retifica-se o seguinte:
 
-No ponto 1, onde se lê «Maia Assunção Fradique Amaro» deve ler-se «Maria Assunção Fradique Amaro».
+No ponto 1, onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de maio de 2026. - O Diretor de Segurança Social, Nuno Miguel Correia Teixeira Maia.
 

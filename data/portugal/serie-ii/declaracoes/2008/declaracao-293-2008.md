@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Declaração n.º 293/2008
 
-Declara-se que fica sem efeito a inclusão de Graciete Martins Silva, professora do Agrupamento de Escolas de Mundão, no Diário da República, n.º 131, de 9 de Julho de 2008 (aviso n.º 19 699/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas de Mundão, no Diário da República, n.º 131, de 9 de Julho de 2008 (aviso n.º 19 699/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
-Declara-se que fica sem efeito a inclusão de António Augusto Teixeira, técnico de informática da Administração Regional de Saúde do Norte, I. P., no Diário da República, n.º 153, de 8 de Agosto de 2008 (aviso n.º 21 535/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], técnico de informática da Administração Regional de Saúde do Norte, I. P., no Diário da República, n.º 153, de 8 de Agosto de 2008 (aviso n.º 21 535/2008, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 28 de Agosto de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

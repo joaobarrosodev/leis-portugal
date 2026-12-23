@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Consulta Pública - Projeto de Regulamento de Tarifas de Receção e Gestão de Resíduos 2018 da Via Navegável do Douro
 
-A APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A. aprovou em reunião do Conselho de Administração, de 01 de fevereiro de 2018, o projeto de «Regulamento de Tarifas de Receção e Gestão de Resíduos 2018 da Via Navegável do Douro», tendo em vista a sua submissão a CONSULTA PÚBLICA, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico douro@apdl.pt, com a referência Regulamento de Tarifas de Receção e Gestão de Resíduos 2018 da Via Navegável do Douro - Pronúncia.
+A APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, S. A. aprovou em reunião do Conselho de Administração, de 01 de fevereiro de 2018, o projeto de «Regulamento de Tarifas de Receção e Gestão de Resíduos 2018 da Via Navegável do Douro», tendo em vista a sua submissão a CONSULTA PÚBLICA, nos termos do disposto no artigo 101.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, pelo que todos os comentários, sugestões e contributos em relação ao mesmo devem ser remetidos à APDL, até ao 30.º dia útil após publicação neste Diário da República, para o endereço de correio eletrónico [número], com a referência Regulamento de Tarifas de Receção e Gestão de Resíduos 2018 da Via Navegável do Douro - Pronúncia.
 
 Os demais documentos associados a este processo encontram-se disponíveis para download no sítio da internet douro.apdl.pt
 

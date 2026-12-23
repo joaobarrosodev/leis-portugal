@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por deliberação do Plenário do Conselho Superior do Ministério Público de 21 de fevereiro de 2024, são nomeados Procuradores da República, como auxiliares, em regime de destacamento, com efeitos a partir de 02 de março de 2024 e até à produção de efeitos do próximo movimento de magistrados do Ministério Público em 01/09/2024 e colocados nas comarcas que vão indicadas os seguintes magistrados:
 
-Licenciado Francisco Maria Nunes de Carvalho Mateus - Lisboa/Lisboa - DIAP.
+Licenciado [nome] - Lisboa/Lisboa - DIAP.
 
-Licenciada Cândida Sofia Matias Lopes - Viseu/Lamego - DIAP.
+Licenciada [nome] - Viseu/Lamego - DIAP.
 
-Licenciada Ana Catarina Correia Teixeira Machado - Santarém/Santarém - Juízo Local Criminal e DIAP.
+Licenciada [nome] - Santarém/Santarém - Juízo Local Criminal e DIAP.
 
 26 de fevereiro de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

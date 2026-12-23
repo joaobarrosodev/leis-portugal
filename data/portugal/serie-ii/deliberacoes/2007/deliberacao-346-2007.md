@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1801144:por
 title: Deliberação n.º 346/2007
 short_title: null
-summary: Cessação do regime de horário acrescido a Helena Cecílio Tertuliano, Lina Maria Teixeira Soares e Marília Augusta
-  Fonseca Silva
+summary: Cessação do regime de horário acrescido a [nome], [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 346/2007
 
-Por deliberação do conselho de administração de 27 de Dezembro de 2006, cessam o regime de horário acrescido, com efeitos a partir de 1 de Janeiro de 2007, nos termos da circular normativa da Secretaria-Geral do Ministério da Saúde de 2 de Dezembro de 2005, Helena Cecílio Tertuliano, Lina Maria Teixeira Soares e Marília Augusta Fonseca Silva.
+Por deliberação do conselho de administração de 27 de Dezembro de 2006, cessam o regime de horário acrescido, com efeitos a partir de 1 de Janeiro de 2007, nos termos da circular normativa da Secretaria-Geral do Ministério da Saúde de 2 de Dezembro de 2005, [nome], [nome].
 
 6 de Fevereiro de 2007. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

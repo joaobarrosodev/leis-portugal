@@ -4,7 +4,7 @@ id: pt:dre:873180277:por
 title: Deliberação n.º 969/2024
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., no respetivo presidente,
-  Octávio Félix de Oliveira.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 Tendo presente a orgânica, missão e atribuições do Instituto da Segurança Social, I. P. (ISS, I. P.), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 167/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2013-483884), de 30 de dezembro, bem como a organização interna dos seus serviços, constante dos Estatutos aprovados em anexo à Portaria n.º 135/2012, de 8 de maio, alterada pelas Portarias n.os160/2016, de 9 de junho, 102/2017, de 8 de março, e 46/2019, de 7 de fevereiro;
 
-Considerando a alteração da composição dos membros do Conselho Diretivo do Instituto da Segurança Social, I. P., decorrente da nomeação do licenciado Octávio Félix de Oliveira para o cargo de Presidente do Conselho Diretivo, nos termos do [Despacho n.º 6114/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6114-2024-867562656), da Ministra do Trabalho, Solidariedade e Segurança Social, publicado no Diário da República n.º 105/2024, Série II, de 31 de maio de 2024, retroagindo a respetiva produção de efeitos a 23 de maio de 2024; e
+Considerando a alteração da composição dos membros do Conselho Diretivo do Instituto da Segurança Social, I. P., decorrente da nomeação do licenciado [nome] para o cargo de Presidente do Conselho Diretivo, nos termos do [Despacho n.º 6114/2024](https://diariodarepublica.pt/dr/detalhe/despacho/6114-2024-867562656), da Ministra do Trabalho, Solidariedade e Segurança Social, publicado no Diário da República n.º 105/2024, Série II, de 31 de maio de 2024, retroagindo a respetiva produção de efeitos a 23 de maio de 2024; e
 
 Considerando a Deliberação n.º 190/2024, de 29 de maio, que determina a distribuição da gestão das áreas de intervenção deste Instituto, pelos respetivos membros, torna-se necessário proceder à delegação de competências.
 
-Assim, ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, o Conselho Diretivo delibera delegar no respetivo Presidente, Octávio Félix de Oliveira, com a faculdade de subdelegação, a competência para a prática dos seguintes atos:
+Assim, ao abrigo do disposto no n.º 1 do artigo 44.º do Código do Procedimento Administrativo (CPA), conjugado com o disposto no n.º 6 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, o Conselho Diretivo delibera delegar no respetivo Presidente, [nome], com a faculdade de subdelegação, a competência para a prática dos seguintes atos:
 
 1 - Garantir a integração da atividade institucional do ISS, I. P. na missão e nos objetivos legal e superiormente definidos, coordenando quer a definição de orientações em todas as áreas deste Instituto e das finalidades a atingir pelos serviços, quer o respetivo processo de implementação, desenvolvimento e avaliação;
 

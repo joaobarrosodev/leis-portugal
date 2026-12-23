@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por proposta da Direcção Clínica, o Conselho de Administração do Hospital Distrital da Figueira da Foz, E P E, deliberou na sua reunião de 08/04/2009, nomear os seguintes elementos para Adjuntos daquela Direcção, com efeitos reportados a 1 de Abril de 2009:
 
-Dr.ª Maria da Conceição Jacinto Martins, Médica Anestesista;
+Dr.ª [nome], Médica Anestesista;
 
-Dr.ª Maria Isabel dos Anjos Pereira Mateus, Assistente Graduada de Pneumologia;
+Dr.ª [nome], Assistente Graduada de Pneumologia;
 
-Dr. Abílio Manuel Dias Gonçalves, Assistente Graduado de Medicina Interna.
+Dr. [nome], Assistente Graduado de Medicina Interna.
 
 (Isento de fiscalização do Tribunal de Contas)
 

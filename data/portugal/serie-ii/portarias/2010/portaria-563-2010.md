@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:760469:por
 title: Portaria n.º 563/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado Jorge Manuel Nobre Fazenda da Conceição Silvério
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 563/2010
 
-Atento o louvor concedido pelo inspector-geral da Defesa Nacional em 8 de Junho de 2010 ao Dr. Jorge Manuel Nobre Fazenda da Conceição Silvério, considero que as funções por si exercidas e o valor dos serviços prestados durante a sua permanência na Direcção de Serviços de Planeamento, Organização e Administração da Inspecção-Geral da Defesa Nacional satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo inspector-geral da Defesa Nacional em 8 de Junho de 2010 ao Dr. [nome], considero que as funções por si exercidas e o valor dos serviços prestados durante a sua permanência na Direcção de Serviços de Planeamento, Organização e Administração da Inspecção-Geral da Defesa Nacional satisfazem os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no n.º 2 do artigo 27.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Dr. Jorge Manuel Nobre Fazenda da Conceição Silvério.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no n.º 2 do artigo 27.º, ambos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Dr. [nome].
 
 15 de Julho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

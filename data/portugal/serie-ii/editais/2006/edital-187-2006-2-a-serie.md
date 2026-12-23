@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,20 +156,20 @@ c) Mérito científico e pedagógico dos candidatos, adequado à área científi
 
 10 - Após deliberação do conselho científico, foram designados para integrar o júri do concurso os seguintes elementos:
 
-Presidente - Mestre José António Mendes Viegas Soares, professor-coordenador e presidente do conselho científico da Escola Superior de Comunicação Social, por subdelegação do presidente do conselho directivo:
+Presidente - Mestre [nome], professor-coordenador e presidente do conselho científico da Escola Superior de Comunicação Social, por subdelegação do presidente do conselho directivo:
 
 Vogais efectivos:
 
-Doutor António da Silva Marques, professor catedrático da Faculdade de Ciências Sociais e Humanas.
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas.
 
-Doutor Adriano Duarte Rodrigues, professor catedrático da Faculdade de Ciências Sociais e Humanas.
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas.
 
-Doutor Eduardo Manuel Carvalho Fernando Geada, professor-coordenador da Escola Superior de Comunicação Social.
+Doutor [nome], professor-coordenador da Escola Superior de Comunicação Social.
 
 Vogais suplentes:
 
-Licenciada Maria Emília Fialho de Sousa, professoracoordenadora e vice-presidente do conselho directivo da Escola Superior de Comunicação Social.
+Licenciada [nome], professoracoordenadora e vice-presidente do conselho directivo da Escola Superior de Comunicação Social.
 
-Doutora Isabel Maria do Nascimento Simões Ferreira, professora-coordenadora da Escola Superior de Comunicação Social.
+Doutora [nome], professora-coordenadora da Escola Superior de Comunicação Social.
 
 31 de Janeiro de 2006. - O Presidente do Conselho Directivo, António José da Cruz Belo.

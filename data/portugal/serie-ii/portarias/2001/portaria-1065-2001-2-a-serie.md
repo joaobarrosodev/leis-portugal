@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1065/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Helena Martins da Costa Fernandes, assessora do quadro de pessoal do Instituto do Consumidor, reúne os requisitos necessários para o acesso à categoria de assessora principal:
+Considerando que a licenciada [nome], assessora do quadro de pessoal do Instituto do Consumidor, reúne os requisitos necessários para o acesso à categoria de assessora principal:
 
 Manda o Governo, pelo Ministro da Presidência e pelo Ministro da Reforma do Estado e da Administração Pública, o seguinte:
 

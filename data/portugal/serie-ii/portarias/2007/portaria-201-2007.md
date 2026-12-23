@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2133116:por
 title: Portaria n.º 201/2007
 short_title: null
-summary: Concessão de medalha da defesa nacional de 1.ª classe ao Prof. Doutor João Correia Marques de Almeida
+summary: Concessão de medalha da defesa nacional de 1.ª classe ao Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 201/2007
 
-Louvo o Prof. Doutor João Correia Marques de Almeida pela forma notável, extraordinariamente competente e exemplar como exerceu as importantes funções de director do Instituto da Defesa Nacional (IDN) durante cerca de dois anos, evidenciando a excelência das suas reconhecidas capacidades pessoais, fruto de um brilhante percurso académico e prestigiante experiência profissional nas áreas de ciência política, segurança e relações internacionais.
+Louvo o Prof. [nome] pela forma notável, extraordinariamente competente e exemplar como exerceu as importantes funções de director do Instituto da Defesa Nacional (IDN) durante cerca de dois anos, evidenciando a excelência das suas reconhecidas capacidades pessoais, fruto de um brilhante percurso académico e prestigiante experiência profissional nas áreas de ciência política, segurança e relações internacionais.
 
-Numa fase de mudança e desenvolvimento de novos conceitos, foi notória a acção do Prof. Marques de Almeida, tendo contribuído para uma política de defesa cada vez mais participada e consensual na defesa intransigente dos superiores interesses nacionais, o que muito enriqueceu o IDN.
+Numa fase de mudança e desenvolvimento de novos conceitos, foi notória a acção do Prof. [nome], tendo contribuído para uma política de defesa cada vez mais participada e consensual na defesa intransigente dos superiores interesses nacionais, o que muito enriqueceu o IDN.
 
-Enquanto director do IDN, o Prof. Marques de Almeida pôs também em marcha a reorganização e contribuiu para a revisão da sua legislação de base, reafirmando o papel insubstituível dessa instituição e reforçando a sua credibilidade junto da comunidade nacional e internacional.
+Enquanto director do IDN, o Prof. [nome] pôs também em marcha a reorganização e contribuiu para a revisão da sua legislação de base, reafirmando o papel insubstituível dessa instituição e reforçando a sua credibilidade junto da comunidade nacional e internacional.
 
-Nesta ocasião em que cessa funções como director do IDN, considero pois de elementar justiça expressar o meu público reconhecimento pela forma altamente meritória como o Prof. Marques de Almeida desempenhou as funções de director do IDN, com elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, o prestígio e o cumprimento da missão do Ministério da Defesa Nacional.
+Nesta ocasião em que cessa funções como director do IDN, considero pois de elementar justiça expressar o meu público reconhecimento pela forma altamente meritória como o Prof. [nome] desempenhou as funções de director do IDN, com elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, o prestígio e o cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º, 26.º e no n.º 2 do artigo 27.º do mesmo Regulamento, concedo a medalha da defesa nacional de 1.ª classe ao Prof. Doutor João Correia Marques de Almeida.
+Assim, pela competência que me é conferida pelo n.º 3 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 25.º, 26.º e no n.º 2 do artigo 27.º do mesmo Regulamento, concedo a medalha da defesa nacional de 1.ª classe ao Prof. [nome].
 
 15 de Setembro de 2006. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

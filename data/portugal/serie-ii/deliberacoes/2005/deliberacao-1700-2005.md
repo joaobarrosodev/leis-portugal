@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1700/2005. - Por deliberação de 22 de Novembro de 2005 do conselho de administração deste Centro:
 
-Maria de Fátima Fontes Curado de Almeida e Maria Elvira de Brito Marques Poiares Malta, assistentes principais do ramo de laboratório da carreira técnica superior de saúde, escalão 5, índice 165, do quadro deste Centro, de nomeação definitiva - promovidas a assessoras do ramo de laboratório da carreira técnica superior de saúde, escalão 2, índice 175, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], assistentes principais do ramo de laboratório da carreira técnica superior de saúde, escalão 5, índice 165, do quadro deste Centro, de nomeação definitiva - promovidas a assessoras do ramo de laboratório da carreira técnica superior de saúde, escalão 2, índice 175, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 6 de Dezembro de 2005. - O Administrador Hospitalar, Carlos Gante.

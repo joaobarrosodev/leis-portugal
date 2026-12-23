@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ e) O encargo subjacente ao presente pedido é classificado na rubrica orçamenta
 
 Termos em que, ao abrigo dos n.os1 e 2 do Despacho de S. Exa. Secretário de Estado da Saúde n.º 10049/2025, de 22 de agosto e do n.º 1 do artigo 49.º do [Decreto-Lei n.º 13-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), de 10 de março, se requer autorização para a assunção de encargo plurianual no valor total de € 17.288.729,11 (dezassete milhões, duzentos e oitenta e oito mil, setecentos e vinte e nove euros) acrescido de IVA à taxa legal em vigor, nos termos acima descritos, para a aquisição de serviços de higiene e limpeza nas instalações da ULSSM (HSM e HPV), para os anos 2026, 2027, 2028. Mais se requer a publicação da respetiva autorização no Diário da República (artigo 49.º, n.º 5, do [Decreto-Lei n.º 13-A/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298), de 10 de março).
 
-Aprovado pelo Conselho de Administração da Unidade Local de Saúde de Santa Maria, E. P. E., por deliberação de 06 de novembro de 2025, tomada pelos seus membros, Dr. Carlos Neves Martins (Presidente), Dra. Ana Isabel Lopes (Diretora Clínica ACSH), Dra. Eunice Carrapiço (Diretora Clínica ACSP), Dr. Miguel Carpinteiro (Vogal), Dr. Francisco Matoso e Senhora Enfermeira Carla Martins Ribeiro (Enfermeira Diretora).
+Aprovado pelo Conselho de Administração da Unidade Local de Saúde de Santa Maria, E. P. E., por deliberação de 06 de novembro de 2025, tomada pelos seus membros, Dr. [nome] (Presidente), Dra. [nome] (Diretora Clínica ACSH), Dra. [nome] (Diretora Clínica ACSP), Dr. [nome] (Vogal), Dr. [nome] (Enfermeira Diretora).
 
 6 de novembro de 2025. - O Presidente do Conselho de Administração da Unidade Local de Saúde de Santa Maria, E. P. E., Dr. Carlos Neves Martins.
 

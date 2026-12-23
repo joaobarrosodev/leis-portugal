@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 A Casa e Quinta de Castro, também denominada Castelo de Castro, é um exemplar da arquitetura civil nobre edificada em ambiente rural. A torre, construída em meados do século XIV, foi adaptada a habitação no início de Quinhentos. Já nos primeiros anos do século XVII foi adossado ao torreão um edifício retangular, que corresponde à ala residencial.
 
-A edificação de dois pisos, onde numa das extremidades se destaca a torre, caracteriza-se pela irregularidade da tipologia, mantida na abertura de janelas, com a entrada principal, precedida de escadaria, no registo superior de uma das fachadas laterais. Destaca-se a campanha decorativa dos salões da Casa, correspondendo a um núcleo de pinturas de gosto mitológico-pagão, executadas em 1598 por Manuel Arnao Leitão.
+A edificação de dois pisos, onde numa das extremidades se destaca a torre, caracteriza-se pela irregularidade da tipologia, mantida na abertura de janelas, com a entrada principal, precedida de escadaria, no registo superior de uma das fachadas laterais. Destaca-se a campanha decorativa dos salões da Casa, correspondendo a um núcleo de pinturas de gosto mitológico-pagão, executadas em 1598 por [nome].
 
 A classificação da Casa e Quinta de Castro, também denominada Castelo de Castro, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e técnico do bem; a concepção arquitectónica e paisagística.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2437064:por
 title: Deliberação n.º 578/2008
 short_title: null
-summary: Nomeação definitiva de Manuel Domingues Barreiros, como Técnico Especialista Principal, da carreira de Engenheiro
-  Técnico
+summary: Nomeação definitiva de [nome], como Técnico Especialista Principal, da carreira de Engenheiro Técnico
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital de Sousa Martins - Guarda de 10.01.2008:
 
-Manuel Domingos Barreiros, nomeado definitivamente Técnico Especialista Principal da carreira de Engenheiro Técnico do quadro de pessoal deste Hospital, ao abrigo dos Dec.-Lei n.os 427/89, de 07.12 e 404-A/89, a que corresponde o escalão 2, índice 560 da estrutura remuneratória da referida carreira, considerando-se exonerado da anterior categoria à data da aceitação do novo lugar.
+[nome], nomeado definitivamente Técnico Especialista Principal da carreira de Engenheiro Técnico do quadro de pessoal deste Hospital, ao abrigo dos Dec.-Lei n.os 427/89, de 07.12 e 404-A/89, a que corresponde o escalão 2, índice 560 da estrutura remuneratória da referida carreira, considerando-se exonerado da anterior categoria à data da aceitação do novo lugar.
 
 O cabimento orçamental para esta nomeação foi confirmado por despacho da Directora da Direcção-Geral do Orçamento de 11.12.2007.
 

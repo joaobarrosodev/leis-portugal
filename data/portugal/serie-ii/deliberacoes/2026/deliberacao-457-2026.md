@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Deliberação n.º 457/2026
 
-O Conselho Diretivo da Entidade de Serviços Partilhados da Administração Pública, I. P., composto pelo seu Presidente, Dr. César Pestana, pela Vice-Presidente, Eng.ª Teresa Girbal, e pelos Vogais, Dr. Eugénio Antunes, Dr. Tiago Joanaz de Melo, Eng.ª Sara Carrasqueiro e Dr. Filipe Pontes, deliberou proceder à seguinte delegação de competências no Presidente do Conselho Diretivo, César Augusto Gundersen Pestana, ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, da [Portaria n.º 3-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2025-901867011), de 2 de janeiro, bem como do Despacho n.º 9728/2025, de 18 de agosto, de S. Exa. a Secretária de Estado da Administração Pública para a prática dos seguintes atos:
+O Conselho Diretivo da Entidade de Serviços Partilhados da Administração Pública, I. P., composto pelo seu Presidente, Dr. [nome], pela Vice-Presidente, Eng.ª [nome], e pelos Vogais, Dr. [nome], Dr. [nome], Eng.ª [nome]. [nome], deliberou proceder à seguinte delegação de competências no Presidente do Conselho Diretivo, César Augusto Gundersen Pestana, ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, da [Portaria n.º 3-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2025-901867011), de 2 de janeiro, bem como do Despacho n.º 9728/2025, de 18 de agosto, de S. Exa. a Secretária de Estado da Administração Pública para a prática dos seguintes atos:
 
 1 - No âmbito das atribuições específicas da gestão do Parque de Veículos do Estado (PVE):
 

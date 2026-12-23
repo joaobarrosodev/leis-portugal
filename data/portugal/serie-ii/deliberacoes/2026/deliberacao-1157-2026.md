@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º grau, os trabalhadores infra elencados, que agora cessam funções, com efeitos a 13 de setembro de 2026:
 
-Damião Eloi Garrido Castro, no cargo de Diretor de Serviços da Direção de Serviços de Planeamento, Gestão e Controlo;
+[nome], no cargo de Diretor de Serviços da Direção de Serviços de Planeamento, Gestão e Controlo;
 
-Cristina Fernandes Rebelo Gonçalves Rodrigues, no cargo de Diretora de Serviços da Direção de Serviços de Emprego e Formação Profissional.
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Emprego e Formação Profissional.
 
 2026-10-02. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

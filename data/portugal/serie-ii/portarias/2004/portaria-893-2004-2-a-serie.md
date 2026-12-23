@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 893/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado e da Defesa Nacional e dos Assuntos do Mar e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro:
 
-1 - Nomear o sargento-ajudante OPRDET 029543-E, Francisco José Marques, para o cargo de AGK O1M 0710 Surveillance Operator na NAEWF&CF E3A Component, em Geilenkirchen, Alemanha, em substituição do sargento-ajudante OPRDET 038597-C, Abílio Manuel Cabral das Neves, que fica exonerado do referido cargo.
+1 - Nomear o sargento-ajudante OPRDET [número], [nome], para o cargo de AGK O1M 0710 Surveillance Operator na NAEWF&CF E3A Component, em Geilenkirchen, Alemanha, em substituição do sargento-ajudante OPRDET [número], [nome], que fica exonerado do referido cargo.
 
 2 - A presente portaria produz efeitos a partir de 1 de Julho de 2004.
 

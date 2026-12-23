@@ -4,7 +4,7 @@ id: pt:dre:180365379:por
 title: Aviso (extrato) n.º 5428/2022
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de professora associada,
-  em regime de tenure, com a Doutora Romana do Carmo Lança Xerez
+  em regime de tenure, com a [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Aviso (extrato) n.º 5428/2022
 
-Em cumprimento do disposto na alínea a) do n.º 4 do artigo 31.º do Regulamento Geral de Concursos para recrutamento de professores catedráticos, associados e auxiliares da Universidade de Lisboa, aprovado pelo [Despacho n.º 2307/2015](https://diariodarepublica.pt/dr/detalhe/despacho/2307-2015-66663599), de 16 de fevereiro de 2015, torna-se público que na sequência de aprovação em procedimento concursal documental internacional e do despacho autorizador por mim proferido em 26 de janeiro de 2022, no uso de competência delegada pelo [Despacho n.º 8101/2020](https://diariodarepublica.pt/dr/detalhe/despacho/8101-2020-140728618), de 8 de julho, do Reitor da Universidade de Lisboa, publicado no DR 2.ª série n.º 162, de 20 de agosto, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, na categoria de Professora Associada, em dedicação exclusiva, com a Doutora Romana do Carmo Lança Xerez, na área disciplinar de Serviço e Política Social do mapa de pessoal do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa, com vencimento correspondente ao escalão 1, índice 220 da tabela remuneratória aplicável aos docentes universitários, com produção de efeitos a 1 de fevereiro de 2022.
+Em cumprimento do disposto na alínea a) do n.º 4 do artigo 31.º do Regulamento Geral de Concursos para recrutamento de professores catedráticos, associados e auxiliares da Universidade de Lisboa, aprovado pelo [Despacho n.º 2307/2015](https://diariodarepublica.pt/dr/detalhe/despacho/2307-2015-66663599), de 16 de fevereiro de 2015, torna-se público que na sequência de aprovação em procedimento concursal documental internacional e do despacho autorizador por mim proferido em 26 de janeiro de 2022, no uso de competência delegada pelo [Despacho n.º 8101/2020](https://diariodarepublica.pt/dr/detalhe/despacho/8101-2020-140728618), de 8 de julho, do Reitor da Universidade de Lisboa, publicado no DR 2.ª série n.º 162, de 20 de agosto, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado em regime de tenure, na categoria de Professora Associada, em dedicação exclusiva, com a [nome], na área disciplinar de Serviço e Política Social do mapa de pessoal do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa, com vencimento correspondente ao escalão 1, índice 220 da tabela remuneratória aplicável aos docentes universitários, com produção de efeitos a 1 de fevereiro de 2022.
 
 21 de fevereiro de 2022. - O Presidente, Ricardo Ramos Pinto, professor catedrático.
 

@@ -4,7 +4,7 @@ id: pt:dre:1935918:por
 title: Regulamento n.º 144/2010
 short_title: null
 summary: Publicação do regulamento dos regimes de mudança de curso, transferência e reingresso para os cursos superiores leccionados
-  na Escola Superior de Saúde Egas Moniz
+  na Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Regulamento n.º 144/2010
 
-Nos termos do artigo 10.º da Portaria n.º 401/2007, de 5 de Abril, públicas e aprova se o regulamento dos regimes de mudança de curso, transferência e reingresso para os cursos superiores leccionados na Escola Superior de Saúde Egas Moniz.
+Nos termos do artigo 10.º da Portaria n.º 401/2007, de 5 de Abril, públicas e aprova se o regulamento dos regimes de mudança de curso, transferência e reingresso para os cursos superiores leccionados na Escola Superior de Saúde [nome].
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
-O presente Regulamento disciplina os regimes de mudança de curso, transferência e reingresso na Escola Superior de Saúde Egas Moniz, adiante designada por ESSEM.
+O presente Regulamento disciplina os regimes de mudança de curso, transferência e reingresso na Escola Superior de Saúde [nome], adiante designada por ESSEM.
 
 ###### Artigo 2.º — Âmbito
 

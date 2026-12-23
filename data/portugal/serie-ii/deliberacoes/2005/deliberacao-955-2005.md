@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 955/2005
 
-Deliberação n.º 955/2005. - A empresa Glaxo Wellcome Farmacêutica, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Dermovate NN, Creme, Associação, consubstanciada na autorização com o registo n.º 8640607, concedida em 24 de Abril de 1986.
+Deliberação n.º 955/2005. - A empresa [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Dermovate NN, Creme, Associação, consubstanciada na autorização com o registo n.º 8640607, concedida em 24 de Abril de 1986.
 
 O [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, prevê no seu artigo 12.º que a AIM é válida por cinco anos, renováveis por iguais períodos, determinando o artigo 13.º, n.º 2, que o pedido de renovação deve descrever a situação respeitante aos dados de farmacovigilância do medicamento e, quando for caso disso, ser acompanhado de documentação actualizada que demonstre a adaptação ao progresso técnico e científico do medicamento anteriormente autorizado.
 

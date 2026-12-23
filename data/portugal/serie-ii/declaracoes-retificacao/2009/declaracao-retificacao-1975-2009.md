@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1975/2009
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 149, de 4 de Agosto de 2009, o despacho (extracto) n.º. 17965/2009, rectifica-se que onde se lê:
 
-«nomeada Adjunta da Directora, Cristina Margarida Rilhó Rosa Felicíssimo, docente do Quadro de Nomeação Pedagógica»
+«nomeada Adjunta da Directora, [nome], docente do Quadro de Nomeação Pedagógica»
 
 deve ler-se:
 
-«nomeada Adjunta da Directora a professora Cristina Margarida Rilhó Rosa Felcíssimo, docente do Quadro de Zona Pedagógica com Nomeação Definitiva».
+«nomeada Adjunta da Directora a professora [nome], docente do Quadro de Zona Pedagógica com Nomeação Definitiva».
 
 12 de Agosto de 2009. - A Directora, Maria da Graça Narciso Alves.
 

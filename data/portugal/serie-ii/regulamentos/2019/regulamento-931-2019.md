@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2488,9 +2490,9 @@ Além dos demais casos previstos na lei civil, o arrendatário tem direito de pr
 
 6 - São renumerados sequencialmente os artigos de 1 a 12.
 
-m) "Anexo R.13" denominado "Regulamento de Utilização e Funcionamento do Ninho de Empresas" passa a ter a seguinte denominação: "Regulamento - normas de funcionamento e candidaturas do Ninho de Empresas de Marvão"
+m) "Anexo R.13" denominado "Regulamento de Utilização e Funcionamento do Ninho de Empresas" passa a ter a seguinte denominação: "Regulamento - normas de funcionamento e candidaturas do [nome]"
 
-Ninho de Empresas de Marvão
+[nome]
 
 Considerando o acentuado decréscimo da atividade industrial, comercial, serviços e até agrícola, que se vem verificando no Município de Marvão;
 
@@ -2666,29 +2668,29 @@ c) Inibição temporária da utilização das instalações.
 
 2.2 - A sanção referida na alínea c) do n.º 2.1 do presente artigo será aplicada pela Câmara Municipal.
 
-n) "Anexo R. 14" denominado "Regulamento de Utilização e Funcionamento do CO-WORK" passa a denominar-se "Regulamento CO.WORK Marvão"
+n) "Anexo R. 14" denominado "Regulamento de Utilização e Funcionamento do CO-WORK" passa a denominar-se "Regulamento CO.[nome]"
 
-Regulamento CO.WORK Marvão
+Regulamento CO.[nome]
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço CO.Work Marvão, bem como candidatura/ inscrição e utilização de todos os serviços.
+O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço CO.[nome], bem como candidatura/ inscrição e utilização de todos os serviços.
 
 ###### Artigo 2.º — Objetivos
 
-1 - O CO.Work Marvão tem como principal objetivo apoiar empreendedores, novas empresas e profissionais liberais no processo de desenvolvimento e consolidação dos seus projetos e atividade, disponibilizando o acesso a serviços, espaço de trabalho e soluções integradas que facilitam a sua implementação e crescimento no mercado.
+1 - O CO.[nome] tem como principal objetivo apoiar empreendedores, novas empresas e profissionais liberais no processo de desenvolvimento e consolidação dos seus projetos e atividade, disponibilizando o acesso a serviços, espaço de trabalho e soluções integradas que facilitam a sua implementação e crescimento no mercado.
 
-2 - O CO.Work Marvão, de igual de modo, disponibiliza o acesso privilegiado a um conjunto de entidades parceiras, proporcionando desta forma aos diversos utilizadores, doravante designados de coworkers, uma mais fácil inserção num contexto empresarial e respetiva concretização de projetos e atividade.
+2 - O CO.[nome], de igual de modo, disponibiliza o acesso privilegiado a um conjunto de entidades parceiras, proporcionando desta forma aos diversos utilizadores, doravante designados de coworkers, uma mais fácil inserção num contexto empresarial e respetiva concretização de projetos e atividade.
 
 ###### Artigo 3.º — Destinatários
 
-1 - Podem candidatar-se ao CO.Work Marvão profissionais liberais ou empresas, já em atividade ou em fase de lançamento;
+1 - Podem candidatar-se ao CO.[nome] profissionais liberais ou empresas, já em atividade ou em fase de lançamento;
 
 2 - Podem ainda candidatar-se associações ou fundações, bem como qualquer indivíduo com mais de 18 anos e ainda indivíduos com menos de dezoito anos desde que obtida autorização dos seus representantes legais para contratar e a obrigação de pagamento de todas as obrigações decorrentes da utilização do Cowork seja assumida pelos representantes legais do utilizador menor.
 
 ###### Artigo 4.º — Candidatura/Inscrição
 
-1 - O processo de candidatura inicia-se com o preenchimento do formulário que está disponível em www.cm-marvao.pt ou presencialmente na receção do Ninho de Empresas de Marvão;
+1 - O processo de candidatura inicia-se com o preenchimento do formulário que está disponível em www.cm-marvao.pt ou presencialmente na receção do [nome];
 
 2 - As candidaturas decorrem em contínuo, atribuindo-se a prioridade de integração segundo a sua ordem de chegada.
 
@@ -2704,7 +2706,7 @@ O presente regulamento tem como objetivo a definição de regras de acesso e de 
 
 2 - O presente regulamento faz parte integrante do termo de aceitação referido no número anterior e é aceite pelo utilizador, que o rubrica e assina, obrigando-se a cumpri-lo nos seus precisos termos.
 
-3 - Em caso de utilização diária ou semanal, os coworkers ficam limitados aos espaços disponíveis no Cowork Marvão, devendo sempre que possível efetuar marcação prévia na receção do Ninho de Empresas de Marvão.
+3 - Em caso de utilização diária ou semanal, os coworkers ficam limitados aos espaços disponíveis no [nome], devendo sempre que possível efetuar marcação prévia na receção do [nome].
 
 ###### Artigo 6.º — Onerosidade
 
@@ -2716,29 +2718,29 @@ O presente regulamento tem como objetivo a definição de regras de acesso e de 
 
 ###### Artigo 7.º — Horário e Utilização de Áreas de Circulação e Equipamentos de Uso Comum
 
-1 - O CO.Work Marvão tem como horário de funcionamento de segunda a sexta entre as 09h00 e as 17h00, reservando-se o acesso aos diversos espaços disponíveis - Sala de reuniões, receção - e restantes equipamentos de uso comum, exclusivamente durante este horário.
+1 - O CO.[nome] tem como horário de funcionamento de segunda a sexta entre as 09h00 e as 17h00, reservando-se o acesso aos diversos espaços disponíveis - Sala de reuniões, receção - e restantes equipamentos de uso comum, exclusivamente durante este horário.
 
 2 - Sem prejuízo do fixado no n.º anterior, o horário de funcionamento pode ser alterado em função das necessidades específicas de cada coworker, o qual deve solicitar fundamentadamente tal alteração - especificando o horário pretendido - junto do técnico municipal designado para o efeito, o qual avaliará e decidirá a situação pretendida.
 
 3 - A utilização dos espaços e serviços disponíveis está reservada aos coworkers e respetivos clientes ou convidados, no período de funcionamento e nas condições previstas no presente regulamento.
 
-4 - A limpeza do espaço CO.Work Marvão será a cargo do Município de Marvão, no entanto, todos os equipamentos e espaços de utilização comum devem ser mantidos limpos e em bom estado de conservação.
+4 - A limpeza do espaço CO.[nome] será a cargo do Município de Marvão, no entanto, todos os equipamentos e espaços de utilização comum devem ser mantidos limpos e em bom estado de conservação.
 
-5 - As salas de reunião disponíveis no Ninho de Empresas de Marvão estão disponíveis para utilização dos coworkers, e respetivos clientes ou convidados mediante marcação prévia e disponibilidade.
+5 - As salas de reunião disponíveis no [nome] estão disponíveis para utilização dos coworkers, e respetivos clientes ou convidados mediante marcação prévia e disponibilidade.
 
-6 - Não é permitido fumar nem beber bebidas alcoólicas CO.Work Marvão.
+6 - Não é permitido fumar nem beber bebidas alcoólicas CO.[nome].
 
-7 - Recomenda-se a todos os utilizadores do CO.Work Marvão a utilização eficiente de equipamentos de uso comum, luz e água.
+7 - Recomenda-se a todos os utilizadores do CO.[nome] a utilização eficiente de equipamentos de uso comum, luz e água.
 
 8 - Todos os coworkers terão acesso gratuito à internet.
 
-9 - Por respeito a todos os utilizadores deverá haver silêncio no espaço CO.Work Marvão.
+9 - Por respeito a todos os utilizadores deverá haver silêncio no espaço CO.[nome].
 
 10 - Deverá ser mantido o sigilo profissional por parte dos coworkers.
 
 ###### Artigo 8.º — Resolução e Cessação do Termo de Aceitação/Utilização dos Serviços
 
-1 - Serão automaticamente considerados cessadas todas as obrigações e usufrutos dos serviços disponibilizados pelo CO.Work Marvão e respetivos contratos, quando observada uma ou mais do que uma das seguintes condições:
+1 - Serão automaticamente considerados cessadas todas as obrigações e usufrutos dos serviços disponibilizados pelo CO.[nome] e respetivos contratos, quando observada uma ou mais do que uma das seguintes condições:
 
 a) Caducidade dos prazos de utilização no Termo de Aceitação/ Utilização;
 
@@ -2748,9 +2750,9 @@ c) Falta de pagamento ao Município de Marvão;
 
 d) Por iniciativa do utilizador, devidamente justificada;
 
-e) For observada má-fé ou comportamento indevido na utilização dos serviços de uso comum ou comportamento indevido face aos restantes coworkers, demonstrando falta de cordialidade ou discriminação política, religiosa ou qualquer outra que comprometa o espírito de total abertura pela qual se pauta o CO.Work Marvão;
+e) For observada má-fé ou comportamento indevido na utilização dos serviços de uso comum ou comportamento indevido face aos restantes coworkers, demonstrando falta de cordialidade ou discriminação política, religiosa ou qualquer outra que comprometa o espírito de total abertura pela qual se pauta o CO.[nome];
 
-f) A resolução do Termo de Aceitação/ Utilização não prejudica de forma alguma o direito previsto ao CO.Work Marvão de haver o pagamento das faturas ou da parte destas vencidas.
+f) A resolução do Termo de Aceitação/ Utilização não prejudica de forma alguma o direito previsto ao CO.[nome] de haver o pagamento das faturas ou da parte destas vencidas.
 
 ###### Artigo 9.º — Responsabilidades e Danos
 
@@ -3378,13 +3380,13 @@ Os encargos financeiros a suportar pela Câmara Municipal em resultado da execu�
 
 As dúvidas e omissões que surjam na execução do presente Regulamento serão resolvidas pelo Presidente da Câmara Municipal.
 
-Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Marvão
+Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento tem por objeto definir um conjunto de benefícios sociais a conceder pelo Município de Marvão aos Bombeiros Voluntários que integram o Corpo Ativo dos Bombeiros Voluntários de Marvão.
+O presente Regulamento tem por objeto definir um conjunto de benefícios sociais a conceder pelo Município de Marvão aos Bombeiros Voluntários que integram o Corpo Ativo dos Bombeiros Voluntários [nome].
 
 ###### Artigo 2.º — Definição
 
@@ -3402,7 +3404,7 @@ Os Bombeiros beneficiários do presente regulamento estão sujeitos, em geral, a
 
 ###### Artigo 5.º — Benefícios Sociais
 
-O Município de Marvão concede aos Bombeiros Voluntários de Marvão os seguintes benefícios:
+O Município de Marvão concede aos Bombeiros Voluntários [nome] os seguintes benefícios:
 
 a) Preferência, em condições de igualdade com outros concorrentes, na atribuição de benefícios previstos no Regulamento do Parque Habitacional de Marvão;
 
@@ -4172,7 +4174,7 @@ k) «Anexo R.11» denominado «Regulamento do Parque Habitacional de Marvão»;
 
 l) «Anexo R.12» denominado «Regulamento - Normas de Funcionamento das Hortas Municipais»;
 
-m) «Anexo R.13» denominado «Regulamento - Normas de Funcionamento e Candidaturas do Ninho de Empresas de Marvão»;
+m) «Anexo R.13» denominado «Regulamento - Normas de Funcionamento e Candidaturas do [nome]»;
 
 n) «Anexo R.14» denominado «Regulamento do Co-Work de Marvão»;
 
@@ -4184,7 +4186,7 @@ q) «Anexo R.17» denominado «Regulamento de Concessão de Benefícios Sociais 
 
 r) «Anexo R.18» denominado «Regulamento Municipal de Apoio às Associações sem fins lucrativos e às IPSSs do Concelho de Marvão»;
 
-s) «Anexo R.19» denominado «Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Marvão»;
+s) «Anexo R.19» denominado «Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]»;
 
 t) «Anexo R.20» denominado «Normas de Componente de Apoio à Família - Pré-escolar»
 
@@ -9438,7 +9440,7 @@ c) Aplicação de sanções disciplinares no estabelecimento de ensino que frequ
 
 Capítulo V
 
-Marvão Solidário
+[nome]
 
 Artigo 355.º
 
@@ -12466,7 +12468,7 @@ Autoliquidação
 
 2 - O pagamento das taxas que sejam objeto de autoliquidação deve ser efetuado em momento prévio ao início dos trabalhos, da utilização ou à realização das demais operações urbanísticas, sob pena de, consoante os casos, serem desencadeados os procedimentos de tutela da legalidade urbanística previstos na lei e no presente Código ou os meios de cobrança coerciva previstos no Código de Procedimento e Processo Tributário.
 
-3 - O pagamento por autoliquidação apenas pode ser efetuado por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN n.º PT50 0035 0444 00000113730 21 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
+3 - O pagamento por autoliquidação apenas pode ser efetuado por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN n.º [número] 21 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
 4 - Em alternativa ao pagamento a que se alude no número anterior o interessado pode provar que se encontra garantido o pagamento da quantia mediante prestação por montante indeterminado ou pelo montante previsto no presente Código, mediante a junção através do sistema informático de documento comprovativo da caução prestada conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
@@ -13288,7 +13290,7 @@ k) «Anexo R.11» denominado «Regulamento do Parque Habitacional de Marvão»;
 
 l) «Anexo R.12» denominado «Regulamento - Normas de Funcionamento das Hortas Municipais»;
 
-m) «Anexo R.13» denominado «Regulamento - Normas de Funcionamento e Candidaturas do Ninho de Empresas de Marvão»;
+m) «Anexo R.13» denominado «Regulamento - Normas de Funcionamento e Candidaturas do [nome]»;
 
 n) «Anexo R.14» denominado «Regulamento do Co-Work de Marvão»;
 
@@ -13300,7 +13302,7 @@ q) «Anexo R. 17» denominado «Regulamento de Concessão Benefícios Sociais ao
 
 r) «Anexo R.18» denominado «Regulamento Municipal de Apoio às Associações sem fins lucrativos e às IPSSs do Concelho de Marvão»;
 
-s) «Anexo R.19» denominado «Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Marvão»
+s) «Anexo R.19» denominado «Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]»
 
 t) «Anexo R.20» denominado «Regulamento - Normas de Componente de Apoio à Família - Pré-escolar»
 
@@ -14162,11 +14164,11 @@ Regulamento de Utilização e Funcionamento da Câmara Velha»
 
 Na Câmara Velha funcionam atualmente os seguintes serviços:
 
-a) Arquivo Histórico de Marvão;
+a) Arquivo Histórico [nome];
 
 b) Sala de Leitura;
 
-c) Sala Mousinho da Silveira;
+c) Sala [nome];
 
 d) Galeria de arte;
 
@@ -14328,7 +14330,7 @@ Regulamento de Utilização e Funcionamento do Museu Municipal»
 
 1 - O presente Regulamento define as regras de funcionamento e utilização do Museu Municipal de Marvão, doravante abreviadamente designado apenas por Museu.
 
-2 - No Museu integram-se, atualmente, dois núcleos museológicos, o "Núcleo Museológico Militar" e o "Núcleo Romano da Ammaia".
+2 - No Museu integram-se, atualmente, dois núcleos museológicos, o "Núcleo Museológico Militar" e o "Núcleo [nome]".
 
 ###### Artigo 2.º — Instalações
 
@@ -14336,7 +14338,7 @@ Regulamento de Utilização e Funcionamento do Museu Municipal»
 
 2 - O Núcleo Museológico Militar situa-se no interior do Castelo de Marvão.
 
-3 - O Núcleo Romano da Ammaia situa-se nas Ruínas da Ammaia.
+3 - O Núcleo [nome] situa-se nas Ruínas da Ammaia.
 
 4 - O Museu, poderá integrar outros núcleos ou polos com localização diferente, situados no Concelho de Marvão
 
@@ -14354,7 +14356,7 @@ d) Outras que se venham a constituir.
 
 2 - O Núcleo Museológico Militar integra no seu espólio a coleção de Armaria e Cartografia.
 
-3 - O Núcleo Romano da Ammaia integra no seu espólio a coleção de materiais romanos da Cidade de Ammaia
+3 - O Núcleo [nome] integra no seu espólio a coleção de materiais romanos da Cidade de Ammaia
 
 4 - Para além das coleções já existentes, poderá o Museu incorporar outras coleções através de:
 
@@ -14438,7 +14440,7 @@ l) A respeitar as demais regras e condições de funcionamento e utilização fi
 
 2 - A contrapartida devida pela utilização do espaço e dos serviços prestados é fixado por deliberação da câmara municipal de acordo com o disposto no Código Regulamentar em matéria de preços municipais.
 
-3 - O valor da contrapartida devida pela utilização do espaço e serviços prestados no Núcleo Romano da Ammaia é fixado pela Fundação Cidade de Ammaia.
+3 - O valor da contrapartida devida pela utilização do espaço e serviços prestados no Núcleo [nome] é fixado pela Fundação Cidade de Ammaia.
 
 ###### Artigo 10.º — Regras de funcionamento e utilização
 
@@ -15030,7 +15032,7 @@ O presente regulamento encontra-se sujeito às formas de publicidade legalmente 
 
 «ANEXO R.13»
 
-Regulamento - Normas de Funcionamento e Candidaturas do Ninho das Empresas de Marvão»
+Regulamento - Normas de Funcionamento e Candidaturas do [nome]»
 
 ###### Artigo 1.º — Objetivo
 
@@ -15198,27 +15200,27 @@ c) Inibição temporária da utilização das instalações.
 
 «ANEXO R.14»
 
-Regulamento Co-Work Marvão»
+Regulamento [nome]»
 
 ###### Artigo 1.º — Âmbito
 
-O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço Co.Work Marvão, bem como candidatura/ inscrição e utilização de todos os serviços.
+O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço Co.[nome], bem como candidatura/ inscrição e utilização de todos os serviços.
 
 ###### Artigo 2.º — Objetivos
 
-1 - O Co.Work Marvão tem como principal objetivo apoiar empreendedores, novas empresas e profissionais liberais no processo de desenvolvimento e consolidação dos seus projetos e atividade, disponibilizando o acesso a serviços, espaço de trabalho e soluções integradas que facilitam a sua implementação e crescimento no mercado.
+1 - O Co.[nome] tem como principal objetivo apoiar empreendedores, novas empresas e profissionais liberais no processo de desenvolvimento e consolidação dos seus projetos e atividade, disponibilizando o acesso a serviços, espaço de trabalho e soluções integradas que facilitam a sua implementação e crescimento no mercado.
 
-2 - O Co-Work Marvão, de igual de modo, disponibiliza o acesso privilegiado a um conjunto de entidades parceiras, proporcionando desta forma aos diversos utilizadores, doravante designados de Co-Workers, uma mais fácil inserção num contexto empresarial e respetiva concretização de projetos e atividade.
+2 - O [nome], de igual de modo, disponibiliza o acesso privilegiado a um conjunto de entidades parceiras, proporcionando desta forma aos diversos utilizadores, doravante designados de Co-Workers, uma mais fácil inserção num contexto empresarial e respetiva concretização de projetos e atividade.
 
 ###### Artigo 3.º — Destinatários
 
-1 - Podem candidatar-se ao Co-Work Marvão profissionais liberais ou empresas, já em atividade ou em fase de lançamento;
+1 - Podem candidatar-se ao [nome] profissionais liberais ou empresas, já em atividade ou em fase de lançamento;
 
 2 - Podem ainda candidatar-se associações ou fundações, bem como qualquer indivíduo com mais de 18 anos e ainda indivíduos com menos de dezoito anos desde que obtida autorização dos seus representantes legais para contratar e a obrigação de pagamento de todas as obrigações decorrentes da utilização do Co-work seja assumida pelos representantes legais do utilizador menor.
 
 ###### Artigo 4.º — Candidatura/Inscrição
 
-1 - O processo de candidatura inicia-se com o preenchimento do formulário que está disponível em www.cm-marvao.pt ou presencialmente na receção do Ninho de Empresas de Marvão;
+1 - O processo de candidatura inicia-se com o preenchimento do formulário que está disponível em www.cm-marvao.pt ou presencialmente na receção do [nome];
 
 2 - As candidaturas decorrem em contínuo, atribuindo-se a prioridade de integração segundo a sua ordem de chegada.
 
@@ -15234,7 +15236,7 @@ O presente regulamento tem como objetivo a definição de regras de acesso e de 
 
 2 - O presente regulamento faz parte integrante do termo de aceitação referido no número anterior e é aceite pelo utilizador, que o rubrica e assina, obrigando-se a cumpri-lo nos seus precisos termos.
 
-3 - Em caso de utilização diária ou semanal, os Co-Workers ficam limitados aos espaços disponíveis no Co-Work Marvão, devendo sempre que possível efetuar marcação prévia na receção do Ninho de Empresas de Marvão.
+3 - Em caso de utilização diária ou semanal, os Co-Workers ficam limitados aos espaços disponíveis no [nome], devendo sempre que possível efetuar marcação prévia na receção do [nome].
 
 ###### Artigo 6.º — Onerosidade
 
@@ -15246,29 +15248,29 @@ O presente regulamento tem como objetivo a definição de regras de acesso e de 
 
 ###### Artigo 7.º — Horário e Utilização de Áreas de Circulação e Equipamentos de Uso Comum
 
-1 - O Co-Work Marvão tem como horário de funcionamento de segunda a sexta entre as 09h00 e as 17h00, reservando-se o acesso aos diversos espaços disponíveis - Sala de reuniões, receção - e restantes equipamentos de uso comum, exclusivamente durante este horário.
+1 - O [nome] tem como horário de funcionamento de segunda a sexta entre as 09h00 e as 17h00, reservando-se o acesso aos diversos espaços disponíveis - Sala de reuniões, receção - e restantes equipamentos de uso comum, exclusivamente durante este horário.
 
 2 - Sem prejuízo do fixado no n.º anterior, o horário de funcionamento pode ser alterado em função das necessidades específicas de cada Co-Worker, o qual deve solicitar fundamentadamente tal alteração - especificando o horário pretendido - junto do técnico municipal designado para o efeito, o qual avaliará e decidirá a situação pretendida.
 
 3 - A utilização dos espaços e serviços disponíveis está reservada aos Co-Workers e respetivos clientes ou convidados, no período de funcionamento e nas condições previstas no presente regulamento.
 
-4 - A limpeza do espaço Co-Work Marvão será a cargo do Município de Marvão, no entanto, todos os equipamentos e espaços de utilização comum devem ser mantidos limpos e em bom estado de conservação.
+4 - A limpeza do espaço [nome] será a cargo do Município de Marvão, no entanto, todos os equipamentos e espaços de utilização comum devem ser mantidos limpos e em bom estado de conservação.
 
-5 - As salas de reunião disponíveis no Ninho de Empresas de Marvão estão disponíveis para utilização dos Co-Workers, e respetivos clientes ou convidados mediante marcação prévia e disponibilidade.
+5 - As salas de reunião disponíveis no [nome] estão disponíveis para utilização dos Co-Workers, e respetivos clientes ou convidados mediante marcação prévia e disponibilidade.
 
-6 - Não é permitido fumar nem beber bebidas alcoólicas Co-Work Marvão.
+6 - Não é permitido fumar nem beber bebidas alcoólicas [nome].
 
-7 - Recomenda-se a todos os utilizadores do Co-Work Marvão a utilização eficiente de equipamentos de uso comum, luz e água.
+7 - Recomenda-se a todos os utilizadores do [nome] a utilização eficiente de equipamentos de uso comum, luz e água.
 
 8 - Todos os Co-Workers terão acesso gratuito à internet.
 
-9 - Por respeito a todos os utilizadores deverá haver silêncio no espaço Co-Work Marvão.
+9 - Por respeito a todos os utilizadores deverá haver silêncio no espaço [nome].
 
 10 - Deverá ser mantido o sigilo profissional por parte dos Co-Workers.
 
 ###### Artigo 8.º — Resolução e Cessação do Termo de Aceitação/Utilização dos Serviços
 
-Serão automaticamente considerados cessadas todas as obrigações e usufrutos dos serviços disponibilizados pelo Co-Work Marvão e respetivos contratos, quando observada uma ou mais do que uma das seguintes condições:
+Serão automaticamente considerados cessadas todas as obrigações e usufrutos dos serviços disponibilizados pelo [nome] e respetivos contratos, quando observada uma ou mais do que uma das seguintes condições:
 
 a) Caducidade dos prazos de utilização no Termo de Aceitação/ Utilização;
 
@@ -15278,9 +15280,9 @@ c) Falta de pagamento ao Município de Marvão;
 
 d) Por iniciativa do utilizador, devidamente justificada;
 
-e) For observada má-fé ou comportamento indevido na utilização dos serviços de uso comum ou comportamento indevido face aos restantes Co-Workers, demonstrando falta de cordialidade ou discriminação política, religiosa ou qualquer outra que comprometa o espírito de total abertura pela qual se pauta o Co-Work Marvão;
+e) For observada má-fé ou comportamento indevido na utilização dos serviços de uso comum ou comportamento indevido face aos restantes Co-Workers, demonstrando falta de cordialidade ou discriminação política, religiosa ou qualquer outra que comprometa o espírito de total abertura pela qual se pauta o [nome];
 
-f) A resolução do Termo de Aceitação/ Utilização não prejudica de forma alguma o direito previsto ao Co-Work Marvão de haver o pagamento das faturas ou da parte destas vencidas.
+f) A resolução do Termo de Aceitação/ Utilização não prejudica de forma alguma o direito previsto ao [nome] de haver o pagamento das faturas ou da parte destas vencidas.
 
 ###### Artigo 9.º — Responsabilidades e Danos
 
@@ -15882,13 +15884,13 @@ As dúvidas e omissões que sejam na execução do presente regulamento serão r
 
 «ANEXO R.19»
 
-Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários de Marvão
+Regulamento de Concessão de Benefícios Sociais aos Bombeiros Voluntários [nome]
 
 ### CAPÍTULO I — Disposições Gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento tem por objeto definir um conjunto de benefícios sociais a conceder pelo Município de Marvão aos Bombeiros Voluntários que integram o Corpo Ativo dos Bombeiros Voluntários de Marvão.
+O presente Regulamento tem por objeto definir um conjunto de benefícios sociais a conceder pelo Município de Marvão aos Bombeiros Voluntários que integram o Corpo Ativo dos Bombeiros Voluntários [nome].
 
 ###### Artigo 2.º — Definição
 
@@ -15906,7 +15908,7 @@ Os Bombeiros beneficiários do presente regulamento estão sujeitos, em geral, a
 
 ###### Artigo 5.º — Benefícios Sociais
 
-O Município de Marvão concede aos Bombeiros Voluntários de Marvão os seguintes benefícios:
+O Município de Marvão concede aos Bombeiros Voluntários [nome] os seguintes benefícios:
 
 a) Preferência, em condições de igualdade com outros concorrentes, na atribuição de benefícios previstos no Regulamento do Parque Habitacional de Marvão;
 

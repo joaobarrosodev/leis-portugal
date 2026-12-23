@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Retifica o [Aviso n.º 28874/2024/2](https://diariodarepublica.pt/dr/detalhe/avi
 
 Por ter sido publicado com inexatidão o aviso referente à celebração de vários contratos de trabalho em funções públicas por tempo indeterminado, no Diário da República, 2.ª série, n.º 247, de 20 de dezembro de 2024, através do [Aviso n.º 28874/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/28874-2024-900840701), assim se retifica:
 
-Onde se lê os nomes «Laura Marlene Martins Pereira Rufino», «Fernanda Sebastião Madeira» e «Laura Vitorino Gorrão» deve ler-se «Laura Marlene Pereira Martins Rufino», «Fernanda Sebastião de Medeiros» e «Laura Vitorino Gorrão Trindade».
+Onde se lê os nomes «[nome]», «[nome]» e «[nome]» deve ler-se «[nome]», «[nome]» e «[nome]».
 
 16 de janeiro de 2025. - A Presidente da Câmara Municipal, Ana Paula Fernandes Martins.
 

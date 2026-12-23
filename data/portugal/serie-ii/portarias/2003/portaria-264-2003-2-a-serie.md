@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,18 +95,18 @@ validation:
 
 Portaria n.º 264/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 3 de Janeiro de 2003, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP SM técn. man. g. abst. mat. RC (08344996) António Ferreira Martins da Palma.
+ASP SM técn. man. g. abst. mat. RC ([número]) [nome].
 
-ASP SM técn. man. arm. e mun. RC (19491500) António Maria Rosinha Dias Barbosa.
+ASP SM técn. man. arm. e mun. RC ([número]) [nome].
 
-ASP TP cond. auto RC (10224499) Filipe José André.
+ASP TP cond. auto RC ([número]) [nome].
 
-ASP SM técn. man. arm. e mun. RC (11714399) João Frederico Simões Taliscas.
+ASP SM técn. man. arm. e mun. RC ([número]) [nome].
 
-ASP I atirador RC (18017996) Luís Eugénio Ferreira de Oliveira.
+ASP I atirador RC ([número]) [nome].
 
-ASP C PE RC (09992299) Nuno Miguel Alves Abreu e Silva.
+ASP C PE RC ([número]) [nome].
 
-ASP A camp. dir. tiro RC (18734797) Ricardo da Silva Mendes Guerreiro.
+ASP A camp. dir. tiro RC ([número]) [nome].
 
-3 de Fevereiro de 2003. - Por delegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME, o Chefe da Repartição, Jorge Manuel Álvaro Conde Rendeiro, COR INF.
+3 de Fevereiro de 2003. - Por delegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME, o Chefe da Repartição, [nome], COR INF.

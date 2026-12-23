@@ -4,7 +4,7 @@ id: pt:dre:1130895:por
 title: Deliberação n.º 3179/2008
 short_title: null
 summary: Anulação da deliberação do conselho de administração de 30 de Setembro de 2008, referente à autorização da licença
-  sem vencimento de 60 dias de Pedro Guilherme Domingues Paz Dias, assistente de cirurgia vascular, da carreira médica hospitalar
+  sem vencimento de 60 dias de [nome], assistente de cirurgia vascular, da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por deliberação do conselho de administração deste Hospital de 11 de Novembro de 2008:
 
-Autorizada a anulação da deliberação deste mesmo conselho de 30 de Setembro de 2008, referente à concessão da licença sem vencimento por 60 dias, do assistente de cirurgia vascular Pedro Guilherme Domingues Paz Dias, publicada no Diário da República, 2.ª série, n.º 212, de 31 de Outubro de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
+Autorizada a anulação da deliberação deste mesmo conselho de 30 de Setembro de 2008, referente à concessão da licença sem vencimento por 60 dias, do assistente de cirurgia vascular [nome], publicada no Diário da República, 2.ª série, n.º 212, de 31 de Outubro de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Novembro de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

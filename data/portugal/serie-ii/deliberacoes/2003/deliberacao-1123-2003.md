@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1123/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 9 de Julho de 2003, foram autorizadas as prorrogações do regime de horário acrescido (quarenta e duas horas semanais) aos enfermeiros do quadro deste Hospital abaixo indicados, pelos prazos e datas adiante mencionados:
 
-Mercedes Bilbao Carvalho - 1 de Julho de 2003 (90 dias).
+[nome] - 1 de Julho de 2003 (90 dias).
 
-Edite Jesus Pedro Diniz - 8 de Julho de 2003 (90 dias).
+[nome] - 8 de Julho de 2003 (90 dias).
 
-Isidro Francisco Lutas Faustino - 8 de Julho de 2003 (90 dias).
+[nome] - 8 de Julho de 2003 (90 dias).
 
-Maria Isabel Coelho Jorge - 8 de Julho de 2003 (90 dias).
+[nome] - 8 de Julho de 2003 (90 dias).
 
-Mónica Alexandra Pereira - 1 de Agosto de 2003 (90 dias).
+[nome] - 1 de Agosto de 2003 (90 dias).
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-EZ/2012
 
-A Casa Dr. Fernando Ribeiro da Silva, também conhecida por Casa de Ofir, foi projetada pelo Arquiteto Fernando Távora em 1957.
+A Casa Dr. Fernando Ribeiro da Silva, também conhecida por Casa de Ofir, foi projetada pelo Arquiteto [nome] em 1957.
 
 De cariz vincadamente organicista, o edifício implanta-se no terreno de forma horizontal, desenvolvendo-se numa planta de desenho orgânico concebida em leque, que congrega as funções programáticas do edifício de habitação unifamiliar. A sua interpretação dos valores e expressões modernistas confere-lhe uma importância incontornável na história da arquitetura portuguesa do século XX.
 

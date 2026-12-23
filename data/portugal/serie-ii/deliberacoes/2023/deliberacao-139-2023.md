@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 139/2023
 
-Pela [Resolução do Conselho de Ministros n.º 117-B/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-b-2022-203898240), publicada no Diário da República, 1.ª série, n.º 228, de 25 de novembro de 2022, foram designados para os cargos de vogais do Conselho de Administração da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), com efeitos a partir de 1 de dezembro de 2022, José Diogo Duarte Santos de Alarcão e Silva e Maria Adelaide Rodrigues Marques Cavaleiro, ocorrendo, assim, uma mudança da titularidade do órgão.
+Pela [Resolução do Conselho de Ministros n.º 117-B/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-b-2022-203898240), publicada no Diário da República, 1.ª série, n.º 228, de 25 de novembro de 2022, foram designados para os cargos de vogais do Conselho de Administração da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), com efeitos a partir de 1 de dezembro de 2022, [nome], ocorrendo, assim, uma mudança da titularidade do órgão.
 
 Nos termos do disposto na alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA), aplicável à ASF por força da alínea a) do n.º 2 do artigo 2.º dos seus Estatutos, aprovados pelo [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro (Estatutos da ASF), a delegação e a subdelegação de poderes extinguem-se por caducidade, resultante, designadamente, da mudança dos titulares dos órgãos delegante ou delegado, subdelegante ou subdelegado.
 
@@ -105,41 +107,41 @@ Assim, nos termos e para os efeitos do disposto no artigo 18.º e no n.º 3 do a
 
 1 - Delegar nos trabalhadores da ASF, seguidamente identificados, os poderes para a assinatura de correspondência relativa a atos de mero expediente, dos departamentos e unidades orgânicas pelas quais são responsáveis:
 
-a) Ana Cristina Guerra Fernandes dos Santos, responsável pelo Departamento de Supervisão Prudencial de Empresas de Seguros (DSS);
+a) [nome], responsável pelo Departamento de Supervisão Prudencial de Empresas de Seguros (DSS);
 
-b) Ana Simões Correia, responsável pelo Secretariado-Geral do Conselho de Administração (SGCA);
+b) [nome], responsável pelo Secretariado-Geral do Conselho de Administração (SGCA);
 
-c) Armando José Pinheiro Santos, responsável pelo Departamento de Desenvolvimento de Recursos Humanos (DRH);
+c) [nome], responsável pelo Departamento de Desenvolvimento de Recursos Humanos (DRH);
 
-d) Carla Maria Marques Pereira Ferreira, responsável pelo Departamento Financeiro (DFI);
+d) [nome], responsável pelo Departamento Financeiro (DFI);
 
-e) Célia Maria Jesus Gomes Correia Matos, responsável pela Unidade de Apoio ao Fundo de Acidentes de Trabalho (UAFAT);
+e) [nome], responsável pela Unidade de Apoio ao Fundo de Acidentes de Trabalho (UAFAT);
 
-f) Eduardo Alberto Farinha Pereira, responsável pelo Departamento de Supervisão Comportamental (DSC);
+f) [nome], responsável pelo Departamento de Supervisão Comportamental (DSC);
 
-g) Gil Manuel da Gama Lobo Salema da Costa, responsável pelo Departamento de Sistemas de Informação (DSI) e pelo Departamento de Compras e Património (DCP);
+g) [nome], responsável pelo Departamento de Sistemas de Informação (DSI) e pelo Departamento de Compras e Património (DCP);
 
-h) Hugo Miguel Moreira Borginho, responsável pelo Departamento de Análise de Riscos e Solvência (DRS);
+h) [nome], responsável pelo Departamento de Análise de Riscos e Solvência (DRS);
 
-i) Isabel Cristina Baptista Carrola, responsável pela Unidade de Apoio ao Fundo de Garantia Automóvel (UAFGA);
+i) [nome], responsável pela Unidade de Apoio ao Fundo de Garantia Automóvel (UAFGA);
 
-j) João Miguel Roberto de Santa Rita Colaço, responsável pelo Departamento Jurídico (DJU);
+j) [nome], responsável pelo Departamento Jurídico (DJU);
 
-k) João Miguel Sobreiro e Sousa, Encarregado de Proteção de Dados (EPD);
+k) [nome], Encarregado de Proteção de Dados (EPD);
 
-l) Jorge Manuel da Silva Carriço, responsável pelo Departamento de Supervisão Prudencial de Fundos de Pensões (DSF);
+l) [nome], responsável pelo Departamento de Supervisão Prudencial de Fundos de Pensões (DSF);
 
-m) José Manuel Santos Pavão Nunes, responsável pelo Departamento de Estatística (DES);
+m) [nome], responsável pelo Departamento de Estatística (DES);
 
-n) Manuel Leiria, responsável pelo Gabinete de Organização e Planeamento (GOP);
+n) [nome], responsável pelo Gabinete de Organização e Planeamento (GOP);
 
-o) Maria Eduarda Vieira Ribeiro, responsável pelo Departamento de Política Regulatória (DPR);
+o) [nome], responsável pelo Departamento de Política Regulatória (DPR);
 
-p) Mário Rui Garcia Ribeiro, responsável pelo Departamento de Mediação e Novos Canais (DMC);
+p) [nome], responsável pelo Departamento de Mediação e Novos Canais (DMC);
 
-q) Rui Manuel Lopes Fidalgo, responsável pelo Departamento de Comunicação (DC);
+q) [nome], responsável pelo Departamento de Comunicação (DC);
 
-r) Vicente Rato Barracas Mendes Godinho, responsável pelo Departamento de Autorizações e Registos (DAR).
+r) [nome], responsável pelo Departamento de Autorizações e Registos (DAR).
 
 2 - Para efeitos do número anterior, apenas são considerados atos de mero expediente:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ c) Contentor para deposição de lixos e detritos.
 
 Consideram-se, no concelho de Vila Real de Santo António, áreas interditas à realização de acampamentos ocasionais:
 
-a) Área abrangida pelo Plano Regimento Transitório da REN (Decreto Lei n.º 93/90 de 19 de Março);
+a) Área abrangida pelo Plano Regimento Transitório [nome] (Decreto Lei n.º 93/90 de 19 de Março);
 
 b) Proximidade de zonas urbanas - inferior ou igual a 100 m dos limites da zona urbana.
 

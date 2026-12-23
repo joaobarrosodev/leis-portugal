@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, os licenciados José de Sá Braamcamp Sobral, José Osório da Gama e Castro, António Bentes Correia Alemão, Luís Miguel Silva e José Roque de Pinho Marques Guedes para os cargos, respectivamente, de presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
+1 - Nomear, sob proposta do Ministro das Obras Públicas, Transportes e Habitação, os licenciados [nome], [nome], [nome], [nome] para os cargos, respectivamente, de presidente, vice-presidente e vogais do conselho de administração da Rede Ferroviária Nacional - REFER, E. P.
 
 2 - Determinar a produção de efeitos da presente resolução a partir da data da sua aprovação.
 

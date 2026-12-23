@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1917572:por
 title: Declaração de Rectificação n.º 1077/2011
 short_title: null
-summary: Rectificação ao contrato do docente Márcio Dinis do Nascimento
+summary: Rectificação ao contrato do docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1077/2011
 
-Por ter saído com inexactidão o despacho n.º 6950/2011 no Diário da República, 2.ª série, n.º 86, de 4 de Maio de 2011, a p. 19355, rectifica-se que onde se lê «autorizada a celebração de Contrato de Trabalho em Funções Públicas por tempo Indeterminado em Período Experimental de cinco anos com o Prof. Doutor Márcio Dinis do Nascimento como professor adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos a 12-02-2010» deve ler-se «autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental de cinco anos com o Prof. Doutor Márcio Dinis do Nascimento como professor-adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos a 12 de Fevereiro de 2011».
+Por ter saído com inexactidão o despacho n.º 6950/2011 no Diário da República, 2.ª série, n.º 86, de 4 de Maio de 2011, a p. 19355, rectifica-se que onde se lê «autorizada a celebração de Contrato de Trabalho em Funções Públicas por tempo Indeterminado em Período Experimental de cinco anos com o Prof. [nome] como professor adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos a 12-02-2010» deve ler-se «autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental de cinco anos com o Prof. [nome] como professor-adjunto do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Tecnologia e Gestão de Viseu, com efeitos a 12 de Fevereiro de 2011».
 
 21 de Junho de 2011. - O Vice-Presidente, Pedro Rodrigues.
 

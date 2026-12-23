@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2673653:por
 title: Deliberação n.º 1919/2007
 short_title: null
-summary: Nomeação, em comissão de serviço, de Maria Manuela Coelho Torres
+summary: Nomeação, em comissão de serviço, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1919/2007
 
-Por deliberação de 3 de Setembro de 2007 do conselho de directivo da Administração Regional de Saúde do Norte, I. P., foi Maria Manuela Coelho Torres, enfermeira-chefe, nomeada, em comissão de serviço, nesta Administração Regional de Saúde, com base na conjugação do disposto no artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com o n.º 2 do artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro.
+Por deliberação de 3 de Setembro de 2007 do conselho de directivo da Administração Regional de Saúde do Norte, I. P., foi [nome], enfermeira-chefe, nomeada, em comissão de serviço, nesta Administração Regional de Saúde, com base na conjugação do disposto no artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro, com o n.º 2 do artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de Dezembro.
 
 A nomeação em causa produz efeitos a partir de 1 de Setembro de 2007.
 

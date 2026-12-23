@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Portaria n.º 1462/2002 (2.ª série)
 
-Portaria n.º 1462/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pela [Portaria n.º 1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, nomear o sargento-chefe MQ (272873) Hélder Henriques Bravo para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixa de Portugal em Paris, República Francesa, em substituição do sargento-chefe SAM (09031981) Victor Manuel de Assunção Pereira, que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2002. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1462/2002 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pela [Portaria n.º 1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, nomear o sargento-chefe MQ ([número]) [nome] para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixa de Portugal em Paris, República Francesa, em substituição do sargento-chefe SAM ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2002. (Isenta de visto do Tribunal de Contas.)
 
 20 de Setembro de 2002. - Pelo Ministro de Estado e da Defesa Nacional, Henrique José Praia da Rocha de Freitas, Secretário de Estado da Defesa e Antigos Combatentes. - O Ministro dos Negócios Estrangeiros e das Comunidades Portuguesas, António Manuel de Mendonça Martins da Cruz.

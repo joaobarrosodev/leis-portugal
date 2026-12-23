@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ Por ter saído com inexatidão o [Anúncio n.º 173/2022](https://diariodarepubl
 
 Assim, onde se lê:
 
-«Abertura do procedimento de classificação do Núcleo Arqueológico das Alcaçarias do Duque, no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, em Lisboa.»
+«Abertura do procedimento de classificação do Núcleo Arqueológico das [nome], no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, em Lisboa.»
 
 deve ler-se:
 
-«Abertura do procedimento de classificação do Núcleo Arqueológico das Antigas Alcaçarias do Duque, no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, em Lisboa.»
+«Abertura do procedimento de classificação do Núcleo Arqueológico das Antigas [nome], no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, em Lisboa.»
 
 Onde se lê:
 
-«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, faço público que, por meu despacho de 29 de junho de 2022, exarado sobre proposta do Departamento dos Bens Culturais, foi determinada a abertura do procedimento de classificação do Núcleo Arqueológico das Alcaçarias do Duque, no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa.»
+«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, faço público que, por meu despacho de 29 de junho de 2022, exarado sobre proposta do Departamento dos Bens Culturais, foi determinada a abertura do procedimento de classificação do Núcleo Arqueológico das [nome], no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa.»
 
 deve ler-se:
 
-«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, faço público que, por meu despacho de 29 de junho de 2022, exarado sobre proposta do Departamento dos Bens Culturais, foi determinada a abertura do procedimento de classificação do Núcleo Arqueológico das Antigas Alcaçarias do Duque, no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa.»
+«1 - Nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, faço público que, por meu despacho de 29 de junho de 2022, exarado sobre proposta do Departamento dos Bens Culturais, foi determinada a abertura do procedimento de classificação do Núcleo Arqueológico das Antigas [nome], no piso térreo do edifício sito na Rua Terreiro do Trigo, 52 a 60, Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa.»
 
 11 de agosto de 2022. - O Diretor-Geral do Património Cultural, João Carlos dos Santos.
 

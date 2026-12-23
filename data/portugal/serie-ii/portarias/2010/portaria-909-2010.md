@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132627:por
 title: Portaria n.º 909/2010
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 02938481, Jocelino Rodrigues
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Este oficial conta a antiguidade do novo posto, desde 30 de Julho de 2009, data 
 
 Fica na situação de supranumerário nos termos da alínea g) do n.º 2 do artigo 174.ºdo EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR CAV 13951683 - Jorge Manuel Antunes Cameira e à direita do COR CAV 13609279 - António José Gonçalves Bastos.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR CAV [número] - [nome] e à direita do COR CAV [número] - [nome].
 
 DARH, em Porto, 12 de Março de 2010. - O Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
 

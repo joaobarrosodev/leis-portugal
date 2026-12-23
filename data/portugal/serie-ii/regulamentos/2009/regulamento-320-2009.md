@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Preâmbulo
 
 A realização de mercados e feiras na área do actual concelho da Meda remonta à formação da própria nacionalidade. De facto, a realização de feiras de Portugal encontra as suas raízes no próprio processo de formação e consolidação da nacionalidade, na medida em que serviram de meio de atracção e fixação da população nos territórios recém conquistados.
 
-As referências mais antigas às feiras realizadas nesta região remontam à Idade Média e dizem respeito às Feiras de Marialva e Ranhados que receberam carta de Feira de D. Dinis em 1286 e 1299, respectivamente.
+As referências mais antigas às feiras realizadas nesta região remontam à Idade Média e dizem respeito às Feiras de Marialva e Ranhados que receberam carta de Feira de [nome] em 1286 e 1299, respectivamente.
 
 As feiras, desde sempre, foram uma importante instituição, não só para o fomento e desenvolvimento económico, mas também do ponto de vista social e político, sendo o seu local de realização um espaço de paz, a paz da feira, onde aqueles que a ela se deslocavam, encontravam uma certa protecção durante a realização da mesma, como consta na própria Carta de Feira de Ranhados "...E mando e outorgo so pena dos meus encoutos que nenguu nom Seia ousado que faça mal nem força dicta feira, nem aaquelles que aa dicta feira ueerem...".
 
@@ -116,7 +118,7 @@ Actualmente, nenhuma freguesia, à excepção da sede de concelho, tem mercado s
 
 Na Meda realizam-se, ainda, duas feiras anuais, a Feira de S. José, no dia 19 de Março, e a Feira das Vindimas, no dia 19 de Outubro.
 
-Com a construção do edifício do Mercado Municipal da Meda não se pretende criar uma infra-estrutura megalómana que em pouco tempo se transformaria num verdadeiro elefante branco. Tão pouco se pretende criar uma estrutura concorrencial com outros mercados situados em concelhos periféricos como Trancoso, Pinhel ou Castelo Rodrigo. Pelo contrário, o que se pretende é criar uma estrutura à escala concelhia, tendo bem presente a procura média dos últimos 5 anos, designadamente de requerimentos de licenças dose feirantes que desenvolvem a sua actividade no mercado semanal de Meda. Uma estrutura que responda às necessidades presentes, com uma margem realista de crescimento que acompanhe o projectado crescimento e desenvolvimento do Concelho.
+Com a construção do edifício do Mercado Municipal da Meda não se pretende criar uma infra-estrutura megalómana que em pouco tempo se transformaria num verdadeiro elefante branco. Tão pouco se pretende criar uma estrutura concorrencial com outros mercados situados em concelhos periféricos como Trancoso, Pinhel ou [nome]. Pelo contrário, o que se pretende é criar uma estrutura à escala concelhia, tendo bem presente a procura média dos últimos 5 anos, designadamente de requerimentos de licenças dose feirantes que desenvolvem a sua actividade no mercado semanal de Meda. Uma estrutura que responda às necessidades presentes, com uma margem realista de crescimento que acompanhe o projectado crescimento e desenvolvimento do Concelho.
 
 Por outro lado, a estrutura ora criada dá resposta cabal às modernas exigências higieno-sanitárias, suprindo dessa forma uma lacuna importante nas condições do antigo Mercado. As novas exigências em matéria de qualidade de vida, de saúde pública, de higiene e de segurança dos bens alimentares, impõem a existência de condições na estrutura física que há-de receber o Mercado da Meda.
 
@@ -128,7 +130,7 @@ A aposta na qualidade e na modernidade justificam a existência no novo Mercado 
 
 Mas, como se disse, o papel que se reserva para o novo Mercado é muito mais largo do que aquele que estava reservado aos mercados tradicionais. Daí a existência da Nave de Exposições, espaço que se pretende venha a assumir-se como um importante pólo dinamizador e verdadeira montra da actividade agrícola e industrial do Concelho, criando, todas as segundas-feiras, aos agricultores da Meda, condições dignas e comercialmente potenciadoras de sucesso na venda dos seus produtos mas também como espaço onde, periodicamente, se realizarão eventos de promoção dos produtos agrícolas e das indústrias do Concelho.
 
-Neste espaço vão realizar-se a Feira do Fumeiro, a Feira da Castanha, a Feira do azeite, a Feira do Vinho, a Feira da Amêndoa, a Feira do Mel, a Feira da Caça, a Festa do Cabrito e do Borrego. Certames que são fundamentais para a sustentabilidade económica do concelho que, por ser de transição entre a Região Demarcada do Douro e a Serra, produz produtos que possuem características que lhes dão individualidade própria, não encastrável numa única região territorial e turística. A divulgação individualizada dos nossos produtos, com as suas características distintivas é um caminho seguro para a sua afirmação num mercado mais vasto que em muito ultrapassa as fronteiras delimitativas da Meda, traduzindo-se num factor de divulgação e de atracção de pessoas e de agentes económicos ao nosso concelho, dando a conhecer os nossos produtos, valorizando-os e promovendo a sua diversidade, exponenciando, dessa forma, a sua capacidade comercial e económica.
+Neste espaço vão realizar-se a Feira do Fumeiro, a Feira da Castanha, a Feira do azeite, a Feira do Vinho, a Feira da Amêndoa, a Feira do Mel, a Feira da Caça, a Festa do [nome]. Certames que são fundamentais para a sustentabilidade económica do concelho que, por ser de transição entre a Região Demarcada do Douro e a Serra, produz produtos que possuem características que lhes dão individualidade própria, não encastrável numa única região territorial e turística. A divulgação individualizada dos nossos produtos, com as suas características distintivas é um caminho seguro para a sua afirmação num mercado mais vasto que em muito ultrapassa as fronteiras delimitativas da Meda, traduzindo-se num factor de divulgação e de atracção de pessoas e de agentes económicos ao nosso concelho, dando a conhecer os nossos produtos, valorizando-os e promovendo a sua diversidade, exponenciando, dessa forma, a sua capacidade comercial e económica.
 
 Nos termos do artigo 241.º da Constituição da República Portuguesa, que atribui poder Regulamentar às Câmaras Municipais, da alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Fevereiro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que atribui à Assembleia Municipal o poder de aprovação de Regulamentos, e da alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Fevereiro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que atribui à Câmara Municipal o poder de aprovar propostas de Regulamentos para apresentação à Assembleia Municipal, a Câmara Municipal da Meda, na sua reunião de 23 de Junho de 2009 aprovou a seguinte proposta de Projecto Regulamento Interno do Mercado Municipal da Meda.
 

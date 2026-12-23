@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 79/2006 (2.ª série)
 
-Edital n.º 79/2006 (2.ª série). - Processo n.º [número] e apensos n.os 5/D/2002, [número], [número], [número] e [número]. - Conceição Cavaco Bismarck, presidente do conselho de deontologia de Évora da Ordem dos Advogados, faz saber que, por acórdão deste conselho de 20 de Dezembro de 2004, proferido no processo disciplinar n.º [número] e apensos n.os 5/D/2002, [número], [número], [número] e [número], em que são participantes os Dr. [nome], residente na [morada] que é arguido o Dr. [nome], advogado com último domicílio profissional e residências conhecidos na Rua da República, 14, 1.º, no Cartaxo, na Rua de Vasco da Gama, 16-J, 3.º, esquerdo, em Santarém, e na Rua de Afonso Calado da Maia, 5, na Vila da Marmeleira, Rio Maior, foi aplicada ao advogado arguido a pena única de suspensão da inscrição pelo período de 11 anos e 8 meses, pela violação dos seus deveres de advogado, conforme disposto nos artigos 83.º, alíneas c), d) e g), 86.º, alíneas c) e d), 79.º, alínea a), 101.º, alíneas c) e d), e 104.º, n.os 2 e 5, todos do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março.
+Edital n.º 79/2006 (2.ª série). - Processo n.º [número] e apensos n.os 5/D/2002, [número], [número], [número] e [número]. - Conceição Cavaco Bismarck, presidente do conselho de deontologia de Évora da Ordem dos Advogados, faz saber que, por acórdão deste conselho de 20 de Dezembro de 2004, proferido no processo disciplinar n.º [número] e apensos n.os 5/D/2002, [número], [número], [número] e [número], em que são participantes os Dr. [nome], residente na [morada] que é arguido o Dr. [nome], advogado com último domicílio profissional e residências conhecidos na Rua [morada], no Cartaxo, na Rua de Vasco da Gama, 16-J, 3.º, esquerdo, em Santarém, e na Rua [morada], na Vila da Marmeleira, Rio Maior, foi aplicada ao advogado arguido a pena única de suspensão da inscrição pelo período de 11 anos e 8 meses, pela violação dos seus deveres de advogado, conforme disposto nos artigos 83.º, alíneas c), d) e g), 86.º, alíneas c) e d), 79.º, alínea a), 101.º, alíneas c) e d), e 104.º, n.os 2 e 5, todos do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março.
 
 O cumprimento desta pena terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que actualmente se encontra.
 

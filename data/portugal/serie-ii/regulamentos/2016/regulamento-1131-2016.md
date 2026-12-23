@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:105653085:por
 title: Regulamento n.º 1131/2016
 short_title: null
-summary: Primeira Alteração ao Regulamento Municipal «Prémio Gaspar Fructuoso» do Concelho de Ribeira Grande
+summary: Primeira Alteração ao Regulamento Municipal «Prémio [nome]» do Concelho de Ribeira Grande
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ validation:
 
 # Regulamento n.º 1131/2016
 
-Primeira Alteração ao Regulamento Municipal "Prémio Gaspar Fructuoso" do Concelho da Ribeira Grande
+Primeira Alteração ao Regulamento Municipal "Prémio [nome]" do Concelho da Ribeira Grande
 
-Alexandre Branco Gaudêncio, Presidente da Câmara Municipal da Ribeira Grande, Torna público, que nos termos e para efeitos do disposto no artigo 56.º da Lei 75/2013, de 12 de setembro e no uso das competências que lhe são conferidas nos termos da alínea c) do n.º 1 do artigo 35.º da mesma lei, que foi aprovado em sessão da Assembleia Municipal, realizada a 15 de dezembro de 2016, sob proposta da Câmara Municipal na sua reunião de 6 de outubro de 2016, a Primeira Alteração ao Regulamento Municipal "Prémio Gaspar Fructuoso" do Concelho da Ribeira Grande, cuja publicação do início do procedimento e participação procedimental para a elaboração do projeto do referido Regulamento, ao abrigo do previsto no artigo 98.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, teve lugar no dia 2 de setembro de 2016, através da sua publicação na página oficial da Câmara em www.cm-ribeiragrande.pt, pelo período de 30 dias, para recolha de contributos.
+Alexandre Branco Gaudêncio, Presidente da Câmara Municipal da Ribeira Grande, Torna público, que nos termos e para efeitos do disposto no artigo 56.º da Lei 75/2013, de 12 de setembro e no uso das competências que lhe são conferidas nos termos da alínea c) do n.º 1 do artigo 35.º da mesma lei, que foi aprovado em sessão da Assembleia Municipal, realizada a 15 de dezembro de 2016, sob proposta da Câmara Municipal na sua reunião de 6 de outubro de 2016, a Primeira Alteração ao Regulamento Municipal "Prémio [nome]" do Concelho da Ribeira Grande, cuja publicação do início do procedimento e participação procedimental para a elaboração do projeto do referido Regulamento, ao abrigo do previsto no artigo 98.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468) de 7 de janeiro, teve lugar no dia 2 de setembro de 2016, através da sua publicação na página oficial da Câmara em www.cm-ribeiragrande.pt, pelo período de 30 dias, para recolha de contributos.
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação na 2.ª série do Diário da República, em conformidade com a versão que abaixo se publica.
 
 19 de dezembro de 2016. - O Presidente da Câmara, Alexandre Branco Gaudêncio.
 
-Primeira Alteração ao Regulamento Municipal "Prémio Gaspar Fructuoso" do Concelho da Ribeira Grande
+Primeira Alteração ao Regulamento Municipal "Prémio [nome]" do Concelho da Ribeira Grande
 
 Nota Justificativa
 
-Considera-se necessário apresentar uma alteração ao Regulamento Municipal "Prémio Gaspar Fructuoso" do Concelho da Ribeira Grande, com o objetivo de adequar as normas que nele vigoram, numa perspetiva de uma orientação a uma atuação mais concreta e equitativa nos critérios que integram o referido Regulamento.
+Considera-se necessário apresentar uma alteração ao Regulamento Municipal "Prémio [nome]" do Concelho da Ribeira Grande, com o objetivo de adequar as normas que nele vigoram, numa perspetiva de uma orientação a uma atuação mais concreta e equitativa nos critérios que integram o referido Regulamento.
 
 Nesse sentido, e após a análise cuidada do seu funcionamento e da experiência prática da sua aplicação, torna-se necessário ajustar-se critérios que possam garantir uma maior equidade ao nível da participação dos concorrentes com o surgimento de duas categorias de concorrentes a de "Estudante "e "Geral", bem como permitir que outros critérios possam vir a integrar o referido regulamento.
 
@@ -120,17 +122,17 @@ Impõe-se, por isso, a realização desta alteração ao Regulamento em causa, a
 
 Deu-se início ao procedimento e participação procedimental ao projeto de alteração ao Regulamento em conformidade com os fundamentos supra apresentados, para cumprimento do previsto no artigo 98.º do Código do Procedimento Administrativo. Contudo, não foram constituídos interessados ao procedimento.
 
-Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e do estabelecido nas alíneas c) e n), do artigo 23.º, na alínea k), do n.º 1, do artigo 33.º e da alínea g), do n.º 1, do artigo 25.º, do Regime Jurídico das Autarquias Locais, aprovado pela Lei 75/2013, de 12 de setembro, a Câmara Municipal da Ribeira Grande em reunião de 6 de outubro de 2016 e a Assembleia Municipal da Ribeira Grande em sessão de 15 de dezembro de 2016 aprovam a primeira alteração ao "Regulamento Municipal "Prémio Gaspar Fructuoso" do Concelho da Ribeira Grande"
+Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelos artigos 112.º e 241.º da Constituição da República Portuguesa e do estabelecido nas alíneas c) e n), do artigo 23.º, na alínea k), do n.º 1, do artigo 33.º e da alínea g), do n.º 1, do artigo 25.º, do Regime Jurídico das Autarquias Locais, aprovado pela Lei 75/2013, de 12 de setembro, a Câmara Municipal da Ribeira Grande em reunião de 6 de outubro de 2016 e a Assembleia Municipal da Ribeira Grande em sessão de 15 de dezembro de 2016 aprovam a primeira alteração ao "Regulamento Municipal "Prémio [nome]" do Concelho da Ribeira Grande"
 
-Nesta sequência, é proposta a alteração dos artigos 1.º; 2.º; 3.º, 4.º, 5.º e 6.º do Regulamento Municipal "Prémio Gaspar Fructuoso", passando os artigos em causa a ter a seguinte redação:
+Nesta sequência, é proposta a alteração dos artigos 1.º; 2.º; 3.º, 4.º, 5.º e 6.º do Regulamento Municipal "Prémio [nome]", passando os artigos em causa a ter a seguinte redação:
 
 «Artigo 1.º
 
 [...]
 
-1 - A Câmara Municipal da Ribeira Grande instituiu o "Prémio Gaspar Fructuoso", a conceder anualmente e que se desdobra em duas categorias, a de Estudante e a Geral, até deliberação em contrário da Câmara Municipal da Ribeira Grande.
+1 - A Câmara Municipal da Ribeira Grande instituiu o "Prémio [nome]", a conceder anualmente e que se desdobra em duas categorias, a de Estudante e a Geral, até deliberação em contrário da Câmara Municipal da Ribeira Grande.
 
-2 - O "Prémio Gaspar Fructuoso" destina-se a galardoar anualmente o autor, ou autores, da melhor investigação, obra literária, projeto jornalístico, e/ou divulgação similar. O Prémio abrange as seguintes modalidades:
+2 - O "Prémio [nome]" destina-se a galardoar anualmente o autor, ou autores, da melhor investigação, obra literária, projeto jornalístico, e/ou divulgação similar. O Prémio abrange as seguintes modalidades:
 
 a) Literatura;
 
@@ -220,15 +222,15 @@ Artigo 8.º
 
 1 - O prémio será entregue com o respetivo diploma, em sessão solene, no Salão Nobre dos Paços do Concelho, ou noutro local previamente anunciado e com a dignidade apropriada, durante a realização das Festas da Cidade da Ribeira Grande do ano a que diz respeito.»
 
-Republicação do Regulamento Municipal "Prémio Gaspar Fructuoso"
+Republicação do Regulamento Municipal "Prémio [nome]"
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Instituição e Finalidade
 
-1 - A Câmara Municipal da Ribeira Grande instituiu o "Prémio Gaspar Fructuoso", a conceder anualmente e que se desdobra em duas categorias, a de Estudante e a Geral, até deliberação em contrário da Câmara Municipal da Ribeira Grande.
+1 - A Câmara Municipal da Ribeira Grande instituiu o "Prémio [nome]", a conceder anualmente e que se desdobra em duas categorias, a de Estudante e a Geral, até deliberação em contrário da Câmara Municipal da Ribeira Grande.
 
-2 - O "Prémio Gaspar Fructuoso" destina-se a galardoar anualmente o autor, ou autores, da melhor investigação, obra literária, projeto jornalístico, e/ou divulgação similar. O Prémio abrange as seguintes modalidades:
+2 - O "Prémio [nome]" destina-se a galardoar anualmente o autor, ou autores, da melhor investigação, obra literária, projeto jornalístico, e/ou divulgação similar. O Prémio abrange as seguintes modalidades:
 
 a) Literatura;
 
@@ -314,7 +316,7 @@ e) Valorizar a Cultura Ribeiragrandense.
 
 ###### Artigo 8.º — Entrega do Prémio
 
-1 - O Prémio será entregue com o respetivo diploma, em sessão solene, no Salão Nobre dos Passos do Concelhos, ou noutro local previamente enunciado e com a dignidade apropriada, durante a realização das Festas da Cidade da Ribeira Grande do ano a que diz respeito.
+1 - O Prémio será entregue com o respetivo diploma, em sessão solene, no Salão [nome], ou noutro local previamente enunciado e com a dignidade apropriada, durante a realização das Festas da Cidade da Ribeira Grande do ano a que diz respeito.
 
 2 - Na mesma sessão solene serão igualmente entregues os diplomas comprovativos das menções honrosas atribuídas e restantes participações.
 

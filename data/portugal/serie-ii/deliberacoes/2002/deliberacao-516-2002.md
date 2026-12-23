@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -414,7 +416,7 @@ VI - Disposições finais:
 
 1 - Ficam por este meio ratificados todos os actos praticados, desde 1 de Dezembro de 2001, pelos membros do conselho de administração e pelos coordenadores das Sub-Regiões de Saúde de Lisboa, Santarém e Setúbal no âmbito dos poderes agora delegados e subdelegados.
 
-2 - Ficam por este meio ratificados todos os actos praticados de 1 a 31 de Dezembro de 2001 pelo Dr. António Gomes Branco, enquanto coordenador da Sub-Região de Saúde de Santarém, no âmbito dos poderes agora delegados e subdelegados.
+2 - Ficam por este meio ratificados todos os actos praticados de 1 a 31 de Dezembro de 2001 pelo Dr. [nome], enquanto coordenador da Sub-Região de Saúde de Santarém, no âmbito dos poderes agora delegados e subdelegados.
 
 3 - Ficam por este meio ratificados todos os actos praticados de 1 de Dezembro de 2001 a 19 de Janeiro de 2002 pelos membros do conselho de administração e pelos coordenadores das Sub-Regiões de Saúde de Lisboa, Santarém e Setúbal, no âmbito das comissões gratuitas de serviço autorizadas ao abrigo dos n.os 2 e 3 do despacho n.º 23/87, de 25 de Novembro, publicado no Diário da República, 2.ª série, n.º 7, de 9 de Janeiro de 1988, revogado pelo despacho n.º 867/2002, de 27 de Novembro de 2001, publicado no Diário da República, 2.ª série, n.º 11, de 14 de Janeiro de 2002.
 
@@ -422,10 +424,10 @@ VI - Disposições finais:
 
 5 - Os coordenadores das Sub-Regiões de Saúde são:
 
-Dr. José Manuel Baptista Marques, coordenador da Sub-Região de Saúde de Lisboa;
+Dr. [nome], coordenador da Sub-Região de Saúde de Lisboa;
 
-Dr. Carlos Manuel Marques Ferreira, coordenador da Sub-Região de Saúde de Santarém;
+Dr. [nome], coordenador da Sub-Região de Saúde de Santarém;
 
-Dr. Rui António Correia Monteiro, coordenador da Sub-Região de Saúde de Setúbal.
+Dr. [nome], coordenador da Sub-Região de Saúde de Setúbal.
 
 18 de Março de 2002. - O Conselho de Administração: Margarida Eugénia Alves Garcia Bentes, presidente - Maria Helena Martins Alves, vogal - Luís Anastácio Ferreira Afonso, vogal - Manuel Sousa Ligeiro, vogal.

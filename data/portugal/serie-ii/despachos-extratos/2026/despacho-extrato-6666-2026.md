@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1125717140:por
 title: Despacho (extrato) n.º 6666/2026
 short_title: null
-summary: Designa como chefe de divisão de Apoio aos Órgãos Eleitos, em regime de substituição, Maria de Fátima Correia de
-  Paiva Caçador Ferreira.
+summary: Designa como chefe de divisão de Apoio aos Órgãos Eleitos, em regime de substituição, [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Nomeia em regime de substituição
 
-No uso da competência prevista na alínea y), do n.º 1 do artigo 18.º, conjugada com a alínea e) do artigo 19.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação e de acordo com o previsto no n.º 2 do artigo 27.º e no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) (Estatuto do Pessoal Dirigente), de 15 de janeiro, na sua redação atual, adaptada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, também na sua atual redação, informo que, por deliberação do Órgão Executivo do dia 17 de abril de 2026, foi designada, Maria de Fátima Correia de Paiva Caçador Ferreira, integrada na carreira e categoria de Técnica do mapa de pessoal do Instituto de Segurança Social, I. P., em regime de substituição, Chefe de Divisão de Apoio aos Órgãos Eleitos (DAOE), cargo de direção intermédia de 2.º grau, com efeitos a partir de 06 de abril de 2026.
+No uso da competência prevista na alínea y), do n.º 1 do artigo 18.º, conjugada com a alínea e) do artigo 19.º, do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação e de acordo com o previsto no n.º 2 do artigo 27.º e no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) (Estatuto do Pessoal Dirigente), de 15 de janeiro, na sua redação atual, adaptada à Administração Local pela [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, também na sua atual redação, informo que, por deliberação do Órgão Executivo do dia 17 de abril de 2026, foi designada, [nome], integrada na carreira e categoria de Técnica do mapa de pessoal do Instituto de Segurança Social, I. P., em regime de substituição, Chefe de Divisão de Apoio aos Órgãos Eleitos (DAOE), cargo de direção intermédia de 2.º grau, com efeitos a partir de 06 de abril de 2026.
 
 5 de maio de 2026. - A Presidente, Iara Catarina Marques Ferreira.
 

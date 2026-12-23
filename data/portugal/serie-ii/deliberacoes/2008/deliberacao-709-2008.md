@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:994235:por
 title: Deliberação n.º 709/2008
 short_title: null
-summary: Licença sem vencimento da Dr.ª Luísa Conceição Garcia Vila Afonso
+summary: Licença sem vencimento da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E. P. E., de 12 de Dezembro de 2007:
 
-Dr.ª Luísa da Conceição Garcia Vila Afonso, assistente graduada de Patologia Clínica - autorizada a licença sem vencimento de longa duração nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 2 de Janeiro de 2008.
+Dr.ª [nome], assistente graduada de Patologia Clínica - autorizada a licença sem vencimento de longa duração nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 2 de Janeiro de 2008.
 
 28 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

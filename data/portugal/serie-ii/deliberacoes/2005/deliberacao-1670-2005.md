@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Deliberação n.º 1670/2005. - Regulamento do Prémio Professor Doutor Alberto 
 
 Instituição do Prémio
 
-O Prémio Professor Doutor Alberto Amaral (Prémio) é instituído pela Fundação Engenheiro António de Almeida (Fundação) em homenagem ao ilustre Professor da Faculdade de Ciências da Universidade do Porto (FCUP).
+O Prémio Professor Doutor Alberto Amaral (Prémio) é instituído pela Fundação Engenheiro [nome] (Fundação) em homenagem ao ilustre Professor da Faculdade de Ciências da Universidade do Porto (FCUP).
 
 ###### Artigo 2.º — Critério para atribuição do Prémio
 

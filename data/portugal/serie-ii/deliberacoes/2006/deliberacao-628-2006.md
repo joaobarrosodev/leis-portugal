@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 628/2006. - Por deliberação do conselho de administração do Hospital de São Teotónio, E. P. E., de 27 de Abril de 2006:
 
-Margarida Antunes Pires Farinha, assistente de patologia clínica, da carreira médica hospitalar, do quadro de pessoal do extinto Hospital de São Teotónio, Viseu - nomeada assistente graduada de patologia clínica do mesmo Hospital, nos termos da alínea b) do n.º 1 do artigo 23.º, conjugado com o artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de visto do Tribunal de Contas.)
+[nome], assistente de patologia clínica, da carreira médica hospitalar, do quadro de pessoal do extinto Hospital de São Teotónio, Viseu - nomeada assistente graduada de patologia clínica do mesmo Hospital, nos termos da alínea b) do n.º 1 do artigo 23.º, conjugado com o artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de visto do Tribunal de Contas.)
 
 3 de Maio de 2006. - O Director de Recursos Humanos, Fernando Almeida.

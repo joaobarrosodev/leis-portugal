@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de oficiais TMI:
 
 ALF:
 
-1SAR CMI (036555-G) Luís Lopes dos Santos - GEAFA.
+1SAR CMI ([número]) [nome] - GEAFA.
 
-1SAR CMI (060238-J) Mário João Marques - DI.
+1SAR CMI ([número]) [nome] - DI.
 
-SAJ MMA (033653-L) Luís Fernando da Silva Cesteiro - DI.
+SAJ MMA ([número]) [nome] - DI.
 
 Contam a antiguidade desde 1 de Outubro de 2000 e os efeitos administrativos desde 15 de Dezembro de 2000.
 

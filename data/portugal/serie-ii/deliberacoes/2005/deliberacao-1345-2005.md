@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +100,15 @@ validation:
 
 # Deliberação n.º 1345/2005
 
-Deliberação n.º 1345/2005. - Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento Diclofenac Bexal 50 mg comprimidos revestidos em Portugal, a sociedade BEXAL - Produtos Farmacêuticos, S. A., comunicou ao Instituto Nacional da Farmácia e do Medicamento (INFARMED) a existência de três lotes no mercado nacional correspondentes à apresentação de 60 comprimidos;
+Deliberação n.º 1345/2005. - Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento [nome] 50 mg comprimidos revestidos em Portugal, a sociedade BEXAL - Produtos Farmacêuticos, S. A., comunicou ao Instituto Nacional da Farmácia e do Medicamento (INFARMED) a existência de três lotes no mercado nacional correspondentes à apresentação de 60 comprimidos;
 
-Considerando que a apresentação de 60 comprimidos do medicamento Diclofenac Bexal 50 mg comprimidos revestidos foi retirada em 8 de Outubro de 2002 por meio de uma alteração do tipo II;
+Considerando que a apresentação de 60 comprimidos do medicamento [nome] 50 mg comprimidos revestidos foi retirada em 8 de Outubro de 2002 por meio de uma alteração do tipo II;
 
 Considerando que a firma informa que os lotes que se encontram na situação descrita são os lotes n.os 32EJ99, válido até Março de 2008, 41EJ71, válido até Fevereiro de 2009, e 51EJ37, válido até Fevereiro de 2010;
 
 Considerando que a sociedade BEXAL - Produtos Farmacêuticos, S. A., confirmou ao INFARMED a intenção de proceder à recolha voluntária dos lotes em causa:
 
-Assim, uma vez que a firma BEXAL - Produtos Farmacêuticos, S. A., está a comercializar um medicamento que não possui autorização de introdução no mercado válida, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos das disposições do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e do artigo 12.º, n.º 1, alínea d), do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, delibera ordenar a retirada do mercado dos lotes n.os 32EJ99, válido até Março de 2008, 41EJ71, válido até Fevereiro de 2009, e 51EJ37, válido até Fevereiro de 2010, do medicamento Diclofenac Bexal 50 mg comprimidos revestidos, embalagem de 60 comprimidos, bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
+Assim, uma vez que a firma BEXAL - Produtos Farmacêuticos, S. A., está a comercializar um medicamento que não possui autorização de introdução no mercado válida, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos das disposições do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e do artigo 12.º, n.º 1, alínea d), do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, delibera ordenar a retirada do mercado dos lotes n.os 32EJ99, válido até Março de 2008, 41EJ71, válido até Fevereiro de 2009, e 51EJ37, válido até Fevereiro de 2010, do medicamento [nome] 50 mg comprimidos revestidos, embalagem de 60 comprimidos, bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
 
 A presente deliberação deve ser notificada à sociedade BEXAL - Produtos Farmacêuticos, S. A.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E. de 20/12/2007:
 
-Paula Maria Gil Costa Pombeiro Castelões - nomeada, em comissão de serviço, Directora do Serviço de Cuidados Intensivos Polivalentes e Emergência Extra-Hospitalar, com efeitos a 01/01/2008;
+[nome] - nomeada, em comissão de serviço, Directora do Serviço de Cuidados Intensivos Polivalentes e Emergência Extra-Hospitalar, com efeitos a 01/01/2008;
 
-Jorge Manuel Sales Marques - nomeado, em comissão de serviço, Director do Serviço de Pediatria Médica, com efeitos a 01/01/2008;
+[nome] - nomeado, em comissão de serviço, Director do Serviço de Pediatria Médica, com efeitos a 01/01/2008;
 
-Ana Paula Oliveira Pereira Cruz - nomeada, em comissão de serviço, Directora do Serviço de Patologia Clínica, com efeitos 01/01/2008;
+[nome] - nomeada, em comissão de serviço, Directora do Serviço de Patologia Clínica, com efeitos 01/01/2008;
 
-João Ferreira de Pinho Valente - nomeado, em comissão de serviço, Director do Serviço de Medicina Interna, com efeitos a 01/01/2008.
+[nome] - nomeado, em comissão de serviço, Director do Serviço de Medicina Interna, com efeitos a 01/01/2008.
 
 7 de Janeiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ Os encarregados de educação dos alunos devem ter em consideração os seguinte
 
 a) A marcação e desmarcação de refeições é feita exclusivamente através da Plataforma SIGA, independentemente do escalão de Ação Social Escolar em que se encontrem;
 
-b) As credenciais de acesso ao Portal são fornecidas pelo Município ou pela Secretaria do Agrupamento de Escolas José Relvas - Alpiarça, aos encarregados de educação, devendo para esse efeito, os alunos do escalão C e B terem saldo no Cartão do Aluno;
+b) As credenciais de acesso ao Portal são fornecidas pelo Município ou pela Secretaria do Agrupamento de Escolas [nome] - Alpiarça, aos encarregados de educação, devendo para esse efeito, os alunos do escalão C e B terem saldo no Cartão do Aluno;
 
 c) As requisições das refeições deverão ser realizadas até ao último dia útil do mês anterior a que digam respeito;
 
@@ -199,7 +201,7 @@ b) Deliberar sobre as condições de acesso à cantina/serviço de refeições d
 
 c) Nomear, em articulação com a Direção do Agrupamento de Escolas, um representante/responsável em cada refeitório escolar.
 
-2 - O Agrupamento de Escolas de José Relvas de Alpiarça e o Município devem cooperar no controlo diário do Serviço de Refeições (requisição/presença, confirmação de refeições consumidas).
+2 - O Agrupamento de Escolas de [nome] e o Município devem cooperar no controlo diário do Serviço de Refeições (requisição/presença, confirmação de refeições consumidas).
 
 3 - Os alunos isentos de pagamento devem comunicar ao estabelecimento de ensino os dias em que não pretendem usufruir do serviço de refeições, sob pena de ser aplicada uma sanção, nos termos previstos nas orientações que vierem a ser determinadas pela Direção do Agrupamento de Escolas ou pelo Município.
 
@@ -213,7 +215,7 @@ b) Pelo pessoal docente e não docente do estabelecimento de ensino;
 
 c) Pelos alunos, pessoal docente e não docente e outros profissionais, desde que essa determinação seja efetuada pelo serviço competente;
 
-d) Pelos encarregados de educação/pais, no âmbito de ações/projetos desenvolvidos pelo Município ou pelo Agrupamento de Escolas de José Relvas de Alpiarça.
+d) Pelos encarregados de educação/pais, no âmbito de ações/projetos desenvolvidos pelo Município ou pelo Agrupamento de Escolas de [nome].
 
 2 - A utilização dos refeitórios escolares pelos utentes previstos na alínea d) só será permitida desde que não coloque em causa a utilização por parte dos alunos e desde que os meios humanos e a capacidade o permitam.
 

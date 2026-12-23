@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2363638:por
 title: Regulamento n.º 56/2012
 short_title: null
-summary: Regulamento especial do Prémio Engenheiro José Romão Mateus
+summary: Regulamento especial do Prémio Engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ validation:
 
 Preâmbulo
 
-Prof. Doutor Adriano Moreira, Presidente da Academia das Ciências de Lisboa:
+Prof. [nome], Presidente da Academia das Ciências de Lisboa:
 
-Torna público, o Regulamento especial do Prémio Engenheiro José Romão Mateus conforme os Estatutos da Academia das Ciências de Lisboa, [Decreto-Lei n.º 5/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080) de 12 de janeiro nos seus artigos - artigo 4.º, alínea a), artigo 20.º e artigo 72.º, pelo que se procede à respetiva publicação do regulamento.
+Torna público, o Regulamento especial do Prémio Engenheiro [nome] conforme os Estatutos da Academia das Ciências de Lisboa, [Decreto-Lei n.º 5/78](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080) de 12 de janeiro nos seus artigos - artigo 4.º, alínea a), artigo 20.º e artigo 72.º, pelo que se procede à respetiva publicação do regulamento.
 
-Regulamento especial do Prémio Engenheiro José Romão Mateus
+Regulamento especial do Prémio Engenheiro [nome]
 
 ###### Artigo 1.º
 
-1 - O prémio Engenheiro José Romão Mateus, instituído na Academia das Ciências de Lisboa em 2012, por intermédio do Instituto de Altos Estudos, destina-se a estimular estudos académicos, com a natureza de dissertações de mestrado ou doutoramento em universidades portuguesas, na área da Engenharia e das Telecomunicações, e será atribuído a cada três anos, nos termos deste regulamento.
+1 - O prémio Engenheiro [nome], instituído na Academia das Ciências de Lisboa em 2012, por intermédio do Instituto de Altos Estudos, destina-se a estimular estudos académicos, com a natureza de dissertações de mestrado ou doutoramento em universidades portuguesas, na área da Engenharia e das Telecomunicações, e será atribuído a cada três anos, nos termos deste regulamento.
 
 2 - O prémio, no valor de Euros 10.000, é financiado pelo mecenato da Fundação Portugal Telecom.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -513,33 +515,33 @@ Pelo Empregador Público:
 
 Pela Câmara Municipal de Águeda:
 
-O Presidente, Gil Nadais Resende da Fonseca.
+O Presidente, [nome].
 
 Pelas Associações Sindicais:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-José Ribeiro Jacinto dos Santos, na qualidade de membro do Secretariado Nacional e Mandatário por efeito do disposto no artigo 13.º, alínea a) e 62.º n.º 2 dos Estatutos do SINTAP.
+[nome], na qualidade de membro do Secretariado Nacional e Mandatário por efeito do disposto no artigo 13.º, alínea a) e 62.º n.º 2 dos Estatutos do SINTAP.
 
-Olinda Maria Martinho E. Sousa Rio, na qualidade de membro do Secretariado Nacional e Mandatário por efeito do disposto no artigo 13.º, alínea a) e 62.º n.º 2 dos Estatutos do SINTAP.
+[nome], na qualidade de membro do Secretariado Nacional e Mandatário por efeito do disposto no artigo 13.º, alínea a) e 62.º n.º 2 dos Estatutos do SINTAP.
 
 Pelo STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos:
 
-Maria Helena Rodrigues, na qualidade de Presidente do STE.
+[nome], na qualidade de Presidente do STE.
 
-Cláudia Eugénia Jorge Ferreira, na qualidade de Dirigente do STE e Mandatário.
+[nome], na qualidade de Dirigente do STE e Mandatário.
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-António Augusto Pires da Conceição, na qualidade de Tesoureiro, Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade de Tesoureiro, Membro da Direção Nacional e Mandatário por efeito do disposto do Artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª série, n.º 3 de 22 de janeiro de 2014.
 
-João Claro dos Santos, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Pelo STFPSC - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Centro:
 
-Jaime Manuel Simões Marques Santos, na qualidade de Membro da Direção do STFPSC e Mandatário.
+[nome], na qualidade de Membro da Direção do STFPSC e Mandatário.
 
-Carlos Manuel Fontes, na qualidade de Membro da Direção do STFPSC e Mandatário.
+[nome], na qualidade de Membro da Direção do STFPSC e Mandatário.
 
 Depositado em 11 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 27/2016, a fls. 6 do Livro n.º 2.
 

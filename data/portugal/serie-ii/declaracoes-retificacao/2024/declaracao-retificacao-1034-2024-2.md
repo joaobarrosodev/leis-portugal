@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 12936/2024, de 31 de outu
 
 Onde se lê:
 
-«2 - Ana Rita da Costa Pereira, técnica superior - por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 20 de setembro de 2024, foi concedida a licença sem remuneração de longa duração, com efeitos a partir de 21 de outubro de 2024 a 1 de dezembro de 2027, nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.»
+«2 - [nome], técnica superior - por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 20 de setembro de 2024, foi concedida a licença sem remuneração de longa duração, com efeitos a partir de 21 de outubro de 2024 a 1 de dezembro de 2027, nos termos do disposto nos artigos 280.º e 281.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.»
 
 deve ler-se:
 
-«2 - Ana Rita da Costa Pereira, técnica superior - por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 20 de setembro de 2024, foi concedida a licença sem remuneração de longa duração, para exercício de funções em organismo internacional, com efeitos a partir de 21 de outubro de 2024 a 1 de dezembro de 2027, nos termos do disposto nos artigos 280.º, 281 e 283.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.»
+«2 - [nome], técnica superior - por despacho do Ministro de Estado e dos Negócios Estrangeiros, de 20 de setembro de 2024, foi concedida a licença sem remuneração de longa duração, para exercício de funções em organismo internacional, com efeitos a partir de 21 de outubro de 2024 a 1 de dezembro de 2027, nos termos do disposto nos artigos 280.º, 281 e 283.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual.»
 
 26 de novembro de 2024. - O Diretor do Departamento Geral de Administração, Jorge Eduardo Lobo de Mesquita.
 

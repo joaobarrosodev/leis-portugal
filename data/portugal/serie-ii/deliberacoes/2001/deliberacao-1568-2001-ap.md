@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,73 +90,73 @@ Autorizada a prorrogação do regime de horário acrescido, por um período de t
 
 Centro de Saúde de Penela:
 
-Joaquim Noro Videira.
+[nome].
 
-Regina Maria Pedro Mendes.
+[nome].
 
 Centro de Saúde de Montemor-o-Velho:
 
-Alamiro Azenha Saltão.
+[nome].
 
-Carmina Pessoa Cadima Cruz Lopes.
+[nome].
 
-Elisa Maria Jorge Machado Paredes.
+[nome].
 
-Filomena Maria Lopes Gonçalves.
+[nome].
 
-Isabel Maria Batista Rodrigues.
+[nome].
 
-Maria Madalena de Oliveira Madaleno Azul Mendes.
+[nome].
 
-Silvina de Jesus Jorge.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, por um período de quatro meses, com efeitos a 1 de Julho de 2001, aos enfermeiros a seguir designados:
 
 Centro de Saúde de Vila Nova de Poiares:
 
-Maria João Flórido Almeida Soares.
+[nome].
 
-Nuno Filipe Gameiro da Silva Girão.
+[nome].
 
-Jaime José de Oliveira Pereirinha.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, no período de 1 a 31 de Julho de 2001, ao enfermeiro a seguir designado:
 
 Centro de Saúde de Vila Nova de Poiares:
 
-António Correia da Fonseca Pedroso.
+[nome].
 
 Autorizada a concessão do regime de horário acrescido por um período de quatro meses, com efeitos a 1 de Julho de 2001, ao enfermeiro a seguir designado:
 
 Centro de Saúde de Vila Nova de Poiares:
 
-António Figueiredo dos Santos.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, por um período de seis meses, com efeitos a 1 de Julho de 2001, aos enfermeiros a seguir designados:
 
 Centro de Saúde da Lousã:
 
-Amélia Carvalho Lopes Frade.
+[nome].
 
-Clara Maria Conceição Simões Rodrigues.
+[nome].
 
-Fernanda Maria Duarte Ferreira Martins.
+[nome].
 
-João Alberto Carvalho Fernandes.
+[nome].
 
-Maria Célia Rodrigues Lamas Jacinto.
+[nome].
 
-Maria Deonilde Moreira Carvalho.
+[nome].
 
-Maria de Lurdes Encarnação Gonçalves.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, por um período de três meses, com efeitos a 1 de Julho de 2001, aos enfermeiros a seguir designados:
 
 Centro de Saúde de Mira:
 
-Aida Isabel Domingues Mendes Távora.
+[nome].
 
-Marília Lourenço Simões.
+[nome].
 
 (Não carece de fiscalização do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1060/2003 - AP. - Por deliberação de 11 de Junho de 2003, do conselho de administração da Administração Regional de Saúde do Norte:
 
-Cristina Maria Tavares Silva, técnica superior de 2.ª classe da carreira técnica superior do regime geral - ratificado o contrato de trabalho a termo certo, celebrado pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - Serviços de Âmbito Sub-Regional, em regime de trinta e cinco horas semanais, com efeitos a 4 de Fevereiro de 2003.
+[nome], técnica superior de 2.ª classe da carreira técnica superior do regime geral - ratificado o contrato de trabalho a termo certo, celebrado pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto - Serviços de Âmbito Sub-Regional, em regime de trinta e cinco horas semanais, com efeitos a 4 de Fevereiro de 2003.
 
 1 de Agosto de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por despacho de 21 de Dezembro de 2009 da presidente desta Câmara, rectifica-se
 
 Assim, na 24.ª l. da col. da esquerda na p. 28 954, rectifica-se que onde se lê:
 
-«Vogais efectivos - Dr. Armando Mário Campeão Correia, Chefe da Divisão Municipal de Bibliotecas e [...] procedimentos D1 e E1;
+«Vogais efectivos - Dr. [nome], Chefe da Divisão Municipal de Bibliotecas e [...] procedimentos D1 e E1;
 
-Vogais suplentes - Dr. Luís Manuel Madeira Pargana, Chefe da Divisão Municipal de Equipamentos Culturais e [...] procedimentos D1 e E1;»
+Vogais suplentes - Dr. [nome], Chefe da Divisão Municipal de Equipamentos Culturais e [...] procedimentos D1 e E1;»
 
 deve ler-se:
 
-«Vogais efectivos - Dr.ª Isabel Maria Marques Rodrigues Pireza Castro Nunes, técnica superior afecta à Divisão de Bibliotecas, no procedimento D1, e Dr. Armando Mário Campeão Correia, chefe da Divisão Municipal de Bibliotecas, no procedimento E1, e [...], procedimentos D1 e E1;
+«Vogais efectivos - Dr.ª [nome], técnica superior afecta à Divisão de Bibliotecas, no procedimento D1, e Dr. [nome], chefe da Divisão Municipal de Bibliotecas, no procedimento E1, e [...], procedimentos D1 e E1;
 
-Vogais suplentes - Dr. Luís Filipe Collaço Nascimento, chefe da Divisão Municipal de Equipamentos Culturais, em regime de substituição [...], procedimentos D1 e E1;»
+Vogais suplentes - Dr. [nome], chefe da Divisão Municipal de Equipamentos Culturais, em regime de substituição [...], procedimentos D1 e E1;»
 
 30 de Dezembro de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos e Saúde Ocupacional, José Manuel Raposo Gonçalves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 203/2003 (2.ª série)
 
-Edital n.º 203/2003 (2.ª série). - 1 - Em conformidade com os artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, o concurso de provas públicas para recrutamento de um professor-coordenador da área científica de Enfermagem na Comunidade para a Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco.
+Edital n.º 203/2003 (2.ª série). - 1 - Em conformidade com os artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, o concurso de provas públicas para recrutamento de um professor-coordenador da área científica de Enfermagem na Comunidade para a Escola Superior de Saúde Dr. [nome] do Instituto Politécnico de Castelo Branco.
 
 2 - Ao concurso serão admitidos os candidatos que reúnam as condições previstas no artigo 19.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
@@ -126,20 +128,20 @@ i) Seis exemplares de cada um dos trabalhos científicos e ou pedagógicos refer
 
 8 - O júri terá a constituição que a seguir se refere:
 
-Presidente - Valter Victorino Lemos, professor-coordenador, presidente do Instituto Politécnico de Castelo Branco.
+Presidente - [nome], professor-coordenador, presidente do Instituto Politécnico de Castelo Branco.
 
 Vogais efectivos:
 
-Ana Maria Batista Oliveira Dias Malva Vaz, professora-coordenadora da Escola Superior de Saúde Dr. Lopes Dias.
+[nome], professora-coordenadora da Escola Superior de Saúde Dr. [nome].
 
-Maria Teresa Calvário Antunes Martins, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
-Clarinda Maria dos Prazeres Ferreira da Silva da Rocha Cruzeiro, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais suplentes:
 
-Ana Paula Gonçalves Antunes Sapeta, professora-coordenadora da Escola Superior de Saúde Dr. Lopes Dias.
+[nome], professora-coordenadora da Escola Superior de Saúde Dr. [nome].
 
-Carlos Manuel Leitão Maia, professor-coordenador da Escola Superior de Saúde Dr. Lopes Dias.
+[nome], professor-coordenador da Escola Superior de Saúde Dr. [nome].
 
 3 de Fevereiro de 2003. - O Presidente, Valter Victorino Lemos.

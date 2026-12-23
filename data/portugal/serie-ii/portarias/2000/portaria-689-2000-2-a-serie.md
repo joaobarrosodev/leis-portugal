@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,79 +96,79 @@ Portaria n.º 689/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 a) PIL:
 
-SOLCAD PIL SEN 128730 D, Vítor Jorge Paiva Alves - CFMTFA.
+[nome] [número] D, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129224 C, Thor de Seixas Pereira Lauvstad - CFMTFA.
+[nome] [número] C, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 125831 G, Sérgio Miguel da Costa Nicolau - CFMTFA.
+[nome] [número] G, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129227 H, Tiago Bruno Cristo da Conceição Madeira - CFMTFA.
+[nome] [número] H, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129232 D, Paulo Jorge Cameirão Romero - CFMTFA.
+[nome] [número] D, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129228 F, Diogo João Vidal Ramires da Silva - CFMTFA.
+[nome] [número] F, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129245 F, Ana Cristina Nascimento Santos - CFMTFA.
+[nome] [número] F, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129244 H, Rafael Jorge Matos Duarte Silva - CFMTFA.
+[nome] [número] H, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129242 A, Jean Carlos Oliveira Ramos - CFMTFA.
+[nome] [número] A, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129225 A, Hugo Daniel de Andrade da Silva Rente - CFMTFA.
+[nome] [número] A, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129243 K, Pedro Nuno Mondego de Palhares Falcão - CFMTFA.
+[nome] [número] K, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129226 K, Gualter Márcio Lopes Medeiros - CFMTFA.
+[nome] [número] K, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129238 C, Bruno Isaac de Morais - CFMTFA.
+[nome] [número] C, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 125552 F, Tiago Emmanuel Pascoal Jesus Gonçalves - CFMTFA.
+[nome] [número] F, [nome] - CFMTFA.
 
-SOLCAD PIL SEN 129230 H, Hugo Filipe Monteiro Madeira - CFMTFA.
+[nome] [número] H, [nome] - CFMTFA.
 
 b) NAV:
 
-SOLCAD NAV SEN 129190 E, Nuno Alexandre de Oliveira Pinto - CFMTFA.
+SOLCAD NAV SEN [número] E, [nome] - CFMTFA.
 
-SOLCAD NAV SEN 129246 D, Inácio Joaquim da Silva Pinto - CFMTFA.
+SOLCAD NAV SEN [número] D, [nome] - CFMTFA.
 
-SOLCAD NAV SEN 129215 D, Renata Maria de Almeida Sampaio Pereira - CFMTFA.
+SOLCAD NAV SEN [número] D, [nome] - CFMTFA.
 
-SOLCAD NAV SEN 129211 A, Sara Janine Vilela Ferreira Morgado - CFMTFA.
+SOLCAD NAV SEN [número] A, [nome] - CFMTFA.
 
 c) TINF:
 
-SOLCAD TINF SEN 128646 D, Carlos Eduardo Correia de Passos - CFMTFA.
+SOLCAD TINF SEN [número] D, [nome] - CFMTFA.
 
-SOLCAD TINF SEN 129233 B, Nuno Alberto Pires Nunes Teixeira Gomes - CFMTFA.
+SOLCAD TINF SEN [número] B, [nome] - CFMTFA.
 
-SOLCAD TINF SEN 129216 B, Ricardo Filipe Monteiro da Silva Ferreira - CFMTFA.
+SOLCAD TINF SEN [número] B, [nome] - CFMTFA.
 
-SOLCAD TINF SEN 129239 A, Bruno Miguel Mergulhão da Silva Santos - CFMTFA.
+SOLCAD TINF SEN [número] A, [nome] - CFMTFA.
 
-SOLCAD TINF SEN 129241 C, Pedro Filipe Ribeiro Pereira - CFMTFA.
+SOLCAD TINF SEN [número] C, [nome] - CFMTFA.
 
-SOLCAD TINF SEN 129237 E, Eugénia Maria Monteiro de Sousa - CFMTFA.
+SOLCAD TINF SEN [número] E, [nome] - CFMTFA.
 
-SOLCAD TINF SEN 129212 K, Vanessa Sofia Barroca dos Reis - CFMTFA.
+SOLCAD TINF SEN [número] K, [nome] - CFMTFA.
 
 d) TOCART:
 
-SOLCAD TOCART SEN 129217 L, Óscar Luís Soeiro Frias - CFMTFA.
+SOLCAD TOCART SEN [número] L, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 129235 J, André Alexandre Barros Casimiro - CFMTFA.
+SOLCAD TOCART SEN [número] J, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 129223 E, Nuno Ricardo Moreira Garcês - CFMTFA.
+SOLCAD TOCART SEN [número] E, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 129222 G, Hélder Miguel Godinho Pinto Lopes da Silva - CFMTFA.
+SOLCAD TOCART SEN [número] G, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 129214 F, Alexandre José dos Santos Moco - CFMTFA.
+SOLCAD TOCART SEN [número] F, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 129231 F, Rui Filipe Gomes Rodrigues - CFMTFA.
+SOLCAD TOCART SEN [número] F, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 129234 L, Bruno Emanuel de Magalhães Diogo - CFMTFA.
+SOLCAD TOCART SEN [número] L, [nome] - CFMTFA.
 
-SOLCAD TOCART SEN 128828 J, Sandra Raquel Rodrigues Correia - CFMTFA.
+SOLCAD TOCART SEN [número] J, [nome] - CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Março de 2000.
 

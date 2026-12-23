@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A Quinta da Revolta, com possível origem nos séculos XV ou XVI, constitui hoje em dia uma tradicional casa agrícola nortenha do período barroco, com solar e capela voltadas para um amplo terreiro aberto por portal brasonado e rodeado por jardins e anexos agrícolas. Implantada num ponto elevado do vale da Campanhã, importante reserva agrícola do Porto medieval e moderno, detendo fortes relações visuais com a envolvente, integra-se num conjunto de quintas e solares de recreio da nobreza e burguesia setecentista, com solares caracterizados pela monumentalidade e requinte arquitetónico, e que imprimiram um caráter muito próprio à paisagem e identidade locais. Faz parte de um valioso património cuja proteção é importante não apenas do ponto de vista dos conjuntos edificados, mas igualmente em termos da defesa dos espaços verdes e da qualidade ambiental da cidade.
 
-Do conjunto destacam-se o portal monumental de acesso ao terreiro, e a capela de fachada barroca, consagrada a Nossa Senhora da Conceição e já existente em meados do século XVIII, sendo que para ambos se admite a possível colaboração de Nicolau Nasoni, arquiteto dos vizinhos palácios barrocos da Bonjóia e do Freixo. No interior da capela é ainda possível admirar a talha neoclássica e os elementos remanescentes de um friso azulejar policromado oitocentista.
+Do conjunto destacam-se o portal monumental de acesso ao terreiro, e a capela de fachada barroca, consagrada a Nossa Senhora da Conceição e já existente em meados do século XVIII, sendo que para ambos se admite a possível colaboração de [nome], arquiteto dos vizinhos palácios barrocos da Bonjóia e do Freixo. No interior da capela é ainda possível admirar a talha neoclássica e os elementos remanescentes de um friso azulejar policromado oitocentista.
 
 A classificação da Casa e Quinta da Revolta reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e paisagística.
 

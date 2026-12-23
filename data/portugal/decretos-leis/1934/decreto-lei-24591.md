@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:448560:por
 title: Decreto-Lei n.º 24591
 short_title: null
-summary: Autoriza a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado a celebrar o contrato com Germano Gonçalves
-  dos Santos para execução da empreitada dos trabalhos de calcetamento dos terraplenos da doca de comércio do pôrto de Setúbal
+summary: Autoriza a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado a celebrar o contrato com [nome] para execução da empreitada dos trabalhos de calcetamento dos terraplenos da doca de comércio do pôrto de Setúbal
 jurisdiction: portugal
 territory: null
 document_type: decreto-lei
@@ -99,7 +98,7 @@ validation:
 
 > Texto obtido por OCR do PDF oficial e corrigido por um modelo de linguagem a ler as páginas: pode ter erros. Faz fé o documento original. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/10/24900/19101910.pdf)
 
-Considerando que por despacho do Conselho de Ministros de 2 de Junho findo foi adjudicada a Germano Gonçalves dos Santos a empreitada dos trabalhos de calcetamento dos terraplenos da doca de comércio do pôrto de Setúbal;
+Considerando que por despacho do Conselho de Ministros de 2 de Junho findo foi adjudicada a [nome] a empreitada dos trabalhos de calcetamento dos terraplenos da doca de comércio do pôrto de Setúbal;
 
 Considerando que para execução dos respectivos trabalhos, conforme se verifica das condições do caderno de encargos que serviu de base ao concurso, está fixado o prazo de trezentos dias, o que abrange os anos económicos de 1934-1935 e 1935-1936;
 
@@ -109,7 +108,7 @@ Tendo em vista o disposto nos artigos 30.º e 31.º do decreto n.º 22:257, de 2
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º É autorizada a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado a celebrar o contrato com Germano Gonçalves dos Santos para execução da empreitada dos trabalhos de calcetamento dos terraplenos da doca de comércio do pôrto de Setúbal, pela importância de 527.865$50, nas condições do caderno de encargos, cláusulas e condições gerais de empreitadas e fornecimentos de obras públicas, de 9 de Maio de 1906, e mais legislação aplicável.
+Artigo 1.º É autorizada a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado a celebrar o contrato com [nome] para execução da empreitada dos trabalhos de calcetamento dos terraplenos da doca de comércio do pôrto de Setúbal, pela importância de 527.865$50, nas condições do caderno de encargos, cláusulas e condições gerais de empreitadas e fornecimentos de obras públicas, de 9 de Maio de 1906, e mais legislação aplicável.
 
 Art. 2.º Seja qual fôr o valor dos trabalhos realizados, não poderá a Junta Autónoma das obras do pôrto e barra de Setúbal e do rio Sado despender com pagamentos relativos aos trabalhos executados mais de 500.000$ no corrente ano económico e 27.865$50, ou o que se apurar como saldo, no ano económico de 1935-1936.
 

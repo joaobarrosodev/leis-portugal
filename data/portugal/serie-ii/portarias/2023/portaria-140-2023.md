@@ -5,7 +5,7 @@ title: Portaria n.º 140/2023
 short_title: null
 summary: 'Autoriza a Comissão de Coordenação e Desenvolvimento Regional do Algarve a assumir os encargos decorrentes da assinatura
   do contrato entre a Estrutura de Missão «Recuperar Portugal» e a CCDR-Algarve, enquanto beneficiário intermediário do projeto
-  de investimento RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de Alcoutim San Lucar del Guadiana (ES)'
+  de investimento RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de [nome] (ES)'
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ validation:
 
 # Portaria n.º 140/2023
 
-No âmbito do Plano de Recuperação e Resiliência (PRR) a Comissão de Coordenação e Desenvolvimento Regional do Algarve (CCDR Algarve) foi constituída como beneficiário intermediário pelo contrato celebrado em 8 de setembro de 2021 RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de Alcoutim San Lucar del Guadiana (ES), visando o financiamento dos respetivos projetos e sua implementação.
+No âmbito do Plano de Recuperação e Resiliência (PRR) a Comissão de Coordenação e Desenvolvimento Regional do Algarve (CCDR Algarve) foi constituída como beneficiário intermediário pelo contrato celebrado em 8 de setembro de 2021 RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de [nome] (ES), visando o financiamento dos respetivos projetos e sua implementação.
 
-O contrato tem por objeto a concessão de apoio financeiro destinado a financiar a realização do projeto de investimento RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de Alcoutim San Lucar del Guadiana (ES), que visa o desenvolvimento do projeto e implementação da ponte rodoviária entre Portugal e Espanha, interligando Alcoutim a San Lucar del Guadiana.
+O contrato tem por objeto a concessão de apoio financeiro destinado a financiar a realização do projeto de investimento RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de [nome] (ES), que visa o desenvolvimento do projeto e implementação da ponte rodoviária entre Portugal e Espanha, interligando Alcoutim a [nome].
 
 Considerando que o projeto de investimento tem a previsão de conclusão em 31 de dezembro de 2025 e o valor contratual de (euro) 9 000 000,00 (nove milhões de euros), torna-se necessária a autorização da despesa e assunção de encargos plurianuais através de portaria do membro do Governo responsável pela área setorial, de acordo com o previsto na alínea b) do n.º 1 do artigo 5.º e no n.º 3 do artigo 6.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho.
 
 Assim, para efeitos do disposto no artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e nos termos do disposto na alínea b) do n.º 1 do artigo 5.º e no artigo 6.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, manda o Governo, pela Secretária de Estado do Desenvolvimento Regional, o seguinte:
 
-1 - Fica a Comissão de Coordenação e Desenvolvimento Regional do Algarve autorizada a assumir os encargos orçamentais decorrentes do contrato de concessão de apoio financeiro do projeto de investimento RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de Alcoutim San Lucar del Guadiana (ES) - (euro) 9 000 000,00 (nove milhões de euros), ao qual acresce o IVA à taxa legal em vigor.
+1 - Fica a Comissão de Coordenação e Desenvolvimento Regional do Algarve autorizada a assumir os encargos orçamentais decorrentes do contrato de concessão de apoio financeiro do projeto de investimento RE-C07-i03.02: Ligações transfronteiriças - Subinvestimento ponte de [nome] (ES) - (euro) 9 000 000,00 (nove milhões de euros), ao qual acresce o IVA à taxa legal em vigor.
 
 2 - Os encargos decorrentes da execução do contrato acima referido são repartidos da seguinte forma:
 

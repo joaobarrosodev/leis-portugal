@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1828/2010
 
-Por ter saído com inexactidão o aviso n.º 15 815/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto, rectifica-se que, a p. 42 519, a publicação referente a «Maria Manuela Oliveira Soares Godinho Santos, professora, Escola Secundária Jaime Moniz,» não deve ser considerada sob o título «Região Autónoma da Madeira» mas sim «Escola Secundária José Afonso, Loures,», sob o título «Ministério da Educação».
+Por ter saído com inexactidão o aviso n.º 15 815/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto, rectifica-se que, a p. 42 519, a publicação referente a «[nome], professora, Escola Secundária Jaime Moniz,» não deve ser considerada sob o título «Região Autónoma da Madeira» mas sim «Escola Secundária José Afonso, Loures,», sob o título «Ministério da Educação».
 
 30 de Agosto de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

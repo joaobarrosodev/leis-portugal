@@ -4,7 +4,7 @@ id: pt:dre:214683952:por
 title: Declaração de Retificação n.º 461/2023
 short_title: null
 summary: Retifica a Deliberação n.º 574/2023, respeitante à subdelegação de competências no diretor do Departamento de Planeamento
-  e Serviço ao Utente Dr. Pedro Miguel Casado Espanhol
+  e Serviço ao Utente Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração de Retificação n.º 461/2023
 
-Por ter sido publicada com inexatidão no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2023, retifica-se a [Deliberação n.º 574/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/574-2023-213720891), respeitante à subdelegação de competências no diretor do Departamento de Planeamento e Serviço ao Utente Dr. Pedro Miguel Casado Espanhol, nos seguintes termos:
+Por ter sido publicada com inexatidão no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2023, retifica-se a [Deliberação n.º 574/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/574-2023-213720891), respeitante à subdelegação de competências no diretor do Departamento de Planeamento e Serviço ao Utente Dr. [nome], nos seguintes termos:
 
 Onde se lê:
 

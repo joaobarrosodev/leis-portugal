@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1346/2009
 
-Procede-se à rectificação do aviso n.º 9522/2009, publicado no Diário da República, 2.ª série, de 13 de Maio, respeitante à renovação da comissão de serviço do Chefe de Divisão Municipal, Rogério Lopes Margalho Oliveira Pereira. Assim, onde se lê "por meu despacho de 21 de Abril de 2006, deve ler-se "por meu despacho de 02 de Março de 2009"; onde se lê "..produzindo efeitos a partir de 28 de Maio de 2006", deve ler-se "produzindo efeitos a partir de 28 de Maio de 2009" e onde se lê "28 de Abril de 2006", deve ler-se "28 de Abril de 2009.
+Procede-se à rectificação do aviso n.º 9522/2009, publicado no Diário da República, 2.ª série, de 13 de Maio, respeitante à renovação da comissão de serviço do Chefe de Divisão Municipal, [nome]. Assim, onde se lê "por meu despacho de 21 de Abril de 2006, deve ler-se "por meu despacho de 02 de Março de 2009"; onde se lê "..produzindo efeitos a partir de 28 de Maio de 2006", deve ler-se "produzindo efeitos a partir de 28 de Maio de 2009" e onde se lê "28 de Abril de 2006", deve ler-se "28 de Abril de 2009.
 
 13 de Maio de 2009. - O Presidente da Câmara, Daniel Campelo.
 

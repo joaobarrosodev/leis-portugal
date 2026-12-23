@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205378087:por
 title: Portaria n.º 950/2022
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, grau ouro, ao Capitão-de-Mar-e-Guerra José Manuel Matias de Freitas
+summary: Louva e concede a Medalha de Serviços Distintos, grau ouro, ao Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 950/2022
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 26086 Capitão-de-Mar-e-Guerra Engenheiro Naval, ramo Armas e Eletrónica, José Manuel Matias de Freitas pela forma leal, competente e brilhante como desempenhou, durante os últimos sete anos, as exigentes funções de chefe da Divisão de Planeamento e Programação na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número] Capitão-de-Mar-e-Guerra Engenheiro Naval, ramo Armas e Eletrónica, [nome] pela forma leal, competente e brilhante como desempenhou, durante os últimos sete anos, as exigentes funções de chefe da Divisão de Planeamento e Programação na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
 
-Detentor de um notável conjunto de qualidades pessoais e profissionais, com uma conduta irrepreensível, espírito de missão, sentido de dever e de responsabilidade, o Comandante José de Freitas evidenciou extraordinárias capacidades de organizar e gerir de forma pragmática os recursos colocados à disposição, apresentando soluções equilibradas e sendo considerado um valioso colaborador no apoio à decisão.
+Detentor de um notável conjunto de qualidades pessoais e profissionais, com uma conduta irrepreensível, espírito de missão, sentido de dever e de responsabilidade, o Comandante [nome] evidenciou extraordinárias capacidades de organizar e gerir de forma pragmática os recursos colocados à disposição, apresentando soluções equilibradas e sendo considerado um valioso colaborador no apoio à decisão.
 
 Neste período, liderou um vasto conjunto de projetos, dos quais se destacam o «Broadcast and Ship to Shore» - BRASS, «Global Maritime Distress and Safety System» - GMDSS, e a implementação e participação nacional no «Space Surveillance and Tracking» - SST. Das inúmeras tarefas em que participou, merecem especial relevo as relacionadas com o processo de revisão da Lei de Programação Militar e respetiva monitorização da execução através da ferramenta «Enterprise Project Management» - EPM, relacionadas com a Estratégia da Defesa para o Espaço, referindo o importante relacionamento com diversas entidades nacionais e estrangeiras.
 
-Militar ponderado, disciplinado, dotado de relevantes e extraordinárias qualidades e virtudes pessoais que permitiram que o Capitão-de-Mar-e-Guerra José Freitas fosse reconhecido como um notável colaborador que em muito contribuiu para o prestígio do cumprimento da missão da DGRDN e, consequentemente, do Ministério da Defesa Nacional.
+Militar ponderado, disciplinado, dotado de relevantes e extraordinárias qualidades e virtudes pessoais que permitiram que o Capitão-de-Mar-e-Guerra [nome] fosse reconhecido como um notável colaborador que em muito contribuiu para o prestígio do cumprimento da missão da DGRDN e, consequentemente, do Ministério da Defesa Nacional.
 
-Pelo exposto, é de toda a justiça reconhecer publicamente as excecionais qualidades profissionais, técnicas e pessoais do Capitão-de-Mar-e-Guerra Engenheiro Naval, ramo Armas e Eletrónica, José Manuel Matias de Freitas e considerar os serviços relevantes, extraordinários e distintíssimos, por si prestados, tendo deles resultado honra e lustre para a Defesa Nacional.
+Pelo exposto, é de toda a justiça reconhecer publicamente as excecionais qualidades profissionais, técnicas e pessoais do Capitão-de-Mar-e-Guerra Engenheiro Naval, ramo Armas e Eletrónica, [nome] e considerar os serviços relevantes, extraordinários e distintíssimos, por si prestados, tendo deles resultado honra e lustre para a Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau ouro, ao 26086 Capitão-de-Mar-e-Guerra Engenheiro Naval - ramo Armas e Eletrónica José Manuel Matias de Freitas.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, grau ouro, ao [número] Capitão-de-Mar-e-Guerra Engenheiro Naval - ramo Armas e Eletrónica [nome].
 
 19 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

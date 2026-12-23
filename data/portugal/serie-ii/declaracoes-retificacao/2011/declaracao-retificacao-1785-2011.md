@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1785/2011
 
-Por ter saído com inexactidão o edital n.º 1054/2011, (2.ª série) publicado no Diário da República, 2.ª série, n.º 207, de 27 de Outubro de 2011, relativo à abertura do concurso para recrutamento de um posto de trabalho de professor auxiliar de Filosofia, da Faculdade de Letras da Universidade de Lisboa, rectifica-se que onde se lê «Doutor Tomás Calvo, Professor Catedrático da Universidade Complutense de Madrid.» e «Doutor João Meirinhos, Professor Associado com Agregação do Departamento de Filosofia da Universidade do Porto» deve ler-se «Doutor Tomás Mariano Calvo Martinez, professor catedrático da Universidad Complutense de Madrid» e «Doutor José Francisco Preto Meirinhos, professor associado com agregação da Faculdade de Letras da Universidade do Porto».
+Por ter saído com inexactidão o edital n.º 1054/2011, (2.ª série) publicado no Diário da República, 2.ª série, n.º 207, de 27 de Outubro de 2011, relativo à abertura do concurso para recrutamento de um posto de trabalho de professor auxiliar de Filosofia, da Faculdade de Letras da Universidade de Lisboa, rectifica-se que onde se lê «Doutor [nome], Professor Catedrático da Universidade Complutense de Madrid.» e «Doutor [nome], Professor Associado com Agregação do Departamento de Filosofia da Universidade do Porto» deve ler-se «Doutor [nome], professor catedrático da Universidad Complutense de Madrid» e «Doutor [nome], professor associado com agregação da Faculdade de Letras da Universidade do Porto».
 
 11 de Novembro de 2011. - O Reitor, António Sampaio da Nóvoa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -276,7 +278,7 @@ g) Cópia do Pacto social;
 
 h) Certidão Permanente Atualizada (se aplicável);
 
-i) Declaração de Início de Atividade (com identificação dos CAEs e regime de IVA) e/ou Certidão de Enquadramento de IVA;
+i) Declaração de Início de Atividade (com identificação dos CAEs e regime de IVA) e/ou Certidão de Enquadramento [nome];
 
 j) Extrato da Declaração de Remunerações do mês anterior à Segurança Social (se aplicável);
 
@@ -570,7 +572,7 @@ g) Cópia do Pacto social;
 
 h) Certidão Permanente Atualizada e Registo Central do Beneficiário Efetivo (se aplicável);
 
-i) Declaração de Início de Atividade (com identificação dos CAE’s e regime de IVA) e/ou Certidão de Enquadramento de IVA;
+i) Declaração de Início de Atividade (com identificação dos CAE’s e regime de IVA) e/ou Certidão de Enquadramento [nome];
 
 j) Extrato da Declaração de Remunerações do mês anterior à Segurança Social (se aplicável);
 

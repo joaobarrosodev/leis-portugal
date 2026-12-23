@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1775/2002 - AP. - Por deliberação de 9 de Julho de 2002, do conselho de administração do Centro:
 
-Maria Cristina Pimenta Alves Marques, enfermeira graduada, nível 1, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 10 de Julho de 2002, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 10 de Julho de 2002, pelo período de seis meses.
 
-Alda Patrocínio Luís Marques Barros, enfermeira, nível 1, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 10 de Julho de 2002, pelo período de seis meses.
+[nome], enfermeira, nível 1, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido de quarenta e duas horas semanais a partir de 10 de Julho de 2002, pelo período de seis meses.
 
 17 de Julho de 2002. - O Administrador Hospitalar, Carlos Luís Neves Gante Ribeiro.

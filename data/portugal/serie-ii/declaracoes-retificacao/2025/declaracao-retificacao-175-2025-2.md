@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Por ter sido publicado com inexatidão o Despacho n.º 997/2025 no Diário da Re
 
 Onde se lê:
 
-«[...] Loide Raquel Lopes Ascenso, em regime de tempo parcial 59 % no período de 16/09/2024 a 18/07/2025;
+«[...] [nome], em regime de tempo parcial 59 % no período de 16/09/2024 a 18/07/2025;
 
-Márcio João Carapinha Rosado Martins, em regime de tempo parcial 25 % no período de 16/09/2024 a 14/02/2025;
+[nome], em regime de tempo parcial 25 % no período de 16/09/2024 a 14/02/2025;
 
-Maria Elisabete de Barros Nogueira, [...]»
+[nome], [...]»
 
 deve ler-se:
 
-«[...] Loide Raquel Lopes Ascenso, em regime de tempo parcial 59 % no período de 16/09/2024 a 18/07/2025;
+«[...] [nome], em regime de tempo parcial 59 % no período de 16/09/2024 a 18/07/2025;
 
-Maria Elisabete de Barros Nogueira, [...]»
+[nome], [...]»
 
 10 de fevereiro de 2025. - O Presidente, João Miguel Raimundo Peres Moutão.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Deliberação n.º 1493/2024
 
-A licenciada Ana Maria Meira Póvoas foi designada, na sequência de conclusão de procedimento concursal, em comissão de serviço, no cargo de Diretora de Unidade de Prestações e Contribuições, do Centro Distrital de Évora, pela [Deliberação n.º 181/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/181-2021-157996736), de 22 de setembro, conforme [Deliberação (extrato) n.º 1215/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1215-2021-174772049), publicado na 2.ª série do Diário da República n.º 227, de 23 de novembro de 2021, com efeitos a 22 de setembro de 2021.
+A licenciada [nome] foi designada, na sequência de conclusão de procedimento concursal, em comissão de serviço, no cargo de Diretora de Unidade de Prestações e Contribuições, do Centro Distrital de Évora, pela [Deliberação n.º 181/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/181-2021-157996736), de 22 de setembro, conforme [Deliberação (extrato) n.º 1215/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1215-2021-174772049), publicado na 2.ª série do Diário da República n.º 227, de 23 de novembro de 2021, com efeitos a 22 de setembro de 2021.
 
 Nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, bem como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em 19 de setembro de 2024, renovar a comissão de serviço da licenciada Ana Maria Meira Póvoas, no cargo de Diretora da Unidade de Prestações e Contribuições, do Centro Distrital de Évora, pelo período de 3 anos, com efeitos a 22 de setembro de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em 19 de setembro de 2024, renovar a comissão de serviço da licenciada [nome], no cargo de Diretora da Unidade de Prestações e Contribuições, do Centro Distrital de Évora, pelo período de 3 anos, com efeitos a 22 de setembro de 2024.
 
 25 de outubro de 2024. - Pelo Conselho Diretivo, o Presidente, Octávio Félix de Oliveira.
 

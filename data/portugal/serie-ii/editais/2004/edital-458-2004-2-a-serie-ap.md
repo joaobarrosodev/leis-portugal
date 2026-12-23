@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -590,7 +592,7 @@ Travessa de Dona Sílvia Cardoso - entre a Avenida de Dona Sílvia Cardoso e a A
 
 Avenida do 1.º de Dezembro - entre a Avenida dos Templários e a Praça do Dr. Luís.
 
-Praça do Dr. Luís - entre a Praceta de Santa Eulália e a Rua do dr. Leão de Meireles.
+Praça do Dr. Luís - entre a Praceta de Santa Eulália e a Rua do dr. [nome].
 
 Praceta de Santa Eulália - entre a Avenida dos Templários e a Rua de Antero de Figueiredo.
 

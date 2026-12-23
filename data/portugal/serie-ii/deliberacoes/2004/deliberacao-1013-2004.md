@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 1013/2004. - 1 - O conselho directivo da Faculdade de Letras 
 
 a) No presidente do conselho directivo, Prof. Doutor Álvaro Luís Antunes Pina, a competência para, no âmbito da contratação pública com a aquisição de bens e serviços e empreitadas de obras públicas, autorizar as despesas previstas na alínea b) do n.º 1 e no n.º 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, escolher o tipo de procedimento prévio, adjudicar, aprovar minutas e celebrar os respectivos contratos;
 
-b) No vice-presidente do conselho directivo, Prof. Doutor Arnaldo Monteiro do Espírito Santo, a competência para, no âmbito da aquisição de bens e serviços e empreitadas de obras públicas, autorizar a realização de despesas públicas até Euro 50 000, bem como escolher o tipo de procedimento prévio, adjudicar, aprovar minutas a celebrar os respectivos contratos;
+b) No vice-presidente do conselho directivo, Prof. Doutor [nome], a competência para, no âmbito da aquisição de bens e serviços e empreitadas de obras públicas, autorizar a realização de despesas públicas até Euro 50 000, bem como escolher o tipo de procedimento prévio, adjudicar, aprovar minutas a celebrar os respectivos contratos;
 
-c) Na secretária da Faculdade, licenciada Maria Teresa de Sousa Navarro da Cunha Campos e Matos, a competência para, no âmbito da aquisição de bens e serviços e empreitadas de obras públicas, autorizar a realização de despesas públicas até Euro 25 000 bem como escolher o tipo de procedimento prévio, adjudicar, aprovar minutas e celebrar os respectivos contratos;
+c) Na secretária da Faculdade, licenciada [nome], a competência para, no âmbito da aquisição de bens e serviços e empreitadas de obras públicas, autorizar a realização de despesas públicas até Euro 25 000 bem como escolher o tipo de procedimento prévio, adjudicar, aprovar minutas e celebrar os respectivos contratos;
 
-d) Na chefe da Divisão de Gestão Financeira e Patrimonial, licenciada Rosa Maria Lopes Sousa Castelo Saraiva, a competência para, no âmbito da aquisição de bens e serviços e empreitadas de obras públicas, autorizar a realização de despesas públicas até Euro 5000 bem como escolher o tipo de procedimento prévio, adjudicar, aprovar minutas e celebrar os respectivos contratos.
+d) Na chefe da Divisão de Gestão Financeira e Patrimonial, licenciada [nome], a competência para, no âmbito da aquisição de bens e serviços e empreitadas de obras públicas, autorizar a realização de despesas públicas até Euro 5000 bem como escolher o tipo de procedimento prévio, adjudicar, aprovar minutas e celebrar os respectivos contratos.
 
 2 - Consideram-se ratificados todos os actos praticados pelos delegados, no âmbito definido pela presente deliberação, desde 5 de Julho de 2004.
 

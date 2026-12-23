@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,31 +104,31 @@ A obra consiste na ampliação, remodelação e modernização do actual jardim-
 
 Caso mereça aprovação propõe-se o lançamento nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, de um procedimento por ajuste directo, após a devida cabimentação, com convite às seguintes entidades, entre outras:
 
-António Mendes Henriques, Lda.,;
+[nome], Lda.,;
 
-Capinha Construções, Lda.,;
+[nome], Lda.,;
 
 Engidomus, Lda.,.
 
 Para este efeito propõe-se que o Júri do Procedimento tenha a seguinte constituição:
 
-Presidente: Vereador Pedro Félix;
+Presidente: Vereador [nome];
 
-Vogal Efectivo: Vereador Paulo Leandro;
+Vogal Efectivo: Vereador [nome];
 
-Vogal Efectivo: Arq.º José Chaves;
+Vogal Efectivo: Arq.º [nome];
 
-Vogal Suplente: Eng.º Rui Resende;
+Vogal Suplente: Eng.º [nome];
 
-Vogal Suplente: Alda Santos.
+Vogal Suplente: [nome].
 
-Mais se propõe que nas suas faltas e impedimentos, o Presidente do Júri seja substituído pelo Vogal Efectivo Vereador Paulo Leandro.
+Mais se propõe que nas suas faltas e impedimentos, o Presidente do Júri seja substituído pelo Vogal Efectivo Vereador [nome].
 
 À consideração superior.
 
 Anexo: - O referido
 
-O Técnico Superior, José Rosária Chaves".
+O Técnico Superior, [nome]".
 
 A Câmara considerando que:
 

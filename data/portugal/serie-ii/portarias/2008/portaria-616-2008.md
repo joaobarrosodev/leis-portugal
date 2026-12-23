@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Manda o Chefe do Estado-Maior, ao abrigo do disposto da alínea c) do número 1 do artigo 68.º e de acordo com o número 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressarem na categoria de oficial na classe de Médicos Navais os seguintes segundos-tenentes alunos:
 
-20099 Bruno José Martins Teixeira Canilho
+[número] [nome]
 
-20399 Ana Sofia Garcia Rodrigues de Almeida Nunes
+[número] [nome]
 
-20199 Ana Rita Matias Gregório
+[número] [nome]
 
-20599 André Aires Ferreira de Barros
+[número] [nome]
 
-20799 Gabriel Manuel Paiva de Oliveira
+[número] [nome]
 
-20299 Gonçalo dos Santos Matias
+[número] [nome]
 
 no posto de segundo-tenente, em 01 de Janeiro de 2008, com antiguidade a contar de 01 de Outubro de 2005, data a partir da qual lhes são devidos os respectivos vencimentos, do novo posto, de acordo com número 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do 7100205 primeiro-tenente graduado da classe de Médicos Navais Nélson Nuno Pita de Olim e à direita do 7100305 segundo-tenente da classe de Médicos Navais Ricardo Moutinho Coentre.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe, respectivamente, à esquerda do [número] primeiro-tenente graduado da classe de Médicos Navais [nome] e à direita do [número] segundo-tenente da classe de Médicos Navais [nome].
 
 24 de Junho de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

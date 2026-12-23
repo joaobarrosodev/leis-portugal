@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ O aviso n.º 2871/2009, publicado na 2.ª série do Diário da República, n.º 
 
 Neste sentido, rectifica-se que onde se lê:
 
-«Dr. José Manuel Silva Gameiro (pertencente ao quadro de nomeação definitiva da Escola Manuel Teixeira Gomes, em Portimão);
+«Dr. [nome] (pertencente ao quadro de nomeação definitiva da Escola Manuel [nome], em Portimão);
 
-Dr. João José Belchior Guerreiro Ventura (pertencente ao quadro de nomeação definitiva da Escola Martinho Castelo Branco, em Portimão).»
+Dr. [nome] (pertencente ao quadro de nomeação definitiva da Escola Martinho Castelo Branco, em Portimão).»
 
 deve ler-se:
 
-«Dr. José Manuel Silva Gameiro (pertencente ao quadro de nomeação definitiva da Escola Martinho Castelo Branco, em Portimão);
+«Dr. [nome] (pertencente ao quadro de nomeação definitiva da Escola Martinho Castelo Branco, em Portimão);
 
-Dr. João José Belchior Guerreiro Ventura (pertencente ao quadro de nomeação definitiva da Escola Manuel Teixeira Gomes, em Portimão).»
+Dr. [nome] (pertencente ao quadro de nomeação definitiva da Escola Manuel [nome], em Portimão).»
 
 2 de Fevereiro de 2009. - O Presidente da Câmara, Manuel António da Luz.
 

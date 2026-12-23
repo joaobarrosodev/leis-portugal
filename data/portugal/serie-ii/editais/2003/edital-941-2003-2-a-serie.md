@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,6 +158,6 @@ d) Publicações na área em que é aberto o concurso;
 
 9 - A apresentação das candidaturas pode ser feita directamente nos serviços da Escola Superior de Tecnologia da Saúde do Porto ou enviadas, por correio registado, para o seguinte endereço:
 
-Escola Superior de Tecnologia da Saúde do Porto, concurso de professor-adjunto na área científico-pedagógica de Biometria, Metodologia de Investigação e Epidemiologia, para a disciplina de Tecnologias de Informação, Rua de João de Oliveira Ramos, 87, 4000-294 Porto.
+Escola Superior de Tecnologia da Saúde do Porto, concurso de professor-adjunto na área científico-pedagógica de Biometria, Metodologia de Investigação e Epidemiologia, para a disciplina de Tecnologias de Informação, Rua [morada], [morada] Porto.
 
 14 de Agosto de 2003. - A Directora, Cristina Prudêncio.

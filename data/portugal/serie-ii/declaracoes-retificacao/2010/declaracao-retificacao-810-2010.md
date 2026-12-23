@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,15 +147,15 @@ Onde se lê:
 
 Ref. 1/RHF
 
-Presidente - Helena Maria Resende Saraiva Duarte da Cal - Chefe de Unidade
+Presidente - [nome] - Chefe de Unidade
 
-1.º Vogal Efectivo - Maria Irene de Jesus Mendes Santos - Técnica Superior
+1.º Vogal Efectivo - [nome] - Técnica Superior
 
-2.º Vogal Efectivo - Maria Dulce Travancinha - técnica superior
+2.º Vogal Efectivo - [nome] - técnica superior
 
-1.º Vogal Suplente - Isabel Maria da Mota Veiga e Neta - Técnica Superior
+1.º Vogal Suplente - [nome] - Técnica Superior
 
-2.º Vogal Suplente - Paula Alexandra de Jesus Correia - Técnica Superior.»
+2.º Vogal Suplente - [nome] - Técnica Superior.»
 
 deve ler-se:
 
@@ -161,15 +163,15 @@ deve ler-se:
 
 Ref. 1/RHF:
 
-Presidente - Carlos Américo Santos Pestana Trindade, chefe de unidade.
+Presidente - [nome], chefe de unidade.
 
-1.º vogal efectivo - Helena Maria Resende Saraiva Duarte da Cal, chefe de unidade.
+1.º vogal efectivo - [nome], chefe de unidade.
 
-2.º vogal efectivo - Maria Manuel Kerque Mesquita, técnica superior.
+2.º vogal efectivo - [nome], técnica superior.
 
-1.º vogal suplente - Maria Dulce Travancinha, técnica superior.
+1.º vogal suplente - [nome], técnica superior.
 
-2.º vogal suplente - Vítor Manuel Soares Alberto Galamba, técnico superior.»
+2.º vogal suplente - [nome], técnico superior.»
 
 O presente procedimento concursal comum encontra-se aberto, pelo período de 10 dias úteis, a contar da data da publicação da presente declaração de rectificação no Diário da República.
 

@@ -4,8 +4,8 @@ id: pt:dre:1150611375:por
 title: Declaração de Retificação n.º 636/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 15553/2026/2, de 23 de junho, respeitante à celebração de contrato em funções públicas com o
-  Doutor Alex Olivier Alves Rodrigues como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho
-  de funções na Universidade de Trás-os-Montes e Alto Douro.
+  Doutor [nome] como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho de funções na
+  Universidade de Trás-os-Montes e Alto Douro.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Celebração de contrato de trabalho em funções públicas com o Doutor Alexandre Olivier Alves Rodrigues como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho de funções na Universidade de Trás-os-Montes e Alto Douro.»
+«Celebração de contrato de trabalho em funções públicas com o Doutor [nome] como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho de funções na Universidade de Trás-os-Montes e Alto Douro.»
 
 deve ler-se:
 
-«Celebração de contrato de trabalho em funções públicas com o Doutor Alex Olivier Alves Rodrigues como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho de funções na Universidade de Trás-os-Montes e Alto Douro.»
+«Celebração de contrato de trabalho em funções públicas com o Doutor [nome] como investigador auxiliar, com dedicação exclusiva, em período experimental, para desempenho de funções na Universidade de Trás-os-Montes e Alto Douro.»
 
 E onde se lê:
 
-«Doutor Alexandre Olivier Alves Rodrigues, como Investigador Auxiliar, em dedicação exclusiva, posicionado no escalão 1.º índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e os 54.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de 3.501,28€ com início a 01/12/2025.»
+«Doutor [nome], como Investigador Auxiliar, em dedicação exclusiva, posicionado no escalão 1.º índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e os 54.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de 3.501,28€ com início a 01/12/2025.»
 
 deve ler-se:
 
-«Doutor Alex Olivier Alves Rodrigues, como Investigador Auxiliar, em dedicação exclusiva, posicionado no escalão 1.º índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e o 54.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de 3.501,28€ com início a 01/12/2025.»
+«Doutor [nome], como Investigador Auxiliar, em dedicação exclusiva, posicionado no escalão 1.º índice 195, da tabela remuneratória própria da carreira e, bem assim, entre o 53.º e o 54.º níveis remuneratórios da Tabela Remuneratória Única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31/12, a que corresponde a remuneração base mensal de 3.501,28€ com início a 01/12/2025.»
 
 7 de julho de 2026. - O Administrador, João Paulo Fonseca da Costa Moura.
 

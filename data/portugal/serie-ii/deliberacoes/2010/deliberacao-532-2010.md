@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ c) Casos de inutilidade superveniente.
 
 2 - A presente deliberação produz efeitos desde 28 de Janeiro de 2010, data da tomada de posse do actual elenco da CADA.
 
-Lisboa, 24 de Fevereiro de 2010. - António José Pimpão, presidente - Osvaldo Castro - David Duarte - João Miranda - José Renato Gonçalves - Artur Trindade - Antero Fernandes Rôlo - Diogo Lacerda Machado - João Perry da Câmara.
+Lisboa, 24 de Fevereiro de 2010. - António José Pimpão, presidente - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 203011306

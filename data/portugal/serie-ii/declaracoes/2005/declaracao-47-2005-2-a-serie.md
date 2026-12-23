@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Declaração n.º 47/2005 (2.ª série)
 
-Declaração n.º 47/2005 (2.ª série). - Em cumprimento do disposto no n.º 2 do artigo 6.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, torna-se público que, no uso da competência que lhe foi delegada pelo despacho do Primeiro-Ministro n.º 3503/2005, publicado no Diário da República, 2.ª série, n.º 34, de 17 de Fevereiro de 2005, o Ministro Adjunto do Primeiro-Ministro, por despacho de 18 de Fevereiro de 2005, declarou, ao abrigo do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, a utilidade pública da Associação Dr. Manuel Luciano da Silva, com sede em São Pedro de Castelões, Vale de Cambra.
+Declaração n.º 47/2005 (2.ª série). - Em cumprimento do disposto no n.º 2 do artigo 6.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, torna-se público que, no uso da competência que lhe foi delegada pelo despacho do Primeiro-Ministro n.º 3503/2005, publicado no Diário da República, 2.ª série, n.º 34, de 17 de Fevereiro de 2005, o Ministro Adjunto do Primeiro-Ministro, por despacho de 18 de Fevereiro de 2005, declarou, ao abrigo do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, a utilidade pública da Associação Dr. [nome], com sede em São Pedro de Castelões, Vale de Cambra.
 
 Mais se torna público que, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, a declaração de utilidade pública foi efectuada com as seguintes recomendações:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,11 +119,11 @@ Assim, nos termos da alínea g) do artigo 199.º da Constituição, dos artigos 
 
 2 - Adjudicar, por ajuste directo, o fornecimento de combustíveis e lubrificantes de operação, referidos em anexo à presente resolução, no montante máximo de Euro 117 864 233, IVA incluído à taxa legal em vigor, às seguintes entidades:
 
-a) À Petróleos de Portugal - Petrogal, S. A., os combustíveis marine gasoil, gasóleo colorido, AVCAT FSII (JP5), AVTUR - FSII e AVTUR - JET A1 e os lubrificantes 20W50, 15W40, grau 40, para motores fora de borda e óleo para sistema hidráulico, no montante máximo de Euro 103 899 144;
+a) À Petróleos de Portugal - Petrogal, S. A., os combustíveis marine gasoil, gasóleo colorido, [nome] (JP5), AVTUR - FSII e AVTUR - JET A1 e os lubrificantes 20W50, 15W40, grau 40, para motores fora de borda e óleo para sistema hidráulico, no montante máximo de Euro 103 899 144;
 
 b) À BP Portugal - Comércio de Combustíveis e Lubrificantes, S. A., os combustíveis AVTUR - JET A1 e AVGAS 100LL, no montante máximo de Euro 5 322 368;
 
-c) À Shell Lubrificantes SL, S. A., o combustível AVTUR JET A1, no montante máximo de Euro 85 284;
+c) À Shell Lubrificantes SL, S. A., o combustível [nome] A1, no montante máximo de Euro 85 284;
 
 d) À APCOL, Apoio Logístico e Comércio Internacional, Lda., os lubrificantes 3 cSt, 5 cSt classe C/I, 5 cSt classe STD e fluido hidráulico, no montante máximo de Euro 333 070;
 
@@ -143,7 +145,7 @@ Marine gasoil;
 
 Gasóleo colorido;
 
-AVCAT FSII (JP5);
+[nome] (JP5);
 
 AVTUR - FSII;
 

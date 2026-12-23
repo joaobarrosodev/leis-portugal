@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 230/2003 - AP. - Por deliberações dos conselhos de administração das Administrações Regionais de Saúde do Alentejo e do Centro de 17 e 5 de Dezembro de 2002, respectivamente, com a concordância da administradora-delegada do Centro Hospitalar das Caldas da Rainha, no seu despacho de 16 de Outubro de 2002 e do conselho de administração do Hospital do Dr. José Maria Grande - Portalegre na sua deliberação de 26 de Setembro de 2002:
 
-Isabel Maria Barreto Maia Lírio, técnica de diagnóstico e terapêutica - área de dietética - autorizada a requisição, pelo período de um ano, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início de funções a 1 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de diagnóstico e terapêutica - área de dietética - autorizada a requisição, pelo período de um ano, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início de funções a 1 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Janeiro de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

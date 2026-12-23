@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 789/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 30 de Abril de 2003:
 
-Maria Hortênsia Santos Palma, técnica especialista de análises clínicas e saúde pública do quadro do Hospital de Santa Marta, S. A. - promovida a técnica especialista de 1.ª classe de análises clínicas e saúde pública do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data da aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista de análises clínicas e saúde pública do quadro do Hospital de Santa Marta, S. A. - promovida a técnica especialista de 1.ª classe de análises clínicas e saúde pública do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data da aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Maio 2003. - A Presidente do Conselho de Administração, Teresa Sustelo.

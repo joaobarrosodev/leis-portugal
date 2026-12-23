@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Delegação de Competências
 
 Ao abrigo do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, no n.º 3 do artigo 5.º do [Decreto-Lei n.º 203/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2012-174784), de 28 de agosto, e nos Decretos-Leis n.os 197/99, de 8 de junho e n.º 18/2008, de 29 de janeiro, o Conselho Diretivo do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. delibera:
 
-1 - Delegar, sem prejuízo das competências previstas na lei n.º 2/2004, de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a faculdade de subdelegação em cada um/a dos/a diretores/a dos departamentos do Instituto, mestres Ana Maria Oliveira Abreu e José António da Silva Vidrago, e licenciado Pedro Manuel Gomes Costa Gomes Andrade, os poderes necessários para, no âmbito dos departamentos que dirigem, respetivamente, de Investimento, de Estudos, Planeamento e Controlo, e de Apoio à Gestão, praticarem os seguintes atos:
+1 - Delegar, sem prejuízo das competências previstas na lei n.º 2/2004, de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, com a faculdade de subdelegação em cada um/a dos/a diretores/a dos departamentos do Instituto, mestres [nome], e licenciado [nome], os poderes necessários para, no âmbito dos departamentos que dirigem, respetivamente, de Investimento, de Estudos, Planeamento e Controlo, e de Apoio à Gestão, praticarem os seguintes atos:
 
 1.1 - Autorizar a realização de despesas com a aquisição de bens e serviços para o IGFCSS, I. P. e para os fundos sob gestão do instituto, dentro do orçamento parcial atribuído a cada departamento, até ao limite de 1.250 (euro), bem como para praticar todos os atos subsequentes que sejam da competência do órgão competente para a decisão de contratar nos termos do código dos contratos públicos;
 

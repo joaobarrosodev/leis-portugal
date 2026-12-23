@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,6 +136,6 @@ Deliberação n.º 12/2003. - Deliberação sobre renovação de alvará para o 
 
 4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) da artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício da actividade de radiodifusão sonora, com a denominação de TSF/Press, de que é titular a RADIOPRESS - Comunicação e Radiofusão, Lda., a exercer a actividade em ondas métricas - FM, para cobertura regional, com sede no concelho do Porto.
 
-Esta deliberação foi aprovada, por unanimidade, com votos a favor de Manuela Matos (relatora), Armando Torres Paulo (presidente), Sebastião Lima Rego, José Garibaldi (vice-presidente), Carlos Veiga Pereira, Maria de Lurdes Monteiro e José Manuel Mendes.
+Esta deliberação foi aprovada, por unanimidade, com votos a favor de [nome] (relatora), [nome] (presidente), [nome], [nome] (vice-presidente), [nome], [nome].
 
 18 de Dezembro de 2002. - O Presidente, Armando Torres Paulo.

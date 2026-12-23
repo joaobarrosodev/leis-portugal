@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1886/2003. - Por deliberações do Conselho Superior dos Tribunais Administrativos e Fiscais de 2 de Dezembro de 2003:
 
-Dr. Lúcio Alberto de Assunção Barbosa, juiz em comissão permanente de serviço na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
+Dr. [nome], juiz em comissão permanente de serviço na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
 
-Dr. Vítor Manuel Marques Meira, juiz em comissão permanente de serviço na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
+Dr. [nome], juiz em comissão permanente de serviço na Secção de Contencioso Tributário do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
 
-Dr. António Bernardino Peixoto Madureira, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
 
-Dr. António Políbio Ferreira Henriques, procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
+Dr. [nome], procurador-geral-adjunto, em comissão permanente de serviço como juiz na Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - provido, a título definitivo, como juiz conselheiro da mesma Secção e Tribunal.
 
-Dr. Viriato Manuel Pinheiro de Lima, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - renovada, pelo período de dois anos, a licença especial para o exercício das funções de juiz no Tribunal de Última Instância da Região Administrativa Especial de Macau, com efeitos a partir de 20 de Dezembro de 2003.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - renovada, pelo período de dois anos, a licença especial para o exercício das funções de juiz no Tribunal de Última Instância da Região Administrativa Especial de Macau, com efeitos a partir de 20 de Dezembro de 2003.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

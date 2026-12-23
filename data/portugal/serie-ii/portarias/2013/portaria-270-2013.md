@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 O Santuário do Senhor da Serra tem origem numa primitiva capela, provavelmente construída no terceiro quartel do século XVII e ampliada na primeira metade da centúria seguinte, destinada a acolher os muitos romeiros que afluíam ao local. O templo atual pouco ou nada guarda deste primeiro traçado, pois foi demolido e reedificado no início do século XX, no seguimento da construção das hospedarias de peregrinos, contíguas ao adro.
 
-A obra moderna resultou numa igreja típica do revivalismo medievalista coimbrão, conjugando espacialidade e prospeto exterior goticizantes com elementos de inspiração românica. O projeto, da autoria de António Augusto Gonçalves, professor e fundador da Escola Livre das Artes do Desenho, foi completado com azulejos e vitrais executados na mesma escola de Coimbra, atual Escola Avelar Brotero. O retábulo principal, igualmente revivalista, inspira-se no da Sé Velha de Coimbra, de onde provém o púlpito do século XVII, enquanto os retábulos laterais, oitocentistas, vieram da antiga igreja da Misericórdia de Coimbra.
+A obra moderna resultou numa igreja típica do revivalismo medievalista coimbrão, conjugando espacialidade e prospeto exterior goticizantes com elementos de inspiração românica. O projeto, da autoria de [nome], professor e fundador da Escola Livre das Artes do Desenho, foi completado com azulejos e vitrais executados na mesma escola de Coimbra, atual Escola Avelar Brotero. O retábulo principal, igualmente revivalista, inspira-se no da Sé Velha de Coimbra, de onde provém o púlpito do século XVII, enquanto os retábulos laterais, oitocentistas, vieram da antiga igreja da Misericórdia de Coimbra.
 
 Para além da variedade de linguagens arquitetónicas conjugadas num mesmo edifício, a igreja do Senhor da Serra destaca-se por valorizar simultaneamente a produção local e o ensino ministrado na Escola Livre das Artes do Desenho.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1674970:por
 title: Deliberação n.º 385/2010
 short_title: null
-summary: Homologação da eleição do Prof. Doutor Manuel António Cotão de Assunção como reitor da Universidade de Aveiro
+summary: Homologação da eleição do Prof. [nome] como reitor da Universidade de Aveiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 385/2010
 
-Em reunião realizada a 26 de Janeiro de 2010, o Conselho de Curadores deliberou, nos termos da alínea c) do artigo 9.º dos Estatutos da Fundação da Universidade de Aveiro, publicados em Anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de Abril, por unanimidade, homologar a eleição do Senhor Professor Doutor Manuel António Cotão de Assunção para Reitor da Universidade de Aveiro.
+Em reunião realizada a 26 de Janeiro de 2010, o Conselho de Curadores deliberou, nos termos da alínea c) do artigo 9.º dos Estatutos da Fundação da Universidade de Aveiro, publicados em Anexo ao [Decreto-Lei n.º 97/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2009-607752), de 27 de Abril, por unanimidade, homologar a eleição do Senhor Professor Doutor [nome] para Reitor da Universidade de Aveiro.
 
 26 de Janeiro de 2010. - O Presidente do Conselho de Curadores, Dr. Francisco Luís Murteira Nabo.
 

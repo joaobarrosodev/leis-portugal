@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 1239/2002 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Salomé Maria Gomes de Sousa de Ornelas, técnica superior principal do quadro de pessoal do Instituto da Comunicação Social, em exercício de funções dirigentes, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior e requereu, ao abrigo da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do necessário lugar:
+Considerando que a licenciada [nome], técnica superior principal do quadro de pessoal do Instituto da Comunicação Social, em exercício de funções dirigentes, reúne os requisitos legais para acesso à categoria de assessor principal da carreira técnica superior e requereu, ao abrigo da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação do necessário lugar:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Presidência, que seja criado no quadro de pessoal do Instituto da Comunicação Social, aprovado pela [Portaria n.º 304/97](https://diariodarepublica.pt/dr/detalhe/portaria/304-1997-384602), de 9 de Maio, com as alterações introduzidas pela [Portaria n.º 476/98](https://diariodarepublica.pt/dr/detalhe/portaria/476-1998-435014), de 6 de Agosto, um lugar de assessor principal, da carreira técnica superior, a extinguir quando vagar.
 

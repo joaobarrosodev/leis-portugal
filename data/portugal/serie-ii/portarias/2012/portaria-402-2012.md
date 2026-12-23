@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3035396:por
 title: Portaria n.º 402/2012
 short_title: null
-summary: Passagem à situação de reserva do COR PILAV Q-e 049877-H, Mário Rui Aguiar dos Santos, CPESFA
+summary: Passagem à situação de reserva do COR PILAV Q-e [número], [nome], CPESFA
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PILAV:
 
-COR PILAV Q-e 049877-H Mário Rui Aguiar dos Santos - CPESFA
+COR PILAV Q-e [número] [nome] - CPESFA
 
 Conta esta situação desde 12 de julho de 2012
 
-12 de julho de 2012. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, interino, José Alberto Fangueiro da Mata, COR/PILAV.
+12 de julho de 2012. - Por subdelegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, interino, [nome], COR/PILAV.
 
 206324694

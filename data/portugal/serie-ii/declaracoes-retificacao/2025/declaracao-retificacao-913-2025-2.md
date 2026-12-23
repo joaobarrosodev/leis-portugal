@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,59 +95,59 @@ Por ter sido publicado com inexatidão o [Aviso n.º 23900/2025/2](https://diari
 
 Onde se lê:
 
-«Ivo Alberto Valente Tavares, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 06 de janeiro de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 06 de janeiro de 2025.»
 
 deve ler-se:
 
-«Ivo Alberto Valente Tavares, entre 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 6 de janeiro de 2025.»
+«[nome], entre 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 6 de janeiro de 2025.»
 
 3) BEP OE202312/0513
 
 Onde se lê:
 
-«Filippe Clemente, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
 
 deve ler-se:
 
-«Filippe Clemente, entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 1 de fevereiro de 2025.»
+«[nome], entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 1 de fevereiro de 2025.»
 
 Onde se lê:
 
-«Micael Queiroga dos Santos, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de fevereiro de 2025.»
 
 deve ler-se:
 
-«Micael Queiroga dos Santos, entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 1 de fevereiro de 2025.»
+«[nome], entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 1 de fevereiro de 2025.»
 
 6) BEP OE202312/0510
 
 Onde se lê:
 
-«Ana Filipa da Costa Redondo Cancela de Amorim, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 17 de março de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 17 de março de 2025.»
 
 deve ler-se:
 
-«Ana Filipa da Costa Redondo Cancela de Amorim, entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 17 de março de 2025.»
+«[nome], entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 17 de março de 2025.»
 
 7) BEP OE202312/0530
 
 Onde se lê:
 
-«Vera Lisa Mateus de Sá, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de março de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 01 de março de 2025.»
 
 deve ler-se:
 
-«Vera Lisa Mateus de Sá, entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 1 de março de 2025.»
+«[nome], entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 1 de março de 2025.»
 
 14) BEP OE202312/0523
 
 Onde se lê:
 
-«Anabela Costa da Silva, 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 05 de maio de 2025.»
+«[nome], 1.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 05 de maio de 2025.»
 
 deve ler-se:
 
-«Anabela Costa da Silva, entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 5 de maio de 2025.»
+«[nome], entre a 2.ª e 3.ª posição remuneratória - Nível 26 da tabela remuneratória única da carreira especial de técnico superior especialista em estatística, com efeitos a 5 de maio de 2025.»
 
 1 de outubro de 2025. - O Presidente do Conselho Diretivo, António Rua.
 

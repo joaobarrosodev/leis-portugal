@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2174022:por
 title: Portaria n.º 892/2007
 short_title: null
-summary: Ingressa nos quadros permanentes o militar 7100207, capelão-titular graduado em primeiro-tenente Paulo Jorge Oliveira
-  do Carmo
+summary: Ingressa nos quadros permanentes o militar [número], capelão-titular graduado em primeiro-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,8 +92,8 @@ validation:
 
 # Portaria n.º 892/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar o capelão militar 7100207, Paulo Jorge Oliveira do Carmo no quadro dos capelães-titulares da Armada, nos termos da alínea b) do artigo 14.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, graduado no posto de primeiro-tenente a contar de 17 de Setembro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, para efeitos do n.º 2 do artigo 68.º, ocupando uma das duas vacaturas existentes no referido quadro.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar o capelão militar [número], [nome] no quadro dos capelães-titulares da Armada, nos termos da alínea b) do artigo 14.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415), de 26 de Fevereiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444), de 6 de Março, graduado no posto de primeiro-tenente a contar de 17 de Setembro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, para efeitos do n.º 2 do artigo 68.º, ocupando uma das duas vacaturas existentes no referido quadro.
 
-Este capelão, uma vez ingressado, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 4400696, capelão-titular graduado em primeiro-tenente Licínio Luís Assunção da Silva.
+Este capelão, uma vez ingressado, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], capelão-titular graduado em primeiro-tenente [nome].
 
 1 de Outubro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

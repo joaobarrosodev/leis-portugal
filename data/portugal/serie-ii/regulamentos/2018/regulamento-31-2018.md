@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -526,7 +528,7 @@ e) Provocar, participar ou de qualquer modo intervir em desacatos e conflitos ou
 
 ###### Artigo 29.º — Animais perigosos
 
-É expressamente proibido o alojamento, permanente ou temporário, de animais perigosos e potencialmente perigosos (nomeadamente, cães das raças Staffordshire, Bull Terrier, Rottweiler, Tosa, Inu, Cão de Fila Brasileiro, Dogue Argentino, American Staffordshire Terrier e Pit Bull) nas habitações e nos espaços municipais de que o Município do Seixal é proprietário, nos termos previstos no [Decreto-Lei n.º 312/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2003-432861), de 17 de dezembro, e demais legislação e regulamentação específica aplicável.
+É expressamente proibido o alojamento, permanente ou temporário, de animais perigosos e potencialmente perigosos (nomeadamente, cães das raças Staffordshire, Bull Terrier, Rottweiler, Tosa, Inu, [nome], Dogue Argentino, American Staffordshire Terrier e Pit Bull) nas habitações e nos espaços municipais de que o Município do Seixal é proprietário, nos termos previstos no [Decreto-Lei n.º 312/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2003-432861), de 17 de dezembro, e demais legislação e regulamentação específica aplicável.
 
 #### Secção IV — Atribuição de espaços não habitacionais
 

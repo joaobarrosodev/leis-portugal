@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 389/2013
 
-O Pavilhão do Rádio, do Instituto Português de Oncologia de Lisboa Francisco Gentil, projetado pelo arquiteto Carlos Chambers Ramos e inaugurado em 1933, fazia parte de um conjunto de edifícios hospitalares nunca integralmente concretizados. De acordo com a evolução do estilo pessoal de Carlos Ramos em direção ao racionalismo germânico de Walter Gropius e da Bauhaus, o Pavilhão do Rádio constitui um dos poucos exemplares arquitetónicos de cariz funcionalista da sua época, evidenciando-se a pureza racional da sua volumetria de linhas depuradas, sem quaisquer cedências aos alfabetos decorativistas da linguagem déco.
+O Pavilhão do Rádio, do Instituto Português de Oncologia de Lisboa Francisco Gentil, projetado pelo arquiteto [nome] e inaugurado em 1933, fazia parte de um conjunto de edifícios hospitalares nunca integralmente concretizados. De acordo com a evolução do estilo pessoal de [nome] em direção ao racionalismo germânico de [nome], o Pavilhão do Rádio constitui um dos poucos exemplares arquitetónicos de cariz funcionalista da sua época, evidenciando-se a pureza racional da sua volumetria de linhas depuradas, sem quaisquer cedências aos alfabetos decorativistas da linguagem déco.
 
-Para além da sua arquitetura modernista, esta construção foi igualmente pioneira por se tratar da primeira instalação europeia desenhada para obedecer às diretrizes estabelecidas no II Congresso Internacional de Radiologia de Estocolmo de 1928. A sua planificação contou também com os exemplos dos principais centros oncológicos e complexos hospitalares da Europa, de cujo estudo Carlos Ramos retirou sobretudo a lição da conformidade entre forma e função. O edifício afirma a modernidade da sua linguagem com elementos como a cobertura em terraço diferenciado ou a exteriorização das escadas, conseguida através do rasgamento desencontrado de vãos no seu corpo central, ligeiramente destacado.
+Para além da sua arquitetura modernista, esta construção foi igualmente pioneira por se tratar da primeira instalação europeia desenhada para obedecer às diretrizes estabelecidas no II Congresso Internacional de Radiologia de Estocolmo de 1928. A sua planificação contou também com os exemplos dos principais centros oncológicos e complexos hospitalares da Europa, de cujo estudo [nome] retirou sobretudo a lição da conformidade entre forma e função. O edifício afirma a modernidade da sua linguagem com elementos como a cobertura em terraço diferenciado ou a exteriorização das escadas, conseguida através do rasgamento desencontrado de vãos no seu corpo central, ligeiramente destacado.
 
 Apesar das posteriores ampliações do edifício, que implicaram o levantamento de um quarto piso e a parcial uniformização da cobertura, o Pavilhão do Rádio ainda constitui um testemunho de grande valor arquitetónico e patrimonial, para além de evocar a importância do seu autor no contexto da arquitetura portuguesa do século XX.
 

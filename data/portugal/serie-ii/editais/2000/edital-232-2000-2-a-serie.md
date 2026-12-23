@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,19 +208,19 @@ ER=outras experiências relevantes - critérios referenciados na alínea f) do n
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria Deolinda Antunes da Luz Lopes Dias Maurício, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 Vogais efectivos:
 
-Horácia Mariana Sarilho de Figueiredo Peça, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
-Maria dos Anjos Coelho Rodrigues Dixe, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 Vogais suplentes:
 
-Elísio Augusto Gomes Pinto, professor-coordenador da Escola Superior de Enfermagem de Leiria.
+[nome], professor-coordenador da Escola Superior de Enfermagem de Leiria.
 
-Helena da Conceição Borges Pereira Catarino, professora-adjunta da Escola Superior de Enfermagem de Leiria.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Leiria.
 
 No caso de impedimento, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

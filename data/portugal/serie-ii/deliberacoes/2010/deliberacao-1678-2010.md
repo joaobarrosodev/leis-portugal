@@ -4,7 +4,7 @@ id: pt:dre:1314977:por
 title: Deliberação n.º 1678/2010
 short_title: null
 summary: Denúncia do contrato de trabalho em funções públicas por tempo indeterminado do assistente graduado de ginecologia/obstetrícia
-  Fausto José Martins da Graça Barata
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E. de 7 de Setembro de 2010.
 
-Fausto José Martins da Graça Barata, Assistente Graduado de Ginecologia/Obstetrícia, do mapa de pessoal residual do Hospital José Joaquim Fernandes, Beja, desta Unidade Local de Saúde, foi aceite o pedido de denúncia do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a partir de 7 de Setembro de 2010. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Assistente Graduado de Ginecologia/Obstetrícia, do mapa de pessoal residual do Hospital José [nome], Beja, desta Unidade Local de Saúde, foi aceite o pedido de denúncia do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a partir de 7 de Setembro de 2010. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 10 de Setembro de 2010. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

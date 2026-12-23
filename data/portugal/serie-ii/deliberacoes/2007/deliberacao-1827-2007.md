@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2575152:por
 title: Deliberação n.º 1827/2007
 short_title: null
-summary: Destacamento na Direcção-Geral da Saúde da assistente de ginecologia/obstetrícia Lisa Marina Frágoas Ferreira Vicente
+summary: Destacamento na Direcção-Geral da Saúde da assistente de ginecologia/obstetrícia Lisa [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1827/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 21 de Agosto de 2007, proferido por competência própria, foi autorizado o destacamento de Lisa Marina Frágoas Ferreira Vicente, assistente de ginecologia/obstetrícia da carreira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, para o exercício de funções na Direcção-Geral da Saúde, com a carga horária de dezassete horas semanais, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2006-667322), de 7 de Dezembro, pelo período de um ano, com efeitos a partir de 3 de Setembro de 2007.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 21 de Agosto de 2007, proferido por competência própria, foi autorizado o destacamento de Lisa [nome], assistente de ginecologia/obstetrícia da carreira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, para o exercício de funções na Direcção-Geral da Saúde, com a carga horária de dezassete horas semanais, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2006-667322), de 7 de Dezembro, pelo período de um ano, com efeitos a partir de 3 de Setembro de 2007.
 
 31 de Agosto de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

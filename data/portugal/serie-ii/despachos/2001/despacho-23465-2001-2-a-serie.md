@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho n.º 23465/2001 (2.ª série)
 
-Despacho n.º 23 465/2001 (2.ª série). - 1 - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findas as funções de gestor da Intervenção Operacional de Promoção do Potencial de Desenvolvimento Regional para que o licenciado Vítor Manuel Rolo dos Santos foi nomeado pela resolução n.º 59/96, de 3 de Outubro, publicada no Diário da República, 2.ª série, n.º 246, de 23 de Outubro de 1996.
+Despacho n.º 23 465/2001 (2.ª série). - 1 - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findas as funções de gestor da Intervenção Operacional de Promoção do Potencial de Desenvolvimento Regional para que o licenciado [nome] foi nomeado pela resolução n.º 59/96, de 3 de Outubro, publicada no Diário da República, 2.ª série, n.º 246, de 23 de Outubro de 1996.
 
 2 - O presente despacho produz efeitos imediatos.
 

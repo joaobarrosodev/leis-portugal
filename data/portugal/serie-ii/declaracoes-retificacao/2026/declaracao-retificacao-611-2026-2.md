@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, declara-se que na [Deliberação n.º 607/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/607-2026-1125591125), do conselho diretivo da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., publicada no Diário da República, 2.ª série, n.º 100, de 25 de maio de 2026, onde se lê:
 
-«[...] designar o candidato Joaquim Odílio Godinho Fialho, para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 1.º grau - Diretor de Unidade de Desenvolvimento Rural e Licenciamentos, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de junho de 2026.»
+«[...] designar o candidato [nome], para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 1.º grau - Diretor de Unidade de Desenvolvimento Rural e Licenciamentos, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 1 de junho de 2026.»
 
 deve ler-se:
 
-«[...] designar o candidato Joaquim Odílio Godinho Fialho, para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 1.º grau - Diretor de Unidade de Desenvolvimento Rural e Licenciamentos, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 2 de junho de 2026.»
+«[...] designar o candidato [nome], para exercer, em regime de comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo, o cargo de direção intermédia de 1.º grau - Diretor de Unidade de Desenvolvimento Rural e Licenciamentos, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., com efeitos a 2 de junho de 2026.»
 
 6 de julho de 2026. - O Presidente do Conselho Diretivo, Ricardo Miguel Furtado Pinheiro.
 

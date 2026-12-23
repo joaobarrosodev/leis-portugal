@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:173286555:por
 title: Regulamento n.º 928/2021
 short_title: null
-summary: Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica António Xavier
+summary: Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 # Regulamento n.º 928/2021
 
-Nos termos do n.º 4 do artigo 8.º dos Estatutos do Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (ITQB NOVA), homologados pelo [Despacho n.º 7768/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7768-2009-2124570), de 7 de março, publicados no Diário da República, 2.ª série, n.º 53, de 17 de março, obtido o parecer positivo do Conselho do Instituto, em reunião de 14 de abril de 2021, aprovo o Regulamento dos Serviços do Instituto, bem como o respetivo anexo que dele faz parte integrante.
+Nos termos do n.º 4 do artigo 8.º dos Estatutos do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA), homologados pelo [Despacho n.º 7768/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7768-2009-2124570), de 7 de março, publicados no Diário da República, 2.ª série, n.º 53, de 17 de março, obtido o parecer positivo do Conselho do Instituto, em reunião de 14 de abril de 2021, aprovo o Regulamento dos Serviços do Instituto, bem como o respetivo anexo que dele faz parte integrante.
 
 Considerando a necessidade de assegurar a implementação da nova organização e atribuições dos Serviços, que são indispensáveis e prioritárias, urge aprovar nova regulamentação que se ajuste às atuais exigências estruturais, tendo sido, nessa medida, dispensada a audiência pública, nos termos da alínea a) do n.º 3 do artigo 100.º do Código do Procedimento Administrativo e do n.º 3 do artigo 110.º do RJIES, por motivo de urgência.
 
-Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica António Xavier
+Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica [nome]
 
 Preâmbulo
 
@@ -648,7 +650,7 @@ O pessoal dirigente provido à data da entrada em vigor do presente regulamento 
 
 ###### Artigo 24.º — Norma revogatória
 
-O Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica António Xavier ([Regulamento n.º 97/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/97-2015-66679457)), aprovado por despacho do Diretor de 16 de fevereiro de 2015 e publicado no Diário da República, 2.ª Serie, n.º 46, de 6 de março de 2015, fica revogado pelo presente.
+O Regulamento dos Serviços do Instituto de Tecnologia Química e Biológica [nome] ([Regulamento n.º 97/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/97-2015-66679457)), aprovado por despacho do Diretor de 16 de fevereiro de 2015 e publicado no Diário da República, 2.ª Serie, n.º 46, de 6 de março de 2015, fica revogado pelo presente.
 
 ###### Artigo 25.º — Entrada em vigor
 

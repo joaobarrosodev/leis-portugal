@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2365684:por
 title: Portaria n.º 41/2010
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe de engenheiros navais os guardas-marinhas Fernando André Marques Valente
-  Carreto e Catarina Neto Ribeiro
+summary: Promove ao posto de segundo-tenente da classe de engenheiros navais os guardas-marinhas [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 22202 segundo-tenente da classe de Engenheiros Navais João Pedro Soares Grosso.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe de Engenheiros Navais [nome].
 
 Ministério da Defesa Nacional - Marinha, 05-01-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

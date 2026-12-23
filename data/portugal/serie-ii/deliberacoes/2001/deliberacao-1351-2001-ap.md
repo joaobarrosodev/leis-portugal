@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1351/2001 - AP. - Por deliberação de 21 de Maio de 2001 do conselho de administração:
 
-Maria da Conceição Antunes Lima - celebrado contrato de trabalho a termo certo ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, por três meses, eventualmente renováveis, com início em 4 de Junho de 2001, para o exercício de funções correspondentes à categoria de auxiliar de acção médica.
+[nome] - celebrado contrato de trabalho a termo certo ao abrigo da alínea a) do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo artigo 18.º do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, por três meses, eventualmente renováveis, com início em 4 de Junho de 2001, para o exercício de funções correspondentes à categoria de auxiliar de acção médica.
 
 19 de Junho de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

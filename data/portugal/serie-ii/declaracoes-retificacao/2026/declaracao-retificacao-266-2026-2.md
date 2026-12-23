@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 | Nome | Carreira/Categoria | Posicionamento remuneratório |
 | --- | --- | --- |
-| José António Mendonça dos Anjos Sousa Macedo | Técnico Superior | 9.ª posição, nível 50 |
+| [nome] | Técnico Superior | 9.ª posição, nível 50 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posicionamento remuneratório |
 | --- | --- | --- |
-| José António Mendonça dos Anjos Sousa Macedo | Técnico Superior | 8.ª posição, nível 46 |
+| [nome] | Técnico Superior | 8.ª posição, nível 46 |
 
 13 de março de 2026. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

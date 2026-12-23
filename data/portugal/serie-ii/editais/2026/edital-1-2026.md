@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,19 +318,19 @@ O prazo para os candidatos se pronunciarem, por escrito, é de dez dias úteis.
 
 8 - Composição do Júri
 
-Presidente - Professor Doutor Rui Artur Bártolo Calçada, Diretor da Faculdade de Engenharia da Universidade do Porto, no uso de competência delegada por Despacho n.º 14610/2025, publicado no Diário da República, 2.ª série, n.º 236, de 9 de dezembro.
+Presidente - Professor Doutor [nome], Diretor da Faculdade de Engenharia da Universidade do Porto, no uso de competência delegada por Despacho n.º 14610/2025, publicado no Diário da República, 2.ª série, n.º 236, de 9 de dezembro.
 
 Vogais:
 
-Doutora Inês dos Santos Flores Barbosa Colen, Professora Catedrática do Departamento de Engenharia Civil, Arquitetura e Ambiente do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Departamento de Engenharia Civil, Arquitetura e Ambiente do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor Romeu da Silva Vicente, Professor Catedrático do Departamento de Engenharia Civil da Universidade de Aveiro;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Civil da Universidade de Aveiro;
 
-Doutor José António Raimundo Mendes da Silva, Professor Associado do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Associado do Departamento de Engenharia Civil da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Eva Sofia Botelho Machado Barreira, Professora Associada do Departamento de Engenharia Civil e Georrecursos da Faculdade de Engenharia da Universidade do Porto;
+Doutora [nome], Professora Associada do Departamento de Engenharia Civil e Georrecursos da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Vasco Manuel Araújo Peixoto de Freitas, Professor Catedrático do Departamento de Engenharia Civil e Georrecursos da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Civil e Georrecursos da Faculdade de Engenharia da Universidade do Porto.
 
 9 - Outras disposições
 

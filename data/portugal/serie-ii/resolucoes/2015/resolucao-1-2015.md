@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,13 +143,13 @@ Ministério da Economia:
 
 Ministério da Agricultura e do Mar:
 
-- Luís Bruno Dimas Fernandes, Subdiretor-Geral do Gabinete de Planeamento, Políticas e Administração Geral;
+- [nome], Subdiretor-Geral do Gabinete de Planeamento, Políticas e Administração Geral;
 
 - Armando Miguel Perez de Jesus Sequeira, Diretor-Geral da Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos;
 
 Ministério da Saúde:
 
-- Cláudia Sofia Fernandes Monteiro, Diretora de Serviços de Gestão, Informação, Relações Públicas e Arquivo da Secretaria-Geral do Ministério da Saúde;
+- [nome], Diretora de Serviços de Gestão, Informação, Relações Públicas e Arquivo da Secretaria-Geral do Ministério da Saúde;
 
 Ministério da Educação e Ciência:
 
@@ -157,7 +159,7 @@ Ministério da Educação e Ciência:
 
 Ministério da Solidariedade, Emprego e Segurança Social:
 
-- Susana Cristina Lourenço de Paiva, Secretária do Conselho Diretivo do Instituto da Segurança Social, I.P.
+- [nome], Secretária do Conselho Diretivo do Instituto da Segurança Social, I.P.
 
 2 - Renovar, sob proposta da CReSAP, nas funções de peritos da bolsa de peritos da CReSAP, os seguintes trabalhadores, por ministério:
 
@@ -165,7 +167,7 @@ Presidência do Conselho de Ministros:
 
 - Alda Maria das Neves Carneiro Caetano Carvalho, Presidente do Conselho Diretivo do Instituto Nacional de Estatística, I.P.;
 
-- Maria Margarida Ortigão de Almeida Sampaio Ramos, Subdiretora-Geral da Direção-Geral do Livro dos Arquivos e das Bibliotecas;
+- [nome], Subdiretora-Geral da Direção-Geral do Livro dos Arquivos e das Bibliotecas;
 
 - José Santos Soeiro, Presidente do Conselho Diretivo da Agência para o Desenvolvimento e Coesão, I.P.;
 
@@ -173,63 +175,63 @@ Presidência do Conselho de Ministros:
 
 Ministério das Finanças:
 
-- António José Mata Simões, Diretor de Serviços da Direção-Geral da Administração e do Emprego Público;
+- [nome], Diretor de Serviços da Direção-Geral da Administração e do Emprego Público;
 
-- Maria Asensio Menchero, Investigadora Principal da Direção-Geral da Administração e do Emprego Público;
+- [nome], Investigadora Principal da Direção-Geral da Administração e do Emprego Público;
 
-- Maria Antónia Prazeres Pereira, Chefe de Equipa Multidisciplinar da Inspeção-Geral de Finanças;
+- [nome], Chefe de Equipa Multidisciplinar da Inspeção-Geral de Finanças;
 
 Ministério dos Negócios Estrangeiros:
 
-- Luísa de Jesus Curvelo Pacheco, Técnica Superior da Direção-Geral dos Assuntos Europeus;
+- [nome], Técnica Superior da Direção-Geral dos Assuntos Europeus;
 
-- Maria José Mesquita Lopes Carujo, Técnica Superior da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas;
+- [nome], Técnica Superior da Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas;
 
-- Carla Clementina Ventura Alves Freire, Técnica Superior da Inspeção-Geral Diplomática e Consular;
+- [nome], Técnica Superior da Inspeção-Geral Diplomática e Consular;
 
 Ministério da Defesa Nacional:
 
-- Cristina Maria da Cunha Santos, Técnica Superior da Direção-Geral de Pessoal e Recrutamento Militar;
+- [nome], Técnica Superior da Direção-Geral de Pessoal e Recrutamento Militar;
 
-- Luís de Ascensão Correia Galego, Técnico Superior da Direção-Geral de Pessoal e Recrutamento Militar;
+- [nome], Técnico Superior da Direção-Geral de Pessoal e Recrutamento Militar;
 
-- Ana Isabel Fernandes, Diretora de Recursos Humanos da Secretaria-Geral do Ministério da Defesa Nacional;
+- [nome], Diretora de Recursos Humanos da Secretaria-Geral do Ministério da Defesa Nacional;
 
 Ministério da Administração Interna:
 
-- António José Santos Carvalho, Chefe do Departamento de Gestão e Administração de Recursos Humanos do Serviço de Estrangeiros e Fronteiras;
+- [nome], Chefe do Departamento de Gestão e Administração de Recursos Humanos do Serviço de Estrangeiros e Fronteiras;
 
-- Manuel João Alves, Diretor de Departamento de Recursos Humanos da Polícia de Segurança Pública;
+- [nome], Diretor de Departamento de Recursos Humanos da Polícia de Segurança Pública;
 
-- Maria Elizabete Afoito Ramos Leal Lopes, Técnica Superior Principal da Secretaria-Geral do Ministério da Administração Interna;
+- [nome], Técnica Superior Principal da Secretaria-Geral do Ministério da Administração Interna;
 
-- Rui Alberto Pereira Maeiro, Técnico Superior da Secretaria-Geral do Ministério da Administração Interna;
+- [nome], Técnico Superior da Secretaria-Geral do Ministério da Administração Interna;
 
 Ministério da Justiça:
 
-- Ana Maria Vicente da Silva Horta, Diretora do Departamento de Gestão Financeira do Instituto de Gestão Financeira e Equipamentos da Justiça, I.P.;
+- [nome], Diretora do Departamento de Gestão Financeira do Instituto de Gestão Financeira e Equipamentos da Justiça, I.P.;
 
-- Emília da Glória Silva dos Santos, Coordenadora do Setor de Apoio Jurídico e Processamento de Remunerações do Instituto dos Registos e do Notariado, I.P.;
+- [nome], Coordenadora do Setor de Apoio Jurídico e Processamento de Remunerações do Instituto dos Registos e do Notariado, I.P.;
 
-- Luís Cecílio Vidal Gonçalves, Técnico Superior da Secretaria-Geral do Ministério da Justiça;
+- [nome], Técnico Superior da Secretaria-Geral do Ministério da Justiça;
 
-- Maria do Rosário Lagarto Pereira, Diretora de Serviços de Recursos Humanos da Secretaria-Geral do Ministério da Justiça;
+- [nome], Diretora de Serviços de Recursos Humanos da Secretaria-Geral do Ministério da Justiça;
 
 Ministério da Economia:
 
-- João Santiago Leão Ponce Dentinho, Vogal do Conselho Diretivo do Instituto da Construção e do Imobiliário, I.P.;
+- [nome], Vogal do Conselho Diretivo do Instituto da Construção e do Imobiliário, I.P.;
 
-- Anabela Rodrigues da Silva, Técnica Superior da Direção-Geral das Atividades Económicas;
+- [nome], Técnica Superior da Direção-Geral das Atividades Económicas;
 
 Ministério do Ambiente, Ordenamento do Território e Energia:
 
-- João Manuel Santos Vieira, Diretor de Serviços do Instituto da Habitação e da Reabilitação Urbana, I.P.;
+- [nome], Diretor de Serviços do Instituto da Habitação e da Reabilitação Urbana, I.P.;
 
-- José Carlos Silva Pereira, Diretor de Serviços da Direção-Geral de Energia e Geologia;
+- [nome], Diretor de Serviços da Direção-Geral de Energia e Geologia;
 
-- Luísa Conceição Rodrigues Esmeriz, Diretora de Serviços da Direção-Geral do Território;
+- [nome], Diretora de Serviços da Direção-Geral do Território;
 
-- Alexandre Bernardo Macedo Lopes Simões, Vice-Presidente da Agência Portuguesa do Ambiente;
+- [nome], Vice-Presidente da Agência Portuguesa do Ambiente;
 
 Ministério da Agricultura e do Mar:
 
@@ -239,21 +241,21 @@ Ministério da Agricultura e do Mar:
 
 Ministério da Saúde:
 
-- Pedro Emanuel Ventura Alexandre, Vogal do Conselho Diretivo da Administração Central do Sistema de Saúde, I.P.;
+- [nome], Vogal do Conselho Diretivo da Administração Central do Sistema de Saúde, I.P.;
 
-- Fernando José Ramos Lopes de Almeida, Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I.P.;
+- Fernando José Ramos Lopes de Almeida, Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo [nome], I.P.;
 
 Ministério da Educação e Ciência:
 
-- Célia Maria de Viveiros e Sá e Santos, Subdiretora-Geral da Direção-Geral de Planeamento e Gestão Financeira;
+- [nome], Subdiretora-Geral da Direção-Geral de Planeamento e Gestão Financeira;
 
-- Cláudia Fernandes Carvalho, Diretora de Serviços de Emprego e das Relações de Trabalho da Secretaria-Geral do Ministério da Educação e Ciência;
+- [nome], Diretora de Serviços de Emprego e das Relações de Trabalho da Secretaria-Geral do Ministério da Educação e Ciência;
 
 - José Manuel Passos, Diretor-Geral da Direção-Geral de Planeamento e Gestão Financeira;
 
 Ministério da Solidariedade, Emprego e Segurança Social:
 
-- Pedro Jorge de Almeida Ferreira, Chefe de Divisão dos Serviços de Gestão de Recursos Humanos do Gabinete de Estratégia e Planeamento.
+- [nome], Chefe de Divisão dos Serviços de Gestão de Recursos Humanos do Gabinete de Estratégia e Planeamento.
 
 3 - Estabelecer que os currículos dos designados nos termos dos números anteriores são publicados e ficam disponíveis na página eletrónica da CReSAP (www.cresap.pt).
 

@@ -4,7 +4,7 @@ id: pt:dre:117700776:por
 title: Portaria n.º 46/2019
 short_title: null
 summary: Fica a Autoridade Tributária e Aduaneira autorizada a assumir os encargos orçamentais decorrentes da celebração do
-  protocolo para a reinstalação do Serviço de Finanças de Lousã, na Loja de Cidadão da Lousã
+  protocolo para a reinstalação do Serviço de Finanças de Lousã, na [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ A Estratégia tem comportado uma implementação por fases, e que ora se prosseg
 
 A adesão às Lojas de Cidadão acarretará poupanças significativas para o erário público, na medida em que se verificará uma substancial redução dos montantes despendidos com rendas, para além de permitir libertar um conjunto de imóveis cuja utilização era, até à data, pouco eficiente.
 
-Assim, a celebração do protocolo para a Loja do Cidadão de Lousã, que dará corpo ao cumprimento do objetivo governamental preestabelecido, com a reinstalação do Serviço de Finanças do Lousã, implica, ainda assim, a assunção de encargos plurianuais por parte da Autoridade Tributária e Aduaneira.
+Assim, a celebração do protocolo para a [nome], que dará corpo ao cumprimento do objetivo governamental preestabelecido, com a reinstalação do Serviço de Finanças do Lousã, implica, ainda assim, a assunção de encargos plurianuais por parte da Autoridade Tributária e Aduaneira.
 
 Considerando que a adesão às Lojas do Cidadão dará origem a encargos orçamentais em mais de um ano económico, prevendo-se a celebração de protocolo cuja execução financeira irá desenvolver-se entre os anos de 2019 a 2033, torna-se necessária a emissão de portaria conjunta de extensão de encargos, dos membros do Governo responsáveis pelas áreas das finanças e da tutela, a autorizar a repartição plurianual dos encargos financeiros, resultantes da sua execução nos anos económicos de 2019 a 2033.
 
@@ -141,7 +143,7 @@ Assim, em conformidade com o disposto nos termos conjugados da alínea f), do n.
 
 ###### Artigo 1.º — Assunção de encargos
 
-Fica a Autoridade Tributária e Aduaneira autorizada a assumir os encargos orçamentais decorrentes da celebração do protocolo para a reinstalação do Serviço de Finanças de Lousã, na Loja de Cidadão do Lousã, e gestão do respetivo Serviço de Finanças, naquela Loja de Cidadão integrante da Região de Coimbra, encargos estimativos esses que não podem, em cada ano económico, exceder as seguintes importâncias, quando aplicável:
+Fica a Autoridade Tributária e Aduaneira autorizada a assumir os encargos orçamentais decorrentes da celebração do protocolo para a reinstalação do Serviço de Finanças de Lousã, na [nome], e gestão do respetivo Serviço de Finanças, naquela Loja de Cidadão integrante da Região de Coimbra, encargos estimativos esses que não podem, em cada ano económico, exceder as seguintes importâncias, quando aplicável:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2019/01/007000000/0134301344.pdf)
 

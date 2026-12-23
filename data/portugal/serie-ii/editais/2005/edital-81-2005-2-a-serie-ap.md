@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 81/2005 (2.ª série) - AP
 
-Edital n.º 81/2005 (2.ª série) - AP. - Regulamento e tabelas de taxas e licenças para o ano de 2005. - Anabela Gonçalves Moreira Miranda Bastos, presidente da Junta de Freguesia de São João dos Montes:
+Edital n.º 81/2005 (2.ª série) - AP. - Regulamento e tabelas de taxas e licenças para o ano de 2005. - [nome], presidente da Junta de Freguesia de São João dos Montes:
 
 Faz saber, para cumprimento do disposto no artigo 91.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, alterado pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia de Freguesia de São João dos Montes, em sessão ordinária realizada no dia 17 de Dezembro de 2004, mediante proposta da Junta de Freguesia aprovada em 24 de Novembro, aprovou o Regulamento e tabela de taxas e licenças para 2005.
 

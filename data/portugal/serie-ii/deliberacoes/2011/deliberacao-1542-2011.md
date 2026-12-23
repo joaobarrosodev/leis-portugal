@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ g) Gabinete de Comunicação e Imagem;
 
 h) Gabinete de Qualidade e Auditoria.
 
-2) Ao Vogal do Conselho Directivo, Engº. José Pedro Godinho Oliveira Lopes, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
+2) Ao Vogal do Conselho Directivo, Engº. [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
 
 a) Departamento de Transportes;
 
@@ -168,7 +170,7 @@ b) Departamento de Telecomunicações e Informática;
 
 c) Logística.
 
-3) Ao Vogal do Conselho Directivo, Dr. Júlio Paulo Candeias Pedro, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
+3) Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
 
 a) Gabinete de Planeamento e Controlo de Gestão;
 
@@ -208,7 +210,7 @@ i) Autorizar, caso a caso e mediante fundamentação adequada, a condução de v
 
 j) Autorizar o abate dos bens ao inventário nos termos do artigo 12.º do [Decreto-Lei n.º 307/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-1994-571605), de 21.12 e da portaria n.º 671/2000, 2.ª série, de 17 de Abril.
 
-3) Ao abrigo das alíneas m) e n) do n.º 3 do artigo 3.º da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e do ponto 10 do Regulamento de Transporte de Doentes, aprovado pela [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28 de Setembro, com as alterações introduzidas pelas Portarias n.º 1301-A/2002, de 28 de Setembro e n.º 402/2007, de 10 de Abril, delega ainda, no Vogal, licenciado José Pedro Godinho Oliveira Lopes, os poderes de:
+3) Ao abrigo das alíneas m) e n) do n.º 3 do artigo 3.º da Lei Orgânica do INEM, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e do ponto 10 do Regulamento de Transporte de Doentes, aprovado pela [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28 de Setembro, com as alterações introduzidas pelas Portarias n.º 1301-A/2002, de 28 de Setembro e n.º 402/2007, de 10 de Abril, delega ainda, no Vogal, licenciado [nome], os poderes de:
 
 a) Autorizar a emissão de certificados de vistoria;
 

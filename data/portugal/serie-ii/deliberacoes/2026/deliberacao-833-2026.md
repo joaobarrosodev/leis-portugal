@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1150573759:por
 title: Deliberação n.º 833/2026
 short_title: null
-summary: Manutenção das comissões de serviço das licenciadas Carla Maria Carvalho Tomás Gil e Raquel Monteiro Ferreira Afonso.
+summary: Manutenção das comissões de serviço das licenciadas [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que, na definição da reorganização deste instituto, foram criadas por deliberação do Conselho Diretivo, nos termos do n.º 7 do artigo 1.º da [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, no âmbito do Departamento de Desenvolvimento da Missão, a Unidade de Desenvolvimento, Inclusão e Transformação Educativa (UDITE) e a Unidade de Desenvolvimento Social e Autonomização (UDSA), sendo as respetivas competências definidas na antedita deliberação.
 
-Considerando, também, que as referidas Unidades sucedem à Unidade de Educação e Formação (UEF) e à Unidade de Ação Social e Acolhimento (UASA), mantendo, no essencial, as mesmas competências, e que os atuais cargos de Diretor da UDITE e da UDSA são cargos de direção intermédia de 2.º grau, e sucedem no mesmo nível aos cargos anteriores de Diretores da UEF e UASA.
+Considerando, também, que as referidas Unidades sucedem à Unidade de Educação e Formação (UEF) e à Unidade de Ação Social e Acolhimento (UASA), mantendo, no essencial, as mesmas competências, e que os atuais cargos de Diretor da [nome] são cargos de direção intermédia de 2.º grau, e sucedem no mesmo nível aos cargos anteriores de Diretores da [nome].
 
 Unidade de Ação Social e Acolhimento foram designadas em comissão de serviço pelo período de três anos, com efeitos, respetivamente, a 16 de julho de 2024 e 10 de junho de 2024, conforme [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), publicado na 2.ª série do Diário da República, n.º 89, de 8 de maio, [Aviso n.º 8590/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/8590-2024-862751299), publicado na 2.ª série do Diário da República, n.º 80, de 23 de abril, as quais se encontravam em curso à data da entrada em vigor do [Decreto-Lei n.º 11/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2026-1017369017), de 21 de janeiro.
 
@@ -118,9 +120,9 @@ Considerando, por último, que se revela essencial assegurar a estabilidade orga
 
 Assim, ao abrigo do disposto na alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, e no n.º 2 do artigo 2.º dos Estatutos da CPL, IP, o Conselho Diretivo delibera manter, até ao respetivo termo, as comissões de serviço:
 
-a) Da Licenciada Carla Maria Carvalho Tomás Gil, no cargo de Diretora da Unidade de Desenvolvimento, Inclusão e Transformação Educativa (UDITE), cargo de direção intermédia de 2.º grau;
+a) Da Licenciada [nome], no cargo de Diretora da Unidade de Desenvolvimento, Inclusão e Transformação Educativa (UDITE), cargo de direção intermédia de 2.º grau;
 
-b) Da Licenciada Raquel Monteiro Ferreira Afonso, no cargo de Diretora da Unidade de Desenvolvimento Social e Autonomização (UDSA), cargo de direção intermédia de 2.º grau.
+b) Da Licenciada [nome], no cargo de Diretora da Unidade de Desenvolvimento Social e Autonomização (UDSA), cargo de direção intermédia de 2.º grau.
 
 A presente deliberação produz efeitos a 13 de maio de 2026.
 

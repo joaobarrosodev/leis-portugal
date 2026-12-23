@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,75 +98,75 @@ Onde se lê:
 
 «Júri n.º 30 de Medicina Geral e Familiar - Região Norte
 
-Ana Maria Carvalho Ribeiro - Aprovada
+[nome] - Aprovada
 
-Ana Raquel Barreira Cunha - Aprovada
+[nome] - Aprovada
 
-Ana Sofia da Costa Alves - Aprovada
+[nome] - Aprovada
 
-Catarina Maria Madureira Baptista Marques Pinho - Aprovada
+[nome] - Aprovada
 
-Cristina Maria Duarte Barbosa - Aprovada
+[nome] - Aprovada
 
-Diana Doares da Eira - Aprovada
+[nome] - Aprovada
 
-Diana Sofia Dantas Matos - Aprovada
+[nome] - Aprovada
 
-Filipa Fernandes Albuquerque Tavares - Aprovada
+[nome] - Aprovada
 
-Helena Isabel Azevedo Cruz - Aprovada
+[nome] - Aprovada
 
-Joana Susete Nogueira Ribeiro - Aprovada
+[nome] - Aprovada
 
-Manuel Jorge Pinto Godinho - Aprovado
+[nome] - Aprovado
 
-Maria João Abreu Pinto - Aprovada
+[nome] - Aprovada
 
-Maria João Carvalho Abreu - Aprovada
+[nome] - Aprovada
 
-Patrícia Rodrigues da Cunha - Aprovada
+[nome] - Aprovada
 
-Pedro Filipe Leite Alves - Aprovado
+[nome] - Aprovado
 
-Pedro Nuno do Rego Miranda - Aprovado
+[nome] - Aprovado
 
-Raquel de Sousa Meireles - Aprovada»
+[nome] - Aprovada»
 
 deve ler-se:
 
 «Júri n.º 30 de Medicina Geral e Familiar - Região Norte
 
-Ana Maria Carvalho Ribeiro - Aprovada
+[nome] - Aprovada
 
-Ana Raquel Barreira Cunha - Aprovada
+[nome] - Aprovada
 
-Ana Sofia da Costa Alves - Aprovada
+[nome] - Aprovada
 
-Catarina Maria Madureira Baptista Marques Pinho - Aprovada
+[nome] - Aprovada
 
-Cristina Maria Duarte Barbosa - Aprovada
+[nome] - Aprovada
 
-Diana Doares da Eira - Aprovada
+[nome] - Aprovada
 
-Diana Sofia Dantas Matos - Aprovada
+[nome] - Aprovada
 
-Filipa Fernandes Albuquerque Tavares - Aprovada
+[nome] - Aprovada
 
-Helena Isabel Azevedo Cruz - Aprovada
+[nome] - Aprovada
 
-Joana Susete Nogueira Ribeiro - Aprovada
+[nome] - Aprovada
 
-Manuel Jorge Pinto Godinho - Aprovado
+[nome] - Aprovado
 
-Maria João Abreu Pinto - Aprovada
+[nome] - Aprovada
 
-Maria João Carvalho Abreu - Aprovada
+[nome] - Aprovada
 
-Patrícia Rodrigues da Cunha - Aprovada
+[nome] - Aprovada
 
-Pedro Filipe Leite Alves - Aprovado
+[nome] - Aprovado
 
-Pedro Nuno do Rego Miranda - Aprovado»
+[nome] - Aprovado»
 
 24 de julho de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 320/2006. - Por deliberação do conselho de administração de 15 de Fevereiro de 2006, foi homologada a lista de classificação final do ciclo de estudos especiais de neuropediatria aberto pelo aviso n.º 11 601/2003, publicado no Diário da República, 2.ª série, n.º 254, de 3 de Novembro de 2003:
 
-Maria de Fátima de Oliveira Santos Poças - 19,10 valores.
+[nome] - 19,10 valores.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

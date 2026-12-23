@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,13 +194,13 @@ O impresso deve ser dirigido no prazo de 90 dias após o nascimento, salvo os na
 
 1 - Só são elegíveis as despesas realizadas nas farmácias indicadas na seguinte lista:
 
-a) Farmácia Ferraria Paulino, sita na rua Dom Afonso Henriques 131-A, 2040-366 Rio Maior;
+a) Farmácia [nome], sita na rua Dom Afonso Henriques 131-A, 2040-366 Rio Maior;
 
-b) Farmácia Central, sita na rua Mariano de Carvalho 83 CV, 2040-243 Rio Maior;
+b) Farmácia Central, sita na rua [nome] 83 CV, 2040-243 Rio Maior;
 
-c) Farmácia Almeida, sita na rua Alm. Cândido dos Reis 19, 2040-322 Rio Maior;
+c) [nome], sita na rua Alm. [nome] 19, 2040-322 Rio Maior;
 
-d) Farmácia Cândido Barbosa, sita na rua Serpa Pinto 50, 2040-249 Rio Maior.
+d) Farmácia [nome], sita na rua [nome] 50, 2040-249 Rio Maior.
 
 2 - Só são consideradas despesas elegíveis bens considerados indispensáveis ao desenvolvimento da criança.
 

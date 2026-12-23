@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ Regulamento sobre a Utilização das Embarcações Tradicionais
 
 Nota justificativa
 
-As embarcações "Amendoeira", "Pinto Luísa" e "Sal" são propriedade do Município de Alcácer do Sal e têm como objetivo proporcionar passeios lúdico-pedagógicos pelo rio Sado.
+As embarcações "Amendoeira", "[nome]" e "Sal" são propriedade do Município de Alcácer do Sal e têm como objetivo proporcionar passeios lúdico-pedagógicos pelo rio Sado.
 
-Tanto o "Amendoeira" como o "'Pinto Luísa" são embarcações tradicionais - construídas em madeira - utilizadas até ao século XX no transporte de sal e outras mercadorias.
+Tanto o "Amendoeira" como o "'[nome]" são embarcações tradicionais - construídas em madeira - utilizadas até ao século XX no transporte de sal e outras mercadorias.
 
 Estas embarcações foram adquiridas pelo Município após deixarem de desempenhar as suas funções originais, tendo sido recuperadas e adaptadas para passarem a navegar de novo nas águas do Rio Sado, mas com fins culturais e de promoção do concelho de Alcácer do Sal. O Município visa, através da conservação do património náutico do Sado, participar de forma dinâmica na preservação de alguns dos mais importantes testemunhos culturais da história da navegação do Sado.
 
@@ -131,7 +133,7 @@ b) As utilizações em grupo, que resultam de atividades solicitadas por entidad
 
 ###### Artigo 2.º — Âmbito e Aplicação
 
-1 - O regime estabelecido no presente Regulamento aplica-se às embarcações "Amendoeira", "Pinto Luísa" e "Sal", propriedade do Município de Alcácer do Sal, devendo os utilizadores respeitar as suas instruções a bordo.
+1 - O regime estabelecido no presente Regulamento aplica-se às embarcações "Amendoeira", "[nome]" e "Sal", propriedade do Município de Alcácer do Sal, devendo os utilizadores respeitar as suas instruções a bordo.
 
 2 - O presente Regulamento aplica-se ainda, naquilo em que não for incompatível, às iniciativas promovidas pelo Município quanto à utilização das embarcações.
 
@@ -179,13 +181,13 @@ f) Possuir boa condição física para a prática de vela.
 
 a) Para o "Amendoeira": 40 pessoas
 
-b) Para o "Pinto Luísa": 35 pessoas
+b) Para o "[nome]": 35 pessoas
 
 c) Para o "Sal": 6 pessoas
 
 2 - As lotações previstas no número anterior não podem, em caso algum, ser excedidas.
 
-3 - As lotações previstas no n.º 1) não incluem a tripulação, sendo a mesma composta por três elementos no caso do "Amendoeira" e do "Pinto Luísa" e de 1 ou 2 no caso do "Sal".
+3 - As lotações previstas no n.º 1) não incluem a tripulação, sendo a mesma composta por três elementos no caso do "Amendoeira" e do "[nome]" e de 1 ou 2 no caso do "Sal".
 
 4 - Os serviços municipais reservam-se o exclusivo direito de avaliar e de informar os utilizadores do número máximo de pessoas que poderão participar em cada viagem ou iniciativa.
 
@@ -237,7 +239,7 @@ Dadas as características das embarcações (sem cobertura e à vela), as viagen
 
 2 - No princípio de cada ano civil é elaborado um horário específico diário para o período de realização das viagens.
 
-3 - O calendário, horário e informação sobre a marcação destas viagens estarão disponíveis no Posto de Turismo do Município de Alcácer do Sal, com os contactos telefónicos: 265247013 e 911794685 e em www.cm-alcacerdosal.ptwww.cm-alcacerdosal.ptwww.cm-alcacerdosal.pt.
+3 - O calendário, horário e informação sobre a marcação destas viagens estarão disponíveis no Posto de Turismo do Município de Alcácer do Sal, com os contactos telefónicos: [número] e [número] e em www.cm-alcacerdosal.ptwww.cm-alcacerdosal.ptwww.cm-alcacerdosal.pt.
 
 4 - As embarcações podem efetuar viagens de meio-dia ou de dia inteiro.
 

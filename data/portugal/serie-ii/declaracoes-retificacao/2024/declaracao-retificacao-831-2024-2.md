@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ Retifica o [Despacho (extrato) n.º 9209/2024](https://diariodarepublica.pt/dr/d
 
 Onde se lê "na reunião do Conselho Científico da UAb, de 20 de dezembro de 2024, com a Deliberação n.º 250/CC/2023" deve ler-se "na reunião do Conselho Científico da UAb, de 20 de dezembro de 2023, com a Deliberação n.º 250/CC/2023".
 
-30 de agosto de 2024. - O Vice-Reitor, Prof. Doutor, José das Candeias Sales.
+30 de agosto de 2024. - O Vice-Reitor, Prof. Doutor, [nome].
 
 318073914

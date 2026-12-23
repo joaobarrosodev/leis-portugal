@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente do Serviço de Material no posto de tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno, 17359404, Nelson Jorge da Silva Capela - 14,41
+Alferes aluno, [número], [nome] - 14,41
 
-Alferes aluno, 09344204, Luís Carlos Rodrigues Vermelho - 13,95
+Alferes aluno, [número], [nome] - 13,95
 
-Alferes aluno, 05029403, Carlos Filipe Marques Castanheira - 12,99
+Alferes aluno, [número], [nome] - 12,99
 
 Contam a antiguidade no posto de Alferes desde 01 de outubro de 2011.
 

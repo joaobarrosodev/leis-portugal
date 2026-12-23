@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 8/2002
 
-Deliberação n.º 8/2002. - Deliberação sobre transmissão do alvará para o exercício de radiodifusão sonora de Rádio Clube de Monsanto, C. R. L., para MONSANTORÁDIO - Rádio Clube de Monsanto, Unipessoal Lda. - 1 - Em 28 de Agosto de 2001, deu entrada na Alta Autoridade para a Comunicação Social (AACS), um pedido de transmissão do alvará para o exercício de radiodifusão sonora, de que é titular a Rádio Clube de Monsanto, C. R. L., na frequência 98,7 MHz, do concelho de Idanha-a-Nova, a favor de MONSANTORÁDIO - Rádio Clube de Monsanto, Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
+Deliberação n.º 8/2002. - Deliberação sobre transmissão do alvará para o exercício de radiodifusão sonora de Rádio Clube de Monsanto, C. R. L., para MONSANTORÁDIO - Rádio Clube de Monsanto, [nome]. - 1 - Em 28 de Agosto de 2001, deu entrada na Alta Autoridade para a Comunicação Social (AACS), um pedido de transmissão do alvará para o exercício de radiodifusão sonora, de que é titular a Rádio Clube de Monsanto, C. R. L., na frequência 98,7 MHz, do concelho de Idanha-a-Nova, a favor de MONSANTORÁDIO - Rádio Clube de Monsanto, Unipessoal, Lda., para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser concedida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua atribuição, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes documentos:
 
@@ -140,6 +142,6 @@ f) Estatuto editorial.
 
 3.8 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora da Rádio Clube de Monsanto, C. R. L., a favor de MONSANTORÁDIO - Rádio Clube de Monsanto, Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará, do concelho de Idanha-a-Nova, que emite em FM, na frequência de 98,7 MHz.
 
-Esta transmissão foi aprovada por unanimidade com votos de Fátima Resende (relatora), Artur Portela, José Garibaldi, Maria de Lurdes Monteiro, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes.
+Esta transmissão foi aprovada por unanimidade com votos de [nome] (relatora), [nome], [nome], [nome], [nome], [nome].
 
 5 de Dezembro de 2001. - O Presidente, Armando Torres Paulo, juiz conselheiro.

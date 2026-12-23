@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 969/2007
 
-Pela portaria n.º 217/2007, publicada no Diário da República, 2.ª série, n.º 41, de 27 de Fevereiro de 2007, foi autorizada a cessão ao município de Carregal do Sal, a título definitivo e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do imóvel denominado Antiga Escola Preparatória de Carregal do Sal - ex-Colégio Nun'Álvares, sito na freguesia de Oliveira do Conde, concelho de Carregal do Sal, distrito de Viseu, inscrito na matriz predial da freguesia de Oliveira sob os artigos 1679 e 1680, registado na Conservatória do Registo Predial de Santa Comba Dão a favor do Estado sob a inscrição n.º 19911, a fl. 107 v.º do livro G-25 e descrito sob o n.º 51940, a fl. 36 do livro n.º 132, tendo em vista a instalação de uma escola de artes e ofícios.
+Pela portaria n.º 217/2007, publicada no Diário da República, 2.ª série, n.º 41, de 27 de Fevereiro de 2007, foi autorizada a cessão ao município de Carregal do Sal, a título definitivo e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do imóvel denominado Antiga Escola Preparatória de Carregal do Sal - ex-Colégio Nun'Álvares, sito na freguesia de Oliveira do Conde, concelho de Carregal do Sal, distrito de Viseu, inscrito na matriz predial da freguesia de Oliveira sob os artigos [número], registado na Conservatória do Registo Predial de Santa Comba Dão a favor do Estado sob a inscrição n.º 19911, a fl. 107 v.º do livro G-25 e descrito sob o n.º 51940, a fl. 36 do livro n.º 132, tendo em vista a instalação de uma escola de artes e ofícios.
 
 Uma vez que o município de Carregal do Sal pretende que o referido imóvel para além do fim a que foi cedido contemple igualmente a instalação de um centro educativo no âmbito da requalificação do parque escolar do concelho de Carregal do Sal, prevendo-se que venha a albergar berçário, pré-escolar e 1.º ciclo, mantendo-se desta forma o reconhecimento do interesse público:
 

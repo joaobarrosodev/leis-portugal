@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,28 +101,28 @@ Onde se lê:
 
 | Posto | Matrícula | Nome |  |
 | --- | --- | --- | --- |
-| Sargento-Chefe | 1930651 | Francisco António Ferreira de Sousa |  |
-| Cabo-Mor | 1920281 | Gaspar Carlos Martins de Oliveira |  |
-| Cabo-Mor | 1930049 | António Luís Antunes Carvalho |  |
-| Cabo-Mor | 1930473 | António dos Santos Alves |  |
-| Cabo-Chefe | 1930533 | Francisco José Saraiva Neto Carvalhinho |  |
-| Cabo-Chefe | 1930536 | António José Caetano Cordeiro |  |
-| Cabo | 1920570 | Artur dos Santos Dias |  |
-| Cabo | 1920585 | José Fernando Sousa da Cunha |  |
-| Cabo | 1930255 | Pedro Manuel Rodrigues de Lima Nogueira |  |
-| Cabo | 1930408 | Paulo César Brás Lopes |  |
-| Cabo | 1930420 | Carlos Manuel Moisés |  |
-| Cabo | 1930424 | Aníbal Joaquim Moura Regente |  |
-| Cabo | 1930435 | Cândido José Pires Ferreira |  |
-| Cabo | 1930442 | José Salazar Marrão |  |
-| Cabo | 1930508 | Henrique Jorge Lourenço |  |
-| Cabo | 1930513 | Eusébio Baptista Rodrigues |  |
-| Cabo | 1930537 | Adelino Pedro Fernandes Teixeira |  |
-| Cabo | 1930545 | João Filipe Teixeira |  |
-| Cabo | 1930584 | Manuel Luís Flores Fernandes |  |
-| Cabo | 1930639 | Manuel Joaquim Caseiro Dias |  |
-| Cabo | 1930661 | Paulo Eduardo Gouveia Bordalo |  |
-| Cabo | 1930678 | Jorge Manuel Grilo Inácio | » |
+| Sargento-Chefe | [número] | [nome] |  |
+| Cabo-Mor | [número] | [nome] |  |
+| Cabo-Mor | [número] | [nome] |  |
+| Cabo-Mor | [número] | [nome] |  |
+| Cabo-Chefe | [número] | [nome] |  |
+| Cabo-Chefe | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] | » |
 
 deve ler-se:
 
@@ -128,33 +130,33 @@ deve ler-se:
 
 | Posto | Matrícula | Nome |
 | --- | --- | --- |
-| Cabo-Mor | 1920281 | Gaspar Carlos Martins de Oliveira |
-| Cabo-Mor | 1930049 | António Luís Antunes Carvalho |
-| Cabo | 1920570 | Artur dos Santos Dias |
-| Cabo | 1920585 | José Fernando Sousa da Cunha |
-| Cabo | 1930255 | Pedro Manuel Rodrigues de Lima Nogueira |
+| Cabo-Mor | [número] | [nome] |
+| Cabo-Mor | [número] | [nome] |
+| Cabo | [número] | [nome] |
+| Cabo | [número] | [nome] |
+| Cabo | [número] | [nome] |
 
 Comando Territorial de Bragança
 
 | Posto | Matrícula | Nome |  |
 | --- | --- | --- | --- |
-| Sargento-Chefe | 1930651 | Francisco António Ferreira de Sousa |  |
-| Cabo-Mor | 1930473 | António dos Santos Alves |  |
-| Cabo-Chefe | 1930533 | Francisco José Saraiva Neto Carvalhinho |  |
-| Cabo-Chefe | 1930536 | António José Caetano Cordeiro |  |
-| Cabo | 1930408 | Paulo César Brás Lopes |  |
-| Cabo | 1930420 | Carlos Manuel Moisés |  |
-| Cabo | 1930424 | Aníbal Joaquim Moura Regente |  |
-| Cabo | 1930435 | Cândido José Pires Ferreira |  |
-| Cabo | 1930442 | José Salazar Marrão |  |
-| Cabo | 1930508 | Henrique Jorge Lourenço |  |
-| Cabo | 1930513 | Eusébio Baptista Rodrigues |  |
-| Cabo | 1930537 | Adelino Pedro Fernandes Teixeira |  |
-| Cabo | 1930545 | João Filipe Teixeira |  |
-| Cabo | 1930584 | Manuel Luís Flores Fernandes |  |
-| Cabo | 1930639 | Manuel Joaquim Caseiro Dias |  |
-| Cabo | 1930661 | Paulo Eduardo Gouveia Bordalo |  |
-| Cabo | 1930678 | Jorge Manuel Grilo Inácio | » |
+| Sargento-Chefe | [número] | [nome] |  |
+| Cabo-Mor | [número] | [nome] |  |
+| Cabo-Chefe | [número] | [nome] |  |
+| Cabo-Chefe | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] |  |
+| Cabo | [número] | [nome] | » |
 
 11 de novembro de 2024. - O Diretor de Justiça e Disciplina, Hugo Alexandre das Neves Dias da Silva, Coronel.
 

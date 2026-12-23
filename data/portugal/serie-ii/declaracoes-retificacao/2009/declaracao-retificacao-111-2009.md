@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,22 +89,22 @@ Declaração de rectificação n.º 111/2009
 
 Por ter sido publicado com inexactidão o despacho (extracto) n.º 31554/2008 (2.ª série) publicado no Diário da República n.º 238, de 10 de Dezembro de 2008, rectifica-se que, onde se lê:
 
-«Luís António Antunes Francisco - contrato administrativo de provimento»
+«[nome] - contrato administrativo de provimento»
 
-«Célio Gonçalo Cardoso Marques - contrato administrativo de provimento»
+«[nome] - contrato administrativo de provimento»
 
-«Cristina Maria Mendes Andrade - contrato administrativo de provimento»
+«[nome] - contrato administrativo de provimento»
 
-«Ana Cristina Becerra Nata dos Santos - contrato administrativo de provimento»
+«[nome] - contrato administrativo de provimento»
 
 Deve ler-se:
 
-«Luís António Antunes Francisco - renovado o contrato administrativo de provimento»
+«[nome] - renovado o contrato administrativo de provimento»
 
-«Célio Gonçalo Cardoso Marques - renovado o contrato administrativo de provimento»
+«[nome] - renovado o contrato administrativo de provimento»
 
-«Cristina Maria Mendes Andrade - renovado o contrato administrativo de provimento»
+«[nome] - renovado o contrato administrativo de provimento»
 
-«Ana Cristina Becerra Nata dos Santos - renovado o contrato administrativo de provimento»
+«[nome] - renovado o contrato administrativo de provimento»
 
 19 de Setembro de 2008. - O Presidente, António Pires da Silva.

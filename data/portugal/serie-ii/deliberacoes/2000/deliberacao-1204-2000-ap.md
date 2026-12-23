@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,6 +106,6 @@ validation:
 
 Deliberação n.º 1204/2000 - AP. - Por deliberação de 20 de Junho de 2000 do conselho de administração, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 135/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1996-405373), de 13 de Agosto, conjugado com o n.º 10 do mapa II, anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578):
 
-Vítor Manuel Gamboa Nunes Proença, assistente eventual - nomeado, definitivamente, na categoria de assistente hospitalar de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 20 de Junho de 2000. A nomeação efectuou-se ao abrigo do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, e do artigo 4.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], assistente eventual - nomeado, definitivamente, na categoria de assistente hospitalar de otorrinolaringologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos a partir de 20 de Junho de 2000. A nomeação efectuou-se ao abrigo do artigo 15.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, n.º 35 da [Portaria n.º 43/98](https://diariodarepublica.pt/dr/detalhe/portaria/43-1998-222785), de 26 de Janeiro, e do artigo 4.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 28 de Junho de 2000. - O Chefe da Repartição de Administração de Pessoal, Marcelino Gonçalves.

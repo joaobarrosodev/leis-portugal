@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ Ao abrigo do disposto no [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt
 
 1.2 - Nas ausências, faltas ou impedimentos do Vice-Presidente José Manuel Alho, a Presidente do Conselho Diretivo, Teresa Mourão de Almeida, assegura o exercício das competências que lhe tenham sido delegadas ou subdelegadas pelo Conselho Diretivo, nos termos e dentro dos limites da respetiva delegação ou subdelegação, sem prejuízo dos poderes de avocação do Conselho Diretivo.
 
-1.3 - Nas ausências, faltas ou impedimentos simultâneos da Presidente do Conselho Diretivo, Teresa Mourão de Almeida, e do Vice-Presidente José Manuel Alho, as competências que devam ser asseguradas em regime de substituição são exercidas pelo Vice-Presidente Jorge Gaspar, nos termos legalmente aplicáveis e sem prejuízo dos poderes de avocação do Conselho Diretivo.
+1.3 - Nas ausências, faltas ou impedimentos simultâneos da Presidente do Conselho Diretivo, Teresa Mourão de Almeida, e do Vice-Presidente José Manuel Alho, as competências que devam ser asseguradas em regime de substituição são exercidas pelo Vice-Presidente [nome], nos termos legalmente aplicáveis e sem prejuízo dos poderes de avocação do Conselho Diretivo.
 
-1.4 - Os Vice-Presidentes do Conselho Diretivo Margarida Mano, Anabela Barata, Gonçalo da Costa, Susana Graça e José Bernardo Nunes são substituídos, nas suas ausências, faltas ou impedimentos, nas respetivas áreas de atividade, pelos Diretores de Unidade Orgânica a quem tenham sido subdelegadas as correspondentes competências, nos termos das deliberações de delegação e subdelegação de competências em vigor, sem prejuízo dos poderes de avocação do Conselho Diretivo.
+1.4 - Os Vice-Presidentes do Conselho Diretivo [nome], [nome], [nome], [nome] são substituídos, nas suas ausências, faltas ou impedimentos, nas respetivas áreas de atividade, pelos Diretores de Unidade Orgânica a quem tenham sido subdelegadas as correspondentes competências, nos termos das deliberações de delegação e subdelegação de competências em vigor, sem prejuízo dos poderes de avocação do Conselho Diretivo.
 
 1.5 - Os Diretores de Unidade Orgânica apenas podem exercer, ao abrigo da presente norma, as competências que lhes tenham sido validamente subdelegadas pelos respetivos Vice-Presidentes, não lhes sendo atribuídas por esta deliberação quaisquer competências adicionais.
 
 2 - Intervenção do Conselho Diretivo
 
-2.1 - Sempre que, no âmbito da substituição prevista no número anterior, seja necessária a intervenção do Conselho Diretivo ou a prática de ato que não possa ser assegurado pelo Diretor de Unidade Orgânica nos termos das competências que lhe tenham sido subdelegadas, essa intervenção será assegurada pela Presidente do Conselho Diretivo, pelo Vice-Presidente José Manuel Alho ou pelo Vice-Presidente Jorge Gaspar, de acordo com a cadeia de substituição estabelecida na presente deliberação.
+2.1 - Sempre que, no âmbito da substituição prevista no número anterior, seja necessária a intervenção do Conselho Diretivo ou a prática de ato que não possa ser assegurado pelo Diretor de Unidade Orgânica nos termos das competências que lhe tenham sido subdelegadas, essa intervenção será assegurada pela Presidente do Conselho Diretivo, pelo Vice-Presidente José Manuel Alho ou pelo Vice-Presidente [nome], de acordo com a cadeia de substituição estabelecida na presente deliberação.
 
 2.2 - O disposto no número anterior não prejudica as competências próprias do Conselho Diretivo enquanto órgão colegial nem os respetivos poderes de avocação.
 

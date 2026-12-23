@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 255/2024](https://diariodarepublica.pt/dr/detalhe/aviso/255-2024-836147199), publicado no Diário da República, 2.ª série, n.º 4, de 5 de janeiro de 2024, retifica-se que, a p. 39, onde se lê "Felibiano José Raposo Neto, administrativo judicial" deve ler-se "Felibiano José Raposo Neto, administrador judiciário".
+Por ter saído com inexatidão o [Aviso n.º 255/2024](https://diariodarepublica.pt/dr/detalhe/aviso/255-2024-836147199), publicado no Diário da República, 2.ª série, n.º 4, de 5 de janeiro de 2024, retifica-se que, a p. 39, onde se lê "[nome], administrativo judicial" deve ler-se "[nome], administrador judiciário".
 
 29 de fevereiro de 2024. - O Diretor Central, Vasco Sérgio Costa.
 

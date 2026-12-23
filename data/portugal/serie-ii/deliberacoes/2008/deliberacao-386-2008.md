@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1698540:por
 title: Deliberação n.º 386/2008
 short_title: null
-summary: Nomeação da Dr.ª Maria Idália Neves Henriques como adjunta da Direcção Clínica na área do bloco operatório
+summary: Nomeação da Dr.ª [nome] como adjunta da Direcção Clínica na área do bloco operatório
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração, de 29/06/2007:
 
-Maria Idália Neves Henriques, Assistente Graduada de Anestesiologia - nomeada em comissão de serviço, Adjunta da Direcção Clínica na área do Bloco Operatório, com efeitos a 23/02/2007 (cargo remunerado). (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo. 46.º, n.º 1, conjugado com o artigo. 114.º, n.º 1, da lei n.º 98/97, de 26 de Agosto).
+[nome], Assistente Graduada de Anestesiologia - nomeada em comissão de serviço, Adjunta da Direcção Clínica na área do Bloco Operatório, com efeitos a 23/02/2007 (cargo remunerado). (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo. 46.º, n.º 1, conjugado com o artigo. 114.º, n.º 1, da lei n.º 98/97, de 26 de Agosto).
 
 24 de Janeiro de 2008. - A Chefe de Secção, Maria Margarida Nogueira Marques.

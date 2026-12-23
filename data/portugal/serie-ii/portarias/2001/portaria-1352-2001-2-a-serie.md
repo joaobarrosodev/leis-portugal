@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,23 +113,23 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-José António Malveiro Monteiro;
+[nome];
 
-Manuel Francisco Varela de Brito;
+[nome];
 
 Representantes dos agricultores:
 
-Álvaro José Gomes Sequeira de Brito Sampaio;
+[nome];
 
-Luís Pedro Varela Bettencourt;
+[nome];
 
-Representante das associações de defesa do ambiente - Maria do Rosário Gaspar de Oliveira;
+Representante das associações de defesa do ambiente - [nome];
 
-Autarca de freguesia - Joaquim José Dimas Castelhano;
+Autarca de freguesia - [nome];
 
-Representante da Direcção Regional de Agricultura do Alentejo - José Manuel Allen Revez Carrasco;
+Representante da Direcção Regional de Agricultura do Alentejo - [nome];
 
-Representante do Instituto da Conservação da Natureza - Pedro Nuno Azenha Rocha.
+Representante do Instituto da Conservação da Natureza - [nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

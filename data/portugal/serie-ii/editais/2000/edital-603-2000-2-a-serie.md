@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 603/2000 (2.ª série)
 
-Edital n.º 603/2000 (2.ª série). - 1 - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da publicação do presente edital, para recrutamento de dois assistentes para a Escola Superior de Música e das Artes do Espectáculo, para a área científica de Música, disciplina de Produção e Tecnologias da Música (PTM).
+Edital n.º 603/2000 (2.ª série). - 1 - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 4.º, 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que está aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da publicação do presente edital, para recrutamento de dois assistentes para a Escola Superior de Música e das Artes do Espectáculo, para a área científica de Música, disciplina de Produção e Tecnologias da Música (PTM).
 
 2 - O concurso é válido para o ano lectivo de 2000-2001.
 

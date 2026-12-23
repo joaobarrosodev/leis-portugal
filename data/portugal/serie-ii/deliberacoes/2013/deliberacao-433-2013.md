@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675828:por
 title: Deliberação n.º 433/2013
 short_title: null
-summary: Designação em regime de substituição do licenciado Pedro Jorge de Sousa Pinto de Figueiredo como diretor da Unidade
-  de Educação e Formação
+summary: Designação em regime de substituição do licenciado [nome] como diretor da Unidade de Educação e Formação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,61 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento, os Serviços centrais e o Centro Cultural Casapiano. Os Serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as unidades de recursos humanos, de auditoria e qualidade e de assuntos jurídicos e contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro p. p., proceder à designação, em regime de substituição, do licenciado Pedro Jorge de Sousa Pinto de Figueiredo como diretor da unidade de educação e formação, cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro p. p., proceder à designação, em regime de substituição, do licenciado [nome] como diretor da unidade de educação e formação, cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota Curricular
 
-Pedro Jorge de Sousa Pinto de Figueiredo
-
-Professor do quadro de escola da Escola Secundária com 3.º Ciclo Stuart de Carvalhais, em Massamá, desde 1997.
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Design de Comunicação pela F. B. A. U. L.;
-
-Profissionalização para a docência do grupo de recrutamento 600 - Artes Visuais, pela Faculdade de Psicologia e Ciências da Educação de Lisboa, com a classificação de 16,5 valores;
-
-Curso FORGEP - Programa de Formação em Gestão Pública, pelo INA - Instituto Nacional de Administração, com a classificação de 15,6 valores.
-
-Cargos e funções exercidas na atividade profissional:
-
-Diretor da Unidade de Educação e Formação da Casa Pia de Lisboa, de fevereiro de 2008 a janeiro de 2013;
-
-Coordenador nacional do programa transnacional RELAIS II, de setembro de 2006 a dezembro de 2008;
-
-Diretor de Serviços de Educação, Ensino e Ação Social da Casa Pia de Lisboa, de abril de 2006 a janeiro de 2008;
-
-Chefe de Divisão de Educação e Ensino da Casa Pia de Lisboa, de fevereiro de 2005 a abril de 2006;
-
-Assessor da direção na Direção Regional de Educação de Lisboa e Coordenador do gabinete de segurança, para os estabelecimentos de Educação e Ensino, de abril de 2003 a fevereiro de 2005;
-
-Professor com funções técnico-pedagógicas no Centro da Área Educativa de Lisboa Ocidental, de 2001 a 2003;
-
-Professor com funções técnico-pedagógicas na Direção Regional de Educação de Lisboa, de 2000 a 2001;
-
-Coordenador Adjunto do Centro da Área Educativa de Lisboa, de 1999 a 2000, responsável pelos sectores técnico-pedagógico, rede escolar, ensino recorrente, recursos materiais, desporto escolar e acesso ao ensino superior;
-
-Professor com funções técnico-pedagógicas no Centro da Área Educativa de Lisboa, de 1996 e 1999;
-
-Professor do 3.º Ciclo do Ensino Básico e Ensino Secundário, de 1990 a 1996;
-
-Representante da DREL nos Concelhos Municipais de Educação de Almada, Moita, Palmela e Seixal, de 2003 a 2005;
-
-Representante da DREL no Conselho Municipal de Segurança de Lisboa e de Odivelas, de 2003 a 2005;
-
-Representante da DREL na Comissão Executiva da Comissão Distrital de Segurança Rodoviária de Lisboa e de Setúbal, de 2003 a 2005;
-
-Representante da DREL na Secretaria-Geral do Ministério da Educação, para a Segurança nas Escolas, de 2003 a 2005;
-
-Representante da DREL na elaboração do "Manual de Utilização, Manutenção e Segurança das Escolas", de 2004 a 2005;
-
-Responsável pelas jornadas de prevenção "Escolas e Segurança -
-
-2004";
-
-Delegado na Proteção Civil de Lisboa, para os eventos do "Rock in Rio" e "Euro 2004";
-
-Membro do Conselho Local de Educação de Sintra, de 2001 a 2003.
+[…]
 
 11 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

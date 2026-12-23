@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1334/2002 - AP. - Por deliberação do conselho de administração de 7 de Maio de 2002:
 
-Lucina Maria Falcão Mestre, técnica principal (área profissional de ortoptista) do quadro de pessoal deste Hospital - promovida, precedendo concurso interno de acesso limitado, técnica especialista, da carreira de técnico de diagnóstico e terapêutica, área profissional de ortoptista, escalão 1, índice 175, do quadro de pessoal deste Hospital, ficando simultaneamente exonerada do cargo anterior à data da aceitação de nomeação no novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal (área profissional de ortoptista) do quadro de pessoal deste Hospital - promovida, precedendo concurso interno de acesso limitado, técnica especialista, da carreira de técnico de diagnóstico e terapêutica, área profissional de ortoptista, escalão 1, índice 175, do quadro de pessoal deste Hospital, ficando simultaneamente exonerada do cargo anterior à data da aceitação de nomeação no novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Maio de 2002. - O Administrador-Delegado, José Duarte da Costa.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1122/2025/2
 
-A [Deliberação n.º 720/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/720-2025-920033051), publicada no Diário da República, 2.ª série, n.º 105, de 2 de junho de 2025, referente ao reescalonamento dos encargos plurianuais para o contrato de prestação de serviços de receção, vigilância, segurança e apoio no Campus do ISCTE e nas instalações da Residência Universitária Professor José Pinto Peixoto e Escola de Sintra, apresentou as seguintes inexatidões, que assim se retificam:
+A [Deliberação n.º 720/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/720-2025-920033051), publicada no Diário da República, 2.ª série, n.º 105, de 2 de junho de 2025, referente ao reescalonamento dos encargos plurianuais para o contrato de prestação de serviços de receção, vigilância, segurança e apoio no Campus do ISCTE e nas instalações da Residência Universitária Professor [nome], apresentou as seguintes inexatidões, que assim se retificam:
 
 No ponto 1, onde se lê:
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,9 +123,9 @@ validation:
 
 4.1 - [...]
 
-4.2 - Aprovar as candidaturas e a respetiva despesa, relativas a apoios financeiros concedidos por fundos da União Europeia e/ou nacionais geridos pelo DAI e DAM, bem como praticar todos os atos necessários aos indicados fins, nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de €5000 000,00 por beneficiário;
+4.2 - Aprovar as candidaturas e a respetiva despesa, relativas a apoios financeiros concedidos por fundos da União Europeia e/ou nacionais geridos pelo [nome], bem como praticar todos os atos necessários aos indicados fins, nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de €5000 000,00 por beneficiário;
 
-4.3 - Autorizar os pagamentos das ajudas e dos apoios financeiros concedidos por fundos da União Europeia e ou nacionais geridos pelo DAI e DAM, nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de €5000 000,00 por beneficiário;
+4.3 - Autorizar os pagamentos das ajudas e dos apoios financeiros concedidos por fundos da União Europeia e ou nacionais geridos pelo [nome], nos termos das alíneas f) e g) do n.º 2 do artigo 5.º da Lei Orgânica, até ao limite de €5000 000,00 por beneficiário;
 
 4.4 - [...]
 

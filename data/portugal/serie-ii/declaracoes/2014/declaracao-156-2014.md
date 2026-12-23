@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 156/2014
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 24 de julho de 2014, o Tenente de Infantaria n.º 2041125 Emanuel Francisco Esperto Massa, do Comando Territorial de Lisboa, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mérito - Serviços Distintos com que foi agraciado pela Junta de Freguesia de Alcabideche.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 24 de julho de 2014, o Tenente de Infantaria n.º [número] [nome], do Comando Territorial de Lisboa, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Mérito - Serviços Distintos com que foi agraciado pela Junta de Freguesia de Alcabideche.
 
 2 de setembro de 2014. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -854,7 +856,7 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 O Conselho Executivo:
 
-A Directora Executiva, Cristina Cabeçadas (Dr.ª).
+A Directora Executiva, [nome] (Dr.ª).
 
 A Presidente do Conselho Clínico, Cristina Branco (Dr.ª)
 
@@ -862,33 +864,33 @@ O Presidente do Conselho da Comunidade (a nomear).
 
 ## ANEXO I — Unidades funcionais do ACES
 
-USF Santiago - Rua S. Filipe Estrada do Outeiro 2950-208 Palmela.
+USF Santiago - Rua [morada]-208 Palmela.
 
-UCSP Stª Maria - Rua de Damão, n.º 1, 2900-340 Setúbal.
+UCSP Stª Maria - Rua [morada], [morada] Setúbal.
 
-UCSP Azeitão - Rua Artur Horta, n.º 18, 2925-510 Azeitão.
+UCSP Azeitão - Rua [morada], [morada] Azeitão.
 
-UCSP Viso - Rua Batalha do Viso, n.º 46, 2900-264 Setúbal.
+UCSP Viso - Rua [morada], [morada] Setúbal.
 
-UCSP Praça da República - Praça da República, 2900-507 Setúbal.
+UCSP Praça da República - Praça [morada] Setúbal.
 
-UCSP Stºs Nicolau - Rua Augusto Gomes, n.º 25, 2910-123 Setúbal.
+UCSP Stºs Nicolau - Rua [morada], [morada] Setúbal.
 
-UCSP Sado - Rua Manuel Francisco Novo, Stº Ovidio, 2910-357 Setúbal.
+UCSP Sado - Rua Manuel Francisco Novo, Stº Ovidio, [morada] Setúbal.
 
-UCSP S. Sebastião (ex Terroa) - Av. das Descobertas, Urb. Vale do Cobro, 2910-711 Setúbal.
+UCSP S. Sebastião (ex Terroa) - Av. das Descobertas, Urb. Vale [morada]-711 Setúbal.
 
-UCSP Palmela - Rua S. Filipe, Estrada do Outeiro, 2950-208 Palmela.
+UCSP Palmela - Rua S. Filipe, Estrada [morada] Palmela.
 
-UCSP Águas de Moura - Urb. Aldeia do Sobreiro Grande, 2965-568 Águas de Moura.
+UCSP Águas de Moura - Urb. Aldeia do Sobreiro Grande, [morada] Águas de Moura.
 
-UCSP Bº dos Marinheiros - Rua Força do Povo, 2950-553 Qtª do Anjo.
+UCSP Bº dos Marinheiros - Rua [morada]-553 Qtª do Anjo.
 
-UCSP Brejos do Assa - Brejos do Assa, 2950-057 Palmela.
+UCSP Brejos do Assa - Brejos do Assa, [morada] Palmela.
 
-UCSP Pinhal Novo 6 - Av. Zeca Afonso, 2955-220 Pinhal Novo.
+UCSP Pinhal Novo 6 - Av. [morada]-220 Pinhal Novo.
 
-UCSP Pinhal Novo 7 - Rua Guerra Junqueiro, 1 r/c, 2955-194 Pinhal Novo.
+UCSP Pinhal Novo 7 - Rua Guerra Junqueiro, 1 r/c, [morada] Pinhal Novo.
 
 UCSP Qtª do Anjo - Rua João Vaz Corte Real, lote 160, lojas A e B, 2950-752 Qtª Anjo.
 
@@ -898,18 +900,18 @@ UCSP Poceirão - Rua Vasco da Gama, 2965-317 Poceirão.
 
 UCSP Olhos Água - Qtª das Flores, 2950-682 Qtª do Anjo.
 
-URAP - Pólo de Setúbal - Rua de Damão, n.º 2, 2900-340 Setúbal.
+URAP - Pólo de Setúbal - Rua [morada], [morada] Setúbal.
 
-URAP - Pólo de Palmela - Rua S. Filipe, Estrada do Outeiro, 2950-208 Palmela.
+URAP - Pólo de Palmela - Rua S. Filipe, Estrada [morada]-208 Palmela.
 
-USP - Pólo de Setúbal - Rua Luís Gonzaga do Nascimento, n.º 2 r/c Drt, 2900 Setúbal.
+USP - Pólo de Setúbal - Rua [morada] Drt, 2900 Setúbal.
 
-USP - Pólo de Palmela - Rua S. Filipe Estrada do Outeiro, 2950-208 Palmela.
+USP - Pólo de Palmela - Rua [morada] Palmela.
 
-UCC Palmela - Rua S. Filipe Estrada do Outeiro, 2950-208 Palmela.
+UCC Palmela - Rua [morada] Palmela.
 
-UCC Setúbal - Praça do Brasil, n.º 25, r/c Esq., 2900-285 Setúbal.
+UCC Setúbal - Praça [morada], [morada] Setúbal.
 
-Gabinete do Cidadão - Praça do Brasil, n.º 14, 1.º Dtº, 2990-285 Setúbal.
+Gabinete do Cidadão - Praça do Brasil, n.º 14, 1.º Dtº, [morada] Setúbal.
 
 204425227

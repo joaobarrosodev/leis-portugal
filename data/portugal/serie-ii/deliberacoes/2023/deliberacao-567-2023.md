@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213588582:por
 title: Deliberação n.º 567/2023
 short_title: null
-summary: Nomeação de diretor do serviço de nefrologia, Dr.ª Cristina Maria Fonseca Freitas Branco Santos Ferro Vilela
+summary: Nomeação de diretor do serviço de nefrologia, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Conclusão do processo de recrutamento de diretor de serviço de Nefrologia
 
-Sob proposta da Comissão de Avaliação designada para o efeito, foi concluído o processo de recrutamento de um diretor de serviço de nefrologia, aberto pelo [Aviso n.º 3064/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3064-2023-207414457), publicado no Diário da República, 2.ª série, n.º 32, de 14 de fevereiro de 2023, tendo sido nomeado por deliberação do Conselho de Administração de 05/05/2023, a Dr.ª Cristina Maria Fonseca Freitas Branco Santos Ferro Vilela, Diretora do Serviço de Nefrologia, em regime de Comissão de Serviço, com produção de efeitos 01/05/2023.
+Sob proposta da Comissão de Avaliação designada para o efeito, foi concluído o processo de recrutamento de um diretor de serviço de nefrologia, aberto pelo [Aviso n.º 3064/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3064-2023-207414457), publicado no Diário da República, 2.ª série, n.º 32, de 14 de fevereiro de 2023, tendo sido nomeado por deliberação do Conselho de Administração de 05/05/2023, a Dr.ª [nome], Diretora do Serviço de Nefrologia, em regime de Comissão de Serviço, com produção de efeitos 01/05/2023.
 
 09/05/2023. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

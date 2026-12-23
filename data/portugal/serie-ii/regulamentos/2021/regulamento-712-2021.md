@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,7 +252,7 @@ O Olivais Saúde & Bem-Estar prestará serviços na área da Enfermagem e na ár
 
 ###### Artigo 15.º — Marcação de Consultas
 
-1 - O pedido de acesso aos serviços do Olivais Saúde & Bem-Estar é realizado presencialmente na receção do Olivais Saúde & Bem-Estar ou na sede da Freguesia de Olivais, ou por via telefónica, através do contacto geral: 218 540 690.
+1 - O pedido de acesso aos serviços do Olivais Saúde & Bem-Estar é realizado presencialmente na receção do Olivais Saúde & Bem-Estar ou na sede da Freguesia de Olivais, ou por via telefónica, através do contacto geral: [número].
 
 2 - Após a marcação da primeira consulta, será entregue ao utente um cartão de marcação, onde constam os dados, datas e horários das consultas.
 

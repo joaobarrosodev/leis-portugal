@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -845,7 +847,7 @@ c) Garantir o apoio às Unidades de Saúde em colaboração com os utilizadores 
 
 i) Projecto SINUS;
 
-ii) Módulo SAM;
+ii) [nome];
 
 iii) Módulo SAPE;
 
@@ -989,9 +991,9 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 USF Locomotiva - Rua Dr. Miguel Lombarda - 2330-017 Entroncamento
 
-UCSP Alcanena - Rua João Silva Nazário, n.º 45 - 2485-000 Alcanena
+UCSP Alcanena - Rua [morada] - [morada] Alcanena
 
-UCSP Entroncamento - Rua Dr. Miguel Lombarda - 2330-017 Entroncamento
+UCSP Entroncamento - Rua Dr. Miguel Lombarda - [morada] Entroncamento
 
 UCSP Fátima - Rua Jacinta Marto, s/n - 2495-450 Fátima
 
@@ -1001,9 +1003,9 @@ UCSP Torres Novas - Praceta de Entre Águas - 2350-761 Torres Novas
 
 UCC Ourém - Rua Dr. Armando Henrique Reis Vieira - 2490-546 Ourém
 
-USP Alcanena - Rua João Silva Nazário, n.º 45 - 2485-000 Alcanena
+USP Alcanena - Rua [morada] - [morada] Alcanena
 
-USP Entroncamento - Rua Dr. Miguel Lombarda - 2330-017 Entroncamento
+USP Entroncamento - Rua Dr. Miguel Lombarda - [morada] Entroncamento
 
 USP Ourém - Rua Dr. Armando Henrique Reis Vieira - 2490-546 Ourém
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ A publicação do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/det
 
 No âmbito do exercício da atividade de comércio a retalho não sedentário por feirantes e vendedores ambulantes acolheram-se as recentes alterações legislativas e dispôs-se sobre as regras de funcionamento das feiras do Município, definiu-se a regularidade da periodicidade de atribuição de espaços de venda, cuja renovação automática das respetivas licenças deixou de ser possível, e estabeleceram-se os respetivos horários de funcionamento. Nas condições para o exercício da venda ambulante e da atividade de restauração ou de bebidas não sedentárias adotou-se como princípio geral a sua proibição, excecionado em dias festivos e/ou feriados, por ocasião de festas populares e de acordo com a tradição local ou em razão da realização de eventos de índole cultural, recreativo ou desportivo.
 
-Assim, no que concerne aos Mercados Municipais entendeu-se pertinente incluir neste único Regulamento, além das normas comuns aplicáveis à sua exploração, as que constituem os respetivos regulamentos internos, pelo que no Capítulo V do Título II encontramos as normas relativas ao regulamento interno do Mercado Manuel Firmino (secção II), do Mercado José Estêvão (secção III) e do Mercado de Santiago (secção IV), estabelecendo desta forma as regras relativas às condições de admissão dos operadores económicos, os critérios de atribuição dos espaços de venda, as regras de utilização dos espaços de venda, as respetivas normas de funcionamento, nomeadamente as relativas aos horários de funcionamento, condições de cargas e descargas, bem como as regras de utilização das partes comuns, direitos e obrigações dos utentes e penalidades aplicáveis pelo incumprimento das disposições do Regulamento.
+Assim, no que concerne aos Mercados Municipais entendeu-se pertinente incluir neste único Regulamento, além das normas comuns aplicáveis à sua exploração, as que constituem os respetivos regulamentos internos, pelo que no Capítulo V do Título II encontramos as normas relativas ao regulamento interno do Mercado [nome] (secção II), do Mercado [nome] (secção III) e do Mercado de Santiago (secção IV), estabelecendo desta forma as regras relativas às condições de admissão dos operadores económicos, os critérios de atribuição dos espaços de venda, as regras de utilização dos espaços de venda, as respetivas normas de funcionamento, nomeadamente as relativas aos horários de funcionamento, condições de cargas e descargas, bem como as regras de utilização das partes comuns, direitos e obrigações dos utentes e penalidades aplicáveis pelo incumprimento das disposições do Regulamento.
 
 No que diz respeito às "Atividades Diversas", tratadas no Título III, procedeu-se à atualização normativa do regime aplicável à atividade de Guarda-noturno, na sequência da entrada em vigor do novo regime jurídico aplicável, aprovado pela [Lei n.º 105/2015](https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691), de 25 de agosto, e colmatou-se a lacuna identificada no regulamento anterior dispondo sobre as regras aplicáveis à realização de atividades de caráter desportivo, festivo ou outras que possam afetar o trânsito normal.
 
@@ -462,7 +464,7 @@ d) Permanecer na feira após o seu encerramento, salvo com a devida autorizaçã
 
 a) A "Feira dos 28", realiza-se no terrado do Parque de Feiras e Exposições de Aveiro, no dia 28 de cada mês, exceto nos meses de março e abril, podendo realizar-se adicionalmente no dia 14 nos meses de novembro e dezembro, funcionando das 8 às 18 horas, devendo todos os lugares de venda estar ocupados até às 8 horas e 30 minutos.
 
-b) A "Feira das Velharias", destinada a promover a venda e troca de velharias, antiguidades, artigos colecionáveis e similares, realiza-se no espaço público, no centro histórico da cidade de Aveiro, estendendo-se nomeadamente pelo Largo da Praça do Peixe, Rua Tenente Resende, Praça Dr. Joaquim de Melo Freitas, Praça 14 de julho, Rua Mendes Leite, Largo Dr. Jaime Magalhães Lima, Cais dos Botirões e Cais dos Mercantéis, no quarto domingo de cada mês, funcionando das 8 às 17 horas no horário de inverno e das 8 às 19 horas no horário de verão, devendo todos os lugares de venda estar ocupados até às 9 horas.
+b) A "Feira das Velharias", destinada a promover a venda e troca de velharias, antiguidades, artigos colecionáveis e similares, realiza-se no espaço público, no centro histórico da cidade de Aveiro, estendendo-se nomeadamente pelo Largo da Praça do Peixe, Rua Tenente Resende, Praça Dr. Joaquim de Melo Freitas, Praça 14 de julho, Rua Mendes Leite, Largo Dr. Jaime Magalhães Lima, Cais dos [nome], no quarto domingo de cada mês, funcionando das 8 às 17 horas no horário de inverno e das 8 às 19 horas no horário de verão, devendo todos os lugares de venda estar ocupados até às 9 horas.
 
 2 - Os feirantes que participem na "Feira dos 28" estão autorizados a entrar no recinto da feira a partir das 5 horas e 30 minutos para proceder à descarga dos produtos e respetiva montagem até às 8 horas, sendo proibida a entrada, circulação e saída de veículos no interior do recinto entre as 8 e as 16 horas, e devendo todos os produtos e instalações de venda ser removidos e acondicionados para transporte até às 19 horas.
 
@@ -1212,7 +1214,7 @@ b) A realização de operações de cargas e descargas, durante o tempo estritam
 
 ###### Artigo 69.º — Comércio de géneros alimentícios
 
-1 - Os operadores do Mercado Manuel Firmino, têm a obrigação de cumprir escrupulosamente o preceituado na legislação vigente em matéria de comércio de géneros alimentícios, nomeadamente, os Regulamentos (CE) 852/2004 e 853/2004 do Parlamento Europeu e do Conselho ([Decreto-Lei n.º 113/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2006-346743) de 12 de junho) e, demais legislação específica.
+1 - Os operadores do Mercado [nome], têm a obrigação de cumprir escrupulosamente o preceituado na legislação vigente em matéria de comércio de géneros alimentícios, nomeadamente, os Regulamentos (CE) 852/2004 e 853/2004 do Parlamento Europeu e do Conselho ([Decreto-Lei n.º 113/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2006-346743) de 12 de junho) e, demais legislação específica.
 
 2 - O Sistema H.A.C.C.P. (Análise de Perigos e Controlo de Pontos Críticos) é de implementação obrigatória para o setor alimentar e é legalmente imposto aos operadores do Mercado de Santiago.
 
@@ -1260,11 +1262,11 @@ Em local a determinar em cada um dos Mercados Municipais, visível e acessível 
 
 A colocação de quaisquer meios ou suporte de afixação, inscrição ou difusão de mensagens publicitárias nos locais de venda dos Mercados carece de autorização da Câmara Municipal, nos termos do disposto no Regulamento de Publicidade e Ocupação do Espaço Público e dos Horários de Funcionamento do Município de Aveiro.
 
-#### SECÇÃO II — Mercado Manuel Firmino
+#### SECÇÃO II — Mercado [nome]
 
 ###### Artigo 74.º — Atividade e lugares de venda
 
-1 - O Mercado Manuel Firmino é um mercado retalhista, cuja gestão é da Câmara Municipal de Aveiro ou de quem esta vier a designar, instalado em recinto próprio e coberto, destinando-se os lugares de venda à comercialização de fruta, produtos hortícolas, flores, plantas e produtos afins, sementes, carnes, peixes e outros géneros alimentícios, além das demais atividades autorizadas pela Câmara Municipal de Aveiro.
+1 - O Mercado [nome] é um mercado retalhista, cuja gestão é da Câmara Municipal de Aveiro ou de quem esta vier a designar, instalado em recinto próprio e coberto, destinando-se os lugares de venda à comercialização de fruta, produtos hortícolas, flores, plantas e produtos afins, sementes, carnes, peixes e outros géneros alimentícios, além das demais atividades autorizadas pela Câmara Municipal de Aveiro.
 
 2 - São considerados locais de venda de produtos dentro do Mercado:
 
@@ -1280,7 +1282,7 @@ d) Os espaços de flores
 
 ###### Artigo 75.º — Funcionamento e Horário do Mercado
 
-1 - O Mercado Manuel Firmino funcionará de segunda-feira a sábado, das 7 às 19 horas, salvo se outro horário vier a ser aprovado pela Câmara Municipal.
+1 - O Mercado [nome] funcionará de segunda-feira a sábado, das 7 às 19 horas, salvo se outro horário vier a ser aprovado pela Câmara Municipal.
 
 2 - As lojas com acesso ao público pelo exterior do Mercado poderão estar abertas todos os dias, nos termos do Regulamento de Publicidade e Ocupação do Espaço Público e dos Horários de Funcionamento.
 
@@ -1290,7 +1292,7 @@ d) Os espaços de flores
 
 5 - O horário estabelecido não se aplica ao parque de estacionamento nem ao restaurante e bar, localizados no 1.º piso do Mercado, com acessos independentes, que poderão adotar um horário de funcionamento diferenciado.
 
-6 - O Mercado Manuel Firmino está aberto, por princípio, todos os dias do ano, à exceção dos domingos, dos dias 25 e 26 de dezembro e do dia 1 de janeiro de cada ano, podendo a Câmara Municipal definir, no início de cada ano e publicar por edital, os dias de encerramento no todo ou em parte do Mercado.
+6 - O Mercado [nome] está aberto, por princípio, todos os dias do ano, à exceção dos domingos, dos dias 25 e 26 de dezembro e do dia 1 de janeiro de cada ano, podendo a Câmara Municipal definir, no início de cada ano e publicar por edital, os dias de encerramento no todo ou em parte do Mercado.
 
 7 - Certas zonas do Mercado poderão funcionar apenas certos dias da semana ou em dias específicos.
 
@@ -1324,13 +1326,13 @@ b) Noite - à segunda-feira, quarta-feira e sexta-feira das 19 às 22 horas.
 
 3 - Os toldos de encerramento das bancas, a estrutura para a sua fixação e estrutura opcional para exposição de produtos seguem obrigatoriamente as especificações técnicas e normas definidas pela Câmara Municipal.
 
-4 - Os toldos em tecido das bancas têm obrigatoriamente de respeitar a referência e cor (Tafetá Poliéster 5012 - cor 10).
+4 - Os toldos em tecido das bancas têm obrigatoriamente de respeitar a referência e cor ([nome] 5012 - cor 10).
 
-#### SECÇÃO III — Mercado José Estêvão
+#### SECÇÃO III — Mercado [nome]
 
 ###### Artigo 78.º — Atividade e lugares de venda
 
-1 - O Mercado José Estêvão é um mercado retalhista, cuja gestão é da Câmara Municipal de Aveiro ou de quem esta vier a designar, instalado em recinto próprio e coberto, destinando-se os lugares de venda à comercialização de peixe fresco, derivados e outros géneros alimentícios, além das demais atividades autorizadas pela Câmara Municipal de Aveiro.
+1 - O Mercado [nome] é um mercado retalhista, cuja gestão é da Câmara Municipal de Aveiro ou de quem esta vier a designar, instalado em recinto próprio e coberto, destinando-se os lugares de venda à comercialização de peixe fresco, derivados e outros géneros alimentícios, além das demais atividades autorizadas pela Câmara Municipal de Aveiro.
 
 2 - São considerados locais de venda de produtos dentro do Mercado, as bancas e demais lugares a criar pela Câmara Municipal.
 
@@ -1338,13 +1340,13 @@ b) Noite - à segunda-feira, quarta-feira e sexta-feira das 19 às 22 horas.
 
 ###### Artigo 79.º — Funcionamento e Horário do Mercado
 
-1 - O Mercado José Estêvão funcionará de terça-feira a sábado, das 7 horas e 30 minutos às 14 horas, salvo se outro horário vier a ser aprovado pela Câmara Municipal.
+1 - O Mercado [nome] funcionará de terça-feira a sábado, das 7 horas e 30 minutos às 14 horas, salvo se outro horário vier a ser aprovado pela Câmara Municipal.
 
 2 - A Câmara Municipal poderá, a título excecional, autorizar a abertura do Mercado aos domingos, nomeadamente, no âmbito de iniciativas promovidas pelos ocupantes, para a realização de atividades que contribuam para o desenvolvimento económico e turístico do Município.
 
 3 - O horário estabelecido não se aplica ao restaurante e bar, localizados no 1.º piso do Mercado, com acessos independentes, que poderão adotar um horário de funcionamento diferenciado.
 
-4 - O Mercado de José Estêvão está aberto todos os dias do ano, à exceção dos domingos, dos dias 25 e 26 de dezembro e do dia 1 de janeiro de cada ano, podendo a Câmara Municipal definir, no início de cada ano e publicar por edital, os dias de encerramento no todo ou em parte do Mercado.
+4 - O Mercado de [nome] está aberto todos os dias do ano, à exceção dos domingos, dos dias 25 e 26 de dezembro e do dia 1 de janeiro de cada ano, podendo a Câmara Municipal definir, no início de cada ano e publicar por edital, os dias de encerramento no todo ou em parte do Mercado.
 
 5 - Certas zonas do Mercado poderão funcionar apenas certos dias da semana ou em dias específicos.
 
@@ -1420,7 +1422,7 @@ b) Noite - à segunda-feira, quarta-feira e sexta-feira das 16 às 22 horas.
 
 2 - Os toldos de encerramento das bancas, a estrutura para a sua fixação e estrutura opcional para exposição de produtos seguem obrigatoriamente as especificações técnicas e normas definidas pela Câmara Municipal.
 
-3 - Os toldos em tecido das bancas têm obrigatoriamente de respeitar a referência e cor (Tafetá Poliéster 5012 - cor 29).
+3 - Os toldos em tecido das bancas têm obrigatoriamente de respeitar a referência e cor ([nome] 5012 - cor 29).
 
 ### CAPÍTULO VI — Fiscalização e Sanções
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Por despacho de 03-12-2021 do Presidente do Instituto Politécnico de Viseu:
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sequência do procedimento concursal, aberto ao abrigo do artigo 76.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583) de 28 de junho, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a Prof. Doutora Filomena Antunes Sobral, como Professora Coordenadora, do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Educação de Viseu, com efeitos a 12-11-2021, posicionada no escalão 1 índice 220 da tabela remuneratória do pessoal docente do ensino superior politécnico em exclusividade.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sequência do procedimento concursal, aberto ao abrigo do artigo 76.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583) de 28 de junho, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a Prof. [nome], como Professora Coordenadora, do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Educação de Viseu, com efeitos a 12-11-2021, posicionada no escalão 1 índice 220 da tabela remuneratória do pessoal docente do ensino superior politécnico em exclusividade.
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sequência do procedimento concursal, aberto ao abrigo do artigo 76.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583) de 28 de junho, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o Prof. Doutor João Luís Garcês Esteves, como Professor Coordenador, do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Educação de Viseu, com efeitos a 12-11-2021, posicionado no escalão 1 índice 220 da tabela remuneratória do pessoal docente do ensino superior politécnico em exclusividade.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sequência do procedimento concursal, aberto ao abrigo do artigo 76.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583) de 28 de junho, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com o Prof. [nome], como Professor Coordenador, do mapa de pessoal docente do Instituto Politécnico de Viseu, para o exercício de funções na Escola Superior de Educação de Viseu, com efeitos a 12-11-2021, posicionado no escalão 1 índice 220 da tabela remuneratória do pessoal docente do ensino superior politécnico em exclusividade.
 
 18 de fevereiro de 2022. - O Administrador, Joaquim Carlos Magalhães Albuquerque.
 

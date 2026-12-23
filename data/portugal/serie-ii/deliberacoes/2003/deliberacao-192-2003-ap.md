@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 192/2003 - AP. - Por deliberação do conselho de administração deste Centro, de 26 de Novembro de 2002:
 
-Margarida Sizenando Pais Ribeiro da Cunha - autorizada, a seu pedido, a exoneração das funções de assistente de fisiatria, do quadro de pessoal deste Centro, a partir de 1 de Dezembro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada, a seu pedido, a exoneração das funções de assistente de fisiatria, do quadro de pessoal deste Centro, a partir de 1 de Dezembro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Dezembro de 2002. - O Administrador Hospitalar, Carlos Gante.

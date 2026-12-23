@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 208,
 
 «Ramo de Laboratório:
 
-Centro Hospitalar de Coimbra, E. P. E. - Dr. José Nuno da Silva Paiva de Carvalho - 16,9 valores»
+Centro Hospitalar de Coimbra, E. P. E. - Dr. [nome] - 16,9 valores»
 
 deve ler-se:
 
 «Ramo de Laboratório:
 
-Hospitais da Universidade de Coimbra, E. P. E. - Dr. José Nuno da Silva Paiva de Carvalho - 16,9 valores.»
+Hospitais da Universidade de Coimbra, E. P. E. - Dr. [nome] - 16,9 valores.»
 
 2 de Novembro de 2010. - O Presidente do Conselho Directivo, Manuel Teixeira.
 

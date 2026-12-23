@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1434/2011
 
-Rectifica-se o que, por inexactidão, foi publicado no anexo 2 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011. Assim, onde se lê «CEG-IST - Centro de Estudos de Gestão do IST, Presidente - Prof. António Simão de Carvalho Fernandes, n.º 1029» deve passar a ler-se «CEG-IST - Centro de Estudos de Gestão do IST, Presidente - Prof. Paulo Vasconcelos Dias Correia - n.º 1684».
+Rectifica-se o que, por inexactidão, foi publicado no anexo 2 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011. Assim, onde se lê «CEG-IST - Centro de Estudos de Gestão do IST, Presidente - Prof. [nome], n.º 1029» deve passar a ler-se «CEG-IST - Centro de Estudos de Gestão do IST, Presidente - Prof. [nome] - n.º 1684».
 
 8 de Setembro de 2011. - O Presidente do IST, Prof. Doutor António Cruz Serra.
 

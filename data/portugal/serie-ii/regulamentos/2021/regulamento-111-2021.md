@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Com efeito, se é verdade que a prática demonstrou que, no essencial, as opçõ
 
 Por fim, e uma vez que isso só poderá contribuir para a melhoria do texto, aproveitou-se a oportunidade para introduzir algumas correções formais de redação, muito em particular aquelas que têm que ver com a aplicação das regras de legística.
 
-Nesse sentido, o Conselho Diretivo Nacional propõe as alterações que se encontram contempladas na versão que agora se submete a Consulta pública e que também se encontra disponível no Portal da Ordem dos Engenheiros. Os interessados devem dirigir os seus contributos para o endereço eletrónico: juridico.nacional@oep.pt
+Nesse sentido, o Conselho Diretivo Nacional propõe as alterações que se encontram contempladas na versão que agora se submete a Consulta pública e que também se encontra disponível no Portal da Ordem dos Engenheiros. Os interessados devem dirigir os seus contributos para o endereço eletrónico: [número]
 
 Foram ouvidos os Presidentes das Mesas das Assembleias Regionais e solicitado o parecer do Conselho Jurisdicional.
 

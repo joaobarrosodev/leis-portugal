@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Assim, ao abrigo do disposto nos artigos 241.º, e n.º 8 do artigo 112.º da Co
 
 Propõe-se a aprovação, em projecto, do Regulamento Municipal de Tasquinhas com Petiscos Tradicionais na Feira de Agosto, Turismo, Ambiente e Desenvolvimento, e a sua submissão a inquérito público para recolha de sugestões que decerto irão contribuir para o seu enriquecimento.
 
-Projecto de Regulamento Municipal de Tasquinhas com Petiscos Tradionais na Feira de Agosto, Turismo, Ambiente e Desenvolvimento.
+Projecto de Regulamento Municipal de Tasquinhas com [nome] na Feira de Agosto, Turismo, Ambiente e Desenvolvimento.
 
 Preâmbulo
 

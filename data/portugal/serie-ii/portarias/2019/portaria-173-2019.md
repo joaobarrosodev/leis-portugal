@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:120107689:por
 title: Portaria n.º 173/2019
 short_title: null
-summary: Abate ao efetivo dos navais de guerra do NRP Baptista de Andrade
+summary: Abate ao efetivo dos navais de guerra do NRP [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,13 +84,13 @@ validation:
 
 # Portaria n.º 173/2019
 
-O NRP Baptista de Andrade é uma corveta, construída em Espanha, nos estaleiros navais Bazan, que foi aumentada ao efetivo dos navios da Armada em 19 de novembro de 1974. O navio passou ao estado de desarmamento em 29 de abril de 2016, para iniciar o seu processo de abate ao efetivo dos navios de guerra, estando agora criadas as condições para se concretizar o seu abate.
+O NRP [nome] é uma corveta, construída em Espanha, nos estaleiros navais Bazan, que foi aumentada ao efetivo dos navios da Armada em 19 de novembro de 1974. O navio passou ao estado de desarmamento em 29 de abril de 2016, para iniciar o seu processo de abate ao efetivo dos navios de guerra, estando agora criadas as condições para se concretizar o seu abate.
 
 Assim, ao abrigo do disposto no n.º 7 do artigo 140.º do [Decreto Regulamentar n.º 10/2015](https://diariodarepublica.pt/web/guest/pesquisa/-/search/69920322/details/normal?l=1), de 31 de julho, alterado pelo [Decreto Regulamentar n.º 1/2016](https://diariodarepublica.pt/web/guest/pesquisa/-/search/74526739/details/normal?l=1), de 24 de maio, manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
 ###### Artigo Único — Abate ao efetivo dos navios de guerra
 
-Abater ao efetivo dos navios de guerra o NRP Baptista de Andrade, com efeitos desde 31 de janeiro de 2019.
+Abater ao efetivo dos navios de guerra o NRP [nome], com efeitos desde 31 de janeiro de 2019.
 
 1 de fevereiro de 2019. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

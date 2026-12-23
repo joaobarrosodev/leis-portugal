@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206251649:por
 title: Despacho n.º 872/2023
 short_title: null
-summary: Designa para exercer funções de motorista no Gabinete da Secretária de Estado da Promoção da Saúde Miguel Cunha de
-  Albuquerque
+summary: Designa para exercer funções de motorista no Gabinete da Secretária de Estado da Promoção da Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho n.º 872/2023
 
-1 - Ao abrigo do disposto no n.º 2 do artigo 3.º, no n.º 7 do artigo 4.º, nos n.os 1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer funções de motorista no meu Gabinete Miguel Cunha de Albuquerque, assistente operacional, da Secretaria-Geral do Ministério da Saúde.
+1 - Ao abrigo do disposto no n.º 2 do artigo 3.º, no n.º 7 do artigo 4.º, nos n.os 1 a 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer funções de motorista no meu Gabinete [nome], assistente operacional, da Secretaria-Geral do Ministério da Saúde.
 
 2 - Os encargos com a remuneração do designado são suportados pela Secretaria-Geral do Ministério da Saúde, na parte respeitante à remuneração base de origem, conforme disposto no n.º 14 do artigo 13.º do mencionado decreto-lei.
 
@@ -101,24 +102,6 @@ validation:
 
 ## ANEXO — Nota curricular
 
-Dados biográficos:
-
-Nome: Miguel Cunha de Albuquerque.
-
-Data e local de nascimento: 1 de dezembro de 1972, natural de Lisboa, Portugal.
-
-Habilitações e atividade académica:
-
-12.º ano de Escolaridade, Escola Secundária Marquês de Pombal.
-
-Percurso profissional:
-
-Gabinete Secretária-Geral do Ministério da Saúde, motorista (2015 a 2022).
-
-Administração Regional de Saúde de Lisboa e Vale do Tejo, motorista (2011 a 2014).
-
-Alto Comissariado da Saúde, motorista (2010 a 2011).
-
-Hospital Egas Moniz, Auxiliar de Ação Médica (1994 a 2010).
+[…]
 
 316021365

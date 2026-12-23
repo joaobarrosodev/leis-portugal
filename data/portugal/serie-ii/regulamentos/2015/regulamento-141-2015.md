@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -616,7 +618,7 @@ g) Os projetos de loteamento deverão, desde logo, prever os locais de colocaç�
 
 2 - Caso o detentor não possua os meios necessários para o cumprimento do número anterior, pode requerer ao Município de Alandroal a execução do serviço de recolha até ao volume de 1100 litros, sendo-lhe aplicadas as tarifas de serviço complementar correspondente.
 
-3 - Os resíduos volumosos são transportados para uma infraestrutura sob responsabilidade de um operador legalizado, identificado pelo Município de Alandroal no respetivo sítio na Internet, nomeadamente para os ecocentros mais próximos: Borba - Zona Industrial Alto dos Bacêlos, Reguengos de Monsaraz - Estrada Nacional 256.
+3 - Os resíduos volumosos são transportados para uma infraestrutura sob responsabilidade de um operador legalizado, identificado pelo Município de Alandroal no respetivo sítio na Internet, nomeadamente para os ecocentros mais próximos: Borba - Zona Industrial Alto dos Bacêlos, Reguengos de Monsaraz - Estrada [morada].
 
 ###### Artigo 24.º — Recolha e transporte de resíduos verdes urbanos
 

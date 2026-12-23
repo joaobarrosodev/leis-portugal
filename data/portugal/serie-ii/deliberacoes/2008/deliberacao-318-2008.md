@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1370388:por
 title: Deliberação n.º 318/2008
 short_title: null
-summary: Nomeação definitiva de Alcino José Nunes Chibante para a categoria de auxiliar de acção médica principal
+summary: Nomeação definitiva de [nome] para a categoria de auxiliar de acção médica principal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Por deliberação do Conselho de administração do Hospital de Sousa Martins - 
 
 Nomeado definitivamente, precedendo concurso para a categoria de Auxiliar de Acção Médica Principal do quadro de pessoal do Hospital de Sousa Martins - Guarda, nos termos do atº. 8º. do D.L.427/89, de 7 de Dezembro e D.L.413/99, de 15 de Outubro.
 
-Alcino José Nunes Chibante - escalão 1 - índice 181
+[nome] - escalão 1 - índice 181
 
 O candidato considerar-se-á exonerado da anterior categoria à data da aceitação do novo lugar.
 

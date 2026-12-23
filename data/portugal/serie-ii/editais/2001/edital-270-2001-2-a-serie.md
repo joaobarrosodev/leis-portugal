@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,18 +152,18 @@ b) Currículo profissional detalhado, assinado e datado, onde se devem incluir d
 
 11 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Dr. António Manuel Alves Ramos, assessor da área de documentação e biblioteca.
+Presidente - Dr. [nome], assessor da área de documentação e biblioteca.
 
 Vogais efectivos:
 
-Dr. António Cândido Alves, secretário da Escola Superior de Educação.
+Dr. [nome], secretário da Escola Superior de Educação.
 
-Dr.ª Ana Maria Afonso, técnica superior principal de arquivo.
+Dr.ª [nome], técnica superior principal de arquivo.
 
 Vogais suplentes:
 
-Dr. Adérito António Branco, professor-adjunto da Escola Superior de Educação.
+Dr. [nome], professor-adjunto da Escola Superior de Educação.
 
-Dr.ª Maria Adelaide Galhardo Sousa Pinto, técnica superior principal de documentação e arquivo.
+Dr.ª [nome], técnica superior principal de documentação e arquivo.
 
 27 de Março de 2001. - O Presidente, Dionísio Afonso Gonçalves.

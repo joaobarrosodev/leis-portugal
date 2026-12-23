@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214955162:por
 title: Portaria n.º 312/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional de 1.ª classe ao Capitão-de-Mar-e-Guerra António Jorge Peixoto Miguel
+summary: Louva e concede a Medalha da Defesa Nacional de 1.ª classe ao Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 312/2023
 
-Louvo, por proposta do presidente do conselho diretivo do Instituto de Ação Social das Forças Armadas (IASFA), o 60178, Capitão-de-Mar-e-Guerra, António Jorge Peixoto Miguel, pelas excecionais qualidades e virtudes militares por si demonstradas no exercício do cargo de diretor do Centro de Apoio Social (CAS) do Alfeite, ao longo de mais de cinco anos.
+Louvo, por proposta do presidente do conselho diretivo do Instituto de Ação Social das Forças Armadas (IASFA), o [número], Capitão-de-Mar-e-Guerra, [nome], pelas excecionais qualidades e virtudes militares por si demonstradas no exercício do cargo de diretor do Centro de Apoio Social (CAS) do Alfeite, ao longo de mais de cinco anos.
 
 Sendo diretor de um dos CAS do IASFA com maior número de beneficiários, foi notável a forma como, desde muito cedo, se inteirou de toda a abrangência e exigência das tarefas que lhe competiam no âmbito da Ação Social Complementar (ASC) e da Assistência na Doença aos Militares (ADM), revelando-se muito seguro na sua ação, pragmático nas suas decisões, muito atento às pessoas e a todos os detalhes do serviço, conseguindo assim um elevado nível de desempenho da equipa que liderou.
 
@@ -96,13 +98,13 @@ Evidenciou igualmente uma especial preocupação com a área da alimentação, m
 
 Merece ser também evidenciada a forma determinada e pró-ativa como soube mobilizar meios e vontades para ultrapassar limitações de diversa ordem, com o objetivo de concretizar a implementação de um centro de convívio no CAS do Alfeite destinado aos beneficiários mais idosos.
 
-A permanente disponibilidade para bem servir do CMG Peixoto Miguel, com relevo para o apoio aos beneficiários da sua área geográfica de responsabilidade, com especial enfoque nos mais carenciados, foi muito mais evidente no contexto pandémico da COVID-19, período durante o qual conseguiu garantir a continuidade da prestação dos serviços de apoio médico, assegurar a distribuição de refeições aos mais carenciados, manter algumas atividades socioeducativas e apoiar ativamente a manutenção, desinfeção e descontaminação regular do edificado do Bairro do Alfeite e de alguns prédios na zona de Lisboa, sempre com exemplar espírito de missão e de sacrifício, apresentando soluções assertivas e tangíveis.
+A permanente disponibilidade para bem servir do CMG [nome], com relevo para o apoio aos beneficiários da sua área geográfica de responsabilidade, com especial enfoque nos mais carenciados, foi muito mais evidente no contexto pandémico da COVID-19, período durante o qual conseguiu garantir a continuidade da prestação dos serviços de apoio médico, assegurar a distribuição de refeições aos mais carenciados, manter algumas atividades socioeducativas e apoiar ativamente a manutenção, desinfeção e descontaminação regular do edificado do Bairro do Alfeite e de alguns prédios na zona de Lisboa, sempre com exemplar espírito de missão e de sacrifício, apresentando soluções assertivas e tangíveis.
 
 Dotado de uma personalidade perspicaz, ponderada e reflexiva, aquilatada pela experiência profissional e de vida ao longo de uma extensa e rica carreira militar, mostrou permanente e incondicional disponibilidade para o serviço, num salutar espírito de bem servir, ajuizando, de forma superior, as diversas situações com que se deparou, propondo e adotando soluções muito equilibradas que contribuíram para acrescentar valor e maior eficiência ao serviço, nunca desistindo sem que estivessem esgotadas todas as alternativas para o cumprimento da missão que lhe foi confiada, liderando pelo exemplo e de forma próxima, granjeando com esta sua atitude a estima e a consideração de todos os que com ele se relacionaram.
 
-O CMG Peixoto Miguel, ao deixar a efetividade de serviço, é inteiramente merecedor que se reconheça e releve publicamente o esclarecido e excecional zelo que patenteou ao serviço e se enalteça a elevada competência técnico-profissional, o extraordinário desempenho e as relevantes qualidades pessoais de que é detentor, que contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do IASFA e do Ministério da Defesa Nacional.
+O CMG [nome], ao deixar a efetividade de serviço, é inteiramente merecedor que se reconheça e releve publicamente o esclarecido e excecional zelo que patenteou ao serviço e se enalteça a elevada competência técnico-profissional, o extraordinário desempenho e as relevantes qualidades pessoais de que é detentor, que contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do IASFA e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional de 1.ª classe ao 60178, Capitão-de-Mar-e-Guerra, António Jorge Peixoto Miguel.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua atual redação, concedo a Medalha da Defesa Nacional de 1.ª classe ao [número], Capitão-de-Mar-e-Guerra, [nome].
 
 9 de junho de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

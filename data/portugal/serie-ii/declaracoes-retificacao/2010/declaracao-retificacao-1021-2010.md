@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1021/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 9540/2010, publicado no Diário da República, 2.ª série, n.º 94, de 14 de Maio de 2010, rectifica-se que onde se lê «candidatos admitidos: Maria João Esteves Gonçalves.» deve ler-se «candidatos admitidos: Maria João Esteves Gonçalves Marquês Ribeiro.».
+Por ter sido publicado com inexactidão o aviso n.º 9540/2010, publicado no Diário da República, 2.ª série, n.º 94, de 14 de Maio de 2010, rectifica-se que onde se lê «candidatos admitidos: [nome].» deve ler-se «candidatos admitidos: [nome].».
 
 19 de Maio de 2010. - O Presidente do Conselho de Administração, José Manuel Gonçalves André.
 

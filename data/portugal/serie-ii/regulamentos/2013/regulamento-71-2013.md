@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -261,7 +263,7 @@ Na elaboração do presente Regulamento considerou-se, particularmente, a seguin
 
 O serviço municipal de proteção civil tem competência para elaborar projetos de regulamentação de prevenção e segurança, nos termos da alínea c) do n.º 3 do artigo 10.º da [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 12 de novembro. Ora, esses regulamentos têm eficácia externa, dado que os cidadãos e as demais entidades privadas têm o dever de colaborar na prossecução dos fins da proteção civil, observando as disposições preventivas desses regulamentos (n.º 1 do artigo 6.º da [Lei n.º 27/2006](https://diariodarepublica.pt/dr/detalhe/lei/27-2006-537862), de 3 de julho).
 
-Foram consultadas, entre outras, as entidades que compõem a comissão municipal de proteção civil e a comissão municipal de defesa da floresta, que estão previstas nos artigos 3.º da [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 12 de novembro e 3.º-D do [Decreto-Lei n.º 124/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491), de 28 de julho, na sua redação atual, a saber: Associação Floresta Viva de Fernão Joanes, Autoridade Florestal Nacional, Bombeiros Voluntários Egitanienses, Bombeiros Voluntários de Famalicão, Bombeiros Voluntários de Gonçalo, Centro Distrital de Segurança Social da Guarda, CÔAFLOR - Associação de Produtores Florestais do Alto Coa, Comando Distrital da Guarda da Polícia de Segurança Pública, Comando Territorial da Guarda da Guarda Nacional Republicana, Delegação Regional do Serviço de Estrangeiros e Fronteiras, Departamento de Investigação Criminal da Polícia Judiciária da Guarda, Direção-Geral de Saúde, Direção Regional de Educação do Centro, Estabelecimento Prisional da Guarda, Instituto de Conservação da Natureza e das Florestas, Ministério Público do Círculo Judicial da Guarda e Sapadores Florestais de Valhelhas.
+Foram consultadas, entre outras, as entidades que compõem a comissão municipal de proteção civil e a comissão municipal de defesa da floresta, que estão previstas nos artigos 3.º da [Lei n.º 65/2007](https://diariodarepublica.pt/dr/detalhe/lei/65-2007-629393), de 12 de novembro e 3.º-D do [Decreto-Lei n.º 124/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491), de 28 de julho, na sua redação atual, a saber: Associação Floresta Viva de [nome], Autoridade Florestal Nacional, Bombeiros Voluntários Egitanienses, Bombeiros Voluntários de Famalicão, Bombeiros Voluntários [nome], Centro Distrital de Segurança Social da Guarda, CÔAFLOR - Associação de Produtores Florestais do Alto Coa, Comando Distrital da Guarda da Polícia de Segurança Pública, Comando Territorial da Guarda da Guarda Nacional Republicana, Delegação Regional do Serviço de Estrangeiros e Fronteiras, Departamento de Investigação Criminal da Polícia Judiciária da Guarda, Direção-Geral de Saúde, Direção Regional de Educação do Centro, Estabelecimento Prisional da Guarda, Instituto de Conservação da Natureza e das Florestas, Ministério Público do Círculo Judicial da Guarda e Sapadores Florestais de Valhelhas.
 
 A Câmara Municipal da Guarda, na sua Reunião de 18 de fevereiro de 2013, deliberou submeter o projeto de regulamento a apreciação pública, nos termos do artigo 118.º do Código do Procedimento Administrativo, tendo sido publicado no Diário da República, 2.ª série.
 

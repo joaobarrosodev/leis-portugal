@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2186236:por
 title: Resolução n.º 43/2001 (2.ª série)
 short_title: null
-summary: Substitui o vogal suplente do Comité das Regiões em representação da Região Autónoma da Madeira, Dr. José Agostinho
-  Gomes Pereira de Gouveia, pelo Dr. João Carlos Cunha e Silva
+summary: Substitui o vogal suplente do Comité das Regiões em representação da Região Autónoma da Madeira, Dr. [nome], pelo
+  Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,12 +94,12 @@ validation:
 
 Resolução n.º 43/2001 (2.ª série). - Pela resolução n.º 27/2000, de 21 de Janeiro, publicada no Diário da República, 2.ª série, n.º 32, de 8 de Fevereiro de 2000, foram apresentados ao Conselho da União Europeia os representantes portugueses no Comité das Regiões.
 
-Por motivo de renúncia ao mandato de membro suplente em representação da Região Autónoma da Madeira, Dr. José Agostinho Gomes Pereira de Gouveia, torna-se necessário proceder à respectiva substituição.
+Por motivo de renúncia ao mandato de membro suplente em representação da Região Autónoma da Madeira, Dr. [nome], torna-se necessário proceder à respectiva substituição.
 
 Foram ouvidos os órgãos de governo próprio da Região Autónoma da Madeira.
 
 Assim:
 
-Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve substituir o vogal suplente do Comité das Regiões em representação da Região Autónoma da Madeira, Dr. José Agostinho Gomes Pereira de Gouveia, pelo Dr. João Carlos Cunha e Silva.
+Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve substituir o vogal suplente do Comité das Regiões em representação da Região Autónoma da Madeira, Dr. [nome], pelo Dr. [nome].
 
 15 de Março de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

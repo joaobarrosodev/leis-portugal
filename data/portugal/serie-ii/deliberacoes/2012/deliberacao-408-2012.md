@@ -4,7 +4,7 @@ id: pt:dre:1188379:por
 title: Deliberação n.º 408/2012
 short_title: null
 summary: Na sequência de procedimento concursal, autoriza a celebração de contrato de trabalho em funções públicas por tempo
-  indeterminado com Maria Celeste Jesus Ferreira
+  indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 25 de janeiro de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 4 postos de trabalho de Assistente Operacional, da carreira de Assistente Operacional, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Maria Celeste Jesus Ferreira, na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Baixo Vouga II da Administração Regional do Centro, IP, posicionada na 1.ª/2.ª, posições remuneratórias, (nível 1/2) da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 487,46 (euro), com efeitos a 5 de março de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 4 postos de trabalho de Assistente Operacional, da carreira de Assistente Operacional, autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome], na categoria de Assistente Operacional da carreira de Assistente Operacional, do mapa de pessoal do ACES Baixo Vouga II da Administração Regional do Centro, IP, posicionada na 1.ª/2.ª, posições remuneratórias, (nível 1/2) da tabela remuneratória única da carreira de Assistente Operacional, a que corresponde a remuneração de 487,46 (euro), com efeitos a 5 de março de 2012.
 
 8 de março de 2012. - O Presidente do Conselho de Diretivo da ARSC, IP, Dr. José Manuel Azenha Tereso.
 

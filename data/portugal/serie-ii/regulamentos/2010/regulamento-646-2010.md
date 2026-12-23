@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,6 +335,6 @@ Não poderão efectuar a matrícula e inscrição os candidatos que tenham dívi
 
 O presente regulamento entra em vigor no dia seguinte ao da sua aprovação.
 
-Data: 29 de Junho de 2010. - Nome: Paulo José Parente Gonçalves, Cargo: Presidente.
+Data: 29 de Junho de 2010. - Nome: [nome]: Presidente.
 
 203521778

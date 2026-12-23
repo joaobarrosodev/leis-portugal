@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -422,9 +424,9 @@ c) Outros valores a proteger.
 
 4 - Os perímetros urbanos de nível II correspondem aos núcleos urbanos de A-dos-Cunhados, Campelos, Dois Portos, Freiria, Maceira, Maxial, Outeiro da Cabeça, Ponte do Rol, Portela da Vila, Ramalhal, Runa, Santa Cruz, São Pedro da Cadeira, Silveira, Turcifal e Ventosa.
 
-5 - Os perímetros urbanos de nível III correspondem aos núcleos urbanos de Ameal, Arneiros (Ventosa), Assenta, Boavista (A-dos-Cunhados), Bombardeira, Bonabal, Bordinheira, Cabeça Gorda, Caixaria, Cambelas, Carreiras, Carvoeira, Casal das Paradas, Casalinhos de Alfaiata, Chãos, Coutada, Ereira, Escaravilheira, Fernandinho, Fonte Grada, Freixofeira, Furadouro, Gondruzeira, Matacães, Monte Redondo, Palhagueiras, Paúl, Pedra, Póvoa de Penafirme, Quinta da Piedade, Ribeira de Pedrulhos, S. Domingos de Carmões, Sarge, Serra da Vila, Sobreiro Curvo, Varatojo e Vila Facaia.
+5 - Os perímetros urbanos de nível III correspondem aos núcleos urbanos de Ameal, Arneiros (Ventosa), Assenta, Boavista (A-dos-Cunhados), Bombardeira, Bonabal, Bordinheira, Cabeça Gorda, Caixaria, Cambelas, Carreiras, Carvoeira, Casal das Paradas, Casalinhos de Alfaiata, Chãos, Coutada, Ereira, Escaravilheira, Fernandinho, Fonte Grada, Freixofeira, Furadouro, Gondruzeira, Matacães, Monte Redondo, Palhagueiras, Paúl, Pedra, Póvoa de Penafirme, Quinta da Piedade, Ribeira de Pedrulhos, S. Domingos de Carmões, Sarge, Serra da Vila, [nome], Varatojo e Vila Facaia.
 
-6 - Os perímetros urbanos de nível IV correspondem aos núcleos urbanos de Abadia, Abrunheira, Aldeia Grande, Aldeia Nossa Senhora da Glória, Aldeia Nova, Arneiros (S. Pedro), Asseiceira, Azenha Velha, Barrocas, Bececarias, Bogalheira, Braçal, Buligueira, Cadoiço, Cadriceira, Carrasqueira, Carregueira, Carvalhais, Carvalhal, Casais da Cruz, Casais da Torre, Casais da Valentina, Casais das Figueiras Velhas, Casais do Arneiro da Vinha, Casais do Vale da Borra, Casais Larana, Casais Tojais, Casal da Barreirinha, Casal da Brejoeira, Casal da Carrasquinha, Casal da Casa Branca, Casal da Castelhana, Casal da Lage, Casal da Pedra Pequena, Casal da Sarpegeira, Casal da Semineira, Casal da Serra, Casal das Carreiras, Casal das Giestas, Casal das Oliveiras, Casal das Portelas, Casal Barbas, Casal do Janeiro, Casal do Neto, Casal do Porto Rio, Casal do Seixo, Casal do Vale da Azenha, Casal do Vale de Merendas, Casal dos Sobreirinhos, Casal Paleart, Casal Pinheiro, Catefica, Colaria, Corujeira, Costa de Água, Ermegeira, Espera, Feliteira, Figueiras (S. Pedro da Cadeira), Figueiras (Ventosa), Figueiredo, Folgarosa, Folgorosa, Gentias e Foz, Granja, Loubagueira, Maceira (Dois Portos), Melroeira, Moncova, Montengrão, Moucharia, Mouguelas (Dois Portos), Mucharreira, Mugideira, Olho Polido, Ordasqueira, Patameira, Paúl (Freiria), Povoa de Além, Praia Azul, Recomeira, Ribaldeira, Santa Rita, Sarreira, Sendieira, Sevilheira, Serra de S. Julião, Sirol, Soito, Soltaria, Vale da Borra, Valongo, Via Galega, Zibreira e Zurrigueira.
+6 - Os perímetros urbanos de nível IV correspondem aos núcleos urbanos de Abadia, Abrunheira, Aldeia Grande, Aldeia Nossa Senhora da Glória, Aldeia Nova, Arneiros (S. Pedro), Asseiceira, [nome], Barrocas, Bececarias, Bogalheira, Braçal, Buligueira, Cadoiço, Cadriceira, Carrasqueira, Carregueira, Carvalhais, Carvalhal, Casais da Cruz, Casais da Torre, Casais da Valentina, [nome], [nome], Casais do Vale da Borra, [nome], [nome], Casal da Barreirinha, Casal da Brejoeira, Casal da Carrasquinha, Casal da Casa Branca, Casal da Castelhana, Casal da Lage, [nome], Casal da Sarpegeira, Casal da Semineira, Casal da Serra, Casal das Carreiras, Casal das Giestas, Casal das Oliveiras, Casal das Portelas, [nome], Casal do Janeiro, Casal do Neto, Casal do Porto Rio, Casal do Seixo, Casal do Vale da Azenha, Casal do Vale de Merendas, Casal dos Sobreirinhos, [nome], [nome], Catefica, Colaria, Corujeira, Costa de Água, Ermegeira, Espera, Feliteira, Figueiras (S. Pedro da Cadeira), Figueiras (Ventosa), Figueiredo, Folgarosa, Folgorosa, Gentias e Foz, Granja, Loubagueira, Maceira (Dois Portos), Melroeira, Moncova, Montengrão, Moucharia, Mouguelas (Dois Portos), Mucharreira, Mugideira, [nome], Ordasqueira, Patameira, Paúl (Freiria), Povoa de Além, Praia Azul, Recomeira, Ribaldeira, Santa Rita, Sarreira, Sendieira, Sevilheira, Serra de S. Julião, Sirol, Soito, Soltaria, Vale da Borra, Valongo, Via Galega, Zibreira e Zurrigueira.
 
 ###### Artigo 9º — (Solos urbanizados)
 
@@ -554,7 +556,7 @@ a) Hotel Golf-Mar;
 
 b) Conjunto turístico "MarAzul";
 
-c) Casal Chofral;
+c) [nome];
 
 d) Quinta da Ribeira/Campo Real;
 
@@ -706,7 +708,7 @@ g) Termas dos Cucos;
 
 h) Ereira/Vila Seca;
 
-i) Ribeira de Maria Afonso;
+i) Ribeira de [nome];
 
 j) Turcifal/Cadriceira
 
@@ -1034,7 +1036,7 @@ g) Permanência de autocaravanas e prática de campismo fora dos parques de camp
 
 ###### Artigo 54º — (Áreas naturais de valor paisagístico)
 
-1 - Integram as áreas naturais de valor paisagístico do Concelho de Torres Vedras, as Escarpas da Maceira, Serra do Socorro; Castro do Zambujal, Castro da Fórnea e Mata do Juncal.
+1 - Integram as áreas naturais de valor paisagístico do Concelho de Torres Vedras, as Escarpas da Maceira, Serra do Socorro; Castro do Zambujal, [nome].
 
 2 - Nas áreas naturais de valor paisagístico são interditas:
 
@@ -1136,7 +1138,7 @@ d) Estradas e caminhos municipais;
 
 2 - Os espaços canais rodoviários propostos destinam-se a salvaguardar os espaços necessários à implantação de vias municipais previstas ou alargamento de vias existentes e são constituídos por corredores com 12, 50 ou 100 m de largura, conforme a sua relevância, até à existência de projecto aprovado.
 
-3 - A via rodoviária Paio Correia/Santa Cruz está sujeita a uma zona non aedificandi de 50 metros para cada um dos lados do eixo.
+3 - A via rodoviária [nome]/Santa Cruz está sujeita a uma zona non aedificandi de 50 metros para cada um dos lados do eixo.
 
 ### CAPÍTULO IV — Elementos do património natural, arqueológico e arquitectónico
 
@@ -1174,7 +1176,7 @@ c) Sempre que tecnicamente se justifique pode a Câmara Municipal de Torres Vedr
 
 ###### Artigo 67º — (Núcleos urbanos tradicionais)
 
-1 - A Câmara Municipal promoverá a delimitação e eventual classificação no âmbito do património cultural, dos núcleos urbanos tradicionais de Runa, Turcifal, São Domingos de Carmões, Ribeira de Maria Afonso, Ribaldeira, Zibreira, Caixaria, Maxial, Ponte do Rol, Coutada e Feliteira.
+1 - A Câmara Municipal promoverá a delimitação e eventual classificação no âmbito do património cultural, dos núcleos urbanos tradicionais de Runa, Turcifal, São Domingos de Carmões, Ribeira de [nome], Ribaldeira, Zibreira, Caixaria, Maxial, Ponte do Rol, Coutada e Feliteira.
 
 2 - Os planos de ordenamento que venham a surgir para os núcleos urbanos supra referidos, devem prever a inventariação, salvaguarda e classificação do património aí existente.
 
@@ -1390,9 +1392,9 @@ O plano de urbanização e os planos de pormenor que tenham por objecto o perím
 
 1 - Os perímetros urbanos de nível II, à excepção de Portela da Vila, estão sujeitos a Plano de Urbanização ou Plano de Pormenor.
 
-2 - Os perímetros urbanos de nível III, Ameal, Cabeça Gorda, Casal das Paradas, Carreiras, Carvoeira, Gondruzeira, Matacães, Monte Redondo, Póvoa de Penafirme, São Domingos de Carmões e Sobreiro Curvo estão sujeitos a Plano de Urbanização ou Plano de Pormenor.
+2 - Os perímetros urbanos de nível III, Ameal, Cabeça Gorda, Casal das Paradas, Carreiras, Carvoeira, Gondruzeira, Matacães, Monte Redondo, Póvoa de Penafirme, São Domingos de [nome] estão sujeitos a Plano de Urbanização ou Plano de Pormenor.
 
-3 - Os perímetros urbanos de nível IV, de Póvoa de Além e Casal das Oliveiras, estão sujeitos a Plano de Urbanização ou Plano de Pormenor.
+3 - Os perímetros urbanos de nível IV, de [nome], estão sujeitos a Plano de Urbanização ou Plano de Pormenor.
 
 4 - Os planos de urbanização ou de pormenor referidos nos números anteriores devem obedecer aos seguintes requisitos:
 
@@ -1436,7 +1438,7 @@ As unidades operativas de planeamento e gestão, também intituladas UOPG's, con
 
 No Plano Director Municipal de Torres Vedras são propostas as seguintes UOPG'S, melhor caracterizadas nos artigos que se seguem:
 
-UOPG 1 - Santa Rita / Porto NovoUOPG 2 - Área de aptidão turística de Porto Novo / Maceira UOPG 3 - Maceira UOPG 4 - Área de aptidão turística da Quinta da Piedade UOPG 5 - Campelos / Cabeça Gorda UOPG 6 - Parque de campismo de Santa Rita / Convento Velho UOPG 7 - Conjunto turístico a sul do Casal do Seixo UOPG 8 - Praia do Amanhã / Penafirme UOPG 9 - Santa Cruz / Póvoa de Penafirme / SilveiraUOPG 10 - Área de desenvolvimento turístico do Casal Chofral UOPG 11 - A-dos-Cunhados / Sobreiro Curvo / Paradas UOPG 12 - Outeiro da Cabeça UOPG 13 - Maxial UOPG 14 - Foz do Sizandro UOPG 15 - Parque de Campismo da Foz do Sizandro UOPG 16 - Torres Vedras UOPG 17 - Ventosa UOPG 18 - Quinta da Ribeira - Campo Real UOPG 19 - Área de aptidão turística de Ereira / Vila Seca UOPG 20 - Runa UOPG 21 - Área de desenvolvimento turístico da Quinta do Hespanhol UOPG 22 - Área de aptidão turística da Ribeira de Maria Afonso UOPG 23 - Dois Portos UOPG 24 - Freiria UOPG 25 - Área de aptidão turística da Feliteira
+UOPG 1 - Santa Rita / Porto NovoUOPG 2 - Área de aptidão turística de Porto Novo / Maceira UOPG 3 - Maceira UOPG 4 - Área de aptidão turística da Quinta da Piedade UOPG 5 - Campelos / Cabeça Gorda UOPG 6 - Parque de campismo de Santa Rita / Convento Velho UOPG 7 - Conjunto turístico a sul do [nome] 8 - Praia do Amanhã / Penafirme UOPG 9 - Santa Cruz / Póvoa de Penafirme / SilveiraUOPG 10 - Área de desenvolvimento turístico do [nome] 11 - A-dos-Cunhados / [nome] / Paradas UOPG 12 - Outeiro da Cabeça UOPG 13 - Maxial UOPG 14 - Foz do Sizandro UOPG 15 - Parque de Campismo da Foz do Sizandro UOPG 16 - Torres Vedras UOPG 17 - Ventosa UOPG 18 - Quinta da Ribeira - Campo Real UOPG 19 - Área de aptidão turística de Ereira / Vila Seca UOPG 20 - [nome] 21 - Área de desenvolvimento turístico da Quinta do Hespanhol UOPG 22 - Área de aptidão turística da Ribeira de [nome] 23 - Dois Portos UOPG 24 - Freiria UOPG 25 - Área de aptidão turística da Feliteira
 
 ###### Artigo 103º — (UOPG 1 - Santa Rita/Porto Novo)
 
@@ -1506,7 +1508,7 @@ d) o enquadramento das ruínas do Convento Velho de Penafirme.
 
 A UOPG 7 corresponde no regulamento do Plano de Ordenamento da Orla Costeira (POOC) - Troço Alcobaça/Mafra à UOPG 16 - artigo 89º.
 
-###### Artigo 110º — (UOPG 8 - Praia do Amanhã/Penafirme)
+###### Artigo 110º — (UOPG 8 - Praia do Amanhã/[nome])
 
 A UOPG 8 corresponde no regulamento do Plano de Ordenamento da Orla Costeira (POOC) - Troço Alcobaça/Mafra à UOPG 17 - artigo 90.º
 
@@ -1538,19 +1540,19 @@ e) O alinhamento definido pelas edificações imediatamente contíguas é obriga
 
 f) Quando admissíveis, a câmara municipal pode condicionar as mudanças de uso para comércio e serviços à execução de obras de conservação e de restauro de toda a edificação.
 
-8 - Até à entrada em vigor de plano de urbanização ou de pormenor eficaz, nas subunidades operativas 9 b), 9 e) e 9 f) - correspondentes aos núcleos urbanos de Casal dos Feros/Casal das Naculas, Cerca/Secarias/Caixeiros e Casal Cochim, respectivamente - cumprem-se as seguintes disposições:
+8 - Até à entrada em vigor de plano de urbanização ou de pormenor eficaz, nas subunidades operativas 9 b), 9 e) e 9 f) - correspondentes aos núcleos urbanos de Casal dos Feros/Casal das Naculas, Cerca/Secarias/[nome], respectivamente - cumprem-se as seguintes disposições:
 
 a) No que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível III;
 
 b) É autorizada a instalação de abrigos, de acordo com as disposições do presente plano.
 
-2 - Até à entrada em vigor de plano de urbanização ou de pormenor eficaz, nas subunidades operativas 9 c), 9 d) e 9 g) - correspondentes aos núcleos urbanos de Brejenjas/Casal do Rodela, Casal das Gástias e Casal Monfalim, respectivamente - cumprem-se as seguintes disposições:
+2 - Até à entrada em vigor de plano de urbanização ou de pormenor eficaz, nas subunidades operativas 9 c), 9 d) e 9 g) - correspondentes aos núcleos urbanos de Brejenjas/Casal do Rodela, [nome], respectivamente - cumprem-se as seguintes disposições:
 
 a) No que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível IV;
 
 b) É autorizada a instalação de abrigos, de acordo com as disposições do presente plano.
 
-###### Artigo 112º — (UOPG 10 - Área de desenvolvimento turístico do Casal Chofral)
+###### Artigo 112º — (UOPG 10 - Área de desenvolvimento turístico do [nome])
 
 1 - A UOPG 10 corresponde à totalidade da área classificada como área de desenvolvimento turístico, delimitada na planta de ordenamento.
 
@@ -1558,9 +1560,9 @@ b) É autorizada a instalação de abrigos, de acordo com as disposições do pr
 
 3 - Para esta área devem ser respeitados os seguintes índices urbanísticos máximos: Número de camas: 300; Índice implantação: 0,10; n.º máximo de pisos, acima da cota média do terreno, para estabelecimentos hoteleiros: 3; Cércea máxima para meios complementares de alojamento: 7m; Meios complementares de alojamento turístico: 30 % do número total de camas.
 
-###### Artigo 113º — (UOPG 11 - A-dos-Cunhados, Sobreiro Curvo e Paradas)
+###### Artigo 113º — (UOPG 11 - A-dos-Cunhados, [nome])
 
-1 - A UOPG 11 corresponde ao sistema urbano abrangendo os perímetros urbanos de A-dos-Cunhados (nível II), Sobreiro Curvo (nível III) e Casal das Paradas (nível III) delimitados na planta de ordenamento.
+1 - A UOPG 11 corresponde ao sistema urbano abrangendo os perímetros urbanos de A-dos-Cunhados (nível II), [nome] (nível III) e Casal das Paradas (nível III) delimitados na planta de ordenamento.
 
 2 - Este sistema urbano deve ser sujeito, no seu conjunto, a planos de urbanização ou de pormenor, numa perspectiva integrada, de acordo com os requisitos enunciados no artigo 99º.
 
@@ -1596,7 +1598,7 @@ b) É autorizada a instalação de abrigos, de acordo com as disposições do pr
 
 1 - A UOPG 14 corresponde no regulamento do Plano de Ordenamento da Orla Costeira - Troço Alcobaça/Mafra à UOPG 18 - artigo 91.º e inclui ainda a totalidade do perímetro urbano de Gentias (nível IV), delimitado na planta de ordenamento.
 
-2 - A UOPG 14, incide em áreas urbanas e urbanizáveis integradas nos perímetros urbanos da Foz do Sizandro e de Gentias, áreas agrícolas especiais e áreas de protecção integral.
+2 - A UOPG 14, incide em áreas urbanas e urbanizáveis integradas nos perímetros urbanos da Foz do [nome], áreas agrícolas especiais e áreas de protecção integral.
 
 3 - A UOPG 14 tem por objectivos:
 
@@ -1606,7 +1608,7 @@ b) Avaliação da necessidade de remoção de edificações ameaçadas pelo avan
 
 c) O ordenamento e melhoria dos acessos entre os aglomerados urbanos e a área de praia;
 
-d) A valorização do percurso pedonal entre Foz do Sizandro e Cambelas;
+d) A valorização do percurso pedonal entre Foz do [nome];
 
 e) A valorização da embocadura da Foz do Sizandro.
 
@@ -1614,7 +1616,7 @@ e) A valorização da embocadura da Foz do Sizandro.
 
 a) A realização de plano de intervenção paisagística;
 
-b) A realização de plano de pormenor, abrangendo os perímetros urbanos correspondentes aos aglomerados urbanos de Foz do Sizandro e de Gentias.
+b) A realização de plano de pormenor, abrangendo os perímetros urbanos correspondentes aos aglomerados urbanos de Foz do [nome].
 
 ###### Artigo 117º — (UOPG 15 - Parque de campismo da Foz do Sizandro)
 
@@ -1700,7 +1702,7 @@ c)Para a área de aptidão turística são previstos os seguintes valores máxim
 
 3 - Até à entrada em vigor do plano de urbanização ou de pormenor aplicam-se às operações urbanísticas as condições específicas de edificações em áreas urbanas ou urbanizáveis constantes nos artigos 18º ou 29º, respectivamente.
 
-4 - Até à entrada em vigor de plano de urbanização ou de pormenor eficaz, nas subunidades operativas 17a), 17 b) e 17 c) - correspondentes ao núcleos urbanos do Casal da Milharosa, Casal da Ouressa e Casal do Sol/Estrada, respectivamente - e no que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível IV.
+4 - Até à entrada em vigor de plano de urbanização ou de pormenor eficaz, nas subunidades operativas 17a), 17 b) e 17 c) - correspondentes ao núcleos urbanos do Casal da Milharosa, [nome]/Estrada, respectivamente - e no que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível IV.
 
 ###### Artigo 120º — (UOPG 18 - Quinta da Ribeira/Campo Real)
 
@@ -1744,9 +1746,9 @@ moradias em banda e apartamentos - 10 metros Meios complementares de alojamento 
 
 4 - Não são permitidos meios complementares de alojamento turístico.
 
-###### Artigo 125º — (UOPG 22 - Área de aptidão turística da Ribeira de Maria Afonso)
+###### Artigo 125º — (UOPG 22 - Área de aptidão turística da Ribeira de [nome])
 
-1 - A UOPG 22 corresponde à área classificada como área de aptidão turística, delimitada na planta de ordenamento, e inclui o núcleo urbano consolidado de Ribeira de Maria Afonso.
+1 - A UOPG 22 corresponde à área classificada como área de aptidão turística, delimitada na planta de ordenamento, e inclui o núcleo urbano consolidado de Ribeira de [nome].
 
 2 - A utilização turística deve ser claramente ligada a empreendimentos de turismo no espaço rural nas modalidades de agro-turismo, turismo rural, de aldeia, de habitação ou de casas de campo, com um número máximo de 100 camas.
 
@@ -1758,7 +1760,7 @@ moradias em banda e apartamentos - 10 metros Meios complementares de alojamento 
 
 3 - Até à entrada em vigor do plano de urbanização ou de pormenor aplicam-se às operações urbanísticas as condições específicas de edificações em áreas urbanas ou urbanizáveis constantes nos artigos 18º ou 29º, respectivamente.
 
-4 - Até à entrada em vigor de plano de urbanização ou pormenor eficaz, na subunidade operativa 23 a) -correspondente ao núcleo urbano de Casal de S. Pedro - e no que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível III.
+4 - Até à entrada em vigor de plano de urbanização ou pormenor eficaz, na subunidade operativa 23 a) -correspondente ao núcleo urbano de [nome] - e no que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível III.
 
 ###### Artigo 127º — (UOPG 24 - Freiria)
 
@@ -1768,7 +1770,7 @@ moradias em banda e apartamentos - 10 metros Meios complementares de alojamento 
 
 3 Até à entrada em vigor do plano de urbanização ou de pormenor aplicam-se às operações urbanísticas as condições específicas de edificações em áreas urbanas ou urbanizáveis constantes nos artigos 18º ou artigo 29º, respectivamente.
 
-4 - Até à entrada em vigor do plano de urbanização ou pormenor eficaz, na subunidade operativa 24 a) -correspondente aos núcleos urbanos de Poços, Concelhos e Casal das Lameiras - e no que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível III.
+4 - Até à entrada em vigor do plano de urbanização ou pormenor eficaz, na subunidade operativa 24 a) -correspondente aos núcleos urbanos de Poços, Concelhos e [nome] - e no que se refere a novas operações urbanísticas, aplicam-se os índices compatíveis com perímetros urbanos de nível III.
 
 ###### Artigo 128º — (UOPG 25 - Área de aptidão turística da Feliteira)
 
@@ -2022,13 +2024,13 @@ Património arqueológico
 
 Outros valores a proteger
 
-ADC-VP-01Estação de Ar Livre * - Paleolítico/Epipaleolítico Loc. Norte Casal do Seixo
+ADC-VP-01Estação de Ar Livre * - Paleolítico/[nome]. Norte Casal do Seixo
 
 ADC-VP-08Estação de Ar Livre - Magdalenense
 
 Loc. Rossio do Cabo - Vale de Janelas
 
-ADC-VP-11Estação de Ar Livre * - Paleolítico/Mesolítico/Magdalenense Loc. Rossio do Cabo - Vale de Janelas
+ADC-VP-11Estação de Ar Livre * - Paleolítico/Mesolítico/[nome]. Rossio do Cabo - Vale de Janelas
 
 ADC-VP-13Gruta do Casal da Lapa (Lapa da Rainha 2) - Neo-calcolítico
 
@@ -2070,11 +2072,11 @@ ADC-VP-05Igreja de A-dos-Cunhados
 
 Loc. A-dos-Cunhados
 
-ADC-VP-06 Azenha da Pró Memória
+ADC-VP-06 [nome]
 
 Loc. A-dos-Cunhados
 
-ADC-VP-07 Moinho do Sobreiro Curvo
+ADC-VP-07 Moinho do [nome]
 
 Loc. Norte do Casal das Portelas
 
@@ -2082,11 +2084,11 @@ ADC-VP-09 Seminário de Penafirme
 
 Loc. Póvoa de Penafirme
 
-ADC-VP-10 Moinho da Póvoa de Penafirme
+ADC-VP-10 Moinho da [nome]
 
 Loc. Póvoa de Penafirme
 
-ADC-VP-12 Moinho do Casal dos Marcos
+ADC-VP-12 Moinho do [nome]
 
 Loc. Casal dos Marcos
 
@@ -2256,7 +2258,7 @@ Loc. a Sul de Carreiras
 
 DPT-VP-02 Azenha do Pinhal
 
-Loc. a Poente de Ribeira de Maria Afonso
+Loc. a Poente de Ribeira de [nome]
 
 DPT-VP-03 Forte da Feiteira
 
@@ -2318,7 +2320,7 @@ DPT-VP-17 Bateria da Ribaldeira
 
 Loc. Junto a Portela do Bispo
 
-DPT-VP-18 Moinho da Portela do Bispo
+DPT-VP-18 Moinho da [nome]
 
 Loc. Nascente de Furadouro
 
@@ -2328,21 +2330,21 @@ Loc. Sul de Mouguelas
 
 DPT-VP-20 Quinta do Jardim Loc. Feliteira
 
-DPT-VP-21 Moinho do Machado Loc. Serra do Monte Deixo
+DPT-VP-21 Moinho do [nome]. Serra do Monte Deixo
 
-DPT-VP-22 Moinho do Picoto Loc. Serra do Monte Deixo
+DPT-VP-22 Moinho do [nome]. Serra do Monte Deixo
 
-DPT-VP-23 Troço de estrada militar na Serra do Monte Deixo Loc. Serra do Monte Deixo\ DPT-VP-24 DPT-VP-25 Moinho do Monte Deixo Loc. Serra do Monte Deixo Moinho Guerra I Loc. Serra do Monte Deixo
+DPT-VP-23 Troço de estrada militar na Serra do Monte [nome]. Serra do Monte Deixo\ DPT-VP-24 DPT-VP-25 Moinho do Monte [nome]. Serra do Monte Deixo Moinho Guerra I Loc. Serra do Monte Deixo
 
 DPT-VP-26 Moinho Guerra II Loc. Serra do Monte Deixo
 
-DPT-VP-27 Moinho da Mariquitas Loc. Serra do Monte Deixo
+DPT-VP-27 Moinho da [nome]. Serra do Monte Deixo
 
-DPT-VP-28 Moinho do Casal Oliveira Loc. Sudeste de Feliteira
+DPT-VP-28 Moinho do [nome]. Sudeste de Feliteira
 
-DPT-VP-29 Azenha das Cachoças Loc. Sul de Feliteira
+DPT-VP-29 [nome]. Sul de Feliteira
 
-DPT-VP-30 Moinho do Castro Loc. Patameira
+DPT-VP-30 Moinho do [nome]. Patameira
 
 6 - Freguesia de Freiria
 
@@ -2434,7 +2436,7 @@ MAC-VP-02 Estação de Ar Livre - Mesolítico/Epipaleolítico
 
 Loc. Alto do Seixo
 
-MAC-VP-06Estação de Ar Livre * - Paleolítico/Epipaleolítico Loc. Porto Novo
+MAC-VP-06Estação de Ar Livre * - Paleolítico/[nome]. Porto Novo
 
 MAC-VP-08Fortim e Estação de Ar Livre * - Paleolítico Loc. Ilhéu do Monte da Santa
 
@@ -2530,7 +2532,7 @@ MAT-VC-01 Casa da Quinta Nova
 
 Loc. Matacães
 
-MAT-VC-02 Residência Solarenga da Quinta do Juncal em Matacães
+MAT-VC-02 Residência [nome] em Matacães
 
 Loc. Matacães
 
@@ -2538,7 +2540,7 @@ Elementos em vias de classificação
 
 Imóvel em Vias de Classificação (I.V.C.)
 
-MAT-IVC-01 Ermida e Sítio do Senhor Jesus do Calvário
+MAT-IVC-01 Ermida e Sítio do Senhor [nome]
 
 Loc. Monte do Calvário - Matacães
 
@@ -2796,7 +2798,7 @@ PTR-VP-03 Moinho de Fonte Grada
 
 Loc. Sul de Fonte Grada
 
-PTR-VP-04 Moinho do Casal da Galegueira
+PTR-VP-04 Moinho do [nome]
 
 Loc. Casal da Galegueira
 
@@ -2816,7 +2818,7 @@ PTR-VP-09 Bateria da Ponte de Rol 2 Loc. a sul de Ponte do Rol
 
 PTR-VP-10 Bateria da Ponte do Rol 1 Loc. a sul de Ponte do Rol
 
-PTR-VP-11 Bateria do Pombal Loc. Casal do Pombal
+PTR-VP-11 Bateria do [nome]. Casal do Pombal
 
 13 - Freguesia de Ramalhal
 
@@ -2868,7 +2870,7 @@ RAM-VP-09 Igreja Paroquial de Nossa Senhora da Ajuda
 
 Loc. Ramalhal
 
-RAM-VP-10 Azenha do Paço II
+RAM-VP-10 [nome]
 
 Loc. Nascente de Ameal
 
@@ -2982,9 +2984,9 @@ Proposta de ampliação da área classificada.
 
 Loc. Casal do Zambujal - Ribeira de Pedrulhos
 
-Outros valores a proteger STM-VP-05 Paço - Moderno Contemporâneo
+Outros valores a proteger STM-VP-05 [nome] - Moderno Contemporâneo
 
-Loc. Paço do Patim - cidade de Torres Vedras
+Loc. [nome] - cidade de Torres Vedras
 
 STM-VP-06 Poço - Moderno
 
@@ -3000,7 +3002,7 @@ Loc. Serra da Vila - Não identificado
 
 Património Arquitectónico
 
-Elementos Classificados Monumento Nacional (M.N.) STM-MN-01 Trechos Românicos da Igreja de Santa Maria do Castelo
+Elementos Classificados Monumento Nacional (M.N.) STM-MN-01 [nome]
 
 Loc. Cidade de Torres Vedras
 
@@ -3024,7 +3026,7 @@ STM-VP-02 Reduto Forte da Forca
 
 Loc. Cidade de Torres Vedras
 
-STM-VP-04 Forte da Ordasqueira e Moinho José Avelino
+STM-VP-04 Forte da [nome]
 
 Loc. Sul de Sarge
 
@@ -3046,11 +3048,11 @@ Loc. Ribeira de Pedrulhos
 
 STM-VP-11 Moinho da Parafuja II
 
-Loc. Noroeste de Casal do Repelão
+Loc. Noroeste de [nome]
 
 STM-VP-12 Moinho da Parafuja I
 
-Loc. Poente de Casal do Repelão
+Loc. Poente de [nome]
 
 STM-VP-13 Capela e Cruzeiro da Senhora da Pena
 
@@ -3064,7 +3066,7 @@ STM-VP-15 Moinho do Alto do Covão
 
 Loc. Cidade de Torres Vedras
 
-STM-VP-16 Capela e Cruzeiro da Nossa Senhora da Nazaré
+STM-VP-16 [nome] Senhora da Nazaré
 
 Loc. Orjariça
 
@@ -3080,7 +3082,7 @@ STM-VP-19 Moinho da Ponta da Serra
 
 Loc. a Sul de Serra da Vila
 
-STM-VP-20 Pombal da Quinta do Calvel
+STM-VP-20 [nome]
 
 Loc. Catefica
 
@@ -3140,7 +3142,7 @@ Loc. Escaravilheira - Não identificado
 
 SPC-VP-41Estação de Ar Livre - Paleolítico Superior
 
-Loc. Cambelas - Não identificado * - Eventos arqueológicos em faixa de POOC - Plano de Ordenamento da Orla Costeira
+Loc. [nome] - Não identificado * - Eventos arqueológicos em faixa de POOC - Plano de Ordenamento da Orla Costeira
 
 Património Arquitectónico
 
@@ -3164,7 +3166,7 @@ SPC-VP-09 Moinho de Bececarias
 
 Loc. Bececarias
 
-SPC-VP-10 Moinho de Barrocas II
+SPC-VP-10 Moinho de [nome]
 
 Loc. Poente de Barrocas
 
@@ -3176,13 +3178,13 @@ SPC-VP-12 Moinho do Casal do Ulmeiro
 
 Loc. Casal do Ulmeiro
 
-SPC-VP-14 Moinho do Casal da Camila
+SPC-VP-14 Moinho do [nome]
 
-Loc. Poente de Azenha Velha
+Loc. Poente de [nome]
 
 SPC-VP-15 Igreja da Nossa Senhora da Conceição - Camila
 
-Loc. a Oeste da Azenha Velha
+Loc. a Oeste da [nome]
 
 SPC-VP-18 Reduto da Alquiteira (Forte da Alquiteira)
 
@@ -3190,15 +3192,15 @@ Loc. a Norte da Pedra Pequena - Junto ao Casal da Alquiteira
 
 SPC-VP-19 Forte de Belmonte
 
-Loc. a Este de Casal Pinheiro
+Loc. a Este de [nome]
 
-SPC-VP-20 Conjunto Edificado de Carvalhais
+SPC-VP-20 Conjunto Edificado [nome]
 
 Loc. Carvalhais
 
 SPC-VP-21 Bateria do Mogo (Forte do Mogo)
 
-Loc. a Este de Casal da Pedra Pequena
+Loc. a Este de [nome]
 
 SPC-VP-23 Capela de Nossa Senhora das Candeias
 
@@ -3218,13 +3220,13 @@ Loc. Cambelas
 
 SPC-VP-29 Reduto do Forte do Formigal (Forte do Formigal)
 
-Loc. Casal Formigal
+Loc. [nome]
 
 SPC-VP-30 Bateria do Bonabal (Forte do Bonabal)
 
 Loc. Bonabal
 
-SPC-VP-31 Moinho do Casal do Formigal (Cátedra)
+SPC-VP-31 Moinho do [nome] (Cátedra)
 
 Loc. Casal do Formigal
 
@@ -3256,7 +3258,7 @@ SPC-VP-38 Moinho de Mouguelas
 
 Loc. Mouguelas
 
-SPC-VP-39 Moinho de Casal dos Caiados
+SPC-VP-39 Moinho de [nome]
 
 Loc. Soltaria
 
@@ -3346,7 +3348,7 @@ Outros valores a proteger SPS-VP-01 Capela da Nossa Senhora da Nazaré
 
 Loc. Fonte Grada
 
-SPS-VP-02 Moinho do Outeiro do Paúl
+SPS-VP-02 Moinho do [nome]
 
 Loc. Noroeste de Paúl
 
@@ -3354,7 +3356,7 @@ SPS-VP-03 Moinho do Paúl I
 
 Loc. Paúl
 
-SPS-VP-04 Moinho do Paúl II
+SPS-VP-04 Moinho do [nome]
 
 Loc. Paúl
 
@@ -3366,7 +3368,7 @@ SPS-VP-08 Edifício da Estação de Caminhos de Ferro
 
 Loc. Cidade de Torres Vedras
 
-SPS-VP-09 Edifício do Teatro-Cine Ferreira da Silva
+SPS-VP-09 Edifício do Teatro-Cine [nome]
 
 Loc. Avenida Tenente Valadim - Cidade de Torres Vedras
 
@@ -3414,7 +3416,7 @@ SPS-VP-21 Moinho do Casal da Cruz
 
 Loc. Casal da Cruz
 
-SPS-VP-22 Moinho do Casal do Aleixo
+SPS-VP-22 Moinho do [nome]
 
 Loc. Casal do Aleixo
 
@@ -3464,7 +3466,7 @@ Património Arqueológico
 
 Outros Valores A Proteger
 
-SIL-VP-03Ermida, Sepultura de Santa Helena * - Moderna/Romana Loc. Santa Cruz
+SIL-VP-03Ermida, Sepultura de Santa Helena * - Moderna/[nome]. Santa Cruz
 
 SIL-VP-04 Estação de Ar Livre - Paleolítico
 
@@ -3516,37 +3518,37 @@ SIL-VP-07 Moinho da Boavista
 
 Loc. Boavista
 
-SIL-VP-08 Moinho do Casal Cochim IV
+SIL-VP-08 Moinho do [nome]
 
-Loc. Casal Cochim
+Loc. [nome]
 
 SIL-VP-09 Igreja da Silveira
 
 Loc. Silveira
 
-SIL-VP-10 Moinho do Casal Cochim V
+SIL-VP-10 Moinho do [nome] V
 
-Loc. Casal Cochim
+Loc. [nome]
 
-SIL-VP-11 Moinho do Casal Cochim I
+SIL-VP-11 Moinho do [nome] I
 
-Loc. Casal Cochim
+Loc. [nome]
 
-SIL-VP-12 Moinho do Casal Cochim II
+SIL-VP-12 Moinho do [nome]
 
-Loc. Casal Cochim
+Loc. [nome]
 
 SIL-VP-13 Moinho de Caixeiros
 
 Loc. Caixeiros
 
-SIL-VP-14 Moinho do Casal Cochim IV
+SIL-VP-14 Moinho do [nome]
 
-Loc. Casal Cochim
+Loc. [nome]
 
 SIL-VP-16 Moinho da Casa Branca Loc. Casal da Casa Branca
 
-SIL-VP-18 Moinho de Casalinhos de Alfaiata Loc. Casalinhos de Alfaiata
+SIL-VP-18 Moinho de [nome]. Casalinhos de Alfaiata
 
 SIL-VP-19 Moinho do Sequeira
 
@@ -3594,7 +3596,7 @@ Loc. a Noroeste da Freguesia
 
 TUR-VP-02 Moinho do Almalhoa
 
-Loc. junto ao Casal e Moinho da Almalhoa - Catefica
+Loc. junto ao [nome] - Catefica
 
 TUR-VP-03 Quinta da Viscondessa
 
@@ -3656,7 +3658,7 @@ TUR-VP-19 Pombal
 
 Loc. Sul do Casal do Outiço
 
-TUR-VP-20 Moinho do Godel Loc. Sul Melroeira
+TUR-VP-20 Moinho do [nome]. Sul Melroeira
 
 TUR-VP-21 Posto de Sinalização da Serra do Socorro Loc. Serra do Socorro
 
@@ -3676,19 +3678,19 @@ Património Arquitectónico
 
 Outros valores a proteger
 
-VEN-VP-01 Bateria e Moinho do Outeiro do Monte
+VEN-VP-01 Bateria e Moinho [nome]
 
 Loc. Casal do Poço
 
-VEN-VP-02 Bateria do Outeiro da França (Forte do Outeiro da França)
+VEN-VP-02 Bateria do [nome] (Forte do [nome])
 
 Loc. Casal da Serra do Marco
 
-VEN-VP-03 Moinho do Casal do Constantino I
+VEN-VP-03 Moinho do [nome] I
 
 Loc. Bordinheira
 
-VEN-VP-04 Moinho do Casal do Constantino II
+VEN-VP-04 Moinho do [nome]
 
 Loc. Bordinheira
 
@@ -3696,7 +3698,7 @@ VEN-VP-05 Bateria da Bordinheira
 
 Loc. Bordinheira - Casal do Constantino
 
-VEN-VP-06 Bateria do Outeiro da Prata (Forte do Outeiro da Prata)
+VEN-VP-06 Bateria do [nome] (Forte do [nome])
 
 Loc. a Noroeste de Figueiras
 
@@ -3728,7 +3730,7 @@ VEN-VP-13 Moinho do Bonabal III
 
 Loc. Bonabal
 
-VEN-VP-14 Moinho do Pinheiro Manso
+VEN-VP-14 Moinho do [nome]
 
 Loc. a Norte do Casal de Charnais
 

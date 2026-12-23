@@ -29,6 +29,8 @@ legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,14 +102,14 @@ validation:
 
 # Aviso (extrato) n.º 21412/2026/2
 
-Nos termos do disposto nos números 3 e 4 do artigo 25.º da portaria 233/2022, de 9 de setembro, torna-se público que foi homologada, por despacho datado de 26 de agosto de 2026, da Senhora Diretora do Agrupamento de Escolas Dr. Alberto Iria, a Lista Unitária de Ordenação Final dos candidatos ao procedimento concursal comum para o preenchimento de um posto de trabalho na carreira e categoria de Técnico Superior - Educador Social, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto pelo Aviso (extrato) n.º 14365/2026/2, publicado na 2.ª série do Diário da República, n.º 111, de 11 de junho de 2026 e pelo respetivo Aviso Integral divulgado na Bolsa de Emprego Público (BEP), com o código OE202606/0664.
+Nos termos do disposto nos números 3 e 4 do artigo 25.º da portaria 233/2022, de 9 de setembro, torna-se público que foi homologada, por despacho datado de 26 de agosto de 2026, da Senhora Diretora do Agrupamento de Escolas Dr. [nome], a Lista Unitária de Ordenação Final dos candidatos ao procedimento concursal comum para o preenchimento de um posto de trabalho na carreira e categoria de Técnico Superior - Educador Social, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto pelo Aviso (extrato) n.º 14365/2026/2, publicado na 2.ª série do Diário da República, n.º 111, de 11 de junho de 2026 e pelo respetivo Aviso Integral divulgado na Bolsa de Emprego Público (BEP), com o código OE202606/0664.
 
-A Lista Unitária de Ordenação Final homologada encontra-se afixada em local visível e público nas instalações da Escola Básica Dr. Alberto Iria, escola sede do Agrupamento de Escolas Dr. Alberto Iria, e disponibilizada na página eletrónica do Agrupamento, em www.agrupalbertoiria.edu.pt.
+A Lista Unitária de Ordenação Final homologada encontra-se afixada em local visível e público nas instalações da Escola Básica Dr. Alberto Iria, escola sede do Agrupamento de Escolas Dr. [nome], e disponibilizada na página eletrónica do Agrupamento, em www.agrupalbertoiria.edu.pt.
 
 Nos termos do n.º 3 do artigo 25.º da portaria n.º 233/2022, de 9 de setembro, todos os candidatos foram notificados do ato de homologação da Lista Unitária de Ordenação Final.
 
 > Retificado pelo/a [Declaração de Retificação n.º 767/2026/2 - Diário da República n.º 172/2026, Série II de 2026-09-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/767-2026-1166829598), com efeitos a partir de 2026-08-31.
 
-26 de agosto de 2026. - A Diretora do Agrupamento de Escolas Dr. Alberto Iria, Ema Carla Mendes da Conceição Salero.
+26 de agosto de 2026. - A Diretora do Agrupamento de Escolas Dr. [nome], [nome].
 
 320036675

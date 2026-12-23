@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 298/2012
 
-O prédio descrito na Conservatória do Registo Predial de Cascais sob o n.º 4691/20010529, da freguesia do Estoril, sito nas Ruas de Costa Pinto e de Vasco da Gama, em São João do Estoril, concelho de Cascais, encontra-se atualmente inscrito a favor do Banco Comercial Português, S. A., que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º 13299/5-T.
+O prédio descrito na Conservatória do Registo Predial de Cascais sob o n.º [número], da freguesia do Estoril, sito nas Ruas de Costa Pinto e de Vasco da Gama, em São João do Estoril, concelho de Cascais, encontra-se atualmente inscrito a favor do Banco Comercial Português, S. A., que, ao abrigo do disposto no artigo 17.º da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, e no [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, veio requerer a delimitação do domínio público marítimo na confrontação com esse prédio, conforme processo que corre termos na Agência Portuguesa do Ambiente, I. P., sob o n.º 13299/5-T.
 
 Da documentação para o efeito apresentada pelo requerente consta o parecer n.º 2084, de 29 de novembro de 1955, da Comissão do Domínio Público Marítimo, que considerou provado que esse prédio estava no regime de propriedade particular em data anterior a 31 de dezembro de 1864.
 
@@ -105,7 +107,7 @@ Nos termos do n.º 2 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepub
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-1 - É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito nas Ruas de Costa Pinto e de Vasco da Gama, em São João do Estoril, concelho de Cascais, e descrito na Conservatória do Registo Predial de Cascais sob o n.º 4691/20010529, da freguesia do Estoril.
+1 - É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com o prédio sito nas Ruas de Costa Pinto e de Vasco da Gama, em São João do Estoril, concelho de Cascais, e descrito na Conservatória do Registo Predial de Cascais sob o n.º [número], da freguesia do Estoril.
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183002474:por
 title: Portaria n.º 503/2022
 short_title: null
-summary: Exoneração do Capitão-de-Mar-e-Guerra João Nuno Ferreira de Carvalho
+summary: Exoneração do Capitão-de-Mar-e-Guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dre/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dre/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e nos termos da [Portaria n.º 780/2015](https://diariodarepublica.pt/dre/detalhe/portaria/780-2015-70510001), de 28 de setembro, o seguinte:
 
-1 - Exonerar o 21286 CMG EN-MEC João Nuno Ferreira de Carvalho do cargo «121.120.001 - Adido de Defesa» no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, República da Guiné-Bissau, que acumula com idênticas funções em Dakar, República do Senegal, por motivos supervenientes de serviço.
+1 - Exonerar o [número] CMG EN-MEC [nome] do cargo «121.120.001 - Adido de Defesa» no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Bissau, República da Guiné-Bissau, que acumula com idênticas funções em Dakar, República do Senegal, por motivos supervenientes de serviço.
 
 2 - O presente normativo revoga a [Portaria n.º 821/2021](https://diariodarepublica.pt/dre/detalhe/portaria/821-2021-176716647), de 13 de dezembro, e produz os seus efeitos a partir de 14 de março de 2022.
 

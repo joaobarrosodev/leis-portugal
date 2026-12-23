@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2512675:por
 title: Deliberação n.º 2007/2009
 short_title: null
-summary: Nomeação de adjunto do director - Prof. Edgar Pinto da Silva
+summary: Nomeação de adjunto do director - Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2007/2009
 
-António Carvalho de Sousa, Director do Agrupamento de Escolas de Manuel Faria de Sousa nomeia para o cargo de Adjunto, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o Professor Edgar Pinto da Silva com início no dia 18 de Junho de 2009.
+[nome], [nome] nomeia para o cargo de Adjunto, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o Professor [nome] com início no dia 18 de Junho de 2009.
 
 18 de Junho de 2009. - O Director, António Carvalho de Sousa.
 

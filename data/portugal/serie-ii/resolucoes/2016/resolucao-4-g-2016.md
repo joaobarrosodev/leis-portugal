@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,14 +158,6 @@ Nos termos do artigo 6.º e 13.º dos Estatutos constantes do anexo III ao [Decr
 
 ## ANEXO — Nota curricular
 
-Paulo Jorge Espiga Alexandre nasceu em 22 de março de 1975.
-
-Habilitações académicas e profissionais: Licenciado em Geografia e Planeamento Regional, variante Geografia Humana pela Faculdade de Letras da Universidade de Lisboa, 1995/1999; Diplomado em Administração Hospitalar pela Escola Nacional de Saúde Pública - Universidade Nova de Lisboa - 2001/2002; GESAGE - Curso de Alta Direção em Gestão de Unidades de Saúde para Gestores, Instituto Superior de Ciências Sociais e Políticas, PADIS - Programa de Alta Direção de Instituições de Saúde - AESE, Escola de Direção e Negócios; Programa Avançado de Gestão para Diretores Executivos dos ACES - Instituto Nacional de Administração, I. P.
-
-Experiência profissional: desde 1 de dezembro de 2013 nomeado Diretor Executivo do Agrupamento de Centros de Saúde do Arco Ribeirinho; nomeado Diretor Executivo do Agrupamento de Centros de Saúde do Alentejo Litoral, de fevereiro de 2009 a setembro de 2012; exerceu funções, de maio de 2007 a fevereiro de 2009, na ACSS, I. P., com responsabilidades de coordenação das áreas da contratualização pública de serviços de saúde (Convenções) e da Gestão Integrada da Doença; de dezembro de 2005 a maio de 2007 -, desempenhou as funções de Assessor na Direção Saúde na Santa Casa da Misericórdia de Lisboa; de julho de 2004 a dezembro de 2005, desempenhou funções de Administrador Hospitalar no Hospital do Litoral Alentejano; de agosto de 2003 a julho de 2004, desempenhou funções de Administrador Maternidade Dr. Alfredo da Costa Hospitalar; de setembro de 1998 a agosto de 2003, exerceu funções na Geoideia - Estudos de Organização do Território, Lda.
-
-Outros Elementos: Integra a equipa de investigação «Inovação de políticas em saúde: o caso da contratualização em Portugal» da Escola Nacional de Saúde Pública, leciona enquanto preletor convidado, na Escola Nacional de Saúde Pública, sessões de formação de Contratualização e Financiamento em Saúde e Gestão Integrada da Doença.
-
-É membro da Direção da Associação Portuguesa de Desenvolvimento Hospitalar (APDH) e da comissão organizadora do «Prémio de boas práticas em saúde»; integrou, em 2008, por nomeação do Secretário de Estado Adjunto e da Saúde, o grupo de trabalho encarregue da revisão do regime de aquisição de serviços de saúde por parte do Serviço Nacional de Saúde; de março de 2008 a fevereiro de 2009, foi nomeado pelo Secretário de Estado Adjunto e da Saúde, como representante da ACSS, I. P., na Comissão Nacional de Acompanhamento de Diálise.
+[…]
 
 100000131

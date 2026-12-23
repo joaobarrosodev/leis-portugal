@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Para os devidos efeitos se torna público que, por lapso, o aviso relativo ao co
 
 [Aviso n.º 12903/2011](https://diariodarepublica.pt/dr/detalhe/aviso/12903-2011-3621566), no n.º 18, onde se lê:
 
-«Ref. F) Presidente: Maria Gabriela Cunha Baptista Rodrigues Fonseca Vice - Presidente da Câmara Municipal da Póvoa de Lanhoso.
+«Ref. F) Presidente: [nome] - Presidente da Câmara Municipal da Póvoa de Lanhoso.
 
-Vogais efectivos: Armando Ferreira Fernandes, Vereador do Pelouro de Recursos Humanos e Estrela Adriana Dias Sousa, técnica superior de Engenharia Civil.
+Vogais efectivos: Armando Ferreira Fernandes, Vereador do Pelouro de Recursos Humanos e [nome], técnica superior de Engenharia Civil.
 
-Vogais suplentes: Zita Gabriela Vieira Fonseca Matos Gomes, técnica superior de Administração Pública e Natália Maria Silva Costa, técnica superior de Engenharia Agrária. O Presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.»
+Vogais suplentes: [nome], técnica superior de Administração Pública e [nome], técnica superior de Engenharia Agrária. O Presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.»
 
 deve ler-se:
 
-«Ref. H) Presidente - Maria Gabriela Cunha Baptista Rodrigues Fonseca, vice-presidente da Câmara Municipal da Póvoa de Lanhoso.
+«Ref. H) Presidente - [nome], vice-presidente da Câmara Municipal da Póvoa de Lanhoso.
 
-Vogais efectivos: Armando Ferreira Fernandes, Vereador do Pelouro de Recursos Humanos, e Estrela Adriana Dias Sousa, técnica superior de engenharia civil.
+Vogais efectivos: Armando Ferreira Fernandes, Vereador do Pelouro de Recursos Humanos, e [nome], técnica superior de engenharia civil.
 
-Vogais suplentes: Zita Gabriela Vieira Fonseca Matos Gomes, técnica superior de administração pública, e Natália Maria Silva Costa, técnica superior de engenharia agrária.
+Vogais suplentes: [nome], técnica superior de administração pública, e [nome], técnica superior de engenharia agrária.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.»
 

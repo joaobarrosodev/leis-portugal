@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 207/2008
 
-Declara-se que fica sem efeito a inclusão de Maria Rosinda Borba Gonçalves Dias Macedo, professora do Agrupamento de Escolas Carlos Teixeira, no Diário da República, n.º 163, de 24 de Agosto de 2007 (aviso n.º 15 450/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora do Agrupamento de Escolas [nome], no Diário da República, n.º 163, de 24 de Agosto de 2007 (aviso n.º 15 450/2007, 2.ª Série), em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 28 de Maio de 2008. - O Presidente do Conselho Directivo, Francisco Bandeira.

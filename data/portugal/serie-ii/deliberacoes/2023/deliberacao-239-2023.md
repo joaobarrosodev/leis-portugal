@@ -4,7 +4,7 @@ id: pt:dre:208128749:por
 title: Deliberação n.º 239/2023
 short_title: null
 summary: Contratação, na carreira especial de enfermagem, para um posto de trabalho na categoria de enfermeira gestora, da
-  enfermeira Teresa de Jesus Alves Peixoto dos Santos Pereira
+  enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 239/2023
 
-Na sequência do procedimento concursal comum conducente para ocupação de um posto de trabalho, referência A1 - Serviço de Sala de Partos, Neonatologia e Pediatria, na categoria de Enfermeiro Gestor, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto por [Aviso n.º 12754/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12754-2022-185229309), publicado no D.R. II. série n.º 122, pág. 254, de 27 de junho e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 21 de dezembro de 2022, celebra contrato de trabalho em Funções Públicas para a categoria de enfermeira Gestora, da carreira especial de enfermagem, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., a enfermeira especialista Teresa de Jesus Alves Peixoto dos Santos Pereira, ficando exonerada da categoria anterior.
+Na sequência do procedimento concursal comum conducente para ocupação de um posto de trabalho, referência A1 - Serviço de Sala de Partos, Neonatologia e Pediatria, na categoria de Enfermeiro Gestor, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto por [Aviso n.º 12754/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12754-2022-185229309), publicado no D.R. II. série n.º 122, pág. 254, de 27 de junho e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 21 de dezembro de 2022, celebra contrato de trabalho em Funções Públicas para a categoria de enfermeira Gestora, da carreira especial de enfermagem, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., a enfermeira especialista [nome], ficando exonerada da categoria anterior.
 
 20 de fevereiro de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

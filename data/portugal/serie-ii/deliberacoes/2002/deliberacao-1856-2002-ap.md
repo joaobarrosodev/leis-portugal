@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 1856/2002 - AP. - Por deliberação de 1 de Fevereiro de 2002
 
 Centro de Saúde de Ermesinde:
 
-Fernando Marques Moreira - início em 10 de Outubro de 2002.
+[nome] - início em 10 de Outubro de 2002.
 
 Centro de Saúde de Negrelos:
 
-Emília Helena Fonseca Andrade - início em 2 de Outubro de 2002.
+[nome] - início em 2 de Outubro de 2002.
 
 Centro de Saúde de Rebordosa:
 
-Luísa Maria Luz Campos - início em 2 de Outubro de 2002.
+[nome] - início em 2 de Outubro de 2002.
 
 Centro de Saúde das Termas de São Vicente:
 
-Elsa Solange Ferreira Neves - início em 3 de Outubro de 2002.
+[nome] - início em 3 de Outubro de 2002.
 
 Centro de Saúde de Valongo:
 
-Maria Antonieta Santos Marques - início em 2 de Outubro de 2002.
+[nome] - início em 2 de Outubro de 2002.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

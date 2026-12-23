@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,19 +188,19 @@ Entrevista profissional de selecção.
 
 16 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Maria de Fátima Pereira Batista Dias, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vogais efectivos:
 
-Carlos Joaquim Magro Diogo, professor-coordenador.
+[nome], professor-coordenador.
 
-Maria Helena dos Santos Quaresma, professora-coordenadora.
+[nome], professora-coordenadora.
 
 Vogais suplentes:
 
-José Carlos Pereira dos Santos, professor-adjunto.
+[nome], professor-adjunto.
 
-Ana Paula Teixeira de Almeida Vieira Monteiro, professora-adjunta.
+[nome], professora-adjunta.
 
 Todos os elementos do júri são professores da Escola Superior de Enfermagem de Bissaya Barreto.
 

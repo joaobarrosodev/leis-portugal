@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Com este regulamento pretende-se abranger um maior número de pessoas e simultan
 
 Assim, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, na alínea h) do n.º 2 do artigo 23.º e alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, foi elaborado o Regulamento Municipal Alvito Social.
 
-### CAPÍTULO I — Medida Alvito Social
+### CAPÍTULO I — [nome]
 
 ###### Artigo 1.º — Âmbito
 
@@ -249,17 +251,17 @@ g) Comparticipação em 50 % nas despesas de transporte de doentes em ambulânci
 
 2 - O total de comparticipações mencionadas nas alíneas f) e g) não poderá exceder, anualmente, por utente, 400,00(euro) (quatrocentos euros);
 
-3 - A comparticipação prevista nas alíneas f) e g) serão pagas aos beneficiários, mediante a entrega, no Serviço de Ação Social da Câmara Municipal de Alvito, de prescrição médica ou equivalente e respetiva fatura/recibo emitido pela farmácia e/ou dos documentos emitidos pela Associação Humanitária dos Bombeiros Voluntários de Alvito e empresas de transportes públicos.
+3 - A comparticipação prevista nas alíneas f) e g) serão pagas aos beneficiários, mediante a entrega, no Serviço de Ação Social da Câmara Municipal de Alvito, de prescrição médica ou equivalente e respetiva fatura/recibo emitido pela farmácia e/ou dos documentos emitidos pela Associação Humanitária dos Bombeiros Voluntários [nome] e empresas de transportes públicos.
 
 ###### Artigo 7.º — Prazo de candidatura
 
-1 - As candidaturas à Medida Alvito Social decorrem no período de 1 a 31 de dezembro de cada ano.
+1 - As candidaturas à [nome] Social decorrem no período de 1 a 31 de dezembro de cada ano.
 
 2 - Em casos excecionais e/ou de caráter urgente, devidamente justificados, pode a Câmara Municipal autorizar a apresentação de candidaturas para além do prazo referido no número anterior.
 
 ###### Artigo 8.º — Obrigações dos beneficiários
 
-Os portadores da Medida Alvito Social obrigam-se a informar a Câmara Municipal, por escrito e num prazo máximo de 30 dias das alterações de residência, bem como das alterações da situação socioeconómica declarada.
+Os portadores da [nome] Social obrigam-se a informar a Câmara Municipal, por escrito e num prazo máximo de 30 dias das alterações de residência, bem como das alterações da situação socioeconómica declarada.
 
 ###### Artigo 9.º — Cessação dos apoios sociais
 
@@ -287,7 +289,7 @@ Numa sociedade que se pretende justa e solidária é essencial garantir aos mun�
 
 ###### Artigo 10.º — Âmbito e objetivos
 
-1 - A Oficina Domiciliária tem como objetivo específico, a execução de pequenas reparações domésticas, no domicílio de pessoas com 65 ou mais anos de idade ou que, não atingindo essa idade, sejam portadores de deficiência ou invalidez devidamente comprovada e sejam beneficiárias da Medida Alvito Social.
+1 - A Oficina Domiciliária tem como objetivo específico, a execução de pequenas reparações domésticas, no domicílio de pessoas com 65 ou mais anos de idade ou que, não atingindo essa idade, sejam portadores de deficiência ou invalidez devidamente comprovada e sejam beneficiárias da [nome] Social.
 
 2 - Este apoio pretende minorar ou colmatar as más condições habitacionais, com comprovada influência na qualidade de vida, na saúde ou na segurança dos beneficiários.
 

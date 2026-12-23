@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 7021/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7021-2022-181704588), publicado no Diário da República, 2.ª série, n.º 68, de 6 de abril de 2022, retifica-se que, a p. 201, onde se lê «Vítor Nolasco Martins Gonçalves, técnico superior,» deve ler-se «Vítor Nolasco Martins Gonçalves, assistente técnico,».
+Por ter saído com inexatidão o [Aviso n.º 7021/2022](https://diariodarepublica.pt/dr/detalhe/aviso/7021-2022-181704588), publicado no Diário da República, 2.ª série, n.º 68, de 6 de abril de 2022, retifica-se que, a p. 201, onde se lê «[nome], técnico superior,» deve ler-se «[nome], assistente técnico,».
 
 2 de maio de 2022. - O Diretor Central, Vasco Sérgio Costa.
 

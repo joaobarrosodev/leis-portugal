@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Deliberação n.º 1935/2001
 
-Deliberação n.º 1935/2001. - A firma Laboratoires Biocodex, é titular da autorização de introdução no mercado (AIM) do medicamento Dynergum, solução oral de 6000 mg/15 ml, concedida em 31 de Outubro de 1991, consubstanciada na autorização com o registo n.º 8796219.
+Deliberação n.º 1935/2001. - A firma [nome], é titular da autorização de introdução no mercado (AIM) do medicamento Dynergum, solução oral de 6000 mg/15 ml, concedida em 31 de Outubro de 1991, consubstanciada na autorização com o registo n.º 8796219.
 
 A titular da AIM vem declarar, no âmbito da implementação do disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Junho, que deixou de ter interesse no medicamento Dynergum, solução oral de 6000 mg/15 ml, na apresentação de ampola de 12 unidades.
 
-Assim, face ao declarado pela firma Laboratoires Biocodex, e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Dynergum, solução oral de 6000 mg/15 ml, consubstanciada no registo n.º 8796219, e anular o respectivo registo no INFARMED.
+Assim, face ao declarado pela firma [nome], e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Dynergum, solução oral de 6000 mg/15 ml, consubstanciada no registo n.º 8796219, e anular o respectivo registo no INFARMED.
 
 8 de Outubro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

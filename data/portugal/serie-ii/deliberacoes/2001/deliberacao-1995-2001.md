@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Deliberação n.º 1995/2001
 
-Deliberação n.º 1995/2001. - A firma Rhône-Poulenc Rorer, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Esiclene, comprimido de 5 mg, concedida em 14 de Janeiro de 1974, consubstanciada na autorização com o registo n.º 9386904.
+Deliberação n.º 1995/2001. - A firma [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Esiclene, comprimido de 5 mg, concedida em 14 de Janeiro de 1974, consubstanciada na autorização com o registo n.º 9386904.
 
 A titular da AIM vem declarar, no âmbito da implementação do disposto no [Decreto-Lei n.º 161/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2000-314417), de 27 de Junho, que deixou de ter interesse no medicamento Esiclene, comprimido de 5 mg, na apresentação de blister de 50 unidades.
 
-Assim, face ao declarado pela firma Rhône-Poulenc Rorer, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Esiclene, comprimido de 5 mg, consubstanciada no registo n.º 9386904, e anular os respectivos registos no INFARMED.
+Assim, face ao declarado pela firma [nome], Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Esiclene, comprimido de 5 mg, consubstanciada no registo n.º 9386904, e anular os respectivos registos no INFARMED.
 
 8 de Outubro de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 942/2022
 
-Faz-se publicamente saber que por deliberação do Conselho Diretivo, de 28/07/2022, a licenciada Ana Rita Costa Pereira Felgueiras, cessou as suas funções, a seu pedido, no cargo de Coordenadora da Equipa Multidisciplinar das Obras, com produção de efeitos a 01/09/2022.
+Faz-se publicamente saber que por deliberação do Conselho Diretivo, de 28/07/2022, a licenciada [nome], cessou as suas funções, a seu pedido, no cargo de Coordenadora da Equipa Multidisciplinar das Obras, com produção de efeitos a 01/09/2022.
 
 12/08/2022. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

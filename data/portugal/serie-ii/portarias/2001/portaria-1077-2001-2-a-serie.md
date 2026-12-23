@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1077/2001 (2.ª série)
 
-Portaria n.º 1077/2001 (2.ª série). - Pela Portaria n.º 1175/98, de 30 de Outubro, do Secretário de Estado dos Assuntos Fiscais, publicada no Diário da República, 2.ª série, n.º 269, de 20 de Novembro de 1998, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município da Batalha do imóvel no qual funcionou o ex-Hospital Termal das Brancas, para reinstalação das termas das Salgadas ou, em alternativa, para instalação do centro de dia da Misericórdia e da Escola Nacional de Artes e Ofícios Tradicionais da Batalha, mediante o pagamento de 50 000 000$00.
+Portaria n.º 1077/2001 (2.ª série). - Pela Portaria n.º 1175/98, de 30 de Outubro, do Secretário de Estado dos Assuntos Fiscais, publicada no Diário da República, 2.ª série, n.º 269, de 20 de Novembro de 1998, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município da Batalha do imóvel no qual funcionou o ex-Hospital Termal das Brancas, para reinstalação das termas das Salgadas ou, em alternativa, para instalação do centro de dia da Misericórdia e da Escola Nacional de Artes e Ofícios Tradicionais [nome], mediante o pagamento de 50 000 000$00.
 
 O município da Batalha pretende agora que o referido imóvel se destine à reinstalação das termas das Salgadas, instalação do serviço de apoio domiciliário a idosos e carenciados, valências de centro de dia e lar de dependentes.
 

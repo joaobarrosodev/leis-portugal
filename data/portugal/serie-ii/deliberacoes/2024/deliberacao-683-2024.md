@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594688:por
 title: Deliberação n.º 683/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Edi Vieira da Luz Gomes para o cargo de direção intermédia de
-  1.º grau de diretora do Departamento de Gestão de Recursos Humanos.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de direção intermédia de 1.º grau de diretora
+  do Departamento de Gestão de Recursos Humanos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,56 +109,14 @@ Importa, por isso, proceder à designação das(os) Diretoras(es) dos Departamen
 
 Assim:
 
-Considerando que, a Licenciada Edi Vieira da Luz Gomes, Técnica Superior do mapa de pessoal do INEM, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Diretora do Departamento de Gestão de Recursos Humanos da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
+Considerando que, a Licenciada [nome], Técnica Superior do mapa de pessoal do INEM, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Diretora do Departamento de Gestão de Recursos Humanos da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Edi Vieira da Luz Gomes, nos termos e ao abrigo do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Diretora do Departamento de Gestão de Recursos Humanos da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Diretora do Departamento de Gestão de Recursos Humanos da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Edi Vieira da Luz Gomes
-
-Data de nascimento: [data]
-
-Naturalidade: Funchal
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Gestão de Recursos Humanos e Psicologia do Trabalho, do Instituto Superior de Línguas e Administração-Lisboa, concluída em março de 1990.
-
-FORGEP - Programa de Formação em Gestão Pública - Instituto Nacional de Administração - INA. realizado em 2009.
-
-Experiência profissional relevante para o exercício das funções:
-
-Diretora do Departamento de Gestão de Recursos Humanos do Instituto Nacional de Emergência Médica INEM, em regime de substituição desde 02 de fevereiro de 2024.
-
-Coordenadora do Gabinete de Planeamento e Desenvolvimento de Recursos Humanos do Instituto Nacional de Emergência Médica INEM, em regime de substituição no período de 01 de março de 2023 a 01 de fevereiro de 2024.
-
-Técnica superior no Departamento de Gestão de Recursos Humanos do Instituto Nacional de Emergência Médica-INEM, desde 01 de abril de 2020.
-
-Chefe da Divisão de Administração de Pessoal e Processamento de Remunerações, da Direção-Geral de Reinserção e Serviços Prisionais, em regime de substituição, no período de 12 de setembro de 2019 a 31 de março de 2020.
-
-Chefe da Divisão de Administração de Pessoal e Processamento de Abonos, da Direção-Geral dos Serviços Prisionais e posteriormente, Direção Geral de Reinserção e Serviços Prisionais por fusão da Direção-Geral dos Serviços Prisionais com a Direção-Geral de Reinserção Social, em comissão de serviço, no período de setembro de 2008 a 11 de setembro de 2019.
-
-Técnica superior na Divisão de Gestão de Recursos Humanos da Direção-Geral dos Serviços Prisionais, de agosto de 2007 a agosto de 2008.
-
-Chefe da Divisão de Pessoal e Administração do Instituto de Gestão e Alienação do Património Habitacional do Estado-IGAPHE, Ministério de Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, de fevereiro de 2000 a agosto de 2007 (data de extinção daquele Instituto).
-
-Técnica superior na Divisão de Pessoal e Administração do Instituto de Gestão e Alienação do Património Habitacional do Estado - IGAPHE, de fevereiro de 1997 a janeiro de 2000.
-
-Técnica superior na Divisão de Estudos e Planeamento do Departamento de Recursos Humanos da Saúde (DRHS), Ministério da Saúde, no período de junho de 1992 a janeiro de 1997.
-
-Oficial de justiça no Tribunal Judicial de Sintra, de fevereiro de 1990 a junho de 1992.
-
-Formação complementar mais relevante:
-
-Certificado de Competências Pedagógicas, Instituto de Emprego e Formação Profissional, em fevereiro 2022;
-
-Power BI Desktop, Galileu Formação e Serviços, S. A., em outubro de 2021;
-
-A administração pública e a proteção de dados, Almedina, em maio de 2021
-
-Sessões e cursos de formação diversos, em matérias transversais à Administração Pública.
+[…]
 
 317684418

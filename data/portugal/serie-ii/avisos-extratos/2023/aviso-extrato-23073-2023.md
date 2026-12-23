@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,55 +86,55 @@ validation:
 
 Por deliberação do Conselho de Gestão da Universidade da Madeira datado de 07/09/2023, foram celebrados os contratos de trabalho em funções públicas a termo resolutivo certo, para a Faculdade de Ciências Exatas e da Engenharia, com os seguintes docentes:
 
-Mestre Alexandre Rodrigues Gonçalves, como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Bárbara Filipa Silva Rodrigues, como Assistente Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Cláudia Rossana Velosa Pereira, como Assistente Convidado em regime de tempo parcial (45 %), a partir de 14 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (45 %), a partir de 14 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Doutora Deesy Gomes Pinto Correia, como Professor Auxiliar Convidado, em regime de tempo integral em regime de dedicação exclusiva, a partir de partir de 15 de setembro de 2023, e termo a 14 de setembro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+[nome], como Professor Auxiliar Convidado, em regime de tempo integral em regime de dedicação exclusiva, a partir de partir de 15 de setembro de 2023, e termo a 14 de setembro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Mestre Dino Gonçalves Vasconcelos, como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Élvio Gilberto Andrade de Jesus, como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Fábio Manuel Nunes Rodrigues, como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Doutor Fábio Rúben Silva Mendonça, como Professor Auxiliar Convidado, em regime de tempo integral em regime de dedicação exclusiva, a partir de partir de 12 de setembro de 2023, e termo a 11 de setembro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutor [nome], como Professor Auxiliar Convidado, em regime de tempo integral em regime de dedicação exclusiva, a partir de partir de 12 de setembro de 2023, e termo a 11 de setembro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Doutora Fátima Maria Pereira Gouveia como Professor Auxiliar Convidado em regime de tempo parcial (80 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutora [nome] como Professor Auxiliar Convidado em regime de tempo parcial (80 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Mestre Fernando Jacob Teixeira Martins, como Assistente Convidado em regime de tempo parcial (15 %), a partir de 18 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (15 %), a partir de 18 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Doutor Ivo Miguel Sousa Ferreira, como Professor Auxiliar Convidado, em regime de tempo integral em regime de dedicação exclusiva, a partir de partir de 12 de setembro de 2023, e termo a 11 de setembro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutor [nome], como Professor Auxiliar Convidado, em regime de tempo integral em regime de dedicação exclusiva, a partir de partir de 12 de setembro de 2023, e termo a 11 de setembro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Mestre Joana Maria Nóbrega Andrade, como Assistente Convidado em regime de tempo parcial (40 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (40 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre João Pedro Abreu Vieira, como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Licenciado Jorge Afonso Correia Pinto Pereira Freitas, como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Licenciado [nome], como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Licenciado Leonardo Tadeu Nunes Abreu, como Assistente Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Licenciado [nome], como Assistente Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Luis Miguel Vieira Fernandes de Aguiar, como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Doutor Marko Radeta, como Professor Auxiliar Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutor [nome], como Professor Auxiliar Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Doutora Patrícia Carlota Costa Escórcio, como Professor Auxiliar Convidado em regime de tempo parcial (50 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutora [nome], como Professor Auxiliar Convidado em regime de tempo parcial (50 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Doutora Paula Cristina Reis Lopes, como Professor Auxiliar Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutora [nome], como Professor Auxiliar Convidado em regime de tempo parcial (15 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Doutor Paulo Alexandre Câmara Bala, como Professor Auxiliar Convidado em regime de tempo parcial (30 %), a partir de 18 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
+Doutor [nome], como Professor Auxiliar Convidado em regime de tempo parcial (30 %), a partir de 18 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 53 e 54, da tabela única aplicável aos docentes universitários;
 
-Mestre Pedro Miguel Franco Castro dos Santos, como Assistente Convidado em regime de tempo parcial (50 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (50 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Pedro Miguel Pestana Camacho, como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Sofia Isabel Silva Inácio, como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (25 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Sónia José Teixeira Faria de Abreu, como Assistente Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (30 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Yuri Aristides da Silva Godinho de Almeida, como Assistente Convidado em regime de tempo parcial (40 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários.
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (40 %), a partir de 12 de setembro de 2023, e termo a 27 de janeiro de 2024, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários.
 
 16 de novembro de 2023. - O Reitor, Prof. Doutor José Sílvio Moreira Fernandes.
 

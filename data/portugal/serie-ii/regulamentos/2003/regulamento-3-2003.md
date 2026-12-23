@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,4 +276,4 @@ Os procedimentos implementados e os elementos de suporte utilizados pelas entida
 
 A presente norma aplica-se pela primeira vez à avaliação do património dos fundos de pensões relativa a 30 de Junho de 2003.
 
-31 de Dezembro de 2002, - O Conselho Directivo: Rui Leão Martinho, presidente - Rui Alvarez Carp, vogal.
+31 de Dezembro de 2002, - O Conselho Directivo: [nome], presidente - [nome], vogal.

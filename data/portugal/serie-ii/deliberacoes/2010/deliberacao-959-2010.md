@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:828536:por
 title: Deliberação n.º 959/2010
 short_title: null
-summary: Denúncia do CTFPTI de Isidro Guirado Esteban
+summary: Denúncia do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 959/2010
 
-Por deliberação de 19.05.2010 do Conselho de Administração, foi a Isidro Guirado Esteban, Assistente de Pneumologia do Mapa de Pessoal deste Hospital, autorizada a denúncia do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a partir 6 de Julho de 2010.
+Por deliberação de 19.05.2010 do Conselho de Administração, foi a [nome], Assistente de Pneumologia do Mapa de Pessoal deste Hospital, autorizada a denúncia do Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a partir 6 de Julho de 2010.
 
-21.05.2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+21.05.2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203294743

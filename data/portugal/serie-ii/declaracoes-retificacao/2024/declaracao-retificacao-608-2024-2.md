@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,49 +88,49 @@ Por ter sido publicado com inexatidão o Despacho n.º 7835/2024, no Diário da 
 
 "[...] nomeio o júri do concurso documental para um professor adjunto para a área de Enfermagem Médico-Cirúrgica, para a Escola Superior de Saúde deste Instituto:
 
-Presidente (por delegação de competências do Presidente do IPSantarém): Doutora Hélia Maria da Silva Dias, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Santarém;
+Presidente (por delegação de competências do Presidente do IPSantarém): Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Santarém;
 
 Vogais efetivos:
 
-Doutora Florinda Ferreira Rodrigues Galinha de Sá, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
 
-Mestre Mara do Carmo de Jesus Rocha, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
+Mestre [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
 
-Doutora Maria Isabel Domingues Fernandes, Professora Coordenadora da Escola Superior de Enfermagem de Coimbra;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem de Coimbra;
 
-Doutor Adriano de Jesus Miguel Dias Pedro, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Portalegre;
+Doutor [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Portalegre;
 
-Doutora Maria Alice Góis Ruivo, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal;
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal;
 
 Vogais Suplentes:
 
-Doutor António Filipe Amaral de Jesus Cristóvão, Professor Coordenador da Escola Superior de Enfermagem de Lisboa;
+Doutor [nome], Professor Coordenador da Escola Superior de Enfermagem de Lisboa;
 
-Doutora Maria dos Anjos Coelho Rodrigues Dixe, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal."
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal."
 
 deve ler-se:
 
 "[...] nomeio o júri do concurso documental para dois professores adjuntos para a área de Enfermagem Médico-Cirúrgica, para a Escola Superior de Saúde deste Instituto:
 
-Presidente (por delegação de competências do Presidente do IPSantarém): Doutora Hélia Maria da Silva Dias, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Santarém.
+Presidente (por delegação de competências do Presidente do IPSantarém): Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Santarém.
 
 Vogais efetivos:
 
-Doutora Florinda Ferreira Rodrigues Galinha de Sá, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa (substituindo o Sr. Presidente de júri em caso de ausência e impedimentos);
 
-Mestre Mara do Carmo de Jesus Rocha, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
+Mestre [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Viana do Castelo;
 
-Doutora Maria Isabel Domingues Fernandes, Professora Coordenadora da Escola Superior de Enfermagem de Coimbra;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem de Coimbra;
 
-Doutor Adriano de Jesus Miguel Dias Pedro, Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Portalegre;
+Doutor [nome], Professor Coordenador da Escola Superior de Saúde do Instituto Politécnico de Portalegre;
 
-Doutora Maria Alice Góis Ruivo, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal.
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Setúbal.
 
 Vogais suplentes:
 
-Doutor António Filipe Amaral de Jesus Cristóvão, Professor Coordenador da Escola Superior de Enfermagem de Lisboa;
+Doutor [nome], Professor Coordenador da Escola Superior de Enfermagem de Lisboa;
 
-Doutora Maria dos Anjos Coelho Rodrigues Dixe, Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Leiria."
+Doutora [nome], Professora Coordenadora da Escola Superior de Saúde do Instituto Politécnico de Leiria."
 
 17 de julho de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

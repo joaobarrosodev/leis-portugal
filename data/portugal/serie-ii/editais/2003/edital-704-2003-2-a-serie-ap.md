@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2948,7 +2950,7 @@ b) Resíduos verdes urbanos, definidos nos termos da alínea e) do artigo 7.º
 
 2 - A remoção referida no número anterior deve ser solicitada à entidade gestora, devendo para tal ser indicado o local de carga.
 
-3 - A remoção efectua-se em data e hora a acordar entre o munícipe e a entidade gestora, pessoalmente ou pelo telefone número verde 800205101.
+3 - A remoção efectua-se em data e hora a acordar entre o munícipe e a entidade gestora, pessoalmente ou pelo telefone número verde [número].
 
 4 - Compete aos munícipes interessados colocar os objectos domésticos volumosos, no local previamente indicado, que seja acessível à viatura que proceda à remoção.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 304/2004 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-Alexandre José Gomes Soares - início em 17 de Setembro de 2003.
+[nome] - início em 17 de Setembro de 2003.
 
-Nuno Miguel Rodrigues Ribeiro - início em 15 de Setembro de 2003.
+[nome] - início em 15 de Setembro de 2003.
 
 14 de Janeiro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

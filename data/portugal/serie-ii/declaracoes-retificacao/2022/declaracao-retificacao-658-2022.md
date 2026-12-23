@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Por ter saído com inexatidão, retifica-se o [Despacho n.º 6516/2022](https://
 
 Assim, no referido [Despacho n.º 6516/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6516-2022-183800787), de 5 de maio, onde se lê:
 
-«1 - Ao abrigo do disposto nos n.os 7, 8 e 9 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de abril, alterado e republicado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 4 de outubro, designo em comissão de serviço, delegada de saúde do Agrupamento de Centros de Saúde (ACES) do ACES Pinhal Litoral, com efeitos a 1 de fevereiro de 2022, a Dr.ª Lília Patrícia de Mendonça Valente [...]»
+«1 - Ao abrigo do disposto nos n.os 7, 8 e 9 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de abril, alterado e republicado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 4 de outubro, designo em comissão de serviço, delegada de saúde do Agrupamento de Centros de Saúde (ACES) do ACES Pinhal Litoral, com efeitos a 1 de fevereiro de 2022, a Dr.ª [nome] [...]»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto nos n.os 7, 8 e 9 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de abril, alterado e republicado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 4 de outubro, designo em Comissão de Serviço, delegada de saúde do Agrupamento de Centros de Saúde (ACES) do ACES Pinhal Litoral, com efeitos a 14 de fevereiro de 2022, a Dr.ª Lília Patrícia de Mendonça Valente [...]»
+«1 - Ao abrigo do disposto nos n.os 7, 8 e 9 do artigo 4.º do [Decreto-Lei n.º 82/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2009-603229), de 2 de abril, alterado e republicado pelo [Decreto-Lei n.º 135/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2013-500190), de 4 de outubro, designo em Comissão de Serviço, delegada de saúde do Agrupamento de Centros de Saúde (ACES) do ACES Pinhal Litoral, com efeitos a 14 de fevereiro de 2022, a Dr.ª [nome] [...]»
 
 5 de julho de 2022. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

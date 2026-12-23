@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1193/2002 - AP. - Por deliberação do conselho de administração de 29 de Abril de 2002:
 
-Maria Teresa Rodrigues Malheiro Lima, Maria Zurmira Fernandes Velho, enfermeiras-chefes, e Ana da Conceição Rodrigues Lima, enfermeira graduada - autorizadas a praticar o regime de trabalho de horário acrescido (quarenta e duas horas semanais), com início em 1 de Fevereiro de 2002, por um período de um ano, passível de prorrogação.
+[nome], [nome], enfermeiras-chefes, e [nome], enfermeira graduada - autorizadas a praticar o regime de trabalho de horário acrescido (quarenta e duas horas semanais), com início em 1 de Fevereiro de 2002, por um período de um ano, passível de prorrogação.
 
-26 de Abril de 2002. - A Enfermeira-Supervisora, Maria Manuela Magalhães Pontes.
+26 de Abril de 2002. - A Enfermeira-Supervisora, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ A Entidade Reguladora dos Serviços Energéticos (ERSE) tem por missão a regula
 
 Nos termos dos respectivos Estatutos, aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de Abril, o conselho de administração da ERSE é composto por um presidente e dois vogais, nomeados por resolução do Conselho de Ministros, pelo período de cinco anos.
 
-Um dos vogais do conselho de administração da ERSE, a licenciada Maria Margarida Corrêa de Aguiar, nomeada para o exercício do cargo nos termos da resolução n.º 75/2004, de 17 de Julho, aprovada pelo Conselho de Ministros, cessou o seu mandato, por decurso do respectivo prazo de cinco anos, pelo que importa proceder à nomeação do seu substituto.
+Um dos vogais do conselho de administração da ERSE, a licenciada [nome], nomeada para o exercício do cargo nos termos da resolução n.º 75/2004, de 17 de Julho, aprovada pelo Conselho de Ministros, cessou o seu mandato, por decurso do respectivo prazo de cinco anos, pelo que importa proceder à nomeação do seu substituto.
 
-O licenciado Ascenso Luís Seixas Simões possui qualificações adequadas para o desempenho das funções de vogal do conselho de administração da ERSE, comprovada experiência técnica e profissional.
+O licenciado [nome] possui qualificações adequadas para o desempenho das funções de vogal do conselho de administração da ERSE, comprovada experiência técnica e profissional.
 
 Assim:
 
 Nos termos do n.º 2 do artigo 28.º e do n.º 6 do artigo 30.º dos Estatutos da Entidade Reguladora dos Serviços Energéticos, aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de Abril, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia, da Inovação e do Desenvolvimento, vogal do conselho de administração da Entidade Reguladora dos Serviços Energéticos o licenciado Ascenso Luís Seixas Simões.
+1 - Nomear, sob proposta do Ministro da Economia, da Inovação e do Desenvolvimento, vogal do conselho de administração da Entidade Reguladora dos Serviços Energéticos o licenciado [nome].
 
 2 - A presente resolução produz efeitos a 10 de Maio de 2010.
 

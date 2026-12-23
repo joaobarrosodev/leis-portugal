@@ -4,7 +4,7 @@ id: pt:dre:809067:por
 title: Declaração de Rectificação n.º 845/2011
 short_title: null
 summary: Rectifica o despacho n.º 5513/2011, relativo à consolidação definitiva da mobilidade interna da assistente operacional
-  Ana Luísa Vargues Dias, com efeitos a 1 de Janeiro de 2010
+  [nome], com efeitos a 1 de Janeiro de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 845/2011
 
-Por ter saído com inexactidão o despacho (extracto) n.º 5513/2011, respeitante a consolidação de mobilidade interna, autorizada por despacho de 24 de Janeiro de 2011 do vogal do conselho directivo da ARSLVT, I. P., rectifica-se que onde se lê «foi autorizada a consolidação definitiva da mobilidade interna, da Assistente operacional, Ana Maria Vargues Dias» deve ler-se «foi autorizada a consolidação definitiva da mobilidade interna da assistente operacional Ana Luísa Vargues Dias».
+Por ter saído com inexactidão o despacho (extracto) n.º 5513/2011, respeitante a consolidação de mobilidade interna, autorizada por despacho de 24 de Janeiro de 2011 do vogal do conselho directivo da ARSLVT, I. P., rectifica-se que onde se lê «foi autorizada a consolidação definitiva da mobilidade interna, da Assistente operacional, [nome]» deve ler-se «foi autorizada a consolidação definitiva da mobilidade interna da assistente operacional [nome]».
 
 26 de Abril de 2011. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:828966:por
 title: Deliberação n.º 1195/2011
 short_title: null
-summary: Cessação da mobilidade interna na categoria do engenheiro António José Cravo
+summary: Cessação da mobilidade interna na categoria do engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho Directivo de 26/04/2011, da Administração Regional de Saúde do Centro, I. P.:
 
-António José Cravo - Técnico Superior, autorizada a cessação da mobilidade interna na categoria no ACES Baixo Mondego II, com efeitos a 01/06/2011. (Isento de fiscalização prévia do TC)
+[nome] - Técnico Superior, autorizada a cessação da mobilidade interna na categoria no ACES Baixo Mondego II, com efeitos a 01/06/2011. (Isento de fiscalização prévia do TC)
 
 18 de Maio de 2011. - O Presidente do Conselho Directivo, Dr. João Pedro Pimentel.
 

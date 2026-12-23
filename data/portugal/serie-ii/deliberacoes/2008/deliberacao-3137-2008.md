@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1579391:por
 title: Deliberação n.º 3137/2008
 short_title: null
-summary: Cessação da comissão de serviço do licenciado Fernando Manuel Rodrigues Santos Vieira
+summary: Cessação da comissão de serviço do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 8 de Outubro de 2008:
 
-Licenciado Fernando Manuel Rodrigues Santos Vieira - autorizada a cessação da comissão de serviço no cargo de director do Serviço de Clínica Forense da Delegação do Sul do INML, I. P., a seu pedido, com efeitos a 1 de Janeiro de 2009. (Não carece de fiscalização prévia do Tribunal de Contas)
+Licenciado [nome] - autorizada a cessação da comissão de serviço no cargo de director do Serviço de Clínica Forense da Delegação do Sul do INML, I. P., a seu pedido, com efeitos a 1 de Janeiro de 2009. (Não carece de fiscalização prévia do Tribunal de Contas)
 
 14 de Novembro de 2008. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

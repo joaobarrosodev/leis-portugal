@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,47 +98,47 @@ Nomeados directores de serviço nas áreas funcionais indicadas, em comissão de
 
 Director de serviço de urologia:
 
-Dr. Jorge Manuel Machado Martins, chefe de serviço de urologia.
+Dr. [nome], chefe de serviço de urologia.
 
 Director de serviço de ORL:
 
-Dr. Arnaldo Manuel Ferreira Silva Guimarães, assistente graduado de otorrinolaringologia.
+Dr. [nome], assistente graduado de otorrinolaringologia.
 
 Director de serviço de dermatologia:
 
-Dr. António Jorge Coelho Abreu Vasconcelos, assistente graduado de dermatologia.
+Dr. [nome], assistente graduado de dermatologia.
 
 Director de serviço de estomatologia e cirurgia maxilo-facial:
 
-Dr. João Joaquim Tinoco Torres Lopes, chefe de serviço de estomatologia.
+Dr. [nome], chefe de serviço de estomatologia.
 
 Director de serviço de cardiologia:
 
-Dr. António Gomes, assistente graduado de cardiologia.
+Dr. [nome], assistente graduado de cardiologia.
 
 Directora de serviço de endocrinologia:
 
-Dr.ª Beatriz Maria Serralha de Barros Campos, chefe de serviço de endocrinologia.
+Dr.ª [nome], chefe de serviço de endocrinologia.
 
 Directora de serviço de gastrenterologia:
 
-Dr.ª Ana Teresa Matos Cadime, assistente de gastrenterologia.
+Dr.ª [nome], assistente de gastrenterologia.
 
 Director de serviço de pneumologia:
 
-Dr. Alcides de Jesus Costa, chefe de serviço de pneumologia.
+Dr. [nome], chefe de serviço de pneumologia.
 
 Director de serviço de medicina interna:
 
-Dr. Pedro da Conceição Nolasco, chefe de serviço de medicina interna.
+Dr. [nome], chefe de serviço de medicina interna.
 
 Directora do serviço de neurologia:
 
-Dr.ª Maria Cristina Dias Oliveira, assistente graduada de neurologia.
+Dr.ª [nome], assistente graduada de neurologia.
 
 Directora de serviço de imuno-hemoterapia:
 
-Dr.ª Élia Conceição Moura Guedes, chefe de serviço de imuno-hemoterapia.
+Dr.ª [nome], chefe de serviço de imuno-hemoterapia.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

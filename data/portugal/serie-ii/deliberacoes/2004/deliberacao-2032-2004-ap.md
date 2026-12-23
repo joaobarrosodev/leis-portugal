@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2032/2004 - AP. - Por deliberação do conselho de administração de 8 de Setembro de 2004:
 
-Cláudia Celeste Sá Barbosa Milheiro Baldaque Marinho, Margarida Isabel Rolland de Lima Sobral, Maria João da Conceição Moreira e Maria Teresa Campos Silva, assistentes da carreira técnica superior de saúde, ramo de psicologia clínica - nomeadas, precedendo concurso, assistentes principais da carreira técnica superior de saúde, ramo de psicologia clínica. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], assistentes da carreira técnica superior de saúde, ramo de psicologia clínica - nomeadas, precedendo concurso, assistentes principais da carreira técnica superior de saúde, ramo de psicologia clínica. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 9 de Setembro de 2004. - O Presidente do Conselho de Administração, António Leuschner.

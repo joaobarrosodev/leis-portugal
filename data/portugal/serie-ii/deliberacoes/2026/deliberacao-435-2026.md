@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1082604147:por
 title: Deliberação n.º 435/2026
 short_title: null
-summary: Subdelegação na coordenadora da USF Rainha do Tejo, Dr.ª Ana Sofia Semeano Norte, a competência para autorizar os
-  transportes não urgentes de doentes.
+summary: Subdelegação na coordenadora da USF Rainha do Tejo, Dr.ª [nome], a competência para autorizar os transportes não
+  urgentes de doentes.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Subdelegação de competências
 
 Autorizar transportes não urgentes
 
-Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no artigo 7.º, n.º 3 dos Estatutos constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04-08-2022, alterado pelo [Decreto-Lei n.º 102/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278) de 07-11-2023, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial e ainda nos termos da delegação de competências do Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. E., deliberada em reunião de 23 de janeiro de 2025, o Vogal Executivo do Conselho de Administração, Dr. Hugo Filipe Patrício da Costa, subdelega na Coordenadora da USF Rainha do Tejo, Dr.ª Ana Sofia Semeano Norte, a competência para autorizar os transportes não urgentes de doentes, desde que cumpridos os procedimentos legais para a contratação pública, bem como do ciclo de execução da despesa pública, no âmbito das áreas que lhes estejam distribuídas pelo Conselho de Administração.
+Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no artigo 7.º, n.º 3 dos Estatutos constantes do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04-08-2022, alterado pelo [Decreto-Lei n.º 102/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278) de 07-11-2023, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial e ainda nos termos da delegação de competências do Conselho de Administração da Unidade Local de Saúde da Lezíria, E. P. E., deliberada em reunião de 23 de janeiro de 2025, o Vogal Executivo do Conselho de Administração, Dr. [nome], subdelega na Coordenadora da USF Rainha do Tejo, Dr.ª [nome], a competência para autorizar os transportes não urgentes de doentes, desde que cumpridos os procedimentos legais para a contratação pública, bem como do ciclo de execução da despesa pública, no âmbito das áreas que lhes estejam distribuídas pelo Conselho de Administração.
 
 Os transportes para técnicas de fisiatria para além do período de 120 dias, serão autorizados pelo Vogal Executivo do Conselho de Administração.
 

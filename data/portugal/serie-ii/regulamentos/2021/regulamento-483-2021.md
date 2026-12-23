@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -294,7 +296,7 @@ A isenção do pagamento da inscrição no OTL depende da formalização do pedi
 
 3 - O almoço terá lugar em espaço próprio e definido para o efeito.
 
-###### Artigo 16.º — Saída das Instalações
+###### Artigo 16.º — [nome]
 
 1 - A modalidade de saída das instalações e a indicação das pessoas que poderão acompanhar o participante aquando da saída é definida pelo Encarregado de Educação, em documento próprio.
 

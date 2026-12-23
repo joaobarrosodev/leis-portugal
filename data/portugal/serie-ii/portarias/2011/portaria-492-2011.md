@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,16 +96,16 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TABST:
 
-ASPOFG TABST 137656 L Hugo Miguel Matos Lopes CFMTFA
+ASPOFG TABST [número] L [nome]
 
-ASPOFG TABST 137655 B Paulo Jorge Bento Amaro BA6
+ASPOFG TABST [número] B [nome] BA6
 
-ASPOFG TABST 137714 A Márcia Andreia Cruz Pontinha AFA
+ASPOFG TABST [número] A [nome]
 
-ASPOFG TABST 137718 D Nélson Miguel Guimarães de Oliveira Mendes CFMTFA
+ASPOFG TABST [número] D [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 17JUL2010.
 
-15 de Março de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+15 de Março de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204550023

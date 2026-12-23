@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 740-H/2012
 
-Durante séculos, o Chafariz d'El-Rei desempenhou um papel central no fornecimento de água a Lisboa. Situado na zona ribeirinha de Alfama, desde sempre conhecida pela qualidade e abundância das suas águas, o chafariz data pelo menos do início do século XIII e do reinado de D. Afonso II, sendo possível que remonte ao período muçulmano.
+Durante séculos, o Chafariz d'El-Rei desempenhou um papel central no fornecimento de água a Lisboa. Situado na zona ribeirinha de Alfama, desde sempre conhecida pela qualidade e abundância das suas águas, o chafariz data pelo menos do início do século XIII e do reinado de [nome], sendo possível que remonte ao período muçulmano.
 
 Em finais do século XV o chafariz foi encanado até ao mar, para transporte da água aos batéis ancorados. O caudal de abastecimento foi consideravelmente ampliado ao longo da centúria seguinte, constituindo a principal fonte de água potável da capital. Nessa época chegou a estar coberto por um alpendre em cantaria em estilo manuelino.
 

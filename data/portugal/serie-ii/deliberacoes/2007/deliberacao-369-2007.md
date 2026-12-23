@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2044079:por
 title: Deliberação n.º 369/2007
 short_title: null
-summary: Colocação do interno do internato complementar de saúde pública Miguel Almeida Santos Brito no Centro de Saúde da
-  Guarda
+summary: Colocação do interno do internato complementar de saúde pública [nome] no Centro de Saúde da Guarda
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 369/2007
 
-Miguel Almeida Santos Brito, interno do internato complementar de saúde pública, foi colocado na Sub-Região de Saúde da Guarda, Centro de Saúde da Guarda, com o horário de quarenta e duas horas semanais, com início em 1 de Janeiro de 2007. (Não carece de fiscalização do Tribunal de Contas.)
+[nome], interno do internato complementar de saúde pública, foi colocado na Sub-Região de Saúde da Guarda, Centro de Saúde da Guarda, com o horário de quarenta e duas horas semanais, com início em 1 de Janeiro de 2007. (Não carece de fiscalização do Tribunal de Contas.)
 
 24 de Janeiro de 2007. - A Coordenadora, Isabel Coelho Antunes.

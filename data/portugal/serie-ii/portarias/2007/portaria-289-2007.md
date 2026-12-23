@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Lotação "completa e normal", provisória, dos navios da classe M
 
-Tornando-se necessário estabelecer a lotação "completa e normal", provisória, dos navios que substituirão as fragatas da classe Comandante João Belo, as actuais fragatas holandesas da classe M:
+Tornando-se necessário estabelecer a lotação "completa e normal", provisória, dos navios que substituirão as fragatas da classe Comandante [nome], as actuais fragatas holandesas da classe M:
 
 Manda o Chefe do Estado-Maior da Armada, no uso da competência que lhe é conferida pelo artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto (LOBOFA), e nos termos do disposto no artigo 1.11 do Regulamento Interno das Forças e Unidades Navais (RIFUN), o seguinte:
 

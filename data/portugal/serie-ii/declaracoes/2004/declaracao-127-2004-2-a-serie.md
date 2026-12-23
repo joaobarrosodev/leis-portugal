@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -197,7 +199,7 @@ Pórtico do Solar dos Pinas, Montemor-o-Velho - imóvel de interesse municipal;
 
 Pontes comportas do regadio do Poço da Cal, Montemor-o-Velho - imóvel de interesse municipal;
 
-Casa-Celeiro dos Duques de Aveiro, Pereira do Campo - imóvel de interesse municipal;
+Casa-Celeiro dos Duques de Aveiro, [nome] - imóvel de interesse municipal;
 
 Capela de Nossa Senhora da Tocha, Santo Varão - imóvel de interesse municipal (categoria classificativa, 7 de Maio de 2003);
 
@@ -205,7 +207,7 @@ Quinta da Lapuz (incluindo casa com janela manuelina e jardim), Tentúgal;
 
 Convento de Nossa Senhora do Carmo, Tentúgal;
 
-Paço do Infante D. Pedro, Tentúgal.
+[nome], Tentúgal.
 
 ###### Artigo 30.º
 
@@ -389,7 +391,7 @@ Imóveis classificados:
 
 3) [Anterior alínea 1).]
 
-4) Teatro Esther de Carvalho (antigo Teatro Infante D. Manuel), Rua do Dr. José Galvão, Montemor-o-Velho - imóvel de interesse público ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de Dezembro);
+4) Teatro [nome] (antigo Teatro [nome]), Rua do Dr. José Galvão, Montemor-o-Velho - imóvel de interesse público ([Decreto n.º 67/97](https://diariodarepublica.pt/dr/detalhe/decreto/67-1997-321683), de 31 de Dezembro);
 
 5) [Anterior alínea 6).]
 

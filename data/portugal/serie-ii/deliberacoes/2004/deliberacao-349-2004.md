@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 349/2004. - Por deliberação do conselho de administração de 12 de Fevereiro de 2004:
 
-José António Mota Freitas, assistente graduado de patologia clínica - autorizado a praticar o regime de trabalho de dedicação exclusiva, quarenta horas semanais, com efeitos a partir de 13 de Fevereiro de 2004.
+[nome], assistente graduado de patologia clínica - autorizado a praticar o regime de trabalho de dedicação exclusiva, quarenta horas semanais, com efeitos a partir de 13 de Fevereiro de 2004.
 
 27 de Fevereiro de 2004. - O Vogal do Conselho de Administração, José Torcato M. Marques.

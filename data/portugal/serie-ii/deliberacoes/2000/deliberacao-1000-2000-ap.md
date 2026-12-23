@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1000/2000 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 23 de Maio de 2000:
 
-Fernando José Gonçalves Piloto, assistente de neurologia, do quadro de pessoal do Centro Hospitalar da Cova da Beira - nomeado, precedendo concurso público, assistente de neurologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com início de funções a 1 de Junho de 2000, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], assistente de neurologia, do quadro de pessoal do Centro Hospitalar da Cova da Beira - nomeado, precedendo concurso público, assistente de neurologia, da carreira médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com início de funções a 1 de Junho de 2000, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 25 de Maio de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

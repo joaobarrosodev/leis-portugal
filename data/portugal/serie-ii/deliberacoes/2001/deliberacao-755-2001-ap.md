@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 755/2001 - AP
 
-Deliberação n.º 755/2001 - AP. - Por deliberações da vice-reitora da Universidade do Porto de 5 de Janeiro de 2001 e do conselho de administração do Hospital José Joaquim Fernandes - Beja de 7 de Março de 2001:
+Deliberação n.º 755/2001 - AP. - Por deliberações da vice-reitora da Universidade do Porto de 5 de Janeiro de 2001 e do conselho de administração do Hospital José [nome] - Beja de 7 de Março de 2001:
 
-Maria da Conceição Carvalho Pinto Poiares Bastos, técnica especialista da carreira técnica de diagnóstico e terapêutica, área de farmácia, do quadro da Faculdade de Farmácia do Porto - autorizada a sua transferência para idêntico lugar do quadro de pessoal do Hospital José Joaquim Fernandes - Beja, ficando exonerada da categoria que detém na Faculdade de Farmácia do Porto a partir da data da sua tomada de posse. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica especialista da carreira técnica de diagnóstico e terapêutica, área de farmácia, do quadro da Faculdade de Farmácia do Porto - autorizada a sua transferência para idêntico lugar do quadro de pessoal do Hospital José [nome] - Beja, ficando exonerada da categoria que detém na Faculdade de Farmácia do Porto a partir da data da sua tomada de posse. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 13 de Março de 2001. - O Administrador-Delegado, Manuel Guerreiro Milho.

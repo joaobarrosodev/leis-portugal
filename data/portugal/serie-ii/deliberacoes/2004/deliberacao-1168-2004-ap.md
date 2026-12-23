@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1168/2004 - AP. - Por deliberação de 21 de Maio de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Mariano Alvarez Mesonero - autorizada a celebração do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, por três meses, para exercer as funções de médico, com efeitos a partir de 28 de Abril de 2004, com colocação no Centro de Saúde de São João da Pesqueira.
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, por três meses, para exercer as funções de médico, com efeitos a partir de 28 de Abril de 2004, com colocação no Centro de Saúde de São João da Pesqueira.
 
 2 de Junho de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

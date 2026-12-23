@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Declaração n.º 337/2002 (2.ª série). - Para efeitos do disposto no [Decreto
 
 1 - O estudo prévio do lanço IP 9 - Estorãos-Ponte de Lima (IP 1/A 3), foi aprovado por despacho do Secretário de Estado das Obras Públicas em 15 de Outubro de 2002.
 
-2 - O referido estudo prévio estará patente, para consulta, durante 30 dias, na Euroscut Norte - Sociedade Concessionária da SCUT Norte Litoral, S. A.
+2 - O referido estudo prévio estará patente, para consulta, durante 30 dias, na [nome] - Sociedade Concessionária da [nome], S. A.
 
 24 de Outubro de 2002. - O Presidente do Conselho de Administração, Pedro Cunha Serra.

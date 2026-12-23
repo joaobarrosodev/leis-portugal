@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207539659:por
 title: Deliberação n.º 174/2023
 short_title: null
-summary: Delegação de competências do Conselho Geral no Dr. José António Covas, na Dr.ª Andrea Oliveira Santos, na Dr.ª Sandra
-  Maria Santos, na Dr.ª Cláudia Martins Costa, no Dr. Nuno Ricardo Martins, na Dr.ª Lara Roque Figueiredo, na Dr.ª Margarida
-  Godinho Costa, no Dr. José Pedro Moreira, no Dr. Guido Caldeira e na Dr.ª Linda Dias da Silva
+summary: Delegação de competências do Conselho Geral no Dr. [nome], na Dr.ª [nome], na Dr.ª [nome], na Dr.ª [nome], no Dr.
+  [nome], na Dr.ª [nome], na Dr.ª [nome], no Dr. [nome], no Dr. [nome] e na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,19 +99,19 @@ validation:
 
 O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, delegar, com efeitos imediatos, a competência conferida ao Conselho Geral, pela alínea e), do n.º 1, do artigo 46.º do Estatuto da Ordem dos Advogados, para proceder à inscrição dos Advogados e Advogados Estagiários, bem como, para decidir sobre os pedidos de suspensão de inscrição requeridos por Advogados nos termos do n.º 3, do artigo 46.º do Regulamento de Inscrição de Advogados e Advogados Estagiários - [Regulamento n.º 913-C/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/913-c-2015-72963318), de 28 de dezembro, nos seguintes Vogais do Conselho Geral:
 
-1) Senhor Dr. José António Covas e Senhora Dra. Andrea Oliveira Santos para as inscrições no âmbito do Conselho Regional de Lisboa;
+1) Senhor Dr. [nome] e Senhora Dra. [nome] para as inscrições no âmbito do Conselho Regional de Lisboa;
 
-2) Senhora Dra. Sandra Maria Santos e Senhora Dra. Cláudia Martins Costa para as inscrições no âmbito do Conselho Regional do Porto;
+2) Senhora Dra. [nome] Dra. [nome] para as inscrições no âmbito do Conselho Regional do Porto;
 
-3) Senhor Dr. Nuno Ricardo Martins e Senhora Dra. Lara Roque Figueiredo para as inscrições no âmbito do Conselho Regional de Coimbra;
+3) Senhor Dr. [nome] Dra. [nome] para as inscrições no âmbito do Conselho Regional de Coimbra;
 
-4) Senhora Dra. Margarida Godinho Costa para as inscrições no âmbito do Conselho Regional de Évora;
+4) Senhora Dra. [nome] para as inscrições no âmbito do Conselho Regional de Évora;
 
-5) Senhor Dr. José Pedro Moreira para as inscrições no âmbito do Conselho Regional de Faro;
+5) Senhor Dr. [nome] para as inscrições no âmbito do Conselho Regional de Faro;
 
-6) Senhor Dr. Guido Caldeira para as inscrições no âmbito do Conselho Regional da Madeira
+6) Senhor Dr. [nome] para as inscrições no âmbito do Conselho Regional da Madeira
 
-7) Senhora Dra. Linda Dias da Silva para as inscrições no âmbito do Conselho Regional dos Açores.
+7) Senhora Dra. [nome] para as inscrições no âmbito do Conselho Regional dos Açores.
 
 2 de fevereiro de 2023. - A Presidente do Conselho Geral, Fernanda de Almeida Pinheiro.
 

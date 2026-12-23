@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 # Regulamento n.º 17/2000
 
-Regulamento n.º 17/2000. - Regulamento Especial dos Prémios Júlio de Melo Fogaça:
+Regulamento n.º 17/2000. - Regulamento Especial dos Prémios [nome]:
 
 ###### Artigo 1.º
 
-A Academia das Ciências de Lisboa institui dois Prémios de História Júlio de Melo Fogaça destinados a galardoar trabalhos de investigação de História de Portugal publicados nos dois anos anteriores à abertura do concurso ou que se apresentem inéditos.
+A Academia das Ciências de Lisboa institui dois Prémios de História [nome] destinados a galardoar trabalhos de investigação de História de Portugal publicados nos dois anos anteriores à abertura do concurso ou que se apresentem inéditos.
 
 ###### Artigo 2.º
 

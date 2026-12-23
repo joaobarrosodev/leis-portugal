@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 O palacete erguido no n.º 12 do atual Largo dos Combatentes da Grande Guerra, em Borba, constitui um dos vários exemplares de arquitetura senhorial seiscentista da vila. As fachadas sóbrias, rasgadas por janelas de verga reta e peitoril, resguardam os interessantes elementos ornamentais setecentistas do interior, nomeadamente os do andar nobre, levantado sobre as adegas do piso térreo.
 
-Entre os elementos ornamentais destacam-se as pinturas murais atribuíveis ao pintor borbense José de Sousa de Carvalho, sobretudo o «teto dos planetas» da entrada, os jardins, bosquetes e túneis de fantasia da galeria da escada central, e as salas recobertas de trompe-l'oeils e decoração neoclássica e pompeiana da época de D. Maria I, nalguns casos totalmente pintadas, e noutros exibindo diversos apontamentos de cenas campestres, mitológicas e alegóricas.
+Entre os elementos ornamentais destacam-se as pinturas murais atribuíveis ao pintor borbense [nome], sobretudo o «teto dos planetas» da entrada, os jardins, bosquetes e túneis de fantasia da galeria da escada central, e as salas recobertas de trompe-l'oeils e decoração neoclássica e pompeiana da época de [nome] I, nalguns casos totalmente pintadas, e noutros exibindo diversos apontamentos de cenas campestres, mitológicas e alegóricas.
 
 A classificação do imóvel sito no Largo dos Combatentes da Grande Guerra, 12, em Borba, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

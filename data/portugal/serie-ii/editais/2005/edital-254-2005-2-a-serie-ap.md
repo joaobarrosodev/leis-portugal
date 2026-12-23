@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 Edital n.º 254/2005 (2.ª série) - AP. - Fernando Constantino Moleirinho, presidente da Câmara Municipal do Sardoal:
 
-Torna público que, no uso da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º, conjugado com o artigo 91.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal, em reunião ordinária realizada no dia 9 de Março de 2005, deliberou submeter a apreciação pública a proposta de projecto de Regulamento de Utilização do Centro Cultural Gil Vicente e tabela de taxas, para cumprimento do n.º 1 do artigo 118.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro (Código do Procedimento Administrativo).
+Torna público que, no uso da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º, conjugado com o artigo 91.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal, em reunião ordinária realizada no dia 9 de Março de 2005, deliberou submeter a apreciação pública a proposta de projecto de Regulamento de Utilização do Centro Cultural Gil [nome] e tabela de taxas, para cumprimento do n.º 1 do artigo 118.º do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro (Código do Procedimento Administrativo).
 
 Assim, durante o período de 30 dias, a contar da data da publicação do presente edital no Diário da República, poderá a proposta de projecto de Regulamento ser consultada no edifício dos Paços do Concelho, na Secção de Expediente Geral e Arquivo, sobre a qual os interessados poderão dirigir, por escrito, as suas sugestões ao presidente da Câmara Municipal do Sardoal, dentro das horas normais de expediente e durante o prazo acima mencionado.
 
@@ -125,15 +127,15 @@ E para constar se lavrou o presente edital e outros de igual teor que vão ser a
 
 11 de Março de 2005. - O Presidente da Câmara, Fernando Constantino Moleirinho.
 
-Projecto de Regulamento de Utilização do Centro Cultural Gil Vicente e tabela de taxas
+Projecto de Regulamento de Utilização do Centro Cultural Gil [nome] e tabela de taxas
 
 Nota justificativa
 
 As práticas culturais são indispensáveis ao desenvolvimento equilibrado da sociedade e reconhecidas como uma condição elementar da educação/formação e vivência social dos cidadãos, considerando-se assim fundamental e estruturante, independentemente da idade, sexo, condição social, habilitações académicas ou demais factores de diversidade.
 
-O Centro Cultural Gil Vicente, enquanto espaço privilegiado para a prática cultural, constitui-se como local de difusão e de promoção de actividades no âmbito do que acima se refere.
+O Centro Cultural Gil [nome], enquanto espaço privilegiado para a prática cultural, constitui-se como local de difusão e de promoção de actividades no âmbito do que acima se refere.
 
-O Centro Cultural Gil Vicente, assim chamado em homenagem e perpetuação da relação histórica e afectiva de Gil Vicente, à vila e concelho do Sardoal, a qual se reflecte ainda na memória colectiva do povo e na sua tradição cultural, assenta em três grandes vectores:
+O Centro Cultural Gil [nome], assim chamado em homenagem e perpetuação da relação histórica e afectiva de [nome], à vila e concelho do Sardoal, a qual se reflecte ainda na memória colectiva do povo e na sua tradição cultural, assenta em três grandes vectores:
 
 a) Promoção e apresentação de programas culturais de carácter regular;
 
@@ -149,7 +151,7 @@ O presente Regulamento tem por base o disposto no artigo 241.º da Constituiçã
 
 ###### Artigo 1.º — Objecto
 
-O presente Regulamento estabelece as normas de utilização e funcionamento do Centro Cultural Gil Vicente(CCGV), propriedade do município do Sardoal, infra-estrutura que visa desenvolver e facilitar o acesso à cultura, informação, educação e ao lazer, contribuição para elevar o nível cultural e qualidade de vida dos cidadãos do concelho do Sardoal.
+O presente Regulamento estabelece as normas de utilização e funcionamento do Centro Cultural Gil [nome](CCGV), propriedade do município do Sardoal, infra-estrutura que visa desenvolver e facilitar o acesso à cultura, informação, educação e ao lazer, contribuição para elevar o nível cultural e qualidade de vida dos cidadãos do concelho do Sardoal.
 
 ###### Artigo 2.º — Finalidade
 

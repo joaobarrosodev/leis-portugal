@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,41 +93,41 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Presidente: Prof. Doutor Paulo Eduardo Aragão Aleixo e Neves de Oliveira, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+«Presidente: Prof. [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
 Vogais:
 
-Doutora Helena Maria de Oliveira Freitas, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor Antero José Pena Afonso de Abrunhosa, Investigador Principal do Instituto de Ciências Nucleares Aplicadas à Saúde;
+Doutor [nome], Investigador Principal do Instituto de Ciências Nucleares Aplicadas à Saúde;
 
-Doutora Patrícia Figueiredo, Professora Associada do Instituto Superior Técnico, Universidade de Lisboa;
+Doutora [nome], Professora Associada do Instituto Superior Técnico, Universidade de Lisboa;
 
-Doutor Augusto Silva, Professor Associado da Universidade de Aveiro;
+Doutor [nome], Professor Associado da Universidade de Aveiro;
 
-Doutor João Filipe Calapez de Albuquerque Veloso, Professor Associado c/ Agregação da Universidade de Aveiro.
+Doutor [nome], Professor Associado c/ Agregação da Universidade de Aveiro.
 
-Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela Vogal Doutora Helena Maria de Oliveira Freitas, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Nas suas faltas e impedimentos, o Presidente do Júri será substituído pelo Doutor [nome], Professor Catedrático e Vice-Reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela Vogal [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 O Júri reunirá no prazo máximo de 30 dias após publicação no Diário da República, para elaborar o aviso de abertura, nos termos do artigo 24.º do Estatuto da Carreira de Investigação Científica, na sua redação atual.»
 
 deve ler-se:
 
-«Presidente: Prof. Doutor Paulo Eduardo Aragão Aleixo e Neves de Oliveira, professor catedrático e diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+«Presidente: Prof. [nome], professor catedrático e diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
 Vogais:
 
-Doutora Helena Maria de Oliveira Freitas, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor José Paulo Filipe Afonso de Sousa, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor João Carlos Mano Castro Loureiro, professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutora Margarida Santos Reis, professora catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Cristina Branquinho, professora associada da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora associada da Faculdade de Ciências da Universidade de Lisboa.
 
-Nas suas faltas e impedimentos, o presidente do júri será substituído pelo Doutor Luís José Proença de Figueiredo Neves, professor catedrático e vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela vogal Doutora Helena Maria de Oliveira Freitas, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Nas suas faltas e impedimentos, o presidente do júri será substituído pelo Doutor [nome], professor catedrático e vice-reitor da Universidade de Coimbra que, em igual caso de impedimento, será substituído pela vogal Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 O júri reunirá no prazo máximo de 30 dias após publicação no Diário da República, para elaborar o aviso de abertura, nos termos do artigo 24.º do Estatuto da Carreira de Investigação Científica, na sua redação atual.»
 

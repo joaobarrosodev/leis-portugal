@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ A Igreja de São Silvestre de Unhos, de fundação medieval, foi reedificada, ce
 
 A planta retangular é composta pelos volumes justapostos da nave e da capela-mor e a fachada divide-se em três registos, nos quais se destaca o conjunto maneirista do portal principal e dos dois portais laterais, cegos, e das janelas que iluminam o espaço, rasgadas a toda a volta do edifício.
 
-O espaço interior, de nave única, possui seis capelas laterais de diferentes profundidades e distintos elementos decorativos, executados em diferentes campanhas nos séculos xvi, xvii e xviii. No programa decorativo do templo destacam-se as pinturas quinhentistas da autoria do pintor lisboeta Diogo de Contreiras, um primeiro conjunto de duas tábuas dedicadas a São Silvestre, datado de 1537-1538, e um segundo de quatro painéis com imagens de santos, feitos em 1560-1570.
+O espaço interior, de nave única, possui seis capelas laterais de diferentes profundidades e distintos elementos decorativos, executados em diferentes campanhas nos séculos xvi, xvii e xviii. No programa decorativo do templo destacam-se as pinturas quinhentistas da autoria do pintor lisboeta [nome], um primeiro conjunto de duas tábuas dedicadas a São Silvestre, datado de 1537-1538, e um segundo de quatro painéis com imagens de santos, feitos em 1560-1570.
 
 A classificação da Igreja de São Silvestre de Unhos reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: interesse do bem como testemunho religioso e o valor estético do bem.
 

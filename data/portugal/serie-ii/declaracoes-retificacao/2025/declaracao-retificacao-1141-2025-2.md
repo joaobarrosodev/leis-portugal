@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Considerando que o Edital n.º 1875/2025, publicado no Diário da República, 2.
 
 Assim, onde se lê:
 
-«[...] Sérgio Francisco Reis da Silva, Chefe da Divisão de Ação Cultural (DAC) - Dirigente intermédio de 3.º grau [...]»
+«[...] [nome], Chefe da Divisão de Ação Cultural (DAC) - Dirigente intermédio de 3.º grau [...]»
 
 deve ler-se:
 
-«[...] Sérgio Francisco Reis da Silva, chefe da Divisão de Ação Cultural (DAC) - dirigente intermédio de 2.º grau [...]»
+«[...] [nome], chefe da Divisão de Ação Cultural (DAC) - dirigente intermédio de 2.º grau [...]»
 
 28 de novembro de 2025. - O Presidente da Câmara, Luís Miguel Albuquerque.
 

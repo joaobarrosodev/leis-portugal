@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Será dada prioridade à entrevista realizada pelo júri de selecção.
 
 3 - As condições de contratação são as que se encontram definidas no diploma legal acima referido.
 
-4 - As candidaturas deverão ser formuladas mediante requerimento dirigido ao presidente do conselho directivo da Faculdade de Motricidade Humana e entregue na Secção de Pessoal ou remetido pelo correio, com aviso de recepção, para a Estrada da Costa, 1495-688 Cruz Quebrada (telefone: 214196777).
+4 - As candidaturas deverão ser formuladas mediante requerimento dirigido ao presidente do conselho directivo da Faculdade de Motricidade Humana e entregue na Secção de Pessoal ou remetido pelo correio, com aviso de recepção, para a Estrada da Costa, 1495-688 Cruz Quebrada (telefone: [número]).
 
 5 - Do requerimento devem constar os seguintes elementos:
 

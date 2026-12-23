@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1054811958:por
 title: Portaria n.º 94/2026/2
 short_title: null
-summary: Louva e concede a Medalha de Defesa Nacional, de 1.ª classe, ao 09177683, Coronel de Artilharia Manuel Maria Barreto
-  Rosa.
+summary: Louva e concede a Medalha de Defesa Nacional, de 1.ª classe, ao [número], Coronel de [nome].
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +88,19 @@ validation:
 
 # Portaria n.º 94/2026/2
 
-Louvo, por proposta do presidente do conselho diretivo do Instituto de Ação Social das Forças Armadas (IASFA), o 09177683, Coronel de Artilharia Manuel Maria Barreto Rosa, pela elevada competência e brio profissional evidenciados no desempenho das funções que lhe foram atribuídas no Instituto de Ação Social das Forças Armadas (IASFA), inicialmente como assessor do Gabinete de Auditoria Interna (GAI) e, posteriormente, como diretor do Centro de Apoio Social de Oeiras (CASO).
+Louvo, por proposta do presidente do conselho diretivo do Instituto de Ação Social das Forças Armadas (IASFA), o [número], Coronel de [nome], pela elevada competência e brio profissional evidenciados no desempenho das funções que lhe foram atribuídas no Instituto de Ação Social das Forças Armadas (IASFA), inicialmente como assessor do Gabinete de Auditoria Interna (GAI) e, posteriormente, como diretor do Centro de Apoio Social de Oeiras (CASO).
 
-O Coronel Barreto Rosa, ao assumir as suas funções no IASFA como assessor do GAI, demonstrou elevada competência técnico-profissional na realização das tarefas que lhe foram cometidas, das quais assume particular relevância o estudo de sustentabilidade dos Serviços de Apoio Médico (SAMED), com especial enfoque no de Oeiras, pela sua dimensão e importância, tendo produzido um relatório final cujas conclusões foram amplamente reconhecidas pela sua excelência. Do seu trabalho destacam-se, igualmente, diversas auditorias realizadas, designadamente ao processo de gestão dos cartões de combustíveis, bem como contributos muito relevantes para a elaboração do Regulamento Interno dos Centros de Apoio Social e do CEREPOSA.
+O Coronel [nome], ao assumir as suas funções no IASFA como assessor do GAI, demonstrou elevada competência técnico-profissional na realização das tarefas que lhe foram cometidas, das quais assume particular relevância o estudo de sustentabilidade dos Serviços de Apoio Médico (SAMED), com especial enfoque no de Oeiras, pela sua dimensão e importância, tendo produzido um relatório final cujas conclusões foram amplamente reconhecidas pela sua excelência. Do seu trabalho destacam-se, igualmente, diversas auditorias realizadas, designadamente ao processo de gestão dos cartões de combustíveis, bem como contributos muito relevantes para a elaboração do Regulamento Interno dos Centros de Apoio Social e do CEREPOSA.
 
 Ao assumir as funções de diretor do CASO, em agosto de 2023, evidenciou, uma vez mais, a sua singular capacidade de trabalho, bem patente na forma como soube gerir os recursos daquele Centro, fortemente condicionado pela escassez de recursos humanos, em particular na estrutura de comando interno, propondo e implementando procedimentos que permitiram minimizar os constrangimentos e manter ao mais alto nível a capacidade de resposta de um centro tão importante na sua nobre missão de apoio aos beneficiários do IASFA.
 
 A exiguidade de recursos e a necessidade de manter um irrepreensível padrão de qualidade perante utentes muito exigentes constituíram um desafio permanente, tendo sabido antecipar-se às contrariedades, propondo soluções ajustadas e obtendo excelentes resultados. Destaca-se a sua permanente preocupação com o cuidado dos residentes na Estrutura Residencial para Idosos (ERPI), mantendo um contacto estreito com os diretores técnicos das Unidades Funcionais 1 e 2, bem como com o processo de alimentação, de forma a assegurar que o mesmo respondesse, em tempo e qualidade, aos objetivos pretendidos, dedicando particular atenção ao cumprimento dos exigentes padrões de higiene e segurança alimentar.
 
-Militar disciplinado, que cultiva o espírito de obediência e a lealdade como valores da sua conduta profissional, humilde e extremamente cordato no trato com todos os que o rodeiam, o Coronel Barreto Rosa revelou excecionais qualidades e virtudes militares no desempenho das suas funções, ajuizando de forma superior as diversas situações com que se deparou, independentemente do seu grau de dificuldade, apresentando sempre soluções equilibradas e ponderadas e mantendo, em permanência, uma postura de serenidade, exigível a quem desempenha funções de responsabilidade.
+Militar disciplinado, que cultiva o espírito de obediência e a lealdade como valores da sua conduta profissional, humilde e extremamente cordato no trato com todos os que o rodeiam, o Coronel [nome] revelou excecionais qualidades e virtudes militares no desempenho das suas funções, ajuizando de forma superior as diversas situações com que se deparou, independentemente do seu grau de dificuldade, apresentando sempre soluções equilibradas e ponderadas e mantendo, em permanência, uma postura de serenidade, exigível a quem desempenha funções de responsabilidade.
 
-O Coronel Barreto Rosa é, desta forma, inteiramente merecedor de que se enalteça o seu extraordinário desempenho e as suas relevantes qualidades pessoais, relevando a afirmação constante de elevados dotes de caráter que patenteou no exercício das suas funções e que lhe permitiram merecer a estima e consideração de todos os que com ele se relacionaram, tendo os serviços por si prestados contribuído significativamente para a eficiência, o prestígio e o cumprimento da missão do IASFA e do Ministério da Defesa Nacional.
+O Coronel [nome] é, desta forma, inteiramente merecedor de que se enalteça o seu extraordinário desempenho e as suas relevantes qualidades pessoais, relevando a afirmação constante de elevados dotes de caráter que patenteou no exercício das suas funções e que lhe permitiram merecer a estima e consideração de todos os que com ele se relacionaram, tendo os serviços por si prestados contribuído significativamente para a eficiência, o prestígio e o cumprimento da missão do IASFA e do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 1.ª classe, ao 09177683, Coronel de Artilharia Manuel Maria Barreto Rosa.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea a) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 1.ª classe, ao [número], Coronel de [nome].
 
 13 de fevereiro de 2026. - O Ministro da Defesa Nacional, Nuno Melo.
 

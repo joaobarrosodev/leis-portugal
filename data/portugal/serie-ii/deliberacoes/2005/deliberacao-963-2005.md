@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Para além de legalmente poder desempenhar o papel de entidade executora, ou sej
 
 Ora, para além da sua intersecção com a área de actuação relacionada com o PIDDAC do sistema de acção social, as matérias a que se referem os procedimentos em causa apresentam com essa mesma área uma profunda conexão substantiva. E, por estarem a cargo do Departamento de Planeamento e Sistemas de Informação (DPSI), critérios de boa administração, de unidade, de celeridade, de eficiência e de eficácia aconselham a que os assuntos em causa sejam dirigidos, acompanhados, supervisionados e fiscalizados pelo vogal do conselho directivo responsável pelo pelouro em causa.
 
-1 - Sendo assim, ao abrigo do disposto nos artigos 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto da Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 17 de Dezembro, na versão que lhe foi dada pelo [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delibera delegar no seu vogal, licenciado José Manuel Pinheiro da Silva e Sá, com a faculdade de subdelegação, os poderes necessários para emitir as instruções e praticar todos os actos administrativos que se mostrem necessários ao bom desempenho da missão institucional de ente público associado à gestão técnica, administrativa e financeira em processos de financiamento público relativos aos projectos ligados à acção n.º 3 da medida n.º 3.7 do Programa Operacional da Região de Lisboa e Vale do Tejo (PORLVT), missão essa que é assumida pelo ISS em conformidade com o tipo de contratualização previsto no artigo 36.º, n.º 1, do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, designadamente:
+1 - Sendo assim, ao abrigo do disposto nos artigos 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto da Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 17 de Dezembro, na versão que lhe foi dada pelo [Decreto-Lei n.º 112/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2004-268650), de 13 de Maio, o conselho directivo delibera delegar no seu vogal, licenciado [nome], com a faculdade de subdelegação, os poderes necessários para emitir as instruções e praticar todos os actos administrativos que se mostrem necessários ao bom desempenho da missão institucional de ente público associado à gestão técnica, administrativa e financeira em processos de financiamento público relativos aos projectos ligados à acção n.º 3 da medida n.º 3.7 do Programa Operacional da Região de Lisboa e Vale do Tejo (PORLVT), missão essa que é assumida pelo ISS em conformidade com o tipo de contratualização previsto no artigo 36.º, n.º 1, do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, designadamente:
 
 1.1 - Aprovar os estudos prévios e os projectos de execução dos equipamentos sociais;
 

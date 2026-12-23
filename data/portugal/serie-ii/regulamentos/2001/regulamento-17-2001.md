@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,7 +224,7 @@ AIG Europe......................1085
 
 Allianz Portugal, S. A..........1028
 
-Assicurazioni Generali..........1043
+[nome]..........1043
 
 Auto Gere, S. A.................1112
 
@@ -242,9 +244,9 @@ Europeia, S. A..................1010
 
 Fidelidade, S. A................1011
 
-GAN Portugal, S. A..............1097
+[nome], S. A..............1097
 
-Genesis Generales...............1110
+[nome]...............1110
 
 Global, S. A....................1013
 
@@ -266,13 +268,13 @@ Ocidental, S. A.................1023
 
 Real, S. A......................1030
 
-Royal & Sun Alliance............1070
+Royal & [nome]............1070
 
 Rural Seguros, S. A.............1122
 
 Seguro Directo Gere, S. A.......1135
 
-Sun Insurance...................1072
+[nome]...................1072
 
 Trabalho, S. A..................1036
 
@@ -280,9 +282,9 @@ Tranquilidade, S. A.............1037
 
 Via Directa, S. A...............1142
 
-Victoria Seguros, S. A..........1123
+[nome], S. A..........1123
 
-Winterthur Seguros Generales....1051
+[nome]....1051
 
 Zurich..........................1015
 

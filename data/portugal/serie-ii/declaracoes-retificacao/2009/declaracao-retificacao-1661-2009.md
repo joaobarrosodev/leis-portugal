@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ No Ponto 10.1 onde se lê"Tema 2: [Decreto-Lei n.º 163/2006](https://diariodare
 
 Tema 3: Decreto-Lei 163/2006; Lei 46/2006; Lei 67/2007; Lei 60/2007."
 
-Deve ler-se - Tema 2: [Decreto-Lei n.º 163/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2006-538624) (acessibilidade); [Lei n.º 46/2006](https://diariodarepublica.pt/dr/detalhe/lei/46-2006-540797) (proíbe e pune a discriminação); [Lei n.º 67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004) (responsabilidade civil extracontratual do Estado); [Lei n.º 60/2007](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138) (regime jurídico da urbanização e edificação); People places: design guidelines for urban open space, Por Clare Cooper Marcus, Carolyn Francis, Edition: 2, illustrated, Edição de John Wiley and Sons, 1997
+Deve ler-se - Tema 2: [Decreto-Lei n.º 163/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2006-538624) (acessibilidade); [Lei n.º 46/2006](https://diariodarepublica.pt/dr/detalhe/lei/46-2006-540797) (proíbe e pune a discriminação); [Lei n.º 67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004) (responsabilidade civil extracontratual do Estado); [Lei n.º 60/2007](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138) (regime jurídico da urbanização e edificação); People places: design guidelines for urban open space, Por [nome], [nome], Edition: 2, illustrated, Edição de [nome] and Sons, 1997
 
 - Tema 3: Agenda da Sustentabilidade para Oeiras 2008_2013
 

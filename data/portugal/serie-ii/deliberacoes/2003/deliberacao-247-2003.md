@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 247/2003
 
-Deliberação n.º 247/2003. - Por deliberação de 9 de Janeiro de 2003 do conselho directivo, foi decidido fazer cessar o acordo de nomeação em comissão de serviço celebrado com a licenciada Dulce Maria Ramos Trindade no cargo de director da Delegação Distrital de Viseu do IGFSS, nos termos do artigo 4.º do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, com efeitos a partir de 10 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 247/2003. - Por deliberação de 9 de Janeiro de 2003 do conselho directivo, foi decidido fazer cessar o acordo de nomeação em comissão de serviço celebrado com a licenciada [nome] no cargo de director da Delegação Distrital de Viseu do IGFSS, nos termos do artigo 4.º do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro, com efeitos a partir de 10 de Fevereiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Fevereiro de 2003. - O Vogal do Conselho Directivo, Rui Corrêa de Mello.

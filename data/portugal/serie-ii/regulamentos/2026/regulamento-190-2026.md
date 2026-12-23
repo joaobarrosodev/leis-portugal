@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ d) Curriculum Vitae.
 
 3 - Deve ser paga a taxa definida no momento da candidatura, nos casos aplicáveis, a qual não será devolvida, independentemente do resultado relativo à admissão ao à pós-graduação.
 
-4 - O requerimento submetido deverá ser enviado, juntamente com o comprovativo de pagamento da candidatura, para o seguinte e-mail: posgrad.lider.secretariado@academiamilitar.pt.
+4 - O requerimento submetido deverá ser enviado, juntamente com o comprovativo de pagamento da candidatura, para o seguinte e-mail: [número].
 
 ###### Artigo 6.º — Matrícula dos candidatos
 
@@ -188,7 +190,7 @@ b) O montante da propina estabelecido.
 
 4 - O pagamento é efetuado por transferência bancária (comprovativo a entregar juntamente com o boletim de matrícula).
 
-5 - O boletim submetido deverá ser enviado, juntamente com o comprovativo do pagamento da matrícula, para o seguinte e-mail: posgrad.lider.secretariado@academiamilitar.pt
+5 - O boletim submetido deverá ser enviado, juntamente com o comprovativo do pagamento da matrícula, para o seguinte e-mail: [número]
 
 ###### Artigo 7.º — Seleção e seriação dos candidatos
 

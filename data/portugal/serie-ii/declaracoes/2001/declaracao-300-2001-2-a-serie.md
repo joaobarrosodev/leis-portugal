@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 300/2001 (2.ª série)
 
-Declaração n.º 300/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou em 19 de Setembro de 2001, com o n.º 02.01.08.00/02.01. P.P./A, a alteração do Plano de Pormenor da Póvoa de Baixo, no município de Estarreja, ratificada pela [Resolução do Conselho de Ministros n.º 144/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/144-2001-642921), publicada no Diário da República, 1.ª série-B, n.º 215, de 15 de Setembro de 2001.
+Declaração n.º 300/2001 (2.ª série). - Torna-se público que esta Direcção-Geral registou em 19 de Setembro de 2001, com o n.º 02.01.08.00/02.01. P.P./A, a alteração do Plano de Pormenor da [nome], no município de Estarreja, ratificada pela [Resolução do Conselho de Ministros n.º 144/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/144-2001-642921), publicada no Diário da República, 1.ª série-B, n.º 215, de 15 de Setembro de 2001.
 
 27 de Setembro de 2001. - Pelo Director-Geral, o Subdirector-Geral, José Diniz Freire.

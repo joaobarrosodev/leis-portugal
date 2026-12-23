@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 62/2002 - AP. - Por deliberação de 4 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Elvira Ribeiro Costa Silva - ratificado o contrato de trabalho a termo certo, por três meses, eventualmente renováveis, com início em 27 de Agosto, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome] - ratificado o contrato de trabalho a termo certo, por três meses, eventualmente renováveis, com início em 27 de Agosto, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções correspondentes à categoria de auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 21 de Novembro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

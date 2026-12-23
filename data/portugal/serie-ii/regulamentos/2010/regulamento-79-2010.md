@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ b) Os elementos sobre transacções efectuadas no segundo semestre de cada ano, 
 
 É revogado o regulamento sobre as comunicações previstas nas alíneas a) e b) do n.º 1 e no n.º 2 do artigo 34.º da [Lei n.º 25/2008](https://diariodarepublica.pt/dr/detalhe/lei/25-2008-449407), de 5 de Junho, aprovado pelo Conselho Directivo do InCI, I. P. em 26 de Setembro de 2008, e cuja deliberação foi publicada no Diário da República - 2.ª série n.º 218, de 10 de Novembro.
 
-Lisboa, 13 de Janeiro de 2010. - O Conselho Directivo: (António Flores de Andrade), Presidente. - (Fernando Oliveira e Silva), Vice-Presidente.
+Lisboa, 13 de Janeiro de 2010. - O Conselho Directivo: ([nome]), Presidente. - ([nome]), Vice-Presidente.
 
 ## ANEXO A — [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/02/025000000/0565205653.pdf)
 

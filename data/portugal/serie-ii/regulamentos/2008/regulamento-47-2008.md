@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ e) Planta de Ordenamento - Aglomerado Urbano da Boa-Fé/Casas Novas à escala 1:
 
 f) Planta de Ordenamento - Aglomerado Urbano dos Canaviais à escala 1:5.000 (Desenho n.º 2.3);
 
-g) Planta de Ordenamento - Aglomerado Urbano da Graça do Divor à escala 1:5.000 (Desenho n.º 2.4);
+g) Planta de Ordenamento - Aglomerado Urbano da [nome] à escala 1:5.000 (Desenho n.º 2.4);
 
 h) Planta de Ordenamento - Aglomerado Urbano de Guadalupe à escala 1:5.000 (Desenho n.º 2.5);
 
@@ -448,13 +450,13 @@ b) Nos sectores de aproximação à Cidade, a partir das estradas de Beja (EN-18
 
 ###### Artigo 15.º — (Zona de Urbanização n.º 1 - Núcleo Inicial)
 
-1 - A Zona de Urbanização n.º 1 - Núcleo Inicial - é constituída pelo conjunto urbano de autoria do arquitecto Etienne de Gröer, desenhado nos anos 40, influenciado pelo movimento da cidade-jardim.
+1 - A Zona de Urbanização n.º 1 - Núcleo Inicial - é constituída pelo conjunto urbano de autoria do arquitecto [nome], desenhado nos anos 40, influenciado pelo movimento da cidade-jardim.
 
 2 - Neste espaço só são admitidas as intervenções que visem a manutenção, salvaguarda e valorização das características urbanísticas e arquitectónicas deste conjunto.
 
 ###### Artigo 16.º — (Bairro da Malagueira)
 
-1 - O Bairro da Malagueira, construído em 1977 e concebido pelo Arquitecto Siza Vieira, constitui um conjunto singular com uma tipologia inspirada na arquitectura vernácula alentejana.
+1 - O Bairro da Malagueira, construído em 1977 e concebido pelo [nome], constitui um conjunto singular com uma tipologia inspirada na arquitectura vernácula alentejana.
 
 2 - No Bairro da Malagueira só são admitidas intervenções que visem a manutenção, salvaguarda e valorização das suas características arquitectónicas.
 
@@ -706,7 +708,7 @@ b) Zonas de Protecção das Bacias de Alimentação de Albufeiras;
 
 c) Espaços de Protecção da Avifauna;
 
-d) Zonas de Parada Nupcial das Abetardas;
+d) Zonas de [nome];
 
 e) Áreas Envolventes às Albufeiras de Águas Públicas.
 
@@ -834,7 +836,7 @@ b) Boa-Fé/Casas Novas;
 
 c) Canaviais;
 
-d) Graça do Divor;
+d) [nome];
 
 e) Guadalupe;
 
@@ -1248,7 +1250,7 @@ a) Estabelecimento de reserva para futura expansão urbana da Cidade através da
 
 b) Integração do solo urbano na sua envolvente rural, permitindo a valorização recíproca dos espaços;
 
-c) Preservação de estruturas rurais de grande valor paisagístico e patrimonial, em especial do conjunto monumental Aqueduto da Água de Prata-Forte de Santo António-Convento da Cartuxa-Convento de S. Bento de Cástris;
+c) Preservação de estruturas rurais de grande valor paisagístico e patrimonial, em especial do conjunto monumental Aqueduto da Água de Prata-Forte de Santo António-Convento da [nome];
 
 d) Instalação no espaço rural de empreendimentos turísticos, designadamente de Turismo em Espaço Rural ou outros de interesse estratégico e valia socioeconómica para o concelho e para a região;
 
@@ -1288,9 +1290,9 @@ Nesta subcategoria de espaços as construções destinadas a alojamento e as int
 
 a) Quaisquer novas habitações apenas serão admitidas nos prédios autónomos que à data da submissão da proposta de revisão do PDME a discussão pública possuam área registada igual ou superior a 7,5 hectares, localizados a Norte e Poente da Cidade, entre o novo eixo de Estremoz e a estrada das Alcáçovas, devendo ser constituídas exclusivamente por um fogo de um só piso, com área bruta de construção máxima de 350 m2 e garantir a indispensável integração paisagística.
 
-b) Na área dos Moinhos de S. Bento, podem ser recuperados e aproveitados para alojamento os moinhos e outras construções mediante projecto que respeite as condições topográficas existentes.
+b) Na área dos [nome], podem ser recuperados e aproveitados para alojamento os moinhos e outras construções mediante projecto que respeite as condições topográficas existentes.
 
-c) Na área de quintas envolventes dos Moinhos de S. Bento e do Convento da Cartuxa devem ser recuperados e valorizados os edifícios e estruturas existentes.
+c) Na área de quintas envolventes dos [nome] devem ser recuperados e valorizados os edifícios e estruturas existentes.
 
 d) Na Quinta do Chantre deve ser mantido e valorizado o coberto arbóreo existente, admitindo-se a recuperação e ampliação dos imóveis existentes para fins turísticos, não devendo a STP ultrapassar o índice de utilização bruto equivalente a 0,05.
 
@@ -1514,7 +1516,7 @@ e) As intervenções nestes espaços devem ter em especial atenção o tratament
 
 1 - Os áreas afectas ou a afectar a infra-estruturas, devidamente assinaladas na Planta Geral de Ordenamento, destinam-se à instalação de torres e antenas de telecomunicações no Alto de S. Bento, sem prejuízo da sua função de miradouro natural.
 
-2 - Integram estes espaços a Estação de Feixes Hertezianos e a área adjacente.
+2 - Integram estes espaços a Estação de [nome] e a área adjacente.
 
 3 - Na área adjacente só é admitida a instalação de torres, antenas e respectivas construções de apoio.
 
@@ -1662,7 +1664,7 @@ b) Carreira de Tiro Militar;
 
 c) Cemitérios;
 
-d) Outros de índole cultural e social, designadamente: Pólo Universitário da Mitra da Universidade de Évora; instalações da Cerci Diana e da Associação Cultural recreativa e Desportiva das Courelas da Toura.
+d) Outros de índole cultural e social, designadamente: Pólo Universitário da [nome]; instalações da [nome] recreativa e Desportiva das Courelas da Toura.
 
 2 - Nestes espaços apenas são consentidas as utilizações específicas de cada um dos equipamentos mencionados, e, no caso de desactivação da carreira de tiro, só é admitida a afectação dos respectivos solos a equipamentos socioculturais, desportivos ou de lazer ao ar livre ou usos agrícolas, florestais ou à pastorícia.
 
@@ -1786,7 +1788,7 @@ c) Sistemas de agricultura biológica.
 
 3 - Nas propriedades resultantes de parcelamentos rústicos após a entrada em vigor da primeira revisão do PDM de Évora não são autorizadas novas construções designadamente para os efeitos previstos na alínea e) do artigo 82.º do presente regulamento, salvo se a sua área for igual ou superior a 25 ha.
 
-##### SUBSECÇÃO IV — Zonas de Parada Nupcial das Abetardas
+##### SUBSECÇÃO IV — Zonas de [nome]
 
 ###### Artigo 138.º — (Identificação e objectivo)
 
@@ -1944,7 +1946,7 @@ Termos de referência, especificações técnicas e peças desenhadas e justific
 
 1 - O percurso do Aqueduto da Água da Prata é constituído por um circuito pedonal, visando o aproveitamento e valorização das potencialidades paisagísticas, históricas e arquitectónicas da área.
 
-2 - Este percurso aborda ainda o conjunto de valores patrimoniais atravessados por este ou situados na proximidade, nomeadamente o Forte de Santo António, o Convento da Cartuxa, o Convento de S. Bento de Cástris, os Moinhos de S. Bento, a Quinta da Manizola, a Quinta do Espada, a Quinta de S. José do Cano, a Quinta de S. Pedro incluindo a fonte da água férrea e Fonte da Quinta do Arcediago (na Envolvente da Cidade), Solar da Herdade da Oliveira, Fonte do Pomar do Espinheiro, Igreja da Graça do Divor, Casa do Pomar do Lobo e Povoação da Graça do Divor (na Área Rural).
+2 - Este percurso aborda ainda o conjunto de valores patrimoniais atravessados por este ou situados na proximidade, nomeadamente o Forte de Santo António, o Convento da Cartuxa, o Convento de S. Bento de Cástris, os [nome], a Quinta da Manizola, a Quinta do Espada, a Quinta de S. José do Cano, a Quinta de S. Pedro incluindo a fonte da água férrea e Fonte da Quinta do Arcediago (na Envolvente da Cidade), Solar da Herdade da Oliveira, Fonte do Pomar do Espinheiro, Igreja da Graça do Divor, Casa do Pomar do Lobo e Povoação da Graça do Divor (na Área Rural).
 
 3 - Neste percurso são privilegiadas as reabilitações do edificado para instalação de equipamentos colectivos compatíveis com a natureza do corredor, assim como actividades turísticas, de recreio, lazer ou animação que possibilitem, a recuperação, valorização e manutenção das edificações, dinamização do circuito e a fruição pública dos espaços.
 
@@ -1964,9 +1966,9 @@ Este circuito, rico em valores ambientais, arqueológicos e arquitectónicos, ab
 
 a) A melhoria da ligação viária entre Guadalupe e Boa Fé;
 
-b) A consideração como elementos de valorização a qualidade paisagística e ambiental da Serra de Monfurado e os conjuntos ou valores patrimoniais classificados, situados na sua proximidade, nomeadamente Antas do Barrocal, Anta Grande do Zambujeiro, Conjunto da Mitra, Cromeleque e Menhires dos Almendres, Igreja da Boa Fé, e, ainda, fora do concelho, as Grutas do Escoural e a Capela/Anta de S. Brissos;
+b) A consideração como elementos de valorização a qualidade paisagística e ambiental da Serra de Monfurado e os conjuntos ou valores patrimoniais classificados, situados na sua proximidade, nomeadamente Antas do Barrocal, Anta Grande do Zambujeiro, Conjunto da Mitra, [nome], Igreja da Boa Fé, e, ainda, fora do concelho, as Grutas do Escoural e a Capela/[nome];
 
-c) A consideração, como elementos de valorização e animação complementares dos imóveis classificados, os valores patrimoniais próximos, nomeadamente o Monte e conjunto megalítico do Barrocal, Igreja e "Villa" Romana da Tourega, Castelo do Giraldo, Quinta da Provença e Ermida de Monserrate, Conjuntos megalíticos do Zambujeiro e dos Almendres e Torre da Giesteira.
+c) A consideração, como elementos de valorização e animação complementares dos imóveis classificados, os valores patrimoniais próximos, nomeadamente o Monte e conjunto megalítico do Barrocal, Igreja e "Villa" Romana da Tourega, Castelo do Giraldo, Quinta da Provença e Ermida de Monserrate, Conjuntos megalíticos do [nome].
 
 d) Privilegiar, especialmente nas povoações incluídas neste circuito (Valverde, Guadalupe e Boa Fé/Casas Novas), ocupações ou reutilizações para equipamentos públicos, assim como actividades turísticas, de recreio, lazer ou animação que possibilitem a recuperação, valorização e manutenção das edificações, a dinamização do percurso e a fruição pública destes espaços e o estímulo à criação de actividades económicas sustentáveis, que garantam a fixação de população nas referidas povoações.
 
@@ -1976,7 +1978,7 @@ O percurso ferroviário, entre Évora e Reguengos de Monsaraz, actualmente com e
 
 A concreta criação deste percurso pressupõe:
 
-a) Considerar como elementos de valorização e animação complementares, o conjunto megalítico do Vale Melhorado, o monte do Paço do Saraiva, a albufeira do Monte Novo e o Castelo de Valongo;
+a) Considerar como elementos de valorização e animação complementares, o conjunto megalítico do Vale Melhorado, o monte do [nome], a albufeira do Monte Novo e o Castelo de Valongo;
 
 b) Privilegiar nestes locais reabilitações de edificado existente para instalação de equipamentos de utilização colectiva, assim como actividades turísticas, de recreio, lazer ou animação que possibilitem a recuperação, valorização e manutenção das edificações e a dinamização do percurso e a fruição pública destes espaços.
 

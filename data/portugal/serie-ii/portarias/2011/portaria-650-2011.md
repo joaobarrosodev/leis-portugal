@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,20 +96,20 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TINF:
 
-ASPOFG TINF 137763 K José Miguel Brito Mendes - DCSI
+ASPOFG TINF [número] K [nome] - DCSI
 
-ASPOFG TINF 137761 C António Joaquim Henriques de Oliveira - DCSI
+ASPOFG TINF [número] C [nome] - DCSI
 
-ASPOFG TINF 138063 L Hélder de Sousa Moreiras - DCSI
+ASPOFG TINF [número] L [nome] - DCSI
 
-ASPOFG TINF 137758 C Ricardo Manuel Machado da Costa - DCSI
+ASPOFG TINF [número] C [nome] - DCSI
 
-ASPOFG TINF 137760 E Tiago Miguel Medronho Brito - CA
+ASPOFG TINF [número] E [nome] - CA
 
-ASPOFG TINF 137762 A Duarte Bruno Vasconcelos Câmara - BA11
+ASPOFG TINF [número] A [nome] - BA11
 
-Contam a antiguidade e os efeitos administrativos desde 18 Dez 2010, com excepção do ASPOF TINF 138063-L Hélder de Sousa Moreiras que conta a antiguidade desde 18 Dez 2010 e os efeitos administrativos desde 20 Dez 2010.
+Contam a antiguidade e os efeitos administrativos desde 18 Dez 2010, com excepção do ASPOF TINF [número] [nome] que conta a antiguidade desde 18 Dez 2010 e os efeitos administrativos desde 20 Dez 2010.
 
-30 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+30 de Maio de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 204878553

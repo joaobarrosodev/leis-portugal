@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1469800:por
 title: Portaria n.º 342/2010
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado Rui Pestana de Almeida
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 342/2010
 
-Louvo o Dr. Rui Pestana de Almeida pelo notável trabalho desenvolvido na Comissão Laboral criada com a finalidade de assegurar a correcta aplicação do Acordo de Cooperação e Defesa celebrado entre Portugal e os Estados Unidos da América, em 1995.
+Louvo o Dr. [nome] pelo notável trabalho desenvolvido na Comissão Laboral criada com a finalidade de assegurar a correcta aplicação do Acordo de Cooperação e Defesa celebrado entre Portugal e os Estados Unidos da América, em 1995.
 
-O Dr. Rui Pestana de Almeida participou em 26 reuniões da Comissão Laboral e em todas evidenciou um profundo conhecimento das questões abordadas, não apenas das suas estritas incidências jurídico-laborais, mas também do enquadramento na realidade específica do funcionamento da Base das Lajes, contribuindo decisivamente para o excelente trabalho desenvolvido por esta Comissão Laboral.
+O Dr. [nome] participou em 26 reuniões da Comissão Laboral e em todas evidenciou um profundo conhecimento das questões abordadas, não apenas das suas estritas incidências jurídico-laborais, mas também do enquadramento na realidade específica do funcionamento da Base das Lajes, contribuindo decisivamente para o excelente trabalho desenvolvido por esta Comissão Laboral.
 
-Até finais de 2008, a representação do Governo Regional dos Açores na Comissão Laboral esteve confiada ao Dr. Rui Pestana de Almeida, que, desde a sua criação, desenvolveu um trabalho exemplar no que respeita ao acompanhamento dos múltiplos assuntos de ordem laboral da Base das Lajes.
+Até finais de 2008, a representação do Governo Regional dos Açores na Comissão Laboral esteve confiada ao Dr. [nome], que, desde a sua criação, desenvolveu um trabalho exemplar no que respeita ao acompanhamento dos múltiplos assuntos de ordem laboral da Base das Lajes.
 
-A sua acção persistente e esclarecida, aliada à sua especial aptidão para se relacionar com todas as entidades, nacionais ou americanas, intervenientes nos assuntos laborais da Base das Lajes, fizeram do Dr. Rui Pestana de Almeida um colaborador muito valioso, cujas posições, sempre firmes e equilibradas, contribuíram em larga medida para a defesa credível dos interesses nacionais, quer na Comissão Laboral quer na Comissão Bilateral Permanente, considerando ainda que a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+A sua acção persistente e esclarecida, aliada à sua especial aptidão para se relacionar com todas as entidades, nacionais ou americanas, intervenientes nos assuntos laborais da Base das Lajes, fizeram do Dr. [nome] um colaborador muito valioso, cujas posições, sempre firmes e equilibradas, contribuíram em larga medida para a defesa credível dos interesses nacionais, quer na Comissão Laboral quer na Comissão Bilateral Permanente, considerando ainda que a sua acção contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Em face do exposto, considero ser de inteira justiça relevar publicamente o meritório trabalho por si desenvolvido ao longo de tantos anos, pelo que, no uso da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Dr. Rui Pestana de Almeida.
+Em face do exposto, considero ser de inteira justiça relevar publicamente o meritório trabalho por si desenvolvido ao longo de tantos anos, pelo que, no uso da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Dr. [nome].
 
 2 de Março de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

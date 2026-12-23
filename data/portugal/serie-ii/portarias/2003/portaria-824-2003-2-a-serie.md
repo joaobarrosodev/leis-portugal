@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 824/2003 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 3, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado Hélder José Ferreira, assistente graduado da carreira médica de clínica geral, cessou, em 15 de Julho de 2002, o exercício de funções dirigentes no cargo de coordenador sub-regional da Sub-Região de Saúde de Leiria, da Administração Regional de Saúde do Centro, cargo equiparado, para todos os efeitos legais, ao cargo de subdirector-geral, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, e que o mesmo reúne os requisitos legais necessários ao provimento na categoria de chefe de serviço da carreira médica de clínica geral:
+Considerando que o licenciado [nome], assistente graduado da carreira médica de clínica geral, cessou, em 15 de Julho de 2002, o exercício de funções dirigentes no cargo de coordenador sub-regional da Sub-Região de Saúde de Leiria, da Administração Regional de Saúde do Centro, cargo equiparado, para todos os efeitos legais, ao cargo de subdirector-geral, nos termos do n.º 2 do artigo 9.º do [Decreto-Lei n.º 335/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-1993-651705), de 29 de Setembro, e que o mesmo reúne os requisitos legais necessários ao provimento na categoria de chefe de serviço da carreira médica de clínica geral:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Saúde, o seguinte:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:899753105:por
 title: Deliberação n.º 1593/2024
 short_title: null
-summary: Designação de Paulo João Neto Matos, no cargo de diretor da Unidade de Prestações e Contribuições, do Centro Distrital
-  de Setúbal.
+summary: Designação de [nome], no cargo de diretor da Unidade de Prestações e Contribuições, do Centro Distrital de Setúbal.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 Concluído o procedimento concursal relativo ao cargo de Diretor da Unidade de Prestações e Contribuições, do Centro Distrital de Setúbal, divulgado pelo [Aviso n.º 18789/2023](https://diariodarepublica.pt/dr/detalhe/aviso/18789-2023-222239076), de 29 de setembro, tendo o respetivo júri apresentado proposta de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 3 de outubro de 2024, nos termos e ao abrigo do disposto na alínea g) do n. º1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, Paulo João Neto Matos, no cargo de Diretor da Unidade de Prestações e Contribuições, do Centro Distrital de Setúbal, constando em anexo à presente Deliberação a nota curricular do mesmo.
+O Conselho Diretivo deliberou, em 3 de outubro de 2024, nos termos e ao abrigo do disposto na alínea g) do n. º1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, [nome], no cargo de Diretor da Unidade de Prestações e Contribuições, do Centro Distrital de Setúbal, constando em anexo à presente Deliberação a nota curricular do mesmo.
 
 A presente Deliberação produz efeitos a 7 de outubro de 2024.
 
@@ -105,22 +106,6 @@ A presente Deliberação produz efeitos a 7 de outubro de 2024.
 
 Nota curricular
 
-Paulo João Neto de Matos, 61 anos, é licenciado em Direito pela Universidade Clássica de Lisboa, desde 1986, e pós-graduado em Direito Comunitário pelo Instituto Europeu da Faculdade de Direito da Universidade Clássica de Lisboa, desde 1988. É técnico superior do quadro de pessoal do Instituto da Segurança Social, I. P., desde 1989. Concluiu o curso FORGEP (no INA) em 2009.
-
-É, desde 20/09/2012, diretor da Unidade de Prestações e Contribuições do Centro Distrital de Setúbal do ISS, I. P., em regime de substituição;
-
-Entre 01/01/2008 e 19/09/2012, foi diretor da Unidade de Prestações e Atendimento do Centro Distrital de Setúbal do ISS, IP, em regime de substituição;
-
-Entre 05/12/2005 e 31/12/2007, foi diretor da Unidade de Atendimento ao Cidadão e Comunicação do Centro Distrital de Setúbal do ISS, I. P., em regime de substituição;
-
-Entre 13/09/2001 e 04/12/2005, foi diretor do Núcleo Jurídico do Centro Distrital de Setúbal do ISS, I. P., em regime de substituição;
-
-Entre 26/07/2000 e 12/09/2001, foi chefe de divisão de Contraordenações de Contribuintes da DSJCO do CRSS de Lisboa e Vale do Tejo, em regime de substituição;
-
-Entre 01/07/1989 e 25/07/2000, foi técnico superior, primeiro do CRSS de Setúbal, depois do SSR de Setúbal do CRSS de Lisboa e Vale do Tejo - área jurídica, de contencioso e contraordenações;
-
-Exerceu funções docentes ao nível universitário (curso de Direito) entre 2000 e 2008;
-
-Inscrito na Ordem dos Advogados desde 1988.
+[…]
 
 318425551

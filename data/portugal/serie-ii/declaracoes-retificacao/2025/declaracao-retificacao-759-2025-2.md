@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:932179943:por
 title: Declaração de Retificação n.º 759/2025/2
 short_title: null
-summary: Retifica o Despacho n.º 7583/2025, de 7 de julho, que procede à designação de Nuno Alexandre Alves Marques para o
-  exercício das funções de coordenador do apoio técnico-administrativo do Gabinete, publicado no Diário da República, 2.ª
-  série, n.º 128, de 7 de julho de 2025.
+summary: Retifica o Despacho n.º 7583/2025, de 7 de julho, que procede à designação de [nome] para o exercício das funções
+  de coordenador do apoio técnico-administrativo do Gabinete, publicado no Diário da República, 2.ª série, n.º 128, de 7 de
+  julho de 2025.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 # Declaração de Retificação n.º 759/2025/2
 
-Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos legalmente previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do despacho, de designação, n.º 7583/2025, de 7 de julho, publicado no Diário da República, 2.ª série, n.º 128, de 7 de julho de 2025, o qual designou Nuno Alexandre Alves Marques para o exercício das funções de coordenador do apoio técnico-administrativo do Gabinete, procede-se à sua retificação nos seguintes termos:
+Ao abrigo do disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos legalmente previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do despacho, de designação, n.º 7583/2025, de 7 de julho, publicado no Diário da República, 2.ª série, n.º 128, de 7 de julho de 2025, o qual designou [nome] para o exercício das funções de coordenador do apoio técnico-administrativo do Gabinete, procede-se à sua retificação nos seguintes termos:
 
-1 - No n.º 1, onde se lê «Ao abrigo do disposto no n.º 2 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como coordenador do apoio técnico-administrativo no meu Gabinete, o técnico superior do mapa de pessoal do Ministério dos Negócios Estrangeiros Nuno Alexandre Alves Marques, com efeitos a partir de 30 de junho de 2025.» deve ler-se «Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, no n.º 2 do artigo 4.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como secretário pessoal do meu Gabinete, o técnico superior do mapa de pessoal do Ministério dos Negócios Estrangeiros Nuno Alexandre Alves Marques, com efeitos a partir de 30 de junho de 2025.»
+1 - No n.º 1, onde se lê «Ao abrigo do disposto no n.º 2 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como coordenador do apoio técnico-administrativo no meu Gabinete, o técnico superior do mapa de pessoal do Ministério dos Negócios Estrangeiros [nome], com efeitos a partir de 30 de junho de 2025.» deve ler-se «Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, no n.º 2 do artigo 4.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, como secretário pessoal do meu Gabinete, o técnico superior do mapa de pessoal do Ministério dos Negócios Estrangeiros [nome], com efeitos a partir de 30 de junho de 2025.»
 
 2 - No n.º 2, onde se lê «Os encargos com a remuneração do designado são assegurados pela Secretaria-Geral do Ministério dos Negócios Estrangeiros e pelo orçamento do meu Gabinete, nos termos do n.º 14 do artigo 13.º do mesmo decreto-lei.» deve ler-se «Os encargos com a remuneração do designado são assegurados pela Secretaria-Geral do Ministério dos Negócios Estrangeiros e pelo orçamento do meu Gabinete, nos termos da alínea b) do n.º 4 e dos n.os12 e 13 do artigo 13.º do mesmo decreto-lei.»
 

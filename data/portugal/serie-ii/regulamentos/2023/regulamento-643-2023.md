@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -452,7 +454,7 @@ Procedimentos de envio da informação
 
 3 - Nos casos em que a ANACOM ainda não tenha disponibilizado uma Extranet para reporte da informação ou até à sua adequação à forma e ao grau de pormenor resultantes do presente regulamento, a ANACOM fornece às empresas que oferecem redes e serviços de comunicações eletrónicas uma versão eletrónica dos questionários constantes dos anexos 2 a 7 do presente regulamento.
 
-4 - Nos casos previstos no número anterior, as empresas que oferecem redes e serviços de comunicações eletrónicas devem remeter à ANACOM as versões eletrónicas dos questionários, devidamente preenchidas, utilizando para o efeito o endereço dee.stats@anacom.pt.
+4 - Nos casos previstos no número anterior, as empresas que oferecem redes e serviços de comunicações eletrónicas devem remeter à ANACOM as versões eletrónicas dos questionários, devidamente preenchidas, utilizando para o efeito o endereço [número].
 
 Artigo 6.º
 

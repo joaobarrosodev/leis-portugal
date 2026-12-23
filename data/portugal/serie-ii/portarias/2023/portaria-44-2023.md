@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207056288:por
 title: Portaria n.º 44/2023
 short_title: null
-summary: Nomeação da Tenente-Coronel Rita Isabel Costa Mendonça da Luz para o cargo «121.200.013 - Oficial de Ligação REPER
-  2», na Missão Militar junto da NATO e EU (MILREP), em Bruxelas, Bélgica
+summary: Nomeação da Tenente-Coronel [nome] para o cargo «121.200.013 - Oficial de Ligação REPER 2», na Missão Militar junto
+  da NATO e EU (MILREP), em Bruxelas, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, e nos termos da [Portaria n.º 606/2009](https://diariodarepublica.pt/dr/detalhe/portaria/606-2009-3534175), de 22 de junho, na sua redação atual, o seguinte:
 
-1 - Nomear a 22309491 TCOR ADMIL Rita Isabel Costa Mendonça da Luz para o cargo «121.200.013 - Oficial de Ligação REPER 2», na Missão Militar junto da NATO e EU (MILREP), em Bruxelas, Bélgica, em substituição do 21689 CFR Dario de Oliveira Pinto Moreira, que fica exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
+1 - Nomear a [número] TCOR ADMIL [nome] para o cargo «121.200.013 - Oficial de Ligação REPER 2», na Missão Militar junto da NATO e EU (MILREP), em Bruxelas, Bélgica, em substituição do [número] CFR [nome], que fica exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

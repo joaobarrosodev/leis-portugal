@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,13 +117,13 @@ Refeições escolares - fornecimento de refeições escolares visando assegurar 
 
 Cooperação e responsabilidade
 
-1 - Os serviços de AAAF/CAF resultam de acordos de colaboração entre as seguintes entidades: Câmara Municipal de Braga, Agrupamento de Escolas de Alberto Sampaio, Agrupamento de Escolas de D. Maria II e Junta de Freguesia de Nogueira, Fraião e Lamaçães.
+1 - Os serviços de AAAF/CAF resultam de acordos de colaboração entre as seguintes entidades: Câmara Municipal de Braga, Agrupamento de Escolas de [nome], Agrupamento de Escolas de D. Maria II e Junta de Freguesia de Nogueira, Fraião e Lamaçães.
 
 Às entidades referidas anteriormente são atribuídas as seguintes responsabilidades:
 
 Câmara Municipal de Braga (CMB) - Entidade Promotora - Comparticipar financeiramente a AAAF/CAF, cabendo-lhe avaliar periodicamente as atividades desenvolvidas e cooperar com as entidades parceiras, quando necessário;
 
-Agrupamento de Escolas de Alberto Sampaio e/ou Agrupamento de Escolas de D. Maria II - Entidades Coordenadoras - Aprovar o Plano Anual de Atividades da AAAF/CAF, incluindo-o no Projeto Educativo e no regulamento interno do agrupamento, acionar o seguro escolar quando necessário e cooperar com as entidades parceiras, quando necessário;
+Agrupamento de Escolas de [nome] e/ou Agrupamento de Escolas de D. Maria II - Entidades Coordenadoras - Aprovar o Plano Anual de Atividades da AAAF/CAF, incluindo-o no Projeto Educativo e no regulamento interno do agrupamento, acionar o seguro escolar quando necessário e cooperar com as entidades parceiras, quando necessário;
 
 Junta de Freguesia de Nogueira, Fraião e Lamaçães - Entidade Executora - Programar e implementar o Plano Anual de Atividades da AAAF/CAF e apresentá-lo, se necessário aos Conselhos Pedagógicos dos Agrupamentos de escolas, disponibilizar recursos materiais e humanos indispensáveis ao funcionamento da AAAF/CAF, além de aceitar as inscrições, cobrar as mensalidades, assegurar a manutenção e limpeza dos espaços utilizados e cooperar com as entidades parceiras, quando necessário.
 
@@ -195,19 +197,19 @@ Comissão de 5,00 % sobre o carregamento efetuado, com uma disponibilização im
 
 2 - Marcação das refeições
 
-a) As refeições a serem utilizadas têm que ser marcadas na plataforma UNICARD KIDS e podem ser indicadas pelo período máximo de 30 dias;
+a) As refeições a serem utilizadas têm que ser marcadas na plataforma [nome] e podem ser indicadas pelo período máximo de 30 dias;
 
 b) As que forem marcadas no próprio dia em que serão utilizadas, serão acrescidas de uma taxa de 0,30(euro), e terão que ser comunicadas até às 08H30 desse dia. Se o horário não for respeitado, a Junta de Freguesia não poderá garantir o fornecimento da mesma;
 
 c) Se um aluno pretender usufruir do serviço de refeições apenas em determinados dias da semana, o Encarregado de Educação tem que fazer a sua marcação na plataforma e deverá comunicá-lo previamente à Junta de Freguesia através do endereço de correio eletrónico
 
-escolas@nogueira-fraiao-lamacaes.pt, identificando a criança/ aluno (Nome e NIF) e o Encarregado de Educação (Nome e NIF) e estabelecimento de educação e ensino que o(s) seu(s) educando(s) frequenta(m). Havendo a necessidade de frequência esporádica ou pontual nos serviços de refeições escolares, os Encarregados de Educação deverão solicitá-la à Junta de Freguesia, com a máxima antecedência possível, e têm que proceder à inscrição no serviço de refeições escolares. O valor associado ao serviço corresponde a 100 % do valor de refeição.
+[número], identificando a criança/ aluno (Nome e NIF) e o Encarregado de Educação (Nome e NIF) e estabelecimento de educação e ensino que o(s) seu(s) educando(s) frequenta(m). Havendo a necessidade de frequência esporádica ou pontual nos serviços de refeições escolares, os Encarregados de Educação deverão solicitá-la à Junta de Freguesia, com a máxima antecedência possível, e têm que proceder à inscrição no serviço de refeições escolares. O valor associado ao serviço corresponde a 100 % do valor de refeição.
 
 d) Quando solicitada pelo estabelecimento de ensino, poderão ser servidas refeições de dieta adequada a alunos que apresentem problemas de saúde. Estas situações deverão ser comunicadas pelos Encarregados de Educação à Junta de Freguesia até às 16h do dia útil anterior, ou, em casos excecionais e imprevisíveis, até às 08H30 do próprio dia sob pena de não poderem não ser satisfeitas.
 
 3 - Desmarcação das refeições
 
-a) Sempre que preveja uma falta na refeição previamente marcada, o Encarregado de Educação deverá desmarcar a mesma na plataforma UNICARD KIDS até às 16h do dia útil anterior, ou, em casos excecionais e imprevisíveis, até às 08H30 do próprio dia.
+a) Sempre que preveja uma falta na refeição previamente marcada, o Encarregado de Educação deverá desmarcar a mesma na plataforma [nome] até às 16h do dia útil anterior, ou, em casos excecionais e imprevisíveis, até às 08H30 do próprio dia.
 
 b) Nas situações em que as refeições não tenham sido desmarcadas nos termos dos números anteriores, e que tenha implicado a confeção das mesmas, a refeição será cobrada aos Encarregados de Educação.
 
@@ -219,7 +221,7 @@ b) O não cumprimento do estipulado no número anterior obriga à continuidade d
 
 5 - Serviço de refeições a pessoal docente e não docente (dos estabelecimentos de ensino)
 
-a) O pessoal docente e não docente dos estabelecimentos de ensino nos quais a Junta de Freguesia é responsável pelo fornecimento de refeições poderão utilizar este serviço, mediante comunicação prévia dessa intenção em impresso próprio disponibilizado pelos Serviços Administrativos da Junta de Freguesia. Com esta comunicação, ser-lhes-á fornecido um login e password com os quais se registarão na plataforma UNICARD KIDS. O modo de funcionamento e pagamento será o mesmo que aplicado aos alunos, e devidamente identificados nos artigos anteriores.
+a) O pessoal docente e não docente dos estabelecimentos de ensino nos quais a Junta de Freguesia é responsável pelo fornecimento de refeições poderão utilizar este serviço, mediante comunicação prévia dessa intenção em impresso próprio disponibilizado pelos Serviços Administrativos da Junta de Freguesia. Com esta comunicação, ser-lhes-á fornecido um login e password com os quais se registarão na plataforma [nome]. O modo de funcionamento e pagamento será o mesmo que aplicado aos alunos, e devidamente identificados nos artigos anteriores.
 
 b) O valor a cobrar pelo serviço é o mesmo definido para o ano letivo anterior (2,50(euro)).
 
@@ -253,7 +255,7 @@ d) Exceção ao ponto anterior é a interrupção letiva do Carnaval, onde só s
 
 e) A marcação das refeições (almoços) é da inteira responsabilidade dos Encarregados de Educação.
 
-Com base neste pressuposto, informam-se todos os Encarregados de Educação que devem proceder à marcação das refeições, através da plataforma UNICARD KIDS com o seu login de acesso.
+Com base neste pressuposto, informam-se todos os Encarregados de Educação que devem proceder à marcação das refeições, através da plataforma [nome] com o seu login de acesso.
 
 3 - Os valores a comparticipar pelos pais e/ou encarregados de educação, no que diz respeito às mensalidades e diárias, poderão ser alvo de alteração, por parte da Junta de Freguesia.
 
@@ -269,7 +271,7 @@ Prazo de pagamento
 
 4 - Os pagamentos são efetuados através de referência multibanco ou na tesouraria da Junta de Freguesia.
 
-Referência multibanco, disponibilizada por mensagem ou na Plataforma UNICARD KIDS.
+Referência multibanco, disponibilizada por mensagem ou na Plataforma [nome].
 
 Tesouraria, através de multibanco ou numerário.
 

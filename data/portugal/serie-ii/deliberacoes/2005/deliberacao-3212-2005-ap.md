@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3212/2005 - AP. - Por deliberação de 3 de Agosto de 2005 do conselho de administração do Hospital do Espírito Santo - Évora:
 
-Dora Margarida Bento dos Santos Oliveira, técnica de 1.ª classe, área de anatomia patológica, citológica e tanatológica - nomeada para a categoria de técnica principal, área de anatomia patológica citológica e tanatológica do quadro de pessoal deste Hospital, na sequência de concurso interno de acesso limitado, e após confirmação de cabimento orçamental, nos termos da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), com efeitos a 1 de Setembro de 2005, ficando exonerada da anteior categoria à data da tomada de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 1.ª classe, área de anatomia patológica, citológica e tanatológica - nomeada para a categoria de técnica principal, área de anatomia patológica citológica e tanatológica do quadro de pessoal deste Hospital, na sequência de concurso interno de acesso limitado, e após confirmação de cabimento orçamental, nos termos da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), com efeitos a 1 de Setembro de 2005, ficando exonerada da anteior categoria à data da tomada de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Agosto de 2005. - O Administrador Hospitalar, José Hermano Cosinha.

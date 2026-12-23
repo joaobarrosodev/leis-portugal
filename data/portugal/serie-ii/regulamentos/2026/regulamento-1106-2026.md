@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2466,7 +2468,7 @@ Taxas pela venda de edições nos Espaços do Município
 | Descrição | Taxa a praticar |
 | --- | --- |
 | 1 - Venda de Cadernos do Museu: |  |
-| 1.1 - Caderno do Museu n.º 3: Homenagem a Carlos Alberto Ferreira de Almeida - II, 1998 | 7,50 € |
+| 1.1 - Caderno do Museu n.º 3: Homenagem a [nome] - II, 1998 | 7,50 € |
 | 1.2 - Caderno do Museu n.º 5: Pedras de Armas da Cidade de Penafiel, 1999 | 7,50 € |
 | 1.3 - Cadernos do Museu n.º 6-7: O Corpo de Deus em Penafiel, 2000/2001 | 7,50 € |
 | 1.4 - Cadernos do Museu n.º 8-9: Pauzeiros, tamanqueiros, sapateiros e ofícios correlativos, 2003-2004 | 15,00 € |
@@ -2488,8 +2490,8 @@ Taxas pela venda de edições nos Espaços do Município
 | 3.2 - Memórias do Mosteiro de S. Miguel de Bustelo | 17,50 € |
 | 3.3 - Elites e Finanças | 15,00 € |
 | 4 - Catálogos: |  |
-| 4.1 - Catálogo Manuel Casal Aguiar: Vislumbre de Verdade | 10,00 € |
-| 4.2 - Catálogo Graça Morais: Fuga do Caos e do Abismo | 15,00 € |
+| 4.1 - Catálogo [nome]: Vislumbre de Verdade | 10,00 € |
+| 4.2 - Catálogo [nome]: Fuga do Caos e do Abismo | 15,00 € |
 | 4.3 - Catálogo Fotográfico: Museu Municipal de Penafiel | 15,00 € |
 | 4.4 - Catálogo Resende: Portas da Perceção | 15,00 € |
 | 5 - Outras publicações: |  |
@@ -2506,36 +2508,36 @@ Taxas pela venda de edições nos Espaços do Município
 | 5.11 - O Segredo da Serpe | 3,00 € |
 | 5.12 - Núcleo de Penafiel da Liga Dos Combatentes (90 Anos de História) | 7,00 € |
 | 5.13 - Guia Literário de Penafiel | 20,00 € |
-| 5.14 - Joaquim de Araújo: diálogo epistolar com Alice Moderno | 20,00 € |
-| 5.15 - Joaquim de Araújo nos 150 anos do seu nascimento | 7,50 € |
+| 5.14 - [nome]: diálogo epistolar com [nome] | 20,00 € |
+| 5.15 - [nome] nos 150 anos do seu nascimento | 7,50 € |
 | 5.16 - A Toponímia Penafidelense | 5,00 € |
 | 5.17 - Descrição Histórica e topográfica da Cidade de Penafiel | 15,00 € |
-| 5.18 - Penafiel na Doação de Germano Silva | 5,00 € |
-| 5.19 - Espólio Documental de Germano Silva | 10,00 € |
+| 5.18 - Penafiel na Doação de [nome] | 5,00 € |
+| 5.19 - Espólio Documental de [nome] | 10,00 € |
 | 5.20 - Penafiel: uma história de séculos | 12,50 € |
-| 5.21 - Manuel Patinha: esculturas e gravuras | 15,00 € |
+| 5.21 - [nome]: esculturas e gravuras | 15,00 € |
 | 5.22 - Nos Caminhos da Rede Escolar … | 15,00 € |
 | 5.23 - Foto Antony | 20,00 € |
-| 5.24 - À Descoberta de Ferreira Gomes | 7,50 € |
+| 5.24 - À Descoberta de [nome] | 7,50 € |
 | 5.25 - Biblioteca Municipal de Penafiel - XXV Anos XXV Livros | 10,00 € |
 | 6 - DVDs: |  |
 | 6.1 - Videografias de Penafiel | 7,50 € |
-| 6.2 - DVD Escritaria - Urbano Tavares Rodrigues | 9,20 € |
-| 6.3 - DVD Escritaria - José Saramago | 9,20 € |
+| 6.2 - DVD Escritaria - Urbano [nome] | 9,20 € |
+| 6.3 - DVD Escritaria - [nome] | 9,20 € |
 | 6.4 - DVD Escritaria - Os dias em que as Montras se Leem | 11,00 € |
 | 7 - Jogos: |  |
 | 7.1 - Jogo Ludusfidelis | 15,00 € |
 | 7.2 - Jogo Ludusfidelis - Edição c/saco de pele | 45,00€ |
 | 8 - Livros Escritaria: |  |
-| 8.1 - António Lobo de Antunes (Vida e Obra) | 13,00 € |
-| 8.2 - Urbano Tavares Rodrigues (Memória das Palavras) | 13,00 € |
-| 8.3 - Agustina Bessa Luís (Vida e Obra) | 13,00 € |
-| 8.4 - Mia Couto (Vida e Obra) | 13,00 € |
-| 8.5 - Mário de Carvalho (Homenagem à Vida e Obra) | 13,00 € |
-| 8.6 - Miguel Sousa Tavares (Vida e Obra) | 13,00 € |
-| 8.7 - Manuela Alegre (Vida e Obra) | 13,00 € |
-| 8.8 - Mário Zambujal (Vida e Obra) | 13,00 € |
-| 8.9 - Ana Luísa Amaral (Vida e Obra) | 13,00 € |
+| 8.1 - [nome] (Vida e Obra) | 13,00 € |
+| 8.2 - Urbano [nome] (Memória das Palavras) | 13,00 € |
+| 8.3 - [nome] (Vida e Obra) | 13,00 € |
+| 8.4 - [nome] (Vida e Obra) | 13,00 € |
+| 8.5 - [nome] (Homenagem à Vida e Obra) | 13,00 € |
+| 8.6 - [nome] (Vida e Obra) | 13,00 € |
+| 8.7 - [nome] (Vida e Obra) | 13,00 € |
+| 8.8 - [nome] (Vida e Obra) | 13,00 € |
+| 8.9 - [nome] (Vida e Obra) | 13,00 € |
 | 9 - Outros: |  |
 | 9.1 - Pin - Escritaria | 1,00 € |
 | 9.2 - Bloco Escritaria | 2,00 € |

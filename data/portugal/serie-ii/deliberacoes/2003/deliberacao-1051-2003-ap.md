@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 1051/2003 - AP. - Por deliberação de 11 de Junho de 2003 do
 
 Centro de Saúde de Arcozêlo - R.R.E. de São Félix Marinha:
 
-Maria Teresa Figueiredo Silva Sampaio - início em 9 de Janeiro de 2003.
+[nome] - início em 9 de Janeiro de 2003.
 
 Centro de Saúde do Bonfim:
 
-Sílvia Maria Pereira Mesquita Pereira - início em 21 de Janeiro de 2003.
+[nome] - início em 21 de Janeiro de 2003.
 
 Centro de Saúde de Campanhã:
 
-Clotilde Maria Sousa Machado - início em 14 de Janeiro de 2003.
+[nome] - início em 14 de Janeiro de 2003.
 
 Centro de Saúde da Foz do Douro:
 
-Isabelle Vaylet Henry Guedes - início em 8 de Janeiro de 2003.
+[nome] - início em 8 de Janeiro de 2003.
 
 Centro de Saúde de Lousada:
 
-Rosa Maria Campos Ferreira - início em 4 de Fevereiro de 2003.
+[nome] - início em 4 de Fevereiro de 2003.
 
 Centro de Saúde de Penafiel:
 
-Cristina Marques Teixeira Fernandes - início em 1 de Janeiro de 2003.
+[nome] - início em 1 de Janeiro de 2003.
 
 31 de Julho de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 8/2000
 
-Deliberação n.º 8/2000. - Deliberação, de 10 de Dezembro de 1999, sobre a renovação do alvará para o exercício de radiodifusão sonora de que é titular Cooperativa Ecos do Norte, C. R. L. - Rádio Nova Cidade. - 1 - No dia 6 de Maio de 1999, a Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto de Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão de Cooperativa Ecos do Norte, C. R. L. - Rádio Nova Cidade, para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida autorização.
+Deliberação n.º 8/2000. - Deliberação, de 10 de Dezembro de 1999, sobre a renovação do alvará para o exercício de radiodifusão sonora de que é titular Cooperativa [nome], C. R. L. - Rádio Nova Cidade. - 1 - No dia 6 de Maio de 1999, a Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto de Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão de Cooperativa [nome], C. R. L. - Rádio Nova Cidade, para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida autorização.
 
 2 - A AACS, para cumprimento desta sua competência, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
@@ -120,7 +122,7 @@ Deliberação n.º 8/2000. - Deliberação, de 10 de Dezembro de 1999, sobre a r
 
 2.9 - Informação da situação das contas relativas aos últimos dois anos de exercício.
 
-3 - Da análise dos referidos elementos, conclui-se que a Cooperativa Ecos do Norte, C. R. L. - Rádio Nova Cidade:
+3 - Da análise dos referidos elementos, conclui-se que a Cooperativa [nome], C. R. L. - Rádio Nova Cidade:
 
 3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão, de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
 
@@ -140,8 +142,8 @@ Deliberação n.º 8/2000. - Deliberação, de 10 de Dezembro de 1999, sobre a r
 
 3.9 - Face à informação económico-financeira do exercício dos últimos dois anos, que apresentou, verifica-se que reúne as características suficientes para viabilizar o parecer favorável da AACS.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera autorizar a renovação do alvará para o exercício de radiodifusão de Cooperativa Ecos do Norte, C. R. L. - Rádio Nova Cidade.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera autorizar a renovação do alvará para o exercício de radiodifusão de Cooperativa [nome], C. R. L. - Rádio Nova Cidade.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Maria Gonçalves Pereira, Sebastião Lima Rego, José Garibaldi, Fátima Resende, Pegado Liz, Carlos Veiga Pereira e José Sasportes.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome], [nome], [nome], [nome], [nome], [nome].
 
 10 de Dezembro de 1999. - O Presidente, José Maria Gonçalves Pereira.

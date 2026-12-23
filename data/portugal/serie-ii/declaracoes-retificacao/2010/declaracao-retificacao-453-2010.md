@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 453/2010
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte rectificação:
 
-Por ter saído com inexactidão o aviso n.º 390/2010, publicado no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, rectifica-se que, a p. 606, onde se lê «Maria Fernanda Rebordão Fidalgo Santos [...] Agrupamento de Escolas Nuno Gonçalves,» deve ler-se «Maria Fernanda Rebordão Fidalgo Santos [...] Escola Básica Roque Gameiro,».
+Por ter saído com inexactidão o aviso n.º 390/2010, publicado no Diário da República, 2.ª série, n.º 4, de 7 de Janeiro de 2010, rectifica-se que, a p. 606, onde se lê «[nome] [...] Agrupamento de Escolas [nome],» deve ler-se «[nome] [...] Escola Básica Roque Gameiro,».
 
 1 de Março de 2010. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,16 +87,16 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 02-08-2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 10313998, Milton César Pereira da Silva - IGeoE;
+ALF RC NIM [número], [nome] - IGeoE;
 
-ALF RC NIM 04611898, Cristina Isabel Teixeira da Silva Ferreira - RA 5;
+ALF RC NIM [número], [nome] - RA 5;
 
-ALF RC NIM 19853294, Isabel Colaço Preto Xavier Lobo - UnAp/EME;
+ALF RC NIM [número], [nome] - UnAp/EME;
 
-ALF RC NIM 04234299, Renata Brites Pereira da Silva - EPE;
+ALF RC NIM [número], [nome] - EPE;
 
-ALF RC NIM 04631196, Carlos Eduardo Pereira Ramos - EPE;
+ALF RC NIM [número], [nome] - EPE;
 
-ALF RC NIM 01364095, Ricardo Jorge Ribeiro Amorim Osório Castro - RG 2.
+ALF RC NIM [número], [nome] - RG 2.
 
-8 de Setembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, em regime de substituição, Nuno Correia Neves, TCOR INF.
+8 de Setembro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, em regime de substituição, [nome], TCOR INF.

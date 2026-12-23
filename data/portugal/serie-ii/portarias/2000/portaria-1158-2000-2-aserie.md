@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 # Portaria n.º 1158/2000 (2.ª série)
 
-Portaria n.º 1158/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 680/75](https://diariodarepublica.pt/dr/detalhe/portaria/680-1975-310415), de 19 de Novembro, a Francisco Manuel Pina, o prédio rústico denominado "Passarinhos", com 301,6750 ha, sito na freguesia de Benavila, do município de Avis, e inscrito na respectiva matriz cadastral sob o artigo 2 da secção I.
+Portaria n.º 1158/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 680/75](https://diariodarepublica.pt/dr/detalhe/portaria/680-1975-310415), de 19 de Novembro, a [nome], o prédio rústico denominado "Passarinhos", com 301,6750 ha, sito na freguesia de Benavila, do município de Avis, e inscrito na respectiva matriz cadastral sob o artigo 2 da secção I.
 
-Na sequência do pedido de reversão, formulado por Helena da Graça Pina, herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, Joaquim Ildefonso Vilela Antunes, de uma área de 48,4300 ha do supramencionado prédio, celebrou contrato de arrendamento rural com a acima referida peticionária e que considera expressamente salvaguardados os seus direitos de arrendatário, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente o direito de adquirir os lotes arrendados.
+Na sequência do pedido de reversão, formulado por [nome], herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, [nome], de uma área de 48,4300 ha do supramencionado prédio, celebrou contrato de arrendamento rural com a acima referida peticionária e que considera expressamente salvaguardados os seus direitos de arrendatário, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente o direito de adquirir os lotes arrendados.
 
 Por tal razão, encontram-se reunidos os pressupostos e requisitos exigidos pelo aludido n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para a reversão da sobredita área.
 

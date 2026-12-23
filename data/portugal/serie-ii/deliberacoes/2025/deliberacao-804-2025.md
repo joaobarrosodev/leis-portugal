@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,25 +104,25 @@ Considerando que importa, agora, proceder à renovação da Comissão de Ética 
 
 O Conselho Diretivo, ao abrigo do disposto no n.º 1, do artigo 7.º do supracitado decreto-lei, delibera designar, para um mandato de quatro anos, renovável uma única vez, por igual período, para integrarem na Comissão de Ética do Instituto Nacional de Saúde Doutor Ricardo Jorge, os seguintes membros:
 
-1 - Professora Doutora Ana Berta Fonseca Vieira Álvares Sousa Ferrand Almeida;
+1 - Professora [nome];
 
-2 - Doutor Carlos Manuel Matias Dias;
+2 - Doutor [nome];
 
-3 - Doutor Carlos Augusto Gomes Barbosa da Penha Gonçalves;
+3 - Doutor [nome];
 
-4 - Professora Doutora Cíntia Águas Pereira;
+4 - Professora [nome];
 
-5 - Professor Doutor João Manuel da Costa Amado;
+5 - Professor Doutor [nome];
 
-6 - Professora Doutora Raquel de Almeida Ferreira Duarte Bessa de Melo.
+6 - Professora [nome].
 
 O Conselho Diretivo delibera, ainda, renovar o mandato, por mais quatro anos, nos termos do mesmo no n.º 1, do artigo 7.º do decreto-lei, aos membros adiante designados:
 
-7 - Dr. Jorge Cândido Pinheiro da Costa Machado;
+7 - Dr. [nome];
 
-8 - Professora Doutora Mara Cristina de Sousa Freitas;
+8 - Professora [nome];
 
-9 - Doutora Olga Nilza Bilbao de Sousa Mayan Gonçalves.
+9 - Doutora [nome].
 
 Mais se delibera que o funcionamento da Comissão de Ética do INSA, IP, deverá reger-se pelas disposições constantes do [Decreto-Lei n.º 80/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2018-116673880) de 15 de outubro e demais legislação aplicável.
 

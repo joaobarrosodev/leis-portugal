@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Para conhecimento dos interessados torna -se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 6 de março de 2026, do procedimento concursal comum, para o preenchimento de um posto de trabalho da categoria de assistente graduado sénior de Ortopedia da carreira médica, aberto pelo [Aviso n.º 28746/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/28746-2025-947237611), publicado no Diário da República, 2.ª série, n.º 225 de 20 de novembro de 2025:
 
-1.º e único - Dr. Jorge Miguel Silva Ribeiro Oliveira Alves - 17,49 valores.
+1.º e único - Dr. [nome] - 17,49 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

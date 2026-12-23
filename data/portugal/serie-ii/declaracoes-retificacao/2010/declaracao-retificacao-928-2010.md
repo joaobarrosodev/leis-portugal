@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 928/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 5541/2010, inserto no Diário da República, 2.ª série, n.º 60, de 26 de Março de 2010, a p. 15 554, rectifica-se que onde se lê «Assistente graduado de pediatria médica, escalão 1, índice 145, da carreira especial médica» deve ler-se «Assistente graduado de pediatria médica, escalão 1, índice 145, da carreira especial médica, Pedro Manuel Casola Vieira da Silva».
+Por ter saído com inexactidão o despacho (extracto) n.º 5541/2010, inserto no Diário da República, 2.ª série, n.º 60, de 26 de Março de 2010, a p. 15 554, rectifica-se que onde se lê «Assistente graduado de pediatria médica, escalão 1, índice 145, da carreira especial médica» deve ler-se «Assistente graduado de pediatria médica, escalão 1, índice 145, da carreira especial médica, [nome]».
 
 4 de Maio de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

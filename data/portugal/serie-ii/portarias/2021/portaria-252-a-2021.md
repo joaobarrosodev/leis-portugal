@@ -4,7 +4,7 @@ id: pt:dre:166025433:por
 title: Portaria n.º 252-A/2021
 short_title: null
 summary: Autoriza o Fundo de Eficiência Energética a efetuar a repartição dos encargos relativos ao projeto «Sustainable HPC»
-  - Supercomputador Deucalion
+  - [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 O Fundo de Eficiência Energética (FEE), criado através do [Decreto-Lei n.º 50/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2010-614844), de 20 de maio, constitui um instrumento financeiro capaz de financiar os programas e as medidas previstas no Plano Nacional de Ação para a Eficiência Energética (PNAEE) em todas as suas linhas de atuação, bem como outros projetos não previstos no PNAEE, mas que comprovadamente contribuam para a eficiência energética.
 
-O INESC TEC, em parceria com o INEGI, apresentou junto do FEE uma candidatura para obtenção de apoio financeiro com o objetivo de desenvolver um projeto inovador no âmbito da política energética aliado a um supercomputador e ao ecossistema empresarial onde este será instalado. Este projeto, denominado «Sustainable HPC» - Supercomputador Deucalion, tem uma duração previsível de 24 meses, visa criar uma solução técnica que permita o funcionamento do supercomputador, a instalar no AvePark, em Guimarães, com um consumo tendencialmente baseado exclusivamente em energia de origem renovável e localmente produzida, conduzindo, assim, a uma operação livre de carbono.
+O INESC TEC, em parceria com o INEGI, apresentou junto do FEE uma candidatura para obtenção de apoio financeiro com o objetivo de desenvolver um projeto inovador no âmbito da política energética aliado a um supercomputador e ao ecossistema empresarial onde este será instalado. Este projeto, denominado «Sustainable HPC» - [nome], tem uma duração previsível de 24 meses, visa criar uma solução técnica que permita o funcionamento do supercomputador, a instalar no AvePark, em Guimarães, com um consumo tendencialmente baseado exclusivamente em energia de origem renovável e localmente produzida, conduzindo, assim, a uma operação livre de carbono.
 
 A realização deste projeto poderá tornar-se num caso de estudo de referência mundial no âmbito da supercomputação, capaz de agregar a possibilidade de recurso, tendencialmente exclusivo a fontes renováveis de energia e simultaneamente aproveitar energeticamente o excedente de calor resultante para utilização comunitária. Trata-se, assim, de um projeto de vanguarda, com uma elevada componente de inovação tecnológica, que irá permitir avaliar tecnologias alternativas e criar uma solução de gestão do sistema com características pré-industriais com um elevado potencial de exploração, nos mercados nacional e internacional.
 
@@ -112,7 +114,7 @@ Assim:
 
 Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação atual, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, manda o Governo, pelo Ministro do Ambiente e da Ação Climática e pela Secretária de Estado do Orçamento, o seguinte:
 
-1 - Fica o Fundo de Eficiência Energética autorizado a efetuar a repartição de encargos relativo ao projeto «Sustainable HPC» - Supercomputador Deucalion.
+1 - Fica o Fundo de Eficiência Energética autorizado a efetuar a repartição de encargos relativo ao projeto «Sustainable HPC» - [nome].
 
 2 - Os encargos decorrentes do projeto referido no número anterior ascendem a um total de (euro) 4 100 000,00 (quatro milhões e cem mil euros), valor ao qual não acresce o Imposto sobre o Valor Acrescentado (IVA) por se tratar de um apoio financeiro, distribuem-se da seguinte forma:
 

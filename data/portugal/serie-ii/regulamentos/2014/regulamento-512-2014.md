@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ c) «Empresa IEUA Graduada» - A sociedade comercial que cessado o contrato de i
 
 d) «IEUA Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf)» - Desenvolvimento do programa de aceleração de sociedades comerciais;
 
-e) «IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf)» - Desenvolvimento do programa de incubação de ideias de negócio e de sociedades comerciais;
+e) «[nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf)» - Desenvolvimento do programa de incubação de ideias de negócio e de sociedades comerciais;
 
 f) «Ideia de Negócio» - Projeto empresarial inovador, com potencial económico, que permite a criação líquida de postos de trabalho e a constituição de uma sociedade comercial, cujos Promotores celebrem um Contrato de Pré-incubação;
 
@@ -156,7 +158,7 @@ h) «Membros da comunidade universitária» - Os estudantes qualquer que seja o 
 
 i) «Plano de Aceleração» - O documento onde são definidos os espaços, os serviços e o cronograma de implementação do programa IEUA Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf);
 
-j) «Plano de Incubação» - O documento onde são definidos os espaços, os serviços e o cronograma de implementação do programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf);
+j) «Plano de Incubação» - O documento onde são definidos os espaços, os serviços e o cronograma de implementação do programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf);
 
 k) «Pré-Incubação» - Período de tempo durante o qual é disponibilizado apoio à promoção da ideia de negócio e da sua concretização em produto, processo ou serviço, e é desenvolvido o modelo de negócio, o plano de negócio, a prova de conceito, os protótipos e as validações de mercado necessárias, permitindo aos seus promotores testarem e avaliarem a viabilidade da sua futura empresa;
 
@@ -178,13 +180,13 @@ d) Identificação e promoção do acesso às restantes competências e serviço
 
 1 - A IEUA, consoante os beneficiários, disponibiliza um conjunto de programas:
 
-a) O programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) que contempla quatro fases, num total de 150 semanas, uma de "Pré-incubação" para as ideias de negócio, com uma duração máxima de 50 semanas e três fases de "Incubação" para as sociedades comerciais;
+a) O programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) que contempla quatro fases, num total de 150 semanas, uma de "Pré-incubação" para as ideias de negócio, com uma duração máxima de 50 semanas e três fases de "Incubação" para as sociedades comerciais;
 
 b) O programa IEUA Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), com a duração mínima de 25 semanas e máxima de 100 semanas, orientado para a aceleração de sociedades comerciais.
 
-2 - O programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) tem como objetivo, incentivar e apoiar a criação, o desenvolvimento e o crescimento sustentado de ideias de negócio ou projetos empresariais inovadores.
+2 - O programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) tem como objetivo, incentivar e apoiar a criação, o desenvolvimento e o crescimento sustentado de ideias de negócio ou projetos empresariais inovadores.
 
-3 - Os beneficiários do programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) têm acesso à utilização de áreas de trabalho individuais ou partilhadas, a equipamentos e serviços de utilização comum, nos termos definidos no presente Regulamento e no Anexo I ao mesmo, do qual faz parte integrante.
+3 - Os beneficiários do programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) têm acesso à utilização de áreas de trabalho individuais ou partilhadas, a equipamentos e serviços de utilização comum, nos termos definidos no presente Regulamento e no Anexo I ao mesmo, do qual faz parte integrante.
 
 4 - Findo o período de incubação, as Empresas IEUA[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) devem estar capacitadas para se autonomizarem.
 
@@ -204,9 +206,9 @@ Podem beneficiar do acesso aos programas da IEUA:
 
 a) Os Promotores a título individual ou em conjunto com pessoas coletivas;
 
-b) As sociedades comerciais com menos de 12 meses de atividade, no caso do programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) e no caso do programa IEUA Start Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), sociedades comerciais com mais de 12 meses de atividade, desde que, em ambos os casos, pelo menos um dos sócios fundadores seja cumulativamente membro da comunidade universitária e exerça funções executivas na mesma sociedade;
+b) As sociedades comerciais com menos de 12 meses de atividade, no caso do programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) e no caso do programa IEUA Start Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), sociedades comerciais com mais de 12 meses de atividade, desde que, em ambos os casos, pelo menos um dos sócios fundadores seja cumulativamente membro da comunidade universitária e exerça funções executivas na mesma sociedade;
 
-c) As sociedades comerciais com menos de 12 meses de atividade no caso do programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) e no caso do programa IEUA Start Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), e as sociedades comerciais com mais de 12 meses de atividade, desde que, em ambos os casos, pelo menos um dos sócios fundadores tenha frequentado ações, cursos ou outras iniciativas, promovidos pelas entidades de direito privado subsidiárias à Universidade de Aveiro, referidas no artigo anterior.
+c) As sociedades comerciais com menos de 12 meses de atividade no caso do programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf) e no caso do programa IEUA Start Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), e as sociedades comerciais com mais de 12 meses de atividade, desde que, em ambos os casos, pelo menos um dos sócios fundadores tenha frequentado ações, cursos ou outras iniciativas, promovidos pelas entidades de direito privado subsidiárias à Universidade de Aveiro, referidas no artigo anterior.
 
 ###### Artigo 8.º — Acesso aos Programas IEUA
 
@@ -292,9 +294,9 @@ g) Viabilidade económico-financeira.
 
 O contrato de prestação de serviços IEUA para utilização, pelos beneficiários, dos programas disponibilizados, pode revestir uma das seguintes modalidades:
 
-a) Contrato de Pré-incubação, no âmbito do programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), aplicável a Promotores de ideias de negócio;
+a) Contrato de Pré-incubação, no âmbito do programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), aplicável a Promotores de ideias de negócio;
 
-b) Contrato de Incubação, no âmbito do programa IEUA Start Incubation Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), aplicável a sociedades comerciais com menos de 12 meses de atividade;
+b) Contrato de Incubação, no âmbito do programa [nome][(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), aplicável a sociedades comerciais com menos de 12 meses de atividade;
 
 c) Contrato de Aceleração, no âmbito do programa IEUA Start Graduate Program[(ver documento original)](https://files.diariodarepublica.pt/2s/2014/11/219000000/2852328527.pdf), aplicável às sociedades comercia com mais de 12 meses de atividade.
 

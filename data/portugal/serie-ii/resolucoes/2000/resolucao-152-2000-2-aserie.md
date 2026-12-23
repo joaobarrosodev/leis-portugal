@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,7 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2719826:por
-  label: "Exonerado Manuel Roque da Torre Martins pela RES.12/2002(2ªSÉRIE).2002.01.17.PCM, DR.IIS [29] de 4/Fev/2002\0\0"
+  label: "Exonerado [nome] pela RES.12/2002(2ªSÉRIE).2002.01.17.PCM, DR.IIS [29] de 4/Fev/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/12-2002-2719826
   date: '2002-01-17'
 - type: cites
@@ -111,11 +113,11 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, por mera conveniência de serviço, do cargo de presidente do conselho de administração do IAPMEI, o Prof. Doutor Henrique Machado Jorge.
+1 - Exonerar, por mera conveniência de serviço, do cargo de presidente do conselho de administração do IAPMEI, o Prof. [nome].
 
-2 - Exonerar, a seu pedido, a licenciada Emília de Noronha Galvão Franco Frazão do cargo de vogal do conselho de administração do IAPMEI.
+2 - Exonerar, a seu pedido, a licenciada [nome] do cargo de vogal do conselho de administração do IAPMEI.
 
-3 - Nomear, por conveniente urgência de serviço, presidente do conselho de administração do IAPMEI o licenciado Rui Manuel do Vale Jordão Gonçalves Soares, pertencente ao quadro da IPE - Investimentos e Participações Empresariais, S. A., e vogais, os licenciados Manuel Roque da Torre Martins, José Fernando Ramos de Figueiredo e Rui da Silva Rodrigues, pertencentes, respectivamente, aos quadros da IPE - Investimentos e Participações Empresariais, S. A., da SGPM - Sociedade de Investimentos, S. A., e ao Instituto Geológico e Mineiro, sendo o presidente e os três vogais requisitados nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+3 - Nomear, por conveniente urgência de serviço, presidente do conselho de administração do IAPMEI o licenciado [nome], pertencente ao quadro da IPE - Investimentos e Participações Empresariais, S. A., e vogais, os licenciados [nome], [nome], pertencentes, respectivamente, aos quadros da IPE - Investimentos e Participações Empresariais, S. A., da SGPM - Sociedade de Investimentos, S. A., e ao Instituto Geológico e Mineiro, sendo o presidente e os três vogais requisitados nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 4 - Por força da requisição, é reconhecida aos nomeados a faculdade de optar entre o estatuto remuneratório e demais benefícios do respectivo lugar de origem e a remuneração fixada em despacho conjunto dos Ministros das Finanças e da Economia, nos termos do artigo 11.º dos estatutos do IAPMEI.
 

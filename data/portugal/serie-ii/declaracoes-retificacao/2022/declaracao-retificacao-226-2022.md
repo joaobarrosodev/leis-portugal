@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 1589/2022](https://diariodarepublica.pt/dr/detalhe/despacho/1589-2022-178882378), publicado no Diário da República, 2.ª série, n.º 28, de 9 de fevereiro de 2022, a p. 89, retifica-se que onde se lê:
 
-«que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 20890 capitão-de-fragata da classe de Marinha Rui Pedro Nabais Nunes Ferreira.»
+«que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número] capitão-de-fragata da classe de Marinha [nome].»
 
 deve ler-se:
 
-«que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do 23288 capitão-de-fragata da classe de Marinha Ricardo José Gomes da Silva Inácio.»
+«que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 30 de dezembro de 2021, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da promoção ao posto imediato do [número] capitão-de-fragata da classe de Marinha [nome].»
 
 11-03-2022. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

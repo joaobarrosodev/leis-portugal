@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -101,120 +103,120 @@ Por despacho 5 de novembro de 2015, do Presidente do Grupo Parlamentar do Partid
 
 Assessores
 
-Bacharel Américo Fernando Alves Ferreira de Carvalho
+Bacharel [nome]
 
-Licenciada Ana Sofia Aureliano da Silva Dias
+Licenciada [nome]
 
-Licenciado Bernardo Cappelle Homem Caldeira Pessanha
+Licenciado [nome]
 
-Edgar Alexandre Sampaio Nunes Braz
+[nome]
 
-Licenciado Fernando Jorge Oliveira Corvelo
+Licenciado [nome]
 
-Licenciado Hugo Humberto Simões Machado
+Licenciado [nome]
 
-Hugo José Fonseca Oliveira Vieira Costeira
+[nome]
 
-Isabel Diana Bettencourt Melo de Castro Ulrich
+[nome]
 
-Licenciada Joana Cristina Marçalina Gonçalves
+Licenciada [nome]
 
-José Luís da Costa Belchior Fernandes
+[nome]
 
-Licenciado Luís Carlos de Bernardes Rebelo
+Licenciado [nome]
 
-Licenciada Maria da Conceição Ventura de Castro
+Licenciada [nome]
 
-Maria Filomena Jorge de Almeida Carvalho Ramilo
+[nome]
 
-Licenciada Maria João Martins Pereira Coelho
+Licenciada [nome]
 
-Licenciado Paulo Jorge Pereira Martins
+Licenciado [nome]
 
-Licenciado Pedro Alexandre Magalhães Croft de Moura
+Licenciado [nome]
 
-Pedro Alexandre Oliveira Cardoso Pinto
+[nome]
 
-Licenciado Pedro Gonçalo Furtado Boavida Pinto Martins
+Licenciado [nome]
 
-Licenciado Ricardo Bastos Sousa
+Licenciado [nome]
 
-Licenciada Sandra Cristina Palmeira Rocha
+Licenciada [nome]
 
-Licenciada Sara Teixeira Seruca
+Licenciada [nome]
 
-Licenciada Sílvia Damila Macedo Lino Gonçalves
+Licenciada [nome]
 
-Licenciada Sofia Simões do Vale Rosa Santos
+Licenciada [nome]
 
-Licenciado Tiago Gregório de Sá Carneiro
+Licenciado [nome]
 
-Licenciado Tiago Miguel Laborinho Rodrigues
+Licenciado [nome]
 
-Licenciado Hugo Humberto Simões Machado
+Licenciado [nome]
 
 Assessores de Imprensa
 
-Licenciada Ana Cristina Gaspar Pedroso
+Licenciada [nome]
 
-José Luís Mendonça Nunes
+[nome]
 
 Secretária do Presidente
 
-Célia Maria Pereira Fernandes
+[nome]
 
 Secretárias da Direção
 
-Clarisse Maria Braga Pacheco
+[nome]
 
-Ilda Sofia Moreira Moreno
+[nome]
 
-Madalena Maria Nunes Guerreiro
+[nome]
 
-Licenciada Mafalda da Lage Raposo Braz Teixeira de Brito Figueirôa
+Licenciada [nome]
 
-Maria Eduarda Almeida Pedro
+[nome]
 
-Licenciada Maria João Ferreira dos Reis Teixeira
+Licenciada [nome]
 
 Documentalista
 
-Mestre Maria de São Luiz da Silva Carreira
+Mestre [nome]
 
 Técnicos de Informática
 
-Carlos Manuel Maurício Cristina Pinho
+[nome]
 
-Henrique Manuel Pereira Lopes
+[nome]
 
 Técnicos Parlamentares
 
-Ângelo Manuel Hipólito Samouqueiro
+[nome]
 
-Licenciado Luís Filipe Areias Coelho
+Licenciado [nome]
 
 Secretárias
 
-Ana Cristina Marques Barros Lourenço Anglin de Castro
+[nome]
 
-Ana Cristina Serra Bargão Robalo
+[nome]
 
-Ana Mafalda Almeida Araújo Pires Monteiro
+[nome]
 
-Isabel Maria Alves Aguiar Álvaro Leitão
+[nome]
 
-Isabel Maria Mendonça Nunes Paiva Carvalho
+[nome]
 
-Joana Santa Marta de Faria Leal
+[nome]
 
-Maria Lurdes Silveira Leitão Ribeiro
+[nome]
 
-Natércia Barreto
+[nome]
 
 Motoristas
 
-Ivo Alcaide da Silva Ramos
+[nome]
 
-Joaquim Carlos dos Santos Malveiro
+[nome]
 
-José Luís Abrantes Santos Malveiro
+[nome]

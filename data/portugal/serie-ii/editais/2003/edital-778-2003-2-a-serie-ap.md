@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Nota justificativa
 
 O concelho do Fundão encontra-se situado na encosta setentrional da serra da Gardunha e, por condicionalismos geográficos vários, sofre de problemas ligados à interioridade.
 
-Nas freguesias de Bogas de Baixo, Bogas de Cima, Janeiro de Cima, Lavacolhos, Barroca e Mata da Rainha, entre outras, verifica-se uma acentuada desertificação que, aliada ao progressivo envelhecimento da população, se consubstancia no desequilíbrio da pirâmide etária. Estes factos geram um elevado êxodo da população activa, que procura noutros concelhos ou freguesias, nomeadamente nas áreas do litoral, novas e diferentes oportunidades e uma melhor qualidade de vida.
+Nas freguesias de Bogas de Baixo, Bogas de Cima, Janeiro de Cima, Lavacolhos, [nome], entre outras, verifica-se uma acentuada desertificação que, aliada ao progressivo envelhecimento da população, se consubstancia no desequilíbrio da pirâmide etária. Estes factos geram um elevado êxodo da população activa, que procura noutros concelhos ou freguesias, nomeadamente nas áreas do litoral, novas e diferentes oportunidades e uma melhor qualidade de vida.
 
 Regista-se uma reduzida iniciativa e dinamismo no tecido económico local dessas freguesias, agravada pela existência de uma considerável taxa de desemprego. Assim, obter uma melhor qualidade de vida, uma maior oferta de emprego, são objectivos que este município se propõe alcançar.
 
@@ -132,7 +134,7 @@ A Câmara Municipal do Fundão aprova o presente projecto de Regulamento e deter
 
 1 - O presente Regulamento visa apoiar a fixação de jovens casais em determinadas freguesias do concelho do Fundão, bem como a constituição de agregados familiares estáveis.
 
-2 - As freguesias abrangidas por este Regulamento são: Bogas de Baixo, Bogas de Cima, Janeiro de Cima, Lavacolhos, Barroca e Mata da Rainha.
+2 - As freguesias abrangidas por este Regulamento são: Bogas de Baixo, Bogas de Cima, Janeiro de Cima, Lavacolhos, [nome].
 
 ###### Artigo 2.º — Modalidades de apoio
 

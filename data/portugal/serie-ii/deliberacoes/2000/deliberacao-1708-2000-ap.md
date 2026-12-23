@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1708/2000 - AP. - Por deliberação do conselho de administração deste Centro de 23 de Maio de 2000:
 
-Sérgio Manuel Alves Pereira, Olga Maria Correia Soares Paradela da Silva e Maria Luísa Cruz Andrade - nomeados, provisoriamente, por conveniência de serviço com efeitos a partir de 1 de Junho de 2000, técnicos de 2.ª classe de radioterapia, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome] - nomeados, provisoriamente, por conveniência de serviço com efeitos a partir de 1 de Junho de 2000, técnicos de 2.ª classe de radioterapia, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Setembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

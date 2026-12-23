@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Nos termos do n.º 3, do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diar
 
 Comunicado à Direcção-Geral do Ensino Superior, tendo em vista a divulgação através do seu sítio na Internet;
 
-Manda o Presidente do Conselho de Administração da entidade instituidora da Escola Superior de Saúde Ribeiro Sanches que se publique o Regulamento das Provas de Admissão para Maiores de 23 Anos, nos termos constantes do anexo ao presente despacho.
+Manda o Presidente do Conselho de Administração da entidade instituidora da Escola Superior de Saúde [nome] que se publique o Regulamento das Provas de Admissão para Maiores de 23 Anos, nos termos constantes do anexo ao presente despacho.
 
-## ANEXO — Escola Superior de Saúde Ribeiro Sanches
+## ANEXO — Escola Superior de Saúde [nome]
 
 Regulamento das Provas de Admissão para Maiores de 23 Anos
 
@@ -104,13 +106,13 @@ Regulamento das Provas de Admissão para Maiores de 23 Anos
 
 Pelo [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março é definido um novo modelo de acesso ao ensino superior, através da realização de provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos, previstas na lei de Base do Sistema Educativo.
 
-Deste modo e nos termos do artigo n.º 6 do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), a Escola Superior de Saúde Ribeiro Sanches (ERISA) institui o regulamento das provas a realizar pelos candidatos maiores de 23 anos que pretendam frequentar esta Escola, cumprindo o disposto no artigo n.º 14 do referido decreto-lei.
+Deste modo e nos termos do artigo n.º 6 do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), a Escola Superior de Saúde [nome] (ERISA) institui o regulamento das provas a realizar pelos candidatos maiores de 23 anos que pretendam frequentar esta Escola, cumprindo o disposto no artigo n.º 14 do referido decreto-lei.
 
-Assim, ouvidos os órgãos académicos competentes, nos termos dos Estatutos da Escola Superior de Saúde Ribeiro Sanches, o Director e o Administrador aprovam o seguinte Regulamento:
+Assim, ouvidos os órgãos académicos competentes, nos termos dos Estatutos da Escola Superior de Saúde [nome], o Director e o Administrador aprovam o seguinte Regulamento:
 
 ###### Artigo 1.º — Objecto e âmbito
 
-O presente Regulamento determina os procedimentos e critérios pedagógicos para as Provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos cursos de 1.º Ciclo de estudos da Escola Superior de Saúde Ribeiro Sanches aos candidatos maiores de 23 anos, adiante designadas Provas, nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março.
+O presente Regulamento determina os procedimentos e critérios pedagógicos para as Provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos cursos de 1.º Ciclo de estudos da Escola Superior de Saúde [nome] aos candidatos maiores de 23 anos, adiante designadas Provas, nos termos do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março.
 
 ###### Artigo 2.º — Destinatários
 
@@ -284,7 +286,7 @@ No prazo de 5 dias úteis, contados da data da publicação dos resultados, os c
 
 ###### Artigo 10.º — Casos Omissos
 
-Aos casos omissos neste Regulamento, aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos Estatutos da Escola Superior de Saúde Ribeiro Sanches e nas demais normas, legais e regulamentares, vigentes.
+Aos casos omissos neste Regulamento, aplicam-se, com as necessárias adaptações, as disposições gerais contidas nos Estatutos da Escola Superior de Saúde [nome] e nas demais normas, legais e regulamentares, vigentes.
 
 ###### Artigo 11.º — Vigência
 
@@ -292,7 +294,7 @@ O presente regulamento vigora por tempo indeterminado, sendo actualizado, anualm
 
 Calendário de Realização das Provas de Exame para Maiores de 23 anos 2011/2012*
 
-1 - Cumprindo o disposto no n.º 2, do artigo 8.º, e no artigo 11.º, do regulamento de provas de admissão especialmente adequadas destinadas a avaliar a capacidade dos maiores de 23 anos para a frequência dos cursos de 1.º ciclo na Escola Superior de Saúde Ribeiro Sanches, publica-se o calendário para a realização de provas para o ano lectivo 2011/2012.
+1 - Cumprindo o disposto no n.º 2, do artigo 8.º, e no artigo 11.º, do regulamento de provas de admissão especialmente adequadas destinadas a avaliar a capacidade dos maiores de 23 anos para a frequência dos cursos de 1.º ciclo na Escola Superior de Saúde [nome], publica-se o calendário para a realização de provas para o ano lectivo 2011/2012.
 
 2 - Para o ano lectivo de 2011-2012, realizam-se duas épocas de candidatura, de acordo com o seguinte calendário:
 

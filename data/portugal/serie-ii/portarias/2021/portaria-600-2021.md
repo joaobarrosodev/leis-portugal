@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 600/2021
 
-A Administração Regional de Saúde do Norte, I. P., foi autorizada, através da [Portaria n.º 66/2017](https://diariodarepublica.pt/dr/detalhe/portaria/66-2017-106615966), publicada no Diário da República, 2.ª série, n.º 55, de 17 de março de 2017, a assumir os encargos plurianuais decorrentes da construção de um edifício para a instalação da Unidade de Saúde de Santiago de Sequeira Cabreiros, unidade funcional integrada no Agrupamento de Centros de Saúde de Braga.
+A Administração Regional de Saúde do Norte, I. P., foi autorizada, através da [Portaria n.º 66/2017](https://diariodarepublica.pt/dr/detalhe/portaria/66-2017-106615966), publicada no Diário da República, 2.ª série, n.º 55, de 17 de março de 2017, a assumir os encargos plurianuais decorrentes da construção de um edifício para a instalação da Unidade de Saúde de [nome], unidade funcional integrada no Agrupamento de Centros de Saúde de Braga.
 
 Por vicissitudes várias no âmbito da elaboração dos projetos necessários à realização da obra e dos subsequentes procedimentos relativos ao contrato de empreitada, foi necessário reprogramar o escalonamento inicialmente previsto, através das Portarias n.os [355/2018](https://diariodarepublica.pt/dr/detalhe/portaria/355-2018-115520027) e [289/2020](https://diariodarepublica.pt/dr/detalhe/portaria/289-2020-130597903), publicadas no Diário da República, 2.ª série, respetivamente n.os 115, de 28 de junho de 2018, e 59, de 24 de março de 2020.
 

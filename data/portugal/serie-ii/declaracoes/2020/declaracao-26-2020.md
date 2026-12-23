@@ -4,7 +4,7 @@ id: pt:dre:130829705:por
 title: Declaração n.º 26/2020
 short_title: null
 summary: Declaração de utilidade pública da expropriação com caráter urgente e posse administrativa das parcelas necessárias
-  à Reabilitação do Couto Mineiro de S. Pedro da Cova, sua envolvente e criação da entrada do Parque das Serras do Porto
+  à Reabilitação do [nome], sua envolvente e criação da entrada do Parque das Serras do Porto
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Declaração n.º 26/2020
 
-Declaração de utilidade pública da expropriação com caráter urgente e posse administrativa das parcelas necessárias à Reabilitação do Couto Mineiro de S. Pedro da Cova, sua envolvente e criação da entrada do Parque das Serras do Porto
+Declaração de utilidade pública da expropriação com caráter urgente e posse administrativa das parcelas necessárias à Reabilitação do [nome], sua envolvente e criação da entrada do Parque das Serras do Porto
 
-Sandra Eunice Ramos de Almeida, Vereadora da Câmara Municipal de Gondomar, torna público que a Assembleia Municipal de Gondomar, em reunião de 27 de fevereiro de 2020, declarou a utilidade pública da expropriação com caráter urgente e posse administrativa das parcelas de terreno identificadas no quadro e planta anexa, que se destinam à Reabilitação do Couto Mineiro de S. Pedro da Cova, sua envolvente e criação da entrada do Parque das Serras do Porto, alterando a declaração de utilidade pública publicada no Diário da República n.º 3, 2.ª série, de 6 de janeiro de 2020.
+Sandra Eunice Ramos de Almeida, Vereadora da Câmara Municipal de Gondomar, torna público que a Assembleia Municipal de Gondomar, em reunião de 27 de fevereiro de 2020, declarou a utilidade pública da expropriação com caráter urgente e posse administrativa das parcelas de terreno identificadas no quadro e planta anexa, que se destinam à Reabilitação do [nome], sua envolvente e criação da entrada do Parque das Serras do Porto, alterando a declaração de utilidade pública publicada no Diário da República n.º 3, 2.ª série, de 6 de janeiro de 2020.
 
 Aquela deliberação foi emitida nos termos de que dispõe em geral o Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de setembro, alterado e republicado pela [Lei n.º 56/2008](https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988), de 4 de setembro, e em especial os seus artigos 10.º e seguintes, no exercício e competência conferida nos n.os 2 e 3 do artigo 14.º do referido Código, conjugado com o previsto na alínea a) do n.º 3 do artigo 61.º do RJRU, aprovado pelo [Decreto-Lei n.º 307/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), de 23 de outubro, e com o disposto nas alíneas t), ee) vv), do n.º 1, do artigo 33.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e tem os fundamentos de facto e de direito constantes da proposta aprovada pela Câmara Municipal de Gondomar em sua reunião de 23 de janeiro de 2020 e pela Assembleia Municipal em sessão de 27 de fevereiro de 2020.
 

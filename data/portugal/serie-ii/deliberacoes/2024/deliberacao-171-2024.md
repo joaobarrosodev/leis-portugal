@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:840278110:por
 title: Deliberação n.º 171/2024
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Aida Maria Pereira da Costa no cargo de diretora do Departamento de
-  Gestão e Controlo Financeiro
+summary: Renovação da comissão de serviço da licenciada [nome] no cargo de diretora do Departamento de Gestão e Controlo Financeiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +88,11 @@ validation:
 
 # Deliberação n.º 171/2024
 
-A licenciada Aida Maria Pereira da Costa, foi designada em comissão de serviço, pelo período de 3 anos, no cargo de Diretora do Departamento de Gestão e Controlo Financeiro pela Deliberação n.º 53/2018, de 1 de fevereiro, conforme extrato n.º 236/2018, publicado na 2.ª série do Diário da República n.º 41, de 27 de fevereiro, e renovada pela Deliberação n.º 218/2020, de 19 de novembro, conforme extrato n.º 40/2021, de 13 de janeiro, publicado na 2.ª série do Diário da República n.º 8, Parte C, de 14 de dezembro.
+A licenciada [nome], foi designada em comissão de serviço, pelo período de 3 anos, no cargo de Diretora do Departamento de Gestão e Controlo Financeiro pela Deliberação n.º 53/2018, de 1 de fevereiro, conforme extrato n.º 236/2018, publicado na 2.ª série do Diário da República n.º 41, de 27 de fevereiro, e renovada pela Deliberação n.º 218/2020, de 19 de novembro, conforme extrato n.º 40/2021, de 13 de janeiro, publicado na 2.ª série do Diário da República n.º 8, Parte C, de 14 de dezembro.
 
 Nos termos do Estatuto do Pessoal Dirigente, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação do dirigente cessante, bem como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em 14 de dezembro de 2023, renovar a comissão de serviço da licenciada Aida Maria Pereira da Costa, no cargo de Diretora do Departamento de Gestão e Controlo Financeiro, pelo período de 3 anos, com efeitos a 1 de fevereiro de 2024.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, o Conselho Diretivo deliberou, em 14 de dezembro de 2023, renovar a comissão de serviço da licenciada [nome], no cargo de Diretora do Departamento de Gestão e Controlo Financeiro, pelo período de 3 anos, com efeitos a 1 de fevereiro de 2024.
 
 16 de janeiro de 2024. - Pelo Conselho Diretivo, a Presidente, Ana Vasques.
 

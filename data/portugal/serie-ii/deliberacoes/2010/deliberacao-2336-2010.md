@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:900374:por
 title: Deliberação n.º 2336/2010
 short_title: null
-summary: Redução de uma hora semanal - Guadalupe Estrela
+summary: Redução de uma hora semanal - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 2336/2010
 
-Por deliberação do Conselho de Administração deste Hospital de 03.11.2010, autorizada a redução de 1 hora semanal por cada triénio de exercício efectivo, por exercer funções na unidade de Internamento de Psiquiatria há mais de 3 anos, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 08/11, no n.º 3 do artigo 57.º, a enfermeira graduada Guadalupe Estrela Carvoeiro, a partir de 06/12/2010.
+Por deliberação do Conselho de Administração deste Hospital de 03.11.2010, autorizada a redução de 1 hora semanal por cada triénio de exercício efectivo, por exercer funções na unidade de Internamento de Psiquiatria há mais de 3 anos, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 08/11, no n.º 3 do artigo 57.º, a enfermeira graduada [nome], a partir de 06/12/2010.
 
-7.12.2010. - A Técnica Superior dos Recursos Humanos, Jacinta Charneca.
+7.12.2010. - A Técnica Superior dos Recursos Humanos, [nome].
 
 204048561

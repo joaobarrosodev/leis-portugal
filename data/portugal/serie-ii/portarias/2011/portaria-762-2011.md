@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1421588:por
 title: Portaria n.º 762/2011
 short_title: null
-summary: Passagem à situação de reforma extraordinária do COR ENG NIM 17911776, António Jorge Gomes Coelho
+summary: Passagem à situação de reforma extraordinária do COR ENG NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +85,10 @@ validation:
 
 # Portaria n.º 762/2011
 
-Manda o Chefe do Estado-Maior do Exército que o COR ENG NIM 17911776 António Jorge Gomes Coelho transite para a Situação de reforma extraordinária
+Manda o Chefe do Estado-Maior do Exército que o COR ENG NIM [número] [nome] transite para a Situação de reforma extraordinária
 
 Nos termos da alínea a) do Artº160 do EMFAR, devendo ser considerado nesta situação desde 08 de Maio de 2008.
 
-12 de Outubro de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+12 de Outubro de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 205244818

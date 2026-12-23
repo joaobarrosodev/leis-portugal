@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,23 +103,23 @@ Parque da Cidade - 3.ª Fase: Obra - Alargamento da Alameda na Entrada Principal
 | Número<br>da parcela<br>(sequencial) | Proprietário(S) | Áream2 | Data<br>deliberação | Matriz Predial | Descrição predial | Encargos relatório<br>perito | Previsão no plano<br>de urbanização |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rústico | Urbano |  |  |  |  |  |  |  |
-| 95 | Albertina Gomes MaeiroAmélia Maria Morim da Ponte Figueiredo e Marido Manuel José Carvalhido FigueiredoAna Maeiro da Ponte e marido José Gomes da SilvaAna Maria da Ponte Figueiredo | 1 150,00 |  | 1921UF PVBA |  | 867Beiriz | 40 250,00 € | Zona de equipamento |
-|  | Augusto Fernando da Ponte FigueiredoAugusto Gomes da Ponte e esposa Maria de Fátima Melo Guimarães |  |  |  |  |  |  |  |
-|  | Fernando Gabriel Morim da Ponte e esposa Maria Alice Mendanha da Cruz PonteHelena Maria da Ponte Figueiredo |  |  |  |  |  |  |  |
-|  | Isaltina Maeiro da PonteJoaquim Gomes da Ponte e esposa Bernardina Barros de Figueiredo Gomes |  |  |  |  |  |  |  |
-|  | José Gomes da PonteLuís Gomes da Ponte e esposa Felicidade Lopes Pontes |  |  |  |  |  |  |  |
-|  | Manuel da Ponte FigueiredoManuel Morim da Ponte e esposa Rosa Maria Alves Sampaio da Ponte |  |  |  |  |  |  |  |
-|  | Maria da Glória Morim da PonteMaria de Fátima da Ponte Figueiredo Pires e marido Joaquim Morim Pires |  |  |  |  |  |  |  |
-|  | Maria de Sousa Morim Andreza DA PonteMaria Maeiro da Ponte e marido Luís Gomes Viana |  |  |  |  |  |  |  |
-| 96 | Albertina Gomes MaeiroAmélia Maria Morim da Ponte Figueiredo e marido Manuel José Carvalhido FigueiredoAna Maeiro da Ponte e Marido José Gomes DA Silva | 1.568,00 |  | 1921UF PVBA |  | 867Beiriz | 54.880,00 € | Zona de equipamento |
-|  | Ana Maria da Ponte FigueiredoAugusto Fernando da Ponte Figueiredo |  |  |  |  |  |  |  |
-|  | Augusto Gomes da Ponte e esposa Maria de Fátima Melo GuimarãesFernando Gabriel Morim da Ponte e esposa Maria Alice Mendanha Da Cruz Ponte |  |  |  |  |  |  |  |
-|  | Helena Maria da Ponte FigueiredoIsaltina Maeiro da PonteJoaquim Gomes da Ponte e esposa Bernardina Barros de Figueiredo Gomes |  |  |  |  |  |  |  |
-|  | José Gomes da PonteLuís Gomes da Ponte e esposa Felicidade Lopes Pontes |  |  |  |  |  |  |  |
-|  | Manuel da Ponte FigueiredoManuel Morim da Ponte e esposa Rosa Maria Alves Sampaio da Ponte |  |  |  |  |  |  |  |
-|  | Maria da Glória Morim da PonteMaria de Fátima da Ponte Figueiredo Pires e marido Joaquim Morim Pires |  |  |  |  |  |  |  |
-|  | Maria de Sousa Morim Andreza da PonteMaria Maeiro da Ponte e marido Luís Gomes Viana |  |  |  |  |  |  |  |
-| 98 | Maria da Conceição Martins Morim e Marido Isac Gomes Ferreira | 6.892,00 |  | 2325UF PVBA |  | 619Beiriz | 241.220,00 € | Zona de equipamento |
+| 95 | [nome] e marido [nome] | 1 150,00 |  | 1921UF PVBA |  | 867Beiriz | 40 250,00 € | Zona de equipamento |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e marido [nome] |  |  |  |  |  |  |  |
+|  | [nome] e marido [nome] |  |  |  |  |  |  |  |
+| 96 | [nome] e marido [nome] | 1.568,00 |  | 1921UF PVBA |  | 867Beiriz | 54.880,00 € | Zona de equipamento |
+|  | [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] e esposa [nome] Da [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e esposa [nome] |  |  |  |  |  |  |  |
+|  | [nome] e marido [nome] |  |  |  |  |  |  |  |
+|  | [nome] e marido [nome] |  |  |  |  |  |  |  |
+| 98 | [nome] | 6.892,00 |  | 2325UF PVBA |  | 619Beiriz | 241.220,00 € | Zona de equipamento |
 
 | ![A imagem não se encontra disponível.](https://dre.pt/application/file/860274840) |
 | --- |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 187/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 29 de Novembro de 1999, proferida por competência própria:
 
-Autorizada a passagem ao regime de tempo parcial, com horário de 20 horas semanais, à enfermeira do quadro de pessoal desta Maternidade, Ana Paula Freire Vicente, enfermeira graduada do quadro de pessoal da Maternidade, com efeitos a partir de 1 de Janeiro de 2000.
+Autorizada a passagem ao regime de tempo parcial, com horário de 20 horas semanais, à enfermeira do quadro de pessoal desta Maternidade, [nome], enfermeira graduada do quadro de pessoal da Maternidade, com efeitos a partir de 1 de Janeiro de 2000.
 
 15 de Dezembro de 1999. - O Administrador-Delegado, Leonel Rodrigues.

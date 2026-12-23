@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Hospital Reynaldo dos Santos.
 
 Instituto Português de Oncologia de Lisboa, Francisco Gentil.
 
-Maternidade Alfredo da Costa.
+Maternidade [nome].
 
 Entidades de saúde mental e psiquiátrica:
 
@@ -156,7 +158,7 @@ Agrupamento do Centro de Saúde Grande Lisboa VII - Amadora.
 
 Agrupamento do Centro de Saúde Grande Lisboa VIII - Sintra Mafra.
 
-Agrupamento do Centro de Saúde Grande Lisboa IX - Algueirão-Rio Mouro.
+Agrupamento do Centro de Saúde Grande Lisboa IX - [nome].
 
 Agrupamento do Centro de Saúde Grande Lisboa X - Cacém-Queluz.
 
@@ -178,7 +180,7 @@ Agrupamento do Centro de Oeste II - Oeste Sul.
 
 Associações:
 
-Associação «Spina Bifída e Hidrocefalia de Portugal».
+Associação «[nome] de Portugal».
 
 Associação Cultural Moinho da Juventude.
 

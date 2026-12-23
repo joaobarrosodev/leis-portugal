@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -245,7 +247,7 @@ a) Certificado descriminado de conclusão do curso;
 
 b) No caso de candidatos estrangeiros, documento que especifique qual a escala de avaliação utilizada (estrangeiros);
 
-c) Documento comprovativo das habilitações de Acesso ao Ensino Superior (Ficha ENES);
+c) Documento comprovativo das habilitações de Acesso ao Ensino Superior ([nome]);
 
 4 - Os estudantes que não façam a sua matrícula nos prazos especificados, perdem o direito à vaga com as consequências previstas na legislação em vigor.
 

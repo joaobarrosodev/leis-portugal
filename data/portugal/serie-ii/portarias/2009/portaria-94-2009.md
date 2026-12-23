@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1636824:por
 title: Portaria n.º 94/2009
 short_title: null
-summary: Promoção ao posto de ASPOF do ASPOFG TOMET 135103-G, Tiago Miguel Vital dos Santos, e da ASPOFG TOMET 135102-J, Sónia
-  Isabel de Cardoso Assunção
+summary: Promoção ao posto de [nome] [número], [nome], e da ASPOFG TOMET [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,10 +96,10 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOMET:
 
-ASPOFG TOMET 135103 G, Tiago Miguel Vital dos Santos, COFA
+ASPOFG TOMET [número] G, [nome], COFA
 
-ASPOFG TOMET 135102 J, Sónia Isabel de Cardoso Assunção, COFA
+ASPOFG TOMET [número] J, [nome], COFA
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Julho de 2007.
 
-22 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+22 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

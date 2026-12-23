@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -243,9 +245,9 @@ A Universidade, directamente por si ou através das suas unidades orgânicas, po
 
 5 - O dia da Universidade é o dia 17 de Fevereiro.
 
-###### Artigo 13.º — Fundação Carlos Lloyd Braga
+###### Artigo 13.º — Fundação [nome]
 
-A Universidade é apoiada, na consecução da sua missão e objectivos, pela Fundação Carlos Lloyd Braga, instituição de direito privado e utilidade pública, que se rege por estatutos próprios.
+A Universidade é apoiada, na consecução da sua missão e objectivos, pela Fundação [nome], instituição de direito privado e utilidade pública, que se rege por estatutos próprios.
 
 ## TÍTULO II — Projectos
 
@@ -1451,7 +1453,7 @@ a) o Arquivo Distrital de Braga;
 
 b) a Biblioteca Pública de Braga;
 
-c) o Museu Nogueira da Silva;
+c) o Museu [nome];
 
 d) a Unidade de Arqueologia;
 
@@ -1519,7 +1521,7 @@ c) elaborar estudos e formular propostas conducentes a uma melhor organização 
 
 1 - São unidades diferenciadas da Universidade:
 
-a) a Biblioteca Lúcio Craveiro da Silva, em parceria com o Município de Braga, dotada de autonomia administrativa e financeira, que se rege pelos respectivos estatutos, tendo por objectivo a informação, a formação e a valorização do património bibliográfico e documental;
+a) a Biblioteca [nome], em parceria com o Município de Braga, dotada de autonomia administrativa e financeira, que se rege pelos respectivos estatutos, tendo por objectivo a informação, a formação e a valorização do património bibliográfico e documental;
 
 b) o Instituto Confúcio, em parceria com o Gabinete Nacional de Divulgação da Língua Chinesa no Mundo - Hanban - e com a Universidade de Nankai, Tianjin, dotado de autonomia administrativa e financeira, que se rege pelos respectivos estatutos, tendo por principal objectivo o desenvolvimento e aprofundamento dos estudos chineses.
 

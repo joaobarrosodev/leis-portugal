@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1130/2025/2
 
-A [Deliberação n.º 767/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/767-2025-921730256), publicada no Diário da República, 2.ª série, n.º 116, de 18 de junho de 2025, referente ao reescalonamento dos encargos plurianuais para o concurso público internacional para prestação de serviços de limpeza e higienização nas instalações do campus de Lisboa do ISCTE e na residência universitária de Lisboa (Prof. José Pinto Peixoto), incluindo fornecimento de consumíveis, apresentou as seguintes inexatidões, que assim se retificam:
+A [Deliberação n.º 767/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/767-2025-921730256), publicada no Diário da República, 2.ª série, n.º 116, de 18 de junho de 2025, referente ao reescalonamento dos encargos plurianuais para o concurso público internacional para prestação de serviços de limpeza e higienização nas instalações do campus de Lisboa do ISCTE e na residência universitária de Lisboa (Prof. [nome]), incluindo fornecimento de consumíveis, apresentou as seguintes inexatidões, que assim se retificam:
 
 No n.º 1, onde se lê:
 

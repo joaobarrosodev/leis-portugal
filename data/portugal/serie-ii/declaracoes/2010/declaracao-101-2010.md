@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3591410:por
 title: Declaração n.º 101/2010
 short_title: null
-summary: Concessão da medalha prateada de dador benévolo de sangue cabo de infantaria n.º 1846203, José Alberto Veríssimo
-  Albuquerque de Sousa, da Unidade de Intervenção, desta Guarda
+summary: Concessão da medalha prateada de dador benévolo de sangue cabo de infantaria n.º [número], [nome], da Unidade de
+  Intervenção, desta Guarda
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 22FEV10:
 
-José Alberto Veríssimo Albuquerque de Sousa, Cabo de Inf. ª n.º 1846203, da Unidade de Intervenção da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de Inf. ª n.º 1846203, da Unidade de Intervenção da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Prateada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
-Comando-Geral da Guarda em Lisboa, Carmo, 07 de Abril de 2010. - O Director de Justiça e Disciplina, em substituição, José Fernando Magalhães Gaspar, Ten. Cor. Inf.ª
+Comando-Geral da Guarda em Lisboa, Carmo, 07 de Abril de 2010. - O Director de Justiça e Disciplina, em substituição, [nome], Ten. Cor. Inf.ª
 
 203161481

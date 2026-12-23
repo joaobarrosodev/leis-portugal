@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,23 +104,23 @@ Portaria n.º 663/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais TODCI:
 
-CAP TODCI ADCN 045221-B, José Luís Fagulha Baguecho, CAOC5.
+CAP TODCI ADCN [número], [nome], CAOC5.
 
-CAP TODCI Q 045188-G, Luís Fernando dos Santos Castro, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-CAP TODCI Q 045190-J, José Carlos Miranda Lucas, CFMTFA.
+CAP TODCI Q [número], [nome], CFMTFA.
 
-CAP TODCI Q 045243-C, Emanuel Alberto Mendes de Matos, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-CAP TODCI Q 045225-E, Vítor Manuel da Silva Machoqueiro, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
 Quadro de oficiais PA:
 
-CAP PA Q 033959-J, Fernando Jorge Rodrigues Quintas, AFA.
+CAP PA Q [número], [nome], AFA.
 
-CAP PA Q 042171-F, Jorge Manuel Serra Varatojo, CFMTFA.
+CAP PA Q [número], [nome], CFMTFA.
 
-CAP PA Q 033943-B, Jorge Maia dos Santos, BALUM.
+CAP PA Q [número], [nome], BALUM.
 
 Ficam na situação de supranumerários relativamente ao quadro especial, nos termos do n.º 5 do artigo 9.º-A do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, aditado pelo [Decreto-Lei n.º 70/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2005-574568), de 17 de Março, à excepção do militar na situação de adido ao quadro em comissão normal, que se mantém naquela situação ao abrigo do artigo 191.º do EMFAR.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,7 +204,7 @@ iv) Centro Social e Paroquial de Arraiolos;
 
 v) Centro Social e Paroquial de S. Pedro da Gafanhoeira;
 
-vi) Centro Infantil Augusto Piteira;
+vi) Centro Infantil [nome];
 
 q) Um representante do Conselho Local de Ação Social de Arraiolos.
 

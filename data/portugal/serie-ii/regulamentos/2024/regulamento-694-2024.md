@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -477,19 +479,19 @@ l) Assegurar o bom estado de funcionamento e conservação do equipamento/materi
 
 3 - A distância prevista no número anterior é aumentada até 200 metros nas áreas predominantemente rurais a seguir identificadas:
 
-a) Município de Carregal do Sal: Beijós, Cabanas de Viriato e Parada;
+a) Município de Carregal do Sal: Beijós, [nome];
 
-b) Município de Castro Daire: Almofala, Cabril, Cujó, Gosende, Mões, Moledo, Monteiras, Pepim, Pinheiro, São Joaninho, União das Freguesias de Mezio e Moura Morta, União de Freguesias de Parada de Ester e Ester e União de Freguesias de Picão e Ermida;
+b) Município de Castro Daire: Almofala, Cabril, Cujó, Gosende, Mões, Moledo, Monteiras, Pepim, Pinheiro, São Joaninho, União das Freguesias de Mezio e Moura Morta, União de Freguesias de Parada de Ester e [nome] e [nome];
 
-c) Município de Mangualde: Abrunhosa-a-Velha, Alcafache, Cunha Baixa, Espinho, Freixiosa, Quintela da Azurara, São João da Fresta, União de Freguesias de Moimenta de Macieira Dão e Lobelhe do Mato, União de Freguesias de Santiago de Cassurrães e Póvoa de Cervães e União de Freguesias de Tavares (Chãs, Várzea e Travanca);
+c) Município de Mangualde: Abrunhosa-a-Velha, Alcafache, [nome], Espinho, Freixiosa, Quintela da Azurara, São João da Fresta, União de Freguesias de Moimenta de Macieira Dão e Lobelhe do Mato, União de Freguesias de Santiago de Cassurrães e Póvoa de Cervães e União de Freguesias de Tavares (Chãs, Várzea e Travanca);
 
 d) Município de Mortágua: Cercosa, Espinho, Marmeleira, Pala, Sobral e Trezoi;
 
 e) Município de Nelas: União de Freguesias de Santar e Moreira e Senhorim;
 
-f) Município de Oliveira Hospital: Aldeia da Dez, Alvoco das Várzeas, Avô, Lourosa, Meruge, São Gião, Seixo da Beira e Travanca de Lagos;
+f) Município de Oliveira Hospital: Aldeia da Dez, Alvoco das Várzeas, Avô, Lourosa, Meruge, São Gião, [nome];
 
-g) Município de Penalva do Castelo: Castelo de Penalva, Esmolfe, Germil, Lusinde, Real, Sezures, Trancozelos, Antas e Matela e Vila Cova do Covelo e Mareco;
+g) Município de Penalva do Castelo: Castelo de Penalva, Esmolfe, Germil, Lusinde, Real, Sezures, Trancozelos, Antas e Matela e Vila [nome];
 
 h) Município de Santa Comba Dão: Pinheiro de Ázere;
 
@@ -497,13 +499,13 @@ i) Município de Sátão: Avelal, Ferreira de Aves, Mioma, Rio de Moinhos, São 
 
 j) Município de Seia: Alvoco da Serra, União das Freguesias de Carragosela e Várzea de Meruge, Girabolhos, Paranhos da Beira, Sabugueiro, União das Freguesias de Sameice e Santa Eulália, Sandomil, Santa Comba, Sazes da Beira, União das Freguesias de Torroselo e Folhadosa, União das Freguesias de Tourais e Lajes, Travancinha, União das Freguesias de Vide e Cabeça e Vila Cova à Coelheira;
 
-k) Município de São Pedro do Sul: Bordonhos, União das Freguesias de Carvalhais e Candal, Figueiredo de Alva, Manhouce, Pindelo dos Milagres, Pinho, União das Freguesias de St.ª Cruz da Trapa/S. Cristóvão de Lafões, União das Freguesias de S. Martinho das Moitas/Covas do Rio, Sul e Valadares;
+k) Município de São Pedro do Sul: Bordonhos, União das Freguesias de Carvalhais e Candal, Figueiredo de Alva, Manhouce, Pindelo dos Milagres, Pinho, União das Freguesias de St.ª [nome]/S. Cristóvão de Lafões, União das Freguesias de S. Martinho das Moitas/Covas do Rio, Sul e Valadares;
 
 l) Município de Tábua: União de Freguesias de Ázere e Covelo, Candosa, Carapinha, União de Freguesias de Covas e Vila Nova de Oliveirinha, União de Freguesia de Espariz e Sinde, Midões, Mouronho, Póvoa de Midões, União de Freguesias de Pinheiro de Côja e Meda de Mouros e São João da Boa Vista.
 
 m) Município de Tondela: Dardavaz, Guardão, Tonda, União das Freguesias de Barreiro de Besteiros e Tourigo, União de Freguesias de Caparrosa e Silvares, União de Freguesias de Mouraz e Vila Nova da Rainha, União de Freguesias de São João do Monte e Mosteirinho e União de Freguesias de Vilar de Besteiros e Mosteiro de Fráguas;
 
-n) Município de Viseu: Calde, Cavernães, Côta, Coutos de Viseu, Lordosa, Povolide, Ribafeita, S. Cipriano e Vil de Souto, Santos Evos, S. Pedro de France, Silgueiros, União de Freguesias de Barreiros e Cepões e União de Freguesias de Boa Aldeia, Farminhão e Torredeita;
+n) Município de Viseu: Calde, Cavernães, Côta, Coutos de Viseu, Lordosa, Povolide, Ribafeita, [nome], [nome], S. Pedro de France, Silgueiros, União de Freguesias de Barreiros e Cepões e União de Freguesias de Boa Aldeia, Farminhão e Torredeita;
 
 o) Município de Vouzela: Alcofra, Campia, Fornelo do Monte, Queirã, S. Miguel do Mato, Ventosa, União das Freguesias de Cambra e Carvalhal de Vermilhas e União de Freguesias de Fataunços e Figueiredo das Donas;
 
@@ -1023,7 +1025,7 @@ Estão sujeitos à tarifa de disponibilidade os utilizadores finais abrangidos p
 
 a) Indexação ao consumo de água.
 
-b) Medição do peso ou volume de resíduos urbanos depositados indiferenciadamente, através de metodologias vulgarmente designadas por PAYT (Pay-As-You-Throw), RAYT/SAYT (Receive/Save as You Throw).
+b) Medição do peso ou volume de resíduos urbanos depositados indiferenciadamente, através de metodologias vulgarmente designadas por PAYT (Pay-As-You-Throw), RAYT/SAYT (Receive/Save as [nome]).
 
 2 - Quando o custo de serviço de gestão de resíduos urbanos seja indexado ao consumo de água, a componente variável do custo é calculada em euros por metro cúbico de água consumida.
 
@@ -1239,9 +1241,9 @@ O produto das coimas aplicadas é repartido em partes iguais entre a entidade ge
 
 1 - Os litígios de consumo entre as entidades gestoras e os utilizadores finais no âmbito do presente serviço estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto do número anterior, os utilizadores podem submeter a questão objeto de litigio, nos casos dos municípios de Aguiar da Beira, Carregal do Sal, Castro Daire, Gouveia, Mangualde, Mortágua, Nelas, Oliveira de Frades, Penalva do castelo, Santa Comba Dão, São Pedro do Sul, Tondela, Sátão, Seia, Tondela, Vila Nova de Paiva, Viseu e Vouzela ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, com os seguintes contactos: Centro Nacional de Informação e Arbitragem de Conflitos de Consumo (CNIACC), sito na Rua D. Afonso Henriques, 1, 4700-030 Braga, correio eletrónico: geral@cniacc.pt, telefone 253619107.
+2 - Para efeitos do disposto do número anterior, os utilizadores podem submeter a questão objeto de litigio, nos casos dos municípios de Aguiar da Beira, Carregal do Sal, Castro Daire, Gouveia, Mangualde, Mortágua, Nelas, Oliveira de Frades, Penalva do castelo, Santa Comba Dão, São Pedro do Sul, Tondela, Sátão, Seia, Tondela, Vila Nova de Paiva, Viseu e Vouzela ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, com os seguintes contactos: Centro Nacional de Informação e Arbitragem de Conflitos de Consumo (CNIACC), sito na Rua D. Afonso Henriques, 1, 4700-030 Braga, correio eletrónico: geral@cniacc.pt, telefone [número].
 
-No caso dos utilizadores dos municípios de Oliveira do Hospital e de Tábua, podem submeter a questão objeto de litígio à arbitragem do Centro de Arbitragem de Conflitos de Consumo do Distrito de Coimbra (CACRC), sito na Av. Fernão Magalhães n.º 240, 1.º, 3000-172 Coimbra, correio eletrónico: geral@centrodearbitagemdecoimbra.com, telefone 239821690.
+No caso dos utilizadores dos municípios de Oliveira do Hospital e de Tábua, podem submeter a questão objeto de litígio à arbitragem do Centro de Arbitragem de Conflitos de Consumo do Distrito de Coimbra (CACRC), sito na Av. Fernão Magalhães n.º 240, 1.º, 3000-172 Coimbra, correio eletrónico: geral@centrodearbitagemdecoimbra.com, telefone [número].
 
 3 - Quando as partes, em caso de litígio resultante do presente serviço de gestão de resíduos, optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspendem-se, no seu decurso, os prazos previstos nos n.os1 e 4 do artigo 10.º da Lei dos Serviços Públicos Essenciais, aprovada pela [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na redação em vigor.
 

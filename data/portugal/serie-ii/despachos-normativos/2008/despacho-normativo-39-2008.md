@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1156,7 +1158,7 @@ A imagem gráfica da Escola Superior Agrária de Elvas é do tipo símbolo-logó
 
 Sobre um campo quadrado cinzento (Pantone 430) com dois movimentos de degradação vertical que sugerem profundidade, está colocado um A em verde (50 % de amarelo + 50 % de cião), numa referência ao verde dos campos. Os restantes elementos gráficos, uma casa e uma árvore, dão forma ao ambiente rural do Alentejo, região onde se situa a Escola.
 
-A designação ESCOLA SUPERIOR AGRÁRIA de ELVAS é escrita em caracteres Avant Gard Demibold Oblic e pode ser usada à direita do símbolo (em duas linhas, encimadas pela designação do Instituto a que pertence - INSTITUTO POLITÉCNICO DE PORTALEGRE) ou abaixo do símbolo (numa única linha, sublinhada pela designação do Instituto a que pertence - INSTITUTO POLITÉCNICO DE PORTALEGRE).
+A designação ESCOLA SUPERIOR AGRÁRIA de ELVAS é escrita em caracteres [nome] e pode ser usada à direita do símbolo (em duas linhas, encimadas pela designação do Instituto a que pertence - INSTITUTO POLITÉCNICO DE PORTALEGRE) ou abaixo do símbolo (numa única linha, sublinhada pela designação do Instituto a que pertence - INSTITUTO POLITÉCNICO DE PORTALEGRE).
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/157000000/3632036330.pdf)
 
@@ -1164,7 +1166,7 @@ Imagem gráfica da Escola Superior de Saúde de Portalegre
 
 A imagem gráfica da Escola Superior de Saúde de Portalegre é composta por um logótipo que tem fundamento nas cores e em ideias de calma e maturidade.
 
-A cor azul na identificação da Escola representa a calma; a cor amarela representa uma ideia de maturidade, tendo ainda relação com as cores do curso, que são o amarelo e o branco, o amarelo do brasão da cidade de Portalegre e as cores do Instituto ao qual pertence a Escola. Esta imagem teve como referência a estilização do símbolo «Enfermeira da Bretanha», obra em mármore da autoria do escultor João Pires Cutileiro. A cor azul é Blue 072 CVC e o Amarelo 100 CVC. A letra é Avant Garde Extra Light e B Avant Garde Demi. A integridade das suas dimensões compreende na largura 50 % do comprimento, respectivamente.
+A cor azul na identificação da Escola representa a calma; a cor amarela representa uma ideia de maturidade, tendo ainda relação com as cores do curso, que são o amarelo e o branco, o amarelo do brasão da cidade de Portalegre e as cores do Instituto ao qual pertence a Escola. Esta imagem teve como referência a estilização do símbolo «Enfermeira da Bretanha», obra em mármore da autoria do escultor [nome]. A cor azul é Blue 072 CVC e o Amarelo 100 CVC. A letra é [nome] e B [nome]. A integridade das suas dimensões compreende na largura 50 % do comprimento, respectivamente.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/157000000/3632036330.pdf)
 

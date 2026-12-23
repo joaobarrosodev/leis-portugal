@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2078895:por
 title: Portaria n.º 923/2009
 short_title: null
-summary: Passagem à situação de reserva do TCOR PA 033978-E João Manuel Marques Lourenço
+summary: Passagem à situação de reserva do TCOR PA [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais PA
 
-TCOR PA ADCN 033978-E João Manuel Marques Lourenço - EMGFA
+TCOR PA ADCN [número] [nome] - EMGFA
 
 Conta esta situação desde 10SET09.
 
-10 de Setembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, Carlos José Tia, TGEN/PILAV.
+10 de Setembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, [nome], TGEN/PILAV.
 
 202352989

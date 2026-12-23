@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -893,7 +895,7 @@ n) Conceder apoio técnico e administrativo a todas as Unidades, de modo a supri
 
 ###### Artigo 4.º — Coordenação e composição
 
-1 - A Equipa de implementação, monitorização e controlo do Plano de Prevenção da Corrupção e Infrações Conexas é coordenada, nos termos e para os efeitos do disposto na alínea c) do n.º 1 do artigo 11.º do Decreto-Lei n.º 305/209 de 23 de outubro, na atual versão pelo licenciado Pedro Manuel Pinheiro Carvalho, trabalhador n.º 292 do Mapa de Pessoal da Câmara Municipal de Alvito.
+1 - A Equipa de implementação, monitorização e controlo do Plano de Prevenção da Corrupção e Infrações Conexas é coordenada, nos termos e para os efeitos do disposto na alínea c) do n.º 1 do artigo 11.º do Decreto-Lei n.º 305/209 de 23 de outubro, na atual versão pelo licenciado [nome], trabalhador n.º 292 do Mapa de Pessoal da Câmara Municipal de Alvito.
 
 2 - Para além do respetivo coordenador, devem ser afetos à equipa de projeto para desempenho de funções nas áreas das suas competências habilitacionais e profissionais:
 

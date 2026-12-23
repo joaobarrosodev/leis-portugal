@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1894264:por
 title: Deliberação n.º 1887/2007
 short_title: null
-summary: Delegação de competências no presidente do conselho de administração, Dr. Jorge Manuel Mira Nobre Mourão
+summary: Delegação de competências no presidente do conselho de administração, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1887/2007
 
-Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Joaquim Urbano, na sua sessão de 6 de Agosto de 2007, deliberou delegar no presidente do conselho de administração, Dr. Jorge Manuel Mira Nobre Mourão, as seguintes competências, conforme o artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto:
+Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, o conselho de administração do Hospital de Joaquim Urbano, na sua sessão de 6 de Agosto de 2007, deliberou delegar no presidente do conselho de administração, Dr. [nome], as seguintes competências, conforme o artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto:
 
 a) Elaborar os planos de acção anuais e plurianuais e respectivos orçamentos, a submeter à aprovação do Ministro da Saúde;
 

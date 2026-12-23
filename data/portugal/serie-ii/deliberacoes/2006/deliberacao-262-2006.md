@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 262/2006. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, S. A., de 14 de Dezembro de 2005, no uso das competências delegadas:
 
-António Jorge Moreira Gonçalves - promovido, precedido de concurso, no lugar de técnico de 1.ª classe de radioterapia da carreira técnica de diagnóstico e terapêutica, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar. (Isentos de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovido, precedido de concurso, no lugar de técnico de 1.ª classe de radioterapia da carreira técnica de diagnóstico e terapêutica, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar. (Isentos de declaração de conformidade do Tribunal de Contas.)
 
 9 de Janeiro de 2006. - O Presidente do Conselho de Administração, Laranja Pontes.

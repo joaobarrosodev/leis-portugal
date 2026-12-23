@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 457/2003. - Devidamente homologada por deliberação de 25 de Fevereiro de 2003 do conselho de administração deste Centro, publica-se, para os devidos efeitos, a classificação da prova de avaliação final global do internato complementar na área de radiologia, realizada neste Centro em 21 de Fevereiro de 2003, tendo a candidata adquirido o grau de assistente:
 
-Alcinda Maria Pereira dos Reis - 19,4 valores.
+[nome] - 19,4 valores.
 
 28 de Fevereiro de 2003. - O Administrador Hospitalar, Carlos Gante.

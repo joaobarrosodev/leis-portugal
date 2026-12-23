@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,18 +106,18 @@ Assim, ao abrigo do disposto, conjugadamente, nos artigos 20.º, n.º 1 e 27.º,
 
 | Titular | Cargo | Qualificação |
 | --- | --- | --- |
-| Ana Cristina Duarte Pedro e Costa | Diretor Técnico do CED Santa Clara | Direção intermédia de 3.º Grau |
-| Ana Cristina da Silveira Quintela Lopo de Miranda | Diretor Executivo de nível 1 do CED D. Nuno Álvares Pereira | Direção intermédia de 1.º Grau |
-| Ana Sofia de Figueiredo Pereira Casimiro de Albuquerque | Diretor Técnico do CED Santa Catarina | Direção intermédia de 3.º Grau |
-| Carla Sofia Gonçalves Pereira | Diretor Executivo de nível 1 do CED Santa Clara | Direção intermédia de 1.º Grau |
-| Clara Margarida dos Santos Tomás | Diretor Executivo de nível 2 do CED António Aurélio da Costa Ferreira | Direção intermédia de 2.º Grau |
-| Francisco Eduardo Durão Carreiro | Diretor Executivo de nível 1 do CED Santa Catarina | Direção intermédia de 1.º Grau |
-| Isabel Maria Martins Morais | Diretor Técnico do CED D. Nuno Álvares Pereira | Direção intermédia de 3.º Grau |
-| João Paulo Teixeira Branco | Diretor Técnico do CED D. Maria Pia | Direção intermédia de 3.º Grau |
-| Maria João Martins Ferreira | Diretor da Unidade de Desenvolvimento do Potencial Humano | Direção intermédia de 2.º Grau |
-| Maria Madalena Belo Ferreira de Barros | Diretor Técnico do CED Santa Clara | Direção intermédia de 3.º Grau |
-| Paula Cristina Casimiro Ruivo | Diretor Técnico do CED na Área do Ambiente -Francisco Margiochi | Direção intermédia de 3.º Grau |
-| Paula Cristina de Castro Dias Souto | Diretor Técnico do CED Santa Clara | Direção intermédia de 3.º Grau |
+| [nome] | Diretor Técnico do [nome] | Direção intermédia de 3.º Grau |
+| [nome] | Diretor Executivo de nível 1 do [nome] Nuno Álvares Pereira | Direção intermédia de 1.º Grau |
+| [nome] | Diretor Técnico do [nome] | Direção intermédia de 3.º Grau |
+| [nome] | Diretor Executivo de nível 1 do [nome] | Direção intermédia de 1.º Grau |
+| [nome] | Diretor Executivo de nível 2 do [nome] | Direção intermédia de 2.º Grau |
+| [nome] | Diretor Executivo de nível 1 do [nome] | Direção intermédia de 1.º Grau |
+| [nome] | Diretor Técnico do [nome] Nuno Álvares Pereira | Direção intermédia de 3.º Grau |
+| [nome] | Diretor Técnico do [nome] | Direção intermédia de 3.º Grau |
+| [nome] | Diretor da Unidade de Desenvolvimento do Potencial Humano | Direção intermédia de 2.º Grau |
+| [nome] | Diretor Técnico do [nome] | Direção intermédia de 3.º Grau |
+| [nome] | Diretor Técnico do CED na Área do Ambiente -[nome] | Direção intermédia de 3.º Grau |
+| [nome] | Diretor Técnico do [nome] | Direção intermédia de 3.º Grau |
 
 Ao abrigo do previsto no art. 31.º do EPD, o pessoal dirigente pode optar pelo vencimento ou retribuição base da sua função, cargo ou categoria de origem.
 

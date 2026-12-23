@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ O Chefe do Estado-Maior-General das Forças Armadas, por seu despacho na data ab
 
 Onde se lê:
 
-«9600200, Capitão-Tenente da Classe de Fuzileiros, Ricardo Filipe Joaquim de Carvalho. Estado-Maior-General das Forças Armadas, 10 de dezembro de 2024.»
+«[número], Capitão-Tenente da Classe de Fuzileiros, [nome]. Estado-Maior-General das Forças Armadas, 10 de dezembro de 2024.»
 
 deve ler-se:
 
-«9600200, Capitão-Tenente, da Classe de Técnicos Superiores Navais - Ramo Especial de Gestão de Recursos Humanos, Ricardo Filipe Joaquim de Carvalho. Estado-Maior-General das Forças Armadas, 10 de dezembro de 2024.»
+«[número], Capitão-Tenente, da Classe de Técnicos Superiores Navais - Ramo Especial de Gestão de Recursos Humanos, [nome]. Estado-Maior-General das Forças Armadas, 10 de dezembro de 2024.»
 
 29 de janeiro de 2025. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

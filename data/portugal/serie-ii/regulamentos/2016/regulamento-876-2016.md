@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -213,7 +215,7 @@ j) "Unidade curricular" a unidade de ensino com objetivos de formação próprio
 
 7 - O calendário escolar estabelece os períodos em que podem ser aplicados os métodos de avaliação, não podendo a aplicação do método de avaliação por exame final ser coincidente com os restantes.
 
-8 - Os estudantes que beneficiam de estatutos especiais, como Trabalhador Estudante, Dirigente Associativo, Praticante de Desporto de Alto Rendimento, Pai e Mãe Estudante, Necessidades Educativas Especiais, Militar, Bombeiro, Praticante de Confissões Religiosas, Estudante-Atleta, e/ou outros que se encontrem na legislação em vigor, podem acordar com o docente da unidade curricular outro método de avaliação diferente do previsto, ou datas diferentes para a sua realização nos seguintes termos:
+8 - Os estudantes que beneficiam de estatutos especiais, como Trabalhador Estudante, Dirigente Associativo, Praticante de Desporto de Alto Rendimento, Pai e [nome], Necessidades Educativas Especiais, Militar, Bombeiro, Praticante de Confissões Religiosas, Estudante-Atleta, e/ou outros que se encontrem na legislação em vigor, podem acordar com o docente da unidade curricular outro método de avaliação diferente do previsto, ou datas diferentes para a sua realização nos seguintes termos:
 
 a) Este acordo deve ser estabelecido com o responsável da unidade curricular, ouvidos os docentes envolvidos e remetido ao coordenador de curso através do Sistema de Gestão Documental da ESSLei.
 

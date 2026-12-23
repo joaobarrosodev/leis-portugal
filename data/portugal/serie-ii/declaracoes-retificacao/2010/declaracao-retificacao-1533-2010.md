@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1533/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 11714/2010, no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, a p. 32363, rectifica-se que onde se lê «Grupo 500 - Teresa Margarida Correia Dourado Saias» deve ler-se «Grupo 230 - Teresa Margarida Correia Dourado Saias.»
+Por ter sido publicado com inexactidão o aviso n.º 11714/2010, no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, a p. [número], rectifica-se que onde se lê «Grupo 500 - [nome]» deve ler-se «Grupo 230 - [nome].»
 
 23 de Julho de 2010. - A Directora, Juliana Maria Ladeira Feitor.
 

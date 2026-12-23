@@ -4,7 +4,7 @@ id: pt:dre:2467212:por
 title: Declaração de Rectificação n.º 145/2009
 short_title: null
 summary: Rectificação do júri das provas públicas de habilitação para o exercício de funções de coordenação científica da
-  investigadora principal Doutora Teresa Barbosa Eira Leitão de Lobo Ferreira
+  investigadora principal Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 145/2009
 
-Por ter sido publicado com inexactidão a deliberação (extracto) n.º 56/2009, no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, a pp. 1219 e 1220, referente à composição do júri para as provas públicas de habilitação para o exercício de funções de coordenação científica da investigadora principal Doutora Teresa Barbosa Eira Leitão de Lobo Ferreira, rectifica-se que onde se lê «Professor catedrático João José Lopo Mendonça, especialista na área científica da candidata» deve ler-se «Engenheiro João José Lopo Mendonça, especialista na área científica da candidata».
+Por ter sido publicado com inexactidão a deliberação (extracto) n.º 56/2009, no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009, a pp. 1219 e 1220, referente à composição do júri para as provas públicas de habilitação para o exercício de funções de coordenação científica da investigadora principal Doutora [nome], rectifica-se que onde se lê «Professor catedrático [nome], especialista na área científica da candidata» deve ler-se «Engenheiro [nome], especialista na área científica da candidata».
 
 14 de Janeiro de 2009. - A Directora de Serviços de Recursos Humanos, Ana Paula Seixas Morais.

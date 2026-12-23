@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 103/2014
 
-A fundação primitiva da Igreja de Nossa Senhora da Purificação, então entregue aos clérigos de Santa Maria de Ourém, data ainda do reinado de D. Sancho I, embora a estrutura atual seja de origem quatrocentista e a feição barroca do templo resulte de campanhas de obras executadas nos séculos XVII e XVIII. Destacam-se, destas remodelações, os revestimentos interiores com painéis de azulejos azuis e brancos e azulejos de padrão policromos, o retábulo-mor de talha dourada setecentista, que integra uma imagem da padroeira, e duas pinturas seiscentistas, às quais se juntam três esculturas de pedra do século XV.
+A fundação primitiva da Igreja de Nossa Senhora da Purificação, então entregue aos clérigos de Santa Maria de Ourém, data ainda do reinado de [nome] I, embora a estrutura atual seja de origem quatrocentista e a feição barroca do templo resulte de campanhas de obras executadas nos séculos XVII e XVIII. Destacam-se, destas remodelações, os revestimentos interiores com painéis de azulejos azuis e brancos e azulejos de padrão policromos, o retábulo-mor de talha dourada setecentista, que integra uma imagem da padroeira, e duas pinturas seiscentistas, às quais se juntam três esculturas de pedra do século XV.
 
 A classificação da Igreja de Nossa Senhora da Purificação, paroquial do Olival, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

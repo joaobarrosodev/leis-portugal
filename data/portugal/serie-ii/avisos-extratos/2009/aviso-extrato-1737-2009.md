@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Aviso (extracto) n.º 1737/2009
 
-Por despacho da Sra. Subdirectora-Geral, por delegação de competências do Sr. Director-Geral dos Impostos, e do Director-Geral da Saúde, de 22.12.2008 e 30.12.2008, respectivamente, depois de cumpridas as formalidades previstas para o efeito na [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7.12, foi autorizada a transferência para o mapa de pessoal da DGCI na mesma categoria e carreira, com efeitos a 22 de Dezembro, do assistente administrativo principal Carlos Manuel Fernando Reduto, nos termos da alínea a) do n.º 1 do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro.
+Por despacho da Sra. Subdirectora-Geral, por delegação de competências do Sr. Director-Geral dos Impostos, e do Director-Geral da Saúde, de 22.12.2008 e 30.12.2008, respectivamente, depois de cumpridas as formalidades previstas para o efeito na [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7.12, foi autorizada a transferência para o mapa de pessoal da DGCI na mesma categoria e carreira, com efeitos a 22 de Dezembro, do assistente administrativo principal [nome], nos termos da alínea a) do n.º 1 do artigo 4.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro.
 
 12 de Janeiro de 2009. - O Director de Serviços, Laudelino Pinheiro.

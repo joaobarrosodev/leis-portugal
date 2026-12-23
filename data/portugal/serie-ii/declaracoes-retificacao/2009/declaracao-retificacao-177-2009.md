@@ -4,7 +4,7 @@ id: pt:dre:3192017:por
 title: Declaração de Rectificação n.º 177/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 1841/2009, publicado no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro
-  de 2009, referente a Susana Henriques
+  de 2009, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 177/2009
 
-Por ter sido publicado com inexactidão no Diário da República, n.º 9, 2.ª série de 14 de Janeiro de 2009, o [Despacho (extracto) n.º 1841/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1841-2009-2373488), se rectifica onde se lê "..Susana Maria Jerónimo Oliveira Henriques, assistente administrativo especialista do quadro da Faculdade de Medicina da Universidade de Lisboa - reclassificada, nos termos da alínea e) artigo 4.º n.º 2 alínea d) do artigo 4.º, artigo 6.º, artigo 7.º e n.º 1 do artigo 10.º do Decreto-Lei 497/99, de 19 de Novembro, na categoria de estagiária..." deve ler-se "Susana Maria Jerónimo Oliveira Henriques, estagiária da carreira técnica superior, nomeada definitivamente técnica superior de 2.ª Classe, do quadro de pessoal não docente da Faculdade de Medicina da Universidade de Lisboa, com efeitos reportados a 24 de Setembro de 2008." (Isento de fiscalização prévia do Tribunal de Contas.)
+Por ter sido publicado com inexactidão no Diário da República, n.º 9, 2.ª série de 14 de Janeiro de 2009, o [Despacho (extracto) n.º 1841/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/1841-2009-2373488), se rectifica onde se lê "..[nome], assistente administrativo especialista do quadro da Faculdade de Medicina da Universidade de Lisboa - reclassificada, nos termos da alínea e) artigo 4.º n.º 2 alínea d) do artigo 4.º, artigo 6.º, artigo 7.º e n.º 1 do artigo 10.º do Decreto-Lei 497/99, de 19 de Novembro, na categoria de estagiária..." deve ler-se "[nome], estagiária da carreira técnica superior, nomeada definitivamente técnica superior de 2.ª Classe, do quadro de pessoal não docente da Faculdade de Medicina da Universidade de Lisboa, com efeitos reportados a 24 de Setembro de 2008." (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Janeiro de 2009. - O Secretário, David Xavier.

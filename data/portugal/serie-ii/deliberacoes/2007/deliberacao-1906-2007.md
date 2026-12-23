@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1873007:por
 title: Deliberação n.º 1906/2007
 short_title: null
-summary: Licença sem vencimento de longa duração de Maria Almerinda Figueiredo Pereira
+summary: Licença sem vencimento de longa duração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1906/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E, de 31 de Julho de 2007, foi autorizado o gozo de licença sem vencimento de longa duração a Maria Almerinda Figueiredo Pereira, auxiliar de acção médica principal do quadro de pessoal deste Hospital, com efeitos a 1 de Outubro de 2007. (Não carece de visto do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E, de 31 de Julho de 2007, foi autorizado o gozo de licença sem vencimento de longa duração a [nome], auxiliar de acção médica principal do quadro de pessoal deste Hospital, com efeitos a 1 de Outubro de 2007. (Não carece de visto do Tribunal de Contas.)
 
 12 de Setembro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

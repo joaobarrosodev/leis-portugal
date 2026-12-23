@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ deve ler-se:
 
 E onde se lê, no n.º 7:
 
-"Dr. José Pedro Marques Santos Neves, Assistente Graduado Sénior de Cirurgia Cardiotorácica da Unidade Local de Saúde Gaia e Espinho, E. P. E."
+"Dr. [nome], Assistente Graduado Sénior de Cirurgia Cardiotorácica da Unidade Local de Saúde Gaia e Espinho, E. P. E."
 
 deve ler-se:
 
-"Dr. José Pedro Marques Santos Neves, Assistente Graduado Sénior de Cirurgia Cardiotorácica da Unidade Local de Saúde de Lisboa Ocidental, E. P. E."
+"Dr. [nome], Assistente Graduado Sénior de Cirurgia Cardiotorácica da Unidade Local de Saúde de Lisboa Ocidental, E. P. E."
 
 17 de maio de 2024. - O Presidente do Conselho de Administração, Dr. Rui Nuno Machado Guimarães.
 

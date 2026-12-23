@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Despacho (extrato) n.º 3718/2023
 
-Em conformidade com os despachos de 23.02.2023 e de 03.03.2023, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. Veríssimo Milhazes, são nomeados na categoria de Especialistas de Polícia Científica os formandos que concluíram, com aproveitamento, o curso de formação específica ministrado pelo Instituto de Polícia Judiciária e Ciências Criminais, pelo que, encontram-se nomeados definitivamente, em período experimental, com efeitos a 06.03.2023, como Especialistas de Polícia Científica da Polícia Judiciária:
+Em conformidade com os despachos de 23.02.2023 e de 03.03.2023, do Diretor Nacional Adjunto da Polícia Judiciária, Dr. [nome], são nomeados na categoria de Especialistas de Polícia Científica os formandos que concluíram, com aproveitamento, o curso de formação específica ministrado pelo Instituto de Polícia Judiciária e Ciências Criminais, pelo que, encontram-se nomeados definitivamente, em período experimental, com efeitos a 06.03.2023, como Especialistas de Polícia Científica da Polícia Judiciária:
 
-Sara Margarida Duarte Júlio, Simão Pedro Ribeiro Margarido, Cláudio Rafael Queirós Leal, Joana Silva Fernandes, Carolina Marques Ferreira Figueiredo, Raquel Andreia Pereira Ferro, Ana Rita Custódinho dos Santos Silva, Luís Filipe Ferreira Fonseca, Ana Luísa Valdez de Jesus Costa, Cláudio Costa Reis, Carla Filipa da Silva Ferreira, Nuno Filipe Matos Peixoto de Sousa, Zenaide Kroeger, Cláudia Isabel Araújo Marreiros Madeira, Daniela Sofia de Oliveira Bastos, Joel Filipe de Almeida Sousa, Paula Cristina Carvalho Véstias, Carlos Jorge Gonçalves Henriques Vieira, André Filipe Silva Pereira, Bruno Emanuel Cardoso de Oliveira, Guilherme Nóbrega Carvalho, Édi de Ari Alves Figueiras, Andreia Daniel da Costa Oliveira, Ricardo Miguel Martins Ferreira, António Filipe Braziela Rocha, Jorge Miguel Antunes da Cruz, Hélder Miguel Pereira Sequeiros, Diogo Filipe Cristóvão Viegas, Raul António Agostinho Ramos e Filipe Miguel Bento Alexandre Fernandes Botas.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
 

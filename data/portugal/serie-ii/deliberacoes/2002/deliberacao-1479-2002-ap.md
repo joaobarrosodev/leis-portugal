@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1479/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 29 de Maio de 2002:
 
-Maria Irene Alves Rodrigues Velha, Maria José Quintela de Brito Prazeres da Silva Vitória Lopes, Maria Leonor Costa Félix Lopes e Maria Luísa Veríssimo Abel, enfermeiras graduadas, do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho e horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 7 e 5 de Junho de 2002.
+[nome], [nome], [nome], enfermeiras graduadas, do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho e horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 7 e 5 de Junho de 2002.
 
 18 de Junho de 2002. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 601/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital do Montijo de 14 de Fevereiro de 2001:
 
-Brígida Maria Caeiro Empadinhas Brites, técnica de 2.ª classe de radiologia - autorizada a cessação do regime do horário acrescido a partir do dia 2 de Maio de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de radiologia - autorizada a cessação do regime do horário acrescido a partir do dia 2 de Maio de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Fevereiro de 2001. - A Administradora-Delegada, Ana Maria Nunes.

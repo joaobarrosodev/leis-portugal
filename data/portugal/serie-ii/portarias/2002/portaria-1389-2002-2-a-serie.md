@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,64 +106,64 @@ Alferes:
 
 Oficiais RHL:
 
-ASPOF RHL-OFI (130477-B) Luísa Alexandra Agostinho Abreu, AHFA.
+[nome] ([número]) [nome], AHFA.
 
-ASPOF RHL-OFI (130478-L) Marianne Claire Quintens Fronteira e Silva, CPSIFA.
+[nome] ([número]) [nome], CPSIFA.
 
-ASPOF RHL-OFI (130479-J) Pedro Alexandre Campos dos Santos Amaral da Piedade, CPSIFA.
+[nome] ([número]) [nome], CPSIFA.
 
-ASPOF RHL-OFI (130480-B) Isabel do Rosário Lourenço Correia Saraiva, HFA.
+[nome] ([número]) [nome], HFA.
 
-ASPOF RHL-OFI (130486-A) Mónica Teresa Sales Duque, CPSIFA.
+[nome] ([número]) [nome], CPSIFA.
 
 Oficiais TMMA:
 
-ASPOF TMMA (130484-E) João Paulo da Silva Pinto, CFMTFA.
+ASPOF TMMA ([número]) [nome], CFMTFA.
 
-ASPOF TMMA (130481-L) Paulo Jorge Faria Barros, BA4.
+ASPOF TMMA ([número]) [nome], BA4.
 
-ASPOF TMMA (130483-G) Bruno Miguel Viana Morais, BA11.
+ASPOF TMMA ([número]) [nome], BA11.
 
 Oficiais TPAA:
 
-ASPOF TPAA (130498-E) Hugo Emanuel da Cruz Ventura Pais, EMFADI.
+ASPOF TPAA ([número]) [nome], EMFADI.
 
-ASPOF TPAA (130499-C) Pedro José de Sousa Henriques, CFMTFA.
+ASPOF TPAA ([número]) [nome], CFMTFA.
 
-ASPOF TPAA (130501-J) João Miguel Marques Martins, GEAFA.
+ASPOF TPAA ([número]) [nome], GEAFA.
 
-ASPOF TPAA (130502-G) Maria Inês Pinto Santos de Carvalho, CPESFA.
+ASPOF TPAA ([número]) [nome], CPESFA.
 
-ASPOF TPAA (130587-F) Joana Gomes Braga de Bastos, AFA.
+ASPOF TPAA ([número]) [nome], AFA.
 
-ASPOF TPAA (130557-D) Andreia Cristina Pinto Monteiro, DP.
+ASPOF TPAA ([número]) [nome], DP.
 
-ASPOF TPAA (130487-K) Sandra Maria Dias Gonçalves, CPSIFA.
+ASPOF TPAA ([número]) [nome], CPSIFA.
 
-ASPOF TPAA (130490-K) Sérgio Godinho Brandão Nunes, BALUM.
+ASPOF TPAA ([número]) [nome], BALUM.
 
-ASPOF TPAA (130489-F) Gustavo Duarte Simões dos Reis, DGMFA.
+ASPOF TPAA ([número]) [nome], DGMFA.
 
-ASPOF TPAA (130485-C) Orieta Rosana Dias de Carvalho, CRM.
+ASPOF TPAA ([número]) [nome], CRM.
 
-ASPOF TPAA (130497-G) Paulo José Casimiro Duarte, DGMFA.
+ASPOF TPAA ([número]) [nome], DGMFA.
 
-ASPOF TPAA (130492-F) Pedro Henrique da Silva Horta, BA11.
+ASPOF TPAA ([número]) [nome], BA11.
 
-ASPOF TPAA (130491-H) Nuno Alexandre Cortes Marmota Marques, BALUM.
+ASPOF TPAA ([número]) [nome], BALUM.
 
-ASPOF TPAA (130503-E) Luís Filipe Gonçalves de Carvalho, DINST.
+ASPOF TPAA ([número]) [nome], DINST.
 
-ASPOF TPAA (130500-L) Rossana Salomé Gomes Amador, BA4.
+ASPOF TPAA ([número]) [nome], BA4.
 
-ASPOF TPAA (130474-H) Nuno Manuel Vitorino Miranda, CPSIFA.
+ASPOF TPAA ([número]) [nome], CPSIFA.
 
-ASPOF TPAA (130494-B) Patrícia Raquel Botelho Sousa Brito, BA4.
+ASPOF TPAA ([número]) [nome], BA4.
 
-ASPOF TPAA (130556-F) João Miguel Rodrigues de Sousa Coelho, CTA.
+ASPOF TPAA ([número]) [nome], CTA.
 
 Contam a antiguidade e os efeitos administrativos desde 9 de Junho de 2002.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-12 de Agosto de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Joaquim Augusto da Silveira Sérgio, MGEN/MED.
+12 de Agosto de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/MED.

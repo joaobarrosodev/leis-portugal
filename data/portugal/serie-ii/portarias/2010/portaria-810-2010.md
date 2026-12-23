@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 10 de Julho de 2010, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 18968097 Mário João Ruão Pinheiro Marques Mendanha - HMR1;
+ALF RC NIM [número] [nome] - HMR1;
 
-ALF RC NIM 12107997 Carlos Henrique da Silva Durão - HMR1;
+ALF RC NIM [número] [nome] - HMR1;
 
-ALF RC NIM 07056099 Sérgio Alberto Martins Estrada - RTms;
+ALF RC NIM [número] [nome] - RTms;
 
-ALF RC NIM 06154597 Carlos Alberto Ribeiro Galheto - UnAp/CID;
+ALF RC NIM [número] [nome] - UnAp/CID;
 
-ALF RC NIM 15953096 António José Boaventura Simões - UnAp/BrigInt;
+ALF RC NIM [número] [nome] - UnAp/BrigInt;
 
-ALF RC NIM 08708598 John Simon Soares Aguiar - UnAp/CmdOp;
+ALF RC NIM [número] [nome] - UnAp/CmdOp;
 
-ALF RC NIM 13004097 José Armando Duarte do Rosário - RA 5;
+ALF RC NIM [número] [nome] - RA 5;
 
-ALF RC NIM 03264199 Vera Marisa Morais Coelho Dias - UALE.
+ALF RC NIM [número] [nome] - UALE.
 
-Ministério da Defesa Nacional, 25 de Agosto de 2010. - Por subdelegação do Exmo. Major-General DARH, após subdelegação do Exmo. Tenente-General AGE, por delegação de S. Exa. o General CEME, o Chefe da Repartição de Pessoal Militar, Francisco Xavier Ferreira de Sousa, COR CAV.
+Ministério da Defesa Nacional, 25 de Agosto de 2010. - Por subdelegação do Exmo. Major-General DARH, após subdelegação do Exmo. Tenente-General AGE, por delegação de S. Exa. o General CEME, o Chefe da Repartição de Pessoal Militar, [nome], COR CAV.
 
 203791921

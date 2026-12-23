@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido o despacho n.º 5790/2010 publicado incompleto no Diário da Repúb
 
 Assim, rectifica-se que onde se lê:
 
-«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), acima referida, e do artigo 86.º do Regulamento de Organização e Funcionamento dos Serviços de Natureza Administrativa e Apoio Técnico do Instituto Superior Técnico, nomeio a licenciada Ana Cristina Fonseca da Silva Rigueiro, coordenadora do Núcleo de Arquivo, do Instituto Superior Técnico, em regime de substituição.»
+«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), acima referida, e do artigo 86.º do Regulamento de Organização e Funcionamento dos Serviços de Natureza Administrativa e Apoio Técnico do Instituto Superior Técnico, nomeio a licenciada [nome], coordenadora do Núcleo de Arquivo, do Instituto Superior Técnico, em regime de substituição.»
 
 deve ler -se:
 
-«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), acima referida, e do artigo 86.º do Regulamento de Organização e Funcionamento dos Serviços de Natureza Administrativa e Apoio Técnico do Instituto Superior Técnico, nomeio a licenciada Ana Cristina Fonseca da Silva Rigueiro, coordenadora do Núcleo de Arquivo, do Instituto Superior Técnico, em regime de substituição, com efeitos a partir de 18 de Março de 2010.»
+«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), acima referida, e do artigo 86.º do Regulamento de Organização e Funcionamento dos Serviços de Natureza Administrativa e Apoio Técnico do Instituto Superior Técnico, nomeio a licenciada [nome], coordenadora do Núcleo de Arquivo, do Instituto Superior Técnico, em regime de substituição, com efeitos a partir de 18 de Março de 2010.»
 
 30 de Março de 2010. - O Presidente, António Manuel da Cruz Serra.
 

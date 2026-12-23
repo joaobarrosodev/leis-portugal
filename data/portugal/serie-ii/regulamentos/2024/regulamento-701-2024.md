@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,7 +232,7 @@ As AAAF destinam-se a crianças matriculadas na educação pré-escolar e a CAF 
 
 2 - Os serviços não funcionam nos dias 24 e 31 de dezembro, dia de Carnaval e nas tolerâncias de ponto concedidas pelo Presidente da Câmara que coincidam com o período não letivo.
 
-3 - As ALE têm início no mês de outubro e são disponibilizadas apenas durante o período de atividade educativa.
+3 - [nome] têm início no mês de outubro e são disponibilizadas apenas durante o período de atividade educativa.
 
 ### CAPÍTULO II — FUNCIONAMENTO
 
@@ -368,7 +370,7 @@ c) Agente Payshop.
 
 1 - A comparticipação familiar dos encarregados de educação pela utilização dos serviços é fixada anualmente em Edital.
 
-2 - As ALE são opcionais e a sua utilização está sujeita ao pagamento de um valor fixado anualmente em Edital.
+2 - [nome] são opcionais e a sua utilização está sujeita ao pagamento de um valor fixado anualmente em Edital.
 
 ###### Artigo 18.º — Escalões de Apoio
 

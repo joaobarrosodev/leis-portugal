@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1176,7 +1178,7 @@ r) O exercício, em geral, de competências que a lei atribua ou venha a atribui
 
 ###### Artigo 43.º — Competência funcional
 
-Ao SAM, a cargo de um Chefe de Serviços, compete, designadamente:
+[nome], a cargo de um Chefe de Serviços, compete, designadamente:
 
 a) Servir os munícipes na sua relação com a Câmara Municipal, informando-os sobre os seus direitos e deveres, nomeadamente no que se refere às reclamações na área do consumo e defesa do consumidor;
 

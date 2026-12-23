@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2815/2005 - AP. - Por deliberação do conselho de administração deste Instituto de 10 de Dezembro de 2004:
 
-Odete do Nascimento Afonso, enfermeira-chefe do quadro de pessoal do Instituto de Oftalmologia do Dr. Gama Pinto - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), no período de 15 de Dezembro de 2004 a 31 de Maio de 2005.
+[nome], enfermeira-chefe do quadro de pessoal do Instituto de Oftalmologia do Dr. [nome] - autorizada a prorrogação do horário acrescido (quarenta e duas horas semanais), no período de 15 de Dezembro de 2004 a 31 de Maio de 2005.
 
 6 de Julho de 2005. - O Administrador-Delegado, J. Pereira Né.

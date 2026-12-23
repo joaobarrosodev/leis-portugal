@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Aos 16 dias do mês de Junho do ano 2005, pelas 21 horas e 30 minutos, reuniu, n
 
 A mesa foi constituída como segue:
 
-Presidente - Raúl Chagas Fernandes Ramos.
+Presidente - [nome].
 
-1.º secretário - Rui Ferreira de Espinheira Quelhas.
+1.º secretário - [nome].
 
-2.º secretário - Fernanda Marinha Gomes Meireles.
+2.º secretário - [nome].
 
 Da ordem de trabalhos constam os seguintes pontos:
 
@@ -134,7 +136,7 @@ b) Ambiente - Regulamento do Conselho Municipal do Ambiente - proposta.
 
 c) Plano de Urbanização de São Cosme e Valbom - proposta de alteração ao regulamento.
 
-Intervieram os Srs. Deputados: Artur Monteiro, Rio Fernandes e Amadeu Teixeira de Sousa.
+Intervieram os Srs. Deputados: [nome], Rio [nome].
 
 Votação: aprovado por maioria com 16 votos contra da CDU, PS e CDS-PP.
 
@@ -142,7 +144,7 @@ Esgotada a ordem de trabalhos, foi esta minuta lida e aprovada por unanimidade.
 
 A sessão foi encerrada aos 30 minutos do dia 17 de Junho de 2005.
 
-O Presidente, Raul Chagas Fernandes Ramos. - O 1.º Secretário, Rui Ferreira de Espinheira Quelhas.
+O Presidente, [nome]. - O 1.º Secretário, [nome].
 
 ###### Artigo 58.º — [...]
 

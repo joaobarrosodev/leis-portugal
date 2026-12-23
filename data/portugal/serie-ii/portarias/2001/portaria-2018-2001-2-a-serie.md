@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de oficiais TMMA:
 
 Major:
 
-CAP TMMA Q 059767-J, Carlos Manuel Vicente Neves - BA 4.
+CAP TMMA Q [número], [nome] - BA 4.
 
-Ao abrigo do n.º 5 do artigo 166.º do EMFAR, preenche transitoriamente desde 10 de Fevereiro de 2001 a vaga de COR TMMA, que se encontrava ocupada nos mesmos termos e que ficou em aberto pela passagem à situação de reserva do TCOR TMMA 006125-F, Mário Fernandes Valente. Em 27 de Março de 2001, passa a ocupar a vaga de MAJ TMMA deixada em aberto pela promoção ao posto imediato do MAJ TMMA 041895-B, Ismael Gomes Alves.
+Ao abrigo do n.º 5 do artigo 166.º do EMFAR, preenche transitoriamente desde 10 de Fevereiro de 2001 a vaga de COR TMMA, que se encontrava ocupada nos mesmos termos e que ficou em aberto pela passagem à situação de reserva do TCOR TMMA [número], [nome]. Em 27 de Março de 2001, passa a ocupar a vaga de MAJ TMMA deixada em aberto pela promoção ao posto imediato do MAJ TMMA [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 10 de Fevereiro de 2001.
 

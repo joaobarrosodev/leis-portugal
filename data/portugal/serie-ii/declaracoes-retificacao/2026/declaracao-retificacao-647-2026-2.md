@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 647/2026/2
 
-Na sequência do Despacho n.º 8855/2026, de 8 de julho, publicado no Diário da República, 2.ª série, n.º 134, de 14 de julho de 2026, na qualidade de inspetora-geral da Autoridade para as Condições do Trabalho (ACT), nos termos do Despacho n.º 12614/2022, de 18 de outubro, publicado no Diário da República, 2.ª série, n.º 209, de 28 de outubro de 2022, e do Despacho n.º 7344/2026, de 28 de maio, publicado no Diário da República, 2.ª série, n.º 111, de 11 de junho de 2026, designei a licenciada Maria de Fátima Queijo Fragoso para exercer o cargo de diretora do Centro Local de Faro, situado em Faro, da ACT.
+Na sequência do Despacho n.º 8855/2026, de 8 de julho, publicado no Diário da República, 2.ª série, n.º 134, de 14 de julho de 2026, na qualidade de inspetora-geral da Autoridade para as Condições do Trabalho (ACT), nos termos do Despacho n.º 12614/2022, de 18 de outubro, publicado no Diário da República, 2.ª série, n.º 209, de 28 de outubro de 2022, e do Despacho n.º 7344/2026, de 28 de maio, publicado no Diário da República, 2.ª série, n.º 111, de 11 de junho de 2026, designei a licenciada [nome] para exercer o cargo de diretora do Centro Local de Faro, situado em Faro, da ACT.
 
 Considerando que o referido Despacho n.º 8855/2026 foi publicado com inexatidão relativamente ao índice remuneratório da trabalhadora designada, retifica-se o mesmo nos seguintes termos: na alínea c) do n.º 3, onde se lê «Índice 880» deve ler-se «Índice 900».
 

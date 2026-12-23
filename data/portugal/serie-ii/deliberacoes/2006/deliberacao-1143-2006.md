@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1143/2006
 
-Por deliberação do conselho de administração do Instituto de Oftalmologia do Dr. Gama Pinto de 21 de Junho de 2006, foi Paulo Jorge de Lemos de Almeida Bernardo, técnico de informática do grau 1, nível 2, escalão 2, índice 390, do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde, nomeado, precedendo concurso, técnico de informática do grau 2, nível 1, escalão 1, índice 470, do quadro de pessoal do Instituto de Oftalmologia do Dr. Gama Pinto. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Instituto de Oftalmologia do Dr. [nome] de 21 de Junho de 2006, foi [nome], técnico de informática do grau 1, nível 2, escalão 2, índice 390, do quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde, nomeado, precedendo concurso, técnico de informática do grau 2, nível 1, escalão 1, índice 470, do quadro de pessoal do Instituto de Oftalmologia do Dr. [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Agosto de 2006. - O Administrador-Delegado, J. Pereira Né.

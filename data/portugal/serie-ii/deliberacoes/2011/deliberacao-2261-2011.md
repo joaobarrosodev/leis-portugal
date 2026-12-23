@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 15/09/2011:
 
-Maria do Rosário Pereira Simões, Tec. Diag. Terapêutica RCFP, deste Hospital - autorizada a Equiparação a Bolseiro a tempo parcial, pelo período de 13/11/2011 a 30/06/2013, ao abrigo dos artigos n.º 1 e n.º 2 do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509) de 23/08.
+[nome], Tec. Diag. Terapêutica RCFP, deste Hospital - autorizada a Equiparação a Bolseiro a tempo parcial, pelo período de 13/11/2011 a 30/06/2013, ao abrigo dos artigos n.º 1 e n.º 2 do [Decreto-Lei n.º 282/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1989-618509) de 23/08.
 
-23 de Novembro de 2011. - A Técnica Superior dos Recursos Humanos, Jacinta Charneca.
+23 de Novembro de 2011. - A Técnica Superior dos Recursos Humanos, [nome].
 
 205413273

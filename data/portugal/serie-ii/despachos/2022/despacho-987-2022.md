@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Despacho n.º 987/2022
 
-No uso de competências próprias que foram atribuídas pelo disposto no artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15.01, na sua redação atualizada, que aprovou o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, e no uso de poderes que me foram delegados pelo Conselho Diretivo através da [Deliberação n.º 1091/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1091-2021-173286487) de 22.09.2021, publicada na 2.ª série do Diário da República, n.º 206, de 22.10.2021, delego e subdelego no diretor da Direção Regional de Mobilidade e Transportes do Norte, o licenciado Jorge Manuel Resende Cardoso, no diretor da Direção Regional de Mobilidade e Transportes do Centro, o licenciado David Lopes Coimbra; na diretora da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, a licenciada Maria Amaro Ribeiro Martins Ribeiro; no diretor da Direção Regional de Mobilidade e Transportes do Alentejo, o licenciado Joaquim Manuel Sezões Rodrigues; e na diretora da Direção Regional de Mobilidade e Transportes do Algarve, a licenciada Maria Manuela de Sousa Nascimento, os poderes para a prática dos seguintes atos:
+No uso de competências próprias que foram atribuídas pelo disposto no artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15.01, na sua redação atualizada, que aprovou o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, e no uso de poderes que me foram delegados pelo Conselho Diretivo através da [Deliberação n.º 1091/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1091-2021-173286487) de 22.09.2021, publicada na 2.ª série do Diário da República, n.º 206, de 22.10.2021, delego e subdelego no diretor da Direção Regional de Mobilidade e Transportes do Norte, o licenciado [nome], no diretor da Direção Regional de Mobilidade e Transportes do Centro, o licenciado [nome]; na diretora da Direção Regional de Mobilidade e Transportes de Lisboa e Vale do Tejo, a licenciada [nome]; no diretor da Direção Regional de Mobilidade e Transportes do Alentejo, o licenciado [nome]; e na diretora da Direção Regional de Mobilidade e Transportes do Algarve, a licenciada [nome], os poderes para a prática dos seguintes atos:
 
 1 - Em matéria de veículos e equipamentos:
 

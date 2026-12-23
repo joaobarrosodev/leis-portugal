@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 367/2005 (2.ª série)
 
-Portaria n.º 367/2005 (2.ª série). - Louvo o contra-almirante Jorge José Correia Jacinto pela elevada competência técnica e pela dedicação com que tem vindo a exercer as funções de secretário-geral-adjunto do Ministério da Defesa Nacional.
+Portaria n.º 367/2005 (2.ª série). - Louvo o contra-almirante [nome] pela elevada competência técnica e pela dedicação com que tem vindo a exercer as funções de secretário-geral-adjunto do Ministério da Defesa Nacional.
 
-No desempenho das importantes funções que lhe foram confiadas, coadjuvando o secretário-geral do Ministério da Defesa Nacional, o contra-almirante Correia Jacinto confirmou as excelentes qualidades profissionais e humanas que vem revelando ao longo de uma longa e prestigiada carreira militar, contribuindo decisivamente para a concepção, a execução e a coordenação no âmbito do planeamento e gestão dos recursos humanos, financeiros e patrimoniais do Ministério da Defesa Nacional, sem prejuízo das competências próprias de outros órgãos, serviços e entidades, bem como para o apoio, sem falhas, ao Gabinete do Ministro da Defesa Nacional nas áreas administrativa, protocolar e de informação e relações públicas.
+No desempenho das importantes funções que lhe foram confiadas, coadjuvando o secretário-geral do Ministério da Defesa Nacional, o contra-almirante [nome] confirmou as excelentes qualidades profissionais e humanas que vem revelando ao longo de uma longa e prestigiada carreira militar, contribuindo decisivamente para a concepção, a execução e a coordenação no âmbito do planeamento e gestão dos recursos humanos, financeiros e patrimoniais do Ministério da Defesa Nacional, sem prejuízo das competências próprias de outros órgãos, serviços e entidades, bem como para o apoio, sem falhas, ao Gabinete do Ministro da Defesa Nacional nas áreas administrativa, protocolar e de informação e relações públicas.
 
-A coordenação e elaboração dos projectos de orçamento anual da defesa nacional, o acompanhamento e coordenação da execução do orçamento, o desenvolvimento de programas de aperfeiçoamento organizacional e de modernização e racionalização administrativa - como foram os casos da Central de Compras e do Sistema Integrado de Gestão - só foram possíveis porque a Secretaria-Geral do Ministério da Defesa Nacional pôde contar com a vasta experiência técnico-profissional, as qualidades pessoais e a grande dedicação à causa pública evidenciadas pelo contra-almirante Correia Jacinto.
+A coordenação e elaboração dos projectos de orçamento anual da defesa nacional, o acompanhamento e coordenação da execução do orçamento, o desenvolvimento de programas de aperfeiçoamento organizacional e de modernização e racionalização administrativa - como foram os casos da Central de Compras e do Sistema Integrado de Gestão - só foram possíveis porque a Secretaria-Geral do Ministério da Defesa Nacional pôde contar com a vasta experiência técnico-profissional, as qualidades pessoais e a grande dedicação à causa pública evidenciadas pelo contra-almirante [nome].
 
-Pelo que aqui fica dito, é-me muito grato como Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar louvar o contra-almirante Jorge José Correia Jacinto pela forma muito competente, exemplar honestidade, lealdade, espírito de sacrifício e dedicação com que vem exercendo as funções de secretário-geral-adjunto do Ministério da Defesa Nacional, confirmando as qualidades que me levaram a escolhê-lo para o cargo e que me levam a considerar os serviços prestados por este oficial como extraordinários, relevantes e distintos, deles resultando honra e lustre para a defesa nacional e para o País.
+Pelo que aqui fica dito, é-me muito grato como Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar louvar o contra-almirante [nome] pela forma muito competente, exemplar honestidade, lealdade, espírito de sacrifício e dedicação com que vem exercendo as funções de secretário-geral-adjunto do Ministério da Defesa Nacional, confirmando as qualidades que me levaram a escolhê-lo para o cargo e que me levam a considerar os serviços prestados por este oficial como extraordinários, relevantes e distintos, deles resultando honra e lustre para a defesa nacional e para o País.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o contra-almirante Jorge José Correia Jacinto.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o contra-almirante [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Recondução
 
-Em reunião realizada no dia catorze de março de dois mil e treze, o Conselho Geral do Agrupamento de Escolas de Real, nos termos do artigo 25.º, do [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, reconduziu no cargo de Diretora a professora do Grupo de Recrutamento 520, Zita Margarida Barreira Esteves, em regime de comissão de serviço, pelo período de 2013 a 2017, quatro anos, conforme previsto no n.º 1 do referido artigo. Sendo o Conselho geral do referido agrupamento a entidade que lhe irá conferir posse.
+Em reunião realizada no dia catorze de março de dois mil e treze, o Conselho Geral do Agrupamento de Escolas de Real, nos termos do artigo 25.º, do [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, reconduziu no cargo de Diretora a professora do Grupo de Recrutamento 520, [nome], em regime de comissão de serviço, pelo período de 2013 a 2017, quatro anos, conforme previsto no n.º 1 do referido artigo. Sendo o Conselho geral do referido agrupamento a entidade que lhe irá conferir posse.
 
 13 de maio de 2013. - A Presidente do Conselho Geral do Agrupamento de Escolas de Real, Luísa Maria Barros Figueiredo Cruz.
 

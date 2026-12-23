@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1533/2003 - AP. - Por deliberação do conselho de administração de 1 de Julho de 2003:
 
-Alexandra Rodrigues Guimarães, Ana Paula Gonçalves da Silva Cunha, Carla Sofia Rodrigues Moura da Silva Martins e Nuno Miguel dos Santos Mascarenhas Borges de Lima, técnicos superiores de 2.ª classe de serviço social, escalão 1, índice 400, em regime de contrato de trabalho a termo certo no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, precedendo concurso, técnicos superiores de 2.ª classe de serviço social, escalão 1, índice 400, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 1 de Julho de 2003, uma vez que foram dispensados do estágio.
+[nome], [nome], [nome], técnicos superiores de 2.ª classe de serviço social, escalão 1, índice 400, em regime de contrato de trabalho a termo certo no Subgrupo Hospitalar dos Capuchos e Desterro - nomeados, precedendo concurso, técnicos superiores de 2.ª classe de serviço social, escalão 1, índice 400, do quadro do mesmo Subgrupo Hospitalar, com efeitos desde 1 de Julho de 2003, uma vez que foram dispensados do estágio.
 
 16 de Outubro de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

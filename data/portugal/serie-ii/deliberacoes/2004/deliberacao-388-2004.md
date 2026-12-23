@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 388/2004. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 8 de Março de 2004:
 
-Dr. Bernardo José Correia Afonso, juiz a exercer funções como auxiliar no Tribunal Administrativo e Fiscal de Braga - colocado, obtida a sua anuência, no Tribunal Administrativo e Fiscal de Mirandela, mantendo o estatuto de auxiliar. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], juiz a exercer funções como auxiliar no Tribunal Administrativo e Fiscal de Braga - colocado, obtida a sua anuência, no Tribunal Administrativo e Fiscal de Mirandela, mantendo o estatuto de auxiliar. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 Nota. - A execução deste movimento só produzirá efeitos desde que seja obtido o respectivo cabimento orçamental.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1078/2005. - A firma Organon Portuguesa - Produtos Químicos e Farmacêuticos, Lda., titular das autorizações de introdução no mercado (AIM) dos medicamentos:
 
-Fludilat, Comprimido revestido 100 mg, concedida em 12 de Novembro de 1973, consubstanciada na autorização com os registos n.os 8378059 e 8378067;
+Fludilat, Comprimido revestido 100 mg, concedida em 12 de Novembro de 1973, consubstanciada na autorização com os registos n.os 8378059 e [número];
 
-Fludilat Retard, Comprimido revestido 200 mg, concedida em 22 de Dezembro de 1982, consubstanciada na autorização com os registos n.os 8378083 e 8378091;
+[nome], Comprimido revestido 200 mg, concedida em 22 de Dezembro de 1982, consubstanciada na autorização com os registos n.os 8378083 e 8378091;
 
 requereu ao INFARMED a revogação das mesmas.
 

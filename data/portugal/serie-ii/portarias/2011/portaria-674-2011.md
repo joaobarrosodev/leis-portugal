@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2654267:por
 title: Portaria n.º 674/2011
 short_title: null
-summary: Promoção ao posto de MAJ da CAP MED 129041-L, Sofia de Jesus de Vidigal e Almada e da CAP MED 129058-E, Marina de
-  Jesus Coelho Lopes
+summary: Promoção ao posto de MAJ da CAP MED [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +94,13 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencionados sejam promovidos ao posto que lhes vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por satisfazerem as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea c) do n.º 1 do artigo 217.º e no n.º 4 do artigo 254.º do mesmo Estatuto.
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Major:
 
-CAP MED Q 129041-L, Sofia de Jesus de Vidigal e Almada - CMA
+CAP MED Q [número], [nome] - CMA
 
-CAP MED Q 129058-E, Marina de Jesus Coelho Lopes - HFA
+CAP MED Q [número], [nome] - HFA
 
 Preenchem vagas em aberto previstas pelo Despacho do CEMFA n.º 68/2010, de 27 de Setembro.
 
@@ -107,6 +108,6 @@ Contam a antiguidade e os efeitos administrativos desde 1 de Janeiro de 2010.
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de Outubro.
 
-8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204966535

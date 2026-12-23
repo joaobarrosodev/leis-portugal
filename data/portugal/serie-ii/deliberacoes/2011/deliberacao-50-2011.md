@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -211,7 +213,7 @@ A presente deliberação entra em vigor no dia 1 de Janeiro de 2011.
 
 Aprovada como [Deliberação n.º 994/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/994-2010-2997814) da CNPD
 
-17 de Dezembro de 2010. - Ana Roque, Carlos Campos Lobo, Helena Delgado António, Luís Barroso, Luís Paiva de Andrade, Vasco Almeida, Luís Lingnau da Silveira (presidente).
+17 de Dezembro de 2010. - [nome], [nome], [nome], [nome], [nome], [nome], [nome] (presidente).
 
 Tabela a que se refere o artigo 4.º
 

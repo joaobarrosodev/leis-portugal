@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,63 +92,63 @@ Tornando-se necessário preencher 19 lugares do quadro de infantaria, 6 de caval
 
 Infantaria:
 
-Aspirante, 2031229, Irina de Fátima Henriques Lopes.
+Aspirante, [número], [nome].
 
-Aspirante, 2031228, Pedro Manuel Neto Pino.
+Aspirante, [número], [nome].
 
-Aspirante, 2031232, Eurico Gabriel Sintra Nogueira.
+Aspirante, [número], [nome].
 
-Aspirante, 2020027, José Alberto Oliva Biscaia.
+Aspirante, [número], [nome].
 
-Aspirante, 2031225, Carlos Manuel Afonso Covelo.
+Aspirante, [número], [nome].
 
-Aspirante, 2031231, Pedro Miguel Monteiro Valente.
+Aspirante, [número], [nome].
 
-Aspirante, 2031233, Orlando Gaspar Salgado Mendes.
+Aspirante, [número], [nome].
 
-Aspirante, 2031242, João Pedro Antunes Rodrigues.
+Aspirante, [número], [nome].
 
-Aspirante, 2031245, Emanuel Gomes Vicente.
+Aspirante, [número], [nome].
 
-Aspirante, 2020021, Bruno Edgar Inverno Lopes.
+Aspirante, [número], [nome].
 
-Aspirante, 2031248, Fábio Emanuel Gonçalves Lamelas.
+Aspirante, [número], [nome].
 
-Aspirante, 2031227, Nuno Filipe de Carvalho Alves.
+Aspirante, [número], [nome].
 
-Aspirante, 2031235, Micael Ribeiro Lopes.
+Aspirante, [número], [nome].
 
-Aspirante, 2031239, Rui Miguel Teixeira Cardona.
+Aspirante, [número], [nome].
 
-Aspirante, 2031237, Rui Daniel Ribeiro Novais.
+Aspirante, [número], [nome].
 
-Aspirante, 2031238, Pedro Lourenço Pereira dos Santos.
+Aspirante, [número], [nome].
 
-Aspirante, 2031243, Francisco António Miranda Calejo.
+Aspirante, [número], [nome].
 
-Aspirante, 2031246, Paulo Sérgio Rainho e Sousa.
+Aspirante, [número], [nome].
 
-Aspirante, 2031241, Tiago José Valente Garrinhas.
+Aspirante, [número], [nome].
 
 Cavalaria:
 
-Aspirante, 2031226, Davide José Lemos Ferreira.
+Aspirante, [número], [nome].
 
-Aspirante graduado tenente, 2031247, Luís Pedro Pinheiro.
+Aspirante graduado tenente, [número], [nome].
 
-Aspirante, 2031234, Hélder Manuel Gonçalves Garção.
+Aspirante, [número], [nome].
 
-Aspirante, 2031230, Antonino Fonseca da Silva Ferreira.
+Aspirante, [número], [nome].
 
-Aspirante, 2031236, Bruno Miguel Fernandes Pires.
+Aspirante, [número], [nome].
 
-Aspirante, 2031244, Victor Cláudio Gomes Ribeiro.
+Aspirante, [número], [nome].
 
 Administração militar:
 
-Aspirante, 2031250, David Trinta Morais.
+Aspirante, [número], [nome].
 
-Aspirante, 2031249, Vítor Hugo Marques Nogueira.
+Aspirante, [número], [nome].
 
 Estes militares são inscritos na lista de antiguidade no posto e quadro por ordem decrescente da classificação no respectivo curso de ingresso, nos termos do n.º 2, contando a antiguidade desde 1 de Outubro de 2008, nos termos do n.º 3, ambos do artigo 195.º do Estatuto dos Militares da Guarda Nacional Republicana, data a partir da qual lhes são devidos os vencimentos do novo posto, por força do n.º 2 do artigo 133.º do mesmo Estatuto.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ e) Ter nacionalidade Portuguesa ou estarem autorizados a residir em Portugal, pe
 
 ###### Artigo 6.º — Processo de candidatura
 
-1 - De 1 a 30 de agosto de cada ano, será dada publicidade à abertura das candidaturas às bolsas de estudo através da publicação nos lugares de estilo, na Escola 1,2,3/JI/S Padre Maurício de Freitas e no site da Câmara Municipal de Santa Cruz das Flores.
+1 - De 1 a 30 de agosto de cada ano, será dada publicidade à abertura das candidaturas às bolsas de estudo através da publicação nos lugares de estilo, na Escola 1,2,3/JI/S [nome] e no site da Câmara Municipal de Santa Cruz das Flores.
 
 2 - As candidaturas, devidamente instruídas, deverão dar entrada na Câmara Municipal até ao dia 30 de setembro de cada ano em que se pretende o início ou a renovação da bolsa de estudo.
 

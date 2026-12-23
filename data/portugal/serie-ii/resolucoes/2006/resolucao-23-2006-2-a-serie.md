@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Assim:
 
 Ao abrigo do n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Dar por findas as funções do licenciado Vítor Manuel do Espírito Santo Marques como encarregado de missão do Gabinete Metro Sul do Tejo e nomear o engenheiro técnico Marco Aurélio Sousa Martins para o cargo de encarregado de missão do Gabinete do Metro Sul do Tejo, de acordo com o n.º 4 da [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril.
+1 - Dar por findas as funções do licenciado [nome] como encarregado de missão do Gabinete Metro Sul do Tejo e nomear o engenheiro técnico [nome] para o cargo de encarregado de missão do Gabinete do Metro Sul do Tejo, de acordo com o n.º 4 da [Resolução do Conselho de Ministros n.º 66/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/66-2002-301065), de 3 de Abril.
 
 2 - Determinar que o encarregado de missão, agora nomeado, mantém o actual estatuto remuneratório e as regalias complementares que o mesmo detém na FERCONSULT, S. A., acrescidas de despesas de representação correspondentes a Euro 1096,74 mensais.
 

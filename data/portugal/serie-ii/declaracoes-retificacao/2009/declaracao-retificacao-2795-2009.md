@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,39 +89,39 @@ Declaração de rectificação n.º 2795/2009
 
 Por ter saído com inexactidão o aviso n.º 19 661/2009, publicado no Diário da República, 2.ª série, n.º 212, de 2 de Novembro de 2009, referente à lista unitária de ordenação final do concurso, rectifica-se que onde se lê:
 
-«1.º Maria Helena Ferreira Fernandes - 14,66 valores.
+«1.º [nome] - 14,66 valores.
 
-2.º Ilda Susana Marinho de Freitas - 14,00 valores.
+2.º [nome] - 14,00 valores.
 
-3.º Luís Miguel Varela Martins Oliveira - 16,66 valores.
+3.º [nome] - 16,66 valores.
 
-3.º Victor Hugo Pereira Alves - 12,66 valores.
+3.º [nome] - 12,66 valores.
 
-4.º Tatiana Rosalina Ribeiro Gonçalves da Silva - 12,50 valores.
+4.º [nome] - 12,50 valores.
 
-5.º Paulo Alexandre Nunes Teixeira - 12,33 valores.
+5.º [nome] - 12,33 valores.
 
-6.º Alexandre Franco Marques Teixeira - 12,00 valores.
+6.º [nome] - 12,00 valores.
 
-7.º Joana Margarida Nevado Pires - 11,00 valores.»
+7.º [nome] - 11,00 valores.»
 
 deve ler-se:
 
-«1.º Maria Helena Ferreira Fernandes - 14,66 valores.
+«1.º [nome] - 14,66 valores.
 
-2.º Ilda Susana Marinho de Freitas - 14 valores.
+2.º [nome] - 14 valores.
 
-3.º Luís Miguel Varela Martins Oliveira - 12,66 valores.
+3.º [nome] - 12,66 valores.
 
-3.º Victor Hugo Pereira Alves - 12,66 valores.
+3.º [nome] - 12,66 valores.
 
-4.º Tatiana Rosalina Ribeiro Gonçalves da Silva - 12,50 valores.
+4.º [nome] - 12,50 valores.
 
-5.º Paulo Alexandre Nunes Teixeira - 12,33 valores.
+5.º [nome] - 12,33 valores.
 
-6.º Alexandre Franco Marques Teixeira - 12 valores.
+6.º [nome] - 12 valores.
 
-7.º Joana Margarida Nevado Pires - 11 valores.»
+7.º [nome] - 11 valores.»
 
 2 de Novembro de 2009. - O Presidente da Câmara, Agostinho Alves Pinto.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Nos termos do disposto no n.º 2 do artigo 6.º e no artigo 50.º da [Lei n.º 1
 
 a) Realização de exames de diagnóstico da área Cardiovascular e Pulmonar; Electrocardiograma, Monitorização Ambulatória da Pressão Arterial e Provas Funcionais Respiratórias.
 
-b) Realização de sessões de educação na comunidade sobre os temas; factores de risco cardiovascular, Apneia Obstrutiva do Sono, Auto-Controle da Asma, Viver com DPOC, Malefícios do tabaco.
+b) Realização de sessões de educação na comunidade sobre os temas; factores de risco cardiovascular, [nome], Auto-Controle da Asma, Viver com DPOC, Malefícios do tabaco.
 
 c) Acompanhamento de doentes pulmonares através do ensino do uso de dispositivos inalatórios e monitorização do auto-controle da asma com recurso a debitómetro.
 
@@ -227,15 +229,15 @@ g) Outros documentos que o candidato considere relevantes para apreciação do s
 
 O Júri do presente procedimento terá a seguinte composição:
 
-Presidente: Maria Zita Alves Lopes, assistente principal do ramo de Psicologia Clínica, da carreira técnica superior de saúde, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
+Presidente: [nome], assistente principal do ramo de Psicologia Clínica, da carreira técnica superior de saúde, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
 
-1.º Vogal efectivo: Celina Fernandes Nicolau, Técnica Principal de cardiopneumologia da carreira técnica de diagnóstico e terapêutica, do mapa de pessoal do Centro Hospitalar do Nordeste, E. P. E., que substituirá a Presidente nas suas faltas e impedimentos.
+1.º Vogal efectivo: [nome], Técnica Principal de cardiopneumologia da carreira técnica de diagnóstico e terapêutica, do mapa de pessoal do Centro Hospitalar do Nordeste, E. P. E., que substituirá a Presidente nas suas faltas e impedimentos.
 
-2.º Vogal efectivo: Elisabete Moreira Dionísio, Técnica Principal de Saúde Ambiental da carreira técnica de diagnóstico e terapêutica, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
+2.º Vogal efectivo: [nome], Técnica Principal de Saúde Ambiental da carreira técnica de diagnóstico e terapêutica, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
 
-1.º Vogal suplente: Altina Glória Lopes Pinto, Técnica de 1.ª classe de Saúde Ambiental, da carreira técnica de diagnóstico e terapêutica, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
+1.º Vogal suplente: [nome], Técnica de 1.ª classe de Saúde Ambiental, da carreira técnica de diagnóstico e terapêutica, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
 
-2.º Vogal suplente: Ana Cristina Neves Duarte Nunes, Técnica de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
+2.º Vogal suplente: [nome], Técnica de 1.ª classe de Fisioterapia da carreira técnica de diagnóstico e terapêutica, do Agrupamento de Centros de Saúde do Alto Trás-os-Montes I - Nordeste.
 
 11 - Métodos de Selecção
 
@@ -271,6 +273,6 @@ Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração
 
 Nos termos do artigo 46.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, o presente aviso será publicitado no Diário da República, 2.ª série, por extracto, em jornal de expansão nacional, e ainda na Bolsa de Emprego Público (www.bep.gov.pt) e na página electrónica desta Administração Regional de Saúde, www.arsnorte.min-saude.pt
 
-2010-08-10. - Fernando Manuel Ferreira Araújo, Presidente do Conselho Directivo da ARS do Norte, I. P.
+2010-08-10. - Fernando Manuel Ferreira Araújo, Presidente do Conselho [nome], I. P.
 
 203595075

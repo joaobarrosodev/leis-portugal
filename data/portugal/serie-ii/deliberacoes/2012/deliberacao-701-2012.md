@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2086265:por
 title: Deliberação n.º 701/2012
 short_title: null
-summary: Autorização da consolidação definitiva da mobilidade interna na categoria de assistente técnico de Domingos Vieira
-  de Barros no mapa de pessoal do Instituto Politécnico do Cávado e do Ave
+summary: Autorização da consolidação definitiva da mobilidade interna na categoria de assistente técnico de [nome] no mapa
+  de pessoal do Instituto Politécnico do Cávado e do Ave
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 701/2012
 
-Por deliberação do Conselho de Gestão de 26 de setembro de 2011, foi autorizada a consolidação da mobilidade interna na categoria, segundo o disposto no artigo 64.º da lei n.º 12-A/2008, de 27 de fevereiro, alterado pelo artigo 35.º da lei n.º 64-B/2011, de 30 de dezembro, do trabalhador Domingos Vieira de Barros, proveniente da Universidade do Minho.
+Por deliberação do Conselho de Gestão de 26 de setembro de 2011, foi autorizada a consolidação da mobilidade interna na categoria, segundo o disposto no artigo 64.º da lei n.º 12-A/2008, de 27 de fevereiro, alterado pelo artigo 35.º da lei n.º 64-B/2011, de 30 de dezembro, do trabalhador [nome], proveniente da Universidade do Minho.
 
 Nestes termos, o referido trabalhador transita para o mapa de pessoal do Instituto Politécnico do Cávado e do Ave, com a remuneração mensal de (euro) 961,18, posicionado entre a 5.ª e a 6.ª posição remuneratória, entre o 10 e 11 nível remuneratório, da carreira de assistente técnico, da categoria de assistente técnico.
 

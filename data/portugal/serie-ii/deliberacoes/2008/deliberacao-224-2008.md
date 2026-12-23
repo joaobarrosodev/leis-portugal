@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Delegação de competências em matéria de regulamentação técnica ferroviár
 
 Ao abrigo do disposto no n.º 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, do n.º 4 do artigo 5.º do Decreto-lei n.º 147/2007, de 27 de Abril, e dos artigos 35.º a 40.º do Código do Procedimento Administrativo e tendo em conta o disposto no artigo 3.º dos Estatutos do Instituto da Mobilidade e dos Transportes Terrestres, aprovado pela Portaria n.º 545/2007, de 30 de Abril:
 
-O conselho directivo do Instituto da Mobilidade e dos Transportes Terrestres delibera autorizar o director de Serviços de Regulação Técnica e de Segurança, licenciado José Pedro Rodrigues Pinheiro, a delegar as competências relativas às matérias do subsector ferroviário, previstas nas alíneas a) a e) do n.º 2 do artigo 3.º dos Estatutos do IMTT, no chefe do Departamento de Infra-Estruturas e Equipamentos Ferroviários, licenciado João Carlos da Luz Antunes, sem faculdade de subdelegação.
+O conselho directivo do Instituto da Mobilidade e dos Transportes Terrestres delibera autorizar o director de Serviços de Regulação Técnica e de Segurança, licenciado [nome], a delegar as competências relativas às matérias do subsector ferroviário, previstas nas alíneas a) a e) do n.º 2 do artigo 3.º dos Estatutos do IMTT, no chefe do Departamento de Infra-Estruturas e Equipamentos Ferroviários, licenciado [nome], sem faculdade de subdelegação.
 
 Salvo quando as disposições determinem duradouramente redução de capacidade de realização de transportes ou alongamento dos tempos de viagem, em que a competência é avocada pelo conselho directivo, a presente autorização abrange a delegação de competências sobre aprovação de:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ https://www.ministeriopublico.pt/sites/default/files/documentos/pdf/pp2024015.pd
 
 Este Parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral da República de 23 de maio de 2024.
 
-Carlos Adérito Teixeira - João Conde Correia dos Santos (Relator) - José Joaquim Arrepia Ferreira - Carlos Alberto Correia Oliveira - Ricardo Lopes Dinis Pedro - Helena Isabel Ribeiro Dias Bolieiro - Eduardo André Folque Ferreira (Voto Vencido) - Maria de Fátima Cortes Pereira Belchior de Sousa - Maria Carolina Durão Pereira.
+[nome] - [nome] (Relator) - [nome] - [nome] - [nome] - [nome] - [nome] (Voto Vencido) - [nome] - [nome].
 
 Este Parecer foi homologado por despacho de 20 de junho de 2024 de Sua Excelência o Ministro da Educação, Ciência e Inovação.
 

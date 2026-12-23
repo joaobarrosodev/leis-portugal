@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 833/2001 - AP. - Por deliberação do conselho de administração deste Centro de 16 de Novembro de 2000:
 
-Adriano Zorzi - nomeado provisoriamente, por conveniência de serviço, com efeitos a partir de 1 de Dezembro de 2000, capelão da carreira de capelão hospitalar, escalão 1, índice 300, em regime de tempo parcial, dezoito horas, do quadro de pessoal deste Centro. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado provisoriamente, por conveniência de serviço, com efeitos a partir de 1 de Dezembro de 2000, capelão da carreira de capelão hospitalar, escalão 1, índice 300, em regime de tempo parcial, dezoito horas, do quadro de pessoal deste Centro. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 21 de Março de 2001. - Pelo Conselho de Administração, a Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

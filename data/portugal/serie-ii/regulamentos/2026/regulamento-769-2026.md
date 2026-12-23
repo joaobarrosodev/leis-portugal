@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -313,7 +315,7 @@ cs: Coeficiente económico e social
 
 a) Cão de companhia: 105 % da taxa N de profilaxia médica;
 
-b) Cão de Fins económicos: 210 % da taxa N de profilaxia médica;
+b) [nome] económicos: 210 % da taxa N de profilaxia médica;
 
 c) Cão de caça: 210 % da taxa N de profilaxia médica;
 
@@ -613,7 +615,7 @@ desc: desconto aplicado quando serviço adquirido em quantidade.
 
 9 - O valor de inscrição para as atividades de Tai chi é gratuito.
 
-10 - O valor a cobrar pelo Seguro anual do Tai Chi tem como base de cálculo, a seguinte fórmula:
+10 - O valor a cobrar pelo Seguro anual do [nome] tem como base de cálculo, a seguinte fórmula:
 
 VSA = ct * ba * i * d * cs
 

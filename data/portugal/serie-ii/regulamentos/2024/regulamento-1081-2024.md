@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -942,7 +944,7 @@ c) Identificar individualmente as não conformidades e descrever, em relação a
 
 4 - O plano de ações de correção ou de ações corretivas deve ser assinado pelo representante legal e pelo gestor de segurança da entidade.
 
-5 - Sem prejuízo dos elementos obrigatórios referidos no n.º 3, o plano de ações de correção ou de ações corretivas deve ser enviado através de correio eletrónico para dfs@anac.pt, salvo em casos devidamente justificados em que seja remetido por correio postal registado, sem outras formalidades especiais.
+5 - Sem prejuízo dos elementos obrigatórios referidos no n.º 3, o plano de ações de correção ou de ações corretivas deve ser enviado através de correio eletrónico para [número], salvo em casos devidamente justificados em que seja remetido por correio postal registado, sem outras formalidades especiais.
 
 ###### Artigo 58.º — Auditoria de acompanhamento (follow-up)
 

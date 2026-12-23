@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1859302:por
 title: Declaração de Rectificação n.º 179/2011
 short_title: null
-summary: Rectificação de nome - Dr.ª Maria de Lurdes Vaz
+summary: Rectificação de nome - Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 179/2011
 
-Por ter saído com inexactidão o despacho n.º 232/2011 no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2011, rectifica-se que onde se lê «Maria de Lurdes Veloso Vaz» deve ler-se «Maria de Lurdes Basílio Veloso da Silva Vaz».
+Por ter saído com inexactidão o despacho n.º 232/2011 no Diário da República, 2.ª série, n.º 3, de 5 de Janeiro de 2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
-12 de Janeiro de 2011. - O Juiz-Secretário, Luís Miguel Vaz da Fonseca Martins.
+12 de Janeiro de 2011. - O Juiz-Secretário, [nome].
 
 204227222

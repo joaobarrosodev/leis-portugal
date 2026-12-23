@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:219973585:por
 title: Deliberação n.º 788/2023
 short_title: null
-summary: Autoriza a consolidação da mobilidade na categoria e posição remuneratória à assistente técnica Liliana Patrícia
-  Gomes Alves Franco, no mapa de pessoal do Alto Comissariado para as Migrações, I. P., cujo contrato de trabalho em funções
-  públicas por tempo indeterminado será celebrado com efeitos a 1 de agosto
+summary: Autoriza a consolidação da mobilidade na categoria e posição remuneratória à assistente técnica [nome], no mapa de
+  pessoal do Alto Comissariado para as Migrações, I. P., cujo contrato de trabalho em funções públicas por tempo indeterminado
+  será celebrado com efeitos a 1 de agosto
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Consolidação da mobilidade
 
-Por despacho e nos termos do no artigo 99.º, [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizada a consolidação da mobilidade na categoria e posição remuneratória, à Assistente Técnica Liliana Patrícia Gomes Alves Franco, no mapa de pessoal do Alto Comissariado para as Migrações, I. P., cujo contrato de trabalho em funções públicas por tempo indeterminado, será celebrado com efeitos a 01 de agosto.
+Por despacho e nos termos do no artigo 99.º, [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, foi autorizada a consolidação da mobilidade na categoria e posição remuneratória, à Assistente Técnica [nome], no mapa de pessoal do Alto Comissariado para as Migrações, I. P., cujo contrato de trabalho em funções públicas por tempo indeterminado, será celebrado com efeitos a 01 de agosto.
 
 24-07-2023. - O Vogal do Conselho Diretivo, José Reis.
 

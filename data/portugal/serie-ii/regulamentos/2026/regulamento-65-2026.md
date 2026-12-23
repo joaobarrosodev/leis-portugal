@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -428,7 +430,7 @@ O Gabinete de Apoio ao Presidente (GAP), é a estrutura de apoio direto ao Presi
 
 a) Coadjuvar o Presidente da Câmara Municipal, competindo-lhe prestar assessoria política, técnica e administrativa, nos termos e com o âmbito por ele definidos, tendo como objetivo a superintendência e a articulação dos diferentes serviços municipais, de forma a garantir a execução estratégica municipal e contribuir para a prestação de um serviço de qualidade aos munícipes e trabalhadores;
 
-b) Acompanhar o funcionamento e gestão do Centro de Investigação Professor Doutor Joaquim Veríssimo Serrão (CIVJVS), nos termos definidos pelo Presidente da Câmara.
+b) Acompanhar o funcionamento e gestão do Centro de Investigação Professor Doutor [nome] (CIVJVS), nos termos definidos pelo Presidente da Câmara.
 
 ###### Artigo 19.º — Gabinete de Apoio à Vereação (GAV)
 
@@ -1274,7 +1276,7 @@ i) Garantir a gestão e a dinamização da bolsa de formadores internos;
 
 j) Promover um plano específico para a gestão de talentos que promova o reforço de competências.
 
-Na área da Felicidade Laboral:
+Na área da [nome]:
 
 a) Implementar projetos de responsabilidade social interna e o respeito pela diversidade e equidade;
 
@@ -2474,7 +2476,7 @@ x) Analisar, validar e propor as matérias relacionadas com as Associações de 
 
 y) Apoiar as equipas de intervenção permanente das Associações de Bombeiros Voluntários.
 
-z) Dirigir e gerir o equipamento “Aeródromo Municipal Cosme Pedrógão - Santarém”.
+z) Dirigir e gerir o equipamento “Aeródromo Municipal [nome] - Santarém”.
 
 Na área da prevenção e segurança:
 

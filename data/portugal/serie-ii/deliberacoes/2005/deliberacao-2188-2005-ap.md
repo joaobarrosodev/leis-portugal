@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ Deliberação n.º 2188/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da Sub-Região de Saúde de Bragança:
 
-Maria Helena Vales Cortinhas Parente, auxiliar de apoio e vigilância - início a 1 de Fevereiro de 2005.
+[nome], auxiliar de apoio e vigilância - início a 1 de Fevereiro de 2005.
 
 Centro de Saúde de Bragança:
 
-Natividade Rodrigues Veiga Mendes, auxiliar de apoio e vigilância - início a 9 de Fevereiro de 2005.
+[nome], auxiliar de apoio e vigilância - início a 9 de Fevereiro de 2005.
 
-Paula Cristina André Marques, auxiliar de apoio e vigilância - início a 1 de Fevereiro de 2005.
+[nome], auxiliar de apoio e vigilância - início a 1 de Fevereiro de 2005.
 
 Centro de Saúde de Macedo de Cavaleiros:
 
-Ana Maria Barroso, auxiliar de apoio e vigilância - início a 21 de Fevereiro de 2005.
+[nome], auxiliar de apoio e vigilância - início a 21 de Fevereiro de 2005.
 
 Centro de Saúde de Torre de Moncorvo:
 
-Carla Patrícia Barbeiro Matias Belchior, auxiliar de acção médica - início a 24 de Janeiro de 2005.
+[nome], auxiliar de acção médica - início a 24 de Janeiro de 2005.
 
-Marta Sofia Brites Teixeira, auxiliar de apoio e vigilância - início a 24 de Janeiro de 2005.
+[nome], auxiliar de apoio e vigilância - início a 24 de Janeiro de 2005.
 
-Deolinda Conceição Soares Ribeiro, auxiliar de apoio e vigilância - início a 24 de Janeiro de 2005.
+[nome], auxiliar de apoio e vigilância - início a 24 de Janeiro de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

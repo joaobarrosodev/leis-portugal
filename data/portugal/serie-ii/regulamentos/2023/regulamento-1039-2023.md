@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Regulamento n.º 1039/2023
 
-Isaltino Afonso Morais, licenciado em direito, Presidente da Câmara Municipal de Oeiras:
+[nome], licenciado em direito, Presidente da Câmara Municipal de Oeiras:
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 19, realizada em 7 de setembro de 2023, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 26 de julho de 2023, o Regulamento Municipal de Atribuição de Bolsas de Estudo e de Mérito a Estudantes do Ensino Superior Residentes no Concelho de Oeiras e que seguidamente se transcreve:
 
@@ -221,7 +223,7 @@ g) «Crédito» a unidade de medida do trabalho do estudante sob todas as suas f
 
 5 - O candidato é responsável pela veracidade e integralidade das informações prestadas e documentos entregues, nos termos gerais do direito.
 
-6 - Em caso de impossibilidade ou indisponibilidade da plataforma referida no n.º 1, podem excecionalmente ser aceites candidatura em suporte de papel junto do Departamento de Educação ou submetidas por correio eletrónico para o endereço bolsasensinosuperior@oeiras.pt, até à data limite do prazo fixado.
+6 - Em caso de impossibilidade ou indisponibilidade da plataforma referida no n.º 1, podem excecionalmente ser aceites candidatura em suporte de papel junto do Departamento de Educação ou submetidas por correio eletrónico para o endereço [número], até à data limite do prazo fixado.
 
 7 - A candidatura deve ser submetida no período que vier a ser definido anualmente na abertura de procedimento e publicitado nos termos do previsto no n.º 2 do artigo 4.º do presente Regulamento.
 
@@ -269,7 +271,7 @@ b) Ter prévio conhecimento de qualquer alteração do presente Regulamento.
 
 2 - Findo o prazo de audiência dos interessados, a Câmara Municipal aprova a lista definitiva das bolsas a atribuir.
 
-3 - Podem os candidatos reclamar, por escrito, no prazo de 15 dias úteis, a contar da data da publicitação, por requerimento dirigido ao Presidente da Câmara Municipal, através do endereço eletrónico bolsasensinosuperior@oeiras.pt.
+3 - Podem os candidatos reclamar, por escrito, no prazo de 15 dias úteis, a contar da data da publicitação, por requerimento dirigido ao Presidente da Câmara Municipal, através do endereço eletrónico [número].
 
 ## PARTE II — Disposições Específicas
 
@@ -371,7 +373,7 @@ c) Que contenham falsas declarações.
 
 ###### Artigo 16.º — Mudança de curso ou estabelecimento de ensino
 
-1 - Em caso de mudança de estabelecimento de ensino ou de curso, o bolseiro deve participar as alterações num prazo de 10 dias úteis, através do correio eletrónico bolsasensinosuperior@oeiras.pt.
+1 - Em caso de mudança de estabelecimento de ensino ou de curso, o bolseiro deve participar as alterações num prazo de 10 dias úteis, através do correio eletrónico [número].
 
 2 - Para efeitos de manutenção da bolsa de estudo, apenas será admitida uma única mudança de curso ou de estabelecimento de ensino.
 
@@ -393,7 +395,7 @@ d) Mudança de residência do agregado familiar para fora do concelho de Oeiras;
 
 e) Prestação de falsas declarações, tanto por inexatidão, como por omissão, no processo de candidatura.
 
-2 - No caso previsto nas alíneas a), b) e c) do número anterior, o estudante deve solicitar à instituição do Ensino Superior um documento de mudança ou cancelamento do curso ou mudança de estabelecimento de ensino e proceder à sua entrega, no Departamento de Educação do Município de Oeiras, ou através do seguinte endereço eletrónico: bolsasensinosuperior@oeiras.pt.
+2 - No caso previsto nas alíneas a), b) e c) do número anterior, o estudante deve solicitar à instituição do Ensino Superior um documento de mudança ou cancelamento do curso ou mudança de estabelecimento de ensino e proceder à sua entrega, no Departamento de Educação do Município de Oeiras, ou através do seguinte endereço eletrónico: [número].
 
 3 - O cancelamento da bolsa de estudo implica a sua cessação imediata, a partir do mês seguinte em que ocorra o facto que lhe deu origem.
 

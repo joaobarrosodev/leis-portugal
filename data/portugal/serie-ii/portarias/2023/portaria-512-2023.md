@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:222110744:por
 title: Portaria n.º 512/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 3.ª classe, ao Sargento-Mor de Cavalaria Carlos Jorge Plácido Baptista
+summary: Louva e concede a Medalha da Defesa Nacional, 3.ª classe, ao Sargento-Mor de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 512/2023
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 00269686, Sargento-Mor de Cavalaria Carlos Jorge Plácido Baptista, pela forma extraordinariamente empenhada, responsável e criteriosa, sentido do dever, dedicação e eficiência que tem demonstrado no desempenho das funções que lhe foram confiadas, desde maio de 2021, na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Sargento-Mor de [nome], pela forma extraordinariamente empenhada, responsável e criteriosa, sentido do dever, dedicação e eficiência que tem demonstrado no desempenho das funções que lhe foram confiadas, desde maio de 2021, na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
 
-Militar leal, abnegado, metódico e com elevado espírito de missão, o Sargento-Mor Carlos Baptista é possuidor de excecionais qualidades e virtudes militares, com longa e diversificada experiência militar e elevadas competências técnico-profissionais, cuja conduta realça os elevados valores de lealdade e permanente sentido do dever, da disciplina, de lealdade, de espírito de sacrifício e missão, de ética e integridade de carácter, de dedicação, de empenho e de obediência.
+Militar leal, abnegado, metódico e com elevado espírito de missão, o Sargento-Mor [nome] é possuidor de excecionais qualidades e virtudes militares, com longa e diversificada experiência militar e elevadas competências técnico-profissionais, cuja conduta realça os elevados valores de lealdade e permanente sentido do dever, da disciplina, de lealdade, de espírito de sacrifício e missão, de ética e integridade de carácter, de dedicação, de empenho e de obediência.
 
-No desempenho das suas funções, o Sargento-Mor Carlos Baptista revelou ser possuidor de qualidades humanas evidenciadas pela maneira leal, educada e disciplinada que sempre norteou o seu comportamento com os seus superiores hierárquicos, atuando de forma muito responsável nas diferentes tarefas que lhe foram confiadas, as quais sempre cumpriu com extraordinário desempenho.
+No desempenho das suas funções, o Sargento-Mor [nome] revelou ser possuidor de qualidades humanas evidenciadas pela maneira leal, educada e disciplinada que sempre norteou o seu comportamento com os seus superiores hierárquicos, atuando de forma muito responsável nas diferentes tarefas que lhe foram confiadas, as quais sempre cumpriu com extraordinário desempenho.
 
-O Sargento-Mor Carlos Baptista manifestou pronta disponibilidade para a procura de soluções que visaram a melhoria dos processos a cargo do Núcleo do Posto de Controlo da DGRDN e, de forma consistente, evidenciou-se, também, pelas suas qualidades pessoais, destacando-se a frontalidade, a firmeza de carácter e o dinamismo na sua relação com os pares.
+O Sargento-Mor [nome] manifestou pronta disponibilidade para a procura de soluções que visaram a melhoria dos processos a cargo do Núcleo do Posto de Controlo da DGRDN e, de forma consistente, evidenciou-se, também, pelas suas qualidades pessoais, destacando-se a frontalidade, a firmeza de carácter e o dinamismo na sua relação com os pares.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento ao Sargento-Mor Carlos Baptista que, no âmbito técnico-profissional, manifestou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso o meu público reconhecimento ao Sargento-Mor [nome] que, no âmbito técnico-profissional, manifestou elevada competência, extraordinário desempenho e relevantes qualidades pessoais, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 3.ª classe, ao 00269686, Sargento-Mor de Cavalaria Carlos Jorge Plácido Baptista.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha da Defesa Nacional, 3.ª classe, ao [número], Sargento-Mor de [nome].
 
 21 de setembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

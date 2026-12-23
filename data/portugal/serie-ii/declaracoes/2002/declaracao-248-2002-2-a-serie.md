@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Duas propostas de eliminação de artigos do Regulamento do Plano de Pormenor do
 
 Plano de Pormenor do Centro Histórico - aprovado por maioria, com 47 votos a favor, 27 votos contra e 1 abstenção.
 
-De seguida foram apresentadas declarações de voto pelos deputados municipais Sebastião Seixas (documento n.º 14), José Carlos Resende e Rocha Neves. Por último, o presidente da mesa pôs à consideração da Assembleia a votação ou não das quatro propostas de substituição ao Regulamento do Plano de Pormenor da Zona Histórica, apresentadas pelo agrupamento do PSD, tendo sido decidido que, uma vez que o Plano já foi aprovado, não tem sentido votar alterações ao mesmo, pelo que o PSD decidiu retirar as mesmas (documentos n.os 15,16,17 e 18).
+De seguida foram apresentadas declarações de voto pelos deputados municipais [nome] (documento n.º 14), [nome]. Por último, o presidente da mesa pôs à consideração da Assembleia a votação ou não das quatro propostas de substituição ao Regulamento do Plano de Pormenor da Zona Histórica, apresentadas pelo agrupamento do PSD, tendo sido decidido que, uma vez que o Plano já foi aprovado, não tem sentido votar alterações ao mesmo, pelo que o PSD decidiu retirar as mesmas (documentos n.os 15,16,17 e 18).
 
 [...]"
 

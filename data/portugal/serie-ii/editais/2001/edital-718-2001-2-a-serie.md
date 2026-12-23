@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,16 +168,16 @@ Escola Superior de Tecnologia da Saúde do Porto, Concurso para Professor-Adjunt
 
 10 - O júri do concurso tem a seguinte composição:
 
-Presidente - Maria Carolina Silva Tavares Costa e Silva, professora associada do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Presidente - [nome], professora associada do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
 Vogais efectivos:
 
-Luís Augusto Sieuve Monteiro, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+[nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
-Isabel Maria Torres Magalhães Vieira de Araújo, professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viana do Castelo.
+[nome], professora-adjunta da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Viana do Castelo.
 
 Vogal suplente:
 
-Maria Cristina Damas Argel de Melo, professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
+[nome], professora-adjunta da Escola Superior de Tecnologia da Saúde do Porto.
 
 22 de Outubro de 2001. - A Directora, Maria Carolina S. T. Costa e Silva.

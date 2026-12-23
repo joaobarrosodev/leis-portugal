@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter saído com inexactidão o despacho n.º 4408/2011, no Diário da República, 2.ª série, n.º 50, de 11 de Março de 2011, torna-se pública a seguinte rectificação:
 
-Onde se lê «Assim, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, verificando-se todos os requisitos legais exigidos, nomeio, em regime de substituição, no cargo de directora do Departamento de Gestão e Administração (DGA), a licenciada Paula Fernanda Lopes Ferreira de Oliveira, com efeitos a partir de 1 de Março de 2011.» deve ler-se «Assim, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, verificando-se todos os requisitos legais exigidos, nomeio, em regime de substituição, no cargo de directora do Departamento de Gestão e Administração (DGA), a licenciada Paula Fernanda Lopes Ferreira de Oliveira, com efeitos a partir de 1 de Março de 2011, autorizando a opção da nomeada pelo seu vencimento da categoria de origem, nos termos do n.º 3 do artigo 31.º do citado diploma legal.»
+Onde se lê «Assim, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, verificando-se todos os requisitos legais exigidos, nomeio, em regime de substituição, no cargo de directora do Departamento de Gestão e Administração (DGA), a licenciada [nome], com efeitos a partir de 1 de Março de 2011.» deve ler-se «Assim, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, verificando-se todos os requisitos legais exigidos, nomeio, em regime de substituição, no cargo de directora do Departamento de Gestão e Administração (DGA), a licenciada [nome], com efeitos a partir de 1 de Março de 2011, autorizando a opção da nomeada pelo seu vencimento da categoria de origem, nos termos do n.º 3 do artigo 31.º do citado diploma legal.»
 
 6 de Abril de 2011. - A Directora-Geral, Carolina Maria Gomes Ferra.
 

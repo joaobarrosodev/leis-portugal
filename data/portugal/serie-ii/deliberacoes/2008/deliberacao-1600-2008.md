@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio, da Portaria n.º 639/2007, de 30 de Maio e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, que aprovaram, respectivamente, a lei-quadro dos Institutos Públicos, o diploma orgânico e os estatutos do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, IP) e o regime das despesas públicas, o Conselho Directivo do mesmo Instituto delibera:
 
-1. Delegar, na licenciada Ana Margarida Magalhães Vasques, Directora do Departamento de Gestão da Dívida, a competência para a prática dos seguintes actos, no âmbito do Departamento de Gestão da Dívida, e sem prejuízo do poder de avocação:
+1. Delegar, na licenciada [nome], Directora do Departamento de Gestão da Dívida, a competência para a prática dos seguintes actos, no âmbito do Departamento de Gestão da Dívida, e sem prejuízo do poder de avocação:
 
 1.1. Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de (euro)500,00, desde que não se trate de aquisições da competência do Departamento de Apoio Técnico, ou a sua urgência o justifique;
 
@@ -134,4 +136,4 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 3. A presente delegação de competências produz efeitos à data de 1 de Janeiro de 2008, considerando-se ratificados os actos entretanto praticados no âmbito das competências ora delegadas.
 
-22 de Maio de 2008. - O Conselho Directivo: José Gaspar - Nelson Ferreira - Joaquina Franco.
+22 de Maio de 2008. - O Conselho Directivo: [nome] - [nome] - [nome].

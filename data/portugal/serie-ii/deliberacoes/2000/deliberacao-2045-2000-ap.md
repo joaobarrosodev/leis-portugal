@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 2045/2000 - AP. - Por deliberação do conselho de administração de 17 de Outubro de 2000:
 
-Josefa Marques - nomeada provisoriamente, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2000, precedendo concurso, para a categoria de operador de lavandaria do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos dos n.os 1 e 2 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, a que corresponde o escalão 1, ìndice 132, nos termos do artigo 41.º do decreto-lei de execução orçamental para o ano de 2000.
+[nome] - nomeada provisoriamente, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2000, precedendo concurso, para a categoria de operador de lavandaria do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos dos n.os 1 e 2 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, a que corresponde o escalão 1, ìndice 132, nos termos do artigo 41.º do decreto-lei de execução orçamental para o ano de 2000.
 
 A seu pedido, foi rescindido o contrato de trabalho a termo certo, à data da nomeação.
 

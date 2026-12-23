@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +111,9 @@ O Sítio Arqueológico de Frielas integra duas unidades patrimoniais, com extens
 
 i) A villa romana, com provável origem Alto Imperial, revela uma estrutura com cronologia do séc. III - IV d.C. tendo sido escavada a pars urbana, com peristilo e dois compartimentos com vestígios de pavimento em mosaico. Regista ocupações da Antiguidade Tardia, com abandono no séc. VII e reocupações em período medieval-moderno. A área estimada para a villa romana ascende a 3500m2.
 
-ii) A Capela de Santa Catarina, construção contemporânea de D. Dinis, séc. XIV, relacionada com o Paço Real contemporâneo. Registam-se posteriores reconstruções (séc. XVII - XVIII), provavelmente pós terramoto. Esta estrutura foi implantada sobre a villa romana, evidência atestada em campanhas arqueológicas.
+ii) A Capela de Santa Catarina, construção contemporânea de [nome], séc. XIV, relacionada com o [nome] contemporâneo. Registam-se posteriores reconstruções (séc. XVII - XVIII), provavelmente pós terramoto. Esta estrutura foi implantada sobre a villa romana, evidência atestada em campanhas arqueológicas.
 
-Na área a classificar poderão ainda encontrar-se as ruínas do Paço Real de Frielas, construção atribuída a D. Dinis, apenas referidas na documentação histórica, ainda sem confirmação arqueológica.
+Na área a classificar poderão ainda encontrar-se as ruínas do [nome], construção atribuída a [nome], apenas referidas na documentação histórica, ainda sem confirmação arqueológica.
 
 A classificação do Sítio Arqueológico de Frielas reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: testemunho notável de vivências e factos históricos; extensão do bem e o que nela se reflete do ponto de vista da memória coletiva, importância do ponto de vista da investigação histórica e científica.
 

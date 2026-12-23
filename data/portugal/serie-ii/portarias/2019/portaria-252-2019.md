@@ -4,7 +4,7 @@ id: pt:dre:122109530:por
 title: Portaria n.º 252/2019
 short_title: null
 summary: Autoriza a Soflusa - Sociedade Fluvial de Transportes, S. A., a proceder à repartição dos encargos com o contrato
-  de aquisição de serviços de reparação e docagem do catamarã Cesário Verde
+  de aquisição de serviços de reparação e docagem do catamarã [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ A Empresa Soflusa - Sociedade Fluvial de Transportes, S. A., tem por objeto a ex
 
 Para o desenvolvimento da sua atividade, a Soflusa, S. A., dispõe de uma frota de navios.
 
-No quadro do desenvolvimento da atividade de transporte fluvial de passageiros, verifica-se a necessidade de proceder a intervenção no catamarã Cesário Verde, designadamente a docagem para a realização de serviços de reparação, com vista a repor as respetivas condições de operacionalidade e a assegurar o adequado serviço público, nos termos do Regime Jurídico do Serviço Público de Transportes de Passageiros (RJSPTP).
+No quadro do desenvolvimento da atividade de transporte fluvial de passageiros, verifica-se a necessidade de proceder a intervenção no catamarã [nome], designadamente a docagem para a realização de serviços de reparação, com vista a repor as respetivas condições de operacionalidade e a assegurar o adequado serviço público, nos termos do Regime Jurídico do Serviço Público de Transportes de Passageiros (RJSPTP).
 
-Neste contexto, torna-se necessária a repartição de encargos em mais de um ano económico, repartidos pelos anos de 2018 e 2019, no montante global máximo (euro) 158.932,50 (cento e cinquenta e oito mil novecentos e trinta e dois euros e cinquenta cêntimos), valor ao qual acresce o IVA à taxa legal em vigor, para fazer face aos encargos com o contrato de aquisição de serviços de reparação e docagem do catamarã Cesário Verde, ao abrigo do disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho.
+Neste contexto, torna-se necessária a repartição de encargos em mais de um ano económico, repartidos pelos anos de 2018 e 2019, no montante global máximo (euro) 158.932,50 (cento e cinquenta e oito mil novecentos e trinta e dois euros e cinquenta cêntimos), valor ao qual acresce o IVA à taxa legal em vigor, para fazer face aos encargos com o contrato de aquisição de serviços de reparação e docagem do catamarã [nome], ao abrigo do disposto nos n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho.
 
 Assim:
 
@@ -113,7 +115,7 @@ Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 ###### Artigo 1.º
 
-Fica a Soflusa - Sociedade Fluvial de Transportes, S. A., autorizada a proceder à repartição de encargos com o contrato de aquisição de serviços de reparação e docagem do catamarã Cesário Verde, até ao montante global estimado de (euro)158.932,50 (cento e cinquenta e oito mil novecentos e trinta e dois euros e cinquenta cêntimos), valor ao qual acresce o IVA à taxa legal em vigor.
+Fica a Soflusa - Sociedade Fluvial de Transportes, S. A., autorizada a proceder à repartição de encargos com o contrato de aquisição de serviços de reparação e docagem do catamarã [nome], até ao montante global estimado de (euro)158.932,50 (cento e cinquenta e oito mil novecentos e trinta e dois euros e cinquenta cêntimos), valor ao qual acresce o IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Ordem do Infante D. Henrique
 
 Cavaleiro
 
-Comissário António Relvas Pereira.»
+[nome].»
 
 deve ler-se:
 
@@ -107,7 +109,7 @@ Ordem do Infante D. Henrique
 
 Oficial
 
-Comissário António Relvas Pereira.»
+[nome].»
 
 12 de dezembro de 2022. - A Secretária-Geral das Ordens, Ana Cristina Baptista.
 

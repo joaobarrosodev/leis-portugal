@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Edital n.º 9/2003 (2.ª série) - AP
 
-Edital n.º 9/2003 (2.ª série) - AP. - Plano de Pormenor de Requalificação e Renovação Urbana de Paçô do Monte. - Dr. José Emílio Pedreira Moreira, presidente da Câmara Municipal de Monção:
+Edital n.º 9/2003 (2.ª série) - AP. - Plano de Pormenor de Requalificação e Renovação Urbana de [nome]. - Dr. José Emílio Pedreira Moreira, presidente da Câmara Municipal de Monção:
 
-Faz público que, nos termos do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, foi deliberado por esta Câmara Municipal de Monção na sua reunião ordinária de 13 de Novembro de 2002, iniciar a elaboração do Plano de Pormenor de Requalificação e Renovação Urbana de Paçô do Monte, de que se anexa a delimitação da área de intervenção em planta à escala 1:2000, sendo definido como prazo de conclusão, nos termos do n.º 1 do artigo 81.º do mesmo diploma legal, um ano a contar da aprovação do seu início, pelo que deverá estar concluído em Outubro de 2003, com a sua aprovação pela Assembleia Municipal.
+Faz público que, nos termos do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, foi deliberado por esta Câmara Municipal de Monção na sua reunião ordinária de 13 de Novembro de 2002, iniciar a elaboração do Plano de Pormenor de Requalificação e Renovação Urbana de [nome], de que se anexa a delimitação da área de intervenção em planta à escala 1:2000, sendo definido como prazo de conclusão, nos termos do n.º 1 do artigo 81.º do mesmo diploma legal, um ano a contar da aprovação do seu início, pelo que deverá estar concluído em Outubro de 2003, com a sua aprovação pela Assembleia Municipal.
 
 Subjacente à decisão da Câmara Municipal estão os seguintes fundamentos:
 

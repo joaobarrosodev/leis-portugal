@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 948/2003 - AP. - Por deliberação do conselho de administração de 16 de Julho de 2003:
 
-Elisa Maria Ferreira Gomes da Conceição Costa - nomeada, precedendo concurso interno geral de acesso, na categoria de técnico principal de farmácia, do quadro do pessoal do Centro Hospitalar da Póvoa de Varzim/ Vila do Conde, ficando exonerada do lugar que ocupava no quadro de pessoal do Hospital de São João.
+[nome] - nomeada, precedendo concurso interno geral de acesso, na categoria de técnico principal de farmácia, do quadro do pessoal do Centro Hospitalar da Póvoa de Varzim/ Vila do Conde, ficando exonerada do lugar que ocupava no quadro de pessoal do Hospital de São João.
 
 16 de Julho de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,35 +98,35 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º e 2.º grau os trabalhadores infra elencados, que agora cessam funções, com efeitos a 31 de julho de 2026:
 
-Graça da Conceição Candeias Guerreiro Nunes, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional do Alentejo Litoral;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional do Alentejo Litoral;
 
-Fernando Manuel Guerreiro Coelho, no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional do Alentejo Litoral;
+[nome], no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional do Alentejo Litoral;
 
-João Francisco Murcho Lavradorinho, no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional do Alentejo Litoral;
+[nome], no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional do Alentejo Litoral;
 
-Paula Maria Oliveira Caeiro, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Évora;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Évora;
 
-Deolinda Veladas Ramalho, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Évora;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Évora;
 
-Rui Manuel Cosme Estriga, no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Évora;
+[nome], no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Évora;
 
-José Carlos Belchior Nobre de Brito, no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Beja;
+[nome], no cargo de Diretor de Centro do Centro de Emprego e Formação Profissional de Beja;
 
-Ana Isabel Vieira Capeta dos Santos, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Beja;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Beja;
 
-Noel Ricardo Estevens Farinho, no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Beja;
+[nome], no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Beja;
 
-Custódia Maria Sequeira Alho, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Beja;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Beja;
 
-Paula Cristina Valentim Carrasco, no cargo de Diretora Adjunta do Centro de Emprego e Formação Profissional de Beja;
+[nome], no cargo de Diretora Adjunta do Centro de Emprego e Formação Profissional de Beja;
 
-Maria da Conceição Ferreira e Silva, no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Portalegre;
+[nome], no cargo de Diretora de Centro do Centro de Emprego e Formação Profissional de Portalegre;
 
-Madalena Maria Martins Dias, no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Portalegre;
+[nome], no cargo de Diretora Adjunta de Centro do Centro de Emprego e Formação Profissional de Portalegre;
 
-Paulo Alexandre Perre Tavares, no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Portalegre;
+[nome], no cargo de Diretor Adjunto de Centro do Centro de Emprego e Formação Profissional de Portalegre;
 
-Luís Miguel de Oliveira Gonçalves Raposo, no cargo de Coordenador de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e de Formação Profissional do Alentejo Litoral.
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão da Qualificação, do Centro de Emprego e de Formação Profissional do Alentejo Litoral.
 
 2026-08-25. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,9 +136,9 @@ Nos termos e para os efeitos do disposto no n.º 1 do artigo 4.º do [Decreto-Le
 
 a) Poço de Penso, da zona de abastecimento de Serrazes;
 
-b) Vale Grande 2, da zona de abastecimento de Rompecilha;
+b) Vale [morada], da zona de abastecimento de Rompecilha;
 
-c) Poço de Figueiredo de Alva, da zona de abastecimento de Figueiredo de Alva.
+c) [nome], da zona de abastecimento de Figueiredo de Alva.
 
 2 - A massa de água onde se localizam as captações, o Maciço Antigo Indiferenciado da Bacia do Vouga (PTA0X1RH4), foi classificada, no âmbito do Plano de Gestão de Região Hidrográfica do Vouga, Mondego e Lis, 3.º Ciclo (PGRH RH4A 2022-2027), com Estado Global Bom.
 
@@ -258,7 +260,7 @@ Poço de Penso
 | 30 | 763,4 | 121665,2 |
 | 31 | 760,0 | 121663,0 |
 
-Vale Grande 2
+Vale [morada]
 
 | Vértice | X (metros) | Y (metros) |
 | --- | --- | --- |
@@ -267,7 +269,7 @@ Vale Grande 2
 | 3 | 7750,065 | 134970,0 |
 | 4 | 7748,968 | 134972,9 |
 
-Poço de Figueiredo de Alva
+[nome]
 
 | Vértice | X (metros) | Y (metros) |
 | --- | --- | --- |
@@ -282,7 +284,7 @@ Nota. - As coordenadas dos vértices encontram-se no sistema de coordenadas EPSG
 
 (a que se refere o n.º 2 do artigo 3.º)
 
-Poço de Figueiredo de Alva
+[nome]
 
 | Vértice | X (metros) | Y (metros) |
 | --- | --- | --- |
@@ -332,7 +334,7 @@ Representação das zonas de proteção
 
 Base: Extrato da Carta Militar de Portugal - 1:25000 (IGeoE)
 
-Poço de Figueiredo de Alva
+[nome]
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/933788368/933789157.png) |
 | --- |

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim, torna-se público que, após a publicação do Regulamento supra referido
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e publicitados na página eletrónica do Município.
 
-E eu, Raquel Conceição da Silva Pinheiro Leite, Coordenadora Técnica da Secção Administrativa de Apoio aos Órgãos Autárquicos, o subscrevi.
+E eu, [nome], Coordenadora Técnica da Secção Administrativa de Apoio aos Órgãos Autárquicos, o subscrevi.
 
 06 de outubro de 2015. - O Presidente da Câmara Municipal, assinado, José Alberto Quintino, Eng.
 

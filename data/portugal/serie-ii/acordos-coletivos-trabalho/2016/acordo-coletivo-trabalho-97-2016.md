@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ Manuel Augusto Soares Machado, Presidente da Câmara Municipal de Coimbra, em cu
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, Secretário-Geral do SINTAP e membro da Comissão Executiva da FESAP
+[nome], Secretário-Geral do SINTAP e membro da Comissão Executiva da FESAP
 
-José Ribeiro Jacinto dos Santos, Secretário Nacional do SINTAP e da FESAP
+[nome], Secretário Nacional do SINTAP e da FESAP
 
-Carlos Alberto Costa Pereira Simões Ferreira, Secretário Nacional do Sindicato Nacional dos Bombeiros Profissionais
+[nome], Secretário Nacional do Sindicato Nacional dos Bombeiros Profissionais
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -657,11 +659,11 @@ Pela Associação Sindical:
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, Membro da Comissão Executiva da FESAP, Vice-Secretário-Geral, Secretário-Geral do SINTAP, e mandatário para este efeito.
+[nome], Membro da Comissão Executiva da FESAP, Vice-Secretário-Geral, Secretário-Geral do SINTAP, e mandatário para este efeito.
 
-José Ribeiro Jacinto dos Santos, Membro do Secretariado Nacional da FESAP, Secretário Nacional do SINTAP, e mandatário para este efeito.
+[nome], Membro do Secretariado Nacional da FESAP, Secretário Nacional do SINTAP, e mandatário para este efeito.
 
-Carlos Alberto Costa Pereira Simões Ferreira, Membro do Secretariado Nacional do Sindicato Nacional dos Bombeiros Profissionais, e mandatário para este efeito.
+[nome], Membro do Secretariado Nacional do Sindicato Nacional dos Bombeiros Profissionais, e mandatário para este efeito.
 
 Depositado em 11 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 407/2015, a fls. 89 do Livro n.º 1.
 

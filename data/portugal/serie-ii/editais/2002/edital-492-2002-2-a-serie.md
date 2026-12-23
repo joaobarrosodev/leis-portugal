@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,12 +152,12 @@ d) Experiência mínima de dois anos em trabalhos relacionados com o turismo.
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Mestre Maria do Céu Almeida, professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
+Presidente - Mestre [nome], professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Vogais:
 
-Mestre Jaime Abrantes da Silva Matos, professor-adjunto do Instituto Superior de Contabilidade e Administração.
+Mestre [nome], professor-adjunto do Instituto Superior de Contabilidade e Administração.
 
-Mestre Rita Maria Carneiro Anselmo de Almeida, professora-adjunta de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
+Mestre [nome], professora-adjunta de nomeação provisória da Escola Superior de Hotelaria e Turismo do Estoril.
 
 14 de Janeiro de 2002. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

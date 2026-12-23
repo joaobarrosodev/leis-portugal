@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1152761153:por
 title: Deliberação n.º 876/2026
 short_title: null
-summary: Delegação de competências do conselho de administração na vogal executiva, Dr.ª Teresa Cristina Vaz Fernandes.
+summary: Delegação de competências do conselho de administração na vogal executiva, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 876/2026
 
-Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído nos Estatutos das Unidades Locais de Saúde, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, na sua versão atual, conjugado com n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1, do artigo 14.º, do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial e considerando o previsto no n.º 6, do art.º 3.º do Regulamento do Conselho de Administração, aprovado na sua reunião do dia 02 de abril de 2026, o Conselho de Administração da Unidade Local de Saúde de S. José, E. P. E., deliberou delegar, na sua Vogal Executiva, Teresa Cristina Vaz Fernandes, com faculdade de subdelegação, e para ser exercida em respeito e em cumprimento das normas e procedimentos internos vigentes, a competência para: no que respeita às reuniões do Conselho de Administração, proceder à assinatura das certidões e extratos das atas e das deliberações que das mesmas constam.
+Ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído nos Estatutos das Unidades Locais de Saúde, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, na sua versão atual, conjugado com n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1, do artigo 14.º, do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial e considerando o previsto no n.º 6, do art.º 3.º do Regulamento do Conselho de Administração, aprovado na sua reunião do dia 02 de abril de 2026, o Conselho de Administração da Unidade Local de Saúde de [nome], E. P. E., deliberou delegar, na sua Vogal Executiva, [nome], com faculdade de subdelegação, e para ser exercida em respeito e em cumprimento das normas e procedimentos internos vigentes, a competência para: no que respeita às reuniões do Conselho de Administração, proceder à assinatura das certidões e extratos das atas e das deliberações que das mesmas constam.
 
 A presente decisão produz efeitos desde o dia 24/02/2026, ficando, por este meio, ratificados todos os atos praticados no âmbito dos poderes ora subdelegados.
 

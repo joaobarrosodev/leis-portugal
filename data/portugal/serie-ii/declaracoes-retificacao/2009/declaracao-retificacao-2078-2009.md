@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 2078/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, página n.º 31598, o [Despacho (extracto) n.º 18258/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/18258-2009-1364940), rectifica-se que, onde se lê: "... concedida licença sem remuneração de longa duração ... à Licenciada Maria da Graça Paulo Gomes Nunes" deve ler-se: "...concedida licença sem remuneração pelo período de um ano... à Licenciada Maria da Graça Paulo Gomes Nunes"
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 151, de 6 de Agosto de 2009, página n.º 31598, o [Despacho (extracto) n.º 18258/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/18258-2009-1364940), rectifica-se que, onde se lê: "... concedida licença sem remuneração de longa duração ... à Licenciada [nome]" deve ler-se: "...concedida licença sem remuneração pelo período de um ano... à Licenciada [nome]"
 
 10 de Agosto de 2009. - A Administradora, Maria Helena Fonseca Agostinho Freixinho.
 

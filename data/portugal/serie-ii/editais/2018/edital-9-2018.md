@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:114464190:por
 title: Edital n.º 9/2018
 short_title: null
-summary: Regulamento Municipal de Utilização e Funcionamento do Pavilhão Desportivo Álvaro Magalhães
+summary: Regulamento Municipal de Utilização e Funcionamento do Pavilhão Desportivo [nome]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 9/2018
 
-Ângelo Manuel Mendes Moura, Presidente da Câmara Municipal de Lamego, torna público que a Assembleia Municipal de Lamego, em sua sessão ordinária de 24 de novembro de 2017, sob proposta da Câmara Municipal aprovada em reunião de 20 de novembro de 2017, deliberou aprovar o "Regulamento municipal de utilização e funcionamento do Pavilhão Desportivo Álvaro Magalhães", documento que esteve em apreciação pública, conforme publicação no Diário da República, 2.ª série, n.º 185, de 25 de setembro de 2017, e relativamente ao qual não foi apresentada qualquer sugestão ou reclamação.
+Ângelo Manuel Mendes Moura, Presidente da Câmara Municipal de Lamego, torna público que a Assembleia Municipal de Lamego, em sua sessão ordinária de 24 de novembro de 2017, sob proposta da Câmara Municipal aprovada em reunião de 20 de novembro de 2017, deliberou aprovar o "Regulamento municipal de utilização e funcionamento do Pavilhão Desportivo [nome]", documento que esteve em apreciação pública, conforme publicação no Diário da República, 2.ª série, n.º 185, de 25 de setembro de 2017, e relativamente ao qual não foi apresentada qualquer sugestão ou reclamação.
 
 Mais torna público que o referido regulamento entra em vigor no quinto dia após a sua publicação no Diário da República, nos termos do artigo 140.º, do Código do Procedimento Administrativo.
 

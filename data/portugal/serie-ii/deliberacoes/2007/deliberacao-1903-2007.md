@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1873001:por
 title: Deliberação n.º 1903/2007
 short_title: null
-summary: Autorização de pedido de licença sem vencimento por um ano a Nélia Christine Miranda de Farias Tinoco
+summary: Autorização de pedido de licença sem vencimento por um ano a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1903/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 5 de Julho de 2007, foi autorizado o pedido de licença sem vencimento por um ano a Nélia Christine Miranda de Farias Tinoco, assistente hospitalar de pneumologia, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 14 de Agosto de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar do Médio Ave, E. P. E., de 5 de Julho de 2007, foi autorizado o pedido de licença sem vencimento por um ano a [nome], assistente hospitalar de pneumologia, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 14 de Agosto de 2007.
 
 13 de Setembro de 2007. - O Presidente do Conselho de Administração, José Maria Dias.

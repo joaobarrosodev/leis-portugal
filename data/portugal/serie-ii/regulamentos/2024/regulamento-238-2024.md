@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,7 +189,7 @@ A Câmara Municipal de Odivelas reserva-se o direito de divulgar a atribuição 
 
 1 - O Município de Odivelas, com sede na Rua Guilherme Gomes Fernandes, n.º 72, 2675-267 Odivelas, é a entidade responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços municipais e no âmbito das atribuições e competências dos municípios.
 
-2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, a Encarregada de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso, Urbanização da Ribeirada, 2675-432 Odivelas.
+2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, a Encarregada de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso, Urbanização [morada] Odivelas.
 
 3 - Os dados pessoais são recolhidos pelo Município de Odivelas para arquivo histórico e ao abrigo do RGPD.
 
@@ -261,7 +263,7 @@ CAE:
 
 A empresa tem algum tipo de certificação?
 
-Sim Não
+[nome]
 
 a) No caso de ter respondido afirmativamente, indique a natureza da certificação:
 

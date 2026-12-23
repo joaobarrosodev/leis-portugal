@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Aviso (extrato) n.º 8659/2024/2
 
-Nos termos do disposto no artigos 18.º e 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 15 de janeiro, na sua atual redação, aplicável por força da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na sua atual redação, que procede à adaptação do Estatuto Pessoal Dirigente à Administração Local, faz-se público que, por despacho de 05/04/2024 da Senhora Vereadora do Pelouro da Saúde e Qualidade de Vida, Juventude e Desporto, e Pelouro dos Recursos Humanos, Serviços Jurídicos e Proteção Civil, Dra. Catarina Araújo, foi autorizada a abertura e publicação, em www.bep.gov.pt a partir da data de publicação do presente aviso e pelo prazo de 10 dias úteis, do seguinte procedimento concursal de seleção para o provimento de cargo de direção superior de 1.º grau - Diretor Municipal de Cultura e Património (Ref.ª 2024-37).
+Nos termos do disposto no artigos 18.º e 19.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), 15 de janeiro, na sua atual redação, aplicável por força da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, na sua atual redação, que procede à adaptação do Estatuto Pessoal Dirigente à Administração Local, faz-se público que, por despacho de 05/04/2024 da Senhora Vereadora do Pelouro da Saúde e Qualidade de Vida, Juventude e Desporto, e Pelouro dos Recursos Humanos, Serviços Jurídicos e Proteção Civil, Dra. [nome], foi autorizada a abertura e publicação, em www.bep.gov.pt a partir da data de publicação do presente aviso e pelo prazo de 10 dias úteis, do seguinte procedimento concursal de seleção para o provimento de cargo de direção superior de 1.º grau - Diretor Municipal de Cultura e Património (Ref.ª 2024-37).
 
 A indicação dos requisitos formais de provimento, de perfil pretendido, da composição do júri e dos métodos de seleção será publicitada na Bolsa de Emprego Público (BEP) e na Plataforma de Recrutamento da Câmara Municipal do Porto (https://recrutamentocmp.cm-porto.pt/procedimentos).
 

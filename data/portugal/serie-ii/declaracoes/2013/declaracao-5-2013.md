@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2856291:por
 title: Declaração n.º 5/2013
 short_title: null
-summary: Denominação do Agrupamento de Escolas Dr. José Leite de Vasconcelos, Tarouca
+summary: Denominação do Agrupamento de Escolas Dr. [nome], Tarouca
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 5/2013
 
-Em cumprimento com o n.º 4 do artigo 8.º do [Decreto-Lei n.º 299/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2007-640666) de 22 de Agosto, em que a denominação do Agrupamento de Escolas deverá coincidir com a denominação da escola sede, Eduardo da Costa Almeida, Diretor do anterior Agrupamento de Escolas de Tarouca, declara que este passará a denominar-se como Agrupamento de Escolas Dr. José Leite de Vasconcelos, Tarouca.
+Em cumprimento com o n.º 4 do artigo 8.º do [Decreto-Lei n.º 299/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-2007-640666) de 22 de Agosto, em que a denominação do Agrupamento de Escolas deverá coincidir com a denominação da escola sede, [nome], Diretor do anterior Agrupamento de Escolas de Tarouca, declara que este passará a denominar-se como Agrupamento de Escolas Dr. [nome], Tarouca.
 
 21 de janeiro de 2013. - O Diretor, Eduardo da Costa Almeida.
 

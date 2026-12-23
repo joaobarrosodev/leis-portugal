@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,47 +89,47 @@ Lista unitária de ordenação final do procedimento concursal de recrutamento c
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do conselho de Administração do Centro Hospitalar Universitário Cova da Beira, E. P. E., de 15 de dezembro de 2022, do procedimento concursal comum conducente ao preenchimento de nove postos de trabalho, na categoria de Enfermeiro Especialista em Enfermagem Médico-Cirúrgica, da carreira especial de enfermagem e da carreira de enfermagem do mapa de pessoal do Centro Hospitalar Universitário Cova da Beira, E. P. E., aberto pelo Aviso n.º 11564-B/2022, de 06 de junho, publicado no Diário da República, 2.ª série, n.º 109, página 574-(3).
 
-1.º Luís Norberto Rocha da Cruz - 15,21 valores
+1.º [nome] - 15,21 valores
 
-2.ª Elisabete Alexandre Gravito Fernandes - 14,10 valores
+2.ª [nome] - 14,10 valores
 
-3.ª Ana Rita Rogeiro Pinto Rojão - 13,96 valores
+3.ª [nome] - 13,96 valores
 
-4.ª Maria Odete Martins Fernandes Monteiro - 13,76 valores
+4.ª [nome] - 13,76 valores
 
-5.º Carlos Miguel Gonçalves Dinis - 13,52 valores
+5.º [nome] - 13,52 valores
 
-6.ª Maria Emília Nunes do Couto Pereira - 12,83 valores
+6.ª [nome] - 12,83 valores
 
-7.ª Maria Paula Peres Monteiro - 12,68 valores
+7.ª [nome] - 12,68 valores
 
-8.º João Manuel Infante Martins Dias - 12,43 valores
+8.º [nome] - 12,43 valores
 
-9.ª Anabela Correia Santarém Moreira - 12,30 valores
+9.ª [nome] - 12,30 valores
 
-10.ª Carina Isabel Baltazar Pereira - 12,18 valores
+10.ª [nome] - 12,18 valores
 
-11.ª Ana Cristina Carrola Pinheiro Macedo Mendes - 12,09 valores
+11.ª [nome] - 12,09 valores
 
-12.ª Anabela Salvado Tomás Luís - 12,08 valores
+12.ª [nome] - 12,08 valores
 
-13.º Frederico Duarte Teixeira - 12,05 valores
+13.º [nome] - 12,05 valores
 
-14.ª Cristina Maria Pinto Figueiredo - 11,78 valores
+14.ª [nome] - 11,78 valores
 
-15.ª Maria Gertrudes Cavalheiro Duarte - 11,71 valores
+15.ª [nome] - 11,71 valores
 
-16.º António Alberto Dias Pereira - 11,55 valores
+16.º [nome] - 11,55 valores
 
-17.ª Delfina Maria Cunha Vaz Quelhas - 11,51 valores
+17.ª [nome] - 11,51 valores
 
-18.ª Florbela Aguilar Carrão Perez - 11,41 valores
+18.ª [nome] - 11,41 valores
 
-19.ª Andreia Isabel Marques Afonso Carvalho - 10,90 valores
+19.ª [nome] - 10,90 valores
 
-20.ª Carina Isabel Gil Querido - 10,65 valores
+20.ª [nome] - 10,65 valores
 
-21.ª Cátia Andreia Figueiredo Ladeira - 10,65 valores
+21.ª [nome] - 10,65 valores
 
 8 de março de 2023. - O Presidente do Conselho de Administração, Dr. João José Casteleiro Alves.
 

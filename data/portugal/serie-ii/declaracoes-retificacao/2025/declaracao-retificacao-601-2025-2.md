@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão, retifica-se que o Despacho n.º 6772/2025, publicado no Diário da República, 2.ª série, n.º 119, de 24 de junho de 2025, deve ser republicado nos seguintes termos:
 
-«1 - Nos termos do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º, todos do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada Ana Cristina Vargas de Sousa Petronilho, para o exercício de funções na área da sua especialidade.
+«1 - Nos termos do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º, todos do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada [nome], para o exercício de funções na área da sua especialidade.
 
 2 - A ora designada auferirá o estatuto remuneratório equiparado ao de adjunto, nos termos do disposto no n.º 6 do artigo 13.º do decreto-lei supracitado.
 
@@ -102,31 +104,7 @@ Por ter saído com inexatidão, retifica-se que o Despacho n.º 6772/2025, publi
 
 Nota curricular
 
-Nome: Ana Cristina Vargas de Sousa Petronilho.
-
-Habilitações académicas:
-
-Licenciatura em Comunicação Social e Cultural - variante Comunicação Social, na Faculdade de Ciências Humanas da Universidade Católica Portuguesa.
-
-Experiência profissional:
-
-Desde 5 de abril de 2024 até à data - adjunta no Gabinete do Ministro da Educação, Ciência e Inovação do XXIV Governo Constitucional;
-
-Março de 2023 a abril de 2024 - jornalista no jornal ECO;
-
-Janeiro de 2022 a fevereiro de 2023 - jornalista na Secção de Empresas, responsável pelas áreas de aviação, turismo e imobiliário;
-
-Janeiro de 2020 a dezembro de 2021 - assessora de imprensa do Sindicato Nacional do Ensino Superior;
-
-Agosto de 2016 a dezembro de 2019 - jornalista nos jornais i e Sol;
-
-Janeiro de 2009 a abril de 2016 - jornalista do jornal Diário Económico;
-
-Abril de 2009 a janeiro de 2011 - jornalista do suplemento semanal Universidades;
-
-Setembro de 2008 a janeiro de 2009 - jornalista freelancer no jornal Briefing;
-
-Outubro de 2004 a fevereiro de 2005 - jornalista estagiária da secção de cultura no jornal O Público.»
+[…]
 
 25 de junho de 2025. - O Secretário-Geral da Educação e Ciência, Raúl Capaz Coelho.
 

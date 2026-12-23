@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2098/2001 - AP. - Por despacho do conselho de administração de 26 de Outubro de 2001:
 
-Paula Cristina Silva Oliveira Baptista, técnica principal de radiologia - autorizada a nomeação, por urgente conveniência de serviço, para o exercício de funções de coordenadora, nos termos dos n.os 2, 3 e 6 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, escalão 1, índice 230, da carreira de técnico de diagnóstico e terapêutica, com efeitos a 1 de Novembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal de radiologia - autorizada a nomeação, por urgente conveniência de serviço, para o exercício de funções de coordenadora, nos termos dos n.os 2, 3 e 6 do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, escalão 1, índice 230, da carreira de técnico de diagnóstico e terapêutica, com efeitos a 1 de Novembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Novembro de 2001. - O Administrador-Delegado, Luís Manuel Chaves Soveral Botelho.

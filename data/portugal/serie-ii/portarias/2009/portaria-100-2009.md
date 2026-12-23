@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,24 +96,24 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TOPS:
 
-ASPOFG TOPS 135682 J, Irina Moniz da Silva, COFA.
+[nome] [número] J, [nome], COFA.
 
-ASPOFG TOPS 135712 D, Cátia Sofia Guerra Antunes, COFA.
+[nome] [número] D, [nome], COFA.
 
-ASPOFG TOPS 135615 B, Ana Carina Ferreirinha Mendonça, BA4.
+[nome] [número] B, [nome], BA4.
 
-ASPOFG TOPS 135600 D, Daniel Cardoso Botelho Vinhais Pereira, BA11.
+[nome] [número] D, [nome], BA11.
 
-ASPOFG TOPS 135681 L, Marcelo de Almeida Silveira, BA6.
+[nome] [número] L, [nome], BA6.
 
-ASPOFG TOPS 135614 D, Tiago Ferreira Lourenço, BA1.
+[nome] [número] D, [nome], BA1.
 
-ASPOFG TOPS 135597 L, José Eduardo Martins Felgueiras, BA5.
+[nome] [número] L, [nome], BA5.
 
-ASPOFG TOPS 135596 B, Alexandra Paula Rodrigues, BA11.
+[nome] [número] B, [nome], BA11.
 
-ASPOFG TOPS 135599 G, Carlos Costa Campos, CZAA.
+[nome] [número] G, [nome], CZAA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Dezembro de 2007.
 
-10 de Dezembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Carlos Alberto de Carvalho Gromicho, MGEN/PILAV.
+10 de Dezembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

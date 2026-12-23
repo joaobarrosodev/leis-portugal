@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ As taxas devidas pela ocupação da via pública, mercados e feiras, publicidade
 
 ###### Artigo 8.º — Utilização de recinto desportivo
 
-1 - A Junta de Freguesia da Ajuda tem a gestão do Recinto Polidesportivo "Eduardo Bairrada".
+1 - A Junta de Freguesia da Ajuda tem a gestão do Recinto Polidesportivo "[nome]".
 
 2 - As taxas pagas pela utilização do recinto desportivo, previstas no anexo iv, têm como base de cálculo os custos totais necessários para a manutenção do serviço, o número de habitantes da freguesia e o valor hora do(s) funcionário(s) afeto(s) ao mesmo, expressando-se através da seguinte fórmula:
 

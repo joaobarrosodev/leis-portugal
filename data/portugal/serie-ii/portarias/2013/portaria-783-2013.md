@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1955616:por
 title: Portaria n.º 783/2013
 short_title: null
-summary: Promove ao posto de segundo-tenente da classe de técnicos navais em regime de contrato o subtenente Simão César Costa
-  Pereira
+summary: Promove ao posto de segundo-tenente da classe de técnicos navais em regime de contrato o subtenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 1 - Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de segundo-tenente, o subtenente da classe de Técnicos Navais em Regime de Contrato:
 
-9103908 Simão César Costa Pereira
+[número] [nome]
 
 que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 299.º e 305.º do mencionado estatuto, a contar de 24 de outubro de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 68.º, ambos daquele estatuto.
 

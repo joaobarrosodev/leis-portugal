@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Portaria n.º 387/2013
 
-O Mosteiro do Santo Sepulcro, também designado por Mosteiro das Águas Santas, fica localizado na Quinta do Mosteiro, correspondente à antiga cerca monástica. A fundação do cenóbio, remontando ao século XII e ao início da nacionalidade, esteve relacionada com o estabelecimento da Ordem do Santo Sepulcro em Portugal por intermédio de D. Teresa, mulher do Conde D. Henrique, que decidiu sediar um mosteiro dos Cavaleiros do Santo Sepulcro, a primeira casa da Ordem na Península Ibérica, na antiga Vila Nova de Penalva.
+O Mosteiro do Santo Sepulcro, também designado por Mosteiro das Águas Santas, fica localizado na Quinta do Mosteiro, correspondente à antiga cerca monástica. A fundação do cenóbio, remontando ao século XII e ao início da nacionalidade, esteve relacionada com o estabelecimento da Ordem do Santo Sepulcro em Portugal por intermédio de [nome], mulher do [nome], que decidiu sediar um mosteiro dos Cavaleiros do Santo Sepulcro, a primeira casa da Ordem na Península Ibérica, na antiga Vila Nova de Penalva.
 
 As dependências monacais foram posteriormente transformadas em habitações, configurando uma tradicional casa de pátio fechado, sobradada, com balcão e escadaria em pedra no piso superior e lojas, currais e tulhas no piso térreo. A igreja, de reduzidas dimensões, manteve as suas caraterísticas originais, com portal definido por duas arquivoltas de volta perfeita com impostas salientes e cruz da Ordem do Santo Sepulcro, sendo que no interior a nave única se articula com a capela-mor através de um arco triunfal quebrado. Conservam-se ainda, nas antigas estruturas conventuais, várias marcas epigráficas, e há notícia da existência, sob a nave, de sepulturas antropomórficas. O acesso ao conjunto edificado é feito através de uma calçada tardo-medieval, assinalando-se ainda, nas proximidades, uma ponte sobre o rio Dão possivelmente coeva da fundação do mosteiro.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1460,7 +1462,7 @@ c) É interdita a instalação de qualquer antena num raio de 250 m em redor de 
 
 6 - Admitem-se excepções às alíneas a), b) e c) do n.º 2 deste artigo, desde que justificadas por razões técnicas.
 
-7 - Os projectos de infra-estruturas inseridos na zona especial de protecção ao Mosteiro e Igreja Matriz, Espaço Cultural do Reguengo do Fetal, Zona Central de São Mamede e Pia de Urso, devem sempre que possível prever a instalação de rede de telecomunicações enterradas.
+7 - Os projectos de infra-estruturas inseridos na zona especial de protecção ao Mosteiro e Igreja Matriz, Espaço Cultural do Reguengo do Fetal, Zona Central de São Mamede e [nome], devem sempre que possível prever a instalação de rede de telecomunicações enterradas.
 
 ###### Artigo 115.º — Instalação de redes de telecomunicações e distribuição de energia eléctrica
 

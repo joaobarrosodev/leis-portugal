@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:159174089:por
 title: Declaração n.º 28/2021
 short_title: null
-summary: Declaração de renúncia apresentada pelo juiz desembargador Luís Vaz das Neves
+summary: Declaração de renúncia apresentada pelo juiz desembargador [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 28/2021
 
-Em cumprimento do disposto no artigo 32.º, n.º 5, da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, declara-se que o Juiz Desembargador Luís Vaz das Neves apresentou, nesta data, declaração escrita de renúncia ao mandato de membro da Comissão de Acesso aos Documentos Administrativos, renúncia que se torna imediatamente eficaz.
+Em cumprimento do disposto no artigo 32.º, n.º 5, da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, declara-se que o Juiz Desembargador [nome] apresentou, nesta data, declaração escrita de renúncia ao mandato de membro da Comissão de Acesso aos Documentos Administrativos, renúncia que se torna imediatamente eficaz.
 
 24 de fevereiro de 2021. - O Presidente da CADA, Alberto Augusto Andrade de Oliveira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,8 +73,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1513902:por
-  label: "Extinta a Fundação Corima - Coração Imaculado de Maria, cuja personalidade jurídica foi reconhecida pelo presente\
-    \ diploma, pelo DESP.11868/2011.13.09.2011.SEPCM-PCM, DR.IIS [176] de 13.09.2011\0\0"
+  label: "Extinta a Fundação Corima - Coração [nome], cuja personalidade jurídica foi reconhecida pelo presente diploma, pelo\
+    \ DESP.11868/2011.13.09.2011.SEPCM-PCM, DR.IIS [176] de 13.09.2011\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/11868-2011-1513902
   date: '2011-09-13'
 - type: cites
@@ -97,6 +99,6 @@ validation:
 
 Portaria n.º 244/2003 (2.ª série). - Nos termos do disposto no artigo 158.º, n.º 2, do Código Civil e no artigo 17.º do [Decreto-Lei n.º 215/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1987-421775), de 29 de Maio, após publicação dos respectivos estatutos no Diário da República, 3.ª série, n.º 134, de 9 de Junho de 2001, e ao abrigo do despacho de delegação de competências n.º 12 050/2002 (2.ª série), de 7 de Maio, publicado no Diário da República, 2.ª série, n.º 122, de 27 de Maio de 2002:
 
-Manda o Governo, pelo Secretário de Estado da Administração Interna, reconhecer a Fundação Corima - Coração Imaculado de Maria.
+Manda o Governo, pelo Secretário de Estado da Administração Interna, reconhecer a Fundação Corima - Coração [nome].
 
 2 de Janeiro de 2003. - O Secretário de Estado da Administração Interna, Nuno Miguel Miranda de Magalhães.

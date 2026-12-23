@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1903/2003. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Junho de 2003:
 
-Rosa Maria da Rocha Freixo, enfermeira especialista - cessou a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 5 de Junho de 2003.
+[nome], enfermeira especialista - cessou a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 5 de Junho de 2003.
 
-Julieta da Conceição Azevedo, enfermeira especialista - cessou a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 16 de Maio de 2003.
+[nome], enfermeira especialista - cessou a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 16 de Maio de 2003.
 
 31 de Julho de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

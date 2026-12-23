@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 872/2002. - Por deliberação de 22 de Agosto de 2001 do conselho directivo:
 
-Cristina Maria Lourenço Viegas Soares, Ana Manuela Ferreira Baptista Patrão Salvé-Rainha, Paulo Renato Nóbrega Soares Reis e Ana Cristina Fernandes dos Santos Silva, assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Faro, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 1 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], assistentes administrativos vinculados ao Instituto de Solidariedade e Segurança Social em regime de contrato individual de trabalho - autorizada a requisição para o Instituto de Gestão Financeira da Segurança Social, Delegação de Faro, nos termos do artigo 31.º do [Decreto-Lei n.º 260/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1999-374620), de 7 de Julho, com efeitos a partir de 1 de Setembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Abril de 2002. - Pelo Director de Recursos Humanos, (Assinatura ilegível.)

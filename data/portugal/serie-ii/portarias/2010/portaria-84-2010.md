@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2857264:por
 title: Portaria n.º 84/2010
 short_title: null
-summary: Nomeação do coronel de cavalaria António Manuel Pereira Rodrigues Pinheiro
+summary: Nomeação do coronel de cavalaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 84/2010
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvidos o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, prorrogar por mais seis meses a nomeação do coronel de cavalaria (01912683) António Manuel Pereira Rodrigues Pinheiro, efectuada pela Portaria n.º 219/2007, de 2 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 43, de 1 de Março de 2007, para o cargo no Africa Center for Strategic Studies, em Washington, Estados Unidos da América, considerando a realização, em Portugal, em Julho de 2010, do Senior Leaders Seminar, em co-parceria com o Afric Center for Strategic Studies.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, ouvidos o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior do Exército, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, prorrogar por mais seis meses a nomeação do coronel de cavalaria ([número]) [nome], efectuada pela Portaria n.º 219/2007, de 2 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 43, de 1 de Março de 2007, para o cargo no Africa Center for Strategic Studies, em Washington, Estados Unidos da América, considerando a realização, em Portugal, em Julho de 2010, do Senior Leaders Seminar, em co-parceria com o Afric Center for Strategic Studies.
 
 A presente portaria produz efeitos a partir de 30 de Janeiro de 2010. (Isenta de visto do Tribunal de Contas).
 

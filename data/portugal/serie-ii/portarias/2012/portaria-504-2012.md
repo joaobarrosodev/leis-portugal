@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 9878-B/2012, de 20 de julho, dos Ministros de Estado e das Finanças e da Defesa Nacional, promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, as segundos-tenentes da classe de administração naval:
 
-9308999, Ângela Marisa Luís Bento;
+[número], [nome];
 
-21001, Lara Alexandra Marçal Tomás Martins;
+[número], [nome];
 
-22700, Ana Filipa de Jesus Simões Feijão;
+[número], [nome];
 
-22200, Ana Vanessa Santos Bernardes;
+[número], [nome];
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de outubro de 2012, data a partir da qual lhes conta a respetiva antiguidade de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele Estatuto. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos do n.º 1 e n.º 3 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pela [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, ficando colocadas na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estas oficiais, uma vez promovidas, e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda da 25599, primeiro-tenente da classe de administração naval Sara Lourenço Canastra.
+Estas oficiais, uma vez promovidas, e tal como vão ordenadas, deverão ser colocadas na lista de antiguidade do seu posto e classe à esquerda da [número], primeiro-tenente da classe de administração naval [nome].
 
 27 de setembro de 2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

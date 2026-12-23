@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1787057:por
 title: Deliberação n.º 1200/2012
 short_title: null
-summary: Delegação de competências no presidente da CRESAP, Prof. Doutor João Abreu de Faria Bilhim
+summary: Delegação de competências no presidente da CRESAP, Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ validation:
 
 # Deliberação n.º 1200/2012
 
-No dia 28 de maio de 2012, pelas quinze horas reuniu, no primeiro andar do edifício do Instituto Superior de Ciências Sociais e Politicas no Alto da Ajuda, a Comissão de Recrutamento e Seleção para a Administração Pública, estando presentes, o Presidente, João Abreu de Faria Bilhim, os vogais permanentes, José Luís Rocha de Nascimento, Maria Margarida dos Santos Proença de Almeida e Maria Helena Sil de Almeida Dias de Almeida, e os vogais não permanentes, Teresa Maria Caldeira Temudo Nunes, António Vasco Alves Machado, Gustavo André Esteves Alves Madeira, Carlos Manuel Silvério da Palma, Cristina Maria Lopes da Silva em representação de Maria Antónia Pereira Leite Freitas Moura Anes, Maria Teresa da Piedade Moreira em representação de Octávio Félix de Oliveira, Lisdália Maria Bairras Amaral Portas em representação de Rui Almeida Dias Fernandes, António Raul da Costa Torres Capaz Coelho, Rui Correa de Mello e José Maria Belo de Sousa Rego.
+No dia 28 de maio de 2012, pelas quinze horas reuniu, no primeiro andar do edifício do Instituto Superior de Ciências Sociais e Politicas no Alto da Ajuda, a Comissão de Recrutamento e Seleção para a Administração Pública, estando presentes, o Presidente, [nome], os vogais permanentes, [nome], [nome], e os vogais não permanentes, [nome], [nome], [nome], [nome], [nome] em representação de [nome], [nome] em representação de [nome], [nome] em representação de [nome], [nome], [nome].
 
 Ao abrigo do disposto no n.º 1 do artigo 14.º dos Estatutos da Comissão de Recrutamento e Seleção para a Administração Pública, do Anexo A, a que se refere o artigo 5.º da [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro e dos artigos, n.os 35.º, 36.º e 37.º, do Código do Procedimento Administrativo, a Comissão de Recrutamento e Seleção para a Administração Pública, deliberou, o seguinte:
 
-Delegar no Presidente Comissão de Recrutamento e Seleção para a Administração Pública, João Abreu de Faria Bilhim, com a faculdade de subdelegação, as competências para a prática dos seguintes atos:
+Delegar no Presidente Comissão de Recrutamento e Seleção para a Administração Pública, [nome], com a faculdade de subdelegação, as competências para a prática dos seguintes atos:
 
 1 - Praticar todos os atos necessários ao normal funcionamento da Comissão de Recrutamento e Seleção para a Administração Pública, no âmbito da gestão dos recursos humanos, financeiros, materiais e patrimoniais.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No número do Diário da República, a seguir indicado, deve ser considerada a seguinte retificação:
 
-Por ter saído com inexatidão o [Aviso n.º 13181/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13181-2022-185656717), publicado no Diário da República, 2.ª série, n.º 128, de 5 de julho de 2022, retifica-se que, a p. 71, a publicação referente a António José Rodrigues Guimarães não deve ser considerada sob o título «Coesão Territorial» mas sim «Presidência Conselho Ministros».
+Por ter saído com inexatidão o [Aviso n.º 13181/2022](https://diariodarepublica.pt/dr/detalhe/aviso/13181-2022-185656717), publicado no Diário da República, 2.ª série, n.º 128, de 5 de julho de 2022, retifica-se que, a p. 71, a publicação referente a [nome] não deve ser considerada sob o título «Coesão Territorial» mas sim «Presidência Conselho Ministros».
 
 31 de agosto de 2022. - O Diretor Central, Vasco Sérgio Costa.
 

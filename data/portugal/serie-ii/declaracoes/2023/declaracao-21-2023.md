@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ Regulamento
 
 1 - Considera-se abrangida por estas disposições toda a área do Concelho de Mira, cujos limites estão expressos em cartografia anexa e que constitui a globalidade da área de intervenção do Plano Diretor Municipal;
 
-2 - Na área dos Planos de Urbanização de Mira e da Praia de Mira aplicam-se as respetivas normas, as quais prevalecem sobre as descritas no presente regulamento.
+2 - Na área dos Planos de Urbanização [nome] e da Praia de Mira aplicam-se as respetivas normas, as quais prevalecem sobre as descritas no presente regulamento.
 
 616111737

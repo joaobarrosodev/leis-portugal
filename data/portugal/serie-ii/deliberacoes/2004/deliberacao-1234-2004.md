@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1234/2004. - Por deliberação do conselho de administração de 6 de Setembro de 2004:
 
-Pedro Joaquim Cardoso Ribeiro, auxiliar de acção médica - concedida licença sem vencimento por um ano, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 7 de Setembro de 2004 (inclusive). (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica - concedida licença sem vencimento por um ano, ao abrigo do artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 7 de Setembro de 2004 (inclusive). (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Setembro de 2004. - O Director do S. G. R. H., Jorge Teixeira.

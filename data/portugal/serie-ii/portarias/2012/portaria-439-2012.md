@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 A atalaia quinhentista de Bias, vulgarmente conhecida por Torre de Bias, é um dos monumentos que restam da linha de defesa e vigia da costa oriental do antigo concelho de Faro durante as épocas medieval e moderna, integrando um conjunto de torres circulares e quadrangulares.
 
-Terá sido construída cerca de 1549, por ordem de D. João III, com a função de vigiar a área entre a barra da Fuseta e a barra da Armona, controlando o Canal da Regueira dos Barcos. De planta circular, com aparelho irregular, e apesar do mau estado de conservação, eleva-se a mais de 7 m de altura na face sul, o que permite vislumbrar o alcance e imponência que teria à época da sua construção.
+Terá sido construída cerca de 1549, por ordem de [nome], com a função de vigiar a área entre a barra da Fuseta e a barra da Armona, controlando o Canal da Regueira dos Barcos. De planta circular, com aparelho irregular, e apesar do mau estado de conservação, eleva-se a mais de 7 m de altura na face sul, o que permite vislumbrar o alcance e imponência que teria à época da sua construção.
 
 A atalaia quinhentista de Bias, vulgarmente conhecida por Torre de Bias, reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: interesse do bem como testemunho notável de vivências ou factos históricos, circunstâncias suscetíveis de acarretarem diminuição ou perda da integridade do bem.
 

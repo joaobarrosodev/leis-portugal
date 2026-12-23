@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -272,7 +274,7 @@ Minuta Protocolo de Atribuição de Apoio Financeiro
 
 Entre:
 
-Outorgante A: Junta de Freguesia da Vila de São Mateus da Calheta, pessoa coletiva n.º 512072507 com sede em Travessa da Junta, S/N, neste ato representada pelo seu Presidente, Paulo Duarte Gomes, adiante designada por Primeira Outorgante;
+Outorgante A: Junta de Freguesia da Vila de São Mateus da Calheta, pessoa coletiva n.º 512072507 com sede em Travessa da Junta, S/N, neste ato representada pelo seu Presidente, [nome], adiante designada por Primeira Outorgante;
 
 e
 
@@ -344,7 +346,7 @@ Pela Junta de Freguesia da Vila de São Mateus da Calheta
 
 ___
 
-Paulo Duarte Gomes
+[nome]
 
 Presidente da Junta de Freguesia
 

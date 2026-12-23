@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 10086/2024/2
 
-Por despacho de 24 de abril de 2024 do Exmo. Senhor Diretor do Instituto de Ciências Biomédicas de Abel Salazar da Universidade do Porto (ICBAS - UP), o Professor Doutor Henrique Cyrne Carvalho, nos termos do disposto no n.º 3 do artigo 18.º e do artigo 21.º do Regulamento do Pessoal de Investigação, de Ciência e Tecnologia da Universidade do Porto - [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), torna-se público que se encontra aberto, pelo prazo de 10 (dez) dias úteis a contar do dia útil imediato ao da publicação do presente Aviso no Diário da República, o procedimento concursal de seleção internacional para contratação de um/a Investigador/a Auxiliar, para exercício de atividades de investigação, transferência e valorização do conhecimento, gestão e comunicação de ciência e tecnologia, colaboração na docência e formação, entre outras, nas áreas científicas de Ciências Médicas e da Saúde, no âmbito do Contrato-Programa entre a Fundação para a Ciência e a Tecnologia, I. P. (FCT) e o Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto (ICBAS-UP), em regime de contrato individual de trabalho por tempo indeterminado, ao abrigo do [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147) e do Código do Trabalho.
+Por despacho de 24 de abril de 2024 do Exmo. Senhor Diretor do Instituto de Ciências Biomédicas de Abel Salazar da Universidade do Porto (ICBAS - UP), o Professor Doutor [nome], nos termos do disposto no n.º 3 do artigo 18.º e do artigo 21.º do Regulamento do Pessoal de Investigação, de Ciência e Tecnologia da Universidade do Porto - [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), torna-se público que se encontra aberto, pelo prazo de 10 (dez) dias úteis a contar do dia útil imediato ao da publicação do presente Aviso no Diário da República, o procedimento concursal de seleção internacional para contratação de um/a Investigador/a Auxiliar, para exercício de atividades de investigação, transferência e valorização do conhecimento, gestão e comunicação de ciência e tecnologia, colaboração na docência e formação, entre outras, nas áreas científicas de Ciências Médicas e da Saúde, no âmbito do Contrato-Programa entre a Fundação para a Ciência e a Tecnologia, I. P. (FCT) e o Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto (ICBAS-UP), em regime de contrato individual de trabalho por tempo indeterminado, ao abrigo do [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147) e do Código do Trabalho.
 
 O Aviso integral do presente procedimento concursal encontra-se disponível na Bolsa de Emprego Público (BEP), no portal Euraxess (https://euraxess.ec.europa.eu), na página de Recrutamentos da Universidade do Porto (https://sigarra.up.pt/spup/pt/noticias_geral.lista_noticias) e no sítio do ICBAS-UP (https://sigarra.up.pt/icbas/pt/noticias_geral.lista_noticias).
 

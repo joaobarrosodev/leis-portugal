@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 360/2011
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 17, de 25 de Janeiro de 2011, a p. 4989, o despacho (extracto) n.º 1856/2011, relativo ao contrato de trabalho por tempo indeterminado, rectifica-se que onde se lê «Magda Maria Carneiro Novais Varanda» deve ler-se «Magda Sofia Carneiro Novais Varanda».
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 17, de 25 de Janeiro de 2011, a p. 4989, o despacho (extracto) n.º 1856/2011, relativo ao contrato de trabalho por tempo indeterminado, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
-3 de Fevereiro de 2011. - O Membro do Conselho de Gestão, Miguel Ayala Botto.
+3 de Fevereiro de 2011. - O Membro do Conselho de Gestão, [nome].
 
 204309421

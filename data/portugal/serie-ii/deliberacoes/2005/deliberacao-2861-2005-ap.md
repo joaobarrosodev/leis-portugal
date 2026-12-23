@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2861/2005 - AP. - Tendo em consideração que o processo de recrutamento e de selecção para o cargo de chefe de divisão de Projectos e Obras na área de cuidados de saúde primários está em curso, por deliberação de 24 de Junho de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Licenciada Marta Isabel Cândido Dias Basto da Silva - nomeada, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, em regime de substituição, chefe de divisão de Projectos e Obras na área de cuidados de saúde primários, do quadro de pessoal da Administração Regional de Saúde do Centro, serviços de âmbito regional.
+Licenciada [nome] - nomeada, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, em regime de substituição, chefe de divisão de Projectos e Obras na área de cuidados de saúde primários, do quadro de pessoal da Administração Regional de Saúde do Centro, serviços de âmbito regional.
 
 19 de Julho de 2005. - O Presidente do Conselho de Administração, Fernando J. Regateiro.

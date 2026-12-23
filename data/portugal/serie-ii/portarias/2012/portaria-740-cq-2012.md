@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 740-CQ/2012
 
-A construção da Capela de São João Batista de Aljubarrota remonta a inícios do século XVII, estando finalizada, provavelmente, em 1606. De planta longitudinal muito simples, destaca-se do conjunto o volume autónomo da cabeceira cúbica coroada por cúpula hemisférica e lanternim cego, em cuidada solução que tem correspondência na qualidade de alguns pormenores arquitetónicos desenvolvidos no interior e no exterior do templo.
+A construção da Capela de São João [nome] remonta a inícios do século XVII, estando finalizada, provavelmente, em 1606. De planta longitudinal muito simples, destaca-se do conjunto o volume autónomo da cabeceira cúbica coroada por cúpula hemisférica e lanternim cego, em cuidada solução que tem correspondência na qualidade de alguns pormenores arquitetónicos desenvolvidos no interior e no exterior do templo.
 
 Ainda hoje importante polo religioso, aqui se realizando as tradicionais festas em tributo ao seu patrono no dia que a Igreja Católica lhe consagra, a Capela assume, assim também, uma dimensão patrimonial imaterial que importa preservar.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retificação ao [Despacho n.º 10825/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10825-2022-200691247), publicado no Diário da República, 2.ª série, n.º 172, de 6 de setembro de 2022
 
-Por ter sido publicado com inexatidão o [Despacho n.º 10825/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10825-2022-200691247), publicado no Diário da República, 2.ª série, n.º 172, de 6 de setembro de 2022, relativamente ao nome que consta da nota curricular, retifica-se que onde se lê «Nome: Eduardo Vítor Rodrigues» deve ler-se «Nome: Sérgio António Moreira Afonso».
+Por ter sido publicado com inexatidão o [Despacho n.º 10825/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10825-2022-200691247), publicado no Diário da República, 2.ª série, n.º 172, de 6 de setembro de 2022, relativamente ao nome que consta da nota curricular, retifica-se que onde se lê «Nome: Eduardo Vítor Rodrigues» deve ler-se «Nome: [nome]».
 
 22 de setembro de 2022. - O Presidente da Câmara, Eduardo Vítor Rodrigues.
 

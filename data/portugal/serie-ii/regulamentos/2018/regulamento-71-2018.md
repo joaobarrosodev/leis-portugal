@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 A ENSIGAIA - Educação e Formação, Sociedade Unipessoal, Lda., entidade instituidora do ISLA - Instituto Politécnico de Gestão e Tecnologia, adiante designado ISLA, procede nos termos do n.º 3, do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, com as alterações introduzidas pelo [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, à publicação das alterações ao [Regulamento n.º 314/2011](https://diariodarepublica.pt/dr/detalhe/regulamento/314-2011-2887972), publicado no Diário da República, 2.ª série, de 13 de maio de 2011, das Provas especialmente adequadas destinadas a avaliar a capacidade para frequência do Ensino Superior dos Maiores de 23 Anos, nos termos constantes do anexo ao presente despacho.
 
-29 de dezembro de 2017. - O Gerente, Manuel de Almeida Damásio.
+29 de dezembro de 2017. - O Gerente, [nome].
 
 ## ANEXO — ISLA - Instituto Politécnico de Gestão e Tecnologia
 

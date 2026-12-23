@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,117 +94,117 @@ validation:
 
 Deliberação n.º 1527/2005 - AP. - Por deliberação de sessão de 23 de Dezembro de 2003 do conselho de administração do Centro Hospitalar de Lisboa (Zona Central), devidamente ratificado por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 15 de Dezembro de 2004, foram celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de assistente administrativo:
 
-Adília Ribeiro Lourenço Caçador - 13 de Janeiro de 2004.
+[nome] - 13 de Janeiro de 2004.
 
-Ana Bela Conceição Martins - 3 de Março de 2004.
+[nome] - 3 de Março de 2004.
 
-Anabela Fonseca Amaro - 2 de Janeiro de 2004.
+[nome] - 2 de Janeiro de 2004.
 
-Anabela Silveira Cruz Santos Freire - 7 de Janeiro de 2004.
+[nome] - 7 de Janeiro de 2004.
 
-Anabela Valentim Gonçalves - 28 de Janeiro de 2004.
+[nome] - 28 de Janeiro de 2004.
 
-Bruno Miguel Ferreira Soares - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Carla Maria Machado Palma - 18 de Fevereiro de 2004.
+[nome] - 18 de Fevereiro de 2004.
 
-Carla Maria Tavares Rodrigues - 28 de Janeiro de 2004.
+[nome] - 28 de Janeiro de 2004.
 
-Carla Sofia Fernandes Mendes - 30 de Dezembro de 2003.
+[nome] - 30 de Dezembro de 2003.
 
-Carla Susana Jesus José - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Cátia Alexandra Paiva Vicente - 20 de Janeiro de 2004.
+[nome] - 20 de Janeiro de 2004.
 
-Cátia Susana Boavida Henriques - 1 de Janeiro de 2004.
+[nome] - 1 de Janeiro de 2004.
 
-Cláudia Sofia Baltazar Fernandes - 27 de Julho de 2004.
+[nome] - 27 de Julho de 2004.
 
-Elisabete Dias Farinha - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Elisabete Guinapo Santos - 4 de Junho de 2004.
+[nome] - 4 de Junho de 2004.
 
-Ermelinda Ferreira Chantre Sousa - 14 de Abril de 2004.
+[nome] - 14 de Abril de 2004.
 
-Fátima Teresa Henriques Barbosa - 30 de Dezembro de 2003.
+[nome] - 30 de Dezembro de 2003.
 
-Filomena Jegundo Dâmaso - 20 de Janeiro de 2004.
+[nome] - 20 de Janeiro de 2004.
 
-Gabriela Maria Amador Rolo - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Hugo Bernardo Fortunato - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Isabel Maria Brás Gonçalves - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Isabel Maria Deus Lobo Silva - 7 de Janeiro de 2004.
+[nome] - 7 de Janeiro de 2004.
 
-Isabel Marina Neves Pereira - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Joana Isabel Cardoso Dias - 13 de Janeiro de 2004.
+[nome] - 13 de Janeiro de 2004.
 
-Joana Raimundo Saldanha Coelho - 17 de Fevereiro de 2004.
+[nome] - 17 de Fevereiro de 2004.
 
-Joel Gomes Eleutério - 4 de Fevereiro de 2004.
+[nome] - 4 de Fevereiro de 2004.
 
-João Luís Ricardo Martins - 18 de Fevereiro de 2004.
+[nome] - 18 de Fevereiro de 2004.
 
-João Paulo Pinto Silva Emídio - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Magda João Gomes Ferreira - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Margarida Maria Henriques Ai-Ai - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Maria Adelaide Dias Gil Lucas - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Maria Emília Ramos Cruz - 18 de Fevereiro de 2004.
+[nome] - 18 de Fevereiro de 2004.
 
-Maria Helena Santos Baião - 21 de Julho de 2004.
+[nome] - 21 de Julho de 2004.
 
-Maria José Gomes Caeiro - 18 de Fevereiro de 2004.
+[nome] - 18 de Fevereiro de 2004.
 
-Maria Manuela Santos Simões Oliveira - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Maria Manuela Santos Simões Oliveira - 3 de Setembro de 2004.
+[nome] - 3 de Setembro de 2004.
 
-Maria Paula Filipe Serra Coutinho - 20 de Janeiro de 2004.
+[nome] - 20 de Janeiro de 2004.
 
-Nuno Miguel Lopes Ferreira - 24 de Dezembro de 2003.
+[nome] - 24 de Dezembro de 2003.
 
-Olga Martins Madeira Cordeiro - 14 de Abril de 2004.
+[nome] - 14 de Abril de 2004.
 
-Paula Alexandra Barbedo Botelho - 1 de Abril de 2004.
+[nome] - 1 de Abril de 2004.
 
-Paulo Fernando Sousa Conceição - 23 de Dezembro de 2003.
+[nome] - 23 de Dezembro de 2003.
 
-Pedro Miguel Almeida Santos - 20 de Janeiro de 2004.
+[nome] - 20 de Janeiro de 2004.
 
-Pedro Miguel Andrade Azevedo Veloso - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Pedro Miguel Silva Lopes - 17 de Janeiro de 2004.
+[nome] - 17 de Janeiro de 2004.
 
-Romulo Ticiano Monteiro Novais - 31 de Março de 2004.
+[nome] - 31 de Março de 2004.
 
-Rui Jorge Ferreira Caeiro - 24 de Dezembro de 2003.
+[nome] - 24 de Dezembro de 2003.
 
-Rui Miguel Pereira Nunes - 30 de Dezembro de 2003.
+[nome] - 30 de Dezembro de 2003.
 
-Rui Pedro Santos Oliveira - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
-Rute Maria Dias Alves Batista - 5 de Julho de 2004.
+[nome] - 5 de Julho de 2004.
 
-Sandra Maria Marques Urbano - 24 de Dezembro de 2003.
+[nome] - 24 de Dezembro de 2003.
 
-Sara Cristina Nicolau Ferreira Santos - 30 de Dezembro de 2003.
+[nome] - 30 de Dezembro de 2003.
 
-Sofia Cristina Ascenção Grilo - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
-Sónia Maria Lopes Gonçalves - 5 de Março de 2004.
+[nome] - 5 de Março de 2004.
 
-Susana Margarida Pires Lopes - 23 de Dezembro de 2003.
+[nome] - 23 de Dezembro de 2003.
 
-Susana Rodrigues Gomes - 1 de Março de 2004.
+[nome] - 1 de Março de 2004.
 
-Vítor Manuel Silva Alves - 23 de Dezembro de 2003.
+[nome] - 23 de Dezembro de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

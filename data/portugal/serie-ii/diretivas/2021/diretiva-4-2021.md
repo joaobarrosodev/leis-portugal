@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,11 +127,11 @@ O Manual de Procedimentos da Gestão Global do Sistema do setor elétrico (MPGGS
 
 A concretização do estabelecido no 3.º Pacote Legislativo Europeu de Energia de 2009, tendo em vista a criação e reforço do Mercado Interno da Energia da UE, levou à publicação do Regulamento (UE) 2017/2195 da Comissão, de 23 de novembro, que estabelece orientações relativas ao equilíbrio do sistema elétrico. Este Regulamento prevê a concretização de várias plataformas eletrónicas europeias que permitirão aos operadores das redes de transporte de eletricidade (ORT) trocarem entre si energia de regulação, minimizando os custos globais da mobilização desses serviços de sistema.
 
-Uma dessas plataformas europeias corresponde ao projeto "Trans-European Replacement Reserves Exchange" (TERRE), a qual trata da troca de energia de regulação a partir de Reservas de Reposição ("Replacement Reserve"). O projeto TERRE foi implementado na plataforma de negociação eletrónica "LIBRA", participando a REN-Rede Eléctrica Nacional, desde 29 de setembro, conjuntamente com outros operadores da rede de transporte (ORT).
+Uma dessas plataformas europeias corresponde ao projeto "[nome]" (TERRE), a qual trata da troca de energia de regulação a partir de Reservas de Reposição ("Replacement Reserve"). O projeto TERRE foi implementado na plataforma de negociação eletrónica "LIBRA", participando a REN-Rede Eléctrica Nacional, desde 29 de setembro, conjuntamente com outros operadores da rede de transporte (ORT).
 
 Foram consideradas genericamente positivas as trocas de energia de regulação a partir de Reservas de Reposição ocorridas durante os meses de outubro e novembro, com o funcionamento da plataforma eletrónica de negociação LIBRA a corresponder ao objetivo para o qual foi concretizada.
 
-No entanto, posteriormente, verificou-se uma conjugação entre ofertas de necessidades inelásticas, apresentadas pelos ORT REN e Red Elétrica de España(REE), com ofertas de blocos de energia indivisíveis a preços muito elevados de alguns agentes de mercado europeus num mercado pouco líquido, o que conduziu à ocorrência de um conjunto de picos de preços muito elevados.
+No entanto, posteriormente, verificou-se uma conjugação entre ofertas de necessidades inelásticas, apresentadas pelos ORT [nome](REE), com ofertas de blocos de energia indivisíveis a preços muito elevados de alguns agentes de mercado europeus num mercado pouco líquido, o que conduziu à ocorrência de um conjunto de picos de preços muito elevados.
 
 A ERSE e a Comisión Nacional de los Mercados y la Competencia (CNMC) analisaram em conjunto as situações comunicadas e anteciparam uma solução para o problema identificado que passa, do lado português, por alterar o Procedimento n.º 13-A do MPGGS, introduzindo a possibilidade do ORT apresentar ofertas de necessidades elásticas (quantidade/preço) para as suas necessidades de reserva de reposição, negociadas na plataforma LIBRA.
 
@@ -187,6 +189,6 @@ d) Possibilidade de apresentação de necessidades inelásticas.»
 
 A presente Diretiva entra em vigor no dia seguinte à sua publicação no Diário da República.
 
-12 de janeiro de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+12 de janeiro de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313887073

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 859/2000 (2.ª série)
 
-Portaria n.º 859/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, em conformidade com o disposto no artigo 238.º, alínea f), do Código de Justiça Militar, exonerar, a seu pedido, o tenente general piloto aviador Geraldo José Leal Estevens do cargo de juiz militar do Supremo Tribunal Militar.
+Portaria n.º 859/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, em conformidade com o disposto no artigo 238.º, alínea f), do Código de Justiça Militar, exonerar, a seu pedido, o tenente general piloto aviador [nome] do cargo de juiz militar do Supremo Tribunal Militar.
 
 A presente portaria produz efeitos em 31 de Maio de 2000. (Não carece de visto do Tribunal de Contas.)
 

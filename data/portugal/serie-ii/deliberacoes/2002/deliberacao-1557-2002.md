@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1557/2002
 
-Deliberação n.º 1557/2002. - Delegação de competências. - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 3 de Outubro, o conselho de administração do Hospital de São Francisco Xavier delega e subdelega na enfermeira-directora Fernanda Maria Rosa, a competência para a prática dos seguintes actos:
+Deliberação n.º 1557/2002. - Delegação de competências. - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 3 de Outubro, o conselho de administração do Hospital de São Francisco Xavier delega e subdelega na enfermeira-directora [nome], a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -112,4 +114,4 @@ Deliberação n.º 1557/2002. - Delegação de competências. - Ao abrigo do n.�
 
 2 - A presente delegação produz efeitos à data da sua assinatura.
 
-21 de Outubro de 2002. - O Conselho de Administração: Ana Maria Branco Aleixo, directora - Mariete Santos Pires Sá Nogueira, directora clínica - Maria Adelaide Roque Peres Lourenço Cardosa, administradora-delegada.
+21 de Outubro de 2002. - O Conselho de Administração: [nome], directora - [nome], directora clínica - Maria Adelaide Roque Peres Lourenço Cardosa, administradora-delegada.

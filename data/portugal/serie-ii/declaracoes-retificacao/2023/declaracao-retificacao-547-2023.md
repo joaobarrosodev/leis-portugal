@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 No n.º 1, onde se lê:
 
-«1 - Designar o Professor Pedro Carlos da Silva Bacelar»
+«1 - Designar o Professor [nome]»
 
 deve ler-se:
 
-«1 - Designar o Professor Pedro Carlos da Silva Bacelar de Vasconcelos».
+«1 - Designar o Professor [nome]».
 
 Em conformidade com esta retificação, no sumário, onde se lê:
 
-«Designa o Professor Pedro Carlos da Silva Bacelar»
+«Designa o Professor [nome]»
 
 deve ler-se:
 
-«Designa o Professor Pedro Carlos da Silva Bacelar de Vasconcelos»
+«Designa o Professor [nome]»
 
 7 de julho de 2023. - O Ministro dos Negócios Estrangeiros, João Titterington Gomes Cravinho.
 

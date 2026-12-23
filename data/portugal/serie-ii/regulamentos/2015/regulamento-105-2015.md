@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -417,7 +419,7 @@ b) A candidatura em suporte eletrónico será remetida nos termos constantes do 
 
 c) O prazo limite para a entrega das candidaturas será conforme a modalidade de apresentação:
 
-i. Na Secção de Recursos Humanos da ESEL sita em Av. do Brasil, 53-B 1700-063 Lisboa até ao último do prazo, na apresentação presencial;
+i. Na Secção de Recursos Humanos da ESEL sita em Av. [morada] [morada] Lisboa até ao último do prazo, na apresentação presencial;
 
 ii. Até às 24 horas do último dia do prazo, na apresentação por via eletrónica;
 

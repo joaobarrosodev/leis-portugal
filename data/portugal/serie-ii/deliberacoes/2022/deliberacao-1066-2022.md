@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202013622:por
 title: Deliberação n.º 1066/2022
 short_title: null
-summary: Delegação de poderes na vogal do conselho diretivo Paula Pedro Loureiro
+summary: Delegação de poderes na vogal do conselho diretivo [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de poderes
 
-Nos termos dos artigos 44.º a 50.º do CPA - Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Diretivo, na sua reunião de dia 19 de setembro de 2022, delibera, por unanimidade, a delegação dos seguintes poderes na Vogal do Conselho Diretivo, Dr.ª Paula Pedro Loureiro, relativamente:
+Nos termos dos artigos 44.º a 50.º do CPA - Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho Diretivo, na sua reunião de dia 19 de setembro de 2022, delibera, por unanimidade, a delegação dos seguintes poderes na Vogal do Conselho Diretivo, Dr.ª [nome], relativamente:
 
 a) À prossecução das competências que estão cometidas à Direção de Serviços de Planeamento e Gestão e que se encontram definidas nos n.º 1, 2, 3, 4, e 6 do artigo 5.º do anexo à Portaria n.º 194/2012, de 20 de junho, alterada pela Portaria n.º 215/2018, de 19 de julho;
 

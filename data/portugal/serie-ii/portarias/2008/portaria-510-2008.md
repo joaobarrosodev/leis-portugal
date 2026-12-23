@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 15-03-2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionadas:
 
-ALF RC NIM 03322599 Eduardo Miguel Santos Rodrigues - ETP;
+ALF RC NIM [número] [nome] - ETP;
 
-ALF RC NIM 01920202 Cátia Andreia Serra Nunes - ETP;
+ALF RC NIM [número] [nome] - ETP;
 
-ALF RC NIM 02541100 Nuno Luís Neves Matias - ETP.
+ALF RC NIM [número] [nome] - ETP.
 
-3 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+3 de Abril de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

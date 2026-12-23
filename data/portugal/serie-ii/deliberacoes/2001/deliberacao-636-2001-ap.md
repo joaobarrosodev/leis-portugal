@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 636/2001 - AP. - Por deliberação do conselho de administra�
 
 Nome ............................. Categoria
 
-Isabel Marta Marques ............. Enfermeira especialista.
+[nome] ............. Enfermeira especialista.
 
-Olga de Jesus Rita Alves Mocho ... Enfermeira especialista.
+[nome] ... Enfermeira especialista.
 
-21 de Fevereiro de 2001. - O Administrdor-Delegado, Vítor Manuel Ferreira Seabra.
+21 de Fevereiro de 2001. - O Administrdor-Delegado, [nome].

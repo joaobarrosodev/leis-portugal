@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,8 +94,8 @@ validation:
 
 Portaria n.º 251/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o militar destinado ao regime de contrato em seguida mencionado seja promovido ao posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 371.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 157/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-1992-275443), de 31 de Julho:
 
-SOLCAD PIL-OFI RV 127632-J, Marlene Teresa Baptista Vieira Nogueira - CFMTFA.
+[nome] [número], [nome] - CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Janeiro de 2001.
 
-19 de Janeiro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+19 de Janeiro de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim, nos termos das disposições conjugadas dos artigos 12.º e 13.º, n.os 1
 
 As referidas renovações de AIM são autorizadas nos termos em que as mesmas se encontravam autorizadas, incluindo, portanto, quaisquer alterações que tenham sido, entretanto, aprovadas.
 
-29 de Outubro de 2000. - O Conselho de Administração: Miguel Andrade, presidente - C. Laranjeira Henriques - Rosário Sobral, vogais.
+29 de Outubro de 2000. - O Conselho de Administração: Miguel Andrade, presidente - [nome] - Rosário Sobral, vogais.
 
 Renovação de AIM de medicamentos autorizados em 1990
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 533/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Fevereiro de 2003:
 
-Sérgio Luís Ferreira Sampaio, enfermeiro graduado, do quadro de pessoal do Subgrupo Hospitalar Capuchos/Desterro - autorizado o regime de acumulação de funções públicas por um ano, eventualmente renovável, na base das dezanove horas semanais, com o Hospital de D. Estefânia, ao abrigo do disposto no artigo 31.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho e artigo 8.º, do Decreto-Lei n.º 413/92, de 23 de Dezembro, com efeitos a 13 de Fevereiro de 2003.
+[nome], enfermeiro graduado, do quadro de pessoal do Subgrupo Hospitalar Capuchos/Desterro - autorizado o regime de acumulação de funções públicas por um ano, eventualmente renovável, na base das dezanove horas semanais, com o Hospital de D. Estefânia, ao abrigo do disposto no artigo 31.º, do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho e artigo 8.º, do Decreto-Lei n.º 413/92, de 23 de Dezembro, com efeitos a 13 de Fevereiro de 2003.
 
 28 de Março de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

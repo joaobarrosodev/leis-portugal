@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 155/2000 (2.ª série)
 
-Declaração n.º 155/2000 (2.ª série). - Entre a Fundação para a Ciência e a Tecnologia e Ana Sofia Meneses da Costa e Ângela Maria Soares Godinho foram celebrados contratos individuais de trabalho a termo certo, pelo prazo de um ano, renováveis, a partir de 2 de Maio de 2000, para exercerem funções equiparadas à categoria de assistente administrativo, escalão 2, índice 200.
+Declaração n.º 155/2000 (2.ª série). - Entre a Fundação para a Ciência e a Tecnologia e [nome] foram celebrados contratos individuais de trabalho a termo certo, pelo prazo de um ano, renováveis, a partir de 2 de Maio de 2000, para exercerem funções equiparadas à categoria de assistente administrativo, escalão 2, índice 200.
 
 As remunerações mensais são actualizáveis na mesma percentagem que vier a ser atribuída aos funcionários públicos que desempenhem as mesmas funções. (Excluído de fiscalização prévia do Tribunal de Contas.)
 

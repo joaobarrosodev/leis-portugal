@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -352,7 +354,7 @@ QUADRO N.º 4
 | Total | Contacto (1) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | T | TP | PL | TC | S | E | OT | O | Horas totais<br>de contacto |  |  |  |  |  |  |
 | Análise de Dados Multivariada | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 |  |
-| Análise de Dados Univariada e Bivariada | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 |  |
+| Análise de Dados [nome] | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 |  |
 | Classes e Estruturas Sociais | SOTS | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 |  |
 | Estratificação e Mobilidade Social | SOTS | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 |  |
 | Métodos e Técnicas de Investigação Compreensiva | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 |  |
@@ -503,7 +505,7 @@ QUADRO N.º 9
 |  | Estratificação e Mobilidade Social | SOTS | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 | (a) |
 |  | Métodos e Técnicas de Investigação Compreensiva | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 | (a) |
 |  | Métodos e Técnicas de Investigação: Amostragem e Inquérito | SOMET | Semestral | 168 | 26 |  | 38 |  |  |  |  |  | 64 | 6 | (a) |
-|  | Análise de Dados Univariada e Bivariada | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 | (a) |
+|  | Análise de Dados [nome] | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 | (a) |
 |  | Análise de Dados Multivariada | SOMET | Semestral | 168 | 32 |  | 32 |  |  |  |  |  | 64 | 6 | (a) |
 
 (a) O/A estudante deve realizar 18 ECTS do conjunto das unidades curriculares de opção condicionada 1 a 3.

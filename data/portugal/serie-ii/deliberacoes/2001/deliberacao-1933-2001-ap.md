@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1933/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta de 26 de Junho de 2001:
 
-Ana Cláudia Correia Reis, enfermeira de nível 1 - autorizada a licença sem vencimento de longa duração, ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e dos n.os 2 e 3 do artigo 36.º do [Decreto-Lei n.º 207/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1999-310798), de 9 de Julho, com efeitos a 1 de Novembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira de nível 1 - autorizada a licença sem vencimento de longa duração, ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, e dos n.os 2 e 3 do artigo 36.º do [Decreto-Lei n.º 207/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1999-310798), de 9 de Julho, com efeitos a 1 de Novembro de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Outubro de 2001. - A Chefe de Secção de Administração de Pessoal, Maria Carmo Martins.

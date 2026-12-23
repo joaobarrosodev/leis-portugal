@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Portaria n.º 285/2023
 
-Construído segundo projeto de Nicola Bigaglia, o Palacete Leitão configura uma villa de tipologia eclética, rodeada por jardim, programa muito em voga em Lisboa na transição do século xix para o século xx. É um importante exemplo de arquitetura doméstica da época de transição para a modernidade em contexto urbano, nomeadamente no eixo de expansão da cidade entre a Avenida da Liberdade e as Avenidas Novas.
+Construído segundo projeto de [nome], o Palacete Leitão configura uma villa de tipologia eclética, rodeada por jardim, programa muito em voga em Lisboa na transição do século xix para o século xx. É um importante exemplo de arquitetura doméstica da época de transição para a modernidade em contexto urbano, nomeadamente no eixo de expansão da cidade entre a Avenida da Liberdade e as Avenidas Novas.
 
-Os seus interiores são bem representativos do período de auge das artes decorativas, com colaborações originais de artistas como Ricardo Leone (vitral hoje deslocado) ou José Ribeiro Júnior, constituindo um programa rico em pintura mural, estuques e marcenarias.
+Os seus interiores são bem representativos do período de auge das artes decorativas, com colaborações originais de artistas como [nome] (vitral hoje deslocado) ou [nome], constituindo um programa rico em pintura mural, estuques e marcenarias.
 
 O conjunto encontra-se em razoável estado de conservação e autenticidade conservada, apesar de ter sofrido alterações de monta, em grande medida revertidas por um recente projeto de requalificação. O elemento mais descurado será o jardim, onde, todavia, ainda restam algumas espécies vegetais com interesse.
 

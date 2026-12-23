@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ i) Promover a realização de inquéritos regulares ao desempenho pedagógico da
 
 j) Promover a realização da avaliação do desempenho pedagógico dos docentes, por estes e pelos estudantes, e a sua análise e divulgação;
 
-k) Deliberar sobre a atribuição do Prémio de Excelência Pedagógica Professor Doutor Diogo Freitas do Amaral, nos termos de regulamento próprio;
+k) Deliberar sobre a atribuição do Prémio de Excelência Pedagógica Professor Doutor [nome], nos termos de regulamento próprio;
 
 l) Emitir recomendações em matéria pedagógica;
 

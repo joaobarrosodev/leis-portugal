@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais NAV
 
 ALF GRAD TEN, o:
 
-TEN RHL-OFI 133189 C Rita Soares de Sousa Branco AFA
+TEN RHL-OFI [número] C [nome]
 
 ALF, o:
 
-CADJ OPCART 133224 E Bruno Barão Maia AFA
+[nome] [número] E [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT2010.
 

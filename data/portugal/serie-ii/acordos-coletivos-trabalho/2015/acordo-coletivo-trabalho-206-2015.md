@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Mário Jorge da Costa Rodrigues Nunes, Presidente da Câmara Municipal de Soure.
 
 Pelo STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Joaquim de Miranda Correia, membro da Direção Nacional do STAL e Aníbal Eduardo Silvério Pinto Martins, membro da Direção Nacional do STAL.
+[nome], membro da Direção Nacional do [nome], membro da Direção Nacional do STAL.
 
 ### Capítulo I — Área, Âmbito e Vigência
 
@@ -628,7 +630,7 @@ Pela Associação Sindical:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Joaquim de Miranda Correia e Aníbal Eduardo Silvério Pinto Martins, na qualidade de mandatários.
+[nome], na qualidade de mandatários.
 
 Depositado em 10 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 237/2015, a fl. 66 do livro n.º 1.
 

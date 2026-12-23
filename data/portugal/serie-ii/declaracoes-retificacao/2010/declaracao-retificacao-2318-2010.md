@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2318/2010
 
-No despacho n.º 14519/2010, de 13 de Setembro, publicado no Diário da República, 2.ª série, n.º 182, de 17 de Setembro de 2010, rectifica-se que onde se lê «Sónia Pita Ganito, para a EB1 n.º 1 de Mem Martins» deve ler-se «Jacinta Maria Martins Rodrigues, para a EB1 n.º 1 de Mem Martins».
+No despacho n.º 14519/2010, de 13 de Setembro, publicado no Diário da República, 2.ª série, n.º 182, de 17 de Setembro de 2010, rectifica-se que onde se lê «[nome], para a EB1 n.º 1 de Mem Martins» deve ler-se «[nome], para a EB1 n.º 1 de Mem Martins».
 
 8 de Novembro de 2010. - O Director, António Manuel Mateus Castel-Branco Ribeiro.
 

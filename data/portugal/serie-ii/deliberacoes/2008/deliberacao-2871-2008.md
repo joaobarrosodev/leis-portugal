@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2602497:por
 title: Deliberação n.º 2871/2008
 short_title: null
-summary: Licença sem vencimento de Paula Alexandra Maia Pinheiro e de Domingos Manuel da Costa Ribeiro, assistentes de obstetrícia
+summary: Licença sem vencimento de [nome], assistentes de obstetrícia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 26 de Setembro de 2008:
 
-Paula Alexandra Maia Pinheiro e Domingos Manuel da Costa Ribeiro, assistentes de obstetrícia da carreira médica hospitalar deste Hospital - autorizada a licença sem vencimento ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com efeitos a partir de 1 de Outubro de 2008.
+[nome], assistentes de obstetrícia da carreira médica hospitalar deste Hospital - autorizada a licença sem vencimento ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com efeitos a partir de 1 de Outubro de 2008.
 
 (Isentos de fiscalização prévia do Tribunal de Contas).
 

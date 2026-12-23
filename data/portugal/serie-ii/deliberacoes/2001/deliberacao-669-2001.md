@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 669/2001. - Por deliberação do conselho de administração 
 
 Nomeado o júri a seguir indicado do concurso interno geral de âmbito sub-regional para provimento de 12 lugares de chefe de serviço da carreira médica de clínica geral, a que se refere o aviso n.º 2281/2001, publicado no Diário da República, 2.ª série, n.º 32, de 7 de Fevereiro de 2001, por dois elementos do júri nomeado por despacho de 18 de Janeiro de 2001 não terem disponibilidade para fazer parte do mesmo:
 
-Presidente - Dr. João Manuel de Lemos Santos, chefe de serviço de clínica geral da Sub-Região de Saúde de Beja.
+Presidente - Dr. [nome], chefe de serviço de clínica geral da Sub-Região de Saúde de Beja.
 
 Vogais efectivos:
 
-Dr. José Jaime Gaspar Caetano, chefe de serviço de clínica geral da Sub-Região de Saúde de Beja, que substituirá o presidente nas suas faltas e impedimentos.
+Dr. [nome], chefe de serviço de clínica geral da Sub-Região de Saúde de Beja, que substituirá o presidente nas suas faltas e impedimentos.
 
-Dr.ª Maria Isabel Oliveira Vilhena de Mendonça, chefe de serviço de clínica geral do Centro de Saúde de Évora da Sub-Região de Saúde de Évora.
+Dr.ª [nome], chefe de serviço de clínica geral do Centro de Saúde de Évora da Sub-Região de Saúde de Évora.
 
-Dr.ª Maria João Bravo Dias Silva Gomes, chefe de serviço de clínica geral do Centro de Saúde do Barreiro da Sub-Região de Saúde de Setúbal.
+Dr.ª [nome], chefe de serviço de clínica geral do Centro de Saúde do Barreiro da Sub-Região de Saúde de Setúbal.
 
-Dr. António Valério Rosa, chefe de serviço de clínica geral do Centro de Saúde da Baixa da Banheira da Sub-Região de Saúde de Setúbal.
+Dr. [nome], chefe de serviço de clínica geral do Centro de Saúde da Baixa da Banheira da Sub-Região de Saúde de Setúbal.
 
 Vogais suplentes:
 
-Dr.ª Maria Manuela Gomes Fernandes Cunha Norte, chefe de serviço de clínica geral do Centro de Saúde de Tomar da Sub-Região de Saúde de Santarém.
+Dr.ª [nome], chefe de serviço de clínica geral do Centro de Saúde de Tomar da Sub-Região de Saúde de Santarém.
 
-Dr. Pedro Augusto Piedade Pereira Almeida, chefe de serviço de clínica geral do Centro de Saúde do Cartaxo da Sub-Região de Saúde de Santarém.
+Dr. [nome], chefe de serviço de clínica geral do Centro de Saúde do Cartaxo da Sub-Região de Saúde de Santarém.
 
 11 de Abril de 2001. - A Coordenadora Sub-Regional, Maria da Conceição Lopes Batista Margalha.

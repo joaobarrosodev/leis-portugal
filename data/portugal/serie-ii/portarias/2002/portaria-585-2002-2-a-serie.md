@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 585/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 Quadro de oficiais PILAV:
 
-GEN PILAV ADCN-e 000129 F Evandro Botelho de Amaral STM - conta esta situação desde 16 de Março de 2002 e transita para o ARQC desde a mesma data.
+GEN PILAV ADCN-e [número] F [nome] - conta esta situação desde 16 de Março de 2002 e transita para o ARQC desde a mesma data.
 
-18 de Março de 2002. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, GEN/PILAV.
+18 de Março de 2002. - O Chefe do Estado-Maior da Força Aérea, [nome], GEN/PILAV.

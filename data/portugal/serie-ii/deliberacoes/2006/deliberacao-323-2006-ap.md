@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 323/2006 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 3 de Fevereiro de 2006:
 
-Sofia Isaura Silva Marinho, auxiliar de acção médica do quadro de pessoal do Instituto de Genética Médica Doutor Jacinto Magalhães - autorizada a transferência para a categoria de auxiliar de apoio e vigilância, para o quadro de pessoal do Centro de Saúde de São Pedro do Sul.
+[nome], auxiliar de acção médica do quadro de pessoal do Instituto de Genética Médica [nome] - autorizada a transferência para a categoria de auxiliar de apoio e vigilância, para o quadro de pessoal do Centro de Saúde de São Pedro do Sul.
 
 20 de Fevereiro de 2006. - O Coordenador, José Carlos Coelho Ferreira Almeida.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 # Declaração n.º 82/2006 (2.ª série)
 
-Declaração n.º 82/2006 (2.ª série). - Torna-se público que, ao abrigo do artigo 41.º, n.º 1, da Lei Orgânica do Banco de Portugal, foi designado, em processo regular, pelos respectivos trabalhadores, como membro do Conselho de Auditoria do mesmo Banco, o Dr. Sérgio António Gonçalves Nunes, o qual poderá tomar posse do seu cargo.
+Declaração n.º 82/2006 (2.ª série). - Torna-se público que, ao abrigo do artigo 41.º, n.º 1, da Lei Orgânica do Banco de Portugal, foi designado, em processo regular, pelos respectivos trabalhadores, como membro do Conselho de Auditoria do mesmo Banco, o Dr. [nome], o qual poderá tomar posse do seu cargo.
 
 2 de Maio de 2006. - O Chefe do Gabinete, Gonçalo Castilho dos Santos.

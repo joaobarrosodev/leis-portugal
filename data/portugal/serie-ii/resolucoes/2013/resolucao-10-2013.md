@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Assim:
 
 Nos termos dos n.os 2 e 3 do artigo 7.º e do artigo 13.º dos Estatutos aprovados em anexo ao [Decreto-Lei n.º 19/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2010-611341), de 22 de março, alterado pelo [Decreto-Lei n.º 108/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2011-146212), de 17 de novembro, da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Henrique Manuel Gil Martins, para o cargo de presidente do conselho de administração da SPMS - Serviços Partilhados do Ministério da Saúde, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], para o cargo de presidente do conselho de administração da SPMS - Serviços Partilhados do Ministério da Saúde, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Autorizar o nomeado a exercer a atividade de docência em estabelecimentos de ensino de superior público ou de interesse público.
 
@@ -136,12 +138,4 @@ Nos termos dos n.os 2 e 3 do artigo 7.º e do artigo 13.º dos Estatutos aprovad
 
 ## ANEXO — Nota curricular
 
-Henrique Manuel Gil Martins, nascido a [data].
-
-Percurso académico: Licenciatura em Medicina, Faculdade de Ciências Médicas de Lisboa, Universidade Nova de Lisboa (2000); Pós Graduação em Gestão de Unidades de Saúde, Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa (2002); Internato Geral, Hospital Professor Doutor Fernando Fonseca (2002); Mestrado - MPhil in Management Studies - tese: "Management Education for Medical Students: Perspectives from the UK and Portugal ".Judge Business School, University of Cambridge (2003); Doutoramento - PhD in Management Studies, tese: "The use of Mobile Information Communication Technology in Clinical Settings", Judge Business School, University of Cambridge; Mestrado - Master en HIV/SIDA) tese: "Late presenters, unnoticed presenters and unsuspicious presenters: heath and economic impacts of anticipated HIV diagnosis". Faculdade de Medicina da Universidade de Barcelona (2009)
-
-Grau de Especialista em Medicina Interna; Hospital Professor Doutor Fernando Fonseca (2011)
-
-Percurso profissional: Médico estagiário do Internato geral no Hospital Professor Doutor Fernando Fonseca (HFF) de janeiro de 2001 a setembro de 2002. Médico estagiário do Internado Complementar de Medicina Interna de junho 2005 a março de 2011. Trabalha médico no Centro de Bem-Estar Social de Queluz desde 2006 e como médico especialista de Medicina Interna desde abril 2011 no HFF. É Professor Auxiliar Convidado na Faculdade de Ciências da Saúde, Universidade da beira Interior, onde criou em 2005 e leciona atualmente a primeira formação obrigatória em Liderança e Gestão da Saúde para estudantes de medicina (2005-à data). Trabalha como Professor Convidado na Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa, onde coordena desde 2007 os programas de executivos na área da Saúde (2007-à data). É coordenador da informação clinica e do Centro de Investigação e Criatividade em Informática do HFF (2009-à data). Indigitado como coordenador da Comissão para a Informatização Clinica do Ministério da Saúde por despacho do Senhor Secretário de Estado da Saúde (2011-à data); Coordenador do projeto epSOS e representante Nacional para eHealth Network (2012-à data).
-
-9772013
+[…]

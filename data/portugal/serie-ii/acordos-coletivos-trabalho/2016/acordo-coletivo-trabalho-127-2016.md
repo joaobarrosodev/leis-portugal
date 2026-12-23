@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 Acordo Coletivo de Empregador Público celebrado entre a Junta de Freguesia de Santa Bárbara de Padrões e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional.
 
-A Junta de Freguesia de Santa Bárbara de Padrões, Concelho de Castro Verde, Pessoa Coletiva n.º 506 873 501, com sede nessa localidade, na avenida Zeca Afonso n.º 2A, aqui representada por Ana Luísa Marques Fatana, na qualidade de Presidente da Junta de Freguesia, com poderes bastantes para este ato, cf. o determina o disposto no artigo 18.º/1-a) do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, depois do mesmo ter sido aprovado por unanimidade em reunião ordinária da Junta de Freguesia de 06 de janeiro do corrente ano E
+A Junta de Freguesia de Santa Bárbara de Padrões, Concelho de Castro Verde, Pessoa Coletiva n.º [número], com sede nessa localidade, na avenida [nome] n.º 2A, aqui representada por Ana Luísa Marques Fatana, na qualidade de Presidente da Junta de Freguesia, com poderes bastantes para este ato, cf. o determina o disposto no artigo 18.º/1-a) do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, depois do mesmo ter sido aprovado por unanimidade em reunião ordinária da Junta de Freguesia de 06 de janeiro do corrente ano E
 
-O STAL - Sindicato dos Trabalhadores da Administração Local, com o NIF n.º 500 912 742, com sede em Lisboa, na Rua D. Luís I, 20 F, aqui representado por Vasco de Brito Soares Santana e Henrique Jesus Robalo Vilallonga, Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
+O STAL - Sindicato dos Trabalhadores da Administração Local, com o NIF n.º 500 912 742, com sede em Lisboa, na Rua D. Luís I, 20 F, aqui representado por [nome], Dirigentes Nacionais desta estrutura, com poderes bastantes para este ato, conforme credenciais que se juntam.
 
 Entre as partes aqui presentes, é formalmente celebrado o Acordo Coletivo de Entidade Empregadora Pública estabelecido entre a Freguesia de Santa Bárbara de Padrões o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional que se rege pelas seguintes cláusulas:
 
@@ -336,9 +338,9 @@ Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Vasco de Brito Soares Santana, na qualidade de Membro da Direção Nacional e Mandatário.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário.
 
-Henrique Jesus Robalo Vilallonga, na qualidade de Membro da Direção Nacional e Mandatário.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário.
 
 Depositado em 29 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 470/2015, a fls. 97 do Livro n.º 1.
 

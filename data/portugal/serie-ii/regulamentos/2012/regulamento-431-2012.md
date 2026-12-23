@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ c) Ambas as instituições têm competência para conferir o grau de Doutor;
 
 É celebrado o presente acordo de cotutela de doutoramento:
 
-Entre Universidade de Coimbra, Pessoa coletiva n.º 501617582, com sede no Paço das Escolas, em Coimbra, neste ato representada pelo (Reitor ou por quem dele tenha delegação de competências), e (instituição parceira)
+Entre Universidade de Coimbra, Pessoa coletiva n.º [número], com sede no [nome], em Coimbra, neste ato representada pelo (Reitor ou por quem dele tenha delegação de competências), e (instituição parceira)
 
 Cláusula 1.ª
 

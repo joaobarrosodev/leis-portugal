@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação da Comissão Executiva de 28-07-2023
 
-Delegação de competências da Comissão Executiva da Entidade Regional de Turismo do Alentejo no respetivo Presidente, José Manuel Martins dos Santos - mandato 2023 -2028
+Delegação de competências da Comissão Executiva da Entidade Regional de Turismo do Alentejo no respetivo Presidente, [nome] - mandato 2023 -2028
 
 Considerando que o disposto no artigo 44.º e seguintes do Código do Procedimento Administrativo aprovado em anexo ao DL n.º 4/2015, de 7 de janeiro, doravante designado por CPA, prevê a possibilidade de delegação de poderes de algumas das competências cometidas aos órgãos colegiais no respetivo Presidente;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ Autorizada a passagem ao regime de horário acrescido pelo período de um ano, p
 
 A partir de 1 de Junho de 2000:
 
-Maria Glória Meinedo Marques.
+[nome].
 
-Maria de Lurdes Borges Teixeira.
+[nome].
 
 A partir de 1 de Julho de 2000:
 
-Ana Maria Gusmão Pinto Madureira Silva.
+[nome].
 
-Cristina Maria Carvalho da Silva Craveiro Coelho.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

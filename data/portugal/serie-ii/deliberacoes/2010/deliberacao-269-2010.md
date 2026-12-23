@@ -4,7 +4,7 @@ id: pt:dre:2014027:por
 title: Deliberação n.º 269/2010
 short_title: null
 summary: Nomeação em regime de substituição, directora do Centro de Educação e Desenvolvimento de Santa Clara, a licenciada
-  Maria Eugénia Simões Vieira Duarte
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,37 +93,11 @@ validation:
 
 # Deliberação n.º 269/2010
 
-Por deliberação do Conselho Directivo da Casa Pia de Lisboa, de 29/04/2009, é nomeada em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com redacção actualizada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, Directora do Centro de Educação e Desenvolvimento de Santa Clara, a licenciada Maria Eugénia Simões Vieira Duarte, com efeitos a partir de 05/05/2009.
+Por deliberação do Conselho Directivo da Casa Pia de Lisboa, de 29/04/2009, é nomeada em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com redacção actualizada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, Directora do Centro de Educação e Desenvolvimento de Santa Clara, a licenciada [nome], com efeitos a partir de 05/05/2009.
 
 Nota Curricular
 
-Licenciatura em Serviço Social, pelo Instituto Superior de Serviço Social de Lourenço Marques - Moçambique, concluída em 1974;
-
-Directora do Centro de Educação e Desenvolvimento de Santa Catarina desde 01/08/2006;
-
-Assessora da Comissão Instaladora da Casa Pia de Lisboa;
-
-Requisitada para a Casa Pia de Lisboa, desde Janeiro 2006;
-
-Assessora do Quadro de Pessoal da Direcção-Geral da Segurança Social;
-
-Directora da Área de Programas de Inserção e Desenvolvimento Integrado, do Instituto de Segurança Social, I. P.;
-
-Assessora do gabinete da Gestora do "Eixo 5 - Promoção do Desenvolvimento Social", do Programa Operacional Emprego e Formação e Desenvolvimento Social;
-
-Assessora do Gabinete da Comissária da Região Sul da Luta Contra a Pobreza;
-
-Participação em vários grupos de trabalho nacionais de representação da Direcção-Geral da Acção Social, em reuniões técnicas na Comissão Europeia, relacionados com a acção social, pobreza e exclusão social, designadamente, enquanto membro permanente do grupo de trabalho, de seguimento do II Fórum Europeu de Politica Social, realizado em Bruxelas;
-
-Funções técnicas e de coordenação de vários projectos de intervenção comunitária, no Centro Regional de Segurança Social de Setúbal, designadamente, e entre outros, os projectos "Unidade de Orientação Educativa", "Desenvolvimento Comunitário do vale da Amoreira", "Programa Interministerial de Promoção do Sucesso Educativo";
-
-Co-autora de diversos documentos técnicos, designadamente, "Acção Social e a Politica de Família/Protecção Social", "Novas problemáticas: Questões de Intervenção Social" e "Manual para a Inserção";
-
-Monitora de acções de formação para técnicos superiores sobre vários temas relacionados com a Acção Social;
-
-Formadora do sistema de formação on line, "Tutores do espaço Virtual de Formação";
-
-Docente do curso de Pós-graduação, no Instituto Superior de Serviço Social de Lisboa.
+[…]
 
 Serviços Centrais da Casa Pia de Lisboa, 06 de Maio de 2009. - O Director de Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 

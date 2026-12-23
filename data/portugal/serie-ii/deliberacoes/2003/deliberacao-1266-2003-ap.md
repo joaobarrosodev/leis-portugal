@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1266/2003 - AP. - Por deliberação de 3 de Setembro de 2003 do conselho de administração da Administração Regional de Saúde do Norte e precedendo despacho do Secretário de Estado Adjunto do Ministro da Saúde de 28 de Abril de 2003 de atribuição de mérito excepcional:
 
-Antonino de Oliveira Alves Leite, assistente administrativo principal do quadro de pessoal dos serviços de âmbito regional da Administração Regional de Saúde do Norte - nomeado assistente administrativo especialista para o mesmo quadro.
+[nome], assistente administrativo principal do quadro de pessoal dos serviços de âmbito regional da Administração Regional de Saúde do Norte - nomeado assistente administrativo especialista para o mesmo quadro.
 
 4 de Setembro de 2003. - Pelo Conselho de Administração, a Vogal, Aurora Aroso.

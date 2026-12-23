@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -415,7 +417,7 @@ Observações:
 
 16.ª Ao custo dos serviços prestados nos termos dos artigos 6.º, 7.º e 8.º acresce o imposto sobre o valor acrescentado, legalmente devido.
 
-17.ª Os serviços prestados nos termos do artigo 9.º ao Aeroclube do Porto/Maia beneficiarão de uma redução de 60% no valor das taxas de utilização, desde que se enquadrem no limite estabelecido no n.º 2 do artigo 3.º do Regulamento de Utilização e Taxas do Hangar do Aeródromo de Vilar de Luz, que se transcreve:
+17.ª Os serviços prestados nos termos do artigo 9.º ao Aeroclube do Porto/Maia beneficiarão de uma redução de 60% no valor das taxas de utilização, desde que se enquadrem no limite estabelecido no n.º 2 do artigo 3.º do Regulamento de Utilização e Taxas do [nome], que se transcreve:
 
 "2 - A prioridade dada ao Aeroclube do Porto/Maia deve observar o limite de 50% da capacidade do hangar, o que corresponde a três aeronaves com a envergadura de 10 m/11 m ou área equivalente."
 

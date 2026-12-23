@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,23 +87,23 @@ validation:
 
 Portaria n.º 1619/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP da arma de cavalaria e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL 39110793, Jorge Figueiredo Marques ... 14,89
+ASP OF AL [número], [nome] ... 14,89
 
-ASP OF AL 13450294, Gilberto Henrique Pires Lopes ... 14,42
+ASP OF AL [número], [nome] ... 14,42
 
-ASP OF AL 19735394, Emanuel Jorge Monteiro Umbelino ... 14,12
+ASP OF AL [número], [nome] ... 14,12
 
-ASP OF AL 19397996, Bruno Gonçalo Nunes Carrasqueira ... 14,04
+ASP OF AL [número], [nome] ... 14,04
 
-ASP OF AL 15993494, Fernando Casimiro Gonçalves Fernandes ... 13,89
+ASP OF AL [número], [nome] ... 13,89
 
-ASP OF AL 25269493, Nuno André Cardoso Nunes Mota Cavaleiro ... 13,61
+ASP OF AL [número], [nome] ... 13,61
 
-ASP OF AL 30043393, Vasco Sérgio do Vale Carriço ... 13,49
+ASP OF AL [número], [nome] ... 13,49
 
-ASP OF AL 03064194, Ricardo Jorge da Silva Dias Lourenço ... 13,43
+ASP OF AL [número], [nome] ... 13,43
 
-ASP OF AL 27341392, José Luís Pinto Coelho ... 13,22
+ASP OF AL [número], [nome] ... 13,22
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

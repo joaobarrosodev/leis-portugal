@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -425,13 +427,13 @@ c) [...]
 
 a) Clinical Education_Practice In The Context Of Professional Experience,
 
-b) Clinical Education_Practice In The Context Of Your Entry Level Diploma,
+b) [nome],
 
-c) Core Areas Of Competences In The Context Of Post-Graduate Education,
+c) [nome],
 
-d) Core Areas Of Competences In The Context Of Professional Experience,
+d) [nome],
 
-e) Core Areas Of Competences
+e) Core Areas Of [nome]
 
 7 - É exigível, ainda, a apresentação do documento a que se refere a alínea m) do n.º 1 do anexo I deste regulamento.
 
@@ -561,7 +563,7 @@ c) Os titulares de grau académico superior estrangeiro em fisioterapia, a quem 
 
 a) Os profissionais de fisioterapia que, em conformidade com as disposições legais aplicáveis, exercem a profissão de fisioterapeuta;
 
-b) Os titulares de cédula profissional de fisioterapeuta, emitida nos termos do [Decreto-Lei n.º 320/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1999-423057), de 11 de agosto
+b) Os titulares de cédula profissional de fisioterapeuta, emitida nos termos do [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1999-423057), de 11 de agosto
 
 3 - O reconhecimento previsto para efeitos da alínea b) do n.º 1 deve ser requerido pelos interessados.
 
@@ -819,13 +821,13 @@ c) Comprove o exercício da profissão de fisioterapeuta a tempo inteiro durante
 
 a) Clinical Education_Practice In The Context Of Professional Experience,
 
-b) Clinical Education_Practice In The Context Of Your Entry Level Diploma,
+b) [nome],
 
-c) Core Areas Of Competences In The Context Of Post-Graduate Education,
+c) [nome],
 
-d) Core Areas Of Competences In The Context Of Professional Experience,
+d) [nome],
 
-e) Core Areas Of Competences.
+e) Core Areas Of [nome].
 
 7 - É exigível, ainda, a apresentação do documento a que se refere a alínea m) do n.º 1 do anexo I deste regulamento.
 

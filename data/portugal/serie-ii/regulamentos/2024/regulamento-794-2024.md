@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ i) [...]
 
 ii) [...]
 
-g) Na categoria de Música Erudita utilizar, obrigatoriamente, um elenco de sete a doze executantes, de entre os seguintes: 1 Flauta/Flautim; 1 Oboé/Corne Inglês; 1 Clarinete Bb/Baixo; 1 Saxofone Soprano/Alto; 1 Fagote; 1 Trompa; 1 Trompete/Fliscorne; 1 Trombone; 1 Eufónio; 1 Tuba; 2 Percussionistas (Marimba, Vibrafone, Glockenspiel, Xilofone, Acessórios);
+g) Na categoria de Música Erudita utilizar, obrigatoriamente, um elenco de sete a doze executantes, de entre os seguintes: 1 Flauta/Flautim; 1 Oboé/[nome]; 1 Clarinete Bb/Baixo; 1 Saxofone Soprano/Alto; 1 Fagote; 1 Trompa; 1 Trompete/Fliscorne; 1 Trombone; 1 Eufónio; 1 Tuba; 2 Percussionistas (Marimba, Vibrafone, Glockenspiel, Xilofone, Acessórios);
 
 h) [...]
 

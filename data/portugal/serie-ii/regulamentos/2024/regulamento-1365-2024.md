@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -287,7 +289,7 @@ cs: Coeficiente económico e social
 
 a) Cão de companhia: 100 % da taxa N de profilaxia médica;
 
-b) Cão de Fins económicos: 200 % da taxa N de profilaxia médica;
+b) [nome] económicos: 200 % da taxa N de profilaxia médica;
 
 c) Cão de caça (até 4 animais): 200 % da taxa N de profilaxia médica;
 

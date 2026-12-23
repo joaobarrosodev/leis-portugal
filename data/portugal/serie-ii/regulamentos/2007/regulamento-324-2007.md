@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -338,7 +340,7 @@ C Rua Emídio Navarro
 
 Rua Dr. Herculano da Conceição
 
-D Jardim António José de Almeida
+D Jardim [nome]
 
 E Av. João da Cruz
 
@@ -346,6 +348,6 @@ Praça Cavaleiro de Ferreira
 
 F Av. Sá Carneiro (no troço compreendido entre a Praça Cavaleiro de Ferreira e o Viaduto)
 
-(*) - Os residentes no Largo do Tombeirinho, na Travessa da Casa do Guarda e nas ruas do Paço, Dr. António Cagigal e Alexandre Herculano (no troço entre a Praça da Sé e a Rua 5 de Outubro), poderão requerer o Cartão de Residente para a Zona B.
+(*) - Os residentes no [morada] e nas ruas do Paço, Dr. [nome] (no troço entre a Praça da Sé e a Rua 5 de Outubro), poderão requerer o Cartão de Residente para a Zona B.
 
 2611066269

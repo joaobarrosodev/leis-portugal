@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Parecer do Conselho Coordenador de Avaliação
 
 Considerando:
 
-Que a técnica superior Carlota de Jesus Pereira Sarmento obteve na última avaliação de desempenho, referente ao ano de 2008, a menção de Muito bom, reunindo assim o requisito fixado no n.º 1 do artigo 8.º do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de Setembro;
+Que a técnica superior [nome] obteve na última avaliação de desempenho, referente ao ano de 2008, a menção de Muito bom, reunindo assim o requisito fixado no n.º 1 do artigo 8.º do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de Setembro;
 
 O mérito evidenciado no trabalho que desenvolveu nesta Câmara Municipal, ao longo de mais de 30 anos, em especial na Tesouraria (serviço que criou e colocou em funcionamento) e na Contabilidade (que chefiou);
 
@@ -111,7 +113,7 @@ Que a verba prevista no orçamento de 2009, destinada a remunerações certas e 
 
 Considerando:
 
-Que a técnica superior Maria Laurinda Gomes de Melo obteve na última avaliação de desempenho, referente ao ano de 2008, a menção de Muito bom, reunindo assim o requisito fixado no n.º 1 do artigo 8.º do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de Setembro;
+Que a técnica superior [nome] obteve na última avaliação de desempenho, referente ao ano de 2008, a menção de Muito bom, reunindo assim o requisito fixado no n.º 1 do artigo 8.º do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de Setembro;
 
 O mérito evidenciado no trabalho que desenvolveu nesta Câmara Municipal, ao longo de mais de 30 anos, onde coordenou e chefiou a área do Expediente Geral, o que fez com muito empenho, disponibilidade, compromisso com o serviço, motivação pessoal;
 

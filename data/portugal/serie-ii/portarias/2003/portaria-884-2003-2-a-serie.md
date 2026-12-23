@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Portaria n.º 884/2003 (2.ª série). - Por portaria de 12 de Junho de 2003 do GEN CEME, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressaram no quadro especial de medicina, desde 22 de Maio de 2003, nas vagas autorizadas por despacho de 1 de Outubro de 2002 do GEN CEME e foram promovidos ao posto de alferes e tenente os seguintes militares:
 
-ALF RC MED 28880192, Álvaro Miguel Beirão Loureiro.
+ALF RC MED [número], [nome].
 
-ALF GRAD MED 31754492, Carlos Manuel Carvalho Simões.
+ALF GRAD MED [número], [nome].
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 2001.
 

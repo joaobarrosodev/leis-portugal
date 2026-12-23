@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70236243:por
 title: Regulamento n.º 617/2015
 short_title: null
-summary: Regulamento do Museu Álvaro Viana de Lemos
+summary: Regulamento do Museu [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,9 +149,9 @@ Regulamento do Museu Municipal Prof. Álvaro Viana de Lemos
 
 Nota Justificativa
 
-O Museu Municipal Prof. Álvaro Viana de Lemos está instalado na antiga Casa dos «Erse Figueiredo», datada de 1901. É uma construção digna pela dimensão e escala, que se insere corretamente no conjunto edificado, fazendo parte da imagem histórica da vila. Foi após o falecimento do Padre Joaquim José dos Santos, ilustre sacerdote com alma de colecionador, que a Câmara conseguiu, devido ao entusiasmo e dedicação do Professor Álvaro Viana de Lemos, e à amizade que o ligava ao falecido Pároco, obter dos herdeiros parte por compra e parte por oferta o seu numeroso espólio. Foi com este pequeno, mas variado espólio: livros, moedas, estampas, objetos artísticos e simples curiosidades e recordações que o ilustre Sacerdote adquirira nas suas viagens na Europa e no Oriente, a que se acrescentaram numerosas doações de Lousanenses, que posteriormente se constituiu o núcleo inicial do Museu.
+O Museu Municipal Prof. Álvaro Viana de Lemos está instalado na antiga Casa dos «Erse Figueiredo», datada de 1901. É uma construção digna pela dimensão e escala, que se insere corretamente no conjunto edificado, fazendo parte da imagem histórica da vila. Foi após o falecimento do [nome], ilustre sacerdote com alma de colecionador, que a Câmara conseguiu, devido ao entusiasmo e dedicação do Professor [nome], e à amizade que o ligava ao falecido Pároco, obter dos herdeiros parte por compra e parte por oferta o seu numeroso espólio. Foi com este pequeno, mas variado espólio: livros, moedas, estampas, objetos artísticos e simples curiosidades e recordações que o ilustre Sacerdote adquirira nas suas viagens na Europa e no Oriente, a que se acrescentaram numerosas doações de Lousanenses, que posteriormente se constituiu o núcleo inicial do Museu.
 
-Personagem singular na História Local, Álvaro Viana de Lemos nasceu a 28 de março de 1881 na Lousã, e morreu em Cernache a 21 de agosto de 1972. Estudou em Coimbra entre 1896-1900, no Liceu de Coimbra e na Universidade de Coimbra. Frequentou o curso de Infantaria na Escola do Exército entre 1902-1904. Foi um coletor de informações de largo espectro, interessado em todos os assuntos, desde história, arqueologia, botânica, geologia, turismo, trabalhos manuais, entre outros. Deixou um legado extraordinário de abnegação e sabedoria mas foi sobretudo o seu modo de pensar, olhar, ensinar que o distinguiu. Como investigador regional, publicou aquela que é a obra fundamental para a história da região: «A Lousã e o seu Concelho». Foi o fundador do Museu Municipal (que tem hoje o seu nome) e organizador da Biblioteca Municipal.
+Personagem singular na História Local, [nome] nasceu a 28 de março de 1881 na Lousã, e morreu em Cernache a 21 de agosto de 1972. Estudou em Coimbra entre 1896-1900, no Liceu de Coimbra e na Universidade de Coimbra. Frequentou o curso de Infantaria na Escola do Exército entre 1902-1904. Foi um coletor de informações de largo espectro, interessado em todos os assuntos, desde história, arqueologia, botânica, geologia, turismo, trabalhos manuais, entre outros. Deixou um legado extraordinário de abnegação e sabedoria mas foi sobretudo o seu modo de pensar, olhar, ensinar que o distinguiu. Como investigador regional, publicou aquela que é a obra fundamental para a história da região: «A Lousã e o seu Concelho». Foi o fundador do Museu Municipal (que tem hoje o seu nome) e organizador da Biblioteca Municipal.
 
 O Museu Municipal Prof. Álvaro Viana de Lemos é uma instituição cultural de caráter permanente, sem personalidade jurídica, dotado de uma estrutura organizacional com diferentes valências para proporcionar melhor acesso à cultura, à educação e à fruição de bens culturais nele incorporados, e que se assume como um espaço de reforço de identidade, do território e da história, do envolvimento e construção de cidadania e da prestação permanente de um serviço público.
 
@@ -175,9 +177,9 @@ Art. 3.º
 
 Localização e contactos
 
-1. O MAVL localiza-se na Rua Miguel Bombarda, n.º 18, Lousã, 3200-248 Lousã.
+1. O MAVL localiza-se na Rua [morada], Lousã, [morada] Lousã.
 
-2. Dispõe dos seguintes contactos: telefone - 239 993 372; e correio eletrónico - sector.cultura@cm-lousa.pt.
+2. Dispõe dos seguintes contactos: telefone - [número]; e correio eletrónico - sector.cultura@cm-lousa.pt.
 
 3. Sítio oficial na Internet: www.cm-lousa.pt.
 
@@ -259,7 +261,7 @@ Acervo museológico
 
 a) Sala de pintura: a coleção de pintura do Museu pretende ser uma pequena incursão na história da arte portuguesa desde os finais do séc. XVI até ao presente. Inclui obras de artistas locais, regionais e nacionais;
 
-b) Sala Prof. Álvaro Viana de Lemos: é um espaço da comunidade para a Comunidade, que apresenta uma grande dispersão estilística, fruto de recolha, doações e aquisições. Através das diversas coleções expostas, procura desenvolver e promover diferentes aspetos culturais, económicos e sociais do concelho, contribuindo para um melhor conhecimento da história local e auto sensibilização da comunidade e dos visitantes para a defesa dos valores culturais e de cidadania;
+b) Sala Prof. [nome]: é um espaço da comunidade para a Comunidade, que apresenta uma grande dispersão estilística, fruto de recolha, doações e aquisições. Através das diversas coleções expostas, procura desenvolver e promover diferentes aspetos culturais, económicos e sociais do concelho, contribuindo para um melhor conhecimento da história local e auto sensibilização da comunidade e dos visitantes para a defesa dos valores culturais e de cidadania;
 
 c) Galeria de exposições temporárias: área que pretende ser dinâmica, com exposições de curta duração, dedicada aos vários géneros de arte.
 

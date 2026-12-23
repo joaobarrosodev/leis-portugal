@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 24 de novembro de 2025, delegar, nos termos da alínea n) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 109.º do Código dos Contratos Públicos, e n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Dr. Manuel da Luz, Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA) da CMVM, os poderes necessários para praticar os atos cuja competência esteja atribuída ao órgão com competência para a decisão de contratar, nomeadamente:
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 24 de novembro de 2025, delegar, nos termos da alínea n) do artigo 12.º e do n.º 1 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua última redação, conjugados com o n.º 1 do artigo 109.º do Código dos Contratos Públicos, e n.º 1 do artigo 44.º do Código do Procedimento Administrativo, no Dr. [nome], Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA) da CMVM, os poderes necessários para praticar os atos cuja competência esteja atribuída ao órgão com competência para a decisão de contratar, nomeadamente:
 
 a) Decisão de contratar;
 

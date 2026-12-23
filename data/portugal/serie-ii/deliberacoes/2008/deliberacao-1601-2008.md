@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio, da Portaria n.º 639/2007, de 30 de Maio e do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, que aprovaram, respectivamente, a Lei-quadro dos Institutos Públicos, o diploma orgânico e os estatutos do Instituto de Gestão Financeira da Segurança Social, I.P. (IGFSS, IP) e o regime das despesas públicas, o Conselho Directivo do mesmo Instituto delibera:
 
-1 - Delegar nos Coordenadores das Secções de Processo Executivo do Sistema de Segurança Social, Lic. Rosa Maria Oliveira Almeida (Aveiro), Lic. Paula Cristina das Dores Guerreiro Roque (Beja), Lic. Joana da Silva Martins Machado (Braga), Lic. Francisco Joaquim Jerónimo (Bragança), Lic. Ana Cristina Campos Costa Silva (Castelo Branco), Lic. Sofia Isabel das Neves Domingues (Coimbra), Lic. Carla Maria Pereira da Silva (Évora), Lic. Maria Margarida Martins Alves (Faro), Lic. António Manuel Pina Fonseca (Guarda), Lic. Fernando Manuel Vieira Brites (Leiria), Lic. Anabela Sofia Gonçalves Santos (Lisboa I), Lic. Sónia Cristina dos Santos Loureiro Ferreira (Lisboa II), Lic. Cristina Maria Biscaya (Portalegre), Lic. Manuela Cristina do Vale Teixeira (Porto I), Lic. Cláudia Maria Moutinho Teixeira Andrade (Porto II), Lic. Maria Alcina Chaves (Santarém), Lic. Ana Cristina Viegas Pata Casa Branca (Setúbal), Lic. Maria Filomena Dias Fernandes (Viana do Castelo) e Lic. Maria João Rodrigues Fernandes (Vila Real), Lic. Alexandra Maria Viçoso (Viseu) e Lic. Carla Irene Costa Farto (SPET 100), a competência para a prática dos seguintes actos:
+1 - Delegar nos Coordenadores das Secções de Processo Executivo do Sistema de Segurança Social, Lic. [nome] (Aveiro), Lic. [nome] (Beja), Lic. [nome] (Braga), Lic. [nome] (Bragança), Lic. [nome] (Castelo Branco), Lic. [nome] (Coimbra), Lic. [nome] (Évora), Lic. [nome] (Faro), Lic. [nome] (Guarda), Lic. [nome] (Leiria), Lic. [nome] (Lisboa I), Lic. [nome] (Lisboa II), Lic. [nome] (Portalegre), Lic. [nome] (Porto I), Lic. [nome] (Porto II), Lic. [nome] (Santarém), Lic. [nome] Casa Branca (Setúbal), Lic. [nome] (Viana do Castelo) e Lic. [nome] (Vila Real), Lic. [nome] (Viseu) e Lic. [nome] (SPET 100), a competência para a prática dos seguintes actos:
 
 1.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de 250 Euros, desde que não se trate de aquisições da competência do Departamento de Apoio Técnico ou a sua urgência o justifique;
 
@@ -148,12 +150,12 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 6 - A presente delegação de competências produz efeitos a 1 de Junho de 2007, ficando ratificados todos os actos entretanto praticados no âmbito das competências ora delegadas.
 
-7 - As competências ora delegadas na Lic. Cláudia Maria Moutinho Teixeira de Andrade, relativamente à Secção de Processo Executivo Porto II, produzem efeitos a 7 de Janeiro de 2008, ficando ratificados todos os actos entretanto praticados no âmbito das competências ora delegadas.
+7 - As competências ora delegadas na Lic. [nome], relativamente à Secção de Processo Executivo Porto II, produzem efeitos a 7 de Janeiro de 2008, ficando ratificados todos os actos entretanto praticados no âmbito das competências ora delegadas.
 
 8 - As competências ora delegadas nos Coordenadores das Secções de Processo Executivo SPET 100 e de Aveiro, produzem efeitos a 1 de Janeiro e 15 de Fevereiro de 2008, respectivamente, ficando ratificados todos os actos praticados no âmbito das competências ora delegadas.
 
-9 - Ficam ratificados os actos praticados pela Lic. Cláudia Maria Moutinho Teixeira Andrade relativamente à Secção de Processo executivo de Aveiro, no período compreendido entre 1 de Junho de 2007 e 14 de Fevereiro de 2008.
+9 - Ficam ratificados os actos praticados pela Lic. [nome] relativamente à Secção de Processo executivo de Aveiro, no período compreendido entre 1 de Junho de 2007 e 14 de Fevereiro de 2008.
 
 10 - É revogada a deliberação n.º 1203/2005, de 25 de Agosto de 2005, publicada no Diário da República, 2.ª série, n.º 175, de 12 de Setembro de 2005.
 
-22 de Maio de 2008. - O Conselho Directivo, José Gaspar, Nelson Ferreira e Joaquina Franco.
+22 de Maio de 2008. - O Conselho Directivo, [nome], Nelson Ferreira e Joaquina Franco.

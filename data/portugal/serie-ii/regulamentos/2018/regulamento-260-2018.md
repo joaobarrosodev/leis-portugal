@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ a) Cafés, cafetarias, pastelarias, gelatarias, casas de chá, leitarias e cerve
 
 b) Restaurantes, Snack-bares, bares, pubs, casas de pasto, adegas típicas e similares;
 
-c) Pizzarias, marisqueiras, Cibercafés e "Lan House";
+c) Pizzarias, marisqueiras, Cibercafés e "[nome]";
 
 d) Associações sem fins lucrativos, destinadas a fornecer serviços de alimentação e de bebidas exclusivamente ao respetivo pessoal e associados e seus acompanhantes;
 
@@ -394,7 +396,7 @@ d) No dia que anteceder o feriado municipal - 8 de julho - e no dia do feriado m
 
 e) No período coincidente com a realização da Festa dos Povos;
 
-f) Na Feira dos Santos de Chaves (de 29 de outubro a 01 de novembro).
+f) Na Feira dos [nome] (de 29 de outubro a 01 de novembro).
 
 10 - A Câmara Municipal pode criar zonas especiais de animação noturna, que beneficiem de um regime especial de funcionamento, a definir em função das especificidades das mesmas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,70 +88,70 @@ Deliberação n.º 1623/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizado o regime de horário acrescido pelo período de seis meses com efeitos a partir de 1 de Agosto de 2001 aos seguintes enfermeiros:
 
-Ana Maria Moreira Matos Fonseca.
+[nome].
 
-Ana Paula Pereira Ferreira.
+[nome].
 
-Arminda Maria Azevedo Carvalho.
+[nome].
 
-Cândido Gabriel Andrade Gomes.
+[nome].
 
-Carla Judite Araújo Branco.
+[nome].
 
-Carlos Alberto Paiva Dias Pereira.
+[nome].
 
-Cláudia Fátima Azevedo Almeida.
+[nome].
 
-Constança Jesus Dias Carneiro.
+[nome].
 
-Cristina Maria Miranda Lopes.
+[nome].
 
-Dolores Pinheiro Pereira.
+[nome].
 
-Elisabete Azevedo Cardoso.
+[nome].
 
-Ivone Moreira Dias Neto.
+[nome].
 
-Liliana Fátima Machado Quinta.
+[nome].
 
-Lina Maria Azevedo Moreira.
+[nome].
 
-Maria Aurora Henriques.
+[nome].
 
-Maria Carminda Novais Carvalho Araújo.
+[nome].
 
-Maria Celeste Sousa Freitas Pimenta.
+[nome].
 
-Maria Fernanda Costa Ribeiro.
+[nome].
 
-Maria Graça Carneiro Ferreira.
+[nome].
 
-Maria Graça Guimarães Araújo.
+[nome].
 
-Maria Isménia Silva Pereira.
+[nome].
 
-Maria Luísa Marques Coelho.
+[nome].
 
-Maria Lurdes Andrade Araújo.
+[nome].
 
-Maria Madalena Coelho Silva.
+[nome].
 
-Maria Sameiro Varela Martins Oliveira.
+[nome].
 
-Maria Teresa Marques Oliveira Areal.
+[nome].
 
-Olga Marisa Maia Ascenção.
+[nome].
 
-Paula Conceição Pereira Alves.
+[nome].
 
-Reinaldo Meireles Barbosa.
+[nome].
 
-Rosa Maria Leão Peixoto.
+[nome].
 
-Sandra Sofia Almeida Barros.
+[nome].
 
 Autorizado o regime de horário acrescido pelo período de seis meses com efeitos a partir de 1 de Setembro de 2001 à seguinte enfermeira:
 
-Verónica Maria Silva Azevedo.
+[nome].
 
 9 de Agosto de 2001. - O Administrador-Delegado, Carlos Alberto.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 997/2001 - AP. - Por deliberações de 19 de Abril de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Zuilda Maria Cordeiro Avelino Fernandes - nomeada em comissão de serviço, precedendo concurso, chefe de repartição de pessoal do quadro deste Centro, ficando exonerada da categoria anterior quando a presente nomeação se transformar em definitiva.
+[nome] - nomeada em comissão de serviço, precedendo concurso, chefe de repartição de pessoal do quadro deste Centro, ficando exonerada da categoria anterior quando a presente nomeação se transformar em definitiva.
 
-José Carlos Azinheiro Paiva - nomeado definitivamente, em resultado de concurso, técnico de farmácia principal da carreira de pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeado definitivamente, em resultado de concurso, técnico de farmácia principal da carreira de pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Carla Cristina Forneiro Ribeiro - nomeada provisoriamente, em resultado de concurso, técnica profissional de 2.ª classe da carreira técnico-profissional da área de apoio à actividade estomatológica do quadro deste Centro.
+[nome] - nomeada provisoriamente, em resultado de concurso, técnica profissional de 2.ª classe da carreira técnico-profissional da área de apoio à actividade estomatológica do quadro deste Centro.
 
 20 de Abril de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

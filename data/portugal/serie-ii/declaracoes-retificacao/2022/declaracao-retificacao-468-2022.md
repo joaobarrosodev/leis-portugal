@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n
 
 deve ler-se:
 
-«Designação para o cargo de direção intermédia de 1.º grau, da Direção de Serviços de Apoio Administrativo (DSAA), do mapa de pessoal dos Serviços de Apoio Técnico e Administrativo da Procuradoria-Geral da República, o licenciado Fernando Henriques dos Santos Ramos.»
+«Designação para o cargo de direção intermédia de 1.º grau, da Direção de Serviços de Apoio Administrativo (DSAA), do mapa de pessoal dos Serviços de Apoio Técnico e Administrativo da Procuradoria-Geral da República, o licenciado [nome].»
 
 Onde se lê:
 
@@ -100,7 +102,7 @@ Onde se lê:
 
 deve ler-se:
 
-«[...] do mapa de pessoal dos Serviços de Apoio Técnico e Administrativo da Procuradoria-Geral da República o licenciado Fernando Henriques dos Santos Ramos, por possuir reconhecida aptidão [...]»
+«[...] do mapa de pessoal dos Serviços de Apoio Técnico e Administrativo da Procuradoria-Geral da República o licenciado [nome], por possuir reconhecida aptidão [...]»
 
 Onde se lê:
 

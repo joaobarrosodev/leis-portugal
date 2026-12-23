@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Nos termos do disposto no n.º 6 do artigo 21.º e n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, alterado e republicado pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, designo, para o quadriénio 2022/2026 e com efeitos a partir de 12 de julho de 2022, os seguintes docentes do quadro deste Agrupamento de Escolas, para os cargos de:
 
-Subdiretora - Maria Isabel Prates Calado Silva;
+Subdiretora - [nome];
 
-Adjunta da Diretora - Maria da Anunciação Silva Rocha;
+Adjunta da Diretora - [nome];
 
-Adjunta da Diretora - Maria Edite Curopos Rogão Viana;
+Adjunta da Diretora - [nome];
 
-Adjunto da Diretora - Maria João Gomes Moreira.
+Adjunto da Diretora - [nome].
 
 18 de julho de 2022. - O Diretor, Vítor Manuel de Oliveira Vilela.
 

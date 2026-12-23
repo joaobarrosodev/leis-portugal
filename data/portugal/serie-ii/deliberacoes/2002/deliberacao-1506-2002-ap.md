@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1506/2002 - AP. - Por deliberação de 28 de Maio de 2002 do conselho de administração deste Hospital:
 
-Maria Celisa Freitas Ferreira Borges, chefe de secção da área de aprovisionamento - nomeada provisoriamente, precedendo concurso, chefe de repartição da área de aprovisionamento, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da deliberação do conselho de administração.
+[nome], chefe de secção da área de aprovisionamento - nomeada provisoriamente, precedendo concurso, chefe de repartição da área de aprovisionamento, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da deliberação do conselho de administração.
 
-Maria Fernanda Paquete Cardoso Pereira Mestre, Maria de Fátima de Almeida Fragoso, Maria Edite dos Santos Manuel Mota Gambino e Irene Constança Pereira de Olim Perestrelo Barata, assistentes administrativas principais - nomeadas definitivamente, precedendo concurso interno de acesso misto, assistentes administrativas especialistas, do quadro de pessoal do Hospital de Garcia de Orta.
+[nome], [nome], [nome], assistentes administrativas principais - nomeadas definitivamente, precedendo concurso interno de acesso misto, assistentes administrativas especialistas, do quadro de pessoal do Hospital de Garcia de Orta.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

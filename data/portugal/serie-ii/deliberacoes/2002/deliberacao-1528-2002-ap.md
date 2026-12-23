@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1528/2002 - AP. - Por deliberação do conselho de administração de 26 de Abril de 2002:
 
-Maria das Dores Urbano Lopes - autorizada a celebração de contrato de trabalho a termo certo, com início em 20 de Maio de 2002, pelo período de cinco meses, eventualmente renováveis, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, para exercer funções correspondentes à categoria de auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, com início em 20 de Maio de 2002, pelo período de cinco meses, eventualmente renováveis, ao abrigo da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, para exercer funções correspondentes à categoria de auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Junho de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

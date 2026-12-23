@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ O curso destina-se a formar profissionais qualificados e a difundir conhecimento
 
 Coordenação
 
-O curso será coordenado pela comissão científica de psicologia social e das organizações, representado pela Prof.ª Doutora Paula Castro em colaboração com a Prof.ª Doutora Maria Luísa Lima.
+O curso será coordenado pela comissão científica de psicologia social e das organizações, representado pela Prof.ª [nome] em colaboração com a Prof.ª [nome].
 
 4.º
 

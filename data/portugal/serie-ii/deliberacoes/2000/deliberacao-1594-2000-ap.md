@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1594/2000 - AP. - Por deliberação de 2 de Agosto de 2000 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Casimiro Alves Martins Loureiro e Maria de Fátima Loureiro Martins, assistentes administrativos principais respectivamente do quadro de pessoal da Secretaria-Geral do Ministério da Saúde e Hospital de Santa Marta - Hospitais Civis de Lisboa - autorizada a transferência para esta Sub-Região, em igual categoria, para o quadro de pessoal dos serviços centrais.
+[nome], assistentes administrativos principais respectivamente do quadro de pessoal da Secretaria-Geral do Ministério da Saúde e Hospital de Santa Marta - Hospitais Civis de Lisboa - autorizada a transferência para esta Sub-Região, em igual categoria, para o quadro de pessoal dos serviços centrais.
 
 30 de Agosto de 2000. - O Coordenador Sub-Regional, Fernando Alberto Tomás Nascimento Girão.

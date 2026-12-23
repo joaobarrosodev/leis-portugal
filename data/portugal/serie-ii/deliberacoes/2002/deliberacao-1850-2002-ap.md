@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,60 +88,60 @@ Deliberação n.º 1850/2002 - AP. - Por deliberação de 1 de Fevereiro de 2002
 
 Centro de Saúde de Águas Santas:
 
-Maria Albertina Carvalho C. Pinheiro Guimarães - início em 5 de Maio de 2002.
+[nome] - início em 5 de Maio de 2002.
 
 Centro de Saúde de Aldoar:
 
-Ana Maria Pereira Cardoso Araújo - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
-Centro de Saúde de Aldoar - RRE Serpa Pinto:
+Centro de Saúde de Aldoar - [nome]:
 
-Sílvia Alexandra Castanheira Ferreira - início em 16 de Abril de 2002.
+[nome] - início em 16 de Abril de 2002.
 
 Centro de Saúde de Amarante:
 
-Arminda Lurdes Ferreira Silva - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
-Clara Augusta Ferraz Barbosa - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
-Maria Alzira Carvalho Teixeira Coelho - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
-Maria Amélia Alves Pinto - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
-Maria Rosa Pereira Silva - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
 Centro de Saúde de Baião:
 
-Dulce Conceição F. Fonseca Pereira Miranda - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
-Maria Graça Guedes Mota - início em 12 de Maio de 2002.
+[nome] - início em 12 de Maio de 2002.
 
 Centro de Saúde dos Carvalhos:
 
-Gracinda Maria Fernandes Couto - início em 13 de Maio de 2002.
+[nome] - início em 13 de Maio de 2002.
 
 Centro de Saúde de Castelo da Maia:
 
-Elisabete Duarte Ferreira Bastos - início em 19 de Maio de 2002.
+[nome] - início em 19 de Maio de 2002.
 
-Maria Dulce Gomes Sousa Pereira - início em 19 de Maio de 2002.
+[nome] - início em 19 de Maio de 2002.
 
 Centro de Diagnóstico e Penumológico:
 
-Ana Paula Ribeiro Servo - início em 8 de Maio de 2002.
+[nome] - início em 8 de Maio de 2002.
 
 Centro de Saúde de Marco de Canaveses:
 
-Jacinta Maria Moura Vieira - início em 23 de Abril de 2002.
+[nome] - início em 23 de Abril de 2002.
 
 Centro de Saúde de Negrelos:
 
-Margarida Valéria Fereira Neto - início em 16 de Abril de 2002.
+[nome] - início em 16 de Abril de 2002.
 
 Centro de Saúde de Vila do Conde:
 
-Emília Varusca Nóbrega T. Andrade Conceição - início em 26 de Junho de 2002.
+[nome] - início em 26 de Junho de 2002.
 
-Maria Madalena Ferreira Barroso Carvalho - início em 19 de Junho de 2002.
+[nome] - início em 19 de Junho de 2002.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

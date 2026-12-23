@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Portaria n.º 525/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea, considerando o disposto na alínea b) do n.º 1 do artigo 69.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, e ao abrigo do artigo 147.º do Código do Procedimento Administrativo, que a antiguidade no posto de aspirante a oficial do militar a seguir mencionado seja alterada como se indica:
 
-ASPOF PIL 130034-C, Pedro Ricardo Carvalho Rodrigues - CFMTFA.
+[nome] [número], [nome] - CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 19 de Novembro de 2000.
 
 Fica revogada a minha portaria de 11 de Janeiro de 2001, publicada na OFA, 2.ª série, n.º 9, de 26 de Fevereiro de 2001, a p. 102.
 
-18 de Março de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+18 de Março de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, [nome], TGEN/PILAV.

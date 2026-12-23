@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 Declaração n.º 102/2001 (2.ª série). - Nos termos do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro declarou de utilidade pública, por despacho de 13 de Março de 2001:
 
-Associação de Arte e Cultura Lanterna Mágica - Portugal, com sede em Lisboa;
+Associação de Arte e Cultura [nome] - Portugal, com sede em Lisboa;
 
 Associação Cultural e Recreativa do Rochico, com sede em Rochico, Fermelã, Estarreja;
 
-Associação de Moradores da Urbanização Outeiro dos Cucos, com sede em Alto da Castelhana, Alcabideche, Cascais;
+Associação de Moradores da Urbanização [nome], com sede em Alto da Castelhana, Alcabideche, Cascais;
 
-Choral Poliphónico de Coimbra, com sede em Almedina, Coimbra;
+[nome], com sede em Almedina, Coimbra;
 
-Grupo Desportivo e Cultural do Conde 2, com sede na Quinta do Conde, Sesimbra;
+Grupo Desportivo e Cultural [nome] 2, com sede na Quinta do Conde, Sesimbra;
 
 Grupo Desportivo Os Lusíadas, com sede em Lisboa;
 

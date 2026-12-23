@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1577/2010
 
-Para os devidos efeitos se rectifica o aviso n.º 10870/2010, publicado no Diário da República, 2.ª série, n.º 105, de 31 de Maio de 2010. Assim, onde se lê «Candidatos aprovados: Rosa Maria Santana Mourão» deve ler-se «Maria Rosa Santana Mourão das Dores».
+Para os devidos efeitos se rectifica o aviso n.º 10870/2010, publicado no Diário da República, 2.ª série, n.º 105, de 31 de Maio de 2010. Assim, onde se lê «Candidatos aprovados: [nome]» deve ler-se «[nome]».
 
 8 de Julho de 2010. - O Presidente, Manuel Joaquim dos Santos Canilhas.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1593180:por
 title: Deliberação n.º 2720/2009
 short_title: null
-summary: Equiparação a Bolseiro - Sónia Cristina Afonso Rodrigues
+summary: Equiparação a Bolseiro - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto da Droga e da Toxicodependência, I. P. de 21/05/2009:
 
-Sónia Cristina Afonso Rodrigues, Assistente de Saúde, a exercer funções em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado, em período experimental na Delegação Regional do Norte do Instituto da Droga e da Toxicodependência, I. P. - autorizada a equiparação a bolseiro pelo período de dois anos com redução parcial de horário (12 horas semanais) para realização de um projecto de investigação na área da Toxicodependência, com inicio em Setembro de 2009 e términos em Setembro de 2011, com reconhecido interesse público. O equiparado a bolseiro obriga-se à apresentação de relatório de actividades de investigação, no final de cada ano lectivo, sob pena de em caso de incumprimento poder a presente deliberação a todo o tempo vir a ser revogada nos termos do disposto no [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, ao abrigo da alínea i) do n.º 1 do Despacho da Delegação de Competências n.º 10823/2008, 2.ª série de 14 de Abril. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], Assistente de Saúde, a exercer funções em Regime de Contrato de Trabalho em Funções Públicas por tempo indeterminado, em período experimental na Delegação Regional do Norte do Instituto da Droga e da Toxicodependência, I. P. - autorizada a equiparação a bolseiro pelo período de dois anos com redução parcial de horário (12 horas semanais) para realização de um projecto de investigação na área da Toxicodependência, com inicio em Setembro de 2009 e términos em Setembro de 2011, com reconhecido interesse público. O equiparado a bolseiro obriga-se à apresentação de relatório de actividades de investigação, no final de cada ano lectivo, sob pena de em caso de incumprimento poder a presente deliberação a todo o tempo vir a ser revogada nos termos do disposto no [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 3 de Agosto, ao abrigo da alínea i) do n.º 1 do Despacho da Delegação de Competências n.º 10823/2008, 2.ª série de 14 de Abril. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-1 de Setembro de 2009. - O Delegado Regional, Adelino Vale Ferreira.
+1 de Setembro de 2009. - O Delegado Regional, [nome].
 
 202338198

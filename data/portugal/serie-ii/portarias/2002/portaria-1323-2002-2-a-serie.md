@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1323/2002 (2.ª série)
 
-Portaria n.º 1323/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 237.º, n.º 1, do Código de Justiça Militar, para o cargo de juiz presidente do 2.º Tribunal Militar Territorial do Porto, o COR INF (NIM 06699568) Delfim Manuel Nunes Lobão.
+Portaria n.º 1323/2002 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos das disposições conjugadas dos artigos 233.º, n.os 1 e 2, e 237.º, n.º 1, do Código de Justiça Militar, para o cargo de juiz presidente do 2.º Tribunal Militar Territorial do Porto, o COR INF (NIM [número]) [nome].
 
 Inicia o biénio em 29 de Agosto de 2002 e termina-o em 28 de Agosto de 2004.
 

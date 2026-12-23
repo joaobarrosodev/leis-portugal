@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ O presente Regulamento tem como lei habilitante o artigo 214.º da Constituiçã
 
 ###### Artigo 1.º — Identificação
 
-1 - O Museu é um serviço público da Câmara Municipal de Penafiel formalmente constituído por deliberação do Executivo em reunião de 17 de abril de 1948, para funcionar junto da Biblioteca Pública Municipal, com o nome de Biblioteca-Museu Municipal de Penafiel, depois Biblioteca-Museu Sobral Mendes. A separação das duas instituições deu-se em reunião do executivo camarário de 13 de fevereiro de 1995, tomando então o Museu a atual designação de Museu Municipal de Penafiel, também abreviada pela sigla MMPNF.
+1 - O Museu é um serviço público da Câmara Municipal de Penafiel formalmente constituído por deliberação do Executivo em reunião de 17 de abril de 1948, para funcionar junto da Biblioteca Pública Municipal, com o nome de Biblioteca-Museu Municipal de Penafiel, depois Biblioteca-Museu [nome]. A separação das duas instituições deu-se em reunião do executivo camarário de 13 de fevereiro de 1995, tomando então o Museu a atual designação de Museu Municipal de Penafiel, também abreviada pela sigla MMPNF.
 
 2 - O Museu Municipal de Penafiel tem o núcleo-sede e quatro núcleos dependentes: o Castro de Monte Mozinho (desde 1998), o Moinho da Ponte de Novelas (desde 2006), o Engenho de Sebolido (desde 2013) e a Aldeia de Quintandona (desde 2013).
 

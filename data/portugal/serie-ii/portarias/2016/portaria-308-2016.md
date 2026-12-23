@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Nos termos do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublic
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral do Ministério da Administração Interna a assumir os encargos relativos à construção do Destacamento Territorial da Guarda Nacional Republicana de Mangualde, no prédio rústico inscrito na matriz predial sob o artigo 7109, descrito na Conservatória do Registo Predial de Mangualde sob o n.º 1903, e na área a destacar do artigo urbano n.º 5358, descrito na Conservatória do Registo Predial de Mangualde, sob o n.º 542, na freguesia e concelho de Mangualde, até ao montante máximo de (euro) 1.628.812, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral do Ministério da Administração Interna a assumir os encargos relativos à construção do Destacamento Territorial da Guarda Nacional Republicana de Mangualde, no prédio rústico inscrito na matriz predial sob o artigo [número], descrito na Conservatória do Registo Predial de Mangualde sob o n.º [número], e na área a destacar do artigo urbano n.º [número], descrito na Conservatória do Registo Predial de Mangualde, sob o n.º [número], na freguesia e concelho de Mangualde, até ao montante máximo de (euro) 1.628.812, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -505,7 +507,7 @@ c) Comunidades terapêuticas (CT);
 
 d) Unidades de prevenção (UP).
 
-2 - Aos CAT compete prestar cuidados compreensivos e globais a toxicodependentes, individualmente ou em grupo, seguindo as modalidades terapêuticas mais apropriadas para cada situação, em regime ambulatório.
+2 - [nome] compete prestar cuidados compreensivos e globais a toxicodependentes, individualmente ou em grupo, seguindo as modalidades terapêuticas mais apropriadas para cada situação, em regime ambulatório.
 
 3 - Às UD compete designadamente realizar o tratamento de síndromes de privação em toxicodependentes, sob responsabilidade médica, em regime de internamento.
 

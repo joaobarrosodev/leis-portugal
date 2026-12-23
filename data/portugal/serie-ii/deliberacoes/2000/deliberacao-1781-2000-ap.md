@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 1781/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeados, precedendo concurso, por urgente conveniência de serviço, desde 1 de Julho de 2000, enfermeiros do nível 1, escalão 1, índice 104, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, os enfermeiros em regime de contrato administrativo de provimento a seguir indicados:
 
-Cláudia Sofia Correia Soares de Miranda.
+[nome].
 
-Maria de Fátima Serrano Costa.
+[nome].
 
-Nuno Miguel Carriço da Costa Martins Rolo.
+[nome].
 
-Olga Isabel Augusto Dias.
+[nome].
 
-Olga Maria Moura Rego.
+[nome].
 
-Saquina Osman Faquir Padamo Pestamgy.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1370121:por
 title: Portaria n.º 110/2008
 short_title: null
-summary: Abate ao QP do CAP ART NIM 28926993, Pedro Ricardo Lopes Cardoso
+summary: Abate ao QP do CAP ART NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 110/2008
 
-Por Portaria de 23 de Novembro de 2007 de S. Ex.ª o GEN CEME, foi abatido aos Quadros Permanentes o CAP ART NIM 28926993 - Pedro Ricardo Lopes Cardoso, da UALE, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, a partir de 12 de Dezembro de 2007.
+Por Portaria de 23 de Novembro de 2007 de S. Ex.ª o GEN CEME, foi abatido aos Quadros Permanentes o CAP ART NIM [número] - [nome], da UALE, nos termos da alínea d) do n.º 1 do artigo 170.º do EMFAR, a partir de 12 de Dezembro de 2007.
 
 11 de Janeiro de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

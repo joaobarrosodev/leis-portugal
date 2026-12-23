@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -412,7 +414,7 @@ iii) Escalão 3, correspondente ao Escalão C da ASE - Pagamento integral.
 
 2 - Beneficiam deste auxílio os alunos do 1.º Ciclo do Ensino Básico, matriculados nas escolas da rede pública e que reúnam os requisitos previstos na legislação que regula as condições de aplicação das medidas de ação social escolar.
 
-3 - Os alunos com necessidades específicas, com programa educativo individual devidamente autenticado pelo Agrupamento de Escolas Martinho Árias de Soure, têm direito a beneficiar dos apoios previstos através da integração no escalão A.
+3 - Os alunos com necessidades específicas, com programa educativo individual devidamente autenticado pelo Agrupamento de Escolas [nome], têm direito a beneficiar dos apoios previstos através da integração no escalão A.
 
 ###### Artigo 18.º — Funcionamento
 
@@ -472,7 +474,7 @@ c) Para os restantes alunos, o Município suporta 10 % do valor da deslocação.
 
 1 - Podem usufruir de transporte escolar:
 
-a) Todos os alunos que frequentam a escolaridade obrigatória no Agrupamento de Escolas Martinho Árias, Soure e no Instituto Pedro Hispano, desde que residam a três ou mais quilómetros do estabelecimento de ensino que frequentam e que estejam abrangidos pelo regime de escolaridade obrigatória;
+a) Todos os alunos que frequentam a escolaridade obrigatória no Agrupamento de Escolas [nome], Soure e no Instituto Pedro Hispano, desde que residam a três ou mais quilómetros do estabelecimento de ensino que frequentam e que estejam abrangidos pelo regime de escolaridade obrigatória;
 
 b) Os alunos que frequentam estabelecimentos de ensino situados na área de outro município, desde que não exista no Concelho de Soure a área vocacional pretendida. Estes alunos deverão apresentar documentos comprovativos e submeter o pedido à consideração deste Município;
 

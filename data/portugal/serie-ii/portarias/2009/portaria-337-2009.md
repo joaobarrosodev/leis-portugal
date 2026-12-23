@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,20 +96,20 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 135895 C, Carla Sofia Araujo Vilaça, CRM.
+[nome] [número] C, [nome], CRM.
 
-ASPOFG RHL-OFI 135898 H, Mónica Angelina Lopes Ruano, SAS.
+[nome] [número] H, [nome], SAS.
 
-ASPOFG RHL-OFI 135899 F, Ana Raquel Morais Pinto Brochado, AFA.
+[nome] [número] F, [nome], AFA.
 
-ASPOFG RHL-OFI 135900 C, Tiago Daniel Palhava Vaz, CFMTFA.
+[nome] [número] C, [nome], CFMTFA.
 
-ASPOFG RHL-OFI 135901 A, Nuno dos Santos Monteiro, BA6.
+[nome] [número] A, [nome], BA6.
 
-ASPOFG RHL-OFI 136050 H, Sónia Cristina Bilro Fernandes, SDFA.
+[nome] [número] H, [nome], SDFA.
 
-ASPOFG RHL-OFI 136051 F, Hugo Miguel da Piedade Guerreiro, BA4.
+[nome] [número] F, [nome], BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 15 de Agosto de 2008.
 
-19 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+19 de Janeiro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

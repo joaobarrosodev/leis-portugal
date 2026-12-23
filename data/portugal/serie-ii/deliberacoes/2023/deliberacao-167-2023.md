@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, do artigo 3.º do [Decreto-Lei n.º 71/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2012-553661), de 21 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 80/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2014-25343675), de 15 de maio, e da alínea b) do n.º 3 da [Deliberação n.º 1337/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1337-2022-204650427), do Conselho Diretivo do Instituto Português da Qualidade I. P. (IPQ, I. P.) de 23 de setembro, publicada no Diário da República, 2.ª série, n.º 238, de 13 de dezembro, subdelego, verificados os requisitos legais e os procedimentos em vigor:
 
-1 - No Diretor do Departamento de Assuntos Europeus e Sistema Português da Qualidade (adiante DAESPQ), Dr. João Paulo Rodrigues Carvalho, nomeado em regime de substituição, nos termos do [Despacho n.º 8935/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8935-2022-186429414), de 8 de julho, publicado na 2.ª série do Diário da República, n.º 141, de 22 de julho, as competências para, no âmbito do respetivo Departamento:
+1 - No Diretor do Departamento de Assuntos Europeus e Sistema Português da Qualidade (adiante DAESPQ), Dr. [nome], nomeado em regime de substituição, nos termos do [Despacho n.º 8935/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8935-2022-186429414), de 8 de julho, publicado na 2.ª série do Diário da República, n.º 141, de 22 de julho, as competências para, no âmbito do respetivo Departamento:
 
 a) Praticar todos os atos relativos ao licenciamento de recipientes sob pressão simples, de equipamentos sob pressão, cisternas e motores fixos, no âmbito da legislação aplicável;
 

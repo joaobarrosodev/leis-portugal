@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 28 Jul 10.
 
-Carlos Manuel da Rocha Pires, Cabo de Inf.ª n.º 1820544, do Comando Territorial de Beja da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Dourada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de Inf.ª n.º 1820544, do Comando Territorial de Beja da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Dourada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
-Comando-Geral da Guarda em Lisboa, Carmo, 25 de Agosto de 2010. - O Director de Justiça e Disciplina, em Substituição, José Fernando Magalhães Gaspar, Ten. Cor. Inf.ª
+Comando-Geral da Guarda em Lisboa, Carmo, 25 de Agosto de 2010. - O Director de Justiça e Disciplina, em Substituição, [nome], Ten. Cor. Inf.ª
 
 203655347

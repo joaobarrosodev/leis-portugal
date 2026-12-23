@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Regulamento n.º 273/2023
 
-Maria Cristina Andrade Pedra Costa, por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal, em reunião ordinária de 16 de fevereiro de 2023 e a Assembleia Municipal em sessão ordinária de 24 de fevereiro do corrente ano, aprovaram a Revisão do Regulamento de Apoio ao Comércio Local e à Restauração - Iniciativa "ALAVANCAR", cujo teor se publica em anexo.
+[nome], por delegação de competências conferidas pelo Presidente da Câmara Municipal no Despacho de Delegação e Subdelegação de Competências, exarado em 7 de abril de 2022 e publicitado pelo [Edital n.º 216/2022](https://diariodarepublica.pt/dr/detalhe/edital/216-2022-179671348), da mesma data, Vice-Presidente, torna público que a Câmara Municipal, em reunião ordinária de 16 de fevereiro de 2023 e a Assembleia Municipal em sessão ordinária de 24 de fevereiro do corrente ano, aprovaram a Revisão do Regulamento de Apoio ao Comércio Local e à Restauração - Iniciativa "ALAVANCAR", cujo teor se publica em anexo.
 
 27 de fevereiro de 2023. - A Vice-Presidente, Maria Cristina Andrade Pedra Costa.
 
@@ -318,7 +320,7 @@ f) não serem destinadas à constituição de stock do estabelecimento.
 
 1 - Após a assinatura do Termo de Aceitação, o beneficiário terá o prazo de 90 dias seguidos para efetuar os investimentos e remeter as respetivas despesas (fatura e comprovativo de pagamento), sob pena de caducidade do apoio.
 
-2 - Uma vez realizadas as despesas, o beneficiário deverá enviar para o endereço eletrónico balcao.investidor@funchal.pt a cópia digitalizada das respetivas faturas e comprovativos de pagamento, em cujo original deve previamente colocar a menção "Apoiado pelo Município do Funchal - Alavancar", de forma a que a CMF possa processar o pagamento.
+2 - Uma vez realizadas as despesas, o beneficiário deverá enviar para o endereço eletrónico [número] a cópia digitalizada das respetivas faturas e comprovativos de pagamento, em cujo original deve previamente colocar a menção "Apoiado pelo Município do Funchal - Alavancar", de forma a que a CMF possa processar o pagamento.
 
 3 - O pagamento ao beneficiário é efetuado pela CMF, através de transferência bancária, para a conta indicada por aquele na candidatura.
 

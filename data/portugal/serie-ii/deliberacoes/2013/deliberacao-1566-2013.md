@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1496425:por
 title: Deliberação n.º 1566/2013
 short_title: null
-summary: Delegação e subdelegação de funções na licenciada Maria Manuela Figueiredo Santos Valentim, como diretora técnica
-  do CED D. Maria Pia
+summary: Delegação e subdelegação de funções na licenciada [nome], como diretora técnica do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +98,11 @@ validation:
 
 O [Decreto-Lei n.º 77/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2012-553937), de 26 de março definiu a missão e as atribuições da Casa Pia de Lisboa, I. P. (CPL, I. P.), tendo a Portaria n.º 24/2013, de 24 de janeiro procedido à definição da organização interna desta Instituição, prevendo este diploma, no n.º 3 do seu artigo 2.º, que os diretores executivos podem ser coadjuvados por diretores técnicos, cargos de direção intermédia de 3.º grau, os quais exercem as funções que lhe sejam delegadas ou subdelegadas.
 
-Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de Educação e Desenvolvimento D. Maria Pia da CPL, I. P., assegurando uma gestão mais célere e desburocratizada dos serviços do CED, nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro e da deliberação n.º 650/2013, publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro, foram delegadas e subdelegadas, por despacho de 24 de abril de 2013, do diretor executivo Manuel António Ramalho Ventura na licenciada Maria Manuela Figueiredo Santos Valentim, diretora técnica, cargo intermédio de 3.º grau, as competências para a prática dos seguintes atos:
+Assim, e considerando a necessidade de garantir o bom funcionamento do Centro de Educação e Desenvolvimento [nome], I. P., assegurando uma gestão mais célere e desburocratizada dos serviços do CED, nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro e da deliberação n.º 650/2013, publicada no Diário da República, 2.ª série, n.º 42, de 28 de fevereiro, foram delegadas e subdelegadas, por despacho de 24 de abril de 2013, do diretor executivo [nome] na licenciada [nome], diretora técnica, cargo intermédio de 3.º grau, as competências para a prática dos seguintes atos:
 
 1 - Em matéria de processos de gestão, e no âmbito da educação pré-escolar e 1.º CEB:
 
-1.1 - Intervir nos processos de planeamento e controlo, no âmbito dos quais apresenta contributos para o projeto socioeducativo, plano de ação e relatório anual do CED D. Maria Pia, assegurando a respetiva monitorização.
+1.1 - Intervir nos processos de planeamento e controlo, no âmbito dos quais apresenta contributos para o projeto socioeducativo, plano de ação e relatório anual do [nome], assegurando a respetiva monitorização.
 
 1.2 - Intervir no processo de gestão de recursos humanos, no âmbito dos colaboradores avaliados pelo SIADAP, competindo-lhe:
 

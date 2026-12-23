@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3213/2005 - AP. - Por deliberação de 10 de Agosto do conselho de administração do Hospital do Espírito Santo - Évora:
 
-Carlos Manuel Rosa Marinho Falcão e Alberto Manuel Fernandes de Magalhães, assistentes de psicologia - nomeados definitivamente, na sequência de concurso interno de acesso circunscrito para a categoria de assitente principal de psicologia da carreira técnica superior de saúde do quadro de pessoal, e após confirmação de cabimento orçamental, nos termos da [Resolução do Conselho de Ministros n.º 97/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2003-652279), com efeitos a 1 de Setembro de 2005, ficando exonerados da anteior categoria à data da tomada de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes de psicologia - nomeados definitivamente, na sequência de concurso interno de acesso circunscrito para a categoria de assitente principal de psicologia da carreira técnica superior de saúde do quadro de pessoal, e após confirmação de cabimento orçamental, nos termos da [Resolução do Conselho de Ministros n.º 97/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2003-652279), com efeitos a 1 de Setembro de 2005, ficando exonerados da anteior categoria à data da tomada de posse. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Agosto de 2005. - O Administrador Hospitalar, José Hermano Cosinha.

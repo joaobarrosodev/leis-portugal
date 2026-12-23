@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205691056:por
 title: Despacho n.º 135/2023
 short_title: null
-summary: Exoneração do técnico especialista Luís Rebelo dos Santos
+summary: Exoneração do técnico especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Despacho n.º 135/2023
 
-1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e da alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, determino, a seu pedido, a cessação de funções de técnico especialista do meu Gabinete, mestre Luís Rebelo dos Santos, para as quais foi designado ao abrigo do meu [Despacho n.º 5338/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5338-2022-182937613), publicado no Diário da República, 2.ª série, n.º 86, de 4 de maio de 2022.
+1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e da alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, determino, a seu pedido, a cessação de funções de técnico especialista do meu Gabinete, mestre [nome], para as quais foi designado ao abrigo do meu [Despacho n.º 5338/2022](https://diariodarepublica.pt/dr/detalhe/despacho/5338-2022-182937613), publicado no Diário da República, 2.ª série, n.º 86, de 4 de maio de 2022.
 
 2 - O presente despacho produz efeitos a 14 de dezembro de 2022.
 

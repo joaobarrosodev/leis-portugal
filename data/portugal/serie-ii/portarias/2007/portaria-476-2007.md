@@ -3,10 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3287657:por
 title: Portaria n.º 476/2007
 short_title: null
-summary: Graduação de Pedro Rogério Ribeiro de Sousa, João Paulo Parreira do Vale Fontes, Daniel Valentim de Sousa Rabaça,
-  Luís Miguel Capelas Martins, Leandro Gabriel Castro Mendes, Fábio Ricardo Lírio Miranda, Victor Manuel Santinha Ferreira,
-  Bruno Alexandre Cançado Tasanis, Edmar Alexandre Gomes de Araújo Fernandes e Gama e Frederico Miguel Correia Fialho no posto
-  de aspirante
+summary: Graduação de [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] no posto de aspirante
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +84,6 @@ validation:
 
 # Portaria n.º 476/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR), conjugada com o n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do mesmo Estatuto, graduar no posto de aspirante a oficial os cadetes da classe de fuzileiros em regime de contrato 9600707, Pedro Rogério Ribeiro de Sousa, 9601007, João Paulo Parreira do Vale Fontes, 9600307, Daniel Valentim de Sousa Rabaça, 9600407, Luís Miguel Capelas Martins, 9600607, Leandro Gabriel Castro Mendes, 9600507, Fábio Ricardo Lírio Miranda, 9600807, Victor Manuel Santinha Ferreira, 9601107, Bruno Alexandre Cançado Tasanis, 9601307, Edmar Alexandre Gomes de Araújo Fernandes e Gama, e 9601207, Frederico Miguel Correia Fialho, que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 27 de Abril de 2007, data a partir da qual lhes são devidos os vencimentos no posto de graduação, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR), conjugada com o n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do mesmo Estatuto, graduar no posto de aspirante a oficial os cadetes da classe de fuzileiros em regime de contrato [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], e [número], [nome], que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 27 de Abril de 2007, data a partir da qual lhes são devidos os vencimentos no posto de graduação, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
 22 de Maio de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

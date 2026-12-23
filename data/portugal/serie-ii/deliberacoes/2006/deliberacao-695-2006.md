@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 695/2006. - Por deliberações do conselho de administração
 
 De 15 de Fevereiro de 2006:
 
-Maria de Jesus Teixeira Melo Patrício, técnica principal de análises clínicas e de saúde pública da carreira de diagnóstico e terapêutica do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 4 de Março de 2006 a 11 de Março de 2007.
+[nome], técnica principal de análises clínicas e de saúde pública da carreira de diagnóstico e terapêutica do quadro deste Hospital - autorizada a equiparação a bolseiro, a tempo parcial, para o período de 4 de Março de 2006 a 11 de Março de 2007.
 
 De 22 de Março de 2006:
 
-Carla Sofia Martins Ferreira, técnica de 1.ª classe de terapia ocupacional da carreira técnica de diagnóstico e terapêutica do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 27 de Março de 2006 a 22 de Janeiro de 2007.
+[nome], técnica de 1.ª classe de terapia ocupacional da carreira técnica de diagnóstico e terapêutica do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 27 de Março de 2006 a 22 de Janeiro de 2007.
 
 De 29 de Março de 2006:
 
-Tiago dos Santos Gomes, técnico de 2.ª classe de terapia ocupacional da carreira de técnico de diagnóstico e terapêutica do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 27 de Março de 2006 a 26 de Janeiro de 2007.
+[nome], técnico de 2.ª classe de terapia ocupacional da carreira de técnico de diagnóstico e terapêutica do quadro deste Hospital - autorizada a equiparação a bolseiro para o período de 27 de Março de 2006 a 26 de Janeiro de 2007.
 
 16 de Maio de 2006. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

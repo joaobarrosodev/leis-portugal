@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 Manda o Governo, pelo Ministro da Defesa Nacional, ao abrigo dos artigos 4.º e 21.º do [Decreto Regulamentar n.º 40/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/40-1994-654524), de 1 de Setembro, aumentar ao efectivo dos navios de guerra, a partir de 15 de Janeiro de 2010, a unidade naval do tipo fragata, que disporá dos seguintes elementos de identificação:
 
-Nome: NRP D. Francisco de Almeida;
+Nome: [nome];
 
 Indicativo de chamada visual (número de amura): F334;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 991/2006
 
-O conselho de administração, na sua reunião de 7 de Junho de 2006, deliberou, porque em tempo, rectificar a sua deliberação de 14 de Setembro de 2005 e posicionar no escalão 1, índice 155, com efeitos à data da publicação da nomeação no Diário da República (14 de Outubro de 2006), a técnica Maria Alexandra Correia Ribeiro, fisioterapeuta principal. (Isento de fiscalização prévia do Tribunal de Contas.)
+O conselho de administração, na sua reunião de 7 de Junho de 2006, deliberou, porque em tempo, rectificar a sua deliberação de 14 de Setembro de 2005 e posicionar no escalão 1, índice 155, com efeitos à data da publicação da nomeação no Diário da República (14 de Outubro de 2006), a técnica [nome], fisioterapeuta principal. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Junho de 2006. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3547216:por
 title: Declaração de Rectificação n.º 860/2010
 short_title: null
-summary: Rectifica dados publicados com inexactidão relativos à dispensa da profissionalização em serviço da docente Isabel
-  Maria Figueira Roldão Rocha da Silva
+summary: Rectifica dados publicados com inexactidão relativos à dispensa da profissionalização em serviço da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 860/2010
 
-Por terem sido publicados com inexactidão dados relativos à dispensa da profissionalização em serviço à docente Isabel Maria Figueira Roldão Rocha da Silva, nos termos do despacho n.º 18 040/2008, de 24 de Junho, no despacho n.º 3107/2010, de 9 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, rectifica-se que onde se lê:
+Por terem sido publicados com inexactidão dados relativos à dispensa da profissionalização em serviço à docente [nome], nos termos do despacho n.º 18 040/2008, de 24 de Junho, no despacho n.º 3107/2010, de 9 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/04/084000000/2273822738.pdf)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E., de 19 de outubro de 2022, do procedimento concursal comum, para o preenchimento de um posto de trabalho da categoria de assistente graduado sénior de Medicina Interna da carreira médica, aberto pelo [Aviso n.º 12845/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12845-2022-185335292), publicado no Diário da República, 2.ª série, n.º 123 de 28 de junho de 2022:
 
-1.º Dr.ª Olímpia Rosa Gonzaga Martins da Cunha - 14,46 valores;
+1.º Dr.ª [nome] - 14,46 valores;
 
-2.º Dr.ª Lindora dos Anjos Afonso Pires - 13,56 valores;
+2.º Dr.ª [nome] - 13,56 valores;
 
-3.º Dr.ª Alice Maria Lima e Castro - 12,77 valores;
+3.º Dr.ª [nome] - 12,77 valores;
 
-4.º Dr.ª Anabela Santos da Silva Freitas - 12,39 valores.
+4.º Dr.ª [nome] - 12,39 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas)
 

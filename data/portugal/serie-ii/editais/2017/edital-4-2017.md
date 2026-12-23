@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Considerando que:
 
 O Município de Ourém, pessoa coletiva de direito público n.º 501 280 740, com sede na Praça D. Maria II, n.º 1, da Freguesia de Nossa Senhora da Piedade, Concelho de Ourém, representado neste ato pelo Presidente da Câmara, Paulo Alexandre Homem de Oliveira Fonseca, adiante designado de Primeiro Outorgante; e
 
-A Associação Desportiva, Recreativa e Cultural Vasco da Gama pessoa coletiva n.º 501 177 337, com sede no Largo Vasco da Gama, Boleiros-Maxieira, concelho de Ourém, representada neste ato pelo Presidente da Direção, António Oliveira Pereira, pela Secretária Ana Margarida Marto Pereira Marques Santos e pelo Vogal Pedro Miguel Marto Antunes, adiante designado de Segundo Outorgante.
+A Associação Desportiva, Recreativa e Cultural Vasco da Gama pessoa coletiva n.º 501 177 337, com sede no Largo Vasco da Gama, Boleiros-Maxieira, concelho de Ourém, representada neste ato pelo Presidente da Direção, [nome], pela Secretária [nome] e pelo Vogal [nome], adiante designado de Segundo Outorgante.
 
 De acordo com o previsto nas alíneas f), g) e h) do n.º 2 do artigo 23 do Anexo - I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (Regime Jurídico das Autarquias Locais) as autarquias locais tem atribuições nos domínios dos tempos livres e desporto, da saúde e da ação social.
 

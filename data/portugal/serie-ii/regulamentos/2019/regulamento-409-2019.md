@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ Cabe aos Serviços de Ação Social divulgar a existência do + Apoio SAS/IPL, a
 
 2 - A fase de pré-candidatura é publicitada no Website, podendo os estudantes manifestar a intenção de participar no + Apoio SAS/IPL através de comunicação eletrónica.
 
-3 - Os estudantes poderão submeter a candidatura ao + Apoio SAS/IPL, mediante o preenchimento do modelo de candidatura constante do anexo II, que deverá ser entregue presencialmente nas instalações da sede dos Serviços de Ação Social ou no Gabinete dos Técnicos na Residência de Estudantes Maria Beatriz, instruído com as cópias dos seguintes documentos:
+3 - Os estudantes poderão submeter a candidatura ao + Apoio SAS/IPL, mediante o preenchimento do modelo de candidatura constante do anexo II, que deverá ser entregue presencialmente nas instalações da sede dos Serviços de Ação Social ou no Gabinete dos Técnicos na Residência de Estudantes [nome], instruído com as cópias dos seguintes documentos:
 
 a) Declarações de IRS dos membros do agregado familiar;
 
@@ -378,7 +380,7 @@ e) Na ausência da indicação prevista na alínea anterior, entende-se que a di
 
 f) A redução do valor das propinas será efetuada exclusiva e obrigatoriamente mediante transferência dos Serviços de Ação Social para a Unidade Orgânica onde o estudante se encontre inscrito;
 
-g) As senhas de refeição poderão ser levantadas pelos estudantes a partir do 16.º dia útil do mês, nas instalações da sede dos Serviços de Ação Social ou no Gabinete dos Técnicos na Residência de Estudantes Maria Beatriz;
+g) As senhas de refeição poderão ser levantadas pelos estudantes a partir do 16.º dia útil do mês, nas instalações da sede dos Serviços de Ação Social ou no Gabinete dos Técnicos na Residência de Estudantes [nome];
 
 h) Serão emitidos documentos comprovativos da receção de senhas de refeição pelo estudante e da redução do valor das propinas mediante transferência dos Serviços de Ação Social para a Unidade Orgânica onde o estudante se encontre inscrito; os quais serão juntos ao processo individual do estudante nos termos do artigo 10.º
 

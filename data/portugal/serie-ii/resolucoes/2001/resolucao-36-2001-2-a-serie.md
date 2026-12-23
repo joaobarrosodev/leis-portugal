@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar o mandato, pelo período de três anos, do licenciado Carlos Alberto Gonçalves da Costa como presidente do conselho de administração da empresa pública Navegação Aérea de Portugal, NAV, E. P., e como vogais do mesmo órgão dos licenciados Alexandre Ulrich Kühl de Oliveira e António Barreira Paulino, bem como do controlador José Carlos Costa Infante de la Cerda, os quais continuam, respectivamente, sob o regime de requisição ou em comissão de serviço, de acordo com o n.º 2 da resolução n.º 17/99 (2.ª série), de 2 de Fevereiro.
+1 - Renovar o mandato, pelo período de três anos, do licenciado [nome] como presidente do conselho de administração da empresa pública Navegação Aérea de Portugal, NAV, E. P., e como vogais do mesmo órgão dos licenciados [nome], bem como do controlador [nome], os quais continuam, respectivamente, sob o regime de requisição ou em comissão de serviço, de acordo com o n.º 2 da resolução n.º 17/99 (2.ª série), de 2 de Fevereiro.
 
-2 - Exonerar, a seu pedido, o licenciado António de Lemos Monteiro Fernandes do cargo de vogal do conselho de administração da empresa pública Navegação Aérea de Portugal, NAV, E. P.
+2 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de administração da empresa pública Navegação Aérea de Portugal, NAV, E. P.
 
-3 - Nomear para vogal do conselho de administração da empresa pública Navegação Aérea de Portugal, NAV, E. P., para um mandato de três anos, o licenciado Rui Pedro Correia Cabaço Gomes, sendo requisitado para o efeito à Direcção-Geral do Desenvolvimento Regional, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+3 - Nomear para vogal do conselho de administração da empresa pública Navegação Aérea de Portugal, NAV, E. P., para um mandato de três anos, o licenciado [nome], sendo requisitado para o efeito à Direcção-Geral do Desenvolvimento Regional, nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 4 - A presente resolução produz efeitos a partir de 15 de Fevereiro.
 

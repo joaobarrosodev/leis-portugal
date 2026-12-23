@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1851/2010
 
 Rectificação do aviso n.º 17123/2010, publicado no Diário da República, 2.ª série, n.º 168, de 30 de Agosto de 2010
 
-Rectifica-se que, no aviso, onde se lê «7 postos de trabalho dos 8 disponíveis no mapa de pessoal» deve-se ler «6 postos de trabalho dos 8 disponíveis no mapa de pessoal». A data correcta da produção de efeitos do contrato celebrado com a trabalhadora Joana Maria Quinta e Sousa é a de 23 de Junho de 2010.
+Rectifica-se que, no aviso, onde se lê «7 postos de trabalho dos 8 disponíveis no mapa de pessoal» deve-se ler «6 postos de trabalho dos 8 disponíveis no mapa de pessoal». A data correcta da produção de efeitos do contrato celebrado com a trabalhadora [nome] é a de 23 de Junho de 2010.
 
 1 de Setembro de 2010. - A Directora Municipal de Administração e Desenvolvimento Organizacional, Paula Magalhães Saraiva.
 

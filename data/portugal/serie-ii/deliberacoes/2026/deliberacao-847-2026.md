@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1152437020:por
 title: Deliberação n.º 847/2026
 short_title: null
-summary: Manutenção da comissão de serviço de Pedro Filipe Cardoso Nerra no cargo de diretor da Unidade de Assuntos Financeiros
-  do Departamento de Serviços Partilhados.
+summary: Manutenção da comissão de serviço de [nome] no cargo de diretor da Unidade de Assuntos Financeiros do Departamento
+  de Serviços Partilhados.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,13 +107,13 @@ Considerando que a alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](htt
 
 Considerando que, no âmbito da concretização da referida reestruturação, foi criada, por deliberação do Conselho Diretivo, ao abrigo do n.º 7 do artigo 1.º da [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, a Unidade de Assuntos Financeiros, integrada no Departamento de Serviços Partilhados dos Serviços Centrais;
 
-Considerando que o Licenciado Pedro Filipe Cardoso Nerra foi designado, em comissão de serviço, pelo período de três anos, com efeitos a 3 de julho de 2024, conforme [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), publicado na 2.ª série, do Diário da República, n.º 89, de 8 de maio de 2024;
+Considerando que o Licenciado [nome] foi designado, em comissão de serviço, pelo período de três anos, com efeitos a 3 de julho de 2024, conforme [Aviso n.º 9715/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9715-2024-864088124), publicado na 2.ª série, do Diário da República, n.º 89, de 8 de maio de 2024;
 
 Considerando que a reorganização operada não alterou a natureza jurídica da Casa Pia de Lisboa, I. P., nem a qualificação do cargo de Diretor da Unidade de Assuntos Financeiros, que permanece qualificado como cargo de direção intermédia de 2.º grau;
 
 Considerando, por último, que a manutenção da comissão de serviço se revela necessária para assegurar a estabilidade organizacional, a continuidade da gestão financeira e o regular funcionamento dos serviços;
 
-O Conselho Diretivo da Casa Pia de Lisboa, I. P., delibera, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, manter, até ao respetivo termo, a comissão de serviço do Licenciado Pedro Filipe Cardoso Nerra, no cargo de Diretor da Unidade de Assuntos Financeiros do Departamento de Serviços Partilhados, cargo de direção intermédia de 2.º grau.
+O Conselho Diretivo da Casa Pia de Lisboa, I. P., delibera, ao abrigo da alínea c) do n.º 1 do artigo 25.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e do n.º 2 do artigo 2.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 216/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/216-2026-1119818250), de 12 de maio, manter, até ao respetivo termo, a comissão de serviço do Licenciado [nome], no cargo de Diretor da Unidade de Assuntos Financeiros do Departamento de Serviços Partilhados, cargo de direção intermédia de 2.º grau.
 
 17 de julho de 2026. - A Diretora da Unidade de Desenvolvimento do Potencial Humano, Maria João Martins Ferreira.
 

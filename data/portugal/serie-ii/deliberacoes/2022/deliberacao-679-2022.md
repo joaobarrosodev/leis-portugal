@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:184604390:por
 title: Deliberação n.º 679/2022
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Catarina Luísa Relvas Primo Pereira para exercer o cargo de
-  chefe de divisão do Gabinete de Investigação para a Deteção do Desperdício, Abuso e Fraude e da Proteção de Dados da ADSE,
-  I. P.
+summary: Designação, em regime de substituição, da licenciada [nome] para exercer o cargo de chefe de divisão do Gabinete
+  de Investigação para a Deteção do Desperdício, Abuso e Fraude e da Proteção de Dados da ADSE, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ Considerando a vacatura do cargo de chefia correspondente ao Gabinete de Investi
 
 Considerando que importa proceder à designação do dirigente daquela unidade orgânica de forma a garantir o seu normal funcionamento, ainda que em regime de substituição;
 
-Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços Organismos da Administração Pública, a licenciada Catarina Luísa Relvas Primo Pereira, da carreira e categoria de especialista de informática do mapa de pessoal deste instituto público, para exercer o cargo de Chefe de Divisão do Gabinete de Investigação para a Deteção do Desperdício, Abuso e Fraude e da Proteção de Dados da ADSE, I. P.;
+Designa-se, em regime de substituição, nos termos do n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços Organismos da Administração Pública, a licenciada [nome], da carreira e categoria de especialista de informática do mapa de pessoal deste instituto público, para exercer o cargo de Chefe de Divisão do Gabinete de Investigação para a Deteção do Desperdício, Abuso e Fraude e da Proteção de Dados da ADSE, I. P.;
 
 A trabalhadora possui os requisitos legais exigidos para provimento no respetivo cargo dirigente, bem como as capacidades, experiência e conhecimentos adequados ao perfil do lugar a prover, conforme Sinopse Curricular anexa.
 
@@ -106,58 +107,6 @@ A designação produz efeitos desde 18 de janeiro de 2022.
 
 Sinopse curricular
 
-I - Identificação:
-
-Nome: Catarina Luísa Relvas Primo Pereira
-
-II - Habilitações literárias:
-
-Especialização em Sistemas e Tecnologias da Informação para a Saúde pelo Instituto Superior de Engenharia de Coimbra (IPC), em 2012.
-
-Licenciatura em Engenharia Informática e Sistemas pelo Instituto Superior de Engenharia de Coimbra (IPC), em 2009.
-
-III - Experiência profissional relevante:
-
-De novembro de 2018 a 18 de janeiro de 2022, nomeada em regime de substituição no cargo de Chefe de Divisão do Gabinete do Encarregado de Proteção de Dados da ADSE, I. P., pertencendo ao respetivo mapa de pessoal;
-
-De abril de 2013 a outubro de 2018, desempenhou funções como Especialista de Informática do grau 1, nível 2 na Direção de Serviços de Informática que, desde 1 de janeiro de 2017, foi substituída e sucedida pelo Departamento de Serviços de Informação;
-
-Em abril de 2013, através de concurso, ingressa na Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas (ADSE) que, desde 1 de janeiro de 2017, foi substituída e sucedida pelo Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.);
-
-De 08 de junho de 2010 a março de 2013, exerceu funções como Especialista de Informática - nível 2 Grau 1, em regime de mobilidade intercarreiras, na Assessoria Especializada de Informação e Comunicação da Administração Regional de Saúde do Centro, I. P.;
-
-De outubro de 2008 a setembro de 2009, no âmbito do estágio curricular exerceu funções técnicas de informática na Assessoria Especializada de Informação e Comunicação da Administração Regional de Saúde do Centro, I. P., onde se manteve em exercício de funções após términos do estágio.
-
-Em maio de 1995 ingressa no mapa de pessoal dos Serviços de Âmbito Sub-Regional da Sub-Região de Saúde de Coimbra, substituída e sucedida pela Administração Regional de Saúde do Centro, exercendo funções administrativas no Departamento de Recursos Humanos.
-
-Membro do Comité de Risco e Segurança do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.).
-
-Encarregado da Proteção de Dados.
-
-Membro do Conselho de Coordenação da Avaliação do Instituto de Proteção e Assistência na Doença, I. P. (ADSE, I. P.).
-
-IV - Formação profissional:
-
-Frequentou diversas ações de formação e Conferências, da qual se destaca:
-
-"SAS Enterprise Guide 2: Advanced Tasks and Querying" (SAS Training Academy, 2021).
-
-"SAS Enterprise Guide 1: Querying and Reporting" (SAS Training Academy, 2021).
-
-"RGPD para Implementadores na Administração Pública" (INA, 2020)
-
-"Cidadão Ciberseguro MS/SNS (INA/CNCS, 2019)
-
-"Gestão e Avaliação de Desempenho (SIADAP 3)" (2019)
-
-"2018 Annual Training Conference" (NHCAA Institute for Health Care Fraud Prevention, 2018).
-
-"Core Solutions of Microsoft SharePoint Server 2013" (Rumos, 2016).
-
-"Updating your SQL server skills to Microsoft SQL Server 2014" (Rumos, 2016).
-
-Oradora na '10.º Edição do Seminário Anual de Sistemas de Informação na Saúde' - Case Study
-
-"ARS Centro: Solução de BI nos Cuidados de Saúde Primários" (2009).
+[…]
 
 315385224

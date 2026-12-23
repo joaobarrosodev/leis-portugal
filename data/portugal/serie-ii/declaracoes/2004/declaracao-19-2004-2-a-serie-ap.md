@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 19/2004 (2.ª série) - AP
 
-Declaração n.º 19/2004 (2.ª série) - AP. - Fernando Amadeu Reis Fernandes, auxiliar de acção educativa do quadro de vinculação de pessoal não docente do distrito de Faro, em exercício de funções em regime de substituição, como encarregado de pessoal auxiliar de acção educativa:
+Declaração n.º 19/2004 (2.ª série) - AP. - [nome], auxiliar de acção educativa do quadro de vinculação de pessoal não docente do distrito de Faro, em exercício de funções em regime de substituição, como encarregado de pessoal auxiliar de acção educativa:
 
 Nomeado em comissão de serviço a partir de 13 de Setembro de 2004, na categoria de encarregado de coordenação do pessoal auxiliar de acção educativa, ao abrigo do disposto no artigo 55.º do [Decreto-Lei n.º 184/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396), de 29 de Julho.
 

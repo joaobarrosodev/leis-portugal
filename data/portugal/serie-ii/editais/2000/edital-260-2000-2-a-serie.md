@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Nicolau de Almeida Vasconcelos Raposo, professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 
-Doutor Jorge Olímpio Bento, professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências do Desporto e de Educação Física da Universidade do Porto.
 
-Doutor João Manuel Formosinho Sanches Simões, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutora Maria Leonor Frazão Moniz Pereira da Silva, professora catedrática da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Ferreira Neto, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
-Doutor Francisco Alberto Arruda Carreiro da Costa, professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana, da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

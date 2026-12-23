@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Para os devidos efeitos e dando cumprimento ao disposto nos n.os 3 e 5 do artigo
 
 Gabinete de Planeamento Estratégico:
 
-Chefe de equipa - João Carlos Caneira Antunes, técnico superior (área funcional de arquitectura), com estatuto remuneratório equiparado a director de departamento, podendo optar pelo vencimento ou retribuição base da sua carreira/categoria de origem, nos termos do previsto no artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na actual redacção.
+Chefe de equipa - [nome], técnico superior (área funcional de arquitectura), com estatuto remuneratório equiparado a director de departamento, podendo optar pelo vencimento ou retribuição base da sua carreira/categoria de origem, nos termos do previsto no artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na actual redacção.
 
-Membros da equipa - Ana Cláudia Santos Nascimento, assistente técnica (área funcional administrativa); Bruno Miguel Pereira Marques, técnico superior (área funcional de geografia e planeamento regional); Carlos Miguel Duarte Moreira Batalha, assistente técnico (área funcional administrativa) e Nuno Filipe Quelhas Gonçalves Moita, técnico superior (área funcional de arquitectura).
+Membros da equipa - [nome], assistente técnica (área funcional administrativa); [nome], técnico superior (área funcional de geografia e planeamento regional); [nome], assistente técnico (área funcional administrativa) e [nome], técnico superior (área funcional de arquitectura).
 
 Gabinete de Recuperação do Centro Histórico:
 
-Chefe de equipa - Jorge Manuel Branco Martinho, técnico superior (área funcional de arquitectura), com estatuto remuneratório equiparado a chefe de divisão, podendo optar pelo vencimento ou retribuição base da sua carreira/categoria de origem, nos termos do previsto no artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na actual redacção.
+Chefe de equipa - [nome], técnico superior (área funcional de arquitectura), com estatuto remuneratório equiparado a chefe de divisão, podendo optar pelo vencimento ou retribuição base da sua carreira/categoria de origem, nos termos do previsto no artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na actual redacção.
 
-Membros da equipa - António Ângelo Caeiro Paula Santos, técnico superior (área funcional de arquitectura); Carlos Alberto Gonçalves Rocha, técnico superior (área funcional de arquitectura); Helena Teresa Ferreira Lança Lopes, assistente técnica (área funcional administrativa) e Ricardo Jorge Oliveira Carvalheiro, técnico superior (área funcional de engenharia civil).
+Membros da equipa - [nome], técnico superior (área funcional de arquitectura); [nome], técnico superior (área funcional de arquitectura); [nome], assistente técnica (área funcional administrativa) e [nome], técnico superior (área funcional de engenharia civil).
 
 A designação dos membros das equipas multidisciplinares produz efeitos a partir de 01 de Janeiro de 2011.
 

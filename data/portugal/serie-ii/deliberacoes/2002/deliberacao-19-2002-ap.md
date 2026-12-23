@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 19/2002 - AP. - Por deliberação do conselho de administração de 21 de Novembro de 2001:
 
-Nuno João Correia Ramos, assistente administrativo principal - autorizada licença sem vencimento pelo período de 90 dias.
+[nome], assistente administrativo principal - autorizada licença sem vencimento pelo período de 90 dias.
 
 22 de Novembro de 2001. - A Administradora-Delegada, Maria Regina Vieira.

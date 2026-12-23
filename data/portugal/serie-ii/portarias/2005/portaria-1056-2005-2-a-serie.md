@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,73 +88,73 @@ validation:
 
 # Portaria n.º 1056/2005 (2.ª série)
 
-Portaria n.º 1056/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais e fuzileiros, a contar de 5 de Setembro de 2005, os cadetes do curso Gaspar Côrte-Real que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Portaria n.º 1056/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada promover ao posto de aspirante a oficial das classes de marinha, administração naval, engenheiros navais e fuzileiros, a contar de 5 de Setembro de 2005, os cadetes do curso [nome] que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Marinha:
 
-20901, Telmo Geraldes Dias.
+[número], [nome].
 
-23201, Jorge Moreira da Silva Ângelo.
+[número], [nome].
 
-21901, João Leal de Faria Dias Pinheiro.
+[número], [nome].
 
-25000, Bruno Miguel Meixedo Venâncio.
+[número], [nome].
 
-23401, Marta Isabel Fernandes Araújo.
+[número], [nome].
 
-21101, João Manuel Góis Cancela.
+[número], [nome].
 
-26500, Bruno Miguel Caldeira Ribeiro.
+[número], [nome].
 
-21601, Dário Tito dos Santos Silva Precioso.
+[número], [nome].
 
-21500, David Fernando Castelo Cardoso Pereira.
+[número], [nome].
 
-21301, Ana Patrícia Lisboa Leitão Dias da Trindade.
+[número], [nome].
 
-26300, Rui Manuel de Almeida Valverde.
+[número], [nome].
 
-23501, Bruno Alexandre Ferreira Rendeiro.
+[número], [nome].
 
-22801, José Miguel Jacinto Canto.
+[número], [nome].
 
-21800, Vítor Bruno Campos Cavaleiro.
+[número], [nome].
 
-26600, Luís Carlos do Vale Alves Velho.
+[número], [nome].
 
-22701, Doris Filipa Ribeiro Fonseca.
+[número], [nome].
 
-22500, Rui Pedro Robalo Franco.
+[número], [nome].
 
-25500, Hélder Miguel Marques Araújo.
+[número], [nome].
 
 Administração naval:
 
-21001, Lara Alexandra Marçal Tomás Martins.
+[número], [nome].
 
-22700, Ana Filipa de Jesus Simões Feijão.
+[número], [nome].
 
-22200, Ana Vanessa Santos Bernardes.
+[número], [nome].
 
 Engenheiros navais:
 
-20601, Paulo Filipe da Silva Machado, EN-MEC.
+[número], [nome], EN-MEC.
 
-22600, João Luís Pacheco Raimundo, EN-AEL.
+[número], [nome], EN-AEL.
 
-24800, Tito Fernandes Vieira, EN-MEC.
+[número], [nome], EN-MEC.
 
-22301, José Carlos de Carvalho Xavier, EN-MEC.
+[número], [nome], EN-MEC.
 
-21201, Ana Lília Fialho Pires, EN-MEC.
+[número], [nome], EN-MEC.
 
-24500, Tiago Rodrigues Quitério, EN-AEL.
+[número], [nome], EN-AEL.
 
 Fuzileiros:
 
-20701, Carlos Manuel Mau Raposo.
+[número], [nome].
 
-24701, Robert Meijburg Viola.
+[número], [nome].
 
 Os vencimentos do novo posto são devidos a partir de 5 de Setembro de 2005, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

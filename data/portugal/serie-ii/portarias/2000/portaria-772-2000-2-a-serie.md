@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Guimarães de uma parcela de terreno com a área de 50 m2, a desanexar do prédio doado ao Estado por aquela autarquia através de escritura celebrada em 18 de Dezembro de 1991, inscrito na matriz predial urbana da freguesia de Caldelas sob o artigo 1175, descrito na Conservatória do Registo Predial de Guimarães sob o n.º 00255/110190 e registado a favor do Estado pela inscrição G-2, com a obrigação de a Câmara Municipal de Guimarães refazer o muro de delimitação nos termos acordados.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município de Guimarães de uma parcela de terreno com a área de 50 m2, a desanexar do prédio doado ao Estado por aquela autarquia através de escritura celebrada em 18 de Dezembro de 1991, inscrito na matriz predial urbana da freguesia de Caldelas sob o artigo [número], descrito na Conservatória do Registo Predial de Guimarães sob o n.º [número] e registado a favor do Estado pela inscrição G-2, com a obrigação de a Câmara Municipal de Guimarães refazer o muro de delimitação nos termos acordados.
 
 2.º Reconhecer o interesse público da cessão, uma vez que a parcela se destina à construção da 2.ª fase da variante rodoviária das Taipas.
 

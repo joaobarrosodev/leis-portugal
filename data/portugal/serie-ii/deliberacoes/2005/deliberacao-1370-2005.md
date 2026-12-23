@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1370/2005. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 16 de Setembro de 2005, no uso das competências delegadas:
 
-Renato Ferreira Magalhães - promovido, precedido de concurso, no lugar de técnico especialista de informática do grau 2, nível 1, da carreira de especialista de informática, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar. (Isenta de declaração de conformidade do Tribunal de Contas.)
+[nome] - promovido, precedido de concurso, no lugar de técnico especialista de informática do grau 2, nível 1, da carreira de especialista de informática, em regime de tempo completo, com trinta e cinco horas semanais, do quadro de pessoal deste Centro, ficando exonerado do lugar anterior à data de aceitação no novo lugar. (Isenta de declaração de conformidade do Tribunal de Contas.)
 
 27 de Setembro de 2005. - A Administradora, Marta Araújo.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ j) Contribuir para a preservação do património fundiário e cultural.
 
 2 - A deliberação da abertura do procedimento de atribuição de talhões deve mencionar obrigatoriamente a constituição do Júri.
 
-3 - O procedimento de atribuição de talhões será aberto a todos os munícipes residentes no Seixal tendo em vista a atribuição da totalidade das parcelas.
+3 - O procedimento de atribuição de talhões será aberto a todos os munícipes residentes no [morada] tendo em vista a atribuição da totalidade das parcelas.
 
 ###### Artigo 7.º — Atribuição dos talhões
 

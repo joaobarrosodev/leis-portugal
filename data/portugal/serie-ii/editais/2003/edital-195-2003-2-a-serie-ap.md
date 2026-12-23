@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 195/2003 (2.ª série) - AP. - Carlos Alberto Pinto, presidente da Câmara Municipal da Covilhã:
 
-Torna público, conforme disposto nos n.os 1 e 2 do artigo 74.º e no n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, dando cumprimento à deliberação de Câmara de 17 de Janeiro de 2003, que a Câmara Municipal da Covilhã vai proceder à elaboração do Plano de Pormenor da Borralheira - Cantar Galo, concedendo um prazo de 30 dias, a contar da data de publicação deste edital no Diário da República, para que todos os interessados possam prestar as informações que considerem úteis no âmbito deste processo e formular sugestões. Estes contributos devem ser enviados ao Gabinete de Estudos e Planeamento Estratégico da Câmara Municipal da Covilhã.
+Torna público, conforme disposto nos n.os 1 e 2 do artigo 74.º e no n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, dando cumprimento à deliberação de Câmara de 17 de Janeiro de 2003, que a Câmara Municipal da Covilhã vai proceder à elaboração do Plano de Pormenor da Borralheira - [nome], concedendo um prazo de 30 dias, a contar da data de publicação deste edital no Diário da República, para que todos os interessados possam prestar as informações que considerem úteis no âmbito deste processo e formular sugestões. Estes contributos devem ser enviados ao Gabinete de Estudos e Planeamento Estratégico da Câmara Municipal da Covilhã.
 
 E para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume e publicitados nos termos legais.
 

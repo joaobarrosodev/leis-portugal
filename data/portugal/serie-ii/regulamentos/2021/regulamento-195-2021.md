@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Considerando os baixos rendimentos dos cidadãos, muitas das vezes, a ausência 
 
 ###### Artigo 1.º — Objeto e âmbito territorial
 
-O presente Regulamento estabelece os princípios gerais e as condições de acesso dos munícipes residentes no concelho de S. Pedro do Sul, que se encontrem em situação de maior vulnerabilidade, ao transporte, para realização de consultas, tratamentos e/ou exames complementares de diagnóstico, a realizar em unidades de saúde públicas ou convencionadas localizadas nos distritos de Viseu e Coimbra (ex: Centro Hospitalar de Viseu E. P. E.; Instituto da Droga e da Toxicodependência - Unidade de Alcoologia do Centro - Coimbra; Instituto Português de Oncologia Francisco Gil - Coimbra).
+O presente Regulamento estabelece os princípios gerais e as condições de acesso dos munícipes residentes no concelho de S. Pedro do Sul, que se encontrem em situação de maior vulnerabilidade, ao transporte, para realização de consultas, tratamentos e/ou exames complementares de diagnóstico, a realizar em unidades de saúde públicas ou convencionadas localizadas nos distritos de Viseu e Coimbra (ex: Centro Hospitalar de Viseu E. P. E.; Instituto da Droga e da Toxicodependência - Unidade de Alcoologia do Centro - Coimbra; Instituto Português de Oncologia [nome] - Coimbra).
 
 ###### Artigo 2.º — Natureza dos apoios
 

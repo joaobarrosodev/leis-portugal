@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ f) Disponibilização de balcão único de contactos, previsto no artigo 146.º
 
 O Conselho Diretivo Nacional, ouvidos o Conselho Coordenador de Colégios e o Conselho de Admissão e Qualificação, elaborou, nos termos do disposto no artigo na alínea z) do n.º 3 do artigo 40.º e no artigo 124.º do Estatuto da Ordem dos Engenheiros, a presente proposta de Regulamento dos Estágios a submeter à aprovação da Assembleia de Representantes, a qual é publicada para consulta pública dos interessados nos termos do disposto no n.º 1 do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-No âmbito da Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico consulta.publica@ordemdosengenheiros.pt ou entregues pessoalmente na sede da Ordem, na Av. António Augusto de Aguiar, n.º 3D, 1069-030 Lisboa (A/C do Secretário-Geral).
+No âmbito da Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico [número] ou entregues pessoalmente na sede da Ordem, na Av. António Augusto de Aguiar, n.º 3D, 1069-030 Lisboa (A/C do Secretário-Geral).
 
 ### CAPÍTULO I — Disposições gerais
 

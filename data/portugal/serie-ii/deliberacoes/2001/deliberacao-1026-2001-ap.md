@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1026/2001 - AP
 
-Deliberação n.º 1026/2001 - AP. - Por deliberação do capitão-de-fragata de 10 de Janeiro e do conselho de administração do Hospital Ortopédico Sant'Iago do Outão de 25 de Janeiro de 2001:
+Deliberação n.º 1026/2001 - AP. - Por deliberação do capitão-de-fragata de 10 de Janeiro e do conselho de administração do Hospital Ortopédico Sant'[nome] de 25 de Janeiro de 2001:
 
-José Marques do Cortinhal, enfermeiro - autorizado a praticar o regime de acumulação de funções de trinta e cinco horas semanais, com início em 2 de Abril de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro - autorizado a praticar o regime de acumulação de funções de trinta e cinco horas semanais, com início em 2 de Abril de 2001. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2001. - O Director, Alfredo Lacerda Cabral.

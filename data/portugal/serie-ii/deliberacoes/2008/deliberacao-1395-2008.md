@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:813701:por
 title: Deliberação n.º 1395/2008
 short_title: null
-summary: Autorização de acumulação de funções do assistente de oftalmologista João Maria Ferreira
+summary: Autorização de acumulação de funções do assistente de oftalmologista [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1395/2008
 
-Por deliberação do Conselho de Administração do Hospital Dr. Francisco Zagalo - Ovar de 25 de Outubro, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, foi autorizada a acumulação de funções, com um horário semanal de duas horas e trinta minutos, no Hospital da Ordem de São Francisco - Porto, ao Assistente de Oftalmologia João Maria Ferreira. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Hospital Dr. Francisco Zagalo - Ovar de 25 de Outubro, nos termos do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, foi autorizada a acumulação de funções, com um horário semanal de duas horas e trinta minutos, no Hospital da Ordem de São Francisco - Porto, ao Assistente de Oftalmologia [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Novembro de 2006. - A Vogal Executiva, Ana Lúcia Castro.
 

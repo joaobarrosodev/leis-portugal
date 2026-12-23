@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 191, de 2 de outubro de 2024, o [Aviso n.º 21846/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21846-2024-889623951), de 26 de setembro, procede-se às seguintes retificações:
 
-1 - Onde se lê "[...] Designa o licenciado Ivo Alexandre Falardo Martins [...]" deve ler-se "[...] Designa Ivo Alexandre Falardo Martins para desempenhar [...]".
+1 - Onde se lê "[...] Designa o licenciado [nome] [...]" deve ler-se "[...] Designa [nome] para desempenhar [...]".
 
-2 - Onde se lê "1 - Designo o licenciado Ivo Alexandre Falardo Martins [...]" deve ler-se "1 - Designo Ivo Alexandre Falardo Martins [...]".
+2 - Onde se lê "1 - Designo o licenciado [nome] [...]" deve ler-se "1 - Designo [nome] [...]".
 
 25 de outubro de 2024. - O Inspetor-Geral, Luís Filipe Cardoso Lourenço.
 

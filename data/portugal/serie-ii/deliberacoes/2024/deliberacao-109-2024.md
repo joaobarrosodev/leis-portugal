@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:838972861:por
 title: Deliberação n.º 109/2024
 short_title: null
-summary: Renovação da comissão de serviço do mestre Rui Emanuel Neves da Fonseca Vaz, pelo período de três anos, no cargo
-  de diretor de Serviços da Língua
+summary: Renovação da comissão de serviço do mestre [nome], pelo período de três anos, no cargo de diretor de Serviços da
+  Língua
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Considerando que, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 
 
 Atendendo a que foi entregue o relatório de demonstração das atividades prosseguidas e verificando-se que os objetivos definidos foram devidamente cumpridos;
 
-Torna-se público que, por meu despacho, de 11 de dezembro de 2023, foi renovada a comissão de serviço, pelo período de três anos, do mestre Rui Emanuel Neves da Fonseca Vaz, técnico superior do mapa de pessoal deste Instituto, no cargo de Diretor de Serviços da Língua, com efeitos a 18 de dezembro de 2023, o qual veio a ser ratificado por deliberação do Conselho Diretivo, tomada em sua reunião de 15 de dezembro de 2023, nos termos legais.
+Torna-se público que, por meu despacho, de 11 de dezembro de 2023, foi renovada a comissão de serviço, pelo período de três anos, do mestre [nome], técnico superior do mapa de pessoal deste Instituto, no cargo de Diretor de Serviços da Língua, com efeitos a 18 de dezembro de 2023, o qual veio a ser ratificado por deliberação do Conselho Diretivo, tomada em sua reunião de 15 de dezembro de 2023, nos termos legais.
 
 29 de dezembro de 2023. - A Presidente do Conselho Diretivo, Ana Fernandes.
 

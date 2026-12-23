@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o sumário do [Despacho (extrato) n.º 12
 
 Onde se lê:
 
-«Nomeia Madalena Pé-Curto Figueira para exercer funções no Grupo Parlamentar do Bloco de Esquerda.»
+«Nomeia [nome] para exercer funções no Grupo Parlamentar do Bloco de Esquerda.»
 
 deve ler-se:
 
-«Nomeia Madalena Pé-Leve Figueira para exercer funções no Grupo Parlamentar do Bloco de Esquerda.»
+«Nomeia [nome] para exercer funções no Grupo Parlamentar do Bloco de Esquerda.»
 
 28 de janeiro de 2025. - A Secretária-Geral, Anabela Leitão Cabral Ferreira.
 

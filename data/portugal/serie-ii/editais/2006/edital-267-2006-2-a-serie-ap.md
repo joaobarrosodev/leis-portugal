@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,11 +142,11 @@ validation:
 
 # Edital n.º 267/2006 (2.ª série) - AP
 
-Edital n.º 267/2006 (2.ª série) - AP. - Carlos Santos Teixeira, presidente da Junta de Freguesia da Maia, faz público que o Regulamento de Registo, Classificação e Licenciamento de Canídios e Gatídios, de harmonia com a deliberação da Junta de Freguesia tomada em sua reunião de 29 de Dezembro de 2005, foi submetida a apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo e publicada no apêndice n.º 22 ao Diário da República, 2.ª série, n.º 47, de 7 de Março de 2006.
+Edital n.º 267/2006 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia da Maia, faz público que o Regulamento de Registo, Classificação e Licenciamento de [nome], de harmonia com a deliberação da Junta de Freguesia tomada em sua reunião de 29 de Dezembro de 2005, foi submetida a apreciação pública, nos termos do disposto no artigo 118.º do Código do Procedimento Administrativo e publicada no apêndice n.º 22 ao Diário da República, 2.ª série, n.º 47, de 7 de Março de 2006.
 
 Decorrido que foi o período de apreciação pública e concluindo-se pela inexistência de quaisquer sugestões, foi o mesmo aprovado em definitivo pela Junta de Freguesia, em sua reunião de 13 de Abril de 2006, e pela Assembleia de Freguesia em sua sessão ordinária de 28 de Abril de 2006.
 
-Estando cumpridos todos os requisitos necessários, publica-se na íntegra o novo Regulamento de Registo, Classificação e Licenciamento de Canídios e Gatídios, que entra em vigor no dia seguinte à data da sua publicação.
+Estando cumpridos todos os requisitos necessários, publica-se na íntegra o novo Regulamento de Registo, Classificação e Licenciamento de [nome], que entra em vigor no dia seguinte à data da sua publicação.
 
 4 de Maio de 2006. - O Presidente, Carlos Santos Teixeira.
 

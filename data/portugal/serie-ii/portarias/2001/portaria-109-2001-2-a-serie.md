@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Portaria n.º 109/2001 (2.ª série). - Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria de Lurdes Celorico Silva Cidade, assessora da carreira técnica superior, a exercer o cargo de coordenadora do Gabinete de Apoio Jurídico do Instituto de Gestão Informática e Financeira da Saúde, cargo equiparado, nos termos do disposto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 308/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-1993-633151), de 2 de Setembro, ao de chefe de divisão, reúne os requisitos necessários para o acesso à categoria de assessor principal e requereu a criação do respectivo lugar:
+Considerando que a licenciada [nome], assessora da carreira técnica superior, a exercer o cargo de coordenadora do Gabinete de Apoio Jurídico do Instituto de Gestão Informática e Financeira da Saúde, cargo equiparado, nos termos do disposto no n.º 2 do artigo 19.º do [Decreto-Lei n.º 308/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/308-1993-633151), de 2 de Setembro, ao de chefe de divisão, reúne os requisitos necessários para o acesso à categoria de assessor principal e requereu a criação do respectivo lugar:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, que seja criado no quadro de pessoal do Instituto de Gestão Informática e Financeira da Saúde, constante da [Portaria n.º 1042/93](https://diariodarepublica.pt/dr/detalhe/portaria/1042-1993-668719), de 18 de Outubro, um lugar de assessor principal da carreira técnica superior, a extinguir quando vagar.
 

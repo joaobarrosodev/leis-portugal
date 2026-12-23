@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1049506619:por
 title: Deliberação n.º 162/2026
 short_title: null
-summary: Designa o licenciado Miguel Empis Sanches de Baena responsável pelo Acesso à Informação (RAI).
+summary: Designa o licenciado [nome] responsável pelo Acesso à Informação (RAI).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 162/2026
 
-Torna-se público que, nos termos e na forma prevista no art. 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, que aprova o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), por despacho de 29 de janeiro do corrente ano, designou o Licenciado Miguel Empis Sanches de Baena, Responsável pelo Acesso à Informação (RAI), competindo-lhe, nomeadamente, organizar e promover as obrigações de divulgação ativa de informação a que está vinculada a CPL, IP; acompanhar a tramitação dos pedidos de acesso e reutilização, bem como estabelecer a articulação necessária ao exercício das competências da Comissão de Acesso aos Documentos Administrativos (CADA).
+Torna-se público que, nos termos e na forma prevista no art. 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, que aprova o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), por despacho de 29 de janeiro do corrente ano, designou o Licenciado [nome], Responsável pelo Acesso à Informação (RAI), competindo-lhe, nomeadamente, organizar e promover as obrigações de divulgação ativa de informação a que está vinculada a CPL, IP; acompanhar a tramitação dos pedidos de acesso e reutilização, bem como estabelecer a articulação necessária ao exercício das competências da Comissão de Acesso aos Documentos Administrativos (CADA).
 
 05/02/2026. - A Diretora da Unidade de Recursos Humanos, Maria João Martins Ferreira.
 

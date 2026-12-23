@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Edital n.º 526/2004 (2.ª série) - AP
 
-Edital n.º 526/2004 (2.ª série) - AP. -Joaquim António Matias, vereador a tempo inteiro da Câmara Municipal da Covilhã:
+Edital n.º 526/2004 (2.ª série) - AP. -[nome], vereador a tempo inteiro da Câmara Municipal da Covilhã:
 
 Torna publico que, a Assembleia Municipal, em sessão ordinária de 18 de Junho findo, no uso da competência que lhe é cometida pela alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, aprovou o Regulamento Municipal dos Períodos de Abertura e Funcionamento dos Estabelecimentos de Venda ao Público e Prestação de Serviços do Concelho da Covilhã, anexo a este edital, que lhe havia sido proposto em cumprimento da deliberação da Câmara Municipal, em reunião ordinária de 4 de Junho de 2004, após inquérito público, conforme determinado no artigo 118.º do Código do Procedimento Administrativo.
 

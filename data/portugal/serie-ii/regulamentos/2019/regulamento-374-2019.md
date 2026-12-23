@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,33 +226,33 @@ Organograma da Junta de Freguesia de Soutelo de Aguiar
 
 Órgão Executivo
 
-Presidente - António José de Almeida Gonçalves
+Presidente - [nome]
 
-Vogal - José Ferreira Cardoso
+Vogal - [nome]
 
-Tesoureira - Maria da Conceição da Silva Fidalgo
+Tesoureira - [nome]
 
 Assembleia de Freguesia (Órgão Deliberativo)
 
-Presidente - Bruno José da Silva Pires
+Presidente - [nome]
 
-1.º Secretário - Maria de Lurdes Rodrigues da Silva Costa
+1.º Secretário - [nome]
 
-2.º Secretário - Paulo Jorge Gonçalves Rodrigues
+2.º Secretário - [nome]
 
 Outros Membros
 
-Manuel Agostinho Ferreira Rodrigues
+[nome]
 
-Orlando da Silva Fernandes
+[nome]
 
-Sónia do Rosário da Silva Fidalgo
+[nome]
 
-Vera Lúcia dos Santos Martins
+[nome]
 
 Serviços Administrativos
 
-Assistente Operacional - Catarina da Assunção Alves Martins.
+Assistente Operacional - [nome].
 
 7 de abril de 2019. - O Presidente, António José de Almeida Gonçalves.
 

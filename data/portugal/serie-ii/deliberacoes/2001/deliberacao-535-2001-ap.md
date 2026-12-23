@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,66 +88,66 @@ Deliberação n.º 535/2001 - AP. - Por deliberação do conselho de administra�
 
 Autorizado o regime de horário acrescido, pelo período de seis meses, com efeitos a partir de 1 de Fevereiro de 2001, aos seguintes enfermeiros:
 
-Ana Manuela Carvalhal Costa.
+[nome].
 
-Ana Maria Gil Santos S. Figueiredo.
+[nome].
 
-Anabela Marques Oliveira.
+[nome].
 
-Balbina Rosa Martins Silva Varela.
+[nome].
 
-Carla Palmira Ferreira Ribeiro Silva.
+[nome].
 
-Carla Rocha Pimenta.
+[nome].
 
-Célia Maria Baltar Barbosa Almeida.
+[nome].
 
-Cidália Maria Monteiro Costa.
+[nome].
 
-Cristina Conceição Carneiro Matos.
+[nome].
 
-Dolores Pinheiro Pereira.
+[nome].
 
-Elisabete Maria G. Cruz Moreira Silva.
+[nome].
 
-Isaura Maria Oliveira Torres Silva.
+[nome].
 
-José de Oliveira Teixeira.
+[nome].
 
-Luciana Coelho da Silva.
+[nome].
 
-Madalena Maria Moreira Branco Barbosa.
+[nome].
 
-Maria Celeste Gonçalves Lima.
+[nome].
 
-Maria Cristina Fernandes Neto.
+[nome].
 
-Maria Dias Mirra Pimenta.
+[nome].
 
-Maria de Fátima Campos Ferreira Martins.
+[nome].
 
-Maria de Fátima Correia Oliveira.
+[nome].
 
-Maria Fernanda Silva Serra Marques.
+[nome].
 
-Maria da Graça Silva Marques.
+[nome].
 
-Maria Luísa Marques Coelho.
+[nome].
 
-Maria Rosa Barros Vieira Gonçalves.
+[nome].
 
-Marisa de Carvalho Arcipreste.
+[nome].
 
-Olga Maria Silva Pedrosa Cruz.
+[nome].
 
-Paula Rosária Gonçalves Silva.
+[nome].
 
-Rosa Maria Azevedo Monteiro Alves.
+[nome].
 
-Sandra Cristina Gonçalves Garcia.
+[nome].
 
-Sónia Alexandra Ramos M. Domingues.
+[nome].
 
-Victor Amável Costa Ferreira Lobo.
+[nome].
 
 9 de Fevereiro de 2001. - O Administrador-Delegado, Carlos Alberto.

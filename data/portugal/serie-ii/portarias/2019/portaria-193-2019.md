@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ A abertura de procedimento de contratação que dê lugar a encargos orçamentai
 
 Assim, manda o Governo, pelo Secretário de Estado do Orçamento e pela Secretária de Estado da Justiça, ao abrigo das competências delegadas, respetivamente, na alínea c) do ponto 3 do Despacho n.º 3485/2016, do Ministro das Finanças, publicado no Diário da República, 2.ª série, de 9 de março, e no ponto 1. do Despacho n.º 2016/2018 da Ministra da Justiça, publicado no Diário da República, 2.ª série, de 26 de fevereiro, e de acordo com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, na sua redação vigente, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua redação atual, o seguinte:
 
-###### Artigo 1.º — Assunção de Encargos
+###### Artigo 1.º — [nome]
 
 As entidades abaixo mencionadas ficam autorizadas a assumir os encargos orçamentais decorrentes da contratação centralizada de viagens, transportes aéreos e alojamento, até ao valor global de 4.295.470,96 Euros, que não podem, em cada ano económico, exceder as seguintes importâncias, isentas de IVA:
 

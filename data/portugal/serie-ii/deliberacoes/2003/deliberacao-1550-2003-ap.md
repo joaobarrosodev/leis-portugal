@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1550/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Setembro de 2003:
 
-Sheila Cristina Gouveia Machado - ratificada a celebração de contrato de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, para o exercício de funções de técnico de análises clínicas e de saúde pública, com efeitos a 15 de Julho de 2003, escalão 1, índice 112.
+[nome] - ratificada a celebração de contrato de trabalho a termo certo, pelo período de três meses, renovável por igual período de tempo, ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, para o exercício de funções de técnico de análises clínicas e de saúde pública, com efeitos a 15 de Julho de 2003, escalão 1, índice 112.
 
 10 de Outubro de 2003. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

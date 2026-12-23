@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,45 +93,45 @@ Por portaria de 01 de Outubro de 2007, do Exmo Major-General Director de Adminis
 
 Técnicos de pessoal e secretariado (TPESSECR)
 
-Alferes 19854392 Fernando Manuel Figueiredo Correia
+Alferes [número] [nome]
 
-Alferes 20948191 Pedro Luis Peralta Amaro Delicado
+Alferes [número] [nome]
 
-Alferes 03899592 Carlos Manuel Fernandes Martins
+Alferes [número] [nome]
 
-Alferes 22734193 José Luís Matos Oliveira
+Alferes [número] [nome]
 
-Alferes 04271992 Miguel Ângelo Costa Branco
+Alferes [número] [nome]
 
-Alferes 01622792 Jorge Alexandre Oliveira Malheiro Macedo
+Alferes [número] [nome]
 
-Alferes 04120391 Vítor Manuel Faria Fernandes
+Alferes [número] [nome]
 
-Alferes 04639693 Rui Manuel de Almeida Tomaz
+Alferes [número] [nome]
 
-Alferes 11528990 Luis Manuel Almeida Saraiva
+Alferes [número] [nome]
 
-Alferes 08598692 Nuno Filipe da Silva Proença
+Alferes [número] [nome]
 
 Técnicos de transportes (TTRANS)
 
-Alferes 39916691 Pedro Manuel Lourenço Fernandes
+Alferes [número] [nome]
 
-Alferes 11253490 Paulo Jorge Pereira Martins
+Alferes [número] [nome]
 
 Chefes de bandas de música (CBMUS)
 
-Alferes 15746191 Alexandre Lopes Coelho
+Alferes [número] [nome]
 
 Técnicos de enfermagem, diagnóstico e terapêutica (TEDT)
 
-Alferes 39227392 Augusto Manuel Tavares Gurgo e Cirne
+Alferes [número] [nome]
 
-Alferes 21388293 Nelson Lopes Alfredo
+Alferes [número] [nome]
 
-Alferes 21207591 Marcelo de Sousa Vaz
+Alferes [número] [nome]
 
-Alferes 15824293 Luís Manuel Marques Oliveira
+Alferes [número] [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2007, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 

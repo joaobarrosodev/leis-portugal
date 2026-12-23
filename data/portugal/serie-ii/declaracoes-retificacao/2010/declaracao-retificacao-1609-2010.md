@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,14 +90,14 @@ Por ter sido publicado com inexactidão o aviso n.º 15 618/2010, inserto no Di�
 
 «Candidatos aprovados:
 
-1.º Luísa Celina Rodrigues Sampaio Silva - 8, 55 valores»
+1.º [nome] - 8, 55 valores»
 
 deve ler-se
 
 «Candidatos aprovados:
 
-1.º Luísa Celina Rodrigues Sampaio Silva - 18, 55 valores»
+1.º [nome] - 18, 55 valores»
 
-6 de Agosto de 2010. - Teresa Nunes, cargo: Vogal do Conselho Directivo.
+6 de Agosto de 2010. - [nome], cargo: Vogal do Conselho Directivo.
 
 203579378

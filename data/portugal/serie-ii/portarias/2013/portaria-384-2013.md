@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3337069:por
 title: Portaria n.º 384/2013
 short_title: null
-summary: Passagem à situação de reserva do COR ART NIM 00755184, João Francisco Águas Bigodinho
+summary: Passagem à situação de reserva do COR ART NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 384/2013
 
-Manda o Chefe do Estado-Maior do Exército que o Cor Art NIM 00755184 João Francisco Águas Bigodinho, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o Cor Art NIM [número] [nome], transite para a:
 
 Situação de reserva nos termos da alínea b) do n.º 1 do artigo 152.º c/c o n.º 2 do artº. 3.º do DL-166/05 de 23set, c/c alínea e) do n.º 2 do artigo 84.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), devendo ser considerado nesta situação desde 23 de fevereiro de 2013.
 

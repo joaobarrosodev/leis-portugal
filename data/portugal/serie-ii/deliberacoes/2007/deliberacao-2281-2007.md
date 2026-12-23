@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2548768:por
 title: Deliberação n.º 2281/2007
 short_title: null
-summary: Passagem ao regime de dedicação exclusiva de quarenta e duas horas de Mário Gonzalez
+summary: Passagem ao regime de dedicação exclusiva de quarenta e duas horas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2281/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 16 de Outubro de 2007, foi Mário Alberto Gonzalez y Ferreira, assistente graduado de ortopedia do quadro de pessoal deste Hospital, com o regime de trabalho de tempo completo de trinta e cinco horas, autorizado a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Novembro de 2007.
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 16 de Outubro de 2007, foi [nome], assistente graduado de ortopedia do quadro de pessoal deste Hospital, com o regime de trabalho de tempo completo de trinta e cinco horas, autorizado a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Novembro de 2007.
 
 25 de Outubro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

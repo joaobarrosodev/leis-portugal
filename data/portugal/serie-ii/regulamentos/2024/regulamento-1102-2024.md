@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1610,7 +1612,7 @@ O serviço de Cultura tem como missão fomentar e apoiar o desenvolvimento cultu
 
 a) Programar e coordenar iniciativas ligadas à difusão cultural e de promoção do Concelho;
 
-b) Assegurar a atividade regular e o funcionamento dos equipamentos culturais dependentes da Autarquia, designadamente: Centro Cultural Elvino Pereira (Biblioteca Municipal, Ludoteca Municipal, Espaço Internet, Auditório Elvino Pereira e Galeria Municipal Carlos Saramago, Cineteatro, Posto de Turismo, Museu de Arte Pré-Histórica e do Sagrado do Vale do Tejo, Núcleo Museológico de Ortiga, etc.).
+b) Assegurar a atividade regular e o funcionamento dos equipamentos culturais dependentes da Autarquia, designadamente: Centro Cultural Elvino [nome] (Biblioteca Municipal, Ludoteca Municipal, Espaço Internet, Auditório [nome] Municipal [nome], Cineteatro, Posto de Turismo, Museu de Arte Pré-Histórica e do Sagrado do Vale do Tejo, Núcleo Museológico de Ortiga, etc.).
 
 No âmbito das suas funções e áreas de atuação compete:
 
@@ -1668,9 +1670,9 @@ z) Promover a recolha, na área do Concelho de Mação, de todos os elementos qu
 
 aa) Exercer as demais funções, procedimentos, tarefas ou atribuições que lhe forem cometidos por deliberação, despacho ou determinação superior.
 
-4.1 - Na área do Centro Cultural Elvino Pereira, compete:
+4.1 - Na área do Centro Cultural Elvino [nome], compete:
 
-a) O Centro Cultural Elvino Pereira (CEEP) é um espaço cultural que congrega serviços e equipamentos culturais, assumindo-se simultaneamente enquanto projeto de programação cultural do Município de Mação;
+a) O Centro Cultural Elvino [nome] (CEEP) é um espaço cultural que congrega serviços e equipamentos culturais, assumindo-se simultaneamente enquanto projeto de programação cultural do Município de Mação;
 
 b) O CCEP é um equipamento propriedade do Município de Mação, sob gestão da Câmara Municipal;
 
@@ -1684,7 +1686,7 @@ III - Apoiar as coletividades, associações, grupos artísticos e culturais, as
 
 IV - Promover e realizar eventos culturais como exposições, espetáculos de música, teatro, dança, palestras e outros de interesse municipal, nomeadamente no âmbito da promoção do livro, da leitura, do turismo e do desporto.
 
-O espaço físico do CCEP é constituído pela Biblioteca Municipal, Galeria Carlos Saramago, Ludoteca Municipal, Espaço Internet e Auditório Elvino Pereira, com as seguintes atribuições:
+O espaço físico do CCEP é constituído pela Biblioteca Municipal, Galeria [nome], Ludoteca Municipal, Espaço Internet e Auditório [nome], com as seguintes atribuições:
 
 4.2 - Na área da Biblioteca Municipal, compete:
 
@@ -1762,7 +1764,7 @@ g) Disponibilizar o espaço para ações formativas, no âmbito de projetos prom
 
 h) Exercer as demais funções, procedimentos, tarefas ou atribuições que lhe forem cometidos por deliberação, despacho ou determinação superior.
 
-4.2.3 - Na área da Galeria Carlos Saramago, compete:
+4.2.3 - Na área da Galeria [nome], compete:
 
 a) Proporcionar um contacto regular com a produção artística contemporânea, através de uma programação plural e de qualidade;
 
@@ -1774,11 +1776,11 @@ d) Divulgar e promover artistas emergentes, nacionais ou estrangeiros;
 
 e) Divulgar e promover artistas nascidos ou residentes no Concelho de Mação;
 
-f) Assegurar o bom funcionamento da Galeria Carlos Saramago do Centro Cultural Elvino Pereira;
+f) Assegurar o bom funcionamento da Galeria [nome] do Centro Cultural Elvino [nome];
 
 g) Exercer as demais funções, procedimentos, tarefas ou atribuições que lhe forem cometidos por deliberação, despacho ou determinação superior.
 
-4.2.4 - Na área do Auditório Elvino Pereira, compete:
+4.2.4 - Na área do Auditório [nome], compete:
 
 a) Assegurar a apresentação de espetáculos nos vários domínios das artes do espetáculo (dança, teatro, música), encontros, seminários, conferências, palestras, congressos, reuniões de trabalho, etc.;
 
@@ -1790,7 +1792,7 @@ d) Assegurar a normal e correta realização de qualquer espetáculo ou outra in
 
 e) Assegurar a gestão e zelar pela segurança e conservação do espaço e dos equipamentos;
 
-f) Assegurar o bom funcionamento do Auditório do Centro Cultural Elvino Pereira;
+f) Assegurar o bom funcionamento do Auditório do Centro Cultural Elvino [nome];
 
 g) Assegurar o exercício, em geral, de competências que a lei atribua ou venha a atribuir ao Município relacionadas com as descritas nas alíneas anteriores;
 

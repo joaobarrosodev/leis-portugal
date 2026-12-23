@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ validation:
 
 # Declaração n.º 308/2003 (2.ª série)
 
-Declaração n.º 308/2003 (2.ª série). - Torna-se público que, por despacho do director-geral de 3 de Setembro de 2003, foi registado o Plano de Pormenor n.º 1 no município de Viseu, no âmbito do Programa POLIS de Viseu, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 308/2003 (2.ª série). - Torna-se público que, por despacho do director-geral de 3 de Setembro de 2003, foi registado o Plano de Pormenor n.º 1 no município de Viseu, no âmbito do Programa [nome], cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 48.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo extracto da deliberação da Assembleia Municipal que aprovou o Plano.
 
@@ -127,7 +129,7 @@ O Plano foi registado com o n.º 02.18.23.00/02-03.P.P. em 5 de Setembro de 2003
 
 Seguidamente dá entrada o ponto 14 da ordem de trabalho:
 
-O Sr. Vice-Presidente do executivo camarário usa de novo da palavra para responder o seguinte: "Relativamente àquilo que o Sr. Deputado João Cruz aqui referiu, queria realmente corrigir no caso do Plano de Pormenor n.º 1, a autoria do Plano é da Câmara. Aliás, como sabe nessa altura o senhor ainda estava na Câmara, tínhamos contratado primeiro os arquitectos, porque só depois é que apareceu o Programa POLIS."
+O Sr. Vice-Presidente do executivo camarário usa de novo da palavra para responder o seguinte: "Relativamente àquilo que o Sr. [nome] aqui referiu, queria realmente corrigir no caso do Plano de Pormenor n.º 1, a autoria do Plano é da Câmara. Aliás, como sabe nessa altura o senhor ainda estava na Câmara, tínhamos contratado primeiro os arquitectos, porque só depois é que apareceu o Programa POLIS."
 
 [...]
 
@@ -483,7 +485,7 @@ f) Macieira de jardim: dimensão, floração, aroma, frutificação.
 
 a) Avenida da Europa: alinhamento triplo de liquidambares interrompido nas praças rotundas. Corresponde a uma forte estrutura com variações estacionais de cor, localizada entre o troço inferior e médio da encosta a nascente;
 
-b) Rua E1: alinhamento duplo contínuo de tílias, localizada na linha de cumeada secundária em marcação de forte silhueta deste percurso de distribuição local;
+b) Rua [morada]: alinhamento duplo contínuo de tílias, localizada na linha de cumeada secundária em marcação de forte silhueta deste percurso de distribuição local;
 
 c) Ruas B19 e B2: alinhamentos duplos de Ginkgo, localizados em terço médio e inferior da encosta a nascente, em vias secundárias e terciárias, com forte marcação de cor sazonal, em espaços públicos fundamentais e secundários;
 

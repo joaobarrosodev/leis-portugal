@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223826169:por
 title: Despacho (extrato) n.º 11298/2023
 short_title: null
-summary: Autorização do contrato de trabalho em funções públicas a termo resolutivo certo à técnica superior Ana Lúcia Monteiro
-  Saraiva para o Instituto Politécnico de Santarém
+summary: Autorização do contrato de trabalho em funções públicas a termo resolutivo certo à técnica superior [nome] para o
+  Instituto Politécnico de Santarém
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 11298/2023
 
-Por despacho do Presidente do Instituto Politécnico de Santarém de 09/10/2023, precedendo procedimento concursal, foi autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, com período experimental de 30 dias, pelo período de 1 ano, com efeitos desde 01/10/2023, na categoria de técnica superior, com a remuneração mensal ilíquida de 1.333,35(euro), correspondente à 2.ª posição, nível 16 do Sistema Remuneratório da Administração Pública, a Ana Lúcia Monteiro Saraiva.
+Por despacho do Presidente do Instituto Politécnico de Santarém de 09/10/2023, precedendo procedimento concursal, foi autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, com período experimental de 30 dias, pelo período de 1 ano, com efeitos desde 01/10/2023, na categoria de técnica superior, com a remuneração mensal ilíquida de 1.333,35(euro), correspondente à 2.ª posição, nível 16 do Sistema Remuneratório da Administração Pública, a [nome].
 
 24 de outubro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

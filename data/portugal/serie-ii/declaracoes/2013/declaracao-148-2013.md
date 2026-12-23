@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 148/2013
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 16 de maio de 2013, foi aplicada a pena disciplinar de 125 dias de suspensão agravada, nos termos das disposições conjugadas dos artigos 27.º, alínea d), 31.º e 41.º, n.os 1 e 2, alínea b), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, ao Guarda n.º 2010497 - Rui Miguel da Costa Pinto, do Comando Territorial do Porto da Guarda Nacional Republicana. (Declaração é feita nos termos dos artigos 36.º, n.º 2, e 106.º, n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro).
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 16 de maio de 2013, foi aplicada a pena disciplinar de 125 dias de suspensão agravada, nos termos das disposições conjugadas dos artigos 27.º, alínea d), 31.º e 41.º, n.os 1 e 2, alínea b), todos do Regulamento de Disciplina da Guarda Nacional Republicana, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro, ao Guarda n.º [número] - [nome], do Comando Territorial do Porto da Guarda Nacional Republicana. (Declaração é feita nos termos dos artigos 36.º, n.º 2, e 106.º, n.º 4, ambos do RDGNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de setembro).
 
 5 de junho de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

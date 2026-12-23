@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,14 +95,14 @@ Onde se lê, no quadro:
 
 | Nome | Carreira/categoria | Posição<br>remuneratória | Nível remuneratório | Data de início<br>do contrato | Data Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Sílvia Maria Rosado Nogueira | Técnica Superior | 2.33.ª | 16 | 01/01/2024 | 13/08/2024 |
+| [nome] | Técnica Superior | 2.33.ª | 16 | 01/01/2024 | 13/08/2024 |
 
 deve ler-se:
 
 | Nome | Carreira/categoria | Posição<br>remuneratória | Nível remuneratório | Data de início<br>do contrato | Data Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Sílvia Maria Rosado Nogueira | Técnica Superior | 2.ª | 16 | 01/01/2024 | 13/08/2024 |
+| [nome] | Técnica Superior | 2.ª | 16 | 01/01/2024 | 13/08/2024 |
 
-3 de outubro de 2024. - O Chefe da DPC, COR ENG Miguel Pires Rodrigues.
+3 de outubro de 2024. - O Chefe da DPC, COR ENG [nome].
 
 318252851

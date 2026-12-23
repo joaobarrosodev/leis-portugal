@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 22/2003 (2.ª série) - AP
 
-Declaração n.º 22/2003 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 de artigo 17.º, e alínea a) do n.º 1 do artigo 20.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Vila Viçosa, na sua sessão de 26 de Junho de 2002 deliberou a utilidade pública, para efeitos de expropriação dos prédios sitos na freguesia de Conceição, concelho de Vila Viçosa, inscritos na matriz predial rústica sob os artigos 127-B, 184-B e 36-B e descritos na Conservatória do Registo Predial de Vila Viçosa respectivamente com os n.os 00026/051184, 00025/051184 e 00027/051184ª averbados a favor de Casa do Povo de Vila Viçosa, pela inscrição G-1, tendo ainda deliberado na sua sessão de 30 de Abril de 2003 autorizar a Câmara Municipal de Vila Viçosa a tomar posse administrativa do prédio rústico inscrito na matriz predial rústica da freguesia de Conceição sob o artigo n.º 36-B e descrito na Conservatória do Registo Predial de Vila Viçosa sob o n.º 00027/051184, inscrito a favor de Casa do Povo de Vila Viçosa pela inscrição G-1, por tal se mostra indispensável para realização da 3.ª Operação de Loteamento da Zona Industrial de Vila Viçosa.
+Declaração n.º 22/2003 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 de artigo 17.º, e alínea a) do n.º 1 do artigo 20.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Vila Viçosa, na sua sessão de 26 de Junho de 2002 deliberou a utilidade pública, para efeitos de expropriação dos prédios sitos na freguesia de Conceição, concelho de Vila Viçosa, inscritos na matriz predial rústica sob os artigos [número]B, [número]B e [número]B e descritos na Conservatória do Registo Predial de Vila Viçosa respectivamente com os n.os 00026/051184, 00025/051184 e 00027/051184ª averbados a favor de Casa do Povo de Vila Viçosa, pela inscrição G-1, tendo ainda deliberado na sua sessão de 30 de Abril de 2003 autorizar a Câmara Municipal de Vila Viçosa a tomar posse administrativa do prédio rústico inscrito na matriz predial rústica da freguesia de Conceição sob o artigo n.º [número]B e descrito na Conservatória do Registo Predial de Vila Viçosa sob o n.º [número], inscrito a favor de Casa do Povo de Vila Viçosa pela inscrição G-1, por tal se mostra indispensável para realização da 3.ª Operação de Loteamento da Zona Industrial de Vila Viçosa.
 
 22 de Setembro de 2003. - O Presidente da Câmara, Manuel João Fontainhas Condenado.

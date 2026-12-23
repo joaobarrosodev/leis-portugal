@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,11 +130,11 @@ E, ao abrigo do disposto no n.º 1 do artigo 7.º da [Lei n.º 108/88](https://d
 
 ###### Artigo 1.º — Adequação de curso
 
-A Universidade do Minho adequa a licenciatura em Línguas e Literaturas Europeias, variantes bilingues: major Português-minor Alemão, Espanhol, Francês, Inglês e major Inglês-minor Alemão, Espanhol, Francês, variante Inglês-monolingue, que substitui a licenciatura em Estudos Ingleses e Alemães, a licenciatura em Estudos Portugueses e Alemães, a licenciatura em Estudos Portugueses e Franceses e a licenciatura em Estudos Portugueses e Ingleses, criadas, respectivamente, pelas resoluções SU-7/2004, SU-5/2004, SU-6/2004 e SU-4/2004, de 19 de Janeiro, e reestruturadas, respectivamente, pelas resoluções SU-5/2005, SU-3/2005, SU-4/2005 e SU-2/2005, de 24 de Janeiro, ministrando, em consequência, o respectivo curso.
+A Universidade do Minho adequa a licenciatura em Línguas e Literaturas Europeias, variantes bilingues: major [nome], Espanhol, Francês, Inglês e major [nome], Espanhol, Francês, variante Inglês-monolingue, que substitui a licenciatura em Estudos Ingleses e Alemães, a licenciatura em Estudos Portugueses e Alemães, a licenciatura em Estudos Portugueses e Franceses e a licenciatura em Estudos Portugueses e Ingleses, criadas, respectivamente, pelas resoluções SU-7/2004, SU-5/2004, SU-6/2004 e SU-4/2004, de 19 de Janeiro, e reestruturadas, respectivamente, pelas resoluções SU-5/2005, SU-3/2005, SU-4/2005 e SU-2/2005, de 24 de Janeiro, ministrando, em consequência, o respectivo curso.
 
 ###### Artigo 2.º — Organização do curso
 
-A licenciatura em Línguas e Literaturas Europeias, variantes bilingues: major Português-minor Alemão, Espanhol, Francês, Inglês e major Inglês-minor Alemão, Espanhol, Francês, variante Inglês-monolingue, da Universidade do Minho, adiante simplesmente designada por curso, organiza-se pelo sistema de unidades de crédito europeus (ECTS).
+A licenciatura em Línguas e Literaturas Europeias, variantes bilingues: major [nome], Espanhol, Francês, Inglês e major [nome], Espanhol, Francês, variante Inglês-monolingue, da Universidade do Minho, adiante simplesmente designada por curso, organiza-se pelo sistema de unidades de crédito europeus (ECTS).
 
 ###### Artigo 3.º — Estrutura curricular
 
@@ -210,7 +212,7 @@ Filosofia e Cultura ... 10
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2006/07/136000000/1146511466.pdf)
 
-Variante bilingue major Inglês-minor Alemão, Espanhol, Francês
+Variante bilingue major [nome], Espanhol, Francês
 
 4.3 - Áreas científicas obrigatórias:
 

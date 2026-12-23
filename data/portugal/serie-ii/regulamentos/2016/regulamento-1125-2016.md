@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -441,6 +443,6 @@ O presente Regulamento entra em vigor no primeiro dia do mês seguinte ao da sua
 
 8 de outubro de 2016. - Pelo Conselho Diretivo Nacional,
 
-Eng. Carlos Mineiro Aires (Bastonário).
+Eng. [nome] (Bastonário).
 
 210105457

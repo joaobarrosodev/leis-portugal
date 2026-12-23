@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1588/2011
 
-Por ter saído com inexactidão o aviso (extracto) n.º 18049/2011, publicado no Diário da República, 2.ª série, n.º 177, de 14 de Setembro de 2011, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças, do técnico de administração tributária adjunto, nível 3, João António Maio Nunes, no Serviço de Finanças de Alenquer (Secção de Cobrança), por vacatura do lugar, com efeitos a 1 de Maio de 2011, rectifica-se que onde se lê «no S. F. de Alenquer (Secção de Cobrança)» deve ler-se «no Serviço de Finanças de Alenquer».
+Por ter saído com inexactidão o aviso (extracto) n.º 18049/2011, publicado no Diário da República, 2.ª série, n.º 177, de 14 de Setembro de 2011, relativo à nomeação, em regime de substituição, no cargo de adjunto de chefe de finanças, do técnico de administração tributária adjunto, nível 3, [nome], no Serviço de Finanças de Alenquer (Secção de Cobrança), por vacatura do lugar, com efeitos a 1 de Maio de 2011, rectifica-se que onde se lê «no S. F. de Alenquer (Secção de Cobrança)» deve ler-se «no Serviço de Finanças de Alenquer».
 
 14 de Outubro de 2011. - A Directora de Serviços, em substituição, Ângela Santos.
 

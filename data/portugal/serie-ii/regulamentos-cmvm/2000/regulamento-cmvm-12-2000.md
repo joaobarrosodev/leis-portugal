@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ No que respeita à actividade de gestão de instituições de investimento colec
 
 O projecto de que resultou o presente regulamento foi objecto de ampla divulgação ao público e de inúmeras propostas por parte das diversas associações de intermediários financeiros e de outras entidades com responsabilidades nos mercados de valores mobiliários. Em consequência, muitas das sugestões dadas por essas entidades foram incorporadas no regulamento.
 
-Ao abrigo do disposto nos artigos 318.º a 320.º, 351.º e alínea b) do n.º 1 do artigo 353.º, do Código dos Valores Mobiliários, o conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM), ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, a Associação da Bolsa de Valores de Lisboa, a Associação da Bolsa de Derivados do Porto, a Interbolsa - Associação para a Prestação de Serviços às Bolsas de Valores, a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem e a Associação Portuguesa de Sociedades Gestoras de Patrimónios e de Fundos de Investimento, aprovou o seguinte regulamento:
+Ao abrigo do disposto nos artigos 318.º a 320.º, 351.º e alínea b) do n.º 1 do artigo 353.º, do Código dos Valores Mobiliários, o conselho directivo da Comissão do Mercado de Valores Mobiliários (CMVM), ouvidos o Banco de Portugal, o Instituto de Gestão do Crédito Público, a Associação da Bolsa de Valores de Lisboa, a Associação da Bolsa de Derivados do Porto, a Interbolsa - Associação para a Prestação de Serviços às Bolsas de Valores, a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades [nome] e a Associação Portuguesa de Sociedades Gestoras de Patrimónios e de Fundos de Investimento, aprovou o seguinte regulamento:
 
 ## TÍTULO I — Requisitos de exercício
 

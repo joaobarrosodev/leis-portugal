@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 455/2000
 
-Deliberação n.º 455/2000. - A firma Bristol - Myers Squibb Farmacêutica Portuguesa, Lda., é detentora da autorização de introdução no mercado do medicamento Paraplatin pó p/ solução injectável 150 mg, consubstanciada na autorização com o registo n.º 8 688 200, concedida em 19 de Agosto de 1988.
+Deliberação n.º 455/2000. - A firma Bristol - [nome], Lda., é detentora da autorização de introdução no mercado do medicamento Paraplatin pó p/ solução injectável 150 mg, consubstanciada na autorização com o registo n.º 8 688 200, concedida em 19 de Agosto de 1988.
 
 O [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro (Estatuto do Medicamento), prevê no seu artigo 12.º que a "autorização de introdução no mercado é válida por cinco anos, renováveis por iguais períodos", determinando o artigo 13.º, n.º 1, do mesmo diploma, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, que "o pedido de renovação deve ser apresentado pelo titular da autorização de introdução do medicamento no mercado, pelo menos 90 dias antes do termo da autorização, sem o que esta caducará".
 

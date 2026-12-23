@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -363,7 +365,7 @@ a) em espaços rurais freguesias prioritárias, estritamente proibido;
 
 b) espaços rurais e restantes freguesias é necessário o pedido de autorização do Presidente da Câmara;
 
-c) em espaços urbanos e urbanizáveis, autorização do Corpo Bombeiros Municipais de Loulé
+c) em espaços urbanos e urbanizáveis, autorização do Corpo Bombeiros Municipais [nome]
 
 3 - O pedido de autorização referido no número anterior deve ser solicitado com pelo menos 15 dias de antecedência.
 
@@ -439,7 +441,7 @@ b) Que as máquinas estejam equipadas com um ou dois extintores de 6 kg, de acor
 
 5 - Este licenciamento carece de parecer do Corpo de Bombeiros.
 
-6 - Sempre que necessário, será efetuada pelo Corpo de Bombeiros de Loulé uma vistoria ao local indicado, para a realização da fogueira tradicional.
+6 - Sempre que necessário, será efetuada pelo Corpo de Bombeiros [nome] uma vistoria ao local indicado, para a realização da fogueira tradicional.
 
 7 - A licença fixará as condições que tenham sido definidas ou impostas no licenciamento, de acordo com as orientações do presente regulamento.
 

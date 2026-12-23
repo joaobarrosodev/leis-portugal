@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836105826:por
 title: Despacho (extrato) n.º 49/2024
 short_title: null
-summary: Renovação da comissão de serviço do especialista do Núcleo de Assessoria Técnica licenciado Vítor Manuel Carvalho
-  dos Reis Domingos
+summary: Renovação da comissão de serviço do especialista do Núcleo de Assessoria Técnica licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 49/2024
 
-Por meu despacho de 19 de dezembro de 2023 e obtida a necessária autorização, é renovada a comissão de serviço do técnico verificador superior principal Lic. Vítor Manuel Carvalho dos Reis Domingos, do mapa de pessoal da Direção-Geral do Tribunal de Contas, como especialista do Núcleo de Assessoria Técnica (NAT) da Procuradoria-Geral da República, nos termos do disposto no artigo 64.º, da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27.8. - EMP, com efeitos a 1 de janeiro de 2024 e pelo período de três anos.
+Por meu despacho de 19 de dezembro de 2023 e obtida a necessária autorização, é renovada a comissão de serviço do técnico verificador superior principal Lic. [nome], do mapa de pessoal da Direção-Geral do Tribunal de Contas, como especialista do Núcleo de Assessoria Técnica (NAT) da Procuradoria-Geral da República, nos termos do disposto no artigo 64.º, da [Lei n.º 68/2019](https://diariodarepublica.pt/dr/detalhe/lei/68-2019-124220738), de 27.8. - EMP, com efeitos a 1 de janeiro de 2024 e pelo período de três anos.
 
 19 de dezembro de 2023. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

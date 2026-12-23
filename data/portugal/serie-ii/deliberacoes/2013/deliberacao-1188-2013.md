@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1173627:por
 title: Deliberação n.º 1188/2013
 short_title: null
-summary: Autorizada a prorrogação da licença sem vencimento ao técnico superior José Manuel Lourenço Mestre
+summary: Autorizada a prorrogação da licença sem vencimento ao técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do conselho de administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 28 de fevereiro de 2013.
 
-José Manuel Lourenço Mestre, técnico superior, do mapa de pessoal do Hospital José Joaquim Fernandes, Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., autorizada a prorrogação da licença sem remuneração de 14 de maio de 2013 a 31 de dezembro de 2013, por interesse público, ao abrigo do n.º.3, do artigo 235.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior, do mapa de pessoal do Hospital José [nome], Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., autorizada a prorrogação da licença sem remuneração de 14 de maio de 2013 a 31 de dezembro de 2013, por interesse público, ao abrigo do n.º.3, do artigo 235.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de maio de 2013. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

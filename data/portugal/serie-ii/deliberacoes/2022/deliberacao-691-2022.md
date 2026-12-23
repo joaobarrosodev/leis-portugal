@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ validation:
 
 # Deliberação n.º 691/2022
 
-Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovados pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, os membros do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Carlos Alberto Jesus Nunes, Vice-Presidente, Maria Clara Vieira de Castro Cabanas e os seus Vogais, Ponciano Manuel Castanheira de Oliveira e Paula Alexandra Sousa Duarte, por deliberação de 23 de janeiro de 2020, delegam e subdelegam, com faculdade de subdelegação, nos diretores executivos dos agrupamentos de centros de saúde (ACES) integrados na Administração Regional de Saúde do Norte, I. P., criados pela Portaria n.º 273/2009, de 18 de março, e pela Portaria n.º 310/2012, de 10 de outubro, a competência para a prática dos atos que se seguem, os quais devem ser prosseguidos de acordo com as orientações constantes dos Regulamentos em vigor na ARSN, I. P.:
+Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovados pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, os membros do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], Vice-Presidente, [nome] e os seus Vogais, [nome], por deliberação de 23 de janeiro de 2020, delegam e subdelegam, com faculdade de subdelegação, nos diretores executivos dos agrupamentos de centros de saúde (ACES) integrados na Administração Regional de Saúde do Norte, I. P., criados pela Portaria n.º 273/2009, de 18 de março, e pela Portaria n.º 310/2012, de 10 de outubro, a competência para a prática dos atos que se seguem, os quais devem ser prosseguidos de acordo com as orientações constantes dos Regulamentos em vigor na ARSN, I. P.:
 
 1 - No âmbito da gestão dos recursos humanos do respetivo ACES:
 

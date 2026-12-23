@@ -4,7 +4,7 @@ id: pt:dre:1146131111:por
 title: Declaração de Retificação n.º 586/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 7781/2026/2, publicado no Diário da República, 2.ª série, n.º 67, de 7 de abril de 2026, relativo
-  a consolidação de mobilidade de Paula Isabel Gouveia Costa.
+  a consolidação de mobilidade de [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 586/2026/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 67, de 7 de abril de 2026, retifica-se o [Aviso n.º 7781/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/7781-2026-1082604119), respeitante a consolidação de mobilidade da técnica superior Paula Isabel Gouveia Costa no mapa de pessoal da Universidade de Coimbra, nos termos seguintes:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 67, de 7 de abril de 2026, retifica-se o [Aviso n.º 7781/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/7781-2026-1082604119), respeitante a consolidação de mobilidade da técnica superior [nome] no mapa de pessoal da Universidade de Coimbra, nos termos seguintes:
 
 Onde se lê:
 

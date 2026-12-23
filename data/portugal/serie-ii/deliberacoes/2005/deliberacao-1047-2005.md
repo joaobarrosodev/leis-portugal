@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1047/2005
 
-Deliberação n.º 1047/2005. - A firma Marion Merrell, Lda., titular das autorizações de introdução no mercado (AIM) do medicamento:
+Deliberação n.º 1047/2005. - A firma [nome], Lda., titular das autorizações de introdução no mercado (AIM) do medicamento:
 
 Bactisubtil, Cápsula 35 mg, concedida em 28 de Setembro de 1990, consubstanciada na autorização com o registo n.º 8924506;
 

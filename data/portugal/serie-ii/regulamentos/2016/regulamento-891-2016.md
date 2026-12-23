@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -269,7 +271,7 @@ O Atendimento e Acompanhamento de Proximidade previstos no presente capítulo de
 
 a) Serem cidadãos nacionais ou equiparados, nos termos legais;
 
-b) Residirem no concelho de Guimarães, especificamente na área geográfica abrangida pela Comissão Interfreguesias Sudoeste da Montanha da Penha, composta pela Freguesia de Infantas, Freguesia de Pinheiro, União de Freguesias de Abação e Gémeos, União de Freguesias de Serzedo e Calvos e União de Freguesias de Tabuadelo e São Faustino, comprovado através de um atestado de residência emitido pela respetiva Freguesia;
+b) Residirem no concelho de Guimarães, especificamente na área geográfica abrangida pela Comissão [nome], composta pela Freguesia de Infantas, Freguesia de Pinheiro, União de Freguesias de Abação e Gémeos, União de Freguesias de Serzedo e Calvos e União de Freguesias de Tabuadelo e São Faustino, comprovado através de um atestado de residência emitido pela respetiva Freguesia;
 
 c) Os rendimentos do agregado familiar do candidato não excedam, per capita, 65 % do salário mínimo nacional a vigorar nesse ano civil.
 

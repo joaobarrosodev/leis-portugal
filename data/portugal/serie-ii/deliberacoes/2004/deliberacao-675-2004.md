@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ Determina-se o seguinte:
 
 2 - O grupo de trabalho tem a seguinte composição:
 
-Prof. Doutor Pedro Pita Barros, coordenador do grupo.
+Prof. [nome], coordenador do grupo.
 
-Prof. Doutor Miguel Oliveira da Silva.
+Prof. [nome].
 
-Dr. Manuel Caneira.
+Dr. [nome].
 
-Prof. Doutor Carlos Sinogas.
+Prof. [nome].
 
-Dr.ª Isaura Vieira.
+Dr.ª [nome].
 
 3 - O grupo de trabalho deve apreciar os relatórios de progresso, com periodicidade trimestral, apresentados pela empresa adjudicatária do estudo.
 
 4 - É nomeada a directora de Economia do Medicamento e Produtos de Saúde para assegurar a ligação e a coordenação entre as actividades do grupo de trabalho e a empresa adjudicatária do estudo.
 
-5 - A coordenação ao nível do conselho de administração do INFARMED será feita pela vogal Dr.ª Alexandra Bordalo, sob a supervisão do presidente, Dr. Rui Santos Ivo.
+5 - A coordenação ao nível do conselho de administração do INFARMED será feita pela vogal Dr.ª [nome], sob a supervisão do presidente, Dr. [nome].
 
 6 - O grupo de trabalho funcionará pelo período correspondente à elaboração do estudo.
 

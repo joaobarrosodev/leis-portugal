@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,27 +75,27 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:983084:por
-  label: "Renovada as nomeações do Prof. Doutor José Joaquim Reis, do Prof. Doutor Viriato Soromenho-Marques, do Prof. Doutor\
-    \ João Guerreiro e do Doutor João Lavinha, pela RES.31/2008.12.09.2008.PCM, DR.IIS [177] de 12.09.2008\08\0"
+  label: "Renovada as nomeações do Prof. [nome], do Prof. [nome], do Prof. [nome], pela RES.31/2008.12.09.2008.PCM, DR.IIS\
+    \ [177] de 12.09.2008\08\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/31-2008-983084
   date: '2008-09-12'
 - type: amended_by
   target: pt:dre:73631652:por
-  label: Renovada a comissão de serviço de José Viriato Soromenho Marques e José Joaquim Dinis Reis pelo(a) Resolução n.º
-    5/2016 - Diário da República n.º 34/2016, Série II de 2016-02-18
+  label: Renovada a comissão de serviço de [nome] pelo(a) Resolução n.º 5/2016 - Diário da República n.º 34/2016, Série II
+    de 2016-02-18
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/5-2016-73631652
   date: '2016-02-18'
 - type: amended_by
   target: pt:dre:121748969:por
-  label: Renovado, com efeitos a 01.03.2019, por um período de três anos, o mandato de João Pinto Guerreiro e de José Joaquim
-    Dinis Reis como membros do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável, pelo(a) Resolução do Conselho
-    de Ministros n.º 63/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01
+  label: Renovado, com efeitos a 01.03.2019, por um período de três anos, o mandato de [nome] como membros do Conselho Nacional
+    do Ambiente e do Desenvolvimento Sustentável, pelo(a) Resolução do Conselho de Ministros n.º 63/2019 - Diário da República
+    n.º 64/2019, Série I de 2019-04-01
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/63-2019-121748969
   date: '2019-04-01'
 - type: amended_by
   target: pt:dre:202619622:por
-  label: Renovado, com efeitos a 30.09.2022, o mandato de José Joaquim Dinis Reis pelo(a) Resolução do Conselho de Ministros
-    n.º 99/2022 - Diário da República n.º 206/2022, Série I de 2022-10-25
+  label: Renovado, com efeitos a 30.09.2022, o mandato de [nome] pelo(a) Resolução do Conselho de Ministros n.º 99/2022 -
+    Diário da República n.º 206/2022, Série I de 2022-10-25
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/99-2022-202619622
   date: '2022-10-25'
 - type: cites
@@ -122,15 +124,15 @@ validation:
 
 Resolução n.º 31/2005 (2.ª série). - Pela resolução n.º 109/2000 (2.ª série), de 1 de Agosto, e pela resolução n.º 146/2001 (2.ª série), de 19 de Dezembro, foram designados os elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável a que se refere a alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto.
 
-Considerando que esses oito elementos - o Dr. António Carlos dos Santos, o Prof. Arquitecto Nuno Rodrigues Martins Portas e os Profs. Doutores Filipe Duarte Branco da Silva Santos, Manuel Victor Moreira Martins, Victor Manuel da Silva Santos, José Manuel Lage Campelo Calheiros, João Manuel Dias dos Santos Pereira e Luís Eugénio Caldas Veiga da Cunha - cessaram o seu mandato:
+Considerando que esses oito elementos - o Dr. [nome], o Prof. [nome] e os Profs. Doutores [nome], [nome], [nome], [nome], [nome] - cessaram o seu mandato:
 
 Assim:
 
 Nos termos das alíneas e) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar, nos termos do disposto no n.º 1 do artigo 5.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), de 3 de Junho, a designação dos Profs. Doutores Filipe Duarte Branco da Silva Santos, João Manuel Dias dos Santos Pereira e Luís Eugénio Caldas Veiga da Cunha e do Prof. Arquitecto Nuno Rodrigues Martins Portas como elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
+1 - Renovar, nos termos do disposto no n.º 1 do artigo 5.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), de 3 de Junho, a designação dos Profs. Doutores [nome], [nome]. [nome] como elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
 
-2 - Designar, ao abrigo do disposto na alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), de 3 de Junho, o Prof. Doutor João Guerreiro, por indicação do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o Doutor João Lavinha, o Prof. Doutor José Reis e o Prof. Doutor Viriato Soromenho-Marques como elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
+2 - Designar, ao abrigo do disposto na alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 136/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2004-281197), de 3 de Junho, o Prof. [nome], por indicação do Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, o Doutor [nome], o Prof. [nome] e o Prof. [nome] como elementos do Conselho Nacional do Ambiente e do Desenvolvimento Sustentável.
 
 3 - A presente resolução produz efeitos a partir da data da sua publicação.
 

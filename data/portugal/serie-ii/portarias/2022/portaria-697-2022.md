@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201751091:por
 title: Portaria n.º 697/2022
 short_title: null
-summary: Nomeação do Sargento-Chefe Hugo Miguel Ferreira de Oliveira Leitão para cargo junto da Embaixada de Portugal em Maputo,
-  Moçambique
+summary: Nomeação do Sargento-Chefe [nome] para cargo junto da Embaixada de Portugal em Maputo, Moçambique
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e do n.º 1 do artigo 10.º, todos do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e nos termos do n.º 2 da [Portaria n.º 780/2015](https://diariodarepublica.pt/dr/detalhe/portaria/780-2015-70510001), de 28 de setembro, o seguinte:
 
-1 - Nomear o 01838092, SCH INF Hugo Miguel Ferreira de Oliveira Leitão, para o cargo «121.150.002 - arquivista/amanuense», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Maputo, Moçambique, em substituição do 065012-K, SCH MELECT Joaquim José Dantas Vizoso, sendo este exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], SCH INF [nome], para o cargo «121.150.002 - arquivista/amanuense», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Maputo, Moçambique, em substituição do [número], SCH MELECT [nome], sendo este exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Diploma
 
 2 - É atribuído um diploma Pós-graduação (2.º ciclo) / Executive Master, com indicação de média final:
 
-a) em Direcção Comercial com especialização em Sales Managment / Commercial Direction with specialization in Sales Managment aos alunos que obtenham aproveitamento na totalidade das unidades curriculares com excepção das unidades de Métodos Quantitativos Aplicados ao Marketing, Tópicos Avançados de Direcção Comercial, Tópicos Avançados de Marketing I e Tópicos de Finanças Aplicados ao Marketing, no total de 42 ECTS.
+a) em Direcção Comercial com especialização em [nome] / Commercial Direction with specialization in [nome] aos alunos que obtenham aproveitamento na totalidade das unidades curriculares com excepção das unidades de Métodos Quantitativos Aplicados ao Marketing, Tópicos Avançados de Direcção Comercial, Tópicos Avançados de Marketing I e Tópicos de Finanças Aplicados ao Marketing, no total de 42 ECTS.
 
 b) em Direcção Comercial com especialização em Key Account Management / Commercial Direction with specialization in Key Account Management aos alunos que obtenham aproveitamento na totalidade das unidades curriculares com excepção das unidades de Métodos Quantitativos Aplicados ao Marketing, Tópicos Avançados de Direcção Comercial; Tópicos Avançados de Marketing I e Tópicos de Finanças Aplicados ao Marketing, no total de 42 ECTS.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ Os donos dos animais capturados, internados ou sequestrados, sejam ou não eutan
 
 ###### Artigo 6.º — Localização e Horário de Funcionamento do CRO
 
-1 - O CRO fica situado na Rua Raul Giraldes de Castro Portugal Outeiro, 25, 4625- 707, na Freguesia de Vila Boa do Bispo, Marco de Canaveses.
+1 - O CRO fica situado na Rua [morada], 4625- 707, na Freguesia de Vila Boa do Bispo, Marco de Canaveses.
 
 2 - O Horário do CRO será estabelecido pela Câmara Municipal e afixado nas suas instalações e no site da Câmara Municipal.
 

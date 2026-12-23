@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 488/2000 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil do Centro Regional do Porto de 24 de Fevereiro de 2000, no uso das competências delegadas:
 
-Renato Ferreira Magalhães - nomedo, em comissão de serviço, precedido de concurso no lugar de estagiário, escalão 1, (técnico superior de 2.ª classe, da carreira técnica superior de informática), do quadro de pessoal deste Centro. (Não carece de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomedo, em comissão de serviço, precedido de concurso no lugar de estagiário, escalão 1, (técnico superior de 2.ª classe, da carreira técnica superior de informática), do quadro de pessoal deste Centro. (Não carece de declaração de conformidade do Tribunal de Contas.)
 
 28 de Fevereiro de 2000. - O Administrador-Delegado, Manuel Andrade.

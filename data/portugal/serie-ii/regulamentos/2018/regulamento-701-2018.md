@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1132,7 +1134,7 @@ O produto da aplicação das coimas aplicadas reverte integralmente para a Entid
 
 2 - Os litígios de consumo no âmbito dos presentes serviços estão sujeitos a arbitragem necessária, quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-3 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao CIAB - Centro de Informação, Mediação e Arbitragem de Consumo (Tribunal Arbitral de consumo) sito na Rua D. Afonso Henriques, n.º 1, 4700-030 Braga ou ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, Faculdade de Direito da Universidade Nova de Lisboa Campus de Campolide 1099-032 Lisboa, Telefone - 213 847 484.
+3 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao CIAB - Centro de Informação, Mediação e Arbitragem de Consumo (Tribunal Arbitral de consumo) sito na Rua D. Afonso Henriques, n.º 1, 4700-030 Braga ou ao CNIACC - Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, Faculdade de Direito da Universidade Nova de Lisboa Campus de Campolide 1099-032 Lisboa, Telefone - [número].
 
 4 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

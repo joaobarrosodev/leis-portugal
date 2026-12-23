@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 167/2003 (2.ª série). - Em conformidade com a acta n.º 44/2003, de 6 de Fevereiro, da Comissão de Observação e Acompanhamento dos Concursos para Cargos Dirigentes, declara-se que a composição do júri do concurso para director de serviços Administrativos e Financeiros, a que se refere o aviso n.º 1326/2001, publicado no Diário da República, 2.ª série, n.º 20, de 13 de Fevereiro de 2001, considera-se alterada conforme se segue:
 
-"Presidente - Licenciado João Manuel da Silva Costa."
+"Presidente - Licenciado [nome]."
 
 31 de Março de 2003. - O Presidente, João Silva Costa.

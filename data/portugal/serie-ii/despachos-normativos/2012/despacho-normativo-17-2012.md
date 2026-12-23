@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -559,7 +561,7 @@ a) Pessoalmente, até às 17h do dia 8 de outubro de 2012, nos seguintes locais:
 
 Programa Escolhas - Rua dos Anjos, n.º 66, 3.º andar, 1150-039 Lisboa;
 
-Programa Escolhas - Rua das Flores, n.º 69, R/C, 4050-265 Porto;
+Programa Escolhas - Rua [morada], [morada] Porto;
 
 b) Por carta registada, com aviso de receção, enviada até à data referida na alínea anterior, para o seguinte endereço:
 
@@ -1025,7 +1027,7 @@ c) Visitas sem aviso prévio.
 
 12 - Anualmente os projetos receberão o parecer relativo à sua avaliação, que determinará a renovação ou não do projeto para o ano seguinte.
 
-13 - Todas as comunicações entre o Programa Escolhas e os consórcios deverão ser efetuadas para o correio eletrónico escolhas@programaescolhas.pt, ou para outro endereço a comunicar posteriormente bem como, em alternativa, por carta registada com aviso de receção para as moradas do Programa Escolhas referidas na alínea b) do n.º 6 do artigo 11.º
+13 - Todas as comunicações entre o Programa Escolhas e os consórcios deverão ser efetuadas para o correio eletrónico [número], ou para outro endereço a comunicar posteriormente bem como, em alternativa, por carta registada com aviso de receção para as moradas do Programa Escolhas referidas na alínea b) do n.º 6 do artigo 11.º
 
 ###### Artigo 30.º — Divulgação e imagem corporativa
 

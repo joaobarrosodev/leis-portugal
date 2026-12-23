@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 No cumprimento do n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, torna-se público, que por deliberação da Câmara Municipal de Almada, de 02 de Fevereiro de 2011, e em conformidade com o n.º 3 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de Outubro, foi aprovada a constituição e chefia da equipa multidisciplinar "Gabinete de Comunicação e Imagem", sob proposta do Conselho de Administração dos SMAS, por deliberação de 12 de Janeiro de 2011, prevista no Regulamento de Organização dos Serviços Municipalizados de Água e Saneamento do Município de Almada, aprovado em 11 de Outubro de 2010, pela Assembleia Municipal e publicado no Diário da República, 2.ª série, n.º 237 de 9 de Dezembro de 2010.
 
-A referida equipa multidisciplinar, tem a seguinte constituição: Delfina Sozinho Caraça, técnica superior; Ana da Paz Paula, técnica superior; Marta Patrícia Tonet da Silva Tavares, técnica superior; Sónia Andrea Fernandes de Mesquita Freire, técnica superior; Ana Cláudia Grazina Malta, técnica superior; César Augusto Santos da Fonseca Branco, assistente técnico.
+A referida equipa multidisciplinar, tem a seguinte constituição: [nome], técnica superior; [nome], técnica superior; [nome], técnica superior; [nome], técnica superior; [nome], técnica superior; [nome], assistente técnico.
 
-Foi igualmente deliberado, chefe da equipa multidisciplinar - "Gabinete de Comunicação e Imagem" - a técnica superior, Delfina Sózinho Caraça.
+Foi igualmente deliberado, chefe da equipa multidisciplinar - "Gabinete de Comunicação e Imagem" - a técnica superior, [nome].
 
 22 de Fevereiro de 2011. - O Presidente do Conselho de Administração, José Gonçalves.
 

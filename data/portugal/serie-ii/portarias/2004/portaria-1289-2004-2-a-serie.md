@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER Q (074454-K) José Manuel Mendes Gordo Ferreira Sousa, BA 11.
+MAJ ADMAER Q ([número]) [nome], BA 11.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ADMAER (062283-E) César de Matos Rodrigues, verificada em 1 de Setembro de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ADMAER ([número]) [nome], verificada em 1 de Setembro de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Setembro de 2004.
 

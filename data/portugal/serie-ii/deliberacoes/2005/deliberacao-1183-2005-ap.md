@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1183/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 3 de Fevereiro de 2005:
 
-Maria Manuela Martinho Pedro, assistente administrativa principal do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, ao abrigo dos n.os 1 e 2, alínea a), do artigo 17.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com início em 1 de Março de 2005, por um período de quatro meses. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa principal do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, ao abrigo dos n.os 1 e 2, alínea a), do artigo 17.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com início em 1 de Março de 2005, por um período de quatro meses. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

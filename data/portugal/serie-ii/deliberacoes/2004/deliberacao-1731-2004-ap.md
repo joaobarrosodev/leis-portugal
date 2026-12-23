@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 1731/2004 - AP. - Por despacho de 30 de Junho de 2004 do Secretário de Estado Adjunto do Ministro da Saúde, foi autorizado o reinício de funções dos profissionais a seguir identificados, em regime de contrato administrativo de provimento por três anos, como assistente eventual de clínica geral, ao abrigo da alínea b) do n.º 1 do [Decreto-Lei n.º 112/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-1998-176335), de 24 de Abril, com efeitos a 1 de Agosto de 2004, lugares identificados pelo despacho n.º 8231/2004, publicado no Diário da República, 2.ª série, n.º 97, de 24 de Abril de 2004:
 
-Agustin Saez Clavero - Centro de Saúde de Amora (Corroios).
+[nome] - Centro de Saúde de Amora (Corroios).
 
-Carla Cristina Martins da Silva Lima - Centro de Saúde da Quinta da Lomba.
+[nome] - Centro de Saúde da Quinta da Lomba.
 
-Maria Teresa Filipa Peneda - Centro de Saúde da Cova da Piedade.
+[nome] - Centro de Saúde da Cova da Piedade.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

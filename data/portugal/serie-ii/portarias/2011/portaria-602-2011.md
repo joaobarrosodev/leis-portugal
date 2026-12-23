@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3285555:por
 title: Portaria n.º 602/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional de 3.ª classe ao sargento-mor Manuel João Ribeiro da Cunha Mendes
+summary: Concessão da medalha da defesa nacional de 3.ª classe ao sargento-mor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 602/2011
 
-Louvo o sargento-mor NIM 08666677, Manuel João Ribeiro da Cunha Mendes, pela forma muito competente e eficiente como, desde 26 de Outubro de 2009, tem vindo a desempenhar as importantes funções de chefe da Secretaria de Apoio aos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar.
+Louvo o sargento-mor NIM [número], [nome], pela forma muito competente e eficiente como, desde 26 de Outubro de 2009, tem vindo a desempenhar as importantes funções de chefe da Secretaria de Apoio aos Gabinetes do Ministro da Defesa Nacional e do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar.
 
-Durante este período de tempo, o sargento-mor Cunha Mendes demonstrou aptidões muito ajustadas à especificidade do seu cargo e, em particular, às características muito próprias da Secretaria de Apoio, que foram de extrema utilidade para o funcionamento deste Gabinete.
+Durante este período de tempo, o sargento-mor [nome] demonstrou aptidões muito ajustadas à especificidade do seu cargo e, em particular, às características muito próprias da Secretaria de Apoio, que foram de extrema utilidade para o funcionamento deste Gabinete.
 
 Constituindo-se como um singular colaborador, manifestando-se na sua atitude de grande disponibilidade no acompanhamento dos processos processados no âmbito dos Gabinetes, demonstrando grande versatilidade e diligência perante a carga constante e muito acentuado volume de trabalho existentes.
 
-O sargento-mor Cunha Mendes, possuidor de um conjunto de características pessoais muito relevantes, demonstrou sempre um elevado sentido das responsabilidades e lealdade no exercício das suas funções, qualidades a que soube aliar uma atitude colaboradora e potenciadora de um bom ambiente e sã camaradagem, consubstanciando um desempenho global exemplar.
+O sargento-mor [nome], possuidor de um conjunto de características pessoais muito relevantes, demonstrou sempre um elevado sentido das responsabilidades e lealdade no exercício das suas funções, qualidades a que soube aliar uma atitude colaboradora e potenciadora de um bom ambiente e sã camaradagem, consubstanciando um desempenho global exemplar.
 
-Considerando o extraordinário desempenho, a elevada competência demonstrada no âmbito técnico-profissional e as relevantes qualidades pessoais evidenciadas pelo sargento-mor Manuel João Ribeiro da Cunha Mendes, considero que da sua acção tem resultado um contributo significativo para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional:
+Considerando o extraordinário desempenho, a elevada competência demonstrada no âmbito técnico-profissional e as relevantes qualidades pessoais evidenciadas pelo sargento-mor [nome], considero que da sua acção tem resultado um contributo significativo para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional:
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 3.ª classe ao sargento-mor Manuel João Ribeiro da Cunha Mendes.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e na alínea c) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 3.ª classe ao sargento-mor [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

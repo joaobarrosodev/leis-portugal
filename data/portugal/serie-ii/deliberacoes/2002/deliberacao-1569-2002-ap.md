@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1569/2002 - AP. - Por deliberação do conselho de administração de 4 de Julho de 2002:
 
-José Manuel Santiago Aranha de Sousa, enfermeiro especialista em enfermagem de reabilitação - nomeado enfermeiro-chefe, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], enfermeiro especialista em enfermagem de reabilitação - nomeado enfermeiro-chefe, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 5 de Julho de 2002. - O Presidente do Conselho de Administração, Fernando Alberto Gonçalves Pereira.

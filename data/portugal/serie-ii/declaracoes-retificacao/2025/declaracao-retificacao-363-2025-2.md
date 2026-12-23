@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por se ter verificado um lapso no [Aviso n.º 8061/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/8061-2025-912464312), «Conclusão com sucesso do período experimental na carreira/categoria de técnico superior (direito)», publicado no Diário da República, 2.ª série, n.º 60, de 26 de março de 2025, a seguir se publica a respetiva retificação da seguinte trabalhadora:
 
-Onde se lê «Maria Madruga Ferreira da Silva» deve ler-se «Maria Madruga de Medeiros».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de março de 2025. - A Diretora do Departamento de Gestão de Recursos Humanos, Elsa Viegas.
 

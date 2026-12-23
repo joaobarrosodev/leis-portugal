@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ Nos termos e na forma prevista no artigo 11.º do Regulamento de Publicação de
 
 Assim, onde se lê:
 
-"Homologação do período experimental, concluído com sucesso, na respetiva carreira e categoria, das trabalhadoras Sónia Cristina Lourenço Pereira Almeida e Ana Cristina Teixeira Dias"
+"Homologação do período experimental, concluído com sucesso, na respetiva carreira e categoria, das trabalhadoras [nome]"
 
 deve ler-se:
 
-"Homologação do período experimental, concluído com sucesso, na respetiva carreira e categoria, das trabalhadoras Sandra Cristina Lourenço Pereira Almeida e Ana Cristina Teixeira Dias"
+"Homologação do período experimental, concluído com sucesso, na respetiva carreira e categoria, das trabalhadoras [nome]"
 
 Onde se lê:
 
-"Sónia Cristina Lourenço Pereira Almeida - Técnico Superior - 1.ª/16 - 27/06/2024"
+"[nome] - Técnico Superior - 1.ª/16 - 27/06/2024"
 
 deve ler-se:
 
-"Sandra Cristina Lourenço Pereira Almeida - Técnico Superior - 1.ª/16 - 27/06/2024"
+"[nome] - Técnico Superior - 1.ª/16 - 27/06/2024"
 
 1 de agosto de 2024. - A Diretora da Unidade de Recursos Humanos, Inês Reis Carvalho Leão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -356,7 +358,7 @@ A responsabilidade social para a saúde é refletida nas ações dos responsáve
 
 3 FIGUEIREDO, M. (2009) - Enfermagem de Família: Um Contexto do Cuidar. Tese de Doutoramento em Ciências de Enfermagem. Porto: Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto.
 
-4 BEDNAR, D. (1993) - Developing clinical guidelines: an interview with Ada Jacox, ANNA Journal 20(2), 121-126.
+4 BEDNAR, D. (1993) - Developing clinical guidelines: an interview with [nome], [nome] 20(2), 121-126.
 
 5 GRIMSHAW, J.; RUSSEL, I. (1993) - Achieving health gain through clinical guidelines. Developing scientifically valid guidelines, Quality in health care 2, 243-248.
 

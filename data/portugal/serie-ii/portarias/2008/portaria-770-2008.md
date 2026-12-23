@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 770/2008
 
-A Pousada de São Gonçalo, sita na freguesia de Ansiães, concelho de Amarante, construída no início dos anos 40, segundo o projecto do arquitecto Rogério de Azevedo, encontra-se inserida na arquitectura do Estado Novo, marcante da época, tendo sido dos primeiros equipamentos hoteleiros a integrar o Plano das Pousadas de Portugal.
+A Pousada de São Gonçalo, sita na freguesia de Ansiães, concelho de Amarante, construída no início dos anos 40, segundo o projecto do arquitecto [nome], encontra-se inserida na arquitectura do Estado Novo, marcante da época, tendo sido dos primeiros equipamentos hoteleiros a integrar o Plano das Pousadas de Portugal.
 
 Subjaz a esta arquitectura, aparentemente convencional, uma ideia de modernidade escondida precursora daquilo que mais tarde se tornou preocupação essencial dos arquitectos contemporâneos, o respeito pelo sítio.
 

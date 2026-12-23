@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1097417:por
 title: Deliberação n.º 641/2007
 short_title: null
-summary: Acumulação de funções de José Carlos Camarinho
+summary: Acumulação de funções de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 641/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 8 de Março de 2007, foi a José Carlos Rocha Camarinho, enfermeiro graduado do quadro deste Hospital, autorizada a acumulação de dezassete horas e meia semanais no Centro de Atendimento de Toxicodependência da Figueira da Foz, por um ano, com efeitos a 1 de Abril de 2007. (Isento de fiscalização do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 8 de Março de 2007, foi a [nome], enfermeiro graduado do quadro deste Hospital, autorizada a acumulação de dezassete horas e meia semanais no Centro de Atendimento de Toxicodependência da Figueira da Foz, por um ano, com efeitos a 1 de Abril de 2007. (Isento de fiscalização do Tribunal de Contas.)
 
 23 de Março de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

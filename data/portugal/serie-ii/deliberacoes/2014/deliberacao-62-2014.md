@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 62/2014
 
-Faz-se público que, conforme Deliberação da Câmara Municipal, em reunião ordinária de 08/11/2013, observados todos os requisitos legais exigidos, foi nomeada a técnica superior Maria Palmira Aires Brandão de Sousa, responsável pelo Grupo de Trabalho do Arquivo Municipal.
+Faz-se público que, conforme Deliberação da Câmara Municipal, em reunião ordinária de 08/11/2013, observados todos os requisitos legais exigidos, foi nomeada a técnica superior [nome], responsável pelo Grupo de Trabalho do Arquivo Municipal.
 
 2 de dezembro de 2013. - O Vereador, com competência delegada, Dr. Domingos Ribeiro Pereira.
 

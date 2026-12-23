@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2574460:por
 title: Deliberação n.º 1829/2007
 short_title: null
-summary: Regresso de licença sem vencimento de longa duração da técnica profissional principal Ana Alexandra Fernandes da
-  Silva
+summary: Regresso de licença sem vencimento de longa duração da técnica profissional principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1829/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 28 de Junho de 2007, foi a Ana Alexandra Fernandes da Silva, técnica profissional principal de secretariado, autorizado o regresso de licença sem vencimento de longa duração, ao abrigo do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 16 de Julho de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 28 de Junho de 2007, foi a [nome], técnica profissional principal de secretariado, autorizado o regresso de licença sem vencimento de longa duração, ao abrigo do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 16 de Julho de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Setembro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

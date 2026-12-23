@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Declaração de rectificação n.º 511/2009
 
 No Diário da República, 2.ª série, n.º 5, de 8 de Janeiro de 2009, foi publicado com inexactidão a nomeação dos candidatos:
 
-Assim onde se lê "a nomeada deverá tomar posse no prazo de 20 dias a contar da data da publicação deste aviso no Diário da República", deve ler-se "Ana Paula Silva Pinhão Alcobio Frazão Ribeiro - Técnico Superior Principal de História; José António Reis e Silva Oliveira Neves - Técnico Superior Principal - Arquitecto; Cristina Isabel Pires Queimado - Técnico Superior de 1.ª Classe - Administração Pública e Autárquica, João Paulo Condeço Garcia Matias Ferreira - Técnico Superior de 1.ª Classe - Administração Pública e Autárquica; Manuel António dos Anjos Neto Azevedo - Técnico Superior de 1.ª Classe - Desporto; João Manuel Marques das Neves - Técnico Profissional Principal de Construção Civil; João Estevens Fernandes - Operário Altamente Qualificado Principal - Mecânico. Estas nomeações produzem efeitos a 31 de Dezembro de 2008, para as quais foi reconhecida a urgente conveniência de serviço".
+Assim onde se lê "a nomeada deverá tomar posse no prazo de 20 dias a contar da data da publicação deste aviso no Diário da República", deve ler-se "[nome] - Técnico Superior Principal de História; [nome] - Técnico Superior Principal - Arquitecto; [nome] - Técnico Superior de 1.ª Classe - Administração Pública e Autárquica, [nome] - Técnico Superior de 1.ª Classe - Administração Pública e Autárquica; [nome] - Técnico Superior de 1.ª Classe - Desporto; [nome] - Técnico Profissional Principal de Construção Civil; [nome] - Operário Altamente Qualificado Principal - Mecânico. Estas nomeações produzem efeitos a 31 de Dezembro de 2008, para as quais foi reconhecida a urgente conveniência de serviço".
 
 30 de Janeiro de 2009. - O Presidente da Câmara, Sérgio Morais da Conceição Carrinho.
 

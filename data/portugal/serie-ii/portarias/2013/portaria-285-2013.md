@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Portaria n.º 285/2013
 
-A Real Fábrica de Fiação de Tomar foi construída na última década de Setecentos por Jácome Ratton e Timótheo Verdier, dois industriais franceses, tendo assumido particular relevância no desenvolvimento económico da região no limiar da contemporaneidade. Tratou-se da primeira fábrica em Portugal a utilizar a máquina a vapor, bem como do primeiro filatório de algodão no país, utilizando inovações produzidas pela tecnologia britânica, como o water-frame, sendo ainda o primeiro espaço industrial a introduzir iluminação elétrica nas suas instalações. Considerada uma singularidade do processo industrial português, é um excelente exemplar da primeira geração de fábricas hidráulicas europeias e americanas. O açude que a servia foi levantado em 1789, no local da antiga ponte da Granja, destinando-se ao represamento das águas do rio Nabão para produção da energia hidráulica que devia acionar as máquinas de fiação e cardagem.
+A Real Fábrica de Fiação de Tomar foi construída na última década de Setecentos por [nome], dois industriais franceses, tendo assumido particular relevância no desenvolvimento económico da região no limiar da contemporaneidade. Tratou-se da primeira fábrica em Portugal a utilizar a máquina a vapor, bem como do primeiro filatório de algodão no país, utilizando inovações produzidas pela tecnologia britânica, como o water-frame, sendo ainda o primeiro espaço industrial a introduzir iluminação elétrica nas suas instalações. Considerada uma singularidade do processo industrial português, é um excelente exemplar da primeira geração de fábricas hidráulicas europeias e americanas. O açude que a servia foi levantado em 1789, no local da antiga ponte da Granja, destinando-se ao represamento das águas do rio Nabão para produção da energia hidráulica que devia acionar as máquinas de fiação e cardagem.
 
 Assente no leito fluvial rochoso, e detendo uma notável integração paisagística, o açude consiste numa muralha angular disposta entre as duas margens, formada por dois lanços desiguais, e completada pelo canal que conduzia a água para a fábrica, com abertura regulada por cinco adufas. No lanço menor da muralha ficavam as comportas de descarga do açude. Esta estrutura possibilitou a introdução da energia elétrica nas suas instalações fabris, precedendo o futuro uso da eletricidade como força motriz.
 

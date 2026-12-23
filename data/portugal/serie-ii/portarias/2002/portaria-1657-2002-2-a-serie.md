@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1657/2002 (2.ª série)
 
-Portaria n.º 1657/2002 (2.ª série). - Louvo o coronel de cavalaria NIM 71248165, António José Nunes de Melo, pela forma notável, empenhada e responsável como desempenhou, desde 22 de Setembro de 1999, a função de director do Departamento de Relações Bilaterais, da Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 1657/2002 (2.ª série). - Louvo o coronel de cavalaria NIM [número], [nome], pela forma notável, empenhada e responsável como desempenhou, desde 22 de Setembro de 1999, a função de director do Departamento de Relações Bilaterais, da Direcção-Geral de Política de Defesa Nacional.
 
 Dotado de elevadas qualidades pessoais e profissionais, possuidor de sólida formação militar, demonstrou no desempenho do seu cargo uma permanente disponibilidade, espírito de missão e sentido de dever, tendo dirigido o seu Departamento de uma maneira dinâmica, do que resultou quer uma multiplicidade de contactos bilaterais, quer uma vasta gama de documentação de manifesto interesse, não só para o seu Departamento como para todos os outros.
 
@@ -100,10 +102,10 @@ Neste aspecto, é de relevar o extraordinário empenho que sempre atribuiu ao re
 
 Acrescem aos aspectos acima mencionados, o espírito criativo, a capacidade de organização, o grande dinamismo e a clara fluência nas línguas francesa e inglesa, que muito contribuíram para as discussões mantidas no quadro das relações de defesa e militares.
 
-Por todas estas razões, é-me grato louvar o coronel Melo, cujos serviços prestados ao Ministério da Defesa Nacional e às Forças Armadas Portuguesas devem ser considerados, muito justamente, como extraordinários, relevantes e distintos.
+Por todas estas razões, é-me grato louvar o coronel [nome], cujos serviços prestados ao Ministério da Defesa Nacional e às Forças Armadas Portuguesas devem ser considerados, muito justamente, como extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto-Lei n.º 556/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/556-1971-632274), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de cavalaria NIM 71248165, António José Nunes de Melo.
+Manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do n.º 1 do artigo 62.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto-Lei n.º 556/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/556-1971-632274), de 20 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel de cavalaria NIM [número], [nome].
 
 9 de Outubro de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

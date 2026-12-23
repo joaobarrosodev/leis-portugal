@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Delegação competências do Conselho Científico na Presidente da Faculdade de 
 
 Nos termos das alíneas aa) e ab) do n.º 1 e, ainda, do n.º 2 do artigo 83.º dos Estatutos da Universidade dos Açores, anexos ao [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), publicados no Diário da República, 2.ª série, n.º 106, de 1 de junho, publico a deliberação referente à reunião do Conselho Científico da Faculdade de Ciências Sociais e Humanas, de 26 de junho de 2023, cujo teor aqui se reproduz:
 
-Ao abrigo do n.º 3 do artigo 105.º dos Estatutos da Universidade dos Açores, homologados pelo [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), de 22 de abril, publicados no Diário da República, 2.ª série, n.º 106, de 1 de junho, do n.º 3 do artigo 18.º dos Estatutos da Faculdade de Ciências Sociais e Humanas, aprovados pelo [Despacho n.º 12564/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12564-2022-202740406), publicados no Diário da República, 2.ª série, n.º 208, de 27 de outubro, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com versão consolidada na [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 12 de dezembro, o Conselho Científico da Faculdade de Ciências Sociais e Humanas deliberou, por unanimidade dos membros presentes (13 votos), aprovar a proposta de delegação de competências do Conselho Científico na sua Presidente, Ana Teresa da Conceição Silva Alves, tal como se segue:
+Ao abrigo do n.º 3 do artigo 105.º dos Estatutos da Universidade dos Açores, homologados pelo [Despacho Normativo n.º 8/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2022-184233750), de 22 de abril, publicados no Diário da República, 2.ª série, n.º 106, de 1 de junho, do n.º 3 do artigo 18.º dos Estatutos da Faculdade de Ciências Sociais e Humanas, aprovados pelo [Despacho n.º 12564/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12564-2022-202740406), publicados no Diário da República, 2.ª série, n.º 208, de 27 de outubro, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com versão consolidada na [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 12 de dezembro, o Conselho Científico da Faculdade de Ciências Sociais e Humanas deliberou, por unanimidade dos membros presentes (13 votos), aprovar a proposta de delegação de competências do Conselho Científico na sua Presidente, [nome], tal como se segue:
 
 1 - Deliberar sobre as propostas de alteração à distribuição de serviço docente assegurado por docentes de carreira, tal como previsto na alínea d) do n.º 1 do artigo 105.º dos Estatutos da Universidade dos Açores.
 

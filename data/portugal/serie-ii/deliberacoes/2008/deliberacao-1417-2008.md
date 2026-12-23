@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2391310:por
 title: Deliberação n.º 1417/2008
 short_title: null
-summary: Contratação do Doutor Ricardo Santos Morla como professor auxiliar
+summary: Contratação do Doutor [nome] como professor auxiliar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Deliberação n.º 1417/2008
 
-Por despacho de 15 de Novembro de 2007 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicadas no D.R.2.ª série n.º 12, de 17 de Janeiro de 2007, foi o Doutor Ricardo Santos Morla contratado, por conveniência urgente de serviço, como Professor Auxiliar Convidado, além do quadro, desta Faculdade, com efeitos a partir de 15 de Novembro de 2007 e pelo período de um ano (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos).
+Por despacho de 15 de Novembro de 2007 do Director da Faculdade de Engenharia da Universidade do Porto, no uso de competências delegadas pelo Reitor desta Universidade e publicadas no D.R.2.ª série n.º 12, de 17 de Janeiro de 2007, foi o Doutor [nome] contratado, por conveniência urgente de serviço, como Professor Auxiliar Convidado, além do quadro, desta Faculdade, com efeitos a partir de 15 de Novembro de 2007 e pelo período de um ano (Não carece de visto do Tribunal de Contas. Não são devidos emolumentos).
 
 Relatório a que se refere o n.º 3 do artigo 15 do Estatuto da Carreira Docente Universitária, publicado em anexo à lei 19/80, de 16 de Julho
 
-A Comissão Coordenadora do conselho científico da FEUP, tendo apreciado o parecer subscrito pelos Professores Catedráticos desta Faculdade Doutores Pedro Henrique Henriques Guedes de Oliveira, José Alfredo Ribeiro da Silva Matos e Aurélio Joaquim de Castro Campilho aprovou, por unanimidade, a contratação do Doutor Ricardo Santos Morla como Professor Auxiliar Convidado a 100 % do Departamento de Engenharia Electrotécnica e de Computadores, da FEUP.
+A Comissão Coordenadora do conselho científico da FEUP, tendo apreciado o parecer subscrito pelos Professores Catedráticos desta Faculdade Doutores [nome], [nome] aprovou, por unanimidade, a contratação do Doutor [nome] como Professor Auxiliar Convidado a 100 % do Departamento de Engenharia Electrotécnica e de Computadores, da FEUP.
 
 14 de Novembro de 2007. - O Presidente do Conselho Científico, Carlos A. V. Costa.
 

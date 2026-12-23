@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,15 +189,15 @@ f) 3 (três) exemplares de um plano de gestão de um serviço ou unidade da áre
 
 20 - Composição e identificação do júri:
 
-Presidente: Dr. Francisco Lucas Maria Matos - Assistente Graduado Sénior de Anestesiologia - Unidade Local de Saúde de São José, E. P. E.;
+Presidente: Dr. [nome] - Assistente Graduado Sénior de Anestesiologia - Unidade Local de Saúde de São José, E. P. E.;
 
-1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: Dr.ª Ângela Cristina Bilhota Garcia Alves - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal Efetivo e substituto do Presidente do Júri nas suas faltas e impedimentos: Dr.ª [nome] - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal Efetivo: Dr.ª Maria Domingas Cordeiro Patuleia Marques Venâncio - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Santa Maria, E. P. E.;
+2.º Vogal Efetivo: Dr.ª [nome] - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-1.º Vogal Suplente: Dr.ª Cristina Maria Lemos Carmona - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Amadora/Sintra, E. P. E.;
+1.º Vogal Suplente: Dr.ª [nome] - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Amadora/Sintra, E. P. E.;
 
-2.º Vogal Suplente: Dr.ª Carla Maria Bentes Pinto Milheiro - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Gaia/Espinho, E. P. E.
+2.º Vogal Suplente: Dr.ª [nome] - Assistente Graduada Sénior de Anestesiologia - Unidade Local de Saúde de Gaia/Espinho, E. P. E.
 
 21 - Política de igualdade: Em cumprimento do disposto na alínea h) do artigo 9.º da Constituição da República Portuguesa e no artigo 99.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, a Unidade Local de Saúde de Santa Maria, E. P. E. promove ativamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação, e assegura os princípios da igualdade de oportunidades, da imparcialidade, da boa-fé e da não discriminação, bem como da publicidade, assentando o presente processo de recrutamento na adequação dos trabalhadores às funções a desempenhar.
 

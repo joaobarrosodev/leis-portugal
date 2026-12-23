@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1939/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Maria de 18 de Outubro de 2000:
 
-Susana Maria Sardinha Vieira Ramos, Fernanda da Conceição Marcelo Pereira e Fátima Maria Freitas Ribeiro Belchior, enfermeiras graduadas do quadro do Hospital de Santa Marta - promovidas a enfermeiras especialistas em saúde infantil e pediátrica, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação.
+[nome], [nome], enfermeiras graduadas do quadro do Hospital de Santa Marta - promovidas a enfermeiras especialistas em saúde infantil e pediátrica, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação.
 
-Maria Margarida da Silva Pimenta, Maria do Carmo dos Anjos Alves e Ana Cristina Medeiros de Oliveira, enfermeiras graduadas do quadro do Hospital de D. Estefânia - promovidas a enfermeiras especialistas em saúde infantil e pediátrica do quadro do Hospital de Santa Marta, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação.
+[nome], [nome], enfermeiras graduadas do quadro do Hospital de D. Estefânia - promovidas a enfermeiras especialistas em saúde infantil e pediátrica do quadro do Hospital de Santa Marta, considerando-se exoneradas da anterior categoria a partir da data de aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

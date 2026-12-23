@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,19 +95,19 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 4629/2025](htt
 
 Onde se lê:
 
-«Adriana Isabel Reis Carvalho Morão - Tribunal Judicial da Comarca de Lisboa Norte»
+«[nome] - Tribunal Judicial da Comarca de Lisboa Norte»
 
 deve ler-se:
 
-«Adriana Isabel Reis Carvalho Morão - Tribunal Judicial da Comarca de Lisboa Oeste»
+«[nome] - Tribunal Judicial da Comarca de Lisboa Oeste»
 
 Onde se lê:
 
-«Bárbara Dourado Mendes Mourão Sacur - Tribunal Judicial da Comarca de Lisboa Oeste»
+«[nome] - Tribunal Judicial da Comarca de Lisboa Oeste»
 
 deve ler-se:
 
-«Bárbara Dourado Mendes Mourão Sacur - Tribunal Judicial da Comarca de Lisboa Norte»
+«[nome] - Tribunal Judicial da Comarca de Lisboa Norte»
 
 Publique-se no Diário da República.
 

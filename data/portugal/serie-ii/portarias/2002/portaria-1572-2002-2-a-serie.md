@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 1572/2002 (2.ª série)
 
-Portaria n.º 1572/2002 (2.ª série). - Alteração do estado de armamento e da situação de lotação de unidades navais - NRP Jacinto Cândido e NRP Honório Barreto. - Tornando-se necessário alterar o estado de armamento do NRP Jacinto Cândido e do NRP Honório Barreto;
+Portaria n.º 1572/2002 (2.ª série). - Alteração do estado de armamento e da situação de lotação de unidades navais - NRP [nome]. - Tornando-se necessário alterar o estado de armamento do NRP [nome];
 
 No uso da competência que me é conferida pelo disposto na alínea a) do n.º 4 do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, em conformidade com o despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional:
 
 Determino:
 
-O NRP Jacinto Cândido passa ao estado de desarmamento a partir de 14 de Outubro de 2002.
+O NRP [nome] passa ao estado de desarmamento a partir de 14 de Outubro de 2002.
 
-O NRP Honório Barreto passa ao estado de desarmamento a partir de 14 de Outubro de 2002.
+O NRP [nome] passa ao estado de desarmamento a partir de 14 de Outubro de 2002.
 
 14 de Outubro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

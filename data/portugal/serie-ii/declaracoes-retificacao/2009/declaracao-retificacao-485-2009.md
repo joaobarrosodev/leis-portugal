@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Tendo-se verificado, a existência de lapso na publicação do [Aviso n.º 1807/
 
 Onde se lê:
 
-«[...] foram nomeados, com efeitos a 29 de Dezembro de 2008, para ocupar três lugares de Técnico Profissional de Biblioteca e Documentação de 1.ª classe, Ana Margarida Ribeiro Franco da Silva, Carmen Luisa do Nascimento dos Santos e Joana Filipa Murinello, na sequência de concurso interno de acesso limitado. [...]»
+«[...] foram nomeados, com efeitos a 29 de Dezembro de 2008, para ocupar três lugares de Técnico Profissional de Biblioteca e Documentação de 1.ª classe, [nome], [nome], na sequência de concurso interno de acesso limitado. [...]»
 
 Deverá ler-se:
 
-«[...] foram nomeados, com efeitos a 29 de Dezembro de 2008, para ocupar quatro lugares de Técnico Profissional de Biblioteca e Documentação de 1.ª classe, Ana Margarida Ribeiro Franco da Silva, Carmen Luisa do Nascimento dos Santos, Mafalda Ferreira Saltão e Joana Filipa Murinello, na sequência de concurso interno de acesso limitado. [...]»
+«[...] foram nomeados, com efeitos a 29 de Dezembro de 2008, para ocupar quatro lugares de Técnico Profissional de Biblioteca e Documentação de 1.ª classe, [nome], [nome], [nome], na sequência de concurso interno de acesso limitado. [...]»
 
-20 de Janeiro de 2009. - A Chefe da Divisão de Gestão dos Recursos Humanos (em regime de substituição e com subdelegação de competências), despacho n.º 49/2008, Ana Maria Canas.
+20 de Janeiro de 2009. - A Chefe da Divisão de Gestão dos Recursos Humanos (em regime de substituição e com subdelegação de competências), despacho n.º 49/2008, [nome].
 
 301324352

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 142/2002 (2.ª série):
 
-Maria Helena de Oliveira Rocha Tavares - cessada a requisição como assistente administrativa no Tribunal Administrativo do Círculo de Lisboa, com efeitos a partir de 10 de Abril de 2002, inclusive.
+[nome] - cessada a requisição como assistente administrativa no Tribunal Administrativo do Círculo de Lisboa, com efeitos a partir de 10 de Abril de 2002, inclusive.
 
 23 de Abril de 2002. - A Directora de Serviços, Helena Almeida.

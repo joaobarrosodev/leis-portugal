@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135308:por
 title: Portaria n.º 476/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Dr. Pedro Troni de Pedreira Carneiro
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 476/2022
 
-Louvo o Dr. Pedro Troni de Pedreira Carneiro pela elevada competência, honroso sentido de serviço público e forte lealdade pessoal e institucional que sempre demonstrou no desempenho das suas funções de chefe do meu Gabinete.
+Louvo o Dr. [nome] pela elevada competência, honroso sentido de serviço público e forte lealdade pessoal e institucional que sempre demonstrou no desempenho das suas funções de chefe do meu Gabinete.
 
-As elevadas capacidades de trabalho e de organização do Dr. Pedro Carneiro, a permanente disponibilidade e o elevado sentido de responsabilidade, assim como a sua grande serenidade, o rigor e método sempre demonstrados, permitiram que os exigentes assuntos do meu Gabinete fossem tratados com fluência, tranquilidade e eficácia. O seu espírito de iniciativa, resiliência, dinamismo e bom senso foram determinantes para a atividade do Gabinete. Destaco em particular o facto de o seu mandato como chefe do meu Gabinete ter coincidido com o período da pandemia da COVID-19, no que foi um período de enorme exigência, obrigando a um trabalho de grande rigor, discernimento e capacidade de resistência, com permanente disponibilidade, muitas vezes com sacrifício da sua vida pessoal e familiar.
+As elevadas capacidades de trabalho e de organização do Dr. [nome], a permanente disponibilidade e o elevado sentido de responsabilidade, assim como a sua grande serenidade, o rigor e método sempre demonstrados, permitiram que os exigentes assuntos do meu Gabinete fossem tratados com fluência, tranquilidade e eficácia. O seu espírito de iniciativa, resiliência, dinamismo e bom senso foram determinantes para a atividade do Gabinete. Destaco em particular o facto de o seu mandato como chefe do meu Gabinete ter coincidido com o período da pandemia da COVID-19, no que foi um período de enorme exigência, obrigando a um trabalho de grande rigor, discernimento e capacidade de resistência, com permanente disponibilidade, muitas vezes com sacrifício da sua vida pessoal e familiar.
 
 As suas características pessoais, das quais destaco o bom trato, educação, pragmatismo e capacidade de diálogo, foram o garante do bom funcionamento do meu Gabinete, tendo coordenado a equipa de forma extraordinariamente zelosa.
 
 O seu rigoroso sentido institucional revelou-se fundamental na articulação com os Gabinetes de outros membros do Governo, com os Serviços Centrais do Ministério da Defesa Nacional, com o Estado-Maior-General das Forças Armadas e com os Ramos, bem como com as demais entidades sob minha tutela.
 
-Por tudo isto, é da mais elementar justiça louvar o Dr. Pedro Carneiro e assim dar público testemunho da minha gratidão pelos serviços prestados como chefe do Gabinete do Ministro da Defesa Nacional, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
+Por tudo isto, é da mais elementar justiça louvar o Dr. [nome] e assim dar público testemunho da minha gratidão pelos serviços prestados como chefe do Gabinete do Ministro da Defesa Nacional, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no n.º 1 do artigo 13.º, e nos artigos 14.º e 18.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao Dr. Pedro Troni de Pedreira Carneiro.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto no n.º 1 do artigo 13.º, e nos artigos 14.º e 18.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao Dr. [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

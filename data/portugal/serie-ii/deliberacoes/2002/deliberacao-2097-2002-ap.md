@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 2097/2002 - AP. - Por deliberação de 12 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde do Centro, por subdelegação, foram ratificadas as renovações dos contratos de trabalho a termo certo, pelo período de três meses, com início em 18 de Junho de 2002, aos médicos de clínica geral a seguir mencionados:
 
-Cláudia Margarida Alves Bernardes Ferreira - Centro de Saúde de Celas.
+[nome] - Centro de Saúde de Celas.
 
-José Carlos Lopes - Centro de Saúde de Celas.
+[nome] - Centro de Saúde de Celas.
 
-José Eduardo do Amaral Margarida - Centro de Saúde de Condeixa-a-Nova.
+[nome] - Centro de Saúde de Condeixa-a-Nova.
 
-Rui Pedro Matos Fernandes - Centro de Saúde de Fernão de Magalhães.
+[nome] - Centro de Saúde de Fernão de Magalhães.
 
-Vítor Manuel Moreira da Silva - Centro de Saúde de Norton de Matos.
+[nome] - Centro de Saúde de Norton de Matos.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

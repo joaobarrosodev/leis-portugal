@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -346,7 +348,7 @@ c) Vigilância da área, por forma a evitar a insegurança e a sua degradação.
 
 ###### Artigo 11.º — Verde de protecção e enquadramento
 
-1 - Integram-se na designação de Verde de protecção e enquadramento todos os espaços verdes públicos destinados à protecção e composição paisagística do Plano, as áreas integradas em "Área Agrícola RAN", com excepção das áreas referidas no artigo anterior.
+1 - Integram-se na designação de Verde de protecção e enquadramento todos os espaços verdes públicos destinados à protecção e composição paisagística do Plano, as áreas integradas em "Área [nome]", com excepção das áreas referidas no artigo anterior.
 
 2 - Nesta área é interdita:
 

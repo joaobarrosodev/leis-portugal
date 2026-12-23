@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ b) Observatório da Habitação, Arrendamento e Reabilitação Urbana (OHARU);
 
 c) Direção de Promoção e Reabilitação do Património Imobiliário (DPRPI), na componente da reabilitação urbana do parque público do IHRU, I. P..
 
-1.3 - Vogal do Conselho Diretivo, Fernando dos Santos Almeida:
+1.3 - Vogal do Conselho Diretivo, [nome]:
 
 a) Direção de Gestão do Património Arrendado (DGPA);
 
@@ -138,7 +140,7 @@ c) Direção de Administração e Recursos Humanos (DARH), no que respeita às c
 
 d) Gabinete de Inventariação do Património (GIP).
 
-1.4 - Vogal do Conselho Diretivo, Cristina Maria Torres Matela Tavares:
+1.4 - Vogal do Conselho Diretivo, [nome]:
 
 a) Direção de Administração e Recursos Humanos (DARH), no que respeita às competências do Departamento de Recursos Humanos (DRH);
 
@@ -188,15 +190,15 @@ e) Autorizar os pagamentos das subvenções relativas ao Programa Porta 65 - Arr
 
 9 - No que não estiver previsto por lei em matéria de faltas, ausências ou impedimentos dos membros do Conselho Diretivo observar-se-á o seguinte:
 
-a) O Presidente do Conselho Diretivo, António Manuel Martins Viana Gil Leitão, será substituído, nas suas ausências e impedimentos, pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pelo Vogal, Fernando dos Santos Almeida e, na ausência ou impedimento deste, pela Vogal, Cristina Maria Torres Matela Tavares;
+a) O Presidente do Conselho Diretivo, António Manuel Martins Viana Gil Leitão, será substituído, nas suas ausências e impedimentos, pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pelo Vogal, [nome] e, na ausência ou impedimento deste, pela Vogal, [nome];
 
-b) A Vice-Presidente do Conselho Diretivo, Filipa Viegas Serpa dos Santos, será substituída pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pelo Vogal do Conselho Diretivo, Fernando dos Santos Almeida e, na ausência ou impedimento deste, pela Vogal, Cristina Maria Torres Matela Tavares;
+b) A Vice-Presidente do Conselho Diretivo, Filipa Viegas Serpa dos Santos, será substituída pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pelo Vogal do Conselho Diretivo, [nome] e, na ausência ou impedimento deste, pela Vogal, [nome];
 
-c) O Vogal do Conselho Diretivo, Fernando dos Santos Almeida, será substituído pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pela Vogal, Cristina Maria Torres Matela Tavares;
+c) O Vogal do Conselho Diretivo, [nome], será substituído pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vice-Presidente, Filipa Viegas Serpa dos Santos e, na ausência ou impedimento desta, pela Vogal, [nome];
 
-d) A Vogal do Conselho Diretivo, Cristina Maria Torres Matela Tavares, será substituída pelo Vogal, Fernando dos Santos Almeida e, na ausência ou impedimento deste, pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vice-Presidente, Filipa Viegas Serpa dos Santos.
+d) A Vogal do Conselho Diretivo, [nome], será substituída pelo Vogal, [nome] e, na ausência ou impedimento deste, pelo Presidente, António Manuel Martins Viana Gil Leitão e, na ausência ou impedimento deste, pela Vice-Presidente, Filipa Viegas Serpa dos Santos.
 
-10 - São ratificadas todas as autorizações de ordens de pagamento realizadas pelo Vogal do Conselho Diretivo, Fernando dos Santos Almeida, em conjunto com a Diretora da Direção de Gestão Financeira, Dr.ª Sónia Rodrigues ou com o Coordenador do Departamento de Controlo de Gestão, Dr. Ricardo Seabra desde o dia 12 de junho de 2023.
+10 - São ratificadas todas as autorizações de ordens de pagamento realizadas pelo Vogal do Conselho Diretivo, [nome], em conjunto com a Diretora da Direção de Gestão Financeira, Dr.ª [nome] ou com o Coordenador do Departamento de Controlo de Gestão, Dr. [nome] desde o dia 12 de junho de 2023.
 
 11 - A presente deliberação produz efeitos desde o dia 12 de junho de 2023, sendo ratificados todos os demais atos praticados desde essa data pelos membros do Conselho Diretivo.
 

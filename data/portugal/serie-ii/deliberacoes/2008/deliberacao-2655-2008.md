@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Por deliberação do Conselho de Administração de 18/09/08, foi nomeada a comissão de avaliação curricular, área de Pediatria, ao abrigo da al. b) do n.º 1 do artigo 23 do D.L. 73/90 de 06/03, com a nova redacção dada pelo D.L. 210/91 de 12/06, constituída pelos seguintes elementos:
 
-Presidente - Dr. Nuno Oliveira Figueiredo, Director do Serviço de Pediatria.
+Presidente - Dr. [nome], Director do Serviço de Pediatria.
 
 Vogais:
 
-Dr.ª Maria Luísa de Almeida Mendes, Assistente Graduada de Pediatria.
+Dr.ª [nome], Assistente Graduada de Pediatria.
 
-Dr.ª Maria de Lurdes Marques da Cunha Moura, Assistente Graduada de Pediatria.
+Dr.ª [nome], Assistente Graduada de Pediatria.
 
 29 de Setembro de 2008. - A Vogal do Conselho de Administração, Isabel Bento.

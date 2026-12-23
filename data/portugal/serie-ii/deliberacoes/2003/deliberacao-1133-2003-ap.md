@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1133/2003 - AP. - Por deliberação do conselho de administração de 24 de Julho de 2003, do Hospital do Conde do Bracial:
 
-Mariana Carolina Silva Félix da Luz, auxiliar de acção médica do quadro de pessoal do Hospital do Conde do Bracial - provida após concurso, à categoria de auxiliar de acção médica principal, 3.º escalão, índice 200, do mesmo quadro de pessoal, ficando exonerada da categoria anterior, a partir da data da aceitação do lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica do quadro de pessoal do Hospital do Conde do Bracial - provida após concurso, à categoria de auxiliar de acção médica principal, 3.º escalão, índice 200, do mesmo quadro de pessoal, ficando exonerada da categoria anterior, a partir da data da aceitação do lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Julho de 2003. - O Administrador-Delegado, Varandas de Sousa.

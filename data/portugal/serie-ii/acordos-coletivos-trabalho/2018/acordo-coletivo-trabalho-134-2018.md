@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -928,13 +930,13 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia da União de Freguesias de Moscavide e Portela:
 
-Ricardo Jorge Monteiro Lima, na qualidade de Presidente da Junta de Freguesia da União de Freguesias de Moscavide e Portela.
+[nome], na qualidade de Presidente da Junta de Freguesia da União de Freguesias de Moscavide e Portela.
 
 Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Público e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, Coordenador Regional de Lisboa e Vale do Tejo e mandatário.
+[nome], Coordenador Regional de Lisboa e Vale do Tejo e mandatário.
 
 Depositado em 18 de junho de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 102/2018, a fls. 87 do Livro n.º 2.
 

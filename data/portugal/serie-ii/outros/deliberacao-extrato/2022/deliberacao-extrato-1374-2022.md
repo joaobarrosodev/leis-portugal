@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,33 +91,33 @@ validation:
 
 Lista de ordenação final do procedimento concursal comum, aberto pelo [Aviso (extrato) n.º 13459/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13459-2022-185768557), publicado no Diário da República, 2.ª série, n.º 130, de 07 de julho
 
-Para cumprimento do n.º 5 do artigo 30.º da Portaria n.º 153/2020, de 23 de junho, faz-se pública a lista de ordenação final do procedimento concursal comum conducente ao preenchimento de 3 (três) postos de trabalho no mapa de pessoal do mesmo Centro Hospitalar, na categoria de Enfermeiro Especialista de Saúde Infantil e Pediátrica, devidamente homologado por deliberação do Conselho de Administração de 17 de novembro de 2022.
+Para cumprimento do n.º 5 do artigo 30.º da Portaria n.º 153/2020, de 23 de junho, faz-se pública a lista de ordenação final do procedimento concursal comum conducente ao preenchimento de 3 (três) postos de trabalho no mapa de pessoal do mesmo Centro Hospitalar, na categoria de Enfermeiro [nome], devidamente homologado por deliberação do Conselho de Administração de 17 de novembro de 2022.
 
 Classificação Final:
 
-1.º Fátima Maria Relvas Sousa - 15,100 valores
+1.º [nome] - 15,100 valores
 
-2.º Liliana Rosário A. Pombeira - 14,150 valores
+2.º [nome] - 14,150 valores
 
-3.º Ana Rita Esteves Figueiredo - 13,250 valores
+3.º [nome] - 13,250 valores
 
-4.º Ana Mansa Costa Miquelino da Silva Rebotim - 12,050 valores
+4.º [nome] - 12,050 valores
 
-5.º Cristiana Cruz Rodrigues - 11,850 valores
+5.º [nome] - 11,850 valores
 
-6.º Rui Martins Guerra - 11,570 valores
+6.º [nome] - 11,570 valores
 
-7.º Inês Vieira Almeida Queirós de Barros - 10,810 valores
+7.º [nome] - 10,810 valores
 
-8.º Ana Marta Silva Pinto - 10,690 valores
+8.º [nome] - 10,690 valores
 
-9.º Carlos Alberto Melo Silva Monteiro - 8,300 valores
+9.º [nome] - 8,300 valores
 
-10.º Sandra Catarina Ferreira Domingues - 6,950 valores
+10.º [nome] - 6,950 valores
 
-11.º Rita Alexandra Marques dos Santos - 6,900 valores
+11.º [nome] - 6,900 valores
 
-12.º Marco André Martins Cabeça - 6,070 valores
+12.º [nome] - 6,070 valores
 
 12 de dezembro de 2022. - A Diretora do Serviço de Recursos Humanos, Ana Cristina Henriques Branco Fernandes.
 

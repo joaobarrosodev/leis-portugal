@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,26 +96,26 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 RHL-OFI:
 
-ASPOFG RHL-OFI 135300 E António Manuel Carreira Paixão DP
+[nome] [número] E [nome]
 
-ASPOFG RHL-OFI 135293 J Tiago Alexandre Cunha dos Santos CRM
+[nome] [número] J [nome]
 
-ASPOFG RHL-OFI 135298 K Pedro Miguel Flamino Moleiro HFA
+[nome] [número] K [nome]
 
-ASPOFG RHL-OFI 135292 L Ana Rita dos Santos Costa HFA
+[nome] [número] L [nome]
 
-ASPOFG RHL-OFI 135299 H Helena Marília Santos Paulos Leitão CLAFA
+[nome] [número] H [nome]
 
-ASPOFG RHL-OFI 135291 B Eduardo Manuel Marques de Matos Gonçalves AM1
+[nome] [número] B [nome] AM1
 
-ASPOFG RHL-OFI 135290 D Sandra da Igreja Torrado Pires CFMTFA
+[nome] [número] D [nome]
 
-ASPOFG RHL-OFI 135289 L Joana Loureiro da Silva CFMTFA
+[nome] [número] L [nome]
 
-ASPOFG RHL-OFI 135065 L Inês Margarida dos Santos Ferreira CFMTFA
+[nome] [número] L [nome]
 
-ASPOFG RHL-OFI 135294 G Ana Rita Martins Alves Bragadesto Lopes CRM
+[nome] [número] G [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 07 de Julho de 2007.
 
-7 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

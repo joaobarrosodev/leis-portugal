@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1510196:por
 title: Declaração n.º 253/2012
 short_title: null
-summary: Conclusão com sucesso do período experimental, na carreira unicategorial de técnico superior, do trabalhador Jorge
-  Manuel Parreira Saraiva
+summary: Conclusão com sucesso do período experimental, na carreira unicategorial de técnico superior, do trabalhador [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 Conclusão do Período Experimental
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, e por força do disposto no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, o trabalhador Jorge Manuel Parreira Saraiva concluiu, com sucesso, o seu período experimental na carreira de técnico superior, nos termos do n.º 4 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, sendo o respetivo tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, e por força do disposto no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, declara-se que na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Secretaria-Geral do MDN, o trabalhador [nome] concluiu, com sucesso, o seu período experimental na carreira de técnico superior, nos termos do n.º 4 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, sendo o respetivo tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
 
 16 de novembro de 2012. - O Secretário-Geral, Gustavo André Esteves Alves Madeira.
 

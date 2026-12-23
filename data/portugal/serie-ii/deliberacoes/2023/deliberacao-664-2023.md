@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214926251:por
 title: Deliberação n.º 664/2023
 short_title: null
-summary: Delegação de competências no presidente Luís Afonso de Chaby Rosa Vaz e na vice-presidente Anick Myriame de Meester
-  de Ravestein de la Croix Bilreiro
+summary: Delegação de competências no presidente [nome] e na vice-presidente [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 # Deliberação n.º 664/2023
 
-1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a redação atual e artigo 5.º do [Decreto-Lei n.º 79/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2012-553947), de 27 de março, o Conselho Diretivo do Instituto do Cinema e do Audiovisual, I. P., delega no seu Presidente Luís Afonso de Chaby Rosa Vaz e na sua Vice-Presidente Anick Myriame de Meester de Ravestein de la Croix Bilreiro, as seguintes competências que passam a poder ser exercidas, individualmente, por um ou por outro:
+1 - Ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugado com o artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação atual, artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a redação atual e artigo 5.º do [Decreto-Lei n.º 79/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2012-553947), de 27 de março, o Conselho Diretivo do Instituto do Cinema e do Audiovisual, I. P., delega no seu Presidente [nome] e na sua Vice-Presidente [nome], as seguintes competências que passam a poder ser exercidas, individualmente, por um ou por outro:
 
 a) Decidir sobre o prosseguimento de cada fase dos procedimentos dos concursos de atribuição de apoios financeiros à atividade cinematográfica e audiovisual, de acordo com as normas legais e regulamentares estabelecidas, com exceção da decisão de atribuição dos apoios financeiros;
 

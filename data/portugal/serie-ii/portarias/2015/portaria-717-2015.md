@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 De acordo com o regime transitório previsto no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, adaptado à Região Autónoma da Madeira pelo [Decreto Legislativo Regional n.º 17/2008/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2008-449376), de 6 de junho, os processos de delimitação do domínio público hídrico pendentes em 27 de outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro, alterada pela [Lei n.º 34/2014](https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901), de 19 de junho, que estabelece a titularidade dos recursos hídricos.
 
-Encontra-se pendente, desde data anterior a 27 de outubro de 2007, o processo de delimitação do domínio público marítimo na confrontação com um terreno sito no Cabeço do Campo de Baixo, freguesia e concelho de Porto Santo, Região Autónoma da Madeira, requerida por A. C. Miles & Filhos - Gestão e Promoção Imobiliária, S. A., que é parte do processo que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4507/05.
+Encontra-se pendente, desde data anterior a 27 de outubro de 2007, o processo de delimitação do domínio público marítimo na confrontação com um terreno sito no Cabeço do Campo de Baixo, freguesia e concelho de Porto Santo, Região Autónoma da Madeira, requerida por [nome] & Filhos - Gestão e Promoção Imobiliária, S. A., que é parte do processo que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4507/05.
 
 Tendo a Comissão do Domínio Público Marítimo proferido parecer favorável ao seguimento do processo, importa proceder à nomeação da correspondente comissão de delimitação.
 
@@ -128,7 +130,7 @@ Nos termos do n.º 2 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepub
 
 ###### Artigo 1.º — Comissão de delimitação
 
-É constituída, na sequência do Parecer n.º 6188, de 31 de outubro de 2008, da Comissão do Domínio Público Marítimo, a comissão de delimitação do processo de delimitação do domínio público marítimo do prédio, descrito na Conservatória do Registo Predial de Porto Santo sob o n.º 58/120385 - Av. 3, da freguesia de Porto Santo, sito em Cabeço do Campo de Baixo, freguesia e concelho de Porto Santo, requerida por A. C. Miles & Filhos - Gestão e Promoção Imobiliária, S. A., que é parte do processo que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4507/05, com a seguinte composição:
+É constituída, na sequência do Parecer n.º 6188, de 31 de outubro de 2008, da Comissão do Domínio Público Marítimo, a comissão de delimitação do processo de delimitação do domínio público marítimo do prédio, descrito na Conservatória do Registo Predial de Porto Santo sob o n.º [número] - Av. 3, da freguesia de Porto Santo, sito em Cabeço do Campo de Baixo, freguesia e concelho de Porto Santo, requerida por [nome] & Filhos - Gestão e Promoção Imobiliária, S. A., que é parte do processo que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4507/05, com a seguinte composição:
 
 a) Um representante da Agência Portuguesa do Ambiente, I. P., que preside;
 

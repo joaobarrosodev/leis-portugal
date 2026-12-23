@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,27 +110,27 @@ Com fundamento no disposto nos artigos 157.º e 162.º do [Decreto-Lei n.º 202/
 
 a) Representantes dos caçadores:
 
-i) António José Nunes;
+i) [nome];
 
-ii) Jacinto Amaro Nunes Pinto;
+ii) [nome];
 
-iii) José Dionísio;
+iii) [nome];
 
 b) Representantes dos agricultores:
 
-i) António Manuel de Abreu Palminha;
+i) [nome];
 
-ii) Manuel Feijão Sombreireiro.
+ii) [nome].
 
-c) Representante das zonas de caça turísticas, José Gonçalves Ferreira Barahona Núncio;
+c) Representante das zonas de caça turísticas, [nome];
 
-d) Autarca de freguesia, António Vaz Venda;
+d) Autarca de freguesia, [nome];
 
-e) Representante das organizações não governamentais do ambiente, José Carlos Santos Duarte Ferreira;
+e) Representante das organizações não governamentais do ambiente, [nome];
 
-f) Representante da Autoridade Florestal Nacional, Duarte Nuno Videira Azevedo;
+f) Representante da Autoridade Florestal Nacional, [nome];
 
-g) Representante do Instituto da Conservação da Natureza e da Biodiversidade, José Alberto Carvalho.
+g) Representante do Instituto da Conservação da Natureza e da Biodiversidade, [nome].
 
 2 - Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

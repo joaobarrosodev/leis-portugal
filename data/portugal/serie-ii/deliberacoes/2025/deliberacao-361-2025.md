@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:910469472:por
 title: Deliberação n.º 361/2025
 short_title: null
-summary: Designação, em regime de substituição, da bacharel Luísa Maria Gonçalves Pereira para exercer o cargo de delegada
-  distrital da Guarda, do Instituto da Mobilidade e dos Transportes, I. P.
+summary: Designação, em regime de substituição, da bacharel [nome] para exercer o cargo de delegada distrital da Guarda, do
+  Instituto da Mobilidade e dos Transportes, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Considerando que o n.º 1 do artigo 27.º da [Lei n.º 2/2004](https://diariodar
 
 Considerando que o lugar de Delegado Distrital da Guarda, que é um serviço desconcentrado do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, se encontra vago por cessação de funções da anterior titular e que se torna urgente garantir o normal funcionamento desta unidade orgânica de nível II.
 
-O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 19 de fevereiro de 2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ao abrigo do disposto nos artigos 20.º, n.º 3, e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, procede à designação, em regime de substituição, da bacharel Luísa Maria Gonçalves Pereira, titular da categoria de técnico superior da carreira de técnico superior, do mapa de pessoal do IMT, I. P., para exercer o cargo de Delegada Distrital da Guarda, do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 15 de março de 2025.
+O Conselho Diretivo do IMT, I. P., em reunião ordinária, realizada no dia 19 de fevereiro de 2025, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ao abrigo do disposto nos artigos 20.º, n.º 3, e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, procede à designação, em regime de substituição, da bacharel [nome], titular da categoria de técnico superior da carreira de técnico superior, do mapa de pessoal do IMT, I. P., para exercer o cargo de Delegada Distrital da Guarda, do Instituto da Mobilidade e dos Transportes, I. P., cargo de direção intermédia de 2.º grau, com efeitos a 15 de março de 2025.
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro.
 
@@ -107,110 +109,6 @@ A designada possui o perfil, experiência e conhecimentos adequados à prossecu�
 
 Nota curricular
 
-I - Dados Pessoais
-
-Nome: Luísa Maria Gonçalves Pereira
-
-Data de nascimento: [data]
-
-II - Formação Académica e profissional
-
-Formação Académica:
-
-Bacharelato em Engenharia Mecânica pelo Instituto Politécnico da Guarda - 1997
-
-Formação Profissional:
-
-Frequência ação formação - Folha de Calculo - 2022
-
-Ação de Formação interna - Investigação de acidentes e incidentes - 2019
-
-Frequência da Ação de Formação - Organização pessoal e gestão de tempos - 2019
-
-Frequência Ação de Formação - Comunicação, moderação técnicas apresentação - 2019
-
-Frequência Ação de Formação - Liderança e motivação de equipas - 2019
-
-Frequência Ação de Formação - Psicossociologia do trabalho - 2019
-
-Frequência Ação de Formação - Implementação sistema de gestão da qualidade - 2019
-
-Frequência Ação de Formação - Gestão de stress e gestão de conflitos - 2019
-
-Frequência Ação de Formação - Inteligência emocional - 2018
-
-Frequência Ação de Formação - Coaching e comunicação - 2018
-
-Frequência Ação de Formação - Gestão do stress do profissional - 2018
-
-Ação de Formação interna - Proteção de dados - 2018
-
-Frequência Ação de Formação - Reuniões de trabalho - organização e planificação - 2017
-
-Frequência Ação de Formação - Controlo de tesouraria - 2017
-
-Ação de Formação interna - Lei geral do trabalho em funções públicas - 2016
-
-Ação de Formação interna - Atendimento e imagem organizacional - 2016
-
-Ação de Formação interna - Código do processamento administrativo: breve enquadramento e atualizações - 2015
-
-Ação de Formação interna - Compreender reforma modernização administrativa - 2014
-
-Frequência Ação de Formação - Comunicação interpessoal e assertividade - 2013
-
-Ação de Formação interna - Pesos e dimensões - 2012
-
-Ação de Formação interna - Veículos - Homologação e transformação - 2012
-
-Ação de Formação interna - SGE e requalificação de entidades - 2011
-
-Frequência Ação de Formação - Gestão e controlo de não conformidades, reclamações, ações corretivas, preventivas e de melhoria - 2010
-
-Frequência Ação Formação - Gestão controlo documentos do sistema de qualidade - 2010
-
-Ação de Formação interna - Saber comunicar com pessoas difíceis - 2010
-
-Ação de Formação interna - Painel “Transporte de Passageiros no Futuro - sessão 2
-
-Formas de energia” - 2009
-
-Frequência Ação de Formação - Gestão de estruturas e pessoas - 2008
-
-Ação de Formação interna - Sistema de informação do condutor e emissão de títulos de condução - 2007
-
-Frequência Ação de Formação - Aperfeiçoamento em técnicas de gestão e liderança - 2007
-
-Frequência Ação de Formação - Aperfeiçoamento em comunicação e relações interpessoais - 2007
-
-Frequência Ação de Formação - Gestão administrativa recursos humanos - 2007
-
-Frequência Ação de Formação - Legislação Laboral - 2006
-
-Frequência Ação de Formação - Especialização gestão da qualidade - 2005
-
-Frequência Ação de Formação - Organização, motivação e liderança - 2005
-
-Ação de Formação interna - Travagem em veículos - 2004
-
-Ação de Formação interna- Reciclagem de examinadores - 2003
-
-Ação de Formação interna - Condução reativa - 2003
-
-III - Experiência Profissional
-
-De outubro de 2024 - Técnica Superior na Delegação Distrital da Guarda do IMT, I. P. De 1 de abril de 2023 a 30 setembro de 2024 - Técnica Superior no serviço de emprego e formação profissional da Guarda do IEFP, I. P.
-
-De 2020 a março de 2023 - Técnica superior no Departamento de Atendimento e Apoio ao Utilizador da Direção de Serviços de Sistemas de Informação do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.)
-
-Formadora em vários cursos ministrados no IMT, I. P. presencialmente e online na área de negócios de veículos e atendimento telefónico, cooperando na elaboração dos respetivos manuais internos, relativos a estas temáticas.
-
-De 2009 a 2019 - Técnica superior na Delegação Distrital de Aveiro do IMT, I. P.
-
-Coordenadora informal da área de veículos entre 2015 e 2019.
-
-De 5 de julho de 2002 a 2008 - técnica de 2.ª classe na Delegação Distrital de Aveiro De 12 setembro de 2001 a 4 junho de 2002 - Assistente Administrativa na Delegação Distrital de Viação de Aveiro.
-
-Ano letivo 1995/1996 - Docente - Escola do 2.º e 3.º Ciclo do Sabugal.
+[…]
 
 318771957

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1003/2002. - Por deliberação de 31 de Maio de 2002 do conselho directivo:
 
-Maria Ressurreição Duarte Correia F. Monteiro, Henrique Dias Ferreira, José Soares Pinto, Glória Jesus Silva Gomes Marques, Maria Clara Nogueira Merino Soutinho e Maria de Lurdes Anjos Diez Carvalho, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Viseu - nomeados assistentes administrativos especialistas do mesmo quadro, remunerados pelo escalão 6, índice 280, ficando com a presente nomeação posicionados no escalão 4, índice 305, considerando-se exonerados dos lugares anteriores a partir da aceitação dos novos lugares.
+[nome], [nome], [nome], [nome], [nome], do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Viseu - nomeados assistentes administrativos especialistas do mesmo quadro, remunerados pelo escalão 6, índice 280, ficando com a presente nomeação posicionados no escalão 4, índice 305, considerando-se exonerados dos lugares anteriores a partir da aceitação dos novos lugares.
 
-Graciano César Marques Simões, do quadro de pessoal da Câmara Municipal de Tondela - nomeado assistente administrativo especialista do quadro de pessoal deste Instituto, Delegação de Viseu, remunerado pelo escalão 1, índice 260, ficando com a presente nomeação posicionado no escalão 1, índice 260, considerando-se exonerado do lugar anterior a partir da aceitação do novo lugar.
+[nome], do quadro de pessoal da Câmara Municipal de Tondela - nomeado assistente administrativo especialista do quadro de pessoal deste Instituto, Delegação de Viseu, remunerado pelo escalão 1, índice 260, ficando com a presente nomeação posicionado no escalão 1, índice 260, considerando-se exonerado do lugar anterior a partir da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:206037661:por
 title: Despacho (extrato) n.º 605/2023
 short_title: null
-summary: Consolidação da mobilidade na categoria da assistente técnica Edita Maria Rodrigues Guimarães no mapa de pessoal
-  do Serviço de Estrangeiros e Fronteiras
+summary: Consolidação da mobilidade na categoria da assistente técnica [nome] no mapa de pessoal do Serviço de Estrangeiros
+  e Fronteiras
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 605/2023
 
-Por meu despacho de 05-12-2022, foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica Edita Maria Rodrigues Guimarães, nos termos do n.º 3 do artigo 99.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, passando a mesma a integrar o mapa de pessoal deste Serviço com efeitos 01 de dezembro de 2019.
+Por meu despacho de 05-12-2022, foi autorizada a consolidação definitiva da mobilidade na categoria da assistente técnica [nome], nos termos do n.º 3 do artigo 99.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, passando a mesma a integrar o mapa de pessoal deste Serviço com efeitos 01 de dezembro de 2019.
 
 21 de dezembro de 2022. - O Diretor Nacional, Fernando António Parreiral Pinheiro da Silva.
 

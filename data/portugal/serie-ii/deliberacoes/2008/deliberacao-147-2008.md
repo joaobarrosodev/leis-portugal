@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,12 +118,12 @@ d) Compete à Unidade de Valorização dos Produtos da Pesca e da Aquicultura de
 
 3 - Por urgente conveniência de serviço e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 3 do artigo 4º dos Estatutos do INRB, IP, nomear, desde já, Coordenadores das Unidades de Investigação e Desenvolvimento Tecnológico referidas nos pontos anteriores, os seguintes investigadores:
 
-a) Unidade de Recursos Marinhos e Sustentabilidade - Doutor Yorgos Stratoudakis
+a) Unidade de Recursos Marinhos e Sustentabilidade - Doutor [nome]
 
-b) Unidade de Ambiente Marinho e Biodiversidade - Eng.º Carlos Alberto Garcia do Vale
+b) Unidade de Ambiente Marinho e Biodiversidade - Eng.º [nome]
 
-c) Unidade de Aquicultura - Doutor Carlos Costa Monteiro, em acumulação com o cargo de Director do IPIMAR
+c) Unidade de Aquicultura - Doutor [nome], em acumulação com o cargo de Director do IPIMAR
 
-d) Unidade de Valorização dos Produtos da Pesca e da Aquicultura - Eng.ª Maria Leonor Nunes
+d) Unidade de Valorização dos Produtos da Pesca e da Aquicultura - Eng.ª [nome]
 
 5 de Dezembro de 2007. - A Presidente do Conselho Directivo, Rosa Sá.

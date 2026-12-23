@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -171,7 +173,7 @@ As candidaturas deverão conter:
 
 a) (Revogado.)
 
-b) Comprovativo de autorização para consulta para a Junta de Freguesia de Sabóia da sua situação tributária e contributiva, nos sites das finanças e segurança social, ou certidões de não dívida à segurança social e às finanças regularizadas (Dados da Junta de Freguesia NIF: 507 212 304; NISS: 20007329309);
+b) Comprovativo de autorização para consulta para a Junta de Freguesia de Sabóia da sua situação tributária e contributiva, nos sites das finanças e segurança social, ou certidões de não dívida à segurança social e às finanças regularizadas (Dados da Junta de Freguesia NIF: 507 212 304; NISS: [número]);
 
 c) Relatório de atividades de contas do ano anterior, com cópia da ata de aprovação do mesmo em assembleia geral e cópia do parecer do conselho fiscal;
 

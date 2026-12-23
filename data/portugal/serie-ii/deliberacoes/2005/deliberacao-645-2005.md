@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 645/2005. - Por deliberação de 28 de Fevereiro de 2005 do conselho de administração do Hospital Garcia de Orta, S. A.:
 
-Patrícia Isabel Silvestre Ataíde, assistente administrativa principal, da carreira de assistente administrativo do quadro público do Hospital Garcia de Orta, S. A. - exonerada nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 28 de Fevereiro de 2004, por ter optado pela transição para o regime de contrato individual de trabalho com a categoria de técnica superior de 2.ª classe, com efeitos a 28 de Fevereiro de 2005, de acordo com o disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 298/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2002-438057), de 11 de Dezembro.
+[nome], assistente administrativa principal, da carreira de assistente administrativo do quadro público do Hospital Garcia de Orta, S. A. - exonerada nos termos do artigo 29.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 28 de Fevereiro de 2004, por ter optado pela transição para o regime de contrato individual de trabalho com a categoria de técnica superior de 2.ª classe, com efeitos a 28 de Fevereiro de 2005, de acordo com o disposto no n.º 2 do artigo 15.º do [Decreto-Lei n.º 298/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2002-438057), de 11 de Dezembro.
 
 19 de Abril de 2005. - O Presidente do Conselho de Administração, Álvaro Carvalho.

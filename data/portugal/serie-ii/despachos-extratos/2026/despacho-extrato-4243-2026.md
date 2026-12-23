@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -110,43 +112,43 @@ Lista 49/2026
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Gardelia Alves de Almeida Santos | 15/02/1982 |
-| Michel Luis da Luz | 22/09/1989 |
-| Juliana Barroso Turibio | 22/08/1997 |
-| Adeilton de Jesus Costa Galvao | 22/02/1989 |
-| Caroline Ferrari Dietrichs | 06/01/1987 |
-| Cassio Luis Vargas do Amaral | 16/04/1963 |
-| Vitor Luiz Amorim | 04/06/1991 |
-| Sérgio Henrique Moreira de Brito | 07/04/1986 |
-| Luiz Felipe Matos de Souza | 01/02/1996 |
-| Emílio Guimarães Sousa | 24/10/1982 |
-| Marco Antonio Machado Marçal Junior | 15/03/1973 |
-| Tonivaldo Torres dos Santos | 20/04/1972 |
-| Danielle Pereira de Sousa | 23/07/1987 |
-| Joao David Queiroz da Silva | 05/01/1995 |
-| Gustavo Pereira Carneiro | 05/11/1989 |
-| Angela Souza Trindade | 08/03/1988 |
-| Marcos Bruno do Nascimento | 08/01/1984 |
-| Maria Laura Borges Franchini Gonçalves | 05/02/1992 |
-| Othon Cristino Barbosa de Carvalho | 14/08/1987 |
-| Guilherme Crispim da Paz | 29/11/1986 |
-| Bianca Filgueira Jahn | 06/09/1988 |
-| Marcelo Lasmar Leite | 07/02/1977 |
-| Guilherme Reis Francisco | 26/06/1996 |
-| Danilo de Jesus Costa | 13/07/1993 |
-| Kellen Fogaça da Silva | 15/08/1995 |
-| Jeislania Matias dos Santos | 02/12/1984 |
-| Nikolle Ferreira Oliveira | 03/01/2000 |
-| Pablo Henrique Barros de Oliveira | 29/12/1996 |
-| Wellington do Amaral Gomes | 21/09/1982 |
-| Maria Isabel Cardoso da Silva Vianna | 16/09/1977 |
-| Ingrid Vieira de Albuquerque Sales | 04/12/1987 |
-| Yasmin Vasconcellos Serra | 27/06/2006 |
-| Eric Vasconcellos Serra | 10/07/2004 |
-| Jennifer Alves Machado da Silva | 30/06/1991 |
-| Laura Luize Santos Oliveira | 14/08/2001 |
-| Wesley Lucas Sousa Lima | 20/09/2000 |
-| Sheila Alves Lemes do Nascimento | 20/06/1973 |
-| Pablo Alves Garcia | 12/07/1997 |
-| Adao Paiva Rodrigues | 30/07/1988 |
-| Fabio Mendes Rodrigues | 05/08/1978 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |

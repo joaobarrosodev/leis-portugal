@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Despacho n.º 22156/2002 (2.ª série)
 
-Despacho n.º 22 156/2002 (2.ª série). - Com a entrada em funcionamento do 3.º Quadro Comunitário de Apoio, a gestora da IOAT - Intervenção Operacional de Acessibilidades e Transportes absorveu e acumulou as funções dos subsectores, passando a interlocutor único para o Fundo de Coesão, tendo ficado, assim, esvaziadas de conteúdo as atribuições que vinham sendo desempenhadas pela licenciada Maria Isabel Sanches Matalonga y Planas, interlocutora sectorial para o Fundo de Coesão relativamente à área portuária.
+Despacho n.º 22 156/2002 (2.ª série). - Com a entrada em funcionamento do 3.º Quadro Comunitário de Apoio, a gestora da IOAT - Intervenção Operacional de Acessibilidades e Transportes absorveu e acumulou as funções dos subsectores, passando a interlocutor único para o Fundo de Coesão, tendo ficado, assim, esvaziadas de conteúdo as atribuições que vinham sendo desempenhadas pela licenciada [nome], interlocutora sectorial para o Fundo de Coesão relativamente à área portuária.
 
-Nesta conformidade, dou por findas as funções que foram cometidas à licenciada Maria Isabel Sanches Matalonga y Planas, com efeitos a partir do próximo dia 30 de Setembro, pela Resolução n.º 35/99, de 4 de Março, ficando a cargo da direcção da APP - Associação dos Portos de Portugal a conservação dos documentos comprovativos e relativos à despesa e aos controlos referentes a cada acção, bem como a matéria pendente que não for das atribuições da gestora da IOAT - Intervenção Operacional de Acessibilidades e Transportes.
+Nesta conformidade, dou por findas as funções que foram cometidas à licenciada [nome], com efeitos a partir do próximo dia 30 de Setembro, pela Resolução n.º 35/99, de 4 de Março, ficando a cargo da direcção da APP - Associação dos Portos de Portugal a conservação dos documentos comprovativos e relativos à despesa e aos controlos referentes a cada acção, bem como a matéria pendente que não for das atribuições da gestora da IOAT - Intervenção Operacional de Acessibilidades e Transportes.
 
 27 de Setembro de 2002. - O Secretário de Estado das Obras Públicas, José Luís Campos Vieira de Castro.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ No uso da competência prevista na [Lei n.º 75/2013](https://diariodarepublica.
 
 Preâmbulo
 
-O Espaço Briosos Alvalade (EBA), nasce da união de dois antigos projetos existentes na freguesia de Alvalade: o projeto Briosos que, desde 1999, tinha como objetivo proporcionar à população sénior da anterior freguesia de São João de Brito um envelhecimento ativo e dinâmico, com qualidade (o seu fundador e dinamizador, Luís Aires, descrevia os membros do grupo como "guardiões de valores, conhecimentos e sentimentos exemplares, de grande modéstia e discrição"); e o projeto Espaço Sénior, criado em 2012, integrado no Programa de Envelhecimento Ativo e Saudável, que se consolidou como um espaço de aprendizagem dinâmica e afetiva, não formal, no seio de uma estrutura organizada, onde as pessoas podiam partilhar os seus conhecimentos e vivências, adquirir mais competências e experienciar novas atividades. Envelhecer com qualidade, prolongando a autonomia e independência eram os pilares do projeto.
+O Espaço Briosos Alvalade (EBA), nasce da união de dois antigos projetos existentes na freguesia de Alvalade: o projeto Briosos que, desde 1999, tinha como objetivo proporcionar à população sénior da anterior freguesia de São João de Brito um envelhecimento ativo e dinâmico, com qualidade (o seu fundador e dinamizador, [nome], descrevia os membros do grupo como "guardiões de valores, conhecimentos e sentimentos exemplares, de grande modéstia e discrição"); e o projeto Espaço Sénior, criado em 2012, integrado no Programa de Envelhecimento Ativo e Saudável, que se consolidou como um espaço de aprendizagem dinâmica e afetiva, não formal, no seio de uma estrutura organizada, onde as pessoas podiam partilhar os seus conhecimentos e vivências, adquirir mais competências e experienciar novas atividades. Envelhecer com qualidade, prolongando a autonomia e independência eram os pilares do projeto.
 
 O EBA privilegia a qualidade de vida e valorização pessoal e social dos fregueses de idade maior de Alvalade, a participação ativa e a aquisição de novos conhecimentos, numa aprendizagem contínua e troca de experiências de convívio salutar.
 

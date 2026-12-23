@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -655,7 +657,7 @@ Ficheiros ASCII
 
 1 - Nos casos previstos na alínea b) do n.º 1 do artigo anterior, o ficheiro ASCII com extensão .XML obedece às seguintes regras:
 
-a) Os ficheiros devem estar formatados como estrutura XML (Extensible Markup Language) bem formada, em termos de:
+a) Os ficheiros devem estar formatados como estrutura XML ([nome]) bem formada, em termos de:
 
 i) Declaração inicial;
 

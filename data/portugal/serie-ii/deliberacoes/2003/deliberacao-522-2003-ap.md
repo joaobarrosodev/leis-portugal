@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 522/2003 - AP. - Por deliberação do conselho de administra�
 
 Período de 1 de Março a 31 de Agosto de 2003:
 
-Maria Manuela Padrão Silva Barbosa Pinho - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Maria Bernardina da Costa S. Campos Almeida - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Margarida Maria Nunes Soares da Costa - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Helena Maria A. Pinheiro Garcia Fernandes Ortiga Carneiro - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 3 de Abril de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

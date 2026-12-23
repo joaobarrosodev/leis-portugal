@@ -4,7 +4,7 @@ id: pt:dre:1782116:por
 title: Deliberação n.º 2353/2008
 short_title: null
 summary: Subdelegação de competências relativas à Intervenção Operacional do Ambiente, com excepção das referidas no n.º 2,
-  na presidente da comissão directiva do POVT, Helena Pinheiro Azevedo
+  na presidente da comissão directiva do POVT, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 Ao abrigo da alínea aa) do artigo 45.º do [Decreto-Lei n.º 312/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2007-640354), de 17 de Setembro, na redacção dada pelo [Decreto-Lei n.º 74/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2008-249865), de 22 de Abril, e ao abrigo do [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), publicado na 2.ª série do DR de 8 de Julho de 2008, do Senhor Ministro das Obras Públicas, Transportes e Comunicações, a Comissão Directiva do Programa Operacional Valorização do Território (POVT) deliberou em 10 de Julho de 2008, o seguinte:
 
-1 - Subdelegar todas as competências relativas à Intervenção Operacional do Ambiente previstas no [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, com excepção das referidas no ponto 2, na Presidente da Comissão Directiva Helena Pinheiro Azevedo e, na sua ausência ou impedimento na Vogal Executiva Ana Maria dos Santos Barata da Silva;
+1 - Subdelegar todas as competências relativas à Intervenção Operacional do Ambiente previstas no [Despacho n.º 18219/2008](https://diariodarepublica.pt/dr/detalhe/despacho/18219-2008-3088784), do Senhor Ministro das Obras Públicas, Transportes e Comunicações, com excepção das referidas no ponto 2, na Presidente da Comissão [nome] e, na sua ausência ou impedimento na Vogal Executiva [nome];
 
-2 - Subdelegar na Chefe de Projecto da Estrutura de Apoio Técnico, Engenheira Maria Margarida Soares de Campos Faria da Costa, no âmbito da realização dos actos necessários à regular e plena execução do Programa Operacional Ambiente, a competência para a prática dos seguintes actos:
+2 - Subdelegar na Chefe de Projecto da Estrutura de Apoio Técnico, Engenheira [nome], no âmbito da realização dos actos necessários à regular e plena execução do Programa Operacional Ambiente, a competência para a prática dos seguintes actos:
 
 a) Assegurar o despacho corrente da correspondência e a assinatura da correspondência com os promotores;
 

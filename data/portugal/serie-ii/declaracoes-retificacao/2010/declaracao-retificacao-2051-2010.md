@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Declaração de rectificação n.º 2051/2010
 
 Por ter saído com inexactidão o aviso n.º 19078/2010, publicado no Diário da República, 2.ª série, n.º 188, de 27 de Setembro de 2010, a p. 48380, rectifica-se que onde se lê «aberto pelo aviso n.º 6768/2010, publicado no Diário da República, 2.ª série, n.º 65, de 5 de Abril de 2010» deve ler-se «aberto pelo aviso n.º 9971/2010, publicado no Diário da República, 2.ª série, n.º 98, de 20 de Maio de 2010».
 
-29 de Setembro de 2010. - O Delegado Regional, Dr. António Carlos de Paiva Ramalheira.
+29 de Setembro de 2010. - O Delegado Regional, Dr. [nome].
 
 203751518

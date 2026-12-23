@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2503300:por
 title: Deliberação n.º 1059/2010
 short_title: null
-summary: Autoriza a licença sem vencimento de longa duração ao Dr. Henrique Cruz
+summary: Autoriza a licença sem vencimento de longa duração ao Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 12.11.2009 e deliberação do Conselho Directivo da ARS Algarve, IP, de 13.01.2010, no uso da delegação de competências;
 
-Henrique José Marques da Cruz, Assistente Hospitalar, deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo do art.º 21 e 22 do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006) do Estatuto Nacional de Saúde, com inicio a 01/06/2010, pelo período de 10 anos, para celebrar contrato de trabalho nos termos do art.º 17.º do Decreto Lei n.º 233/05 de 29 de Dezembro.
+[nome], Assistente Hospitalar, deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo do art.º 21 e 22 do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006) do Estatuto Nacional de Saúde, com inicio a 01/06/2010, pelo período de 10 anos, para celebrar contrato de trabalho nos termos do art.º 17.º do Decreto Lei n.º 233/05 de 29 de Dezembro.
 
 09.06.2010. - A Coordenadora de Administração de Pessoal, Maria Noémia R. S. Santos.
 

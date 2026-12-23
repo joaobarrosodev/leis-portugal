@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso (extrato) n.º 19679/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/19679-2026-1154789297), publicado no Diário da República, 2.ª série, n.º 152, de 7 de agosto de 2026, retifica-se que, onde se lê:
 
-«Ricardo Jorge Esteves de Sousa, na posição 1, nível 5 da tabela remuneratória única, da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas a termo resolutivo certo;»
+«[nome], na posição 1, nível 5 da tabela remuneratória única, da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas a termo resolutivo certo;»
 
 deve ler-se:
 
-«Ricardo Jorge Esteves de Sousa, na posição 3, nível 7, da tabela remuneratória única, da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas a termo resolutivo certo;»
+«[nome], na posição 3, nível 7, da tabela remuneratória única, da carreira e categoria de assistente operacional, com contrato de trabalho em funções públicas a termo resolutivo certo;»
 
 3 de setembro de 2026. - O Presidente, Michel Alexandre Alves Fernandes.
 

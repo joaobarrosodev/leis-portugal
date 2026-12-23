@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 952/2001. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, considerando que:
 
-Em 8 de Fevereiro de 2000 foi solicitada a transferência da Farmácia Silva, sita na Calçada de Santo André, 16-A, freguesia da Graça, Lisboa, para a Rua de Humberto Delgado, 111-C ou 111-E, Vale de Figueira, Sobreda, Almada, Setúbal, ao abrigo do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro;
+Em 8 de Fevereiro de 2000 foi solicitada a transferência da [nome], sita na Calçada de Santo André, 16-A, freguesia da Graça, Lisboa, para a Rua de Humberto Delgado, 111-C ou 111-E, Vale de Figueira, Sobreda, Almada, Setúbal, ao abrigo do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro;
 
 A referida transferência foi autorizada em 24 de Agosto de 2000 para a Rua de Humberto Delgado, 111-C;
 
@@ -98,6 +100,6 @@ O requerente solicitou a substituição da loja do n.º 111-C pela loja do n.º 
 
 Não ocorreu alteração significativa das distâncias às farmácias e centros de saúde mais próximos de acordo com a lei e que o requerente desde logo havia manifestado o seu interesse em ambos os locais;
 
-delibera autorizar a transferência da Farmácia Silva, sita na Calçada de Santo André, 16-A, freguesia da Graça, Lisboa, para a Rua de Humberto Delgado, 111-E, Vale de Figueira, Sobreda, Almada, Setúbal, nos termos do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
+delibera autorizar a transferência da [nome], sita na Calçada [morada], freguesia da Graça, Lisboa, para a Rua de Humberto Delgado, 111-E, Vale de Figueira, Sobreda, Almada, Setúbal, nos termos do n.º 2.º da [Portaria n.º 936-B/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-b-1999-451592), de 22 de Outubro.
 
 23 de Abril de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves da Silva, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ validation:
 
 # Declaração n.º 89/2017
 
-Nos termos da Deliberação n.º 43/2017, de 9 de novembro, do Conselho dos Julgados de Paz e tendo em atenção informação da Direção-Geral da Política de Justiça a propósito de verba para o efeito; considerando que se trata de ato urgente; é nomeada a Sr.ª Dr.ª Amélia Luísa dos Santos Ferreira Saraiva, a título provisório, Juíza de Paz do Julgado de Paz de Lisboa, e conforme sucessivas cabimentações, durante 3 meses: artigos 25.º, n.º 2, e 65.º, n.º 3, alínea a), da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; e artigo 3.º, n.º 1, da Portaria n.º 253/2014, de 02.12, e artigo 3.º, n.º 1 proémio, e alínea b), do Regulamento aprovado por esta Portaria. Posse no dia que será acordado entre o Conselho e a empossanda.
+Nos termos da Deliberação n.º 43/2017, de 9 de novembro, do Conselho dos Julgados de Paz e tendo em atenção informação da Direção-Geral da Política de Justiça a propósito de verba para o efeito; considerando que se trata de ato urgente; é nomeada a Sr.ª Dr.ª [nome], a título provisório, Juíza de Paz do Julgado de Paz de Lisboa, e conforme sucessivas cabimentações, durante 3 meses: artigos 25.º, n.º 2, e 65.º, n.º 3, alínea a), da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; e artigo 3.º, n.º 1, da Portaria n.º 253/2014, de 02.12, e artigo 3.º, n.º 1 proémio, e alínea b), do Regulamento aprovado por esta Portaria. Posse no dia que será acordado entre o Conselho e a empossanda.
 
 Publique-se na 2.ª série do Diário da República.
 
-14 de novembro de 2017. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+14 de novembro de 2017. - O Presidente, [nome], Juiz Conselheiro.
 
 310924424

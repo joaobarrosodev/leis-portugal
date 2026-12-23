@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2426/2010
 
-No Diário da República, 2.ª série, n.º 52, de 16 de Março de 2009, a p. 10 059, foi publicada com inexactidão a declaração de rectificação n.º 813/2009, relativa à nomeação de William Mendonça dos Santos, publicada no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro de 2009.
+No Diário da República, 2.ª série, n.º 52, de 16 de Março de 2009, a p. 10 059, foi publicada com inexactidão a declaração de rectificação n.º 813/2009, relativa à nomeação de [nome], publicada no Diário da República, 2.ª série, n.º 17, de 26 de Janeiro de 2009.
 
 Assim, no último parágrafo, onde se lê «A referida nomeação produz efeitos a partir de 31 de Dezembro de 2008.» deve ler-se «A referida nomeação produz efeitos a partir de 10 de Dezembro de 2008.».
 

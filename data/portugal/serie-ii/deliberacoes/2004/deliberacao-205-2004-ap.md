@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 205/2004 - AP. - Por deliberação de 16 de Dezembro de 2003 do conselho de administração do Centro Hospitalar da Póvoa de Varzim/Vila do Conde:
 
-Irene Maria Silva Coelho Gonçalves, técnica superior de 1.ª classe do quadro de pessoal deste Centro Hospitalar - autorizado o regresso ao serviço de origem, a partir de 1 de Janeiro de 2004, após estágio efectuado no Centro Hospitalar do Alto Minho, S. A., de Viana do Castelo, por ter sido concedida a equiparação a estágio da carreira dos técnicos superiores de saúde, no âmbito do [Decreto-Lei n.º 38/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2002-261318), de 26 de Fevereiro.
+[nome], técnica superior de 1.ª classe do quadro de pessoal deste Centro Hospitalar - autorizado o regresso ao serviço de origem, a partir de 1 de Janeiro de 2004, após estágio efectuado no Centro Hospitalar do Alto Minho, S. A., de Viana do Castelo, por ter sido concedida a equiparação a estágio da carreira dos técnicos superiores de saúde, no âmbito do [Decreto-Lei n.º 38/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2002-261318), de 26 de Fevereiro.
 
 8 de Janeiro de 2004. - O Presidente do Conselho de Administração, Pedro dos Reis Pedroso de Lima.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ Assim, e ao abrigo da competência prevista na alínea a) do n.º 7 do artigo 64
 
 ###### Artigo 2.º — Objecto
 
-1 - As Normas do Sistema de Controlo Interno da Câmara Municipal de Paços Ferreira visam estabelecer um conjunto de regras e métodos e procedimentos de modo a assegurar:
+1 - As Normas do Sistema de Controlo Interno da Câmara Municipal de [nome] visam estabelecer um conjunto de regras e métodos e procedimentos de modo a assegurar:
 
 a) A salvaguarda da legalidade e regularidade no que respeita à elaboração, execução e modificação dos documentos provisionais, à elaboração das demonstrações financeiras e ao sistema contabilístico;
 

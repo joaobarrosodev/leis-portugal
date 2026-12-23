@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 1396/2002 (2.ª série)
 
-Portaria n.º 1396/2002 (2.ª série). - Tendo sido solicitada a transferência para o Museu Nacional do Traje da assessora principal da carreira de conservador, licenciada Maria Clara Mendes Vaz Pinto, do quadro de pessoal do Museu de Francisco Tavares Proença Júnior, em lugar criado a extinguir quando vagar;
+Portaria n.º 1396/2002 (2.ª série). - Tendo sido solicitada a transferência para o Museu Nacional do Traje da assessora principal da carreira de conservador, licenciada [nome], do quadro de pessoal do Museu de [nome], em lugar criado a extinguir quando vagar;
 
 Havendo interesse por parte do Museu Nacional do Traje na referida transferência da assessora principal, importa criar o correspondente lugar no respectivo quadro de pessoal.
 

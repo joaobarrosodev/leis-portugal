@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 O castelo de Castelo Melhor foi classificado Imóvel de Interesse Público pelo [Decreto n.º 28/82](https://diariodarepublica.pt/dr/detalhe/decreto/28-1982-600294), publicado no Diário da República n.º 47, de 26 de Fevereiro de 1982.
 
-A importância política e estratégica de Castelo Melhor atingiu algum realce durante a Reconquista, eventualmente a partir do século xi ou xii, na sequência das investidas de Fernando, o Magno, às terras beirãs (1055-1058). Em 1210 D. Afonso IX de Leão outorga uma Carta de Foros a Castelo Melhor, muito semelhantes aos Foros de Castelo Rodrigo. Em 1282 passa para a posse da coroa portuguesa, como dote da Rainha Santa Isabel, e em 1298, na sequência do Tratado de Alcanices, D. Dinis confirma os Foros e manda executar obras no castelo. Datará desta época de definição de fronteiras e afirmação de autoridade régia o apogeu de Castelo Melhor.
+A importância política e estratégica de Castelo Melhor atingiu algum realce durante a Reconquista, eventualmente a partir do século xi ou xii, na sequência das investidas de Fernando, o Magno, às terras beirãs (1055-1058). Em 1210 [nome] outorga uma Carta de Foros a Castelo Melhor, muito semelhantes aos [nome]. Em 1282 passa para a posse da coroa portuguesa, como dote da Rainha Santa Isabel, e em 1298, na sequência do Tratado de Alcanices, [nome] confirma os Foros e manda executar obras no castelo. Datará desta época de definição de fronteiras e afirmação de autoridade régia o apogeu de Castelo Melhor.
 
 Fruto da ausência de investimentos na sua evolução tecnológica e construtiva, o castelo permanece como um exemplar com grande autenticidade de uma fortificação da Reconquista. Com uma linha de muralha, adarve e aparelho em xisto miúdo, apresenta um cubelo em hemiciclo na face Norte e uma única entrada protegida por duas portas inseridas num maciço quadrangular. No interior encontramos uma cisterna e no centro do recinto uma formação rochosa que pode ter alicerçado uma torre ou reduto. Trata-se de um modelo muito simples, que se insere no tipo românico de «defesa passiva» e que pode ter evoluído a partir de um castelo roqueiro ou mera atalaia.
 

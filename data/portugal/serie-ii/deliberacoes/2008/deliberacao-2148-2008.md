@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Por deliberação da Secção Permanente do Senado, em reunião de 2007-12-12, s
 
 8 - Opções, ramos, ou outras formas de organização de percursos alternativos em que o curso se estruture (se aplicável):
 
-Área de especialização em Dentisteria Estética.
+Área de especialização em [nome].
 
 Área de especialização em Endodontia.
 
@@ -140,7 +142,7 @@ QUADRO N.º 1
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/148000000/3443634439.pdf)
 
-Medicina Dentária Conservadora - Dentisteria Estética
+Medicina Dentária Conservadora - [nome]
 
 Semestre 2
 

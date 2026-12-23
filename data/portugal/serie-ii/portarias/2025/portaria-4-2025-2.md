@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:901971928:por
 title: Portaria n.º 4/2025/2
 short_title: null
-summary: Nomeia o Capitão-de-Mar-e-Guerra AN Carlos Miguel da Silva Monginho para o cargo «121.175.001 ― Adido de Defesa»
-  junto da Embaixada de Portugal em Washington D. C., Estados Unidos da América, acumulando idênticas funções em Otava, Canadá.
+summary: Nomeia o Capitão-de-Mar-e-Guerra AN [nome] para o cargo «121.175.001 ― Adido de Defesa» junto da Embaixada de Portugal
+  em Washington D. C., Estados Unidos da América, acumulando idênticas funções em Otava, Canadá.
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto nos artigos 1.º, 2.º, 3.º, 8.º e 9.º e no n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e nos termos do disposto na [Portaria n.º 846/2023](https://diariodarepublica.pt/dr/detalhe/portaria/846-2023-807891440), de 20 de dezembro, o seguinte:
 
-1 - Nomear o 20789 Capitão-de-Mar-e-Guerra AN Carlos Miguel da Silva Monginho para o cargo «121.175.001 - Adido de Defesa» junto da Embaixada de Portugal em Washington D. C., Estados Unidos da América, acumulando idênticas funções em Otava, Canadá, em substituição do 13384988, Coronel INF Luís Miguel Correia Cardoso, que é exonerado do referido cargo na data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número] Capitão-de-Mar-e-Guerra AN [nome] para o cargo «121.175.001 - Adido de Defesa» junto da Embaixada de Portugal em Washington D. C., Estados Unidos da América, acumulando idênticas funções em Otava, Canadá, em substituição do [número], Coronel INF [nome], que é exonerado do referido cargo na data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

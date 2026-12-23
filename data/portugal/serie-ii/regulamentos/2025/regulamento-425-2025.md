@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Faz ainda saber que, nos termos do disposto no artigo 100.º e 101.º do Código
 
 Preâmbulo
 
-Face às requalificações de várias ruas do centro histórico da vila da Ribeira Brava, nomeadamente, rua de São Francisco, rua do Visconde, rua dos Camachos, rua 1.º de Dezembro de 1640, rua Infante D. Henrique, rua 5 de Outubro, travessa D. Inácia, impõe-se a adoção de medidas de caráter regulamentar, tendentes à afluência do trânsito e do estacionamento dentro do perímetro abrangido por essas ruas.
+Face às requalificações de várias ruas do centro histórico da vila da Ribeira Brava, nomeadamente, rua de São Francisco, rua do Visconde, rua dos Camachos, rua 1.º de Dezembro de 1640, rua Infante D. Henrique, rua 5 de Outubro, travessa [nome], impõe-se a adoção de medidas de caráter regulamentar, tendentes à afluência do trânsito e do estacionamento dentro do perímetro abrangido por essas ruas.
 
 Essas medidas passam pelo estabelecimento de um conjunto de regras, tendo como preocupação o aproveitamento dos respetivos espaços, preservando a sua qualidade ambiental, paisagística e cultural, através de uma correta gestão do acesso automóvel dando sempre primazia à mobilidade pedonal.
 
@@ -116,7 +118,7 @@ Nestes termos, ao abrigo do disposto no n.º 7 do artigo 112.º e artigo 241.º 
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O presente Regulamento é aplicável área pedonal às várias ruas do centro histórico da vila da Ribeira Brava, nomeadamente, rua de São Francisco, rua do Visconde, rua dos Camachos, rua 1.º de Dezembro de 1640, rua 5 de Outubro, travessa D. Inácia e rua Infante D. Henrique, assinalada na planta topográfica constante do Anexo I.
+1 - O presente Regulamento é aplicável área pedonal às várias ruas do centro histórico da vila da Ribeira Brava, nomeadamente, rua de São Francisco, rua do Visconde, rua dos Camachos, rua 1.º de Dezembro de 1640, rua 5 de Outubro, travessa [nome] e rua Infante D. Henrique, assinalada na planta topográfica constante do Anexo I.
 
 2 - Por deliberação da Câmara Municipal da Ribeira Brava, o perímetro em causa poderá ser extensivo a outras zonas da vila da Ribeira Brava.
 

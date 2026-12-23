@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 925/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 27 de Janeiro de 2000:
 
-Patrícia Isabel da Silva Fonseca - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de assistente da carreira técnica superior de saúde, ramo de laboratório, por urgente conveniência de serviço, por um período de três meses, com efeitos a 1 de Fevereiro de 2000. Este contrato foi ratificado por despacho de 7 de Abril de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com a categoria de assistente da carreira técnica superior de saúde, ramo de laboratório, por urgente conveniência de serviço, por um período de três meses, com efeitos a 1 de Fevereiro de 2000. Este contrato foi ratificado por despacho de 7 de Abril de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde.
 
 9 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 239/2003 - AP. - Por deliberação do conselho de administração de 2 de Dezembro de 2002:
 
-Ana Luísa Vitorino Monteiro - nomeada, precedendo concurso, técnica de 2.ª classe de fisioterapia, escalão 1, índice 110, do quadro do Sub-Grupo Hospitalar dos Capuchos e Desterro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, técnica de 2.ª classe de fisioterapia, escalão 1, índice 110, do quadro do Sub-Grupo Hospitalar dos Capuchos e Desterro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Janeiro de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

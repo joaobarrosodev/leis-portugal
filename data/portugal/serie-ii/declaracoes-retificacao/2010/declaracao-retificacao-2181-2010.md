@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 2181/2010
 
 Por impedimento do 1.º vogal efectivo, informa-se que por deliberação do Conselho Directivo de 06/10/2010, foi autorizada a alteração do júri do procedimento concursal, aberto pelo aviso n.º 17202/2010, publicado no Diário da República, 2.ª série, n.º 169, de 31 de Agosto de 2010, passando a ser constituído de acordo com o seguinte:
 
-Presidente - Enf. Maria Perpétua Santos Picanço, Enfermeira Supervisora, do Agrupamento de Centros de Saúde do Alentejo Central II.
+Presidente - Enf. [nome], Enfermeira Supervisora, do Agrupamento de Centros de Saúde do Alentejo Central II.
 
-1.º Vogal efectivo - Enf. Maria Manuela Serra Banza, Enfermeira Chefe, do Agrupamento de Centros de Saúde do Alentejo Litoral, a qual substituirá o Presidente nas suas faltas e impedimentos.
+1.º Vogal efectivo - Enf. [nome], Enfermeira Chefe, do Agrupamento de Centros de Saúde do Alentejo Litoral, a qual substituirá o Presidente nas suas faltas e impedimentos.
 
-2.º Vogal efectivo - Enf. Isaura da Conceição Cascalho Serra Barreiros, Enfermeira Especialista, do Agrupamento de Centros de Saúde do Alentejo Central I.
+2.º Vogal efectivo - Enf. [nome], Enfermeira Especialista, do Agrupamento de Centros de Saúde do Alentejo Central I.
 
-1.º Vogal suplente - Enf. Amaro Fernandes Alves Júnior, Enfermeiro Chefe, do Agrupamento de Centros de Saúde do Alentejo Central I.
+1.º Vogal suplente - Enf. [nome], Enfermeiro Chefe, do Agrupamento de Centros de Saúde do Alentejo Central I.
 
-2.º Vogal suplente - Enf. Maria de Fátima Gil Garrido Lopes Rodrigues Quintela dos Reis, Enfermeira Graduada, do Agrupamento de Centros de Saúde do Alentejo Central II.
+2.º Vogal suplente - Enf. [nome], Enfermeira Graduada, do Agrupamento de Centros de Saúde do Alentejo Central II.
 
 15 de Outubro de 2010. - A Vogal do Conselho Directivo, Maria da Conceição Lopes Batista Margalha.
 

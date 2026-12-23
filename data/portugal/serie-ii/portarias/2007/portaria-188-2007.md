@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,111 +94,111 @@ Por portaria de 9 de Novembro de 2006 do tenente-general ajudante-general do Ex�
 
 Infantaria
 
-Alferes (03374899) Pedro Gonçalo Martins Fernandes Luís.
+Alferes ([número]) [nome].
 
-Alferes (12730400) Jorge Manuel Martins Magalhães.
+Alferes ([número]) [nome].
 
-Alferes (08015296) Nelson Dias Pereira Pereira.
+Alferes ([número]) [nome].
 
-Alferes (15816900) João Paulo Vilar do Souto.
+Alferes ([número]) [nome].
 
-Alferes (07059800) Michael Mota Augusto.
+Alferes ([número]) [nome].
 
-Alferes (16725400) Nuno Miguel Martins Ribeiro.
+Alferes ([número]) [nome].
 
-Alferes (05808900) Diogo Gonçalo Ferreira Duarte.
+Alferes ([número]) [nome].
 
-Alferes (12615800) António Xavier Mendes Rocha Pereira Coutinho.
+Alferes ([número]) [nome].
 
-Alferes (10824599) Nuno Alexandre Vieira Fernandes.
+Alferes ([número]) [nome].
 
-Alferes (03599400) Luís Miguel Rodrigues Gomes.
+Alferes ([número]) [nome].
 
-Alferes (16153700) Mário José Oliveira Quesado.
+Alferes ([número]) [nome].
 
-Alferes (09337199) Pedro Albino Lopes Castanheira.
+Alferes ([número]) [nome].
 
-Alferes (01475397) Ricardo Vieira Azevedo Estrela.
+Alferes ([número]) [nome].
 
-Alferes (09748497) Paulo Rui Gomes Lemos.
+Alferes ([número]) [nome].
 
-Alferes (19144498) Hélio Gonçalves da Silva.
+Alferes ([número]) [nome].
 
-Alferes (15669599) Nuno Gonçalo Ribeiro Pires.
+Alferes ([número]) [nome].
 
-Alferes (01369400) Pedro Miguel da Cunha Arede Vasconcelos.
+Alferes ([número]) [nome].
 
-Alferes (19659398) Nuno Alexandre Ferrer Morgado.
+Alferes ([número]) [nome].
 
-Alferes (04221298) Rodolfo Manuel da Costa Romeiro.
+Alferes ([número]) [nome].
 
-Alferes (18148100) João Carlos Gonçalves dos Reis.
+Alferes ([número]) [nome].
 
-Alferes (19363200) Carlos Jorge Oliveira Antunes.
+Alferes ([número]) [nome].
 
-Alferes (12534698) Rui Miguel Coelho Borges.
+Alferes ([número]) [nome].
 
-Alferes (13987997) João Carlos Fonseca Tomás.
+Alferes ([número]) [nome].
 
-Alferes (04093397) João Martins Faria Dias Pereira.
+Alferes ([número]) [nome].
 
 Artilharia
 
-Alferes (15708000) Bruno Filipe Simões Ladeiro.
+Alferes ([número]) [nome].
 
-Alferes (03292596) Luís Miguel Rebola Mataloto.
+Alferes ([número]) [nome].
 
-Alferes (09622800) Elton Roque Feliciano.
+Alferes ([número]) [nome].
 
-Alferes (13215999) Humberto Miguel Rodrigues Gouveia.
+Alferes ([número]) [nome].
 
-Alferes (10720000) Albino José Pinheiro de Jesus.
+Alferes ([número]) [nome].
 
-Alferes (15509297) Alexandra Sofia de Barros Nascimento.
+Alferes ([número]) [nome].
 
-Alferes (08875600) Hugo José Bação Serrudo.
+Alferes ([número]) [nome].
 
-Alferes (02386300) Carlos Emanuel Saraiva Lawrence.
+Alferes ([número]) [nome].
 
-Alferes (01446900) João Ricardo Faria da Cunha.
+Alferes ([número]) [nome].
 
-Alferes (11806700) Luís Manuel Coelho Fernandes.
+Alferes ([número]) [nome].
 
-Alferes (11884198) Lúcio Manuel da Costa Lopes.
+Alferes ([número]) [nome].
 
 Cavalaria
 
-Alferes (11542997) Rute Isabel Areias de Matos.
+Alferes ([número]) [nome].
 
-Alferes (16902498) Paulo Jorge de Oliveira Fernandes.
+Alferes ([número]) [nome].
 
-Alferes (10064996) Tiago Filipe Parreira Pires.
+Alferes ([número]) [nome].
 
-Alferes (17481398) Sérgio Miguel Capelo.
+Alferes ([número]) [nome].
 
-Alferes (19771900) Samuel de Freitas Gomes.
+Alferes ([número]) [nome].
 
-Alferes (04463099) Tiago Lima Bacelar e Melo.
+Alferes ([número]) [nome].
 
-Alferes (04617995) André de Fraz O. Rodrigues Mateus Ferreira.
+Alferes ([número]) [nome].
 
 Administração militar
 
-Alferes (15761500) Fernando José Cruz Caetano Pires.
+Alferes ([número]) [nome].
 
-Alferes (18051700) Nuno Ricardo da Gama Vieira Ferreira Castro.
+Alferes ([número]) [nome].
 
-Alferes (02371699) Sérgio Américo Fernandes Enes.
+Alferes ([número]) [nome].
 
-Alferes (07752400) Ana Cristina Genebra Soares Garrinhas.
+Alferes ([número]) [nome].
 
 Farmácia
 
-Alferes (11144996) Ana Catarina de Pinho Oliveira.
+Alferes ([número]) [nome].
 
 Medicina veterinária
 
-Alferes (08015895) Francisco Miguel Miranda C. M. Medeiros.
+Alferes ([número]) [nome].
 
 A estes oficiais é contada a antiguidade do novo posto desde 1 de Outubro de 2006, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Ficam inscritos na lista geral de antiguidade do seu quadro especial, nos termos do n.º 2 do artigo 177.º do EMFAR.
 

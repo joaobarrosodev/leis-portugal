@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1536582:por
 title: Declaração de Rectificação n.º 2492/2009
 short_title: null
-summary: Rectifica o nome da Doutora Cristina Isabel Galamba de Oliveira da Costa Marreiros
+summary: Rectifica o nome da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2492/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 174, de 8 de Setembro de 2009, a p. 36909, o despacho n.º 20321/2009, rectifica-se que onde se lê «Doutora Isabel Galamba de Oliveira da Costa Marreiros» deve ler-se «Doutora Cristina Isabel Galamba de Oliveira da Costa Marreiros».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 174, de 8 de Setembro de 2009, a p. [número], o despacho n.º 20321/2009, rectifica-se que onde se lê «Doutora [nome]» deve ler-se «Doutora [nome]».
 
 1 de Outubro de 2009. - O Administrador, Rui Manuel Gonçalves Pingo.
 

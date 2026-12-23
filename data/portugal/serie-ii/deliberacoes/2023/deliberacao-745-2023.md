@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/07/144000000/0020200203.pdf)
 
-3 - Consideram-se ratificados todos os atos praticados pelos ora delegados, desde: 03 de março de 2023 para o Gabinete do Reitor e Administração; 04 de abril de 2023 para o Instituto de Investigação Interdisciplinar e Colégio das Artes; 11 de maio de 2023 para Biblioteca Geral, Imprensa e Centro de Documentação 25 de Abril; 12 de maio de 2023 para Teatro Académico de Gil Vicente e Estádio Universitário, no âmbito da presente delegação.
+3 - Consideram-se ratificados todos os atos praticados pelos ora delegados, desde: 03 de março de 2023 para o Gabinete do Reitor e Administração; 04 de abril de 2023 para o Instituto de Investigação Interdisciplinar e Colégio das Artes; 11 de maio de 2023 para Biblioteca Geral, Imprensa e Centro de Documentação 25 de Abril; 12 de maio de 2023 para Teatro Académico de [nome] Universitário, no âmbito da presente delegação.
 
 4 - Por força da presente delegação consideram-se revogadas todas e quaisquer delegações atualmente vigentes e que com ela não se conformem.
 

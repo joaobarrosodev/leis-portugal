@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Deliberação n.º 973/2003. - Por deliberação do conselho de administração em funções em 26 de Fevereiro de 1998, foi autorizada a nomeação, por urgente conveniência de serviço, a partir de 1 de Novembro de 1998 aos profissionais abaixo indicados, por força de abertura de concurso interno geral de ingresso para a categoria de enfermeiro, da carreira de enfermagem, do quadro de pessoal deste Hospital, segundo o [Decreto-Lei n.º 195/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1997-142112), de 31 de Julho:
 
-Isabel Assunção Raimundo Moreira.
+[nome].
 
-Carla Cristina Correia da Silva.
+[nome].
 
-Maria José Medeiros Figueira.
+[nome].
 
 20 de Junho de 2003. - Pelo Conselho de Administração, Paulo Martins.

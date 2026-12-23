@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1460/2006
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 26 de Setembro de 2006, proferida por competência própria, foi Isabel Maria dos Santos Morais Garrido, chefe de secção, escalão 3, índice 370, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa e a exercer o cargo de chefe de repartição em regime de substituição, nomeada chefe de repartição, área de gestão de pessoal, escalão 1, índice 460, do NSR, do mesmo quadro de pessoal, com produção de efeitos à data de publicação da presente nomeação.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 26 de Setembro de 2006, proferida por competência própria, foi [nome], chefe de secção, escalão 3, índice 370, do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa e a exercer o cargo de chefe de repartição em regime de substituição, nomeada chefe de repartição, área de gestão de pessoal, escalão 1, índice 460, do NSR, do mesmo quadro de pessoal, com produção de efeitos à data de publicação da presente nomeação.
 
 29 de Setembro de 2006. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

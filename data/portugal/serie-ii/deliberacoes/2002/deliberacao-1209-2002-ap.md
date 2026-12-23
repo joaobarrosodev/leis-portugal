@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1209/2002 - AP. - Por deliberação do conselho de administração de 12 de Abril de 2002:
 
-Dr. Joaquim Ferreira Carvalho Ribeiro e Dr.ª Isabel Maria Mendes Pereira Coelho Pimentel - autorizadas as reconduções como directores de serviço de ortopedia e neurologia, para o próximo triénio, com efeitos a partir de 18 de Março e 20 de Janeiro de 2002, respectivamente.
+Dr. [nome].ª [nome] - autorizadas as reconduções como directores de serviço de ortopedia e neurologia, para o próximo triénio, com efeitos a partir de 18 de Março e 20 de Janeiro de 2002, respectivamente.
 
 24 de Abril de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

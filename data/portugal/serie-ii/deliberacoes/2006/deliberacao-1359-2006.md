@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por despacho de 22 de Agosto de 2006 do director desta Faculdade, proferido por delegação:
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor António José Pacheco Palha, professor catedrático, no dias 18 e 19 de Setembro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor catedrático, no dias 18 e 19 de Setembro de 2006.
 
-Foi concedida equiparação a bolseiro no País ao Doutor António José Pacheco Palha, professor catedrático, no período de 12 a 15 de Outubro de 2006.
+Foi concedida equiparação a bolseiro no País ao Doutor [nome], professor catedrático, no período de 12 a 15 de Outubro de 2006.
 
 13 de Setembro de 2006. - Pelo Secretário, (Assinatura ilegível.)

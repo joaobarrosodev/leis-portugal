@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Portaria n.º 594/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de técnicos navais em regime de contrato, que concluíram com aproveitamento o curso de formação básica de oficiais, a contar de 10 de Fevereiro de 2006, data a partir da qual contam a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR:
 
-9101906 CAD TN RC, Gualter Miranda de Carvalho Marques Garcia.
+[número] CAD TN RC, [nome].
 
-9100706 CAD TN RC, Frederico João Gonçalves dos Santos Branco Martins.
+[número] CAD TN RC, [nome].
 
-9100206 CAD TN RC, Ricardo Jorge Rosa Costa.
+[número] CAD TN RC, [nome].
 
-9100306 CAD TN RC, David Fernando de Oliveira Spínola.
+[número] CAD TN RC, [nome].
 
-9100106 CAD TN RC, Hugo Daniel Carolino Alves.
+[número] CAD TN RC, [nome].
 
-9101006 CAD TN RC, Rui Miguel Raposo Rosa.
+[número] CAD TN RC, [nome].
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9103305, aspirante da classe de técnicos navais em regime de contrato Maurício Filipe Teixeira Pinto.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos navais em regime de contrato [nome].
 
 1 de Março de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

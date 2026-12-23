@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Projeto de Regulamento de Apoios Sociais
 
 ###### Artigo 1.º — Âmbito e Objeto
 
-1 - O presente regulamento aplica-se à área geográfica da Freguesia de Feteiras, e constitui objeto do presente a regulamentação relativa à participação da Freguesia na atribuição de apoios no âmbito da ação social, em colaboração e/ou cooperação com a Câmara Municipal de Ponta Delgada, instituições de solidariedade social e outras entidades competentes, tais como o ISSA e Governo Regional dos Açores.
+1 - O presente regulamento aplica-se à área geográfica da Freguesia de Feteiras, e constitui objeto do presente a regulamentação relativa à participação da Freguesia na atribuição de apoios no âmbito da ação social, em colaboração e/ou cooperação com a Câmara Municipal de Ponta Delgada, instituições de solidariedade social e outras entidades competentes, tais como o [nome] Regional dos Açores.
 
 2 - A ação social, como forma de atuação da Junta de Freguesia, apresenta como objetivo desenvolver uma intervenção mais global, nomeadamente suprir as necessidades mais imediatas e as mais complexas, de forma a impulsionar a rede de apoio social, o bem-estar das famílias mais desfavorecidas e contribuir para atenuar os efeitos de pobreza e exclusão social.
 

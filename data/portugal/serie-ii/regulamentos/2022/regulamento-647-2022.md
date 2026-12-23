@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -963,7 +965,7 @@ a) Dinamizar a utilização da Biblioteca Municipal junto de toda a população 
 
 b) Dinamizar formas de incentivo à leitura, particularmente entre crianças e jovens;
 
-c) Garantir a administração e gestão operacional da Biblioteca Municipal, do Auditório Municipal e do Anfiteatro José Maria do Rosário Guilherme;
+c) Garantir a administração e gestão operacional da Biblioteca Municipal, do Auditório Municipal e do Anfiteatro [nome];
 
 d) Assegurar e dinamizar o funcionamento do serviço de Biblioteca Itinerante;
 
@@ -1697,7 +1699,7 @@ g) Assegurar o carregamento de processos no Sistema de Gestão de Refeições co
 
 a) Elaborar anualmente o "Plano dos Transportes Escolares" para submissão ao Conselho Municipal de Educação e à Câmara Municipal, nos termos da lei;
 
-b) Organizar o processo de acesso ao transporte escolar dos alunos a frequentar o Agrupamento de escolas Fernão do Pó e de alunos a frequentar outros estabelecimentos escolares com outras ofertas formativas não lecionadas no Agrupamento de Escolas Fernão do Pó;
+b) Organizar o processo de acesso ao transporte escolar dos alunos a frequentar o Agrupamento de escolas [nome] e de alunos a frequentar outros estabelecimentos escolares com outras ofertas formativas não lecionadas no Agrupamento de Escolas [nome];
 
 c) Conferir mensalmente o processo de faturação referente aos transportes escolares;
 

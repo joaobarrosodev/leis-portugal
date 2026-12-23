@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 228/2006 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Janeiro de 2006, foram os seguintes enfermeiros-chefes - nomeados, precedendo concurso, enfermeiros-supervisores da carreira de enfermagem, do quadro do Hospital de D. Estefânia:
 
-Maria Vitória Guerra Lamego - escalão 4, índice 260.
+[nome] - escalão 4, índice 260.
 
-Palmira Amália Almeida Serrano Pimpista da Silva - escalão 6, índice 318.
+[nome] - escalão 6, índice 318.
 
-Adelina Maria Gregório Lopes Motta da Cruz - escalão 6, índice 318.
+[nome] - escalão 6, índice 318.
 
-Manuel João Frias Quintela - escalão 4, índice 260.
+[nome] - escalão 4, índice 260.
 
-10 de Janeiro de 2006. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, Luís Nunes.
+10 de Janeiro de 2006. - Pelo Conselho de Administração, o Presidente do Conselho de Administração, [nome].

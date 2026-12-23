@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 # Regulamento n.º 69/2012
 
-Berta Maria Correia de Almeida de Melo Cabral, Presidente do Município de Ponta Delgada:
+[nome], Presidente do Município de Ponta Delgada:
 
 Torna público, ao abrigo da alínea a) do n.º 2 do artº. 5.º da Lei n.º 169/89 de 18 de setembro, na redação conferida pela Lei n.º 5/A/2002 de 14 de janeiro, que a Assembleia Municipal, em sessão ordinária de 27 de dezembro de 2011, aprovou após consulta pública, o Regulamento de Carruagens Turísticas do Município de Ponta Delgada, entrando a mesma em vigor no dia seguinte ao da sua publicação no Diário da República.
 

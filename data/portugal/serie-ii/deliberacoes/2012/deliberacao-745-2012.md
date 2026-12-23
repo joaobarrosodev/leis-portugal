@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2396473:por
 title: Deliberação n.º 745/2012
 short_title: null
-summary: Nomeia, em regime de substituição, diretora executiva do Centro de Educação e Desenvolvimento António Aurélio da
-  Costa Ferreira a mestre Madalena Fernanda Martins Pereira de Fortunato Antunes
+summary: Nomeia, em regime de substituição, diretora executiva do Centro de Educação e Desenvolvimento [nome] a mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,49 +96,23 @@ validation:
 
 # Deliberação n.º 745/2012
 
-1 - Considerando o pedido de cessação da comissão de serviço do Dr. Leonardo Conceição, por razões de saúde, do cargo de Diretor Executivo do CED António Aurélio da Costa Ferreira;
+1 - Considerando o pedido de cessação da comissão de serviço do Dr. [nome], por razões de saúde, do cargo de Diretor Executivo do [nome];
 
 2 - Considerando a aceitação desse pedido, pelo Conselho Diretivo da Casa Pia de Lisboa, I. P., por deliberação tomada em reunião do dia 15 de maio/2012;
 
 3 - Considerando que a promoção e realização do procedimento concursal para recrutamento e provimento do cargo de dirigente em apreço deverá aguardar pela publicação de Estatutos da Casa Pia de Lisboa, sem que seja posta em causa a capacidade de concreta resposta socioeducativa do CED AACF;
 
-4 - Considerando que a licenciada em Antropologia Social Madalena Fernanda Martins Pereira de Fortunato Antunes, pós-graduada em Reinserção Social, mestrado em Sociologia e atualmente assessora de direção do CED Jacob Rodrigues Pereira, apresenta o perfil, experiência e conhecimentos adequados ao desempenho do cargo de Diretora Executiva do CED António Aurélio da Costa Ferreira;
+4 - Considerando que a licenciada em Antropologia Social [nome], pós-graduada em Reinserção Social, mestrado em Sociologia e atualmente assessora de direção do [nome], apresenta o perfil, experiência e conhecimentos adequados ao desempenho do cargo de Diretora Executiva do [nome];
 
 5 - O Conselho Diretivo deliberou, em 21 de maio de 2012, o seguinte:
 
-a) Nomear a mestre Madalena Fernanda Martins Pereira de Fortunato Antunes, Diretora Executiva do Centro de Educação e Desenvolvimento António Aurélio da Costa Ferreira, cargo de direção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela portaria n.º 1637-A72007, de 31 de dezembro, com efeitos a partir de 21 de maio/2012;
+a) Nomear a mestre [nome], Diretora Executiva do Centro de Educação e Desenvolvimento [nome], cargo de direção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela portaria n.º 1637-A72007, de 31 de dezembro, com efeitos a partir de 21 de maio/2012;
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto e pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
 Nota curricular
 
-Madalena Fernanda Martins Pereira de Fortunato Antunes.
-
-Formação académica e profissional:
-
-Licenciatura em Antropologia Social; Pós-Graduação em Reinserção Social; Mestrado em Sociologia (Investigação em Reinserção Social de Inimputáveis em Razão de Anomalia Psíquica); Doutoranda em Gestão e Administração Pública (Área de Políticas Públicas Não-Discriminatórias).
-
-Percurso profissional:
-
-Assessora de Direção do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira da Casa Pia de Lisboa, I. P.; técnica superior da Equipa Multidisciplinar de Investigação e Consultoria do Instituto Nacional de Administração, I. P.; técnica superior na Comissão para a Cidadania e Igualdade de Género; técnica superior de Reinserção Social no Ministério da Justiça; Docente do 3.º Ciclo e Secundário do Ministério da Educação.
-
-Formadora em Igualdade de Género (CAP de Formador Avançado em Igualdade de Género e Igualdade de Oportunidades); nos Cursos de Dirigentes do INA; e em Gestão de Conflitos na Câmara Municipal de Lisboa.
-
-Investigadora de projetos promovidos pelo INA com trabalhos publicados sobre a Inserção de Funcionários Portadores de Deficiência na Administração Pública; Padrões de Comportamento de Saúde do Concelho de Oeiras; Avaliação do Impacto da Política de Atividades de Enriquecimento Curricular nas escolas do 1.º ciclo do Concelho de Oeiras.
-
-Representante do INA na Comissão Intersectorial de Educação e Formação do Instituto Português de Qualidade.
-
-Representante do Ministério da Justiça na Comissão para o Mercado Social de Emprego, no Programa Rede Social e no Programa Escolhas.
-
-Coautora e formadora do Programa de Acompanhamento Educativo do Instituto de Reinserção Social no âmbito da lei Tutelar Educativa.
-
-Docente Convidada e coordenadora de trabalhos de investigação nas áreas da Sociologia Jurídica, Sociologia da Família, Sociologia e Direito da Saúde.
-
-Coordenadora da Pós-Graduação em Reabilitação Psicossocial na Associação de Promoção de Educação e Formação de Fátima.
-
-Membro da Equipa Técnica da Estrutura de Missão do Ano Europeu da Igualdade de Oportunidades para Todos - 2007.
-
-Oradora convidada em diversos colóquios/conferências nacionais e internacionais.
+[…]
 
 22 de maio de 2012. - O Diretor de Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 

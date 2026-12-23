@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1409/2003 (2.ª série)
 
-Portaria n.º 1409/2003 (2.ª série). - O tenente-coronel de infantaria (NIM 08733481) Fernando Celso Vicente de Campos Serafino acaba de deixar o serviço no meu Gabinete por ter sido escolhido para as altas funções de director-geral de Armamento e Equipamentos de Defesa, do Ministério da Defesa Nacional, e de director nacional de Armamento.
+Portaria n.º 1409/2003 (2.ª série). - O tenente-coronel de infantaria (NIM [número]) [nome] acaba de deixar o serviço no meu Gabinete por ter sido escolhido para as altas funções de director-geral de Armamento e Equipamentos de Defesa, do Ministério da Defesa Nacional, e de director nacional de Armamento.
 
 Este distinto oficial do Exército integrou a equipa do meu Gabinete desde o início das minhas funções como Ministro de Estado e da Defesa Nacional, tendo desempenhado as funções de porta-voz do Ministério da Defesa Nacional.
 
@@ -96,8 +98,8 @@ Das múltiplas tarefas que lhe foram cometidas ao longo dos cerca de 15 meses co
 
 Através da sua competência, coragem moral, serenidade e fineza de trato, granjeou a admiração e o respeito de todos os que com ele trabalharam, sendo por isso um privilégio tê-lo como colaborador próximo.
 
-Pelo que aqui fica dito, é-me muito grato como Ministro de Estado e da Defesa Nacional louvar o tenente-coronel Fernando Celso Vicente de Campos Serafino pela forma muito competente, exemplar honestidade, lealdade, espírito de sacrifício e dedicação com que exerceu as funções que lhe foram atribuídas no meu Gabinete, confirmando as qualidades que me levaram a escolhê-lo para o meu Gabinete, e que o tornam num dos mais brilhantes oficiais do Exército da sua geração, de quem o País muito tem a esperar, e de onde resultou honra e lustre para as Forças Armadas e para o País, pelo que classifico os serviços por si prestados como extraordinários, relevantes e distintos.
+Pelo que aqui fica dito, é-me muito grato como Ministro de Estado e da Defesa Nacional louvar o tenente-coronel [nome] pela forma muito competente, exemplar honestidade, lealdade, espírito de sacrifício e dedicação com que exerceu as funções que lhe foram atribuídas no meu Gabinete, confirmando as qualidades que me levaram a escolhê-lo para o meu Gabinete, e que o tornam num dos mais brilhantes oficiais do Exército da sua geração, de quem o País muito tem a esperar, e de onde resultou honra e lustre para as Forças Armadas e para o País, pelo que classifico os serviços por si prestados como extraordinários, relevantes e distintos.
 
-Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea b) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o tenente-coronel de infantaria Fernando Celso Vicente de Campos Serafino com a medalha de prata de serviços distintos.
+Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea b) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o tenente-coronel de infantaria [nome] com a medalha de prata de serviços distintos.
 
 30 de Julho de 2003. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ validation:
 
 # Declaração de Retificação n.º 407/2026/2
 
-Por ter sido publicada com inexatidão a [Declaração de Retificação n.º 373/2026/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/373-2026-1106828144), de 5 de maio, referente à extinção do vínculo de emprego público por denúncia do contrato de trabalho em funções públicas pelo próprio trabalhador Fernando Augusto Bento, procede-se à sua retificação.
+Por ter sido publicada com inexatidão a [Declaração de Retificação n.º 373/2026/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/373-2026-1106828144), de 5 de maio, referente à extinção do vínculo de emprego público por denúncia do contrato de trabalho em funções públicas pelo próprio trabalhador [nome], procede-se à sua retificação.
 
 Assim, onde se lê:
 
-«Fernando Augusto Pereira»
+«[nome]»
 
 deve ler-se:
 
-«Fernando Augusto Bento»
+«[nome]»
 
 8 de maio de 2026. - A Diretora, Renata Maria Castanheira Afonso.
 

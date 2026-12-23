@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2015/2002 - AP. - Por deliberação de 28 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Sara Patrícia Coelho dos Santos, técnica superior de 2.ª classe, área de Psicologia, da carreira técnica superior do regime geral - ratificado o contrato de trabalho a termo certo, em trinta e cinco horas semanais, celebrado com a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto/Serviços de Âmbito Sub-Regional, com efeitos a 23 de Setembro de 2002.
+[nome], técnica superior de 2.ª classe, área de Psicologia, da carreira técnica superior do regime geral - ratificado o contrato de trabalho a termo certo, em trinta e cinco horas semanais, celebrado com a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto/Serviços de Âmbito Sub-Regional, com efeitos a 23 de Setembro de 2002.
 
 23 de Setembro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

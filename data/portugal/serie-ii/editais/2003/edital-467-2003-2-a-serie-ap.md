@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Valor da adjudicação - 397 491,37 euros.
 
 Empreitada - recuperação e remodelação do Cine-Teatro de Torre de Moncorvo - construção civil e infra-estruturas;
 
-Adjudicatário - Albano Martins de Paiva & Filhos, Lda.;
+Adjudicatário - [nome] & Filhos, Lda.;
 
 Valor da adjudicação - 593 285,53 euros.
 
@@ -106,19 +108,19 @@ Concursos limitados:
 
 Empreitada - parque desportivo da zona escolar - construção de um polidesportivo e pavimentação da área envolvente;
 
-Adjudicatário - Jeremias de Macedo;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 95 131,23 euros.
 
 Empreitada - requalificação integrada do centro histórico - recuperação de fachadas na Praça de Francisco Meireles e Rua de Constantino Rei dos Floristas;
 
-Adjudicatário - Albano Martins de Paiva & Filhos, Lda.;
+Adjudicatário - [nome] & Filhos, Lda.;
 
 Valor da adjudicação - 87 277,16 euros.
 
 Empreitada - execução do saneamento do cabo da aldeia - Lousa;
 
-Adjudicatário - Joaquim Rosa Dias Portela;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 27 038,06 euros.
 
@@ -136,7 +138,7 @@ Valor da adjudicação - 52 612,48 euros.
 
 Empreitada - parque desportivo da zona escolar - reformulação de balneários;
 
-Adjudicatário - Albano Martins de Paiva & Filhos, Lda.;
+Adjudicatário - [nome] & Filhos, Lda.;
 
 Valor da adjudicação - 94 673,00 euros.
 
@@ -148,31 +150,31 @@ Valor da adjudicação - 41 946,94 euros.
 
 Empreitada - pavimentação de arruamentos em Sequeiros e Estevais - pavimentação da rua principal de Sequeiros e largo principal de Estevais;
 
-Adjudicatário - Construções Gabriel A. S. Couto, S. A.;
+Adjudicatário - Construções [nome], S. A.;
 
 Valor da adjudicação - 90 376,46 euros.
 
 Empreitada - beneficiação da EM 613, troço Maçores/Açoreira - Maçores/Olgas e rua principal em Urros;
 
-Adjudicatário - Construções Gabriel A. S. Couto, S. A.;
+Adjudicatário - Construções [nome], S. A.;
 
 Valor da adjudicação - 69 011,28 euros.
 
 Empreitada - caminho agrícola Peredo-Pocinho/EM Cabeça Boa-Cabanas de Baixo - fornecimento e colocação de guardas de segurança;
 
-Adjudicatário - Gualdim Ansiães Amado;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 35 880 euros.
 
 Empreitada - pavimentação de arruamentos nas Quintas das Pereiras, Quintas da Estrada e Martim Tirado;
 
-Adjudicatário - Jeremias de Macedo;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 51 893,75 euros.
 
 Empreitada - Construção de um polidesportivo descoberto na Lousa;
 
-Adjudicatário - construções Gabriel A. S. Couto, S. A.
+Adjudicatário - construções [nome], S. A.
 
 Valor da adjudicação - 71 412,19 euros.
 
@@ -180,13 +182,13 @@ Concurso por negociação/ajuste directo:
 
 Empreitada - rede de telecomunicações na Avenida Nova em Torre de Moncorvo;
 
-Adjudicatário - Rui Pinheiro & C.ª, Lda.;
+Adjudicatário - [nome] & C.ª, Lda.;
 
 Valor da adjudicação - 2808 euros.
 
-Empreitada - obras de beneficiação da escola primária da Horta da Vilariça;
+Empreitada - obras de beneficiação da escola primária da [nome];
 
-Adjudicatário - Joaquim Rosa Dias Portela;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 29 970 euros.
 
@@ -222,25 +224,25 @@ Valor da adjudicação - 3810 euros.
 
 Empreitada - pavimentação do Bairro do Loureiro, Rua Nova e Bairro dos Barreiros em Carviçais - execução de um troço de águas na Rua Nova;
 
-Adjudicatário - António José Baraças;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 2914,33 euros.
 
 Empreitada - pavimentação da zona envolvente da Capela de Santo Apolinário em Urros;
 
-Adjudicatário - Jeremias de Macedo;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 23 989,96 euros.
 
 Empreitada - reparação do alçado sul do pavilhão gimnodesportivo municipal em Torre de Moncorvo;
 
-Adjudicatário - Joaquim Rosa Dias Portela;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 5506,86 euros.
 
 Empreitada - obras de remodelação do mercado municipal;
 
-Adjudicatário - Joaquim Rosa Dias Portela;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 11 809,59 euros.
 
@@ -252,13 +254,13 @@ Valor da adjudicação - 6300 euros.
 
 Empreitada - pintura geral das paredes interiores da área de jogo do pavilhão gimnodesportivo municipal de Torre de Moncorvo;
 
-Adjudicatário - Joaquim Rosa Dias Portela;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 4985 euros.
 
 Empreitada - rede de saneamento e abastecimento de água à Açoreira - Rua da Costa das Eiras, Gricha/Barreiros, emissário final e fossa séptica para 40 habitantes;
 
-Adjudicatário - Joaquim Rosa Dias Portela;
+Adjudicatário - [nome];
 
 Valor da adjudicação - 23 096,68 euros.
 

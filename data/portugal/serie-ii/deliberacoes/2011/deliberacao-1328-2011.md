@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ António Manuel Oliveira Rodrigues, Presidente da Câmara Municipal de Torres No
 
 Faz público que, por deliberação datada de 14 de Junho do corrente ano, a composição da Equipa Multidisciplinar passa a ser constituída pelas seguintes trabalhadoras:
 
-Marta Sofia Pereira peças de Matos, Chefe de Equipa, Ana Catarina Correia Pilar e Paula Alexandra Henriques Fanha, ambas técnicas superiores.
+[nome] peças de Matos, Chefe de Equipa, [nome], ambas técnicas superiores.
 
 20 de Junho de 2011. - O Presidente da Câmara, António Manuel Oliveira Rodrigues.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ De acordo com o estabelecido no n.º 1 do artigo 25.º do referido diploma, a ge
 
 O Programa de Incentivos à Modernização da Economia (PRIME) foi criado pela [Resolução do Conselho de Ministros n.º 101/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-2003-647110), de 8 de Agosto, substituindo o Programa Operacional da Economia, no âmbito da Intervenção Operacional da Economia, inserida no QCA III.
 
-Considerando a exoneração, a seu pedido, do licenciado Rui Manuel Correia Pedras do cargo de gestor do PRIME, conforme a resolução n.º 6/2005 (2.ª série), de 6 de Janeiro;
+Considerando a exoneração, a seu pedido, do licenciado [nome] do cargo de gestor do PRIME, conforme a resolução n.º 6/2005 (2.ª série), de 6 de Janeiro;
 
-Considerando que a gestão corrente do Gabinete de Gestão do PRIME tem sido assegurada pelo coordenador de componente para os sectores da indústria, energia, construção e transportes do PRIME, Prof. Doutor Miguel Jorge de Campos Cruz;
+Considerando que a gestão corrente do Gabinete de Gestão do PRIME tem sido assegurada pelo coordenador de componente para os sectores da indústria, energia, construção e transportes do PRIME, Prof. [nome];
 
 Considerando a conveniência de proceder à nomeação de um novo gestor para o PRIME:
 
@@ -125,7 +127,7 @@ Assim:
 
 Nos termos da alínea d) do n.º 1 do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro da Economia e da Inovação, para exercer o cargo de gestor do Programa de Incentivos à Modernização da Economia, nos termos do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, o licenciado Ângelo Nelson Rosário de Souza, com as funções e o estatuto remuneratório definidos no n.º 1 do artigo 9.º do anexo I da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 20 de Abril, cujo currículo se publica em anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta do Ministro da Economia e da Inovação, para exercer o cargo de gestor do Programa de Incentivos à Modernização da Economia, nos termos do disposto no n.º 3 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, o licenciado [nome], com as funções e o estatuto remuneratório definidos no n.º 1 do artigo 9.º do anexo I da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 20 de Abril, cujo currículo se publica em anexo à presente resolução e da qual faz parte integrante.
 
 2 - Determinar que o prazo para a execução da missão corresponde ao período de vigência da Intervenção Operacional da Economia, nos termos previstos no n.º 14 da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio.
 
@@ -135,22 +137,4 @@ Nos termos da alínea d) do n.º 1 do artigo 199.º da Constituição, o Conselh
 
 Curriculum vitae
 
-Ângelo Nelson Rosário de Souza, nascido a [data].
-
-Habilitações - licenciado em Finanças (1975), pelo Instituto Superior de Economia.
-
-Actividade profissional:
-
-Membro da Comissão Executiva da Associação Industrial Portuguesa (2002-2005);
-
-Presidiu à Comissão Executiva do Movimento Têxtil e do Vestuário (associação empresarial do sector têxtil) (2001-2002);
-
-Exerceu o cargo de Secretário de Estado das Pequenas e Médias Empresas, do Comércio e dos Serviços do XIII Governo Constitucional (2000-2001);
-
-Integrou o conselho de administração do IAPMEI, tendo sido responsável pela gestão de diversos programas de apoio às empresas, designadamente do POE, PEDIP II e IMIT (indústria têxtil) (1996-2000);
-
-Foi chefe de gabinete do Ministro da Economia do XII Governo Constitucional (1995-1996);
-
-Entre Abril de 1977 e Novembro de 1995, exerceu diversos cargos, nomeadamente de subdirector-geral na Direcção-Geral da Indústria, onde foi responsável pelo acompanhamento de diversos sectores industriais e dos primeiros programas de apoio à indústria, designadamente do PEDIP I, PRISMA e RETEX;
-
-De 1974 a 1977, exerceu diversas actividades em empresas privadas.
+[…]

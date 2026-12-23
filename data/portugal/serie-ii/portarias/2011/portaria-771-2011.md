@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,25 +91,25 @@ validation:
 
 Por portaria de 3 de Outubro de 2011 de S. Exa. o Chefe do Estado-Maior do Exército, após Despacho de 3 de Outubro de 2011 de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Ofício da DGPRM, ingressaram no Quadro Permanente da Arma de Cavalaria no posto de Alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante 16934304, Ricardo Manuel Monteiro Vieira - 14,38
+Aspirante [número], [nome] - 14,38
 
-Aspirante 05295504, Diogo Miguel Milhanas Rato - 13,94
+Aspirante [número], [nome] - 13,94
 
-Aspirante 02234604, João Pedro Marques Salavessa - 13,88
+Aspirante [número], [nome] - 13,88
 
-Aspirante 17199306, Marco José Martins da Silva - 13,81
+Aspirante [número], [nome] - 13,81
 
-Aspirante 14490003, Tiago Filipe dos Santos Ferreira - 13,61
+Aspirante [número], [nome] - 13,61
 
-Aspirante 19674802, José Carlos Rodrigues Alves - 13,47
+Aspirante [número], [nome] - 13,47
 
-Aspirante 06996003, André da Rocha Gonçalves - 13,24
+Aspirante [número], [nome] - 13,24
 
-Aspirante 10598005, João Pedro Vaz Silva Machado Laureano - 13,22
+Aspirante [número], [nome] - 13,22
 
-Aspirante 09465405, Fábio Manuel Quinas da Cruz - 12,69
+Aspirante [número], [nome] - 12,69
 
-Aspirante 00943899, Nelson Ismael Moreira Lopes - 12,69
+Aspirante [número], [nome] - 12,69
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2011, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

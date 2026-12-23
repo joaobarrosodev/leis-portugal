@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por ter sido publicado com inexactidão o [Despacho n.º 14426/2009](https://diariodarepublica.pt/dr/detalhe/despacho/14426-2009-3395223), Publicado no Diário da República 2.ª Série, n.º 122 de 26 de Junho, relativo à nomeação do Director, novamente se procede à publicação:
 
-Conforme despacho de homologação do Exmo. Senhor Director Regional Adjunto, Dr. António Leite, de 6 de Maio de 2009, exarado na comunicação referencia S \ 8292 \ 2009.05.06, declaro que tomou posse do cargo de Director do Agrupamento de Escolas do Peso da Régua, Dr. Paulo Renato Lamas Cardoso, em reunião do Conselho Geral Transitório realizada dia 2009.06.01, conforme estipula o n.º 1 do artigo 24 do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril
+Conforme despacho de homologação do Exmo. Senhor Director Regional Adjunto, Dr. [nome], de 6 de Maio de 2009, exarado na comunicação referencia S \ 8292 \ 2009.05.06, declaro que tomou posse do cargo de Director do Agrupamento de Escolas do Peso da Régua, Dr. [nome], em reunião do Conselho Geral Transitório realizada dia 2009.06.01, conforme estipula o n.º 1 do artigo 24 do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril
 
 16 de Julho de 2009. - O Director, Paulo Renato Lamas Cardoso.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 # Regulamento n.º 130/2017
 
-Emídio Sousa, Dr., Presidente da Câmara Municipal de Santa Maria da Feira:
+[nome], Dr., Presidente da Câmara Municipal de Santa Maria da Feira:
 
 Faz público que, decorrido o período de consulta pública, foi aprovado, em sessão ordinária da Assembleia Municipal, datada de 17 de fevereiro de 2017, sob proposta da Câmara Municipal, o Regulamento de Atividade de Transporte de Aluguer em Veículos Ligeiros de Passageiros do Município de Santa Maria da Feira, o qual se publica, nos termos previstos no artigo 139.º do Código do Procedimento Administrativo, na 2.ª série do Diário da República e se encontra disponível para consulta na Divisão de Administração Geral e no site do Município, em www.cm-feira.pt.
 
@@ -258,7 +260,7 @@ Largo S. Jorge - Caldas de São Jorge (1);
 
 Rua do Rio Uíma - Caldas de São Jorge (1);
 
-Rua P.e António Inácio Costa e Silva - Pigeiros (1).
+Rua P.e [nome] - Pigeiros (1).
 
 Canedo, Vale e Vila Maior:
 
@@ -288,7 +290,7 @@ Rua da Casa do Povo (1);
 
 Rua Central (1);
 
-Rua P.e Manuel Francisco de Sá (1).
+Rua P.e [nome] (1).
 
 Fornos:
 
@@ -328,7 +330,7 @@ Rua Central da Vergada (1);
 
 Alameda Alfredo Henriques (1).
 
-Nogueira da Regedoura:
+[nome]:
 
 Avenida S. Cristóvão (2);
 
@@ -354,7 +356,7 @@ Largo de Santo Isidoro (1).
 
 Sanguedo:
 
-Rua P.e David Fernandes Coelho (2).
+Rua P.e [nome] (2).
 
 Santa Maria da Feira, Travanca, Sanfins e Espargo:
 

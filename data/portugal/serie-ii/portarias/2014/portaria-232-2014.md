@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3353549:por
 title: Portaria n.º 232/2014
 short_title: null
-summary: Concedida a medalha de filantropia e dedicação, grau cobre, à assistente operacional Deolinda Mendes da Fonseca Ribeiro
+summary: Concedida a medalha de filantropia e dedicação, grau cobre, à assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de Filantropia e Dedicação, grau cobre, à 21517793 Assistente Operacional Deolinda Mendes da Fonseca Ribeiro, pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de Filantropia e Dedicação, grau cobre, à [número] Assistente Operacional [nome], pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
 
 18 de março de 2014. - O Almirante Autoridade Marítima Nacional, Luís Manuel Fourneaux Macieira Fragoso, almirante.
 

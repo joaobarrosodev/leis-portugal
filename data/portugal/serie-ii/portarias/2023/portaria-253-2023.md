@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:213937155:por
 title: Portaria n.º 253/2023
 short_title: null
-summary: Prorrogação da comissão de serviço da assistente técnica Laura Maria dos Santos Ferreira Bastos no cargo de «secretária»
-  na Missão Militar junto da OTAN e UE, em Bruxelas, Bélgica
+summary: Prorrogação da comissão de serviço da assistente técnica [nome] no cargo de «secretária» na Missão Militar junto
+  da OTAN e UE, em Bruxelas, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, na sua redação atual, e atendendo ao disposto nas Portarias n.os [606/2009](https://diariodarepublica.pt/dr/detalhe/portaria/606-2009-3534175), de 22 de junho, e [496/2013](https://diariodarepublica.pt/dr/detalhe/portaria/496-2013-2433704), de 24 de julho, o seguinte:
 
-1 - Prorrogar, por um ano, a comissão de serviço da 5652, assistente técnica Laura Maria dos Santos Ferreira Bastos, no cargo de «secretária» na Missão Militar junto da OTAN e UE, em Bruxelas, Bélgica, para a qual foi nomeada pela [Portaria n.º 305/2021](https://diariodarepublica.pt/dr/detalhe/portaria/305-2021-168760749), publicada no Diário da República, 2.ª série, n.º 148, de 2 de agosto de 2021.
+1 - Prorrogar, por um ano, a comissão de serviço da [número], assistente técnica [nome], no cargo de «secretária» na Missão Militar junto da OTAN e UE, em Bruxelas, Bélgica, para a qual foi nomeada pela [Portaria n.º 305/2021](https://diariodarepublica.pt/dr/detalhe/portaria/305-2021-168760749), publicada no Diário da República, 2.ª série, n.º 148, de 2 de agosto de 2021.
 
 2 - A presente portaria produz os seus efeitos a partir de 15 de julho de 2023.
 

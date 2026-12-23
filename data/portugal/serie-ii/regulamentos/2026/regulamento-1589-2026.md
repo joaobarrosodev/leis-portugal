@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -418,7 +420,7 @@ Tabela geral de taxas e licenças
 | Casa Mortuária | 98,40 € |
 | Caução (Para danos com o Edifício, Mobiliário e Equipamentos, Limpeza) | 30,00 € |
 
-| Campo de Jogos Rogério Martins |  |  |
+| Campo de Jogos [nome] |  |  |
 | --- | --- | --- |
 | União Futebol Degolados | Fut. 07 | Isento |
 | Fut. 11 |  |  |

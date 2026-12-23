@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria José Mestre Cardador, Técnica Superior de Diagnóstico e Terapêutica, no Centro de Imagiologia do Baixo Alentejo;
+[nome], Técnica Superior de Diagnóstico e Terapêutica, no Centro de Imagiologia do Baixo Alentejo;
 
-Alexandra de Lurdes Lemos Lopes Rodrigues, Técnica Superior de Diagnóstico e Terapêutica, no Centro de Imagiologia do Baixo Alentejo;
+[nome], Técnica Superior de Diagnóstico e Terapêutica, no Centro de Imagiologia do Baixo Alentejo;
 
-Vítor Manuel Domingos Barrocas Paixão, Técnico Superior - Diretor do Serviço de Recursos Humanos, formação interna (ULSBA) e externa (Centro de Formação Competir);
+[nome], Técnico Superior - Diretor do Serviço de Recursos Humanos, formação interna (ULSBA) e externa (Centro de Formação Competir);
 
-Sandra Cristina Pedreira Lindeza Matos, Enfermeira, Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
+[nome], Enfermeira, Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
 
-Maria Cidália Saturnino Rato, Enfermeira, Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
+[nome], Enfermeira, Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
 
-Dulce Maria Pereira Caetano, Enfermeira Especialista, Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
+[nome], Enfermeira Especialista, Eurodial - Centro de Nefrologia e Diálise de Leiria, S. A. (Davita) em Beja;
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

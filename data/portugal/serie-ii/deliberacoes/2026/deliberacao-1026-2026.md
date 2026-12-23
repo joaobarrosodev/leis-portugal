@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Da estrutura flexível do Instituto, aprovada em Anexo à [Deliberação n.º 72
 
 A Divisão de Fiscalização tem competências nas áreas do ambiente, urbanismo e ordenamento do território, que cumpre exercer de forma plena e orientada para a obtenção dos melhores resultados, em termos territoriais e ambientais para a RLVT, pelo que se reveste da maior importância dotar esta, com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao licenciado em Solicitadoria Rui Miguel Inácio Pereira, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Fiscalização da Unidade de Fiscalização, Controlo e Transparência, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao licenciado em [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Fiscalização da Unidade de Fiscalização, Controlo e Transparência, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Fiscalização da Unidade de Fiscalização, Controlo e Transparência, depois de ponderado o curriculum e desempenho do licenciado em Solicitadoria pela Escola Superior de Gestão - Universidade Politécnica de Castelo Branco, Rui Miguel Inácio Pereira, o Conselho Diretivo, em reunião datada de 18 de agosto, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Fiscalização da Unidade de Fiscalização, Controlo e Transparência, depois de ponderado o curriculum e desempenho do licenciado em Solicitadoria pela Escola Superior de Gestão - Universidade Politécnica de Castelo Branco, [nome], o Conselho Diretivo, em reunião datada de 18 de agosto, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 A presente nomeação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (diploma que aprovou o estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado e aplicável aos institutos públicos).
 
@@ -119,7 +121,7 @@ A presente deliberação produz efeitos a 1 de setembro de 2026.
 
 I - Dados Biográficos:
 
-Nome: Rui Miguel Inácio Pereira
+Nome: [nome]
 
 Data de nascimento: [data]
 

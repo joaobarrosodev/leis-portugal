@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1736310:por
 title: Deliberação n.º 1455/2007
 short_title: null
-summary: Nomeação do assistente graduado de medicina intensiva Dr. Humberto Costa
+summary: Nomeação do assistente graduado de medicina intensiva Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1455/2007
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 6 de Junho de 2007, foi ao Dr. Humberto Sousa Costa, assistente de medicina intensiva do quadro de pessoal deste Hospital, homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado da carreira médica hospitalar, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aplicado por força do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 25 de Junho de 2005, data a partir da qual completou oito anos de antiguidade na categoria de assistente.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 6 de Junho de 2007, foi ao Dr. [nome], assistente de medicina intensiva do quadro de pessoal deste Hospital, homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de assistente graduado da carreira médica hospitalar, nos termos do n.º 4 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção dada pelo artigo 1.º do [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, aplicado por força do artigo 30.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos a partir de 25 de Junho de 2005, data a partir da qual completou oito anos de antiguidade na categoria de assistente.
 
 5 de Julho de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1281307:por
 title: Portaria n.º 914/2008
 short_title: null
-summary: Promoção a Alferes RC de sete Aspirantes RC
+summary: Promoção a [nome] de sete Aspirantes RC
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,18 +87,18 @@ validation:
 
 Manda S. Exa.. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 08Out08, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-- ASP RC - NIM 12661797 - Sílvia Filipe Nogueira - DJD;
+- ASP RC - NIM [número] - [nome] - DJD;
 
-- ASP RC - NIM 03078299 - Ana Rita Rafael Perdigão - UnAp/BrigInt;
+- ASP RC - NIM [número] - [nome] - UnAp/BrigInt;
 
-- ASP RC - NIM 19991502 - Eurico Gonçalo Guerreiro de Pires Rodrigues - RG 2;
+- ASP RC - NIM [número] - [nome] - RG 2;
 
-- ASP RC - NIM 09469701 - Nilza Diana de Sousa Oliveira - RG 2;
+- ASP RC - NIM [número] - [nome] - RG 2;
 
-- ASP RC - NIM 13968698 - Victor Manuel Figueiredo Dourado - RC 3;
+- ASP RC - NIM [número] - [nome] - RC 3;
 
-- ASP RC - NIM 19068597 - Joaquim Miguel Cidrães Caldeira Fernandes - CMEFD;
+- ASP RC - NIM [número] - [nome] - CMEFD;
 
-- ASP RC - NIM 12793200 - Rui Miguel Alves Loução - 1BIMec/BrigMec.
+- ASP RC - NIM [número] - [nome] - 1BIMec/BrigMec.
 
-29 de Outubro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+29 de Outubro de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

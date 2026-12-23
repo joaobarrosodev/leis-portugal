@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 Deliberação n.º 446/2003. - No uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde, n.º 21 428/2002, de 23 de Agosto, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, e ao abrigo do disposto nos artigos 35.º,36.º e 37.º do Código do Procedimento Administrativo, bem como do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, o Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia delega e subdelega, com a faculdade de subdelegar, a competência para a prática dos seguintes actos:
 
-1 - No administrador-delegado, Dr. Luís António Castanheira Nunes:
+1 - No administrador-delegado, Dr. [nome]:
 
 1.1 - Na área de gestão dos recursos humanos:
 
@@ -188,7 +190,7 @@ Exceptuam-se deste âmbito os concursos referentes às carreiras de pessoal méd
 
 1.2.7 - Autorizar as despesas com seguros não no n.º 2 do artigo 19.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, nos termos e sem prejuízo do disposto no mesmo preceito;
 
-2 - No director clínico, Dr. José António Oliveira Miranda:
+2 - No director clínico, Dr. [nome]:
 
 2.1 - Praticar todos os actos subsequentes à abertura de concurso referentes à carreira de pessoal médico e técnicos de diagnóstico e terapêutica excepto a decisão dos recursos hierárquicos interpostos e a homologação das listas de classificação final;
 

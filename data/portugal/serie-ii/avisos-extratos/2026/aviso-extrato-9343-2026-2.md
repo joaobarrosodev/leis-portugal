@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,61 +92,61 @@ Nos termos do disposto nos n.os4 a 6 do artigo 46.º da Lei Geral do Trabalho em
 
 | Nome | Carreira/Categoria | Data do Despacho | Classificação Final do P.E. |
 | --- | --- | --- | --- |
-| Filipa Alexandra Samões de Oliveira | Técnica Superior | 18/03/2026 | 17,30 |
-| Ana Rita Pereira Vicente | Especial Enfermagem/ Enfermeira | 17/03/2026 | 16,00 |
-| Ana Rita Teixeira Mesquita | Especial Enfermagem/ Enfermeira | 17/03/2026 | 19,00 |
-| Ana Rute Poeta Roque Costa | Especial Enfermagem/ Enfermeira | 18/03/2026 | 18,50 |
-| Armando Fraga Aires | Especial Enfermagem/ Enfermeiro | 09/03/2026 | 17,00 |
-| Bárbara da Silva Duarte | Especial Enfermagem/ Enfermeira | 17/03/2026 | 18,00 |
-| Maria Inês Magalhães Dias | Especial Enfermagem/ Enfermeira | 17/03/2026 | 20,00 |
-| Miguel Angelo Rocha Nunes | Especial Enfermagem/ Enfermeira | 17/03/2026 | 19,00 |
-| Paulo Filipe Carneiro Coelho | Especial Enfermagem/ Enfermeira | 17/03/2026 | 18,50 |
-| Rui Filipe Pereira Gonçalves | Especial Enfermagem/ Enfermeira | 17/03/2026 | 19,00 |
-| Sandra Marise Almeida Marques | Especial Enfermagem/ Enfermeira | 09/03/2026 | 19,00 |
-| Ana Margarida Amorim Dos Santos Martins | Técnico Profissional de Reinserção Social | 18/03/2026 | 17,00 |
-| Carla Sofia Fernando Martins | Técnico Profissional de Reinserção Social | 18/03/2026 | 16,00 |
-| Carla Sofia Rosa Alves Rodrigues | Técnico Profissional de Reinserção Social | 18/03/2026 | 16,00 |
-| Inês Correia Nogueira | Técnico Profissional de Reinserção Social | 18/03/2026 | 17,00 |
-| Joana Sofia de Matos Pereira | Técnico Profissional de Reinserção Social | 18/03/2026 | 18,00 |
-| Maria João Tavares Costa | Técnico Profissional de Reinserção Social | 18/03/2026 | 13,50 |
-| Mónica Beatriz Amaro Fernandes de Carvalho | Técnico Profissional de Reinserção Social | 18/03/2026 | 12,50 |
-| Romana Sofia dos Santos Assunção | Técnico Profissional de Reinserção Social | 18/03/2026 | 16,00 |
-| Sofia Isabel Moura de Mata | Técnico Profissional de Reinserção Social | 18/03/2026 | 13,50 |
-| Sónia Silva Bari | Técnico Profissional de Reinserção Social | 18/03/2026 | 14,50 |
-| Alberto Gabriel Rebelo Jardim | Guarda Prisional/Guarda Principal | 09/03/2026 | 12,50 |
-| Bernardo João Henriques Leal | Guarda Prisional/Guarda Principal | 09/03/2026 | 15,50 |
-| Eduardo José Martins dos Santos | Guarda Prisional/Guarda Principal | 09/03/2026 | 16,60 |
-| Emanuel José Santos Brazão | Guarda Prisional/Guarda Principal | 09/03/2026 | 15,00 |
-| Geraldino Lúcio Abreu Camacho | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,00 |
-| Helder Sílvio Vieira Fernandes | Guarda Prisional/Guarda Principal | 09/03/2026 | 12,50 |
-| José António Gonçalves Tavares | Guarda Prisional/Guarda Principal | 09/03/2026 | 16,60 |
-| José Davide Camacho Aguiar | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,50 |
-| José Heliodoro Perestrelo Luís | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,50 |
-| José Ilídio Calaça Aveiro | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,50 |
-| José Isidro Pestana Henriques | Guarda Prisional/Guarda Principal | 09/03/2026 | 13,50 |
-| Marco Bruno Dias de Gouveia | Guarda Prisional/Guarda Principal | 09/03/2026 | 17,17 |
-| Nélio Teodósio Melim dos Santos | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,67 |
-| Nelson Emanuel Silva Vasconcelos | Guarda Prisional/Guarda Principal | 09/03/2026 | 16,60 |
-| Vladimiro Edgar Jurze Zabelo Rodrigues | Guarda Prisional/Guarda Principal | 09/03/2026 | 17,30 |
-| André Ricardo Silva Faria | Guarda Prisional/Guarda | 09/03/2026 | 16,80 |
-| Bruno Emanuel Carvalho Goncalves | Guarda Prisional/Guarda | 09/03/2026 | 13,30 |
-| Diogo Guilherme Estevão Borges Ferreira | Guarda Prisional/Guarda | 09/03/2026 | 12,00 |
-| Diogo Miguel Amaral Teles Meneses | Guarda Prisional/Guarda | 09/03/2026 | 13,30 |
-| Diogo Velez Gaspar | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
-| Fábio Filipe Rodrigues Novo | Guarda Prisional/Guarda | 09/03/2026 | 14,00 |
-| Francisco Delgadinho Mestre | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
-| Francisco Miguel Nunes Fernandes | Guarda Prisional/Guarda | 09/03/2026 | 13,00 |
-| Jorge Augusto Barros Silva | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
-| Jorge Luis Jesus Marques Fernandes | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
-| Luis Miguel Coelho Ramos Rodrigues | Guarda Prisional/Guarda | 09/03/2026 | 13,30 |
-| Luis Miguel Miranda Enes | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
-| Ricardo Alexandre Demétrio Feixeira | Guarda Prisional/Guarda | 09/03/2026 | 14,50 |
-| Ricardo Manuel Andrade Soares | Guarda Prisional/Guarda | 09/03/2026 | 13,50 |
-| Samuel Casimiro Tavares | Guarda Prisional/Guarda | 09/03/2026 | 13,60 |
-| Sérgio Emanuel Clemente Azevedo | Guarda Prisional/Guarda | 09/03/2026 | 12,00 |
-| Simão Pedro Leal Correia | Guarda Prisional/Guarda | 09/03/2026 | 14,00 |
-| Tiago José Lima Gradíssimo | Guarda Prisional/Guarda | 09/03/2026 | 14,00 |
-| Vitor Antonio Neves Rodrigues | Guarda Prisional/Guarda | 09/03/2026 | 12,00 |
+| [nome] | Técnica Superior | 18/03/2026 | 17,30 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 16,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 19,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 18/03/2026 | 18,50 |
+| [nome] | Especial Enfermagem/ Enfermeiro | 09/03/2026 | 17,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 18,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 20,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 19,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 18,50 |
+| [nome] | Especial Enfermagem/ Enfermeira | 17/03/2026 | 19,00 |
+| [nome] | Especial Enfermagem/ Enfermeira | 09/03/2026 | 19,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 17,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 16,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 16,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 17,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 18,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 13,50 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 12,50 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 16,00 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 13,50 |
+| [nome] | Técnico Profissional de Reinserção Social | 18/03/2026 | 14,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 12,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 15,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 16,60 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 15,00 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,00 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 12,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 16,60 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 13,50 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 17,17 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 14,67 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 16,60 |
+| [nome] | Guarda Prisional/Guarda Principal | 09/03/2026 | 17,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 16,80 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 13,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 12,00 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 13,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 14,00 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 13,00 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 13,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 15,30 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 14,50 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 13,50 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 13,60 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 12,00 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 14,00 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 14,00 |
+| [nome] | Guarda Prisional/Guarda | 09/03/2026 | 12,00 |
 
 20 de abril de 2026. - A Diretora dos Serviços de Recursos Humanos da DGRSP, Maria José Cruz e Silva.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -115,46 +117,46 @@ Lista 30/2026
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Luanna Lourenco Barboza Soeiro | 22/04/1981 |
-| Nelly Barboza | 19/04/1940 |
-| Renata Gomes Magalhães | 13/09/1977 |
-| Rafael Lopes Moraes | 09/07/1994 |
-| Wisner Lorran da Cruz | 24/02/2001 |
-| Aline Cavinatti Fernandes Bailao | 24/09/1992 |
-| Nei Fernandes Garcia | 20/06/1974 |
-| Jefferson da Costa Araújo | 31/01/1990 |
-| Jobson Ferreira dos Santos | 08/12/1984 |
-| Tatiana de Fátima da Silva | 17/09/1982 |
-| Talita Juliana Filgueira Menezes da Costa | 29/01/1979 |
-| Marcus Vinicius Menezes da Costa | 05/11/1977 |
-| Sarah Stefani Harder Machado Rodrigues | 29/11/1995 |
-| Josiel Farias Solano | 28/06/1987 |
-| Lorenna Sales da Cruz Santos | 16/01/1986 |
-| James da Silva | 07/10/1992 |
-| Jessica Bento da Silva | 22/02/1992 |
-| Agdayane Lins de Brito | 24/03/1995 |
-| Lavínia Farias Bosco de Castilho | 02/06/2004 |
-| Suzanila Peixoto de Albuquerque | 05/02/1961 |
-| Tiago dos Santos Silva | 15/11/1982 |
-| Jader da Silva Franco | 07/07/1980 |
-| Alessandra Pereira Marcelino | 15/07/1976 |
-| Marcela da Silva Carvalho | 04/04/1992 |
-| Claudemir Ferreira Pereira | 05/07/1986 |
-| Clelia Souza dos Santos Ferreira | 21/07/1984 |
-| Vitor Bruno Maceió de Almeida | 25/02/1994 |
-| Gabriel Cordeiro Rocha | 15/02/1996 |
-| Elizangela Kelly Cruz Ribeiro | 08/05/1976 |
-| Alex Luiz Magalhães | 27/09/1977 |
-| Jadson Daires da Silva | 15/11/1995 |
-| Valdir Correia da Silva | 28/10/1969 |
-| Vicente Jorge Silva Oliveira | 02/09/1985 |
-| Luciano Marques Pinheiro | 12/07/1987 |
-| Paullina Manoella Morais Silva | 19/04/1993 |
-| David Gomes Neri | 25/06/1993 |
-| Tatiana Clébicar Leite | 01/04/1980 |
-| Luiz Felipe Paiva Mendonça | 01/07/1974 |
-| Joyce Gonçalves dos Santos | 16/05/1997 |
-| Fernando Valentim Platenik Tavares | 12/05/1958 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 > Retificado pelo/a [Declaração de Retificação n.º 1029/2026/2 - Diário da República n.º 233/2026, Série II de 2026-12-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1029-2026-1201465471), com efeitos a partir de 2026-03-13.
 

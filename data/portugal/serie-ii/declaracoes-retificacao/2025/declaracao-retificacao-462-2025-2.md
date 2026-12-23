@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ Onde se lê:
 
 «Por cessação de funções:
 
-Vanda Susana Santos Germano, Técnica Superior, com a posição 3 e o nível remuneratório 20, a que corresponde o vencimento de 1.528,59€ - em 12/03/2023;
+[nome], Técnica Superior, com a posição 3 e o nível remuneratório 20, a que corresponde o vencimento de 1.528,59€ - em 12/03/2023;
 
-Sandra Isabel Jorge Sousa Miguel, Técnica Superior, com a posição 1 e o nível remuneratório 16, a que corresponde o vencimento de 1.333,35€ - em 30/04/2023;»
+[nome], Técnica Superior, com a posição 1 e o nível remuneratório 16, a que corresponde o vencimento de 1.333,35€ - em 30/04/2023;»
 
 deve ler-se:
 
 «Em comissão de serviço noutro organismo:
 
-Vanda Susana Santos Germano, técnica superior, com a posição 3 e o nível remuneratório 20, a que corresponde o vencimento de 1528,59 € - em 12/03/2023;
+[nome], técnica superior, com a posição 3 e o nível remuneratório 20, a que corresponde o vencimento de 1528,59 € - em 12/03/2023;
 
-Sandra Isabel Jorge Sousa Miguel, técnica superior, com a posição 1 e o nível remuneratório 16, a que corresponde o vencimento de 1333,35 € - em 30/04/2023;»
+[nome], técnica superior, com a posição 1 e o nível remuneratório 16, a que corresponde o vencimento de 1333,35 € - em 30/04/2023;»
 
 16 de setembro de 2024. - O Presidente da Câmara, Álvaro Miguel Bila.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 657/2010
 
-Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve), torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 28 de Junho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 16 de Março de 2010 a "Alteração da "Tabela de Taxas da Piscina Municipal de Lagoa", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal Gazeta de Lagoa", em 2 de Abril de 2010 e no Diário da República, 2.ª série, n.º 60 de 26 de Março de 2010
+Dr. José Inácio Marques Eduardo, Presidente da Câmara Municipal de Lagoa (Algarve), torna público que, a Assembleia Municipal, em sua sessão ordinária realizada no dia 28 de Junho de 2010, aprovou sob proposta da Câmara Municipal aprovada na reunião ordinária realizada no dia 16 de Março de 2010 a "Alteração da "Tabela de Taxas da Piscina Municipal de Lagoa", cujo projecto foi nos termos do artigo 118.º do Código do Procedimento Administrativo submetido a apreciação pública, através de edital afixado nos lugares habituais, publicado no "Jornal [nome]", em 2 de Abril de 2010 e no Diário da República, 2.ª série, n.º 60 de 26 de Março de 2010
 
 Estando assim cumpridos todos os requisitos necessários, a seguir se publica o mencionado Regulamento e respectivos anexos que entrará em vigor no dia seguinte à sua publicação no Diário da República.
 

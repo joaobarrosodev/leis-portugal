@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 I - Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de Fevereiro, alterado pelo [Decreto-Lei n.º 83/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2009-603244), de 2 de Abril, e nos termos do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção dada pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o Conselho de Administração da Parque Escolar, E. P. E., por deliberação de 30 de Setembro de 2010, aprovou a delegação e subdelegação das seguintes competências no pessoal dirigente da Parque Escolar, E. P. E.:
 
-1 - No Director da Delegação Lisboa/Sul, Dr. Filipe Silva, e no Director da Delegação Norte/Centro, Eng.º Luís Martins são delegadas as seguintes competências:
+1 - No Director da Delegação Lisboa/Sul, Dr. [nome], e no Director da Delegação Norte/Centro, Eng.º [nome] são delegadas as seguintes competências:
 
 a) Receber e assinar citações e notificações judiciais em nome da empresa;
 
@@ -132,7 +134,7 @@ n) Responder a reclamações ou reservas formuladas relativamente aos referidos 
 
 o) Emitir declarações abonatórias e declarações de execução de obra.
 
-2 - Nos Directores Coordenadores da Delegação Lisboa/Sul, Eng.º Fernando Gonçalves, Fernando Ribeiro, Eng.º Mário Caldas, Eng.º Virgílio Preto, Eng.º Vítor Coelho, Eng.ª Susana Nogueira, Eng.º Luís Viegas e nos Directores Coordenadores da Delegação Norte/Centro, Eng.º Nuno Abreu, Eng.º André Lameiras, Eng.º Wilson Contente, Eng.º João Marques, Eng.º António Padrão e Eng.º Costa Pereira, são delegadas as seguintes competências:
+2 - Nos Directores Coordenadores da Delegação Lisboa/Sul, Eng.º [nome], [nome], Eng.º [nome], Eng.º [nome], Eng.º [nome], Eng.ª [nome], Eng.º [nome] e nos Directores Coordenadores da Delegação Norte/Centro, Eng.º [nome], Eng.º [nome], Eng.º [nome], Eng.º [nome], Eng.º [nome].º Costa Pereira, são delegadas as seguintes competências:
 
 a) Receber ou proceder ao levantamento de correspondência, encomendas, mercadorias de consumo corrente, efectuando o controlo do expediente e respectivo encaminhamento;
 
@@ -194,6 +196,6 @@ VI - Todas as dúvidas de interpretação ou de aplicação da presente delegaç
 
 VII - Ao abrigo do disposto no artigo 137.º do Código do Procedimento Administrativo, ficam por este meio ratificados todos os actos praticados pelos Directores no âmbito dos presentes poderes delegados.
 
-Lisboa, 30 de Setembro de 2010. - O Presidente e o Vogal do Conselho de Administração, Eng. João Miguel Dias Sintra Nunes - Dr. Paulo João Grilo Farinha.
+Lisboa, 30 de Setembro de 2010. - O Presidente e o Vogal do Conselho de Administração, Eng. João Miguel Dias Sintra Nunes - Dr. [nome].
 
 203939982

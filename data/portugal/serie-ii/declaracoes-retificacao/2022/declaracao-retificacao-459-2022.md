@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por se ter detetado uma incorreção no texto publicado no [Contrato (extrato) n
 
 Assim, onde se lê:
 
-«[...] Vanessa Conde de Oliveira [...] data de inicio de funções a 15 de janeiro de 2022»
+«[...] [nome] [...] data de inicio de funções a 15 de janeiro de 2022»
 
 deve ler-se:
 
-«[...] Vanessa Conde de Oliveira [...] data de início de funções a 28 de janeiro de 2022»
+«[...] [nome] [...] data de início de funções a 28 de janeiro de 2022»
 
 22 de abril de 2022. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

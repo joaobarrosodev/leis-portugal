@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ validation:
 
 # Portaria n.º 660/2015
 
-O antigo Convento de Nossa Senhora dos Remédios de Évora, situado junto da Porta de Alconchel, foi fundado no início do século XVII pelo arcebispo D. Teotónio de Bragança, destinando-se a substituir o anterior convento dos frades da Ordem dos Carmelitas Descalços da cidade. A igreja, da mesma invocação, foi construída segundo projeto que segue de perto o protótipo madrileno pós-tridentino da ordem carmelita, preconizado pelo arquiteto espanhol Francisco de Mora, que propõe templos de linhas austeras, com uma só nave e frontaria muito simples.
+O antigo Convento de Nossa Senhora dos Remédios de Évora, situado junto da Porta de Alconchel, foi fundado no início do século XVII pelo arcebispo [nome], destinando-se a substituir o anterior convento dos frades da Ordem dos Carmelitas Descalços da cidade. A igreja, da mesma invocação, foi construída segundo projeto que segue de perto o protótipo madrileno pós-tridentino da ordem carmelita, preconizado pelo arquiteto espanhol [nome], que propõe templos de linhas austeras, com uma só nave e frontaria muito simples.
 
 A fachada da igreja exibe nártex vazado por tripla arcada redonda, sobre a qual se rasga o elemento principal do conjunto, um nicho com a imagem de mármore de Nossa Senhora dos Remédios enquadrada pelo brasão eclesiástico do seu fundador, e encimado pela janela de iluminação do coro, sob empena triangular.
 
-No interior, de nave única, destaca-se o conjunto retabular de talha dourada de meados de Setecentos, tradicionalmente atribuído aos irmãos eborenses Abreu do Ó, mas recentemente considerado obra de parceria entre Sebastião Abreu do Ó e Luís João Botelho, que inclui elementos manifestamente rocaille e foi considerado por Robert Smith como uma das mais primorosas obras de talha do século XVIII em Portugal.
+No interior, de nave única, destaca-se o conjunto retabular de talha dourada de meados de Setecentos, tradicionalmente atribuído aos irmãos eborenses [nome] do Ó, mas recentemente considerado obra de parceria entre [nome] do Ó e [nome], que inclui elementos manifestamente rocaille e foi considerado por [nome] como uma das mais primorosas obras de talha do século XVIII em Portugal.
 
 O convento desempenhou papel de relevo nos cercos de Évora durante a Guerra da Independência, e novamente durante a primeira invasão francesa, quando foi ocupado e saqueado pelas tropas de Loison. Do antigo edifício conventual, entretanto remodelado e adaptado para fins culturais, destacam-se a sacristia, com silhares de azulejos e diversos elementos de talha, e o claustro, rasgado por arcos redondos.
 

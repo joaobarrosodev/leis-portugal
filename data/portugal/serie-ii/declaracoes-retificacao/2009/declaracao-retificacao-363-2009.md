@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Por ter saído com inexactidão, no Diário da República, 2.ª Série, n.º 17,
 
 Onde se lê:
 
-"Por despacho de 13 de Dezembro de 2008: Cecília Maria Antunes Luís Sanches (...) do mapa de pessoal do Ex-Instituto da Cooperação Portuguesa (...)
+"Por despacho de 13 de Dezembro de 2008: [nome] (...) do mapa de pessoal do Ex-Instituto da Cooperação Portuguesa (...)
 
 deve ler-se:
 
-"Por despacho de 13 de Janeiro de 2009: Cecília Maria Antunes Luís Sanches (...) do mapa de pessoal do Hospital Amato Lusitano (...)
+"Por despacho de 13 de Janeiro de 2009: [nome] (...) do mapa de pessoal do Hospital Amato Lusitano (...)
 
 26 de Janeiro de 2009. - O Vice-Presidente, Artur Lami.

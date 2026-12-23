@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,13 +166,13 @@ e) Um representante do Ministério Público da Comarca de Santa Comba Dão;
 
 f) O comandante da Guarda Nacional Republicana;
 
-g) O comandante dos Bombeiros Voluntários de Mortágua;
+g) O comandante dos Bombeiros Voluntários [nome];
 
 h) Um representante do Projecto VIDA;
 
 i) O director do Centro de Saúde de Mortágua e o provedor da Santa Casa da Misericórdia de Mortágua;
 
-j) Um representante da Associação de Produtores Florestais e um representante da Associação da Indústria e Comércio de Mortágua;
+j) Um representante da Associação de Produtores Florestais e um representante da Associação da Indústria e Comércio [nome];
 
 k) 10 cidadãos de reconhecida idoneidade, designados pela Assembleia Municipal.
 

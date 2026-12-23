@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3469326:por
 title: Despacho Normativo n.º 41/2007
 short_title: null
-summary: Subdelegação de competências no capitão-de-mar-e-guerra José Luís Pimentel Antunes do Vale Matos
+summary: Subdelegação de competências no capitão-de-mar-e-guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-normativo
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Despacho normativo n.º 41/2007
 
 Despacho do contra-almirante Director do Serviço de Pessoal, n.º 08/07 de 10 de Dezembro.
 
-1 - Nos termos do n.º 2 do Despacho nº 10475/2007 (2.ª série), de 4 de Maio, do contra-almirante superintendente dos Serviços do Pessoal, subdelego no chefe da Repartição de Oficiais, capitão-de-mar-e-guerra José Luís Pimentel Antunes do Vale Matos, a competência para a prática dos seguintes actos relativamente ao pessoal de cuja gestão está especificamente encarregado:
+1 - Nos termos do n.º 2 do Despacho nº 10475/2007 (2.ª série), de 4 de Maio, do contra-almirante superintendente dos Serviços do Pessoal, subdelego no chefe da Repartição de Oficiais, capitão-de-mar-e-guerra [nome], a competência para a prática dos seguintes actos relativamente ao pessoal de cuja gestão está especificamente encarregado:
 
 a) No âmbito das juntas de saúde, homologar os pareceres formulados pela JSN sobre a apreciação especial da aptidão física e psíquica dos oficiais de posto inferior a capitão-de-mar-e-guerra dos QP e em RC ou RV, na efectividade do serviço e dos oficiais alunos dos cursos de formação para ingresso nos QP.
 

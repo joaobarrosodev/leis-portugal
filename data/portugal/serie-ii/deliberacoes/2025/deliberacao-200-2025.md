@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:906543406:por
 title: Deliberação n.º 200/2025
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª Celina Pires Rosa, como
-  assistente graduada sénior de medicina geral e familiar.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª [nome], como assistente
+  graduada sénior de medicina geral e familiar.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 200/2025
 
-Nos termos do disposto no artigo 4.º, n.º 1, alínea b), da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de Junho, torna-se público que a lista de classificação final na sequência do procedimento concursal comum conducente ao recrutamento de um Assistente Graduado Sénior de Medicina Geral e Familiar, [Aviso n.º 11690-A/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11690-a-2024-867745009), de 3 de junho, com a letra de referência C, foi homologada por despacho de 15 de dezembro de 2024 de Sua Excelência a Secretária de Estado da Gestão da Saúde, pelo que foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª Celina Pires Rosa, como Assistente Graduado Sénior de Medicina Geral e Familiar, com efeitos a 07 de outubro de 2024.
+Nos termos do disposto no artigo 4.º, n.º 1, alínea b), da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de Junho, torna-se público que a lista de classificação final na sequência do procedimento concursal comum conducente ao recrutamento de um Assistente Graduado Sénior de Medicina Geral e Familiar, [Aviso n.º 11690-A/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11690-a-2024-867745009), de 3 de junho, com a letra de referência C, foi homologada por despacho de 15 de dezembro de 2024 de Sua Excelência a Secretária de Estado da Gestão da Saúde, pelo que foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª [nome], como Assistente Graduado Sénior de Medicina Geral e Familiar, com efeitos a 07 de outubro de 2024.
 
 4 de fevereiro de 2025. - O Presidente do Conselho de Administração, Prof. Doutor João Pedro Marques Gomes.
 

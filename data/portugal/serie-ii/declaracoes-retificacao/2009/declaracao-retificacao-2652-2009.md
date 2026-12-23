@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -157,7 +159,7 @@ No n.º 1 do aviso n.º 18 529-E/2009, de 20 de Outubro, onde se lê «tendo em 
 
 No n.º 12.1.3 do aviso n.º 18 529-E/2009, de 20 de Outubro, onde se lê «A prova de conhecimentos assume a forma escrita e uma natureza,» deve ler-se «A prova de conhecimentos assume a forma escrita e uma natureza teórica,».
 
-No n.º 13 do aviso n.º 18 529-E/2009, de 20 de Outubro, onde se lê «Presidente: Maria Francisca Monteiro Simões, Coordenadora do Departamento de Coordenação e Gestão da Rede de Centros Novas Oportunidades (DCNO) da ANQ, I. P.» deve ler-se «Presidente - Maria Francisca Monteiro Simões, directora do Departamento de Coordenação e Gestão da Rede de Centros Novas Oportunidades (DCNO) da ANQ, I. P.».
+No n.º 13 do aviso n.º 18 529-E/2009, de 20 de Outubro, onde se lê «Presidente: [nome], Coordenadora do Departamento de Coordenação e Gestão da Rede de Centros Novas Oportunidades (DCNO) da ANQ, I. P.» deve ler-se «Presidente - [nome], directora do Departamento de Coordenação e Gestão da Rede de Centros Novas Oportunidades (DCNO) da ANQ, I. P.».
 
 No anexo ao aviso n.º 18 529-E/2009, de 20 de Outubro, onde se lê:
 

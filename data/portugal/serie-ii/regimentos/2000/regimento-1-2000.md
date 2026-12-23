@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -749,6 +751,6 @@ A interpretação do presente regimento e a resolução de casos omissos são da
 
 O presente regimento entra em vigor no dia imediato ao da sua publicação na 2.ª série do Diário da República e revoga o regimento publicado no Diário da República, 2.ª série, n.º 134, de 14 de Junho de 1991, bem como as suas alterações publicadas no Diário da República, 2.ª série, n.º 64, de 17 de Maio de 1992 e no Diário da República, 2.ª série, n.º 115, de 19 de Maio de 1998.
 
-Este regimento foi aprovado, por unanimidade, com votos a favor do presidente e de Artur Portela, Sebastião Lima Rego, Fátima Resende, Rui Assis Ferreira, Maria de Lurdes Monteiro, Jorge Pegado Liz, Carlos Veiga Pereira e José Sasportes.
+Este regimento foi aprovado, por unanimidade, com votos a favor do presidente e de [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 30 de Maio de 2000. - O Presidente, José Maria Gonçalves Pereira.

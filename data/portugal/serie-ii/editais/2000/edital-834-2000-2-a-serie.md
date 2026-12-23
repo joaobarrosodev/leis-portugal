@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,18 +182,18 @@ d) O texto completo da lição a que se refere a alínea a) deverá ser entregue
 
 16 - Constituição do júri:
 
-Presidente - Eunice Rute dos Santos Gonçalves, presidente do conselho directivo da Escola Superior de Hotelaria e Turismo do Estoril.
+Presidente - [nome], presidente do conselho directivo da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Vogais efectivos:
 
-João Albino Matos da Silva, professor catedrático com agregação da Universidade do Algarve.
+[nome], professor catedrático com agregação da Universidade do Algarve.
 
-Fernando Manuel d'Almeida Bernardo, professor associado da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+[nome], professor associado da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-José Ricardo P. Cabral, professor catedrático do Instituto Superior das Ciências da Nutrição e Alimentação da Universidade do Porto.
+[nome], professor catedrático do Instituto Superior das Ciências da Nutrição e Alimentação da Universidade do Porto.
 
-Vogal suplente - Maria da Conceição Coutinho Martins Colaço do Rosário, professora catedrática do quadro da UTAD.
+Vogal suplente - [nome], professora catedrática do quadro da UTAD.
 
-O presidente do júri será substituído pelo presidente do conselho científico da Escola Superior de Hotelaria e Turismo do Estoril, Manuel Rosado Caldeira Pais.
+O presidente do júri será substituído pelo presidente do conselho científico da Escola Superior de Hotelaria e Turismo do Estoril, [nome].
 
 30 de Novembro de 2000. - A Presidente do Conselho Directivo, Eunice Rute Gonçalves.

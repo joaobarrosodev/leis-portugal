@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1744795:por
 title: Deliberação n.º 622/2008
 short_title: null
-summary: Lista nominativa de pessoal colocado em situação de mobilidade especial - Salomão Mendes
+summary: Lista nominativa de pessoal colocado em situação de mobilidade especial - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Considerando que o gozo de uma licença sem vencimento de longa duração determ
 
 Considerando que com a entrada em vigor da lei nº53/2006, de 07 de Dezembro, a aplicação do procedimento de mobilidade especial é da competência do responsável pelo processo de reorganização.
 
-Nestes termos e por aplicação do regime previsto no artigo19º do Decreto-Lei nº53/2006, de 7 de Dezembro, elabora-se a lista nominativa do pessoal colocado em situação de mobilidade especial, referente ao Sr. Salomão Mário de Almeida Santos Vasconcelos Mendes, Auxiliar de Apoio e Vigilância, na situação de licença sem vencimento de longa duração desde 01 de Janeiro de 2006 e que pretendia retomar as respectivas funções.
+Nestes termos e por aplicação do regime previsto no artigo19º do Decreto-Lei nº53/2006, de 7 de Dezembro, elabora-se a lista nominativa do pessoal colocado em situação de mobilidade especial, referente ao Sr. [nome], Auxiliar de Apoio e Vigilância, na situação de licença sem vencimento de longa duração desde 01 de Janeiro de 2006 e que pretendia retomar as respectivas funções.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/03/046000000/0928609286.pdf)
 

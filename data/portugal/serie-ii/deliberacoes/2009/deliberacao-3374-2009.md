@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 3374/2009
 
-Por deliberação de 9 de Dezembro de 2009 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E.,e procedendo concurso interno de acesso limitado, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com Luís Gabriel Sequeira Pereira, Maria da Conceição Martins Vilão e Maria de Fátima Santos Caratão, na categoria de Chefe de Serviço de Cirurgia Geral, da Carreira Médica Hospitalar, do Mapa residual de pessoal do Hospital José Joaquim Fernandes, Beja. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 9 de Dezembro de 2009 do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E.,e procedendo concurso interno de acesso limitado, foi autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, com [nome], [nome], na categoria de Chefe de Serviço de Cirurgia Geral, da Carreira Médica Hospitalar, do Mapa residual de pessoal do Hospital José [nome], Beja. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Dezembro de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

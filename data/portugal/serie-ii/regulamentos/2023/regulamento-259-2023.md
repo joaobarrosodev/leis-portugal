@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -540,7 +542,7 @@ d) A não ingestão de líquidos após cada sessão, de forma a restabelecer os 
 
 11 - Após a conclusão dos exercícios, os utentes devem deixar as máquinas nas devidas condições, para a utilização posterior das mesmas.
 
-###### Artigo 18.º — Regras de conduta na utilização do Campo de Ténis e Muro Bate Bolas
+###### Artigo 18.º — Regras de conduta na utilização do Campo de Ténis e Muro [nome]
 
 1 - A utilização das instalações do campo de ténis implica o pagamento das taxas.
 

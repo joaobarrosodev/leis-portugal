@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1949036:por
 title: Declaração n.º 1/2010
 short_title: null
-summary: Regulamento de medidas preventivas para a área de intervenção do plano de pormenor da AUGI da Quinta do Canastra
-  - Terrim
+summary: Regulamento de medidas preventivas para a área de intervenção do plano de pormenor da [nome] - Terrim
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,15 +99,15 @@ validation:
 
 Torna-se público que, em Assembleia Municipal de Palmela realizada no dia 28 de Junho de 2005, foi aprovado o estabelecimento de medidas preventivas para a área de intervenção do Plano de Pormenor da Quinta do Canastra - Terrim, com o seguinte regulamento, pelo prazo de dois anos, prorrogável por um ano, com início na data da sua publicação no Diário da República.
 
-Regulamento de medidas preventivas para a área de intervenção do plano de pormenor da AUGI da Quinta o Canastra - Terrim
+Regulamento de medidas preventivas para a área de intervenção do plano de pormenor da AUGI da Quinta o [nome] - Terrim
 
 ###### Artigo 1.º — Âmbito territorial
 
-Estabelecem-se medidas preventivas para a área, delimitada em planta anexa, correspondente à AUGI da Quinta do Canastra - Terrim.
+Estabelecem-se medidas preventivas para a área, delimitada em planta anexa, correspondente à [nome] - Terrim.
 
 ###### Artigo 2.º — Âmbito material
 
-1 - Ficam sujeitas a parecer vinculativo emitido pela Câmara Municipal de Palmela, nos termos da legislação aplicável, justificado de acordo com os pressupostos e aspectos decorrentes da elaboração do Plano de Pormenor da AUGI da Quinta do Canastra - Terrim, para a área referida no número anterior, as seguintes acções:
+1 - Ficam sujeitas a parecer vinculativo emitido pela Câmara Municipal de Palmela, nos termos da legislação aplicável, justificado de acordo com os pressupostos e aspectos decorrentes da elaboração do Plano de Pormenor da [nome] - Terrim, para a área referida no número anterior, as seguintes acções:
 
 a) Operações de loteamento e obras de urbanização;
 
@@ -126,7 +127,7 @@ a) Forem revogadas;
 
 b) Decorrer o prazo fixado para a sua vigência;
 
-c) Entrar em vigor o Plano de Pormenor da AUGI da Quinta do Canastra - Terrim;
+c) Entrar em vigor o Plano de Pormenor da [nome] - Terrim;
 
 d) A Câmara Municipal de Palmela abandonar a intenção de elaborar o Plano referido em c).
 

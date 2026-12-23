@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 882/2023
 
-Por ter saído com inexatidão no [Aviso n.º 17016/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17016-2023-221325859), publicado no Diário da República, 2.ª série, n.º 173, de 6 de setembro de 2023, retifica-se que onde se lê «Nélia Cristina Guerreiro Forja» deve ler-se «Nélia Cristina Guerreiro Forja Antunes».
+Por ter saído com inexatidão no [Aviso n.º 17016/2023](https://diariodarepublica.pt/dr/detalhe/aviso/17016-2023-221325859), publicado no Diário da República, 2.ª série, n.º 173, de 6 de setembro de 2023, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 10 de novembro de 2023. - O Administrador da Ação Social, António Cabecinha.
 

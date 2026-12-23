@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 591/2010
 
-Por não ter sido incluído o nome da candidata Paula Cristina Fernandes Batista na lista de candidatos admitidos e excluídos do procedimento concursal comum para preenchimento de 58 postos de trabalho na carreira de enfermagem, categoria de enfermeiro de nível 1, do mapa de pessoal da Maternidade do Dr. Alfredo da Costa, aberto pelo aviso n.º 23474-E/2009, publicado em suplemento ao Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009, e rectificado no Diário da República, 2.ª série, n.º 26, de 8 de Fevereiro de 2010 - declaração de rectificação n.º 239/2010, publicitada pelo aviso n.º 4052/2010, publicado no Diário da República, 2.ª série, n.º 39, de 25 de Fevereiro de 2010, deverá a candidata referida ser considerada como «admitida».
+Por não ter sido incluído o nome da candidata [nome] na lista de candidatos admitidos e excluídos do procedimento concursal comum para preenchimento de 58 postos de trabalho na carreira de enfermagem, categoria de enfermeiro de nível 1, do mapa de pessoal da Maternidade do Dr. Alfredo da Costa, aberto pelo aviso n.º 23474-E/2009, publicado em suplemento ao Diário da República, 2.ª série, n.º 252, de 31 de Dezembro de 2009, e rectificado no Diário da República, 2.ª série, n.º 26, de 8 de Fevereiro de 2010 - declaração de rectificação n.º 239/2010, publicitada pelo aviso n.º 4052/2010, publicado no Diário da República, 2.ª série, n.º 39, de 25 de Fevereiro de 2010, deverá a candidata referida ser considerada como «admitida».
 
 19 de Março de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

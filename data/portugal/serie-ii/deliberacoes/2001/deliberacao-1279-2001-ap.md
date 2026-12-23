@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1279/2001 - AP. - Por deliberação do conselho de administração de 21 de Maio de 2001:
 
-Autorizada a permuta de horário acrescido (quarenta e duas horas semanais) entre a enfermeira Sandra Maria Paiva Oliveira Fernandes, do serviço de anestesia, que cessa o referido horário em 31 de Maio de 2001, e o enfermeiro Américo Peres Marcos, do serviço de anestesia, que inicia o horário acrescido (quarenta e duas horas semanais) a partir de 1 de Junho até 31 de Agosto de 2001.
+Autorizada a permuta de horário acrescido (quarenta e duas horas semanais) entre a enfermeira [nome], do serviço de anestesia, que cessa o referido horário em 31 de Maio de 2001, e o enfermeiro [nome], do serviço de anestesia, que inicia o horário acrescido (quarenta e duas horas semanais) a partir de 1 de Junho até 31 de Agosto de 2001.
 
 28 de Maio de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

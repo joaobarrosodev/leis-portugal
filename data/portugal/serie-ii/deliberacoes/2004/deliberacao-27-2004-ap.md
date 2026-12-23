@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 27/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Novembro de 2003:
 
-Julião Gonçalves Abranches de Magalhães e Joaquim António Santos Mota, assistentes hospitalares graduados de cirúrgia pediátrica do quadro do Hospital de D. Estefânia - nomeados precedendo concurso chefe de serviço de cirurgia pediátrica, escalão 2, índice 185, e escalão 3, índice 195, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
+[nome], assistentes hospitalares graduados de cirúrgia pediátrica do quadro do Hospital de D. Estefânia - nomeados precedendo concurso chefe de serviço de cirurgia pediátrica, escalão 2, índice 185, e escalão 3, índice 195, do quadro do mesmo Hospital. A presente nomeação produz efeitos à data da posse.
 
 11 de Dezembro de 2003. - Pelo Conselho de Administração, o Vogal Executivo, Fernanda Gíria.

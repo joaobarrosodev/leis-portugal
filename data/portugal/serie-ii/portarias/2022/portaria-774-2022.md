@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Este projeto teve como finalidade a regularização da Ribeira da Salgueirinha -
 
 O projeto, inicialmente proposto pelo extinto Instituto da Água (INAG), não foi executado na sua total extensão de 13 km por falta de financiamento, tendo a intervenção inicial sido focada na área considerada mais crítica. O acentuado desenvolvimento urbano que se faz sentir na bacia hidrográfica da Ribeira da Salgueirinha, associado ao respetivo subdimensionamento hidráulico para a atual realidade urbana, condiciona fortemente as condições de drenagem criando, cada vez com maior frequência, situações de inundações.
 
-O projeto agora em causa é relativo aos 7,6 km que falta intervencionar. A Ribeira da Salgueirinha apresenta, em termos territoriais, um traçado com cerca de 13 km, com início na Quinta do Anjo e término na Barragem da Brejoeira, em Pinhal Novo, atravessando ao longo do seu percurso aglomerados como a Quinta do Anjo, a Lagoinha e o Pinhal Novo, estradas nacionais (EN 379.2 e 252) e duas linhas férreas (Sul e Alentejo), sendo um dos meios recetores naturais mais importantes do concelho pois recolhe contribuições de outras linhas de água, tais como a Ribeira de Palmela, a Vala da Venda do Alcaide, a Vala de Alpeçanhas, a Vala da Cova Funda, a Ribeira do Vale do Alecrim e a Vala da Quinta do Anjo.
+O projeto agora em causa é relativo aos 7,6 km que falta intervencionar. A Ribeira da Salgueirinha apresenta, em termos territoriais, um traçado com cerca de 13 km, com início na Quinta do Anjo e término na Barragem da Brejoeira, em Pinhal Novo, atravessando ao longo do seu percurso aglomerados como a Quinta do Anjo, a Lagoinha e o Pinhal Novo, estradas nacionais (EN 379.2 e 252) e duas linhas férreas (Sul e Alentejo), sendo um dos meios recetores naturais mais importantes do concelho pois recolhe contribuições de outras linhas de água, tais como a Ribeira de Palmela, a [nome], a Vala de Alpeçanhas, a [nome], a Ribeira do Vale do Alecrim e a [nome].
 
 A par da resolução dos graves problemas a montante do troço já intervencionado, onde continuam a persistir os caudais de chuvadas centenárias, esta proposta procura igualmente intervir a jusante, junto à Barragem da Brejoeira, local onde desagua a Ribeira e seus afluentes, a necessitar urgentemente de intervenção hidráulica (ao nível do desassoreamento e drenagem) e de limpeza e desmatação face ao seu atual estado de perigosidade tanto em matéria de saúde pública como em termos de proteção civil e ambiental. Em termos específicos, mais operacionais, e à semelhança da intervenção realizada junto do troço do Pinhal, através desta nova intervenção, pretende-se:
 

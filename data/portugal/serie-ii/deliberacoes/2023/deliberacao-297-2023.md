@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:210441019:por
 title: Deliberação n.º 297/2023
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Gracinda Rodrigues Olim Marote no cargo de diretora do Departamento
-  de Resíduos da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de diretora do Departamento de Resíduos da Agência
+  Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 297/2023
 
-Designação, em regime de substituição, da Licenciada Gracinda Rodrigues Olim Marote no cargo de Diretora do Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, da Licenciada [nome] no cargo de Diretora do Departamento de Resíduos da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto e pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -107,7 +109,7 @@ Considerando a vacatura do lugar de Diretor do Departamento de Resíduos da APA,
 
 O Conselho Diretivo da APA, I. P., delibera, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, como dirigente intermédio de 1.º grau, da Licenciada Gracinda Rodrigues Olim Marote no cargo de Diretora do Departamento de Resíduos da APA, I. P.;
+Proceder à designação, em regime de substituição, como dirigente intermédio de 1.º grau, da Licenciada [nome] no cargo de Diretora do Departamento de Resíduos da APA, I. P.;
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
@@ -117,46 +119,6 @@ A presente deliberação produz efeitos a 1 de março de 2023.
 
 Nota curricular
 
-Dados pessoais:
-
-Nome: Gracinda Rodrigues Olim Marote
-
-Ano de nascimento: 1967
-
-Habilitações académicas:
-
-Licenciatura em Direito, na menção de Ciências-Jurídicas, pela Universidade Autónoma de Lisboa (1996-2001).
-
-Formação complementar relevante:
-
-Pós-graduação em Estudos Europeus pela Faculdade de Direito da Universidade de Coimbra (2002);
-
-Pós-graduação de atualização sobre Legística e Ciência da Legislação pela Faculdade de Direito da Universidade de Lisboa (2005);
-
-Programa de Formação em Gestão Pública (FORGEP) do Instituto Nacional de Administração - INA (2008);
-
-Curso Avançado sobre Avaliação do Impacto das Leis, pela Faculdade de Direito da Universidade de Lisboa (2010);
-
-Curso de Formação Avançada em Avaliação Legislativa, pelo Centro Jurídico da Presidência do Conselho de Ministros (2010-2011).
-
-Experiência profissional:
-
-Desde junho de 2018 Chefe de Divisão da Economia Circular, da Direção de Serviços de Sustentabilidade Empresarial, da Direção-Geral das Atividades Económicas (DGAE);
-
-2017-2018 - Técnica Especialista na Comissão para o Acompanhamento dos Auxiliares da Justiça (CAAJ), do Ministério da Justiça;
-
-2015-2017 - Técnica Superior na Divisão da Economia Circular, da Direção de Serviços de Sustentabilidade Empresarial, da Direção-Geral das Atividades Económicas (DGAE);
-
-2007-2015 - Chefe de Divisão da área da Regulamentação e Acompanhamento Setorial do Comércio, na Direção de Serviços do Comércio e Distribuição, da Direção-Geral das Atividades Económicas (DGAE);
-
-2004-2007 - Técnica Superior na Direção de Serviços da Regulamentação e das Práticas de Comércio, da Direção-Geral da Empresa;
-
-2001-2004; Técnica Superior na Direção de Serviços do Comércio Internacional, da Direção-Geral da Empresa;
-
-1996-2001 - Assistente técnica na Direção-Geral das Relações Económicas Internacionais;
-
-1994-1996 - Assistente técnica no Gabinete dos Assuntos Comunitários do Ministério do Comércio e Turismo;
-
-1988-1994 - Assistente técnica na Direção Regional das Comunidades Europeias e Cooperação Externa/RAM.
+[…]
 
 316219776

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1476986:por
 title: Deliberação n.º 2113/2013
 short_title: null
-summary: Prorrogação de licença sem retribuição do Dr. Rui Manuel Neves Caro de Sousa
+summary: Prorrogação de licença sem retribuição do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2113/2013
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 26 de junho de 2013, foi autorizado a prorrogação da licença sem remuneração por mais um ano a Rui Manuel Neves Caro de Sousa, Assistente Graduado Sénior de Ortopedia, ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de setembro, com efeitos a 01 de outubro de 2013. (Isento de fiscalização prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 26 de junho de 2013, foi autorizado a prorrogação da licença sem remuneração por mais um ano a [nome], Assistente Graduado Sénior de Ortopedia, ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de setembro, com efeitos a 01 de outubro de 2013. (Isento de fiscalização prévia do Tribunal de Contas)
 
 25 de outubro de 2013. - O Vogal do Conselho de Administração, Dr. Francisco José de Matos Viegas Gouveia Coutinho.
 

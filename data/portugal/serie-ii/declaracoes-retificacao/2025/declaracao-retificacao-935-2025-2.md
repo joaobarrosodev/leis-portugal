@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:939529222:por
 title: Declaração de Retificação n.º 935/2025/2
 short_title: null
-summary: Retifica o Despacho (extrato) n.º 7546/2025, de 4 de julho, referente ao docente João Antero Gonçalves, publicado
-  no Diário da República, 2.ª série, n.º 127, de 4 de julho de 2025.
+summary: Retifica o Despacho (extrato) n.º 7546/2025, de 4 de julho, referente ao docente [nome], publicado no Diário da República,
+  2.ª série, n.º 127, de 4 de julho de 2025.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 935/2025/2
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 127, de 4 de julho de 2025, o [Despacho (extrato) n.º 7546/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7546-2025-923681723), referente ao docente João Antero Gonçalves Ferreira, retifica-se que onde se lê «Por despachos de 27.10.2022 e 22.07.2022, do Reitor da Universidade do Minho e da Sr.ª Subdiretora-Geral da Administração Escolar, […]» deve ler-se «Por despachos de 20.06.2022 e 22.07.2022, do Reitor da Universidade do Minho e da Sr.ª Subdiretora-Geral da Administração Escolar, […]».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 127, de 4 de julho de 2025, o [Despacho (extrato) n.º 7546/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7546-2025-923681723), referente ao docente [nome], retifica-se que onde se lê «Por despachos de 27.10.2022 e 22.07.2022, do Reitor da Universidade do Minho e da Sr.ª Subdiretora-Geral da Administração Escolar, […]» deve ler-se «Por despachos de 20.06.2022 e 22.07.2022, do Reitor da Universidade do Minho e da Sr.ª Subdiretora-Geral da Administração Escolar, […]».
 
 2 de outubro de 2025. - A Diretora de Serviços, Aleida Lopes Vaz Carvalho.
 

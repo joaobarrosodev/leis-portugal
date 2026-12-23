@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter saído com inexatidão, retifica-se o [Despacho (extrato) n.º 11729/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11729-2025-938000209), publicado no Diário da República, 2.ª série, n.º 192, de 6 de outubro de 2025.
 
-Assim, onde se lê «com a doutora Sílvia Regina Gonçalves Alves, na categoria de Investigadora Auxiliar, em regime de dedicação exclusiva, afeto ao mapa de pessoal Investigador da Escola Superior de Educação, auferindo o vencimento correspondente ao índice 185, escalão 1, previsto na carreira de Investigação Científica» deve ler-se «com a doutora Sílvia Regina Gonçalves Alves, na categoria de Investigadora Auxiliar, em regime de dedicação exclusiva, afeta ao mapa de pessoal Investigador da Escola Superior de Educação, auferindo o vencimento correspondente ao índice 195, escalão 1, previsto na carreira de Investigação Científica».
+Assim, onde se lê «com a doutora [nome], na categoria de Investigadora Auxiliar, em regime de dedicação exclusiva, afeto ao mapa de pessoal Investigador da Escola Superior de Educação, auferindo o vencimento correspondente ao índice 185, escalão 1, previsto na carreira de Investigação Científica» deve ler-se «com a doutora [nome], na categoria de Investigadora Auxiliar, em regime de dedicação exclusiva, afeta ao mapa de pessoal Investigador da Escola Superior de Educação, auferindo o vencimento correspondente ao índice 195, escalão 1, previsto na carreira de Investigação Científica».
 
 9 de outubro de 2025. - O Presidente, José Alexandre Pinto.
 

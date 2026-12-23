@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +95,6 @@ validation:
 
 # Declaração n.º 153/2006
 
-Por eleição realizada no dia 28 de Setembro, foi eleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 40.º da [Lei n.º 3/99](https://diariodarepublica.pt/dr/detalhe/lei/3-1999-196220), de 13 de Janeiro, o juiz conselheiro Dr. Luís António Noronha Nascimento.
+Por eleição realizada no dia 28 de Setembro, foi eleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 40.º da [Lei n.º 3/99](https://diariodarepublica.pt/dr/detalhe/lei/3-1999-196220), de 13 de Janeiro, o juiz conselheiro Dr. [nome].
 
 28 de Setembro de 2006. - A Administradora, Maria Teresa Alexandre.

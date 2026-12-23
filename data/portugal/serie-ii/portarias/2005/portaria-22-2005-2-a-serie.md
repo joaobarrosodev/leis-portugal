@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TPAA:
 
 Tenente:
 
-ALF TPAA 117454 B, Ricardo Noel Fernandes da Silva, AFA.
+ALF TPAA [número] B, [nome], AFA.
 
-TENG TPAA 130004 A, Anabela Pereira Brandão, AFA.
+TENG TPAA [número] A, [nome], AFA.
 
-TENG TPAA 129999 K, Raul do Carmo Cabral Gonçalves Ribeiro, AFA.
+TENG TPAA [número] K, [nome], AFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

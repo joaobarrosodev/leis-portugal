@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2923166:por
 title: Declaração n.º 238/2008
 short_title: null
-summary: Conversão da nomeação definitiva do assistente administrativo Tiago Barbosa Lopes da Silva
+summary: Conversão da nomeação definitiva do assistente administrativo [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 238/2008
 
-Tiago Barbosa Lopes da Silva - convertida em definitiva, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação provisória como assistente administrativo da carreira de assistente administrativo do quadro de pessoal não docente do Instituto Superior de Ciências do Trabalho e da Empresa, com efeitos a partir de 16 de Maio de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - convertida em definitiva, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a sua nomeação provisória como assistente administrativo da carreira de assistente administrativo do quadro de pessoal não docente do Instituto Superior de Ciências do Trabalho e da Empresa, com efeitos a partir de 16 de Maio de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Julho de 2008. - O Administrador, Francisco Oliveira.

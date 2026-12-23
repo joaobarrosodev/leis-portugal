@@ -4,7 +4,7 @@ id: pt:dre:2134793:por
 title: Deliberação n.º 393/2008
 short_title: null
 summary: Regresso ao serviço, após licença sem vencimento por um ano, do interno de formação específica de imuno-hemoterapia
-  Nuno José Vieira Ferreira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por deliberação do Conselho de administração de 8 de Janeiro de 2008:
 
-Nuno José Vieira Ferreira, interno do internato médico de formação específica de imuno-hemoterapia deste Hospital - autorizado o regresso ao serviço em 2 de Janeiro de 2008, após licença sem vencimento de um ano, em que se encontrava desde 1 de Agosto de 2007.(Isento de fiscalização prévia do Tribunal de Contas).
+[nome], interno do internato médico de formação específica de imuno-hemoterapia deste Hospital - autorizado o regresso ao serviço em 2 de Janeiro de 2008, após licença sem vencimento de um ano, em que se encontrava desde 1 de Agosto de 2007.(Isento de fiscalização prévia do Tribunal de Contas).
 
 21 de Janeiro de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 671/2002 - AP. - Por deliberação de 20 de Fevereiro de 2002 do conselho de administração:
 
-Maria da Conceição Ginjeira Guilherme, técnica de 2.ª classe de farmácia, escalão 3, índice 120, do quadro do Hospital de São José - nomeada, precedendo concurso, técnica de 1.ª classe de farmácia, escalão 1, índice 125, do quadro, do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerada do anterior lugar desde a data da aceitação da nomeação.
+[nome], técnica de 2.ª classe de farmácia, escalão 3, índice 120, do quadro do Hospital de São José - nomeada, precedendo concurso, técnica de 1.ª classe de farmácia, escalão 1, índice 125, do quadro, do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerada do anterior lugar desde a data da aceitação da nomeação.
 
 24 de Janeiro de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

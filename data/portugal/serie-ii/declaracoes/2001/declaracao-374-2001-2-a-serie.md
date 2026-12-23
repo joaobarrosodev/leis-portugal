@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,56 +86,56 @@ validation:
 
 Declaração n.º 374/2001 (2.ª série). - Torna-se público que, por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 28 de Novembro de 2001, proferida por competência própria, foram abatidos à lista de classificação final do concurso externo de provimento para o preenchimento de 54 lugares vagos de assistente de clínica geral, tornada pública pelo aviso n.º 13 261/2001 (2.ª série), Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, os clínicos abaixo identificados:
 
-6.º Maria José Casqueiro Silveira Beja.
+6.º [nome].
 
-19.º Isabel Maria Maurício Nunes Abboud.
+19.º [nome].
 
-20.º Cristina Maria de Moura Alves Ferreira Bastos.
+20.º [nome].
 
-22.º Maria Mónica dos Santos P. Geraldes Marques.
+22.º [nome].
 
-24.º Nídia de Jesus Brito Santos Pais dos Santos.
+24.º [nome].
 
-28.º Maria Cristina Quedas Franco.
+28.º [nome].
 
-29.º José António dos Santos Regatão.
+29.º [nome].
 
-34.º Maria João de Oliveira Anísio.
+34.º [nome].
 
-36.º Maria Alexandra Sheppard Cruz Pinto Duarte.
+36.º [nome].
 
-39.º Maria Helena Beirão G. Marques Fernandes.
+39.º [nome].
 
-40.º Susana Gabriela de Morais Pestana Henriques.
+40.º [nome].
 
-41.º Maria de Fátima Dias Soares Machado Dias.
+41.º [nome].
 
-43.º Aurora da Conceição Belo Santos Brandão.
+43.º [nome].
 
-48.º Sandra Cristina Vidigal Amaro.
+48.º [nome].
 
-53.º Cristina Maria Lopes Galantinho Rodrigues.
+53.º [nome].
 
-54.º Catarina de Carvalho Cordeiro Rodrigues.
+54.º [nome].
 
-55.º Ana Paula Rego de Sousa Quaresma.
+55.º [nome].
 
-57.º Maria Teresa Pancada Correia Galvão Pereira.
+57.º [nome].
 
-59.º Maria Manuela Araújo Barbosa A. Campos Quilhó.
+59.º [nome].
 
-60.º Pedro Alexandre de Oliveira Caldeira Antunes.
+60.º [nome].
 
-61.º Maria Helena Paim Leal Armas Sobral.
+61.º [nome].
 
-62.º Maria Ivone dos Santos Baeta Marques Ferreira.
+62.º [nome].
 
-63.º Fernanda Oliveira Gomes Silva Lopes.
+63.º [nome].
 
-66.º Maria Fernanda da Silva Caiano Fernandes Duarte.
+66.º [nome].
 
-67.º Alexandre Jorge Moura de Castro Azevedo.
+67.º [nome].
 
-68.º Guida Maria Ferreira Rodrigues Silveira.
+68.º [nome].
 
 29 de Novembro de 2001. - A Presidente do Conselho de Administração, Manuela Lima.

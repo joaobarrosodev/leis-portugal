@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,11 +166,11 @@ A duração da Equipa de Projeto corresponde ao período necessário à execuç�
 
 Dotação de referência: 1 Chefe de Projeto, 10 Técnicos Superiores e 1 Assistente Técnico.
 
-Chefe de projeto: Licenciada Helena Maria Filipe Cesário Baptista, equiparada a Diretora de Serviços para efeitos remuneratórios, de acordo com o n.º 5 do artigo 2.º da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P.
+Chefe de projeto: Licenciada [nome], equiparada a Diretora de Serviços para efeitos remuneratórios, de acordo com o n.º 5 do artigo 2.º da [Portaria n.º 230/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), de 26 de maio, que aprova os Estatutos do IEFP, I. P.
 
 5 - Nota Curricular da Chefe de Projeto Dados pessoais:
 
-Helena Maria Filipe Cesário Baptista, 27 de novembro de 1966 Habilitações académicas e formação complementar:
+[nome], 27 de novembro de 1966 Habilitações académicas e formação complementar:
 
 FORGEP - Programa de Formação em Gestão Pública, Instituto Nacional de Administração, I. P., 2014;
 

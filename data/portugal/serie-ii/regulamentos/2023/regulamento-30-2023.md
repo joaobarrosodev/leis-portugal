@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -296,15 +298,15 @@ e) Instalações sanitárias para utilização dos/as funcionários/as e para os
 
 O SAAS realiza atendimentos fora da Sede (Edifício Equuspolis) nomeadamente:
 
-a) Na Biblioteca José Saramago, na freguesia de Azinhaga, sito na Rua Pilar d'el Rio, 2150-006 Azinhaga;
+a) Na Biblioteca [nome], na freguesia de Azinhaga, sito na Rua Pilar d'el Rio, 2150-006 Azinhaga;
 
-b) Na Casa do Povo do Pombalinho, na freguesia do Pombalinho, sito na Rua Carolina Infante da Câmara n.º 14/16, 2150-081 Pombalinho.
+b) Na Casa do Povo do Pombalinho, na freguesia do Pombalinho, sito na Rua [morada]/16, [morada] Pombalinho.
 
 ###### Artigo 13.º — Horário de atendimento dos Polos
 
 Os horários de atendimento são os seguintes:
 
-a) Biblioteca José Saramago - segundas-feiras das 10h00 às 12h30;
+a) Biblioteca [nome] - segundas-feiras das 10h00 às 12h30;
 
 b) Casa do Povo do Pombalinho - segundas-feiras das 14h30 às 16h30.
 
@@ -312,7 +314,7 @@ b) Casa do Povo do Pombalinho - segundas-feiras das 14h30 às 16h30.
 
 Os atendimentos são efetuados mediante marcação de entrevista prévia:
 
-a) Telefone +351 961 570 491/+351 249 979 000;
+a) Telefone [número]/+[número];
 
 b) Correio eletrónico saas@cm-golega.pt;
 

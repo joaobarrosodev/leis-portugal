@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Nestes termos e em conformidade com o disposto no artigo 22.º do [Decreto-Lei n
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à reabilitação do Posto Territorial da GNR no Alandroal, sito no prédio urbano inscrito na matriz predial sob o artigo 1290 da freguesia de Alandroal (Nossa Senhora da Conceição), e descrito na conservatória do registo predial sob o n.º 238/19890123, até ao montante global de (euro) 559.820 ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à reabilitação do Posto Territorial da GNR no Alandroal, sito no prédio urbano inscrito na matriz predial sob o artigo [número] da freguesia de Alandroal (Nossa Senhora da Conceição), e descrito na conservatória do registo predial sob o n.º [número], até ao montante global de (euro) 559.820 ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

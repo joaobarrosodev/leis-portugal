@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter ocorrido uma incorreção no texto do Aviso n.º 7282/2024/4, publicado 
 
 Assim, onde se lê:
 
-"Maria Hortelinda Ferreira Tomado da Cunha, altera para a 5.ª posição remuneratória da categoria de Assistente Operacional, da carreira de Assistente Operacional e nível remuneratório 9 da Tabela Remuneratória Única."
+"[nome], altera para a 5.ª posição remuneratória da categoria de Assistente Operacional, da carreira de Assistente Operacional e nível remuneratório 9 da Tabela Remuneratória Única."
 
 deve ler-se:
 
-"Maria Hortelinda Ferreira Tomado da Cunha, altera para a 4.ª posição remuneratória da categoria de assistente operacional, da carreira de assistente operacional e nível remuneratório 8 da tabela remuneratória única."
+"[nome], altera para a 4.ª posição remuneratória da categoria de assistente operacional, da carreira de assistente operacional e nível remuneratório 8 da tabela remuneratória única."
 
 26 de julho de 2024. - A Vereadora do Pelouro do Ordenamento, Urbanismo e Modernização Administrativa, Eng.ª Michele Alves.
 

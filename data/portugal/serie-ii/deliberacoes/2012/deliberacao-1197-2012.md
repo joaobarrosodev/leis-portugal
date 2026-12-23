@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1076424:por
 title: Deliberação n.º 1197/2012
 short_title: null
-summary: Autoriza a acumulação de funções públicas a Daniel do Couto Machado
+summary: Autoriza a acumulação de funções públicas a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1197/2012
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 12 de julho de 2012, foi autorizado a Daniel do Couto Machado, Enfermeiro, o exercício de funções no Instituto da Droga e da Toxicodependência, I. P., em regime de acumulação de funções públicas, ao abrigo do artigo 27.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., de 12 de julho de 2012, foi autorizado a [nome], Enfermeiro, o exercício de funções no Instituto da Droga e da Toxicodependência, I. P., em regime de acumulação de funções públicas, ao abrigo do artigo 27.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de agosto de 2012. - O Vogal do Conselho de Administração, Dr. Francisco José de Matos Viegas Gouveia Coutinho.
 

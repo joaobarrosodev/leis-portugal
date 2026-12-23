@@ -4,7 +4,7 @@ id: pt:dre:2373808:por
 title: Despacho (extracto) n.º 1690/2009
 short_title: null
 summary: Nomeação definitiva na categoria de técnica especialista de 1.ª classe, área de saúde ambiental, da carreira técnica
-  de diagnóstico e terapêutica, Emiliana da Ascensão Máximo Santos da Silva
+  de diagnóstico e terapêutica, [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por despacho de 2009-01-02 do Coordenador da Sub-Região de Saúde de Viseu, por delegação:
 
-Emiliana da Ascensão Máximo Santos da Silva - Autorizada a nomeação definitiva na categoria de técnica especialista de 1.ª classe, - área de Saúde Ambiental, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal do Centro de Saúde de Aguiar da Beira da Subregião de Saúde de Viseu.
+[nome] - Autorizada a nomeação definitiva na categoria de técnica especialista de 1.ª classe, - área de Saúde Ambiental, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal do Centro de Saúde de Aguiar da Beira da Subregião de Saúde de Viseu.
 
 2 de Janeiro de 2009. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

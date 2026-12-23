@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1725/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 2 de Dezembro de 2002:
 
-Dr. José Maria Pina Figueiredo Alves, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo - desligado do serviço para efeitos de aposentação/jubilação.
+Dr. [nome], juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo - desligado do serviço para efeitos de aposentação/jubilação.
 
 5 de Dezembro de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

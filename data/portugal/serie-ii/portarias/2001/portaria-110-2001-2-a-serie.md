@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 110/2001 (2.ª série)
 
-Portaria n.º 110/2001 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, a Maria Jacinta de Mira de Sousa Carvalho (e não Cabra, como por erro se entendeu) e a José de Mira de Sousa Carvalho, seu único filho, o prédio rústico denominado Casbarra, com 313,7436 ha, sito na freguesia de Nossa Senhora da Graça do Divor, do município de Évora, e inscrito na correspondente matriz cadastral sob o artigo 2 da secção S.
+Portaria n.º 110/2001 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 362/76](https://diariodarepublica.pt/dr/detalhe/portaria/362-1976-427098), de 12 de Junho, a [nome] (e não Cabra, como por erro se entendeu) e a [nome], seu único filho, o prédio rústico denominado Casbarra, com 313,7436 ha, sito na freguesia de Nossa Senhora da Graça do Divor, do município de Évora, e inscrito na correspondente matriz cadastral sob o artigo 2 da secção S.
 
-Na sequência de pedido de reversão, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, formulado por José de Mira de Sousa Carvalho, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, Manuel António Pereira Batista, celebrou contrato de arrendamento com o supra-referido requerente da reversão sobre a área de que é rendeiro no prédio em causa (207,6349 ha) e que considera os seus direitos de arrendatário expressamente salvaguardados, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhes, designadamente do direito de adquirir o lote que traz de renda.
+Na sequência de pedido de reversão, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, formulado por [nome], foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, [nome], celebrou contrato de arrendamento com o supra-referido requerente da reversão sobre a área de que é rendeiro no prédio em causa (207,6349 ha) e que considera os seus direitos de arrendatário expressamente salvaguardados, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhes, designadamente do direito de adquirir o lote que traz de renda.
 
 Em face das situações descritas, verifica-se que se encontram reunidos os pressupostos e requisitos exigidos pelos acima referidos preceitos legais para a reversão da área supra-referida.
 

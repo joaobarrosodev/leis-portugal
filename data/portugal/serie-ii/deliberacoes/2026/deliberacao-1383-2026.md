@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Designação, em regime de substituição, para o cargo de Diretor do Departamen
 
 No âmbito do processo de reestruturação do Instituto de Informática, I. P. e da publicação dos Estatutos através da [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), de 26 de maio, foram criadas as unidades nucleares, entre as quais se encontra o Departamento de Infraestruturas, Monitorização e Operações, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado Carlos Alberto Amorim Amado, para exercer, em regime de substituição, o cargo de Diretor do Departamento de Infraestruturas, Monitorização e Operações.
+Nos termos das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, o licenciado [nome], para exercer, em regime de substituição, o cargo de Diretor do Departamento de Infraestruturas, Monitorização e Operações.
 
 A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
@@ -103,12 +105,6 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Carlos Alberto Amorim Amado, natural de Lisboa, nasceu a 27 de julho de 1973. É licenciado em Engenharia Informática e de Computadores pelo Instituto Superior Técnico (1996), tendo posteriormente concluído uma Pós-Graduação em Business Intelligence na Universidade Católica Portuguesa (2010) e o Executive Master in Business Administration (EMBA) (2016), um programa conjunto da AESE - Escola de Direção e Negócios e da IESE Business School. Concluiu ainda, em 2026, o Programa Avançado em Alta Performance em Técnicas de Comunicação Oral, na Universidade Católica Portuguesa.
-
-Iniciou a sua carreira profissional no Arsenal do Alfeite, onde exerceu funções como Administrador de Sistemas Unix e Comunicações entre 1996 e 1999. Em agosto de 1999 integrou o Instituto de Informática, I. P., como Administrador de Sistemas Unix, tendo ao longo do seu percurso assumido diversas funções de crescente responsabilidade. Destacam-se os cargos de Responsável do Núcleo de Sistemas e Bases de Dados (2002-2007), Coordenador da Área de Sistemas Centrais e Operação (2007-2012), Coordenador da Área de Infraestruturas (2012-2017) e, desde 2017, Diretor do Departamento de Administração de Sistemas.
-
-Foi membro da bolsa de auditores internos nas normas ISO 20000 e ISO 27001, sendo também responsável pelo Plano de Continuidade de Negócio. Participou em vários júris de concursos no âmbito da gestão de recursos humanos e dos procedimentos de aquisição de bens e serviços na Administração Pública.
-
-Ao longo de cerca de 30 anos de experiência nas Tecnologias de Informação e Comunicação, frequentou diversas ações de formação e seminários nas áreas da gestão e dos sistemas de informação, tendo igualmente participado em vários grupos de trabalho relacionados com as funções exercidas.
+[…]
 
 320065530

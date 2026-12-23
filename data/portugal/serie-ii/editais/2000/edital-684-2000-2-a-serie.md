@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,19 +150,19 @@ h) Certidão do registo criminal.
 
 7 - A constituição do júri é a seguinte:
 
-Presidente - Prof.ª Doutora Maria Clara Menéres.
+Presidente - Prof.ª [nome].
 
 Vogais efectivos:
 
-Prof.ª Doutora Aurora Parreira Carapinha.
+Prof.ª [nome].
 
-Prof.ª Doutora Maria do Céu S. Tereno.
+Prof.ª [nome].
 
 Vogais suplentes:
 
-Prof. Doutor Virgolino Ferreira Jorge.
+Prof. [nome].
 
-Escultora Susana Mendes Silva.
+[nome].
 
 8 - A lista de classificação final dos candidatos admitidos e excluídos será afixada nos seguintes locais:
 
@@ -168,6 +170,6 @@ Colégio do Espírito Santo - Gabinete de Relações Públicas;
 
 Serviços Administrativos - Secção de Pessoal;
 
-Colégio Luís António Verney - Departamento de Planeamento Biofísico e Paisagístico.
+Colégio [nome] - Departamento de Planeamento Biofísico e Paisagístico.
 
 22 de Agosto de 2000. - O Reitor, Jorge Quina Ribeiro de Araújo.

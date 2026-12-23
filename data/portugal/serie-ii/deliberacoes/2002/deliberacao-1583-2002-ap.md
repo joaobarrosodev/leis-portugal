@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1583/2002 - AP. - Por deliberação do conselho de administração deste Hospital de 2 de Julho de 2002:
 
-Dr. João Manuel da Rocha e Cunha de Seabra - autorizada a progressão a assistente graduado de infecciologia, por se encontrar habilitado com o grau de consultor após o respectivo concurso de habilitação na área de infecciologia, com efeitos a 5 de Junho de 2002, conforme publicação no Diário da República, 2.ª série, n.º 129, de 5 de Junho de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome] - autorizada a progressão a assistente graduado de infecciologia, por se encontrar habilitado com o grau de consultor após o respectivo concurso de habilitação na área de infecciologia, com efeitos a 5 de Junho de 2002, conforme publicação no Diário da República, 2.ª série, n.º 129, de 5 de Junho de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 4 de Julho de 2002. - O Administrador-Delegado, Luís Matias.

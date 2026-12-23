@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,32 +86,32 @@ validation:
 
 Deliberação n.º 1536/2002 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 6 de Junho de 2002, cessam a prática do regime de horário acrescido, com efeitos a partir de 10 de Junho de 2002, as seguintes profissionais desta instituição:
 
-Ana Maria Lopes Mateus Xavier Marques - enfermeira-supervisora.
+[nome] - enfermeira-supervisora.
 
-Maria Ofélia Lobo Lopes Sousa Vieira - enfermeira-supervisora.
+[nome] - enfermeira-supervisora.
 
-Ana Maria Garcia de Sousa - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Clementina Augusta Melo Alves Soares - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Custódia Maria Ventaneira Tanganho Sousa - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Hermínia Costa Fernandes - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Carlota Ramos Silva - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Céu Silva Henriques de Almeida - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Honorina Monteiro Alves Brito - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Luz Dias Coimbra - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Manuela Amaral de Sousa - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Margarida Simão da Palma Feijão - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Olinda Afonso Moreira - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
-Maria Victor Gago Sancho Neves Lampreia - enfermeira-chefe.
+[nome] - enfermeira-chefe.
 
 7 de Junho de 2002. - O Administrador-Delegado, Leonel Rodrigues.

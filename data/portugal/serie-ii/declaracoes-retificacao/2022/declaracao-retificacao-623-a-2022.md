@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ B.2. Especialização em enfermagem de reabilitação - ocupação de 13 (treze)
 
 [...]
 
-2.ª Vogal: Carla Marisa Silva Magalhães, Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
+2.ª Vogal: [nome], Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
 
 deve ler-se:
 
@@ -110,7 +112,7 @@ B.2. Especialização em enfermagem de reabilitação - ocupação de 13 (treze)
 
 [...]
 
-2.ª Vogal: Sónia Cátia Apolinário Ferreira, Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
+2.ª Vogal: [nome], Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
 
 Onde se lê:
 
@@ -124,7 +126,7 @@ B.3. Especialização em enfermagem de saúde infantil e pediátrica - ocupaçã
 
 Vogais Suplentes:
 
-1.ª Vogal: Silvia Madalena Taipa Couto, Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
+1.ª Vogal: [nome], Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
 
 deve ler-se:
 
@@ -138,9 +140,9 @@ B.3. Especialização em enfermagem de saúde infantil e pediátrica - ocupaçã
 
 Vogais Suplentes:
 
-1.ª Vogal: Silvia Madalena Taipa Couto, Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
+1.ª Vogal: [nome], Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
 
-2.ª Vogal: Teresa de Jesus Alves Peixoto Santos Pereira, enfermeira especialista do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E.»
+2.ª Vogal: [nome], enfermeira especialista do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E.»
 
 Onde se lê:
 
@@ -152,15 +154,15 @@ B.5. Especialização em enfermagem de saúde mental e psiquiátrica - ocupaçã
 
 [...]
 
-1.ª Vogal: Maria Elisabete Matias Teixeira, Enfermeira Especialista, do mapa de pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
+1.ª Vogal: [nome], Enfermeira Especialista, do mapa de pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
 
 [...]
 
 Vogais Suplentes:
 
-1.ª Vogal: Bruno Joaquim Carvalho Macedo, Enfermeiro Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
+1.ª Vogal: [nome], Enfermeiro Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
 
-2.ª Vogal: Elsa Natália Mendes Barbosa, Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
+2.ª Vogal: [nome], Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
 
 deve ler-se:
 
@@ -172,15 +174,15 @@ B.5. Especialização em enfermagem de saúde mental e psiquiátrica - ocupaçã
 
 [...]
 
-1.ª Vogal: Maria Elisabete Martins Teixeira, Enfermeira Especialista, do mapa de pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
+1.ª Vogal: [nome], Enfermeira Especialista, do mapa de pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
 
 [...]
 
 Vogais Suplentes:
 
-1.ª Vogal: Bruno Joaquim Carvalho Macedo, Enfermeiro Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
+1.ª Vogal: [nome], Enfermeiro Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.
 
-2.ª Vogal: Elsa Natalina Mendes Barbosa, Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
+2.ª Vogal: [nome], Enfermeira Especialista do mapa de Pessoal do Centro Hospitalar do Tâmega e Sousa, E. P. E.»
 
 O prazo de candidatura inicia-se após a publicação desta declaração de retificação. As candidaturas efetuadas dentro do prazo anterior são válidas.
 

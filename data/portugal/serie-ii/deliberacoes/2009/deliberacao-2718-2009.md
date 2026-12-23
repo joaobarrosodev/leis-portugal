@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ e) Actividades de formação profissional que tenham lugar nas instalações do 
 
 f) Compete ainda ao Centro de Actividades de Viticultura e Enologia assegurar a funcionalidade das estruturas e meios de uso comum e regular o acesso e o seu uso.
 
-3 - Por urgente conveniência de serviço, nomear desde já, Coordenadora do Centro de Actividades de Viticultura e Enologia em regime de substituição, a Dr.ª Maria Margarida Baleiras dos Santos Couto, com efeitos a partir de 15 de Outubro de 2009, nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pelas Leis n.º 51/2005, de 30 de Agosto e n.º 64-A/2008, de 31 de Dezembro.
+3 - Por urgente conveniência de serviço, nomear desde já, Coordenadora do Centro de Actividades de Viticultura e Enologia em regime de substituição, a Dr.ª [nome], com efeitos a partir de 15 de Outubro de 2009, nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pelas Leis n.º 51/2005, de 30 de Agosto e n.º 64-A/2008, de 31 de Dezembro.
 
 4 - A Coordenadora do Centro de Actividades mencionado depende hierárquica e funcionalmente, nos termos do n.º 3 do artigo 5.º da [Portaria n.º 1416/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1416-2007-628847), de 30 de Outubro, da Directora do INIA.
 

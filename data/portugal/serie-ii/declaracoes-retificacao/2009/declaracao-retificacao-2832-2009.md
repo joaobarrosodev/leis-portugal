@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2832/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 21201/2009 (Diário da República, 2.ª série, n.º 183, de 21 de Setembro de 2009, Parte C), relativo à mobilidade interna na categoria, rectifica-se que onde se lê «técnica superior Ana Sofia Gabriel Espinho Fonseca Cavaco» deve ler-se «assistente técnica Ana Sofia Gabriel Espinho Fonseca Cavaco».
+Por ter sido publicado com inexactidão o despacho n.º 21201/2009 (Diário da República, 2.ª série, n.º 183, de 21 de Setembro de 2009, Parte C), relativo à mobilidade interna na categoria, rectifica-se que onde se lê «técnica superior [nome]» deve ler-se «assistente técnica [nome]».
 
 1 de Outubro de 2009. - A Subdirectora-Geral, Inês Dias Costa.
 

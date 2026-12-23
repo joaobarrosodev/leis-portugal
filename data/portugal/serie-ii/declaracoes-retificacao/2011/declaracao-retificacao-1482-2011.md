@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1482/2011
 
-Por ter saído com inexactidão o anexo n.º 2 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, rectifica-se que onde se lê «Engenharia Electrotécnica e de Computadores - Coordenador - Alberto Manuel Rodrigues da Silva, n.º 3323» deve ler-se «Engenharia Electrotécnica e de Computadores - Coordenador - Leonel Augusto Pires Seabra de Sousa, n.º 3348».
+Por ter saído com inexactidão o anexo n.º 2 do despacho n.º 11529/2011, inserido no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, rectifica-se que onde se lê «Engenharia Electrotécnica e de Computadores - Coordenador - [nome], n.º 3323» deve ler-se «Engenharia Electrotécnica e de Computadores - Coordenador - [nome], n.º 3348».
 
 18 de Setembro de 2011. - O Presidente do IST, Prof. Doutor António Cruz Serra.
 

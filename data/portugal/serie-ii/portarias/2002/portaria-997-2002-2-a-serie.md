@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 997/2002 (2.ª série)
 
-Portaria n.º 997/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 275.º do Código de Justiça Militar, nomear o tenente-general piloto aviador José Augusto Valente de Oliveira Simões para o cargo de vogal militar do Supremo Tribunal Militar, em substituição do tenente-general piloto aviador Eduardo Eugénio Silvestre dos Santos, que termina a sua comissão de serviço em 29 de Junho de 2002.
+Portaria n.º 997/2002 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 275.º do Código de Justiça Militar, nomear o tenente-general piloto aviador [nome] para o cargo de vogal militar do Supremo Tribunal Militar, em substituição do tenente-general piloto aviador [nome], que termina a sua comissão de serviço em 29 de Junho de 2002.
 
 A presente portaria produz efeitos a partir de 1 de Julho de 2002.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Deliberação n.º 103/2006
 
-Deliberação n.º 103/2006. - Considerando que, pela deliberação do conselho de administração do INFARMED n.º 446/CA/2005, foi determinado o encerramento das instalações da Farmácia Carrondo, sita na Rua do Padre Sena Freitas, 10, em Lisboa, na freguesia da Penha de França, concelho de Lisboa, autorizada a funcionar através do alvará n.º 348, de 10 de Setembro de 1963;
+Deliberação n.º 103/2006. - Considerando que, pela deliberação do conselho de administração do INFARMED n.º 446/CA/2005, foi determinado o encerramento das instalações da [nome], sita na Rua do Padre Sena Freitas, 10, em Lisboa, na freguesia da Penha de França, concelho de Lisboa, autorizada a funcionar através do alvará n.º 348, de 10 de Setembro de 1963;
 
 Considerando que o encerramento das instalações ocorreu na sequência da verificação de irregularidades graves detectadas no decurso de uma inspecção realizada pelos serviços de inspecção do Instituto Nacional da Farmácia e do Medicamento, realizada no dia 24 de Maio de 2005;
 
-Considerando que, em 21 de Setembro de 2005, foi realizada uma acção inspectiva à Farmácia Carrondo onde se verificou que as áreas de atendimento ao público, laboratório e cozinha se encontram arrumadas e limpas, que os frascos contendo matérias-primas obsoletas se encontram devidamente segregados e que, no que respeita à ventilação da farmácia, foi instalado um sistema de exaustão;
+Considerando que, em 21 de Setembro de 2005, foi realizada uma acção inspectiva à [nome] onde se verificou que as áreas de atendimento ao público, laboratório e cozinha se encontram arrumadas e limpas, que os frascos contendo matérias-primas obsoletas se encontram devidamente segregados e que, no que respeita à ventilação da farmácia, foi instalado um sistema de exaustão;
 
-Considerando que a directora técnica da Farmácia Carrondo corrigiu as deficiências que originaram o encerramento das instalações da Farmácia Carrondo, sita na Rua do Padre Sena Freitas, 10, em Lisboa, na freguesia da Penha de França, concelho de Lisboa, autorizada a funcionar através do alvará n.º 348, de 10 de Setembro de 1963;
+Considerando que a directora técnica da [nome] corrigiu as deficiências que originaram o encerramento das instalações da [nome], sita na Rua do Padre Sena Freitas, 10, em Lisboa, na freguesia da Penha de França, concelho de Lisboa, autorizada a funcionar através do alvará n.º 348, de 10 de Setembro de 1963;
 
 Considerando que a directora técnica declarou que iria proceder à contratação de um funcionário com a categoria de técnico de farmácia;
 
-Considerando que a Farmácia Carrondo fica sujeita a um acompanhamento mensal pelos serviços de inspecção do Instituto Nacional da Farmácia e do Medicamento, no que diz respeito às condições de funcionamento e exercício farmacêutico, durante o período de um ano:
+Considerando que a [nome] fica sujeita a um acompanhamento mensal pelos serviços de inspecção do Instituto Nacional da Farmácia e do Medicamento, no que diz respeito às condições de funcionamento e exercício farmacêutico, durante o período de um ano:
 
-O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea j), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, com fundamento nos factos acima descritos, delibera autorizar a abertura das instalações da Farmácia Carrondo, sita na Rua do Padre Sena Freitas, 10, em Lisboa, na freguesia da Penha de França, concelho de Lisboa, revogando deste modo a deliberação do conselho de administração do INFARMED n.º 446/CA/2005, que determinou o encerramento das instalações da farmácia.
+O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea j), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, com fundamento nos factos acima descritos, delibera autorizar a abertura das instalações da [nome], sita na Rua do Padre Sena Freitas, 10, em Lisboa, na freguesia da Penha de França, concelho de Lisboa, revogando deste modo a deliberação do conselho de administração do INFARMED n.º 446/CA/2005, que determinou o encerramento das instalações da farmácia.
 
-A presente deliberação deve ser notificada à directora técnica da Farmácia Carrondo, bem como deve ser objecto de publicação no Diário da República, 2.ª série.
+A presente deliberação deve ser notificada à directora técnica da [nome], bem como deve ser objecto de publicação no Diário da República, 2.ª série.
 
 17 de Novembro de 2005. - O Conselho de Administração: Vasco de Jesus Maria, presidente - Hélder Mota Filipe, vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves da Silva, vogal - Fernando Bello, vogal.

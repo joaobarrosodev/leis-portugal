@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TABST:
 
 Tenente-coronel:
 
-MAJ TABST Q 016573-F, Fernando António Alves - DA.
+MAJ TABST Q [número], [nome] - DA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TABST 012905-E, José Luís Fernandes Vicente, verificada em 2 de Fevereiro de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TABST [número], [nome], verificada em 2 de Fevereiro de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Fevereiro de 2002.
 

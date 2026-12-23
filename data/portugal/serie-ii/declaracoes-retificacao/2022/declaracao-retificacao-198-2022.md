@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão a [Portaria n.º 360/2022](https://diariodarepublica.pt/dr/detalhe/portaria/360-2022-179599557) no Diário da República, 2.ª série, n.º 40, de 25 de fevereiro de 2022, a p. 44, retifica-se que onde se lê:
 
-«Concedida a Medalha de Coragem, Abnegação e Humanidade, grau cobre, ao 734087 CMOR FZ RES Fernando Joaquim Pardal Leão»
+«Concedida a Medalha de Coragem, Abnegação e Humanidade, grau cobre, ao [número] CMOR FZ RES [nome]»
 
 deve ler-se:
 
-«Concedida a Medalha de Filantropia e Dedicação, grau prata, ao 734087, CMOR FZ RES Fernando Joaquim Pardal Leão»
+«Concedida a Medalha de Filantropia e Dedicação, grau prata, ao [número], CMOR FZ RES [nome]»
 
 2 de março de 2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

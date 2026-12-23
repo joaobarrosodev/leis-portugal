@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Os prazos previstos neste Regulamento correm continuamente."
 
 O Regulamento de Eleições e Referendos, com a alteração introduzida pela presente deliberação, é republicado em anexo.
 
-16 de Março de 2002. - A Mesa da Assembleia de Representantes: João Lopes Porto - José Carlos P. S. Viana Baptista - Jorge da Silva Mariano.
+16 de Março de 2002. - A Mesa da Assembleia de Representantes: [nome] - [nome] - [nome].
 
 Regulamento de Eleições e Referendos
 

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222239091:por
 title: Deliberação n.º 955/2023
 short_title: null
-summary: Designação, em regime de substituição, da mestre Lia Isabel Cerqueira de Barros dos Reis no cargo de chefe da Divisão
-  do Estado Qualitativo da Água (DEQA) do Departamento de Recursos Hídricos (DRH) da Agência Portuguesa do Ambiente, I. P.
-  (APA, I. P.)
+summary: Designação, em regime de substituição, da mestre [nome] no cargo de chefe da Divisão do Estado Qualitativo da Água
+  (DEQA) do Departamento de Recursos Hídricos (DRH) da Agência Portuguesa do Ambiente, I. P. (APA, I. P.)
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +101,7 @@ validation:
 
 # Deliberação n.º 955/2023
 
-Designação, em regime de substituição, da Mestre Lia Isabel Cerqueira de Barros dos Reis, no cargo de Chefe de Divisão do Estado Qualitativo da Água (DEQA) do Departamento de Recursos Hídricos (DRH) da Agência Portuguesa do Ambiente, I. P. (APA, I. P.)
+Designação, em regime de substituição, da Mestre [nome], no cargo de Chefe de Divisão do Estado Qualitativo da Água (DEQA) do Departamento de Recursos Hídricos (DRH) da Agência Portuguesa do Ambiente, I. P. (APA, I. P.)
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto e pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -108,7 +109,7 @@ Considerando a vacatura do lugar de Chefe de Divisão do Estado Qualitativo da �
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau da Mestre Lia Isabel Cerqueira de Barros dos Reis, no cargo de Chefe de Divisão do Estado Qualitativo da Água (DEQA) do Departamento de Recursos Hídricos (DRH) da APA, I. P.;
+Proceder à designação, em regime de substituição, como dirigente intermédio de 2.º grau da Mestre [nome], no cargo de Chefe de Divisão do Estado Qualitativo da Água (DEQA) do Departamento de Recursos Hídricos (DRH) da APA, I. P.;
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -118,58 +119,6 @@ A presente deliberação produz efeitos a 1 de outubro de 2023.
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Lia Isabel Cerqueira de Barros dos Reis
-
-Habilitações académicas:
-
-Mestrado integrado em Engenharia do Ambiente - ramo de sanitária, pela Faculdade de Ciências e Tecnologia, da Universidade Nova de Lisboa (2011); licenciatura em Engenharia Química - ramo de processos e indústria, pelo Instituto Superior Técnico (1998).
-
-Formação profissional mais relevante:
-
-Curso de Estudos Avançados em Gestão Pública, pelo INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (2015); Especialização em Gestão para Engenheiros, pelo Centro de Estudos de Gestão do Instituto Superior de Economia e Gestão (2012-2013).
-
-Atividade profissional:
-
-Técnica Superior na Divisão de Planeamento e Gestão da Água do Departamento de Recursos Hídricos da Agência Portuguesa do Ambiente, I. P. (desde 2015).
-
-Projeto e consultoria como consultora independente na GESRECOVER - Consultoria em Gestão Estratégica, Lda., (2013-2015).
-
-Projeto e consultoria como consultora independente na Unidade de Ciências do Ambiente da HYDROENGINEERING International Consultants (Pty) Ltd. (2012-2015).
-
-Membro da Comissão de Direção, Diretora de Produção (COO - Chief Operations Officer), Adjunta do Secretário-geral, Projeto e Consultoria, Diretora Adjunta do Departamento de Hidráulica e Saneamento, Diretora da Área de Tratamento no Departamento de Hidráulica e Saneamento, Diretora de Projeto na Unidade de Negócio Qualidade e Tratamento de Água, Coordenadora Técnica na Unidade Estratégica de Negócio Qualidade e Tratamento de Água, Técnico de Formação Superior Júnior na Unidade Técnico-Operacional de Qualidade e Tratamento de Águas da Unidade Estratégica de Negócio de Ambiente e Qualidade de Vida, Técnico de Formação Superior Júnior no Departamento de Tecnologias da Água da Divisão de Estudos e Tecnologias do Ambiente); HIDROPROJECTO - Engenharia e Gestão, S. A. (2002-2005, 2006-2012).
-
-Projeto e Consultoria como coordenadora técnica no Departamento Comercial da HIDROCONTRATO - Contratação e Coordenação de Empreendimentos de Engenharia, Lda. (2005-2006).
-
-Investigação científica no Desenvolvimento de um Sistema de Biomonitorização Atmosférica Baseado na Análise de Elementos-Traço em Casca de Oliveira, utilizando a Análise Instrumental por Ativação com Neutrões no Reator - Grupo de Deposição Elementar Atmosférica do Instituto Tecnológico e Nuclear e no Instituto Superior Técnico (2000).
-
-Investigação científica e gestão do Laboratório de Metalurgia Extrativa e Reciclagem do C.V.R.M. - Centro de Geo-sistemas do Instituto Superior Técnico (1998-2002).
-
-Formação complementar:
-
-Autoria e coautoria de 30 publicações em atas (comunicações), revistas, livros e relatórios técnicos e planos; no âmbito do planeamento e gestão dos recursos hídricos, do tratamento de águas residuais, da investigação científica em reciclagem de baterias e da biomonitorização da poluição atmosférica (1999 a 2023).
-
-Frequência de 20 cursos de formação profissional nas seguintes áreas: gestão dos serviços de águas (2021), empreendedorismo (2014), gestão do tempo (2014), formação pedagógica de formadores (2013), recuperação e revitalização de empresas (2013), avaliação de desempenho de ETA e ETAR (2011), direção e gestão de projetos (2010, 2009), contratação pública nas empreitadas (2008), modelação e gestão de sistemas de saneamento (2007), tratamento de águas residuais e águas lixiviantes (2004), ética e deontologia profissional (2004), abordagem por processos (2003), qualidade e ambiente (2003), análise de dados nas ciências do ambiente (2000), sustainability assessment of clean air technologies (2000), microscopia eletrónica de varrimento e microanálise por raios X (1999), direito (1998).
-
-Participação em 18 conferências, 38 seminários e 16 sessões técnicas no âmbito das áreas de formação e especialização - química, qualidade do ambiente, saneamento, tratamento de água, tratamento e reutilização de água residual, gestão, financiamento, economias emergentes, recursos hídricos, rega agrícola, neutralidade carbónica, alterações climáticas, economia circular, segurança de barragens, tratamento de dados, cibersegurança, teletrabalho e simplificação da linguagem - promovidos por entidades credenciadas (1996-2023).
-
-Elaboração de 94 projetos de investigação científica, auditorias, planos diretores, estudos de conceção geral, estudos prévios, projetos base, projetos de execução e processos de concurso; com direção de projeto e coordenação técnica, para instituições públicas e privadas, no mercado nacional e internacional (Bulgária, Marrocos, Moçambique, Tunísia e Cabo Verde) (1995-2014).
-
-Elaboração de 80 propostas, nas componentes técnica e económico-financeira, submetidas a programas de financiamento comunitário, concursos públicos e privados do mercado nacional e internacional (Angola, Moçambique e Marrocos), no âmbito das seguintes áreas: abastecimento e tratamento de água potável; drenagem e tratamento de água residual urbana e industrial; consultoria de gestão; investigação científica (1998 e 2014).
-
-Investigação científica e gestão do Laboratório de Metalurgia Extrativa e Reciclagem do C.V.R.M. - Centro de Geo-sistemas do Instituto Superior Técnico (1998-2002).
-
-Formação complementar:
-
-Autoria e coautoria de 30 publicações em atas (comunicações), revistas, livros e relatórios técnicos e planos; no âmbito do planeamento e gestão dos recursos hídricos, do tratamento de águas residuais, da investigação científica em reciclagem de baterias e da biomonitorização da poluição atmosférica (1999 a 2023).
-
-Frequência de 20 cursos de formação profissional nas seguintes áreas: gestão dos serviços de águas (2021), empreendedorismo (2014), gestão do tempo (2014), formação pedagógica de formadores (2013), recuperação e revitalização de empresas (2013), avaliação de desempenho de ETA e ETAR (2011), direção e gestão de projetos (2010, 2009), contratação pública nas empreitadas (2008), modelação e gestão de sistemas de saneamento (2007), tratamento de águas residuais e águas lixiviantes (2004), ética e deontologia profissional (2004), abordagem por processos (2003), qualidade e ambiente (2003), análise de dados nas ciências do ambiente (2000), sustainability assessment of clean air technologies (2000), microscopia eletrónica de varrimento e microanálise por raios X (1999), direito (1998).
-
-Participação em 18 conferências, 38 seminários e 16 sessões técnicas no âmbito das áreas de formação e especialização - química, qualidade do ambiente, saneamento, tratamento de água, tratamento e reutilização de água residual, gestão, financiamento, economias emergentes, recursos hídricos, rega agrícola, neutralidade carbónica, alterações climáticas, economia circular, segurança de barragens, tratamento de dados, cibersegurança, teletrabalho e simplificação da linguagem - promovidos por entidades credenciadas (1996-2023).
-
-Elaboração de 94 projetos de investigação científica, auditorias, planos diretores, estudos de conceção geral, estudos prévios, projetos base, projetos de execução e processos de concurso; com direção de projeto e coordenação técnica, para instituições públicas e privadas, no mercado nacional e internacional (Bulgária, Marrocos, Moçambique, Tunísia e Cabo Verde) (1995-2014).
-
-Elaboração de 80 propostas, nas componentes técnica e económico-financeira, submetidas a programas de financiamento comunitário, concursos públicos e privados do mercado nacional e internacional (Angola, Moçambique e Marrocos), no âmbito das seguintes áreas: abastecimento e tratamento de água potável; drenagem e tratamento de água residual urbana e industrial; consultoria de gestão; investigação científica (1998 e 2014).
+[…]
 
 316855812

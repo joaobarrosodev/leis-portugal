@@ -4,7 +4,7 @@ id: pt:dre:214957817:por
 title: Deliberação n.º 675/2023
 short_title: null
 summary: Contratação, na carreira médica, na categoria de assistente graduado sénior da especialidade de anestesiologia, do
-  Dr. Fernando Manuel Melo Pinto Moura
+  Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 675/2023
 
-Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Anestesiologia, aberto por aviso n.º 2011/2023, publicado no Diário da República, 2.ª série, n.º 21 de 30 de janeiro de 2023 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 17 de maio de 2023, o Dr. Fernando Manuel Melo Pinto Moura, assistente graduado de Anestesiologia, celebra contrato individual de trabalho para a categoria de assistente graduado sénior de Anestesiologia, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos a 18 de maio de 2023, ficando exonerado da categoria anterior.
+Na sequência do procedimento concursal conducente ao recrutamento de pessoal médico para a categoria de Assistente Graduado Sénior da área hospitalar de Anestesiologia, aberto por aviso n.º 2011/2023, publicado no Diário da República, 2.ª série, n.º 21 de 30 de janeiro de 2023 e por Deliberação do Conselho de Administração do Centro Hospitalar Tâmega e Sousa, E. P. E., de 17 de maio de 2023, o Dr. [nome], assistente graduado de Anestesiologia, celebra contrato individual de trabalho para a categoria de assistente graduado sénior de Anestesiologia, da carreira médica, do mapa de pessoal do Centro Hospitalar Tâmega e Sousa, E. P. E., com efeitos a 18 de maio de 2023, ficando exonerado da categoria anterior.
 
 7 de junho de 2023. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Silva.
 

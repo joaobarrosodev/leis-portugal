@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 643/2003 - AP. - Por deliberação do conselho de administração do Centro Hospitalar Póvoa de Varzim, Vila do Conde, de 7 de Maio de 2003:
 
-Paula Cristina Gaiozinho Machado Henriques, Marília Regina de Azevedo de Sousa Anjo Martins, Maria Irene Gomes Ferreira, Andrea Maria Gomes Pereira, Liliana Mesquita Azevedo, Deolinda Maria Rodrigues Castanho, Ana Alice da Silva Moreira, Carla Maria Lopes Moreira, Carla Maria Lopes dos Santos, Emília Maria da Costa Lemos, Florbela Maria Carvalho Lopes Macieira, Maria Isolete da Torre Barreirinho e Alina Maria de Sousa Teixeira, enfermeiros - nomeados, precedendo concurso, para a categoria de enfermeiro nível 1, do quadro de pessoal deste Centro Hospitalar, com efeitos à data da posse.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros - nomeados, precedendo concurso, para a categoria de enfermeiro nível 1, do quadro de pessoal deste Centro Hospitalar, com efeitos à data da posse.
 
 19 de Maio de 2003. - O Director, Pedro dos Reis Pedroso Lima.

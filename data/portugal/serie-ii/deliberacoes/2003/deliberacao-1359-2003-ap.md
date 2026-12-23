@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1359/2003 - AP. - Por deliberação do conselho de administração de 1 de Julho de 2003, ratificada por despacho do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, de 13 de Agosto de 2003:
 
-Nuno Miguel Nifra da Silva Pinto - renovado o contrato de trabalho a termo certo como fisioterapeuta, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 12 de Agosto de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - renovado o contrato de trabalho a termo certo como fisioterapeuta, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com efeitos a partir de 12 de Agosto de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Setembro de 2003. - O Director, Alfredo Lacerda Cabral.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 36/2002
 
-Deliberação n.º 36/2002. - I - No uso das faculdades conferidas pelo despacho do Secretário de Estado da Saúde, publicado com o n.º 20 709/2001 (2.ª série), no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, de harmonia com o seu n.º 4 e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou subdelegar em cada um dos seus membros, licenciado António Luís Pinheiro Ribeiro, presidente, licenciada Rosa Augusta Valente de Matos Zorrinho, vogal, e licenciado António Manuel de Lemos Santos, vogal, e nos coordenadores sub-regionais de Saúde de Beja, Évora e Portalegre, respectivamente, licenciados Maria da Conceição Lopes Batista Margalha, José Alberto Noronha Marques Robalo e José Augusto Lopes da Costa, a competência para a prática dos seguintes actos:
+Deliberação n.º 36/2002. - I - No uso das faculdades conferidas pelo despacho do Secretário de Estado da Saúde, publicado com o n.º 20 709/2001 (2.ª série), no Diário da República, 2.ª série, n.º 230, de 3 de Outubro de 2001, de harmonia com o seu n.º 4 e em conformidade com o disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o conselho de administração deliberou subdelegar em cada um dos seus membros, licenciado [nome], presidente, licenciada [nome], vogal, e licenciado [nome], vogal, e nos coordenadores sub-regionais de Saúde de Beja, Évora e Portalegre, respectivamente, licenciados [nome], [nome], a competência para a prática dos seguintes actos:
 
 1 - No âmbito da gestão interna dos recursos humanos:
 

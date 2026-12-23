@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1524/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 10 de Outubro de 2002:
 
-Ana Maria Silva Campos Pinto, assistente administrativa, escalão 1, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa, escalão 1, índice 202, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real - nomeada, na sequência de concurso de provimento, para o mesmo quadro de pessoal, na categoria de assistente administrativa principal, escalão 1, índice 215, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar.
 
-José Joaquim Bessa Silva, assistente administrativo, escalão 6, índice 240, do quadro de pessoal da Escola Secundária Camilo Castelo Branco de Vila Real - nomeado, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real, na categoria de assistente administrativo principal, escalão 5, índice 260, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], assistente administrativo, escalão 6, índice 240, do quadro de pessoal da Escola Secundária Camilo Castelo Branco de Vila Real - nomeado, na sequência de concurso de provimento, para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, Delegação de Vila Real, na categoria de assistente administrativo principal, escalão 5, índice 260, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:214476437:por
 title: Deliberação n.º 609/2023
 short_title: null
-summary: Nomeação da Dr.ª Margarida Alexandra Manita Pereira da Cruz Andrade Gouveia, técnica superior, área jurídica, como
-  encarregada da proteção de dados da Administração Regional de Saúde do Algarve, I. P., com efeitos à data da deliberação
+summary: Nomeação da Dr.ª [nome], técnica superior, área jurídica, como encarregada da proteção de dados da Administração
+  Regional de Saúde do Algarve, I. P., com efeitos à data da deliberação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ O Regulamento (UE) n.º 2016/679, do Parlamento Europeu e do Conselho, de 27 de 
 
 À Administração Regional de Saúde do Algarve, I. P., é aplicável o citado Regulamento (UE) n.º 2016/679, do Parlamento Europeu e do Conselho, de 27 de abril de 2016.
 
-Assim, nos termos da alínea a) do n.º 1 e do n.º 6 do artigo 37.º do RGPD, o Conselho Diretivo da ARS Algarve, IP, em reunião datada de 17.11.2021, deliberou nomear a Dr.ª Margarida Alexandra Manita Pereira da Cruz Andrade Gouveia, Técnica Superior, área jurídica, como Encarregada da Proteção de Dados da Administração Regional de Saúde do Algarve, I. P., com efeitos à data da deliberação.
+Assim, nos termos da alínea a) do n.º 1 e do n.º 6 do artigo 37.º do RGPD, o Conselho Diretivo da ARS Algarve, IP, em reunião datada de 17.11.2021, deliberou nomear a Dr.ª [nome], Técnica Superior, área jurídica, como Encarregada da Proteção de Dados da Administração Regional de Saúde do Algarve, I. P., com efeitos à data da deliberação.
 
 5 de maio de 2023. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

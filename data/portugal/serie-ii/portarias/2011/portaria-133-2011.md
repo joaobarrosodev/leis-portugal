@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:802181:por
 title: Portaria n.º 133/2011
 short_title: null
-summary: Graduação em tenente-coronel do major NIM 07062883, Arménio Almeida
+summary: Graduação em tenente-coronel do major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Por portaria de 31 de Dezembro de 2010 do Major-General Director de Administração de Recursos Humanos, no uso da subdelegação de competências conferidas pelo [Despacho n.º 6763/2010](https://diariodarepublica.pt/dr/detalhe/despacho/6763-2010-2221782) de 31 de Março, publicado no Diário da República, 2.ª série, n.º 74 de 16 de Abril de 2010 do Exmo Tenente-General Ajudante-General do Exército por delegação de S. Ex.ª o General Chefe do Estado-Maior do Exército conferida pelo [Despacho n.º 3686/2010](https://diariodarepublica.pt/dr/detalhe/despacho/3686-2010-3605785) de 27 de Janeiro e publicado no Diário da República, 2.ª série, n.º 41, de 01 de Março de 2010, foi graduado no posto de tenente-coronel titular, nos termos da alínea d) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, na redacção conferida pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, conjugado com o n.º 2 do artigo 15.º do [Decreto-Lei n.º 251/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2009-490421) de 23 de Setembro, o:
 
-MAJ SAR, 07062883, Arménio Gaspar de Almeida.
+MAJ SAR, [número], [nome].
 
 Conta a graduação no posto de tenente-coronel Titular desde 30 de Dezembro de 2010, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 

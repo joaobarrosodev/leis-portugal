@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,99 +105,99 @@ Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setemb
 
 Infantaria
 
-TEN GRAD 07078499 Nelson José Borges Paulo
+TEN GRAD [número] [nome]
 
-ALF 19833605 Adriano Manuel da Costa Afonso
+ALF [número] [nome]
 
-ALF 10277104 Nuno Fernando Monteiro da Silva
+ALF [número] [nome]
 
-ALF 18748902 Gabriel Ingue Pestana Santos
+ALF [número] [nome]
 
-ALF 15795704 Hugo Filipe Garrido Machado
+ALF [número] [nome]
 
-ALF 14674903 Jaime Duarte Brito
+ALF [número] [nome]
 
-ALF 13613005 Hugo Daniel da Silva Gouveia
+ALF [número] [nome]
 
-ALF 14390203 Luís Miguel Semedo Duarte
+ALF [número] [nome]
 
-ALF 11633503 Nuno Manuel Vivas Pereira
+ALF [número] [nome]
 
-ALF 03573805 Guilherme Ramalho Gomes de Sousa Neto
+ALF [número] [nome]
 
-ALF 08859104 Pedro Miguel Dinis Rebelo
+ALF [número] [nome]
 
-ALF 17842702 Helder Emanuel Teixeira Guedes de Vasconcelos
+ALF [número] [nome]
 
-ALF 17386602 Humberto Nuno Araújo Barbosa Teixeira
+ALF [número] [nome]
 
-ALF 04686404 Filipe dos Santos Morais de Pina
+ALF [número] [nome]
 
-ALF 01453204 Diogo Seabra de Matos Matias
+ALF [número] [nome]
 
-ALF 00396903 Remi Peralez da Silva Peres
+ALF [número] [nome]
 
-ALF 19497203 Dino Alexandre Alves Bento
+ALF [número] [nome]
 
 Artilharia
 
-ALF 16586004 Fábio Manuel de Jesus Felizardo
+ALF [número] [nome]
 
-ALF 09921402 João Miguel Pinto Ferreira
+ALF [número] [nome]
 
-ALF 19767303 Bruno Miguel Gonçalves Martinho
+ALF [número] [nome]
 
-ALF 06749602 Diogo Manuel Rosa da Silva
+ALF [número] [nome]
 
-ALF 13190203 Luís Miguel de Melo Batista Nunes
+ALF [número] [nome]
 
-ALF 05847704 Henrique Cândido Martins Fonseca
+ALF [número] [nome]
 
-ALF 05372402 Bruno Cristiano Guedes Ferreira
+ALF [número] [nome]
 
 Cavalaria
 
-TEN GRAD 05282299 Sergio Godinho Brandão Nunes
+TEN GRAD [número] [nome]
 
-ALF 00394404 Luís Fernando Sousa Teixeira Pinto
+ALF [número] [nome]
 
-ALF 00486605 André Lucas de Albuquerque
+ALF [número] [nome]
 
-ALF 08090902 Ana Isabel Carvalho Leonardo
+ALF [número] [nome]
 
-ALF 08491403 Sérgio Filipe Correia Duarte
+ALF [número] [nome]
 
-ALF 11358103 Luís Gonzaga Botelho Fernandes
+ALF [número] [nome]
 
-ALF 09305902 Augusto Jorge Cabecinha Quaresma Furtado de Almeida
+ALF [número] [nome]
 
 Administração Militar
 
-ALF 12684804 Paulo Jorge Pires Fernandes
+ALF [número] [nome]
 
-ALF 04047605 Fredy Luís Monteiro Henriques
+ALF [número] [nome]
 
-ALF 16650303 Luís Filipe Silva Antunes
+ALF [número] [nome]
 
-ALF 14190205 Ana Isabel Andrade Costa
+ALF [número] [nome]
 
-ALF 19512405 Alexandre Cabrito Trindade
+ALF [número] [nome]
 
-ALF 03848605 Carla Sofia Henriques Gonçalves
+ALF [número] [nome]
 
-ALF 15274504 Ricardo Manuel Rosa Godinho
+ALF [número] [nome]
 
-ALF 08914704 Miguel Carlos do Vale Santos
+ALF [número] [nome]
 
-ALF 16209904 Ismael Filipe Gonçalves dos Santos
+ALF [número] [nome]
 
-ALF 18755305 Catarina Gonçalves Cabral
+ALF [número] [nome]
 
-ALF 17485304 Hugo Jorge Amaral Monteiro
+ALF [número] [nome]
 
-ALF 11177405 João Francisco Mesquita Folgado Vicente Lopes
+ALF [número] [nome]
 
-ALF 09092305 André Filipe Pereira Marques
+ALF [número] [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2012, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

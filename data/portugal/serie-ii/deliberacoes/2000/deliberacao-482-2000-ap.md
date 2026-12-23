@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 482/2000 - AP. - Por deliberação do conselho de administração de 17 de Fevereiro de 2000:
 
-Maria Celeste Cristovão - nomeada, definitivamente, precedendo concurso, chefe de serviços gerais do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do n.º 3 do artigo 6.º e artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [Decreto-Lei n.º 231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, a que corresponde o escalão 2, índice 285. A mesma considerar-se-á exonerada da anterior categoria à data da aceitação do novo lugar.
+[nome] - nomeada, definitivamente, precedendo concurso, chefe de serviços gerais do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do n.º 3 do artigo 6.º e artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [Decreto-Lei n.º 231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359), de 21 de Outubro, [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, e [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, a que corresponde o escalão 2, índice 285. A mesma considerar-se-á exonerada da anterior categoria à data da aceitação do novo lugar.
 
 23 de Fevereiro de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por despacho de 28 de julho de 2023, do Presidente da Escola Superior de Enfermagem do Porto, e nos termos do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e do artigo 46.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que concluiu com sucesso o período experimental, na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com esta escola, para o desempenho de funções da carreira/categoria de técnico superior, o trabalhador:
 
-Clístenes da Costa Pestana - 16,34 valores
+[nome] - 16,34 valores
 
 31 de julho de 2023. - O Presidente, António Luís Rodrigues Faria de Carvalho.
 

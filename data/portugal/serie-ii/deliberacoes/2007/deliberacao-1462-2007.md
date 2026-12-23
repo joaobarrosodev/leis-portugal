@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:758924:por
 title: Deliberação n.º 1462/2007
 short_title: null
-summary: Contrato a termo certo com a assistente administrativa Ana Filipa Lacerda Santos Teixeira Martinho
+summary: Contrato a termo certo com a assistente administrativa [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1462/2007
 
-Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 14 de Junho de 2007, foi ratificado o contrato de trabalho a termo certo, por três meses, eventualmente renováveis, por um único e igual período, com Ana Filipa Lacerda Santos Teixeira Martinho para o exercício de funções na categoria de assistente administrativa, ao abrigo do n.º 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 28 de Maio de 2007.
+Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 14 de Junho de 2007, foi ratificado o contrato de trabalho a termo certo, por três meses, eventualmente renováveis, por um único e igual período, com [nome] para o exercício de funções na categoria de assistente administrativa, ao abrigo do n.º 4 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos a 28 de Maio de 2007.
 
 17 de Julho de 2007. - O Director, Domingos Neto.
 

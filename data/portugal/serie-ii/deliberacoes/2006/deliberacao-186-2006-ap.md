@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 186/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Lisboa (Zona Central) de 18 de Agosto de 2005:
 
-Dr.ª Isabel Maria dos Santos Redondo, assistente hospitalar de gastroenterologia do quadro do Centro Hospitalar de Lisboa (Zona Central), Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a cessação do regime de dedicação exclusiva, com efeitos a 4 de Fevereiro de 2006, ao abrigo do artigo 31.º, n.º 4, do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro.
+Dr.ª [nome], assistente hospitalar de gastroenterologia do quadro do Centro Hospitalar de Lisboa (Zona Central), Subgrupo Hospitalar dos Capuchos e Desterro - autorizada a cessação do regime de dedicação exclusiva, com efeitos a 4 de Fevereiro de 2006, ao abrigo do artigo 31.º, n.º 4, do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com as alterações do [Decreto-Lei n.º 412/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), de 15 de Outubro.
 
 29 de Dezembro de 2005. - O Director de Serviços de Gestão de Recursos Humanos, Inácio Oliveira.

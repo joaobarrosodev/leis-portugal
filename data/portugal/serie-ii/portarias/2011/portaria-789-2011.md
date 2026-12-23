@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,23 +95,23 @@ validation:
 
 Por portaria de 21 de Outubro de 2011 do Major-General Director de Administração de Recursos Humanos, no uso da subdelegação de competências do Exmo. Tenente-General Ajudante-General do Exército, por delegação de S. Exa. o General Chefe do Estado-Maior do Exército, conferida pelo [Despacho n.º 2202/2011](https://diariodarepublica.pt/dr/detalhe/despacho/2202-2011-1125043) de 19 de Janeiro e publicado no Diário da República, 2.ª série, n.º 21 de 31 de Janeiro de 2011 (págs. 5884 e 5885), atento ao Despacho de S. Exa. o General CEME, de 15 de Outubro de 2011, transmitido pela Nota n.º 11523, de 20 de Outubro de 2011, do GabCEME, após Despacho de concordância de 14 de Outubro de 2011, de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional, exarado no Oficio n.º 4110/CG de 04 de Outubro de 2011, da DGPRM, foram promovidos ao posto de capitão, nos termos do n.º 1 do artigo 183.º e da alínea d) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), por satisfazerem as condições gerais e especiais de promoção estabelecidas nos artigos 56.º alínea b) do n.º 1 do artigo 217.º e artigo 239.º do referido Estatuto, os seguintes militares que se encontravam na situação de demorados:
 
-Tenente INF 05808900 Diogo Gonçalo Ferreira Duarte
+Tenente INF [número] [nome]
 
-Tenente INF, 19659398, Nuno Alexandre Ferrer Morgado
+Tenente INF, [número], [nome]
 
-Tenente ART, 11806700, Luis Manuel Coelho Fernandes
+Tenente ART, [número], [nome]
 
-Tenente MED, 05726300, Carlos Miguel Cheganças Capela
+Tenente MED, [número], [nome]
 
-Tenente MED, 10743600, Jorge Alexandre Cunha Labandeiro
+Tenente MED, [número], [nome]
 
-Tenente MED, 07494999, Paula Neto Janeira
+Tenente MED, [número], [nome]
 
-Tenente MED, 17731200, Artur Ramos Furet
+Tenente MED, [número], [nome]
 
-Tenente MAT, 19639900, Luís Filipe Pratas Quinto
+Tenente MAT, [número], [nome]
 
-Tenente TPESSEC, 15694293, Rita Maria Antunes Pereira Nobre
+Tenente TPESSEC, [número], [nome]
 
 Estes Oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2010, data a partir da qual lhes são devidos os respectivos vencimentos ficando integrados na primeira posição remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

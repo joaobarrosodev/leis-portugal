@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração de utilidade pública
 
-No cumprimento do disposto no artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, se torna público que foi aprovada em Conselho do Governo Regional dos Açores reunido em Ponta Delgada, em 03 de Abril de 2008, a Resolução n.º 58/2008, publicada na 1.ª série do Jornal Oficial, n.º 73, de 16 de Abril de 2008, declarando a utilidade pública, para efeitos de expropriação, do prédio urbano sito na Rua do Poço, Freguesia e Concelho de São Roque do Pico, composto por uma casa de dois andares, com 65 m2 e quintal com 121 m2, inscrito na matriz predial sob o artigo 418, omisso na Conservatória do Registo Predial, confrontando a Norte com João Daniel, a Sul com a Estrada Regional, a Nascente com Júlia Augusta de Brum e a Poente com Canada de Servidão, propriedade de João Carlos e outros, conforme consta da certidão de teor matricial.
+No cumprimento do disposto no artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, se torna público que foi aprovada em Conselho do Governo Regional dos Açores reunido em Ponta Delgada, em 03 de Abril de 2008, a Resolução n.º 58/2008, publicada na 1.ª série do Jornal Oficial, n.º 73, de 16 de Abril de 2008, declarando a utilidade pública, para efeitos de expropriação, do prédio urbano sito na Rua do Poço, Freguesia e Concelho de São Roque do Pico, composto por uma casa de dois andares, com 65 m2 e quintal com 121 m2, inscrito na matriz predial sob o artigo [número], omisso na Conservatória do Registo Predial, confrontando a Norte com [nome], a Sul com a Estrada Regional, a Nascente com [nome] e a Poente com Canada de Servidão, propriedade de [nome] e outros, conforme consta da certidão de teor matricial.
 
 É intenção da Autarquia recuperar e adaptar o referido prédio, com o fim de ser utilizado como Centro de Exposições.
 

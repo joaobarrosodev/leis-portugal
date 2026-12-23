@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 176/2013
 
-Por deliberação do Conselho de Administração do Hospital Dr. Francisco Zagalo - Ovar, de 23 de outubro de 2012, foi autorizada a passagem ao regime de trabalho de tempo completo de 35 horas semanais, ao assistente técnico João Manuel Gomes Pinto Ramalhadeiro, com efeitos a partir de 1 de novembro de 2012.
+Por deliberação do Conselho de Administração do Hospital Dr. Francisco Zagalo - Ovar, de 23 de outubro de 2012, foi autorizada a passagem ao regime de trabalho de tempo completo de 35 horas semanais, ao assistente técnico [nome], com efeitos a partir de 1 de novembro de 2012.
 
 17.01.2013. - O Presidente do Conselho de Administração, Nuno Lopes.
 

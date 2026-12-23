@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 21/2001 (2.ª série) - AP
 
-Declaração n.º 21/2001 (2.ª série) - AP. - Para os devidos efeitos torna-se público que a Junta de Freguesia de São Jorge de Arroios, concelho de Lisboa, na sua reunião ordinária efectuada no dia 6 de Junho de 2001 deliberou, por unanimidade, atribuir uma menção de mérito excepcional à assistente administrativo, do quadro de pessoal desta autarquia, Carla Maria Rodrigues Dias Brito.
+Declaração n.º 21/2001 (2.ª série) - AP. - Para os devidos efeitos torna-se público que a Junta de Freguesia de São Jorge de Arroios, concelho de Lisboa, na sua reunião ordinária efectuada no dia 6 de Junho de 2001 deliberou, por unanimidade, atribuir uma menção de mérito excepcional à assistente administrativo, do quadro de pessoal desta autarquia, [nome].
 
 Nos termos da alínea a) do n.º 4 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, e ao abrigo do disposto no n.º 5 do mesmo artigo os motivos da atribuição de mérito excepcional tem como fundamento que:
 

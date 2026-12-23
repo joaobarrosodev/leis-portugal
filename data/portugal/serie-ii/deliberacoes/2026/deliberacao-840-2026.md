@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 840/2026
 
-Ao abrigo do artigo 44.º e seguintes do Código de Procedimento Administrativo e nos termos da autorização conferida pelo n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo DL n.º 52/2022, de 4 de agosto, o Conselho de Administração, por deliberação de 09/07/2026, delega, com faculdade de subdelegação, na Administradora Hospitalar Regina Helena Lopes Dias Bento, Diretora do Departamento de Desenvolvimento de Pessoas, relativamente aos trabalhadores da Unidade Local de Saúde de Coimbra, independentemente da sua relação jurídica de trabalho, a competência para a prática dos seguintes atos:
+Ao abrigo do artigo 44.º e seguintes do Código de Procedimento Administrativo e nos termos da autorização conferida pelo n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo DL n.º 52/2022, de 4 de agosto, o Conselho de Administração, por deliberação de 09/07/2026, delega, com faculdade de subdelegação, na Administradora Hospitalar [nome], Diretora do Departamento de Desenvolvimento de Pessoas, relativamente aos trabalhadores da Unidade Local de Saúde de Coimbra, independentemente da sua relação jurídica de trabalho, a competência para a prática dos seguintes atos:
 
 1 - Justificar ou injustificar faltas dos trabalhadores nos termos da legislação aplicável, bem como mandar promover a verificação da doença e a submissão a juntas médicas, nos termos da legislação em vigor;
 
@@ -131,7 +133,7 @@ Ao abrigo do artigo 44.º e seguintes do Código de Procedimento Administrativo 
 
 21 - Validar e aprovar a liquidação dos encargos a suportar pela ULS de Coimbra junto da ADSE, nos termos da Portaria n.º 324/2017, de 27 de outubro, com a verificação da incapacidade para o trabalho dos trabalhadores em funções públicas, seja por doença natural, seja por acidente de trabalho.
 
-A presente delegação de competências produz efeitos na data da respetiva deliberação e revoga a anterior delegação de competências aprovada pela Deliberação do Conselho de Administração de 05/03/2026, ficando, por este meio, ratificados todos os atos praticados, no âmbito dos poderes ora delegados, pela Administradora Hospitalar, Regina Helena Lopes Dias Bento, enquanto Diretora do Departamento de Desenvolvimento de Pessoas, desde 01 de fevereiro de 2026.
+A presente delegação de competências produz efeitos na data da respetiva deliberação e revoga a anterior delegação de competências aprovada pela Deliberação do Conselho de Administração de 05/03/2026, ficando, por este meio, ratificados todos os atos praticados, no âmbito dos poderes ora delegados, pela Administradora Hospitalar, [nome], enquanto Diretora do Departamento de Desenvolvimento de Pessoas, desde 01 de fevereiro de 2026.
 
 17 de julho de 2026. - A Diretora do Departamento de Desenvolvimento de Pessoas, Dr.ª Regina Helena Lopes Dias Bento.
 

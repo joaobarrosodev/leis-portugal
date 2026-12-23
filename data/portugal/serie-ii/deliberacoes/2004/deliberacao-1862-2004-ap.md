@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1862/2004 - AP. - Por deliberação de 18 de Agosto de 2004 do conselho de administração da Administração Regional de Saúde do Alentejo, no uso de competências delegadas, e por deliberação de 13 de Julho de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e vale do Tejo:
 
-Sandra Maria Morgado André Costa, enfermeira graduada do quadro de pessoal do Centro Hospitalar do Médio Tejo, S. A. - autorizada a sua transferência para idêntico lugar da Sub-Região de Saúde de Portalegre, do quadro de pessoal do Centro de Saúde de Ponte de Sôr. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Centro Hospitalar do Médio Tejo, S. A. - autorizada a sua transferência para idêntico lugar da Sub-Região de Saúde de Portalegre, do quadro de pessoal do Centro de Saúde de Ponte de Sôr. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 6 de Setembro de 2004. - A Coordenadora, Dorinda Maria de Carvalho Gomes Calha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 410/2011
 
 Por ter saído com inexactidão a publicitação inserta no Diário da República, 2.ª série, n.º 15, de 21 de Janeiro de 2011, aviso n.º 2313/2011, procede-se à rectificação nos seguintes termos:
 
-Na lista, onde se lê «Maria Jesus Marques Leiria Lopes» deve ler-se «Mariana Jesus Marques Leiria Lopes».
+Na lista, onde se lê «[nome]» deve ler-se «[nome]».
 
 24 de Janeiro de 2011. - A Directora, Ana Ludovina Serra.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais ENGAED:
 
 Tenente-coronel:
 
-MAJ ENGAED ADCN 071781-K, Carlos José Ferreira Paixão Soares - IMS.
+MAJ ENGAED ADCN [número], [nome] - IMS.
 
-MAJ ENGAED Q 071784-D, João Carlos Lopes Barbosa - IAEFA.
+MAJ ENGAED Q [número], [nome] - IAEFA.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGAED 043554-G, José Manuel Alface Caldeira, verificada em 27 de Março de 2002.
+O primeiro oficial mantém-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ENGAED [número], [nome], verificada em 27 de Março de 2002.
 
 Contam a antiguidade e os efeitos administrativos desde 27 de Março de 2002.
 

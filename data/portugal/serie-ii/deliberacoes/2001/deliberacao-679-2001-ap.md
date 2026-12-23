@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 679/2001 - AP. - Por deliberação do conselho de administração de 15 de Fevereiro de 2001:
 
-Maria Emília dos Santos Vieira - nomeada enfermeira especialista em enfermagem de saúde mental e psiquiátrica da carreira de enfermagem do quadro de pessoal deste Hospital, mediante aprovação em concurso, ficando exonerada do lugar que ocupava anteriormente. O vencimento é o correspondente ao escalão 3, índice 175. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1 da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - nomeada enfermeira especialista em enfermagem de saúde mental e psiquiátrica da carreira de enfermagem do quadro de pessoal deste Hospital, mediante aprovação em concurso, ficando exonerada do lugar que ocupava anteriormente. O vencimento é o correspondente ao escalão 3, índice 175. (Não está sujeito à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1 da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 20 de Fevereiro de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

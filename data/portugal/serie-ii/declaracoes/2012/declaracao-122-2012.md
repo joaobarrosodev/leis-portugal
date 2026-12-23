@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna, de 16 de maio de 2012, foi aplicada a pena disciplinar de reforma compulsiva, nos termos das disposições conjugadas dos artigos 27.º alínea e), 32.º, e 41.º, n.º 1 e n.º 2 alínea c), do Regulamento de Disciplina da Guarda Nacional Republicana, ao Cabo Chefe na Reserva
 
-n.º 1790857 - Lino Gonçalves Brás, adstrito ao Comando Territorial de Setúbal da Guarda Nacional Republicana.
+n.º [número] - [nome], adstrito ao Comando Territorial de Setúbal da Guarda Nacional Republicana.
 
 (Esta Declaração é feita nos termos do artigo 36.º, n.º 2, do RD/GNR - [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620) de 01 de setembro)
 

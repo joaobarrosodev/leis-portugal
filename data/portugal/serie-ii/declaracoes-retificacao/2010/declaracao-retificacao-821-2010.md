@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no 
 
 Assim, onde se lê «pelo período de dois anos, com efeitos a partir de 1 de Outubro de 2009» deve ler-se «pelo período de dois anos, com efeitos a partir de 1 de Outubro de 2008».
 
-5 de Abril de 2010. - O Secretário-Geral, J. A. de Mendonça Canteiro.
+5 de Abril de 2010. - O Secretário-Geral, [nome].
 
 203172035

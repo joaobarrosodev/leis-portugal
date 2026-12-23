@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ Quadro de Oficiais ADMAER
 
 Capitão:
 
-TEN ADMAER Q 134614-J Catarina Miranda Carlos BA5
+TEN ADMAER Q [número] [nome] BA5
 
-TEN ADMAER Q 134621-A Osvaldo José Gonçalves Oliveira DFFA
+TEN ADMAER Q [número] [nome]
 
-TEN ADMAER Q 134652-A Paulo Manuel Vilas Boas Morais SAF
+TEN ADMAER Q [número] [nome]
 
-TEN ADMAER Q 134651-C Joana da Visitação Pinto Machado SAF
+TEN ADMAER Q [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206436296

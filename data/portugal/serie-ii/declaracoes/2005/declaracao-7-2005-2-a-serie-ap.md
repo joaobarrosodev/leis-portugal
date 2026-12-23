@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Declaração n.º 7/2005 (2.ª série) - AP
 
-Declaração n.º 7/2005 (2.ª série) - AP. - Torna-se publico que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 19 de Fevereiro de 2005, sob proposta da Câmara Municipal, deliberou declarar a utilidade pública e atribuir o carácter de urgência com a consequente autorização de posse administrativa imediata, à expropriação de uma parcela de terreno (expropriação total) delimitada e identificada na planta anexa. O terreno a expropriar é propriedade de Irene de Barros Carvalho Leal Mendes Moreira, encontrando-se inscrito na matriz predial rústica sob o artigo n.º 1011 e omisso na Conservatória do Registo Predial de Paredes, estando contudo participado para registo através da apresentação n.º 30, datada de 24 de Janeiro de 2005, tendo a área de 4755 m2.
+Declaração n.º 7/2005 (2.ª série) - AP. - Torna-se publico que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 19 de Fevereiro de 2005, sob proposta da Câmara Municipal, deliberou declarar a utilidade pública e atribuir o carácter de urgência com a consequente autorização de posse administrativa imediata, à expropriação de uma parcela de terreno (expropriação total) delimitada e identificada na planta anexa. O terreno a expropriar é propriedade de [nome], encontrando-se inscrito na matriz predial rústica sob o artigo n.º [número] e omisso na Conservatória do Registo Predial de Paredes, estando contudo participado para registo através da apresentação n.º 30, datada de 24 de Janeiro de 2005, tendo a área de 4755 m2.
 
 A expropriação destina-se à implementação da obra designada por "Ampliação do parque da cidade de Paredes", dando execução ao plano de urbanização da cidade de Paredes devidamente aprovado e plenamente eficaz através da [Resolução do Conselho de Ministros n.º 141/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/141-1998-220729), publicada na 2.ª série do Diário da República, datado de 12 de Dezembro.
 

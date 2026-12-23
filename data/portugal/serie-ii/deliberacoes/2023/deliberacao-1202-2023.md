@@ -4,7 +4,7 @@ id: pt:dre:225050718:por
 title: Deliberação n.º 1202/2023
 short_title: null
 summary: Subdelegação de competências no vogal executivo do conselho de administração com o pelouro do Serviço de Gestão de
-  Recursos Humanos, Dr. António Pedro Pinto Machado de Eça Pinheiro
+  Recursos Humanos, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Subdelegação de competências no Vogal Executivo do Conselho de Administraçã
 
 Considerando a delegação de competências que o Conselho de Administração efetuou no seu Presidente, deliberado em Reunião do Conselho de Administração n.º 26/2021, de 03 de novembro de 2021, e no uso da faculdade de subdelegação, prevista na mesma, e ao abrigo do disposto nos artigos 44.º e seguintes do Código do Procedimento Administrativo e do estatuído no n.º 2 do artigo 71.º do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, conjugado com o n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, que aprova o regime jurídico do sector público empresarial.
 
-Por despacho de subdelegação de competências, datada de 20 de outubro de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data. Subdelego no Vogal Executivo do Conselho de Administração com o Pelouro do Serviço de Gestão de Recursos Humanos, Senhor Dr. António Pedro Pinto Machado de Eça Pinheiro, as seguintes competências:
+Por despacho de subdelegação de competências, datada de 20 de outubro de 2023, e por deliberação do Conselho de Administração em reunião havida na mesma data. Subdelego no Vogal Executivo do Conselho de Administração com o Pelouro do Serviço de Gestão de Recursos Humanos, Senhor Dr. [nome], as seguintes competências:
 
 A presidência do Conselho Coordenado de Avaliação nos termos previstos no artigo 58.º da [Lei n.º 66-B/2007](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271), de 28 de dezembro, na sua redação em vigor, que estabelece o Sistema Integrado de Gestão de Avaliação do Desempenho na Administração Pública - SIADAP.
 

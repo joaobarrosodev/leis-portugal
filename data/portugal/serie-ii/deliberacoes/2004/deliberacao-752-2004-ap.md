@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 752/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 23 de Dezembro de 2003, ratificada pelo conselho de administração da Administração Regional de Saúde do Alentejo, por sua deliberação de 2 de Março de 2004:
 
-Vanessa Alexandra Guerra Ramos da Silva Paulino - contratada a termo certo, por um período de três meses, com início em 1 de Janeiro de 2004, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, para o exercício das funções inerentes à categoria de administrador de 3.ª classe da carreira do pessoal de administração hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - contratada a termo certo, por um período de três meses, com início em 1 de Janeiro de 2004, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, para o exercício das funções inerentes à categoria de administrador de 3.ª classe da carreira do pessoal de administração hospitalar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Março de 2004. - A Vogal Executiva do Conselho de Administração, Rosa Maria M. S. do Paço Salgueira.

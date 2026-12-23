@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1780,7 +1782,7 @@ a) O Arquivo Distrital de Braga;
 
 b) A Biblioteca Pública de Braga;
 
-c) O Museu Nogueira da Silva;
+c) O Museu [nome];
 
 d) A Unidade de Arqueologia;
 
@@ -1848,11 +1850,11 @@ c) Elaborar estudos e formular propostas conducentes a uma melhor organização 
 
 1 - São unidades diferenciadas da Universidade:
 
-a) A Biblioteca Lúcio Craveiro da Silva, em parceria com o Município de Braga, dotada de autonomia administrativa e financeira, que se rege pelos respetivos Estatutos, tendo por objetivo a informação, a formação e a valorização do património bibliográfico e documental;
+a) A Biblioteca [nome], em parceria com o Município de Braga, dotada de autonomia administrativa e financeira, que se rege pelos respetivos Estatutos, tendo por objetivo a informação, a formação e a valorização do património bibliográfico e documental;
 
 b) O Instituto Confúcio, em parceria com o Gabinete Nacional de Divulgação da Língua Chinesa no Mundo - Hanban - e com a Universidade de Nankai, Tianjin, dotado de autonomia administrativa e financeira, que se rege pelos respetivos Estatutos, tendo por principal objetivo o desenvolvimento e aprofundamento dos estudos chineses;
 
-c) A Casa de Sarmento, em parceria com o Município de Guimarães e a Sociedade Martins Sarmento, dotada de autonomia administrativa e financeira, que se rege pelos respetivos Estatutos, tendo por objetivo a promoção cultural, bem como a valorização e disponibilização do património documental, artístico e arqueológico da Sociedade.
+c) A Casa de Sarmento, em parceria com o Município de Guimarães e a Sociedade [nome], dotada de autonomia administrativa e financeira, que se rege pelos respetivos Estatutos, tendo por objetivo a promoção cultural, bem como a valorização e disponibilização do património documental, artístico e arqueológico da Sociedade.
 
 2 - A Universidade pode criar outras unidades diferenciadas, de acordo com o disposto no n.º 2 do artigo 74.º, que se revelem necessárias ao cumprimento da sua missão e à prossecução dos seus objetivos.
 

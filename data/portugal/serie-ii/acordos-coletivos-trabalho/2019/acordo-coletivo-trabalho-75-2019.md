@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Acordo Coletivo de Empregador Público entre o Município de Alenquer, o SINTAP 
 
 Preâmbulo
 
-A Lei Geral do Trabalho em Funções Públicas, doravante designado por LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê a possibilidade de celebração de Acordo Coletivos de Trabalho e Entidade Empregadora Pública, doravante designado por ACEP, entre o Município e as Associações Sindicais Representativas dos trabalhadores. O município de Alenquer entende que estes instrumentos são essenciais para uma boa gestão das relações de trabalho, pelo que, considerando que os atuais Acordos Coletivos de Empregador Publico datam do inicio do ano de 2014 carecem já de uma atualização, de forma a responder às necessidades do município e dos seus trabalhadores. Desta forma considerando as necessidades específicas dos serviços prestados pela autarquia e aos meios disponíveis para a prossecução das suas atribuições e competência e os legítimos interesses das autarquias é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 do artigo 364.º da LTFP entre o Município de Alenquer, representado pelo Presidente da Câmara Municipal, Pedro Miguel Ferreira Folgado, o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo seu mandatário com poderes para o ato Tiago Miguel Borges rocha e FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representado pelo seu mandatário com poderes para o ato Carlos Miguel Dias Moreira.
+A Lei Geral do Trabalho em Funções Públicas, doravante designado por LTFP, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, prevê a possibilidade de celebração de Acordo Coletivos de Trabalho e Entidade Empregadora Pública, doravante designado por ACEP, entre o Município e as Associações Sindicais Representativas dos trabalhadores. O município de Alenquer entende que estes instrumentos são essenciais para uma boa gestão das relações de trabalho, pelo que, considerando que os atuais Acordos Coletivos de Empregador Publico datam do inicio do ano de 2014 carecem já de uma atualização, de forma a responder às necessidades do município e dos seus trabalhadores. Desta forma considerando as necessidades específicas dos serviços prestados pela autarquia e aos meios disponíveis para a prossecução das suas atribuições e competência e os legítimos interesses das autarquias é celebrado, ao abrigo do disposto nas alíneas a) e b) do n.º 3 do artigo 364.º da LTFP entre o Município de Alenquer, representado pelo Presidente da Câmara Municipal, Pedro Miguel Ferreira Folgado, o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo seu mandatário com poderes para o ato [nome] rocha e FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, representado pelo seu mandatário com poderes para o ato [nome].
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -655,13 +657,13 @@ Pela Associação Sindical:
 
 Pelo SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Tiago Miguel Borges Rocha, na qualidade de mandatário do SINTAP.
+[nome], na qualidade de mandatário do SINTAP.
 
 e
 
 Pela FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Carlos Miguel Dias Moreira, na qualidade de mandatário da FESAP.
+[nome], na qualidade de mandatário da FESAP.
 
 Depositado em 15 de janeiro de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 11/2019, a fls. 3 do Livro n.º 3.
 

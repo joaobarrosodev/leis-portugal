@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3173430:por
 title: Declaração de Rectificação n.º 552/2009
 short_title: null
-summary: Rectifica a publicação referente a Jorge Humberto Ferreira Martins e a Graça Cristina Cardoso de Oliveira
+summary: Rectifica a publicação referente a [nome] e a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Onde se lê:
 
 «Por despacho do Conselho de Administração do Centro Hospitalar de Coimbra, E. P. E., de 04.12.2009 (Isento de fiscalização prévia do Tribunal de Contas):
 
-Jorge Humberto Ferreira Martins
+[nome]
 
-Graça Cristina Cardoso de Oliveira
+[nome]
 
 nomeados definitivamente, precedendo concurso, para a categoria de Técnico Principal (Audiologia) da Carreira Técnico de Diagnóstico e Terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E., nos termos do artigo 8.º do Dec. Lei 427/89 de 07.12, com efeitos a 16.10.2006, a remunerar nos termos do estabelecido no mapa II do Dec. -Lei n.º 564/99 de 21.12, considerando-se exonerados do anterior lugar que detinham à data da nomeação.»
 
@@ -100,9 +102,9 @@ deve ler-se:
 
 «Por despacho do Conselho de Administração do Centro Hospitalar de Coimbra, E. P. E., de 04.12.2008 (Isento de fiscalização prévia do Tribunal de Contas):
 
-Jorge Humberto Ferreira Martins
+[nome]
 
-Graça Cristina Cardoso de Oliveira
+[nome]
 
 nomeados definitivamente, precedendo concurso, para a categoria de Técnico Principal (Audiologia) da Carreira Técnico de Diagnóstico e Terapêutica do quadro de pessoal do Centro Hospitalar de Coimbra, E. P. E., nos termos do artigo 8.º do Dec. Lei 427/89 de 07.12, com efeitos a 01.12.2008, a remunerar nos termos do estabelecido no mapa II do Dec. -Lei n.º 564/99 de 21.12, considerando-se exonerados do anterior lugar que detinham à data da nomeação.»
 

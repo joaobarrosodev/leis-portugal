@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,20 +91,20 @@ validation:
 
 Portaria n.º 216/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 16 de Dezembro de 2004, nos termos da alínea a) do n.º 1 do artigo 305.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF C PE RC (13477299) Fernando António Ferreira da Silva.
+ALF C PE RC ([número]) [nome].
 
-ALF C PE RC (14526596) Joel Duarte Vieira Teixeira.
+ALF C PE RC ([número]) [nome].
 
-ALF C PE RC (12215698) Júlio Filipe Freitas da Silva.
+ALF C PE RC ([número]) [nome].
 
-ALF TM EXPLOR.TRANSM RC (00825194) Miguel Ângelo Semedo Folgado.
+ALF TM EXPLOR.TRANSM RC ([número]) [nome].
 
-ALF C PE RC (17400297) Nuno Filipe Machado Alves.
+ALF C PE RC ([número]) [nome].
 
-ALF C REC.AML.VBL RC (16472496) Paulo Jorge Gonçalves Cardoso Almeida.
+ALF C REC.AML.VBL RC ([número]) [nome].
 
-ALF TM EXPLOR.TRANSM RC (09153495) Raul Fernando Basto Silva Ferreira.
+ALF TM EXPLOR.TRANSM RC ([número]) [nome].
 
-ALF I ATIRADOR RC (14676498) Vítor Hugo Fidalgo de Carvalho.
+ALF I ATIRADOR RC ([número]) [nome].
 
-10 de Janeiro de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, TCOR INF.
+10 de Janeiro de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], TCOR INF.

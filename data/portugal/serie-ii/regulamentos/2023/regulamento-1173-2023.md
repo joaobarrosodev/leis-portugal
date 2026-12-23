@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -458,7 +460,7 @@ N = N.º de elementos do agregado familiar.
 
 ###### Artigo 20.º — Composição e nomeação da Comissão de Seleção e Avaliação
 
-1 - A Comissão de Seleção e Avaliação, adiante designada por CSA, é composta por sete elementos: três membros eleitos da Assembleia Municipal, um representante de Escolas de Josefa de Óbidos, um representante do Gabinete de Educação do Município de Óbidos e dois representantes do Gabinete de Coesão Social.
+1 - A Comissão de Seleção e Avaliação, adiante designada por CSA, é composta por sete elementos: três membros eleitos da Assembleia Municipal, um representante de Escolas de [nome], um representante do Gabinete de Educação do Município de Óbidos e dois representantes do Gabinete de Coesão Social.
 
 2 - A nomeação dos elementos que integram a CSA é solicitada aos respetivos órgãos, pelo representante do Município, sempre que se verifiquem novas eleições.
 

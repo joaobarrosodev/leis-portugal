@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:896585468:por
 title: Deliberação n.º 1494/2024
 short_title: null
-summary: Designação de Maria Luísa Gonçalves Palminha de Jesus Chalaça para o cargo de chefe da Equipa de Prestações Diferidas
-  e Verificação de Incapacidades, do Centro Distrital de Beja.
+summary: Designação de [nome] para o cargo de chefe da Equipa de Prestações Diferidas e Verificação de Incapacidades, do Centro
+  Distrital de Beja.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Concluído o procedimento concursal relativo ao cargo de Chefe da Equipa de Prestações Diferidas e Verificação de Incapacidades, do Núcleo de Prestações, da Unidade de Prestações e Contribuições, do Centro Distrital de Beja, divulgado pelo [Aviso n.º 13083/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/13083-2024-870033828), de 27 de junho, tendo o júri apresentado proposta de designação, conforme n.º 6 do artigo 21.º do mesmo Estatuto;
 
-O Conselho Diretivo deliberou, em 26 de setembro de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, Maria Luísa Gonçalves Palminha de Jesus Chalaça, para o cargo de Chefe da Equipa de Prestações Diferidas e Verificação de Incapacidades, do Núcleo de Prestações, da Unidade de Prestações e Contribuições, do Centro Distrital de Beja, constando em anexo à presente Deliberação a nota curricular da mesma.
+O Conselho Diretivo deliberou, em 26 de setembro de 2024, nos termos e ao abrigo do disposto na alínea g) do n.º 1 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, n.º 9 do artigo 21.º e n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, designar, pelo período de três anos, [nome], para o cargo de Chefe da Equipa de Prestações Diferidas e Verificação de Incapacidades, do Núcleo de Prestações, da Unidade de Prestações e Contribuições, do Centro Distrital de Beja, constando em anexo à presente Deliberação a nota curricular da mesma.
 
 A presente Deliberação produz efeitos a 26 de setembro de 2024.
 
@@ -105,14 +107,6 @@ A presente Deliberação produz efeitos a 26 de setembro de 2024.
 
 Nota Curricular
 
-Maria Luísa Gonçalves Palminha de Jesus Chalaça é Assistente Técnica do quadro de pessoal do ISS, I. P. - Centro Distrital de Segurança Social de Beja - Equipa de Prestações Diferidas e Verificação de Incapacidades.
-
-Experiência Profissional:
-
-Desde 2020-10-01 - Exercício do cargo de Chefe de Equipa de Prestações Diferidas e Verificação de Incapacidades do Núcleo de Prestações do Centro Distrital de Segurança Social de Beja.
-
-De 1991-11-01 a 2020-09-30 - Exercício de funções administrativas com a categoria de Assistente Técnica na Equipa de Prestações Diferidas e Verificação de Incapacidades, adquirindo todas as competências necessárias para dirigir e prestar apoio a todos os outros colaboradores, de modo a garantir com eficácia a implementação e execução das metas definidas para a equipa.
-
-De 1976-07-01 a 1991-10-31 - Exercício de funções administrativas na área do atendimento ao público e no âmbito da relação dos beneficiários e contribuintes com a Segurança Social, na Casa do Povo de Mombeja.
+[…]
 
 318293108

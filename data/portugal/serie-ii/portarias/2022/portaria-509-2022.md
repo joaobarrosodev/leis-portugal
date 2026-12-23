@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183074180:por
 title: Portaria n.º 509/2022
 short_title: null
-summary: Nomeação da 1.º Cabo Carlota Shirley Dias dos Prazeres da Silva
+summary: Nomeação da 1.º Cabo [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 1 do artigo 1.º e dos artigos 3.º, 7.º, 8.º e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 95/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-1985-325092), de 3 de abril, e [Decreto-Lei n.º 62/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1990-332907), de 20 de fevereiro, e nos termos da [Portaria n.º 606/2009](https://diariodarepublica.pt/dr/detalhe/portaria/606-2009-3534175), de 22 de junho, atualizada pela [Portaria n.º 496/13](https://diariodarepublica.pt/dr/detalhe/portaria/496-1999-368449), de 3 de julho, o seguinte:
 
-1 - Nomear a 141365-B 1CAB SAS Carlota Shirley Dias dos Prazeres da Silva para o cargo de «Auxiliar do Sub-Registo e Órgãos de Apoio Geral» na Missão Militar Nacional junto da NATO e EU (MILREP), em Bruxelas, Bélgica, em substituição do 01594215 1CAB RC Ruben Filipe Lisboa Mota, que fica exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
+1 - Nomear a [número] 1CAB SAS [nome] para o cargo de «Auxiliar do Sub-Registo e Órgãos de Apoio Geral» na Missão Militar Nacional junto da NATO e EU (MILREP), em Bruxelas, Bélgica, em substituição do [número] 1CAB RC [nome], que fica exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

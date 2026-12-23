@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3056152:por
 title: Portaria n.º 121/2012
 short_title: null
-summary: Ingresso no quadro do TEN 133926-F, Filipe José Rodrigues de Barros na especialidade TMI
+summary: Ingresso no quadro do TEN [número], [nome] na especialidade TMI
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Quadro de Oficiais TMI
 
 Alferes graduado em Tenente, o:
 
-TEN TMMT 133926-F Filipe José Rodrigues de Barros - CFMTFA.
+TEN TMMT [número] [nome] - CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 
 Preenche vaga em aberto no respetivo Quadro.
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda do CAP/TMI 064494-D Luís Manuel da Piedade Cadete Duarte.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda do CAP/TMI [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

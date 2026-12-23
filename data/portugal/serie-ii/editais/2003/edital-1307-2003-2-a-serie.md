@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,19 +196,19 @@ e) Experiência profissional - instituições em que exerce actividade profissio
 
 13 - O júri tem a seguinte composição:
 
-Presidente - Maria Amélia Meireles Lima da Costa Peres Correia, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
 Vogais efectivos:
 
-Maria Susana França e Sousa Pacheco, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
-Maria Leonor Machado Melo Raposo, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
 Vogais suplentes:
 
-Maria Manuela Dias Silva Raposo, professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Ponta Delgada.
 
-Ana Paula Sousa Santos Espada, professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Ponta Delgada.
 
 A 1.ª vogal efectiva substituirá o presidente nas suas faltas e impedimentos.
 

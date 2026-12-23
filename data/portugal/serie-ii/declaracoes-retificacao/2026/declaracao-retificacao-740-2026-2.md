@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,39 +93,39 @@ Para os devidos efeitos, observando o disposto no n.º 2 do artigo 11.º do [Des
 
 Onde se lê:
 
-«9105521 Daniela Figueiredo Pinto
+«[número] [nome]
 
-25709 Ricardo Jorge Lopes Gois
+[número] [nome]
 
-9104721 Ângela Carolina Feliciano Cucu
+[número] [nome]
 
-9109622 Layane Andrade Miranda Gonçalves
+[número] [nome]
 
-9101419 Rui Filipe Gil Fernandes
+[número] [nome]
 
-9109122 Beatriz Isabel de Jesus Lopes Hipólito
+[número] [nome]
 
-9104621 Ana Sofia Nunes Martins Fernandes Barreira
+[número] [nome]
 
-9304316 Ângela Maria Duarte do Rio»
+[número] [nome]»
 
 deve ler-se:
 
-«9104721 Ângela Carolina Feliciano Cucu
+«[número] [nome]
 
-9105521 Daniela Figueiredo Pinto
+[número] [nome]
 
-25709 Ricardo Jorge Lopes Gois
+[número] [nome]
 
-9109622 Layane Andrade Miranda Gonçalves
+[número] [nome]
 
-9101419 Rui Filipe Gil Fernandes
+[número] [nome]
 
-9109122 Beatriz Isabel de Jesus Lopes Hipólito
+[número] [nome]
 
-9104621 Ana Sofia Nunes Martins Fernandes Barreira
+[número] [nome]
 
-9304316 Ângela Maria Duarte do Rio»
+[número] [nome]»
 
 No exercício das funções de Chefe do Estado-Maior da Armada, em suplência.
 

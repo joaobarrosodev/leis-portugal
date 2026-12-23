@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,28 +87,28 @@ validation:
 
 Manda S. Exa. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14 de Abril de 2009, nos termos da alínea a) do n.º. 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 02595700 Cláudia Maria Veiga Revez - EPM;
+ASP RC NIM [número] [nome] - EPM;
 
-ASP RC NIM 14604803 Ivo Miguel Ramos Clemente - EPM;
+ASP RC NIM [número] [nome] - EPM;
 
-ASP RC NIM 01780799 Susana Pacheco Frazão - CEng;
+ASP RC NIM [número] [nome] - CEng;
 
-ASP RC NIM 09393799 Cláudia Filipa Semedo Rodrigues - RG 1;
+ASP RC NIM [número] [nome] - RG 1;
 
-ASP RC NIM 00935699 Paulo Jorge Guerra Valério - RG 1;
+ASP RC NIM [número] [nome] - RG 1;
 
-ASP RC NIM 09030700 Rui António Gonçalves Feliz - RI 3;
+ASP RC NIM [número] [nome] - RI 3;
 
-ASP RC NIM 05434500 Rosa Margarida Mota da Fonseca - RI 3;
+ASP RC NIM [número] [nome] - RI 3;
 
-ASP RC NIM 01347898 Andreia Cristina Rautert Ramos - CPAE;
+ASP RC NIM [número] [nome] - CPAE;
 
-ASP RC NIM 01989103 Carla Sofia dos Santos Guiomar - CPAE;
+ASP RC NIM [número] [nome] - CPAE;
 
-ASP RC NIM 05912203 Mariana Brás da Costa Queirós - DORH;
+ASP RC NIM [número] [nome] - DORH;
 
-ASP RC NIM 01180899 Ângelo Miguel Esaguy Águas - EPS.
+ASP RC NIM [número] [nome] - EPS.
 
-15 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+15 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 201643752

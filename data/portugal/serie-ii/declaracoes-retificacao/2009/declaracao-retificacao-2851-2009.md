@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3160600:por
 title: Declaração de Rectificação n.º 2851/2009
 short_title: null
-summary: Rectificação referente a Cecília Maria Soares Ferreira
+summary: Rectificação referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2851/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, a p. 45633, o aviso (extracto) n.º 20239/2009, rectifica-se que onde se lê «Cecília Maria Soares Pereira» deve ler-se «Cecília Maria Soares Ferreira».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, a p. [número], o aviso (extracto) n.º 20239/2009, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 11 de Novembro de 2009. - O Director de Serviços, Luís Carlos Ferreira Fernandes.
 

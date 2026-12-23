@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 697/2011
 
-Por ter sido publicado com inexactidão o despacho n.º 3769/2011, inserto no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011, referente ao horário acrescido de pessoal de enfermagem, rectifica-se que onde se lê «Alexandra Maria Coelho Marques Ferreira Matos, Enfermeira» deve ler-se «Alexandra Maria Coelho Marques Ferreira Matos, enfermeira-chefe».
+Por ter sido publicado com inexactidão o despacho n.º 3769/2011, inserto no Diário da República, 2.ª série, n.º 40, de 25 de Fevereiro de 2011, referente ao horário acrescido de pessoal de enfermagem, rectifica-se que onde se lê «[nome], Enfermeira» deve ler-se «[nome], enfermeira-chefe».
 
 1 de Abril de 2011. - A Vogal Executiva do Conselho de Administração, Maria de Fátima Baptista Pinheiro Nogueira.
 

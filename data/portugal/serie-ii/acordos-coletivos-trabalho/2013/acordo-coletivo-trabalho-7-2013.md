@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,15 +300,15 @@ A Ministra da Justiça, Paula Maria von Hafe Teixeira da Cruz.
 
 O Secretário de Estado da Administração Pública, Hélder Manuel Sebastião Rosalino.
 
-O Diretor do Centro de Estudos Judiciários, António Pedro Pereira Nina Barbas Homem.
+O Diretor do Centro de Estudos Judiciários, [nome].
 
 Pelas Associações Sindicais:
 
 Pela Federação Nacional dos Sindicatos dos Trabalhadores em Funções Públicas e Sociais:
 
-Artur José Carreira da Cunha Sequeira.
+[nome].
 
-Luísa Catarina Corado Simão.
+[nome].
 
 Depositado em 17 de julho de 2013, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 8/2013, a fls. 6 do Livro n.º 1.
 

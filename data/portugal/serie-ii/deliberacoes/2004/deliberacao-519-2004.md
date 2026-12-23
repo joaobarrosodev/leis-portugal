@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 519/2004
 
-Deliberação n.º 519/2004. - Classificação final do internato complementar. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Março de 2004 e nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, a Dr.ª Beatriz Manuela Gonçalves Sousa concluiu o internato complementar de pediatria, no dia 27 de Fevereiro de 2004, com 19,1 valores, o que lhe confere o grau de assistente na respectiva área.
+Deliberação n.º 519/2004. - Classificação final do internato complementar. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Março de 2004 e nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, a Dr.ª [nome] concluiu o internato complementar de pediatria, no dia 27 de Fevereiro de 2004, com 19,1 valores, o que lhe confere o grau de assistente na respectiva área.
 
 26 de Março de 2004. - (Assinatura ilegível.)

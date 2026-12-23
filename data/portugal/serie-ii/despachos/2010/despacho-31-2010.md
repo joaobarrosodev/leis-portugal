@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1619518:por
 title: Despacho n.º 31/2010
 short_title: null
-summary: Autoriza a cessação de funções, a seu pedido, da licenciada Vera Elisa de Jesus Lopes como consultora do Centro Jurídico
-  - CEJUR
+summary: Autoriza a cessação de funções, a seu pedido, da licenciada [nome] como consultora do Centro Jurídico - CEJUR
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Despacho n.º 31/2010
 
-1 - Nos termos do disposto no n.º 2 do artigo 7.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, autorizo a cessação de funções, a seu pedido, da licenciada em Direito Vera Elisa de Jesus Lopes, nomeada consultora do Centro Jurídico - CEJUR, em regime de comissão de serviço e em exclusividade, através do despacho n.º 19 373/2008, de 3 de Julho, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2008.
+1 - Nos termos do disposto no n.º 2 do artigo 7.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, autorizo a cessação de funções, a seu pedido, da licenciada em Direito [nome], nomeada consultora do Centro Jurídico - CEJUR, em regime de comissão de serviço e em exclusividade, através do despacho n.º 19 373/2008, de 3 de Julho, publicado no Diário da República, 2.ª série, n.º 140, de 22 de Julho de 2008.
 
 2 - A presente cessação produz efeitos a partir de 25 de Outubro de 2009.
 

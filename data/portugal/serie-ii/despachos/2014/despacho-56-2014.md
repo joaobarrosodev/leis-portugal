@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ Urofolitropina
 
 Análogos da hormona libertadora de gonadotropina
 
-Goserrelina Triptorrelina»
+[nome]»
 
 2 - O presente despacho produz efeitos nos termos do n.º 5 do artigo 14.º do [Decreto-Lei n.º 48-A/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2010-227779), de 13 de maio, na sua redação atual.
 

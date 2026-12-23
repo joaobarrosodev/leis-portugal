@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,28 +91,28 @@ validation:
 
 Portaria n.º 809/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 9 de Julho de 2005, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF SP SECRETARIADO RC (19787297) Andreia Patrícia de Sousa Elvas.
+[nome] ([número]) [nome].
 
-ALF I ATIRADOR RC (21600493) Carla Marisa dos Santos Rodrigues.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF I ATIRADOR RC (02648500) Fávio Henriques Esteves Valente.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF I ATIRADOR RC (10394400) Florival José Lopes Severino.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF I ATIRADOR RC (02651095) Gonçalo da Silva Ribeiro.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF TP COND.AUTO RC (14084896) Inês Alexandra dos Santos Marques Nogueira.
+ALF TP COND.AUTO RC ([número]) [nome].
 
-ALF SM REC.TRANSM RC (04276396) Lúcia Cristina Fidalgo Ferreira.
+ALF SM REC.TRANSM RC ([número]) [nome].
 
-ALF C TRANSM.CAV RC (14808999) Paulo Bruno Pereira Dantas.
+ALF C TRANSM.CAV RC ([número]) [nome].
 
-ALF I ATIRADOR RC (00031297) Ricardo Miguel Carvalho Augusto Cardoso.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF TP COND.AUTO RC (03759995) Ruben Jorge Falé Nogueira Dias.
+ALF TP COND.AUTO RC ([número]) [nome].
 
-ALF AM ADM.FINANÇAS RC (11398197) Sónia Patrícia de Sousa Barbosa Ferreira.
+ALF AM ADM.FINANÇAS RC ([número]) [nome].
 
-ALF E SAP.ENGENHARIA RC (03323300) Susana Cristina Alves Ribeiro.
+ALF E SAP.ENGENHARIA RC ([número]) [nome].
 
-27 de Julho de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, COR INF.
+27 de Julho de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

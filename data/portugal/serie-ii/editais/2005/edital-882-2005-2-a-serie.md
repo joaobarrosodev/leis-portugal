@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,19 +276,19 @@ e) Outros documentos que o candidato entenda dever apresentar para apreciação 
 
 14 - A constituição do júri será a seguinte:
 
-Presidente - Dr. Atilano Mendes Reis Suarez, técnico superior de 1.ª classe.
+Presidente - Dr. [nome], técnico superior de 1.ª classe.
 
 Vogais efectivos:
 
-Dr.ª Sandra Maria Cascais Madeira, técnica superior de 1.ª classe.
+Dr.ª [nome], técnica superior de 1.ª classe.
 
-Dr. José Pereira Alves, técnico de 2.ª classe.
+Dr. [nome], técnico de 2.ª classe.
 
 Vogais suplentes:
 
-Carla Alzira Domingues Casimiro Santos, técnica de 1.ª classe.
+[nome], técnica de 1.ª classe.
 
-Olga Maria Fernandes Padrão, assistente administrativa principal.
+[nome], assistente administrativa principal.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

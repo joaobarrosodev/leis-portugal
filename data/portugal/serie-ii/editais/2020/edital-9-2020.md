@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,503 +310,503 @@ Bastonário e Conselho Geral
 
 Bastonário:
 
-Luís Menezes Leitão
+[nome]
 
 Vice-Presidentes:
 
-Carmo Sousa Machado
+[nome]
 
-Rui da Silva Leal
+[nome]
 
-Pedro Tenreiro Biscaia
+[nome]
 
 Vogais:
 
-Catarina Monteiro Pires
+[nome]
 
-Cláudia Feteira de Freitas
+[nome]
 
-Francisco Figueira
+[nome]
 
-Madalena Alves Pereira
+[nome]
 
-Pedro Vale Gonçalves
+[nome]
 
-Maria da Costa Santos
+[nome]
 
-Duarte Nuno Correia
+[nome]
 
-José Rodrigues Lourenço
+[nome]
 
-Márcia Teixeira
+[nome]
 
-Pedro Teixeira Reis
+[nome]
 
-Tânia Lima da Mota
+[nome]
 
-Tiago Oliveira Silva
+[nome]
 
-Margarida Simões
+[nome]
 
-Paulo Pita Soares
+[nome]
 
-Sandra Martins Leitão
+[nome]
 
-Maria Emília Morais Carneiro
+[nome]
 
-J. França Pitão
+[nome]
 
 Conselho Superior
 
-Presidente - Paula Lourenço
+Presidente - [nome]
 
 Vice-Presidentes:
 
-João Paulo Pimenta
+[nome]
 
-A. Pires de Almeida
+[nome]
 
-Teresa Pinhal
+[nome]
 
-Júlio Elvas Pinheiro
+[nome]
 
-Serena Cabrita Neto
+[nome]
 
 Vogais:
 
-Orlando Marcelo Curto
+[nome]
 
 Costa Amorim
 
-Ana Esteves da Cunha
+[nome]
 
-Vieira Martins
+[nome]
 
-Aníbal Simões
+[nome]
 
-Ana Sofia Amram
+[nome]
 
-Mira Branquinho
+[nome]
 
-Adriana Monteiro
+[nome]
 
-António Pinheiro Gonçalves
+[nome]
 
-Miguel de Azeredo Perdigão
+[nome]
 
-Ana Margarida Santos
+[nome]
 
-Paulo Silva Cunha
+[nome]
 
-Maria do Rosário Fernandes
+[nome]
 
-Victor Cunha Gomes
+[nome]
 
 Jorge M Fonseca
 
-Zilda Pinto Martins Lourenço
+[nome]
 
 Conselho Fiscal
 
-Presidente - Jorge Bacelar Gouveia
+Presidente - [nome]
 
 Vogais:
 
-Bárbara Barreiros
+[nome]
 
-Marco Vieira Nunes
+[nome]
 
-Ana Isabel Calado da Silva Pinto (ROC)
+[nome] (ROC)
 
 Conselho Regional de Lisboa
 
-Presidente - João Massano
+Presidente - [nome]
 
 Vice-Presidentes:
 
-Madalena Zenha
+[nome]
 
-Rui Tavares
+[nome]
 
-Vasco Pais Brandão
+[nome]
 
 Vogais:
 
-Ana Gradiz Correia
+[nome]
 
-Francisco Pessoa Leitão
+[nome]
 
-Ana Miragaia
+[nome]
 
-João Duarte Dias
+[nome]
 
-Carla Falcão
+[nome]
 
-João dos Reis Teixeira
+[nome]
 
-Carla Rodrigues Dias
+[nome]
 
-Jorge Humberto Bonifácio
+[nome]
 
-Dora Isabel Baptista
+[nome]
 
-Manuel Ferrador
+[nome]
 
-Maria Eduarda Proença de Carvalho
+[nome]
 
-Nuno Ricardo Guilherme
+[nome]
 
-Mariana Marques dos Santos
+[nome]
 
-Paulo Brandão
+[nome]
 
-Odília Paulo
+[nome]
 
-Paulo Miguel Encarnação
+[nome]
 
-Tiago Félix da Costa
+[nome]
 
 Conselho de Deontologia de Lisboa
 
-Presidente - Alexandra Bordalo Gonçalves
+Presidente - [nome]
 
-Paulo da Silva Almeida
+[nome]
 
-Ricardo Azevedo Saldanha
+[nome]
 
-Maria de Jesus Clemente
+[nome]
 
-Ivone Cordeiro
+[nome]
 
-Ana Leal
+[nome]
 
-José Filipe Abecassis
+[nome]
 
-José Afonso Carriço
+[nome]
 
-Maria do Céu Pinto Ganhão
+[nome]
 
-Vítor Almeida Serra
+[nome]
 
-Vanda Porto
+[nome]
 
-João Lino
+[nome]
 
-Pedro Baptista-Bastos
+[nome]
 
 Cristina L Lima
 
-Andreia Figueiredo
+[nome]
 
-Paula Cremon
+[nome]
 
-Virgílio Chambel Coelho
+[nome]
 
-José de Almeida Eusébio
+[nome]
 
-José Castelo Filipe
+[nome]
 
-Paulo Farinha Alves
+[nome]
 
 Conselho Regional do Porto
 
-Presidente - Paulo Pimenta
+Presidente - [nome]
 
 Vice-Presidentes:
 
-Maria Paula Rodrigues
+[nome]
 
-Paulo Duarte
+[nome]
 
 Vogais:
 
-André Osório de Castro
+[nome]
 
-Clara Rodrigues
+[nome]
 
-António Barbosa
+[nome]
 
-Helena Pedroso
+[nome]
 
-Carlos Frutuoso Maia
+[nome]
 
-Joana Magina
+[nome]
 
-Fernando Sousa
+[nome]
 
-Maria José Rego
+[nome]
 
-João Castro Faria
+[nome]
 
-Olga Melo
+[nome]
 
-João Martins Costa
+[nome]
 
-Paula Terrinha Ribeiro
+[nome]
 
-Jorge Barros Mendes
+[nome]
 
-Miguel Fernandes Freitas
+[nome]
 
 Conselho de Deontologia do Porto
 
-Presidente - Orlando Carvalho Leite
+Presidente - [nome]
 
-Paula Alexandra Ferreira
+[nome]
 
-Isabel Menéres Campos
+[nome]
 
-Miguel Martins Costa
+[nome]
 
-Francisco Manuel Espinhaço
+[nome]
 
-Filipa Abreu de Sousa
+[nome]
 
-Maria Emília Meira
+[nome]
 
-António Soares Peixoto
+[nome]
 
-Carlos de Faria
+[nome]
 
-Daniela Girão
+[nome]
 
-Lúcia Peres Ricon
+[nome]
 
-Luís Gouveia
+[nome]
 
-Morais Rodrigues
+[nome]
 
-Geraldina Torres
+[nome]
 
-Maria Artur Brandão
+[nome]
 
 Conselho Regional de Coimbra
 
-Presidente - António Sá Gonçalves
+Presidente - [nome]
 
 Vice-Presidente:
 
-Teresa Letras
+[nome]
 
 Vogais:
 
-João Amado
+[nome]
 
-Sílvia Carreira
+[nome]
 
-Manuel Leite da Silva
+[nome]
 
-Maria de Fátima Duro
+[nome]
 
-Abranches Pinto
+[nome]
 
-Luísa Peneda Cardoso
+[nome]
 
-Emanuel Simões
+[nome]
 
-Elisabete Monteiro
+[nome]
 
-Sandra Gil Saraiva
+[nome]
 
 Conselho de Deontologia de Coimbra
 
-Presidente - Lígia Carneiro
+Presidente - [nome]
 
 Vice-Presidentes:
 
-Francisco Mesquita
+[nome]
 
-Luís Pessoa Gaspar
+[nome]
 
 Vogais:
 
-Fernanda Conceição
+[nome]
 
-Rui M. Mendes
+[nome]
 
-Maria L. Duarte
+[nome]
 
-Graça Contente
+[nome]
 
-Sérgio Pereira
+[nome]
 
-Cláudia Nunes Vicente
+[nome]
 
-Luís Fiadeiro
+[nome]
 
-Paulo Santos
+[nome]
 
-Célia Santos
+[nome]
 
-Alexandre Barros
+[nome]
 
-Jorge Marques
+[nome]
 
-Maria Helena Mendes
+[nome]
 
 Conselho Regional de Évora
 
-Presidente - Tiago Falcão e Silva
+Presidente - [nome]
 
-Maria de Lurdes Évora
+[nome]
 
-Rui Sampaio da Silva
+[nome]
 
-Isabel Xavier Carola
+[nome]
 
-Cláudia Tique
+[nome]
 
-A. Bispo Chambel
+[nome]
 
-Cristina de Sousa
+[nome]
 
-Maria João Alves
+[nome]
 
 Conselho de Deontologia de Évora
 
-Presidente - António Espada
+Presidente - [nome]
 
-Teresa Vilhena
+[nome]
 
-Isabel Gonçalves Silva
+[nome]
 
-José Manuel Garcia
+[nome]
 
-Rui Roboredo Consciência
+[nome]
 
-Ana Fonseca e Silva
+[nome]
 
-Joana Rocha e Cunha
+[nome]
 
 Conselho Regional de Faro
 
-Presidente - Cristina Seruca Salgado
+Presidente - [nome]
 
 Vice-Presidente:
 
-Afonso Ribeiro Café
+[nome]
 
 Vogais:
 
-Sónia Reis
+[nome]
 
-Eurico Alves
+[nome]
 
-Cláudia Teodoro
+[nome]
 
-Filipe Pires Cabral
+[nome]
 
-Rui Horta
+[nome]
 
 Conselho de Deontologia de Faro
 
-Presidente - Anatília Mascarenhas
+Presidente - [nome]
 
-Maria Cristina Lopes de Brito
+[nome]
 
-Filipe Ramires
+[nome]
 
-Raquel Martinho
+[nome]
 
-Mário Monteiro
+[nome]
 
-Vera Gonçalves
+[nome]
 
-José Manuel Sosa
+[nome]
 
 Conselho Regional dos Açores
 
-Presidente - Rosa Ponte
+Presidente - [nome]
 
 Vice-Presidente:
 
-José Luis Pontes
+[nome]
 
 Vogais:
 
-Bárbara Guimarães
+[nome]
 
-Nuno Couto
+[nome]
 
-Alice Ponte
+[nome]
 
-Pedro Corvelo
+[nome]
 
 Conselho de Deontologia dos Açores
 
-Presidente - Emília Medeiros Teves
+Presidente - [nome]
 
 Vice-Presidente:
 
-Francisco Espínola
+[nome]
 
 Vogais:
 
-Graça Santos
+[nome]
 
-Pedro de La Cerda
+[nome]
 
-Sandra Pacheco de Vasconcelos
+[nome]
 
-Pedro Moniz
+[nome]
 
-Mário Garcia Pereira
+[nome]
 
 Conselho Regional da Madeira
 
-Presidente - Paula Margarido
+Presidente - [nome]
 
 Vice-Presidente:
 
-Rui Antero Pestana
+[nome]
 
 Vogais:
 
-Carla Menezes
+[nome]
 
-Patrícia Viveiros
+[nome]
 
-Eduardo Brito Rodrigues
+[nome]
 
-Manuel João Pita
+[nome]
 
 Conselho de Deontologia da Madeira
 
-Presidente - Ricardo Pereira
+Presidente - [nome]
 
 Vice-Presidente:
 
-Filipa Nepomuceno
+[nome]
 
 Vogais:
 
-Saldanha Cardoso
+[nome]
 
-Sara Drummond Borges
+[nome]
 
-Jorge Spínola
+[nome]
 
-Mariela Brazão Pinto
+[nome]
 
-António Miguel Freitas
+[nome]
 
 Caixa de Previdência dos Advogados e Solicitadores
 
 Direção
 
-Presidente - Carlos Pinto de Abreu
+Presidente - [nome]
 
-Susana Afonso
+[nome]
 
-Victor Alves Coelho
+[nome]
 
-Catarina Mascarenhas
+[nome]
 
 Conselho de Fiscalização
 
-Elisabete Grangeia (Membro Efetivo)
+[nome] (Membro Efetivo)
 
-Jaime Medeiros (Membro Suplente)
+[nome] (Membro Suplente)
 
 20 de dezembro de 2019. - O Presidente da Comissão Eleitoral e Presidente da Assembleia Eletiva, Ricardo Brazete.
 

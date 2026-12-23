@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1340/2003 - AP. - Por deliberação do conselho de administração do Hospital do Conde do Bracial de 26 de Junho de 2003, ratificada por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 30 de Julho de 2003:
 
-Benedita Maria Caeiro Coelho Afonso - autorizada a celebração de contrato de trabalho a termo certo para exercer as funções de técnico de análises clínicas e saúde pública, dezasseis horas semanais, pelo prazo de três meses, nos termos do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com início em 9 de Julho de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração de contrato de trabalho a termo certo para exercer as funções de técnico de análises clínicas e saúde pública, dezasseis horas semanais, pelo prazo de três meses, nos termos do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com início em 9 de Julho de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Agosto de 2003. - O Administrador-Delegado, Varandas de Sousa.

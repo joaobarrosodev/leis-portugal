@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 1911/2000 (2.ª série). - Por portaria de 16 de Novembro de 2000 do GEN CEME, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto, o seguinte militar:
 
-MAJ INF 00624685, Nuno Álvaro Pereira Bastos Rocha.
+MAJ INF [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 16 de Outubro de 2000, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Fica na situação de supranumerário, no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando temporariamente uma vaga do QE de superior de apoio.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR INF 06211979, Carlos Alberto Abecassis Vargas Capa de Brito.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR INF [número], [nome].
 
 20 de Novembro de 2000. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, COR ART.

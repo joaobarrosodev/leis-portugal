@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ O Regulamento de Remunerações dos Órgãos Sociais, previsto no artigo 125.º 
 
 Entende-se, ao abrigo do previsto no artigo 125.º do EOE, e do volume de trabalho inerente, que doravante, não só o cargo de Bastonário está sujeito a remuneração, mas também, o cargo de Provedor, e sempre que se justifique e em dimensão adequada, os cargos de Vice-presidentes Nacionais e de Presidentes de Conselhos Diretivos Regionais. Admite-se também a criação de senhas de presença para os membros da Assembleia de Representantes, aquando da realização das respetivas reuniões de Assembleia e sempre que se confirmarem as suas presenças na totalidade do evento.
 
-A presente versão estará patente no portal da Ordem dos Engenheiros para efeito de recolha de comentários no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão estará patente no portal da Ordem dos Engenheiros para efeito de recolha de comentários no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ###### Artigo 1.º — Objeto
 

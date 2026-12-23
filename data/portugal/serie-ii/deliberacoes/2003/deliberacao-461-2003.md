@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 461/2003. - Por deliberação do conselho de administração deste Centro de 6 de Março de 2003:
 
-Arminda Oliveira Almeida, assistente administrativa, da carreira de assistente administrativo, do quadro deste Centro, escalão 6, índice 240, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 5, índice 260, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], assistente administrativa, da carreira de assistente administrativo, do quadro deste Centro, escalão 6, índice 240, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 5, índice 260, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
-Andrelina Maria Jesus Oliveira Costa Pinto, assistente administrativa, da carreira de assistente administrativo, do quadro deste Centro, escalão 6, índice 240, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 5, índice 260, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], assistente administrativa, da carreira de assistente administrativo, do quadro deste Centro, escalão 6, índice 240, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 5, índice 260, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
-Maria Clara Cruz Santos, assistente administrativa, da carreira de assistente administrativo, do quadro deste Centro, escalão 2, índice 202, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 1, índice 215, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], assistente administrativa, da carreira de assistente administrativo, do quadro deste Centro, escalão 2, índice 202, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 1, índice 215, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
-Maria Dedalina Rodrigues Jorge, assistente administrativa, da carreira de assistente administrativo, do quadro de vinculação do distrito de Coimbra, escalão 6, índice 240, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 5, índice 260, do quadro deste Centro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], assistente administrativa, da carreira de assistente administrativo, do quadro de vinculação do distrito de Coimbra, escalão 6, índice 240, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assistente administrativa principal, escalão 5, índice 260, do quadro deste Centro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

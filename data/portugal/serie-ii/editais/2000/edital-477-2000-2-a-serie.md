@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,15 +198,15 @@ Presidente - Maria Gabriela do Nascimento Martins Cavaco Calado, presidente do c
 
 Vogais efectivos:
 
-Manuel Agostinho Matos Fernandes, professor-adjunto da Escola Superior de Enfermagem de São João de Deus.
+[nome], professor-adjunto da Escola Superior de Enfermagem de São João de Deus.
 
-João Barradas Ferreira Durão, professor-adjunto da Escola Superior de Enfermagem de São João de Deus.
+[nome], professor-adjunto da Escola Superior de Enfermagem de São João de Deus.
 
 Vogais suplentes:
 
-Manuel José Lopes, professor-adjunto da Escola Superior de Enfermagem de São João de Deus.
+[nome], professor-adjunto da Escola Superior de Enfermagem de São João de Deus.
 
-Maria Felícia Canaverde Pereira, professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
 
 16 - O júri reserva-se a possibilidade de solicitar informações complementares, se tal for considerado necessário.
 

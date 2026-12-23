@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2244319:por
 title: Portaria n.º 508/2008
 short_title: null
-summary: Promoção a alferes da aspirante RC NIM 08912898, Inês Sofia dos Santos Reis Umbelino
+summary: Promoção a alferes da aspirante RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Manda o Chefe de Estado-Maior do Exército promover ao posto de alferes desde 10 de Julho de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, a aspirante a oficial a seguir mencionada:
 
-ASP RC NIM 08912898, Inês Sofia dos Santos Reis Umbelino - RAAA 1.
+ASP RC NIM [número], [nome] - RAAA 1.
 
-28 de Novembro de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+28 de Novembro de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

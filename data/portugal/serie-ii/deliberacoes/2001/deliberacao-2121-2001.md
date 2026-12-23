@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Deliberação n.º 2121/2001. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 22 de Outubro de 2001:
 
-Dr.ª Paula Fernanda Cadilhe Ribeiro, juíza de direito, a exercer funções, em comissão permanente de serviço, no Tribunal Tributário de 1.ª Instância de Aveiro - transferida, a seu pedido, para o Tribunal Tributário de 1.ª Instância de Viseu.
+Dr.ª [nome], juíza de direito, a exercer funções, em comissão permanente de serviço, no Tribunal Tributário de 1.ª Instância de Aveiro - transferida, a seu pedido, para o Tribunal Tributário de 1.ª Instância de Viseu.
 
 (Prazo para a posse: cinco dias.)
 

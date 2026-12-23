@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,43 +95,43 @@ Ao abrigo da alínea h) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 162/2007](
 
 1 - No n.º 1, alínea l), onde se lê:
 
-«Dr. Eduardo Gomes da Silva, médico, especialista em medicina interna, do Hospital de São José - Centro Hospitalar Lisboa Central, E. P. E.;»
+«Dr. [nome], médico, especialista em medicina interna, do Hospital de São José - Centro Hospitalar Lisboa Central, E. P. E.;»
 
 deve ler-se:
 
-«Dr. Eduardo José Gomes da Silva, médico, especialista em medicina interna e subespecialista em medicina intensiva do Centro Hospitalar de Lisboa Central, E. P. E.;»
+«Dr. [nome], médico, especialista em medicina interna e subespecialista em medicina intensiva do Centro Hospitalar de Lisboa Central, E. P. E.;»
 
 2 - No n.º 1, alínea n), onde se lê:
 
-«Dr.ª Paula Broeiro, médica, especialista em medicina geral e familiar do Centro de Saúde de Sintra;»
+«Dr.ª [nome], médica, especialista em medicina geral e familiar do Centro de Saúde de Sintra;»
 
 deve ler-se:
 
-«Dr.ª Paula Broeiro, médica, especialista em medicina geral e familiar do Centro de Saúde do Lumiar;»
+«Dr.ª [nome], médica, especialista em medicina geral e familiar do Centro de Saúde do Lumiar;»
 
 3 - No n.º 1, alínea r), onde se lê:
 
-«Dr. Renato SottoMayor, médico, especialista em pneumologia do Hospital de Santa Maria - Centro Hospitalar Lisboa Norte, E. P. E.;»
+«Dr. [nome], médico, especialista em pneumologia do Hospital de Santa Maria - Centro Hospitalar Lisboa Norte, E. P. E.;»
 
 deve ler-se:
 
-«Dr. Renato Júlio SottoMayor de Azevedo e Castro, médico, especialista em pneumologia do Hospital de Santa Maria, Centro Hospitalar Lisboa Norte, E. P. E.;»
+«Dr. [nome], médico, especialista em pneumologia do Hospital de Santa Maria, Centro Hospitalar Lisboa Norte, E. P. E.;»
 
 4 - No n.º 1, alínea ae), onde se lê:
 
-«Dr.ª Felismina Ferreira, farmacêutica, especialista em indústria farmacêutica, do INFARMED, I. P.;»
+«Dr.ª [nome], farmacêutica, especialista em indústria farmacêutica, do INFARMED, I. P.;»
 
 deve ler-se:
 
-«Dr.ª Felismina Ferreira, farmacêutica, especialista em indústria farmacêutica, do INSA, I. P.;»
+«Dr.ª [nome], farmacêutica, especialista em indústria farmacêutica, do INSA, I. P.;»
 
 5 - No n.º 1, alínea ai), onde se lê:
 
-«Dr.ª Leonor Meisel, médica veterinária, do INFARMED, I. P.;»
+«Dr.ª [nome], médica veterinária, do INFARMED, I. P.;»
 
 deve ler-se:
 
-«Doutora Leonor Meisel, médica veterinária, do INFARMED, I. P.;»
+«Doutora [nome], médica veterinária, do INFARMED, I. P.;»
 
 13 de Julho de 2010. - O Secretário-Geral, João Nabais.
 

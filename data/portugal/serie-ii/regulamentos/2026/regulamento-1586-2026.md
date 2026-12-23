@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ d) Terem obtido aproveitamento escolar no ano letivo anterior, tal como definido
 
 ###### Artigo 6.º — Candidatura
 
-1 - A candidatura pode ser apresentada através do e-mail da Junta de Freguesia de Freiriz, jf.freiriz@gmail.com, com o assunto «bolsa de estudo ensino superior», ou presencialmente na sede da Junta de Freguesia.
+1 - A candidatura pode ser apresentada através do e-mail da Junta de Freguesia de Freiriz, [número], com o assunto «bolsa de estudo ensino superior», ou presencialmente na sede da Junta de Freguesia.
 
 2 - A candidatura deve ser instruída com a seguinte documentação:
 

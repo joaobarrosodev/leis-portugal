@@ -31,7 +31,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:215371754:por#n-9'
     detail: '[Despacho n.º 706/2022], 17 de janeiro'
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ validation:
 
 # Despacho n.º 706/2022
 
-Nos termos do disposto no n.º 4 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no artigo 9.º e n.º 5 do artigo 49.º dos Estatutos da Universidade de Coimbra (UC), na alínea a) do n.º 2 do artigo 34.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 239/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2007-639289), de 19 de junho, no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, e na alínea b) do n.º 2 do [Despacho n.º 3164/2020](https://diariodarepublica.pt/dr/detalhe/despacho/3164-2020-130070412), de 10 de março, delego e subdelego, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, na Diretora da Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra, Professora Doutora Maria Paula Barbas de Albuquerque Paixão, com possibilidade de subdelegação - exceto se estiver expressamente indicado o contrário -, nos termos da lei, no que ao âmbito da Unidade Orgânica diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
+Nos termos do disposto no n.º 4 do artigo 92.º do Regime Jurídico das Instituições de Ensino Superior (RJIES), constante da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no artigo 9.º e n.º 5 do artigo 49.º dos Estatutos da Universidade de Coimbra (UC), na alínea a) do n.º 2 do artigo 34.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 239/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2007-639289), de 19 de junho, no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, e na alínea b) do n.º 2 do [Despacho n.º 3164/2020](https://diariodarepublica.pt/dr/detalhe/despacho/3164-2020-130070412), de 10 de março, delego e subdelego, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código do Procedimento Administrativo, as competências seguidamente enunciadas, na Diretora da Faculdade de Psicologia e de Ciências da Educação da Universidade de Coimbra, Professora [nome], com possibilidade de subdelegação - exceto se estiver expressamente indicado o contrário -, nos termos da lei, no que ao âmbito da Unidade Orgânica diz respeito e desde que esteja assegurada a prévia cabimentação orçamental, nos casos com incidência financeira:
 
 1 - No âmbito da gestão financeira
 
@@ -250,7 +252,7 @@ iii) Nomear o instrutor ou inquiridor, consoante o caso;
 
 iv) Decidir e aplicar as sanções disciplinares previstas nas alíneas a) e b) do n.º 5 do artigo 75.º do RJIES.
 
-7 - Consideram-se ratificados todos os atos que, cabendo no âmbito da presente delegação, hajam sido praticados pela Diretora da Faculdade de Psicologia e de Ciências da Educação, Doutora Maria Paula Barbas de Albuquerque Paixão, desde 16 de setembro de 2021, até à data da publicação do presente despacho.
+7 - Consideram-se ratificados todos os atos que, cabendo no âmbito da presente delegação, hajam sido praticados pela Diretora da Faculdade de Psicologia e de Ciências da Educação, Doutora [nome], desde 16 de setembro de 2021, até à data da publicação do presente despacho.
 
 24 de setembro de 2021. - O Reitor, Amílcar Falcão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,14 +262,14 @@ Entrevista profissional de selecção.
 
 17 - Constituição do júri - o júri do concurso, que será simultaneamente o júri de estágio, terá a constituição que a seguir se refere, sendo o respectivo presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal efectivo:
 
-Presidente do júri - Engenheiro Paulo Jorge Pinto Leitão, professor-adjunto da Escola Superior de Tecnologia e de Gestão deste Instituto.
+Presidente do júri - Engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia e de Gestão deste Instituto.
 
 Vogais efectivos:
 
-Engenheiros José Augusto Almeida Pinheiro de Carvalho e Américo Vicente Teixeira Leite, professores-adjuntos da Escola Superior de Tecnologia e de Gestão deste Instituto.
+Engenheiros [nome], professores-adjuntos da Escola Superior de Tecnologia e de Gestão deste Instituto.
 
 Vogais suplentes:
 
-Engenheiros Fernando Jorge Coutinho Monteiro e João Paulo Ramos Teixeira, professores-adjuntos da Escola Superior de Tecnologia e de Gestão deste Instituto.
+Engenheiros [nome], professores-adjuntos da Escola Superior de Tecnologia e de Gestão deste Instituto.
 
 21 de Fevereiro de 2002. - O Presidente,(Assinatura ilegível.)

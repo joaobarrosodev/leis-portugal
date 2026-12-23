@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Onde se lê:
 
-«Designa o licenciado António Domingos Fernandes Alves da Costa, em comissão de serviço pelo período de três anos, renovável, para o cargo de delegado distrital de Setúbal da Direção Regional de Mobilidade e dos Transportes de Lisboa e Vale do Tejo.»
+«Designa o licenciado [nome], em comissão de serviço pelo período de três anos, renovável, para o cargo de delegado distrital de Setúbal da Direção Regional de Mobilidade e dos Transportes de Lisboa e Vale do Tejo.»
 
 deve ler-se:
 
-«Renovação da comissão de serviço pelo período de três anos, renovável, do licenciado António Domingos Fernandes Alves da Costa, para o cargo de delegado distrital de Setúbal da Direção Regional de Mobilidade e dos Transportes de Lisboa e Vale do Tejo.»
+«Renovação da comissão de serviço pelo período de três anos, renovável, do licenciado [nome], para o cargo de delegado distrital de Setúbal da Direção Regional de Mobilidade e dos Transportes de Lisboa e Vale do Tejo.»
 
 31 de julho de 2025. - O Conselho Diretivo: João Jesus Caetano, presidente - Maria da Luz Rodrigues António, vogal - Pedro Miguel Guerreiro Silva, vogal.
 

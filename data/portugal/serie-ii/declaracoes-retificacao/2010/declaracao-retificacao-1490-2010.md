@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:920810:por
 title: Declaração de Rectificação n.º 1490/2010
 short_title: null
-summary: Rectificação respeitante ao Doutor José António Cadima Ribeiro, membro do júri do concurso para professor catedrático
-  da Faculdade de Economia da Universidade do Porto
+summary: Rectificação respeitante ao Doutor [nome], membro do júri do concurso para professor catedrático da Faculdade de
+  Economia da Universidade do Porto
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1490/2010
 
-Para os devidos efeitos se rectifica que no edital n.º 598/2010, publicado no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, relativo à abertura de concurso documental para um professor catedrático da área disciplinar de Economia da Faculdade de Economia da Universidade do Porto, a p. 32 399, no que diz respeito à constituição do júri, onde se lê «Professor Doutor José António Cadima Ribeiro, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa» deve ler-se «Professor Doutor José António Cadima Ribeiro, Professor Catedrático da Escola de Economia e Gestão da Universidade do Minho».
+Para os devidos efeitos se rectifica que no edital n.º 598/2010, publicado no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, relativo à abertura de concurso documental para um professor catedrático da área disciplinar de Economia da Faculdade de Economia da Universidade do Porto, a p. 32 399, no que diz respeito à constituição do júri, onde se lê «Professor Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa» deve ler-se «Professor Doutor [nome], Professor Catedrático da Escola de Economia e Gestão da Universidade do Minho».
 
 20 de Julho de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

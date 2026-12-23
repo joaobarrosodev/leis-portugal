@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1243/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 2 de Fevereiro de 2005, foi ratificada a renovação dos contratos de trabalho a termo resolutivo certo, celebrados pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, com as seguintes assistentes administrativas do Centro de Saúde de Amarante:
 
-Ana Isabel Teixeira Zé Senhor - início em 19 de Outubro de 2004.
+[nome] - início em 19 de Outubro de 2004.
 
-Bruno António Pinto Silva Santos - início em 21 de Outubro de 2004.
+[nome] - início em 21 de Outubro de 2004.
 
-Francisco Paulo Oliveira Silva - início em 19 de Outubro de 2004.
+[nome] - início em 19 de Outubro de 2004.
 
-Maria Teresa Teixeira Ferreira - início em 19 de Outubro de 2004.
+[nome] - início em 19 de Outubro de 2004.
 
 21 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

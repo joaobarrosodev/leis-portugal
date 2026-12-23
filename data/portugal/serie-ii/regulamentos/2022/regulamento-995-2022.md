@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ O referido regulamento entra em vigor no dia útil seguinte ao da sua publicaç�
 
 1.ª Alteração ao Regulamento dos Transportes Rodoviários Locais Coletivos de Passageiros Interfreguesias do Município de Arruda dos Vinhos
 
-TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda)
+TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome])
 
 Preâmbulo
 
@@ -215,7 +217,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 Regulamento dos Transportes Rodoviários Locais Coletivos de Passageiros Interfreguesias do Município de Arruda dos Vinhos
 
-TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda)
+TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome])
 
 Republicação
 
@@ -253,7 +255,7 @@ O presente Regulamento enquadra-se no disposto na [Lei n.º 52/2015](https://dia
 
 1 - Através do presente Regulamento são estabelecidas e definidas as regras e condições a que devem obedecer o funcionamento e a utilização do sistema de transportes rodoviários locais coletivos de passageiros interfreguesias do Município de Arruda dos Vinhos.
 
-2 - O sistema referido no número anterior terá a designação de TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda).
+2 - O sistema referido no número anterior terá a designação de TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome]).
 
 3 - A designação mencionada no número anterior poderá ser alterada mediante deliberação fundamentada da Câmara Municipal.
 
@@ -435,7 +437,7 @@ O presente regulamento entre em vigor no dia seguinte ao da sua publicação no 
 
 Regulamento dos Transportes Rodoviários Locais Coletivos de Passageiros Interfreguesias do Município de Arruda dos Vinhos
 
-TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, S. Tiago dos Velhos e Arruda)
+TUA-CASA (Transportes Urbanos de Arruda dos Vinhos - Cardosas, Arranhó, [nome])
 
 ## ANEXO II — Circuitos e horários
 

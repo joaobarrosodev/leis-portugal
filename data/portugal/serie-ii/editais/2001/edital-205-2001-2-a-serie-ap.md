@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Mais se torna público, que as reclamações ou sugestões a que haja lugar, dev
 
 Para constar e legais efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, António Maria da Silva Andrade, chefe da Divisão Técnico Administrativa, o subscrevi.
+E eu, [nome], chefe da Divisão Técnico Administrativa, o subscrevi.
 
 10 de Abril de 2001. - O Presidente da Câmara, Albertino Teixeira da Mota e Silva.

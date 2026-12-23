@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Deliberação n.º 435/2005 - AP. - Por deliberação de sessão de 3 de Maio de
 
 Celebrados contratos de trabalho a termo certo, nos termos do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo prazo de três meses, eventualmente renováveis por igual período até ao limite de seis meses, para o exercício de funções correspondentes à categoria de enfermeiro do nível I, com efeitos às datas abaixo indicadas:
 
-Maria Teresa Clemente Vazquez - 5 de Maio de 2004.
+[nome] - 5 de Maio de 2004.
 
-Susana Lucília Magalhães Ferreira Simões - 11 de Maio de 2004.
+[nome] - 11 de Maio de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

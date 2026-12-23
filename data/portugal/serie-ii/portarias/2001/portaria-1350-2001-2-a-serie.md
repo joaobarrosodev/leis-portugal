@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,92 +106,92 @@ Alferes:
 
 Oficiais TINF:
 
-ASPOF TINF 129429-G, Licínio José Zacarias Patrício - COAA.
+ASPOF TINF [número], [nome] - COAA.
 
-ASPOF TINF 129424-F, Adriano da Silva Gaspar - DGMFA.
+ASPOF TINF [número], [nome] - DGMFA.
 
-ASPOF TINF 129430-L, Pedro Jorge da Silva Moutinho - BA5.
+ASPOF TINF [número], [nome] - BA5.
 
-ASPOF TINF 129431-J, Marco Miguel Fernandes da Silva - DINFA.
+ASPOF TINF [número], [nome] - DINFA.
 
-ASPOF TINF 129417-C, Maria Filipa Pinto e Carvalho - BALUM.
+ASPOF TINF [número], [nome] - BALUM.
 
-ASPOF TINF 129436-K, Alexandre Cardoso Ruivinho - BA4.
+ASPOF TINF [número], [nome] - BA4.
 
 Oficiais TMMA:
 
-ASPOF TMMA 129421-A, Paulo Fernando Fonseca Costa - BA1.
+ASPOF TMMA [número], [nome] - BA1.
 
-ASPOF TMMA 129444-L, Francisco Joel Correia Gomes - BA11.
+ASPOF TMMA [número], [nome] - BA11.
 
-ASPOF TMMA 129423-H, André Macatrão Limpinho - BA6.
+ASPOF TMMA [número], [nome] - BA6.
 
-ASPOF TMMA 129419-K, Nuno Manuel Monteiro Pereira - BA4.
+ASPOF TMMA [número], [nome] - BA4.
 
 Oficiais TMMT:
 
-ASPOF TMMT 129347-J, Bruno Rafael Alves dos Prazeres - BA1.
+ASPOF TMMT [número], [nome] - BA1.
 
-ASPOF TMMT 129350-J, Vítor Manuel Barbosa Fonseca - GEAFA.
+ASPOF TMMT [número], [nome] - GEAFA.
 
-ASPOF TMMT 129351-G, Paulo Alexandre Couto Teixeira dos Santos - BA5.
+ASPOF TMMT [número], [nome] - BA5.
 
-ASPOF TMMT 129346-L, José Manuel Carneiro Nogueira - BA4.
+ASPOF TMMT [número], [nome] - BA4.
 
-ASPOF TMMT 129345-B, Júlio Manuel Marques Sarabanda - RT.
+ASPOF TMMT [número], [nome] - RT.
 
-ASPOF TMMT 129468-H, Nuno Miguel Gomes Correia de Andrade - GAEMFA.
+ASPOF TMMT [número], [nome] - GAEMFA.
 
-ASPOF TMMT 129349-E, Miguel Varanda Reis de Matos - COAA.
+ASPOF TMMT [número], [nome] - COAA.
 
-ASPOF TMMT 129546-C, Jorge Alberto de Brito Ramalho - BA11.
+ASPOF TMMT [número], [nome] - BA11.
 
 Oficiais TMMEL:
 
-ASPOF TMMEL 129434-C, Nuno Alexandre Luís Dias - CFMTFA.
+ASPOF TMMEL [número], [nome] - CFMTFA.
 
-ASPOF TMMEL 129414-J, César Ricardo Duarte das Neves - BA1.
+ASPOF TMMEL [número], [nome] - BA1.
 
-ASPOF TMMEL 129420-C, João Miguel Dias Botelho - GAEMFA.
+ASPOF TMMEL [número], [nome] - GAEMFA.
 
-ASPOF TMMEL 129440-H, Rui Manuel de Mendonça Lourenço - BA4.
+ASPOF TMMEL [número], [nome] - BA4.
 
 Oficiais TMAEQ:
 
-ASPOF TMAEQ 129466-A, Clarisse Cândida dos Santos Nogueira - DMA/RA.
+ASPOF TMAEQ [número], [nome] - DMA/RA.
 
-ASPOF TMAEQ 129438-F, Gonçalo Ricardo Ferreira Carreira - BA1.
+ASPOF TMAEQ [número], [nome] - BA1.
 
-ASPOF TMAEQ 129441-F, Luís Filipe Lopes Guicho - CFMTFA.
+ASPOF TMAEQ [número], [nome] - CFMTFA.
 
-ASPOF TMAEQ 129442-D, Gonçalo Filipe Carreira Reixa - BA5.
+ASPOF TMAEQ [número], [nome] - BA5.
 
-ASPOF TMAEQ 129427-L, Nuno Miguel da Silva Martins - BA11.
+ASPOF TMAEQ [número], [nome] - BA11.
 
 Oficiais TPAA:
 
-ASPOF TPAA 129439-D, Marco Paulo Wong Carvalho - DGMFA.
+ASPOF TPAA [número], [nome] - DGMFA.
 
-ASPOF TPAA 129418-A, Énia Sueli dos Prazeres Pires Bento - DF.
+ASPOF TPAA [número], [nome] - DF.
 
-ASPOF TPAA 129445-J, Vítor Emanuel de Carvalho Rodrigues de Almeida - CPSIFA.
+ASPOF TPAA [número], [nome] - CPSIFA.
 
-ASPOF TPAA 129415-G, Pedro Nuno Sales Duque - DF.
+ASPOF TPAA [número], [nome] - DF.
 
-ASPOF TPAA 129428-J, Tiago Miguel Antunes Teotóneo - DP.
+ASPOF TPAA [número], [nome] - DP.
 
-ASPOF TPAA 129413-L, Pedro Tiago da Silva Pereira da Terra - DP.
+ASPOF TPAA [número], [nome] - DP.
 
-ASPOF TPAA 129433-E, Tiago Pereira Valente - BA1.
+ASPOF TPAA [número], [nome] - BA1.
 
-ASPOF TPAA 129432-G, Vanessa Ferreira Borges Gerardo - DF.
+ASPOF TPAA [número], [nome] - DF.
 
-ASPOF TPAA 129437-H, Inês Mesquita de Sousa - DF.
+ASPOF TPAA [número], [nome] - DF.
 
-ASPOF TPAA 129443-B, David Alexandre Alcacarenho Santos - BA4.
+ASPOF TPAA [número], [nome] - BA4.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Junho de 2001.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-28 de Junho de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+28 de Junho de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1712/2009
 
-Por ter sido publicado com inexactidão no DR 2.ª Série, n.º 130 de 8 de Julho de 2009, o Despacho n.º 15553/2009, rectifica-se onde se lê "Vitor Manuel Freira Manteigas" deve ler-se "Vitor José Freira Manteigas".
+Por ter sido publicado com inexactidão no DR 2.ª Série, n.º 130 de 8 de Julho de 2009, o Despacho n.º 15553/2009, rectifica-se onde se lê "[nome]" deve ler-se "[nome]".
 
 8 de Julho de 2009. - O Administrador, António José Carvalho Marques.
 

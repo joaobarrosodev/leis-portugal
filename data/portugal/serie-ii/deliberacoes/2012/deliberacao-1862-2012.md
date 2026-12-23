@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2585084:por
 title: Deliberação n.º 1862/2012
 short_title: null
-summary: Licença sem vencimento da técnica Ana Paula Ferreira
+summary: Licença sem vencimento da técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 18/09/2012:
 
-Ana Paula Marques Ferreira, Técnica Diagnóstico e Terapêutica, em Regime Contrato de Trabalho em Funções Públicas, deste Hospital inicia situação de licença sem vencimento a partir de 03/09/2012 nos termos do artigo 47.º do Dec. [Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), de 31/3.
+[nome], Técnica Diagnóstico e Terapêutica, em Regime Contrato de Trabalho em Funções Públicas, deste Hospital inicia situação de licença sem vencimento a partir de 03/09/2012 nos termos do artigo 47.º do Dec. [Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), de 31/3.
 
-26/11/2012. - O Responsável dos RH, Lídia Regala.
+26/11/2012. - O Responsável dos RH, [nome].
 
 206559027

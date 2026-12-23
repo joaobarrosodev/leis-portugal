@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2088/2004 - AP. - Por deliberação de 15 de Setembro de 2004 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Vítor Hugo Martins Ferreira Silva, enfermeiro - autorizada a rescisão do contrato administrativo de provimento celebrado com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com efeitos a partir de 29 de Abril de 2004.
+[nome], enfermeiro - autorizada a rescisão do contrato administrativo de provimento celebrado com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Paranhos, com efeitos a partir de 29 de Abril de 2004.
 
 12 de Outubro de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

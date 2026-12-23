@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1798070:por
 title: Deliberação n.º 34/2009
 short_title: null
-summary: Alteração de posicionamento remuneratório de Ana Paula Gonçalves
+summary: Alteração de posicionamento remuneratório de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Para os devidos efeitos, torna-se público considerando que:
 
-1 - A assistente administrativo especialista do quadro de pessoal da Junta de Freguesia de Almancil, Ana Paula Mendonça Correia Gonçalves, entrou ao serviço desta Junta de Freguesia em 16 de Junho de 1980, mediante nomeação após concurso externo, com a categoria de escrituraria dactilografa de 2.ª classe, tendo sido afecta funcionalmente a todos os serviços de secretaria incluindo tesouraria e contabilidade da Junta de Freguesia de Almancil.
+1 - A assistente administrativo especialista do quadro de pessoal da Junta de Freguesia de Almancil, [nome], entrou ao serviço desta Junta de Freguesia em 16 de Junho de 1980, mediante nomeação após concurso externo, com a categoria de escrituraria dactilografa de 2.ª classe, tendo sido afecta funcionalmente a todos os serviços de secretaria incluindo tesouraria e contabilidade da Junta de Freguesia de Almancil.
 
 2 - Em Novembro de 1984, foi nomeada para o cargo de 3.º oficial administrativo, na sequência de concurso interno de provimento.
 
@@ -126,7 +128,7 @@ Assegura conforme procedimentos estabelecidos pela Junta de Freguesia de Almanci
 
 9 - Sempre contribuiu ao máximo com o seu trabalho manual e intelectual para o melhoramento dos serviços e o bom funcionamento da Junta de Freguesia de Almancil, sem nunca ter requerido o correspondente em prémios, ou horas extraordinárias.
 
-10 - O desempenho excepcional obtido pela funcionaria, Ana Paula Mendonça Correia Gonçalves, na ultima avaliação de desempenho referente ao ano de 2007, cifrou-se numa menção quantitativa de 5,00 e qualitativa de Excelente.
+10 - O desempenho excepcional obtido pela funcionaria, [nome], na ultima avaliação de desempenho referente ao ano de 2007, cifrou-se numa menção quantitativa de 5,00 e qualitativa de Excelente.
 
 11 - A presente situação, nos termos do artigo 113.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, também obriga a que cumulativamente se encontrem preenchidos os dois requisitos, a saber:
 
@@ -136,15 +138,15 @@ E tenham tido lugar nos termos das Leis n.º 10/2004 de 22 de Marco e 15/2006 de
 
 12 - O Conselho Coordenador de Avaliação foi, conforme determinado no n.º 2 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro ouvido em devido tempo.
 
-O Executivo da Junta de Freguesia de Almancil, reunido em 11 de Novembro de 2008, deliberou, que a assistente administrativa especialista, Ana Paula Mendonça Correia Gonçalves seja aplicado a título de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º do diploma supra mencionado, ou seja, que a funcionária altere o seu posicionamento remuneratório na sua categoria para o quarto escalão do índice remuneratório 316 da tabela salarial aplicada a função pública, cujo vencimento corresponde ao valor de 1054,21 (euro).
+O Executivo da Junta de Freguesia de Almancil, reunido em 11 de Novembro de 2008, deliberou, que a assistente administrativa especialista, [nome] seja aplicado a título de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º do diploma supra mencionado, ou seja, que a funcionária altere o seu posicionamento remuneratório na sua categoria para o quarto escalão do índice remuneratório 316 da tabela salarial aplicada a função pública, cujo vencimento corresponde ao valor de 1054,21 (euro).
 
-Parecer do conselho de coordenação da avaliação sobre alteração do posicionamento remuneratório da assistente administrativa especialista Ana Paula Mendonça Correia Gonçalves, nos termos do artigo 48.º da Lei n.º 12-A72008, de 27 de Fevereiro.
+Parecer do conselho de coordenação da avaliação sobre alteração do posicionamento remuneratório da assistente administrativa especialista [nome], nos termos do artigo 48.º da Lei n.º 12-A72008, de 27 de Fevereiro.
 
-Tendo em vista a apreciação da alteração do posicionamento remuneratório da assistente administrativa especialista Ana Paula Mendonça Correia Gonçalves, nos termos do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro que veio estabelecer os Regimes de Vinculação, Carreiras e de Remunerações dos trabalhadores que exercem funções públicas, o Conselho de Coordenação da Avaliação (CCA), reuniu-se em 13 de Novembro do corrente ano, a fim de emitir parecer da exigência que consta no n.º 4 do artigo 48.º do referido diploma legal.
+Tendo em vista a apreciação da alteração do posicionamento remuneratório da assistente administrativa especialista [nome], nos termos do disposto no artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro que veio estabelecer os Regimes de Vinculação, Carreiras e de Remunerações dos trabalhadores que exercem funções públicas, o Conselho de Coordenação da Avaliação (CCA), reuniu-se em 13 de Novembro do corrente ano, a fim de emitir parecer da exigência que consta no n.º 4 do artigo 48.º do referido diploma legal.
 
 Considerando:
 
-O desempenho excepcional obtido pela funcionária Ana Paula Mendonça Correia Gonçalves na sua ultima avaliação de desempenho referente ao ano de 2007;
+O desempenho excepcional obtido pela funcionária [nome] na sua ultima avaliação de desempenho referente ao ano de 2007;
 
 Que o resultado das avaliações feitas ao abrigo da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273) de 22 de Marco, que aprovou o Sistema Integrado de Avaliação de Desempenho da Administração Pública, sempre revelou um elevado nível de desempenho por parte da funcionária.
 
@@ -152,9 +154,9 @@ O contexto laboral em que a funcionária se encontra inserida, ou seja, para al�
 
 Toda a sua carreira profissional, a inquestionável competência profissional, bem como os resultados alcançados ao longo dos anos, e justo que a funcionária em causa seja merecedora de uma progressão na sua carreira profissional.
 
-O Conselho Coordenador de Avaliação e de parecer que, face ao que atrás foi mencionado e relevando para o efeito as deliberações unânimes tomadas na presente reunião, conforme o disposto no n.º 2 do artigo 48.º, da já mencionada [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), que a funcionaria Ana Paula Mendonça Correia Gonçalves se aplique, a titulo de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o estabelecido no artigo 48.º, ou seja, que a funcionaria possa usufruir de uma alteração de posicionamento remuneratório na sua categoria para a terceira posição imediatamente a seguir aquela em que actualmente se encontra.
+O Conselho Coordenador de Avaliação e de parecer que, face ao que atrás foi mencionado e relevando para o efeito as deliberações unânimes tomadas na presente reunião, conforme o disposto no n.º 2 do artigo 48.º, da já mencionada [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), que a funcionaria [nome] se aplique, a titulo de excepção e devidamente enquadrado na possibilidade de promoção como medida gestionária que assiste a este Organismo, o estabelecido no artigo 48.º, ou seja, que a funcionaria possa usufruir de uma alteração de posicionamento remuneratório na sua categoria para a terceira posição imediatamente a seguir aquela em que actualmente se encontra.
 
-13 de Novembro de 2008. - O Conselho de Coordenação da Avaliação: João Martins - João Silva - Nuno Banha.
+13 de Novembro de 2008. - O Conselho de Coordenação da Avaliação: [nome] - [nome] - [nome].
 
 11 de Novembro de 2008. - O Presidente, João Manuel de Sousa Martins.
 

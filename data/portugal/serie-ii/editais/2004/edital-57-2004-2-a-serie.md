@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,22 +156,22 @@ Lição de acordo com a alínea a) do n.º 1 no âmbito em que é aberto o concu
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Prof.ª Doutora Maria Ana de Carvalho Viana de Baptista, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Presidente - Prof.ª [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Prof. Doutor António Adão da Fonseca, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Prof. [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Prof. Doutor Fernando António Baptista Branco, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Prof. Doutor João Fernandes de Almeida, professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Prof. [nome], professor associado do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Professor Manuel Eduardo da Costa Almeida Vasques, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Prof.ª Doutora Maria da Graça Dias Alfaro Lopes, professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Prof.ª [nome], professora-coordenadora do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
-Professor Pedro Manuel Palma Leal Figueira, professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
+Professor [nome], professor-coordenador do Instituto Superior de Engenharia do Instituto Politécnico de Lisboa.
 
 19 de Janeiro de 2004. - A Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -840,7 +842,7 @@ e) Realizar a análise do conteúdo dos postos de trabalho e perfis funcionais;
 
 f) Gerir o processo de formação profissional da câmara municipal, em todas as suas fases (diagnóstico, plano de formação, programação, implementação e avaliação), de acordo com os procedimentos em vigor, promovendo o envolvimento das unidades orgânicas e a prospecção de financiamentos externos;
 
-g) Gerir a ocupação e a logística do CEFAPLS (Centro de Estudos e Formação Autárquica de Palmela Luís Sá), assegurando o acolhimento e apoio à formação dirigida à comunidade.
+g) Gerir a ocupação e a logística do CEFAPLS (Centro de Estudos e Formação Autárquica de [nome]), assegurando o acolhimento e apoio à formação dirigida à comunidade.
 
 4 - São competências específicas na área de acção social e saúde ocupacional:
 

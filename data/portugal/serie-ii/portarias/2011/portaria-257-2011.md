@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ No que respeita ao valor patrimonial do edifício, destaca-se a percepção da e
 
 A classificação da Igreja da Misericórdia de Pernes, freguesia de Pernes, concelho e distrito de Santarém, fundamenta-se no seu valor histórico (as Misericórdias, irmandades religiosas com características e perenidade invulgares, existem em todo o País desde a fundação da de Lisboa, no fim do século xv); no valor arquitectónico; no valor artístico do seu património integrado, onde se destacam o revestimento azulejar do seu interior, e os caixotões em cantaria da cúpula da capela-mor, e no seu valor social associado ao antigo Hospital de Misericórdia, tendo estabelecido relações, religiosas, sociais, assistenciais, com o local até aos dias de hoje.
 
-A delimitação da zona especial de protecção da Igreja da Misericórdia de Pernes parte do entendimento que se verifica existir entre o imóvel e o espaço arquitectónico-urbanístico histórico e o actual. Fundamenta-se, ainda, no valor arquitectónico e urbanístico do edifício que assume um papel de referência na paisagem urbana de Pernes, e na necessidade de preservar também a malha urbana próxima que se desenvolveu em torno do antigo Hospital da Misericórdia. «Não havia em Pernes pessoa alguma que não tivesse parte nesta obra, a qual se fez com esmolas do povo, e com os sobejos das rendas das Confrarias, como temos dito, e ficou este templo servindo de hermida do Espírito Santo, e juntamente caza da Misericórdia com sua Irmandade confirmada por El Rey D. Felipe primeyro de Portugal por sua Provizão passada aos 23 de Mayo de 1594 por Ambrozio de Aguilar, e suscrita por Francisco Nunes de Payva, assignada por El Rey, e pelo Bispo de Lisboa».
+A delimitação da zona especial de protecção da Igreja da Misericórdia de Pernes parte do entendimento que se verifica existir entre o imóvel e o espaço arquitectónico-urbanístico histórico e o actual. Fundamenta-se, ainda, no valor arquitectónico e urbanístico do edifício que assume um papel de referência na paisagem urbana de Pernes, e na necessidade de preservar também a malha urbana próxima que se desenvolveu em torno do antigo Hospital da Misericórdia. «Não havia em Pernes pessoa alguma que não tivesse parte nesta obra, a qual se fez com esmolas do povo, e com os sobejos das rendas das Confrarias, como temos dito, e ficou este templo servindo de hermida do Espírito Santo, e juntamente caza da Misericórdia com sua Irmandade confirmada por [nome] primeyro de Portugal por sua Provizão passada aos 23 de Mayo de 1594 por Ambrozio de Aguilar, e suscrita por [nome], assignada por [nome], e pelo Bispo de Lisboa».
 
 ## ANEXO IV — [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/01/019000000/0543805440.pdf)
 

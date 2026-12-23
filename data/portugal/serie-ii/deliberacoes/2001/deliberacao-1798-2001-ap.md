@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 1798/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 20 de Junho de 2001, na sequência de concurso externo de âmbito regional de ingresso para provimento de lugares de assistente da carreira médica de saúde pública do quadro de pessoal da Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, foram nomeados, por urgente conveniência de serviço, os seguintes médicos, com colocação nos centros de saúde abaixo indicados:
 
-Fernando José Martins Tavares - nomeação definitiva - Castelo da Maia.
+[nome] - nomeação definitiva - Castelo da Maia.
 
-Carolina Maria Reis Teixeira - nomeação definitiva - Aldoar.
+[nome] - nomeação definitiva - Aldoar.
 
-Ângela Salette de Menezes Alves Rebelo - nomeação definitiva - Marco de Canaveses.
+[nome] - nomeação definitiva - Marco de Canaveses.
 
-Jorge Manuel de Oliveira Gonçalves - nomeação definitiva - Paredes.
+[nome] - nomeação definitiva - Paredes.
 
-Maria Margarida da Cunha Oliveira Serra Rodrigues Rebelo Pinto - nomeação provisória - Marco de Canaveses.
+[nome] - nomeação provisória - Marco de Canaveses.
 
-Ana Paula Ferreira da Cruz Rocha Pinto - nomeação provisória - Marco de Canaveses.
+[nome] - nomeação provisória - Marco de Canaveses.
 
-Laurinda Pereira de Queirós - nomeação provisória - Amarante.
+[nome] - nomeação provisória - Amarante.
 
-Luís Carlos de Menezes Marques Barbosa Vicente - nomeação provisória - Felgueiras.
+[nome] - nomeação provisória - Felgueiras.
 
 27 de Setembro de 2001. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

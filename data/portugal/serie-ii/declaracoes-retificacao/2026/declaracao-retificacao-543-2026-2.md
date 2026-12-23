@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ deve ler-se:
 
 «5 - Posicionamento remuneratório - 2.ª posição remuneratória da carreira especial de técnico de sistemas e tecnologias de informação, nível remuneratório 14 da Tabela Remuneratória Única (TRU).»
 
-17 de junho de 2026. - O Diretor do Agrupamento de Escolas Latino Coelho, Lamego, José António Fernandes Martins Rocha.
+17 de junho de 2026. - O Diretor do Agrupamento de Escolas [nome], Lamego, José António Fernandes Martins Rocha.
 
 320013458

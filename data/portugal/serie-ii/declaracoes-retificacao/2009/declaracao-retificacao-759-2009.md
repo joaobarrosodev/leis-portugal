@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,10 +91,10 @@ validation:
 
 Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 3188/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3188-2009-3192351), publicado no Diário da República, 2.ª série n.º 16 de 23 de Janeiro de 2009, rectifica-se que onde se lê:
 
-Nuno Alexandre Paulo Borges, Técnico Superior de 1.ª classe do Instituto Politécnico de Viseu, celebrado contrato administrativo de provimento precedendo concurso, como Técnico Superior Principal, do grupo de pessoal não docente da mesma Instituição, com efeitos à data da outorga (05-01-2009)
+[nome], Técnico Superior de 1.ª classe do Instituto Politécnico de Viseu, celebrado contrato administrativo de provimento precedendo concurso, como Técnico Superior Principal, do grupo de pessoal não docente da mesma Instituição, com efeitos à data da outorga (05-01-2009)
 
 deve ler-se:
 
-Celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com Nuno Alexandre Paulo Borges com a categoria de Técnico Superior, situado na Posição Remuneratória entre 4.ª e 5.ª, Nível Remuneratório entre 23 e 27 e retribuição de 1.750,73(euro), do grupo de pessoal não docente da Escola Superior de Tecnologia e Gestão de Lamego do Instituto Politécnico de Viseu com início à data de 05-01-2009.
+Celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado com [nome] com a categoria de Técnico Superior, situado na Posição Remuneratória entre 4.ª e 5.ª, Nível Remuneratório entre 23 e 27 e retribuição de 1.750,73(euro), do grupo de pessoal não docente da Escola Superior de Tecnologia e Gestão de Lamego do Instituto Politécnico de Viseu com início à data de 05-01-2009.
 
 4 de Março de 2009. - O Vice-Presidente, Pedro Rodrigues.

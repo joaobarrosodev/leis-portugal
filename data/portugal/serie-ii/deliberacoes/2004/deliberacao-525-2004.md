@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,4 +128,4 @@ do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/det
 
 4 - A presente deliberação ratifica todos os actos praticados pelo subdirector-geral de Veterinária no âmbito das competências subdelegadas e delegadas.
 
-27 de Fevereiro de 2004. - O Conselho Administrativo: Carlos Manuel de Agrela Pinheiro - Aida Sebastião Palminha - José Augusto Cardoso Resende.
+27 de Fevereiro de 2004. - O Conselho Administrativo: [nome] - [nome] - [nome].

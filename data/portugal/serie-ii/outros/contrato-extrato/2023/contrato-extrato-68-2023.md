@@ -4,7 +4,7 @@ id: pt:dre:210542244:por
 title: Contrato (extrato) n.º 68/2023
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tempo integral, com
-  o professor auxiliar Diogo Nuno Gouveia Torres Feio, no mapa de pessoal civil do Exército
+  o professor auxiliar [nome], no mapa de pessoal civil do Exército
 jurisdiction: portugal
 territory: null
 document_type: contrato-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,10 +97,10 @@ validation:
 
 # Contrato (extrato) n.º 68/2023
 
-Na sequência da homologação, pelo despacho do Exmo. MGen DARH, de 19 de dezembro de 2022, da lista de ordenação final do procedimento concursal documental internacional, da área científica de Ciências Jurídicas e Políticas, foi celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, em regime de dedicação exclusiva, com um período experimental de 5 anos, nos termos da Lei Geral do Trabalho em Funções Públicas e do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na redação dada pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de maio, com o Professor Auxiliar, Diogo Nuno Gouveia Torres Feio, para ocupação de posto de trabalho no Mapa de Pessoal Civil do Exército e para o desempenho de funções na Academia Militar.
+Na sequência da homologação, pelo despacho do Exmo. MGen DARH, de 19 de dezembro de 2022, da lista de ordenação final do procedimento concursal documental internacional, da área científica de Ciências Jurídicas e Políticas, foi celebrado Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, em regime de dedicação exclusiva, com um período experimental de 5 anos, nos termos da Lei Geral do Trabalho em Funções Públicas e do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, na redação dada pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, e alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de maio, com o Professor Auxiliar, [nome], para ocupação de posto de trabalho no Mapa de Pessoal Civil do Exército e para o desempenho de funções na Academia Militar.
 
 A contratação produz efeitos a 1 de fevereiro de 2023, sendo o docente remunerado, nos termos do disposto artigo n.º 144.º e seguintes da LTFP, pelo 1.º escalão, índice 195 (nível remuneratório 32/33), da categoria de professor auxiliar, em regime de tempo integral, da Carreira Docente Universitária, a que corresponde uma remuneração base mensal de 2.196,54 (euro). (Isento de fiscalização prévia do TC.)
 
-10/02/2023. - O Chefe da Repartição de Pessoal Civil, António da Silva Cardoso, Coronel de Infantaria.
+10/02/2023. - O Chefe da Repartição de Pessoal Civil, [nome], Coronel de Infantaria.
 
 316229122

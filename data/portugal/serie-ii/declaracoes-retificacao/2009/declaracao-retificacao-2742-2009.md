@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2742/2009
 
-Para os devidos efeitos se rectifica que no aviso n.º 17 820/2009, publicado no Diário da República, 2.ª série, n.º 197, de 12 de Outubro de 2009, a p. 41 214, relativa ao Doutor Paulo Jorge dos Santos Sousa, onde se lê «Contrato de Trabalho em Funções Públicas por tempo indeterminado por um período experimental de cinco anos» deve ler-se «Contrato de Trabalho em Funções Públicas a termo certo, por um período de um ano».
+Para os devidos efeitos se rectifica que no aviso n.º 17 820/2009, publicado no Diário da República, 2.ª série, n.º 197, de 12 de Outubro de 2009, a p. [número], relativa ao Doutor [nome], onde se lê «Contrato de Trabalho em Funções Públicas por tempo indeterminado por um período experimental de cinco anos» deve ler-se «Contrato de Trabalho em Funções Públicas a termo certo, por um período de um ano».
 
 2 de Novembro de 2009. - O Director, Constantino Theodor Sakellarides.
 

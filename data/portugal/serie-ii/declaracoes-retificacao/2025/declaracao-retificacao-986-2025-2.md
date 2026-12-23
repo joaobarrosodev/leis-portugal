@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,11 @@ Torna-se público a retificação ao [Aviso n.º 16332/2025/2](https://diariodar
 
 Onde se lê:
 
-«Pedro Manuel Ferreira da Silva Tiago, no cargo de Diretor do Departamento de Construção, Manutenção, Energia e Mobilidade, em comissão de serviço por três anos, com efeitos a partir de 01 de abril de 2025.
+«[nome], no cargo de Diretor do Departamento de Construção, Manutenção, Energia e Mobilidade, em comissão de serviço por três anos, com efeitos a partir de 01 de abril de 2025.
 
 Nota curricular
 
-Pedro Manuel Ferreira da Silva Tiago integra o mapa de pessoal da Câmara Municipal da Maia, desde 2004, na carreira de arquiteto no Gabinete de Estudos e Planeamento Estratégico, integrando posteriormente a Divisão de Planeamento Territorial, Urbanístico e Projetos. Foi nomeado Chefe da Divisão de Projetos, Espaço Público e Infraestruturas em julho de 2018 e Diretor do Departamento de Construção, Manutenção Energia e Mobilidade em 1 de abril de 2025. Licenciou-se em Arquitetura pela ESAP - Escola Superior Artística do Porto em 2001. Foi tutor de estágios curriculares e profissionais na área de Arquitetura. Frequentou diversos cursos e especializações, designadamente, em Computação Gráfica, em Metodologias para a Determinação da Perequação Compensatória, no Licenciamento de Instalações de Armazenamento e Abastecimento de Combustíveis, no Regime Jurídico de Instrumentos de Gestão Territorial, no Regime Jurídico de Urbanização e Edificação, no Código da Contratação Pública, na Gestão de Projetos, na Execução dos Planos Municipais do Ordenamento do Território, no Plano Municipal de Promoção da Acessibilidade, em Recursos Hídricos em Meio Urbano, na Gestão do Património Arquitetónico e Arqueológico de Interesse Municipal, em Avaliação Imobiliária, em Contabilidade Analítica, no SIADAP, na Gestão Pública na Administração, Dirigente da Administração Local, através do FEFAL, na aplicação OBM - Obras Municipais, Digitalização de Procedimentos e no Sistema de Informação de Infraestruturas Urbanas. Participou em várias conferências e seminários, designadamente, 1.º Congresso Interdisciplinar, Ano 2000, Memórias e Antecipações, 1.º Congresso dos Urbanistas Portugueses, Seminário sobre Portugal e a Construção Sustentável. O seu percurso profissional está associado ao exercício de funções dominantemente vocacionadas para a área do Planeamento Urbanístico, Infraestruturas de Mobilidade, Desenho Urbano, Arquitetura, Coordenação de Projeto, Liderança de Equipas Técnicas, Acompanhamento e Fiscalização de Obras Públicas.»
-
-deve ler-se:
-
-«Pedro Manuel Ferreira da Silva Tiago, no cargo de Diretor do Departamento de Construção, Manutenção, Energia e Mobilidade, em regime de substituição, com efeitos a partir de 01 de abril de 2025, devendo proceder-se à abertura de procedimento concursal para provimento do cargo em comissão de serviço por três anos, no prazo máximo de 90 dias.
-
-Nota curricular
-
-Pedro Manuel Ferreira da Silva Tiago integra o mapa de pessoal da Câmara Municipal da Maia, desde 2004, na carreira de arquiteto no Gabinete de Estudos e Planeamento Estratégico, integrando posteriormente a Divisão de Planeamento Territorial, Urbanístico e Projetos. Foi nomeado Chefe da Divisão de Projetos, Espaço Público e Infraestruturas em julho de 2018 e Diretor do Departamento de Construção, Manutenção Energia e Mobilidade em 1 de abril de 2025. Licenciou-se em Arquitetura pela ESAP - Escola Superior Artística do Porto em 2001. Foi tutor de estágios curriculares e profissionais na área de Arquitetura. Frequentou diversos cursos e especializações, designadamente, em Computação Gráfica, em Metodologias para a Determinação da Perequação Compensatória, no Licenciamento de Instalações de Armazenamento e Abastecimento de Combustíveis, no Regime Jurídico de Instrumentos de Gestão Territorial, no Regime Jurídico de Urbanização e Edificação, no Código da Contratação Pública, na Gestão de Projetos, na Execução dos Planos Municipais do Ordenamento do Território, no Plano Municipal de Promoção da Acessibilidade, em Recursos Hídricos em Meio Urbano, na Gestão do Património Arquitetónico e Arqueológico de Interesse Municipal, em Avaliação Imobiliária, em Contabilidade Analítica, no SIADAP, na Gestão Pública na Administração, Dirigente da Administração Local, através do FEFAL, na aplicação OBM - Obras Municipais, Digitalização de Procedimentos e no Sistema de Informação de Infraestruturas Urbanas. Participou em várias conferências e seminários, designadamente, 1.º Congresso Interdisciplinar, Ano 2000, Memórias e Antecipações, 1.º Congresso dos Urbanistas Portugueses, Seminário sobre Portugal e a Construção Sustentável. O seu percurso profissional está associado ao exercício de funções dominantemente vocacionadas para a área do Planeamento Urbanístico, Infraestruturas de Mobilidade, Desenho Urbano, Arquitetura, Coordenação de Projeto, Liderança de Equipas Técnicas, Acompanhamento e Fiscalização de Obras Públicas.»
+[…]
 
 16 de outubro de 2025. - O Presidente da Câmara Municipal, António Domingos da Silva Tiago, eng.º
 

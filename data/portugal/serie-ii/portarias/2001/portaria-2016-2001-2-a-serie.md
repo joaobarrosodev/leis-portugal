@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 2016/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto de tenente-coronel, sendo corrigidas as antiguidades nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, considerando a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro:
 
-TCOR GRAD PARAQ (falecido) 003451-H, António Joaquim Ramos.
+TCOR GRAD PARAQ (falecido) [número], [nome].
 
 Com a aplicação do referido diploma legal, compete-lhe a correcção de antiguidade conforme se indica:
 
@@ -110,7 +112,7 @@ Major, com a antiguidade de 1 de Dezembro de 1974;
 
 Tenente-coronel, com a antiguidade de 3 de Setembro de 1977.
 
-Fica intercalado na escala de antiguidade da sua especialidade à esquerda do TCOR/PARAQ 001312-K, José Maria Raposo Resendes, e à direita do TCOR/PARAQ 001314-F, José Manuel Garcia Ramos Lousada.
+Fica intercalado na escala de antiguidade da sua especialidade à esquerda do TCOR/PARAQ [número], [nome], e à direita do TCOR/PARAQ [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do respectivo posto, nos termos do [Decreto-Lei n.º 57/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1991-508979), de 14 de Fevereiro.
 

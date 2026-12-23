@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,77 +112,77 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em regime de cont
 
 Alferes:
 
-ASPOF RHL-OFI 137755 J, Daniel Mendes de Almeida - DEP
+[nome] [número] J, [nome] - DEP
 
-ASPOF RHL-OFI 137752 D, Tatiana Isabel da Silva Inácio - AFA
+[nome] [número] D, [nome] - AFA
 
-ASPOF RHL-OFI 137751 F, Mariana Freitas de Almeida - DP-HFAR
+[nome] [número] F, [nome] - DP-HFAR
 
-ASPOF RHL-OFI 137753 B, Sara Infante Lobo de Matos - BA4
+[nome] [número] B, [nome] - BA4
 
-ASPOF RHL-OFI 138065 G, Ricardo José Goncalves Pereira - DAT
+[nome] [número] G, [nome] - DAT
 
-ASPOF RHL-OFI 137791 E, Ricardo Manuel de Almeida Mouta Quintela - CZAA
+[nome] [número] E, [nome] - CZAA
 
-ASPOF RHL-OFI 137756 G, Alexandre José Lopo Sequeira Soares - BA4
+[nome] [número] G, [nome] - BA4
 
-ASPOF RHL-OFI 137792 C, Nuno André Carvalho Machado - DI
+[nome] [número] C, [nome] - DI
 
-ASPOF TINF 137763 K, José Miguel Brito Mendes - DCSI
+ASPOF TINF [número] K, [nome] - DCSI
 
-ASPOF TINF 137761 C, António Joaquim Henriques de Oliveira - DCSI
+ASPOF TINF [número] C, [nome] - DCSI
 
-ASPOF TINF 138063 L, Hélder de Sousa Moreiras - DCSI
+ASPOF TINF [número] L, [nome] - DCSI
 
-ASPOF TINF 137758 C, Ricardo Manuel Machado da Costa - DCSI
+ASPOF TINF [número] C, [nome] - DCSI
 
-ASPOF TINF 137760 E, Tiago Miguel Medronho Brito - CA
+ASPOF TINF [número] E, [nome] - CA
 
-ASPOF TINF 137762 A, Duarte Bruno Vasconcelos Câmara - EMGFA
+ASPOF TINF [número] A, [nome] - EMGFA
 
-ASPOF TOPS 137786 J, Rita Santos Ascenso - BA5
+[nome] [número] J, [nome] - BA5
 
-ASPOF TOPS 137784 B, Liliana Isabel Ferreira Marques - BA6
+[nome] [número] B, [nome] - BA6
 
-ASPOF TOPS 137785 L, Deodato José Ramalhais Ferreira - CZAA
+[nome] [número] L, [nome] - CZAA
 
-ASPOF TOPS 137788 E, Fábio Emanuel Torrado Marques - BA4
+[nome] [número] E, [nome] - BA4
 
-ASPOF TOPS 137789 C, Ricardo José Caeiro Apolónio - BA4
+[nome] [número] C, [nome] - BA4
 
-ASPOF TMMA 137769 J, Rui Manuel Ferreira Nogueira - BA11
+ASPOF TMMA [número] J, [nome] - BA11
 
-ASPOF TMMA 137771 L, Ruben José Morais Queiroga Pedrosa Évora - BA5
+ASPOF TMMA [número] L, [nome] - BA5
 
-ASPOF TMMA 137772 J, Peter Gabriel Duarte do Amaral - BA11
+ASPOF TMMA [número] J, [nome] - BA11
 
-ASPOF TMMT 137780 K, Telmo Corceiro Cepeda Granjo - CA
+ASPOF TMMT [número] K, [nome] - CA
 
-ASPOF TMMT 137783 D, Fernando Manuel Pinto Aires - DMSA
+ASPOF TMMT [número] D, [nome] - DMSA
 
-ASPOF TMMT 138061 D, Nuno Tiago de Sousa Francisco - BA5
+ASPOF TMMT [número] D, [nome] - BA5
 
-ASPOF TMMT 137782 F, Telmo Filipe da Silva Sousa - DMSA
+ASPOF TMMT [número] F, [nome] - DMSA
 
-ASPOF TMMEL 137773 G, Jorge Augusto Rodrigues de Oliveira - CFMTFA
+ASPOF TMMEL [número] G, [nome] - CFMTFA
 
-ASPOF TMMEL 137776 A, Eliana Antunes Bugalho - DS
+ASPOF TMMEL [número] A, [nome] - DS
 
-ASPOF TMMEL 137775 C, David Roberto Ramos Neves - CFMTFA
+ASPOF TMMEL [número] C, [nome] - CFMTFA
 
-ASPOF TMMEL 137778 H, Bruno Miguel Barradas Robalo - BA1
+ASPOF TMMEL [número] H, [nome] - BA1
 
-ASPOF TMMEL 137777 K, Marco Allegro Barnstorf - BA5
+ASPOF TMMEL [número] K, [nome] - BA5
 
-ASPOF TMAEQ 137765 F, Ricardo Manuel das Neves Pocas - DMSA
+ASPOF TMAEQ [número] F, [nome] - DMSA
 
-ASPOF TMAEQ 137766 D, Nuno Filipe Magalhães Veiga - BA5
+ASPOF TMAEQ [número] D, [nome] - BA5
 
-ASPOF TMAEQ 137764 H, Gilberto Tavares da Silva - DMSA
+ASPOF TMAEQ [número] H, [nome] - DMSA
 
-ASPOF TMAEQ 137768 L, André de Almeida Lopes - CFMTFA
+ASPOF TMAEQ [número] L, [nome] - CFMTFA
 
-ASPOF TMAEQ 137767 B, Lígia Marina Clemente Silva - CA
+ASPOF TMAEQ [número] B, [nome] - CA
 
 Contam a antiguidade desde 18 de dezembro de 2012.
 
@@ -188,6 +190,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-19 de dezembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+19 de dezembro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206622969

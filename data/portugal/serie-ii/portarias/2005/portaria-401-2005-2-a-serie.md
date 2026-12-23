@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais TMMEL:
 
 ALF GRAD TEN:
 
-TEN TMMEL 126172-L, José Manuel Ferreira Garcia de Gouveia Barros, BALUM.
+TEN TMMEL [número], [nome], BALUM.
 
-TEN TMMEL 125829-L, Álvaro Manuel Félix Caria, DE.
+TEN TMMEL [número], [nome], DE.
 
 ALF:
 
-ASPOFG TMMEL 074167-B, António José Marques Casqueiro, BA 11.
+ASPOFG TMMEL [número], [nome], BA 11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

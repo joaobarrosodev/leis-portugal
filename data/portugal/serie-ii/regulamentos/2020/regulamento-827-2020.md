@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Manuel João Salvador Alves, Presidente da Junta de Freguesia de Bemposta, torna
 
 O presente projeto de regulamento poderá ser consultado de seguida no presente aviso nas instalações da Freguesia (Rua Professora Irene Aparício - Bairro Novo n.º 31, 2205-175 Bemposta) e encontra-se disponível para consulta na internet (http://cm-abrantes.pt/index.php/pt/2014-11-27-18-15-49/freguesias/bemposta).
 
-No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a (Rua Professora Irene Aparício - Bairro Novo n.º 31, 2205-175 Bemposta) ou para o endereço eletrónico (bemposta@freguesiadebemposta.pt), no prazo acima fixado.
+No âmbito da participação, e nos termos do artigo 101.º do CPA, os interessados devem apresentar as suas sugestões, por escrito, de forma fundamentada, e dirigidas ao Senhor Presidente da Junta de Freguesia, para a (Rua Professora Irene Aparício - Bairro [morada], [morada] Bemposta) ou para o endereço eletrónico ([número]), no prazo acima fixado.
 
 10 de setembro de 2020. - O Presidente da Freguesia, Manuel João Salvador Alves.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Assim, onde se lê:
 | [...] |  |
 | **Lisboa e Vale do Tejo** | Subtotal **29** |
 | Hospital da Luz Lisboa | 1 |
-| Hospital de Cascais Dr. José de Almeida | 1 |
+| Hospital de Cascais Dr. [nome] | 1 |
 | IPO Lisboa | 1 |
 | ULS da Arrábida, E. P. E. | 1 |
 | ULS da Lezíria, E. P. E. | 2 |
@@ -185,7 +187,7 @@ Assim, onde se lê:
 | ULS de Viseu Dão-Lafões, E. P. E. | 2 |
 | **Lisboa e Vale do Tejo** | Subtotal **21** |
 | Hospital da Luz Lisboa | 1 |
-| Hospital de Cascais Dr. José de Almeida | 2 |
+| Hospital de Cascais Dr. [nome] | 2 |
 | ULS da Arrábida, E. P. E. | 1 |
 | ULS da Lezíria, E. P. E. | 1 |
 | ULS de Almada-Seixal, E. P. E. | 2 |
@@ -224,7 +226,7 @@ Assim, onde se lê:
 | ULS da Região de Aveiro, E. P. E. | 1 |
 | ULS da Região de Leiria, E. P. E. | 1 |
 | ULS de Coimbra, E. P. E. | 2 |
-| ULS de Coimbra, E. P. E. - CMFR Rovisco Pais | 3 |
+| ULS de Coimbra, E. P. E. - CMFR [nome] | 3 |
 | ULS de Viseu Dão-Lafões, E. P. E. | 1 |
 | **Lisboa e Vale do Tejo** | Subtotal **11** |
 | Centro de Medicina de Reabilitação de Alcoitão | 1 |
@@ -237,7 +239,7 @@ Assim, onde se lê:
 | **Alentejo** | Subtotal **1** |
 | ULS do Alentejo Central, E. P. E. - Hosp. Évora | 1 |
 | **Algarve** | Subtotal **5** |
-| ULS do Algarve, E. P. E. - CMFR S. Braz Alportel | 1 |
+| ULS do Algarve, E. P. E. - CMFR [nome] | 1 |
 | ULS do Algarve, E. P. E. - Faro | 2 |
 | ULS do Algarve, E. P. E. - Portimão | 2 |
 | **RAM** | Subtotal **1** |
@@ -247,12 +249,12 @@ Assim, onde se lê:
 | **Norte** | Subtotal **217** |
 | [...] |  |
 | ULS Alto Minho, E. P. E. | 8 |
-| ULS Alto Minho-USF Arquis Nova | 2 |
-| ULS Alto Minho-USF Cuidarte | 1 |
+| ULS Alto [nome] | 2 |
+| ULS Alto [nome] | 1 |
 | ULS Alto Minho-USF Foz do Minho | 1 |
-| ULS Alto Minho-USF Lethes | 1 |
+| ULS Alto [nome] | 1 |
 | ULS Alto Minho-USF Terra da Nóbrega | 1 |
-| ULS Alto Minho-USF Uarcos | 1 |
+| ULS Alto [nome] | 1 |
 | ULS Alto Minho-USF Vale do Âncora | 1 |
 | [...] |  |
 | **Medicina Trabalho** | Total da especialidade **24** |
@@ -359,7 +361,7 @@ deve ler-se:
 | [...] |  |
 | **Lisboa e Vale do Tejo** | Subtotal **27** |
 | Hospital da Luz Lisboa | 1 |
-| Hospital de Cascais Dr. José de Almeida | 1 |
+| Hospital de Cascais Dr. [nome] | 1 |
 | IPO Lisboa | 1 |
 | ULS da Arrábida, E. P. E. | 1 |
 | ULS da Lezíria, E. P. E. | 2 |
@@ -425,7 +427,7 @@ deve ler-se:
 | ULS de Viseu Dão-Lafões, E. P. E. | 2 |
 | **Lisboa e Vale do Tejo** | Subtotal **22** |
 | Hospital da Luz Lisboa | 1 |
-| Hospital de Cascais Dr. José de Almeida | 3 |
+| Hospital de Cascais Dr. [nome] | 3 |
 | ULS da Arrábida, E. P. E. | 1 |
 | ULS da Lezíria, E. P. E. | 1 |
 | ULS de Almada-Seixal, E. P. E. | 2 |
@@ -465,7 +467,7 @@ deve ler-se:
 | ULS da Região de Aveiro, E. P. E. | 1 |
 | ULS da Região de Leiria, E. P. E. | 1 |
 | ULS de Coimbra, E. P. E. | 2 |
-| ULS de Coimbra, E. P. E. - CMFR Rovisco Pais | 3 |
+| ULS de Coimbra, E. P. E. - CMFR [nome] | 3 |
 | ULS de Viseu Dão-Lafões, E. P. E. | 1 |
 | **Lisboa e Vale do Tejo** | Subtotal **11** |
 | Centro de Medicina de Reabilitação de Alcoitão | 1 |
@@ -478,7 +480,7 @@ deve ler-se:
 | **Alentejo** | Subtotal **1** |
 | ULS do Alentejo Central, E. P. E. - Hosp. Évora | 1 |
 | **Algarve** | Subtotal **5** |
-| ULS do Algarve, E. P. E. - CMFR S. Braz Alportel | 1 |
+| ULS do Algarve, E. P. E. - CMFR [nome] | 1 |
 | ULS do Algarve, E. P. E. - Faro | 2 |
 | ULS do Algarve, E. P. E. - Portimão | 2 |
 | **RAA** | Subtotal **1** |
@@ -491,11 +493,11 @@ deve ler-se:
 | **Norte** | Subtotal **8** |
 | ULS Alto Minho, E. P. E. | 8 |
 | ULS Alto Minho-UCSP Darque | 2 |
-| ULS Alto Minho-USF Cuidarte | 1 |
+| ULS Alto [nome] | 1 |
 | ULS Alto Minho-USF Foz do Minho | 1 |
-| ULS Alto Minho-USF Lethes | 1 |
+| ULS Alto [nome] | 1 |
 | ULS Alto Minho-USF Terra da Nóbrega | 1 |
-| ULS Alto Minho-USF Uarcos | 1 |
+| ULS Alto [nome] | 1 |
 | ULS Alto Minho-USF Vale do Âncora | 1 |
 | **Total geral da ULS Alto Minho, E. P. E.** | **8** |
 | [...] |  |

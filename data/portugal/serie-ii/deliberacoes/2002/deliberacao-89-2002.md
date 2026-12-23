@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 89/2002
 
-Deliberação n.º 89/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), relativamente ao pedido de transferência formulado em 13 de Outubro de 2000 pela proprietária e directora técnica da Farmácia Leonardo, sita na Rua de Soares dos Reis, 227, Vila Nova de Gaia, para o n.º 214 da mesma rua, ao abrigo da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, cumpridas as formalidades legais, e tendo presente o parecer n.º GJU/530 da comissão de avaliação de transferências, deliberou indeferir o pedido, nos termos do n.º 2.º, n.º 2, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, conjugado com o n.º 16.º, n.º 1, do mesmo diploma, na medida em que o local pretendido para a transferência dista apenas 45 m do centro de saúde mais próximo, não observando por isso a distância mínima de 100 m legalmente exigida.
+Deliberação n.º 89/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED), relativamente ao pedido de transferência formulado em 13 de Outubro de 2000 pela proprietária e directora técnica da [nome], sita na Rua de Soares dos Reis, 227, Vila Nova de Gaia, para o n.º 214 da mesma rua, ao abrigo da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, cumpridas as formalidades legais, e tendo presente o parecer n.º GJU/530 da comissão de avaliação de transferências, deliberou indeferir o pedido, nos termos do n.º 2.º, n.º 2, da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, conjugado com o n.º 16.º, n.º 1, do mesmo diploma, na medida em que o local pretendido para a transferência dista apenas 45 m do centro de saúde mais próximo, não observando por isso a distância mínima de 100 m legalmente exigida.
 
 15 de Janeiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

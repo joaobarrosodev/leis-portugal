@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -363,77 +365,77 @@ São substituídas as seguintes Fichas de Caracterização de Lotes Periféricos
 
 Travessa do Salitre
 
-Travessa do Salitre, 37
+Travessa [morada]
 
-Travessa do Salitre, 5-7C
+Travessa [morada]-7C
 
 Praça da Alegria
 
-Praça da Alegria, 47-49
+Praça [morada]-49
 
-Praça da Alegria, 43-46
+Praça [morada]-46
 
-Praça da Alegria, 40-42
+Praça [morada]-42
 
-Praça da Alegria, 38-39
+Praça [morada]-39
 
 Rua da Alegria
 
-Rua da Alegria, 2-6
+Rua [morada]-6
 
-Rua da Alegria, 8-12
+Rua [morada]-12
 
-Rua da Alegria, 14-16
+Rua [morada]-16
 
-Rua da Alegria, 18-22
+Rua [morada]-22
 
-Rua da Alegria, 24-30
+Rua [morada]-30
 
-Rua da Alegria, 32-38
+Rua [morada]-38
 
-Rua da Alegria, 44-40
+Rua [morada]-40
 
-Rua da Alegria, 46
+Rua [morada]
 
-Rua da Alegria, 48-52
+Rua [morada]-52
 
-Rua da Alegria, 54-54A
+Rua [morada]-54A
 
-Rua da Alegria, 56
+Rua [morada]
 
-Rua da Alegria, 62-58
+Rua [morada]-58
 
-Rua da Alegria, 66-64
+Rua [morada]-64
 
-Rua da Alegria, 72-68
+Rua [morada]-68
 
-Rua da Alegria, 114-108
+Rua [morada]-108
 
-Rua da Alegria, 120-116
+Rua [morada]-116
 
-Rua da Alegria, 122-122B
+Rua [morada]-122B
 
-Rua da Alegria, 126-124
+Rua [morada]-124
 
-Rua da Alegria, 132-128
+Rua [morada]-128
 
-Rua da Alegria, 134-134B
+Rua [morada]-134B
 
-Rua da Alegria, 138-136
+Rua [morada]-136
 
 Calçada do Patriarcal
 
-Calçada do Patriarcal, 2
+Calçada [morada]
 
-Calçada do Patriarcal, 10-6
+Calçada [morada]-6
 
-Calçada do Patriarcal, 16-12
+Calçada [morada]-12
 
-Calçada do Patriarcal, 20
+Calçada [morada]
 
-Calçada do Patriarcal, 24-28
+Calçada [morada]-28
 
-Calçada do Patriarcal, 38A-30
+Calçada [morada]-30
 
 Rua da Escola Politécnica e Praça do Príncipe Real
 
@@ -459,47 +461,47 @@ Rua Nova de S. Mamede, 72-70
 
 Rua do Salitre
 
-Rua do Salitre, 165-167
+Rua [morada]-167
 
-Rua do Salitre, 159-163
+Rua [morada]-163
 
-Rua do Salitre, 151-151A
+Rua [morada]-151A
 
-Rua do Salitre, 149
+Rua [morada]
 
-Rua do Salitre, 145-147
+Rua [morada]-147
 
-Rua do Salitre, 137-141
+Rua [morada]-141
 
-Rua do Salitre, 135
+Rua [morada]
 
-Rua do Salitre, 131A-133
+Rua [morada]-133
 
-Rua do Salitre, 125-129
+Rua [morada]-129
 
-Rua do Salitre, 73-81
+Rua [morada]-81
 
-Rua do Salitre, 71
+Rua [morada]
 
-Rua do Salitre, 65-69
+Rua [morada]-69
 
-Rua do Salitre, 61-63
+Rua [morada]-63
 
-Rua do Salitre, 57-59
+Rua [morada]-59
 
-Rua do Salitre, 55
+Rua [morada]
 
-Rua do Salitre, 33-37
+Rua [morada]-37
 
-Rua do Salitre, 27-31
+Rua [morada]-31
 
-Rua do Salitre, 19-25
+Rua [morada]-25
 
-Rua do Salitre, 13-15
+Rua [morada]-15
 
-Rua do Salitre, 7-11
+Rua [morada]-11
 
-Rua do Salitre, 5-5A
+Rua [morada]-5A
 
 São publicadas, através de hiperligação, todas as Fichas de Caracterização de Lotes Periféricos.
 

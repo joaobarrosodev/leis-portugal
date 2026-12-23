@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1463511:por
 title: Deliberação n.º 2717/2008
 short_title: null
-summary: Transferência de Paulo Jorge de Almeida Gonçalves Teixeira
+summary: Transferência de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 29.08.2008 e deliberação da Comissão Instaladora da Região de Turismo do Algarve de 24.07.2008:
 
-Paulo Jorge de Almeida Gonçalves Teixeira, Técnico Superior Principal do quadro da Região de Turismo do Algarve, transferido para idêntica categoria do quadro deste Hospital, ficando exonerado do cargo anterior à data da aceitação do lugar.
+[nome], Técnico Superior Principal do quadro da Região de Turismo do Algarve, transferido para idêntica categoria do quadro deste Hospital, ficando exonerado do cargo anterior à data da aceitação do lugar.
 
 (Isento de fiscalização prévia do TC)
 
-7 de Outubro de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+7 de Outubro de 2008. - A Técnica Superior de Recursos Humanos, [nome].

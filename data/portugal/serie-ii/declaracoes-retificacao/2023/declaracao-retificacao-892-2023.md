@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 892/2023
 
-1 - Em virtude da deteção de uma incorreção no texto do [Despacho n.º 8627/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8627-2023-220340904), publicado no Diário da República, 2.ª série, n.º 165, de 25 de agosto de 2023, de subdelegação de competências no coordenador-adjunto da Estrutura de Missão para a Expansão do Sistema de Informação Cadastral Simplificada (eBUPi), mestre Paulo Alexandre Castanheira Madeira, procede-se, ao abrigo do artigo 11.º, n.os 2, 3 e 4 do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, à sua retificação nos seguintes termos:
+1 - Em virtude da deteção de uma incorreção no texto do [Despacho n.º 8627/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8627-2023-220340904), publicado no Diário da República, 2.ª série, n.º 165, de 25 de agosto de 2023, de subdelegação de competências no coordenador-adjunto da Estrutura de Missão para a Expansão do Sistema de Informação Cadastral Simplificada (eBUPi), mestre [nome], procede-se, ao abrigo do artigo 11.º, n.os 2, 3 e 4 do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, à sua retificação nos seguintes termos:
 
 Na alínea a) do n.º 1, onde se lê:
 

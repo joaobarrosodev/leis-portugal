@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ Planta de localização do local recomendado à escala 1/25 000.
 
 No percurso Sertã-Troviscal-limite do concelho da Sertã com o concelho de Oleiros prevê-se a implantação de uma área de serviço. Esta deverá situar-se junto à EN 238, entre o nó n.º 6 do IC 8 (lanço Pedrógão Pequeno-Sertã) e o referido limite do concelho.
 
-No entanto, atendendo aos critérios inicialmente estabelecidos para a escolha dos locais para a instalação de novas áreas de serviço no concelho, esta área deverá localizar-se obrigatoriamente entre o entroncamento da EN 238 com a EN 238-1 (zona da Cruz do Fundão) e o Troviscainho.
+No entanto, atendendo aos critérios inicialmente estabelecidos para a escolha dos locais para a instalação de novas áreas de serviço no concelho, esta área deverá localizar-se obrigatoriamente entre o entroncamento da EN 238 com a EN 238-1 (zona da [nome]) e o Troviscainho.
 
 Os critérios da escolha deste eixo viário para a instalação de uma área de serviço são:
 
@@ -202,9 +204,9 @@ Planta de localização do local recomendado à escala 1/25 000.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2000/11/270159000/0005700068.pdf)
 
-3.3 - No eixo viário Portela dos Bezerrins-Várzea dos Cavaleiros-Figueiredo.
+3.3 - No eixo viário [nome].
 
-No percurso Portela dos Bezerrins-Várzea dos Cavaleiros-Figueiredo prevê-se a implantação de uma área de serviço. Esta deverá situar-se junto à EM 529-1 de ligação Portela-Figueiredo.
+No percurso [nome] prevê-se a implantação de uma área de serviço. Esta deverá situar-se junto à EM 529-1 de ligação Portela-Figueiredo.
 
 No entanto, atendendo aos critérios inicialmente estabelecidos para a escolha dos locais para a instalação de novas áreas de serviço no concelho, esta área deverá localizar-se obrigatoriamente entre o nó n.º 1 do IC 8 (lanço Sertã-Proença-a-Nova) e a Várzea dos Cavaleiros.
 
@@ -280,7 +282,7 @@ Serve a população das freguesias de Marmeleiro, Várzea dos Cavaleiros, Figuei
 
 Este local apresenta boas condições de segurança, e é de fácil e rápido acesso dos bombeiros em caso de sinistro;
 
-Serve grande parte dos utentes das praias fluviais do Malhadal e Aldeia Ruiva.
+Serve grande parte dos utentes das praias fluviais do [nome].
 
 Nenhum posto de abastecimento de combustíveis entre Sertã e Proença-a-Nova.
 
@@ -312,7 +314,7 @@ Próximo da EM 532. Ligação EN 2-Cabeçudo;
 
 Próximo da futura variante à vila da Sertã. Ligação IC 8-Cernache do Bonjardim;
 
-Serve a população das freguesias de Pedrógão Pequeno, Carvalhal Castelo e Cabeçudo;
+Serve a população das freguesias de Pedrógão Pequeno, [nome];
 
 Este local apresenta boas condições de segurança, e é de fácil e rápido acesso dos bombeiros em caso de sinistro;
 

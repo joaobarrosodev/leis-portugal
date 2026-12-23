@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,4 +214,4 @@ Lei aplicável
 
 O presente contrato rege-se pela lei portuguesa.
 
-Pelo Estado Concedente, o Presidente do Conselho de Administração do Instituto Nacional do Transporte Ferroviário, António Brito da Silva. - Pelo Concessionário, o Presidente do Conselho de Administração da FERTAGUS - Travessia do Tejo, Transportes, S. A., (Assinatura ilegível.)
+Pelo Estado Concedente, o Presidente do Conselho de Administração do Instituto Nacional do Transporte Ferroviário, [nome]. - Pelo Concessionário, o Presidente do Conselho de Administração da FERTAGUS - Travessia do Tejo, Transportes, S. A., (Assinatura ilegível.)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1617/2002 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do horário acrescido de quarenta e duas horas semanais, por um período de seis meses, com início em 1 de Julho de 2002, aos seguintes adjuntos da direcção de enfermagem:
 
-Américo Jorge Marinho Lopes.
+[nome].
 
-Isabel Maria Castro Pinho Ribeiro Gonçalves.
+[nome].
 
-Joaquim Fernando Carvalho Rocha.
+[nome].
 
-Maria Eugénia Guedes Sótano Teixeira Freitas.
+[nome].
 
 2 de Julho de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

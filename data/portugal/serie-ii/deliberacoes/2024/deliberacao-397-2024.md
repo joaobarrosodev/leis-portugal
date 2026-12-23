@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,9 +113,9 @@ A Unidade Agroalimentar e Licenciamentos, integra a Divisão de Licenciamentos e
 
 As atribuições e competências prosseguidas por esta Unidade, resultaram do processo de integração da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, na CCDR Lisboa e Vale do Tejo, I. P. e da efetiva assunção das atribuições e competências daquela Direção Regional por este Instituto no dia 1 de março de 2024, pelo que importa dotar a mencionada unidade com o necessário e adequado dirigente intermédio de 1.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Ana Maria Gonçalves de Oliveira Rodrigues Faustino, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretora da Unidade Agroalimentar e Licenciamentos, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Diretora da Unidade Agroalimentar e Licenciamentos, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Diretora, cargo de direção intermédia de 1.º grau, da Unidade Agroalimentar e Licenciamentos, depois de ponderado o curriculum e desempenho da Licenciada em Engenharia Agronómica - Ramo Proteção de Plantas, Ana Maria Gonçalves de Oliveira Rodrigues Faustino, o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Diretora, cargo de direção intermédia de 1.º grau, da Unidade Agroalimentar e Licenciamentos, depois de ponderado o curriculum e desempenho da Licenciada em Engenharia Agronómica - Ramo Proteção de Plantas, [nome], o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua nomeação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de março de 2024.
 
@@ -123,28 +125,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-Ana Maria Gonçalves de Oliveira Rodrigues Faustino
-
-Data de nascimento: [data]
-
-Formação Académica
-
-Licenciatura em Engenharia Agronómica, ramo Proteção de Plantas, pelo Instituto Superior de Agronomia da Universidade Técnica de Lisboa, em 1994.
-
-Experiência profissional:
-
-Desde 16/06/2017 - Diretora de Serviços de Desenvolvimento Agroalimentar e Rural exercendo funções de direção e coordenação das três respetivas Divisões e, em estrita articulação com as três Delegações Regionais, nas áreas de atividade da agricultura, desenvolvimento e observatório rural, ambiente, ordenamento e gestão sustentável do território, segurança alimentar, sanidade vegetal, organização da produção, reserva agrícola nacional.
-
-De 28/6/2007 a 15/06/2017 - Chefe de Divisão de Fitossanidade e da Certificação na Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, com responsabilidade na certificação da qualidade alimentar e inspeção fitossanitária de produtos de origem vegetal na importação e exportação, inspeção fitossanitária na produção e circulação, certificação de materiais de propagação, prospeção e zonagem de organismos de quarentena, avisos agrícolas, registo fitossanitário/licenciamento, controlo de segurança alimentar nas agroindústrias e produção primária de géneros alimentícios de origem não animal e avaliação de desempenho. Representação da DRAPLVT em reuniões, grupos de trabalho, auditorias e missões comunitárias nas áreas acima mencionadas. Substituição do Diretor de Serviços nas áreas supletivas de agricultura, pescas, desenvolvimento rural, ambiente e ordenamento do território. Apresentações de natureza técnica, em eventos públicos, sobre fitossanidade.
-
-De 2001 a 27/6/2007 - Técnica Superior na Direção Regional de Agricultura do Ribatejo e Oeste, tendo executado controlos de luta química aconselhada, proteção integrada, produção integrada e agricultura biológica integrando equipas mistas de controlo do IFADAP/INGA no âmbito do Reg. (CEE) 2078/92 e RURIS, da intervenção Medidas Agroambientais e no âmbito do [Decreto-Lei n.º 180/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1995-484981) de 26 de julho e legislação complementar. Apresentações de natureza técnica, em eventos públicos, sobre fitossanidade e controlo das medidas agroambientais.
-
-De 1995 a 2001 - Técnica Superior na Direção Regional de Agricultura do Algarve, onde colaborou na equipa técnica de projetos financiados pelas Medidas Agroambientais Reg. (CEE) n.º 2078/92, PAMAF/IED, PRAXIS XXI e Programa comunitário INTERREG II cooperação transfronteiriça, nas áreas de proteção integrada em horticultura protegida e em vinha, caracterização bioecológica de pragas-chave e estudos da flora infestante das culturas, realizando visitas guiadas, comunicações orais e escritas em reuniões científicas e técnicas e publicação de artigos técnicos, folhetos, painéis e relatórios. Participou na execução dos programas de prospeção e zonagem de organismos de quarentena. Integrou as equipas técnicas dos avisos agrícolas e consultas fitossanitárias. Colaborou como formadora em cursos de formação para técnicos e agricultores no âmbito da proteção integrada das culturas. Acompanhou como orientadora externa um trabalho de fim de curso em Engenharia Técnica de Produção Vegetal da Escola Superior Agrária de Beja.
-
-Formação profissional:
-
-Diversas formações com destaque para as áreas técnicas de proteção de plantas, produtos fitofarmacêuticos, segurança alimentar e produção agrícola em diversas vertentes.
-
-Diversas formações ao nível das funções de dirigente com realce para o Programa de Formação em Gestão Pública do INA - FORGEP.
+[…]
 
 317480046

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Parque Escolar, E. P. E., aprovados pelo [Decreto-Lei n.º 41/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2007-517859), de 21 de fevereiro e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo e do artigo 109.º do Código dos Contratos Públicos, deliberou o Conselho de Administração da Parque Escolar, E. P. E., em 10 de julho de 2012, aprovar a delegação das seguintes competências nos colaboradores da Parque Escolar, E. P. E.:
 
-1 - Aos Diretores Gerais, Dr. Adelino Domingos Gomes Bito, Diretor-Geral de Contratos, Eng.º Fernando Jorge Militão Gonçalves, Diretor-Geral de Operação, Dr. Filipe António Alves da Silva, Diretor-Geral da Delegação Sul, Eng.º Luís José Borges Martins, Diretor-Geral da Delegação Norte; à Secretária-Geral, Dra. Leonor Maria Barros de Castro Relvas de Assunção; aos Diretores, Dra. Catarina Vidal Côrte-Real Frazão, Diretora de Comunicação e Imagem, Eng.º João Carlos Ligorne Pereira Fernandes, Diretor de Sistemas de Informação, Eng.º José Victor de Macedo e Brito Pereira Nunes, Diretor do Património, Eng.º José Paulo da Silva Neves, Diretor de Estudos, Planeamento e Apoio à Gestão, e Dra. Paula Irene Martins Campino Afonso Silva, Diretora de Recursos Humanos, são delegadas as seguintes competências de âmbito geral, no quadro das atribuições das respetivas Direções ou Delegações, consoante o caso, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
+1 - Aos Diretores Gerais, Dr. Adelino Domingos Gomes Bito, Diretor-Geral de Contratos, Eng.º Fernando Jorge Militão Gonçalves, Diretor-Geral de Operação, Dr. Filipe António Alves da Silva, Diretor-Geral da Delegação Sul, Eng.º Luís José Borges Martins, Diretor-Geral da Delegação Norte; à Secretária-Geral, Dra. [nome]; aos Diretores, Dra. [nome], Diretora de Comunicação e Imagem, Eng.º [nome], Diretor de Sistemas de Informação, Eng.º [nome], Diretor do Património, Eng.º [nome], Diretor de Estudos, Planeamento e Apoio à Gestão, e Dra. [nome], Diretora de Recursos Humanos, são delegadas as seguintes competências de âmbito geral, no quadro das atribuições das respetivas Direções ou Delegações, consoante o caso, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
 
 a) Assinar correspondência, bem como certidões, declarações e requerimentos a apresentar perante entidades públicas, relativas a assuntos de natureza corrente;
 
@@ -246,7 +248,7 @@ aa) Subscrever os autos de disponibilização das escolas e outorgar os Acordos 
 
 5.2 - As competências delegadas na alínea f) do número anterior não prejudicam as medidas aprovadas pelo Conselho de Administração sobre planos de redução de custos, as quais, até revogação ou alteração expressa por deliberação daquele órgão, se mantêm em vigor.
 
-6 - À Secretária-Geral, Dra. Leonor Maria Barros de Castro Relvas de Assunção, são ainda delegadas as seguintes competências de âmbito específico, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
+6 - À Secretária-Geral, Dra. [nome], são ainda delegadas as seguintes competências de âmbito específico, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
 
 a) Subscrever a correspondência e expediente necessário à tramitação, junto do Tribunal de Contas, de processos de fiscalização de contratos públicos em que a Parque Escolar, E. P. E., seja parte;
 
@@ -264,7 +266,7 @@ g) Autorizar o pedido de reposição do Fundo Fixo de Caixa a remeter à Direç�
 
 h) Subscrever, e proceder à respetiva publicação no Diário da República (www.dre.pt), de avisos, despachos, deliberações ou quaisquer atos de natureza normativa, aprovados pelo Conselho de Administração da Parque Escolar, E. P. E., ou por qualquer dos seus membros e autorizar a realização das correspondentes despesas.
 
-7 - À Diretora de Recursos Humanos, Dra. Paula Irene Martins Campino Afonso Silva, são ainda delegadas as seguintes competências de âmbito específico, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
+7 - À Diretora de Recursos Humanos, Dra. [nome], são ainda delegadas as seguintes competências de âmbito específico, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
 
 a) Promover a instauração de inquéritos disciplinares e processos disciplinares, previamente aprovados pelo Conselho de Administração;
 
@@ -308,7 +310,7 @@ j) Subscrever documentos de gestão corrente respeitantes aos seguros laborais, 
 
 k) Subscrever declarações ou quaisquer outros documentos necessários para cumprimento de obrigações periódicas de informação de natureza contributiva da Parque Escolar, E. P. E., e dar sequência aos assuntos processados neste âmbito, relacionados com informação sobre os trabalhadores, por via dos sítios da Internet da Segurança Social e da Caixa Geral de Aposentações.
 
-8 - Ao Diretor de Património, Eng.º José Victor de Macedo e Brito Pereira Nunes, são ainda delegadas as seguintes competências de âmbito específico, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
+8 - Ao Diretor de Património, Eng.º [nome], são ainda delegadas as seguintes competências de âmbito específico, sem prejuízo do disposto nos números 10 e 11 da presente deliberação:
 
 a) Subscrever declarações sobre a conformidade técnica e legal dos elementos da solução das obras, ou outras, a apresentar junto do Tribunal de Contas ou outras entidades;
 
@@ -316,7 +318,7 @@ b) Autorizar a realização de despesas até montante, por contrato, de (euro) 2
 
 c) Representar a Parque Escolar, E. P. E., nos assuntos respeitantes a contratos de empreitadas de obras públicas, perante as entidades licenciadoras, bem como perante outras entidades cujo contacto se revele necessário, nomeadamente em cumprimento de obrigações legais.
 
-9 - À Diretora de Tesouraria, Dra. Sandra Sofia Coelho Rodrigues, é delegada, sem faculdade de subdelegação e sem prejuízo do disposto nos números 10 e 11 da presente deliberação, a competência para autorizar pagamentos de despesas aprovadas e contabilizadas da empresa, até ao valor total diário de (euro) 50.000 (cinquenta mil euros), em conjunto com o dirigente da Direção Geral Administrativa e Financeira ou em conjunto com um dos membros do Conselho de Administração.
+9 - À Diretora de Tesouraria, Dra. [nome], é delegada, sem faculdade de subdelegação e sem prejuízo do disposto nos números 10 e 11 da presente deliberação, a competência para autorizar pagamentos de despesas aprovadas e contabilizadas da empresa, até ao valor total diário de (euro) 50.000 (cinquenta mil euros), em conjunto com o dirigente da Direção Geral Administrativa e Financeira ou em conjunto com um dos membros do Conselho de Administração.
 
 10 - Na prática de quaisquer atos ao abrigo da presente delegação de competência devem ser respeitadas as normas legais aplicáveis, bem como as normas e procedimentos internos aprovados pelo Conselho de Administração da Parque Escolar, E. P. E..
 

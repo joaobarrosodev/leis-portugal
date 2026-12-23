@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Considerando que as despesas que deem lugar a encargos orçamentais em mais do q
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral Administração Interna a assumir os encargos relativos à reabilitação do Posto Territorial da GNR de Alandroal, prédio urbano inscrito na matriz predial sob o artigo 1290 da freguesia de Alandroal (Nossa Senhora da Conceição), e descrito na conservatória do registo predial sob o n.º 238/19890123 até ao montante global de (euro) 559.820,00, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral Administração Interna a assumir os encargos relativos à reabilitação do Posto Territorial da GNR de Alandroal, prédio urbano inscrito na matriz predial sob o artigo [número] da freguesia de Alandroal (Nossa Senhora da Conceição), e descrito na conservatória do registo predial sob o n.º [número] até ao montante global de (euro) 559.820,00, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

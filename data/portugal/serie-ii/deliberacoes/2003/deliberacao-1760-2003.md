@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1760/2003
 
-Deliberação n.º 1760/2003. - O conselho directivo da Faculdade de Letras da Universidade de Lisboa, em reunião de 22 de Outubro de 2003, deliberou, ao abrigo do disposto no n.º 3 do artigo 43.º dos Estatutos da Faculdade, delegar na sua presidente, Prof.ª Doutora Isabel Carmona Barreto Ramos Dias de Castro Henriques, a competência para a prática dos seguintes actos:
+Deliberação n.º 1760/2003. - O conselho directivo da Faculdade de Letras da Universidade de Lisboa, em reunião de 22 de Outubro de 2003, deliberou, ao abrigo do disposto no n.º 3 do artigo 43.º dos Estatutos da Faculdade, delegar na sua presidente, Prof.ª [nome], a competência para a prática dos seguintes actos:
 
 a) Estabelecer protocolos do foro científico ou cultural com entidades ou instituições exteriores à Universidade e zelar pelo seu cumprimento;
 

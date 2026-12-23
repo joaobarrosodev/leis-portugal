@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:211556507:por
 title: Portaria n.º 166/2023
 short_title: null
-summary: Nomeação do Capitão-de-Fragata Válter Manuel de Bulha de Almeida para o cargo «ONN MGC 0020 - Chief of Staff» no
-  Standing NATO Maritime Group One (SNMG1)
+summary: Nomeação do Capitão-de-Fragata [nome] para o cargo «ONN MGC 0020 - Chief of Staff» no Standing NATO Maritime Group
+  One (SNMG1)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no artigo 1.º do [Decreto-Lei n.º 407/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1990-543702), de 31 de dezembro, e do disposto na alínea a) do n.º 3 do artigo 1.º e nos artigos 2.º e 3.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 27088, CFR Válter Manuel de Bulha de Almeida, para o cargo «ONN MGC 0020 - Chief of Staff» no Standing NATO Maritime Group One (SNMG1), embarcado no navio almirante.
+1 - Nomear o [número], CFR [nome], para o cargo «ONN MGC 0020 - Chief of Staff» no Standing NATO Maritime Group One (SNMG1), embarcado no navio almirante.
 
 2 - A duração normal da comissão de serviço do referido cargo é de seis meses, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

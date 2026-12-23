@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA Q 024532-B, António dos Santos Fonseca, IGFA.
+MAJ TPAA Q [número], [nome], IGFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TPAA 020211-J, Adérito Faria Ferreira de Oliveira, verificada em 14 de Junho de 2004.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TPAA [número], [nome], verificada em 14 de Junho de 2004.
 
 Conta a antiguidade e os efeitos administrativos desde 14 de Junho de 2004.
 

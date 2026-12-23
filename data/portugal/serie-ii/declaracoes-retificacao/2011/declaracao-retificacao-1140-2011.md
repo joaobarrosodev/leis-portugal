@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1140/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2011, a p. 25176, edital n.º 569/2011, rectifica-se que onde se lê «Doutor Amílcar Bandeira Cardoso, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra» deve ler-se «Doutor Fernando Amílcar Bandeira Cardoso, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2011, a p. [número], edital n.º 569/2011, rectifica-se que onde se lê «Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra» deve ler-se «Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra».
 
 12 de Julho de 2011. - O Vice-Reitor, José Esteves Pereira.
 

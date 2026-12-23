@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -320,7 +322,7 @@ Cláusula Primeira
 
 Objeto
 
-O primeiro outorgante é dono e legítimo possuidor da fração autónoma designada pela letra M, correspondente a uma habitação T4 correspondente ao 2.º andar esquerdo sita no prédio constituído em regime de propriedade horizontal, com entrada pela Rua Camilo de Oliveira, n.º 144, 4435-139 Rio Tinto, inscrita na matriz predial urbana sob o artigo n.º 15711-M e descrita na Conservatória do Registo Predial de Gondomar sob o n.º 5162-M.
+O primeiro outorgante é dono e legítimo possuidor da fração autónoma designada pela letra M, correspondente a uma habitação T4 correspondente ao 2.º andar esquerdo sita no prédio constituído em regime de propriedade horizontal, com entrada pela Rua [morada], [morada] Rio Tinto, inscrita na matriz predial urbana sob o artigo n.º [número]M e descrita na Conservatória do Registo Predial de Gondomar sob o n.º [número]-M.
 
 Cláusula Segunda
 

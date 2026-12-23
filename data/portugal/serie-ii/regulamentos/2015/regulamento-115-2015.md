@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -943,7 +945,7 @@ Cada prédio é normalmente abastecido por um único ramal de ligação, podendo
 
 ###### Artigo 36.º — Condições de execução
 
-1 - Os ramais de ligação deverão ser executados, preferencialmente, com tubagem de Aço Inox, PEAD e PPR, podendo ser aceite pela entidade gestora outro material desde que homologado ou normalizado por organismo oficial.
+1 - Os ramais de ligação deverão ser executados, preferencialmente, com tubagem de [nome], PEAD e PPR, podendo ser aceite pela entidade gestora outro material desde que homologado ou normalizado por organismo oficial.
 
 2 - O diâmetro nominal do ramal deve ser determinado por cálculo hidráulico, com um mínimo de 20mm, devendo garantir uma velocidade compreendida entre 0,50m/s e 2,00m/s.
 

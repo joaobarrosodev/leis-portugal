@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ A Assembleia Municipal do Município de Viana do Castelo na sua sessão ordinár
 
 (Feiras promovidas pelas Freguesias)
 
-"...As Juntas de Freguesia, com exceção das de Monserrate e Santa Maria Maior, poderão propor à Câmara Municipal a realização de feiras nas respetivas Freguesias, ficando a sua autorização dependente da prévia aprovação pela Câmara Municipal dos respetivos regulamentos de organização e funcionamento..."
+"...As Juntas de Freguesia, com exceção das de [nome], poderão propor à Câmara Municipal a realização de feiras nas respetivas Freguesias, ficando a sua autorização dependente da prévia aprovação pela Câmara Municipal dos respetivos regulamentos de organização e funcionamento..."
 
 A União das Freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela, em seguimento da autorização dada pelo Município à agregada Freguesia da Meadela, sujeitou o presente Regulamento à aprovação da Assembleia de Freguesia da União das Freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela.
 
@@ -468,7 +470,7 @@ d) A proibição referida nos números anteriores não abrange a venda ambulante
 
 a) Em unidades móveis ou amovíveis localizadas em feira ou em espaços públicos autorizados para o exercício da venda ambulante;
 
-2 - A comunicação prévia deverá ser efetuada na Praça Diogo Vaz Alamão, 11 - Meadela. A União das Freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela analisa a comunicação prévia no prazo de dez dias, bem como a sua conformidade com as disposições legais e regulamentares em vigor, comunicando ao requerente:
+2 - A comunicação prévia deverá ser efetuada na Praça [morada] - Meadela. A União das Freguesias de Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela analisa a comunicação prévia no prazo de dez dias, bem como a sua conformidade com as disposições legais e regulamentares em vigor, comunicando ao requerente:
 
 a) O despacho de deferimento;
 

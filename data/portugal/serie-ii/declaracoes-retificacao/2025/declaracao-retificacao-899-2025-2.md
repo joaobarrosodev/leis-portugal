@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 10774/2025, no Diário da
 
 Onde se lê:
 
-«3 - Na Administradora dos Serviços de Ação Social do IPSantarém (SAS-IPSantarém), Professora Isabel Maria Antunes Rodrigues da Costa Barroso, no âmbito dos respetivos Serviços as seguintes competências:»
+«3 - Na Administradora dos Serviços de Ação Social do IPSantarém (SAS-IPSantarém), Professora [nome], no âmbito dos respetivos Serviços as seguintes competências:»
 
 deve ler-se:
 
-«3 - Na administradora dos Serviços de Ação Social do IPSantarém (SAS-IPSantarém), Professora Isabel Maria Rodrigues Ribeiro Barroso da Silva, no âmbito dos respetivos Serviços as seguintes competências:»
+«3 - Na administradora dos Serviços de Ação Social do IPSantarém (SAS-IPSantarém), Professora [nome], no âmbito dos respetivos Serviços as seguintes competências:»
 
 25 de setembro de 2025. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

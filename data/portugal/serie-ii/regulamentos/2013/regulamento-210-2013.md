@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -464,7 +466,7 @@ O disposto no presente Regulamento e tabela anexa aplica-se a todos os pedidos p
 
 ###### Artigo 45.º — Norma revogatória
 
-Com a entrada em vigor do presente regulamento considera-se revogada a tabela de taxas anexa ao Regulamento Municipal de Utilização do Pavilhão Desportivo de Pêra, o Regulamento e Tabela de Taxas e Licenças Municipais do Município de Silves, de 17 de abril de 2009, com as posteriores alterações, bem como todas as disposições de natureza regulamentar, aprovadas pelo município, em data anterior ao presente regulamento e que com o mesmo estejam em contradição.
+Com a entrada em vigor do presente regulamento considera-se revogada a tabela de taxas anexa ao Regulamento Municipal de Utilização do Pavilhão Desportivo [nome], o Regulamento e Tabela de Taxas e Licenças Municipais do Município de Silves, de 17 de abril de 2009, com as posteriores alterações, bem como todas as disposições de natureza regulamentar, aprovadas pelo município, em data anterior ao presente regulamento e que com o mesmo estejam em contradição.
 
 ###### Artigo 46.º — Entrada em vigor
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Aditamento do n.º 3 ao artigo 59.º do Regulamento do Mercado Municipal do Entroncamento
 
-Luís Filipe Mesquita Boavida, vice-presidente no impedimento legal do presidente da Câmara Municipal do Entroncamento, em representação do município do Entroncamento, torna público que, por deliberação tomada na reunião ordinária realizada em 7 de Agosto de 2006, e nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com a redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é submetido a inquérito público o aditamento do n.º 3 ao artigo 59.º do Regulamento do Mercado Municipal, com a seguinte redacção:
+[nome], vice-presidente no impedimento legal do presidente da Câmara Municipal do Entroncamento, em representação do município do Entroncamento, torna público que, por deliberação tomada na reunião ordinária realizada em 7 de Agosto de 2006, e nos termos do artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com a redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é submetido a inquérito público o aditamento do n.º 3 ao artigo 59.º do Regulamento do Mercado Municipal, com a seguinte redacção:
 
 "CAPÍTULO VII
 
@@ -112,6 +114,6 @@ Esta proposta de alteração será convertida em Regulamento se não forem consi
 
 Para constar, se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Gilberto Pereira Martinho, director do Departamento de Administração Geral de Finanças, o subscrevi.
+E eu, [nome], director do Departamento de Administração Geral de Finanças, o subscrevi.
 
-7 de Agosto de 2006. - No impedimento legal do Presidente da Câmara, o Vice-Presidente da Câmara, Luís Filipe Mesquita Boavida.
+7 de Agosto de 2006. - No impedimento legal do Presidente da Câmara, o Vice-Presidente da Câmara, [nome].

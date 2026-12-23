@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,4 +90,4 @@ validation:
 
 Declaração n.º 109/2006 (2.ª série). - Para os devidos efeitos se declara que, tendo em conta o expresso no artigo 8.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, declara-se nula a publicação no Diário da República, 2.ª série, n.º 80, de 24 de Abril de 2006, do regulamento n.º 28/2006 (Regulamento de Condições Especiais de Acesso e Ingresso no Ensino Superior para Maiores de 23 Anos).
 
-14 de Junho de 2006. - Pela Gerência, António Martins.
+14 de Junho de 2006. - Pela Gerência, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Deliberação n.º 1037/2003. - Medicamentos com AIM válida sem requerimento de
 
 A mesma portaria estabelece, no n.º 3.º, a obrigatoriedade de ser submetido, ao director-geral de Assuntos Farmacêuticos, um requerimento de revisão, nos prazos previstos no mesmo artigo, sob pena de caducidade das AIM.
 
-Acontece que não há registo no INFARMED de que o titular da AIM do medicamento Anacal, pomada rectal+supositório, a Sankyo Pharma Portugal - Comércio de Produtos Farmacêuticos, Lda., tenha submetido o requerimento de revisão nos termos da supramencionada portaria.
+Acontece que não há registo no INFARMED de que o titular da AIM do medicamento Anacal, pomada rectal+supositório, a [nome] - Comércio de Produtos Farmacêuticos, Lda., tenha submetido o requerimento de revisão nos termos da supramencionada portaria.
 
 Assim, nos termos do n.º 3.º da [Portaria n.º 259/91](https://diariodarepublica.pt/dr/detalhe/portaria/259-1991-621764), de 30 de Março, e de acordo com o artigo 113.º do Código do Procedimento Administrativo, o conselho de administração delibera o seguinte:
 

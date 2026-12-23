@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Delegação de Poderes
 
-Nos termos e ao abrigo do disposto nos artigos 44.º e segs. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada Vanda Mendes da Cruz, técnica superior da ERC, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Registos, com possibilidade de subdelegação:
+Nos termos e ao abrigo do disposto nos artigos 44.º e segs. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da Entidade Reguladora para a Comunicação Social - ERC, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na licenciada [nome], técnica superior da ERC, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Registos, com possibilidade de subdelegação:
 
 a) Todos os poderes necessários à classificação das publicações que integram o conceito de imprensa, conforme o disposto no artigo 9.º da [Lei n.º 2/99](https://diariodarepublica.pt/dr/detalhe/lei/2-1999-196218), de 13 de janeiro;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2337/2010
 
-Torna-se público que, por lapso, o despacho (extracto) n.º 14691/2010, publicado no Diário da República, 2.ª série, n.º 186, de 23 de Setembro de 2010, referente à renovação da comissão de serviço da licenciada Ana Maria Pereira Carvalho Veríssimo, saiu incompleto, pelo que agora se rectifica que onde se lê «com efeitos a 13 de Outubro de 2010.» deve ler-se «com efeitos a 13 de Outubro de 2010 e autorizo a referida dirigente a optar pelo vencimento base da sua categoria de origem.».
+Torna-se público que, por lapso, o despacho (extracto) n.º 14691/2010, publicado no Diário da República, 2.ª série, n.º 186, de 23 de Setembro de 2010, referente à renovação da comissão de serviço da licenciada [nome], saiu incompleto, pelo que agora se rectifica que onde se lê «com efeitos a 13 de Outubro de 2010.» deve ler-se «com efeitos a 13 de Outubro de 2010 e autorizo a referida dirigente a optar pelo vencimento base da sua categoria de origem.».
 
 20 de Outubro de 2010. - O Inspector-Geral, António Sequeira Ribeiro.
 

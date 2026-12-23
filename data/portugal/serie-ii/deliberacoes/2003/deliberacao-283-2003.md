@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ Introdução à Meteorologia ... 3 ... 3
 
 Metabolismo do O, S e Se ... 2 ... 2
 
-Métodos Electroquímicos e Espectroeléctricos ... 3 ... 3
+Métodos [nome] ... 3 ... 3
 
 Metrologia em Química ... 3 ... 3
 

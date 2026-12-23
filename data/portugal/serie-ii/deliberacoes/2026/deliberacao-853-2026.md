@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 853/2026
 
-Por despacho de 21 de julho de 2026 do Diretor do Agrupamento de Escolas Dr. José Leite de Vasconcelos, nos termos das competências que lhe são conferidas pelo Artigo 21.º, n.º 6 [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, foi nomeado subdiretora a docente Dulce Maria Teixeira da Costa Pereira e adjuntas do diretor as docentes Isolina Augusta Rodrigues Guerra, Maria Goreti Monteiro Bernardo Azevedo e Sónia Marisa de Oliveira Miguel Ferreira.
+Por despacho de 21 de julho de 2026 do Diretor do Agrupamento de Escolas Dr. [nome], nos termos das competências que lhe são conferidas pelo Artigo 21.º, n.º 6 [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527), de 2 de julho, foi nomeado subdiretora a docente [nome] e adjuntas do diretor as docentes [nome], [nome].
 
 23 de julho de 2026. - O Diretor, Carlos Manuel Paiva de Almeida.
 

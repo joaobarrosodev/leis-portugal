@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2166/2000 - AP. - Por despacho do administrador-delegado da Maternidade do Dr. Alfredo da Costa de 16 de Novembro de 2000:
 
-Paula Sofia Colaço Gomes, enfermeira graduada - cessação, a pedido da própria, em regime de horário acrescido, com efeitos a partir de 4 de Dezembro de 2000.
+[nome], enfermeira graduada - cessação, a pedido da própria, em regime de horário acrescido, com efeitos a partir de 4 de Dezembro de 2000.
 
 17 de Novembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

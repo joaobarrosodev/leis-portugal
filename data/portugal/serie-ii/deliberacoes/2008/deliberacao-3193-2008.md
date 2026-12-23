@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2582342:por
 title: Deliberação n.º 3193/2008
 short_title: null
-summary: Transferência da técnica de 2.ª classe análises clínicas e saúde pública Anabela Costa Santos
+summary: Transferência da técnica de 2.ª classe análises clínicas e saúde pública [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 29OUT08 do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Anabela Costa Santos, Técnica de 2.ª Classe de Análises Clínicas e Saúde Pública, pertencente ao quadro de pessoal do Centro Hospitalar de Coimbra, EPE, autorizada a sua transferência, na mesma categoria, para o quadro de pessoal do Centro de Saúde de Arganil, com efeitos a 01DEZ08.
+[nome], Técnica de 2.ª Classe de Análises Clínicas e Saúde Pública, pertencente ao quadro de pessoal do Centro Hospitalar de Coimbra, EPE, autorizada a sua transferência, na mesma categoria, para o quadro de pessoal do Centro de Saúde de Arganil, com efeitos a 01DEZ08.
 
 (Não carece de fiscalização prévia do T.C)
 

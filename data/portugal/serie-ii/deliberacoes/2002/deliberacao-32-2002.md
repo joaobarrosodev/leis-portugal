@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Deliberação n.º 32/2002
 
-Deliberação n.º 32/2002. - Conforme acta da reunião de 17 de Dezembro de 2001, que se encontra arquivada, o conselho directivo, ao abrigo do disposto na alínea d) do artigo 26.º dos Estatutos da Escola Superior de Enfermagem de Maria Fernanda Resende, aprovados pelo [Despacho Normativo n.º 17/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-1999-549473), de 8 de Abril, e tendo em conta o disposto no n.º 14 da [Resolução do Conselho de Ministros n.º 170/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/170-2000-584460), de 16 de Novembro, ouvido o conselho administrativo, deliberou o seguinte:
+Deliberação n.º 32/2002. - Conforme acta da reunião de 17 de Dezembro de 2001, que se encontra arquivada, o conselho directivo, ao abrigo do disposto na alínea d) do artigo 26.º dos Estatutos da Escola Superior de Enfermagem de [nome], aprovados pelo [Despacho Normativo n.º 17/99](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-1999-549473), de 8 de Abril, e tendo em conta o disposto no n.º 14 da [Resolução do Conselho de Ministros n.º 170/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/170-2000-584460), de 16 de Novembro, ouvido o conselho administrativo, deliberou o seguinte:
 
-1 - Aprovar a tabela de emolumentos a praticar na Escola Superior de Enfermagem de Maria Fernanda Resende, após 1 de Janeiro de 2002, que constitui o anexo à presente deliberação;
+1 - Aprovar a tabela de emolumentos a praticar na Escola Superior de Enfermagem de [nome], após 1 de Janeiro de 2002, que constitui o anexo à presente deliberação;
 
-2 - O produto dos emolumentos constitui receita própria da Escola Superior de Enfermagem de Maria Fernanda Resende.
+2 - O produto dos emolumentos constitui receita própria da Escola Superior de Enfermagem de [nome].
 
 28 de Dezembro de 2001. - A Vice-Presidente do Conselho Directivo, Maria Teresa dos Santos Rebelo.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Portaria (extracto) n.º 103/2004 (2.ª série). - Por portaria dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas de 31 de Dezembro de 2003:
 
-Luís Manuel Labreca dos Santos, sargento-chefe MELIAV da Força Aérea - exonerado do cargo de amanuense/arquivista do Gabinete do Adido de Defesa junto da Embaixada de Portugal em Maputo com efeitos a partir da data da notificação da presente portaria.
+[nome], sargento-chefe MELIAV da Força Aérea - exonerado do cargo de amanuense/arquivista do Gabinete do Adido de Defesa junto da Embaixada de Portugal em Maputo com efeitos a partir da data da notificação da presente portaria.
 
 5 de Janeiro de 2004. - O Chefe do Gabinete, Rui Cardoso de Telles Palhinha, contra-almirante.

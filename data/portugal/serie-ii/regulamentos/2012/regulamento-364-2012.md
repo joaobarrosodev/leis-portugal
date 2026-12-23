@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1075,7 +1077,7 @@ A concreta previsão das taxas e demais receitas municipais, bem como os quantit
 
 3 - Em matéria de realização de operações urbanísticas as taxas são fixadas em função do procedimento legal a adotar, tendo em conta os custos suportados pela administração no procedimento, em função do tempo despendido e da exigência técnica e funcional utilizada.
 
-###### Artigo 30.º — Aplicação do IVA e do Imposto do Selo
+###### Artigo 30.º — Aplicação do [nome]
 
 Às taxas e outras receitas previstas no presente Regulamento acresce o Imposto sobre o Valor Acrescentado (IVA) ou o Imposto do Selo, quando legalmente devidos.
 
@@ -10943,9 +10945,9 @@ b) Auditórios municipais;
 
 c) Galerias municipais;
 
-d) Museu da Pólvora Negra;
+d) Museu da [nome];
 
-e) Centro de Arte Manuel de Brito;
+e) Centro de Arte [nome];
 
 f) Centro Cultural do Palácio do Egito.
 
@@ -11431,7 +11433,7 @@ c) Qualidade: dever-se-á ter em conta a qualidade das obras expostas, de forma 
 
 d) Local de residência: dever-se-á dar preferência aos artistas munícipes, não inviabilizando porém, a possibilidade de realização de exposições de qualidade da autoria de artistas não residentes no concelho de Oeiras;
 
-e) Volume de pedidos: considerando o volume de pedidos para exposições nos espaços expositivos municipais, designadamente o Palácio Ribamar, Palácio do Egito, Galeria Livraria Verney e Feitoria do Colégio Militar, não deverão ser contemplados pedidos de artistas que tenham já exposto em algum dos locais antes indicados nos últimos 5 anos.
+e) Volume de pedidos: considerando o volume de pedidos para exposições nos espaços expositivos municipais, designadamente o [nome], Palácio do Egito, Galeria Livraria Verney e Feitoria do Colégio Militar, não deverão ser contemplados pedidos de artistas que tenham já exposto em algum dos locais antes indicados nos últimos 5 anos.
 
 ##### DIVISÃO III — Realização de exposições
 
@@ -11493,9 +11495,9 @@ A responsabilidade pelo transporte das obras de arte é objeto de acordo entre o
 
 Os teatros municipais regem-se pelas normas aplicáveis aos auditórios municipais, com as necessárias adaptações.
 
-###### Artigo 903.º — Museu da Pólvora Negra, Centro de Arte Manuel de Brito e Centro Cultural do Palácio do Egito
+###### Artigo 903.º — Museu da [nome], Centro de Arte [nome] e Centro Cultural do Palácio do Egito
 
-1 - O Museu da Pólvora Negra, o Centro de Arte Manuel de Brito e o Centro Cultural do Palácio do Egito regem-se pelas normas constantes dos respetivos Regulamentos de Funcionamento, estando os ingressos bem como os bens e serviços por estes prestados sujeitos ao pagamento das taxas e demais receitas previstas na Tabela de taxas e outras receitas.
+1 - O Museu da [nome], o Centro de Arte [nome] e o Centro Cultural do Palácio do Egito regem-se pelas normas constantes dos respetivos Regulamentos de Funcionamento, estando os ingressos bem como os bens e serviços por estes prestados sujeitos ao pagamento das taxas e demais receitas previstas na Tabela de taxas e outras receitas.
 
 2 - Beneficiam do preço de ingresso reduzido os jovens dos 18 aos 25 anos, famílias (um adulto com dois ou mais filhos, menores de 18 anos), grupos de 10 ou mais pessoas e professores de qualquer grau de ensino.
 
@@ -11503,7 +11505,7 @@ Os teatros municipais regem-se pelas normas aplicáveis aos auditórios municipa
 
 4 - Estão, ainda, isentos do pagamento de ingresso os membros de Entidades/Associações, com as quais o Município tenha celebrado protocolos para esse efeito, e de Redes no âmbito da Museologia às quais o Município tenha aderido.
 
-5 - A isenção é total nos Domingos, no dia de aniversário do Equipamento, no Dia Internacional dos Museus (18 de maio) e, no Museu da Pólvora Negra, no dia de Santa Bárbara (4 de dezembro).
+5 - A isenção é total nos Domingos, no dia de aniversário do Equipamento, no Dia Internacional dos Museus (18 de maio) e, no Museu da [nome], no dia de Santa Bárbara (4 de dezembro).
 
 6 - A redução ou a isenção de pagamento de ingresso está sujeita à apresentação de documento comprovativo, sempre que solicitado.
 
@@ -15025,7 +15027,7 @@ Por consulta ao comportamento do mercado no concelho de Oeiras, observou-se uma 
 
 6.41.1 - Compensação a prestar por défice de oferta de estacionamento, ao abrigo do artigo 44.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro: 11.500,00 (euro) por lugar de estacionamento.
 
-A atualização anual será efetuada em função do Índice de Preços do INE para Habitação aferido com o Índice Confidencial Imobiliário ou outro equivalente para o concelho de Oeiras.
+A atualização anual será efetuada em função do Índice de Preços [nome] para Habitação aferido com o Índice Confidencial Imobiliário ou outro equivalente para o concelho de Oeiras.
 
 6.39 - Compensação a prestar para espaços verdes e equipamentos de utilização coletiva e infraestruturas, ao abrigo do artigo 44.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro
 
@@ -15043,7 +15045,7 @@ Na presente data (2011) observa-se a necessidade de atualização do valor em co
 
 6.42.1 - Compensação a prestar para espaços verdes e equipamentos de utilização coletiva e infraestruturas, ao abrigo do artigo 44.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de dezembro: 110,00 m2
 
-A atualização anual será efetuada em função do Índice de Preços do INE para Habitação aferido com o Índice Confidencial Imobiliário ou outro equivalente para o concelho de Oeiras.
+A atualização anual será efetuada em função do Índice de Preços [nome] para Habitação aferido com o Índice Confidencial Imobiliário ou outro equivalente para o concelho de Oeiras.
 
 6.40 - Emissão de cópia de projetos
 
@@ -16537,7 +16539,7 @@ Outras especificações:
 
 16.2.1 - Espaço do Jardim em frente à Adega: 1.200,00 (euro);
 
-16.2.2 - Espaço do Jardim em frente à Nora e Cascata dos Poetas: 1.200,00 (euro);
+16.2.2 - Espaço do Jardim em frente à [nome]: 1.200,00 (euro);
 
 16.2.3 - Espaço do Jardim em frente à Fonte dos Embrechados: 1.200,00 (euro);
 
@@ -16805,7 +16807,7 @@ Outras especificações:
 
 Entende-se por dia, 7 horas de utilização e meio-dia, 3 horas
 
-16.13 - Filmagens e fotografias no interior do Museu da Pólvora Negra - Edifício da Casa dos Engenhos
+16.13 - Filmagens e fotografias no interior do Museu da [nome] - Edifício da Casa dos Engenhos
 
 Fundamentação Económico-Financeira
 
@@ -16913,7 +16915,7 @@ Componente Fixa:
 
 Dada a importância da Feira para o município e o esforço da Câmara para a conservar, e considerando o benefício para o particular ser bastante inferior ao custo, a Câmara cobrará um valor pela inscrição do expositor na Feira de Minerais, Gemas e Fósseis: 100,00 (euro) (incentivo de 22 % para o particular)
 
-17.3 - Utilização dos Auditórios Municipais Maestro César Batalha e da Biblioteca Municipal de Oeiras
+17.3 - Utilização dos Auditórios Municipais [nome] Municipal de Oeiras
 
 Levantamento do Processo
 
@@ -16945,7 +16947,7 @@ Descrição dos custos diretos:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/08/157000000/2871628977.pdf)
 
-17.4 - Ingresso no Museu da Pólvora Negra, Centro de Arte Manuel de Brito e Centro Cultural do Palácio do Egipto
+17.4 - Ingresso no Museu da [nome], Centro de Arte [nome] e Centro Cultural do Palácio do Egipto
 
 Fundamentação Económico-Financeira
 
@@ -16971,7 +16973,7 @@ Isentos:
 
 2) Os membros de Entidades/Associações, com as quais o Município tenha celebrado protocolos para esse efeito, e de Redes no âmbito da Museologia às quais o Município tenha aderido;
 
-3) É total nos Domingos, no dia de aniversário do Equipamento, no Dia Internacional dos Museus (18 de maio) e, no Museu da Pólvora Negra, no dia de Santa Bárbara (4 de dezembro).
+3) É total nos Domingos, no dia de aniversário do Equipamento, no Dia Internacional dos Museus (18 de maio) e, no Museu da [nome], no dia de Santa Bárbara (4 de dezembro).
 
 ## ANEXO III — Informação alfanumérica da planta síntese do loteamento
 
@@ -17087,7 +17089,7 @@ Iluminação, apoios, luminárias, lâmpadas:
 
 A - Zonas Urbanas (Redes Aéreas e Subterrâneas):
 
-A 1 - Iluminância e Uniformidades Globais Recomendadas:
+A 1 - [nome]:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/08/157000000/2871628977.pdf)
 
@@ -17095,11 +17097,11 @@ A 2 - Lâmpadas:
 
 De infra estruturas viárias:
 
-Tipo Master SON PIA da Philips ou equivalente de 150 W e 250 W.
+Tipo [nome] ou equivalente de 150 W e 250 W.
 
 De jardim:
 
-Tipo Master SON PIA da Philips ou equivalente de 150 W.
+Tipo [nome] ou equivalente de 150 W.
 
 A 3 - Balastros:
 

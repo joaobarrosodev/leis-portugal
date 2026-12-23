@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Torna público e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.º
 
 1.1 - Alargamento e rectificação do C. M. 1130 entre a EN 236-1 e Ervideira.
 
-1.1.1 - Diamantino Jorge & Filhos, Lda., Sertã - número de identificação fiscal 501268146.
+1.1.1 - [nome] & Filhos, Lda., Sertã - número de identificação fiscal [número].
 
 1.1.2 - Valor - 14 640 912$00 + IVA - preço global.
 
@@ -106,7 +108,7 @@ Torna público e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.º
 
 1.2 - Arranjos exteriores nos campos de ténis de Figueiró dos Vinhos;
 
-1.2.1 - Delfim de Jesus Martins & Irmão, Lda., Pombal - número de identificação fiscal 507756400.
+1.2.1 - [nome] & Irmão, Lda., Pombal - número de identificação fiscal [número].
 
 1.2.2 - Valor - 4 190 000$ + IVA - preço global.
 
@@ -180,7 +182,7 @@ Torna público e para os efeitos previstos no artigo 276.º do [Decreto-Lei n.º
 
 2.6 - Alargamento e rectificação da EM 524 do Nó do 1C8 a Chimpeles e C. M. 1131 de Chimpeles a Moninhos:
 
-2.6.1 - Sociedade de Construções Júlio Lopes, Lda. - número de identificação fiscal 501436162.
+2.6.1 - Sociedade de Construções [nome], Lda. - número de identificação fiscal [número].
 
 2.6.2 - Valor - 84 290 369$ + IVA - preço global.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ A intervenção visa responder aos anseios da comunidade local, suprindo, as nec
 
 Traço Mínimo - Arquitectura, Unipessoal, Lda.
 
-João Alexandre Góis - Arquitectos, Unipessoal, Lda.
+[nome] - Arquitectos, Unipessoal, Lda.
 
 Oficina de Ideias em Linha - Arquitectura e Design, Lda.
 
@@ -132,17 +134,17 @@ Oficina de Ideias em Linha - Arquitectura e Design, Lda.
 
 Efectivos:
 
-Paulo Jorge da Cunha Catarino Silva, Técnico Superior, que presidirá;
+[nome], Técnico Superior, que presidirá;
 
-António Alexandre Bouça Ferreira, Técnico Superior;
+[nome], Técnico Superior;
 
-Elsa da Conceição Pisaflores Cantador, Técnica Superior:
+[nome], Técnica Superior:
 
 Suplentes:
 
-Maria Helena Coelho Faria, Técnica Superior, que substituirá o presidente nas suas faltas e impedimentos;
+[nome], Técnica Superior, que substituirá o presidente nas suas faltas e impedimentos;
 
-Helga Marisa Barroso Rodrigues Bizarro, Técnica Superior.
+[nome], Técnica Superior.
 
 Após análise do assunto a Câmara deliberou, por unanimidade, aprovar a proposta apresentada.
 

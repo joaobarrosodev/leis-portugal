@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2225333:por
 title: Declaração n.º 44/2014
 short_title: null
-summary: Autoriza o cabo de infantaria (n.º 1910461) António José dos Prazeres Rainho a aceitar e usar a medalha cobreada
-  de dador benévolo de sangue
+summary: Autoriza o cabo de infantaria (n.º [número]) [nome] a aceitar e usar a medalha cobreada de dador benévolo de sangue
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Declaração n.º 44/2014
 
-Por despacho de S. Ex.ª o Ministro da Administração Interna, de 06 de fevereiro de 2014, o Cabo de Infantaria n.º 1910461 António José dos Prazeres Rainho, da Unidade Nacional de Trânsito, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de S. Ex.ª o Ministro da Administração Interna, de 06 de fevereiro de 2014, o Cabo de Infantaria n.º [número] [nome], da Unidade Nacional de Trânsito, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 17 de fevereiro de 2014. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

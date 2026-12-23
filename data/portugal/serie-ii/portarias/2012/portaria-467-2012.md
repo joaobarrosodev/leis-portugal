@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 467/2012
 
-Projetado em 1928 e constituindo uma das primeiras obras do arquiteto Cassiano Branco, o edifício do Mercado Municipal de Santarém reúne o valor arquitetónico à importância urbanística como elemento incentivador da definição de novos arruamentos da cidade, pela sua localização exterior ao que era então o núcleo urbano. O equipamento é ainda herdeiro do testemunho da memória local representado pelo secular mercado de ar livre, situado na antiga Praça Velha, que veio substituir.
+Projetado em 1928 e constituindo uma das primeiras obras do arquiteto [nome], o edifício do Mercado Municipal de Santarém reúne o valor arquitetónico à importância urbanística como elemento incentivador da definição de novos arruamentos da cidade, pela sua localização exterior ao que era então o núcleo urbano. O equipamento é ainda herdeiro do testemunho da memória local representado pelo secular mercado de ar livre, situado na antiga Praça Velha, que veio substituir.
 
 A sua construção respondeu a uma busca de funcionalidade e salubridade dos edifícios públicos adequada aos modelos modernistas e à utilização de estruturas em ferro fundido. A estes critérios funcionais, visíveis sobretudo no interior, uniu-se a opção do arquiteto por uma traça tradicional, ainda de gosto revivalista, cuja linguagem eclética é completada pelos temas e materiais decorativos. Destaca-se a amplitude dos espaços internos e a hábil articulação entre a cobertura central e as dos corpos laterais, assentes em jogos de colunas e pilastras de ferro forjado, bem como a elegante simetria das bancas.
 

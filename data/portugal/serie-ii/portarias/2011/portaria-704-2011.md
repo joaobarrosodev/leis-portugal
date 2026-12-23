@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,28 +96,28 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 a) TOCART
 
-ASPOFG TOCART 137641 B Nuno Miguel de Pinho Prado BA5
+ASPOFG TOCART [número] B [nome] BA5
 
-ASPOFG TOCART 137645 E Jorge André Bento Paz da Silva BA1
+ASPOFG TOCART [número] E [nome] BA1
 
-ASPOFG TOCART 137643 J João Pedro dos Reis Sousa Queirós BA4
+ASPOFG TOCART [número] J [nome] BA4
 
-ASPOFG TOCART 137644 G Tiago Alexandre Mestrinho Pereira BA11
+ASPOFG TOCART [número] G [nome] BA11
 
-ASPOFG TOCART 137642 L Sílvia Maria Amaral da Silva BA4
+ASPOFG TOCART [número] L [nome] BA4
 
 b) TODCI
 
-ASPOFG TODCI 137650 A Filipa Alexandra Garcia do Nascimento CA
+ASPOFG TODCI [número] A [nome]
 
-ASPOFG TODCI 137648 K Hugo Henrique Tavares da Silva CA
+ASPOFG TODCI [número] K [nome]
 
-ASPOFG TODCI 137649 H Rui Soares de Azevedo CA
+ASPOFG TODCI [número] H [nome]
 
-ASPOFG TODCI 137651 K Lénia Cristina Monteiro Pinto CA
+ASPOFG TODCI [número] K [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 17JUL2010.
 
-8 de Agosto de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+8 de Agosto de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 205022075

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3192370:por
 title: Despacho (extracto) n.º 3194/2009
 short_title: null
-summary: Nomeação do Dr. Fernando António Mendes na categoria de assessor de administração
+summary: Nomeação do Dr. [nome] na categoria de assessor de administração
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extracto) n.º 3194/2009
 
-Por despacho do Conselho de Administração dos H.U.C., E.P.E. de 30/12/2008, o Dr. Fernando António Mendes, foi nomeado, com efeitos a partir de 23/12/2008, na categoria de Assessor de Administração.
+Por despacho do Conselho de Administração dos H.U.C., E.P.E. de 30/12/2008, o Dr. [nome], foi nomeado, com efeitos a partir de 23/12/2008, na categoria de Assessor de Administração.
 
 Não carece de fiscalização prévia do T.C.
 

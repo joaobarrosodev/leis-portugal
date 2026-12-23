@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2430288:por
 title: Portaria n.º 690/2008
 short_title: null
-summary: Condecoração do tenente-coronel Rui Manuel da Silva Ferreira
+summary: Condecoração do tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ validation:
 
 # Portaria n.º 690/2008
 
-Louvo o tenente-coronel de cavalaria NIM 11898185, Rui Manuel da Silva Ferreira pela forma excepcionalmente meritória e empenhada como, desde 9 de Agosto de 2006, desempenhou funções no meu Gabinete, na área das relações externas de defesa.
+Louvo o tenente-coronel de cavalaria NIM [número], [nome] pela forma excepcionalmente meritória e empenhada como, desde 9 de Agosto de 2006, desempenhou funções no meu Gabinete, na área das relações externas de defesa.
 
-Oficial inteligente e possuidor de uma sólida cultura geral e militar que lhe conferem reconhecida competência profissional, o tenente-coronel Rui Ferreira evidenciou conhecimentos de excelente qualidade e características pessoais de ponderação e senso comum, que lhe permitiram executar com grande rigor e qualidade as funções que lhe foram atribuídas.
+Oficial inteligente e possuidor de uma sólida cultura geral e militar que lhe conferem reconhecida competência profissional, o tenente-coronel [nome] evidenciou conhecimentos de excelente qualidade e características pessoais de ponderação e senso comum, que lhe permitiram executar com grande rigor e qualidade as funções que lhe foram atribuídas.
 
-No âmbito das relações externas de defesa, a actividade desenvolvida pelo tenente-coronel Rui Ferreira compreendeu o acompanhamento dos assuntos da Agência Europeia de Defesa, o «Strategic Lift» e o relacionamento com a NATO e UE, tendo ainda colaborado nos processos relativos à participação nacional em missões no exterior.
+No âmbito das relações externas de defesa, a actividade desenvolvida pelo tenente-coronel [nome] compreendeu o acompanhamento dos assuntos da Agência Europeia de Defesa, o «Strategic Lift» e o relacionamento com a NATO e UE, tendo ainda colaborado nos processos relativos à participação nacional em missões no exterior.
 
-Durante este período, o tenente-coronel Rui Ferreira contribuiu também, na sua área e de forma muito eficiente, para a preparação das participações do Ministro da Defesa Nacional nas audições da Comissão de Defesa da Assembleia da República, nas reuniões do Conselho Superior de Defesa Nacional, Conselho de Ministros e Conselho Superior Militar, e ainda na preparação da documentação de apoio aos encontros e reuniões a nível internacional.
+Durante este período, o tenente-coronel [nome] contribuiu também, na sua área e de forma muito eficiente, para a preparação das participações do Ministro da Defesa Nacional nas audições da Comissão de Defesa da Assembleia da República, nas reuniões do Conselho Superior de Defesa Nacional, Conselho de Ministros e Conselho Superior Militar, e ainda na preparação da documentação de apoio aos encontros e reuniões a nível internacional.
 
-No conjunto das actividades desenvolvidas pelo tenente-coronel Rui Ferreira merece particular referência, porquanto foi especialmente notável, o elevado nível de colaboração que prestou aos trabalhos relativos à reforma da Estrutura Superior da Defesa Nacional e das Forças Armadas e à reestruturação do ensino superior militar. A este propósito, muito me apraz registar a forma como, em todas as circunstâncias, evidenciou a sua elevada capacidade de análise e síntese das matérias, excepcional erudição e capacidade de expressão escrita e falada, aptidões que, aliadas a uma grande frontalidade, invulgar perspicácia, juízo crítico, perseverança e espírito de iniciativa, são reveladoras de uma brilhante craveira intelectual.
+No conjunto das actividades desenvolvidas pelo tenente-coronel [nome] merece particular referência, porquanto foi especialmente notável, o elevado nível de colaboração que prestou aos trabalhos relativos à reforma da Estrutura Superior da Defesa Nacional e das Forças Armadas e à reestruturação do ensino superior militar. A este propósito, muito me apraz registar a forma como, em todas as circunstâncias, evidenciou a sua elevada capacidade de análise e síntese das matérias, excepcional erudição e capacidade de expressão escrita e falada, aptidões que, aliadas a uma grande frontalidade, invulgar perspicácia, juízo crítico, perseverança e espírito de iniciativa, são reveladoras de uma brilhante craveira intelectual.
 
-A estes atributos, o tenente-coronel Rui Ferreira associou ainda uma irrepreensível conduta e postura como militar, com excepcional espírito de missão, lealdade e disponibilidade.
+A estes atributos, o tenente-coronel [nome] associou ainda uma irrepreensível conduta e postura como militar, com excepcional espírito de missão, lealdade e disponibilidade.
 
-A atitude do tenente-coronel Rui Ferreira revelou-se também na forma afável, espontânea e aberta como estabeleceu o seu relacionamento pessoal com todos os elementos do Gabinete e na sã camaradagem que desenvolveu, conquistando a amizade, o apreço e a consideração de todos aqueles com quem conviveu.
+A atitude do tenente-coronel [nome] revelou-se também na forma afável, espontânea e aberta como estabeleceu o seu relacionamento pessoal com todos os elementos do Gabinete e na sã camaradagem que desenvolveu, conquistando a amizade, o apreço e a consideração de todos aqueles com quem conviveu.
 
-Pelas razões expostas, é muito grato ao Ministro da Defesa Nacional reconhecer publicamente o elevado nível de desempenho do tenente-coronel Rui Ferreira e considerar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para a Defesa Nacional e para o País.
+Pelas razões expostas, é muito grato ao Ministro da Defesa Nacional reconhecer publicamente o elevado nível de desempenho do tenente-coronel [nome] e considerar os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultaram honra e lustre para a Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de cavalaria NIM 11898185, Rui Manuel da Silva Ferreira.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de cavalaria NIM [número], [nome].
 
 4 de Julho de 2008. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

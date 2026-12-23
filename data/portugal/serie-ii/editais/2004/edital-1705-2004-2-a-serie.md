@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,17 +214,17 @@ Presidente - Doutor João Pedro Antas de Barros, presidente do Instituto Superio
 
 Vogais efectivos:
 
-Mestre Ernestina Maria Veríssimo Batoca Silva, professora-coordenadora da Escola Superior de Enfermagem de Viseu.
+Mestre [nome], professora-coordenadora da Escola Superior de Enfermagem de Viseu.
 
-Mestre Maria Teresa dos Santos Rebelo, professora-coordenadora da Escola Superior de Enfermagem Fernanda Resende de Lisboa.
+Mestre [nome], professora-coordenadora da Escola Superior de Enfermagem [nome].
 
-Mestre Arminda Anes Pinheiro, professora-coordenadora da Escola Superior de Enfermagem Calouste Gulbenkian de Braga.
+Mestre [nome], professora-coordenadora da Escola Superior de Enfermagem Calouste Gulbenkian de Braga.
 
 Vogais suplentes:
 
-Doutora Manuela Maria Conceição Ferreira, professora-coordenadora da Escola Superior de Enfermagem de Viseu.
+Doutora [nome], professora-coordenadora da Escola Superior de Enfermagem de Viseu.
 
-Doutor Carlos Manuel Figueiredo Pereira, professor-coordenador da Escola Superior de Enfermagem de Viseu.
+Doutor [nome], professor-coordenador da Escola Superior de Enfermagem de Viseu.
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

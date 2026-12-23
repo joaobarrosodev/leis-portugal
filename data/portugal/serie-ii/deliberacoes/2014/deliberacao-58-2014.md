@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Em reunião realizada a 17 de dezembro de 2013, o Conselho de Curadores, no exercício da competência consagrada na alínea e) do artigo 9.º dos Estatutos da Fundação, publicados em anexo ao [Decreto-Lei n.º 95/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2009-607751), de 27 de abril, aprovou por unanimidade a proposta de substituição do representante dos alunos do Conselho de Gestão do ISCTE - Instituto Universitário de Lisboa, apresentada pelo Exmo. Sr. Reitor, Professor Doutor Luís Antero Reto, em conformidade com o ponto ii) da alínea b) do artigo 30.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa:
 
-Daniel Taboada Costa da Silva Nogueira
+[nome]
 
 17 de dezembro de 2013. - O Presidente do Conselho de Curadores, General António Ramalho Eanes.
 

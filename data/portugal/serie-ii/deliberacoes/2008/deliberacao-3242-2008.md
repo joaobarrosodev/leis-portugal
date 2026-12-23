@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1021573:por
 title: Deliberação n.º 3242/2008
 short_title: null
-summary: Delegação de competências na licenciada Maria Elisabete Castro Castanheira Silva Quaresma
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 3242/2008
 
-O Conselho Directivo do Instituto Nacional de Emergência Médica, IP (INEM, IP) delibera, ao abrigo do disposto no n.º 3 do artigo 5.º da respectiva Lei Orgânica, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e, ao abrigo do despacho de delegação de competências do Secretário de Estado da Saúde n.º 18708/2008 de 19 de Junho, publicado no DR, 2.ª série, de 14 de Julho de 2008, delegar, sem a faculdade de subdelegação, na licenciada Maria Elisabete Castro Castanheira Silva Quaresma, delegada regional da Delegação Regional de Faro, os seguintes poderes:
+O Conselho Directivo do Instituto Nacional de Emergência Médica, IP (INEM, IP) delibera, ao abrigo do disposto no n.º 3 do artigo 5.º da respectiva Lei Orgânica, aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e, ao abrigo do despacho de delegação de competências do Secretário de Estado da Saúde n.º 18708/2008 de 19 de Junho, publicado no DR, 2.ª série, de 14 de Julho de 2008, delegar, sem a faculdade de subdelegação, na licenciada [nome], delegada regional da Delegação Regional de Faro, os seguintes poderes:
 
 1 - Relativamente ao pessoal sujeito ao regime do contrato individual de trabalho da Administração Pública e funcionários e agentes do INEM, IP:
 

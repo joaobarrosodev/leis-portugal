@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395794:por
 title: Declaração de Rectificação n.º 454/2009
 short_title: null
-summary: Rectificação do despacho relativo à contratação em R. C. T. F. P. do técnico superior José Mário Quaresma Gama
+summary: Rectificação do despacho relativo à contratação em R. C. T. F. P. do técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Por ter saído com inexactidão na 2.ª Série do D.R. n.º 12 de 19/01/2009, [Despacho (extracto) n.º 2555/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/2555-2009-1258360), relativamente à contratação em R.C.T.F.P. como Técnico Superior, em mobilidade intercarreiras, nos termos do artigo 60.º e 62.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/02, rectifica-se que onde se lê:
 
-«Dr. Mário Quaresma Gama.»
+«Dr. [nome].»
 
 deve ler-se:
 
-«Dr. José Mário Quaresma Gama.»
+«Dr. [nome].»
 
 Não carece de fiscalização prévia do T.C.
 

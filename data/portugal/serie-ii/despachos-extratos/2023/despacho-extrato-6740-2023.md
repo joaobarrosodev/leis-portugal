@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214683942:por
 title: Despacho (extrato) n.º 6740/2023
 short_title: null
-summary: Subdelegação de competências na coordenadora da unidade de medicamento e reagentes, Dr.ª Carla Sofia Gouveia Ramos
+summary: Subdelegação de competências na coordenadora da unidade de medicamento e reagentes, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ validation:
 
 # Despacho (extrato) n.º 6740/2023
 
-Ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro e no uso das competências que me foram subdelegadas por despacho do Vogal Executivo do Conselho de Administração do Centro Hospitalar de Lisboa Ocidental, EPE, de 12 de janeiro de 2022, subdelego na Coordenadora da Unidade do Medicamento e Reagentes, Dra. Carla Sofia Gouveia Ramos, as seguintes competências:
+Ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro e no uso das competências que me foram subdelegadas por despacho do Vogal Executivo do Conselho de Administração do Centro Hospitalar de Lisboa Ocidental, EPE, de 12 de janeiro de 2022, subdelego na Coordenadora da Unidade do Medicamento e Reagentes, Dra. [nome], as seguintes competências:
 
 Autorizar a realização de despesas com a aquisição de medicamentos e reagentes, até ao montante de 10.000,00 (euro) (dez mil euros);
 
 Proceder à pratica dos atos subsequentes ao ato de autorização de despesa e do início do procedimento.
 
-Subdelego ainda na Coordenadora da Unidade do Medicamento e Reagentes, Dra. Carla Sofia Gouveia Ramos, nas minhas ausências e impedimentos, as competências que me foram delegadas, enquanto Diretora do Serviço Gestão de Compras do CHLO, EPE, a que alude o [Despacho (extrato) n.º 1570/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1570-2022-178824014), publicado no Diário da República, 2.ª série, n.º 27, de 08 de fevereiro de 2022. (Isento de fiscalização do Tribunal de Contas.)
+Subdelego ainda na Coordenadora da Unidade do Medicamento e Reagentes, Dra. [nome], nas minhas ausências e impedimentos, as competências que me foram delegadas, enquanto Diretora do Serviço Gestão de Compras do CHLO, EPE, a que alude o [Despacho (extrato) n.º 1570/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/1570-2022-178824014), publicado no Diário da República, 2.ª série, n.º 27, de 08 de fevereiro de 2022. (Isento de fiscalização do Tribunal de Contas.)
 
 30 de maio de 2023. - O Vogal Executivo do Conselho de Administração, Dr. Pedro Alexandre.
 

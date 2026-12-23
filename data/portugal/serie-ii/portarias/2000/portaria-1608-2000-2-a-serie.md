@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Portaria n.º 1608/2000 (2.ª série)
 
-Portaria n.º 1608/2000 (2.ª série). - Pela portaria n.º 318/2000 (2.ª série), de 16 de Fevereiro, do Secretário de Estado do Tesouro e das Finanças, publicada no Diário da República, 2.ª série, n.º 51, de 1 de Março de 2000, foi autorizada a cessão, a título definitivo, à Real Associação Humanitária dos Bombeiros Voluntários de Vizela, por sua solicitação, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, da metade do prédio urbano sito na Rua de Dr. Abílio Torres, 154 a 160, freguesia de Caldas de São João, concelho de Guimarães, inscrito na matriz predial da referida freguesia sob o artigo 396, descrito na Conservatória do Registo Predial de Guimarães sob o n.º 00286/211290 e registada a favor do Estado pela inscrição G-1, destinado aos fins prosseguidos pela Real Associação Humanitária dos Bombeiros Voluntários de Vizela, mediante o pagamento da compensação de 4 951 250$00, cujo auto não foi celebrado nem tal importância foi paga.
+Portaria n.º 1608/2000 (2.ª série). - Pela portaria n.º 318/2000 (2.ª série), de 16 de Fevereiro, do Secretário de Estado do Tesouro e das Finanças, publicada no Diário da República, 2.ª série, n.º 51, de 1 de Março de 2000, foi autorizada a cessão, a título definitivo, à Real Associação Humanitária dos Bombeiros Voluntários de Vizela, por sua solicitação, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, da metade do prédio urbano sito na Rua [morada] a 160, freguesia de Caldas de São João, concelho de Guimarães, inscrito na matriz predial da referida freguesia sob o artigo [número], descrito na Conservatória do Registo Predial de Guimarães sob o n.º [número] e registada a favor do Estado pela inscrição G-1, destinado aos fins prosseguidos pela Real Associação Humanitária dos Bombeiros Voluntários de Vizela, mediante o pagamento da compensação de 4 951 250$00, cujo auto não foi celebrado nem tal importância foi paga.
 
 Aquela Real Associação Humanitária veio agora informar esta Direcção-Geral que se desinteressou do projecto para que tinha solicitado a cessão.
 

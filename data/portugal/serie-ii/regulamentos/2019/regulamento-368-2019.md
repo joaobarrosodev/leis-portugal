@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:122164621:por
 title: Regulamento n.º 368/2019
 short_title: null
-summary: Publicação do Regulamento do Estudante Internacional da Escola Superior de Saúde Ribeiro Sanches
+summary: Publicação do Regulamento do Estudante Internacional da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,17 +122,17 @@ validation:
 
 # Regulamento n.º 368/2019
 
-SESC - Sociedade de Estudos Superiores e Culturais, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches (ERISA), procede, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, à publicação do Regulamento do Estudante Internacional.
+SESC - Sociedade de Estudos Superiores e Culturais, S. A., entidade instituidora da Escola Superior de Saúde [nome] (ERISA), procede, nos termos do n.º 3 do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, à publicação do Regulamento do Estudante Internacional.
 
 4 de abril de 2019. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Escola Superior de Saúde Ribeiro Sanches - ERISA
+Escola Superior de Saúde [nome] - ERISA
 
 Regulamento do Estudante Internacional
 
 Preâmbulo
 
-No cumprimento do artigo 14.º, do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, as alterações ao Regulamento do Estudante Internacional foram aprovadas, pelos Conselhos Técnico-Científico e Pedagógico da ERISA, nas reuniões do dia 07 de março de 2019.
+No cumprimento do artigo 14.º, do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 março, na redação dada pelo [Decreto-Lei n.º 62/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), de 6 de agosto, as alterações ao Regulamento do Estudante Internacional foram aprovadas, pelos Conselhos Técnico-Científico e Pedagógico [nome], nas reuniões do dia 07 de março de 2019.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -236,7 +238,7 @@ c) A realização na ERISA de uma prova destinada à verificação da satisfaç�
 
 ###### Artigo 9.º — Candidaturas
 
-1 - As candidaturas são apresentadas diretamente à Escola Superior de Saúde Ribeiro Sanches, em função da prévia definição de fases e prazo de candidatura.
+1 - As candidaturas são apresentadas diretamente à Escola Superior de Saúde [nome], em função da prévia definição de fases e prazo de candidatura.
 
 2 - As fases e o prazo de apresentação da candidatura são anualmente fixados, pelo Diretor e Administrador, nos termos da legislação em vigor e divulgados no sítio da ERISA.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -784,6 +786,6 @@ b) Restantes IU - na proporção do consumo médio anual, nos termos do GMLDD.
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-6 de março de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Pereira - Pedro Verdelho.
+6 de março de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313123241

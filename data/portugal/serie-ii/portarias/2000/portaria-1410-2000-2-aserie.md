@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 1410/2000 (2.ª série)
 
-Portaria n.º 1410/2000 (2.ª série). - O quadro de pessoal do Hospital Distrital de Faro, aprovado pela [Portaria n.º 20/95](https://diariodarepublica.pt/dr/detalhe/portaria/20-1995-366182), de 9 de Janeiro, carece de alteração de modo a permitir o regresso do médico Fernando Manuel Freixo Osório, que se encontra em situação de licença sem vencimento de longa duração desde 5 de Dezembro de 1996.
+Portaria n.º 1410/2000 (2.ª série). - O quadro de pessoal do Hospital Distrital de Faro, aprovado pela [Portaria n.º 20/95](https://diariodarepublica.pt/dr/detalhe/portaria/20-1995-366182), de 9 de Janeiro, carece de alteração de modo a permitir o regresso do médico [nome], que se encontra em situação de licença sem vencimento de longa duração desde 5 de Dezembro de 1996.
 
 Assim:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:945711670:por
 title: Despacho (extrato) n.º 13447/2025
 short_title: null
-summary: Consolidação definitiva da mobilidade entre órgãos, na mesma carreira e categoria, à assistente técnica Maria Alexandra
-  Rocha Costa Silva Santiago.
+summary: Consolidação definitiva da mobilidade entre órgãos, na mesma carreira e categoria, à assistente técnica [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +88,11 @@ validation:
 
 # Despacho (extrato) n.º 13447/2025
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por despacho de 24/10/2025, do Diretor Nacional da Polícia Judiciária, Dr. Luís Neves, nos termos do artigo 99.º da LTFP, com a anuência do serviço de origem, foi autorizada a consolidação da mobilidade na categoria:
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por despacho de 24/10/2025, do Diretor Nacional da Polícia Judiciária, Dr. [nome], nos termos do artigo 99.º da LTFP, com a anuência do serviço de origem, foi autorizada a consolidação da mobilidade na categoria:
 
 | Nome | Carreira/Categoria | Posição | Nível remuneratório | Data/Efeitos |
 | --- | --- | --- | --- | --- |
-| Maria Alexandra Rocha Costa Silva Santiago | Assistência Técnica | 1 | 16 | 24.10.2025 |
+| [nome] | Assistência Técnica | 1 | 16 | 24.10.2025 |
 
 (Não está sujeito a fiscalização prévia do Tribunal de Contas.)
 

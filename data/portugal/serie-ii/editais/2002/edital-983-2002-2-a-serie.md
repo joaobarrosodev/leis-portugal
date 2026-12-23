@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,17 +144,17 @@ g) Um exemplar do curriculum vitae detalhado e quaisquer documentos que facilite
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Luís Manuel Fé de Pinho, professor-adjunto da Escola Superior de Gestão de Santarém.
+Presidente - [nome], professor-adjunto da Escola Superior de Gestão de Santarém.
 
 Vogais efectivos:
 
-Graziela Maria Morais Vieira da Silva, professora-adjunta da Escola Superior de Ciências Empresariais de Setúbal.
+[nome], professora-adjunta da Escola Superior de Ciências Empresariais de Setúbal.
 
-Artur Jorge Casqueiro Romão, professor-adjunto da Escola Superior de Tecnologia e Gestão de Portalegre.
+[nome], professor-adjunto da Escola Superior de Tecnologia e Gestão de Portalegre.
 
 Vogal suplente:
 
-Jorge Manuel Martins, professor-adjunto da Escola Superior de Tecnologia de Tomar
+[nome], professor-adjunto da Escola Superior de Tecnologia de Tomar
 
 14 - Em cumprimento da alínea h) do artigo 9.º da Constituição, o Instituto Politécnico de Santarém, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

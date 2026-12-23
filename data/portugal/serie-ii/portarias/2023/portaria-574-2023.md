@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:223575057:por
 title: Portaria n.º 574/2023
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Primeiro-Sargento Marta Cristina Carvalho Paulo Sousa
+summary: Louva e concede a Medalha da Defesa Nacional, 4.ª classe, à Primeiro-Sargento [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 574/2023
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, a 9311102, Primeiro-Sargento C Marta Cristina Carvalho Paulo Sousa pela forma altamente competente e empenhada como desempenhou as funções que lhe foram cometidas na Divisão de Estudos e de Apoio à Gestão (DEAG), da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos quatro anos.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, a [número], Primeiro-Sargento C [nome] pela forma altamente competente e empenhada como desempenhou as funções que lhe foram cometidas na Divisão de Estudos e de Apoio à Gestão (DEAG), da Direção-Geral de Política de Defesa Nacional (DGPDN), ao longo dos últimos quatro anos.
 
-Colocada no Posto de Controlo (PC), a 1SAR Marta Sousa demonstrou elevada competência na receção, registo, classificação, encaminhamento e arquivo do expediente, bem como no acesso autorizado à informação classificada e aos sistemas SEIF, MMHS e Cifra do MNE, mantendo sempre uma postura muito responsável e de grande disponibilidade.
+Colocada no Posto de Controlo (PC), a 1SAR [nome] demonstrou elevada competência na receção, registo, classificação, encaminhamento e arquivo do expediente, bem como no acesso autorizado à informação classificada e aos sistemas SEIF, MMHS e Cifra do MNE, mantendo sempre uma postura muito responsável e de grande disponibilidade.
 
-Aquando das fases de implementação e utilização do sistema de gestão documental EDOCLINK, a 1SAR Marta Sousa, na qualidade de um dos pontos de contacto entre a empresa e a DGPDN, e fruto da sua dedicação e eficiência, revelou-se um elemento assaz importante para o esclarecimento de dúvidas e demais apoio necessário aos colaboradores desta direção-geral.
+Aquando das fases de implementação e utilização do sistema de gestão documental EDOCLINK, a 1SAR [nome], na qualidade de um dos pontos de contacto entre a empresa e a DGPDN, e fruto da sua dedicação e eficiência, revelou-se um elemento assaz importante para o esclarecimento de dúvidas e demais apoio necessário aos colaboradores desta direção-geral.
 
 Resultado quer da sua forma de trabalhar - globalmente pautada por uma ação metódica, organizada, muito empenhada, disciplinada e sensata - quer de interação (de considerável educação, cordialidade e discrição), foi com elevada propriedade que se constituiu como uma mais-valia para o serviço e para toda a DGPDN, assim como para o desenvolvimento de um ambiente de sã camaradagem, granjeando a consideração, respeito e amizade de todos que com ela privaram.
 
-Como colaboradora no PC, a 1SAR Marta Sousa revelou extraordinário desempenho, espírito de sacrifício, abnegação e elevado sentido de missão. Um conjunto de características que, associadas às demais acima reconhecidas, concorreu para que, na fase da pandemia COVID-19, fosse possível assegurar, em articulação com os restantes elementos da sua equipa, uma permanente presença no serviço, condição essencial para garantir o regular funcionamento do mesmo e o acesso a toda a documentação de trabalho.
+Como colaboradora no PC, a 1SAR [nome] revelou extraordinário desempenho, espírito de sacrifício, abnegação e elevado sentido de missão. Um conjunto de características que, associadas às demais acima reconhecidas, concorreu para que, na fase da pandemia COVID-19, fosse possível assegurar, em articulação com os restantes elementos da sua equipa, uma permanente presença no serviço, condição essencial para garantir o regular funcionamento do mesmo e o acesso a toda a documentação de trabalho.
 
-Pelas relevantes qualidades pessoais, aliadas às distintas competências profissionais, mercê dos vastos conhecimentos que possui na área da sua especialidade, considero de toda a justiça dar público testemunho da forma como a Primeiro-Sargento C 9311102, Marta Cristina Carvalho Paulo Sousa desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas relevantes qualidades pessoais, aliadas às distintas competências profissionais, mercê dos vastos conhecimentos que possui na área da sua especialidade, considero de toda a justiça dar público testemunho da forma como a Primeiro-Sargento C [número], [nome] desempenhou as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, à 9311102, 1SAR C Marta Cristina Carvalho Paulo Sousa.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, à [número], 1SAR C [nome].
 
 17 de outubro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

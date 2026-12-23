@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 325/2000 - AP. - Por deliberação do conselho de administração do Hospital Doutor José Maria Grande de 26 de Janeiro de 2000 (isento de fiscalização prévia do Tribunal de Contas):
 
-Maria Cristina Baptista Cardinho Toco Rosa e Maria José Delgado Martins Marques Crastes - nomeadas, definitivamente, após concurso, na categoria de enfermeiras especialistas, na área de saúde infantil e pediátrica, do quadro de pessoal deste Hospital, no escalão 4, índice 175 e escalão 1, índice 143, respectivamente.
+[nome] - nomeadas, definitivamente, após concurso, na categoria de enfermeiras especialistas, na área de saúde infantil e pediátrica, do quadro de pessoal deste Hospital, no escalão 4, índice 175 e escalão 1, índice 143, respectivamente.
 
 3 de Fevereiro de 2000. - O Director, João do Carmo Dias.

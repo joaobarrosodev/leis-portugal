@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 810/2002 - AP. - Por deliberação de 4 de Janeiro de 2002 do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Sandra Marina de Jesus Faria Nunes e Cátia Alexandra Torres Teixeira - nomeadas provisioriamente, precedendo concurso externo de ingresso, técnicas profissionais de 2.ª classe da carreira técnico-profissional de apoio psicossocial do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 7 de Janeiro de 2002, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Codigo do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas provisioriamente, precedendo concurso externo de ingresso, técnicas profissionais de 2.ª classe da carreira técnico-profissional de apoio psicossocial do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos a 7 de Janeiro de 2002, ao abrigo da alínea a) do n.º 2 do artigo 128.º do Codigo do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Março de 2002- - A Presidente da Direcção Regional do Centro, Maria da Luz Vaz Patto.

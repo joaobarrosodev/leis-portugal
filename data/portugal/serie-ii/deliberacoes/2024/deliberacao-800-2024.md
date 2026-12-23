@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ c) Direção de Reabilitação do Património (DRP),
 
 d) Gabinete de Apoio ao Arrendamento (GAA).
 
-1.3 - Vogal do Conselho Diretivo, Fernando dos Santos Almeida:
+1.3 - Vogal do Conselho Diretivo, [nome]:
 
 a) [...]
 
@@ -156,7 +158,7 @@ b) Direção de Inventariação e Promoção do Património para Habitação (DI
 
 c) Gabinete de Contratação Pública (GCP);
 
-1.4 - Vogal do Conselho Diretivo, Sónia Maria da Silva Barbosa:
+1.4 - Vogal do Conselho Diretivo, [nome]:
 
 a) Direção de Recursos Humanos e Administração Geral (DRHAG), no que respeita às competências do Departamento de Recursos Humanos (DRH);
 

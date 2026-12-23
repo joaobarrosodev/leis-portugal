@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do P
 
 1 - Delegar, sem prejuízo do poder de avocação, as seguintes competências:
 
-a) No Presidente da Comissão Diretiva, Abel Artur Cruz Torres Mascarenhas:
+a) No Presidente da Comissão Diretiva, [nome]:
 
-(i) Representar a Estrutura de Gestão do IFRRU 2020 (EG do IFRRU) perante a tutela e perante quaisquer entidades públicas ou privadas, assegurando a articulação regular com as mesmas, assinando requerimentos, certificados, declarações, contratos, acordos de financiamento, protocolos e respetivas adendas ou outros instrumentos e documentos, bem como praticar todos os atos de representação necessários às atividades relacionadas com o objeto da EG do IFRRU, incluindo a participação em eventos, sendo substituído, na sua falta ou impedimento, sucessivamente, pela Vogal Sónia Maria da Silva Barbosa e pelo Coordenador Dário Teixeira Vilela;
+(i) Representar a Estrutura de Gestão do IFRRU 2020 (EG do IFRRU) perante a tutela e perante quaisquer entidades públicas ou privadas, assegurando a articulação regular com as mesmas, assinando requerimentos, certificados, declarações, contratos, acordos de financiamento, protocolos e respetivas adendas ou outros instrumentos e documentos, bem como praticar todos os atos de representação necessários às atividades relacionadas com o objeto da EG do IFRRU, incluindo a participação em eventos, sendo substituído, na sua falta ou impedimento, sucessivamente, pela Vogal [nome] e pelo Coordenador [nome];
 
 (ii) No âmbito das operações apresentadas pela EG do IFRRU aos Programas Operacionais, responder às audiências prévias, decidir e aprovar os pedidos de pagamento, de adiantamento, de regularização de adiantamentos, de saldo e de devolução, bem como os relatórios de execução e os de monitorização de indicadores e, ainda, prestar esclarecimentos e informação que sejam solicitados pelas Autoridades de Gestão (AG);
 
@@ -138,7 +140,7 @@ a) No Presidente da Comissão Diretiva, Abel Artur Cruz Torres Mascarenhas:
 
 (xix) Autorizar a prestação de trabalho no regime de teletrabalho, ao abrigo do disposto no n.º 2 do artigo 166.º-A, do Código do Trabalho (CT), na redação introduzida pela [Lei n.º 13/2023](https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863), de 3 de abril;
 
-b) Na Vogal da Comissão Diretiva, Sónia Maria da Silva Barbosa:
+b) Na Vogal da Comissão Diretiva, [nome]:
 
 (i) Autorizar as transferências dos pagamentos aprovados.
 
@@ -152,9 +154,9 @@ b) Na Vogal da Comissão Diretiva, Sónia Maria da Silva Barbosa:
 
 (iv)A provar as propostas de realização de despesa de qualquer natureza até ao limite de 5000 euros (cinco mil euros), a que acresce o IVA à taxa legal em vigor;
 
-(v) Receber e despachar o expediente, sendo substituídos, nas suas faltas ou impedimentos, pelo Coordenador Dário Teixeira Vilela.
+(v) Receber e despachar o expediente, sendo substituídos, nas suas faltas ou impedimentos, pelo Coordenador [nome].
 
-3 - Determinar que a Comissão Diretiva delega no Coordenador, Dário Teixeira Vilela:
+3 - Determinar que a Comissão Diretiva delega no Coordenador, [nome]:
 
 (i) Relativamente aos membros do Secretariado Técnico da EG do IFRRU, justificar ou injustificar faltas e autorizar compensações por crédito de horas;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,23 +304,23 @@ A fórmula de cálculo é a seguinte:
 
 Registo - 50 % da taxa N de profilaxia médica;
 
-a) Licença Cat. A - Cão de Companhia - 150 % da taxa N de profilaxia médica;
+a) [nome]. A - Cão de Companhia - 150 % da taxa N de profilaxia médica;
 
-b) Licença Cat. B - Cão com Fins Económicos - 200 % da taxa N de profilaxia médica;
+b) [nome]. B - Cão com Fins Económicos - 200 % da taxa N de profilaxia médica;
 
-c) Licença Cat. C - Cão para Fins Militares, Policiais e de Segurança Pública - Isenta de Taxa;
+c) [nome]. C - Cão para Fins Militares, Policiais e de Segurança Pública - Isenta de Taxa;
 
-d) Licença Cat. D - Cão para Investigação Científica - Isenta de Taxa;
+d) [nome]. D - Cão para Investigação Científica - Isenta de Taxa;
 
-e) Licença Cat. E - Cão de Caça - 220 %;
+e) [nome]. E - Cão de Caça - 220 %;
 
-f) Licença Cat. F - Cão Guia - Isenta de Taxa;
+f) [nome]. F - Cão Guia - Isenta de Taxa;
 
-g) Licença Cat. G - Cão Potencialmente Perigoso - 300 % da taxa N de profilaxia médica;
+g) [nome]. G - Cão Potencialmente Perigoso - 300 % da taxa N de profilaxia médica;
 
-h) Licença Cat. H - Cão Perigoso - 300 % da taxa N de profilaxia médica;
+h) [nome]. H - Cão Perigoso - 300 % da taxa N de profilaxia médica;
 
-i) Licença Cat. I - Gato - 150 % da taxa N de profilaxia médica.
+i) [nome]. I - Gato - 150 % da taxa N de profilaxia médica.
 
 ###### Artigo 11.º — Emolumentos pela Certificação de Fotocópias
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 12 de fevereiro de 2013:
 
-Carlos Francisco Ribeiro Calha, Cabo de Infantaria n.º 1890347, do Comando Territorial de Portalegre da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+[nome], Cabo de Infantaria n.º [número], do Comando Territorial de Portalegre da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobreada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 20 de fevereiro de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

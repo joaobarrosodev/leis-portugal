@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1243/2001 - AP. - Por deliberações dos conselhos de administração das Administrações Regionais de Saúde do Norte e do Centro, respectivamente de 24 de Maio e 23 de Abril de 2001:
 
-Isabel Maria Nascimento Carvalho Peixoto, técnica de 2.ª classe, ortopedista - autorizada a transferência dos Hospitais da Universidade de Coimbra para este Centro Hospitalar. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe, ortopedista - autorizada a transferência dos Hospitais da Universidade de Coimbra para este Centro Hospitalar. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 8 de Junho de 2001. - O Chefe de Repartição, Domingos Moreira Lopes.

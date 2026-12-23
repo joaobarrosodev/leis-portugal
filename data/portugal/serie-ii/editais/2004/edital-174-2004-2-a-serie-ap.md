@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,9 +100,9 @@ Edital n.º 174/2004 (2.ª série) - AP. - António José Martins de Sousa Lucas
 
 Em cumprimento do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, na redacção que lhe foi conferida pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e em conjugação com o n.º 2 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, torna-se público que esta Câmara Municipal da Batalha, em reunião ordinária realizada a 4 de Dezembro de 2003, deliberou aprovar e submeter à discussão pública a proposta de aprovação da operação urbanística do loteamento, em nome de Lote 20 - Investimentos e Gestão Imobiliária, Lda., sito em Cividade, São Bento, freguesia de Golpilheira e concelho da Batalha.
 
-O prédio a ser loteado encontra-se inscrito na matriz predial urbana da freguesia de Golpilheira sob o artigo 973 e descrito na conservatória do registo predial da mesma freguesia sob o n.º 747, e tem as seguintes designações, áreas e confrontações:
+O prédio a ser loteado encontra-se inscrito na matriz predial urbana da freguesia de Golpilheira sob o artigo [número] e descrito na conservatória do registo predial da mesma freguesia sob o n.º [número], e tem as seguintes designações, áreas e confrontações:
 
-Artigo 973 - urbano - São Bento, com a área de 32 729,90 m2, confronta de norte com Cesário Batista Santos e João Ferreira Henriques, sul com José dos Santos Valério, Francisco Pereira Rodrigues, serventia e Capela de São Bento, nascente com António Henriques Grosso, herdeiros de José de Sousa e Afonso Carreira Pereira, poente com estrada municipal e José Mendes Capela.
+Artigo 973 - urbano - São Bento, com a área de 32 729,90 m2, confronta de norte com [nome], sul com [nome], [nome], serventia e Capela de São Bento, nascente com [nome], herdeiros de [nome], poente com estrada municipal e [nome].
 
 A discussão pública decorrerá pelo prazo de 15 dias, com início no dia seguinte ao da publicação do respectivo aviso do Diário da República.
 

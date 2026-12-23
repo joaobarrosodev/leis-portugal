@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Joaquim Luís Nobre Pereira, Presidente da Câmara Municipal de Viana do Castelo, torna público que a Câmara Municipal, em sua reunião de 13 de junho de 2023, aprovou o Projeto de Plano Municipal de Emergência de Proteção Civil e Viana do Castelo disponível para consulta na página eletrónica do município, www.cm-viana-castelo.pt, e nos termos do artigo 101.º do Código do Procedimento Administrativo, o submete a discussão pública, pelo prazo de 30 dias, a contar da publicação do mesmo no Diário da República, para recolha de sugestões.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
 
 2 de novembro de 2023. - O Presidente da Câmara, Luís Nobre.
 

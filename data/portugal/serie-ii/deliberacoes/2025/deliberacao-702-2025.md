@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:919601496:por
 title: Deliberação n.º 702/2025
 short_title: null
-summary: Delegação de competências no vogal do conselho diretivo da ESPAP, I. P., Filipe Pontes, para as áreas da Direção
-  de Gestão de Recursos Humanos e Direção de Gestão de Recursos Financeiros.
+summary: Delegação de competências no vogal do conselho diretivo da ESPAP, I. P., [nome], para as áreas da Direção de Gestão
+  de Recursos Humanos e Direção de Gestão de Recursos Financeiros.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 Por [Deliberação n.º 408/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/408-2025-911650031), de 11 de março, publicada no Diário da República, n.º 56, 2.ª série, de 20 de março, o Conselho Diretivo da Entidade de Serviços Partilhados da Administração Pública, I. P. (ESPAP, I. P.) delegou, em cada um dos seus membros, as competências para decidir, nos termos ali previstos, os assuntos relativos às áreas de missão e de atividade da ESPAP, I. P. definidas no [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua reação atual.
 
-No que concerne à delegação de competências conferida ao Vogal do Conselho Diretivo da ESPAP, I. P., Filipe Osório de Almeida Pontes, para decidir sobre os assuntos relativos à Direção de Gestão de Recursos Humanos e à Direção de Gestão de Recursos Financeiros, importa clarificar o sentido da referida deliberação, neste delegando concretamente, ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, da [Portaria n.º 3-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2025-901867011), de 2 de janeiro, e da [Deliberação n.º 408/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/408-2025-911650031), as competências que a seguir se elencam:
+No que concerne à delegação de competências conferida ao Vogal do Conselho Diretivo da ESPAP, I. P., [nome], para decidir sobre os assuntos relativos à Direção de Gestão de Recursos Humanos e à Direção de Gestão de Recursos Financeiros, importa clarificar o sentido da referida deliberação, neste delegando concretamente, ao abrigo do disposto no artigo 44.º e n.º 1 do artigo 46.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, da [Portaria n.º 3-A/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2025-901867011), de 2 de janeiro, e da [Deliberação n.º 408/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/408-2025-911650031), as competências que a seguir se elencam:
 
 1 - No que à Direção de Gestão de Recursos Humanos diz respeito:
 

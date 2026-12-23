@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,16 +94,16 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao regime de contrato em seguida mencionados, sejam promovidos ao posto de ASPOF, nos termos da alínea a) do n.º 1 do artigo 296.º e alínea a) do artigo 304.º, ambos do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, por terem concluído com aproveitamento a Instrução Complementar da respectiva especialidade:
 
-ASPOFG TOMET 137699 D, João Pedro Lourenço Farinha de Faria Gomes - CA.
+ASPOFG TOMET [número] D, [nome] - CA.
 
-ASPOFG TOMET 137653 F, Vanessa Maria de Oliveira Teixeira - BA 4.
+ASPOFG TOMET [número] F, [nome] - BA 4.
 
-ASPOFG TOMET 137652 H, Carolina Mourão Correia - CA.
+ASPOFG TOMET [número] H, [nome] - CA.
 
-ASPOFG TOMET 136656 E, Patrícia Alexandra Borges Guerra - BA 4.
+ASPOFG TOMET [número] E, [nome] - BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Julho de 2010.
 
-25 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, José Maria Gouveia Duarte, MGEN/MED.
+25 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/MED.
 
 205113095

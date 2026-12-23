@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Homologação das Listas de Ordenação Final
 
 Procedimentos concursais comuns para a constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas a termo resolutivo incerto para a carreira de Técnico Superior
 
-Nos termos e para os efeitos previstos no n.º 4 do art.º 25.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que as listas de ordenação final dos candidatos aprovados nos procedimentos concursais comuns para constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado para a carreira de Técnico Superior com as referências: 2023-76 e 2023-77 abertos através do [Aviso (extrato) n.º 10592/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/10592-2023-213720931), publicado no Diário da República n.º 104, 2.ª Série, de 30 de maio de 2023 foram homologadas, por despacho da Senhora Vereadora do Pelouro da Saúde e Qualidade de Vida, Juventude e Desporto, Pelouro dos Recursos Humanos, Serviços Jurídicos e Proteção Civil, Dra. Catarina Araújo, datado de 13/09/2023, encontrando-se as mesmas disponibilizadas na página eletrónica do Município do Porto e na Direção Municipal de Gestão de Pessoas e Organização, sita na Rua do Bolhão, n.º 192, 4000-111 Porto.
+Nos termos e para os efeitos previstos no n.º 4 do art.º 25.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que as listas de ordenação final dos candidatos aprovados nos procedimentos concursais comuns para constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado para a carreira de Técnico Superior com as referências: 2023-76 e 2023-77 abertos através do [Aviso (extrato) n.º 10592/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/10592-2023-213720931), publicado no Diário da República n.º 104, 2.ª Série, de 30 de maio de 2023 foram homologadas, por despacho da Senhora Vereadora do Pelouro da Saúde e Qualidade de Vida, Juventude e Desporto, Pelouro dos Recursos Humanos, Serviços Jurídicos e Proteção Civil, Dra. [nome], datado de 13/09/2023, encontrando-se as mesmas disponibilizadas na página eletrónica do Município do Porto e na Direção Municipal de Gestão de Pessoas e Organização, sita na Rua do Bolhão, n.º 192, 4000-111 Porto.
 
 14 de setembro de 2023. - A Diretora Municipal de Gestão de Pessoas e Organização, Salomé Ferreira.
 

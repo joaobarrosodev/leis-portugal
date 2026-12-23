@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,7 +262,7 @@ Preâmbulo
 
 A Universidade do Algarve é uma pessoa coletiva dotada de autonomia estatutária, administrativa, financeira e patrimonial, conforme resulta dos respetivos Estatutos, aprovados pelo [Despacho Normativo n.º 11/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2022-200433384), publicados no Diário da República, 2.ª série, n.º 167, de 30 de agosto de 2022.
 
-A Universidade do Algarve é detentora de instalações nos Campi de Gambelas e Penha, concelho de Faro e no Campus de Portimão, concelho de Portimão, onde existem espaços, nomeadamente auditórios e anfiteatros, que servem a comunidade académica e a sociedade em geral.
+A Universidade do Algarve é detentora de instalações nos Campi de [nome], concelho de Faro e no Campus de Portimão, concelho de Portimão, onde existem espaços, nomeadamente auditórios e anfiteatros, que servem a comunidade académica e a sociedade em geral.
 
 Esta ligação à sociedade, nos diversos domínios que integram o seu âmbito de intervenção, constitui-se numa das mais relevantes atribuições desta Universidade.
 
@@ -552,8 +554,8 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 | Auditório Professor Efigénio da Luz Rebelo | Campus de Gambelas(Edifício 8) | 192 | 5 Microfones de mesaSom frontal e teto5 Microfones de mesa1 Microfone púlpito2 Microfone de mão sem fios1 Microfone lapela sem fiosProjetor de vídeo Laser fixoSistema de controlo de iluminação e ecrã1 Computador palco1 Computador de suporte com Televisão para participantes externos.1 mesa de áudio analógica | 245 m2 | 55 m2(13,8 × 4) | Revestimento interior das paredes em madeira, chão em alcatifaCabina de projeção e controloCabine de tradução |
 | Auditório 1.5 | Campus da Penha(Edifício 29) | 235 | Som frontalSom de conferência com altifalantes encastrados no teto2 Microfones de mesa1 Microfone púlpito2 Microfones de mão sem fios2 Microfones de lapela sem fios1 Projetor de vídeo fixo1 Mesa de Áudio analógicaSistema de controlo de iluminação e ecrãComputador (Palco)Tricaster mini HD2 Câmaras (Stream)Apresentador de diapositivos | 218 m2 | 31 m2 | Revestimento interior das paredes em madeira, chão em alcatifaCabine para controlo técnicoCabine de tradução1 Púlpito acrílico5 mesas10 cadeiras3 mesas de apoio |
 | Auditório Professor Ludgero dos Santos Sequeira | Campus da Penha(Edifício 22) | 200 | Som frontalSom de conferência com altifalantes encastrados no teto3 Microfones de mesa1 Microfone púlpito2 Microfones de mão sem fios2 Microfones de lapela sem fios1 Projetor de vídeo fixo1 Mesa de Áudio analógicaSistema de controlo de iluminaçãoComputador (Palco) | 204 m2 | 14 m2 | Revestimento interior das paredes em reboco de cimento, chão em alcatifaCabine para controlo técnico1 Púlpito madeira |
-| Auditório José Silvestre | Campus da Penha(Edifício 27) | 135 | Microfones de mesaMicrofone de mão sem fiosMicrofone de lapela sem fiosProjetor de vídeo fixo1 Mesa de Áudio analógica | 163 m2 | 8 m2 | O revestimento interior das paredes em madeira, chão em linóleo |
-| Auditório Paulo Freire | Campus da Penha(Edifício 23) | 94 | Microfones de mesaMicrofone de mão sem fiosMicrofone de lapela sem fiosProjetor de vídeo fixoSistema de controlo de iluminação, do equipamento audiovisual e ecrãComputador | 86 m2 | 6 m2 | O revestimento interior das paredes em corticite, chão em alcatifaUma cabina de projeção e controlo |
+| Auditório [nome] | Campus da Penha(Edifício 27) | 135 | Microfones de mesaMicrofone de mão sem fiosMicrofone de lapela sem fiosProjetor de vídeo fixo1 Mesa de Áudio analógica | 163 m2 | 8 m2 | O revestimento interior das paredes em madeira, chão em linóleo |
+| Auditório [nome] | Campus da Penha(Edifício 23) | 94 | Microfones de mesaMicrofone de mão sem fiosMicrofone de lapela sem fiosProjetor de vídeo fixoSistema de controlo de iluminação, do equipamento audiovisual e ecrãComputador | 86 m2 | 6 m2 | O revestimento interior das paredes em corticite, chão em alcatifaUma cabina de projeção e controlo |
 | Auditório 1.4 | Campus da Penha(Edifício 29) | 86 | Som frontalSom de conferência com altifalantes encastrados no teto2 Microfones de mesa1 Microfone de mão sem fios1 Microfones de lapela sem fios1 Projetor de vídeo fixo1 Mesa de Áudio analógicaSistema de controlo de iluminação, e ecrãComputador (Palco)Computador (Régie)1 Câmara (Stream)Apresentador de diapositivos | 128 m2 | 11 m2 | O revestimento interior das paredes em madeira e o chão em alcatifa1 cabine para controlo técnico1 cabine de tradução1 Microfone púlpito3 mesas6 cadeiras2 mesas de apoio3 garrafas de vidro6 copos |
 | Auditório Polo de Portimão | Polo de Portimão | 105 | 1 computador no palco1 projetor de vídeo fixo1 painel de projeção elétrico, com comando1 mesa de som2 microfones de mesa2 colunas de som | 156 m2 | 53 m2 | Revestimento interior das paredes em madeira, chão em alcatifa |
 | Anfiteatros A, B, C e D | Campus de Gambelas(Edifício 4) | 110 | Sala Digital, composta por:Quadro InterativoComputadorCâmara 4KColunasMicrofone (suspenso no teto) | 90 m2 | – | Revestimento interior das paredes em reboco de cimento, chão em linóleo |
@@ -575,12 +577,12 @@ Auditórios, Espaços Letivos e Espaços Exteriores
 | Grande Auditório - CGD | 416 | 150 € | 180 € | 200 € |
 | Auditório Verde | 197 | 60 € | 75 € | 85 € |
 | Auditório Professor Efigénio da Luz Rebelo | 192 | 60 € | 75 € | 85 € |
-| Auditório Professora Teresa Gamito | 165 | 50 € | 75 € | 85 € |
+| Auditório Professora [nome] | 165 | 50 € | 75 € | 85 € |
 | Campus da Penha |  |  |  |  |
 | Auditório 1.5 | 233 | 60 € | 75 € | 85 € |
 | Auditório Professor Ludgero dos Santos Sequeira | 200 | 50 € | 75 € | 85 € |
-| Auditório José Silvestre | 135 | 40 € | 65 € | 75 € |
-| Auditório Paulo Freire | 94 | 40 € | 65 € | 75 € |
+| Auditório [nome] | 135 | 40 € | 65 € | 75 € |
+| Auditório [nome] | 94 | 40 € | 65 € | 75 € |
 | Auditório 1.4 | 86 | 40 € | 65 € | 75 € |
 | Campus de Gambelas/Campus da Penha |  |  |  |  |
 | Anfiteatros | 100 a 125 | 30 € | 40 € | 50 € |

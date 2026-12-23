@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Conclusão de vários períodos experimentais com sucesso
 
 No uso das competências que me foram delegadas pelo Sr. Presidente por Despacho n.º 111/2021, de 15/11, em cumprimento do disposto no n.º 4, do artigo 46.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, se torna público que foram homologados, os relatórios de avaliação final da conclusão com sucesso do período experimental, com os trabalhadores a seguir mencionados, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado:
 
-Mauro André Monteiro Pereira, assistente técnico na área administrativa, com 14,00 valores, homologada a 05 de maio de 2024;
+[nome], assistente técnico na área administrativa, com 14,00 valores, homologada a 05 de maio de 2024;
 
-Marisa Isabel Martins Silva, assistente operacional na área de apoio de eventos, com 14,00 valores, homologada a 02 de julho de 2024;
+[nome], assistente operacional na área de apoio de eventos, com 14,00 valores, homologada a 02 de julho de 2024;
 
-Leonardo Rafael Ponte Granja, assistente operacional na área de recolha de resíduos, com 14,00 valores, homologada a 29 de setembro de 2024;
+[nome], assistente operacional na área de recolha de resíduos, com 14,00 valores, homologada a 29 de setembro de 2024;
 
-Joel Alexandre Lino Noronha, assistente operacional na área de recolha de resíduos, com 14,00 valores, homologada a 29 de setembro de 2024;
+[nome], assistente operacional na área de recolha de resíduos, com 14,00 valores, homologada a 29 de setembro de 2024;
 
-Cátia Vanessa Roque Calado, assistente operacional na área de recolha de resíduos, com 14,00 valores, homologada a 29 de setembro de 2024;
+[nome], assistente operacional na área de recolha de resíduos, com 14,00 valores, homologada a 29 de setembro de 2024;
 
-Vanda Salomé Marques Pereira Pica, assistente operacional na área de limpeza de edifícios, com 14,00 valores, homologada a 29 de setembro de 2024;
+[nome], assistente operacional na área de limpeza de edifícios, com 14,00 valores, homologada a 29 de setembro de 2024;
 
-Ivo Miguel Flores Esteves, assistente operacional na área de pintura, com 18,00 valores, homologada a 29 de setembro de 2024;
+[nome], assistente operacional na área de pintura, com 18,00 valores, homologada a 29 de setembro de 2024;
 
-Hugo Rafael Espiga Pires, assistente operacional na área de pintura, com 18,00 valores, homologada a 29 de setembro de 2024;
+[nome], assistente operacional na área de pintura, com 18,00 valores, homologada a 29 de setembro de 2024;
 
-Amélia Rosa Minas Veiga, assistente operacional na área de recolha de resíduos, com 12,00 valores, homologada a 20 de outubro de 2024;
+[nome], assistente operacional na área de recolha de resíduos, com 12,00 valores, homologada a 20 de outubro de 2024;
 
 26 de dezembro de 2024. - A Vereadora do Pelouro dos Recursos Humanos, Ana Maduro, Dr.ª
 

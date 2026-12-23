@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 17 de julho de 2013, promover ao posto de Major, nos termos do disposto nos artigos 56.º, 60.º e 240.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção os seguintes Oficiais:
 
-Capitão de Engenharia, 17867695, Ana Maria Carvalho Ferreira da Silva Correia, ficando posicionado na lista geral de antiguidades do seu quadro especial à esquerda do Major de Engenharia, 31268291, Gabriel de Jesus Gomes.
+Capitão de Engenharia, [número], [nome], ficando posicionado na lista geral de antiguidades do seu quadro especial à esquerda do Major de Engenharia, [número], [nome].
 
-Capitão de Infantaria, 18673694, Nuno Miguel Brázio Vicente, ficando posicionado na lista geral de antiguidades do seu quadro especial à esquerda do Major de Infantaria, 04274793, Hermano Torres Lee Chin.
+Capitão de Infantaria, [número], [nome], ficando posicionado na lista geral de antiguidades do seu quadro especial à esquerda do Major de Infantaria, [número], [nome].
 
-Capitão de Cavalaria, 19735394, Emanuel Jorge Monteiro Umbelino, ficando posicionado na lista geral de antiguidades do seu quadro especial à esquerda do Major de Cavalaria, 13450294, Gilberto Henriques Pires Lopes.
+Capitão de Cavalaria, [número], [nome], ficando posicionado na lista geral de antiguidades do seu quadro especial à esquerda do Major de Cavalaria, [número], [nome].
 
 Os referidos oficiais contam a antiguidade do novo posto desde 01 de janeiro de 2013, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

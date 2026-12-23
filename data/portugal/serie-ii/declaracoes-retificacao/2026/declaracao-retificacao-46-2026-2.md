@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Por ter sido publicado com inexatidão o [Aviso n.º 30036/2025/2](https://diari
 
 No sumário, onde se lê:
 
-«Celebração de contrato de trabalho em funções públicas por tempo indeterminado [...] do assistente operacional Ricardo Jorge Quaresma Condença».
+«Celebração de contrato de trabalho em funções públicas por tempo indeterminado [...] do assistente operacional [nome]».
 
 deve ler-se:
 
-«Celebração de contrato de trabalho em funções públicas por tempo indeterminado [...] do assistente operacional Ricardo Jorge Quaresma Condeça».
+«Celebração de contrato de trabalho em funções públicas por tempo indeterminado [...] do assistente operacional [nome]».
 
 No preâmbulo do aviso, onde se lê:
 
-«[...] o trabalhador Ricardo Jorge Quaresma Condença, concluiu, com sucesso, o período experimental de função [...]».
+«[...] o trabalhador [nome], concluiu, com sucesso, o período experimental de função [...]».
 
 deve ler-se:
 
-«[...] o trabalhador Ricardo Jorge Quaresma Condeça, concluiu, com sucesso, o período experimental de função [...]».
+«[...] o trabalhador [nome], concluiu, com sucesso, o período experimental de função [...]».
 
 9 de janeiro de 2026. - A Diretora de Serviços, Susana Ribeiro.
 

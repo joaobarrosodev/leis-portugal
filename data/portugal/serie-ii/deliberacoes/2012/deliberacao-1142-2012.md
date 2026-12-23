@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1758743:por
 title: Deliberação n.º 1142/2012
 short_title: null
-summary: Redução de uma hora semanal da enfermeira Maria Dulce Vivente
+summary: Redução de uma hora semanal da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1142/2012
 
-Por deliberação do Conselho de Administração deste Hospital de 10/08/2012, autorizada a redução de 1 hora semanal por cada triénio de exercício efetivo, por exercer funções na unidade de internamento, doentes exclusivamente do foro oncológico há mais de 3 anos, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 08/11, no n.º 3 do artigo 57.º, a enfermeira Maria Dulce de Campos Vicente, a partir de 23/09/2012.
+Por deliberação do Conselho de Administração deste Hospital de 10/08/2012, autorizada a redução de 1 hora semanal por cada triénio de exercício efetivo, por exercer funções na unidade de internamento, doentes exclusivamente do foro oncológico há mais de 3 anos, ao abrigo do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852) de 08/11, no n.º 3 do artigo 57.º, a enfermeira [nome], a partir de 23/09/2012.
 
-13.08.2012. - A Responsável dos RH, Lídia Regala.
+13.08.2012. - A Responsável dos RH, [nome].
 
 206328128

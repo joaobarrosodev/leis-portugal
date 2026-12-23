@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -143,9 +145,9 @@ Atribui ao Presidente do Conselho Diretivo poderes de representação legal, inc
 
 Ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, retificado pelas Declarações de Retificação n.º 265/91, de 30 de dezembro e n.º 22-A/92, de 29 de fevereiro, alterado pelos Decretos-Leis n.os [6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e [18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, e pela [Lei n.º 30/2008](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), de 10 de julho, no âmbito das competências próprias constantes do artigo 21.º da lei-quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, [40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, e [5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril, e de acordo com o consagrado nos artigos 5.º e 6.º do [Decreto-Lei n.º 97/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2012-552998), de 23 de abril, alterado pelo [Decreto-Lei n.º 77/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2013-513621), de 5 de junho, o Conselho Diretivo, em reunião de 6 de janeiro de 2014 e na sequência da deliberação de 2 de janeiro de 2013, sem prejuízo das competências próprias do Presidente e da necessária articulação funcional entre os seus membros, deliberou:
 
-1 - Atribuir ao Presidente, Manuel de Novaes Cabral, poderes de representação legal, incluindo a celebração de contratos.
+1 - Atribuir ao Presidente, [nome], poderes de representação legal, incluindo a celebração de contratos.
 
-2 - Nos casos de ausência, falta ou impedimento do Presidente do Conselho Diretivo, designar como seu substituto o Vice-Presidente, Carlos Manuel da Costa Pires.
+2 - Nos casos de ausência, falta ou impedimento do Presidente do Conselho Diretivo, designar como seu substituto o Vice-Presidente, [nome].
 
 6 de janeiro de 2014. - O Presidente, Manuel de Novaes Cabral. - O Vice-Presidente, Carlos Manuel da Costa Pires.
 

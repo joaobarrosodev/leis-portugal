@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 A Igreja de Nossa Senhora da Assunção, matriz de Colares, resulta da remodelação, iniciada em 1638, de um templo de fundação quinhentista, importante exemplar de arquitetura "chã" do século XVI, do qual restam ainda alguns elementos, nomeadamente, a pia de água benta, o púlpito de planta quadrada e dois medalhões inscritos na parede exterior da capela-mor.
 
-Das obras seiscentistas, promovidas por D. Dinis de Melo e Castro, sucessivamente bispo de Leiria, de Viseu e da Guarda, e em parte orientadas por Pedro Nunes Tinoco, resultaram as atuais fachadas contrafortadas e a adaptação maneirista do espaço unificado da nave, forrada por azulejos de padrão policromos de datação coeva. A capela-mor e o arco triunfal correspondem já a uma outra campanha, decorrida nos primeiros anos de Setecentos e conduzida pelo arquiteto João Antunes, a quem se deve igualmente o retábulo-mor barroco, de estilo nacional, enquadrável no conjunto das suas primeiras obras. As paredes da capela-mor encontram-se revestidas por painéis de azulejo azul e branco de grande valor artístico, atribuídos ao pintor lisboeta Manuel dos Santos.
+Das obras seiscentistas, promovidas por [nome], sucessivamente bispo de Leiria, de Viseu e da Guarda, e em parte orientadas por [nome], resultaram as atuais fachadas contrafortadas e a adaptação maneirista do espaço unificado da nave, forrada por azulejos de padrão policromos de datação coeva. A capela-mor e o arco triunfal correspondem já a uma outra campanha, decorrida nos primeiros anos de Setecentos e conduzida pelo arquiteto [nome], a quem se deve igualmente o retábulo-mor barroco, de estilo nacional, enquadrável no conjunto das suas primeiras obras. As paredes da capela-mor encontram-se revestidas por painéis de azulejo azul e branco de grande valor artístico, atribuídos ao pintor lisboeta [nome].
 
 No espaço do adro conserva-se um cruzeiro, e sob o mesmo existem vestígios do antigo cemitério local e de duas outras necrópoles, uma de origem quinhentista e outra muito mais antiga, escavada na rocha sobre silos de possível origem islâmica.
 

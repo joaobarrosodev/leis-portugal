@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Assim, onde se lê:
 
 «[...] 12.O júri do concurso terá a seguinte constituição:
 
-Presidente - José Manuel Fraga Nascimento, Chefe de Divisão, em regime de substituição;
+Presidente - [nome], Chefe de Divisão, em regime de substituição;
 
 Vogais efectivos:
 
-Carla Sofia Conceição Soeiro Martins Isidoro, Agente Municipal de 1.ª Classe, que substituirá a presidente do júri nas suas faltas e impedimentos;
+[nome], Agente Municipal de 1.ª Classe, que substituirá a presidente do júri nas suas faltas e impedimentos;
 
-Filipe Alexandre Elias Dores Carneiro, Agente Municipal de 1.ª Classe;
+[nome], Agente Municipal de 1.ª Classe;
 
 Vogais suplentes:
 
-Sandra Lúcia Rodrigues Coelho Adão, Agente Municipal de 1.ª Classe;
+[nome], Agente Municipal de 1.ª Classe;
 
-David Miguel Vacas Marques, Agente Municipal de 1.ª Classe.
+[nome], Agente Municipal de 1.ª Classe.
 
 11 - Em cumprimento da alínea h) [...]»
 
@@ -110,19 +112,19 @@ deve ler-se:
 
 «11 - O júri do concurso terá a seguinte constituição:
 
-Presidente - José Miguel Fraga Nascimento, chefe de divisão, em regime de substituição.
+Presidente - [nome], chefe de divisão, em regime de substituição.
 
 Vogais efectivos:
 
-Carla Sofia Conceição Soeiro Martins Isidoro, agente municipal de 1.ª classe, que substituirá o presidente do júri nas suas faltas e impedimentos.
+[nome], agente municipal de 1.ª classe, que substituirá o presidente do júri nas suas faltas e impedimentos.
 
-Filipe Alexandre Elias Dores Carneiro, agente municipal de 1.ª classe.
+[nome], agente municipal de 1.ª classe.
 
 Vogais suplentes:
 
-Sandra Lúcia Rodrigues Coelho Adão, agente municipal de 1.ª classe.
+[nome], agente municipal de 1.ª classe.
 
-David Miguel Vacas Marques, agente municipal de 1.ª classe.
+[nome], agente municipal de 1.ª classe.
 
 12 - Em cumprimento da alínea h) [...]»
 

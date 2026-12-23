@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ Adicionalmente, o Regulamento de Quotas e outros Encargos visa definir também t
 
 O presente Regulamento resulta de proposta do Conselho Diretivo Nacional e é aprovado pela Assembleia de Representantes, após verificação da conformidade legal e estatutária pelo Conselho de Supervisão e sem prejuízo das atribuições do Conselho de Supervisão nesta matéria, de acordo com a alínea e do n.º 5 do artigo 39.º do EOE.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ###### Artigo 1.º — Quotas
 

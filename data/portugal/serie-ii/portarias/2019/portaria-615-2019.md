@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,11 +119,11 @@ Manda o Governo, pelos Secretários de Estado do Orçamento e Adjunto e da Saúd
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 
-2019: 1 383 750,00 EUR, Isento IVA;
+2019: 1 383 750,00 EUR, [nome];
 
-2020: 1 383 750,00 EUR, Isento IVA;
+2020: 1 383 750,00 EUR, [nome];
 
-2021: 1 383 750,00 EUR, Isento IVA.
+2021: 1 383 750,00 EUR, [nome].
 
 3 - A importância fixada para cada ano económico pode ser acrescida do saldo apurado no ano anterior.
 

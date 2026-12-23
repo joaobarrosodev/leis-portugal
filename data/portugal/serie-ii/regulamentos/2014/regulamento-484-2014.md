@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -201,7 +203,7 @@ c) Incentivar a participação do público escolar na ocupação dos tempos livr
 
 O Museu Municipal de Espinho integra no seu espólio as seguintes coleções:
 
-a) Coleção da Fábrica Brandão Gomes & C.ª;
+a) Coleção da Fábrica [nome] & C.ª;
 
 b) Coleção da Arte Xávega.
 
@@ -271,7 +273,7 @@ c) O catálogo em fichas informatizadas de tipo uniforme.
 
 2 - O Museu Municipal de Espinho conta com duas exposições permanentes:
 
-a) Exposição da antiga Fábrica de Conservas Brandão Gomes & C.ª;
+a) Exposição da antiga Fábrica de [nome] & C.ª;
 
 b) Exposição da Arte Xávega.
 
@@ -403,7 +405,7 @@ b) Por quaisquer outros motivos julgados convenientes.
 
 ###### Artigo 22.º — Biblioteca
 
-1 - O Museu dispõe de uma Biblioteca sobre história marítima e indústria conserveira, Fábrica Brandão, Gomes & C.ª, Arte Xávega, e outros temas da história do concelho de Espinho.
+1 - O Museu dispõe de uma Biblioteca sobre história marítima e indústria conserveira, [nome], Gomes & C.ª, Arte Xávega, e outros temas da história do concelho de Espinho.
 
 2 - O acesso e utilização da biblioteca regem-se pelas normas constantes do regulamento da Biblioteca Municipal, com as necessárias adaptações.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -268,23 +270,23 @@ Residências
 
 1 - Os SAS UC dispõem das seguintes residências:
 
-a) Residência Alegria, situada na Rua Alegria, n.º 4, no Pólo 1 da UC, com 44 camas em quartos duplos e individuais de ocupação masculina;
+a) [nome], situada na Rua [morada], no Pólo 1 da UC, com 44 camas em quartos duplos e individuais de ocupação masculina;
 
-b) Residência António José Almeida, situada na Rua António José Almeida, n.º 206, na zona de Celas, com 203 camas em quartos duplos e individuais de ocupação mista;
+b) Residência [nome], situada na Rua [morada], na zona de Celas, com 203 camas em quartos duplos e individuais de ocupação mista;
 
-c) Residência Combatentes, situada na Rua dos Combatentes da Grande Guerra, n.º 44, na zona de S. José, com 99 camas em quartos duplos e de ocupação feminina;
+c) Residência Combatentes, situada na Rua [morada], na zona de S. José, com 99 camas em quartos duplos e de ocupação feminina;
 
-d) Residência João Jacinto, situada na Rua João Jacinto, 22, 24, 26, no Pólo 1 da UC, com 129 camas em quartos duplos e individuais e de ocupação mista;
+d) Residência [nome], situada na Rua [morada], 24, 26, no Pólo 1 da UC, com 129 camas em quartos duplos e individuais e de ocupação mista;
 
 e) Residência Observatório, situada no espaço do Observatório Astronómico da UC, com 18 camas em apartamentos;
 
-f) Residência Padre António Vieira, situada na Rua Padre António Vieira, n.º 38, com 51 camas em quartos duplos e individuais e de ocupação feminina;
+f) Residência [nome], situada na Rua [morada], com 51 camas em quartos duplos e individuais e de ocupação feminina;
 
 g) Residência Pedro Nunes, situada na Rua Pedro Nunes, Bloco 4, com 38 camas de ocupação em quartos duplos e de ocupação mista;
 
-h) Residência Penedo, situada na Rua Penedo da Saudade, n.º 10, com 18 camas em quartos duplos e individuais e de ocupação feminina;
+h) [nome], situada na Rua [morada], com 18 camas em quartos duplos e individuais e de ocupação feminina;
 
-i) Residência Pólo II-1, situada na Rua Miguel Bombarda, n.º 1, Pinhal de Marrocos, no Pólo 2 da UC, com 106 camas em quartos duplos e de ocupação mista;
+i) Residência Pólo II-1, situada na Rua [morada], Pinhal de Marrocos, no Pólo 2 da UC, com 106 camas em quartos duplos e de ocupação mista;
 
 j) Residência Pólo II-2, situada na Rua Pedro de Alpoim, Pinhal de Marrocos, no Pólo 2 da UC, com 162 camas em quartos duplos e de ocupação mista;
 
@@ -292,9 +294,9 @@ k) Residência Pólo 3, situada na Azinhaga de Santa Comba, no Pólo das Ciênci
 
 l) Residência São Salvador, situada no Largo de São Salvador, n.º 7, no Pólo I da UC, com 25 camas em quartos duplos e individuais e de ocupação mista;
 
-m) Residência Santos Rocha, situada na Rua Santos Rocha, n.º 23, com 50 camas em quartos duplos e de ocupação feminina;
+m) Residência [nome], situada na Rua [morada], com 50 camas em quartos duplos e de ocupação feminina;
 
-n) Residência Teodoro, situada na Rua Teodoro, n.º 197, com 94 camas em quartos duplos e de ocupação feminina.
+n) [nome], situada na Rua [morada], com 94 camas em quartos duplos e de ocupação feminina.
 
 2 - As RU, com exceção da Residência Observatório, estão agrupadas por categorias, tendo em conta a localização, estado de conservação e serviços que prestam, às quais correspondem preços diferenciados.
 
@@ -396,23 +398,23 @@ As alterações introduzidas foram aprovadas pelo Conselho de Ação Social em r
 
 1 - Os SAS UC dispõem das seguintes residências:
 
-a) Residência Alegria, situada na Rua Alegria, n.º 4, no Pólo 1 da UC, com 44 camas em quartos duplos e individuais de ocupação masculina;
+a) [nome], situada na Rua [morada], no Pólo 1 da UC, com 44 camas em quartos duplos e individuais de ocupação masculina;
 
-b) Residência António José Almeida, situada na Rua António José Almeida, n.º 206, na zona de Celas, com 203 camas em quartos duplos e individuais de ocupação mista;
+b) Residência [nome], situada na Rua [morada], na zona de Celas, com 203 camas em quartos duplos e individuais de ocupação mista;
 
-c) Residência Combatentes, situada na Rua dos Combatentes da Grande Guerra, n.º 44, na zona de S. José, com 99 camas em quartos duplos e de ocupação feminina;
+c) Residência Combatentes, situada na Rua [morada], na zona de S. José, com 99 camas em quartos duplos e de ocupação feminina;
 
-d) Residência João Jacinto, situada na Rua João Jacinto, 22, 24, 26, no Pólo 1 da UC, com 129 camas em quartos duplos e individuais e de ocupação mista;
+d) Residência [nome], situada na Rua [morada], 24, 26, no Pólo 1 da UC, com 129 camas em quartos duplos e individuais e de ocupação mista;
 
 e) Residência Observatório, situada no espaço do Observatório Astronómico da UC, com 18 camas em apartamentos;
 
-f) Residência Padre António Vieira, situada na Rua Padre António Vieira, n.º 38, com 51 camas em quartos duplos e individuais e de ocupação feminina;
+f) Residência [nome], situada na Rua [morada], com 51 camas em quartos duplos e individuais e de ocupação feminina;
 
 g) Residência Pedro Nunes, situada na Rua Pedro Nunes, Bloco 4, com 38 camas de ocupação em quartos duplos e de ocupação mista;
 
-h) Residência Penedo, situada na Rua Penedo da Saudade, n.º 10, com 18 camas em quartos duplos e individuais e de ocupação feminina;
+h) [nome], situada na Rua [morada], com 18 camas em quartos duplos e individuais e de ocupação feminina;
 
-i) Residência Pólo II-1, situada na Rua Miguel Bombarda, n.º 1, Pinhal de Marrocos, no Pólo 2 da UC, com 106 camas em quartos duplos e de ocupação mista;
+i) Residência Pólo II-1, situada na Rua [morada], Pinhal de Marrocos, no Pólo 2 da UC, com 106 camas em quartos duplos e de ocupação mista;
 
 j) Residência Pólo II-2, situada na Rua Pedro de Alpoim, Pinhal de Marrocos, no Pólo 2 da UC, com 162 camas em quartos duplos e de ocupação mista;
 
@@ -420,9 +422,9 @@ k) Residência Pólo 3, situada na Azinhaga de Santa Comba, no Pólo das Ciênci
 
 l) Residência São Salvador, situada no Largo de São Salvador, n.º 7, no Pólo I da UC, com 25 camas em quartos duplos e individuais e de ocupação mista;
 
-m) Residência Santos Rocha, situada na Rua Santos Rocha, n.º 23, com 50 camas em quartos duplos e de ocupação feminina;
+m) Residência [nome], situada na Rua [morada], com 50 camas em quartos duplos e de ocupação feminina;
 
-n) Residência Teodoro, situada na Rua Teodoro, n.º 197, com 94 camas em quartos duplos e de ocupação feminina.
+n) [nome], situada na Rua [morada], com 94 camas em quartos duplos e de ocupação feminina.
 
 2 - As RU, com exceção da Residência Observatório, estão agrupadas por categorias, tendo em conta, a localização, estado de conservação e serviços que prestam, às quais correspondem, preços diferenciados.
 
@@ -486,7 +488,7 @@ b) Aproveitamento escolar no ano letivo anterior.
 
 6 - Será conferido e registado, numa ficha assinada por ambos, o estado em que se encontram o mobiliário e o equipamento, de uso próprio e de uso comum, ficando o residente vinculado à sua restituição no mesmo estado.
 
-###### Artigo 5.º — Saída da Residência Universitária
+###### Artigo 5.º — [nome] Universitária
 
 1 - No momento da saída da Residência, ou quando ocorra alguma mudança de quarto, o residente e o responsável da RU farão, obrigatoriamente em conjunto, a verificação do estado de conservação desses bens e espaços e procederão ao seu registo em ficha própria, que ambos assinarão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Companhia de Teatro de Montes da Senhora ... 1 250,00 ... 4-6-2002
 
 Corpo Nacional de Escutas - Agrupamento 157 de Proença-a-Nova ... 500,50 ... 23-9-2002 (*)
 
-Escola EB 2,3/S Pedro da Fonseca de Proença-a-Nova ... 12 929,00 ... 4-10-2002 (*)
+Escola EB 2,3/S [nome] ... 12 929,00 ... 4-10-2002 (*)
 
 Grupo Coral de Proença-a-Nova ... 1 250,00 ... 4-6-2002
 

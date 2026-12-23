@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,38 +86,38 @@ validation:
 
 Por deliberação do conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada, E. P. E., de 5 de Dezembro de 2007, nomeados enfermeiros nível I, escalão 1, índice 114:
 
-Ana Carla Rodrigues Gonçalves;
+[nome];
 
-Ana Isabel Cipriano Vieira Couto;
+[nome];
 
-Ana Rita Cabral Paquete;
+[nome];
 
-Ariuvalda Maria Borba de Lemos;
+[nome];
 
-Aurelina Isabel Aguiar Castelo Branco;
+[nome];
 
-Carolina de Almeida Maia;
+[nome];
 
-Catarina Isabel Furtado Silva Braga;
+[nome];
 
-Cláudia de Fátima Cabral Teixeira;
+[nome];
 
-Helena Cabral da Pedra;
+[nome];
 
-Henrique Sá Pereira Couto;
+[nome];
 
-Lisa Maria Moreira Borges Pacheco;
+Lisa [nome];
 
-Maria Luísa Moniz Botelho;
+[nome];
 
-Paula Cristina Machado Figueiredo Sousa;
+[nome];
 
-Paulo Alexandre Marques Barreiros.
+[nome].
 
-Sandra Margarida Duarte Favita Marcha;
+[nome];
 
-Serafina Machado Pina Câmara;
+[nome];
 
-Susana Andreia de Macedo Soares Lopes.
+[nome].
 
 12 de Dezembro de 2007. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

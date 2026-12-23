@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1225/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 24 de Maio de 2001:
 
-Maria da Piedade Borges Leitão, enfermeira graduada do quadro de pessoal da Sub-Região de Saúde de Castelo Branco - autorizado o regime de acumulação de funções de quinze horas semanais na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - CAT da Covilhã, com efeitos a 1 de Junho de 2001.
+[nome], enfermeira graduada do quadro de pessoal da Sub-Região de Saúde de Castelo Branco - autorizado o regime de acumulação de funções de quinze horas semanais na Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - [nome], com efeitos a 1 de Junho de 2001.
 
 30 de Maio de 2001. - Pela Presidente da Direcção Regional do Centro, a Vogal da Direcção, Adelaide Maria Carvalho China.

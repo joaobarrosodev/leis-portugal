@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -571,7 +573,7 @@ As UI&D são estruturas que, enquanto unidades de investigação da Universidade
 
 ###### Artigo 50.º — Núcleos especializados de investigação e desenvolvimento (NEI&D)
 
-Os NEI&D são estruturas que à data da sua criação ainda não reúnem condições para integrar o Sistema Científico e Tecnológico Nacional.
+[nome]&D são estruturas que à data da sua criação ainda não reúnem condições para integrar o Sistema Científico e Tecnológico Nacional.
 
 ###### Artigo 51.º — Organização
 
@@ -2045,7 +2047,7 @@ Nível médio:
 
 A circunferência que o contém;
 
-SICUT AURORA SCIENTIA LUCET;
+[nome];
 
 O sol nascente;
 

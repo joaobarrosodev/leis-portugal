@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Por ter sido publicado com inexatidão o [Despacho n.º 9360/2023](https://diari
 
 Onde se lê:
 
-«Doutora Maria de Fátima Silva Vieira Martins, professora coordenadora na Escola Superior Agrária de Enfermagem da Universidade do Minho;»
+«Doutora [nome], professora coordenadora na Escola Superior Agrária de Enfermagem da Universidade do Minho;»
 
 deve ler-se:
 
-«Doutora Maria de Fátima Silva Vieira Martins, professora coordenadora na Escola Superior de Enfermagem da Universidade do Minho;»
+«Doutora [nome], professora coordenadora na Escola Superior de Enfermagem da Universidade do Minho;»
 
 e onde se lê:
 
-«Doutora Maria Antonieta Pereira de Carvalho Palma Medeiros, professora coordenadora na Escola Superior de Saúde do Instituto Politécnico de Santarém [...]»
+«Doutora [nome], professora coordenadora na Escola Superior de Saúde do Instituto Politécnico de Santarém [...]»
 
 deve ler-se:
 
-«Mestre Maria Antonieta Pereira de Carvalho Palma Medeiros, professora coordenadora na Escola Superior de Saúde do Instituto Politécnico de Beja [...]»
+«Mestre [nome], professora coordenadora na Escola Superior de Saúde do Instituto Politécnico de Beja [...]»
 
 15 de setembro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Em resultado deste novo quadro legal, impõe-se aos municípios diligenciar no s
 
 Todavia, neste domínio e no sentido de obter um todo coerente, afigura-se conveniente manter a lógica estabelecida pelo SIR, utilizando a mesma fórmula prevista no respetivo anexo V para fixação do valor das taxas, e, também, assegurar a "não distorção" da concorrência entre as empresas que se dedicam à atividade industrial, independentemente da entidade coordenadora.
 
-Neste sentido, optou-se por aplicar ao Município do Cartaxo o valor das taxas proposto no Relatório do grupo de trabalho da AMAL, CM de Faro, Loulé e S. Brás de Alportel e DRE-Algarve (versão 4.0 de 16-04-2013) que acompanhou a Circular n.º 67/2013-LR, de 22 de abril de 2013, da Associação Nacional de Municípios Portugueses, assim como a respetiva fundamentação económica.
+Neste sentido, optou-se por aplicar ao Município do Cartaxo o valor das taxas proposto no Relatório do grupo de trabalho da AMAL, CM de Faro, [nome]-Algarve (versão 4.0 de 16-04-2013) que acompanhou a Circular n.º 67/2013-LR, de 22 de abril de 2013, da Associação Nacional de Municípios Portugueses, assim como a respetiva fundamentação económica.
 
 Finalmente, atendendo a que o setor do imobiliário passa por uma situação de estagnação económica, aproveitou-se o presente processo de alteração regulamentar para reduzir o valor mínimo das taxas a partir do qual pode ser facultado o pagamento em prestações e que está previsto no n.º 1 do artigo 19.º do atual Regulamento.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -338,7 +340,7 @@ f) Associações de pessoas portadoras de doença.
 
 ###### Artigo 17.º — Norma transitória
 
-1 - Até ao desenvolvimento da plataforma eletrónica referida no n.º 3 do artigo 13.º, a comunicação deverá ser realizada para o endereço eletrónico uss@infarmed.pt através de modelo disponibilizado para o efeito.
+1 - Até ao desenvolvimento da plataforma eletrónica referida no n.º 3 do artigo 13.º, a comunicação deverá ser realizada para o endereço eletrónico [número] através de modelo disponibilizado para o efeito.
 
 2 - O artigo 14.º só será aplicado após desenvolvimento do web service dedicado para o efeito.
 

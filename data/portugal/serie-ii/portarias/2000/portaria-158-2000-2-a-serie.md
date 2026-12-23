@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Portaria n.º 158/2000 (2.ª série). - Considerando que a descrição do prédi
 
 1.º A alínea a) do n.º 1.º da portaria n.º 1397/98 (2.ª série), publicada no Diário da República, 2.ª série, n.º 295, de 23 de Dezembro de 1998, passa a ter a seguinte redacção:
 
-"a) Prédio denominado 'Casa da Moeda', sito na Avenida de António José de Almeida, sem número, em Lisboa, inscrito na matriz predial urbana da freguesia de Nossa Senhora de Fátima sob o artigo 1956.
+"a) Prédio denominado 'Casa da Moeda', sito na Avenida de António José de Almeida, sem número, em Lisboa, inscrito na matriz predial urbana da freguesia de Nossa Senhora de Fátima sob o artigo [número].
 
 Este prédio foi construído em dois terrenos, descritos na 1.ª Conservatória do Registo Predial de Lisboa sob os n.os 14 922, a fl. 41 do livro B-53, e 18 687, a fl. 60 do livro B-69, com 9727,59 m2 e 9328 m2, respectivamente, os quais estão registados, a favor do Estado, pelas inscrições n.os 32 422, a fl. 115 do livro G-43, e 44 989, a fl. 21 v.º do livro G-66.
 

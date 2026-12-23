@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:928162721:por
 title: Deliberação n.º 1011/2025
 short_title: null
-summary: Nomeia Maria da Conceição Fernandes Teixeira para o cargo de chefe de divisão da Divisão Sub-Regional de Aveiro.
+summary: Nomeia [nome] para o cargo de chefe de divisão da Divisão Sub-Regional de Aveiro.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1011/2025
 
-De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 8775/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8775-2025-913427346), publicado na 2.ª série do Diário da República, n.º 65, de 02-04-2025 e na Bolsa de Emprego Público com o código BEP OE202504/0209, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, para a Divisão Sub-Regional de Aveiro da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata Maria da Conceição Fernandes Teixeira, por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão Sub-Regional de Aveiro, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão Sub-Regional de Aveiro, Maria da Conceição Fernandes Teixeira, em comissão de serviço, com efeitos a 01 de agosto de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
+De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal, através do [Aviso (extrato) n.º 8775/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/8775-2025-913427346), publicado na 2.ª série do Diário da República, n.º 65, de 02-04-2025 e na Bolsa de Emprego Público com o código BEP OE202504/0209, com vista ao preenchimento do cargo de direção intermédia de 2.º grau, para a Divisão Sub-Regional de Aveiro da Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P. Cumpridos todos os formalismos legais e concluído o processo de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata [nome], por preencher os requisitos legais exigidos e possuir o perfil e as características necessárias ao exercício das atribuições e à prossecução dos objetivos da Divisão Sub-Regional de Aveiro, conforme evidencia a nota curricular que se anexa. O Conselho Diretivo, deliberou, assim, nos termos dos n.os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Chefe de Divisão Sub-Regional de Aveiro, [nome], em comissão de serviço, com efeitos a 01 de agosto de 2025, pelo período de três anos, renovável por iguais períodos de tempo.
 
 Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/445-2024-859718352), de 9 de abril, publicada no Diário da República n.º 70, 2.ª série.
 
@@ -102,46 +104,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 ## ANEXO — Nota Curricular
 
-1 - Dados biográficos:
-
-Nome: Maria da Conceição Fernandes Teixeira, natural de São Pedro, Funchal;
-
-Data de nascimento: [data].
-
-2 - Habilitações literárias:
-
-Licenciatura em Engenharia do Ambiente pela Universidade de Aveiro, 1992.
-
-3 - Experiência profissional:
-
-Docente das disciplinas de Quimicotecnia e Técnicas Laboratoriais de Química na Escola Secundária Júlio Dinis (Ovar, 1993 a 1994);
-
-Técnica Superior da Direção Regional do Ambiente e do Ordenamento do Território do Centro (Coimbra, 1992 a 2000);
-
-Técnica Superior da Direção Regional do Ambiente e do Ordenamento do Território do Centro (Divisão Sub-Regional de Aveiro, 2000 a 2003);
-
-Técnica Superior da Comissão de Coordenação e Desenvolvimento Regional do Centro (Divisão Sub-Regional de Aveiro, 2003 a 2005);
-
-Estágio da carreira de Inspeção superior de Inspetor do Trabalho da Inspeção Geral do Trabalho (2005 a 2006);
-
-Inspetora do Trabalho da Autoridade para as Condições do Trabalho (Centro Local de entre Douro e Vouga, 2005 a 2008)
-
-Inspetora Principal do Trabalho da Autoridade para as Condições do Trabalho (Centro Local do Baixo Vouga, 2008 a 2023);
-
-Chefe de Divisão da Divisão Sub-Regional de Aveiro da Comissão de Coordenação e Desenvolvimento Regional do Centro, IP (2023 a 2024);
-
-Exerceu, desde 1992 a 2005, funções no âmbito do licenciamento industrial, indústria transformadora, pedreiras, operações de gestão de resíduos, redes de gás natural, das pescas e apreciação de reclamações ambientais;
-
-Integração da Comissão de Avaliação de vários Estudos de Impacte Ambiental, sendo responsável pelo descritor água e ar em unidades do sector químico e da pasta do papel;
-
-Elemento do grupo de trabalho (GT) em 1994 a 1997, a que se refere o artigo 24.º, do REAI (regime transitório), representando a Direção Regional do Ambiente e Recursos Naturais do Centro (DRARNC), do GT constituído pela DRARNC, a Comissão de Coordenação da Região Centro (CCRC) e a Direção Regional da Indústria e da Energia do Centro (DRIEC);
-
-Fez parte entre 1997 e 1999, das comissões de acompanhamento dos contratos de adaptação ambiental dos sectores da indústria têxtil, cerâmica e do calçado e desde 1999, do contrato de melhoria contínua do desempenho ambiental para o sector Vidro de Embalagem;
-
-Representou em 1999, o Ministério do Ambiente e do Ordenamento do Território, no grupo de trabalho da Comunidade Europeia, no âmbito da diretiva IPPC (Integrated Prevention and Pollution Control) designado para a elaboração do documento de referência das melhores tecnologias disponíveis para a Gestão de Águas Residuais e Gestão de Emissões Gasosas da indústria química;
-
-Foi formador nos cursos promovidos pelo Instituto de promoção Ambiental de “Formação de Gestores de adaptação Ambiental” e de “Formação de Auditores Ambientais”, em 1998 e 1999;
-
-Foi docente da disciplina de Qualidade do Ar na Universidade do Tempo Livre no curso de “Ecologia - Ciências da Vida e do Ambiente”, em Coimbra em 1998 a 2000.
+[…]
 
 319380655

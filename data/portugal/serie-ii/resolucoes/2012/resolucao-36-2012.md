@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:496748:por
-  label: "Exonerado, com efeitos a 06.06.2013, José Manuel Silva Rodrigues do cargo de presidente do conselho de administração\
-    \ do Metropolitano de Lisboa, E.P.E. pela RES.40/2013.18.06.2013.PCM, DR.IS [115] de 18.06.2013\0\0"
+  label: "Exonerado, com efeitos a 06.06.2013, [nome] do cargo de presidente do conselho de administração do Metropolitano\
+    \ de Lisboa, E.P.E. pela RES.40/2013.18.06.2013.PCM, DR.IS [115] de 18.06.2013\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao-conselho-ministros/40-2013-496748
   date: '2013-06-18'
 - type: cites
@@ -145,7 +147,7 @@ Nos termos do n.º 1 do artigo 3.º e do artigo 4.º do [Decreto-Lei n.º 98/201
 
 1 - Determinar a cessação do mandato dos membros do atual conselho de administração do Metropolitano de Lisboa, E. P. E. (ML, E. P. E.)
 
-2 - Designar, sob proposta do Ministro de Estado e das Finanças e do Ministro da Economia e do Emprego, José Manuel Silva Rodrigues, Pedro Gonçalo de Brito Aleixo Bogas, Luís Carlos Antunes Barroso e Maria Manuela Bruno de Figueiredo, respetivamente, para os cargos de presidente e vogais do conselho de administração do ML, E. P. E., cujas idoneidade, experiência e competência profissionais, são patentes nas sinopses curriculares que constam do anexo à presente resolução e da qual fazem parte integrante.
+2 - Designar, sob proposta do Ministro de Estado e das Finanças e do Ministro da Economia e do Emprego, José Manuel Silva Rodrigues, [nome], [nome], respetivamente, para os cargos de presidente e vogais do conselho de administração do ML, E. P. E., cujas idoneidade, experiência e competência profissionais, são patentes nas sinopses curriculares que constam do anexo à presente resolução e da qual fazem parte integrante.
 
 3 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 
@@ -153,148 +155,4 @@ Nos termos do n.º 1 do artigo 3.º e do artigo 4.º do [Decreto-Lei n.º 98/201
 
 ## ANEXO — Notas curriculares
 
-(síntese)
-
-I - Presidente
-
-1 - Dados pessoais:
-
-Nome: José Manuel Silva Rodrigues;
-
-Ano de nascimento: 1951.
-
-2 - Formação académica: Licenciatura em Economia pelo Instituto Superior de Economia da Universidade Técnica de Lisboa.
-
-3 - Atividade profissional atual:
-
-a) Presidente do Conselho de Administração/CEO da Companhia Carris de Ferro de Lisboa, S. A.;
-
-b) Presidente do Conselho de Gerência (Chairman) da CARRISTUR - Inovação em Transportes Urbanos e Regionais, Lda.;
-
-c) Presidente do Conselho de Administração (Chairman) da CARRISBUS - Manutenção, Reparação e Transportes, S. A.
-
-4 - Funções anteriores:
-
-a) 2003-2005: Vogal do Conselho de Administração da PRP - Prevenção Rodoviária Portuguesa;
-
-b) 2002-2003: Secretário-Geral da ANTRAM - Associação Nacional de Transportadores Públicos Rodoviários de Mercadorias;
-
-c) 1999-2001: Desempenhou várias funções de administração em Empresas do Grupo Media Capital;
-
-d) 1998-1999: Administrador Delegado da FERTAGUS - Travessia do Tejo, Transportes, S. A.;
-
-e) 1996-1998: Administrador da CP - Caminhos de Ferro Portugueses, E. P.; Presidente da ASTI - Associação para o Desenvolvimento do Transporte Intermodal; Administrador do Metro do Mondego, S. A.; Administrador da OTLIS - Operadores de Transportes da Região de Lisboa, ACE, e Vice-Presidente da Assembleia-Geral da GIL - Gare Intermodal de Lisboa;
-
-f) 1995-1996: Presidente do Conselho de Administração da Companhia Carris de Ferro de Lisboa, S. A.; Presidente da Mesa da Assembleia-Geral da OTLIS - Operadores de Transportes da Região de Lisboa, A. C. E.;
-
-g) 1991-1995: Diretor-Geral de Transportes Terrestres; Presidente do Comité de Transportes Interiores da Comissão Económica para a Europa da ONU, tendo, também, sido Vice-Presidente; Presidente da Comissão de Fiscalização da CP - Caminhos de Ferro Portugueses, E. P.; Presidente da Comissão de Planeamento de Transportes Terrestres de Emergência; Membro da CEMT - Conferência Europeia dos Ministros dos Transportes;
-
-h) 1989-1991: Vogal da Comissão executiva do Instituto do Emprego e Formação Profissional;
-
-i) 1986-1989: Administrador da RN-TOURS - Viagens e Turismo, Lda.; Administrador não executivo da AIR Portugal Tours, S. A.;
-
-j) 1983-1986: Diretor Operacional da Rodoviária Nacional, E. P.; Membro do Conselho Fiscal do IPE - Investimentos e Participações do Estado, S. A.;
-
-k) 1982-1983: Secretário-Geral da Associação Comercial de Lisboa/Câmara de Comércio e Indústria Portuguesa; Secretário-Geral da Delegação Nacional Portuguesa da Câmara de Comércio Internacional;
-
-l) 1981-1982: Adjunto dos Ministros das Finanças e do Plano do VII e VIII Governos Constitucionais; Representante do Governo no Conselho Nacional do Plano;
-
-m) 1973-1981: Economista em diversas Organizações da Administração Pública (Ministérios do Ultramar, do Comércio e do Planeamento).
-
-II - Vogal
-
-1 - Dados pessoais:
-
-Nome: Pedro Gonçalo de Brito Aleixo Bogas;
-
-Ano de nascimento: 1973.
-
-2 - Formação académica:
-
-a) 2001-2002: Pós-Graduação em Direito do Consumo, na Faculdade de Direito da Universidade de Lisboa (II curso de pós-graduação);
-
-b) 1991-1996: Licenciado em Direito pela Faculdade de Direito da Universidade Católica Portuguesa (Lisboa).
-
-3 - Atividade profissional atual:
-
-a) Desde agosto de 2011, Adjunto do Secretário de Estado das Obras Públicas, Transportes e Comunicações do XIX Governo Constitucional;
-
-b) Membro e secretário da Comissão de Regulação do Acesso a Profissões, instituída pelo [Decreto-Lei n.º 92/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2011-669541), de 27 de julho.
-
-4 - Funções anteriores:
-
-a) De setembro de 2009 a julho de 2011: Diretor-Geral de Organização e Desenvolvimento na REFER, E. P. E. A Direção-Geral em causa englobava as direções de: Recursos Humanos; Assuntos Jurídicos; Contratualização, Procurement e Logística; Auditoria; Apoio e Controlo de Gestão; Desenvolvimento Organizacional; Segurança; Sistemas de Informação; Recursos e Desenvolvimento Profissional (Formação Ferroviária). De junho de 2010 a julho de 2011, acumulou o cargo de Diretor-Geral com o de Diretor dos Recursos Humanos, na REFER, E. P. E.;
-
-b) De janeiro a julho 2011, acumulou também o cargo de Vogal não executivo do Conselho de Administração da «REFERTELECOM, Serviços de Telecomunicações, S. A.»;
-
-c) De novembro de 2006 a agosto de 2009: Vogal do Conselho de Gerência/Administração do «Metropolitano de Lisboa, E. P. E.», tendo durante o exercício deste mandato exercido os cargos de Vogal do Conselho de Administração da «PUBLIMETRO, Publicidade em Meios de Transportes e Outros S. A. (novembro de 2006 a junho de 2008), Vogal do Conselho de Administração da «METROCOM, Exploração de Espaços Comerciais, S. A.» (junho de 2008 a agosto de 2009) e de Presidente da Mesa da Assembleia Geral da «FERCONSULT, Consultoria, Estudos e Projetos de Engenharia de Transportes, S. A.» (de novembro de 2006 a agosto de 2009). Foi ainda membro da Comissão de Recursos Humanos da UITP (União Internacional dos Transportes Públicos), de outubro de 2007 a agosto de 2009 e delegado às reuniões do «Policy Board» (órgão diretivo) da UITP realizadas, respetivamente, em novembro de 2007, no Dubai (EAU) e abril de 2009, em Tóquio (Japão);
-
-d) De setembro de 1996 a outubro de 2006, Advogado associado e, depois, sócio da Sociedade de Advogados «Ferreira Pinto & Associados» (atualmente, após processo de fusão, «Sérvulo & Associados»).
-
-III - Vogal
-
-1 - Dados pessoais:
-
-Nome: Luís Carlos Antunes Barroso;
-
-Ano de nascimento: 1967.
-
-2 - Formação académica:
-
-a) 1999: Mestrado em Gestão, pela Universidade Lusíada;
-
-b) 1987-1992: Licenciatura em Gestão, pela Universidade Lusíada.
-
-3 - Atividade profissional atual:
-
-Desde 24 de junho de 2009, Vogal do Conselho de Administração, da Administração do Porto de Lisboa, S. A., tendo ainda acumulado funções de Presidente da RETE - Associação Internacional para as Relações Porto-Cidade, até novembro de 2010.
-
-4 - Funções anteriores:
-
-a) 2009: Presidente do Júri do Concurso Limitado por Prévia Qualificação para Subconcessão da Operação e Manutenção do Sistema de Metro Ligeiro na Área Metropolitana do Porto;
-
-b) 2007-2009: Adjunto no Gabinete da Secretária de Estado dos Transportes, do Ministério das Obras Públicas, Transportes e Comunicações;
-
-c) 2000-2007: Diretor Adjunto na Direção Corporate Finance Dívida e Subdiretor da Direção Serviços Financeiros e de Pequenas e Médias Empresas, da Caixa - Banco de Investimentos, S. A.;
-
-d) 1992-2000: Técnico do Banco Nacional Ultramarino, S. A.;
-
-e) 1992-2001: Assistente, com regência, responsável pela disciplina de Cálculo Financeiro, junto da Universidade Lusíada.
-
-IV - Vogal
-
-1 - Dados pessoais:
-
-Nome: Maria Manuela Bruno de Figueiredo;
-
-Ano de nascimento: 1963.
-
-2 - Formação académica:
-
-a) 2001-2002: Pós-Graduação em Gestão de Recursos Humanos Instituto Superior de Gestão;
-
-b) Licenciatura em Economia pela Universidade Católica Portuguesa.
-
-3 - Atividade profissional atual: Desde março de 2012, responsável pelo Apoio de Gestão da Direção-Geral de Desenvolvimento da Rede, da REFER - Rede Ferroviária Nacional, E. P. E. (REFER, E. P. E.).
-
-4 - Funções anteriores:
-
-a) 2011-2012: Responsável pela Gestão de Contratos de Concessão do património imobiliário, da REFER, E. P. E.;
-
-b) 2009-2011: Diretora do Departamento de Gestão e Valorização da Direção do Património, da REFER, E. P.;
-
-c) 2004-2009: Diretora-Adjunta de Recursos Humanos na REFER, E. P.;
-
-d) 2000-2004: Responsável pela área administrativa e financeira do Projeto Travessia Norte-Sul, na REFER, E. P.;
-
-e) 1997-2000: Responsável pela área de planeamento e controlo de custos de Recursos Humanos, na REFER, E. P.;
-
-f) 1987-1997: Responsável pela área de planeamento e controlo de custos de Recursos Humanos, da CP - Caminhos de Ferro Portugueses, E. P.;
-
-g) 1986-1987: Responsável pela área financeira e administrativa da LACTICER;
-
-h) 1986: Desenvolvimento de programas de formação profissional na área da gestão administrativa e financeira para deficientes, junto do IEFP - Instituto de Emprego e Formação Profissional;
-
-i) 1985: Técnica de Contabilidade da TELAPLAS.
-
-15582012
+[…]

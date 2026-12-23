@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3277357:por
 title: Portaria n.º 865/2008
 short_title: null
-summary: Promoção de Joana Rita de Almeida Neto Peralta ao posto de segundo-tenente
+summary: Promoção de [nome] ao posto de segundo-tenente
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, a subtenente da classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9101604 Joana Rita de Almeida Neto Peralta
+[número] [nome]
 
 que satisfaz as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 09 de Julho de 2008, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do referido Estatuto.
 
-Esta militar, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe respectivamente, à esquerda da 9103004 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Ivone Cristina Coelho Carapeta e à direita da 9100804 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Andreia Carina Fontinha Oliveira.
+Esta militar, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe respectivamente, à esquerda da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome] e à direita da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 21 de Outubro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

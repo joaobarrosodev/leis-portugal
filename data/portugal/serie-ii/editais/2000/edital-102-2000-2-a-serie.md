@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 102/2000 (2.ª série)
 
-Edital n.º 102/2000 (2.ª série). - Perante a Reitoria da Universidade Nova de Lisboa, está aberto concurso documental, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o extracto do presente edital for publicado no Diário da República, para provimento de um lugar de professor catedrático no grupo de Econometria, com as seguintes disciplinas afins: Estatística, Econometria, Econometria Aplicada, Microeconometria e Análise de Sucessões Cronológicas, da Faculdade de Economia desta Universidade, devendo os candidatos entregar dentro do prazo os seus requerimentos, instruídos com os documentos mencionados no edital afixado nas instalações da Reitoria da Universidade Nova de Lisboa, Praça do Príncipe Real, 26, rés-do-chão, 1260-150 Lisboa.
+Edital n.º 102/2000 (2.ª série). - Perante a Reitoria da Universidade Nova de Lisboa, está aberto concurso documental, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o extracto do presente edital for publicado no Diário da República, para provimento de um lugar de professor catedrático no grupo de Econometria, com as seguintes disciplinas afins: Estatística, Econometria, Econometria Aplicada, [nome], da Faculdade de Economia desta Universidade, devendo os candidatos entregar dentro do prazo os seus requerimentos, instruídos com os documentos mencionados no edital afixado nas instalações da Reitoria da Universidade Nova de Lisboa, Praça do Príncipe Real, 26, rés-do-chão, 1260-150 Lisboa.
 
 27 de Janeiro de 2000. - O Vice-Reitor, José Esteves Pereira.

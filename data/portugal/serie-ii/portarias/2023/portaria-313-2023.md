@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214955163:por
 title: Portaria n.º 313/2023
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, grau Prata, ao Sargento-Mor de Infantaria Aldo Chaves Vieira
+summary: Louva e concede a Medalha de Serviços Distintos, grau Prata, ao Sargento-Mor de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 313/2023
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 08634084, Sargento-Mor de Infantaria Aldo Chaves Vieira, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais que demonstrou no desempenho das funções que lhe foram confiadas, desde outubro de 2012, na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Sargento-Mor de [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais que demonstrou no desempenho das funções que lhe foram confiadas, desde outubro de 2012, na Direção-Geral de Recursos da Defesa Nacional (DGRDN).
 
 Ao longo de 10 anos demonstrou excelente capacidade de trabalho, pragmatismo, bom senso e um elevado sentido de organização e de análise, qualidades fundamentais nas tarefas que desempenhou no âmbito do controlo da circulação e transmissão de produtos relacionados com a defesa nacional.
 
-No seu relacionamento com as empresas, o Sargento-Mor Aldo Vieira manteve sempre uma postura proativa e didática no esclarecimento dos processos de licenciamento das operações comerciais, para o qual contribuíram, para além da sua competência técnica, a afirmação constante de elevados dotes de caráter, permanentemente disponibilidade, esmerada educação, diversas vezes referenciados pelos operadores comerciais.
+No seu relacionamento com as empresas, o Sargento-Mor [nome] manteve sempre uma postura proativa e didática no esclarecimento dos processos de licenciamento das operações comerciais, para o qual contribuíram, para além da sua competência técnica, a afirmação constante de elevados dotes de caráter, permanentemente disponibilidade, esmerada educação, diversas vezes referenciados pelos operadores comerciais.
 
 Considera-se ser igualmente relevante e justo evidenciar a importante coordenação e articulação com as diversas entidades civis envolvidas, em particular, das áreas dos negócios estrangeiros, das finanças e da administração interna, para a execução de peritagens e a elaboração de relatórios para as diversas organizações internacionais de que Portugal é membro signatário, o que mereceram os melhores elogios, profissionais e pessoais.
 
-Militar íntegro, de um enorme profissionalismo, o Sargento-Mor Aldo Vieira congrega um conjunto de atributos muito particulares, evidenciados na forma como encarou e resolveu as tarefas que lhe foram atribuídas e no relacionamento com os seus pares e chefias, de que se destacam a disciplina, o forte espírito de missão e uma postura sempre construtiva e agregadora de consensos, o que permitiu potenciar o relacionamento com as entidades externas civis e militares.
+Militar íntegro, de um enorme profissionalismo, o Sargento-Mor [nome] congrega um conjunto de atributos muito particulares, evidenciados na forma como encarou e resolveu as tarefas que lhe foram atribuídas e no relacionamento com os seus pares e chefias, de que se destacam a disciplina, o forte espírito de missão e uma postura sempre construtiva e agregadora de consensos, o que permitiu potenciar o relacionamento com as entidades externas civis e militares.
 
-Pelo exposto, é de toda a justiça reconhecer publicamente as excecionais qualidades profissionais, técnicas e pessoais do Sargento-Mor Aldo Chaves Vieira e considerar os serviços por si prestados como relevantes, extraordinários e distintos, tendo deles resultado honra e lustre para o Ministério da Defesa Nacional.
+Pelo exposto, é de toda a justiça reconhecer publicamente as excecionais qualidades profissionais, técnicas e pessoais do Sargento-Mor [nome] e considerar os serviços por si prestados como relevantes, extraordinários e distintos, tendo deles resultado honra e lustre para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, grau Prata, ao 08634084, Sargento-Mor de Infantaria Aldo Chaves Vieira.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, grau Prata, ao [número], Sargento-Mor de [nome].
 
 9 de junho de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

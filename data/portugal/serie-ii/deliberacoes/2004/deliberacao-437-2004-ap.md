@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Deliberação n.º 437/2004 - AP. - Por deliberação de sessão de 20 de Março
 
 Auxiliares de acção médica:
 
-Maria do Rosário Barbosa Pereira Panóias - 7 de Abril de 2003.
+[nome] - 7 de Abril de 2003.
 
-Paula Marisa Gonçalves Paço Francisco - 14 de Abril de 2003.
+[nome] - 14 de Abril de 2003.
 
 Auxiliares de apoio e vigilância:
 
-Paulo Joaquim Afonso Pereira - 3 de Abril de 2003.
+[nome] - 3 de Abril de 2003.
 
-Luís Miguel Ferraz das Neves - 3 de Abril de 2003.
+[nome] - 3 de Abril de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

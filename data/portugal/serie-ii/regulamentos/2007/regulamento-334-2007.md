@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -589,7 +591,7 @@ f. Presença de animais domésticos.
 
 1. Cabe à Câmara Municipal decidir o tratamento, valorização e destino final dos RSU, bem como de outros resíduos que, nos termos deste Regulamento, sejam depostos no sistema municipal, com observância das normas de protecção da saúde e do ambiente.
 
-2. No quadro do subsistema de valorização e tratamento de resíduos sólidos do Sotavento Algarvio, a solução existente para a eliminação de resíduos é constituída pela Estação de Transferência de S. João da Venda, freguesia de Almancil, Concelho de Loulé e pelo Aterro Sanitário do Sotavento Algarvio, localizado no Barranco do Velho, freguesia de Salir, Concelho de Loulé.
+2. No quadro do subsistema de valorização e tratamento de resíduos sólidos do [nome], a solução existente para a eliminação de resíduos é constituída pela Estação de Transferência de S. João da Venda, freguesia de Almancil, Concelho de Loulé e pelo Aterro Sanitário do [nome], localizado no Barranco do Velho, freguesia de Salir, Concelho de Loulé.
 
 ###### Artigo 39.º — Utilização do aterro sanitário
 

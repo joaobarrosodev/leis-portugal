@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de Retificação n.º 888/2026/2
 
-Maria do Carmo Pato Tiago, vice-presidente da Câmara Municipal de Setúbal, do concelho de Setúbal, no exercício de substituição legal da presidente, nos termos do n.º 3 do artigo 57.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na sua redação atual, e em conformidade com o Despacho n.º 251/GAP/2026, de 15 de julho, torna público que, por ter sido publicado com inexatidão no [Aviso n.º 23810/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/23810-2026-1173491790), relativo à delimitação da área de reabilitação urbana na Cidade de Setúbal - ARU Setúbal Central, inserto no Diário da República, 2.ª série, n.º 187, de 25 de setembro de 2026, procede-se à seguinte retificação:
+[nome], vice-presidente da Câmara Municipal de Setúbal, do concelho de Setúbal, no exercício de substituição legal da presidente, nos termos do n.º 3 do artigo 57.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na sua redação atual, e em conformidade com o Despacho n.º 251/GAP/2026, de 15 de julho, torna público que, por ter sido publicado com inexatidão no [Aviso n.º 23810/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/23810-2026-1173491790), relativo à delimitação da área de reabilitação urbana na Cidade de Setúbal - ARU Setúbal Central, inserto no Diário da República, 2.ª série, n.º 187, de 25 de setembro de 2026, procede-se à seguinte retificação:
 
 Assim, onde se lê «sob proposta da Câmara Municipal de 16 de fevereiro de 2023» deve ler-se «sob proposta da Câmara Municipal de 24 de junho de 2026».
 

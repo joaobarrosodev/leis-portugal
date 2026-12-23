@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1291/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-SCH MUS 02010664, João Almeida Medeiros, nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Dezembro de 1999, fica com a remuneração mensal de 294 550$00. Conta 45 anos, 6 meses e 3 dias de serviço, nos termos do artigo 45.º do EMFAR.
+SCH MUS [número], [nome], nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 18 de Dezembro de 1999, fica com a remuneração mensal de 294 550$00. Conta 45 anos, 6 meses e 3 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 9 de Fevereiro de 2000. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração e Mobilização do Pessoal, António Luciano Fontes Ramos, major-general.

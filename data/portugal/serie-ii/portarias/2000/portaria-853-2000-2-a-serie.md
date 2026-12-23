@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 853/2000 (2.ª série)
 
-Portaria n.º 853/2000 (2.ª série). - Considerando que a licenciada Matilde Maria Arriaga Lema Monteiro Pinheiro, directora de serviços de Estudos e de Política Nacional do Comércio e da Concorrência, em regime de substituição, na Direcção-Geral do Comércio e da Concorrência desde 15 de Janeiro de 1999, data até à qual exerceu em comissão de serviço as funções de chefe da Divisão de Pessoal, na Secretaria-Geral do Ministério da Educação desde 1 de Outubro de 1996, requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação de um lugar de assessor principal e que a mesma reúne os requisitos necessários para acesso à referida categoria;
+Portaria n.º 853/2000 (2.ª série). - Considerando que a licenciada [nome], directora de serviços de Estudos e de Política Nacional do Comércio e da Concorrência, em regime de substituição, na Direcção-Geral do Comércio e da Concorrência desde 15 de Janeiro de 1999, data até à qual exerceu em comissão de serviço as funções de chefe da Divisão de Pessoal, na Secretaria-Geral do Ministério da Educação desde 1 de Outubro de 1996, requereu, ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a criação de um lugar de assessor principal e que a mesma reúne os requisitos necessários para acesso à referida categoria;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Ao abrigo do disposto nos n.os 3 e 5 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, publicado no Diário da República, 2.ª série, n.º 243, de 22 de dezembro de 2016, declara-se que o [Despacho n.º 8583/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8583-2022-186020071), publicado no Diário da República, 2.ª série, n.º 134, de 13 de julho de 2022, saiu com inexatidão, pelo que se procede à seguinte retificação:
 
-Por não ter sido concedida, a Medalha de Mérito de Segurança Pública de 4.ª Classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, à Cabo de Infantaria n.º 1960961, Alzira Fernandes da Costa Barros, no Conselho da Medalha de 16 de setembro de 2021, a mesma não deverá constar na listagem publicada no despacho suprarreferido.
+Por não ter sido concedida, a Medalha de Mérito de Segurança Pública de 4.ª Classe, nos termos dos artigos 13.º, 16.º, 17.º e 18.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, à Cabo de Infantaria n.º [número], [nome], no Conselho da Medalha de 16 de setembro de 2021, a mesma não deverá constar na listagem publicada no despacho suprarreferido.
 
 19 de julho de 2022. - O Secretário-Geral, Marcelo Carvalho.
 

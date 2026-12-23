@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Considerando que o regime geral de revelação e aproveitamento dos recursos geo
 
 Considerando que o perímetro de protecção abrange três zonas, imediata, intermédia e alargada, em relação às quais os artigos 42.º, 43.º e 44.º do citado [Decreto-Lei n.º 90/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1990-333160), de 16 de Março, estabelecem e permitem estabelecer proibições ou condicionantes ao exercício de certas actividades;
 
-Considerando que a Nestlé Waters, S. A., titular do contrato de concessão de exploração da água mineral natural HM-17, denominada "Pisões-Moura", sita na freguesia de Santo Agostinho, concelho de Moura, distrito de Beja, veio propor, ao abrigo do artigo 27.º do [Decreto-Lei n.º 86/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-1990-333159), de 16 de Março, a delimitação do referido perímetro de protecção, apresentando para o efeito uma proposta fundamentada em estudo hidrogeológico, contendo uma planta topográfica com a indicação das zonas imediata, intermédia e alargada;
+Considerando que a [nome], S. A., titular do contrato de concessão de exploração da água mineral natural HM-17, denominada "Pisões-Moura", sita na freguesia de Santo Agostinho, concelho de Moura, distrito de Beja, veio propor, ao abrigo do artigo 27.º do [Decreto-Lei n.º 86/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-1990-333159), de 16 de Março, a delimitação do referido perímetro de protecção, apresentando para o efeito uma proposta fundamentada em estudo hidrogeológico, contendo uma planta topográfica com a indicação das zonas imediata, intermédia e alargada;
 
 Considerando que tal proposta foi aprovada, nos termos do n.º 3 do artigo 27.º do [Decreto-Lei n.º 86/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-1990-333159), de 16 de Março:
 

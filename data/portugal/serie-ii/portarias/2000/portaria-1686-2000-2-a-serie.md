@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 1686/2000 (2.ª série)
 
-Portaria n.º 1686/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por antiguidade, ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do EMFAR, os capitães-tenentes da classe de engenheiros maquinistas navais Luís Miguel Valente Dias Guerreiro (28574) e Luís Manuel Évora Bonito (17875) (ambos no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 10 de Agosto de 2000, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas ocorridas nessa data resultantes das promoções ao posto imediato dos capitães-de-fragata da classe de engenheiros maquinistas navais Ilídio Cardoso Pais Loureiro (78768) e Fernando Emanuel Correia Dias Rego (78267), ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 1686/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por antiguidade, ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 217.º do EMFAR, os capitães-tenentes da classe de engenheiros maquinistas navais [nome] ([número]) e [nome] ([número]) (ambos no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 10 de Agosto de 2000, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas ocorridas nessa data resultantes das promoções ao posto imediato dos capitães-de-fragata da classe de engenheiros maquinistas navais [nome] ([número]) e [nome] ([número]), ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 17475, capitão-de-fragata da classe de engenheiros maquinistas navais José Luís Garcia Belo.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-fragata da classe de engenheiros maquinistas navais [nome].
 
 25 de Outubro de 2000. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

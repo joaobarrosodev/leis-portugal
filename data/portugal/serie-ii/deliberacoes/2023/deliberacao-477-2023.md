@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Deliberação do Conselho de Gestão da Universidade de Coimbra, tomada na reunião de 30 de março de 2023: Delegação de competências do Conselho de Gestão na Diretora do Serviço de Gestão Académica
 
-Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código de Procedimento Administrativo, na Diretora do Serviço de Gestão Académica, Mestre Rosa Isabel Moreira Martins, nos termos da lei vigente e das normas e regulamentos internos da Universidade, a assinatura dos planos de regularização de dívidas de propinas, ao abrigo do [Regulamento n.º 721-A/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/721-a-2020-141377994), de 28 de agosto, que estabelece as condições de acesso aos planos de regularização de dívidas de propinas na Universidade de Coimbra e da [Lei n.º 75/2019](https://diariodarepublica.pt/dr/detalhe/lei/75-2019-124346826), de 2 de setembro, que estabelece os mecanismos de regularização de dívidas por não pagamento de propinas em instituições de ensino superior públicas.
+Considerando o disposto no artigo 95.º do Regime Jurídico das Instituições do Ensino Superior (RJIES), aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, do n.º 1 do artigo 9.º e do n.º 2 do artigo 51.º dos Estatutos da Universidade de Coimbra, publicados pelo [Despacho Normativo n.º 43/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-2008-1782382), na 2.ª série do Diário da República, n.º 168, de 1 de setembro, o Conselho de Gestão delega, nos termos e para os efeitos previstos nos artigos 44.º a 50.º do Código de Procedimento Administrativo, na Diretora do Serviço de Gestão Académica, Mestre [nome], nos termos da lei vigente e das normas e regulamentos internos da Universidade, a assinatura dos planos de regularização de dívidas de propinas, ao abrigo do [Regulamento n.º 721-A/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/721-a-2020-141377994), de 28 de agosto, que estabelece as condições de acesso aos planos de regularização de dívidas de propinas na Universidade de Coimbra e da [Lei n.º 75/2019](https://diariodarepublica.pt/dr/detalhe/lei/75-2019-124346826), de 2 de setembro, que estabelece os mecanismos de regularização de dívidas por não pagamento de propinas em instituições de ensino superior públicas.
 
 Mais delibera o Conselho de Gestão ratificar todos os atos praticados pela ora delegada, desde o dia 6 de março de 2023, no âmbito da presente delegação.
 

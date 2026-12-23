@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -531,7 +533,7 @@ Festival Internacional de Cinema de Roterdão
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastian
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -541,11 +543,11 @@ Animafest Zagreb
 
 Anima Mundi (Brasil)
 
-Ann Arborfilm Festival
+[nome]
 
 Atx Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
@@ -633,7 +635,7 @@ Filmfest Munchen
 
 FIPA - Festival Internacional de Programas Audiovisuais
 
-Gijon International Film Festival (Films For Young People)
+Gijon International Film Festival ([nome])
 
 Goa International Film Festival
 
@@ -641,7 +643,7 @@ Hamburg Short Film Festival
 
 Kaboom Animation Film Festival
 
-Hong Kong International Film Festival
+[nome]
 
 HOTDOCS - Canadá
 
@@ -657,21 +659,21 @@ Jihlava International Documentary Festival
 
 Karlovy Vary Film Festival
 
-Kitzbuhel International Film Festival (Young Directors)
+Kitzbuhel International Film Festival ([nome])
 
 Kolkata International Film Festival (Innovation in Moving Image)
 
 Krakow Film Festival
 
-Kyev International Film Festival (Young Directors Films)
+Kyev International Film Festival ([nome])
 
-La Rochelle International Film Festival
+[nome]
 
 Melbourne International Film Festival
 
 Melbourne Queer Film Festival
 
-Milan International Film Festival (Policiais e Mistério)
+[nome] (Policiais e Mistério)
 
 Moscow Film Festival
 
@@ -711,9 +713,9 @@ Sitges Festival Internacional de Cinema Fantástico da Catalunha
 
 Skopje International Film Festival (First and Second Feature Film)
 
-Sofia International Film Festival (First and Second Feature Film)
+[nome] (First and Second Feature Film)
 
-Stockholm International Film Festival (Films in New Cinematographic Orientations)
+Stockholm International Film Festival (Films in New [nome])
 
 Sydney International Film Festival (New Directors Films)
 
@@ -731,7 +733,7 @@ Torino Film Festival
 
 Tribeca Film Festival
 
-Valencia (Jove) International Film Festival (Young Directors)
+Valencia (Jove) International Film Festival ([nome])
 
 Varsovia International Film Festival
 
@@ -745,13 +747,13 @@ Zinebi International Festival of Documentary and Short Film - Bilbao
 
 Prémios
 
-Annie Awards
+[nome]
 
 BAFTA - British Academy Film Awards
 
 Golden Globes
 
-Óscar da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (EFA)
 
@@ -759,13 +761,13 @@ Prémios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
-Prémio Ariel Ibero-Americano
+Prémio [nome]
 
-Prémio Sophia
+[nome]
 
-Prémio César du Cinéma
+[nome] du Cinéma
 
 Festivais Internacionais em Território Nacional
 
@@ -841,7 +843,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -873,7 +875,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Não foi condenado(a) por sentença transitada em julgado por algum dos seguintes crimes:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -919,7 +921,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 

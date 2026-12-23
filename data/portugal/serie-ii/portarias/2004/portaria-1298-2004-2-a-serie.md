@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,41 +102,41 @@ Capitão:
 
 Quadro de oficiais ENGAER:
 
-TEN ENGAER 111554-F, Carlos Alberto Lopes Ramos Batalha, DMA.
+TEN ENGAER [número], [nome], DMA.
 
-TEN ENGAER 119384-J, Luís Miguel Mouta Meireles, DMA.
+TEN ENGAER [número], [nome], DMA.
 
-TEN ENGAER 119788-G, Pedro Manuel Magalhães Leite Gabriel, DMA.
+TEN ENGAER [número], [nome], DMA.
 
-TEN ENGAER 111662-C, Hugo Gomes Mendes Sentieiro, DMA.
+TEN ENGAER [número], [nome], DMA.
 
 Quadro de oficiais ENGEL:
 
-TEN ENGEL 111624-L, Miguel Almeida Figueiredo, DE.
+TEN ENGEL [número], [nome], DE.
 
-TEN ENGEL 105068-A, Paulo César Cabedal dos Santos, DE.
+TEN ENGEL [número], [nome], DE.
 
-TEN ENGEL 111618-F, Pedro Nuno Pessoa Ferreira Pimentel, BA 5.
+TEN ENGEL [número], [nome], BA 5.
 
-TEN ENGEL 111627-E, Carlos Manuel Raposo Bonito, DE.
+TEN ENGEL [número], [nome], DE.
 
-TEN ENGEL 106833-E, Carlos André Rodrigues da Silva Costa Carneiro, DE.
+TEN ENGEL [número], [nome], DE.
 
-TEN ENGEL 106152-G, António Pedro Amado de Matos, DE.
+TEN ENGEL [número], [nome], DE.
 
 Quadro de oficiais ADMAER:
 
-TEN ADMAER 119361-K, Sónia Maria Estêvão Pires dos Santos, SGERMDN.
+TEN ADMAER [número], [nome], SGERMDN.
 
-TEN ADMAER 119366-L, Josefa Duarte, BA 6.
+TEN ADMAER [número], [nome], BA 6.
 
-TEN ADMAER 119772-L, Pedro Dinis Capinha Maio, COFA.
+TEN ADMAER [número], [nome], COFA.
 
-TEN ADMAER 099750-B, Gonçalo Rodrigo Pinto Cardoso, SA-CLAFA.
+TEN ADMAER [número], [nome], SA-CLAFA.
 
 Quadro de oficiais JUR:
 
-TEN JUR 125928-J, Nuno Alberto Rodrigues Dias Costa, CLAFA.
+TEN JUR [número], [nome], CLAFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

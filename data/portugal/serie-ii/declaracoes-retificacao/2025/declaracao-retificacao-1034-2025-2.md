@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão na [Declaração de Retificação n.º 963/2025/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/963-2025-941702192), publicada no Diário da República, 2.ª série, n.º 205, de 23 de outubro de 2025, retifica-se que onde se lê:
 
-«244290 Francisco Manuel Palmeira Lira (no quadro)»
+«[número] [nome] (no quadro)»
 
 deve ler-se:
 
-«244290 Francisco Manuel Palmeira Lira (adido ao quadro)»
+«[número] [nome] (adido ao quadro)»
 
 Com a delegação de competência conferida no ponto xliv) da alínea c) do n.º 2 do Despacho do Almirante CEMA n.º 4801/2025, de 14 de abril, publicado no Diário da República, 2.ª série, n.º 79, de 23 de abril de 2025.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 205/2003 - AP. - Por deliberação de 15 de Novembro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria da Piedade Ferreira de Almeida Baptista dos Santos, assistente administrativa do quadro de pessoal da Direcção-Geral de Saúde - autorizada a transferência para o Centro de Saúde de Celas, desta Sub-Região de Saúde, do quadro de pessoal da Administração Regional de de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, com efeitos a 1 de Janeiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa do quadro de pessoal da Direcção-Geral de Saúde - autorizada a transferência para o Centro de Saúde de Celas, desta Sub-Região de Saúde, do quadro de pessoal da Administração Regional de de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, com efeitos a 1 de Janeiro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Dezembro de 2002. - O Coordenador, Fernando Lopes de Almeida.

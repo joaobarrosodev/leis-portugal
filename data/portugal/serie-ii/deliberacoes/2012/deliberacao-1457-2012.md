@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1252486:por
 title: Deliberação n.º 1457/2012
 short_title: null
-summary: Nomeação, em regime de substituição, da licenciada Carla Cristina Mendes Leal no cargo de diretora da Unidade de
-  Coordenação Financeira
+summary: Nomeação, em regime de substituição, da licenciada [nome] no cargo de diretora da Unidade de Coordenação Financeira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ validation:
 
 # Deliberação n.º 1457/2012
 
-Por deliberação de 4 de outubro de 2012, do Conselho Diretivo do Instituto Financeiro para o Desenvolvimento Regional, I. P., foi nomeada em regime de substituição, por vacatura do lugar, com efeitos a 1 de outubro de 2012, no cargo de diretora da Unidade de Coordenação Financeira, em virtude de possuir o perfil adequado à prossecução dos objetivos do serviço, sendo dotada de competência técnica e aptidão para o exercício do cargo, a licenciada Carla Cristina Mendes Leal, nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pelas Leis n.º 51/2005, de 30/8, 64-A/2008, de 31 de dezembro, e 3-B/2010, de 28 de abril, e pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
+Por deliberação de 4 de outubro de 2012, do Conselho Diretivo do Instituto Financeiro para o Desenvolvimento Regional, I. P., foi nomeada em regime de substituição, por vacatura do lugar, com efeitos a 1 de outubro de 2012, no cargo de diretora da Unidade de Coordenação Financeira, em virtude de possuir o perfil adequado à prossecução dos objetivos do serviço, sendo dotada de competência técnica e aptidão para o exercício do cargo, a licenciada [nome], nos termos do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a redação dada pelas Leis n.º 51/2005, de 30/8, 64-A/2008, de 31 de dezembro, e 3-B/2010, de 28 de abril, e pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro.
 
-A licenciada Carla Cristina Mendes Leal assegura igualmente a direção da Unidade de Coordenação da Gestão Operacional, sem qualquer acréscimo remuneratório.
+A licenciada [nome] assegura igualmente a direção da Unidade de Coordenação da Gestão Operacional, sem qualquer acréscimo remuneratório.
 
 11 de outubro de 2012. - A Vogal do Conselho Diretivo, Dina Fernanda Sereno Ferreira.
 

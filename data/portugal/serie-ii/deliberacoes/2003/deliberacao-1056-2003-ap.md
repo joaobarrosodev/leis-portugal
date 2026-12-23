@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1056/2003 - AP. - Por deliberação de 14 de Maio de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Susana Cristina Ferreira Moura Borges, técnica de 2.ª classe de saúde ambiental - ratificada a renovação do contrato de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas, colocada na Administração Regional de Saúde Norte, Sub-Região de Saúde do Porto, no Centro de Saúde de Baião, com início em 3 de Janeiro de 2003.
+[nome], técnica de 2.ª classe de saúde ambiental - ratificada a renovação do contrato de trabalho a termo certo, pelo período de três meses, em regime de trinta e cinco horas, colocada na Administração Regional de Saúde Norte, Sub-Região de Saúde do Porto, no Centro de Saúde de Baião, com início em 3 de Janeiro de 2003.
 
 31 de Julho de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

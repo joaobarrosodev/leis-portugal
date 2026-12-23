@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:934454723:por
 title: Regulamento n.º 1054/2025
 short_title: null
-summary: Regimento do Conselho Municipal de Saúde de S. Pedro do Sul.
+summary: Regimento do Conselho Municipal de Saúde de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Regulamento n.º 1054/2025
 
-Regimento - Conselho Municipal de Saúde de S. Pedro do Sul
+Regimento - Conselho Municipal de Saúde de [nome]
 
-Doutora Teresa Cristina Castanheira Almeida Sobrinho, Vereadora com competências delegadas da Câmara Municipal do Concelho de São Pedro do Sul: torna público, nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de S. Pedro do Sul, em sessão ordinária realizada em 30 de junho de 2022, sob proposta da Câmara Municipal, decidida em reunião ordinária realizada no dia 10 de março de 2022, deliberou, aprovar o Regimento do Conselho Municipal de Saúde de S. Pedro do Sul.
+Doutora Teresa Cristina Castanheira Almeida Sobrinho, Vereadora com competências delegadas da Câmara Municipal do Concelho de São Pedro do Sul: torna público, nos termos do artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de S. Pedro do Sul, em sessão ordinária realizada em 30 de junho de 2022, sob proposta da Câmara Municipal, decidida em reunião ordinária realizada no dia 10 de março de 2022, deliberou, aprovar o Regimento do Conselho Municipal de Saúde de [nome].
 
 1 de agosto de 2025. - A Vereadora, Teresa Sobrinho.
 
@@ -116,7 +118,7 @@ Nos últimos anos, tem sido reforçado o papel das autarquias locais nestas áre
 
 O [Decreto-Lei n.º 23/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2019-118748850), de 30 de janeiro de 2019, que concretiza o quadro de transferência de competências para os órgãos municipais e para as entidades intermunicipais no domínio da saúde, prevê a criação de um concelho municipal de saúde com vista a avaliar o funcionamento das unidades transferidas no âmbito da descentralização, materializando o estipulado no artigo 13.º da [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto. Este órgão consultivo tem por missão “contribuir para a definição de uma política de saúde a nível municipal”, emitir pareceres “sobre a estratégia municipal de saúde” e “o planeamento da rede de unidades de cuidados” primários, propondo “programas de promoção de saúde e prevenção da doença”. Para além de recomendar a “adoção de medidas”, o conselho municipal deve “analisar o funcionamento dos estabelecimentos de saúde integrados no processo de descentralização” e propor “ações adequadas à promoção da eficiência” do sistema de saúde.
 
-O presente Regimento define as linhas orientadoras do funcionamento orgânico do Conselho Municipal de Saúde de S. Pedro do Sul, doravante designado por CMS.
+O presente Regimento define as linhas orientadoras do funcionamento orgânico do Conselho Municipal de Saúde de [nome], doravante designado por CMS.
 
 DISPOSIÇÕES LEGAIS
 
@@ -304,7 +306,7 @@ DISPOSIÇÕES FINAIS
 
 1 - Os prazos são sempre contados em dias úteis.
 
-2 - As notificações e comunicações entre os membros ou elementos que integrem os grupos de trabalho do CMS são efetuadas através do correio eletrónico saude@cm-spsul.pt, a ser criado pela Câmara Municipal de S. Pedro do Sul.
+2 - As notificações e comunicações entre os membros ou elementos que integrem os grupos de trabalho do CMS são efetuadas através do correio eletrónico [número], a ser criado pela Câmara Municipal de S. Pedro do Sul.
 
 ###### Artigo 18.º — Dúvidas e casos omissos
 

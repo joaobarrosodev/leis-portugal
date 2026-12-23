@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2294955:por
 title: Deliberação n.º 1186/2008
 short_title: null
-summary: Contrato a termo certo com Fernando Árias Meneses para técnico superior de 2.ª classe, laboratório
+summary: Contrato a termo certo com [nome] para técnico superior de 2.ª classe, laboratório
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho da vogal executiva do conselho de administração deste hospital, ratificado pelo conselho de administração da ARS do Alentejo, por sua deliberação de 25 de Outubro de 2006:
 
-Fernando Arias Meneses, ratificada a sua contratação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 04 de Outubro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de técnico superior de 2.ª classe ramo de laboratório. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], ratificada a sua contratação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 04 de Outubro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de técnico superior de 2.ª classe ramo de laboratório. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Fevereiro de 2007. - A Vogal Executiva do Conselho de Administração, Rosa Maria Paço Salgueira.
 

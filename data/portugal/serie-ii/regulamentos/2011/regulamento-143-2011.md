@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ Para os devidos efeitos, torna-se público que, em 14 de Outubro de 2010, a Câm
 
 Durante aquele período, o projecto de regulamento, bem como os documentos que o integram, estarão disponíveis para consulta nos serviços de atendimento deste município, durante o horário normal de funcionamento, bem como na página electrónica em http://www.cm-mgrande.pt.
 
-As sugestões podem ser apresentadas presencialmente, ou por correio, na Divisão de Educação, Desporto e Intervenção Social, Praça Guilherme Stephens, 2430-960 Marinha Grande, todos os dias úteis das 9 às 16 horas, através do número de fax 244561710 ou pelo endereço electrónico geral@cm-mgrande.pt, referindo expressamente o nome, número de bilhete de identidade ou cartão de cidadão e morada.
+As sugestões podem ser apresentadas presencialmente, ou por correio, na Divisão de Educação, Desporto e Intervenção Social, Praça [morada]-960 Marinha Grande, todos os dias úteis das 9 às 16 horas, através do número de fax [número] ou pelo endereço electrónico geral@cm-mgrande.pt, referindo expressamente o nome, número de bilhete de identidade ou cartão de cidadão e morada.
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares do costume, publicado, no Diário da República e na página electrónica deste Município.
 

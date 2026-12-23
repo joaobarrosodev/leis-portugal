@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 245/2003 (2.ª série)
 
-Edital n.º 245/2003 (2.ª série). - O Doutor António José Marques Guimarães Rodrigues, professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de professor associado do grupo disciplinar de Economia da Escola de Economia e Gestão da Universidade do Minho.
+Edital n.º 245/2003 (2.ª série). - O Doutor [nome], professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de professor associado do grupo disciplinar de Economia da Escola de Economia e Gestão da Universidade do Minho.
 
 Em conformidade com o disposto nos artigos 37.º, 39.º, 41.º, 42.º e 43.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, observar-se-ão as seguintes disposições:
 

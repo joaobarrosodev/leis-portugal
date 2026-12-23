@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2279572:por
 title: Deliberação n.º 2409/2007
 short_title: null
-summary: Doutor Paulo Filipe dos Santos de Melo Margalho, assistente graduado de Medicina Física e Reabilitação, passagem
-  ao regime de prestação de trabalho da semana de quatro dias
+summary: Doutor [nome], assistente graduado de Medicina Física e Reabilitação, passagem ao regime de prestação de trabalho
+  da semana de quatro dias
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 2409/2007
 
-Por deliberação do Conselho de administração de 23/10/2007, foi autorizada ao Dr. Paulo Filipe dos Santos de Melo Margalho, Assistente Graduado de Medicina Física e Reabilitação do extinto quadro de pessoal deste Hospital, de nomeação definitiva, nos termos do nº 1 do artigo 2º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a passagem ao regime de prestação de trabalho designado por semana de quatro dias e que se traduz na redução de dois meios dias de trabalho, coincidente com as quartas e sextas feiras, no período da tarde, com início em 1 de Dezembro de 2007.
+Por deliberação do Conselho de administração de 23/10/2007, foi autorizada ao Dr. [nome], Assistente Graduado de Medicina Física e Reabilitação do extinto quadro de pessoal deste Hospital, de nomeação definitiva, nos termos do nº 1 do artigo 2º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a passagem ao regime de prestação de trabalho designado por semana de quatro dias e que se traduz na redução de dois meios dias de trabalho, coincidente com as quartas e sextas feiras, no período da tarde, com início em 1 de Dezembro de 2007.
 
 20 de Novembro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

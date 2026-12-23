@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Deliberação n.º 429/2004 - AP. - Por deliberação de sessão de 16 de Junho 
 
 Técnico de diagnóstico e terapêutica de 2.ª classe - área de análises clínicas e saúde pública:
 
-Ana Cristina Fernandes Rosa - 11 de Agosto de 2003.
+[nome] - 11 de Agosto de 2003.
 
-Ana Luísa Simão da Silva Pereira - 4 de Agosto de 2003.
+[nome] - 4 de Agosto de 2003.
 
-Júlia Filipa Cunha Silva - 4 de Agosto de 2003.
+[nome] - 4 de Agosto de 2003.
 
-Sílvia Martins Marcos - 25 de Agosto de 2003.
+[nome] - 25 de Agosto de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

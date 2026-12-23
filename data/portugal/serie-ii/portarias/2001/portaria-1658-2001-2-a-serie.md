@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1658/2001 (2.ª série)
 
-Portaria n.º 1658/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos do artigo 233.º do Código de Justiça Militar, juiz do Tribunal Militar Territorial de Elvas o COR SAM NIM 42477362, Júlio Eduardo Gonçalves de Campos.
+Portaria n.º 1658/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército nomear, nos termos do artigo 233.º do Código de Justiça Militar, juiz do Tribunal Militar Territorial de Elvas o COR SAM NIM [número], [nome].
 
 Inicia o biénio em 15 de Setembro de 2001 com termo a 14 de Setembro de 2003.
 

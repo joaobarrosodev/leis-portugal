@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de Poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários deliberou, em reunião de 19 de junho de 2024, delegar, nos termos do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua redação atual, no Dr. Luís Miguel Pereira, Diretor do Departamento de Recursos Humanos (DRH) todos os poderes necessários para autorizar:
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários deliberou, em reunião de 19 de junho de 2024, delegar, nos termos do n.º 2 do artigo 14.º dos Estatutos da CMVM, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, na sua redação atual, no Dr. [nome], Diretor do Departamento de Recursos Humanos (DRH) todos os poderes necessários para autorizar:
 
 a) as despesas com inscrição em ações de formação até ao valor de 1 000 euros quando expressamente previstas no Plano de Formação anual das Unidades Orgânicas e até ao limite das verbas que lhes estão afetas por decisão do Conselho de Administração;
 

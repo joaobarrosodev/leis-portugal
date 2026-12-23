@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 659/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 55, de 18 de Março de 2011, a deliberação (extracto) n.º 692/2011, relativa ao assistente da carreira de medicina geral e familiar Nuno Miguel de Almeida e Sousa, rectifica-se que onde se lê «[Decreto-Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2008-246373)» deve ler-se «[Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975)».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 55, de 18 de Março de 2011, a deliberação (extracto) n.º 692/2011, relativa ao assistente da carreira de medicina geral e familiar [nome], rectifica-se que onde se lê «[Decreto-Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2008-246373)» deve ler-se «[Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975)».
 
 18 de Março de 2011. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

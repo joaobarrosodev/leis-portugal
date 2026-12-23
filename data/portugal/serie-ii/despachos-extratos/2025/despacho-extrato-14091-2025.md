@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:953218001:por
 title: Despacho (extrato) n.º 14091/2025
 short_title: null
-summary: Exonera Liliana Cristina Baião Cabecinha do Grupo Parlamentar do Partido Social Democrata.
+summary: Exonera [nome] do Grupo Parlamentar do Partido Social Democrata.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -96,4 +98,4 @@ validation:
 
 # Despacho (extrato) n.º 14091/2025
 
-Nos termos do disposto no n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho do presidente do Grupo Parlamentar do Partido Social Democrata, Deputado Hugo Soares, datado de 17 de novembro de é exonerada Liliana Cristina Baião Cabecinha, com efeitos a partir de 19 de novembro de 2025.
+Nos termos do disposto no n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, por despacho do presidente do Grupo Parlamentar do Partido Social Democrata, Deputado [nome], datado de 17 de novembro de é exonerada [nome], com efeitos a partir de 19 de novembro de 2025.

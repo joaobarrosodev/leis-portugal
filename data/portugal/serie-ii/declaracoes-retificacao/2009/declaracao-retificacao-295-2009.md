@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Declaração de rectificação n.º 295/2009
 
-Para os devidos efeitos, rectifica-se o aviso publicado na 2.ª Série, do Diário da República, 10 de 15/01/2009, referente à reclassificação Profissional de António Paulo dos Santos Barbosa.
+Para os devidos efeitos, rectifica-se o aviso publicado na 2.ª Série, do Diário da República, 10 de 15/01/2009, referente à reclassificação Profissional de [nome].
 
-Assim, onde se lê "[...] António Paulo dos Santos Barbosa, com a categoria de Auxiliar de Serviços Gerais do grupo de pessoal Auxiliar (escalão 3, índice 146 do NSR), para a categoria de Auxiliar de Acção Educativa, nível 1 do grupo de pessoal Auxiliar (escalão 2, índice 151 do NSR), deve ler-se "[...] António Paulo dos Santos Barbosa, com a categoria de Assistente Administrativo Principal do grupo de pessoal Administrativo (escalão 1 índice 222 do NSR), para a categoria de Técnico de Informática grau 1, nível 1 do grupo de pessoal de Informática (escalão 1, índice 332 do NSR) [...]".
+Assim, onde se lê "[...] [nome], com a categoria de Auxiliar de Serviços Gerais do grupo de pessoal Auxiliar (escalão 3, índice 146 do NSR), para a categoria de Auxiliar de Acção Educativa, nível 1 do grupo de pessoal Auxiliar (escalão 2, índice 151 do NSR), deve ler-se "[...] [nome], com a categoria de Assistente Administrativo Principal do grupo de pessoal Administrativo (escalão 1 índice 222 do NSR), para a categoria de Técnico de Informática grau 1, nível 1 do grupo de pessoal de Informática (escalão 1, índice 332 do NSR) [...]".
 
 15 de Janeiro de 2009. - Por delegação do Presidente da Câmara, a Vereadora da DRH, Maria Germana Sousa Rocha.
 

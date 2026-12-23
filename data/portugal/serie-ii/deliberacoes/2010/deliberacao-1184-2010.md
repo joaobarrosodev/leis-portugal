@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 27 de Maio de 2010 do Conselho de Administração do Hospital do Litoral Alentejano, EPE:
 
-Célia Maria Lopes Glaziou Silva, enfermeira graduada - autorizada a equiparação a bolseiro para frequência das aulas e dispensa total nos períodos de ensaio clínico para frequentar Curso do Pós-Licenciatura de Especialização em Enfermagem Médico-Cirúrgica, na Escola Superior de Saúde de Setúbal, para o ano lectivo 2009-2010.
+[nome], enfermeira graduada - autorizada a equiparação a bolseiro para frequência das aulas e dispensa total nos períodos de ensaio clínico para frequentar Curso do Pós-Licenciatura de Especialização em Enfermagem Médico-Cirúrgica, na Escola Superior de Saúde de Setúbal, para o ano lectivo 2009-2010.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

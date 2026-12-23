@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1166/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 28 de Maio de 2003:
 
-Laurinda Pereira de Queirós, assistente da carreira médica de saúde pública - autorizada a cessação do regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Amarante, a partir de 14 de Setembro de 2003.
+[nome], assistente da carreira médica de saúde pública - autorizada a cessação do regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Amarante, a partir de 14 de Setembro de 2003.
 
 18 de Agosto de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

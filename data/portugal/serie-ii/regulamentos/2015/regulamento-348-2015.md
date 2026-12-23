@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -366,7 +368,7 @@ Responsabilidade social para a saúde
 
 A responsabilidade social para a saúde é refletida nas ações dos responsáveis da tomada de decisão tanto do setor público como do privado, para estabelecer políticas e práticas que promovam e protejam a saúde. As políticas e práticas aplicadas pelos setores público e privado devem evitar prejudicar a saúde dos indivíduos, proteger o ambiente e assegurar o uso sustentável dos recursos; restringir a produção e comércio de produtos e substâncias prejudiciais e desencorajar as práticas comerciais nocivas para a saúde, proteger o cidadão no mercado e o indivíduo no local de trabalho, e incluir avaliações de impacto sobre a saúde centradas na equidade como parte integrante do desenvolvimento de políticas.
 
-(1) BEDNAR, D - Developing clinical guidelines: an interview with Ada Jacox, ANNA Journal 20(2), 121-126.
+(1) BEDNAR, D - Developing clinical guidelines: an interview with [nome], [nome] 20(2), 121-126.
 
 (2) GRIMSHAW, J; RUSSEL, I - Achieving health gain through clinical guidelines. Developing scientifically valid guidelines, Quality in health care 2, 243-248.
 

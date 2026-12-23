@@ -4,7 +4,7 @@ id: pt:dre:208462418:por
 title: Despacho (extrato) n.º 3223/2023
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, com o Doutor
-  Paulo José de Matos Martins como professor coordenador
+  [nome] como professor coordenador
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 3223/2023
 
-Por despacho do presidente do Instituto Politécnico de Lisboa, 12 de janeiro de 2023, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, com o Doutor Paulo José de Matos Martins como professor coordenador, na sequência da homologação do resultado final do concurso de provas públicas para provimento de uma vaga de professor-coordenador para a Área Cientifica de Engenharia Civil, no âmbito de Transportes, aberto pelo Edital n.º 1812/2004, publicado no DR. n.º 248, 2.ª série, de 21.10, alterado pela Retificação n.º 1636/2006, publicada no DR. n.º 212, 2.ª série, de 03.11, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.03.2023.
+Por despacho do presidente do Instituto Politécnico de Lisboa, 12 de janeiro de 2023, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, com o Doutor [nome] como professor coordenador, na sequência da homologação do resultado final do concurso de provas públicas para provimento de uma vaga de professor-coordenador para a Área Cientifica de Engenharia Civil, no âmbito de Transportes, aberto pelo Edital n.º 1812/2004, publicado no DR. n.º 248, 2.ª série, de 21.10, alterado pela Retificação n.º 1636/2006, publicada no DR. n.º 212, 2.ª série, de 03.11, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.03.2023.
 
 1 de março de 2023. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto Nascimento.
 

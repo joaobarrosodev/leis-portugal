@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por meu despacho de 12 de Março de 2009:
 
-Rosalina Cordeiro Espinheira Alves - nomeada, precedendo concurso, adjunta parlamentar de 1.ª classe (área de biblioteca e documentação) do quadro de pessoal da Assembleia da República (1.º escalão, índice 280), com efeitos a 15 de Março de 2009.
+[nome] - nomeada, precedendo concurso, adjunta parlamentar de 1.ª classe (área de biblioteca e documentação) do quadro de pessoal da Assembleia da República (1.º escalão, índice 280), com efeitos a 15 de Março de 2009.
 
 25 de Março de 2009. - A Secretária-Geral, Adelina Sá Carvalho.
 

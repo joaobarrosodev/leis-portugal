@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ Deliberação n.º 1044/2001 - AP. - Por deliberações do conselho de administr
 
 Nome ............................................... Início
 
-António Manuel Almeida Tavares Sequeira ........... 1-4-2001
+[nome] ........... 1-4-2001
 
-Arlete Monteiro Fernandes ......................... 1-4-2001
+[nome] ......................... 1-4-2001
 
-Carla Manuela da Fonte Tavares Correia da Silva ... 1-5-2001
+[nome] ... 1-5-2001
 
-Jó Eduardo Esteves de Andrade ..................... 1-5-2001
+[nome] ..................... 1-5-2001
 
 9 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

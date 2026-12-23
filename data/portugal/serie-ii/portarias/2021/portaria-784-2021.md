@@ -4,8 +4,7 @@ id: pt:dre:176128966:por
 title: Portaria n.º 784/2021
 short_title: null
 summary: Autoriza a Infraestruturas de Portugal, S. A., a proceder à repartição de encargos relativos ao contrato para a empreitada
-  da «Linha do Norte - Adequação do Layout Mato Miranda, Deslocalização de Zona Neutra e Linha Mãe de Ramais (Via Ascendente)
-  - Execução»
+  da «Linha do Norte - Adequação do Layout [nome], Deslocalização de Zona Neutra e Linha [nome] (Via Ascendente) - Execução»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +95,17 @@ validation:
 
 Considerando que a Infraestruturas de Portugal, S. A., tem a seu cargo a administração e gestão da infraestrutura rodoviária e ferroviária nacional.
 
-Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «Linha do Norte - Adequação do Layout Mato Miranda, Deslocalização de Zona Neutra e Linha Mãe de Ramais (Via Ascendente) - Execução».
+Considerando que, nesse âmbito, pretende lançar um procedimento para contratualizar uma empreitada a que designou de «Linha do Norte - Adequação do Layout [nome], Deslocalização de Zona Neutra e Linha [nome] (Via Ascendente) - Execução».
 
 Considerando que a Infraestruturas de Portugal, S. A., é uma empresa pública sob forma de sociedade anónima reclassificada para efeitos orçamentais, integrando o perímetro do Orçamento do Estado, sendo-lhe aplicáveis as disposições em matéria de assunção de encargos plurianuais.
 
 Considerando que o procedimento em causa tem um preço base de (euro) 21 500 000.
 
-Considerando que a empreitada da «Linha do Norte - Adequação do Layout Mato Miranda, Deslocalização de Zona Neutra e Linha Mãe de Ramais (Via Ascendente) - Execução» tem execução plurianual, abrangendo os anos de 2022 a 2024, torna-se necessário a autorização do Ministro de Estado e das Finanças e do Ministro das Infraestruturas e da Habitação.
+Considerando que a empreitada da «Linha do Norte - Adequação do Layout [nome], Deslocalização de Zona Neutra e Linha [nome] (Via Ascendente) - Execução» tem execução plurianual, abrangendo os anos de 2022 a 2024, torna-se necessário a autorização do Ministro de Estado e das Finanças e do Ministro das Infraestruturas e da Habitação.
 
 Nestes termos, e em conformidade com o disposto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, conjugado com o disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado das Infraestruturas, ao abrigo da competência delegada, o seguinte:
 
-1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada da «Linha do Norte - Adequação do Layout Mato Miranda, Deslocalização de Zona Neutra e Linha Mãe de Ramais (Via Ascendente) - Execução», até ao montante global de (euro) 21 500 000, na condição de ter financiamento europeu com candidatura aprovada e sujeito a financiamento máximo nacional de (euro) 9 218 171,46, não devendo a comparticipação pública nacional ultrapassar um cofinanciamento de 42,88 % do contrato.
+1 - Fica a Infraestruturas de Portugal, S. A., autorizada a proceder à repartição de encargos relativos ao contrato para a empreitada da «Linha do Norte - Adequação do Layout [nome], Deslocalização de Zona Neutra e Linha [nome] (Via Ascendente) - Execução», até ao montante global de (euro) 21 500 000, na condição de ter financiamento europeu com candidatura aprovada e sujeito a financiamento máximo nacional de (euro) 9 218 171,46, não devendo a comparticipação pública nacional ultrapassar um cofinanciamento de 42,88 % do contrato.
 
 2 - Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma:
 

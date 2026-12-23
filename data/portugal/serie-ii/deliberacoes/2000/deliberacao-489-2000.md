@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Decidir sobre a aplicação das medidas previstas no [Decreto-Lei n.º 411/91](h
 
 Decidir sobre as posições a assumir pelas instituições de segurança social no âmbito dos processos especiais de recuperação da empresa e de falência, incluindo os respectivos pedidos iniciais;
 
-2) No Dr. Alípio Magalhães Fernandes, vogal do conselho directivo do Instituto de Gestão Financeira da Segurança Social as seguintes competências em si subdelegadas pelo despacho n.º 3805/2000, de 16 de Fevereiro, do Secretário de Estado da Segurança Social:
+2) No Dr. [nome], vogal do conselho directivo do Instituto de Gestão Financeira da Segurança Social as seguintes competências em si subdelegadas pelo despacho n.º 3805/2000, de 16 de Fevereiro, do Secretário de Estado da Segurança Social:
 
 Dar quitação, no caso de reembolso de títulos de crédito representativos de dívida pública ou de obrigações de empresas públicas ou privadas, desde que o reembolso resulte de sorteio ou da verificação de condições expressas no contrato de emissão;
 

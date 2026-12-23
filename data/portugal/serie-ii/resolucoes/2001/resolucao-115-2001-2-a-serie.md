@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1843050:por
-  label: "Exonerado o engenheiro António Guilhermino Rodrigues pela RES.71/2003(2ªSérie).10.10.2003.PCM, DR.IIS [254] de 03.11.2003\0\
-    \0"
+  label: "Exonerado o engenheiro [nome] pela RES.71/2003(2ªSérie).10.10.2003.PCM, DR.IIS [254] de 03.11.2003\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/71-2003-1843050
   date: '2001-09-13'
 - type: cites
@@ -120,7 +121,7 @@ Foram observados os procedimentos decorrentes da [Lei n.º 46/79](https://diario
 
 Assim, nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear como vogal do conselho de gerência do Metropolitano de Lisboa, E. P., para um mandato de três anos, o engenheiro António Guilhermino Rodrigues.
+1 - Nomear como vogal do conselho de gerência do Metropolitano de Lisboa, E. P., para um mandato de três anos, o engenheiro [nome].
 
 2 - Para efeitos do número anterior, o nomeado exerce as respectivas funções em comissão de serviço, nos termos do artigo 4.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
 

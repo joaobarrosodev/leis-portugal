@@ -4,7 +4,7 @@ id: pt:dre:3399223:por
 title: Declaração de Rectificação n.º 2284/2010
 short_title: null
 summary: Rectifica o contrato-programa no âmbito do Serviço Nacional de Saúde celebrado entre a Administração Regional de
-  Saúde do Norte, I. P., e o Hospital da Prelada, Dr. Domingos Braga da Cruz
+  Saúde do Norte, I. P., e o Hospital da Prelada, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

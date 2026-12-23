@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Vogais efetivos:
 
-Fernando José Carneiro Moreira da Silva, Professor Catedrático Aposentado, Faculdade de Arquitetura da Universidade de Lisboa;
+[nome], Professor Catedrático Aposentado, Faculdade de Arquitetura da Universidade de Lisboa;
 
-Rita Assoreira Almendra, Professora Catedrática, Faculdade de Arquitetura da Universidade de Lisboa;
+[nome], Professora Catedrática, Faculdade de Arquitetura da Universidade de Lisboa;
 
-Rui Alberto Lopes Miguel, Professor Associado, Universidade da Beira Interior;
+[nome], Professor Associado, Universidade da Beira Interior;
 
-Fernando Manuel Raposo, Professor Coordenador, Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador, Instituto Politécnico de Castelo Branco;
 
-Daniel Raposo Martins, Professor Coordenador, Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador, Instituto Politécnico de Castelo Branco;
 
 Vogais Suplentes:
 
-Carlos Alberto Miranda Duarte, Professor Catedrático, Universidade Europeia IADE.»
+[nome], Professor Catedrático, Universidade Europeia IADE.»
 
 deve ler-se:
 
 «21 - Composição do júri: O júri é constituído pelos seguintes elementos:
 
-Presidente - João Vasco Matos Neves, Professor Coordenador da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
+Presidente - [nome], Professor Coordenador da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
 
 Vogais efetivos:
 
-Fernando José Carneiro Moreira da Silva, Professor Catedrático Aposentado, Faculdade de Arquitetura da Universidade de Lisboa;
+[nome], Professor Catedrático Aposentado, Faculdade de Arquitetura da Universidade de Lisboa;
 
-Rita Assoreira Almendra, Professora Catedrática, Faculdade de Arquitetura da Universidade de Lisboa;
+[nome], Professora Catedrática, Faculdade de Arquitetura da Universidade de Lisboa;
 
-Rui Alberto Lopes Miguel, Professor Associado, Universidade da Beira Interior;
+[nome], Professor Associado, Universidade da Beira Interior;
 
-Fernando Manuel Raposo, Professor Coordenador, Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador, Instituto Politécnico de Castelo Branco;
 
-Daniel Raposo Martins, Professor Coordenador, Instituto Politécnico de Castelo Branco;
+[nome], Professor Coordenador, Instituto Politécnico de Castelo Branco;
 
 Vogais suplentes:
 
-Carlos Alberto Miranda Duarte, Professor Catedrático, Universidade Europeia IADE.»
+[nome], Professor Catedrático, Universidade Europeia IADE.»
 
 24 de novembro de 2025. - O Presidente, Prof. Doutor António Augusto Cabral Marques Fernandes.
 

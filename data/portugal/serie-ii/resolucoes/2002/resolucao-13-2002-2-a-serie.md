@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,45 +98,45 @@ validation:
 
 # Resolução n.º 13/2002 (2.ª série)
 
-Resolução n.º 13/2002 (2.ª série). - Os Estatutos da Universidade do Porto, homologados pelo [Despacho Normativo n.º 23/2001](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2001-344428), de 19 de Abril, do Secretário de Estado do Ensino Superior, integram o Instituto Arquitecto José Marques da Silva (IMS) no âmbito dos "estabelecimentos e unidades orgânicas não equiparadas a faculdades" - n.º 3 do artigo 8.º - aos quais se aplicam as disposições do capítulo V dos referidos Estatutos.
+Resolução n.º 13/2002 (2.ª série). - Os Estatutos da Universidade do Porto, homologados pelo [Despacho Normativo n.º 23/2001](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2001-344428), de 19 de Abril, do Secretário de Estado do Ensino Superior, integram o Instituto Arquitecto [nome] (IMS) no âmbito dos "estabelecimentos e unidades orgânicas não equiparadas a faculdades" - n.º 3 do artigo 8.º - aos quais se aplicam as disposições do capítulo V dos referidos Estatutos.
 
 Torna-se, assim, necessário adaptar os Estatutos do IMS, aprovados pelo plenário do senado em 22 de Março de 1994 e publicados no Diário da República, 2.ª série, n.º 145, de 25 de Junho de 1994, às novas disposições que regem o funcionamento da Universidade.
 
-Nesta conformidade, o senado da Universidade do Porto, reunido em sessão plenária no dia 8 de Novembro de 2001, aprova a reformulação dos Estatutos do Instituto Arquitecto José Marques da Silva, que passam a ter a redacção seguinte:
+Nesta conformidade, o senado da Universidade do Porto, reunido em sessão plenária no dia 8 de Novembro de 2001, aprova a reformulação dos Estatutos do Instituto Arquitecto [nome], que passam a ter a redacção seguinte:
 
-Estatutos do Instituto Arquitecto José Marques da Silva
+Estatutos do Instituto Arquitecto [nome]
 
 ### CAPÍTULO I — Denominação, natureza e fins
 
 ###### Artigo 1.º — Denominação, sede e enquadramento legal
 
-1 - O Instituto Arquitecto José Marques da Silva, designado abreviadamente por IMS, é um estabelecimento da Universidade do Porto, com sede na cidade do Porto, na Praça do Marquês de Pombal, 30.
+1 - O Instituto Arquitecto [nome], designado abreviadamente por IMS, é um estabelecimento da Universidade do Porto, com sede na cidade do Porto, na Praça do Marquês de Pombal, 30.
 
-2 - A criação do Instituto Arquitecto José Marques da Silva foi autorizada pelo despacho n.º 24/SEES/94, de 6 de Maio, do Secretário de Estado do Ensino Superior, na sequência de proposta aprovada pelo senado da Universidade do Porto em 22 de Março de 1994.
+2 - A criação do Instituto Arquitecto [nome] foi autorizada pelo despacho n.º 24/SEES/94, de 6 de Maio, do Secretário de Estado do Ensino Superior, na sequência de proposta aprovada pelo senado da Universidade do Porto em 22 de Março de 1994.
 
-3 - O Instituto Arquitecto José Marques da Silva encontra-se enquadrado nos estabelecimentos e unidades orgânicas não equiparadas a faculdades citados no n.º 3 do artigo 8.º dos Estatutos da Universidade do Porto, homologados pelo [Despacho Normativo n.º 23/2001](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2001-344428), de 19 de Abril, do Secretário de Estado do Ensino Superior, regendo-se pelas disposições do capítulo V dos mesmos Estatutos.
+3 - O Instituto Arquitecto [nome] encontra-se enquadrado nos estabelecimentos e unidades orgânicas não equiparadas a faculdades citados no n.º 3 do artigo 8.º dos Estatutos da Universidade do Porto, homologados pelo [Despacho Normativo n.º 23/2001](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2001-344428), de 19 de Abril, do Secretário de Estado do Ensino Superior, regendo-se pelas disposições do capítulo V dos mesmos Estatutos.
 
 4 - A duração do IMS é por tempo indeterminado, enquanto não houver fundamento, judicialmente declarado, para a sua extinção.
 
 ###### Artigo 2.º — Autonomias
 
-O Instituto Arquitecto José Marques da Silva é, nos termos do n.º 3 do artigo 8.º dos Estatutos da Universidade do Porto, pessoa colectiva de direito público dotada de autonomia administrativa e financeira.
+O Instituto Arquitecto [nome] é, nos termos do n.º 3 do artigo 8.º dos Estatutos da Universidade do Porto, pessoa colectiva de direito público dotada de autonomia administrativa e financeira.
 
 ###### Artigo 3.º — Objectivos e atribuições
 
 O IMS é um organismo de carácter cultural, científico e pedagógico, com as seguintes atribuições:
 
-a) Promover a classificação, preservação, conservação e divulgação de todo o património artístico e arquitectónico legado pelos herdeiros do arquitecto José Marques da Silva;
+a) Promover a classificação, preservação, conservação e divulgação de todo o património artístico e arquitectónico legado pelos herdeiros do arquitecto [nome];
 
-b) Desenvolver acções de classificação, preservação, conservação e divulgação do património artístico e arquitectónico da autoria do arquitecto José Marques da Silva não incluído no legado referido na alínea anterior;
+b) Desenvolver acções de classificação, preservação, conservação e divulgação do património artístico e arquitectónico da autoria do arquitecto [nome] não incluído no legado referido na alínea anterior;
 
-c) Desenvolver acções de ensino, divulgação e difusão cultural relacionadas com a obra e a actividade do arquitecto José Marques da Silva;
+c) Desenvolver acções de ensino, divulgação e difusão cultural relacionadas com a obra e a actividade do arquitecto [nome];
 
 d) Colaborar com a Universidade do Porto e as suas unidades orgânicas, bem como com outras entidades públicas e privadas, em acções comuns no domínio da ciência, da arte e da pedagogia, designadamente na área da Arquitectura, promovendo iniciativas destinadas a fomentar a dignificação de arquitecto e a qualidade da arquitectura dentro e fora do País, incluindo o intercâmbio com universidades nacionais e estrangeiras;
 
-e) Instituir um prémio bienal com a denominação de Prémio Arquitecto José Marques da Silva, a atribuir ao aluno finalista da Faculdade de Arquitectura da Universidade do Porto que se licencie com melhor classificação, que não poderá ser inferior a 16 valores;
+e) Instituir um prémio bienal com a denominação de Prémio [nome], a atribuir ao aluno finalista da Faculdade de Arquitectura da Universidade do Porto que se licencie com melhor classificação, que não poderá ser inferior a 16 valores;
 
-f) Instituir um museu de arquitectura, que será denominado Museu Arquitecto José Marques da Silva, na casa sita na Praça do Marquês de Pombal, 44, no Porto, Museu esse destinado a recolher e expor a obra do arquitecto José Marques da Silva e ainda, complementarmente, a dos arquitectos Maria José Marques da Silva Martins e David Moreira da Silva, bem como de outros doadores;
+f) Instituir um museu de arquitectura, que será denominado Museu [nome], na casa sita na Praça do Marquês de Pombal, 44, no Porto, Museu esse destinado a recolher e expor a obra do arquitecto [nome] e ainda, complementarmente, a dos arquitectos [nome], bem como de outros doadores;
 
 g) A prestação de serviços à comunidade, nos termos e condições definidos pela Universidade e pelo regulamento do Instituto.
 
@@ -164,7 +166,7 @@ c) Por um arquitecto de reconhecida competência e idoneidade, proposto ao reito
 
 d) Por duas individualidades do meio cultural ou artístico, nomeados pelo reitor, sob proposta dos restantes membros do conselho geral.
 
-2 - Enquanto não se encontrarem executadas as disposições testamentárias, as individualidades referidas na alínea d) do n.º 1 do presente artigo poderão ser substituídas por membros da família dos arquitectos Maria José Marques da Silva Martins e David Moreira da Silva.
+2 - Enquanto não se encontrarem executadas as disposições testamentárias, as individualidades referidas na alínea d) do n.º 1 do presente artigo poderão ser substituídas por membros da família dos arquitectos [nome].
 
 3 - O mandato dos membros do conselho geral é de três anos.
 
@@ -262,9 +264,9 @@ c) As dotações patrimoniais e financeiras que lhe forem feitas pelo Estado, pe
 
 ###### Artigo 10.º — Gestão patrimonial
 
-1 - Não podem ser alienados, permutados, onerados, cedida a sua utilização, no todo ou em parte, ou de alguma forma desviados da plena propriedade e posse ou dos fins específicos do Instituto os bens que forem atribuídos, por doação ou legado, pelos familiares do arquitecto José Marques da Silva e que façam parte da sua obra arquitectónica ou do seu espólio literário e artístico.
+1 - Não podem ser alienados, permutados, onerados, cedida a sua utilização, no todo ou em parte, ou de alguma forma desviados da plena propriedade e posse ou dos fins específicos do Instituto os bens que forem atribuídos, por doação ou legado, pelos familiares do arquitecto [nome] e que façam parte da sua obra arquitectónica ou do seu espólio literário e artístico.
 
-2 - Os bens do património do Instituto que, integrando as condições do número anterior, não façam parte da obra arquitectónica ou do espólio literário e artístico do arquitecto José Marques da Silva apenas poderão ser alienados, permutados, onerados, cedida a sua utilização, no todo ou em parte, ou de alguma forma desviados da plena propriedade e posse ou dos fins específicos do Instituto com autorização do senado, concedida por maioria de dois terços dos seus membros presentes em reunião plenária de cuja convocatória conste expressamente o enunciado da proposta da referida autorização.
+2 - Os bens do património do Instituto que, integrando as condições do número anterior, não façam parte da obra arquitectónica ou do espólio literário e artístico do arquitecto [nome] apenas poderão ser alienados, permutados, onerados, cedida a sua utilização, no todo ou em parte, ou de alguma forma desviados da plena propriedade e posse ou dos fins específicos do Instituto com autorização do senado, concedida por maioria de dois terços dos seus membros presentes em reunião plenária de cuja convocatória conste expressamente o enunciado da proposta da referida autorização.
 
 3 - O produto resultante das operações citadas no n.º 2 do presente artigo reverterá integralmente para o IMS.
 

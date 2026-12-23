@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 25/2004. - Por deliberação de 4 de Novembro de 2003 do conselho de administração:
 
-Cristina Maria de Melo Gil Batista Peres Ramires - nomeada definitivamente em resultado de concurso técnica superior de 2.ª classe da carreira técnica superior de serviço social, ficando exonerada da categoria anterior na data da aceitação da nomeação na nova categoria.
+[nome] - nomeada definitivamente em resultado de concurso técnica superior de 2.ª classe da carreira técnica superior de serviço social, ficando exonerada da categoria anterior na data da aceitação da nomeação na nova categoria.
 
 10 de Dezembro de 2003. - A Administradora Executiva, Teresa Delgado.

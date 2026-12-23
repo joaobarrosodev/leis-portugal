@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Deliberação n.º 1178/2023
 
-Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, os membros do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Carlos Alberto Jesus Nunes, Vice-Presidente, Maria Clara Vieira de Castro Cabanas e a sua Vogal Paula Alexandra Sousa Duarte, por deliberação datada de 28 de setembro de 2023, subdelegam na Sr.ª Dr.ª Graça Maria Barbosa de Costa Cruz Alves, como diretora do departamento de saúde pública (cargo de direção intermédia de 1.º grau), em regime de substituição, as seguintes competências:
+Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, os membros do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], Vice-Presidente, Maria Clara Vieira de Castro Cabanas e a sua Vogal [nome], por deliberação datada de 28 de setembro de 2023, subdelegam na Sr.ª Dr.ª [nome], como diretora do departamento de saúde pública (cargo de direção intermédia de 1.º grau), em regime de substituição, as seguintes competências:
 
 1 - Autorizar a utilização de veículo próprio em serviço oficial, nos termos conjugados dos artigos 20.º e 23.º do [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de abril, desde que devidamente fundamentada;
 

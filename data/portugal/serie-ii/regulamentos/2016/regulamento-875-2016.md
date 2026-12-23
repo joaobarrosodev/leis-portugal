@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -6008,7 +6010,7 @@ c) Aplicação de sanções disciplinares no estabelecimento de ensino que frequ
 
 CAPÍTULO V
 
-Marvão Solidário
+[nome]
 
 Artigo 355.º
 
@@ -6084,7 +6086,7 @@ f) Quaisquer outras observações.
 
 CAPÍTULO VI
 
-Marvão Voluntário
+[nome]
 
 Artigo 361.º
 
@@ -6096,7 +6098,7 @@ Artigo 362.º
 
 Objeto
 
-A atribuição do benefício previsto no presente capítulo tem como objetivo a ocupação saudável dos tempos livres dos jovens em atividades de interesse municipal, permitindo-lhes o contacto com a vida profissional, contribuindo para a sua inserção no mundo do trabalho, e potenciado as suas capacidades cívicas e de participação social, e integra-se no Programa Marvão Voluntário.
+A atribuição do benefício previsto no presente capítulo tem como objetivo a ocupação saudável dos tempos livres dos jovens em atividades de interesse municipal, permitindo-lhes o contacto com a vida profissional, contribuindo para a sua inserção no mundo do trabalho, e potenciado as suas capacidades cívicas e de participação social, e integra-se no Programa [nome].
 
 Artigo 363.º
 
@@ -6132,7 +6134,7 @@ Atribuição
 
 1 - A atribuição dos benefícios previstos no presente capítulo depende de decisão da câmara municipal.
 
-2 - Os interessados na atribuição do benefício deverão inscrever-se no Programa Marvão Voluntário mediante o preenchimento de formulário próprio, disponibilizado na página eletrónica do município, no balcão único eletrónico ou em suporte papel nos serviços municipais competentes, instruído com os documentos ou informações considerados relevantes que sejam indicados ou disponibilizados na página eletrónica do município, no balcão único eletrónico ou facultados em suporte papel nos serviços municipais competentes sempre que solicitados.
+2 - Os interessados na atribuição do benefício deverão inscrever-se no Programa [nome] mediante o preenchimento de formulário próprio, disponibilizado na página eletrónica do município, no balcão único eletrónico ou em suporte papel nos serviços municipais competentes, instruído com os documentos ou informações considerados relevantes que sejam indicados ou disponibilizados na página eletrónica do município, no balcão único eletrónico ou facultados em suporte papel nos serviços municipais competentes sempre que solicitados.
 
 3 - A seleção dos interessados far-se-á atendendo aos seguintes critérios por ordem de preferência:
 
@@ -9248,7 +9250,7 @@ Autoliquidação
 
 2 - O pagamento das taxas que sejam objeto de autoliquidação deve ser efetuado em momento prévio ao início dos trabalhos, da utilização ou à realização das demais operações urbanísticas, sob pena de, consoante os casos, serem desencadeados os procedimentos de tutela da legalidade urbanística previstos na lei e no presente Código ou os meios de cobrança coerciva previstos no Código de Procedimento e Processo Tributário.
 
-3 - O pagamento por autoliquidação apenas pode ser efetuado por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN n.º PT50 0035 0444 00000113730 21 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
+3 - O pagamento por autoliquidação apenas pode ser efetuado por transferência ou depósito na instituição de crédito denominada Caixa Geral de Depósitos, na conta com o IBAN n.º [número] 21 à ordem da pessoa coletiva pública município e de acordo com o publicitado na página eletrónica e na tesouraria do município, devendo ser junto através do sistema informático o documento comprovativo do pagamento conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
 4 - Em alternativa ao pagamento a que se alude no número anterior o interessado pode provar que se encontra garantido o pagamento da quantia mediante prestação por montante indeterminado ou pelo montante previsto no presente Código, mediante a junção através do sistema informático de documento comprovativo da caução prestada conjuntamente com o preenchimento de uma declaração justificativa e discriminativa da quantia liquidada.
 
@@ -10946,11 +10948,11 @@ Serviços
 
 Na Câmara Velha funcionam atualmente os seguintes serviços:
 
-a) Arquivo Histórico de Marvão;
+a) Arquivo Histórico [nome];
 
 b) Sala de Leitura;
 
-c) Sala Mousinho da Silveira;
+c) Sala [nome];
 
 d) Galeria de arte;
 
@@ -11136,7 +11138,7 @@ Objeto
 
 1 - O presente Regulamento define as regras de funcionamento e utilização do Museu Municipal de Marvão, doravante abreviadamente designado apenas por Museu.
 
-2 - No Museu integram-se, atualmente, dois núcleos museológicos, o «Núcleo Museológico Militar» e o «Núcleo Romano da Ammaia».
+2 - No Museu integram-se, atualmente, dois núcleos museológicos, o «Núcleo Museológico Militar» e o «Núcleo [nome]».
 
 Artigo 2.º
 
@@ -11146,7 +11148,7 @@ Instalações
 
 2 - O Núcleo Museológico Militar situa-se no interior do Castelo de Marvão.
 
-3 - O Núcleo Romano da Ammaia situa-se nas Ruínas da Ammaia.
+3 - O Núcleo [nome] situa-se nas Ruínas da Ammaia.
 
 4 - O Museu, poderá integrar outros núcleos ou polos com localização diferente, situados no Concelho de Marvão
 
@@ -11166,7 +11168,7 @@ d) Outras que se venham a constituir.
 
 2 - O Núcleo Museológico Militar integra no seu espólio a coleção de Armaria e Cartografia
 
-3 - O Núcleo Romano da Ammaia integra no seu espólio a coleção de materiais romanos da Cidade de Ammaia
+3 - O Núcleo [nome] integra no seu espólio a coleção de materiais romanos da Cidade de Ammaia
 
 4 - Para além das coleções já existentes, poderá o Museu incorporar outras coleções através de:
 
@@ -11262,7 +11264,7 @@ Onerosidade
 
 2 - A contrapartida devida pela utilização do espaço e dos serviços prestados é fixado por deliberação da câmara municipal de acordo com o disposto no Código Regulamentar em matéria de preços municipais.
 
-3 - O valor da contrapartida devida pela utilização do espaço e serviços prestados no Núcleo Romano da Ammaia é fixado pela Fundação Cidade de Ammaia.
+3 - O valor da contrapartida devida pela utilização do espaço e serviços prestados no Núcleo [nome] é fixado pela Fundação Cidade de Ammaia.
 
 Artigo 10.º
 
@@ -12074,13 +12076,13 @@ Publicidade
 
 O presente regulamento encontra-se sujeito às formas de publicidade legalmente previstas para as decisões dos órgãos das autarquias locais e deverá ser afixado em local visível junto dos acessos da zona industrial e publicitado na página eletrónica do município e no balcão único eletrónico.
 
-«Regulamento de Utilização e Funcionamento do Co-Work Marvão»
+«Regulamento de Utilização e Funcionamento do [nome]»
 
 Artigo 1.º
 
 Objeto
 
-O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço Co-Work Marvão.
+O presente regulamento tem como objetivo a definição de regras de acesso e de funcionamento do espaço [nome].
 
 Artigo 2.º
 

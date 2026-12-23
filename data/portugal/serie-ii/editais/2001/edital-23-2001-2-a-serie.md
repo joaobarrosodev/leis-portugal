@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,16 +158,16 @@ Entrevista.
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Prof.ª Doutora Maria José Sá Correia.
+Presidente - Prof.ª [nome].
 
 Vogais efectivos:
 
-Professora-coordenadora Dalila Maria Cerqueira P. Silva Lopes.
+Professora-coordenadora [nome].
 
-Professora-adjunta Maria José Azevedo Pereira de Oliveira Gonçalves da Cunha.
+Professora-adjunta [nome].
 
 Vogal suplente:
 
-Professora-coordenadora Eduarda Maria Ferreira da Mota.
+Professora-coordenadora [nome].
 
 29 de Dezembro de 2000. - O Presidente, Jorge Alberto Guerra Justino.

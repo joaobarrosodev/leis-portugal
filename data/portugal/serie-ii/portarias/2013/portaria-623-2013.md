@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 A igreja matriz do Louriçal tem uma cronologia muito mais longa do que a sua atual estrutura, de construção setecentista. O templo primitivo datará do início do século XIII, tendo sido reconstruído no século XVI e novamente remodelado, por diversas vezes, ao longo das centúrias seguintes e até ao século XIX. Se da suposta fundação medieval nada resta, ainda existem diversos vestígios manuelinos e maneiristas, a par dos elementos setecentistas e oitocentistas.
 
-A fachada, de gosto rococó, conjuga-se estilisticamente com o retábulo-mor de talha dourada e policromada e com os altares colaterais, certamente coevos. Nas capelas laterais destacam-se ainda o pórtico manuelino que abre uma destas, revestida a azulejos seiscentistas, e as intervenções maneiristas evidentes na outra, instituída em 1609 por Diogo Vaz de Almeida e sua mulher Ana Bernardes Ferraz, e coberta com cúpula. Merece ainda referência a capela da Senhora da Graça, que alberga a sepultura de Soror Maria do Lado, fundadora do Convento do Louriçal.
+A fachada, de gosto rococó, conjuga-se estilisticamente com o retábulo-mor de talha dourada e policromada e com os altares colaterais, certamente coevos. Nas capelas laterais destacam-se ainda o pórtico manuelino que abre uma destas, revestida a azulejos seiscentistas, e as intervenções maneiristas evidentes na outra, instituída em 1609 por [nome] e sua mulher [nome], e coberta com cúpula. Merece ainda referência a capela da Senhora da Graça, que alberga a sepultura de [nome], fundadora do Convento do Louriçal.
 
 A classificação da Igreja de São Tiago, matriz do Louriçal, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

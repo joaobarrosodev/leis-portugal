@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1544/2002 - AP. - Por deliberação do conselho de administração deste Centro de 14 de Maio de 2002:
 
-Pedro Renato Soares de Almeida Santos - nomeado provisoriamente, por conveniência de serviço, com efeitos a partir de 14 de Maio de 2002, como técnico de 2.ª classe de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado provisoriamente, por conveniência de serviço, com efeitos a partir de 14 de Maio de 2002, como técnico de 2.ª classe de análises clínicas e saúde pública, da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Junho de 2002. - O Administrador-Delegado, Carlos Manuel Gregório Santos.

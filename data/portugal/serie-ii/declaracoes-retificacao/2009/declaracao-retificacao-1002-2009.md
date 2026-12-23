@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 56, de 20 de Março de 2009, a p. 10766, o aviso n.º 5977/2009, rectifica-se que:
 
-Onde se lê: "...Sócrates e Leonardo d'Ávincy" deve ler-se: "Sócrates e Leonardo da Vinci".
+Onde se lê: "...[nome]" deve ler-se: "[nome]".
 
 26 de Março de 2009. - O Secretário-Geral, António Raul Capaz Coelho.
 

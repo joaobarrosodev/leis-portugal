@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ Nos termos e para os efeitos do disposto nos artigos 139.º e 140.º do CPA, pub
 
 Para constar se publica o presente na 2.ª série do Diário da República, cujo teor será também publicado na página do Município de Matosinhos na Internet em www.cm-matosinhos.pt.
 
-E eu ... Ana Patrícia Pinheiro Rodrigues, Chefe da Divisão de Assuntos Jurídicos, em substituição da Diretora do Departamento Jurídico ao abrigo do n.º 3 do [Despacho n.º 102/2021](https://diariodarepublica.pt/dr/detalhe/despacho/102-2021-153013740), de 28-10-2021, o subscrevi.
+E eu ... [nome], Chefe da Divisão de Assuntos Jurídicos, em substituição da Diretora do Departamento Jurídico ao abrigo do n.º 3 do [Despacho n.º 102/2021](https://diariodarepublica.pt/dr/detalhe/despacho/102-2021-153013740), de 28-10-2021, o subscrevi.
 
 28 de julho de 2022. - A Presidente da Câmara Municipal, Dr.ª Luísa Salgueiro.
 
@@ -532,7 +534,7 @@ b) Ao aumento do coeficiente de benefício já existente nas TX173 [Painéis pub
 
 sendo que esta medida só produzirá efeitos em 01/01/2023, altura em que se prevê estarem celebrado os contratos decorrentes do concurso da concessão da utilização privativa de parcelas do domínio público para a instalação, manutenção e exploração publicitária de mobiliário urbano.
 
-Por último, relativamente à publicidade diversa, e à evolução que a divulgação e promoção de eventos tem assumido nos últimos anos, com recurso a meios que não se encontram expressamente previstos na tabela de taxas, propõe-se a criação de uma taxa (TX371) associada às bandeiras publicitárias tipo gota ("Flying Banner"), utilizadas em eventos, por unidade, por dia (dimensão até 3 m2), assente nos custos diretos e indiretos suportados e traduzidos no quadro infra, associados a um coeficiente de benefício de 1,1 e de desincentivo de 1,5, no sentido de dissuadir a proliferação destes suportes, à semelhança de outras formas de publicidade:
+Por último, relativamente à publicidade diversa, e à evolução que a divulgação e promoção de eventos tem assumido nos últimos anos, com recurso a meios que não se encontram expressamente previstos na tabela de taxas, propõe-se a criação de uma taxa (TX371) associada às bandeiras publicitárias tipo gota ("[nome]"), utilizadas em eventos, por unidade, por dia (dimensão até 3 m2), assente nos custos diretos e indiretos suportados e traduzidos no quadro infra, associados a um coeficiente de benefício de 1,1 e de desincentivo de 1,5, no sentido de dissuadir a proliferação destes suportes, à semelhança de outras formas de publicidade:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/09/170000000/0023300355.pdf)
 
@@ -1676,7 +1678,7 @@ a) À aplicação de um coeficiente de benefício de 3,5 na TX168 - Publicidade 
 
 b) Ao aumento do coeficiente de benefício já existente nas TX173 [Painéis publicitários (outdoors) por m2, por ano] e TX174 [Painéis rotativos e/ou digitais e anúncios eletrónicos por m2, por ano] de 3,5 e 4,5, respetivamente, para 5; sendo que esta medida só produzirá efeitos em 01/01/2023, altura em que se prevê estarem celebrado os contratos decorrentes do concurso da concessão da utilização privativa de parcelas do domínio público para a instalação, manutenção e exploração publicitária de mobiliário urbano.
 
-Por último, relativamente à publicidade diversa, e à evolução que a divulgação e promoção de eventos tem assumido nos últimos anos, com recurso a meios que não se encontram expressamente previstos na tabela de taxas, propõe-se a criação de uma taxa (TX371) associada às bandeiras publicitárias tipo gota ("Flying Banner"), utilizadas em eventos, por unidade, por dia (dimensão até 3 m2), assente nos custos diretos e indiretos suportados e traduzidos no quadro infra, associados a um coeficiente de benefício de 1,1 e de desincentivo de 1,5, no sentido de dissuadir a proliferação destes suportes, à semelhança de outras formas de publicidade:
+Por último, relativamente à publicidade diversa, e à evolução que a divulgação e promoção de eventos tem assumido nos últimos anos, com recurso a meios que não se encontram expressamente previstos na tabela de taxas, propõe-se a criação de uma taxa (TX371) associada às bandeiras publicitárias tipo gota ("[nome]"), utilizadas em eventos, por unidade, por dia (dimensão até 3 m2), assente nos custos diretos e indiretos suportados e traduzidos no quadro infra, associados a um coeficiente de benefício de 1,1 e de desincentivo de 1,5, no sentido de dissuadir a proliferação destes suportes, à semelhança de outras formas de publicidade:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/09/170000000/0023300355.pdf)
 

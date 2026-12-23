@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115423261:por
 title: Regulamento n.º 337/2018
 short_title: null
-summary: Publicação do Regulamento de Atribuição do Título de Especialista da Escola Superior de Saúde Ribeiro Sanches
+summary: Publicação do Regulamento de Atribuição do Título de Especialista da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,17 +92,17 @@ validation:
 
 # Regulamento n.º 337/2018
 
-Escola Superior Ribeiro Sanches, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, procede à publicação do Regulamento de Atribuição do Título de Especialista.
+Escola Superior Ribeiro [nome], S. A., entidade instituidora da Escola Superior de Saúde [nome], procede à publicação do Regulamento de Atribuição do Título de Especialista.
 
 21 de maio de 2018. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Escola Superior de Saúde Ribeiro Sanches - ERISA
+Escola Superior de Saúde [nome] - ERISA
 
 Regulamento de Atribuição do Título de Especialista
 
 Preâmbulo
 
-Considerando a importância que este regime assume para a Escola Superior de Saúde Ribeiro Sanches (ERISA), foi entendido pelo órgão legal e estatutariamente competente interessante e oportuno fixar os procedimentos inerentes à concessão do título de especialista.
+Considerando a importância que este regime assume para a Escola Superior de Saúde [nome] (ERISA), foi entendido pelo órgão legal e estatutariamente competente interessante e oportuno fixar os procedimentos inerentes à concessão do título de especialista.
 
 ###### Artigo 1.º — Âmbito
 

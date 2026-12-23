@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1969/2001. - Por deliberação do conselho directivo de 4 de Outubro de 2001:
 
-Maria Helena F. S. Remelhe do Azinhal, Maria Guilhermina C. Pereira Sampaio, Ana Maria Freitas Rodrigues, Mateus Granado de Lemos Teixeira, Manuel Carlos Rodrigues Pereira, José Augusto Carmo Rodrigues Coutinho, Maria Isabel M. A. Cassola Delicado, João Alberto Carvalho Marques, Aurélio Gomes Filipe, José António da Costa Belo e Maria da Graça F. R. Paixão, técnicos superiores principais do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados assessores da carreira técnica superior, precedendo concurso de provimento, para o mesmo quadro de pessoal, ficando respectivamente posicionados no escalão 2, índice 660, escalão 1, índice 610, escalão 1, índice 610, escalão 2, índice 660, escalão 1, índice 610, escalão 2, índice 660, escalão 1, índice 610, escalão 1, índice 610, escalão 1, índice 610, e escalão 1, índice 610, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], técnicos superiores principais do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados assessores da carreira técnica superior, precedendo concurso de provimento, para o mesmo quadro de pessoal, ficando respectivamente posicionados no escalão 2, índice 660, escalão 1, índice 610, escalão 1, índice 610, escalão 2, índice 660, escalão 1, índice 610, escalão 2, índice 660, escalão 1, índice 610, escalão 1, índice 610, escalão 1, índice 610, e escalão 1, índice 610, considerando-se exonerados dos anteriores lugares a partir da data da aceitação do novo lugar.
 
-José Augusto Franganito Vasques, do quadro de pessoal da Direcção-Geral dos Edifícios e Monumentos Nacionais - nomeado assessor para o quadro deste Instituto, ficando com a presente nomeação posicionado no escalão 1, índice 610, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
+[nome], do quadro de pessoal da Direcção-Geral dos Edifícios e Monumentos Nacionais - nomeado assessor para o quadro deste Instituto, ficando com a presente nomeação posicionado no escalão 1, índice 610, considerando-se exonerado do anterior lugar a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

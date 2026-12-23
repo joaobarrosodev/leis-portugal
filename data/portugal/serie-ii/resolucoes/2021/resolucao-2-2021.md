@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ O Conselho de Gestão, ao abrigo do disposto nos artigos 44.º a 50.º do Códig
 
 1 - No âmbito da gestão financeira:
 
-1.1 - Delegar no Presidente do Politécnico do Porto, Professor João Manuel Simões da Rocha, com a faculdade de subdelegar, a competência para:
+1.1 - Delegar no Presidente do Politécnico do Porto, Professor [nome], com a faculdade de subdelegar, a competência para:
 
 a) Autorizar as despesas e pagamentos com aquisição de bens e serviços que tenham cabimento no orçamento, nos termos e até ao limite previsto no Código dos Contratos Públicos, incluindo a decisão de contratar e a escolha do respetivo processo de adjudicação;
 
@@ -108,7 +110,7 @@ c) Requisitar as verbas inscritas no Orçamento Geral do Estado a favor do Insti
 
 2 - No âmbito da gestão patrimonial:
 
-Delegar no Presidente do Politécnico do Porto, Professor João Manuel Simões da Rocha, com a faculdade de subdelegar, a competência para:
+Delegar no Presidente do Politécnico do Porto, Professor [nome], com a faculdade de subdelegar, a competência para:
 
 a) Autorizar a cedência temporária de espaços ou bens móveis a entidades terceiras, para a realização de eventos ou outras atividades, desde que para utilização adequada aos fins ou atividades para os quais foram adquiridos;
 

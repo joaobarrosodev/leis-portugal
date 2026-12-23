@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar o embaixador Pedro Manuel dos Reis Alves Catarino das suas funções na comissão paritária prevista no artigo 29.º da Concordata entre a República Portuguesa e a Santa Sé, assinada em 18 de Maio de 2004 na Cidade do Vaticano.
+1 - Exonerar o embaixador [nome] das suas funções na comissão paritária prevista no artigo 29.º da Concordata entre a República Portuguesa e a Santa Sé, assinada em 18 de Maio de 2004 na Cidade do Vaticano.
 
 2 - A presente resolução produz efeitos a 10 de Abril de 2011.
 

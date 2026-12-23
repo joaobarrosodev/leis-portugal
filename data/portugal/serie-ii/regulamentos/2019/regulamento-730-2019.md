@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,7 +210,7 @@ Do Regulamento Municipal de Urbanização e Edificação, publicado no Diário d
 
 7.2 - A previsão de novos serviços, como o serviço digital, com o objetivo de permitir o acesso a documentação eletrónica e em suportes digitais, bem como de valores de taxas destinados a permitir uma solução mais fácil na construção do simulador de taxas, tendo em vista o atendimento online.
 
-7.3 - A uniformização das taxas a cobrar pelas cedências dos auditórios, quer da Assembleia Municipal, quer de equipamentos similares como o do Arquivo Sophia de Mello Breyner (artigo 34.º da Tabela de Taxas anexa).
+7.3 - A uniformização das taxas a cobrar pelas cedências dos auditórios, quer da Assembleia Municipal, quer de equipamentos similares como o do Arquivo [nome] (artigo 34.º da Tabela de Taxas anexa).
 
 7.4 - A previsão da possibilidade de atualização anual das taxas a partir de 1 de abril, de acordo com a taxa de inflação, que passam igualmente a ser expressas obrigatoriamente em múltiplos de cinco cêntimos evitando-se constrangimentos, nomeadamente, no pagamento da taxa de estacionamento em parquímetros.
 
@@ -904,17 +906,17 @@ e) Por qualquer outro motivo previsto em norma legal ou regulamentar.
 
 As taxas devidas pela realização de vistorias são pagas no momento da entrega do respetivo requerimento, sem o qual a pretensão não tem seguimento.
 
-###### Artigo 43.º — Arquivo Municipal Sophia de Mello Breyner
+###### Artigo 43.º — Arquivo Municipal [nome]
 
 1 - A utilização do serviço de leitura do Arquivo Municipal fica sujeita ao pagamento das taxas previstas, nos artigos 1.º e 2.º da Tabela Anexa, quando houver lugar à reprodução de documentos.
 
-2 - As normas gerais de funcionamento do Arquivo Municipal e os procedimentos para aceder aos diversos serviços existentes encontram-se previstos no Regulamento do Arquivo Municipal Sophia de Mello Breyner.
+2 - As normas gerais de funcionamento do Arquivo Municipal e os procedimentos para aceder aos diversos serviços existentes encontram-se previstos no Regulamento do Arquivo Municipal [nome].
 
 ###### Artigo 44.º — Utilização, cedência e aluguer de espaços e equipamentos municipais
 
 1 - A utilização, cedência e aluguer de espaços e de equipamentos municipais escolares, culturais, desportivos e outros para fins particulares, nos termos da respetiva regulamentação, está sujeita ao pagamento dos preços a fixar, para o efeito, pela Câmara Municipal.
 
-2 - A utilização dos espaços dos auditórios da Assembleia Municipal, do Arquivo Municipal Sophia de Mello Breyner e outros equipamentos similares, excluindo os Auditórios Municipais (AMVG e CTEB), Casa Museu Teixeira Lopes/Galerias Diogo de Macedo, Espaço Corpus Christi, Biblioteca e Solar Condes de Resende, para a realização de iniciativas de interesse público (congressos, conferências, simpósios, encontros e outros), cuja organização seja da responsabilidade de entidades exteriores à autarquia, está sujeita ao pagamento da taxa prevista na Tabela Anexa ao presente Regulamento.
+2 - A utilização dos espaços dos auditórios da Assembleia Municipal, do Arquivo Municipal [nome] e outros equipamentos similares, excluindo os Auditórios Municipais (AMVG e CTEB), Casa Museu Teixeira Lopes/Galerias [nome], Espaço Corpus Christi, Biblioteca e Solar [nome], para a realização de iniciativas de interesse público (congressos, conferências, simpósios, encontros e outros), cuja organização seja da responsabilidade de entidades exteriores à autarquia, está sujeita ao pagamento da taxa prevista na Tabela Anexa ao presente Regulamento.
 
 3 - A cedência e utilização dos Auditórios e equipamentos referidos nos números anteriores regem-se pelas normas gerais e particulares de funcionamento, segurança e utilização previstos na respetiva regulamentação.
 

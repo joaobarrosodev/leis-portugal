@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 14/2004 (2.ª série) - AP
 
-Declaração n.º 14/2004 (2.ª série) - AP. - Por despacho de 28 de Maio de 2004 do director do Instituto Nacional de Saúde Dr. Ricardo Jorge (INSA), foi convertida em definitiva a nomeação de Susana Augusta da Costa Afonso, na categoria de assistente, da carreira do pessoal técnico superior de saúde (ramo de laboratório).
+Declaração n.º 14/2004 (2.ª série) - AP. - Por despacho de 28 de Maio de 2004 do director do Instituto Nacional de Saúde Dr. Ricardo Jorge (INSA), foi convertida em definitiva a nomeação de [nome], na categoria de assistente, da carreira do pessoal técnico superior de saúde (ramo de laboratório).
 
 5 de Junho de 2004. - O Chefe de Secção de Pessoal, António Luís Rocha.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:991953835:por
 title: Deliberação n.º 1563/2025
 short_title: null
-summary: Renova, a comissão de serviço, de Vera Lúcia Ascensão Alves Sousa, no cargo de chefe de divisão do Gabinete de Documentação
-  e Comunicação.
+summary: Renova, a comissão de serviço, de [nome], no cargo de chefe de divisão do Gabinete de Documentação e Comunicação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ Considerando que, nos termos do disposto no n.º 2 do artigo 23.º da [Lei n.º 
 
 Atendendo a que foi entregue o relatório de demonstração das atividades prosseguidas e verificando-se que os objetivos definidos foram devidamente cumpridos;
 
-Torna-se público que o Conselho Diretivo deste Instituto deliberou, na sua reunião de 4 de dezembro de 2025, proceder à renovação da comissão de serviço, pelo período de três anos, da mestre Vera Lúcia Ascensão Alves Sousa, técnica superior do Gabinete de Comunicação, Imagem e Relações Públicas da Reitoria da Universidade Nova de Lisboa, para exercer o cargo de Chefe de Divisão do Gabinete de Documentação e Comunicação, com efeitos a 7 de dezembro de 2025.
+Torna-se público que o Conselho Diretivo deste Instituto deliberou, na sua reunião de 4 de dezembro de 2025, proceder à renovação da comissão de serviço, pelo período de três anos, da mestre [nome], técnica superior do Gabinete de Comunicação, Imagem e Relações Públicas da Reitoria da Universidade Nova de Lisboa, para exercer o cargo de Chefe de Divisão do Gabinete de Documentação e Comunicação, com efeitos a 7 de dezembro de 2025.
 
 15 de dezembro de 2025. - A Presidente do Conselho Diretivo, Florbela Paraíba.
 

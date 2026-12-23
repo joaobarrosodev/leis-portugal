@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ens
 
 Decorrente das alterações ao [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, alterado pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de Junho, que implicou revisão de um ou outro artigo, junto se envia o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior, com as devidas rectificações e a vigorar no corrente ano lectivo.
 
-19 de Dezembro 2008. - A Presidente da Direcção, Ana Maria Almeida.
+19 de Dezembro 2008. - A Presidente da Direcção, [nome].
 
-Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior da Escola Superior de Saúde Jean Piaget/Algarve
+Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior da Escola Superior de Saúde [nome]/Algarve
 
-Nos termos da Portaria n.º 401/2007, de 5 de Abril que publicita o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior", a Escola Superior de Saúde Jean Piaget/Algarve, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º, da Portaria n.º 401/2007, de 5 de Abril.
+Nos termos da Portaria n.º 401/2007, de 5 de Abril que publicita o "Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso no Ensino Superior", a Escola Superior de Saúde [nome]/Algarve, através do seu órgão legal e estatutariamente competente, aprova o Regulamento dos Regimes de Mudança de Curso, Transferência e Reingresso, nos termos e de acordo com o artigo 10.º, da Portaria n.º 401/2007, de 5 de Abril.
 
 O presente Regulamento passa a ter a seguinte redacção:
 

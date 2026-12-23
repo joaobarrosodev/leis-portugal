@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Delegação de Poderes
 
-Nos termos e ao abrigo do disposto nos artigos 44.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da ERC - Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na mestre Vanda Luísa de Figueiredo Calado, técnica superior da ERC, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Análise Qualitativa, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à instrução dos processos em curso na Unidade de Análise Qualitativa, designadamente, análises de conteúdos mediáticos no âmbito de procedimentos de queixas/participações ou procedimentos oficiosos determinados pelo Conselho Regulador, incluindo a inquirição de testemunhas, para designar licenciado em Direito para presidir a audiência de conciliação, bem como os necessários ao indeferimento liminar de requerimentos não identificados e daqueles cujo pedido seja ininteligível ou omisso, e ainda os necessários ao conhecimento das questões prévias dos processos e respetiva decisão e os necessários ao arquivamento e ao indeferimento de queixas em caso de manifesta simplicidade, nomeadamente, por manifesta incompetência da ERC, por manifesta ilegitimidade do requerente e por manifesta simplicidade do pedido.
+Nos termos e ao abrigo do disposto nos artigos 44.º e ss. do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua versão atual, e ao abrigo do n.º 1 do artigo 27.º dos Estatutos da ERC - Entidade Reguladora para a Comunicação Social, adotados pela [Lei n.º 53/2005](https://diariodarepublica.pt/dr/detalhe/lei/53-2005-583192), de 8 de novembro, o Conselho Regulador da Entidade Reguladora para a Comunicação Social delega na mestre [nome], técnica superior da ERC, nomeada em regime de comissão de serviço como Coordenadora da Unidade de Análise Qualitativa, com possibilidade de subdelegação, os poderes para a prática de todos os atos necessários à instrução dos processos em curso na Unidade de Análise Qualitativa, designadamente, análises de conteúdos mediáticos no âmbito de procedimentos de queixas/participações ou procedimentos oficiosos determinados pelo Conselho Regulador, incluindo a inquirição de testemunhas, para designar licenciado em Direito para presidir a audiência de conciliação, bem como os necessários ao indeferimento liminar de requerimentos não identificados e daqueles cujo pedido seja ininteligível ou omisso, e ainda os necessários ao conhecimento das questões prévias dos processos e respetiva decisão e os necessários ao arquivamento e ao indeferimento de queixas em caso de manifesta simplicidade, nomeadamente, por manifesta incompetência da ERC, por manifesta ilegitimidade do requerente e por manifesta simplicidade do pedido.
 
 A presente deliberação produz efeitos a partir da presente data, sendo ratificados todos os atos praticados desde o dia 1 de janeiro de 2025, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo.
 

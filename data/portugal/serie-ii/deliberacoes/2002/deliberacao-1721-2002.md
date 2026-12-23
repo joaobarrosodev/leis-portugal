@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1721/2002
 
-Deliberação n.º 1721/2002. - Delegação de competências. - No uso da autorização emitida pelo despacho n.º 21 428/2002, de 3 de Outubro, do Secretário de Estado Adjunto do Ministro da Saúde, e nos termos do n.º 3 do artigo 11.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, e dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o director do Hospital, que desempenha também as funções de administrador-delegado, Alfredo Afonso Lacerda Cabral, delega, sem faculdade de delegação, no administrador hospitalar Ricardo Alexandre da Silva Santos as seguintes competências na área dos recursos humanos:
+Deliberação n.º 1721/2002. - Delegação de competências. - No uso da autorização emitida pelo despacho n.º 21 428/2002, de 3 de Outubro, do Secretário de Estado Adjunto do Ministro da Saúde, e nos termos do n.º 3 do artigo 11.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480), de 22 de Janeiro, e dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o director do Hospital, que desempenha também as funções de administrador-delegado, [nome], delega, sem faculdade de delegação, no administrador hospitalar [nome] as seguintes competências na área dos recursos humanos:
 
 a) Assinar a correspondência respeitante à área do pessoal, com excepção da endereçada aos órgãos de soberania, gabinetes ministeriais e direcções-gerais;
 

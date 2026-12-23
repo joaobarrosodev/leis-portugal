@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1329/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 4 de Setembro de 2003:
 
-Ana Catarina de Assunção Almeida Moreira, técnica principal de dietética do quadro do Hospital de D. Estefânia - autorizada a comissão de serviço extraordinária para o Ministério da Ciência e do Ensino Superior, Escola Superior de Tecnologia da Saúde de Lisboa, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início a 8 de Setembro de 2003.
+[nome], técnica principal de dietética do quadro do Hospital de D. Estefânia - autorizada a comissão de serviço extraordinária para o Ministério da Ciência e do Ensino Superior, Escola Superior de Tecnologia da Saúde de Lisboa, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com início a 8 de Setembro de 2003.
 
 15 de Setembro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

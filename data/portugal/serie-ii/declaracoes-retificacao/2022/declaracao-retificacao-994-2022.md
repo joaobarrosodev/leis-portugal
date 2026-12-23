@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 No seguimento da publicação do [Edital n.º 1561/2022](https://diariodarepublica.pt/dr/detalhe/edital/1561-2022-202641148), publicado no Diário da República, 2.ª série, n.º 206, de 25 de outubro de 2022, venho pelo presente publicar a seguinte retificação:
 
-Onde se lê «Doutora Nilza Maria Vilhena Nunes da Costa, Professora Catedrática do Departamento de Educação e Psicologia, Universidade de Aveiro» deve ler-se «Doutora Nilza Maria Vilhena Nunes da Costa, Professora Catedrática Aposentada do Departamento de Educação e Psicologia, Universidade de Aveiro».
+Onde se lê «Doutora [nome], Professora Catedrática do Departamento de Educação e Psicologia, Universidade de Aveiro» deve ler-se «Doutora [nome], Professora Catedrática Aposentada do Departamento de Educação e Psicologia, Universidade de Aveiro».
 
 16 de novembro de 2022. - O Reitor, Emídio Ferreira dos Santos Gomes.
 

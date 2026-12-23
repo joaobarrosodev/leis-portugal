@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 86/2000 (2.ª série) - AP. - Rui Miguel da Silva, presidente da Câmara Municipal de Arganil:
 
-Torna público que a Câmara Municipal de Arganil, em sua reunião ordinária realizada no dia 26 de Novembro p. p., deliberou, por unanimidade e escrutínio secreto, atribuir menção de mérito excepcional ao leitor-cobrador de consumos António José Moreira Vilhena e ao assistente administrativo Francisco José de Brito Vasconcelos, ao abrigo do disposto na alínea a) do n.º 4 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, com a redução do tempo de serviço para efeitos de progressão e promoção, respectivamente.
+Torna público que a Câmara Municipal de Arganil, em sua reunião ordinária realizada no dia 26 de Novembro p. p., deliberou, por unanimidade e escrutínio secreto, atribuir menção de mérito excepcional ao leitor-cobrador de consumos [nome] e ao assistente administrativo [nome], ao abrigo do disposto na alínea a) do n.º 4 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, com a redução do tempo de serviço para efeitos de progressão e promoção, respectivamente.
 
 Para efeitos do n.º 6 do artigo 30.º do [Decreto-Lei n.º 184/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1989-609807), de 2 de Junho, os motivos de atribuição de menção de mérito excepcional foram os seguintes:
 

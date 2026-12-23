@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,52 +98,52 @@ Alferes:
 
 a) RHL-OFI:
 
-ASPOF RHL-OFI 134918 L, Elsa Maria Batalha Casal - CRM.
+[nome] [número] L, [nome] - CRM.
 
-ASPOF RHL-OFI 134921 L, Carlos Alberto Ferreira Figueira - BA5.
+[nome] [número] L, [nome] - BA5.
 
-ASPOF RHL-OFI 134917 B, Bruno Alexandre Gomes de Oliveira da Silva Vieira - CZAA.
+[nome] [número] B, [nome] - CZAA.
 
-ASPOF RHL-OFI 134916 D, João Augusto Rafael Vicente - CRM.
+[nome] [número] D, [nome] - CRM.
 
-ASPOF RHL-OFI 134922 J, Nuno Miguel Valério Pinto - BA4.
+[nome] [número] J, [nome] - BA4.
 
-ASPOF RHL-OFI 134919 J, Yann Loic Macedo De Morais Araújo - MUSAR.
+[nome] [número] J, [nome] De [nome] - MUSAR.
 
-ASPOF RHL-OFI 134915 F, Andrea Senos Moutinho CFMTFA.
+[nome] [número] F, [nome].
 
 b) TMMA:
 
-ASPOF TMMA 134733 A, Bruno João Garcia Dias - DMA.
+ASPOF TMMA [número] A, [nome] - DMA.
 
-ASPOF TMMA 134738 B, Nuno Miguel Lopes Brites - BA6.
+ASPOF TMMA [número] B, [nome] - BA6.
 
-ASPOF TMMA 134739 L, António Rui Hilário de Azevedo - BA4.
+ASPOF TMMA [número] L, [nome] - BA4.
 
-ASPOF TMMA 134734 K, Carla Patrícia Resende Dias Costa Gírio - BA6.
+ASPOF TMMA [número] K, [nome] - BA6.
 
-ASPOF TMMA 134742 L, Jorge Miguel Palma Ferreira - CZAA.
+ASPOF TMMA [número] L, [nome] - CZAA.
 
-ASPOF TMMA 134893 A, João Pedro Ventura Ferreira - BA11.
+ASPOF TMMA [número] A, [nome] - BA11.
 
 c) TMMEL :
 
-ASPOF TMMEL 134736 F, Filipe Ferreira Gomes - CFMTFA.
+ASPOF TMMEL [número] F, [nome] - CFMTFA.
 
-ASPOF TMMEL 134743 J, Cláudio Alexandre Ferreira - AFA.
+ASPOF TMMEL [número] J, [nome] - AFA.
 
-ASPOF TMMEL 134737 D, Hugo Filipe Carvalho de Oliveira Pinto - BA11.
+ASPOF TMMEL [número] D, [nome] - BA11.
 
 d) TMAEQ:
 
-ASPOF TMAEQ 134729 C, Rui Miguel Amaral Cardoso Farias - DMA/RA.
+ASPOF TMAEQ [número] C, [nome] - DMA/RA.
 
-ASPOF TMAEQ 134909 A, Maria Helena Pacheco Marques - CFMTFA.
+ASPOF TMAEQ [número] A, [nome] - CFMTFA.
 
-ASPOF TMAEQ 134728 E, Ana Sofia Gouveia Correia - BA11.
+ASPOF TMAEQ [número] E, [nome] - BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Dezembro de 2007.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-21 de Dezembro de 2007. - O Comandante, por delegação do Chefe do Estado-Maior da Força Aérea, Victor Manuel Lourenço Morato, TGEN/PILAV.
+21 de Dezembro de 2007. - O Comandante, por delegação do Chefe do Estado-Maior da Força Aérea, [nome], TGEN/PILAV.

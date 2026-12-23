@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Nicolau de Almeida Vasconcelos Raposo, professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 
-Doutor António Francisco Carrelhas Cachapuz, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor João Manuel Formosinho Sanches Simões, professor catedrático do Instituto de Estudos da Criança da Universidade do Minho.
+Doutor [nome], professor catedrático do Instituto de Estudos da Criança da Universidade do Minho.
 
-Doutor Vítor Manuel Ferreira da Fonseca, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Ana Paula de Paiva Barata de Almeida Batalha, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria Leonor Frazão Moniz Pereira da Silva, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Pedro Augusto Cordeiro Sarmento, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Gustavo Manuel Vaz da Silva Pires, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 11 de Junho de 2001. - O Administrador, José Manuel Rosa Correia.
 

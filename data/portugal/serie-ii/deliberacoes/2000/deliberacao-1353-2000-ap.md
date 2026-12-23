@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1353/2000 - AP. - Por deliberação de 20 de Abril de 2000 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria da Graça Bettencourt Medeiros Torre Maciel Januário, assessora de serviço social, pertencente ao quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo - autorizada a sua transferência para o Centro de Saúde de Soure, em lugar vago e nunca provido do quadro de pessoal da ARS do Centro, Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora de serviço social, pertencente ao quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo - autorizada a sua transferência para o Centro de Saúde de Soure, em lugar vago e nunca provido do quadro de pessoal da ARS do Centro, Sub-Região de Saúde de Coimbra, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Julho de 2000. - A Coordenadora Sub-Regional, Maria Hermínia Trindade Simões.

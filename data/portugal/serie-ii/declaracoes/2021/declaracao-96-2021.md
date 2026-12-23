@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -776,7 +778,7 @@ p) Vegetação Natural Potencial - estruturas de vegetação que poderiam ser es
 
 3 - As áreas integradas na Rede Natura 2000 são identificadas na Planta de Condicionantes, designadamente:
 
-a) Sítio da lista nacional PTCON0054 - Fernão Ferro/Lagoa de Albufeira, proposto como ZEC na 2.ª fase da lista nacional de sítios, aprovada pela Resolução de Conselho de Ministros n.º 76/2000, de 5 de julho;
+a) Sítio da lista nacional PTCON0054 - [nome]/Lagoa de Albufeira, proposto como ZEC na 2.ª fase da lista nacional de sítios, aprovada pela Resolução de Conselho de Ministros n.º 76/2000, de 5 de julho;
 
 b) Zona de Proteção Especial PTZPE0049 - Lagoa Pequena, estabelecida pelo [Decreto-Lei n.º 384-B/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987), de 23 de setembro.
 
@@ -948,7 +950,7 @@ ii) Paralelos às sebes de orla, ou integrando as mesmas.
 
 ###### Artigo 14.º — Conservação e requalificação
 
-1 - As ações de conservação e a requalificação dos Vales Principais e dos Vales Secundários estão incluídas no Programa de Gestão para os espaços naturais e seminaturais do PGA.
+1 - As ações de conservação e a requalificação dos [nome] estão incluídas no Programa de Gestão para os espaços naturais e seminaturais do PGA.
 
 2 - Nos Corredores nos Vales Principais e nos Corredores nos Vales Secundários desenvolvem-se as Estruturas de Vegetação cujas formações estão assinaladas no Quadro 1 - Espécies Vegetais Admitidas em toda a Área de Intervenção, constante do Anexo III.
 

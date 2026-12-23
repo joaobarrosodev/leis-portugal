@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,25 +100,25 @@ A biblioteca, no contexto actual, existe num lugar tridimensional:
 
 3 - Um espaço físico - que deve ser o coração da comunidade, a ágora.
 
-Chefe de equipa: Eduardo Jorge Correia Costa Ferreira
+Chefe de equipa: [nome]
 
 Estatuto remuneratório: Equiparado ao cargo de direcção intermédia de 2.º grau, auferindo, por opção, a remuneração inerente à categoria de origem e despesas de representação;
 
 Constituição da equipa:
 
-Eduardo Jorge Correia Costa Ferreira
+[nome]
 
-Isabel Maria da Conceição Simões Pinto
+[nome]
 
-Rui Amadeu Ferreira Gomes de Castro
+[nome]
 
-Elsa Susana Ferreira da Silva Pinho
+[nome]
 
-Filomena Carvalho dos Santos
+[nome]
 
-Maria Manuela de Matos Duarte
+[nome]
 
-Margaret Marieiro Santos
+[nome]
 
 Competências/áreas de actividade:
 
@@ -138,27 +140,27 @@ Designação: Gestão e Programação Cultural
 
 Missão: A Equipa Multidisciplinar de Gestão e Programação Cultural tem como missão desenhar e implementar um modelo de gestão da Rede Cultural do Município, que promova e valorize o trabalho em rede, articulando os papéis dos agentes, infra-estruturas e projectos, de forma a que se qualifiquem, complementem e promovam a dinâmica cultural e social do Município. De acordo com o diagnóstico cultural e as linhas orientadoras da Nova Agenda para a Cultura e Criatividade do Município, cabe à equipa definir uma estratégia para a política cultural do Município, nomeadamente ao nível da missão, gestão e função dos equipamentos municipais, da programação cultural do Município e dos projectos e acções a apoiar, logística e financeiramente.
 
-Chefe de equipa: Isabel Maria Conceição Simões Pinto
+Chefe de equipa: [nome]
 
 Estatuto remuneratório: Mantém o cargo de direcção intermédia de 2.º grau, de acordo com o mapa de pessoal aprovado;
 
 Constituição da equipa:
 
-Isabel Maria Conceição Simões Pinto
+[nome]
 
-Bruno Moreira Teixeira
+[nome]
 
-Carlos Alberto Simões Fonseca
+[nome]
 
-Cristiana Marina Chaves Pinto
+[nome]
 
-Filomena Carvalho dos Santos
+[nome]
 
-Iolanda Isabel Telha Babo
+[nome]
 
-Margaret Marieiro Santos
+[nome]
 
-Pedro Daniel Bolhão Teixeira
+[nome]
 
 Competências/áreas de actividade:
 

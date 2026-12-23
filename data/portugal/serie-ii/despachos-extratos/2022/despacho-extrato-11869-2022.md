@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:202015206:por
 title: Despacho (extrato) n.º 11869/2022
 short_title: null
-summary: Contratação da docente Maria Graciete da Purificação Reis Henriques Honrado
+summary: Contratação da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que foi celebrado contrato de trabalho em funções públicas por tempo indeterminado com a seguinte docente:
 
-Maria Graciete da Purificação Reis Henriques Honrado - Professora Coordenadora, em regime de dedicação exclusiva, na sequência de concurso documental para promoção à categoria de Professora Coordenadora, na área disciplinar de Gestão (Edital n.º 18285/2021, publicado no Diário da República, 2.ª série, n.º 189, de 28/09/2021), com efeitos a partir de 01 de setembro de 2022. O posicionamento remuneratório corresponde ao 2.º escalão, índice 230, da tabela remuneratória aplicável aos docentes do ensino superior politécnico.
+[nome] - Professora Coordenadora, em regime de dedicação exclusiva, na sequência de concurso documental para promoção à categoria de Professora Coordenadora, na área disciplinar de Gestão (Edital n.º 18285/2021, publicado no Diário da República, 2.ª série, n.º 189, de 28/09/2021), com efeitos a partir de 01 de setembro de 2022. O posicionamento remuneratório corresponde ao 2.º escalão, índice 230, da tabela remuneratória aplicável aos docentes do ensino superior politécnico.
 
 6 de setembro de 2022. - O Presidente, Doutor João Paulo Pereira de Freitas Coroado.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 296/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 12, de 19 de Janeiro de 2010, a p. 2538, o aviso n.º 1182/2010, referente ao procedimento concursal comum com vista ao preenchimento de um posto de trabalho na carreira e categoria de assistente técnico do mapa de pessoal do Centro Distrital de Aveiro - Instituto da Segurança Social, I. P., rectifica-se que onde se lê «2.º Marta Cristina Pereira Santos» deve ler-se «2.º Maria Cristina Pereira Santos».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 12, de 19 de Janeiro de 2010, a p. 2538, o aviso n.º 1182/2010, referente ao procedimento concursal comum com vista ao preenchimento de um posto de trabalho na carreira e categoria de assistente técnico do mapa de pessoal do Centro Distrital de Aveiro - Instituto da Segurança Social, I. P., rectifica-se que onde se lê «2.º [nome]» deve ler-se «2.º [nome]».
 
 22 de Janeiro de 2010. - O Vogal do Conselho Directivo, António Nogueira de Lemos.
 

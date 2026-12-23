@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 305/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Janeiro de 2000:
 
-Ana Sofia Bento Martins Gonçalves, enfermeira, nível 1, com contrato a termo certo no Hospital de D. Estefânia - autorizada a alteração do número de horas de trabalho semanal, de 35 horas para 24 horas, ao abrigo do disposto no artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 11 de Outubro de 1999.
+[nome], enfermeira, nível 1, com contrato a termo certo no Hospital de D. Estefânia - autorizada a alteração do número de horas de trabalho semanal, de 35 horas para 24 horas, ao abrigo do disposto no artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a partir de 11 de Outubro de 1999.
 
-2 de Fevereiro de 2000. - A Enfermeira-Directora, Amélia Cepa Matias.
+2 de Fevereiro de 2000. - A Enfermeira-Directora, [nome].

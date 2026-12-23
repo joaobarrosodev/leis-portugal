@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Portaria n.º 1500/2000 (2.ª série)
 
-Portaria n.º 1500/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel de infantaria (02858881) José Manuel Cardoso Lourenço para o cargo de chefe da Repartição de Pessoal no Estado-Maior da EUROFOR, em Florença, Itália, em substituição do coronel de infantaria (82066667) Hugo Eugénio dos Reis Borges, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Novembro de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Portaria n.º 1500/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, nomear o tenente-coronel de infantaria ([número]) [nome] para o cargo de chefe da Repartição de Pessoal no Estado-Maior da EUROFOR, em Florença, Itália, em substituição do coronel de infantaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Novembro de 2000. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 20 de Setembro de 2000. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

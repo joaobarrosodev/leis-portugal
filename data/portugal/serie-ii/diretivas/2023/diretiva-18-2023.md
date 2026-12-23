@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,7 +170,7 @@ A presente Diretiva entra em vigor no dia seguinte à sua publicação.
 
 2 - A correta exploração do SEN, tanto do ponto de vista económico, como de garantia do abastecimento e segurança da operação no curto e médio prazo, carece de uma quantidade mínima de mFRR para fazer face às incertezas associadas à geração e ao consumo, com o objetivo de manter dentro dos limites do razoável, o desvio da interligação com Espanha em relação ao programado.
 
-3 - Caso os estudos de segurança do abastecimento, realizados de acordo com os pressupostos do Relatório de Monitorização da Segurança do Abastecimento do SEN, evidenciem a existência no SEN de índices de cobertura probabilístico da ponta (ICP) inferiores à unidade e as análises de reserva operacional revelem um LOLE (Loss of Load Expectation) superior a 5 horas/ano(1), ou caso outros estudos realizados de acordo com o Procedimento 21 do presente Manual de Procedimentos evidenciem risco de falha do abastecimento, a reserva operacional do SEN será complementada com banda de mFRR, sendo fornecida por Áreas de Ofertas associadas a agentes de mercado habilitados a participar nos serviços de regulação e outros serviços de sistema (BSPs), por forma a salvaguardar a segurança do abastecimento do SEN.
+3 - Caso os estudos de segurança do abastecimento, realizados de acordo com os pressupostos do Relatório de Monitorização da Segurança do Abastecimento do SEN, evidenciem a existência no SEN de índices de cobertura probabilístico da ponta (ICP) inferiores à unidade e as análises de reserva operacional revelem um LOLE (Loss of [nome]) superior a 5 horas/ano(1), ou caso outros estudos realizados de acordo com o Procedimento 21 do presente Manual de Procedimentos evidenciem risco de falha do abastecimento, a reserva operacional do SEN será complementada com banda de mFRR, sendo fornecida por Áreas de Ofertas associadas a agentes de mercado habilitados a participar nos serviços de regulação e outros serviços de sistema (BSPs), por forma a salvaguardar a segurança do abastecimento do SEN.
 
 4 - Estabelece-se, como princípio, que o serviço adjudicado às Áreas de Ofertas seja submetido, de acordo pelas regras indicadas neste procedimento, sob a forma de ofertas de mFRR com ativação programada que terão tratamento análogo aos demais prestadores do serviço de mFRR quanto à mobilização da mFRR com ativação programada, para equilíbrio do SEN, e às correspondentes obrigações e penalizações.
 
@@ -657,7 +659,7 @@ b) Ativar localmente as ofertas de energia de regulação relativas a produtos e
 
 1 - A correta exploração do SEN (Sistema Elétrico Nacional), tanto do ponto de vista económico, como de garantia do abastecimento e segurança da operação no curto e médio prazo, obriga à existência de uma quantidade mínima de Reserva de Frequência com Ativação Manual (mFRR) para garantir a correta exploração do Sistema Elétrico Nacional (SEN), com o objetivo de manter dentro dos limites aceitáveis, o desvio da interligação com Espanha em relação ao programado, bem como para recuperar o equilíbrio do sistema após um incidente inesperado que produza um desvio na interligação fora dos limites de aceitabilidade.
 
-2 - Sempre que nos estudos de cobertura realizados no ano N, de acordo com os pressupostos do Relatório de Monitorização de Segurança do Abastecimento do SEN, evidenciarem para o ano seguinte a existência no SEN de um Índice de Cobertura probabilístico da Ponta (ICP) inferior à unidade ou reserva operacional medida através do padrão LOLE (Loss of Load Expectation) superior a 5 horas/ano, haverá necessidade de complementar a reserva operacional do SEN com a Banda de mFRR, fornecida ao sistema por Áreas de Ofertas associados a agentes de mercado habilitados a participar nos serviços de regulação e outros serviços de sistema (BSPs) para esse efeito, por forma a salvaguardar a segurança do abastecimento do SEN.
+2 - Sempre que nos estudos de cobertura realizados no ano N, de acordo com os pressupostos do Relatório de Monitorização de Segurança do Abastecimento do SEN, evidenciarem para o ano seguinte a existência no SEN de um Índice de Cobertura probabilístico da Ponta (ICP) inferior à unidade ou reserva operacional medida através do padrão LOLE (Loss of [nome]) superior a 5 horas/ano, haverá necessidade de complementar a reserva operacional do SEN com a Banda de mFRR, fornecida ao sistema por Áreas de Ofertas associados a agentes de mercado habilitados a participar nos serviços de regulação e outros serviços de sistema (BSPs) para esse efeito, por forma a salvaguardar a segurança do abastecimento do SEN.
 
 3 - Esta necessidade identificada não pode ser satisfeita com nenhum produto normalizado especificado no Regulamento (UE) n.º 2195/2017 da Comissão, de 23 de novembro, encontrando-se, portanto, esta proposta abrangida pelo artigo 26 desse regulamento.
 
@@ -691,7 +693,7 @@ h) ICP - Índice de Cobertura probabilístico da Ponta;
 
 i) ISP - Imbalance Settlement Period;
 
-j) LOLE - Loss of Load Expectation;
+j) LOLE - Loss of [nome];
 
 k) MAT - Muito Alta Tensão;
 

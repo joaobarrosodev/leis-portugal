@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1327/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 27 de Agosto de 2003:
 
-Juan José Sanchez Lopez, assistente eventual de pedopsiquiatria do Hospital Nossa Senhora do Rosário - Barreiro - nomeado, precedendo concurso, assistente hospitalar de pedopsiquiatria, escalão 1, índice 120, do quadro do Hospital de D. Estefânia, com efeitos a 1 de Setembro de 2003.
+[nome], assistente eventual de pedopsiquiatria do Hospital Nossa Senhora do Rosário - Barreiro - nomeado, precedendo concurso, assistente hospitalar de pedopsiquiatria, escalão 1, índice 120, do quadro do Hospital de D. Estefânia, com efeitos a 1 de Setembro de 2003.
 
 13 de Setembro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

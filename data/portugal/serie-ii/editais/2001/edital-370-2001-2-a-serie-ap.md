@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Em conformidade com a deliberação do executivo desta Câmara Municipal foi det
 
 4 - As reclamações, observações, sugestões e pedidos de esclarecimento sê-lo-ão em impressos de formato A4, que estarão à disposição no local referido no n.º 2.
 
-E eu, José M. Vieira Pinto, director do Departamento de Assuntos Jurídicos, Administrativos e Financeiros, o subscrevi.
+E eu, [nome], director do Departamento de Assuntos Jurídicos, Administrativos e Financeiros, o subscrevi.
 
 1 de Agosto de 2001. - O Presidente da Câmara, em regime de substituição, Celso Manuel Gomes Ferreira.

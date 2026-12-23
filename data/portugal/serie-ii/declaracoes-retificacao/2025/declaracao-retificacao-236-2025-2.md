@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:909730596:por
 title: Declaração de Retificação n.º 236/2025/2
 short_title: null
-summary: Retifica o Despacho n.º 2386/2025, de 20 de fevereiro, referente à nomeação, em regime de substituição, de Ana Catarina
-  Silva Vieira Faria para o cargo de coordenadora da Área de ­Alojamento e Apoio à Infância dos Serviços de Ação Social da
-  Universidade de Lisboa.
+summary: Retifica o Despacho n.º 2386/2025, de 20 de fevereiro, referente à nomeação, em regime de substituição, de [nome]
+  para o cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +105,7 @@ validation:
 
 # Declaração de Retificação n.º 236/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se que o Despacho n.º 2386/2025, publicado no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2025, referente à nomeação, em regime de substituição, de Ana Catarina Silva Vieira Faria para o cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa, saiu com uma omissão no texto relativa à nota curricular da nomeada pelo que se procede à republicação integral do ato, em anexo à presente declaração de retificação.
+Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, S. A., em 30 de julho de 2024, e obtido parecer favorável da entidade emitente, declara-se que o Despacho n.º 2386/2025, publicado no Diário da República, 2.ª série, n.º 36, de 20 de fevereiro de 2025, referente à nomeação, em regime de substituição, de [nome] para o cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa, saiu com uma omissão no texto relativa à nota curricular da nomeada pelo que se procede à republicação integral do ato, em anexo à presente declaração de retificação.
 
 27 de fevereiro de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 
@@ -116,40 +117,14 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que nos termos da alínea c) do n.º 4 do artigo 5.º do Anexo I dos Estatutos da Universidade de Lisboa, [Despacho Normativo n.º 14/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/14-2019-122278100), de 10 de maio, publicado no Diário da República, 2.ª série, n.º 90, de 10 de maio de 2019, e alterado pelo [Despacho Normativo n.º 17/2024](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2024-897217658), de 21 de novembro, publicado no Diário da República, 2.ª série, n.º 226, de 21 de novembro de 2024, ao coordenador de área corresponde o cargo de direção intermédia de 2.º grau;
 
-Considerando que Ana Catarina Silva Vieira Faria é possuidora de um relevante currículo profissional, revelador de que a mesma detém características adequadas ao exercício do cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa;
+Considerando que [nome] é possuidora de um relevante currículo profissional, revelador de que a mesma detém características adequadas ao exercício do cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa;
 
-Ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, da alínea l) e do n.º 1, do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nomeio, em comissão de serviço, e em regime de substituição, para o cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa, Ana Catarina Silva Vieira Faria, com efeitos a partir de 1 de fevereiro de 2025.
+Ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, da alínea l) e do n.º 1, do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, nomeio, em comissão de serviço, e em regime de substituição, para o cargo de coordenadora da Área de Alojamento e Apoio à Infância dos Serviços de Ação Social da Universidade de Lisboa, [nome], com efeitos a partir de 1 de fevereiro de 2025.
 
 31 de janeiro de 2025. - O Reitor da Universidade de Lisboa, Luís Manuel dos Anjos Ferreira.
 
 ## ANEXO — Nota curricular
 
-Nome: Ana Catarina da Silva Vieira Faria.
-
-Filiação: Carlos Joaquim Vieira Santos Faria e Maria Madalena da Silva Vieira.
-
-Nacionalidade: portuguesa.
-
-Naturalidade: Lisboa.
-
-Data de nascimento: [data].
-
-Formação académica:
-
-Licenciada em Contabilidade e Finanças e mestre em Contabilidade e Finanças pela Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
-
-Formação profissional:
-
-«A Conta de Gerência - Exercício Prático», entidade CEAP; «Orçamentação dos Serviços Públicos», Companhia Própria; «SNC-AP», em regime de e-learning, INA; «Perceber a Contabilização dos Ciclos da Receita e Despesa Pública INA; «SAFT versão 1.04 - Alterações e Taxonomias», APOTEC.
-
-Carreira profissional na função pública:
-
-1 de julho de 2010 a 30 de junho de 2011 - estagiária no âmbito do Programa de Estágios Profissionais na Administração Pública Central, no Instituto Superior de Contabilidade e Administração de Lisboa;
-
-1 de julho de 2011 a 14 de maio de 2017 - técnica superior do Núcleo Financeiro no Instituto Superior de Agronomia;
-
-15 de maio de 2017 a 14 de fevereiro de 2023 - técnica superior do Núcleo Financeiro nos Serviços de Ação Social;
-
-15 de fevereiro de 2023 até à presente data - coordenadora do Núcleo Financeiro nos Serviços de Ação Social (até 2 de janeiro de 2024 em regime de substituição, conforme Despacho n.º 2973/2023 e nomeação a partir de 3 de janeiro de 2024, conforme Despacho n.º 2681/2024).
+[…]
 
 318753253

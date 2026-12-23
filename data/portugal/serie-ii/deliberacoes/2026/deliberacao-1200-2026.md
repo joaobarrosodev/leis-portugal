@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,35 +98,35 @@ Nos termos do artigo 10.º do [Decreto-Lei n.º 42/2026](https://diariodarepubli
 
 Decorrente, do mesmo artigo, mantiveram-se em exercício de funções nos cargos de direção intermédia de 1.º e 2.º grau, os trabalhadores infra elencados, que agora cessam funções, com efeitos a 30 de setembro de 2026:
 
-Alexandre Filipe Silva Henriques, no cargo de Chefe de Projeto, da Equipa de Projeto Atendimento Omnicanal e Centrado nas Pessoas;
+[nome], no cargo de Chefe de Projeto, da Equipa de Projeto Atendimento Omnicanal e Centrado nas Pessoas;
 
-Sandra Isabel Justo Cardoso, no cargo de Diretora de Departamento do Departamento de Assessoria da Qualidade, Jurídica e de Auditoria;
+[nome], no cargo de Diretora de Departamento do Departamento de Assessoria da Qualidade, Jurídica e de Auditoria;
 
-Nuno Filipe Ferreira Félix, no cargo de Coordenador de Núcleo do Núcleo de Gestão da Qualidade do Departamento de Assessoria da Qualidade, Jurídica e de Auditoria;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Gestão da Qualidade do Departamento de Assessoria da Qualidade, Jurídica e de Auditoria;
 
-Nuno Miguel Pereira Brilha Anselmo, no cargo de Diretor de Serviços do Gabinete de Comunicação e Relações Externas;
+[nome], no cargo de Diretor de Serviços do Gabinete de Comunicação e Relações Externas;
 
-José Paulo Borda D’água Meneses Luís, no cargo de Diretor de Serviços da Direção de Serviços de Promoção e Emprego;
+[nome] D’água [nome], no cargo de Diretor de Serviços da Direção de Serviços de Promoção e Emprego;
 
-Luísa Paula Fino da Silva Bastos, no cargo de Diretora de Serviços da Direção de Serviços de Orientação e Colocação;
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Orientação e Colocação;
 
-Ana Cristina Gaspar da Silva Alves, no cargo de Diretora de Departamento do Departamento de Planeamento, Gestão e Controlo;
+[nome], no cargo de Diretora de Departamento do Departamento de Planeamento, Gestão e Controlo;
 
-Sandra Maria da Silva Alves, no cargo de Diretora de Serviços da Direção de Serviços de Gestão Administrativa e Financeira;
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Gestão Administrativa e Financeira;
 
-Pedro Nuno Pereira de Pinto Alberto, no cargo de Coordenador de Núcleo do Núcleo de Aquisições Direção de Serviços de Gestão Administrativa e Financeira;
+[nome], no cargo de Coordenador de Núcleo do Núcleo de Aquisições Direção de Serviços de Gestão Administrativa e Financeira;
 
-Célia Maria Gomes Roque, no cargo de Coordenadora de Núcleo do Núcleo de Planeamento e Gestão Orçamental da Direção de Serviços de Estudos, Planeamento e Controlo de Gestão;
+[nome], no cargo de Coordenadora de Núcleo do Núcleo de Planeamento e Gestão Orçamental da Direção de Serviços de Estudos, Planeamento e Controlo de Gestão;
 
-Paula Susana Aparício Gonçalves Matos Ferreira, no cargo de Diretora de Departamento do Departamento de Recursos Humanos;
+[nome], no cargo de Diretora de Departamento do Departamento de Recursos Humanos;
 
-Marina Alexandra de Almeida Rana, no cargo de Diretora de Serviços da Direção de Serviços de Pessoal;
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Pessoal;
 
-Rodrigo João de Oliveira de Campos Ramos, no cargo de Diretor de Departamento do Departamento de Instalações e Sistemas de Informação;
+[nome], no cargo de Diretor de Departamento do Departamento de Instalações e Sistemas de Informação;
 
-Miguel Correia de Brito e Nunes dos Santos, no cargo de Diretor de Serviços da Direção de Serviços de Instalações do Departamento de Instalações e Sistemas de Informação;
+[nome], no cargo de Diretor de Serviços da Direção de Serviços de Instalações do Departamento de Instalações e Sistemas de Informação;
 
-Ana Cristina Pereira Alves de Sousa Faro, no cargo de Diretora de Serviços da Direção de Serviços de Estudos, Planeamento e Controlo de Gestão.
+[nome], no cargo de Diretora de Serviços da Direção de Serviços de Estudos, Planeamento e Controlo de Gestão.
 
 2026-10-20. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

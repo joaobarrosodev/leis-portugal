@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ a) Quatro bolsas nas áreas de Artes Plásticas, Artes do Espectáculo e Design;
 
 b) Duas bolsas na área de Saúde.
 
-2 - Podem-se candidatar às bolsas de doutoramento referidas no número anterior os docentes da ESAD e da ESS de Leiria.
+2 - Podem-se candidatar às bolsas de doutoramento referidas no número anterior os docentes da [nome].
 
 3 - A bolsa terá a duração de três anos, renovável por mais um ano. A duração da bolsa não poderá ser superior a quatro anos.
 

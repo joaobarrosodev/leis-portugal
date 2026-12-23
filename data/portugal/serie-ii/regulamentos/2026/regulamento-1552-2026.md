@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -276,7 +278,7 @@ Serão publicitados no sítio institucional da União das Freguesias de Vide e C
 
 4 - O Edital é afixado nos lugares habituais e publicado nos meios digitais, nomeadamente no sítio institucional do União das Freguesias de Vide e Cabeça.
 
-5 - Em caso de dúvida, deve ser contactada a União das Freguesias de Vide e Cabeça, através do e-mail jfreguesiadevide@sapo.pt.
+5 - Em caso de dúvida, deve ser contactada a União das Freguesias de Vide e Cabeça, através do e-mail [número].
 
 6 - Excecionalmente e por motivos devidamente fundamentados, pode a União das Freguesias de Vide e Cabeça deliberar um período de abertura de candidaturas diferente do previsto no n.º 1 do presente artigo, devendo publicitar essa decisão nos lugares habituais e nos meios digitais, nomeadamente no sítio institucional da União das Freguesias de Vide e Cabeça.
 

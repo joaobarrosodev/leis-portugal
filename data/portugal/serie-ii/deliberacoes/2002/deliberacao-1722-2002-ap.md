@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1722/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 18 de Junho de 2002:
 
-Maria Cristina Fernandes Ferreira da Silva, enfermeira especialista - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Junho a 30 de Novembro de 2002.
+[nome], enfermeira especialista - autorizada a praticar o regime de horário acrescido, quarenta e duas horas semanais, no período de 1 de Junho a 30 de Novembro de 2002.
 
 22 de Julho de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

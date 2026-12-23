@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223316541:por
 title: Deliberação n.º 1076/2023
 short_title: null
-summary: Cessação de funções, a seu pedido, da licenciada Maria Manuela Alagoinha Ferreira no cargo de diretora de serviços
-  da Cooperação Multilateral e Europeia
+summary: Cessação de funções, a seu pedido, da licenciada [nome] no cargo de diretora de serviços da Cooperação Multilateral
+  e Europeia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1076/2023
 
-1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, na sua atual redação, cessa funções, a seu pedido, no cargo de Diretora de Serviços da Cooperação Multilateral e Europeia, a licenciada Maria Manuela Alagoinha Ferreira, para o qual havia sido designada, em regime de substituição, através da [Deliberação n.º 1072/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1072-2021-173023634), publicada no Diário da República, 2.ª série, n.º 203, de 19 de outubro de 2021.
+1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, na sua atual redação, cessa funções, a seu pedido, no cargo de Diretora de Serviços da Cooperação Multilateral e Europeia, a licenciada [nome], para o qual havia sido designada, em regime de substituição, através da [Deliberação n.º 1072/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/1072-2021-173023634), publicada no Diário da República, 2.ª série, n.º 203, de 19 de outubro de 2021.
 
 2 - A referida cessação de funções produz efeitos a 01 de outubro de 2023.
 

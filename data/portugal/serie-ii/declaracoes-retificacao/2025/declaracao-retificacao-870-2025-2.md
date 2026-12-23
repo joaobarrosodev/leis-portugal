@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 | Nome | Posição remuneratória | Data de efeitos |
 | --- | --- | --- |
-| Ester Susana Cupido Grilo Santos | Posição 1 Nível 7 | 01-08-2025 |
+| [nome] | Posição 1 Nível 7 | 01-08-2025 |
 
 deve ler-se:
 
 | Nome | Posição remuneratória | Data de efeitos |
 | --- | --- | --- |
-| Ester Susana Cupido Grilo Santos | Posição 1 Nível 7 | 01-09-2025 |
+| [nome] | Posição 1 Nível 7 | 01-09-2025 |
 
 10/09/2025. - O Vice-Presidente do Conselho Diretivo, Telmo Antunes.
 

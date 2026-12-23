@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Portaria n.º 160/2016
 
-O Palacete da Rua Jau, no Alto de Santo Amaro, constitui um bom exemplar de arquitetura eclética do início do século XX, fazendo parte dos diversos palacetes com extensos jardins que a burguesia abastada ergueu em Lisboa na transição da centúria. Encomendado pelo Marquês de Vale Flor, tal como outros imóveis da zona, incluindo o palácio com a mesma designação, tem projeto original atribuído a Nicolau Bigaglia, apesar da determinante participação do arquiteto José Ferreira da Costa, e da atribuição de diversos detalhes à mão de Miguel Ventura Terra.
+O Palacete da Rua Jau, no Alto de Santo Amaro, constitui um bom exemplar de arquitetura eclética do início do século XX, fazendo parte dos diversos palacetes com extensos jardins que a burguesia abastada ergueu em Lisboa na transição da centúria. Encomendado pelo [nome], tal como outros imóveis da zona, incluindo o palácio com a mesma designação, tem projeto original atribuído a [nome], apesar da determinante participação do arquiteto [nome], e da atribuição de diversos detalhes à mão de [nome].
 
 No edifício neoclássico, com capela de planta circular, a feição beaux-arts das fachadas conjuga-se com a gramática barroca, clássica e neorrococó da decoração interior, plasmada em estuques policromados, talhas, pinturas parietais e pavimentos de madeira exótica. Os jardins românticos que envolvem o palacete conjugam diversos ambientes, incluindo áreas de recreio e produção pontuadas por vegetação tropical. Destaca-se ainda do conjunto o jardim de inverno, envidraçado.
 
@@ -153,7 +155,7 @@ Zona A
 
 - Admitem-se obras de construção, ampliação e alteração dos imóveis, para manutenção e melhoria do desempenho funcional dos mesmos;
 
-- O edifício principal (e original) da Escola Secundária com 3.º Ciclo do Ensino Básico Rainha D. Amélia não pode sofrer aumento de volumetria, nomeadamente ao nível do número de pisos.
+- O edifício principal (e original) da Escola Secundária com 3.º Ciclo do Ensino Básico Rainha [nome] não pode sofrer aumento de volumetria, nomeadamente ao nível do número de pisos.
 
 Zona B
 
@@ -183,9 +185,9 @@ Devem ser preservados os imóveis que apresentam valor arquitetónico de acompan
 
 Zona A
 
-- Escola Secundária com 3.º Ciclo do Ensino Básico Rainha D. Amélia (corpo principal original).
+- Escola Secundária com 3.º Ciclo do Ensino Básico Rainha [nome] (corpo principal original).
 
-- Escola Secundária com 3.º Ciclo do Ensino Básico D. João de Castro (corpo principal original).
+- Escola Secundária com 3.º Ciclo do Ensino Básico [nome] (corpo principal original).
 
 Zona B
 

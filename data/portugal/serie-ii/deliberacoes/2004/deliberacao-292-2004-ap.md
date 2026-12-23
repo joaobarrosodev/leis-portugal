@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 292/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 8 de Janeiro de 2004:
 
-Ana Paula Fátima Coimbra Rebelo da Silva, assistente de clínica geral - autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, por três meses, com efeitos a partir de 3 de Janeiro de 2004, para exercício de funções no Centro de Saúde de São Pedro do Sul.
+[nome], assistente de clínica geral - autorizada a renovação do contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, por três meses, com efeitos a partir de 3 de Janeiro de 2004, para exercício de funções no Centro de Saúde de São Pedro do Sul.
 
 22 de Janeiro de 2004. - O Coordenador, José Manuel Henriques Mota de Faria.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,17 +105,17 @@ Por portaria de 01 de Agosto de 2011 do Exmo Tenente-General Ajudante-General do
 
 ESP061 I OP ESPECIAIS
 
-ASP OFICIAL 03261904 Rui Manuel da Fonte Pinto - 15,07
+ASP OFICIAL [número] [nome] - 15,07
 
-ASP OFICIAL 04955305 José Rafael Marques Cardoso - 14,18
+ASP OFICIAL [número] [nome] - 14,18
 
 ESP031 I ATIRADOR
 
-ASP OFICIAL 10682002 Francisco António Bacelar de Sousa Pires da Silva - 15,65
+ASP OFICIAL [número] [nome] - 15,65
 
-ASP OFICIAL 05378800 Pedro Filipe Roberto Medeiro Batardo - 14,92
+ASP OFICIAL [número] [nome] - 14,92
 
-ASP OFICIAL 11422004 Douglas Clemente Ferreira - 13,62
+ASP OFICIAL [número] [nome] - 13,62
 
 Estes Oficiais contam a antiguidade desde 08 de Fevereiro de 2011, data a partir da qual lhes são devidos os respectivos vencimentos no posto.
 

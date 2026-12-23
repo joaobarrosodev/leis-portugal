@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação (extrato) n.º 66/2026/2
 
-Torna-se público que o Aviso n.º 1176/2026/2, publicado no Diário da República, 2.ª série, n.º 14, de 21 de janeiro de 2026, foi publicado com lapsos, pelo que vimos pelo presente proceder à sua retificação. Assim, onde se lê «[...] José Henriques Soares, Dr., como Dirigente Intermédio de 3.º Grau da Unidade de Conservação» deve ler-se «[...] José Henriques Soares, Dr., como Chefe da Divisão de Conservação e Administração Direta» e onde se lê «[...] Jorge António Vieira Gomes, Dra. [...]» deve ler-se «[...] Jorge António Vieira Gomes, Dr. [...]».
+Torna-se público que o Aviso n.º 1176/2026/2, publicado no Diário da República, 2.ª série, n.º 14, de 21 de janeiro de 2026, foi publicado com lapsos, pelo que vimos pelo presente proceder à sua retificação. Assim, onde se lê «[...] [nome], Dr., como Dirigente Intermédio de 3.º Grau da Unidade de Conservação» deve ler-se «[...] [nome], Dr., como Chefe da Divisão de Conservação e Administração Direta» e onde se lê «[...] [nome], Dra. [...]» deve ler-se «[...] [nome], Dr. [...]».
 
 22 de janeiro de 2026. - O Presidente da Câmara Municipal, Alexandre Almeida, Dr.
 

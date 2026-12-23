@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:130835086:por
 title: Despacho n.º 3863-F/2020
 short_title: null
-summary: Designa, em regime de substituição, o licenciado Hugo Alberto Cordeiro Lobo para exercer o cargo de vogal do conselho
-  diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
+summary: Designa, em regime de substituição, o licenciado [nome] para exercer o cargo de vogal do conselho diretivo do Instituto
+  de Financiamento da Agricultura e Pescas, I. P.
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Nos termos do disposto nos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https
 
 Assim, ao abrigo do artigo 19.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua atual redação, conjugado com o artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, e com o n.º 1 do artigo 5.º do [Decreto-Lei n.º 195/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2012-175334), de 23 de agosto, na sua redação atual, determina-se:
 
-1 - Designar, em regime de substituição, o licenciado Hugo Alberto Cordeiro Lobo para exercer o cargo de vogal do conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P., uma vez que possui os requisitos legalmente exigidos, a competência técnica, a experiência profissional e formação adequadas ao exercício do cargo, conforme resulta da nota curricular publicada em anexo ao presente despacho e do qual faz parte integrante.
+1 - Designar, em regime de substituição, o licenciado [nome] para exercer o cargo de vogal do conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P., uma vez que possui os requisitos legalmente exigidos, a competência técnica, a experiência profissional e formação adequadas ao exercício do cargo, conforme resulta da nota curricular publicada em anexo ao presente despacho e do qual faz parte integrante.
 
 2 - O presente despacho produz efeitos a 28 de março de 2020.
 
@@ -120,36 +122,6 @@ Assim, ao abrigo do artigo 19.º da [Lei n.º 3/2004](https://diariodarepublica.
 
 Nota curricular
 
-1 - Dados pessoais:
-
-Hugo Alberto Cordeiro Lobo
-
-Data de Nascimento [data]
-
-2 - Habilitações académicas:
-
-Licenciatura em Economia pela Faculdade de Economia da Universidade Nova - 1998
-
-3 - Experiência profissional (principais funções exercidas):
-
-Técnico Superior do Gabinete de Planeamento e Políticas do Ministério da Agricultura, desde novembro de 2019 até ao presente - Acompanhamento da preparação do Plano Estratégico da Política Agrícola Comum (PEPAC), no âmbito do processo de revisão da Política Agrícola Comum (PAC pós-2020);
-
-Membro do Conselho Fiscal da EDIA - Empresa de Desenvolvimento e Infraestruturas do Alqueva, S. A., desde outubro de 2019;
-
-Chefe do Gabinete do Secretário de Estado da Agricultura e Alimentação, de janeiro de 2019 até outubro de 2019;
-
-Adjunto do Gabinete do Ministro da Agricultura, das Florestas e do Desenvolvimento Rural, de janeiro de 2016 até janeiro de 2019 - Acompanhamento da área orçamental do Ministério e a ligação às áreas tuteladas diretamente pelo Ministro, incluindo a EDIA, e aos Gabinetes dos Secretários de Estado;
-
-Técnico Superior do Gabinete de Planeamento e Políticas do Ministério da Agricultura e do Mar (Direção de Serviços de Competitividade - Divisão de Mercados Agrícolas), de dezembro de 2012 a dezembro de 2015 - Representação regular do Ministério nos Comités de Organização Comum de Mercados Agrícolas, em Bruxelas; Preparação de reuniões da Plataforma de Acompanhamento das Relações na Cadeia Alimentar; Contributo Técnico na elaboração de Legislação Nacional relativa ao setor agrário;
-
-Técnico Superior do Instituto de Financiamento de Agricultura e Pescas, I. P., de julho de 2011 a novembro de 2012 - Gestão de processos de pagamento do Programa de Apoio Promoção de Vinhos em Mercados de Países Terceiros;
-
-Técnico Superior do Instituto de Desporto de Portugal, I. P, de novembro de 2009 a julho de 2011 - Gestão Financeira e Orçamental; Responsável pelos Centros de Custos do Departamento de Medicina Desportiva e Direções Regionais; Colaboração na Gestão Patrimonial;
-
-Técnico Superior do Instituto Nacional de Intervenção e Garantia Agrícola, I. P., de fevereiro de 2000 a outubro de 2009 - Gestão de diferentes instrumentos da PAC, designadamente regime de quotas leiteiras e Medidas de Mercado: Intervenção Pública, Armazenagem Privada;
-
-Gestor de Serviços na Hortoguia, Lda., de janeiro de 1999 a janeiro de 2000;
-
-Estagiário no Departamento Financeiro da Companhia de Seguros Abeille Vie, de junho a outubro de 1998.
+[…]
 
 313148506

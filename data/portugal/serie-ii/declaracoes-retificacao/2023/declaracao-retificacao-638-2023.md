@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Considerando que o [Edital n.º 1270/2023](https://diariodarepublica.pt/dr/detal
 
 Assim, no ponto v do [Edital n.º 1270/2023](https://diariodarepublica.pt/dr/detalhe/edital/1270-2023-215798910), na composição do júri, onde se lê:
 
-«Doutora Maria do Céu Patrão Neves, Professora Catedrática, Faculdade de Ciências e Tecnologia da Universidade dos Açores;»
+«Doutora [nome], Professora Catedrática, Faculdade de Ciências e Tecnologia da Universidade dos Açores;»
 
 deve ler-se:
 
-«Doutora Maria do Céu Patrão Neves, professora catedrática, Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;»
+«Doutora [nome], professora catedrática, Faculdade de Ciências Sociais e Humanas da Universidade dos Açores;»
 
 19 de julho de 2023. - O Diretor, Prof. Doutor Luís Baptista.
 

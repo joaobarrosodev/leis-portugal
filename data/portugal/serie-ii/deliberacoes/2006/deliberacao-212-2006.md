@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 212/2006. - Competências - delegações e subdelegações. - 1 - Ao abrigo do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 27 de Janeiro de 2006, deliberou:
 
-a) Delegar no 2.º comandante, capitão-de-mar-e-guerra João Carlos Beleza Gonçalves Vaz, a competência para autorizar despesas, no âmbito do Comando da Zona Marítima dos Açores:
+a) Delegar no 2.º comandante, capitão-de-mar-e-guerra [nome], a competência para autorizar despesas, no âmbito do Comando da Zona Marítima dos Açores:
 
 1) Com locação e aquisição de bens e serviços, até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 
@@ -108,4 +110,4 @@ b) Autorizar a subdelegação da competência referida na alínea a), subalínea
 
 2 - Esta deliberação produz efeitos a partir da presente data.
 
-27 de Janeiro de 2006. - O Conselho Administrativo: Fernando Delfim Guimarães Tavares de Almeida, CALM, presidente - Febo Nuno de Oliveira Vargas de Matos, CMG, vogal - João Carlos Dias Carvalho, CTEN/AN, vogal - António Pedro Mesquita Bernardino, 1TEN AN, secretário.
+27 de Janeiro de 2006. - O Conselho Administrativo: [nome], CALM, presidente - [nome], CMG, vogal - [nome], CTEN/AN, vogal - [nome], 1TEN AN, secretário.

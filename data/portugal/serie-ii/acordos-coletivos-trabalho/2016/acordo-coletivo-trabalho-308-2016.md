@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,9 +117,9 @@ Dr. José Manuel Borges da Silva, Presidente da Câmara Municipal de Nelas;
 
 Pelo Sindicato - STAL - Sindicato dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Manuel Lopes Catalino, Membro da Direção Nacional;
+[nome], Membro da Direção Nacional;
 
-João Carlos Lopes Serra, Membro da Direção Nacional.
+[nome], Membro da Direção Nacional.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -635,7 +637,7 @@ José Manuel Borges da Silva, Presidente da Câmara Municipal de Nelas.
 
 Pela Associação Sindical:
 
-José Manuel Lopes Catalino e João Carlos Lopes Serra, ambos na qualidade de membros da Direção Nacional mandatados nos termos conjugados dos artigos n.os 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], ambos na qualidade de membros da Direção Nacional mandatados nos termos conjugados dos artigos n.os 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 30 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 170/ 2016, a fls. 27, do Livro n.º 2.
 

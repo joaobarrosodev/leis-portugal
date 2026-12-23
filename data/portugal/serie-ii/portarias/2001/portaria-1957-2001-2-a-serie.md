@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Portaria n.º 1957/2001 (2.ª série)
 
-Portaria n.º 1957/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o CAP TOCART Q (045101-A) Rui Alberto Gama Barbosa (BA 1) seja promovido ao posto de major (quadro de oficiais TOCART), nos termos do n.º 1 do artigo 184.º e da alínea c) do artigo 217.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º e na alínea c) do n.º 1 do artigo 218.º do mesmo Estatuto e na alínea c) do n.º 1 do artigo 289.º do EMFAR aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, atento o disposto no artigo 29.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho. Preenche a vaga deixada em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ Tocart (017996-F) João Luís Rosa de Oliveira, verificada em 1 de Maio de 2000. Contam a antiguidade e os efeitos administrativos desde 1 de Maio de 2000. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Portaria n.º 1957/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o CAP TOCART Q ([número]) [nome] (BA 1) seja promovido ao posto de major (quadro de oficiais TOCART), nos termos do n.º 1 do artigo 184.º e da alínea c) do artigo 217.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º e na alínea c) do n.º 1 do artigo 218.º do mesmo Estatuto e na alínea c) do n.º 1 do artigo 289.º do EMFAR aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, atento o disposto no artigo 29.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho. Preenche a vaga deixada em aberto no respectivo quadro especial pela promoção ao posto imediato do [nome] ([número]) [nome], verificada em 1 de Maio de 2000. Contam a antiguidade e os efeitos administrativos desde 1 de Maio de 2000. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 24 de Outubro de 2001. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, tenente-general.

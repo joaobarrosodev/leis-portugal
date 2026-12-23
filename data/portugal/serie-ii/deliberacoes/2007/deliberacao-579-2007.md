@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2683473:por
 title: Deliberação n.º 579/2007
 short_title: null
-summary: Nomeação de Elsa Vitória Romão dos Reis Fernandes como enfermeira do nível 1
+summary: Nomeação de [nome] como enfermeira do nível 1
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 579/2007
 
-Por deliberação do conselho de administração de 28 de Fevereiro de 2007, Elsa Vitória Romão dos Reis Fernandes foi nomeada, precedendo concurso interno geral de ingresso, enfermeira do nível 1, escalão 1, índice 128, obtida que foi a confirmação de cabimento orçamental da Direcção-Geral do Orçamento, de acordo com o disposto no n.º 3 da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), de 18 de Maio, considerando-se exonerada do cargo que ocupava a partir da data da aceitação do termo de posse.
+Por deliberação do conselho de administração de 28 de Fevereiro de 2007, [nome] foi nomeada, precedendo concurso interno geral de ingresso, enfermeira do nível 1, escalão 1, índice 128, obtida que foi a confirmação de cabimento orçamental da Direcção-Geral do Orçamento, de acordo com o disposto no n.º 3 da [Resolução do Conselho de Ministros n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2002-158647), de 18 de Maio, considerando-se exonerada do cargo que ocupava a partir da data da aceitação do termo de posse.
 
 6 de Março de 2007. - O Vogal Executivo, António Augusto Paul.

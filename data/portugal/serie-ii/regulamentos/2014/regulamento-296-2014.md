@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2231,7 +2233,7 @@ Este Regulamento entra em vigor 15 dias após a sua publicação no Diário da R
 
 ## ANEXO I — Valores Limite de Emissão
 
-Com exceção dos casos particulares a definir pela AS, as águas residuais industriais descarregadas na rede de coletores municipais, por qualquer Utilizador Industrial, não podem conter quaisquer das substâncias indicadas na tabela seguinte, em concentrações superiores, para cada substância, ao Valor Máximo Admissível - VMA indicado:
+Com exceção dos casos particulares a definir pela AS, as águas residuais industriais descarregadas na rede de coletores municipais, por qualquer Utilizador Industrial, não podem conter quaisquer das substâncias indicadas na tabela seguinte, em concentrações superiores, para cada substância, ao Valor [nome] - VMA indicado:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2014/07/131000000/1786817890.pdf)
 

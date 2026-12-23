@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1002/2024/2
 
-Por ter saído com inexatidão, retifica-se o Despacho n.º 12663/2024, publicado no Diário da República, 2.ª série, n.º 206, de 23 de outubro de 2024, referente à autorização da celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, para a categoria/carreira de assistente técnico do mapa de pessoal da Escola Superior de Enfermagem de Lisboa, com Gabriel António Gomes Buga, com efeitos a 1 de julho de 2024, ficando posicionado na 1.ª posição remuneratória da categoria de assistente técnico e nível remuneratório 7 da tabela remuneratória única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro.
+Por ter saído com inexatidão, retifica-se o Despacho n.º 12663/2024, publicado no Diário da República, 2.ª série, n.º 206, de 23 de outubro de 2024, referente à autorização da celebração de contrato de trabalho em funções públicas por tempo indeterminado, em período experimental, para a categoria/carreira de assistente técnico do mapa de pessoal da Escola Superior de Enfermagem de Lisboa, com [nome], com efeitos a 1 de julho de 2024, ficando posicionado na 1.ª posição remuneratória da categoria de assistente técnico e nível remuneratório 7 da tabela remuneratória única, aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro.
 
 Onde se lê «foi autorizada a celebração de três contratos de trabalho em funções públicas» deve ler-se «foi autorizada a celebração de contrato de trabalho em funções públicas» e onde se lê «ficando posicionadas na 1.ª posição Remuneratória» deve ler-se «ficando posicionado na 1.ª posição remuneratória».
 

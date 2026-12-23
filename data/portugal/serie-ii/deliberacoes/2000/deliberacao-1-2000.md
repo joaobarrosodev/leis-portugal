@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1/2000. - Por deliberação da comissão directiva do INOFOR - Instituto para a Inovação na Formação de 29 de Outubro de 1999:
 
-Ana Maria de Oliveira Antunes da Silva Santos - nomeda, precedendo concurso, assessora principal da carreira técnica superior do quadro de pessoal do INOFOR, por urgente conveniência de serviço, com efeitos a partir de 1 de Novembro de 1999.
+[nome] - nomeda, precedendo concurso, assessora principal da carreira técnica superior do quadro de pessoal do INOFOR, por urgente conveniência de serviço, com efeitos a partir de 1 de Novembro de 1999.
 
 2 de Novembro de 1999. - A Directora do Departamento de Gestão de Recursos Humanos e Financeiros, Elsa Morais Garcia Nunes.

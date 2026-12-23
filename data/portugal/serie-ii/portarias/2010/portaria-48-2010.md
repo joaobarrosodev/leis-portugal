@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2365721:por
 title: Portaria n.º 48/2010
 short_title: null
-summary: Promoção ao posto de TCOR dos MAJ TOCART 043601-B, Manuel José Batista Ferreira Querido e do MAJ TOCART 045108-J,
-  Rui Inácio Campos de Lima Almeida
+summary: Promoção ao posto de TCOR dos MAJ TOCART [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,16 +102,16 @@ Quadro de oficiais TOCART:
 
 Tenente-coronel:
 
-MAJ TOCART ADCN 043601-B, Manuel José Batista Ferreira Querido, IASFA.
+MAJ TOCART ADCN [número], [nome], IASFA.
 
-MAJ TOCART Q 045108-J, Rui Inácio Campos de Lima Almeida, BA6.
+MAJ TOCART Q [número], [nome], BA6.
 
-O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCART 045061-J, João Fernando Rodrigues Vilares, verificada em 18NOV09.
+O primeiro-oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCART [número], [nome], verificada em 18NOV09.
 
 Contam a antiguidade e os efeitos administrativos desde 18NOV09.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-Ministério da Defesa Nacional, 18 de Novembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 18 de Novembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202774407

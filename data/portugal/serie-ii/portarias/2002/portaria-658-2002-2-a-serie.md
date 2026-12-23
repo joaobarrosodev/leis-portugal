@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -126,31 +128,31 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Mário Luís Maia Condessa.
+[nome].
 
-José António Louro Vicente.
+[nome].
 
 Representantes dos agricultores:
 
-Rodrigo Manuel Rasquilho Vieira Babo.
+[nome].
 
-Joaquim José Parracho Ribeirinho.
+[nome].
 
 Representante das associações de defesa do ambiente:
 
-Miguel Pestana Bastos.
+[nome].
 
 Autarca de freguesia:
 
-Francisco Miguéns de Almeida.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-Joaquim Fernando Pinheiro Brito.
+[nome].
 
 Representante do Instituto da Conservação da Natureza e da Biodiversidade:
 
-João Mário Vieira Pragana.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1146/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1146-2009-2598671), publicado em 2009-11-02.
 

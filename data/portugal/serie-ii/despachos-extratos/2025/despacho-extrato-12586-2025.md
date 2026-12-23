@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -115,46 +117,46 @@ Lista 280/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Izamara Cristina Millnitz | 30/05/1995 |
-| Rodrigo Lopes de Paula | 04/03/1986 |
-| Renata Cabral de Castro | 22/03/1977 |
-| Patrick Luã Pereira Barbosa | 12/12/1996 |
-| Leticia Souza Alves | 11/01/1985 |
-| Maria Eduarda Costa Torre Guimaraes | 28/06/2002 |
-| Ian Torres Camargo | 09/01/2005 |
-| Cleberton Reiz | 09/05/1991 |
-| Magali Teixeira de Jesus Oliveira | 27/12/1965 |
-| Valdinei Domingos dos Santos | 11/10/1969 |
-| Luis Carlos Kriewall Filho | 24/05/1987 |
-| Joao Vitor da Silva Bonadiman | 29/07/1996 |
-| Daniela Bastos da Silva Idehen | 08/10/1983 |
-| Fabiana de Lima Batista | 19/05/1978 |
-| Aminadabe Rodrigues da Silva | 05/04/1992 |
-| Mateus dos Santos Dal Pra | 18/04/1993 |
-| Jonathas Teles de Oliveira | 09/04/1985 |
-| Cleber Martins de Carvalho | 17/11/1989 |
-| Gabriel Ribeiro | 25/02/1994 |
-| Sergio Augusto Jacintho | 08/03/1975 |
-| Thaynna dos Santos Amaral Alves | 02/11/1990 |
-| Adriana Paes Florencio | 10/08/1989 |
-| Charles Vinicio de Souza | 31/03/1982 |
-| Danieli dos Santos Souza | 18/10/1980 |
-| Alex Samuel Miranda | 11/08/1985 |
-| Aline Moreira Soares | 10/09/1983 |
-| Brasilina Felizarda Belfort | 03/02/1956 |
-| Alik Rosa Rodrigues | 18/10/1998 |
-| Claudio Roberto da Silva Filho | 31/07/1990 |
-| Vanderlucia Viana Silva | 05/05/1977 |
-| Priscila Carvalho Pereira Morais de Brito | 14/03/1988 |
-| Eduardo Cardoso Vidigal | 01/03/1996 |
-| Daniela de Andrade Mota | 18/10/1994 |
-| Nathalia Gomes de Mattos Lorena Dias | 03/09/1985 |
-| Marco Antonio Brito Borba Júnior | 08/09/1994 |
-| Samuel Igor dos Santos Carneiro | 07/11/1998 |
-| Nicole Cristina Fernandes Leite | 24/05/1989 |
-| Ivoneti Kempim | 26/10/1993 |
-| Samila Batista Colodetti | 17/02/1992 |
-| Mayara Gonçalves Costa Melo | 01/09/1997 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 > Retificado pelo/a [Declaração de Retificação n.º 479/2026/2 - Diário da República n.º 107/2026, Série II de 2026-06-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/479-2026-1129302339), com efeitos a partir de 2025-10-28.
 

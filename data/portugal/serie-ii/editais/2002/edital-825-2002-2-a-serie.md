@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,10 +138,10 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais:
 
-Doutor António Dias Figueiredo, professor catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Carlos Fernando da Silva Ramos, professor-coordenador do Departamento de Engenharia Informática do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+Doutor [nome], professor-coordenador do Departamento de Engenharia Informática do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Doutor António Dourado Correia, professor catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
 14 de Maio de 2002. - O Presidente, José Manuel Torres Farinha.

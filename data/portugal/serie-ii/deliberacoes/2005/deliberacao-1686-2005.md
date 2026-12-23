@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1686/2005
 
-Deliberação n.º 1686/2005. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) verificou que está a ser comercializado pela firma LABIALFARMA - Laboratório de Biologia Alimentar e Farmacêutica, Lda., lotes do medicamento Bronxol Xarope 6 mg/ml, com o registo no INFARMED n.º 5161690, que foram libertados para o mercado apresentando resultados para o valor de pH do produto acabado fora da especificação autorizada, em sede de autorização de introdução no mercado (AIM);
+Deliberação n.º 1686/2005. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) verificou que está a ser comercializado pela firma LABIALFARMA - Laboratório de Biologia Alimentar e Farmacêutica, Lda., lotes do medicamento [nome] 6 mg/ml, com o registo no INFARMED n.º 5161690, que foram libertados para o mercado apresentando resultados para o valor de pH do produto acabado fora da especificação autorizada, em sede de autorização de introdução no mercado (AIM);
 
 Considerando que a situação descrita foi detectada durante uma acção de inspecção ao fabricante LABIALFARMA - Laboratório de Biologia Alimentar e Farmacêutica, Lda., tendo a equipa de técnicos com funções de inspecção sido informada da situação descrita por meio de cedência dos respectivos boletins de análise e certificados de libertação de lote;
 
@@ -106,7 +108,7 @@ Considerando que a firma LABIALFARMA - Laboratório de Biologia Alimentar e Farm
 
 Considerando que em face do exposto se verifica o não cumprimento das boas práticas de fabrico, designadamente quanto à libertação e comercialização de medicamentos, não respeitando as especificações da AIM:
 
-O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea h), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e com fundamento nas disposições conjugadas dos artigos 5.º do [Decreto-Lei n.º 92/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2005-220551), de 7 de Junho, e 65.º, alínea a), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a suspensão por 90 dias da AIM do medicamento Bronxol Xarope, 6 mg/ml, cujo titular de AIM é a sociedade LABIALFARMA - Laboratório de Biologia Alimentar e Farmacêutica, Lda., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da referida AIM.
+O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea h), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e com fundamento nas disposições conjugadas dos artigos 5.º do [Decreto-Lei n.º 92/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2005-220551), de 7 de Junho, e 65.º, alínea a), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a suspensão por 90 dias da AIM do medicamento [nome], 6 mg/ml, cujo titular de AIM é a sociedade LABIALFARMA - Laboratório de Biologia Alimentar e Farmacêutica, Lda., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da referida AIM.
 
 A presente deliberação deve ser notificada à sociedade LABIALFARMA - Laboratório de Biologia Alimentar e Farmacêutica, Lda.
 

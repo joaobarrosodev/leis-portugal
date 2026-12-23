@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1835/2009
 
 Para os devidos efeitos, rectifica-se o aviso n.º 10148/2009, publicado na 2.ª série do Diário da República n.º 101 de 26.05.2009.
 
-Assim onde se lê: "... Alfredo Gomes Borges; deve ler-se"... Alfredo Gomes Borges Silva
+Assim onde se lê: "... [nome]; deve ler-se"... [nome]
 
 9 de Julho de 2009. - O Director do Departamento Municipal de Recursos Humanos, por subdelegação de competências, José Pinto Ferreira.
 

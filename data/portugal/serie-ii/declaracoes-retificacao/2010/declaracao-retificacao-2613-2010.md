@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Assistente operacional - Auxiliar de serviços de refeitório/bar (um lugar)
 
 Lista unitária de ordenação final homologada
 
-Maria Camila Barros Nogueira - 14,4 valores.
+[nome] - 14,4 valores.
 
-Maria da Glória Oliveira Magalhães - 13,6 valores.
+[nome] - 13,6 valores.
 
-Cecília Maria Bessa Magalhães Cardoso - 12,8 valores.
+[nome] - 12,8 valores.
 
-Cristina Alexandra Silva Pinto - 12,8 valores.
+[nome] - 12,8 valores.
 
-Maria da Glória Pinheiro Martins - 12,8 valores.
+[nome] - 12,8 valores.
 
 10 de Dezembro de 2010. - O Presidente da Câmara, Dr. Armindo José da Cunha Abreu.
 

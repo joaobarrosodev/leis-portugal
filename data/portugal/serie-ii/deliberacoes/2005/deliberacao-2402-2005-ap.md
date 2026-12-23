@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,26 +88,26 @@ Deliberação n.º 2402/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Centro de Saúde da Carvalhosa e Foz do Douro, Unidade de Foz do Douro:
 
-Carlos Miguel Cerqueira Saraiva - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
 Centro de Saúde da Carvalhosa e Foz do Douro, Unidade da Carvalhosa:
 
-Sónia Maria Martins Sousa Passos - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
-Centro de Saúde de Gondomar e Foz do Sousa, RRE Sete Caminhos:
+Centro de Saúde de Gondomar e Foz do Sousa, [nome]:
 
-Carla Isabel Neves Martins - início em 21 de Dezembro de 2004.
+[nome] - início em 21 de Dezembro de 2004.
 
-Fernanda Maria Santos Neves Oliveira - início em 21 de Dezembro de 2005.
+[nome] - início em 21 de Dezembro de 2005.
 
 Centro de Saúde de Penafiel e Termas de São Vicente, Unidade de Termas de São Vicente:
 
-Marta Luísa Ferreira Vieira - início em 19 de Janeiro de 2005.
+[nome] - início em 19 de Janeiro de 2005.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Maria Líbia Pereira Figueiredo - início em 26 de Janeiro de 2005.
+[nome] - início em 26 de Janeiro de 2005.
 
-Maria Teresa Fernandes Moreira Alves Carneiro - início em 26 de Janeiro de 2005.
+[nome] - início em 26 de Janeiro de 2005.
 
 25 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

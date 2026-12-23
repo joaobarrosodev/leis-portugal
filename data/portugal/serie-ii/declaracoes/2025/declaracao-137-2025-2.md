@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por eleição realizada no dia 11 de setembro de 2025:
 
-Dr. José Francisco Fonseca da Paz, Juiz Conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - eleito Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º, n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
+Dr. [nome], Juiz Conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - eleito Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º, n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
 
 11 de setembro de 2025. - O Presidente do Supremo Tribunal Administrativo, Jorge Miguel de Aragão Seia.
 

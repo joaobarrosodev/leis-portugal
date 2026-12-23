@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3751/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 28 de Julho de 2005 (não carece de fiscalização prévia do Tribunal de Contas):
 
-António Cândido Moreira Pinto, assistente hospitalar de cardiologia, do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho de dezassete horas e trinta minutos semanais, ao abrigo da alínea b) do n.º 1 do artigo 43.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, com início a 1 de Agosto de 2005, por um período de 12 meses.
+[nome], assistente hospitalar de cardiologia, do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho de dezassete horas e trinta minutos semanais, ao abrigo da alínea b) do n.º 1 do artigo 43.º da [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, com início a 1 de Agosto de 2005, por um período de 12 meses.
 
 19 de Outubro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

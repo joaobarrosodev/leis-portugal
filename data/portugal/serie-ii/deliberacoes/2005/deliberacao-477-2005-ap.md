@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 477/2005 - AP. - Por despacho do conselho de administração do Hospital de Sousa Martins, Guarda, de 15 de Dezembro de 2004, ratificado por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 7 de Janeiro de 2005:
 
-Sónia Marina Almeida Gonçalves, auxiliar de acção médica - celebrado contrato de trabalho a termo certo, com efeitos a 2 de Dezembro de 2004.
+[nome], auxiliar de acção médica - celebrado contrato de trabalho a termo certo, com efeitos a 2 de Dezembro de 2004.
 
 20 de Janeiro de 2005. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

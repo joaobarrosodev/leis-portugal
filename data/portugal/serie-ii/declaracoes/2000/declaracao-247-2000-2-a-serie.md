@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 247/2000 (2.ª série)
 
-Declaração n.º 247/2000 (2.ª série). - Declara-se que em 1 de Junho de 2000 foi convertida em definitiva a nomeação, em comissão de serviço, do auxiliar de segurança do Tribunal da Comarca de Pombal Manuel Gonçalves Mendes, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Declaração n.º 247/2000 (2.ª série). - Declara-se que em 1 de Junho de 2000 foi convertida em definitiva a nomeação, em comissão de serviço, do auxiliar de segurança do Tribunal da Comarca de [nome], ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Julho de 2000. - O Subdirector-Geral, António Simões Domingos Baptista.

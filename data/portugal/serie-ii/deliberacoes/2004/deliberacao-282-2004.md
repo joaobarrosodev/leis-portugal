@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 282/2004
 
-Deliberação n.º 282/2004. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do Código das Expropriações, aprovado pelo [Decreto-Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), de 18 de Setembro, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados e em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, e da [Resolução do Conselho de Ministros n.º 82/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/82-2003-692625), de 6 de Novembro, publicada em 28 de Novembro, no âmbito da distribuição de áreas e responsabilidade entre os membros do conselho de administração, aprovada através da Ordem de Serviço, n.º OS17/2003/CA, de 12 de Novembro, ao abrigo do artigo 7.º dos Estatutos do IEP, o conselho de administração, na sequência de deliberação tomada em reunião de 12 de Novembro de 2003, deliberou delegar no vice-presidente do conselho de administração do IEP, engenheiro António Manuel Serrano Pinelo, no âmbito da área de responsabilidade relativa às expropriações, as competências para a prática dos seguintes actos:
+Deliberação n.º 282/2004. - 1 - Nos termos conjugados do n.º 1 do artigo 35.º e do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, do Código das Expropriações, aprovado pelo [Decreto-Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), de 18 de Setembro, dos Estatutos do Instituto das Estradas de Portugal (IEP), aprovados e em anexo ao [Decreto-Lei n.º 227/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2002-425887), de 30 de Outubro, e da [Resolução do Conselho de Ministros n.º 82/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/82-2003-692625), de 6 de Novembro, publicada em 28 de Novembro, no âmbito da distribuição de áreas e responsabilidade entre os membros do conselho de administração, aprovada através da Ordem de Serviço, n.º OS17/2003/CA, de 12 de Novembro, ao abrigo do artigo 7.º dos Estatutos do IEP, o conselho de administração, na sequência de deliberação tomada em reunião de 12 de Novembro de 2003, deliberou delegar no vice-presidente do conselho de administração do IEP, engenheiro [nome], no âmbito da área de responsabilidade relativa às expropriações, as competências para a prática dos seguintes actos:
 
 a) Assinar o expediente, o despacho e a correspondência relativos a assuntos correntes e da gestão administrativa dos processos de expropriações, designadamente assinar todas e quaisquer notificações a que as entidades competentes estejam obrigadas;
 

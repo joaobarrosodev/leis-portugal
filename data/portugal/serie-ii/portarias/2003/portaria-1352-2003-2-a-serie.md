@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,12 +118,12 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ PILAV Q 062279-G, António Carlos da Costa Nascimento, COFA.
+MAJ PILAV Q [número], [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV 035198-K, Henrique Manuel Fernandes Henriques da Silva, verificada em 12 de Agosto de 2003.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV [número], [nome], verificada em 12 de Agosto de 2003.
 
 Conta a antiguidade e os efeitos administrativos desde 12 de Agosto de 2003.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-12 de Setembro de 2003. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, José Francisco Fernandes Nico, TGEN/PILAV.
+12 de Setembro de 2003. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 463/2026/2
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 12230/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12230-2026-1125313316), publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2026, retifica-se que onde se lê «Raquel Noémia Almeida Félix Almeida» deve ler-se «Raquel Noémia Félix Almeida Alexandre».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 12230/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/12230-2026-1125313316), publicado no Diário da República, 2.ª série, n.º 99, de 22 de maio de 2026, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 25 de maio de 2026. - O Presidente da Câmara Municipal, João Manuel dos Santos Lopes Gonçalves.
 

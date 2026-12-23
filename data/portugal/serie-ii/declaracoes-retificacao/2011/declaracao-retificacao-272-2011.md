@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Tendo-se verificado a existência de um lapso no aviso n.º 989/2011, publicado no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011, rectifica-se que no n.º 1 - Legislação aplicável -, para além da legislação indicada, o presente procedimento rege-se também pela [Lei n.º 12-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2010-292110), de 30 de Junho.
 
-18 de Janeiro de 2011. - Por Delegação do Presidente da Câmara, o Vereador, Hermínio Loureiro de Magalhães, Dr.
+18 de Janeiro de 2011. - Por Delegação do Presidente da Câmara, o Vereador, [nome], Dr.
 
 304262652

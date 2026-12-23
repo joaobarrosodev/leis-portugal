@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,10 +102,10 @@ Oficial TPAA RC:
 
 Tenente:
 
-ALF TPAA REFE-RC 091613-H, Sérgio Paulo Vieira Menino, ARQC.
+ALF TPAA REFE-RC [número], [nome], ARQC.
 
 Conta a antiguidade e os efeitos administrativos desde 25 de Janeiro de 1993.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do artigo 6.º do [Decreto-Lei n.º 307/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-1991-674437), de 17 de Agosto.
 
-1 de Abril de 2004. - Por delegação do Chefe do Estado Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, João Manuel Mendes de Oliveira, TGEN/PILAV.
+1 de Abril de 2004. - Por delegação do Chefe do Estado Maior da Força Aérea, o Comandante do Pessoal da Força Aérea, [nome], TGEN/PILAV.

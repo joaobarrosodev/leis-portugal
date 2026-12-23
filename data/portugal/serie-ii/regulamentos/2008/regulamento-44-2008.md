@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -300,9 +302,9 @@ ccc) Infra-estruturas de Saneamento - Planta de Águas Residuais Domésticas e P
 
 ddd) Infra-estruturas de Gás - Traçado em Planta, identificada como desenho n.º 10.1, à escala 1/2000;
 
-eee) Infra-estruturas de Gás - Vala Efectuada em Pavimento para Tubagem em Polietileno, identificada como desenho n.º 10.2, s/ escala;
+eee) Infra-estruturas de Gás - [nome] em Pavimento para Tubagem em Polietileno, identificada como desenho n.º 10.2, s/ escala;
 
-fff) Infra-estruturas de Gás - Vala Efectuada em Terreno Natural para Tubagem em Polietileno, identificada como desenho n.º 10.3, s/ escala;
+fff) Infra-estruturas de Gás - [nome] em Terreno Natural para Tubagem em Polietileno, identificada como desenho n.º 10.3, s/ escala;
 
 ggg) Infra-estruturas de Electricidade/ Telecomunicações - Rede de Distribuição em Média Tensão (existente e proposta) - Localização de Postos de Seccionamento e Transformação (existentes e propostos), identificada como desenho n.º 11.1, à escala 1/2000;
 
@@ -366,7 +368,7 @@ Nas áreas integradas na Reserva Agrícola Nacional (RAN), identificadas como ta
 
 1 - O Parque Natural da Ria Formosa instituído pelo [Decreto-Lei n.º 373/87](https://diariodarepublica.pt/dr/detalhe/decreto-lei/373-1987-498153), de 9 de Dezembro tem como objectivos:
 
-a) A preservação, conservação e defesa do sistema lagunar do Sotavento Algarvio;
+a) A preservação, conservação e defesa do sistema lagunar do [nome];
 
 b) A protecção da fauna e flora específicas da região e das espécies migratórias e dos habitats respectivos de uma e de outra;
 
@@ -394,7 +396,7 @@ e) O ordenamento e a disciplina das actividades recreativas na região, nomeadam
 
 ###### Artigo 11º — Rede Rodoviária
 
-A rede rodoviária é constituída pelo troço da antiga EN 125 que, de acordo com o [Decreto-Lei n.º 222/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1998-424689) de 17 de Julho, corresponde actualmente à Estrada Regional 125 (ER 125). O dimensionamento deste espaço-canal regional é definido pela plataforma das vias que o compõem e por uma faixa adjacente com a largura de 50 metros, medidos para cada lado do eixo da via.
+A rede rodoviária é constituída pelo troço da antiga EN 125 que, de acordo com o [Decreto-Lei n.º 222/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1998-424689) de 17 de Julho, corresponde actualmente à Estrada [morada] (ER 125). O dimensionamento deste espaço-canal regional é definido pela plataforma das vias que o compõem e por uma faixa adjacente com a largura de 50 metros, medidos para cada lado do eixo da via.
 
 ###### Artigo 12º — Rede Ferroviária
 

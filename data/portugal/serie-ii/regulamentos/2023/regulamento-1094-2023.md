@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O presente regulamento aplica-se a todos os pais e encarregados de educação de
 
 1 - O pagamento da utilização das C.A.F., deverá ser efetuado no próprio mês de prestação do serviço, por transferência bancária ou Mbway, até ao dia 8 de cada mês. Não se efetuam pagamentos em numerário na Junta de Freguesia.
 
-2 - Transferência Bancária deverá ser feita através do IBAN: PT50 5180 0006 0000 0604 537 76 da CCAM, enviando comprovativo da mesma à Junta de Freguesia, com a indicação do nome da criança ou por MBWAY para o n.º 966 122 512.
+2 - Transferência Bancária deverá ser feita através do IBAN: [número] 76 da CCAM, enviando comprovativo da mesma à Junta de Freguesia, com a indicação do nome da criança ou por MBWAY para o n.º [número].
 
 3 - O atraso na liquidação da mensalidade por mais de 30 dias implica de imediato a suspensão da frequência das Atividades, até a regularização do pagamento.
 

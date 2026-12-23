@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Em cumprimento do disposto na alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que:
 
-Bruno Alexandre da Fonseca Santos denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, na categoria de Especialista de Informática, a partir de 14 de março de 2023.
+[nome] denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, na categoria de Especialista de Informática, a partir de 14 de março de 2023.
 
-Alcino Pereira dos Reis denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado em período experimental, na categoria de Técnico Superior, a partir de 01 de março de 2023.
+[nome] denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado em período experimental, na categoria de Técnico Superior, a partir de 01 de março de 2023.
 
-Sandra Cristina Teixeira Lopes denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado em período experimental, na categoria de Assistente Técnico, a partir de 15 de fevereiro de 2023.
+[nome] denunciou o Contrato de Trabalho em Funções Públicas por Tempo Indeterminado em período experimental, na categoria de Assistente Técnico, a partir de 15 de fevereiro de 2023.
 
 15 de março de 2023. - A Vice-Presidente para a Gestão Administrativa, Professora Helena Geirinhas Ramos.
 

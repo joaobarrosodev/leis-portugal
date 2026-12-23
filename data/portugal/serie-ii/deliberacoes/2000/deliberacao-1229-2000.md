@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ validation:
 
 Deliberação n.º 1229/2000. - Por deliberação do conselho de administração do INFARMED, exarada na acta n.º 547/II, de 24 de Março de 1999, e com fundamento em razões de saúde pública e como medida cautelar, foram suspensas, por um período de 90 dias, as AIM dos medicamentos contendo a substância nimesulida, nas seguintes formulações pediátricas:
 
-Nimed Pediátrico, suspensão oral a 1%, com o registo n.º 2142990;
+Nimed Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Nimed Júnior, granulado a 50 mg, com o registo n.º 9692111;
+[nome], granulado a 50 mg, com o registo n.º 9692111;
 
-Aulin Pediátrico, suspensão oral a 1%, com o registo n.º 2139590;
+Aulin Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Aulin Júnior, granulado a 50 mg, com o registo n.º 9696708;
+[nome], granulado a 50 mg, com o registo n.º 9696708;
 
 Donulide Pediátrico, com o registo n.º 2266096.
 
@@ -106,9 +108,9 @@ Em 20 de Agosto de 1999, e por se ter verificado que haviam sido omitidas na del
 
 Nimed Pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º 9692210;
 
-Aulin Pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º 9696815;
+Aulin Pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º [número];
 
-Nimesulida HPF Júnior, granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2771699;
+[nome], granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2771699;
 
 Donulide Pediátrico, granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2265890.
 
@@ -126,19 +128,19 @@ Considerando que actualmente existem duas deliberações de suspensão das AIM d
 
 Nos termos das disposições conjugadas dos artigos 15.º, n.º 1, alínea a), e 11.º, n.º 1, alínea e), todos do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção introduzida pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e ao abrigo do n.º 3.1 do despacho n.º 6099/2000 (2.ª série), de 8 de Fevereiro, do Secretário de Estado da Saúde, publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, o conselho de administração do INFARMED delibera renovar a suspensão por 90 dias das autorizações de introdução no mercado dos medicamentos contendo a substância nimesulida nas seguintes formulações pediátricas:
 
-Nimed Pediátrico, suspensão oral a 1%, com o registo n.º 2142990;
+Nimed Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Nimed Júnior, granulado com a dosagem de 50 mg, com o registo n.º 9692111;
+[nome], granulado com a dosagem de 50 mg, com o registo n.º 9692111;
 
-Aulin Pediátrico, suspensão oral a 1%, com o registo n.º 2139590;
+Aulin Pediátrico, suspensão oral a 1%, com o registo n.º [número];
 
-Aulin Júnior, granulado, com a dosagem de 50 mg, com o registo n.º 9696708;
+[nome], granulado, com a dosagem de 50 mg, com o registo n.º 9696708;
 
 Nimed Pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º 9692210;
 
-Aulin Pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º 9696815;
+Aulin Pediátrico, supositórios, com a dosagem de 50 mg, na apresentação em embalagens de 10 unidades, com o registo n.º [número];
 
-Nimesulida HPF Júnior, granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2771699;
+[nome], granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2771699;
 
 Donulide Pediátrico, granulado, com a dosagem de 50 mg, na apresentação em embalagens de 20 unidades, com o registo n.º 2265890.
 

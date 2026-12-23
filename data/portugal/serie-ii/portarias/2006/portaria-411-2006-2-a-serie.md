@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Portaria n.º 411/2006 (2.ª série). - Por portaria de 25 de Janeiro de 2006 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, em execução do acórdão de 23 de Outubro de 2003 do Tribunal Central Administrativo, e nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea e), e 242.º do referido Estatuto, o seguinte militar:
 
-TCOR QEO REF 19913264, Joaquim Sabino Reino.
+TCOR QEO REF [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 1 de Janeiro de 1997, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 3, índice 530, da estrutura remuneratória do novo posto, nos termos do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR QEO 38312261, José Augusto Nogueira Ribeiro.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR QEO [número], [nome].
 
 Transita para a situação de reserva por limite de idade no novo posto (57 anos) em 13 de Dezembro de 2000. Manteve-se ao serviço na situação de reserva activa até 1 de Setembro de 2002. Fica sem efeito a sua passagem à situação de reserva em 13 de Dezembro de 1999. Mantém a passagem à situação de reforma em 2 de Setembro de 2002.
 

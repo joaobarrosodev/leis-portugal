@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,78 +88,78 @@ Portaria n.º 1828/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Classe de marinha:
 
-20291, 2TEN Francisco Moisés Soares de Almeida.
+[número], 2TEN [nome].
 
-500987, 2TEN Alcino Bernardino Santos.
+[número], 2TEN [nome].
 
-21491, 2TEN Paulo Alexandre Costa Ramos.
+[número], 2TEN [nome].
 
-25190, 2TEN Rui Miguel Pinto da Silva.
+[número], 2TEN [nome].
 
-22191, 2TEN António Jorge Oliveira Marques.
+[número], 2TEN [nome].
 
-25591, 2TEN Rui Manuel Mendes Saraiva.
+[número], 2TEN [nome].
 
-61090, 2TEN Artur Manuel Mateus Pires.
+[número], 2TEN [nome].
 
-22791, 2TEN Rodrigo Gonzales dos Paços.
+[número], 2TEN [nome].
 
-25290, 2TEN Jorge Miguel Morais Chumbo.
+[número], 2TEN [nome].
 
-25490, 2TEN Pedro Manuel Cruz dos Santos Jorge.
+[número], 2TEN [nome].
 
-25090, 2TEN Pedro Miguel Bastos Afonso dos Santos Serafim.
+[número], 2TEN [nome].
 
-24090, 2TEN Ricardo Manuel Correia Guerreiro.
+[número], 2TEN [nome].
 
-24490, 2TEN Mário António Fonte Domingues.
+[número], 2TEN [nome].
 
-22990, 2TEN António Pedro Nolasco Crespo.
+[número], 2TEN [nome].
 
-24690, 2TEN Pedro José Clara Aires de Castro.
+[número], 2TEN [nome].
 
-24890, 2TEN João Carlos Lourenço Piedade.
+[número], 2TEN [nome].
 
-23891, 2TEN João Marco Figueiredo Antunes Severino Lourenço.
+[número], 2TEN [nome].
 
 Classe de administração naval:
 
-20091, 2TEN AN Nuno Sacchetti Viana Machado.
+[número], 2TEN AN [nome].
 
-22790, 2TEN AN José Mendes Cerdeira.
+[número], 2TEN AN [nome].
 
-21791, 2TEN AN Artur David Vitorino Gomes.
+[número], 2TEN AN [nome].
 
-22091, 2TEN AN Tiago Henriques Valente de Brito.
+[número], 2TEN AN [nome].
 
 Classe de fuzileiros:
 
-60090, 2TEN FZ José Eduardo Pinto Conde.
+[número], 2TEN FZ [nome].
 
 Classe de engenheiros navais:
 
-21091, 2TEN-MEC Paulo Manuel Marques da Silva Triunfante Martins.
+[número], 2TEN-MEC [nome].
 
-23691, 2TEN EN-AEL Francisco Maria da Câmara de Assunção.
+[número], 2TEN EN-AEL [nome].
 
-22391, 2TEN EN-AEL Luís Miguel Mendes Simões.
+[número], 2TEN EN-AEL [nome].
 
-851988, 2TEN EN-MEC David Gabriel Lamy Raposo.
+[número], 2TEN EN-MEC [nome].
 
-23490, 2TEN EN-MEC Roque Emanuel Rato Firmino.
+[número], 2TEN EN-MEC [nome].
 
-20991, 2TEN EN-AEL Bruno José Bergano Pica.
+[número], 2TEN EN-AEL [nome].
 
-21291, 2TEN EN-MEC José Mendes Correia dos Santos.
+[número], 2TEN EN-MEC [nome].
 
-20191, 2TEN-MEC Luís António Gorgulho Curado Chaveiro.
+[número], 2TEN-MEC [nome].
 
-20990, 2TEN EN-MEC José Paulo Vidinha Ferreira Marques Pires.
+[número], 2TEN EN-MEC [nome].
 
-21891, 2TEN EN-MEC Simeão José Barrela Tita.
+[número], 2TEN [nome].
 
 Estes oficiais satisfazem as condições gerais e especiais de promoção a que se referem, respectivamente, os artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2001, data a partir da qual contam a respectiva antiguidade e lhes é devido o vencimento do novo posto, de acordo com a alínea a) do n.º 1 do artigo 176.º e para os efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela seguinte ordem: na classe de marinha, à esquerda do 27189, primeiro-tenente José Manuel Varela Mendes, na classe de administração naval, à esquerda do 23390, primeiro-tenente Pedro Alexandre da Silva Melo, na classe de fuzileiros, à esquerda do 21090, primeiro-tenente Clemente Manuel Fernandes Gil, e na classe de engenheiros navais, à esquerda do 23190, primeiro-tenente David Joaquim Monteiro Pires.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela seguinte ordem: na classe de marinha, à esquerda do [número], primeiro-tenente [nome], na classe de administração naval, à esquerda do [número], primeiro-tenente [nome], na classe de fuzileiros, à esquerda do [número], primeiro-tenente [nome], e na classe de engenheiros navais, à esquerda do [número], primeiro-tenente [nome].
 
 23 de Outubro de 2001. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

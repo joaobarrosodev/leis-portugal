@@ -4,7 +4,7 @@ id: pt:dre:2020299:por
 title: Portaria n.º 733/2007
 short_title: null
 summary: Promove ao posto de subtenente da classe de técnicos superiores navais em regime de contrato a aspirante da classe
-  de técnicos superiores navais 9102306, Marta Sofia Jorge dos Santos
+  de técnicos superiores navais [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 733/2007
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente a aspirante da classe de técnicos superiores navais em regime de contrato 9102306, Marta Sofia Jorge dos Santos, que satisfaz as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º, e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 26 de Maio de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de subtenente a aspirante da classe de técnicos superiores navais em regime de contrato [número], [nome], que satisfaz as condições gerais de promoção fixadas e previstas no artigo 299.º, conjugado com o artigo 56.º, e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 26 de Maio de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9103106, subtenente da classe de técnicos superiores navais em regime de contrato Adriano Miguel Simões Mariano, e à direita do 9102606, subtenente da classe da técnicos superiores navais em regime de contrato Diogo Gustavo Henrique Morão Salvador.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos superiores navais em regime de contrato [nome], e à direita do [número], subtenente da classe da técnicos superiores navais em regime de contrato [nome].
 
 20 de Agosto de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

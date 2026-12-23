@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:182786111:por
 title: Deliberação n.º 551/2022
 short_title: null
-summary: Torna público que Sara Miriam Pisco Amaro denunciou o contrato de trabalho em funções públicas por tempo indeterminado
-  no período experimental
+summary: Torna público que [nome] denunciou o contrato de trabalho em funções públicas por tempo indeterminado no período
+  experimental
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Denúncia do contrato de trabalho em funções públicas no período experimental
 
-Ao abrigo do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a Técnica Superior Sara Miriam Pisco Amaro, denunciou o contrato de trabalho em funções públicas por tempo indeterminado no período experimental, que detinha com ACM, IP., nos termos do disposto nos artigos 303.º e n.º 1 do artigo 304.º do anexo à [Lei n.º 34/2014](https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901), com efeitos a 23 de abril de 2022.
+Ao abrigo do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que a Técnica Superior [nome], denunciou o contrato de trabalho em funções públicas por tempo indeterminado no período experimental, que detinha com ACM, IP., nos termos do disposto nos artigos 303.º e n.º 1 do artigo 304.º do anexo à [Lei n.º 34/2014](https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901), com efeitos a 23 de abril de 2022.
 
 04-04-2022. - O Vogal do Conselho Diretivo, José Reis.
 

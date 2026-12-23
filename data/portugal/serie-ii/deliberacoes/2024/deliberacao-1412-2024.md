@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Delegação de competências para assinatura digital qualificada através do car
 
 Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos e nos termos do n.º 7 do artigo 54.º da [Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/lei/96-2015-70025051), de 17 de agosto, o Conselho Diretivo do Instituto de Informática, I. P. delibera o seguinte:
 
-a) Delegar na Diretora do Departamento de Organização e Gestão de Pessoas, Helga Patrícia Fino da Silva Beirão Paulo e na Coordenadora da Área de Contratação Pública, Susana Cristina Gamito Fernandes Baptista a competência para, conjunta ou isoladamente, assinar eletronicamente, utilizando o Cartão do Cidadão, todos os documentos a submeter na plataforma eletrónica de contratação pública no âmbito dos procedimentos pré-contratuais incluindo convites, programas de procedimento, caderno de encargos, lista de erros e omissões e minutas de contrato;
+a) Delegar na Diretora do Departamento de Organização e Gestão de Pessoas, [nome] e na Coordenadora da Área de Contratação Pública, [nome] a competência para, conjunta ou isoladamente, assinar eletronicamente, utilizando o Cartão do Cidadão, todos os documentos a submeter na plataforma eletrónica de contratação pública no âmbito dos procedimentos pré-contratuais incluindo convites, programas de procedimento, caderno de encargos, lista de erros e omissões e minutas de contrato;
 
 b) Delegar nos membros do júri a competência para assinar eletronicamente, utilizando o Cartão do Cidadão, todos os documentos a submeter na plataforma eletrónica de contratação pública, de acordo com a competência fixada no artigo 69.º do Código dos Contratos Públicos e da que lhe seja delegada;
 

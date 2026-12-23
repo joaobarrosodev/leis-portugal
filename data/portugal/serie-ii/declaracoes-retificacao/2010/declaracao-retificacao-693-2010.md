@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 693/2010
 
-Por ter saído com inexactidão o aviso n.º 4747/2010, publicado no Diário da República, 2.ª série, n.º 46, de 8 de Março de 2010, rectifica-se que, a p. 10 129, onde se lê «Joaquim António Sousa Neves Ramos [...] (euro) 3 433,65» deve ler-se «Joaquim António Sousa Neves Ramos [...] (euro) 2 765,68».
+Por ter saído com inexactidão o aviso n.º 4747/2010, publicado no Diário da República, 2.ª série, n.º 46, de 8 de Março de 2010, rectifica-se que, a p. 10 129, onde se lê «[nome] [...] (euro) 3 433,65» deve ler-se «[nome] [...] (euro) 2 765,68».
 
 30 de Março de 2010. - O Vogal do Conselho Directivo, Norberto Sequeira da Rosa.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -455,7 +457,7 @@ d) Designação do tema ou assunto que contém.
 
 ###### Artigo 17.º — Organização do Sistema Contabilístico
 
-1 - A prática contabilística da Freguesia deve ser orientada pelos princípios orçamentais e contabilísticos, regras previsionais e regras orçamentais definidos no POCAL, SNC-AP, RFALEI, LEO e LCPA.
+1 - A prática contabilística da Freguesia deve ser orientada pelos princípios orçamentais e contabilísticos, regras previsionais e regras orçamentais definidos no POCAL, SNC-AP, RFALEI, [nome].
 
 2 - A aplicação do disposto no número anterior deve conduzir à obtenção de uma imagem verdadeira e apropriada da situação financeira e do desempenho orçamental.
 
@@ -505,7 +507,7 @@ e) No orçamento inicial, as importâncias a considerar nas rubricas “Remunera
 
 5 - Complementarmente, a Junta de Freguesia promove a formação contínua na área contabilística e financeira, de modo a assegurar que todos os envolvidos estejam atualizados em relação às melhores práticas e às obrigações legais, contribuindo assim para uma gestão financeira mais eficaz e eficiente.
 
-###### Artigo 20.º — Assunção de Compromissos
+###### Artigo 20.º — [nome]
 
 1 - Quando é assumido um compromisso têm de ser cumpridas, cumulativamente, as seguintes condições, respeitando a [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro:
 

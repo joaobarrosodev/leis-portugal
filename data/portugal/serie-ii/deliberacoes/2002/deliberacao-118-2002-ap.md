@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 118/2002 - AP. - Por deliberação do conselho de administração de 8 de Novembro de 2001:
 
-Maria Alexandra de Albuquerque André - nomeada técnica de diagnóstico e terapêutica de 2.ª classe, ramo de radiologia, do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Dezembro de 2001, precedendo concurso. (Não carece de visto do Tribunal de Contas.)
+[nome] - nomeada técnica de diagnóstico e terapêutica de 2.ª classe, ramo de radiologia, do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Dezembro de 2001, precedendo concurso. (Não carece de visto do Tribunal de Contas.)
 
 11 de Dezembro de 2001. - A Administradora-Delegada, Isabel Neves.

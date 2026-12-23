@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Preâmbulo
 
 O Agrupamento dos Centros de Saúde de Grande Lisboa II - Lisboa Oriental, adiante designado de ACES, é constituído pelos Centros de Saúde da Graça, Marvila, Olivais, Penha de França e São João, e iniciou a sua actividade como ACES em Março de 2009.
 
-O ACES tem uma área geográfica 25 km2 e presta cuidados de saúde a 20 freguesias: Castelo, Graça, Madalena, S. Cristovão e S. Lourenço, S. Miguel, S. Nicolau, S. Paulo, S. Vicente de Fora, Santiago, Santo Estêvão, Sé, Socorro, Marvila, Sta. Maria dos Olivais, Anjos, Pena, Penha de França, Beato, S. João e Sta. Engrácia; com uma população residente de 178.897 habitantes (Censos de 2001), e cerca de 214.000 utentes inscritos.
+O ACES tem uma área geográfica 25 km2 e presta cuidados de saúde a 20 freguesias: Castelo, Graça, Madalena, [nome], S. Miguel, S. Nicolau, S. Paulo, S. Vicente de Fora, Santiago, Santo Estêvão, Sé, Socorro, Marvila, Sta. Maria dos Olivais, Anjos, Pena, Penha de França, Beato, S. João e Sta. Engrácia; com uma população residente de 178.897 habitantes (Censos de 2001), e cerca de 214.000 utentes inscritos.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -872,31 +874,31 @@ O presente Regulamento entra em vigor no primeiro dia útil do mês seguinte ao 
 
 UCC Marvila-Olivais
 
-Av. João Paulo II, 1900 Lisboa
+Av. [morada] Lisboa
 
-UCSP Dasmaceno Monteiro
+UCSP [nome]
 
-Rua Damasceno Monteiro, 91-1.º, 1170-110 Lisboa
+Rua [morada]-1.º, [morada] Lisboa
 
 UCSP Marvila
 
-Rua Dr. Estevão Vasconcelos, 56, 1900-665 Lisboa
+Rua [morada], [morada] Lisboa
 
 UCSP Mónicas
 
-Travessa das Mónicas, 57-D, 1100-359 Lisboa
+Travessa [morada], [morada] Lisboa
 
 UCSP Olivais
 
-Alameda da Encarnação, 1800-192 Lisboa
+Alameda [morada] Lisboa
 
 UCSP Penha de França
 
-Rua Luís Moitinho da Silva, 5, 1170-201 Lisboa
+Rua [morada], [morada] Lisboa
 
 UCSP S. João
 
-Av. Afonso III, Lote 16, 1900-046 Lisboa
+Av. Afonso III, Lote 16, [morada] Lisboa
 
 UCSP S. Nicolau
 
@@ -904,14 +906,14 @@ Rua de S. Nicolau, 13-3.º, 1100-547 Lisboa
 
 USF Monte Pedral
 
-Rua Adolfo Coelho, 9, 1900-028 Lisboa
+Rua [morada], [morada] Lisboa
 
 USF S. João Evangelhista dos Lóios
 
-Rua Pedro José Pezerat, 11, 1950-239 Lisboa
+Rua [morada], [morada] Lisboa
 
 USP
 
-Av. Afonso III, n.º 16 - 6.º andar, 1900-046 Lisboa.
+Av. [morada] - 6.º andar, [morada] Lisboa.
 
 204714138

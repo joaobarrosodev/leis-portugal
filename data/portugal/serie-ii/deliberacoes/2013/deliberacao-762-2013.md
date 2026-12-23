@@ -6,7 +6,7 @@ short_title: null
 summary: Procedimento concursal comum para ocupação de três postos de trabalho na carreira/categoria de técnico de diagnóstico
   e terapêutica/técnico de 2.ª classe de radiologia - aviso n.º 17194/2010, publicado no Diário da República, n.º 169, 2.ª
   série, de 31 de agosto de 2010, celebrado contrato de trabalho em funções públicas por tempo indeterminado, com as trabalhadoras
-  Helena Carina e Isabel Maria Loureiro
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

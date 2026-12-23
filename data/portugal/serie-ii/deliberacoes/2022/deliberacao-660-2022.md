@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 660/2022
 
-O Conselho de Gestão do Instituto de Educação da Universidade de Lisboa, na sua reunião de 10 de maio de 2022, abrigo do disposto do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e de acordo com os artigos 39.º e 40.º dos Estatutos do Instituto de Educação publicados no Diário da República, 2.ª série, n.º 243, de 16 de dezembro de 2013, em anexo ao [Despacho n.º 16290/2013](https://diariodarepublica.pt/dr/detalhe/despacho/16290-2013-3648498) do Reitor da Universidade de Lisboa e dos artigos 44.º a 49.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, deliberou delegar, no seu Presidente, Professor Doutor Luís Miguel de Figueiredo Silva de Carvalho, a competência para fixar os planos específicos de pagamento das propinas que se enquadram no artigo 12.º do Regulamento de Propinas, aprovado pelo [Despacho n.º 5621/2015](https://diariodarepublica.pt/dr/detalhe/despacho/5621-2015-67324047), publicado no Diário da República, 2.ª série, n.º 102, de 7 de maio de 2015.
+O Conselho de Gestão do Instituto de Educação da Universidade de Lisboa, na sua reunião de 10 de maio de 2022, abrigo do disposto do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e de acordo com os artigos 39.º e 40.º dos Estatutos do Instituto de Educação publicados no Diário da República, 2.ª série, n.º 243, de 16 de dezembro de 2013, em anexo ao [Despacho n.º 16290/2013](https://diariodarepublica.pt/dr/detalhe/despacho/16290-2013-3648498) do Reitor da Universidade de Lisboa e dos artigos 44.º a 49.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, deliberou delegar, no seu Presidente, Professor Doutor [nome], a competência para fixar os planos específicos de pagamento das propinas que se enquadram no artigo 12.º do Regulamento de Propinas, aprovado pelo [Despacho n.º 5621/2015](https://diariodarepublica.pt/dr/detalhe/despacho/5621-2015-67324047), publicado no Diário da República, 2.ª série, n.º 102, de 7 de maio de 2015.
 
 10 de maio de 2022. - O Diretor, Prof. Doutor Luís Miguel de Figueiredo Silva de Carvalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1416,7 +1418,7 @@ iii) O número máximo de pisos é 2 com exceção de mais um piso destinado a c
 
 iv) Admite-se excecionalmente, a construção de 1 piso recuado no mínimo 1 m, na verificação das condições de possibilidades expressas em ii);
 
-v) Na rua General Alves Pedrosa e na Avenida Conselheiro José Maria Alpoim, no troço compreendido entre a rua do Ênxido e o posto da GNR, admite-se a construção de 1 piso recuado no mínimo 1 m a tardoz, para além dos referidos em iii), desde que conduza a soluções arquitetónicas que concretizem uma integração harmoniosa com os edifícios e funções envolventes;
+v) Na rua General [nome] e na Avenida Conselheiro José Maria Alpoim, no troço compreendido entre a rua do Ênxido e o posto da GNR, admite-se a construção de 1 piso recuado no mínimo 1 m a tardoz, para além dos referidos em iii), desde que conduza a soluções arquitetónicas que concretizem uma integração harmoniosa com os edifícios e funções envolventes;
 
 vi) Não é permitida a construção de quaisquer anexos, salvo nos casos em que seja devidamente fundamentada e reconhecida pela Câmara Municipal, e seja assegurada a sua integração arquitetónica e urbanística;
 
@@ -1656,7 +1658,7 @@ b) Nas áreas das Unidades Operativas de Planeamento e Gestão (UOPG) nas Unidad
 
 1 - É fixado, para cada um dos prédios abrangidos pelas UOPG e Unidades de Execução definidas no artigo 85.º, um direito abstrato de construir dado pelo produto do índice médio de utilização pela área do respetivo prédio, que se designa por edificabilidade média.
 
-2 - Nas áreas incluídas em RAN, em REN ou, simultaneamente, em RAN e REN e para efeitos perequativos, face à sua vinculação situacional, a edificabilidade média é de, respetivamente, 40 %, 30 % e 20 % da calculada em acordo com o número anterior.
+2 - Nas áreas incluídas em RAN, em REN ou, simultaneamente, em [nome] e para efeitos perequativos, face à sua vinculação situacional, a edificabilidade média é de, respetivamente, 40 %, 30 % e 20 % da calculada em acordo com o número anterior.
 
 3 - A edificabilidade de cada prédio é a estabelecida pelos estudos urbanísticos eficazes a elaborar no âmbito das UOPG ou Unidades de Execução, tendo como referência o estabelecido na Planta de Ordenamento e nos conteúdos programáticos respetivos do capítulo seguinte.
 

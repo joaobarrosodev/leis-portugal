@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 161/2002 (2.ª série)
 
-Portaria n.º 161/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação ao engenheiro Hans Kenneth Johan Jonsson e ao engenheiro Paulo Vítor Moura da Silva, que consta da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 161/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação ao engenheiro [nome] e ao engenheiro [nome], que consta da relação adjunta desta portaria, da qual faz parte integrante.
 
 25 de Janeiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.
 

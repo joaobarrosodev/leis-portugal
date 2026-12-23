@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1174343284:por
 title: Deliberação n.º 1116/2026
 short_title: null
-summary: Delegação de competências do conselho de administração na diretora-adjunta, Vanda Jesus, para efeitos de contratação
-  excluída de formadores.
+summary: Delegação de competências do conselho de administração na diretora-adjunta, [nome], para efeitos de contratação excluída
+  de formadores.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ Deliberação do Conselho de Administração do CTE
 
 Delegação de competências do Conselho de Administração do CTE na Diretora-Adjunta
 
-Nos termos do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo e ao abrigo da alínea d) da cláusula VIII do Protocolo de criação do CTE - Centro de Formação para a Transição Energética, publicado em anexo à Portaria n.º 163/2023, de 14 de junho, o Conselho de Administração do CTE, na reunião de 30 de julho de 2025, deliberou delegar, sem prejuízo do poder de avocação, na Diretora-Adjunta, Vanda Isabel Guerreiro Pereira de Jesus, a competência para, no âmbito das atribuições do Centro e no domínio da formação profissional, praticar os seguintes atos:
+Nos termos do disposto nos artigos 44.º a 47.º do Código do Procedimento Administrativo e ao abrigo da alínea d) da cláusula VIII do Protocolo de criação do CTE - Centro de Formação para a Transição Energética, publicado em anexo à Portaria n.º 163/2023, de 14 de junho, o Conselho de Administração do CTE, na reunião de 30 de julho de 2025, deliberou delegar, sem prejuízo do poder de avocação, na Diretora-Adjunta, [nome], a competência para, no âmbito das atribuições do Centro e no domínio da formação profissional, praticar os seguintes atos:
 
 a) Celebrar contratos de prestação de serviços de formadores, ao abrigo do regime de contratação excluída previsto no artigo 6.º-A, n.º 1, do Código dos Contratos Públicos e no respetivo anexo IX;
 

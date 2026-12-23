@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ c) À luz do disposto no n.º 6 do artigo 11.º do [Decreto-Lei n.º 127/2012](h
 
 d) Conforme estabelece o n.º 7 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua atual redação, o exercício da competência delegada nos termos do n.º 6 deve observar, com as devidas adaptações, o disposto nos n.os1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e revestir a forma de deliberação sujeita a publicação no Diário da República;
 
-e) O Despacho n.º 5845/2024, do Ministro da Educação, Ciência e Inovação, Fernando Manuel de Almeida Alexandre, de 16 de maio de 2024, publicado na 2.ª série do Diário da República, n.º 100, de 23 de maio de 2024, delega nos reitores das instituições de ensino superior públicas de natureza fundacional, competência para a autorização de despesas, bem como para assunção e reprogramação de encargos plurianuais, por parte das instituições de ensino superior na qualidade de beneficiários diretos, intermediários ou finais, associados à execução de projetos que integram o PRR, exclusivamente financiados por este ou cofinanciados por financiamento nacional e com contratualização entre a “Recuperar Portugal” e os beneficiários diretos e intermediários, e entre estes últimos e os respetivos beneficiários finais, até ao montante referido na alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua redação atual, nos termos do disposto no n.º 1 do artigo 6.º desse diploma;
+e) O Despacho n.º 5845/2024, do Ministro da Educação, Ciência e Inovação, [nome], de 16 de maio de 2024, publicado na 2.ª série do Diário da República, n.º 100, de 23 de maio de 2024, delega nos reitores das instituições de ensino superior públicas de natureza fundacional, competência para a autorização de despesas, bem como para assunção e reprogramação de encargos plurianuais, por parte das instituições de ensino superior na qualidade de beneficiários diretos, intermediários ou finais, associados à execução de projetos que integram o PRR, exclusivamente financiados por este ou cofinanciados por financiamento nacional e com contratualização entre a “Recuperar Portugal” e os beneficiários diretos e intermediários, e entre estes últimos e os respetivos beneficiários finais, até ao montante referido na alínea b) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 53-B/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-b-2021-165721068), de 23 de junho, na sua redação atual, nos termos do disposto no n.º 1 do artigo 6.º desse diploma;
 
 f) Urge proceder à assunção dos encargos financeiros decorrentes do referido processo de contratação para o ano económico de 2025 e 2026;
 

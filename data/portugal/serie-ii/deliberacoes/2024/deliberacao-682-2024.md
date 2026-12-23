@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594687:por
 title: Deliberação n.º 682/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada em Medicina Teresa Maria Cardoso Pinto para o cargo de direção
-  intermédia de 1.º grau de diretora do Departamento de Formação.
+summary: Designação, em regime de substituição, da licenciada em Medicina [nome] para o cargo de direção intermédia de 1.º
+  grau de diretora do Departamento de Formação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,78 +111,14 @@ Importa, por isso, proceder à designação das(os) Diretoras(es) dos Departamen
 
 Assim:
 
-Considerando que, a Licenciada em Medicina Teresa Maria Cardoso Pinto, do mapa de pessoal do INEM,I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Diretor do Departamento de Formação da Área de Formação, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
+Considerando que, a Licenciada em Medicina [nome], do mapa de pessoal do INEM,I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Diretor do Departamento de Formação da Área de Formação, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Teresa Maria Cardoso Pinto, nos termos e ao abrigo do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Diretora do Departamento de Formação da Área de Formação, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Diretora do Departamento de Formação da Área de Formação, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Teresa Maria Cardoso Pinto
-
-Formação Base
-
-Licenciatura em Medicina - Faculdade de Ciências Médicas - Universidade Nova de Lisboa.
-
-Competência em Emergência Médica - Ordem dos Médicos Experiência Profissional:
-
-Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P. - ARSLVT - Lisboa, Portugal - 1 ano e 11 meses
-
-Gestora de Projeto, com vista à Acreditação da ARSLVT como entidade formadora no âmbito do Suporte Básico de Vida de Desfibrilhação Automática Externa. Promotora Interna de projetos de Telemedicina.
-
-Escola Superior Náutica Infante D. Henrique - 23 anos Professora Adjunta Convidada.
-
-Responsável pelas Unidades Curriculares "Cuidados de Saúde I" no âmbito das licenciaturas em Pilotagem, Engenharia de Máquinas Marítimas e Engenharia Eletrónica Marítima;
-
-Responsável pelas Unidades Curriculares "Cuidados de Saúde II" e "Cuidados de Avançados de Saúde" no âmbito das licenciaturas em Pilotagem e Engenharia de Máquinas Marítimas.
-
-Centro Hospitalar de Lisboa Ocidental E. P. E. - CLHO - Lisboa, Portugal - 6 anos.
-
-Observação, diagnóstico, estabilização de vítimas de doença ou intoxicação, nas áreas de Balcão de Homens, Balcão de Mulheres e Reanimação;
-
-Transporte Inter-hospitalar de Doente Crítico.
-
-Instituto Nacional de Emergência Médica, I. P. - INEM - Lisboa, Portugal - 35 anos.
-
-Diretora do Departamento de Formação em Emergência Médica - 7 anos.
-
-Coordenadora do Programa Nacional de Desfibrilhação Automática Externa do INEM - 15 meses.
-
-Diretora Regional do Sul - 4 anos.
-
-Responsável pela Delegação Regional de Lisboa e Vale do Tejo - 3 anos.
-
-Coordenadora do Centro de Formação da Delegação Regional de Lisboa e Vale do Tejo - 3 anos.
-
-Formadora do INEM - 29 anos.
-
-Médica da Viatura Médica de Emergência e Reanimação - 14 anos.
-
-Médica do Centro de Orientação de Doentes Urgentes - 25 anos.
-
-Médica do Centro de Informação Antivenenos - 25 anos Principais Formações:
-
-Certificado de Competências Pedagógicas - IEFP.
-
-FORGEP - Programa de Gestão Pública.
-
-PADIS - Programa de Alta Direção de Instituições de Saúde - AESE Business School.
-
-Liderança e Gestão de Pessoas - AESE Business School.
-
-Principais Publicações:
-
-Manual do Curso de Tripulante de Ambulância de Socorro - edição 2024 (Coautoria).
-
-Manual de Técnicas de Trauma - (Coautoria).
-
-Manual do Curso de suporte Imediato de Vida - 8h - (Coautoria).
-
-Manual do Curso de Operações de Equipas de Emergência Pré-Hospitalar - (Coautoria).
-
-Manual de Suporte Básico de Vida Pediátrico - (Coautoria).
-
-Manual de Primeiros Socorros Psicológicos - (Coautoria).
+[…]
 
 317684401

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,10 +140,10 @@ Presidente - Rui Alberto Martins Teixeira, presidente do Instituto Politécnico 
 
 Vogais:
 
-Maria Ermelinda Miranda Ribeiro Jaques, professora-coordenadora da Escola Superior de Enfermagem do Instituto Politécnico de Viana do Castelo.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Instituto Politécnico de Viana do Castelo.
 
-Águeda da Assunção Gonçalves Marques, professora-coordenadora da Escola Superior de Enfermagem Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem [nome].
 
-Maria Manuela Ferreira Pereira Silva Martins, professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Cidade do Porto.
 
 20 de Dezembro de 2005. - O Presidente, Rui Alberto Martins Teixeira.

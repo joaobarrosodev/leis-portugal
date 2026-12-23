@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:115753328:por
 title: Regulamento n.º 447/2018
 short_title: null
-summary: Regulamento Ficabeira e Feira do Mont'Alto
+summary: Regulamento [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ Avenida das Forças Armadas
 
 3300-011 Arganil
 
-Telefone - 235200137/139 - Fax - 235200158
+Telefone - [número]/139 - Fax - [número]
 
 E-mail: turismo.arganil@cm-arganil.pt
 
@@ -492,7 +494,7 @@ Artigo 22.º
 
 Ato público do concurso
 
-1 - As propostas para adjudicação dos divertimentos, restaurantes de mostra gastronómica, espaços na zona de espetáculos e tenda eletrónica serão abertas em Ato Público presidido pelos elementos da Comissão Coordenadora da Feira do Mont'Alto, a realizar no Salão Nobre da Câmara Municipal de Arganil, no dia e hora definida por Edital a publicitar.
+1 - As propostas para adjudicação dos divertimentos, restaurantes de mostra gastronómica, espaços na zona de espetáculos e tenda eletrónica serão abertas em Ato Público presidido pelos elementos da Comissão Coordenadora da Feira do Mont'Alto, a realizar no Salão [nome] Municipal de Arganil, no dia e hora definida por Edital a publicitar.
 
 2 - Qualquer interessado pode assistir ao Ato Público, mas apenas podem nele intervir os concorrentes, os seus representantes legais ou aqueles que estiverem devidamente mandatados para o efeito, através de procuração, no máximo de um por candidato.
 

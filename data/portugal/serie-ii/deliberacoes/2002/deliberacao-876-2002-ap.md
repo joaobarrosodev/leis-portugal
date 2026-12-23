@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,176 +88,176 @@ Deliberação n.º 876/2002 - AP. - Por deliberação de 16 de Novembro de 2001 
 
 Centro de Saúde de Amarante:
 
-Maria Isabel Lourenço Alves - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Baião:
 
-Sónia Margarida Ferreira Lopes - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Paula Alexandra Nóbrega de Sales Gomes - início em 7 de Março de 2002.
+[nome] - início em 7 de Março de 2002.
 
 Centro de Saúde de Barão do Corvo:
 
-Hélder António Moreira Pinto Rodrigues - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Catarina Alexandra Costa Oliveira - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Sandra Alexandra Martins Almeida - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Pedro Miguel de Almeida Melo - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Marisa Isabel Pinto Marinheiro - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
 Centro de Saúde da Batalha:
 
-Nuno Edgar Carones Esteves - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Laureana Artur Fortuna - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Cristina Fátima Magalhães de Sousa - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Campanhã:
 
-Paula Isabel Vieira Gomes Azevedo da Fonseca - início em 5 de Março de 2002.
+[nome] - início em 5 de Março de 2002.
 
 Centro de Saúde dos Carvalhos:
 
-Magda Cristina Gomes de Sousa - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
 Centro de Saúde de Felgueiras:
 
-Carina Silva Sousa - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
-Maria Teresa Ferreira Moreira - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Andrea Cristina Moreira Garcez - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
-Luciana Alexandra Gomes Amorim R. Duarte - início em 6 de Março de 2002.
+[nome] - início em 6 de Março de 2002.
 
-Ana Marcela Coelho Ferreira de Oliveira - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Natália Maria Gonçalves Machado - ínicio em 25 de Fevereiro de 2002.
+[nome] - ínicio em 25 de Fevereiro de 2002.
 
 Centro de Saúde de Foz do Douro:
 
-Cristina Susana Alves da Silva - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Anabela Teixeira da Rocha - início em 6 de Março de 2002.
+[nome] - início em 6 de Março de 2002.
 
 Centro de Saúde de Lousada:
 
-Natércia Inês Ferreira Castro - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
-Sandra Maria Pinheiro da Silva - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
-Pedro Nuno da Cruz Coelho da Silva - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
 Centro de Saúde da Maia:
 
-Ana Patrícia Teles do Carmo - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Marlena Cristina Pereira Marques - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Vera Mónica Azevedo Lagoa - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Lia Raquel Fernandes Domingues - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Marco de Canaveses:
 
-Odile Silva Moreira - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Vera Mónica de Sousa Teixeira - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Albino Ilídio Ferreira Barros - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
 Centro de Saúde de Oliveira do Douro:
 
-Ana Luísa de Oliveira Rodrigues Bezerra - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
-Paula Cristina Martins Meireles - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
 Centro de Saúde de Paços de Ferreira:
 
-Elisa Cláudia Nogueira Leite - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
-Sandra Maria Pereira Batista - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
-Ana Margarida Fernandes Pires - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Paranhos:
 
-Maria de Fátima Barros Gonçalves - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Joana Maria Santos Oliveira - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Mariquinhas António Domingos - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Dulce Manuela Pires Nogueira - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Paredes:
 
-Cármen Verónica Botelho da Costa - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Vera Lúcia Magalhães Barbosa - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Carla Alexandra Castro Teixeira - início em 26 de Fevereiro de 2002.
+[nome] - início em 26 de Fevereiro de 2002.
 
 Centro de Saúde de Penafiel:
 
-Edite Maria Duarte Esteves - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
-Marco Oliveira Esteves Pires - início em 4 de Março de 2002.
+[nome] - início em 4 de Março de 2002.
 
-Ana Paula Carneiro Pinto - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Marlene Sofia de Azevedo Loureiro - início em 20 de Fevereiro de 2002.
+[nome] - início em 20 de Fevereiro de 2002.
 
-Rita Susana Novais Torres - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Marco Manuel Lemos Ferreira - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Susana Maria do Nascimento Monteiro - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
-Marta Maria Dias da Costa - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 Centro de Saúde de Rebordosa:
 
-Ondina Maria Ferreira Pinto - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
 Centro de Saúde de Rio Tinto:
 
-Isabel Filipa Fernandes Moreira - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Joaquim Barros Brasileiro - início em 20 de Fevereiro de 2002.
+[nome] - início em 20 de Fevereiro de 2002.
 
-Marta Teresa Gonçalves de Sousa - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-Sílvia Maria Dinis Barbosa - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
 Centro de Saúde de São Pedro da Cova:
 
-Marta Isabel Marques Gonçalves - início em 25 de Fevereiro de 2002.
+[nome] - início em 25 de Fevereiro de 2002.
 
 Centro de Saúde de Soares dos Reis:
 
-Sofia Maria Ferreira Sousa - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
-João Rolando Brás Azevedo - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Vera Mónica Pinheiro de Almeida Rodrigues - início em 21 de Fevereio de 2002.
+[nome] - início em 21 de Fevereio de 2002.
 
-Diana Margarida Moreira Sanches - início em 6 de Março de 2002.
+[nome] - início em 6 de Março de 2002.
 
 Centro de Saúde da Trofa:
 
-José Alberto dos Santos - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
-Sara Mónica da Costa Vasconcelos - início em 22 de Fevereiro de 2002.
+[nome] - início em 22 de Fevereiro de 2002.
 
 Centro de Saúde de Valongo:
 
-Pedro Miguel Ferreira do Vale - início em 21 de Fevereiro de 2002.
+[nome] - início em 21 de Fevereiro de 2002.
 
 9 de Março de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

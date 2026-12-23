@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3571128:por
 title: Despacho (extracto) n.º 4362/2009
 short_title: null
-summary: Pedido de passagem à situação de mobilidade especial, por opção voluntária, de José Manuel da Rocha Neves
+summary: Pedido de passagem à situação de mobilidade especial, por opção voluntária, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por meu despacho de 31 de Dezembro de 2008, por delegação, ao abrigo do despacho n.º 20377/2007, de 28 de Junho, publicado no Diário da República, 2.ª série, n.º 172, de 6 de Setembro de 2007, e nos termos do disposto no n.º 4 do artigo 11.º e do artigo 19.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, conjugado com o [Despacho n.º 27266-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho/27266-a-2008-1932875), de 24 de Outubro, foi autorizado o pedido de passagem à situação de mobilidade especial, por opção voluntária, com o efeito a partir de 1 de Janeiro de 2009, do funcionário abaixo indicado:
 
-Nome: José Manuel da Rocha Neves
+Nome: [nome]
 
 Natureza do Vínculo - Nomeação definitiva
 

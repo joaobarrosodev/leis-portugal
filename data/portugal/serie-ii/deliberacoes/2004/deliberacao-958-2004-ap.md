@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 958/2004 - AP. - Por deliberação de 6 de Abril de 2004 da Delegação Regional do Centro do Instituto da Droga e da Toxicodependência:
 
-Álvaro Branco Calado, assistente principal da carreira técnica superior de saúde do quadro de pessoal do ex-Serviço de Prevenção e Tratamento da Toxicodependência, Direcção Regional do Centro - autorizado o horário acrescido de quarenta e duas horas semanais, nos termos dos artigos 29.º e 30.º do [Decreto-Lei n.º 419/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1991-343889), de 22 de Outubro, alterado pelo [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, com efeitos à data da deliberação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente principal da carreira técnica superior de saúde do quadro de pessoal do ex-Serviço de Prevenção e Tratamento da Toxicodependência, Direcção Regional do Centro - autorizado o horário acrescido de quarenta e duas horas semanais, nos termos dos artigos 29.º e 30.º do [Decreto-Lei n.º 419/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/419-1991-343889), de 22 de Outubro, alterado pelo [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, com efeitos à data da deliberação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-13 de Abril de 2004. - O Delegado Regional, António Joaquim Ribeiro Felisberto.
+13 de Abril de 2004. - O Delegado Regional, [nome].

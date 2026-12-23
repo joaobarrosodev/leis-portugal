@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,9 +141,9 @@ Com a publicação do [Decreto-Lei n.º 124/2006](https://diariodarepublica.pt/d
 
 Face ao exposto, importa proceder à alteração do [Despacho Normativo n.º 35/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-2005-240023), de 25 de Julho, por forma a permitir que as câmaras municipais possam, no âmbito das candidaturas já apresentadas no ano de 2006 às acções previstas na alínea a) do n.º 1 do n.º 12.º do [Despacho Normativo n.º 35/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-2005-240023) e sem grandes constrangimentos orçamentais, exercer as novas competências, nomeadamente no que respeita à realização dos trabalhos, em substituição das entidades legal e originariamente responsáveis pela realização daqueles trabalhos.
 
-Por outro lado, a área de apoio à prevenção e protecção da floresta contra incêndios, prevista na alínea a) do n.º 1 do n.º 2.º, comporta, na acção prevista na alínea f) do n.º 1 do n.º 12.º, o autofinanciamento no âmbito dos apoios à componente n.º 2 da subacção n.º 3.4 da medida AGRIS dos Programas Operacionais Regionais do Continente e da subacção j) da AIBT Pinhal Interior, do Programa Operacional Regional do Centro.
+Por outro lado, a área de apoio à prevenção e protecção da floresta contra incêndios, prevista na alínea a) do n.º 1 do n.º 2.º, comporta, na acção prevista na alínea f) do n.º 1 do n.º 12.º, o autofinanciamento no âmbito dos apoios à componente n.º 2 da subacção n.º 3.4 da medida AGRIS dos Programas Operacionais Regionais do Continente e da subacção j) da [nome], do Programa Operacional Regional do Centro.
 
-Sendo fundamental garantir a exequibilidade destas subacções como instrumento adequado a minimizar os efeitos das condições climatéricas extremas, e tendo em conta que estas subacções permitem realizar, concomitantemente, o objectivo de apoio às acções de prevenção dos fogos florestais fixado na alínea b) do artigo 2.º do [Decreto-Lei n.º 63/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2004-541375), de 22 de Março, vem agora estabelecer-se que a acção prevista na alínea f) do n.º 1 do n.º 12.º se amplie à parte co-financiada da subacção n.º 3.4 da medida AGRIS e da subacção j) da AIBT Pinhal Interior, denominadas "Prevenção de riscos provocados por agentes bióticos e abióticos".
+Sendo fundamental garantir a exequibilidade destas subacções como instrumento adequado a minimizar os efeitos das condições climatéricas extremas, e tendo em conta que estas subacções permitem realizar, concomitantemente, o objectivo de apoio às acções de prevenção dos fogos florestais fixado na alínea b) do artigo 2.º do [Decreto-Lei n.º 63/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2004-541375), de 22 de Março, vem agora estabelecer-se que a acção prevista na alínea f) do n.º 1 do n.º 12.º se amplie à parte co-financiada da subacção n.º 3.4 da medida AGRIS e da subacção j) da [nome], denominadas "Prevenção de riscos provocados por agentes bióticos e abióticos".
 
 Para esse efeito, ao abrigo do n.º 2 do artigo 6.º da [Portaria n.º 679/2004](https://diariodarepublica.pt/dr/detalhe/portaria/679-2004-272612), de 19 de Junho, determino:
 

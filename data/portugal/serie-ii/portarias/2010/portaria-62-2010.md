@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Através da [Portaria n.º 944/85](https://diariodarepublica.pt/dr/detalhe/portaria/944-1985-171088), de 14 de Dezembro, foi fixada a zona especial de protecção do Castelo de Palmela, da Igreja de Santiago e do Pelourinho de Palmela, em Palmela, classificados como monumentos nacionais por Decreto de 16 de Junho de 1910, e na qual se inclui uma zona non aedificandi.
 
-Porém, a Câmara Municipal de Palmela veio propor a redelimitação da zona especial de protecção em vigor, nalgumas zonas do seu perímetro, tendo por base a cartografia publicada naquela portaria. Essa proposta fundamentou-se, essencialmente, nos erros detectados e relacionados com o facto de ter sido utilizada cartografia pouco precisa e desactualizada à data da publicação. Esta situação veio criar divergências na gestão de algumas destas áreas, incluídas na zona especial de protecção e na zona non aedificandi, por se integrarem nos perímetros urbanos de Aires e de Palmela estabelecidos no âmbito do plano director municipal.
+Porém, a Câmara Municipal de Palmela veio propor a redelimitação da zona especial de protecção em vigor, nalgumas zonas do seu perímetro, tendo por base a cartografia publicada naquela portaria. Essa proposta fundamentou-se, essencialmente, nos erros detectados e relacionados com o facto de ter sido utilizada cartografia pouco precisa e desactualizada à data da publicação. Esta situação veio criar divergências na gestão de algumas destas áreas, incluídas na zona especial de protecção e na zona non aedificandi, por se integrarem nos perímetros urbanos de [nome] estabelecidos no âmbito do plano director municipal.
 
 Nestes termos, a presente redefinição da zona especial de protecção visa rectificar erros dos limites que foram detectados por força da utilização de cartografia rigorosa e actualizada.
 

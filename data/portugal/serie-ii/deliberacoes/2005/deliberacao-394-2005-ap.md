@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,102 +88,102 @@ Deliberação n.º 394/2005 - AP. - Por deliberação do conselho de administra�
 
 Serviços de âmbito sub-regional:
 
-Olinda Rosalina Ribeiro Loureiro Lage - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
-Rosa da Conceição Ramos Carneiro Santos - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
 Centro de Saúde de Baião:
 
-Maria Graça Guedes Mota - 26 de Julho de 2004.
+[nome] - 26 de Julho de 2004.
 
 Centro de Saúde de Campanhã:
 
-Maria Manuela Gonçalves Moreira Neves - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
 Centro de Saúde dos Carvalhos:
 
-Corina Tavares Oliveira - 6 de Setembro de 2004.
+[nome] - 6 de Setembro de 2004.
 
-Maria Célia Ramos Almeida - 6 de Setembro de 2004.
+[nome] - 6 de Setembro de 2004.
 
 Centro de Saúde da Carvalhosa e Foz do Douro - Unidade da Carvalhosa:
 
-Laura Odete Freitas Eira Teixeira - 9 de Setembro de 2004.
+[nome] - 9 de Setembro de 2004.
 
-Maria Madalena Rocha Silva Azevedo - 16 de Agosto de 2004.
+[nome] - 16 de Agosto de 2004.
 
 Centro de Diagnóstico Pneumológico:
 
-Ana Paula Alves Fernandes - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
-Helena Maria Rocha Pêgas - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
 Centro de Saúde de Gondomar e Foz do Sousa - Unidade de Foz do Sousa:
 
-Maria de Lurdes Santos Costa Oliveira - 13 de Julho de 2004.
+[nome] - 13 de Julho de 2004.
 
 Centro de Saúde da Maia e Águas Santas - Unidade de Águas Santas:
 
-Maria Manuela Antunes Salgado - 2 de Agosto de 2004.
+[nome] - 2 de Agosto de 2004.
 
 Centro de Saúde da Maia e Águas Santas - Unidade da Maia:
 
-Gracinda Maria Azevedo Moreira - 27 de Julho de 2004.
+[nome] - 27 de Julho de 2004.
 
 Centro de Saúde do Marco de Canaveses:
 
-Ana Paula Fernandes - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
-Rosa Maria Sousa Moreira - 3 de Agosto de 2004.
+[nome] - 3 de Agosto de 2004.
 
 Centro de Saúde de Negrelos:
 
-Maria Cândida Silva Alves Carneiro Almeida - 21 de Junho de 2004.
+[nome] - 21 de Junho de 2004.
 
-Paula Cristina Joaquim Ribeiro - 21 de Junho de 2004.
+[nome] - 21 de Junho de 2004.
 
 Centro de Saúde de Paços de Ferreira:
 
-Antónia Angélica Silva Pais Ferreira - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
 Centro de Saúde de Paranhos:
 
-Laurinda Lima Martins Teixeira - 30 de Agosto de 2004.
+[nome] - 30 de Agosto de 2004.
 
-Maria Clara Miranda Silva Pereira - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-Maria Elisabete Vieira Pereira Teixeira - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
-Vânia Emanuela Moreira Silva - 30 de Agosto de 2004.
+[nome] - 30 de Agosto de 2004.
 
-Zulmira Aurora Miranda Oliveira Gomes - 30 de Agosto de 2004.
+[nome] - 30 de Agosto de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Alexandrina Maria Fonte Santos Araújo - 7 de Setembro de 2004.
+[nome] - 7 de Setembro de 2004.
 
-Olinda Maria Marques Costa Fernandes - 6 de Setembro de 2004.
+[nome] - 6 de Setembro de 2004.
 
 Centro de Saúde de Soares dos Reis e Oliveira do Douro - Unidade de Oliveira do Douro:
 
-Fernanda Conceição Jesus Rodrigues Santos - 1 de Setembro de 2004.
+[nome] - 1 de Setembro de 2004.
 
-Gina Maria Cruz Monteiro Azevedo - 23 de Agosto de 2004.
+[nome] - 23 de Agosto de 2004.
 
 Centro de Saúde de Valongo e Ermesinde - Unidade de Ermesinde:
 
-Porfíria Pula Reis Ferreira Silva - 1 de Junho de 2004.
+[nome] - 1 de Junho de 2004.
 
-Maria Conceição Moreira Castro - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
 Centro de Saúde de Valongo e Ermesinde - Unidade de Valongo:
 
-La Salete Santos Marques França - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Maria Alexandrina Silva Carvalho - 30 de Agosto de 2004.
+[nome] - 30 de Agosto de 2004.
 
-Maria Gabriela Moreira Silva Pinto - 30 de Agosto de 2004.
+[nome] - 30 de Agosto de 2004.
 
 18 de Janeiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

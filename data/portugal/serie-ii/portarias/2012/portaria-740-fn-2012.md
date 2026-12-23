@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 740-FN/2012
 
-A Igreja de São João Batista foi construída na 1.ª metade do século XVI, sob orientação de Pedro de La Faya e Fernão Pires. Embora tenha sido erguida como templo de um mosteiro de clarissas, as freiras nunca chegaram a ocupar o edifício, que veio a albergar o Colégio de Jesus, uma das instituições de ensino mais importantes do Nordeste. Em 1768, depois da saída da Companhia de Jesus, a igreja foi sagrada Catedral e o colégio transformado em Seminário.
+A Igreja de São João Batista foi construída na 1.ª metade do século XVI, sob orientação de [nome]. Embora tenha sido erguida como templo de um mosteiro de clarissas, as freiras nunca chegaram a ocupar o edifício, que veio a albergar o Colégio de Jesus, uma das instituições de ensino mais importantes do Nordeste. Em 1768, depois da saída da Companhia de Jesus, a igreja foi sagrada Catedral e o colégio transformado em Seminário.
 
 O edifício domina a paisagem urbana pela sua escala e importância hierárquica, constituindo o principal elemento de referência espacial na zona baixa da cidade. A sua antiguidade, bem como a função de prestígio que deteve até há pouco, imprimem destacada importância simbólica ao edifício.
 

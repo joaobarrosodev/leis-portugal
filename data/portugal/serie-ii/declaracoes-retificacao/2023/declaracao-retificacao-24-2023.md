@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ deve ler-se:
 
 No ponto XII - Constituição do júri, onde se lê:
 
-«Doutora Isabel de Sá Nogueira, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
+«Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
 
 deve ler-se:
 
-«Doutora Isabel de Sá Nogueira, Professora Catedrática da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade Nova de Lisboa;»
+«Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade Nova de Lisboa;»
 
 21 de dezembro de 2022. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Nos termos do disposto nos n.os 1 e 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e em harmonia com o artigo 35.º dos Estatutos da Universidade do Algarve, constantes do [Despacho Normativo n.º 65/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/65-2008-3374676), do Ministro da Ciência, Tecnologia e Ensino Superior, publicado no Diário da República, 2.ª série, n.º 246, de 22 de dezembro de 2008, ao abrigo do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, dos artigos 38.º e 109.º, do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2009-603187), de 29 de janeiro, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, o Conselho de Gestão da Universidade do Algarve, em reunião realizada em 21 de julho de 2011, deliberou delegar:
 
-No Administrador da Universidade do Algarve, Licenciado João Manuel Paulo Rodrigues, a competência para autorizar a constituição de fundos de maneio, nos termos do Regulamento de Fundo de Maneio aprovado em Conselho de Gestão de 31 de janeiro de 2011.
+No Administrador da Universidade do Algarve, Licenciado [nome], a competência para autorizar a constituição de fundos de maneio, nos termos do Regulamento de Fundo de Maneio aprovado em Conselho de Gestão de 31 de janeiro de 2011.
 
 A presente delegação de competências e de poderes produz efeitos desde a data da sua publicação no Diário da República, considerando-se sancionados os despachos proferidos e ratificados todos os atos entretanto praticados pelo delegado desde a data da sua posse.
 

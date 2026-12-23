@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ https://www.ministeriopublico.pt/sites/default/files/2025-02/pp2023010.pdf
 
 Este Parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral da República, de 2 de novembro de 2023.
 
-Carlos Adérito da Silva Teixeira - José Joaquim Arrepia Ferreira (Relator) - Carlos Alberto Oliveira - Ricardo Jorge Bragança Matos - Ricardo Lopes Dinis Pedro - Eduardo André Folque da Costa Ferreira - João Conde Correia dos Santos.
+[nome] - [nome] (Relator) - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Este Parecer foi homologado por despacho de Sua Excelência a Secretária de Estado da Justiça de 9 de novembro de 2024.
 

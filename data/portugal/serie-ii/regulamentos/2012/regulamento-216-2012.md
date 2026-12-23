@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -324,7 +326,7 @@ g) No interesse do serviço, quando devidamente fundamentado.
 
 4 - Nos Serviços Municipalizados de Abrantes, a prestação de trabalho em jornada contínua é autorizada aos trabalhadores do setor de recolha de resíduos sólidos urbanos.
 
-5 - Pode ser fixado pelo Dirigente Máximo do Serviço, por conveniência do serviço, que outros trabalhadores possam prestar trabalho em jornada contínua.
+5 - Pode ser fixado pelo Dirigente [nome], por conveniência do serviço, que outros trabalhadores possam prestar trabalho em jornada contínua.
 
 ###### Artigo 12.º — Isenção de horário
 
@@ -446,7 +448,7 @@ b) Não se justifique a admissão do trabalhador.
 
 3 - O trabalho extraordinário previsto no número anterior apenas fica sujeito aos limites decorrentes do n.º 1 do artigo 131.º, da Lei n.º 59/08, 11 de setembro.
 
-4 - A realização de trabalho extraordinário deve ser prévia e expressamente determinada pelo Dirigente Máximo do Serviço, com exceção da situação prevista no n.º 2 do presente artigo, que pode ser concedida autorização verbal pelo dirigente máximo para prestação de trabalho extraordinário.
+4 - A realização de trabalho extraordinário deve ser prévia e expressamente determinada pelo Dirigente [nome], com exceção da situação prevista no n.º 2 do presente artigo, que pode ser concedida autorização verbal pelo dirigente máximo para prestação de trabalho extraordinário.
 
 ###### Artigo 25.º — Limites da duração do trabalho extraordinário
 

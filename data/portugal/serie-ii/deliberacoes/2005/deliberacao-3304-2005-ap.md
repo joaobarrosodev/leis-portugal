@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3304/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 5 de Agosto de 2005:
 
-Jorge Manuel da Silva Pereira, chefe de serviço de clínica geral, colocado no Centro de Saúde de Figueiró dos Vinhos - autorizado o regime de dedicação exclusiva com o horário de quarenta e duas horas semanais, com efeitos a 5 de Agosto de 2005.
+[nome], chefe de serviço de clínica geral, colocado no Centro de Saúde de Figueiró dos Vinhos - autorizado o regime de dedicação exclusiva com o horário de quarenta e duas horas semanais, com efeitos a 5 de Agosto de 2005.
 
 9 de Setembro de 2005. - O Coordenador, Jorge Manuel da Silva Pereira.

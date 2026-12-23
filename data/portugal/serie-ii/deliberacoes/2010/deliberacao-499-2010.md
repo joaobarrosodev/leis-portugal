@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Proponho que a Câmara Municipal delibere:
 
 3 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, a designação do seguinte Júri:
 
-Engenheiro José Leonel das Neves Teixeira Ramos (Presidente)
+Engenheiro [nome] (Presidente)
 
-Engenheiro Mário Joaquim Ferreira da Silva (1.º Vogal efectivo)
+Engenheiro [nome] (1.º Vogal efectivo)
 
-Arq. José Eurico Mendes Dias (2.º Vogal efectivo)
+Arq. [nome] (2.º Vogal efectivo)
 
-Engenheiro Paulo Fernando Lopes Lima (Vogal suplente)
+Engenheiro [nome] (Vogal suplente)
 
-Arq. António José Espinheira Rio (Vogal suplente)
+Arq. [nome] (Vogal suplente)
 
 Nas suas faltas ou impedimentos o Presidente do Júri é substituído pelo 1.º vogal efectivo.
 
@@ -130,7 +132,7 @@ A delegação no Júri da competência, nos termos do n.º 2 do artigo 69.º do 
 
 FDO - Construções, S. A
 
-Construção Gabriel A. S. Couto, S. A
+Construção [nome], S. A
 
 Eusébios & Filhos, S. A
 
@@ -142,7 +144,7 @@ A Câmara deliberou ainda, após ter sido aberta a discussão do assunto, indica
 
 Assim, e como aditamento à deliberação de Câmara de 30.12.2009, foi deliberado, em reunião de 11.02.2010 por unanimidade, convidar as empresas abaixo mencionadas:
 
-J. Gomes - Sociedade Construções do Cávado, S. A
+[nome] - Sociedade Construções do Cávado, S. A
 
 Contacto - Sociedade de Construções, S. A
 

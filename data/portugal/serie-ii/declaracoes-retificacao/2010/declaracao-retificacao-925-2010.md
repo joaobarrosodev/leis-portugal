@@ -4,7 +4,7 @@ id: pt:dre:3543139:por
 title: Declaração de Rectificação n.º 925/2010
 short_title: null
 summary: Rectifica a Portaria n.º 1136/2009, publicada no Diário da República, 2.ª série, n.º 211, de 30 de Outubro de 2009,
-  a p. 44 287, referente ao major-general Rui António Faria de Mendonça
+  a p. [número], referente ao major-general [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Ao abrigo do artigo 9.º do [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 28 de Julho, alterado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 1 de Abril, declara-se que a Portaria n.º 1136/2009, de 12 de Outubro, publicada na 2.ª série do Diário da República, n.º 211, de 30 de Outubro de 2009, saiu com a seguinte inexactidão, que, mediante declaração da entidade emitente, assim se rectifica:
 
-No 6.º parágrafo da referida portaria onde se lê «Pelos seus dotes de carácter, pela perspectiva institucional e permanente disponibilidade que colocou em toda a sua acção, muito me apraz sublinhar o exemplar e leal desempenho do major-general Rui António Faria de Mendonça no exercício das funções de subinspector-geral na Inspecção-Geral da Defesa Nacional que inegavelmente muito têm concorrido para o reforço da credibilidade da acção da IGDN contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.» deve ler-se «Pelos seus dotes de carácter, pela perspectiva institucional e permanente disponibilidade que colocou em toda a sua acção, muito me apraz sublinhar o exemplar e leal desempenho do major-general Rui António Faria de Mendonça no exercício das funções de subinspector-geral da Inspecção-Geral da Defesa Nacional que inegavelmente muito têm concorrido para o reforço da credibilidade da acção da IGDN.».
+No 6.º parágrafo da referida portaria onde se lê «Pelos seus dotes de carácter, pela perspectiva institucional e permanente disponibilidade que colocou em toda a sua acção, muito me apraz sublinhar o exemplar e leal desempenho do major-general [nome] no exercício das funções de subinspector-geral na Inspecção-Geral da Defesa Nacional que inegavelmente muito têm concorrido para o reforço da credibilidade da acção da IGDN contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.» deve ler-se «Pelos seus dotes de carácter, pela perspectiva institucional e permanente disponibilidade que colocou em toda a sua acção, muito me apraz sublinhar o exemplar e leal desempenho do major-general [nome] no exercício das funções de subinspector-geral da Inspecção-Geral da Defesa Nacional que inegavelmente muito têm concorrido para o reforço da credibilidade da acção da IGDN.».
 
 3 de Março de 2010. - O Secretário-Geral, José de Barros.
 

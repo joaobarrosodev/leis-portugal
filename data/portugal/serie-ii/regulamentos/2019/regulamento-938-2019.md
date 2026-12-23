@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -474,9 +476,9 @@ A autorização de publicidade no recinto, em ocasião de eventos com ou sem tra
 
 1 - Bem-Estar
 
-1.1 - Algoterapia Anti-celulitico - 32,00
+1.1 - [nome] - 32,00
 
-1.2 - Algoterapia Adelgaçante - 32,00
+1.2 - [nome] - 32,00
 
 1.3 - Algoterapia Drenante - 32,00
 
@@ -510,19 +512,19 @@ A autorização de publicidade no recinto, em ocasião de eventos com ou sem tra
 
 1.18 - Piscina c/ Hidromassagem - Jacuzzi-cascata-Corredor de Massagem - 6,00
 
-1.19 - Ritual Bali - 50,00
+1.19 - [nome] - 50,00
 
 1.20 - Sauna - 7,50
 
 1.21 - Stop Celulite - 36,00
 
-1.22 - Tratamento Adelgaçante - 35,00
+1.22 - Tratamento [nome] - 35,00
 
 1.23 - Tratamento Drenante - 35,00
 
 1.24 - Banho Turco - 7,50
 
-1.25 - Vichy Esfoliante - 12,00
+1.25 - [nome] - 12,00
 
 1.26 - Vichy Vindima - 12,00
 
@@ -538,11 +540,11 @@ A autorização de publicidade no recinto, em ocasião de eventos com ou sem tra
 
 1.32 - Piscina Criança - 3,50
 
-1.33 - Massagem Estrela de Sensações - 30,00
+1.33 - Massagem [nome] - 30,00
 
-1.34 - Candle Massage (Massagem c/ Velas) - 20,00
+1.34 - [nome] (Massagem c/ Velas) - 20,00
 
-1.35 - Ritual Mágico - 30,00
+1.35 - [nome] - 30,00
 
 1.36 - Tratamento facial Anti-Idade - 25,00
 

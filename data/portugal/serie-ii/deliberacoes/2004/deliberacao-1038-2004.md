@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1038/2004
 
-Deliberação n.º 1038/2004. - O conselho administrativo da Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa, em reunião de 19 de Janeiro de 2004, sob a presidência da presidente do conselho directivo da Faculdade, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar na secretária da Faculdade, licenciada Carminda dos Anjos Pequito Cardoso, a competência para autorizar despesas e pagamentos na aquisição de bens e serviços até ao valor de Euro 2500 das verbas do orçamento da Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa.
+Deliberação n.º 1038/2004. - O conselho administrativo da Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa, em reunião de 19 de Janeiro de 2004, sob a presidência da presidente do conselho directivo da Faculdade, deliberou, ao abrigo do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º e 41.º do Código do Procedimento Administrativo, delegar na secretária da Faculdade, licenciada [nome], a competência para autorizar despesas e pagamentos na aquisição de bens e serviços até ao valor de Euro 2500 das verbas do orçamento da Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa.
 
 Esta deliberação produz efeitos desde 1 de Janeiro de 2004.
 

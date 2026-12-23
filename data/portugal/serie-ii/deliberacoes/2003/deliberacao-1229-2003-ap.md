@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1229/2003 - AP
 
-Deliberação n.º 1229/2003 - AP. - Por deliberação de 30 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a transferência da enfermeira especialista Ana Maria da Nova Machado, a partir de 1 de Julho de 2003, do quadro de pessoal do Hospital de Egas Moniz, S. A., Lisboa, para o Centro de Saúde de Vila Verde. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+Deliberação n.º 1229/2003 - AP. - Por deliberação de 30 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Norte, foi autorizada a transferência da enfermeira especialista [nome], a partir de 1 de Julho de 2003, do quadro de pessoal do Hospital de Egas Moniz, S. A., Lisboa, para o Centro de Saúde de Vila Verde. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 21 de Agosto de 2003. - O Coordenador, Carlos de Carvalho Moreira.

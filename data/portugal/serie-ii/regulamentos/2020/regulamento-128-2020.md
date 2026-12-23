@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Regulamento n.º 128/2020
 
-Isaltino Afonso Morais, licenciado em Direito, Presidente da Câmara Municipal de Oeiras, faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 02, realizada em 14 de janeiro de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 17 de dezembro de 2020, o Regulamento Prémio de Poesia de Oeiras e que seguidamente se transcreve:
+[nome], licenciado em Direito, Presidente da Câmara Municipal de Oeiras, faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 02, realizada em 14 de janeiro de 2020, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da Lei n.º 75/13, de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 17 de dezembro de 2020, o Regulamento Prémio de Poesia de Oeiras e que seguidamente se transcreve:
 
 Regulamento Prémio de Poesia de Oeiras
 
@@ -100,7 +102,7 @@ Este papel tem-se materializado não só pelas diversas iniciativas que tem acar
 
 Esta infraestrutura foi pensada para ser um lugar de fruição e lazer, mas também de descoberta dos poetas portugueses. Na primeira fase deste Parque estão representados 20 poetas do século XX; na segunda fase estão representados mais 40 poetas, do século XIII ao século XX, incluindo poetas da lusofonia.
 
-Um dos elementos representados nesta infraestrutura é Cesário Verde, um dos grandes poetas do século XIX e com uma ligação inegável ao nosso concelho. Cesário Verde é claramente um percursor da modernidade, das tendências de vanguarda e da contemporaneidade literárias. Influenciou todas as gerações vindouras de poetas. É considerado, juntamente com Camões, Pessanha e Pessoa, um dos maiores poetas da língua portuguesa. O Município de Oeiras, para além do lugar de destaque que lhe reservou neste Parque, dedicou-lhe, durante anos, um Concurso de Poesia de que foi patrono e que revelou inúmeros novos e consagrados talentos literários.
+Um dos elementos representados nesta infraestrutura é [nome], um dos grandes poetas do século XIX e com uma ligação inegável ao nosso concelho. [nome] é claramente um percursor da modernidade, das tendências de vanguarda e da contemporaneidade literárias. Influenciou todas as gerações vindouras de poetas. É considerado, juntamente com Camões, Pessanha e Pessoa, um dos maiores poetas da língua portuguesa. O Município de Oeiras, para além do lugar de destaque que lhe reservou neste Parque, dedicou-lhe, durante anos, um Concurso de Poesia de que foi patrono e que revelou inúmeros novos e consagrados talentos literários.
 
 Assim sendo, procurando resgatar esta prática municipal de instituir galardões que visem promover a poesia, contribuindo, deste modo, para o alargamento das literacias e da promoção da leitura desta palavra inaugural tão importante à vida, o Município de Oeiras resolveu instituir o Prémio de Poesia de Oeiras.
 

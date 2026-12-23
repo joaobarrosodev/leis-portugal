@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,11 +240,11 @@ f) Execução: Fase de implementação do(s) projeto(s) vencedor(es).
 
 2 - Os formulários de proposta, devidamente preenchidos, devem ser entregues no período definido para o efeito, por um dos seguintes meios:
 
-a) Via eletrónica, para o endereço orcamentoparticipativo@ufbbva.pt, até às 23h59 da data limite do prazo de entrega de propostas;
+a) Via eletrónica, para o endereço [número], até às 23h59 da data limite do prazo de entrega de propostas;
 
 b) Presencialmente na sede e delegação da Junta de Freguesia da UFBXBVA, durante o horário de funcionamento das mesmas, até à data limite do prazo de entrega de propostas;
 
-c) Através de correio postal dirigido à Comissão de Acompanhamento do OP - UFBBVA, Junta de Freguesia da União das Freguesias de UFBXBVA, Rua Eduardo Mondelane, n.º 2, 2835-116 Baixa da Banheira. Só serão válidas as propostas cujo carimbo postal corresponda à data limite do prazo de entrega das propostas.
+c) Através de correio postal dirigido à Comissão de Acompanhamento do OP - UFBBVA, Junta de Freguesia da União das Freguesias de UFBXBVA, Rua [morada], [morada] Baixa da Banheira. Só serão válidas as propostas cujo carimbo postal corresponda à data limite do prazo de entrega das propostas.
 
 3 - Não são consideradas válidas as propostas entregues por outras vias nem as que excedam o prazo previsto para esse efeito.
 
@@ -298,7 +300,7 @@ a) Na sede ou delegações da União das Freguesias da Baixa da Banheira e Vale 
 
 b) Via correio eletrónico para geral@ufbbva.pt;
 
-c) Através de correio postal, dirigido à Comissão de Acompanhamento do OP-UFBBVA, para Rua Eduardo Mondlane, n.º 2, 2835-116 Baixa da Banheira.
+c) Através de correio postal, dirigido à Comissão de Acompanhamento do OP-UFBBVA, para Rua [morada], [morada] Baixa da Banheira.
 
 5 - Cabe à Comissão de Acompanhamento analisar as reclamações e emitir um parecer sobre as mesmas, num período máximo de 10 dias úteis, após o término do período de reclamação, assim como notificar os reclamantes da decisão final.
 

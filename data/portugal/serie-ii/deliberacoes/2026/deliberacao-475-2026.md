@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ e) Emitir os normativos necessários à aplicação harmonizada de procedimentos
 
 f) Coordenar com as Administrações Hidrográficas, nas áreas de competências daquelas, as tarefas descritas no presente ponto.
 
-2 - Proceder à designação, em regime de substituição do Mestre Rafael Tomé Reino Fernandes de Figueiredo, técnico superior do mapa de pessoal da Agência Portuguesa do Ambiente no cargo de Chefe de Divisão do Património, Logística e Aprovisionamento.
+2 - Proceder à designação, em regime de substituição do Mestre [nome], técnico superior do mapa de pessoal da Agência Portuguesa do Ambiente no cargo de Chefe de Divisão do Património, Logística e Aprovisionamento.
 
 3 - O designado possui o perfil adequado à prossecução das atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, conforme resulta da respetiva nota curricular, anexa à presente deliberação:
 
@@ -142,49 +144,6 @@ A presente deliberação produz efeitos a 1 de março de 2026.
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Rafael Tomé Reino Fernandes de Figueiredo.
-
-Data de nascimento: [data].
-
-Nacionalidade: portuguesa.
-
-Habilitações académicas.
-
-Mestrado em Direito das empresas - ISCTE - Instituto Universitário de Lisboa 2013-2015 Licenciatura em Direito - Universidade Lusíada de Lisboa 2009-2013.
-
-Atividade complementar relevante:
-
-Formação Acin Academy - Revisão de Preços 15 março 2024.
-
-Sessão colaborativa da Rede de contratação Pública I ContratAPP com o tema Direito ao reequilíbrio financeiro do contrato - 19 outubro 2023.
-
-Sessão colaborativa da Rede de contratação Pública I ContratAPP com o tema Medidas Especiais de Contratação Pública - uma abordagem teórico-prática - 1 junho 2022.
-
-Sessão colaborativa da Rede de contratação Pública I ContratAPP com o tema Gestor do Contrato - 27 de junho 2019.
-
-Sessão colaborativa da Rede de contratação Pública I ContratAPP com o tema RGPD na Contratação Pública - 26 de junho 2019.
-
-Sessão colaborativa da Rede de contratação Pública I ContratAPP com o tema Adjudicação por lotes e critérios de adjudicação - 25 de junho 2019.
-
-Sessão colaborativa da Rede de contratação Pública I ContratAPP com o tema Ajuste Direto, Consulta Prévia e Consulta Preliminar - 19 de junho 2019.
-
-Atividade profissional:
-
-Desde 2019 - Técnico Superior na Agência Portuguesa do Ambiente - Departamento Financeiro e de Recursos Gerais.
-
-De 2016-2017 - Estágio PEPAC na área de Direito na Agência Portuguesa do Ambiente.
-
-Tabela de afetação de trabalhadores a que se refere o Ponto 4 da presente Deliberação
-
-| Nome | Carreira/Categoria | Afetação |
-| --- | --- | --- |
-| José Carlos Leite | Técnico Superior | DPLA |
-| Ricardo Antunes |  |  |
-| Paulo dos Santos Lourenço | Assistente Técnico |  |
-| António Sousa | Assistente Operacional |  |
-| José António Maia |  |  |
-| Júlia Amado |  |  |
+[…]
 
 319986685

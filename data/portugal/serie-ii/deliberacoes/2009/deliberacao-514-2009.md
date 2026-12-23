@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135754:por
 title: Deliberação n.º 514/2009
 short_title: null
-summary: Formação em serviço atribuída à enfermeira graduada Susana Cristina Fernandes Forja Paz
+summary: Formação em serviço atribuída à enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação de 29.01.2009 do Conselho de Administração deste Hospital:
 
-Susana Cristina Fernandes Forja Paz, enfermeira graduada do quadro deste Hospital - integrada no escalão 2, índice 140 com efeitos a partir de 01.01.2009, por lhe ter sido cometida a formação em serviço, nos termos do n.º 8 do artigo. 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8/11.
+[nome], enfermeira graduada do quadro deste Hospital - integrada no escalão 2, índice 140 com efeitos a partir de 01.01.2009, por lhe ter sido cometida a formação em serviço, nos termos do n.º 8 do artigo. 64.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8/11.
 
-10 de Fevereiro de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+10 de Fevereiro de 2009. - A Técnica Superior de Recursos Humanos, [nome].

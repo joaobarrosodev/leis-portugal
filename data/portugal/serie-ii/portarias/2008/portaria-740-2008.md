@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1240753:por
 title: Portaria n.º 740/2008
 short_title: null
-summary: Participação portuguesa na missão EUSSR Guinea-Bissau
+summary: Participação portuguesa na missão [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Ao abrigo do disposto nos artigos 41.º, n.º 1, 44.º, n.os 1 e 2, alínea d), 
 
 Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
-1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas, com vista à participação portuguesa na missão EUSSR Guinea-Bissau, na República Popular da Guiné-Bissau, a aprontar e empregar uma missão militar, constituída por dois oficiais, a qual ficará colocada na sua dependência directa.
+1.º Autorizar o Chefe do Estado-Maior-General das Forças Armadas, com vista à participação portuguesa na missão [nome], na República Popular da Guiné-Bissau, a aprontar e empregar uma missão militar, constituída por dois oficiais, a qual ficará colocada na sua dependência directa.
 
 2.º A duração da missão será de seis meses e prorrogável por iguais períodos enquanto se mantiver a resolução da União Europeia.
 

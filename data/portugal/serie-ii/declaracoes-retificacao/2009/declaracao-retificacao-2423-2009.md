@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ As candidaturas deverão ser apresentadas em suporte electrónico, para o endere
 
 deve ler-se:
 
-«9.5 - Forma de apresentação de candidatura - as candidaturas deverão ser apresentadas em suporte electrónico, para o endereço: ISS-DRH-Procedimentos-Concursais@seg-social.pt, e identificadas no assunto com a 'Referência DRH/TS/53/2009', devendo o seu envio ocorrer até ao termo do prazo fixado para entrega das candidaturas, findo o qual não serão as mesmas consideradas.»
+«9.5 - Forma de apresentação de candidatura - as candidaturas deverão ser apresentadas em suporte electrónico, para o endereço: [número], e identificadas no assunto com a 'Referência DRH/TS/53/2009', devendo o seu envio ocorrer até ao termo do prazo fixado para entrega das candidaturas, findo o qual não serão as mesmas consideradas.»
 
 14 de Setembro de 2009. - O Vogal do Conselho Directivo, António Nogueira de Lemos.
 

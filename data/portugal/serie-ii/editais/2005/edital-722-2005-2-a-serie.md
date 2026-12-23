@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,16 +176,16 @@ h) Integração em órgãos de gestão.
 
 13 - O júri terá a seguinte constituição:
 
-Presidente - Professor-coordenador Doutor Rui Manuel Pais de Almeida, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Presidente - Professor-coordenador Doutor [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
 Vogais:
 
-Professor-coordenador com agregação Doutor José Joaquim Marques de Almeida, do Instituto Superior de Contabilidade e Administração de Coimbra.
+Professor-coordenador com agregação Doutor [nome], do Instituto Superior de Contabilidade e Administração de Coimbra.
 
-Professor associado com agregação Doutor Victor Domingos Seabra Franco, do Instituto Superior de Ciências do Trabalho e da Empresa.
+Professor associado com agregação Doutor [nome], do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Professor associado Doutor António Pires Caiado, do Instituto Superior de Economia e Gestão.
+Professor associado [nome], do Instituto Superior de Economia e Gestão.
 
-Professor-coordenador licenciado Rodrigo Mário Oliveira Carvalho, do Instituto Superior de Contabilidade e Administração do Porto.
+Professor-coordenador licenciado [nome], do Instituto Superior de Contabilidade e Administração do Porto.
 
 19 de Julho de 2005. - O Presidente do Conselho Directivo, Júlio César Duarte Ferrolho.

@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -222,11 +224,11 @@ i) Média final que deverá ser igual ou superior a 14 valores; e
 
 ii) Todas as disciplinas realizadas do 10.º ao 12.º ano, com a respetiva classificação para efeitos de comprovação da alínea d), do artigo 3.º do presente regulamento;
 
-c) No caso do não cumprimento do disposto na subalínea ii) da alínea anterior - devem entregar a Ficha ENES e/ou Historial de candidatura ao ensino superior público emitido pela DGES onde constem as classificações nas Provas de Ingresso de Biologia ou Biologia/Geologia, Física ou Físico/Química, Química ou Físico/Química e Matemática obtidas na escala de 0 a 200, de modo a verificar igualmente a condição de candidatura estabelecida na alínea d) do artigo 3.º do presente regulamento;
+c) No caso do não cumprimento do disposto na subalínea ii) da alínea anterior - devem entregar a [nome] e/ou Historial de candidatura ao ensino superior público emitido pela DGES onde constem as classificações nas Provas de Ingresso de Biologia ou Biologia/Geologia, Física ou Físico/Química, Química ou Físico/Química e Matemática obtidas na escala de 0 a 200, de modo a verificar igualmente a condição de candidatura estabelecida na alínea d) do artigo 3.º do presente regulamento;
 
 d) Documento de identificação (cartão de cidadão; passaporte);
 
-e) Ficha ENES e/ou Historial de candidatura ao ensino superior público emitido pela DGES onde constem as classificações obtidas na escala de 0 a 200 pontos, nos exames nacionais para acesso ao ensino superior, de modo a verificar a condição do critério de avaliação curricular “Classificação de 2 provas de ingresso ao ensino superior (em qualquer área)”.
+e) [nome] e/ou Historial de candidatura ao ensino superior público emitido pela DGES onde constem as classificações obtidas na escala de 0 a 200 pontos, nos exames nacionais para acesso ao ensino superior, de modo a verificar a condição do critério de avaliação curricular “Classificação de 2 provas de ingresso ao ensino superior (em qualquer área)”.
 
 7 - Devem ainda ser incluídos no processo de candidatura:
 

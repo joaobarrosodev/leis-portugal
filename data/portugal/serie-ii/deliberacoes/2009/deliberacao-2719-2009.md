@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ b) Promoção de acções de extensão junto dos agentes económicos regionais d
 
 c) Assegurar a funcionalidade das estruturas e meios de uso comum, directamente dependentes em Matosinhos e Aveiro, regulando o acesso e o uso.
 
-3 - Por urgente conveniência de serviço, nomear desde já, Coordenadora do "Centro de Actividades de Matosinhos", em regime de substituição, a Dra. Maria Fernanda Brito Castilho Dias, nos termos do disposto nos n.os 1 a 3 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dadas pelas Leis n 51/2005, de 30 de Agosto e n.º 64-A/2008, de 31 de Dezembro.
+3 - Por urgente conveniência de serviço, nomear desde já, Coordenadora do "Centro de Actividades de Matosinhos", em regime de substituição, a Dra. [nome], nos termos do disposto nos n.os 1 a 3 do artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dadas pelas Leis n 51/2005, de 30 de Agosto e n.º 64-A/2008, de 31 de Dezembro.
 
 4 - O Coordenador do Centro de Actividades mencionado depende hierárquica e funcionalmente do Director do IPIMAR.
 

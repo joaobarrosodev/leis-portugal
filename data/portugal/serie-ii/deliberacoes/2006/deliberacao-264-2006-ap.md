@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 264/2006 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 11 de Janeiro de 2006:
 
-José Coelho de Oliveira - nomeado cozinheiro principal, 7.º escalão, índice 254, com efeitos a 9 de Dezembro de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado cozinheiro principal, 7.º escalão, índice 254, com efeitos a 9 de Dezembro de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Janeiro de 2006. - O Chefe de Repartição, Domingos Moreira Lopes.

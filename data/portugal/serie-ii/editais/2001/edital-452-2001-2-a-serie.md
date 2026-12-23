@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,19 +204,19 @@ e) Outros documentos que o candidato entenda dever apresentar para a apreciaçã
 
 13 - A constituição do júri será a seguinte:
 
-Presidente - Professor-adjunto Luís Filipe Pires Fernandes, vice-presidente do conselho directivo da Escola Superior de Educação deste Instituto.
+Presidente - Professor-adjunto [nome], vice-presidente do conselho directivo da Escola Superior de Educação deste Instituto.
 
 Vogais efectivos:
 
-Dr. António Cândido Alves, secretário da Escola Superior de Educação deste Instituto.
+Dr. [nome], secretário da Escola Superior de Educação deste Instituto.
 
-Fernando Teixeira Vilela, técnico profissional principal da Escola Superior de Educação deste Instituto.
+[nome], técnico profissional principal da Escola Superior de Educação deste Instituto.
 
 Vogais suplentes:
 
-Maria de Fátima Lopes Catumba, técnica profissional especialista da Escola Superior de Educação deste Instituto.
+[nome], técnica profissional especialista da Escola Superior de Educação deste Instituto.
 
-Maria Isabel Silva Madeira, técnica profissional principal da Escola Superior de Educação deste Instituto.
+[nome], técnica profissional principal da Escola Superior de Educação deste Instituto.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Dr. Guilherme Manuel Lopes Pinto, presidente da Câmara Municipal de Matosinhos,
 
 O aviso n.º 19453/2009, publicado no Diário da República, 2.ª série, n.º 210, de 29, de Outubro de 2009, referente a celebração de contratos de trabalho por tempo indeterminado para o exercício de funções públicas de vários funcionários, contém o seguinte lapso:
 
-Assim, onde se lê «Mário Filipe Martins Fontes Pinto Moreira, Técnico Superior de História de 2.ª Classe, Paulo Jorge Rodrigues Gonçalves, Técnico Superior de Geografia de 2.ª Classe» deve ler-se «Mário Filipe Martins Fontes Pinto Moreira, Técnico Superior de História de 2.ª Classe, Mónica Maria Fonseca Azevedo, técnica superior de História de 2.ª Classe, Paulo Jorge Rodrigues Gonçalves, Técnico Superior de Geografia de 2.ª Classe».
+Assim, onde se lê «[nome], Técnico Superior de História de 2.ª Classe, [nome], Técnico Superior de Geografia de 2.ª Classe» deve ler-se «[nome], Técnico Superior de História de 2.ª Classe, [nome], técnica superior de História de 2.ª Classe, [nome], Técnico Superior de Geografia de 2.ª Classe».
 
 11 de Novembro de 2009. - O Presidente da Câmara, Guilherme Manuel Lopes Pinto.
 

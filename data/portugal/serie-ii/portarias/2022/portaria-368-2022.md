@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180330359:por
 title: Portaria n.º 368/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional ao Sargento-Ajudante Pedro Miguel Miranda Félix
+summary: Louvor e concessão da Medalha da Defesa Nacional ao Sargento-Ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ validation:
 
 # Portaria n.º 368/2022
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 08880494, Sargento-Ajudante de Artilharia Pedro Miguel Miranda Félix, pela elevada competência técnica, extraordinário profissionalismo, sentido do dever, dedicação e eficiência que tem demonstrado no desempenho das diversas funções que lhe foram confiadas ao longo dos últimos três anos, em que presta serviço na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Sargento-Ajudante de [nome], pela elevada competência técnica, extraordinário profissionalismo, sentido do dever, dedicação e eficiência que tem demonstrado no desempenho das diversas funções que lhe foram confiadas ao longo dos últimos três anos, em que presta serviço na Direção-Geral de Recursos da Defesa Nacional.
 
 Militar dotado de relevantes qualidades pessoais e profissionais, com sólida formação militar e moral e indiscutível lealdade, é detentor de excelentes conhecimentos técnicos, competência, integridade e um admirável relacionamento pessoal, qualidades estas que contribuem para a obtenção de um nível de excelência na área da sua responsabilidade.
 
-O Sargento-Ajudante Pedro Félix tem assegurado, de forma exemplar e extremamente eficiente, as tarefas que lhe estão atribuídas na gestão do sistema de normalização da defesa nacional, em coordenação e articulação com diversas entidades, assim como assegurar a participação nacional e a representação do Ministério da Defesa Nacional em organismos e grupos de trabalho de âmbito internacional.
+O Sargento-Ajudante [nome] tem assegurado, de forma exemplar e extremamente eficiente, as tarefas que lhe estão atribuídas na gestão do sistema de normalização da defesa nacional, em coordenação e articulação com diversas entidades, assim como assegurar a participação nacional e a representação do Ministério da Defesa Nacional em organismos e grupos de trabalho de âmbito internacional.
 
 No exercício das suas funções, a abnegação, zelo, elevado espírito de missão e pronta disponibilidade traduzem-se na qualidade dos resultados do seu desempenho e num contributo importante para a defesa nacional.
 
-Pelas razões expostas, é da mais elementar justiça manifestar o meu reconhecimento público pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais que são evidenciados pelo Sargento-Ajudante Pedro Félix, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é da mais elementar justiça manifestar o meu reconhecimento público pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais que são evidenciados pelo Sargento-Ajudante [nome], contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao 08880494, Sargento-Ajudante de Artilharia Pedro Miguel Miranda Félix.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao [número], Sargento-Ajudante de [nome].
 
 3 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

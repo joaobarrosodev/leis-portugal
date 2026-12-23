@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ validation:
 
 # Portaria n.º 182/2013
 
-O edifício de gaveto situado entre a Avenida do Doutor Lourenço Peixinho e a Rua do Engenheiro Oudinot tem planta de 1923, da autoria de Jaime Inácio dos Santos. Ainda que seja evidente a sua filiação nos movimentos Arte Nova e Art Déco da região, o projeto revela essencialmente o ecletismo característico de muitos imóveis deste arquiteto, responsável pelas obras públicas de Aveiro e autor de um conjunto de construções que se destacam tanto pelas estruturas como pela ornamentação, sobretudo no que respeita ao uso do azulejo policromo nas fachadas, e que contribuíram para destacar a cidade no panorama da arquitetura portuguesa pré-modernista.
+O edifício de gaveto situado entre a Avenida do Doutor Lourenço Peixinho e a Rua do Engenheiro Oudinot tem planta de 1923, da autoria de [nome]. Ainda que seja evidente a sua filiação nos movimentos Arte Nova e Art Déco da região, o projeto revela essencialmente o ecletismo característico de muitos imóveis deste arquiteto, responsável pelas obras públicas de Aveiro e autor de um conjunto de construções que se destacam tanto pelas estruturas como pela ornamentação, sobretudo no que respeita ao uso do azulejo policromo nas fachadas, e que contribuíram para destacar a cidade no panorama da arquitetura portuguesa pré-modernista.
 
 Erguido numa das principais artérias da cidade, e sobressaindo no conjunto das edificações vizinhas pelas suas dimensões imponentes, o edifício caracteriza-se pelo equilíbrio formal, pela elegância no tratamento das fachadas e pela diversidade dos estilos aplicados, nomeadamente os apontamentos neoclássicos. A aparente horizontalidade das fachadas é desafiada por elementos verticalizantes como o torreão circular com cúpula escamada que rasga a cobertura, ou o ritmo das pilastras que acentuam as montras na zona do gaveto, destacado pelo frontão superior com decoração de inspiração clássica do mesmo repertório formal dos azulejos policromos que encimam a entrada principal. Na fachada posterior destaca-se a ampla varanda coberta e sustentada por colunelos sobre alpendre em granito.
 
-Rodeado de edifícios de grande interesse arquitetónico e patrimonial, e integrado numa zona criada, em finais de Novecentos, como um autêntico boulevard onde rapidamente se instalou a nova burguesia comercial e industrial de Aveiro, o edifício apresenta-se como uma síntese exemplar das possibilidades que Jaime Inácio dos Santos explorou ao longo da sua obra, e que lhe concederam uma plasticidade e um caráter contemporâneo únicos.
+Rodeado de edifícios de grande interesse arquitetónico e patrimonial, e integrado numa zona criada, em finais de Novecentos, como um autêntico boulevard onde rapidamente se instalou a nova burguesia comercial e industrial de Aveiro, o edifício apresenta-se como uma síntese exemplar das possibilidades que [nome] explorou ao longo da sua obra, e que lhe concederam uma plasticidade e um caráter contemporâneo únicos.
 
 A classificação do Edifício sito na Avenida do Doutor Lourenço Peixinho, 154-156, gaveto com a Rua do Engenheiro Oudinot, 7-11, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 

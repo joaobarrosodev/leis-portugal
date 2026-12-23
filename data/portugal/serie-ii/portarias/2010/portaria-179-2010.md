@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,25 +87,25 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 25Ago09, nos termos da alínea a) do N.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 12281602 Miguel Gonçalves Pereira - EPI;
+ASP RC NIM [número] [nome] - EPI;
 
-ASP RC NIM 18571099 Jorge Frederico Campos de Sousa Osório Maurício - IGeoE;
+ASP RC NIM [número] [nome] - IGeoE;
 
-ASP RC NIM 09137601 Joana Rita Oliveira Mendes - RMan;
+ASP RC NIM [número] [nome] - RMan;
 
-ASP RC NIM 02367801 Lídia Carina Pereira Monteiro Félix - RA 5;
+ASP RC NIM [número] [nome] - RA 5;
 
-ASP RC NIM 09542902 Cátia Isabel Mesquita Monteiro - RA 5;
+ASP RC NIM [número] [nome] - RA 5;
 
-ASP RC NIM 00685002 Ana Amélia Pinto dos Santos - RA 5;
+ASP RC NIM [número] [nome] - RA 5;
 
-ASP RC NIM 10638801 José Pedro Mateus Almiro Vasconcelos - RA 5;
+ASP RC NIM [número] [nome] - RA 5;
 
-ASP RC NIM 05962302 Ana Patricia Valdez Soares - RTm;
+ASP RC NIM [número] [nome] - RTm;
 
-ASP RC NIM 13970803 Miguel Ferreira Rodrigues - RTm;
+ASP RC NIM [número] [nome] - RTm;
 
-ASP RC NIM 15684699 Luís Filipe Marques Rosa - UnAp/CID.
+ASP RC NIM [número] [nome] - UnAp/CID.
 
 Por subdelegação do Exmo Major General DARH, após subdelegação do Exmo Tenente General AGE, por delegação de S. Ex.ªo General CEME.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 474/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 85, de 3 de maio de 2023, o [Despacho (extrato) n.º 5138/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5138-2023-212553186), retifica-se que onde se lê «Emanuel Antunes de Oliveira, em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023» deve ler-se «Emanuel Antunes de Oliveira, em regime de tempo parcial de 50 %, no período de 19-09-2022 a 31-07-2023».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 85, de 3 de maio de 2023, o [Despacho (extrato) n.º 5138/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5138-2023-212553186), retifica-se que onde se lê «[nome], em regime de acumulação de 50 %, no período de 19-09-2022 a 31-07-2023» deve ler-se «[nome], em regime de tempo parcial de 50 %, no período de 19-09-2022 a 31-07-2023».
 
 23 de maio de 2023. - A Presidente do Instituto Politécnico de Beja, Maria de Fátima Nunes de Carvalho.
 

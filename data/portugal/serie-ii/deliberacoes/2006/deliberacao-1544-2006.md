@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1544/2006
 
-Por deliberações de 18 de Agosto e de 29 de Setembro de 2006 dos conselhos de administração das Administrações Regionais de Saúde do Centro e de Lisboa e Vale do Tejo e após acordo entre o Hospital Amato Lusitano - Castelo Branco e o Hospital de Santa Maria, E. P. E., de Lisboa, foi autorizada a transferência do enfermeiro graduado Fernando Jorge Trindade Castela, do quadro de pessoal do Hospital de Santa Maria, E. P. E., de Lisboa, para o quadro de pessoal do Hospital Amato Lusitano - Castelo Branco.
+Por deliberações de 18 de Agosto e de 29 de Setembro de 2006 dos conselhos de administração das Administrações Regionais de Saúde do Centro e de Lisboa e Vale do Tejo e após acordo entre o Hospital Amato Lusitano - Castelo Branco e o Hospital de Santa Maria, E. P. E., de Lisboa, foi autorizada a transferência do enfermeiro graduado [nome], do quadro de pessoal do Hospital de Santa Maria, E. P. E., de Lisboa, para o quadro de pessoal do Hospital Amato Lusitano - Castelo Branco.
 
 23 de Outubro de 2006. - A Vogal Executiva do Conselho de Administração, Maria do Céu Madeira.

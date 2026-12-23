@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município da Mealhada, do antigo Posto de Viação e Trânsito, inscrito na matriz predial da freguesia da Mealhada sob o artigo 1022, descrito na Conservatória do Registo Predial da Mealhada, sob o n.º 012133/050198 e registado a favor do Estado pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, ao município da Mealhada, do antigo Posto de Viação e Trânsito, inscrito na matriz predial da freguesia da Mealhada sob o artigo [número], descrito na Conservatória do Registo Predial da Mealhada, sob o n.º [número] e registado a favor do Estado pela inscrição G-1.
 
 2.º Reconhecer o interesse público da presente cessão, uma vez que no imóvel vai ser instalado um posto de turismo.
 

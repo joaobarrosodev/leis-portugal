@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2403887:por
 title: Portaria n.º 866/2010
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TOMET 092712-A, Aníbal Gaspar
+summary: Promoção ao posto de MAJ do CAP TOMET [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de Oficiais TOMET
 
 Major:
 
-CAP TOMET Q 092712-A Anibal Gaspar, CA
+CAP TOMET Q [número] [nome], CA
 
 Ocupa vaga em aberto prevista no Despacho do CEMFA n.º 68/2010, de 27 de Setembro.
 
@@ -104,6 +106,6 @@ Conta a antiguidade e os efeitos administrativos desde 01JAN2010.
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14OUT.
 
-Alfragide, 27 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, MGEN/PILAV.
+Alfragide, 27 de Setembro de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], MGEN/PILAV.
 
 203966088

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,6 +194,6 @@ Branzelo - uma unidade".
 
 Para constar e devidos efeitos se publica o presente edital que vai ser afixado em local próprio, no edifício dos Paços do Município e mais lugares de estilo do concelho.
 
-E eu, Manuela Ferreira Bessa, chefe de repartição da Divisão dos Serviços Administrativos, o subscrevo.
+E eu, [nome], chefe de repartição da Divisão dos Serviços Administrativos, o subscrevo.
 
 3 de Outubro de 2003. - O Presidente da Câmara, Valentim dos Santos de Loureiro.

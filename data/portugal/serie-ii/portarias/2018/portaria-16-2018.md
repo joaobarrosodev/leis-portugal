@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:114466527:por
 title: Portaria n.º 16/2018
 short_title: null
-summary: Autoriza o Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais a assumir um encargo plurianual até
-  ao montante de 2.821.616,47 EUR (dois milhões, oitocentos e vinte e um mil, seiscentos e dezasseis euros e quarenta e sete
-  cêntimos), a que acresce IVA à taxa legal em vigor, referente à expansão da sua capacidade, através da reabilitação do edifício
+summary: Autoriza o Centro de Medicina de Reabilitação da Região Centro - [nome] a assumir um encargo plurianual até ao montante
+  de 2.821.616,47 EUR (dois milhões, oitocentos e vinte e um mil, seiscentos e dezasseis euros e quarenta e sete cêntimos),
+  a que acresce IVA à taxa legal em vigor, referente à expansão da sua capacidade, através da reabilitação do edifício
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 16/2018
 
-O Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais pretende proceder à expansão da sua capacidade, através da reabilitação do edifício, projeto com a duração prevista de 2 anos, pelo que se torna necessária autorização para a assunção de compromissos plurianuais.
+O Centro de Medicina de Reabilitação da Região Centro - [nome] pretende proceder à expansão da sua capacidade, através da reabilitação do edifício, projeto com a duração prevista de 2 anos, pelo que se torna necessária autorização para a assunção de compromissos plurianuais.
 
 Assim:
 
@@ -116,7 +118,7 @@ Manda o Governo, pelo Secretário de Estado do Orçamento e pela Secretária de 
 
 1 - Fica o Centro de Medicina de Reabilitação da Região
 
-Centro - Rovisco Pais autorizado a assumir um encargo plurianual até ao montante de 2.821.616,47 EUR (dois milhões, oitocentos e vinte e um mil, seiscentos e dezasseis euros e quarenta e sete cêntimos), a que acresce IVA à taxa legal em vigor, referente à expansão da sua capacidade, através da reabilitação do edifício.
+Centro - [nome] autorizado a assumir um encargo plurianual até ao montante de 2.821.616,47 EUR (dois milhões, oitocentos e vinte e um mil, seiscentos e dezasseis euros e quarenta e sete cêntimos), a que acresce IVA à taxa legal em vigor, referente à expansão da sua capacidade, através da reabilitação do edifício.
 
 2 - Os encargos resultantes do contrato não excederão, em cada ano económico, as seguintes importâncias:
 
@@ -126,7 +128,7 @@ Centro - Rovisco Pais autorizado a assumir um encargo plurianual até ao montant
 
 3 - A importância fixada para cada ano económico poderá ser acrescida do saldo apurado no ano anterior.
 
-4 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Centro de Medicina de Reabilitação da Região Centro - Rovisco Pais, ficando a autorização condicionada à obtenção de financiamento comunitário, com financiamento nacional máximo de 1.379.588,25 EUR.
+4 - Os encargos objeto da presente portaria serão satisfeitos, por verbas adequadas do Centro de Medicina de Reabilitação da Região Centro - [nome], ficando a autorização condicionada à obtenção de financiamento comunitário, com financiamento nacional máximo de 1.379.588,25 EUR.
 
 27 de dezembro de 2017. - O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - 28 de dezembro de 2017. -
 

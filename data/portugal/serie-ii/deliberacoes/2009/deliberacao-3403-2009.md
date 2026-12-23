@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Paulo Alexandre Fernandes Varela Simões Caldas, presidente da Câmara Municipal do Cartaxo, torna pública, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal em reunião de 25 de Novembro de 2009, do teor seguinte:
 
-"A Câmara deliberou, por maioria, com duas abstenções dos Senhores Vereadores, Sr. Paulo Neves e Dr. Pedro Reis, considerar e aprovar o investimento em "Aquisição de serviços para a elaboração do projecto de arquitectura e especialidades - Escola Básica José Tagarro, 2.º e 3.º Ciclos do Cartaxo" como acção integrada no eixo prioritário da "Modernização do Parque Escolar" previsto no artigo 1, n.º 1 do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, e estabelecer a prioridade deste investimento, nos termos do disposto no artigo 1, n.º 5 do já citado diploma, com vista à adopção do procedimento por ajuste directo."
+"A Câmara deliberou, por maioria, com duas abstenções dos Senhores Vereadores, Sr. [nome]. [nome], considerar e aprovar o investimento em "Aquisição de serviços para a elaboração do projecto de arquitectura e especialidades - Escola Básica José Tagarro, 2.º e 3.º Ciclos do Cartaxo" como acção integrada no eixo prioritário da "Modernização do Parque Escolar" previsto no artigo 1, n.º 1 do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, e estabelecer a prioridade deste investimento, nos termos do disposto no artigo 1, n.º 5 do já citado diploma, com vista à adopção do procedimento por ajuste directo."
 
 27 de Novembro de 2009. - O Presidente da Câmara, Paulo Alexandre Fernandes Varela Simões Caldas.
 

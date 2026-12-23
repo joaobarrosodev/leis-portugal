@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,31 +95,31 @@ validation:
 
 # Declaração de Retificação n.º 396/2026/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 89, de 8 de maio de 2026, o Despacho n.º 5879/2026, de 4 de maio, que exonera, a seu pedido, Cristiana Maria da Silva Ferreira das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças, retifica-se que:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 89, de 8 de maio de 2026, o Despacho n.º 5879/2026, de 4 de maio, que exonera, a seu pedido, [nome] das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças, retifica-se que:
 
 Onde se lê:
 
-«Exoneração, a seu pedido, de Cristiana Maria da Silva Ferreira de Moura das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças.»
+«Exoneração, a seu pedido, de [nome] das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças.»
 
 deve ler-se:
 
-«Exoneração, a seu pedido, de Cristiana Maria da Silva Ferreira das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças.»
+«Exoneração, a seu pedido, de [nome] das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças.»
 
 Onde se lê:
 
-«1 - [...] exonero das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças, a seu pedido, com efeitos a 1 de maio de 2026, a Dr.ª Cristiana Maria da Silva Ferreira de Moura.»
+«1 - [...] exonero das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças, a seu pedido, com efeitos a 1 de maio de 2026, a Dr.ª [nome].»
 
 deve ler-se:
 
-«1 - [...] exonero das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças, a seu pedido, com efeitos a 1 de maio de 2026, a Dr.ª Cristiana Maria da Silva Ferreira.»
+«1 - [...] exonero das funções de chefe do Gabinete do Secretário de Estado do Tesouro e das Finanças, a seu pedido, com efeitos a 1 de maio de 2026, a Dr.ª [nome].»
 
 E onde se lê:
 
-«2 - [...] É, por conseguinte, de inteira justiça que, no momento em que cessa funções a seu pedido, as elevadas qualidades humanas e profissionais da Dr.ª Cristiana Maria da Silva Ferreira de Moura [...]»
+«2 - [...] É, por conseguinte, de inteira justiça que, no momento em que cessa funções a seu pedido, as elevadas qualidades humanas e profissionais da Dr.ª [nome] [...]»
 
 deve ler-se:
 
-«2 - [...] É, por conseguinte, de inteira justiça que, no momento em que cessa funções a seu pedido, as elevadas qualidades humanas e profissionais da Dr.ª Cristiana Maria da Silva Ferreira [...]»
+«2 - [...] É, por conseguinte, de inteira justiça que, no momento em que cessa funções a seu pedido, as elevadas qualidades humanas e profissionais da Dr.ª [nome] [...]»
 
 8 de maio de 2026. - O Secretário de Estado do Tesouro e das Finanças, João Alexandre da Silva Lopes.
 

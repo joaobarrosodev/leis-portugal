@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 7426/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/7426-2023-215647041), no Diário da República, 2.ª série, n.º 136, de 14 de julho de 2023, retifica-se que onde se lê:
 
-«Margarida Maria Amaro Teixeira Rodrigues - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1 115,16 (euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.»
+«[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração mensal de 1 115,16 (euro), correspondente ao escalão 1, índice 185, pelo período de 20/02/2023 a 10/08/2023.»
 
 deve ler-se:
 
-«Margarida Maria Amaro Teixeira Rodrigues - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo como professora coordenadora convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração de 743,45 (euro), correspondente ao escalão 1, índice 220, no período de 20 de fevereiro a 10 de agosto de 2023.»
+«[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo como professora coordenadora convidada, em regime de acumulação a tempo parcial a 30 %, para exercer funções na Escola Superior de Educação deste Instituto Politécnico, com a remuneração de 743,45 (euro), correspondente ao escalão 1, índice 220, no período de 20 de fevereiro a 10 de agosto de 2023.»
 
 25 de janeiro de 2024. - A Administradora, Doutora Lurdes Pedro.
 

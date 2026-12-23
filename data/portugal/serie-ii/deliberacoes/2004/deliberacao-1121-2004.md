@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1121/2004. - Por deliberação do conselho de administração de 5 de Agosto de 2004 da Unidade Local de Saúde de Matosinhos, S. A.:
 
-Ana Paula Dias Pinto Negrão, técnica especialista de cardiopneumologia - prorrogado, por mais seis meses, a partir de 1 de Setembro de 2004, o regime de horário acrescido.
+[nome], técnica especialista de cardiopneumologia - prorrogado, por mais seis meses, a partir de 1 de Setembro de 2004, o regime de horário acrescido.
 
-António João Teixeira Pires, técnico especialista de radiologia - prorrogado, por mais seis meses, a partir de 13 de Setembro de 2004, o regime de horário acrescido.
+[nome], técnico especialista de radiologia - prorrogado, por mais seis meses, a partir de 13 de Setembro de 2004, o regime de horário acrescido.
 
-Natália Fernanda Carreira Freitas, enfermeira graduada - prorrogada a licença sem vencimento, pelo período de um ano, a partir de 12 de Setembro de 2004.
+[nome], enfermeira graduada - prorrogada a licença sem vencimento, pelo período de um ano, a partir de 12 de Setembro de 2004.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

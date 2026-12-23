@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -610,7 +612,7 @@ b) Atestado de residência comprovativo da residência do agregado familiar no c
 
 ###### Artigo 33.º — Apoio e Destinatários
 
-1 - A Câmara Municipal de Elvas apoiará até (euro) 1.500,00 (mil e quinhentos euros) por cada nascimento de residentes em Elvas há dois ou mais anos, mediante a apresentação de faturas comprovativas das despesas realizadas com o recém-nascido.
+1 - A Câmara Municipal de Elvas apoiará até (euro) 1.500,00 (mil e quinhentos euros) por cada nascimento de residentes em [morada] há dois ou mais anos, mediante a apresentação de faturas comprovativas das despesas realizadas com o recém-nascido.
 
 2 - Com o referido apoio a Câmara Municipal de Elvas apoiará as famílias, durante o primeiro ano de vida do(s) seu(s) filho(s), até perfazer o total dos 1.500,00(euro), sendo atribuído consoante o valor das faturas entregues para o efeito, sendo que existirá um primeiro pagamento no valor de 500,00(euro) (mediante a apresentação de faturas com despesas comprovadas com o recém-nascido) e os restantes 1.000,00(euro) atribuídos mensalmente até ao valor de 100,00(euro)/mês, durante 10 meses.
 
@@ -626,7 +628,7 @@ b) Atestado de residência comprovativo da residência do agregado familiar no c
 
 ###### Artigo 35.º — Família Numerosas
 
-1 - As famílias numerosas residentes em Elvas usufruem de uma redução de 50 % nos preços/taxas relativas a eventos promovidos pela autarquia nos equipamentos públicos do Município de Elvas.
+1 - As famílias numerosas residentes em [morada] usufruem de uma redução de 50 % nos preços/taxas relativas a eventos promovidos pela autarquia nos equipamentos públicos do Município de Elvas.
 
 2 - Usufruem ainda de Tarifas para serviços de águas para famílias numerosas conforme Regulamento e Tarifário em vigor no Município.
 
@@ -1526,7 +1528,7 @@ O presente Capítulo estabelece os termos, condições de acesso e utilização 
 
 ###### Artigo 123.º — Destinatários
 
-O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 (entendendo-se que a partir de 1 de janeiro do ano em que perfaçam os 16, já podem usufruir do Cartão) e os 35 anos, residentes em Elvas e ainda aos jovens que frequentem a Escola Superior Agrária de Elvas.
+O Cartão Smart Jovem destina-se aos jovens, com idade compreendida entre os 16 (entendendo-se que a partir de 1 de janeiro do ano em que perfaçam os 16, já podem usufruir do Cartão) e os 35 anos, residentes em [morada] e ainda aos jovens que frequentem a Escola Superior Agrária de Elvas.
 
 ###### Artigo 124.º — Benefícios
 

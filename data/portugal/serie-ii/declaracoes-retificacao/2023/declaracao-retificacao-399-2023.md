@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Declara-se que o [Aviso n.º 8931/2023](https://diariodarepublica.pt/dr/detalhe/
 
 Onde se lê:
 
-«21.º Filipa Daniela Vieira da Silva - 16,675 valores»
+«21.º [nome] - 16,675 valores»
 
 deve ler-se:
 
-«21.º Filipa Daniela Vieira da Silva - 14,675 valores»
+«21.º [nome] - 14,675 valores»
 
 Onde se lê:
 
-«58.º Ana Sofia Silva Vieira»
+«58.º [nome]»
 
 deve ler-se:
 
-«58.º Ana Sofia Silva Vieira - 10,100 valores»
+«58.º [nome] - 10,100 valores»
 
 5 de maio de 2023. - O Presidente do Conselho de Administração, Rui Nuno Machado Guimarães.
 

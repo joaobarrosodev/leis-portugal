@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ validation:
 
 # Edital n.º 640/2004 (2.ª série)
 
-Edital n.º 640/2004 (2.ª série). - Por despacho de 1 de Junho de 2004 do vice-reitor da Universidade Técnica de Lisboa, Prof. Doutor António Romão, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 3613/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 69, de 22 de Março de 2004, para provimento de um lugar de professor catedrático para o Departamento de Engenharia Electrotécnica e de Computadores, na área científica de Electrotecnia Teórica e Medidas Eléctricas ou Energia ou Máquinas Eléctricas ou Electrónica de Potência, do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 640/2004 (2.ª série). - Por despacho de 1 de Junho de 2004 do vice-reitor da Universidade Técnica de Lisboa, Prof. Doutor António Romão, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 3613/2004 (2.ª série), publicado no Diário da República, 2.ª série, n.º 69, de 22 de Março de 2004, para provimento de um lugar de professor catedrático para o Departamento de Engenharia Electrotécnica e de Computadores, na área científica de [nome] ou Energia ou Máquinas [nome] ou Electrónica de Potência, do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Carlos Fernando Ramos Lemos Antunes, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Aníbal Traça de Carvalho Almeida, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor António Carlos Sepúlveda Machado e Moura, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Manuel António Serqueira da Costa Matos, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutor Dinis Gomes Magalhães dos Santos, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor José Pedro da Silva Sucena Paiva, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José António Marinho Brandão Faria, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Joaquim António Fraga Gonçalves Dente, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Moisés Simões Piedade, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Afonso Manuel dos Santos Barbosa, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

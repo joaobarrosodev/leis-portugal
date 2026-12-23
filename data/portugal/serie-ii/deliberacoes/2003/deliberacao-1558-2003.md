@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1558/2003
 
-Deliberação n.º 1558/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 22 de Setembro de 2003, foi ratificado o despacho do seu presidente de 16 de Julho de 2003, publicado no Diário da República, 2.ª série, n.º 213, de 15 de Setembro de 2003, a p. 14 148, que nomeou, em comissão permanente de serviço, juiz do Tribunal Administrativo de Círculo e Tribunal Tributário de 1.ª Instância agregados de Ponta Delgada, o Dr. José Francisco Moreira das Neves.
+Deliberação n.º 1558/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 22 de Setembro de 2003, foi ratificado o despacho do seu presidente de 16 de Julho de 2003, publicado no Diário da República, 2.ª série, n.º 213, de 15 de Setembro de 2003, a p. 14 148, que nomeou, em comissão permanente de serviço, juiz do Tribunal Administrativo de Círculo e Tribunal Tributário de 1.ª Instância agregados de Ponta Delgada, o Dr. [nome].
 
 24 de Setembro de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

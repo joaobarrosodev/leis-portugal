@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Portaria n.º 1549/2000 (2.ª série)
 
-Portaria n.º 1549/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 407-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-a-1975-668330), de 30 de Julho, foi nacionalizado o prédio rústico denominado "Panasqueira", com 1512,5750 ha, sito na freguesia de Figueira de Cavaleiros do município de Ferreira do Alentejo e inscrito na matriz cadastral sob o artigo 1 da secção ao BB1.
+Portaria n.º 1549/2000 (2.ª série). - No âmbito de aplicação do [Decreto-Lei n.º 407-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-a-1975-668330), de 30 de Julho, foi nacionalizado o prédio rústico denominado "Panasqueira", com 1512,5750 ha, sito na freguesia de Figueira de Cavaleiros do município de Ferreira do Alentejo e inscrito na matriz cadastral sob o artigo [número] da secção ao BB[número].
 
-Oportunamente vieram Maria da Luz Alves de Aires Mateus Pablo e Susana Maria Mateus Pablo de Almeida Capela, duas das anteriores proprietárias do prédio, requerer, nos termos e para os efeitos do disposto no n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, a reversão de 43,54 ha do mesmo, com fundamento nas circunstâncias de terem celebrado os acordos exigidos por aquele preceito legal com os rendeiros do Estado colocados naquela área Manuel Joaquim Brás (9,79 ha), José de Jesus Silva (24,15 ha) e Joaquim Francisco Valente Catalão (9,60 ha).
+Oportunamente vieram [nome], duas das anteriores proprietárias do prédio, requerer, nos termos e para os efeitos do disposto no n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, a reversão de 43,54 ha do mesmo, com fundamento nas circunstâncias de terem celebrado os acordos exigidos por aquele preceito legal com os rendeiros do Estado colocados naquela área [nome] (9,79 ha), [nome] (24,15 ha) e [nome] (9,60 ha).
 
 Ouvidos os referidos rendeiros em declarações reduzidas a auto nos serviços regionais competentes, verificou-se que consideram aqueles estarem expressamente salvaguardados os seus direitos de arrendatários, ao mesmo tempo que abdicam dos direitos que lhes confere o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro.
 

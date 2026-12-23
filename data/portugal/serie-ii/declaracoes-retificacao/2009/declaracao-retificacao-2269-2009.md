@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2269/2009
 
-Por ter saído com inexactidão o aviso n.º 14923/2009, publicado no Diário da República 2.ª série n.º 162, de 21 de Agosto de 2009, página 34314, onde se lê: "Carlos Fernandes Carvalho Gonçalves - Assistente Técnico, com posição remuneratória entre a 5.ª e 6.ª e nível remuneratório entre 10 e 11" deve ler-se "Carlos Alberto Santos - Assistente Operacional, com posição remuneratória entre 6.ª e 7.ª e nível remuneratório entre 6 e 7".
+Por ter saído com inexactidão o aviso n.º 14923/2009, publicado no Diário da República 2.ª série n.º 162, de 21 de Agosto de 2009, página [número], onde se lê: "[nome] - Assistente Técnico, com posição remuneratória entre a 5.ª e 6.ª e nível remuneratório entre 10 e 11" deve ler-se "[nome] - Assistente Operacional, com posição remuneratória entre 6.ª e 7.ª e nível remuneratório entre 6 e 7".
 
 4 de Setembro de 2009. - O Presidente da Câmara, Artur Guilherme Vaz Pimentel.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1208/2004 - AP. - Por deliberação do conselho de administra
 
 Nomes ... Categoria
 
-Cristina Isabel Agreira Gonçalves Freitas ... Técnica de diagnóstico e terapêutica de 1.ª classe - ACSP.
+[nome] ... Técnica de diagnóstico e terapêutica de 1.ª classe - ACSP.
 
-Maria Celeste Farinha Santos ... Técnica de diagnóstico e terapêutica de 1.ª classe - ACSP.
+[nome] ... Técnica de diagnóstico e terapêutica de 1.ª classe - ACSP.
 
-Raquel Varandas Gomes Dionísio ... Técnica de diagnóstico e terapêutica de 1.ª classe - ACSP.
+[nome] ... Técnica de diagnóstico e terapêutica de 1.ª classe - ACSP.
 
 7 de Junho de 2004. - O Vogal do Conselho de Administração, Amândio Antunes.

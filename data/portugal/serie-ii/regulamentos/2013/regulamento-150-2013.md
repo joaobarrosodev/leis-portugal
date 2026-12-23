@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -163,7 +165,7 @@ validation:
 
 # Regulamento n.º 150/2013
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 15 de outubro de 2012.
+Dr. [nome], Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 15 de outubro de 2012.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 19 de abril de 2013, aprovou o Regulamento Municipal de Gestão de Resíduos Urbanos e Limpeza Pública do Município de Elvas oportunamente aprovado na reunião de Câmara Municipal do dia 10 de abril de 2013, após terem sido cumpridas as formalidades legais do artigo 118.º do Código do Procedimento Administrativo.
 
@@ -487,7 +489,7 @@ Figueira e Barros
 
 7480 - 352 Avis
 
-Tlf. 245 610 040 Fax. 245 619 003 E. mail. geral@valnor.pt
+Tlf. 245 610 040 Fax. [número] E. mail. geral@valnor.pt
 
 Atendimento ao público
 
@@ -505,7 +507,7 @@ Rua Isabel Maria Picão, Apartado 70
 
 7350-953 Elvas
 
-iv. Comunicação via Fax: 00351 268 624 334;
+iv. Comunicação via Fax: [número]4;
 
 v. Comunicação via correio eletrónico: geral@cm-elvas.pt
 

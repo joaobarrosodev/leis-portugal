@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Quadro de Oficiais TINF
 
 ALF GRAD TEN, os:
 
-TEN TINF 129973 F, Eduardo Manuel Coelho Luís, DCSI
+TEN TINF [número] F, [nome], DCSI
 
-TEN TINF 131007 A, Carlos Eduardo Almeida Delgado Mogas da Silva, DCSI
+TEN TINF [número] A, [nome], DCSI
 
-TEN TINF 130938 C, Licínio Jorge Godinho Simões, DCSI
+TEN TINF [número] C, [nome], DCSI
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 

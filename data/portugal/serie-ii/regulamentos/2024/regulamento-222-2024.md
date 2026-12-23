@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 222/2024
 
-João Manuel Fialho Rosa, Presidente da Junta de Freguesia de S. Brás de Alportel,
+[nome], Presidente da Junta de Freguesia de S. Brás de Alportel,
 
 Torna público que em cumprimento do disposto no artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, na redação atual e por deliberação tomada por esta Junta de Freguesia em reunião ordinária de 08/01/2024 foi aprovado o Regulamento de Utilização e Cedência de Salas. Depois de submetido à apreciação pública não houve sugestões assim aprovado a 30/01/2024 em sessão extraordinária da Assembleia de Freguesia.
 
@@ -202,7 +204,7 @@ b) Sábado e domingo das 10h às 13h.
 
 2 - Os pedidos devem identificar perfeitamente os fins a que se destina o pedido, o calendário de utilização, horários de entrada e de saída, número de pessoas envolvidas, a natureza do evento, o publico, os utilizadores e demais elementos e meios a utilizar, as necessidades especiais e todos os outros elementos que ajudem a perceber toda a envolvência da ação, para também fazer o enquadramento ao melhor equipamento necessário;
 
-3 - A formalização do pedido de cedência deve ser efetuada por requerimento, ofício ou por correio eletrónico, endereçado à Junta de Freguesia de São Brás de Alportel, para Rua Doutor Medeiros Galvão n.º 1, 8150-146 São Brás de Alportel ou geral@jf-sbrasalportel.pt;
+3 - A formalização do pedido de cedência deve ser efetuada por requerimento, ofício ou por correio eletrónico, endereçado à Junta de Freguesia de São Brás de Alportel, para Rua [morada], [morada] São Brás de Alportel ou geral@jf-sbrasalportel.pt;
 
 4 - O requerente poderá solicitar a visita aos espaços e salas que a Freguesia dispõe para estes fins, antecipadamente, de forma que esteja consciente das condições apresentadas pelos equipamentos e que estão disponíveis;
 

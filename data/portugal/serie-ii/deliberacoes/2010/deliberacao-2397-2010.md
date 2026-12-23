@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Alteração de posicionamento remuneratório
 
-A Junta de Freguesia de Santo Quintino no uso da competência própria estatuída nos termos da alínea d) do n.º 1 do artº. 34.º Da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11/01 e para o efeito previsto no n.º 4 do artº. 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02, torna publico que na sua reunião de 11/10/2010, deliberou como medida gestionária que assiste a este organismo, o disposto no n.º 2 do artº. 48.º da lei supra mencionada, ou seja, que a funcionária, Sónia Alexandra Ribeiro possa usufruir de uma alteração de posicionamento remuneratória na sua categoria, ficando colocada na 6.ª posição remuneratória, nível 11, da categoria de Assistente Técnica da Tabela Remuneratória Única dos trabalhadores que exercem funções publicas. Esta deliberação produz efeitos a 01/10/2010.
+A Junta de Freguesia de Santo Quintino no uso da competência própria estatuída nos termos da alínea d) do n.º 1 do artº. 34.º Da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11/01 e para o efeito previsto no n.º 4 do artº. 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27/02, torna publico que na sua reunião de 11/10/2010, deliberou como medida gestionária que assiste a este organismo, o disposto no n.º 2 do artº. 48.º da lei supra mencionada, ou seja, que a funcionária, [nome] possa usufruir de uma alteração de posicionamento remuneratória na sua categoria, ficando colocada na 6.ª posição remuneratória, nível 11, da categoria de Assistente Técnica da Tabela Remuneratória Única dos trabalhadores que exercem funções publicas. Esta deliberação produz efeitos a 01/10/2010.
 
 Fundamentação:
 

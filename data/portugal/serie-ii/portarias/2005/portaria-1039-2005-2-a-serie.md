@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,38 +86,38 @@ validation:
 
 Portaria n.º 1039/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do serviço técnico os seguintes militares no posto de subtenente, a contar de 1 de Outubro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto:
 
-850290, 1SAR ETI António Joaquim Courela Alexandre.
+[número], 1SAR [nome].
 
-918390, 1SAR ETC Pedro Miguel dos Santos Dias.
+[número], 1SAR ETC [nome].
 
-6302991, CAB L Mário José de Oliveira Nunes Barra.
+[número], CAB L [nome].
 
-620091, 1SAR MQ Alexandre Jorge Martins Sequeira.
+[número], 1SAR MQ [nome].
 
-6200291, 1SAR MQ Fernando Manuel Pratas Quaresma.
+[número], 1SAR MQ [nome].
 
-237691, CAB L António Pedro de Loureiro Ramos.
+[número], CAB L [nome].
 
-908890, 1SAR ETA Augusto João Bilro Rebola.
+[número], 1SAR ETA [nome].
 
-772090, CAB FZ Luís Miguel de Carvalho Fulgêncio.
+[número], CAB FZ [nome].
 
-6200991, 1SAR MQ José Manuel Martinho Sequeira.
+[número], 1SAR MQ [nome].
 
-6202391, 1SAR ETI Autílio Veiga Andrade.
+[número], 1SAR [nome].
 
-907689, 1SAR ETI Fernando Paulo Carvalho Fortaleza.
+[número], 1SAR [nome].
 
-707989, CAB FZM José Alberto Carmelino Albuquerque.
+[número], CAB FZM [nome].
 
-410593, 1SAR ETS Victor Manuel e Sá Venda.
+[número], 1SAR ETS [nome].
 
-907790, CAB L Hélder António Galamba Fortunato.
+[número], CAB L [nome].
 
-173387, 1SAR ETC Vítor Manuel Santos Mendes.
+[número], 1SAR ETC [nome].
 
-404085, 1SAR ETI Paulo Manuel Miranda Duarte.
+[número], 1SAR [nome].
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 501083, subtenente da classe do serviço técnico Paulo Jorge Maria Guerreiro.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número], subtenente da classe do serviço técnico [nome].
 
 18 de Outubro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

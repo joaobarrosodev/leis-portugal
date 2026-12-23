@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:215527448:por
 title: Portaria n.º 331/2023
 short_title: null
-summary: Concessão da Medalha Naval de «Vasco da Gama» ao Vice-Almirante Victor Manuel Bento e Lopo Cajarabille
+summary: Concessão da Medalha Naval de «Vasco da Gama» ao Vice-Almirante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ validation:
 
 # Portaria n.º 331/2023
 
-O Vice-almirante Victor Manuel Bento e Lopo Cajarabille terminou o exercício, a seu pedido, do relevante cargo de Presidente do Centro de Estudos Estratégicos da Marinha (CEEM), que exerceu, desde 3 de janeiro de 2018, com exemplar competência, rigor e dedicação.
+O Vice-almirante [nome] terminou o exercício, a seu pedido, do relevante cargo de Presidente do Centro de Estudos Estratégicos da Marinha (CEEM), que exerceu, desde 3 de janeiro de 2018, com exemplar competência, rigor e dedicação.
 
-Detentor de uma brilhante carreira militar, de cerca de 59 anos, o Vice-almirante Lopo Cajarabille é um oficial de grande prestígio institucional, reconhecido entre os pares e junto das mais diversas organizações civis, nacionais e internacionais. Dotado de uma profunda ponderação e de sábio conselho, emprestou sempre, com extraordinária disponibilidade e apego à causa pública, a sua visão dos desafios que se perfilam para a construção da Marinha do futuro.
+Detentor de uma brilhante carreira militar, de cerca de 59 anos, o Vice-almirante [nome] é um oficial de grande prestígio institucional, reconhecido entre os pares e junto das mais diversas organizações civis, nacionais e internacionais. Dotado de uma profunda ponderação e de sábio conselho, emprestou sempre, com extraordinária disponibilidade e apego à causa pública, a sua visão dos desafios que se perfilam para a construção da Marinha do futuro.
 
 No exercício da presidência do CEEM, coordenou o desenvolvimento da reflexão e do estudo nas áreas da estratégia marítima, doutrina naval e projeção externa da Marinha, de que ressalvo a análise às Diretivas Estratégicas da Marinha e às linhas orientadoras do novo Conceito Estratégico de Defesa Nacional.
 
-O prestígio institucional do Vice-almirante Lopo Cajarabille permitiu-lhe agregar no Conselho Superior do CEEM, a convite do Almirante Chefe do Estado-Maior da Armada, um conjunto de distintas personalidades civis e militares de reconhecido mérito nacional e internacional.
+O prestígio institucional do Vice-almirante [nome] permitiu-lhe agregar no Conselho Superior do CEEM, a convite do Almirante Chefe do Estado-Maior da Armada, um conjunto de distintas personalidades civis e militares de reconhecido mérito nacional e internacional.
 
 No âmbito das suas atribuições, soube ainda propor, avisadamente, a publicação de textos de autores internos e externos, sob a forma de Cadernos Navais, exercitando temas de extrema importância e interesse, prestando um serviço inegável à Marinha, no pensamento e no desenvolvimento do conhecimento do Mar e da Estratégia Naval, contribuindo para tornar a Marinha útil, focada e significativa.
 
-Considerando o mérito e a relevância dos seus serviços, é de elementar justiça enaltecer a elevada capacidade intelectual e a forma excecional como o Vice-almirante Victor Manuel Bento e Lopo Cajarabille contribuiu para o pensamento estratégico naval e para o prestígio da Marinha Portuguesa, o Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, ao abrigo do disposto no artigo 3.º do [Decreto-Lei n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de junho de 1969, determina o seguinte:
+Considerando o mérito e a relevância dos seus serviços, é de elementar justiça enaltecer a elevada capacidade intelectual e a forma excecional como o Vice-almirante [nome] contribuiu para o pensamento estratégico naval e para o prestígio da Marinha Portuguesa, o Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, ao abrigo do disposto no artigo 3.º do [Decreto-Lei n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818), de 11 de junho de 1969, determina o seguinte:
 
 ###### Artigo único
 
-É concedida a Medalha Naval de "Vasco da Gama" ao Vice-almirante Victor Manuel Bento e Lopo Cajarabille.
+É concedida a Medalha Naval de "Vasco da Gama" ao Vice-almirante [nome].
 
 20-06-2023. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

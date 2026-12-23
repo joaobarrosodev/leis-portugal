@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -439,7 +441,7 @@ A cedência das instalações é feita prioritariamente a:
 
 ###### Artigo 23.º — Procedimentos
 
-1 - Os pedidos de utilização da Sala Polivalente e dos átrios devem ser feitos por escrito e dirigidos ao Presidente da Câmara Municipal de Odivelas, através de correio eletrónico para o endereço geral@cm-odivelas.pt, ou via CTT para o endereço Paços do Concelho, Quinta da Memória, Rua Guilherme Gomes Fernandes, 2675-372 Odivelas, com 30 dias de antecedência.
+1 - Os pedidos de utilização da Sala Polivalente e dos átrios devem ser feitos por escrito e dirigidos ao Presidente da Câmara Municipal de Odivelas, através de correio eletrónico para o endereço geral@cm-odivelas.pt, ou via CTT para o endereço Paços do Concelho, Quinta da Memória, Rua [morada]-372 Odivelas, com 30 dias de antecedência.
 
 2 - A entidade requisitante deverá contatar previamente a Biblioteca, através de correio eletrónico para o endereço bmdd@cm-odivelas.pt, a fim de se certificar da disponibilidade da cedência das instalações para a data pretendida, ficando sujeita ao referido no número anterior.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1745/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto de tenente-coronel, sendo corrigidas as antiguidades nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, considerando a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro:
 
-MAJ ADMAER REF 000994-G, Luís Mendes Barbas.
+MAJ ADMAER REF [número], [nome].
 
 Com a aplicação do referido diploma legal, compete-lhe a correcção de antiguidade conforme se indica:
 
@@ -110,7 +112,7 @@ Major, com a antiguidade de 16 de Outubro de 1970;
 
 Tenente-coronel, com a antiguidade de 24 de Outubro de 1977.
 
-Fica intercalado na escala de antiguidade da sua especialidade à esquerda do então TCOR/ADMAER 000957-B, Américo Nobre Leitão, e à direita do então TCOR/ADMAER 000958-L, António Manuel Dias Lopes da Silva.
+Fica intercalado na escala de antiguidade da sua especialidade à esquerda do então TCOR/ADMAER [número], [nome], e à direita do então TCOR/ADMAER [número], [nome].
 
 É integrado no escalão 2 da estrutura remuneratória do respectivo posto, nos termos da alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 307/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-1991-674437), de 17 de Agosto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,19 +180,19 @@ e) Actividades de interacção com a comunidade e de inovação educacional.
 
 9 - As candidaturas serão apreciadas por um júri constituído:
 
-Pela Prof.ª Doutora Leonor Martins de Almeida (LB - FFUC);
+Pela Prof.ª [nome] (LB - FFUC);
 
-Pelo Prof. Doutor Pedro Gaspar Moradas Ferreira (ICB);
+Pelo Prof. [nome] (ICB);
 
-Pela Prof.ª Doutora Ana Maria Jara Ponces da Costa Freire (DQB - FCUL);
+Pela Prof.ª [nome] (DQB - FCUL);
 
-Pela Prof.ª Doutora Maria de Lurdes Afonso Barreira Alves de Mira (DQB FCUL);
+Pela Prof.ª [nome] (DQB FCUL);
 
-Pelo Prof. Doutor José Artur de Sousa Martinho Simões (DQB - FCUL);
+Pelo Prof. [nome] (DQB - FCUL);
 
-Pela Prof.ª Doutora Maria José Diogo da Silva Calhorda (DQB - FCUL); e
+Pela Prof.ª [nome] (DQB - FCUL); e
 
-Pelo Prof. Doutor Miguel Augusto Rico Botas Castanho (DQB - FCUL).
+Pelo Prof. [nome] (DQB - FCUL).
 
 10 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

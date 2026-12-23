@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 112/2021
 
-Declara-se que fica sem efeito a inclusão de Manuel Carlos Costa Marinho, chefe de divisão do Município de Viana do Castelo, publicada no Diário da República, n.º 174, 2.ª série, de 30 de julho de 1998 (aviso n.º 12157/1998) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], chefe de divisão do Município de Viana do Castelo, publicada no Diário da República, n.º 174, 2.ª série, de 30 de julho de 1998 (aviso n.º 12157/1998) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2021-07-30. - O Diretor Central, Vasco Sérgio Costa.
 

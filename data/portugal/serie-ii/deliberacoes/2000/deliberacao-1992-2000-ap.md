@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1992/2000 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 26 de Outubro de 2000:
 
-Graça Maria Sousa Martins Reis, técnica principal, área de cardiopneumologia - autorizada a praticar o regime de trabalho de horário acrescido, com efeitos a 3 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal, área de cardiopneumologia - autorizada a praticar o regime de trabalho de horário acrescido, com efeitos a 3 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Outubro de 2000. - O Chefe de Repartição, Domingos dos Santos Moreira Lopes.

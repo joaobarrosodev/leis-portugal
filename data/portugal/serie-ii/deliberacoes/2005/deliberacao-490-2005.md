@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ O plano de estudos do mestrado consta do anexo II a este Regulamento do qual faz
 
 Coordenação
 
-O mestrado será coordenado pela comissão de mestrados do Departamento de Sociologia. A coordenação científica estará a cargo da Prof. Doutora Maria Carrilho e a coordenação executiva da Prof.ª Doutora Maria Carrilho, do Prof. Doutor Fernando Farelo Lopes, da Prof.ª Doutora Helena Carreiras e do Prof. Doutor Luís de Sousa. Caber-lhes-ão, respectivamente, as seguintes competências:
+O mestrado será coordenado pela comissão de mestrados do Departamento de Sociologia. A coordenação científica estará a cargo da Prof. [nome] e a coordenação executiva da Prof.ª [nome], do Prof. [nome], da Prof.ª [nome]. [nome]. Caber-lhes-ão, respectivamente, as seguintes competências:
 
 a) Comissão de mestrados:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 180/2003 (2.ª série):
 
-Rui Jorge Martins Garcia Saraiva - declara-se que em 1 de Março de 2003 foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como oficial porteiro, em comissão de serviço, do quadro de pessoal do Tribunal da Relação do Porto.
+[nome] - declara-se que em 1 de Março de 2003 foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como oficial porteiro, em comissão de serviço, do quadro de pessoal do Tribunal da Relação do Porto.
 
 29 de Abril de 2003. - A Directora de Serviços, Helena Almeida.

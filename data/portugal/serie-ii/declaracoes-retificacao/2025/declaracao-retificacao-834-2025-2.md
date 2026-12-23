@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 140, 
 
 «[...]
 
-Licenciado Fernando Manuel da Luz Gomes, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal Administrativo;
+Licenciado [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal Administrativo;
 
 [...]»
 
@@ -99,7 +101,7 @@ deve ler-se:
 
 «[...]
 
-Mestre Fernando Manuel da Luz Gomes, Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal Administrativo;
+Mestre [nome], Procurador-Geral-Adjunto a exercer funções no Supremo Tribunal Administrativo;
 
 [...]»
 

@@ -28,6 +28,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ relationships:
   date: '1997-10-27'
 - type: amended_by
   target: pt:dre:25680359:por
-  label: Tornada pública a alteração do Regulamento do Plano de Urbanização do Núcleo Histórico de Alfama e da Colina do Castelo,
-    pelo AV.6905/2014.06.06.2014.MLISBOA, DR.IIS [109] de 06.06.2014
+  label: Tornada pública a alteração do Regulamento do Plano de Urbanização do Núcleo Histórico de [nome], pelo AV.6905/2014.06.06.2014.MLISBOA,
+    DR.IIS [109] de 06.06.2014
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/6905-2014-25680359
   date: '2014-06-06'
 article_structure:

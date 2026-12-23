@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2913579:por
 title: Regulamento n.º 103/2011
 short_title: null
-summary: Primeira alteração ao Regulamento do Concurso Professor João Baptista Vilares - Incentivo ao Sucesso Escolar
+summary: Primeira alteração ao Regulamento do Concurso Professor [nome] - Incentivo ao Sucesso Escolar
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Berta Ferreira Milheiro Nunes, Presidente da Câmara Municipal de Alfandega da Fé:
 
-Torna público que, esta Câmara Municipal, em sua reunião ordinária realizada em 22 de Novembro de 2010 e em Sessão da Assembleia Municipal de Alfandega da Fé de 27 de Novembro de 2010, aprovou a Primeira Alteração ao Regulamento do "Concurso Professor João Baptista Vilares - Incentivo ao Sucesso Escolar"
+Torna público que, esta Câmara Municipal, em sua reunião ordinária realizada em 22 de Novembro de 2010 e em Sessão da Assembleia Municipal de Alfandega da Fé de 27 de Novembro de 2010, aprovou a Primeira Alteração ao Regulamento do "Concurso Professor [nome] - Incentivo ao Sucesso Escolar"
 
 28 de Janeiro de 2011. - A Presidente da Câmara Municipal de Alfandega da Fé, Berta Ferreira Milheiro Nunes.
 
-Primeira Alteração ao Regulamento do "Concurso Professor João Baptista Vilares - Incentivo ao Sucesso Escolar"
+Primeira Alteração ao Regulamento do "Concurso Professor [nome] - Incentivo ao Sucesso Escolar"
 
 Preâmbulo
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,60 +92,60 @@ Portaria n.º 270/2003 (2.ª série). - Por portaria de 5 de Fevereiro de 2003 (
 
 Infantaria:
 
-Aspirante grad. ten. (1970344) João Almeida Duque Martinho.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (1970324) Márcio Leonel Carvalho Lourenço.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (1970329) Rogério Gil Raposo.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (1970325) Pedro Filipe Saragoça Ribeiro.
+Aspirante ([número]) [nome].
 
-Aspirante grad. ten. (1970323) Marco Manuel Pereira dos Santos.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante (1970336) Vasco Rodrigo Diogo Dias.
+Aspirante ([número]) [nome].
 
-Aspirante (1970335) Cláudia Margarida dos Santos.
+Aspirante ([número]) [nome].
 
-Aspirante (1970321) Jorge Manuel Machado Meireles.
+Aspirante ([número]) [nome].
 
-Aspirante (1970326) Ricardo Alexandre Vaz Alves.
+Aspirante ([número]) [nome].
 
-Aspirante (1970340) Fernando Miguel Magano Martins.
+Aspirante ([número]) [nome].
 
-Aspirante (1970332) Paulo Alexandre Ferro Cabrita.
+Aspirante ([número]) [nome].
 
-Aspirante (1970341) Hugo Alexandre das Neves Dias da Silva.
+Aspirante ([número]) [nome].
 
-Aspirante (1970333) Robson Daniel Ribeiro Lima.
+Aspirante ([número]) [nome].
 
-Aspirante (1970327) Filipe Alexandre da Silva Soares.
+Aspirante ([número]) [nome].
 
-Aspirante (1970328) Pedro Miguel dos Santos Rosa.
+Aspirante ([número]) [nome].
 
 Cavalaria:
 
-Aspirante grad. ten. (1970330) José Manuel Brito de Sousa.
+Aspirante grad. ten. ([número]) [nome].
 
-Aspirante grad. ten. (1970317) Paulo César Brito dos santos.
+Aspirante grad. ten. ([número]) [nome] dos santos.
 
-Aspirante (1970339) Adriano José Torrão Cristiano.
+Aspirante ([número]) [nome].
 
-Aspirante (1970338) Paulo Joaquim Babo Nogueira.
+Aspirante ([número]) [nome].
 
-Aspirante (1970337) Bruno Alexandre de Matos Ferreira Marques.
+Aspirante ([número]) [nome].
 
 Administração militar:
 
-Aspirante (1970320) Rui Alexandre Peixe Eleutério.
+Aspirante ([número]) [nome].
 
 Quadro de pessoal e secretariado:
 
-Primeiro-sargento grad. asp. (1860387) António Manuel Santos Galan.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (1880190) Eduardo Beja Batista Diogo.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (1856025) Amândio Pereira Anes de Azevedo.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
-Primeiro-sargento grad. asp. (1856593) Joaquim António Trindade Tavares.
+Primeiro-sargento grad. asp. ([número]) [nome].
 
 10 de Fevereiro de 2003. - O Chefe do Estado-Maior, Luís Manuel Ferraz Pinto de Oliveira, major-general.

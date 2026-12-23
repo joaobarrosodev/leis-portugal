@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ A Câmara Municipal, considerando a realidade sócio-económica do concelho de M
 
 Regulamento
 
-1 - O Programa de Recuperação de Imóveis Degradados aplica-se a edificações situadas na zona urbana de Manteigas, Sameiro e Vale de Amoreira e contempla os edifícios construídos antes de 1970.
+1 - O Programa de Recuperação de Imóveis Degradados aplica-se a edificações situadas na zona urbana de Manteigas, [nome] e contempla os edifícios construídos antes de 1970.
 
 1.1 - O Programa poderá ainda aplicar-se a edifícios do Centro Histórico de Manteigas construídos ou intervencionados antes de 14 de Agosto de 1993, desde que seja para efectuar obras de correcção.
 

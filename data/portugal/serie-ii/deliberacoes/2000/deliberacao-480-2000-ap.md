@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 480/2000 - AP. - Por deliberação do conselho de administração de 3 de Fevereiro de 2000:
 
-Maria Lucília dos Santos Amaral, chefe de secção do Hospital de Sousa Martins, Guarda - nomeada chefe de repartição, em regime de substituição, a título transitório, cuja titular do lugar se encontra em regime de requisição no Centro Hospitalar da Cova da Beira, nos termos do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
+[nome], chefe de secção do Hospital de Sousa Martins, Guarda - nomeada chefe de repartição, em regime de substituição, a título transitório, cuja titular do lugar se encontra em regime de requisição no Centro Hospitalar da Cova da Beira, nos termos do artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro.
 
 18 de Fevereiro de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

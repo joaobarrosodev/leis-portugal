@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do conselho de administração do Hospital de Magalhães Lemos de 17 de Abril de 2008:
 
-Joana Oliveira Neves, enfermeira deste Hospital em regime de contrato de trabalho a termo resolutivo certo - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 12 de Maio de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira deste Hospital em regime de contrato de trabalho a termo resolutivo certo - autorizada a rescisão do respectivo contrato, a seu pedido, com efeitos a partir de 12 de Maio de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Outubro de 2008. - A Vogal Executiva, Margarida Madalena Martins França.
 

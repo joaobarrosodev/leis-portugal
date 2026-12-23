@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -564,7 +566,7 @@ Constituição
 
 Serão constituídos e afectados, segundo a sua natureza, às correspondentes classificações económicas, os seguintes fundos de maneio:
 
-1) A favor do encarregado do parque de máquinas e viaturas José Manuel Estrela Ambrósio, para oficinas, transportes, combustíveis, limpeza e expediente, no valor de 1475 euros, como a seguir se discrimina:
+1) A favor do encarregado do parque de máquinas e viaturas [nome], para oficinas, transportes, combustíveis, limpeza e expediente, no valor de 1475 euros, como a seguir se discrimina:
 
 Órgãos da autarquia:
 
@@ -608,7 +610,7 @@ Classificação orgânica: 04
 
 Classificação económica: 02.03.02 - outros - 50 euros.
 
-2) A favor do comandante de bombeiros, José Rosa Reis Curado, para pequenas despesas correntes, a nível de expediente, limpeza e refeições de bombeiros não profissionais e, ainda, pequenas reparações de viaturas com carácter de urgência, no valor de 750 euros, como se discrimina:
+2) A favor do comandante de bombeiros, [nome], para pequenas despesas correntes, a nível de expediente, limpeza e refeições de bombeiros não profissionais e, ainda, pequenas reparações de viaturas com carácter de urgência, no valor de 750 euros, como se discrimina:
 
 Serviço de Bombeiros e Protecção Civil:
 
@@ -626,7 +628,7 @@ Classificação económica: 02.03.02 - pequenas reparações e conservações - 
 
 Classificação económica: 02.03.11 - outros - 125 euros.
 
-3) A favor da assistente administrativo especialista, do Sector de Aprovisionamento, Maria do Rosário Ventura Gaspar, para fazer face a pequenas despesas correntes a nível de expediente, e outro material fungível, que, dado o seu carácter de urgência, só será possível satisfazer a pronto-pagamento, no valor de 1150 euros, como se discrimina:
+3) A favor da assistente administrativo especialista, do Sector de Aprovisionamento, [nome], para fazer face a pequenas despesas correntes a nível de expediente, e outro material fungível, que, dado o seu carácter de urgência, só será possível satisfazer a pronto-pagamento, no valor de 1150 euros, como se discrimina:
 
 Órgãos da autarquia:
 
@@ -670,7 +672,7 @@ Classificação económica: 02.02.07 - consumos de secretaria - 100 euros;
 
 Classificação económica: 02.03.06 - transportes e comunicações - 25 euros.
 
-4) A favor da assistente administrativo especialista, Maria de Lurdes Luís Sebastião, para despesas correntes na piscina municipal, no valor de 800 euros, como se discrimina:
+4) A favor da assistente administrativo especialista, [nome], para despesas correntes na piscina municipal, no valor de 800 euros, como se discrimina:
 
 Serviços de Acção Social, Cultura, Educação, Desporto e Turismo:
 
@@ -682,7 +684,7 @@ Classificação económica: 02.02.06 - alimentação, roupa e calçado - 750 eur
 
 Classificação económica: 02.02.09 - outros - 25 euros.
 
-5) A favor do encarregado do parque de máquinas e viaturas, José Manuel Estrela Ambrósio, para pagamento de portagens e estacionamentos das viaturas e transportes, no valor de 500 euros, como a seguir se discrimina:
+5) A favor do encarregado do parque de máquinas e viaturas, [nome], para pagamento de portagens e estacionamentos das viaturas e transportes, no valor de 500 euros, como a seguir se discrimina:
 
 Órgãos da autarquia:
 
@@ -702,7 +704,7 @@ Classificação orgânica: 05;
 
 Classificação económica: 02.03.06 - transportes e comunicações - 100 euros.
 
-6) A favor do fiel de armazém Joaquim Lopes Ascenso, para pagamento de pequenas aquisições destinadas a obras e águas no valor de 1025 euros, como a seguir se discrimina:
+6) A favor do fiel de armazém [nome], para pagamento de pequenas aquisições destinadas a obras e águas no valor de 1025 euros, como a seguir se discrimina:
 
 Órgãos da autarquia:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Nos termos do disposto no n.º 1 do artigo 1.º e n.º 1 do artigo 3.º da [Lei n.º 26/94](https://diariodarepublica.pt/dr/detalhe/lei/26-1994-218491), de 19 de Agosto, declara-se que o montante transferido pelos Serviços de Acção Social da Universidade dos Açores para a Associação Académica da Universidade dos Açores em Ponta Delgada, durante o 1.º Semestre do ano 2008, foi de 12.900,74(euro) (Doze mil e novecentos euros e setenta e quatro cêntimos).
 
-Ponta Delgada, 2 de Dezembro 2009. - O Administrador, Francisco Rosa Coelho.
+Ponta Delgada, 2 de Dezembro 2009. - O Administrador, [nome].
 
 202648055

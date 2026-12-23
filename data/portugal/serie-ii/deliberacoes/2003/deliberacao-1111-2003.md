@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1111/2003
 
-Deliberação n.º 1111/2003. - Por deliberação do conselho de administração do CMRRC - Rovisco Pais de 8 de Julho de 2003:
+Deliberação n.º 1111/2003. - Por deliberação do conselho de administração do CMRRC - [nome] de 8 de Julho de 2003:
 
-Maria de Lurdes de Sousa Carvalho Conde - nomeada chefe de repartição, precedendo concurso, com efeitos à data do termo de aceitação em 3 de Julho de 2003, ficando posicionada no escalão 1, índice 460.
+[nome] - nomeada chefe de repartição, precedendo concurso, com efeitos à data do termo de aceitação em 3 de Julho de 2003, ficando posicionada no escalão 1, índice 460.
 
-Maria Isilda Loureiro Curado - nomeada assistente administrativa especialista, precedendo concurso, com efeitos à data do termo de aceitação em 3 de Julho de 2003, ficando posicionada no escalão 1, índice 310.
+[nome] - nomeada assistente administrativa especialista, precedendo concurso, com efeitos à data do termo de aceitação em 3 de Julho de 2003, ficando posicionada no escalão 1, índice 310.
 
 18 de Julho de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Raposo de Santana Maia.

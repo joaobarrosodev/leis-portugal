@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Portaria n.º 1683/2002 (2.ª série)
 
-Portaria n.º 1683/2002 (2.ª série). - Por portaria de 30 de Abril de 2002 do general Chefe do Estado-Maior do Exército, em execução de nova lista de promoção por escolha, para 2000, dos tenentes-coronéis de transmissões, que reforma a anterior, foi rectificada a antiguidade no posto de coronel ao COR TM 01768472, Octávio Reis de Almeida Moreira, com a aplicação da nova lista de promoção homologada por despacho de 4 de Abril de 2002 do GEN CEME, compete-lhe a seguinte antiguidade:
+Portaria n.º 1683/2002 (2.ª série). - Por portaria de 30 de Abril de 2002 do general Chefe do Estado-Maior do Exército, em execução de nova lista de promoção por escolha, para 2000, dos tenentes-coronéis de transmissões, que reforma a anterior, foi rectificada a antiguidade no posto de coronel ao COR TM [número], [nome], com a aplicação da nova lista de promoção homologada por despacho de 4 de Abril de 2002 do GEN CEME, compete-lhe a seguinte antiguidade:
 
 Coronel, com a antiguidade de 27 de Julho de 2000.
 
@@ -95,6 +97,6 @@ Conta a antiguidade no posto de coronel desde 27 de Julho de 2002, data a partir
 
 Fica na situação de supranumerário nos termos da alínea g) do n.º 2 do artigo 175.º do EMFAR.
 
-Fica posicionado na escala de antiguidade do quadro especial de transmissões à esquerda do COR TM 14023675, Rui Manuel Xavier de Fernandes Matias.
+Fica posicionado na escala de antiguidade do quadro especial de transmissões à esquerda do COR TM [número], [nome].
 
 6 de Maio de 2002. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

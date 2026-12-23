@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -430,10 +432,10 @@ Nos casos omissos, o Conselho Diretivo da Ordem, com parecer prévio da Direçã
 
 O Regulamento entra em vigor na data da sua aprovação em Assembleia-geral.
 
-Proposto e homologado pelo Conselho Diretivo Nacional da Ordem dos Biólogos: José António dos Santos Pereira de Matos - João José de Carvalho Correia de Freitas - Margarida Santos Reis Guterres da Fonseca - Mónica Cristina Vasconcelos de Maia-Mendes - José Manuel Viegas de Oliveira Neto Azevedo - Cláudia de Matos Júlio - Ana Elisabete Godinho Pires - Bárbara Sofia Nunes Lopes Marques - Paula Cristina de Almeida Maria Castelhano.
+Proposto e homologado pelo Conselho Diretivo Nacional da Ordem dos Biólogos: [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Aprovado pela Assembleia Geral a 25 de março de 2016.
 
-25 de março de 2016. - O Conselho Diretivo Nacional da Ordem dos Biólogos: José António dos Santos Pereira de Matos - João José de Carvalho Correia de Freitas - Margarida Santos Reis Guterres da Fonseca - Mónica Cristina Vasconcelos de Maia-Mendes - José Manuel Viegas de Oliveira Neto Azevedo - Cláudia de Matos Júlio - Ana Elisabete Godinho Pires - Bárbara Sofia Nunes Lopes Marques.
+25 de março de 2016. - O Conselho Diretivo Nacional da Ordem dos Biólogos: [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 209598156

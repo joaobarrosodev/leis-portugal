@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,19 +184,19 @@ g) Outros documentos que os candidatos reputem susceptíveis de influírem na ap
 
 16 - O júri do presente concurso terá a seguinte constituição:
 
-Presidente - Engenheiro Paulo Miguel Ferreira de Castro Mendes, professor-adjunto da Escola Superior de Tecnologia de Viseu.
+Presidente - Engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia de Viseu.
 
 Vogais efectivos:
 
-Engenheiro Fernando Manuel Rodrigues da Silva, professor-adjunto da Escola Superior de Tecnologia de Viseu.
+Engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia de Viseu.
 
-Engenheiro Edmundo Manuel Tavares Marques, equiparado a assistente do 2.º triénio da Escola Superior de Tecnologia de Viseu.
+Engenheiro [nome], equiparado a assistente do 2.º triénio da Escola Superior de Tecnologia de Viseu.
 
 Vogais suplentes:
 
-Engenheiro Jorge Manuel Santos Silva Martins, professor-coordenador da Escola Superior de Tecnologia de Viseu.
+Engenheiro [nome], professor-coordenador da Escola Superior de Tecnologia de Viseu.
 
-Engenheiro António José Almeida Fernandes Santos, professor-adjunto da Escola Superior de Tecnologia de Viseu.
+Engenheiro [nome], professor-adjunto da Escola Superior de Tecnologia de Viseu.
 
 17 - Na ausência ou impedimento, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

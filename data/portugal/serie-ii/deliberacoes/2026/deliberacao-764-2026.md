@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 764/2026
 
-Torna-se público que, nos termos conjugados da alínea b) do n.º 2 do artigo 47.º-D da Lei n.º 28/82, de 15 de novembro, na sua redação atual, e dos artigos 44.º, n.os1 e 4, e 46.º, n.º 1, do Código do Procedimento Administrativo, o Conselho Administrativo do Tribunal Constitucional, reunido em 2 de julho de 2026, deliberou delegar no Presidente, Juiz Conselheiro João Carlos Loureiro, com faculdade de subdelegar, as competências para autorizar o pagamento de despesas até ao limite de 150.000,00 € e as competências para autorizar o pagamento das despesas mensais com vencimentos.
+Torna-se público que, nos termos conjugados da alínea b) do n.º 2 do artigo 47.º-D da Lei n.º 28/82, de 15 de novembro, na sua redação atual, e dos artigos 44.º, n.os1 e 4, e 46.º, n.º 1, do Código do Procedimento Administrativo, o Conselho Administrativo do Tribunal Constitucional, reunido em 2 de julho de 2026, deliberou delegar no Presidente, Juiz Conselheiro [nome], com faculdade de subdelegar, as competências para autorizar o pagamento de despesas até ao limite de 150.000,00 € e as competências para autorizar o pagamento das despesas mensais com vencimentos.
 
 2 de julho de 2026. - O Secretário-Geral, André Sebastião Lucas.
 

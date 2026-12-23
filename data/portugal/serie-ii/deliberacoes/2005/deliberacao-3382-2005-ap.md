@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3382/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 1 de Setembro de 2005:
 
-Dr.ª Ana Paula Ribeiro Almeida Tavares - autorizada a progressão a assistente graduada de pneumologia, por se encontrar habilitada com o grau de consultor, após o respectivo concurso de habilitação na área de pneumologia, com efeitos a 22 de Agosto de 2005, conforme publicação no Diário da República, 2.ª série, n.º 160, de 22 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome] - autorizada a progressão a assistente graduada de pneumologia, por se encontrar habilitada com o grau de consultor, após o respectivo concurso de habilitação na área de pneumologia, com efeitos a 22 de Agosto de 2005, conforme publicação no Diário da República, 2.ª série, n.º 160, de 22 de Agosto de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Setembro de 2005. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

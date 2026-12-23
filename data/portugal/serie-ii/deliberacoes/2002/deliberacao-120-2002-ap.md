@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 120/2002 - AP. - Por deliberação do conselho de administração de 14 de Dezembro de 2001:
 
-Ana Rosa Biscaia Freitas Paredes e Helena Maria Ferreira de Freitas, técnicas superiores de serviço social de 1.ª classe - nomeadas técnicas superiores de serviço social principais precedendo concurso, ficando exoneradas da categoria anterior a partir da aceitação do novo lugar. (Não carecem de visto do Tribunal de Contas.)
+[nome], técnicas superiores de serviço social de 1.ª classe - nomeadas técnicas superiores de serviço social principais precedendo concurso, ficando exoneradas da categoria anterior a partir da aceitação do novo lugar. (Não carecem de visto do Tribunal de Contas.)
 
 17 de Dezembro de 2001. - A Administradora-Delegada, Isabel Neves.

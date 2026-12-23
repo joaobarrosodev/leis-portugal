@@ -4,7 +4,7 @@ id: pt:dre:213069326:por
 title: Deliberação n.º 512/2023
 short_title: null
 summary: Delegação de competências do Conselho de Gestão da Universidade Nova de Lisboa no diretor do Instituto de Tecnologia
-  Química e Biológica António Xavier /ITQB NOVA - Institute of Chemical and Biological Technology António Xavier
+  Química e Biológica [nome] /ITQB NOVA - Institute of Chemical and [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Ao abrigo do artigo 95.º, n.º 3, do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e do artigo 24.º, n.os 1 e 2, dos Estatutos da Universidade Nova de Lisboa, homologados pelo [Despacho Normativo n.º 3/2020](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2020-128951222), de 22 de janeiro, publicado no Diário da República, 2.ª série, n.º 26, de 6 de fevereiro de 2020, conjugados com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, o Conselho de Gestão da Universidade Nova de Lisboa delibera:
 
-1 - Delegar, com a faculdade de subdelegação, no Diretor Instituto de Tecnologia Química e Biológica António Xavier da Universidade NOVA de Lisboa/ITQB NOVA - Institute of Chemical and Biological Technology António Xavier, Prof. Doutor João Paulo Serejo Goulão Crespo, a competência para a prática dos atos enumerados nas alíneas seguintes:
+1 - Delegar, com a faculdade de subdelegação, no Diretor Instituto de Tecnologia Química e Biológica [nome] NOVA de Lisboa/ITQB NOVA - Institute of Chemical and [nome], Prof. [nome], a competência para a prática dos atos enumerados nas alíneas seguintes:
 
 a) Praticar todos os atos administrativos inerentes aos procedimentos de recrutamento de pessoal não docente e não investigador, qualquer que seja a sua modalidade, após a autorização de abertura do procedimento pelo Reitor, incluindo a representação da Universidade na outorga dos respetivos contratos;
 

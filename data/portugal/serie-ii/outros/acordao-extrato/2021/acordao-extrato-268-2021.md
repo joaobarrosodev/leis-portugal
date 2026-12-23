@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,7 +136,7 @@ c) Negar provimento ao recurso e confirmar a decisão recorrida.
 
 Custas pela recorrente, fixando-se a taxa de justiça em 25 (vinte e cinco) UC, ponderados os critérios estabelecidos no artigo 9.º, n.º 1, do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro (cf. o artigo 6.º, n.º 2, do mesmo diploma).
 
-Lisboa, 29 de abril de 2021. - Pedro Machete - Maria de Fátima Mata-Mouros - José João Abrantes - José Teles Pereira - João Pedro Caupers.
+Lisboa, 29 de abril de 2021. - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

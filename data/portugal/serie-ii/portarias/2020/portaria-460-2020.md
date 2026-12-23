@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Neste contexto, a área governativa da administração interna procura estabelec
 
 Considerando que os municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da administração interna, através da Secretaria-Geral da Administração Interna e da Polícia de Segurança Pública, celebraram em junho de 2017 um contrato interadministrativo de cooperação com o município do Barreiro visando a empreitada de reabilitação do Café Barreiro para a 5.ª Esquadra da PSP do Barreiro, concelho do Barreiro, para instalar os efetivos necessários ao seu normal funcionamento, dotado de condições de utilização adequadas.
 
-Pela [Portaria n.º 203/2017](https://diariodarepublica.pt/dr/detalhe/portaria/203-2017-107644179), de 7 de outubro, foi autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à adequação do imóvel, sito na Rua de Joaquim António de Aguiar, 195 a 211 (tornejando para a Travessa da Figueira, 2, 4 e 6, e para a Rua do Marquês de Pombal, 154 a 166), descrito na Conservatória do Registo Predial do Barreiro sob o n.º 365 e inscrito na respetiva matriz predial urbana da União das Freguesias de Barreiro e Lavradio sob o artigo matricial n.º 1743, para instalação da Esquadra do Barreiro, até ao montante de (euro) 715 000,00 (setecentos e quinze mil euros), ao qual acresce IVA à taxa legal em vigor.
+Pela [Portaria n.º 203/2017](https://diariodarepublica.pt/dr/detalhe/portaria/203-2017-107644179), de 7 de outubro, foi autorizada a Secretaria-Geral da Administração Interna a assumir os encargos relativos à adequação do imóvel, sito na Rua de Joaquim António de Aguiar, 195 a 211 (tornejando para a Travessa [morada], 4 e 6, e para a Rua do Marquês de Pombal, 154 a 166), descrito na Conservatória do Registo Predial do Barreiro sob o n.º [número] e inscrito na respetiva matriz predial urbana da União das Freguesias de Barreiro e Lavradio sob o artigo matricial n.º 1743, para instalação da Esquadra do Barreiro, até ao montante de (euro) 715 000,00 (setecentos e quinze mil euros), ao qual acresce IVA à taxa legal em vigor.
 
 Por vicissitudes várias, não foi possível dar continuidade às obras de reabilitação do Café Barreiro para a 5.ª Esquadra da PSP do Barreiro, de acordo com o escalonamento plurianual constante da [Portaria n.º 203/2017](https://diariodarepublica.pt/dr/detalhe/portaria/203-2017-107644179), de 7 de outubro, pelo que importa proceder à reprogramação de encargos plurianuais, para os anos de 2018 a 2022, os quais ultrapassam o valor total da despesa autorizada na portaria suprarreferida, para a execução da empreitada.
 

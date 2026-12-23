@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ João Filipe Dias Torres, Presidente da Junta de Freguesia de Lavra, torna públ
 
 Durante este período, os interessados poderão consultar o referido projeto de regulamento na Junta de Freguesia, no horário das 9h00 às 12h00 e das 14h00 às 16h00, bem como na página eletrónica da Junta de Freguesia (www.jf-lavra.pt).
 
-Os interessados poderão apresentar, por escrito e no decurso desse prazo, as sugestões ou observações que entendam convenientes, dirigidas ao Senhor Presidente da Junta de Freguesia, para Rua do Padre António Francisco Ramos 4455-084, Lavra, Matosinhos ou para geral@jf-lavra.pt.
+Os interessados poderão apresentar, por escrito e no decurso desse prazo, as sugestões ou observações que entendam convenientes, dirigidas ao Senhor Presidente da Junta de Freguesia, para Rua [morada]-084, Lavra, Matosinhos ou para geral@jf-lavra.pt.
 
 Regulamento de Taxas e Licenças da Freguesia de Lavra
 

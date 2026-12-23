@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 25/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Novembro de 2003:
 
-António Eduardo Mendes Gil Lopes Figueiredo, interno do internato complementar de pediatria médica, do quadro de pessoal do Hospital de D. Estefânia - autorizada a interrupção do internato complementar, ao abrigo do disposto no n.º 1 do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, com início a 1 de Novembro de 2003.
+[nome], interno do internato complementar de pediatria médica, do quadro de pessoal do Hospital de D. Estefânia - autorizada a interrupção do internato complementar, ao abrigo do disposto no n.º 1 do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, com início a 1 de Novembro de 2003.
 
 2 de Dezembro de 2003. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

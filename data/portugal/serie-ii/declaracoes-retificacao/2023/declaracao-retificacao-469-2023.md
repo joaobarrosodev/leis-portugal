@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 469/2023
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2023, o [Despacho (extrato) n.º 6021/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6021-2023-213702534), retifica-se que onde se lê «Isabel Cristina Fonseca Rodrigues Barbosa Pires» deve ler-se «Isabel Cristina Fonseca Duarte Rodrigues Barbosa Pires» e onde se lê «Haydee Sant Anna Zanardi Pais» deve ler-se «Haydée Sant'Anna Zanardi Paes».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 104, de 30 de maio de 2023, o [Despacho (extrato) n.º 6021/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6021-2023-213702534), retifica-se que onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de junho de 2023. - A Coordenadora do Gabinete de Recursos Humanos, Ana Luísa Fernandes Ribeiro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 823/2004 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Aldoar - R. R. E. Ramalde:
 
-Débora Gomes Silva - início em 5 de Fevereiro de 2004.
+[nome] - início em 5 de Fevereiro de 2004.
 
 Centro de Saúde de Aldoar - R. R. E. Serpa Pinto:
 
-Francisco Manuel Sousa Carvalho - início em 2 de Fevereiro de 2004.
+[nome] - início em 2 de Fevereiro de 2004.
 
-Tiago Filipe Gonçalves Couto - início em 2 de Fevereiro de 2004.
+[nome] - início em 2 de Fevereiro de 2004.
 
 16 de Abril de 2004. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

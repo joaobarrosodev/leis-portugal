@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ g) Certidão emitida pelo serviço de Finanças que ateste o número de bens im�
 
 h) Certidão emitida pelo serviço de Finanças que ateste o número de bens móveis registados em nome de todos os elementos do agregado familiar ou documento obtido no Portal das Finanças através das senhas de acesso;
 
-i) Declaração Periódica de IVA (a exigir aos trabalhadores por conta própria);
+i) Declaração Periódica [nome] (a exigir aos trabalhadores por conta própria);
 
 j) Documento comprovativo dos rendimentos de todos os elementos do agregado familiar;
 

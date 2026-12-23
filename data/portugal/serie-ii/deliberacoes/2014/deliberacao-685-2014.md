@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2117946:por
 title: Deliberação n.º 685/2014
 short_title: null
-summary: Redução de uma hora da enf.ª Dora Lisa Coelho
+summary: Redução de uma hora da enf.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 685/2014
 
-Por deliberação do Conselho de Administração deste Centro Hospitalar de 26.02.2014, autorizada a redução de 1 hora semanal por cada triénio de exercício efetivo, por exercer funções na unidade de Internamento de Oncologia há mais de 3 anos, ao abrigo do Decreto-Lei nº. 437/91 de 08/11, no nº. 3 do artigo 57º., à enfermeira Dora Lisa Rosmaninho Franco Coelho, a partir de 01/03/2014.
+Por deliberação do Conselho de Administração deste Centro Hospitalar de 26.02.2014, autorizada a redução de 1 hora semanal por cada triénio de exercício efetivo, por exercer funções na unidade de Internamento de Oncologia há mais de 3 anos, ao abrigo do Decreto-Lei nº. 437/91 de 08/11, no nº. 3 do artigo 57º., à enfermeira [nome], a partir de 01/03/2014.
 
 10.03.2014. - A Diretora do Serviço de Gestão de Recursos Humanos, Lídia Regala.
 

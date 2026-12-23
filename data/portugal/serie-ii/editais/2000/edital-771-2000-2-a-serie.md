@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,15 +152,15 @@ h) Documento comprovativo das habilitações literárias e respectiva classifica
 
 8 - A constituição do júri é a seguinte:
 
-Presidente - Professor catedrático convidado Jorge Manuel Pinheiro Marques Pinto.
+Presidente - Professor catedrático convidado [nome].
 
 Vogais efectivos:
 
-Professora associada Maria Clara Rebelo de Carvalho Menéres.
+Professora associada [nome].
 
-Assistente José Filipe Moreira Rocha da Silva.
+Assistente [nome].
 
-Vogal suplente - Assistente Maria Manuela Lopes Cristóvão.
+Vogal suplente - Assistente [nome].
 
 9 - A lista final dos candidatos admitidos e excluídos será afixada nos seguintes locais:
 

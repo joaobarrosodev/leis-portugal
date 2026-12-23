@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1183482253:por
 title: Regulamento n.º 1391/2026
 short_title: null
-summary: Regulamento Municipal de Atribuição de Bolsas de Estudo Fernando Namora para o Ensino Superior.
+summary: Regulamento Municipal de Atribuição de Bolsas de Estudo [nome] para o Ensino Superior.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +109,15 @@ validation:
 
 # Regulamento n.º 1391/2026
 
-Liliana Marques Pimentel, Presidente da Câmara Municipal de Condeixa -a -Nova, torna público, ao abrigo da competência constante da alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e para os efeitos do disposto no artigo 139.º Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal, na sua sessão ordinária de 28 de setembro de 2026, sob proposta da Câmara Municipal de 14 de setembro de 2026 aprovou o Regulamento Municipal de Atribuição de Bolsas de Estudo Fernando Namora para o Ensino Superior, que a seguir se transcreve de forma integral, entrando o mesmo em vigor no primeiro dia útil seguinte ao da sua publicitação no Diário da República.
+Liliana Marques Pimentel, Presidente da Câmara Municipal de Condeixa -a -Nova, torna público, ao abrigo da competência constante da alínea t) do n.º 1 do artigo 35.º conjugado com o artigo 56.º, ambos da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e para os efeitos do disposto no artigo 139.º Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que a Assembleia Municipal, na sua sessão ordinária de 28 de setembro de 2026, sob proposta da Câmara Municipal de 14 de setembro de 2026 aprovou o Regulamento Municipal de Atribuição de Bolsas de Estudo [nome] para o Ensino Superior, que a seguir se transcreve de forma integral, entrando o mesmo em vigor no primeiro dia útil seguinte ao da sua publicitação no Diário da República.
 
 9 de outubro de 2026. - A Presidente da Câmara Municipal, Liliana Marques Pimentel.
 
-Regulamento Municipal de Atribuição de Bolsas de Estudo Fernando Namora para o Ensino Superior
+Regulamento Municipal de Atribuição de Bolsas de Estudo [nome] para o Ensino Superior
 
 Nota justificativa
 
-No âmbito do Orçamento Participativo que decorreu no ano de 2013 saiu vencedora uma proposta para “Bolsas de Estudo Fernando Namora para alunos do ensino superior”, que pretendia apresentar uma resposta que ajudasse a fazer face ao atual contexto de instabilidade económica, tendo em atenção que muitos alunos do país, alguns deles do concelho de Condeixa, não estão a conseguir dar o seu melhor nos seus estudos devido às dificuldades financeiras que o seu agregado familiar enfrenta, sobretudo ao nível do ensino superior onde existem encargos acrescidos como as propinas.
+No âmbito do Orçamento Participativo que decorreu no ano de 2013 saiu vencedora uma proposta para “Bolsas de Estudo [nome] para alunos do ensino superior”, que pretendia apresentar uma resposta que ajudasse a fazer face ao atual contexto de instabilidade económica, tendo em atenção que muitos alunos do país, alguns deles do concelho de Condeixa, não estão a conseguir dar o seu melhor nos seus estudos devido às dificuldades financeiras que o seu agregado familiar enfrenta, sobretudo ao nível do ensino superior onde existem encargos acrescidos como as propinas.
 
 A Autarquia, reconhecendo a pertinência e oportunidade desta proposta, consciente das dificuldades económicas que afetam alguns agregados familiares do Concelho e no sentido de concretizar princípios de equidade, de justiça social e de igualdade de oportunidades, resolveu dar continuidade à iniciativa, avançando com a elaboração do presente Regulamento, com o objetivo de proporcionar apoio aos jovens socialmente carenciados ou economicamente desfavorecidos e de contribuir para a possibilidade de acederem ou prosseguirem os seus estudos superiores.
 
@@ -340,7 +342,7 @@ A prestação de falsas declarações é punível nos termos da lei.
 
 ###### Artigo 14.º — Norma revogatória
 
-Com a entrada em vigor do presente regulamento considera-se revogado o “Regulamento de Atribuição de Bolsas de Estudo para o Ensino Superior (Bolsas de Estudo Fernando Namora)”.
+Com a entrada em vigor do presente regulamento considera-se revogado o “Regulamento de Atribuição de Bolsas de Estudo para o Ensino Superior (Bolsas de Estudo [nome])”.
 
 ###### Artigo 15.º — Entrada em vigor
 

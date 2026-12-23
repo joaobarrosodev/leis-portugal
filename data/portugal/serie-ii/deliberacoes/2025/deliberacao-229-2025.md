@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:907600403:por
 title: Deliberação n.º 229/2025
 short_title: null
-summary: Celebração de contrato individual de trabalho sem termo com a Dr.ª Margarida Isabel Dias Alexandra Oliveira como
-  assistente graduada sénior de reumatologia.
+summary: Celebração de contrato individual de trabalho sem termo com a Dr.ª [nome] como assistente graduada sénior de reumatologia.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 229/2025
 
-Por Deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 14 de agosto de 2024, e homologação da Sua Excelência a Secretária de Estado da Gestão da Saúde, Eng.ª Cristina Vaz Tomé, torna-se público que, na sequência do procedimento concursal para Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar, aberto pelo [Aviso n.º 11690-A/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11690-a-2024-867745009), de 3 de junho, foi autorizada a celebração de contrato individual de trabalho sem termo com a Dr.ª Margarida Isabel Dias Alexandra Oliveira, como Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar, com efeitos à data de 14 de agosto de 2024.
+Por Deliberação do Conselho de Administração da Unidade Local de Saúde da Cova da Beira, E. P. E., de 14 de agosto de 2024, e homologação da Sua Excelência a Secretária de Estado da Gestão da Saúde, Eng.ª Cristina Vaz Tomé, torna-se público que, na sequência do procedimento concursal para Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar, aberto pelo [Aviso n.º 11690-A/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/11690-a-2024-867745009), de 3 de junho, foi autorizada a celebração de contrato individual de trabalho sem termo com a Dr.ª [nome], como Assistente Graduado Sénior de Reumatologia da carreira médica hospitalar, com efeitos à data de 14 de agosto de 2024.
 
 11 de fevereiro de 2025. - O Presidente do Conselho de Administração, Prof. Dr. João Pedro Marques Gomes.
 

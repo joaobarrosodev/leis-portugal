@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1701493:por
 title: Deliberação n.º 190/2012
 short_title: null
-summary: Deliberação do Conselho Diretivo que autoriza a renúncia ao cargo de Diretor Executivo do licenciado Carlos Alberto
-  Esteves Miranda
+summary: Deliberação do Conselho Diretivo que autoriza a renúncia ao cargo de Diretor Executivo do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 190/2012
 
-Por deliberação de 17 de novembro de 2011, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a renúncia ao cargo de Diretor Executivo do ACES Douro I - Marão e Douro Norte, do licenciado Carlos Alberto Esteves Miranda, com efeitos a 30 de novembro de 2011.
+Por deliberação de 17 de novembro de 2011, do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., foi autorizada a renúncia ao cargo de Diretor Executivo do ACES Douro I - Marão e Douro Norte, do licenciado [nome], com efeitos a 30 de novembro de 2011.
 
 O Conselho Diretivo expressa gratidão pelo trabalho produzido.
 

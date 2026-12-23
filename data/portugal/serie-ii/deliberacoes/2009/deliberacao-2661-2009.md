@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2591864:por
 title: Deliberação n.º 2661/2009
 short_title: null
-summary: Exoneração do chefe de serviço de imagiologia, Dr. José Miguel Bento Dias Ferreira
+summary: Exoneração do chefe de serviço de imagiologia, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2661/2009
 
-Por deliberação do Conselho de Administração de 10/09/2009, foi autorizado o pedido de exoneração apresentado pelo Médico, José Miguel Bento Dias Ferreira, Chefe de Serviço de Imagiologia do quadro residual de pessoal, nos termos do artigo n.º 16 do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, por opção definitiva pelo regime de contrato individual de trabalho, mediante acordo escrito, tornando-se efectiva a cessação do vínculo à função pública à data desta publicação. (Não carecem de visto do Tribunal de Contas)
+Por deliberação do Conselho de Administração de 10/09/2009, foi autorizado o pedido de exoneração apresentado pelo Médico, [nome], Chefe de Serviço de Imagiologia do quadro residual de pessoal, nos termos do artigo n.º 16 do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, por opção definitiva pelo regime de contrato individual de trabalho, mediante acordo escrito, tornando-se efectiva a cessação do vínculo à função pública à data desta publicação. (Não carecem de visto do Tribunal de Contas)
 
 14 de Setembro de 2009. - A Vogal do Conselho de Administração, Maria Isabel Rodrigues Alves Bento.
 

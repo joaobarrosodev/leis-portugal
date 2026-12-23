@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Portaria n.º 318/2000 (2.ª série)
 
-Portaria n.º 318/2000 (2.ª série). - A Real Associação Humanitária dos Bombeiros Voluntários de Vizela, na qualidade de comproprietários de metade do prédio urbano sito na Rua do Dr. Abílio Torres, 154 a 160, freguesia de Caldas de São João, concelho de Guimarães, com o Estado, solicitou a cessão a título definitivo, da restante metade destinada aos fins prosseguidos pela mesma corporação.
+Portaria n.º 318/2000 (2.ª série). - A Real Associação Humanitária dos Bombeiros Voluntários de Vizela, na qualidade de comproprietários de metade do prédio urbano sito na Rua [morada] a 160, freguesia de Caldas de São João, concelho de Guimarães, com o Estado, solicitou a cessão a título definitivo, da restante metade destinada aos fins prosseguidos pela mesma corporação.
 
 Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Real Associação Humanitária dos Bombeiros Voluntários de Vizela, da metade do prédio urbano sito na Rua do Dr. Abílio Torres, 154 a 160, freguesia de Caldas de São João, concelho de Guimarães, inscrito na matriz predial da referida freguesia sob o artigo 396.º, descrito na Conservatória do Registo Predial de Guimarães sob o n.º 00286/211290, com a aquisição de metade registada a favor do Estado pela inscrição G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Real Associação Humanitária dos Bombeiros Voluntários de Vizela, da metade do prédio urbano sito na Rua [morada] a 160, freguesia de Caldas de São João, concelho de Guimarães, inscrito na matriz predial da referida freguesia sob o artigo [número].º, descrito na Conservatória do Registo Predial de Guimarães sob o n.º [número], com a aquisição de metade registada a favor do Estado pela inscrição G-1.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à prossecução dos fins prosseguidos pela Real Associação Humanitária dos Bombeiros Voluntários de Vizela.
 

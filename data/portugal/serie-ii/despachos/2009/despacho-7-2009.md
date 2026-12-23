@@ -4,7 +4,7 @@ id: pt:dre:1956111:por
 title: Despacho n.º 7/2009
 short_title: null
 summary: Exonera do cargo de chefe da equipa multidisciplinar Relações Públicas e Apoio ao Conselho de Ministros - RPCM a
-  licenciada Luísa Maria Borges
+  licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +93,6 @@ validation:
 
 # Despacho n.º 7/2009
 
-Nos termos do disposto no artigo 22.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e em virtude de ter sido nomeada chefe de divisão de Informação e Relações Públicas da Secretaria-Geral do Ministério das Obras Públicas, Transportes e Comunicações, exonero, com efeitos a 18 de Dezembro, a licenciada Luísa Maria Borges, chefe da equipa multidisciplinar Relações Públicas e Apoio ao Conselho de Ministros - RPCM.
+Nos termos do disposto no artigo 22.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, com as alterações introduzidas pelo [Decreto-Lei n.º 105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de Abril, e em virtude de ter sido nomeada chefe de divisão de Informação e Relações Públicas da Secretaria-Geral do Ministério das Obras Públicas, Transportes e Comunicações, exonero, com efeitos a 18 de Dezembro, a licenciada [nome], chefe da equipa multidisciplinar Relações Públicas e Apoio ao Conselho de Ministros - RPCM.
 
 16 de Dezembro de 2008. - O Secretário-Geral, José Maria Belo de Sousa Rego.

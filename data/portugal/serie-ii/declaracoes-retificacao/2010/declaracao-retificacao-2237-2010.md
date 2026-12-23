@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,53 +96,53 @@ Conselho Superior
 
 Presidente:
 
-Dr.ª Isabel Duarte
+Dr.ª [nome]
 
 Vice-Presidentes:
 
-Dr. Álvaro Monjardino
+Dr. [nome]
 
-Dr. Alberto Jorge Silva
+Dr. [nome]
 
-Dr. António Tamagnini
+Dr. [nome]
 
-Dr.ª Ilime Portela
+Dr.ª [nome]
 
-Dr. João Loff Barreto
+Dr. [nome]
 
 Vogais:
 
-Dr. António Canêdo Berenguel
+Dr. [nome]
 
-Dr. António Pinheiro Gonçalves
+Dr. [nome]
 
-Dr. Carlos Coelho
+Dr. [nome]
 
-Dr.ª Domingas Assunção Rodrigues
+Dr.ª [nome]
 
-Dr.ª Dulce Rito
+Dr.ª [nome]
 
-Dr. Eldad Manuel Neto
+Dr. [nome]
 
-Dr. Fernando Lopes
+Dr. [nome]
 
-Dr. Francisco Gama Fernandes
+Dr. [nome]
 
-Dr. João Castro Faria
+Dr. [nome]
 
-Dr. Leonardo Abreu
+Dr. [nome]
 
-Dr. Luís Amante
+Dr. [nome]
 
-Dr.ª Luísa Novo Vaz
+Dr.ª [nome]
 
-Dr. Manuel Carvalhosa
+Dr. [nome]
 
-Dr. Manuel Lima Bastos
+Dr. [nome]
 
-Dr. Pereira da Costa
+Dr. [nome]
 
-Dr. J. C. Garcia dos Santos»
+Dr. [nome]»
 
 deve ler-se:
 
@@ -148,53 +150,53 @@ deve ler-se:
 
 Conselho Superior:
 
-Presidente - Dr.ª Isabel Duarte.
+Presidente - Dr.ª [nome].
 
 Vice-presidentes:
 
-Dr. Álvaro Monjardino.
+Dr. [nome].
 
-Dr. Alberto Jorge Silva.
+Dr. [nome].
 
-Dr. Manuel Lima Bastos.
+Dr. [nome].
 
-Dr. António Tamagnini.
+Dr. [nome].
 
-Dr.ª Ilime Portela.
+Dr.ª [nome].
 
 Vogais:
 
-Dr. Carlos Coelho.
+Dr. [nome].
 
-Dr.ª Luísa Novo Vaz.
+Dr.ª [nome].
 
-Dr. João Loff Barreto.
+Dr. [nome].
 
-Dr. Eldad Manuel Neto.
+Dr. [nome].
 
-Dr. Francisco Gama Fernandes.
+Dr. [nome].
 
-Dr. Manuel Carvalhosa.
+Dr. [nome].
 
-Dr. Luís Amante.
+Dr. [nome].
 
-Dr.ª Dulce Rito.
+Dr.ª [nome].
 
-Dr. António Canêdo Berenguel.
+Dr. [nome].
 
-Dr. António Pinheiro Gonçalves.
+Dr. [nome].
 
-Dr. Pereira da Costa.
+Dr. [nome].
 
-Dr.ª Domingas Assunção Rodrigues.
+Dr.ª [nome].
 
-Dr. Fernando Lopes.
+Dr. [nome].
 
-Dr. Leonardo Abreu.
+Dr. [nome].
 
-Dr. João Castro Faria.
+Dr. [nome].
 
-Dr. J. C. Garcia dos Santos.»
+Dr. [nome].»
 
 27 de Outubro de 2010. - O Bastonário, António Marinho e Pinto.
 

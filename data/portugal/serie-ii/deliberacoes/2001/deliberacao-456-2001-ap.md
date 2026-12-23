@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ Deliberação n.º 456/2001 - AP. - Por deliberação do conselho de administra�
 
 Promovidos, precedendo de concurso, no lugar de assistente administrativo principal, da carreira de pessoal administrativo, do quadro de pessoal deste Centro, ficando exonerados do lugar anterior à data de aceitação do novo lugar:
 
-Albertina Maria Pires de Oliveira.
+[nome].
 
-Carlos António de Almeida Osório.
+[nome].
 
-Fernanda Maria da Silva Tavares.
+[nome].
 
-Hermínia Maria da Conceição Lopes Abreu.
+[nome].
 
-Joaquina Filomena Dias Ribeiro.
+[nome].
 
-Júlio do Carmo Ferreira de Freitas.
+[nome].
 
-Margarida Maria Costa Bastos Coelho da Silva.
+[nome].
 
-Margarida Monteiro Dias Mesquita.
+[nome].
 
-Maria Manuela de Sousa Ribeiro Neves.
+[nome].
 
-Nicolau David Miguel.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

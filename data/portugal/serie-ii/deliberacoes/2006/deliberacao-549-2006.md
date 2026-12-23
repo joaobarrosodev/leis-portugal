@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 549/2006
 
-Deliberação n.º 549/2006. - A empresa Laboratório Medinfar - Produtos Farmacêuticos, S. A., Rua de Manuel Ribeiro de Pavia, 1, 1.º, Venda Nova, 2700-547 Amadora, é titular da autorização de introdução no mercado (AIM) do medicamento Cinet, Solução Injectável 10 mg/2 ml consubstanciada na autorização com o registo n.º 9621508, concedida em 5 de Agosto de 1985.
+Deliberação n.º 549/2006. - A empresa Laboratório Medinfar - Produtos Farmacêuticos, S. A., Rua [morada], Venda Nova, [morada] Amadora, é titular da autorização de introdução no mercado (AIM) do medicamento Cinet, Solução Injectável 10 mg/2 ml consubstanciada na autorização com o registo n.º 9621508, concedida em 5 de Agosto de 1985.
 
 No âmbito do processo de renovação do medicamento supracitado, o INFARMED notificou o titular no sentido de submeter uma alteração tipo II para actualização do RCM e FI.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 2017/2002 - AP. - Por deliberação de 26 de Junho de 2002 do
 
 Centro de Saúde de Amarante:
 
-Helena Maria Correia Borges - 11 de Maio de 2002.
+[nome] - 11 de Maio de 2002.
 
-Ricardo Gonçalves Sepúlveda Ribeiro - 11 de Maio de 2002.
+[nome] - 11 de Maio de 2002.
 
 Centro de Saúde da Batalha:
 
-Rui Gabriel Conceição Bandeirinha - 14 Maio de 2002.
+[nome] - 14 Maio de 2002.
 
-Sílvia Maria Diniz Corte Real Martins Pereira Rocha - 8 de Junho de 2002.
+[nome] - 8 de Junho de 2002.
 
 Centro de Saúde de Lousada:
 
-Rebeca Gonzalez Ortega - 18 de Maio de 2002.
+[nome] - 18 de Maio de 2002.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Vera Mónica Pontes Correia - 14 de Maio de 2002.
+[nome] - 14 de Maio de 2002.
 
 24 de Setembro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

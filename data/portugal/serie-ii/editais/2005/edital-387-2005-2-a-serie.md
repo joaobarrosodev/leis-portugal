@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ validation:
 
 # Edital n.º 387/2005 (2.ª série)
 
-Edital n.º 387/2005 (2.ª série). - 1 - Faz-se saber que, por despacho de 7 de Fevereiro de 2005 da presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, sob proposta do conselho científico, está aberto, em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, concurso documental para preenchimento de duas vagas de assistente do 1.º triénio, da carreira de pessoal docente do ensino superior politécnico, para a área científica de Ciências de Enfermagem, sendo uma destinada a enfermeiros possuidores da especialização em Enfermagem de Saúde Comunitária e outra destinada a enfermeiros possuidores da especialização de Enfermagem de Reabilitação, existentes no quadro de pessoal da Escola, aprovado pela [Portaria n.º 99/99](https://diariodarepublica.pt/dr/detalhe/portaria/99-1999-169243), de 8 de Fevereiro.
+Edital n.º 387/2005 (2.ª série). - 1 - Faz-se saber que, por despacho de 7 de Fevereiro de 2005 da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sob proposta do conselho científico, está aberto, em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, concurso documental para preenchimento de duas vagas de assistente do 1.º triénio, da carreira de pessoal docente do ensino superior politécnico, para a área científica de Ciências de Enfermagem, sendo uma destinada a enfermeiros possuidores da especialização em Enfermagem de Saúde Comunitária e outra destinada a enfermeiros possuidores da especialização de Enfermagem de Reabilitação, existentes no quadro de pessoal da Escola, aprovado pela [Portaria n.º 99/99](https://diariodarepublica.pt/dr/detalhe/portaria/99-1999-169243), de 8 de Fevereiro.
 
 2 - O concurso é válido exclusivamente para as vagas postas a concurso, caducando com o seu preenchimento.
 
-3 - Local de trabalho - Escola Superior de Enfermagem de D. Ana Guedes e ou nos locais onde ela desenvolva as suas actividades.
+3 - Local de trabalho - Escola Superior de Enfermagem de [nome] e ou nos locais onde ela desenvolva as suas actividades.
 
 4 - Ao presente concurso só serão admitidos os candidatos habilitados com licenciatura em Enfermagem, ou equivalente legal, com informação final mínima de Bom ou com informação inferior, desde que disponham de currículo científico, técnico ou profissional relevante, com experiência profissional no mínimo de dois anos.
 
 5 - Conteúdo funcional - o descrito no n.º 1 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-6 - Formalização das candidaturas - as candidaturas deverão ser formalizadas mediante requerimento, segundo as regras estabelecidas no [Decreto-Lei n.º 2/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1988-283365), de 14 de Janeiro, solicitando a admissão ao concurso, identificando o número do edital e referindo o número e a data do Diário da República, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, sita na Rua do Professor Álvaro Rodrigues, 4100-040 Porto, entregue pessoalmente na Secção de Pessoal ou remetido pelo correio, em carta registada, com aviso de recepção, expedido de forma a dar entrada na Escola até ao último dia do prazo de abertura de concurso, dele constando os seguintes elementos:
+6 - Formalização das candidaturas - as candidaturas deverão ser formalizadas mediante requerimento, segundo as regras estabelecidas no [Decreto-Lei n.º 2/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-1988-283365), de 14 de Janeiro, solicitando a admissão ao concurso, identificando o número do edital e referindo o número e a data do Diário da República, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sita na Rua do Professor Álvaro Rodrigues, 4100-040 Porto, entregue pessoalmente na Secção de Pessoal ou remetido pelo correio, em carta registada, com aviso de recepção, expedido de forma a dar entrada na Escola até ao último dia do prazo de abertura de concurso, dele constando os seguintes elementos:
 
 a) Nome completo;
 
@@ -156,19 +158,19 @@ b) Entrevista.
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Maria Delminda Pinto da Cunha, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Felicíssima de Jesus Preto Santos da Costa, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Berta Maria Pinto Martins Salazar, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Maria do Carmo Alves da Rocha, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
-Ana Paula e Silva Rocha Cantante, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 12 - No caso de impedimento, a presidente do júri é substituída pelo 1.º vogal efectivo.
 

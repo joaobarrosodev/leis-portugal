@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos torna-se público que o [Aviso n.º 10183/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10183-2022-183691458), publicado no Diário da República, 2.ª série, n.º 97, de 19 de maio de 2022, foi publicado com inexatidão que assim se retifica:
 
-Onde se lê no início do 2.º parágrafo «Luís Miguel dos Santos Gameiro» deve ler-se «Luís Manuel dos Santos Gameiro».
+Onde se lê no início do 2.º parágrafo «[nome]» deve ler-se «[nome]».
 
 24 de maio de 2022. - A Presidente, Rute Lima.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Portaria n.º 995/2001 (2.ª série)
 
-Portaria n.º 995/2001 (2.ª série). - No âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, a Francisco Manuel Pina, o prédio rústico denominado "Carapeteiro", com 68,8000 ha, sito na freguesia e município de Alter do Chão e inscrito na respectiva matriz cadastral sob o artigo 1 da secção C.
+Portaria n.º 995/2001 (2.ª série). - No âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, a [nome], o prédio rústico denominado "Carapeteiro", com 68,8000 ha, sito na freguesia e município de Alter do Chão e inscrito na respectiva matriz cadastral sob o artigo 1 da secção C.
 
-Na sequência do pedido de reversão, formulado por Helena da Graça Pina, herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, António Lopes de Almeida, de uma área de 14,6000 ha (correspondente ao lote n.º 3) do supramencionado prédio, celebrou contrato de arrendamento rural com a acima referida peticionária e que considera expressamente salvaguardados os seus direitos de arrendatário, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente do direito de adquirir os lotes que traz de renda.
+Na sequência do pedido de reversão, formulado por [nome], herdeira do sujeito passivo da expropriação, ao abrigo do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que o rendeiro do Estado, [nome], de uma área de 14,6000 ha (correspondente ao lote n.º 3) do supramencionado prédio, celebrou contrato de arrendamento rural com a acima referida peticionária e que considera expressamente salvaguardados os seus direitos de arrendatário, abdicando dos direitos que o [Decreto-Lei n.º 349/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1991-301654), de 19 de Setembro, possa conferir-lhe, designadamente do direito de adquirir os lotes que traz de renda.
 
 Por tal razão, encontram-se reunidos os pressupostos e requisitos exigidos pelo aludido n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para a reversão da mencionada área.
 

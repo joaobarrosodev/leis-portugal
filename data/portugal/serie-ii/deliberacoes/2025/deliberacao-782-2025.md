@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:922108679:por
 title: Deliberação n.º 782/2025
 short_title: null
-summary: Redução de horário ― 39 horas ― Anabela Clara Jesuíno.
+summary: Redução de horário ― 39 horas ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 782/2025
 
-Por deliberação de 13 de março de 2025 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizada à Assistente Graduada de MGF, Anabela Clara Jesuíno, do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de uma hora do seu horário semanal (passando para 39 horas semanais) nos termos do artigo 5.º, n.º 2 da alínea c) do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 13 de março de 2025 do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E., foi autorizada à Assistente Graduada de MGF, [nome], do mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano E. P. E., em regime de Contrato de Trabalho em Funções Públicas por Tempo Indeterminado, a redução de uma hora do seu horário semanal (passando para 39 horas semanais) nos termos do artigo 5.º, n.º 2 da alínea c) do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2025-03-28. - A Presidente do Conselho de Administração, Catarina Arizmendi Filipe.
 

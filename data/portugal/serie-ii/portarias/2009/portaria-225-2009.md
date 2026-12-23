@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134840:por
 title: Portaria n.º 225/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR PA 032139-H, Fernando Marques do Nascimento Rijo
+summary: Promoção ao posto de COR do TCOR PA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PA:
 
 Coronel:
 
-TCOR PA Q 032139-H, Fernando Marques do Nascimento Rijo - COFA.
+TCOR PA Q [número], [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PA 018044-A, Vítor José Mendes Baptista, verificada em 10SET08.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PA [número], [nome], verificada em 10SET08.
 
 Conta a antiguidade e os efeitos administrativos desde 10SET08.
 

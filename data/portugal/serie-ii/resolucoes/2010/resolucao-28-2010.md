@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,15 +77,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3375531:por
-  label: "Exonerada Maria Helena Terra de Oliveira Brandão de Sousa das funções de vogal não executivo do Conselho de Administração\
-    \ da Fundação para os Estudos e Formação Autárquica, pelo DESP.5634-A/2012.26.04.2012.MAASP-PCM, DR.IIS [82-Supl] de 26.04.2012\0\
-    \0"
+  label: "Exonerada [nome] das funções de vogal não executivo do Conselho de Administração da Fundação para os Estudos e Formação\
+    \ Autárquica, pelo DESP.5634-A/2012.26.04.2012.MAASP-PCM, DR.IIS [82-Supl] de 26.04.2012\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/5634-a-2012-3375531
   date: '2012-04-26'
 - type: amended_by
   target: pt:dre:3375532:por
-  label: "Exonerado Nuno Manuel Marques Pereira das funções de vogal executivo do Conselho de Administração da Fundação para\
-    \ os Estudos e Formação Autárquica, pelo DESP.5634-B/2012.26.04.2012.MAASP-PCM, DR.IIS [82-Supl] de 26.04.2012\0\0"
+  label: "Exonerado [nome] das funções de vogal executivo do Conselho de Administração da Fundação para os Estudos e Formação\
+    \ Autárquica, pelo DESP.5634-B/2012.26.04.2012.MAASP-PCM, DR.IIS [82-Supl] de 26.04.2012\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/5634-b-2012-3375532
   date: '2012-04-26'
 - type: cites
@@ -122,63 +123,63 @@ Nos termos do n.º 3 do artigo 21.º e do n.º 2 do artigo 25.º dos estatutos d
 
 a) Vogais em representação da Associação Nacional de Municípios Portugueses:
 
-i) Álvaro dos Santos Amaro;
+i) [nome];
 
-ii) Fernando dos Santos Carvalho;
+ii) [nome];
 
-iii) Afonso Sequeira Abrantes;
+iii) [nome];
 
-iv) José Alberto Candeias Guerreiro;
+iv) [nome];
 
-v) Alfredo de Oliveira Henriques;
+v) [nome];
 
-vi) Maria Isabel Fernandes da Silva Soares;
+vi) [nome];
 
-vii) António Lopes Bogalho.
+vii) [nome].
 
 b) Vogais em representação da Associação Nacional de Freguesias:
 
-i) João José da Costa Pires;
+i) [nome];
 
-ii) José Maria Gaspar Barroca;
+ii) [nome];
 
-iii) Paulo Alexandre da Silva Quaresma.
+iii) [nome].
 
 c) Vogais em representação do membro do Governo responsável pela área da administração local:
 
-i) José Joaquim Gomes Canotilho;
+i) [nome];
 
-ii) António Manuel Antunes Rafael Amaro;
+ii) [nome];
 
-iii) Ana Cristina Raposo Freire Bordalo Ramos Preto.
+iii) [nome].
 
 d) Vogais em representação das associações sindicais dos trabalhadores da administração local:
 
-i) José Joaquim Abraão;
+i) [nome];
 
-ii) António Augusto Pires da Conceição.
+ii) [nome].
 
 e) Vogais em representação de instituições ligadas à ciência e tecnologia, ao ensino superior, à formação na Administração Pública e à cooperação internacional:
 
-i) José Manuel Lopes da Silva Moreira;
+i) [nome];
 
-ii) Aníbal Manuel Oliveira Duarte;
+ii) [nome];
 
-iii) Margarida Maria de Araújo Abreu Vilar de Queirós do Vale;
+iii) [nome];
 
-iv) Helena Maria de Oliveira Freitas.
+iv) [nome].
 
 2 - Nomear pelo período de três anos os seguintes membros do conselho de administração:
 
-a) Presidente - Rui Manuel Leal Marqueiro;
+a) Presidente - [nome];
 
-b) Vogal executivo em representação do membro do Governo responsável pela área da administração local - Nuno Manuel Marques Pereira;
+b) Vogal executivo em representação do membro do Governo responsável pela área da administração local - [nome];
 
-c) Vogal não executivo em representação do membro do Governo responsável pela área da administração local - Maria Helena Terra de Oliveira Brandão de Sousa;
+c) Vogal não executivo em representação do membro do Governo responsável pela área da administração local - [nome];
 
-d) Vogal executivo em representação da Associação Nacional de Freguesias - Joaquim Cândido Leite Moreira;
+d) Vogal executivo em representação da Associação Nacional de Freguesias - [nome];
 
-e) Vogal não executivo em representação da Associação Nacional de Municípios Portugueses - Narciso Ferreira Mota.
+e) Vogal não executivo em representação da Associação Nacional de Municípios Portugueses - [nome].
 
 16 de Julho de 2010. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 

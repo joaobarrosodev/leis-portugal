@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 443/2003. - Por despacho do Secretário de Estado da Justiça de 3 de Janeiro de 2003:
 
-Licenciado José Fernando Bessa de Sousa Oliveira - renovada a comissão de serviço no cargo de director de serviços de Tanatologia Forense do Instituto Nacional de Medicina Legal, Delegação do Porto, ao abrigo do disposto na redacção conjugada do artigo 18.º e do n.º 8 do artigo 39.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome] - renovada a comissão de serviço no cargo de director de serviços de Tanatologia Forense do Instituto Nacional de Medicina Legal, Delegação do Porto, ao abrigo do disposto na redacção conjugada do artigo 18.º e do n.º 8 do artigo 39.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 28 de Fevereiro de 2003. - O Vice-Presidente, Bernardes Tralhão.

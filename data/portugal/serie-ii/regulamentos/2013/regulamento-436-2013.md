@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,13 +240,13 @@ QUADRO N.º 1
 
 O ciclo de estudos em Dinâmica de Sistemas - Mestrado europeu compreende uma parte escolar com a duração de três semestres e a preparação da dissertação no 4.º semestre.
 
-O ciclo de estudos é oferecido em conjunto por 4 universidades diferentes no âmbito do programa Erasmus Mundus. Os alunos deverão realizar as seguintes unidades curriculares:
+O ciclo de estudos é oferecido em conjunto por 4 universidades diferentes no âmbito do programa [nome]. Os alunos deverão realizar as seguintes unidades curriculares:
 
 1.º Semestre: "Fundamentals of Dynamic Social Systems", "Model-based Analysis and Policy Design" e "System Dynamics Modelling Process" (30 ECTS) na Universidade de Bergen, Noruega;
 
 2.º Semestre: "Sustainaibility Science", "Integrative Modelling" e "Sustainability Strategies Lab" (30 ECTS na área de Sistemas Ambientais e Sustentabilidade) na FCT-UNL,ou, em alternativa,"Planning & Control Systems", "System Dynamics for Business Strategy", "Planning, Policy Design, and Management in the Public Setor", "System Dynamics for Planning, Policy Design, and Management in the Public Setor" (30 ECTS na área de Dinâmica de Sistemas) na Universidade de Palermo, Itália;
 
-3.º Semestre: "Group Model Building I & II", "Strategic decision-making", "Research Methodology" (30 ECTS) na Radboud University Nijmegen, Holanda;
+3.º Semestre: "Group Model Building I & II", "Strategic decision-making", "Research Methodology" (30 ECTS) na [nome], Holanda;
 
 4.º e último semestre é dedicado à preparação da dissertação de Mestrado numa das quatro universidades envolvidas no ciclo de estudos.
 

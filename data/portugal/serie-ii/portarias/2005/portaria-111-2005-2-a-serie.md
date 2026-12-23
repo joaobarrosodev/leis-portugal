@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 111/2005 (2.ª série). - Por portaria de 31 de Dezembro de 2004 do GEN CEME, foi promovido ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 217.º, alínea e), e 242.º do referido Estatuto, o seguinte militar:
 
-TCOR INF 16631778, António Luís Faria Martins.
+TCOR INF [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 31 de Dezembro de 2004, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR INF 07047076, Francisco Manuel Duarte de Brito Antunes.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do COR INF [número], [nome].
 
 4 de Janeiro de 2005. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

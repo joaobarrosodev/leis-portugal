@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Freguesia de Sande e S. Lourenço, com sede na Rua de Sande n.º 1498 4625-486 S
 
 O presente Regulamento de alienação tem como objeto a alienação, em hasta pública, do imóvel a seguir identificado:
 
-1) Prédio inscrito na respetiva matriz urbana sob o artigo 3757 da freguesia de Sande e S. Lourenço do Douro, sito em Rua de Vimieiro n.º 326, freguesia de Sande e S. Lourenço do Douro, concelho de Marco de Canaveses.
+1) Prédio inscrito na respetiva matriz urbana sob o artigo 3757 da freguesia de Sande e S. Lourenço do Douro, sito em Rua [morada], freguesia de Sande e S. Lourenço do Douro, concelho de Marco de Canaveses.
 
 ###### Artigo 3.º — Consulta do Processo
 
@@ -123,13 +125,13 @@ O processo da hasta pública poderá ser consultado, nos dias úteis, das 9.00 �
 
 ###### Artigo 4.º — Impostos e encargos devidos
 
-Serão da responsabilidade do comprador, todos os impostos incidentes sobre a alienação do ­prédio, nomeadamente o imposto municipal sobre transações onerosas de bens imóveis, se houver lugar à sua liquidação e pagamento, bem como os encargos decorrentes da sua transmissão (imposto de selo, escritura pública e registo).
+Serão da responsabilidade do comprador, todos os impostos incidentes sobre a alienação do prédio, nomeadamente o imposto municipal sobre transações onerosas de bens imóveis, se houver lugar à sua liquidação e pagamento, bem como os encargos decorrentes da sua transmissão (imposto de selo, escritura pública e registo).
 
 ###### Artigo 5.º — Modo de apresentação da Proposta
 
 1 - As propostas a apresentar, elaboradas em conformidade com o anexo (Anexo I - Modelo de apresentação de proposta), deverão ser iguais ou superiores à base de licitação.
 
-2 - As propostas devem ser apresentadas em sobrescrito opaco e fechado, identificando-se no exterior do mesmo o proponente e endereço e a menção "Proposta - hasta pública de alienação de património imóvel sito em Rua de Vimieiro n.º 326, freguesia de Sande e S. Lourenço".
+2 - As propostas devem ser apresentadas em sobrescrito opaco e fechado, identificando-se no exterior do mesmo o proponente e endereço e a menção "Proposta - hasta pública de alienação de património imóvel sito em Rua [morada], freguesia de Sande e S. Lourenço".
 
 3 - O sobrescrito a que se refere o número anterior será encerrado num segundo, igualmente opaco e fechado, dirigido ao Senhor Presidente de Junta de Freguesia de Sande e S. Lourenço e com identificação do proponente.
 
@@ -177,7 +179,7 @@ Constituem causas de exclusão das propostas e dos concorrentes:
 
 1 - Declarado aberto o ato público, o Presidente procede à identificação da Hasta Pública e segue-se a abertura dos sobrescritos exteriores, mantendo-se fechados os invólucros das Propostas.
 
-2 - Procede-se de seguida à abertura dos invólucros das propostas até aqui admitidas, ­verificando-se se há condições de admissão ou motivo de exclusão.
+2 - Procede-se de seguida à abertura dos invólucros das propostas até aqui admitidas, verificando-se se há condições de admissão ou motivo de exclusão.
 
 3 - De seguida são tornados públicos os valores que constam das respetivas Propostas, apresentadas pelos proponentes.
 
@@ -185,7 +187,7 @@ Constituem causas de exclusão das propostas e dos concorrentes:
 
 5 - A adjudicação é efetuada pelo preço mais elevado, sendo lavrada a respetiva ata.
 
-6 - Só podem intervir no ato público os proponentes e seus representantes que para o efeito ­estiverem devidamente mandatados, com poderes para o ato, e identificados, bastando, para tanto, a exibição do seu bilhete de identidade ou cartão de cidadão, e no caso de intervenção do titular de empresa em nome individual. No caso de intervenção dos representantes de sociedades ou agrupamentos complementares de empresas, a exibição dos respetivos bilhetes de identidade ou cartão de cidadão e de uma credencial passada pela sociedade ou agrupamento, da qual conste o nome e o número do bilhete de identidade dos representantes.
+6 - Só podem intervir no ato público os proponentes e seus representantes que para o efeito estiverem devidamente mandatados, com poderes para o ato, e identificados, bastando, para tanto, a exibição do seu bilhete de identidade ou cartão de cidadão, e no caso de intervenção do titular de empresa em nome individual. No caso de intervenção dos representantes de sociedades ou agrupamentos complementares de empresas, a exibição dos respetivos bilhetes de identidade ou cartão de cidadão e de uma credencial passada pela sociedade ou agrupamento, da qual conste o nome e o número do bilhete de identidade dos representantes.
 
 7 - Entende-se por credencial o documento emitido pela empresa representada da qual constem, além dos poderes conferidos, a(s) assinatura(s) do(s) seu(s) gerente(s), administrador(es) ou mandatário(s) com poderes bastantes, invocando a qualidade em que o fazem.
 
@@ -241,7 +243,7 @@ b) Documento comprovativo de regularização contributiva perante a Segurança S
 
 ###### Artigo 16.º — Disposições finais e legislação aplicável
 
-À presente Hasta Pública é aplicável o Código do Procedimento Administrativo aprovado pelo Decreto­-[Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, na atual redação e as disposições do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+À presente Hasta Pública é aplicável o Código do Procedimento Administrativo aprovado pelo Decreto-[Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397), de 7 de janeiro, na atual redação e as disposições do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 Anexo - Modelo de Proposta.
 
@@ -251,7 +253,7 @@ O presente Regulamento entra em vigor no 1.º dia útil após publicação.
 
 ## ANEXO I — Modelo de apresentação de proposta
 
-___ (1), titular do bilhete de identidade/cartão de cidadão n.º ___, passado pelo arquivo de ___, emitido em ___ e válido até ___, do NIF ___, com residência em ___, por si ou na qualidade de___ (2) ­(diretor, gerente, sócio-gerente, proprietário, mandatário, etc.) da empresa___ (2), com sede em ___ (2), e NIPC ___ (2), devidamente mandatado para o efeito, propõe o preço de ___ € (___) (3) (por extenso), para aquisição do imóvel ___ (4), nos termos e condições constantes das condições gerais de alienação, que declara conhecer e aceitar integralmente.
+___ (1), titular do bilhete de identidade/cartão de cidadão n.º ___, passado pelo arquivo de ___, emitido em ___ e válido até ___, do NIF ___, com residência em ___, por si ou na qualidade de___ (2) (diretor, gerente, sócio-gerente, proprietário, mandatário, etc.) da empresa___ (2), com sede em ___ (2), e NIPC ___ (2), devidamente mandatado para o efeito, propõe o preço de ___ € (___) (3) (por extenso), para aquisição do imóvel ___ (4), nos termos e condições constantes das condições gerais de alienação, que declara conhecer e aceitar integralmente.
 
 Declaro, sob compromisso de honra, que em nome próprio ou em legal representação (6), se encontra com a situação regularizada relativamente a dívidas ao Estado Português (autoridade tributária e segurança social) e a outros Estados do Espaço Económico Europeu.
 

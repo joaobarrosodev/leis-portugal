@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,111 +106,111 @@ Capitão:
 
 Quadro de Oficiais NAV
 
-TEN NAV Q 132675-K Emanuel da Palma Gonçalves Guerreiro BA11
+TEN NAV Q [número] [nome] BA11
 
-TEN NAV Q 125821-E Cláudia Viviana Delgado Pereira BA6
+TEN NAV Q [número] [nome] BA6
 
-TEN NAV Q 125390-F Mauro Filipe Romeiras Dias BA6
+TEN NAV Q [número] [nome] BA6
 
-TEN NAV Q 129246-D Inácio Joaquim da Silva Pinto BA6
+TEN NAV Q [número] [nome] BA6
 
 Quadro de Oficiais TINF
 
-TEN TINF Q 128145-D Paulo Alexandre dos Santos Barata DCSI
+TEN TINF Q [número] [nome]
 
-TEN TINF Q 128218-C Sara Alexandra Magalhães Pereira Coimbra DCSI
+TEN TINF Q [número] [nome]
 
-TEN TINF Q 128646-D Carlos Eduardo Correia de Passos DCSI
+TEN TINF Q [número] [nome]
 
 Quadro de Oficiais TOCC
 
-TEN TOCC Q 074154-L Marco Paulo da Conceição Alves BA5
+TEN TOCC Q [número] [nome] BA5
 
-TEN TOCC Q 128149-G Nuno Miguel Gomes Neves BA11
+TEN TOCC Q [número] [nome] BA11
 
-TEN TOCC ADCN 129125-E Alexandre Jorge da Silva Esteves EMGFA
+TEN TOCC ADCN [número] [nome]
 
-TEN TOCC Q 129170-L Nuno Miguel Cardoso BA5
+TEN TOCC Q [número] [nome] BA5
 
 Quadro de Oficiais TOMET
 
-TEN TOMET Q 132080-H Pedro Miguel Palma Guerreiro CFMTFA
+TEN TOMET Q [número] [nome]
 
-TEN TOMET Q 102381-A Catarina Alexandra de Brito Lago Cerqueira BA6
+TEN TOMET Q [número] [nome] BA6
 
-TEN TOMET Q 102384-F Carla Maria Oliveira Rocha CA
+TEN TOMET Q [número] [nome]
 
 Quadro de Oficiais TOCART
 
-TEN TOCART Q 130498-E Hugo Emanuel da Cruz Ventura Pais BA1
+TEN TOCART Q [número] [nome] BA1
 
-TEN TOCART Q 108189-G Elisabete Rosa Belo Caetano CA
+TEN TOCART Q [número] [nome]
 
 Quadro de Oficiais TODCI
 
-TEN TODCI Q 131708-D Carla Alexandra Marques Benedito CA
+TEN TODCI Q [número] [nome]
 
-TEN TODCI Q 131739-D Nuno Filipe Gaspar Paulo Paixão GCEMFA
+TEN TODCI Q [número] [nome]
 
-TEN TODCI Q 130013-L Jorge Amaro Pereira Durão CA
+TEN TODCI Q [número] [nome]
 
-TEN TODCI Q 129988-D Miguel Ângelo Reis Soares CA
+TEN TODCI Q [número] [nome]
 
 Quadro de Oficiais TMMA
 
-TEN TMMA Q 129996-E Ana Rita Brito dos Santos DMSA
+TEN TMMA Q [número] [nome]
 
-TEN TMMA Q 120292-J Carlos José Caracho Tadeia BA11
+TEN TMMA Q [número] [nome] BA11
 
-TEN TMMA Q 129346-L José Manuel Carneiro Nogueira AM1
+TEN TMMA Q [número] [nome] AM1
 
-TEN TMMA Q 070787-C José Luís Velho Rei BA11
+TEN TMMA Q [número] [nome] BA11
 
 Quadro de Oficiais TMAEQ
 
-TEN TMAEQ Q 118942-F Ricardo Alexandre Branquinho Martins CTSFA
+TEN TMAEQ Q [número] [nome]
 
-TEN TMAEQ Q 129984-A Ulisses Ricardo Gomes de Freitas BA1
+TEN TMAEQ Q [número] [nome] BA1
 
-TEN TMAEQ Q 129985-K Rui Pedro Massa de Andrade BA4
+TEN TMAEQ Q [número] [nome] BA4
 
 Quadro de Oficiais TABST
 
-TEN TABST Q 132085-J Andreia Issa de Castro Rocha DMSA
+TEN TABST Q [número] [nome]
 
-TEN TABST Q 128584-L Leandro Miguel da Silva Faria DAT
+TEN TABST Q [número] [nome]
 
-TEN TABST Q 111887-A Helder Emanuel Pinto Varandas DAT
+TEN TABST Q [número] [nome]
 
 Quadro de Oficiais TPAA
 
-TEN TPAA Q 126008-B Nuno Filipe da Silva Rosa SAF
+TEN TPAA Q [número] [nome]
 
-TEN TPAA Q 126214-K João Pedro Silva Rodrigues BA1
+TEN TPAA Q [número] [nome] BA1
 
-TEN TPAA Q 131707-F Samuel da Rocha Pinho GCEMFA
+TEN TPAA Q [número] [nome]
 
-TEN TPAA Q 126110-L Isabel de Fátima Pires Janeiro BA6
+TEN TPAA Q [número] [nome] BA6
 
-TEN TPAA Q 129968-K Fausto Henrique Correia dos Santos BA4
+TEN TPAA Q [número] [nome] BA4
 
 Quadro de Oficiais TS
 
-TEN TS Q 092693-A Luís Miguel da Cunha Gonçalves HFA
+TEN TS Q [número] [nome]
 
 Quadro de Oficiais PA
 
-TEN PA Q 120643-F Pedro Miguel de Matos Tavares CA
+TEN PA Q [número] [nome]
 
-TEN PA Q 131760-B Ricardo Nuno Simões de Vilhena CA
+TEN PA Q [número] [nome]
 
-TEN PA Q 128147-L Luís Marçalo Romão Santana BA11
+TEN PA Q [número] [nome] BA11
 
-TEN PA Q 129413-L Pedro Tiago da Silva Pereira da Terra BA6
+TEN PA Q [número] [nome] BA6
 
 Quadro de Oficiais CHBM
 
-TEN CHBM Q 131171-K António Manuel Cardoso Rosado BANDMUS
+TEN CHBM Q [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 
@@ -216,6 +218,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 296/09, de 14 de outubro.
 
-1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+1 de outubro de 2012. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 206438159

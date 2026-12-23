@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2471/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 21, 30 de Janeiro de 2009, a p. 4633, edital n.º 122/2009, o concurso de professor associado do Departamento de Ciências da Terra da FCTUC, rectifica-se que onde se lê «Presidente: O Reitor» deve ler-se «Presidente: Presidente do conselho científico da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, Prof. Doutor João Gabriel Monteiro Carvalho e Silva, por despacho de delegação de competências, publicado no Diário da República, 2.ª série, n.º 118, de 21 de Junho de 2007».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 21, 30 de Janeiro de 2009, a p. 4633, edital n.º 122/2009, o concurso de professor associado do Departamento de Ciências da Terra da FCTUC, rectifica-se que onde se lê «Presidente: O Reitor» deve ler-se «Presidente: Presidente do conselho científico da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, Prof. [nome], por despacho de delegação de competências, publicado no Diário da República, 2.ª série, n.º 118, de 21 de Junho de 2007».
 
 30 de Setembro de 2009. - O Reitor, Fernando Seabra Santos.
 

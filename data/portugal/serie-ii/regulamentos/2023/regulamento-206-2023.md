@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -500,9 +502,9 @@ Tme = tempo médio de execução.
 
 ###### Artigo 4.º — Piscinas
 
-1 - A Piscina Cabrita Jerónimo, propriedade do Município de Caldas da Rainha, é, por Contrato Interadministrativo de Delegação de Competências, da Gestão e Manutenção da Freguesia de Santa Catarina;
+1 - A Piscina [nome], propriedade do Município de Caldas da Rainha, é, por Contrato Interadministrativo de Delegação de Competências, da Gestão e Manutenção da Freguesia de Santa Catarina;
 
-2 - A Piscina Cabrita Jerónimo de Santa Catarina rege-se por Regulamento Geral e Tabela de Taxas e Preços próprios.
+2 - A Piscina [nome] rege-se por Regulamento Geral e Tabela de Taxas e Preços próprios.
 
 ###### Artigo 5.º — Taxas Diversas
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,25 +87,25 @@ validation:
 
 Torna-se público que por meu despacho de 16.12.2022, foi autorizada a abertura do concurso documental para recrutamento de um Professor Adjunto, na área disciplinar de Ciências Sociais: Indústrias Culturais correspondente a um posto de trabalho previsto no mapa de pessoal do Instituto Politécnico de Lisboa/Escola Superior de Comunicação Social do ano 2022, sendo designadas as seguintes individualidades para integrarem o júri:
 
-Presidente: Sandra Marisa Lopes Miranda, Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa, Professor Doutor Elmano da Fonseca Margato.
+Presidente: [nome], Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa, Professor Doutor Elmano da Fonseca Margato.
 
 Vogais Efetivos:
 
-Filipe José de Oliveira Frescata e Marques Montargil, Professor Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
+[nome], Professor Coordenador da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa;
 
-Paula do Espírito Santo, Professora Associada com Agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
+[nome], Professora Associada com Agregação do Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa;
 
-Maria da Graça Índias Cordeiro, Professora Associada com Agregação do Iscte-Instituto Universitário de Lisboa;
+[nome], Professora Associada com Agregação do Iscte-Instituto Universitário de Lisboa;
 
-Filomena de Almeida Paiva Silvano, Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+[nome], Professora Associada com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Sandra Marisa Lopes Miranda, Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-Ana Isabel Afonso, Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+[nome], Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Maria João Anastácio Centeno, Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora da Escola Superior de Comunicação Social do Instituto Politécnico de Lisboa.
 
 16 de dezembro de 2022. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

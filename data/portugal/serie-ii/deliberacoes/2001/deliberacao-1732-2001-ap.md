@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1732/2001 - AP. - Por deliberação de 14 de Agosto de 2001 d
 
 Autorizada a acumulação de funções aos enfermeiros, do Hospital da Senhora da Oliveira - Guimarães para a Sub-Região de Saúde de Braga, Centro de Saúde de Vizela, em regime de dezoito horas semanais:
 
-Cândido Josué de Sousa Mota - a partir de 3 de Setembro de 2001.
+[nome] - a partir de 3 de Setembro de 2001.
 
-Maria Filomena Guia Bastos - a partir de 1 de Outubro de 2001.
+[nome] - a partir de 1 de Outubro de 2001.
 
-Sónia Maria Barbosa da Silva Carvalho - a partir de 1 de Outubro de 2001.
+[nome] - a partir de 1 de Outubro de 2001.
 
 (Não carecem de fiscalização prévia. Não são devidos emolumentos.)
 

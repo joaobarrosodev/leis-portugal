@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2020306:por
 title: Portaria n.º 734/2007
 short_title: null
-summary: Passagem à situação de reforma do TGEN PILAV 000207-A, José Francisco Fernandes Nico
+summary: Passagem à situação de reforma do TGEN PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de oficiais PILAV:
 
-TGEN PILAV RES-QPfe 000207-A, José Francisco Fernandes Nico, CRMOB.
+TGEN PILAV RES-QPfe [número], [nome], CRMOB.
 
 Conta esta situação desde 14 de Abril de 2007.
 

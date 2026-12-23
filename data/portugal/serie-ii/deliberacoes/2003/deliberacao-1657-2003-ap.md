@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 1657/2003 - AP. - Por deliberação de 17 de Setembro de 2003
 
 Centro de Saúde de Aldoar:
 
-Luísa Maria Lemos Senhorinho França Santos - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
 Centro de Saúde de Amarante:
 
-Cidália Marlene Teixeira Ferreira - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
-Pedro Sérgio Azevedo Ribeiro - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
 Centro de Saúde de Arcozelo:
 
-Carla Angélica Azevedo Rocha - início em 19 de Fevereiro de 2003.
+[nome] - início em 19 de Fevereiro de 2003.
 
-Patrícia Isabel Matos Viegas Silva Ribeiro - início em 19 de Fevereiro de 2003.
+[nome] - início em 19 de Fevereiro de 2003.
 
 Centro de Saúde de Carvalhos:
 
-Anabela Cristina Moutinho Rocha - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
-Raquel Alexandra Azevedo Coelho - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
 Centro de Saúde de Ermesinde:
 
-Dina Márcia Borges Pereira - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
-Isabel Morais Henriques - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
-Ivone Manuela Ferreira Santos - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
-Leonor Jesus Teixeira Santos - início em 21 de Fevereiro de 2003.
+[nome] - início em 21 de Fevereiro de 2003.
 
 30 de Outubro de 2003. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

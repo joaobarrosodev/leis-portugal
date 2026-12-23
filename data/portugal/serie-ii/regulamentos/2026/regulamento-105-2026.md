@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -236,7 +238,7 @@ g) Quaisquer outros documentos que o CFRS considere relevantes para o exercício
 
 ###### Artigo 11.º — Comunicações e arquivo
 
-1 - Toda a correspondência eletrónica é realizada através do endereço de e-mail cfiscal@sul.oep.pt, devendo permanecer arquivada, mesmo após a conclusão de cada mandato.
+1 - Toda a correspondência eletrónica é realizada através do endereço de e-mail [número], devendo permanecer arquivada, mesmo após a conclusão de cada mandato.
 
 2 - O Arquivo de outra documentação do CFRS deverá ser assegurado em espaços institucionais físicos ou, preferencialmente, digitais.
 

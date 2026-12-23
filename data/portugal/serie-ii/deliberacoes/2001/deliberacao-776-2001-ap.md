@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 776/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa, de 20 de Março de 2001, proferida por competência delegada, nos termos do disposto na alínea f) do n.º 1 do despacho de delegação de competências da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000:
 
-Autorizada a licença sem vencimento de longa duração a Maria Cristina Adam Gonçalves, assistente graduada de anestesiologia da carreira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com produção de efeitos a partir de 1 de Maio de 2001.
+Autorizada a licença sem vencimento de longa duração a [nome], assistente graduada de anestesiologia da carreira médica hospitalar do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com produção de efeitos a partir de 1 de Maio de 2001.
 
 22 de Março de 2001. - O Administrador-Delegado, Leonel Rodrigues.

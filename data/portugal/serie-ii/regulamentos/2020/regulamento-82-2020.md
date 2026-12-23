@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ O presente Regulamento é elaborado ao abrigo do disposto nos artigos 112.º e 2
 
 ###### Artigo 2.º — Objeto
 
-1 - O presente Regulamento estabelece as regras de utilização, ocupação, exploração e gestão do Mercado do Bolhão, sito nas Ruas Sá da Bandeira, Formosa, Alexandre Braga e Fernandes Tomás, com a área global de 8.156 m2, inscrito na Conservatória do Registo Predial do Porto sob o n.º 7302, e inscrito com o artigo matricial n.º 10038 da União de freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, S. Nicolau e Vitória.
+1 - O presente Regulamento estabelece as regras de utilização, ocupação, exploração e gestão do Mercado do Bolhão, sito nas Ruas Sá da Bandeira, Formosa, [nome], com a área global de 8.156 m2, inscrito na Conservatória do Registo Predial do Porto sob o n.º [número], e inscrito com o artigo matricial n.º [número] da União de freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, [nome].
 
 2 - A estrutura física do Mercado do Bolhão prevê a existência:
 
@@ -620,7 +622,7 @@ n) Fruta Seca, Nozes e Sementes
 
 o) Algas e Cogumelos
 
-p) Chá e Café
+p) [nome]
 
 q) Temperos, Condimentos e Especiarias
 

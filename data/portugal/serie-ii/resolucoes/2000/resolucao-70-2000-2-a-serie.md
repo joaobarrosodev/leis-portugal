@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Resolução n.º 70/2000 (2.ª série)
 
-Resolução n.º 70/2000 (2.ª série). - Em cumprimento do disposto no [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, o Ministério da Justiça, pela sua Secretaria-Geral, solicitou a aquisição para o Estado dos prédios urbanos designados por Palácio do Marquês da Praia e Monforte, terreno e construções a ele anexas, situados entre as Ruas do Provedor, Rua da Cruz e Rua do Marquês da Praia e Monforte, na freguesia de São José, concelho de Ponta Delgada, inscritos na respectiva matriz predial sob os artigos 2762, 2763, 2764 e 2765, com vista à instalação dos Tribunais do Trabalho e de Família e Menores e construção de edifício para ampliação do Tribunal da Comarca.
+Resolução n.º 70/2000 (2.ª série). - Em cumprimento do disposto no [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, o Ministério da Justiça, pela sua Secretaria-Geral, solicitou a aquisição para o Estado dos prédios urbanos designados por [nome], terreno e construções a ele anexas, situados entre as Ruas do Provedor, Rua da Cruz e Rua do Marquês da Praia e Monforte, na freguesia de São José, concelho de Ponta Delgada, inscritos na respectiva matriz predial sob os artigos 2762, 2763, 2764 e 2765, com vista à instalação dos Tribunais do Trabalho e de Família e Menores e construção de edifício para ampliação do Tribunal da Comarca.
 
 Considerando que se torna necessário e urgente criar condições de trabalho adequadas para os diversos tribunais em Ponta Delgada, que passam em primeiro lugar pelo aumento do espaço disponível, permitindo, designadamente, a existência das áreas programáticas exigíveis para os actuais cinco juízos do Tribunal da Comarca, que funciona de forma muito deficiente num Palácio da Justiça construído para apenas um juízo;
 
@@ -122,7 +124,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, na redacção que lhe foi dada pelo artigo 2.º do [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a aquisição para o Estado dos prédios urbanos situados entre as Ruas do Provedor, Rua da Cruz e Rua do Marquês da Praia e Monforte, confrontando a nascente com terreno do Estado, na freguesia de São José, cidade de Ponta Delgada, inscritos na respectiva matriz predial sob os artigos 2762 (com a área coberta de 880 m2, dependência com 73 m2 e logradouro com 1919 m2), 2763 (com a área coberta de 605 m2 e logradouro de 123 m2), 2764 (com a área coberta de 362 m2) e 2765 (com logradouro de 541 m2), descritos na Conservatória do Registo Predial sob o n.º 16 081, a fl. 16 do livro B-51, pelo preço de 332 000 000$00, correspondente a 1 656 009,02 euros, tendo em vista a ampliação das instalações dos tribunais em Ponta Delgada.
+1 - Autorizar, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, na redacção que lhe foi dada pelo artigo 2.º do [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a aquisição para o Estado dos prédios urbanos situados entre as Ruas do Provedor, Rua da Cruz e Rua do Marquês da Praia e Monforte, confrontando a nascente com terreno do Estado, na freguesia de São José, cidade de Ponta Delgada, inscritos na respectiva matriz predial sob os artigos 2762 (com a área coberta de 880 m2, dependência com 73 m2 e logradouro com 1919 m2), 2763 (com a área coberta de 605 m2 e logradouro de 123 m2), 2764 (com a área coberta de 362 m2) e 2765 (com logradouro de 541 m2), descritos na Conservatória do Registo Predial sob o n.º [número] 081, a fl. 16 do livro B-51, pelo preço de 332 000 000$00, correspondente a 1 656 009,02 euros, tendo em vista a ampliação das instalações dos tribunais em Ponta Delgada.
 
 2 - O encargo de 332 000 000$00 para a presente aquisição será suportado por verbas inscritas no PIDDAC 2000 da Secretaria-Geral do Ministério da Justiça, no projecto 006545 - Instalação de novos juízos em tribunais, na classificação económica 07.01.03, e será pago na sua totalidade no acto da escritura pública de compra e venda.
 

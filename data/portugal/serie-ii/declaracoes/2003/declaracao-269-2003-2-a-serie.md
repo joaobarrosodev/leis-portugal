@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 269/2003 (2.ª série)
 
-Declaração n.º 269/2003 (2.ª série). - Para os devidos efeitos se declara que os avisos n.os 7716/2003 e 7717/2003 (2.ª série), publicados no Diário da República, 2.ª série, n.º 161, de 15 de Julho de 2003, a pp. 10 613 e 10 615, saíram com inexactidão, pelo que onde se lê "O Director de Serviços, Paulo Jorge Carvalho de Brito" deve ler-se "O Director-Geral, Luís Manuel dos Santos Pires".
+Declaração n.º 269/2003 (2.ª série). - Para os devidos efeitos se declara que os avisos n.os 7716/2003 e 7717/2003 (2.ª série), publicados no Diário da República, 2.ª série, n.º 161, de 15 de Julho de 2003, a pp. 10 613 e 10 615, saíram com inexactidão, pelo que onde se lê "O Director de Serviços, [nome]" deve ler-se "O Director-Geral, Luís Manuel dos Santos Pires".
 
 18 de Julho de 2003. - O Director-Geral, Luís Manuel dos Santos Pires.

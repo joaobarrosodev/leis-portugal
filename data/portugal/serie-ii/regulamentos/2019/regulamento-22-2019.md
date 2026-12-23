@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1480,7 +1482,7 @@ III - Parâmetros de Dimensionamento de Sistemas de Deposição de Resíduos
 
 1 - O número de equipamentos a instalar para os resíduos urbanos deve respeitar o previsto na Tabela 1 cujo dimensionamento considerou os seguintes pressupostos:
 
-a) N.º Habitantes por fogo = 3 (dado médio Concelho de Oliveira de Azeméis INE CENSOS 2011)
+a) N.º Habitantes por fogo = 3 (dado médio Concelho de Oliveira de Azeméis [nome] 2011)
 
 b) N.º dias sem recolha = 3 dias
 

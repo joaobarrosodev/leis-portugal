@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -716,7 +718,7 @@ ff) Planear e promover a imagem institucional assegurando a sistematização e i
 
 gg) Garantir uma comunicação e relacionamento com pessoas e instituições, nacionais e internacionais, alinhados com a estratégia de desenvolvimento municipal;
 
-hh) Gerir a marca Vila Flor - Terra de Alma e Cor, garantindo a sua coerência;
+hh) Gerir a marca Vila Flor - Terra de [nome], garantindo a sua coerência;
 
 ii) Definir as normas inerentes à marca, imagem e comunicação, a utilizar pelos serviços.
 

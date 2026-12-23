@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Por não corresponderem aos despachos originais que foram remetidos à Imprensa 
 
 [Aviso n.º 16930/2011](https://diariodarepublica.pt/dr/detalhe/aviso/16930-2011-1075869), de 31 de Maio.
 
-Assim, onde se lê «O Secretário-Geral do Extinto Ministério da Ciência, Tecnologia e Ensino Superior, António Raul Capaz Coelho» deve ler-se «O Secretário-Geral do Ministério da Ciência, Tecnologia e Ensino Superior, António Raul Capaz Coelho».
+Assim, onde se lê «O Secretário-Geral do Extinto Ministério da Ciência, Tecnologia e Ensino Superior, [nome]» deve ler-se «O Secretário-Geral do Ministério da Ciência, Tecnologia e Ensino Superior, [nome]».
 
 9 de Setembro de 2011. - O Secretário-Geral do Extinto Ministério da Ciência, Tecnologia e Ensino Superior, António Raul Capaz Coelho.
 

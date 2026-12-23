@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por despacho do vogal do conselho directivo da Administração Regional de Saúde do Norte de 10 de Dezembro de 2007, foram autorizadas as transferências a seguir enunciadas do quadro de pessoal do extinto Hospital Conde de Ferreira para o quadro de pessoal do Hospital de Magalhães Lemos:
 
-Enfermeiros chefes - Ana Maria Neto de Sá Oliveira Nunes, Elisa Maria Fernandes Justo, Luís Carlos Alves de Brito, Maria de Lurdes Leitão Nogueira da Costa, Maria Helena Vieira da Silva e Paula Maria Alves de Mendonça Teixeira.
+Enfermeiros chefes - [nome], [nome], [nome], [nome], [nome].
 
-Assistentes administrativas - Marta Maria Pinto Ranito Magalhães da Silva e Tânia Cristina Lima Pedrinho Pedreira e Castelo.
+Assistentes administrativas - [nome].
 
-Pessoal auxiliar - Maria Fernanda Jesus Teixeira, encarregada de sector, e Carla Alexandra da Rocha Vilela, auxiliar de apoio e vigilância.
+Pessoal auxiliar - [nome], encarregada de sector, e [nome], auxiliar de apoio e vigilância.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

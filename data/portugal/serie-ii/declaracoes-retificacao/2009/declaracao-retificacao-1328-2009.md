@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Insolvência n.º 314/09.4TBVVD-1.ºJuízo
 
-Requerente: Paula Eduarda Braga da Silva
+Requerente: [nome]
 
 Insolvente: Electrodomésticos Península Ibérica, Lda.
 
 Ao abrigo do disposto no n.º 4 do artigo 9.º do [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545) de 29/Julho, declara-se sem efeito o acto 301635393, publicado no Diário da República, 2.ª Série n.º 79, de 23 de Abril/2009- Anuncio n.º 3333/2009.
 
-15 de Maio de 2009. - A Escrivã-Adjunta, Ermelinda Barreiro.
+15 de Maio de 2009. - A Escrivã-Adjunta, [nome].
 
 301812078

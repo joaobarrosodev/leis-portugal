@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033236:por
 title: Portaria n.º 448/2022
 short_title: null
-summary: Concessão da Medalha da Defesa Nacional, 2.ª classe, à técnica superior Cláudia Susana Maniés Bicho
+summary: Concessão da Medalha da Defesa Nacional, 2.ª classe, à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 448/2022
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, a Dr.ª Cláudia Susana Maniés Bicho pela forma extraordinariamente dedicada e empenhada com que vem desempenhando, desde outubro de 2018, as funções de assessora na Direção de Serviços de Cooperação no Domínio da Defesa (DCD) da Direção-Geral de Política de Defesa Nacional (DGPDN).
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, a Dr.ª [nome] pela forma extraordinariamente dedicada e empenhada com que vem desempenhando, desde outubro de 2018, as funções de assessora na Direção de Serviços de Cooperação no Domínio da Defesa (DCD) da Direção-Geral de Política de Defesa Nacional (DGPDN).
 
-Ao longo deste período a Dr.ª Cláudia Bicho destacou-se pelo trabalho desenvolvido no Núcleo Permanente do Secretariado Permanente para os Assuntos de Defesa da Comunidade dos Países de Língua Portuguesa, tendo evidenciado, nas mais diversas circunstâncias, elevada competência, solidez profissional e sentido de dever.
+Ao longo deste período a Dr.ª [nome] destacou-se pelo trabalho desenvolvido no Núcleo Permanente do Secretariado Permanente para os Assuntos de Defesa da Comunidade dos Países de Língua Portuguesa, tendo evidenciado, nas mais diversas circunstâncias, elevada competência, solidez profissional e sentido de dever.
 
 Ainda neste âmbito, importa realçar o notável trabalho desenvolvido na preparação e coordenação das reuniões de Ministros da Defesa, de Chefes de Estado-Maior-General, de Diretores de Política de Defesa Nacional (DNPD) e de Diretores dos Serviços de Informações Militares, e na elaboração das respetivas Atas e/ou Declarações Finais, bem como no apoio à atividade do Centro de Análise Estratégica, conforme expressamente reconhecido na última reunião de DNPD, realizada em outubro de 2021, em Salvador, no Brasil.
 
-Em paralelo com esta responsabilidade, a Dr.ª Cláudia Bicho constituiu-se também como ponto focal nas áreas da Cooperação e Ajuda Pública ao Desenvolvimento, Ação Humanitária e de Emergência, Agenda 2030/Objetivos de Desenvolvimento Sustentável e Direitos Humanos, entre outros, na exigente tarefa de coordenação com a Tutela, Órgãos e Serviços Centrais do MDN e outros Ministérios, garantindo resposta agregada e oportuna da Defesa Nacional a múltiplas solicitações, geralmente com prazos muito reduzidos, contribuindo de modo assinalável para o reforço e consolidação da credibilidade da DGPDN perante diversas entidades parceiras.
+Em paralelo com esta responsabilidade, a Dr.ª [nome] constituiu-se também como ponto focal nas áreas da Cooperação e Ajuda Pública ao Desenvolvimento, Ação Humanitária e de Emergência, Agenda 2030/Objetivos de Desenvolvimento Sustentável e Direitos Humanos, entre outros, na exigente tarefa de coordenação com a Tutela, Órgãos e Serviços Centrais do MDN e outros Ministérios, garantindo resposta agregada e oportuna da Defesa Nacional a múltiplas solicitações, geralmente com prazos muito reduzidos, contribuindo de modo assinalável para o reforço e consolidação da credibilidade da DGPDN perante diversas entidades parceiras.
 
-Merece, igualmente, destaque o importante trabalho que a Dr.ª Cláudia Bicho tem vindo a desenvolver no âmbito da Igualdade de Género e da Agenda «Mulheres, Paz e Segurança», dimensão cada vez mais importante da política pública de Defesa Nacional, à qual tem dedicado esforço e atenção permanentes.
+Merece, igualmente, destaque o importante trabalho que a Dr.ª [nome] tem vindo a desenvolver no âmbito da Igualdade de Género e da Agenda «Mulheres, Paz e Segurança», dimensão cada vez mais importante da política pública de Defesa Nacional, à qual tem dedicado esforço e atenção permanentes.
 
-Pelo acima exposto, pelas suas relevantes qualidades pessoais e pelo seu extraordinário desempenho, considero de elementar justiça dar público testemunho da forma como a Dr.ª Cláudia Susana Maniés Bicho tem vindo a exercer as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público e contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo acima exposto, pelas suas relevantes qualidades pessoais e pelo seu extraordinário desempenho, considero de elementar justiça dar público testemunho da forma como a Dr.ª [nome] tem vindo a exercer as suas funções na DGPDN, pautando a sua ação por um vincado sentido de serviço público e contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª classe, à técnica superior Cláudia Susana Maniés Bicho.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 2.ª classe, à técnica superior [nome].
 
 25 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

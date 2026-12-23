@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 2105/2002 - AP. - Por deliberação de 18 de Setembro de 2002
 
 Centro de Saúde de Baião:
 
-Nuno Miguel Jazelino Silva Vieira da Costa - com início em 1 de Julho de 2002.
+[nome] - com início em 1 de Julho de 2002.
 
 Centro de Saúde de Oliveira do Douro:
 
-Maria Gabriela Lacerda Costa Saldanha Krakhofer - com início em 1 de Julho de 2002.
+[nome] - com início em 1 de Julho de 2002.
 
 17 de Outubro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 997/2004
 
-Deliberação n.º 997/2004. - Subdelegação de competências da delegada regional do Algarve do Instituto do Emprego e Formação Profissional. - Ao abrigo do n.º 5.1 da deliberação da comissão executiva do mesmo Instituto de 31 de Julho de 2002, publicada no Diário da República, 2.ª série, n.º 209, de 10 de Setembro de 2002, subdelego, sem prejuízo do direito de avocação, no director do Centro de Emprego de Loulé, Dr. Miguel Angel Lopes Madeira a competência para, no âmbito das respectivas atribuições e áreas de intervenção, exercer os seguintes poderes:
+Deliberação n.º 997/2004. - Subdelegação de competências da delegada regional do Algarve do Instituto do Emprego e Formação Profissional. - Ao abrigo do n.º 5.1 da deliberação da comissão executiva do mesmo Instituto de 31 de Julho de 2002, publicada no Diário da República, 2.ª série, n.º 209, de 10 de Setembro de 2002, subdelego, sem prejuízo do direito de avocação, no director do Centro de Emprego de Loulé, Dr. [nome] a competência para, no âmbito das respectivas atribuições e áreas de intervenção, exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

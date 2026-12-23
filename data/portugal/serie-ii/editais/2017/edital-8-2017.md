@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Mais se torna público que o processo se encontra disponível para consulta no E
 
 Para constar e surtir efeitos, publica-se o presente edital que vai ser afixado no Edifício dos Paços do Concelho e disponibilizado na página eletrónica do Município.
 
-E eu, Sérgio Martins Vieira da Cunha, Diretor do Departamento de Administração Geral, o subscrevo.
+E eu, [nome], Diretor do Departamento de Administração Geral, o subscrevo.
 
 16 de dezembro de 2016. - O Presidente da Câmara, Dr. José Luís Gaspar Jorge
 

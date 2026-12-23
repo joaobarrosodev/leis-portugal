@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2614/2010
 
 Para os devidos efeitos se faz pública a rectificação do aviso n.º 23 779/2010, publicado no Diário da República, 2.ª série, n.º 223, de 17 de Novembro de 2010.
 
-Assim, rectifica-se que onde se lê «Clara Doroana Fernandes Baião» deve ler-se «Maria Clara Doroana Fernandes Baião».
+Assim, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 17 de Novembro de 2010. - A Vereadora, Maria da Conceição Salema Cordeiro.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Delegação de poderes do Conselho de Administração da Entidade Reguladora dos Serviços Energéticos relativamente à Direção de Serviços Jurídicos
 
-Ao abrigo do disposto no n.º 3 do artigo 32.º dos Estatutos da Entidade Reguladora dos Serviços Energéticos (ERSE), aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de abril, na sua redação atual, o Conselho de Administração da ERSE, nos termos do disposto nos n.os 1 e 4 do artigo 44.º e dos artigos 46.º e 47.º, todos do Código do Procedimento Administrativo delibera delegar no seu presidente, Pedro Geraldes Martins Verdelho, com a faculdade de subdelegação, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Serviços Jurídicos (DSJ), mais ratificando todos os atos praticados desde 17 de dezembro de 2022:
+Ao abrigo do disposto no n.º 3 do artigo 32.º dos Estatutos da Entidade Reguladora dos Serviços Energéticos (ERSE), aprovados pelo [Decreto-Lei n.º 97/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2002-303200), de 12 de abril, na sua redação atual, o Conselho de Administração da ERSE, nos termos do disposto nos n.os 1 e 4 do artigo 44.º e dos artigos 46.º e 47.º, todos do Código do Procedimento Administrativo delibera delegar no seu presidente, [nome], com a faculdade de subdelegação, os seguintes poderes, no âmbito da responsabilidade de acompanhamento da Direção de Serviços Jurídicos (DSJ), mais ratificando todos os atos praticados desde 17 de dezembro de 2022:
 
 a) Solicitar elementos e informações às entidades sujeitas à regulação ou supervisão da ERSE, bem como a terceiros, no âmbito das matérias da área das funções da DSJ;
 

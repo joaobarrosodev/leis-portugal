@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1010090:por
 title: Deliberação n.º 2389/2010
 short_title: null
-summary: Autoriza a mobilidade intercarreiras da trabalhadora Julieta Maria Fonseca Rodrigues
+summary: Autoriza a mobilidade intercarreiras da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 30/09/2010 e após declaração de cabimento orçamental emitida pela Direcção-Geral do Orçamento:
 
-- Julieta Maria Fonseca Rodrigues, autorizada a mobilidade intercarreiras, no mesmo local de trabalho, nos termos e para os efeitos do disposto no artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com as alterações introduzidas pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, pelo prazo de 18 meses a partir de 1 de Outubro de 2010, na carreira e categoria de assistente técnico, auferindo a remuneração mensal de 683,13(euro), correspondente à 1.ª posição remuneratória da mencionada carreira, 5.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas.
+- [nome], autorizada a mobilidade intercarreiras, no mesmo local de trabalho, nos termos e para os efeitos do disposto no artigo 59.º e seguintes da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, com as alterações introduzidas pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, pelo prazo de 18 meses a partir de 1 de Outubro de 2010, na carreira e categoria de assistente técnico, auferindo a remuneração mensal de 683,13(euro), correspondente à 1.ª posição remuneratória da mencionada carreira, 5.º nível remuneratório da tabela única dos trabalhadores que exercem funções públicas.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

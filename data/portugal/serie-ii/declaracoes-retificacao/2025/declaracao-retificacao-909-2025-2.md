@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Onde se lê:
 
 «Presidente de júri: Presidente de júri (por delegação de competências do Presidente deste Instituto):
 
-Doutora Maria Margarida Costa Ferreira Correia de Oliveira, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém;
+Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém;
 
 Vogais Efetivos:
 
-Doutor José Pedro Araújo, Professor Coordenador da Escola Superior Agrária de Ponte de Lima, do Instituto Politécnico de Viana do Castelo; substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária de Ponte de Lima, do Instituto Politécnico de Viana do Castelo; substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
 
-Doutora Rute Isabel Duarte Guedes dos Santos, Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
+Doutora [nome], Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
 
-Doutor António Pedro Andrade Vicente, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém;
 
-Doutor Manuel Vicente de Freitas Martins, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Castelo Branco;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Castelo Branco;
 
-Vogal Suplente: Doutor Paulo Reis Branco Pardal, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém.»
+Vogal Suplente: Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém.»
 
 deve ler-se:
 
 «Presidente de júri: Presidente de júri (por delegação de competências do Presidente deste Instituto):
 
-Doutora Maria Margarida Costa Ferreira Correia de Oliveira, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém;
+Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém;
 
 Vogais Efetivos:
 
-Doutor José Pedro Araújo, Professor Coordenador da Escola Superior Agrária de Ponte de Lima, do Instituto Politécnico de Viana do Castelo; substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária de Ponte de Lima, do Instituto Politécnico de Viana do Castelo; substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
 
-Doutora Rute Isabel Duarte Guedes dos Santos, Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
+Doutora [nome], Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre;
 
-Doutor António Pedro Andrade Vicente, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém;
 
-Doutor Manuel Vicente de Freitas Martins, Professor Coordenador Aposentado da Escola Superior Agrária, do Instituto Politécnico de Castelo Branco;
+Doutor [nome], Professor Coordenador Aposentado da Escola Superior Agrária, do Instituto Politécnico de Castelo Branco;
 
-Doutor Paulo Reis Branco Pardal, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém.
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Santarém.
 
 Vogal Suplente:
 
-Doutora Carolina Maria Balão da Silva, Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre.»
+Doutora [nome], Professora Coordenadora da Escola Superior de Biociências de Elvas, do Instituto Politécnico de Portalegre.»
 
 22 de setembro de 2025. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

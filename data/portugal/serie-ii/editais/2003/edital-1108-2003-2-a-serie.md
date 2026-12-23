@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 1108/2003 (2.ª série)
 
-Edital n.º 1108/2003 (2.ª série). - Nos termos do disposto no artigo 33.º, n.º 1, do Estatuto da Ordem dos Advogados (EOA), aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, convoco a assembleia geral extraordinária da Ordem dos Advogados para reunir no Porto, na Fundação Engenheiro António de Almeida, sita na Rua do Tenente Valadim, 325, no dia 15 de Novembro de 2003, pelas 9 horas, com a seguinte ordem de trabalhos:
+Edital n.º 1108/2003 (2.ª série). - Nos termos do disposto no artigo 33.º, n.º 1, do Estatuto da Ordem dos Advogados (EOA), aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, convoco a assembleia geral extraordinária da Ordem dos Advogados para reunir no Porto, na Fundação Engenheiro [nome], sita na Rua [morada], no dia 15 de Novembro de 2003, pelas 9 horas, com a seguinte ordem de trabalhos:
 
 Análise do projecto de orçamento de 2004 para a área da justiça e dos seus efeitos quanto ao funcionamento do sistema judicial, da situação prisional e do acesso à justiça;
 

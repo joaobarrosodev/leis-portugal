@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Considerando a conformidade do requerimento nos seus aspectos jurídico-económi
 
 É emitida, ao abrigo das alíneas a) e c) do n.º 1 do artigo 12.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 289/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2001-603511), de 13 de Novembro, a seguinte norma de autorização:
 
-O Instituto de Seguros de Portugal autoriza, nos termos dos artigos 10.º, n.º 2, e 12.º, n.º 1, do [Decreto-Lei n.º 94-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478), de 17 de Abril, na sua actual redacção, a constituição de uma empresa de seguros, a denominar Finibando Vida - Companhia de Seguros de Vida, S. A., integralmente detida pela Finibanco Holding, S. G. P. S., S. A., e que ficará autorizada a explorar o seguro de vida, do ramo Vida, nas modalidades previstas nas alíneas a) e c) do n.º 1 do artigo 124.º do referido [Decreto-Lei n.º 94-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478), nos termos requeridos.
+O Instituto de Seguros de Portugal autoriza, nos termos dos artigos 10.º, n.º 2, e 12.º, n.º 1, do [Decreto-Lei n.º 94-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478), de 17 de Abril, na sua actual redacção, a constituição de uma empresa de seguros, a denominar Finibando Vida - Companhia de Seguros de Vida, S. A., integralmente detida pela [nome], S. G. P. S., S. A., e que ficará autorizada a explorar o seguro de vida, do ramo Vida, nas modalidades previstas nas alíneas a) e c) do n.º 1 do artigo 124.º do referido [Decreto-Lei n.º 94-B/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478), nos termos requeridos.
 
 5 de Dezembro de 2006. - O Conselho Directivo: Fernando Nogueira, presidente - Rodrigo Lucena, vogal.

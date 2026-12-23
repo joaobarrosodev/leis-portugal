@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2406281:por
 title: Declaração n.º 381/2008
 short_title: null
-summary: Punição respeitante ao soldado na reserva n.º 1790381, Adérito Augusto Xardo, adstrito ao GT/Matosinhos da Brigada
-  n.º 4
+summary: Punição respeitante ao soldado na reserva n.º [número], [nome], adstrito ao GT/Matosinhos da Brigada n.º 4
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Declaração n.º 381/2008
 
-Nos termos do n.º 3 do artigo 106.º, da [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro (Diploma que aprova o Regulamento de Disciplina da Guarda Nacional Republicana), faz-se saber a Adérito Augusto Xardo, Soldado na Reserva n.º 1790381, adstrito ao Grupo Territorial de Matosinhos da Brigada n.º 4 da GNR, que por despacho de 02OUT08, do Comandante do Grupo Territorial de Matosinhos, foi punido com uma pena disciplinar de 10 (dez) dias de Suspensão, por ter violado o n.º 1 e alínea a) do n.º 2, do artigo 10.º, o n.º 1 e alíneas a) e b), do n.º 2, do artigo 12.º, ambos do Regulamento de Disciplina da GNR.".
+Nos termos do n.º 3 do artigo 106.º, da [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro (Diploma que aprova o Regulamento de Disciplina da Guarda Nacional Republicana), faz-se saber a [nome], Soldado na Reserva n.º 1790381, adstrito ao Grupo Territorial de Matosinhos da Brigada n.º 4 da GNR, que por despacho de 02OUT08, do Comandante do Grupo Territorial de Matosinhos, foi punido com uma pena disciplinar de 10 (dez) dias de Suspensão, por ter violado o n.º 1 e alínea a) do n.º 2, do artigo 10.º, o n.º 1 e alíneas a) e b), do n.º 2, do artigo 12.º, ambos do Regulamento de Disciplina da GNR.".
 
 5 de Novembro de 2008. - O Chefe do Estado-Maior, em substituição, Fernando dos Santos Afonso, coronel de infantaria.

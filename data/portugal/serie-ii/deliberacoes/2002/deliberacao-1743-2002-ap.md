@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1743/2002 - AP. - Por deliberação do conselho de administração do Hospital do Montijo de 10 de Julho de 2002:
 
-Ana Paula Silva Ventura Gomes e Maria Manuela Pereira Mendes - nomeadas, precedendo concurso, técnicas principais da carreira de técnico de diagnóstico e terapêutica (área de farmácia), ficando exoneradas dos lugares que ocupam à data da aceitação dos novos lugares. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas, precedendo concurso, técnicas principais da carreira de técnico de diagnóstico e terapêutica (área de farmácia), ficando exoneradas dos lugares que ocupam à data da aceitação dos novos lugares. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Julho de 2002. - A Administradora-Delegada, Ana Maria Nunes.

@@ -4,7 +4,7 @@ id: pt:dre:25709563:por
 title: Regulamento n.º 270/2014
 short_title: null
 summary: Regulamento do concurso especial de acesso e ingresso do estudante internacional nos ciclos de estudos conducentes
-  ao grau de licenciado ministrados na Escola Superior de Saúde Egas Moniz
+  ao grau de licenciado ministrados na Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,13 +126,13 @@ validation:
 
 # Regulamento n.º 270/2014
 
-Regulamento do concurso especial de acesso e ingresso do estudante internacional - Escola Superior de Saúde Egas Moniz
+Regulamento do concurso especial de acesso e ingresso do estudante internacional - Escola Superior de Saúde [nome]
 
-Nos termos do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, que regula o Estatuto do Estudante Internacional a que se refere o n.º 7 do artigo 16.º da [Lei n.º 37/2003](https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107), de 22 de agosto, alterada pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de agosto, e pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, publica-se e aprova-se o regulamento do concurso especial de acesso e ingresso do estudante internacional nos ciclos de estudos conducentes ao grau de licenciado ministrados na Escola Superior de Saúde Egas Moniz.
+Nos termos do artigo 14.º do [Decreto-Lei n.º 36/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2014-572431), de 10 de março, que regula o Estatuto do Estudante Internacional a que se refere o n.º 7 do artigo 16.º da [Lei n.º 37/2003](https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107), de 22 de agosto, alterada pela [Lei n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336), de 30 de agosto, e pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, publica-se e aprova-se o regulamento do concurso especial de acesso e ingresso do estudante internacional nos ciclos de estudos conducentes ao grau de licenciado ministrados na Escola Superior de Saúde [nome].
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde Egas Moniz, adiante designada por ESSEM.
+O presente Regulamento disciplina o concurso especial de acesso e ingresso do estudante internacional à Escola Superior de Saúde [nome], adiante designada por ESSEM.
 
 ###### Artigo 2.º — Âmbito
 

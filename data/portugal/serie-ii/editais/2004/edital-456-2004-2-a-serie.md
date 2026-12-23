@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,15 +150,15 @@ g) Resultado da entrevista, onde se apreciarão a motivação e o interesse dos 
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Professora-coordenadora Maria do Rosário Mendes Godinho Passos Baeta Neves, professora da Escola Superior de Gestão do Instituto Politécnico de Tomar.
+Presidente - Professora-coordenadora [nome], professora da Escola Superior de Gestão do Instituto Politécnico de Tomar.
 
 Vogais efectivos:
 
-Professor-coordenador Sebastião Leite Teixeira, professor do Instituto Superior de Contabilidade e Administração do Porto, do Instituto Politécnico do Porto.
+Professor-coordenador [nome], professor do Instituto Superior de Contabilidade e Administração do Porto, do Instituto Politécnico do Porto.
 
-Professor-adjunto Carlos Filipe Magalhães Bastos da Mota, professor do Instituto Superior de Contabilidade e Administração do Porto, do Instituto Politécnico do Porto.
+Professor-adjunto [nome], professor do Instituto Superior de Contabilidade e Administração do Porto, do Instituto Politécnico do Porto.
 
-Vogal suplente - Professor auxiliar Francisco José Vieira, professor da Escola de Economia e Gestão da Universidade do Minho.
+Vogal suplente - Professor auxiliar [nome], professor da Escola de Economia e Gestão da Universidade do Minho.
 
 11 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

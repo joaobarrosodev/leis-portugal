@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 111/2006 (2.ª série) - AP
 
-Edital n.º 111/2006 (2.ª série) - AP. - Regulamento e tabela de taxas e licenças e outras receitas municipais (actualização anual - rectificação). - Célia de Fátima da Assunção Correia, directora do Departamento de Administração Geral, faz público que a Câmara Municipal de Lagos, na sua reunião realizada em 4 de Janeiro de 2006, aprovou uma rectificação à tabela de taxas e licenças e outras receitas municipais para o ano de 2006 em vigor no município de Lagos, dado que por lapso não foi incluído na referida actualização o valor das taxas a aplicar nos seguintes artigos:
+Edital n.º 111/2006 (2.ª série) - AP. - Regulamento e tabela de taxas e licenças e outras receitas municipais (actualização anual - rectificação). - [nome], directora do Departamento de Administração Geral, faz público que a Câmara Municipal de Lagos, na sua reunião realizada em 4 de Janeiro de 2006, aprovou uma rectificação à tabela de taxas e licenças e outras receitas municipais para o ano de 2006 em vigor no município de Lagos, dado que por lapso não foi incluído na referida actualização o valor das taxas a aplicar nos seguintes artigos:
 
 ###### Artigo 121.º
 

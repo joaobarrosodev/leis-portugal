@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Edital n.º 218/2004 (2.ª série) - AP. - Inquérito público. - Regulamento do
 
 Faz público, no uso da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada pela Lei n.º 5-A/2004, de 11 de Janeiro, e para cumprimento do estipulado no artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e da deliberação tomada pela Câmara Municipal de Lagos na reunião de 18 de Fevereiro de 2004, que se encontra em fase de inquérito público pelo período de 30 dias, contados a partir da data da publicação no Diário da República, o projecto de Regulamento dos Cemitérios Municipais de Lagos, anexo a este edital.
 
-As sugestões e ou reclamações poderão ser apresentadas pessoalmente, enviadas por correio ao Departamento de Administração Geral (Edifício Trindade, Estrada da Ponta da Piedade, 8600 Lagos), remetidas através do telefax n.º 282767105 e por correio electrónico cml.informatica@mail.telepac.pt.
+As sugestões e ou reclamações poderão ser apresentadas pessoalmente, enviadas por correio ao Departamento de Administração Geral (Edifício Trindade, Estrada da Ponta da Piedade, 8600 Lagos), remetidas através do telefax n.º 282767105 e por correio electrónico [número].
 
 E para geral conhecimento se publica este e outros de igual teor que vão ser afixados em lugares públicos do costume.
 

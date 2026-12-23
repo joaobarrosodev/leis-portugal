@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 391/2011
 
-Por ter saído com inexactidão o aviso n.º 3463/2011, publicado no Diário da República, 2.ª série, n.º 22, de 1 de Fevereiro de 2011, rectifica-se o mesmo. Assim, onde se lê «com a remuneração correspondente à 1ª posição remuneratória, nível remuneratório 5, a que corresponde uma remuneração mensal de 683,13(euro), e com Carla Jesuína Costa Rodrigues Segura, com a remuneração correspondente à 2ª posição remuneratória, nível 2, a que corresponde uma remuneração mensal de 532,08(euro)» deve ler-se «com a remuneração correspondente à 2.ª posição remuneratória, nível 2, a que corresponde a remuneração mensal de 532,08 (euro)».
+Por ter saído com inexactidão o aviso n.º 3463/2011, publicado no Diário da República, 2.ª série, n.º 22, de 1 de Fevereiro de 2011, rectifica-se o mesmo. Assim, onde se lê «com a remuneração correspondente à 1ª posição remuneratória, nível remuneratório 5, a que corresponde uma remuneração mensal de 683,13(euro), e com [nome], com a remuneração correspondente à 2ª posição remuneratória, nível 2, a que corresponde uma remuneração mensal de 532,08(euro)» deve ler-se «com a remuneração correspondente à 2.ª posição remuneratória, nível 2, a que corresponde a remuneração mensal de 532,08 (euro)».
 
 1 de Fevereiro de 2011. - A Vereadora do Pelouro de Recursos Humanos, Maria da Conceição Cabrita.
 

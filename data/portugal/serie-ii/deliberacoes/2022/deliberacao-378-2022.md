@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Considerando o disposto nos artigos 44.º a 50.º do Código do Procedimento Adm
 
 Considerando que nos termos do artigo 11.º, n.º 3, dos Estatutos da Resíduos do Nordeste, EIM, S. A., o Conselho de Administração poderá delegar as suas competências em qualquer dos seus membros, ou no Diretor-Geral, definindo em ata os limites e as condições do seu exercício;
 
-O Conselho de Administração da Resíduos do Nordeste, EIM, S. A., reunido 08.02.2022, deliberou, por unanimidade, delegar no Diretor-Geral Lic.º Paulo José Gomes Monteiro Praça, sem prejuízo do poder de avocação, as seguintes competências:
+O Conselho de Administração da Resíduos do Nordeste, EIM, S. A., reunido 08.02.2022, deliberou, por unanimidade, delegar no Diretor-Geral Lic.º [nome], sem prejuízo do poder de avocação, as seguintes competências:
 
 1 - Praticar atos de mero expediente;
 

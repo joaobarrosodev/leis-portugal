@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,35 +94,35 @@ Nomeados, por urgente conveniência de serviço, para a categoria de chefe de se
 
 Centro de Saúde da Amadora:
 
-Maria Helena de Oliveira Morgado Canada.
+[nome].
 
 Centro de Saúde do Cacém:
 
-Maria Violeta de Jesus Barreto Pimpão.
+[nome].
 
 Centro de Saúde de Loures:
 
-Maria Carlota Sofia Filipe.
+[nome].
 
 Centro de Saúde do Lumiar:
 
-Maria Ricardina Ribeiro dos Santos Barroso.
+[nome].
 
 Centro de Saúde de Mafra:
 
-Armando José Amorim Monteiro.
+[nome].
 
 Centro de Saúde de Pêro Pinheiro:
 
-Raul António Bandarra Pacheco.
+[nome].
 
 Centro de Saúde de São João:
 
-Hélder Morais Pinto.
+[nome].
 
 Centro de Saúde de Santo Condestável:
 
-Maria Teresa Fernandes Ventura.
+[nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

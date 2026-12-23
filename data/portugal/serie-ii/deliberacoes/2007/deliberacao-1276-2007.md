@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1608691:por
 title: Deliberação n.º 1276/2007
 short_title: null
-summary: Nomeação de Cristina Maria Batista dos Santos Catana Ferreira na categoria de assistente principal de saúde, ramo
-  de psicologia clínica
+summary: Nomeação de [nome] na categoria de assistente principal de saúde, ramo de psicologia clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1276/2007
 
-Por deliberação de 15 de Maio de 2007 do conselho de administração deste Hospital, Cristina Maria Batista dos Santos Catana Ferreira foi nomeada definitivamente, precedendo concurso interno de acesso limitado, na categoria de assistente principal de saúde (ramo psicologia clínica), da carreira técnica superior de saúde, do quadro de pessoal do Hospital Garcia de Orta E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.º 674/95, de 28 de Junho, 988/2000, de 14 de Outubro, e 1374/2002, de 22 de Outubro.
+Por deliberação de 15 de Maio de 2007 do conselho de administração deste Hospital, [nome] foi nomeada definitivamente, precedendo concurso interno de acesso limitado, na categoria de assistente principal de saúde (ramo psicologia clínica), da carreira técnica superior de saúde, do quadro de pessoal do Hospital Garcia de Orta E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pelas Portarias n.º 674/95, de 28 de Junho, 988/2000, de 14 de Outubro, e 1374/2002, de 22 de Outubro.
 
 6 de Junho de 2007. - O Presidente do Conselho de Administração, Álvaro Eiras Carvalho.

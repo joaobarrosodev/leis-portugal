@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,18 +102,18 @@ Oficiais RHL:
 
 Alferes:
 
-ASPOF RHL 131045-D, Olga Isabel Costa da Graça, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131044-F, Cátia Vanessa Silveira Pinto, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131046-B, Rita Dias Rodrigues, CFMTFA.
+ASPOF RHL [número], [nome], CFMTFA.
 
-ASPOF RHL 131043-H, Vera Mónica Caetano de Matos, CRM.
+ASPOF RHL [número], [nome], CRM.
 
-ASPOF RHL 131042-K, Sara Alexandra Duarte Ramos Lima da Silva, CRM.
+ASPOF RHL [número], [nome], CRM.
 
 Contam a antiguidade e os efeitos administrativos desde 22 de Dezembro de 2002.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto.
 
-18 de Março de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+18 de Março de 2003. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal da Força Aérea, [nome], TGEN/PILAV.

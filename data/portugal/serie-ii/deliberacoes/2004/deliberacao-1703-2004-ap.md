@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1703/2004 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 16 de Junho de 2004:
 
-Natalina Maria Lopes Pimenta, técnica principal da área de radiologia da carreira de técnico de diagnóstico e terapêutica do quadro do Hospital de Nossa Senhora da Assunção - Seia - autorizada a acumulação no quadro de pessoal do Centro de Saúde de Gouveia, com início a 24 de Julho de 2004, em regime de quarenta e duas horas semanais na mesma categoria. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica principal da área de radiologia da carreira de técnico de diagnóstico e terapêutica do quadro do Hospital de Nossa Senhora da Assunção - Seia - autorizada a acumulação no quadro de pessoal do Centro de Saúde de Gouveia, com início a 24 de Julho de 2004, em regime de quarenta e duas horas semanais na mesma categoria. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Agosto de 2004. - A Coordenadora, Maria Emília Coelho de Pina.

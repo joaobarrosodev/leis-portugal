@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 455/2000 - AP. - Por deliberação do conselho de administração de 11 de Fevereiro de 2000:
 
-Jorge Manuel Pimentel de Almeida, assistente de fisiatria do Hospital de Santo André - Leiria - nomeado, para idêntico lugar, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2000, precedendo concurso, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], assistente de fisiatria do Hospital de Santo André - Leiria - nomeado, para idêntico lugar, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 1 de Fevereiro de 2000, precedendo concurso, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
 16 de Fevereiro de 2000. - O Administrador-Delegado, José Albino e Silva.

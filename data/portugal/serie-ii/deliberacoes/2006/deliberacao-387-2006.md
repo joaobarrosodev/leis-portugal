@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,12 +92,12 @@ validation:
 
 # Deliberação n.º 387/2006
 
-Deliberação n.º 387/2006. - Considerando que a sociedade Raul Vieira, Lda., com sede social na Rua dos Correeiros, 41, 2.º, 1100-161 Lisboa, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A022/99, de 7 de Junho, para as instalações sitas na Rua dos Correeiros, 41, 1100-161 Lisboa;
+Deliberação n.º 387/2006. - Considerando que a sociedade [nome], Lda., com sede social na Rua dos Correeiros, 41, 2.º, 1100-161 Lisboa, é detentora da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do disposto no [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A022/99, de 7 de Junho, para as instalações sitas na Rua dos Correeiros, 41, 1100-161 Lisboa;
 
-Considerando que a sociedade Raul Viera, Lda., obteve autorização definitiva para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A018/2005, de 6 de Maio, para as instalações sitas no Complexo Industrial Queluz Park, Estrada de Consiglieri Pedroso, 80, armazéns 1 e 12, 2745-553 Barcarena;
+Considerando que a sociedade [nome], Lda., obteve autorização definitiva para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, com o registo A018/2005, de 6 de Maio, para as instalações sitas no Complexo Industrial Queluz Park, Estrada de Consiglieri Pedroso, 80, armazéns 1 e 12, 2745-553 Barcarena;
 
-Considerando que, em 7 de Fevereiro de 2006, a sociedade Raul Vieira, Lda., procede ao envio do original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A022/99, de 7 de Junho, pelo facto de ter obtido a autorização definitiva para o exercício da actividade de distribuição por grosso de medicamentos de uso humano em outras instalações:
+Considerando que, em 7 de Fevereiro de 2006, a sociedade [nome], Lda., procede ao envio do original da autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano, com o registo A022/99, de 7 de Junho, pelo facto de ter obtido a autorização definitiva para o exercício da actividade de distribuição por grosso de medicamentos de uso humano em outras instalações:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A022/99, de 7 de Junho, emitida à sociedade Raul Vieira, Lda., para as instalações sitas na Rua dos Correeiros, 41, 1100-161 Lisboa, freguesia de São Nicolau, concelho e distrito de Lisboa, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar a autorização provisória para o exercício da actividade de distribuição por grosso de medicamentos de uso humano com o registo A022/99, de 7 de Junho, emitida à sociedade [nome], Lda., para as instalações sitas na Rua dos Correeiros, 41, 1100-161 Lisboa, freguesia de São Nicolau, concelho e distrito de Lisboa, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 
 9 de Março de 2006. - O Conselho de Administração: Hélder Mota Filipe, vice-presidente - Emília Alves, vogal - Fernando Bello, vogal.

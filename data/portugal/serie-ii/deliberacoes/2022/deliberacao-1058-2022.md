@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1924,7 +1926,7 @@ I) Central Municipal de Operações de Socorro
 
 15 - Serviço Veterinário Municipal
 
-16 - Empresas Municipais, Participadas e Régie Cooperativa
+16 - Empresas Municipais, Participadas e [nome]
 
 A - Equipa Multidisciplinar de Protocolo e Relações Externas
 
@@ -3680,7 +3682,7 @@ b) Elaborar mapas estatísticos de visitas e atividades de cada um dos equipamen
 
 c) Assegurar o apoio técnico à recuperação do património histórico e à definição de programas conducentes à sua apropriação pela população e dinamização cultural;
 
-d) Assegurar a gestão e manutenção correntes dos equipamentos culturais existentes (museus, biblioteca, auditórios, Espaço Corpus Christi, Solar dos Condes de Resende, Casa Barbot) e outros que venham a ser criados;
+d) Assegurar a gestão e manutenção correntes dos equipamentos culturais existentes (museus, biblioteca, auditórios, Espaço Corpus Christi, Solar dos [nome], Casa Barbot) e outros que venham a ser criados;
 
 e) Propor e implementar modelos de gestão mais eficazes na utilização das infraestruturas e equipamentos culturais;
 
@@ -4130,9 +4132,9 @@ f) Colaborar com as entidades e autoridades nacionais e locais, veterinárias ou
 
 g) Zelar pela legalidade de todos os atos administrativos.
 
-16 - Empresas Municipais, Participadas e Régie Cooperativa
+16 - Empresas Municipais, Participadas e [nome]
 
-a) Concretizar e monitorizar Protocolos e Contratos Programa com as Juntas de Freguesia, Associações nas áreas de competência municipal e Régie Cooperativa;
+a) Concretizar e monitorizar Protocolos e Contratos Programa com as Juntas de Freguesia, Associações nas áreas de competência municipal e [nome];
 
 b) Assegurar o apoio técnico e personalizado às Juntas de Freguesias do Concelho;
 

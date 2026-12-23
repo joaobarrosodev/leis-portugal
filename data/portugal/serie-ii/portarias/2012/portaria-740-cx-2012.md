@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 740-CX/2012
 
-A Igreja de São Luís, em Pinhel, e o respetivo convento foram fundados em 1596, por Luís de Figueiredo Falcão, para albergar uma comunidade de clarissas. Em Dezembro de 1602 o cenóbio foi entregue à Ordem de São Francisco, e no ano seguinte o espaço era habitado pelo primeiro grupo de freiras, oriundo do Convento de Santa Clara da Guarda. Entre 1797 e 1881 a igreja foi elevada a catedral do bispado de Pinhel, entretanto extinto, tornando-se sede de paróquia depois de 1836. Com a proclamação da República, os espaços conventuais foram destinados a serviços estatais.
+A Igreja de São Luís, em Pinhel, e o respetivo convento foram fundados em 1596, por [nome], para albergar uma comunidade de clarissas. Em Dezembro de 1602 o cenóbio foi entregue à Ordem de São Francisco, e no ano seguinte o espaço era habitado pelo primeiro grupo de freiras, oriundo do Convento de Santa Clara da Guarda. Entre 1797 e 1881 a igreja foi elevada a catedral do bispado de Pinhel, entretanto extinto, tornando-se sede de paróquia depois de 1836. Com a proclamação da República, os espaços conventuais foram destinados a serviços estatais.
 
 O templo destaca-se sobretudo pelo seu programa decorativo, com o espaço interior coberto por tetos de madeira pintados, altares de talha dourada e painéis de azulejos policromos de padrão de manufatura seiscentista.
 

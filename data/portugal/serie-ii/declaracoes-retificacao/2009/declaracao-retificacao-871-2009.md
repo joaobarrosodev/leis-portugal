@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3150338:por
 title: Declaração de Rectificação n.º 871/2009
 short_title: null
-summary: Declaração de rectificação da nomeação definitiva de Pedro Ricardo Martins Bernardes Lucas como professor-adjunto,
-  publicada no Diário da República, 2.ª série, n.º 36, de 20 de Fevereiro de 2009
+summary: Declaração de rectificação da nomeação definitiva de [nome] como professor-adjunto, publicada no Diário da República,
+  2.ª série, n.º 36, de 20 de Fevereiro de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 871/2009
 
-Por ter saído com inexactidão o aviso n.º 4141/2009, publicado no Diário da República, 2.ª Série, n.º 36, de 20 de Fevereiro de 2009, da nomeação definitiva de Pedro Ricardo Martins Bernardes Lucas, onde se lê: "...Relatório final de processo de nomeação definitiva de Óscar Manuel Ramos Ferreira...", deve ler-se "...Relatório final de processo de nomeação definitiva de Pedro Ricardo Martins Bernardes Lucas...".
+Por ter saído com inexactidão o aviso n.º 4141/2009, publicado no Diário da República, 2.ª Série, n.º 36, de 20 de Fevereiro de 2009, da nomeação definitiva de [nome], onde se lê: "...Relatório final de processo de nomeação definitiva de [nome]...", deve ler-se "...Relatório final de processo de nomeação definitiva de [nome]...".
 
 10 de Março de 2009. - A Vice-Presidente do Conselho Directivo, Helena Matos Silva.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ validation:
 
 Por ter saído com inexatidão o [Edital n.º 496/2023](https://diariodarepublica.pt/dr/detalhe/edital/496-2023-211172755), de 30 de março, publicado no Diário da República, 2.ª série, n.º 64, de 30 de março de 2023, retifica-se o ponto X.1, relativo à composição do júri. Assim, onde se lê:
 
-«[...] Hermenegildo Nuno Goinhas Fernandes, professor associado com agregação da Faculdade de Letras da Universidade de Lisboa.
+«[...] [nome], professor associado com agregação da Faculdade de Letras da Universidade de Lisboa.
 
-Maria João Branco, professora associada com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+[nome], professora associada com agregação da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
 [...]»
 
 deve ler-se:
 
-«[...] Hermenegildo Nuno Goinhas Fernandes, professor catedrático da Faculdade de Letras da Universidade de Lisboa.
+«[...] [nome], professor catedrático da Faculdade de Letras da Universidade de Lisboa.
 
-Maria João Branco, professora associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+[nome], professora associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
 [...]».
 

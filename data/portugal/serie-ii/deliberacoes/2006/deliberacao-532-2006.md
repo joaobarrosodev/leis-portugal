@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 532/2006
 
-Deliberação n.º 532/2006. - Por deliberação de 29 de Março de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi dada por finda, a seu pedido, a comissão de serviço da médica Dr.ª Elsa Maria Machado Nunes Salvador Marques da Cunha como coordenadora da Unidade de Cuidados Médicos do Centro de Saúde de Baião, nos termos da alínea c) do n.º 4 do artigo 8.º do [Decreto-Lei n.º 60/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2003-232365), de 1 de Abril, conjugado com o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 88/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2005-220169), de 3 de Junho.
+Deliberação n.º 532/2006. - Por deliberação de 29 de Março de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi dada por finda, a seu pedido, a comissão de serviço da médica Dr.ª [nome] como coordenadora da Unidade de Cuidados Médicos do Centro de Saúde de Baião, nos termos da alínea c) do n.º 4 do artigo 8.º do [Decreto-Lei n.º 60/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2003-232365), de 1 de Abril, conjugado com o disposto no n.º 1 do artigo 3.º do [Decreto-Lei n.º 88/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2005-220169), de 3 de Junho.
 
 11 de Abril de 2006. - Pela Coordenadora, a Directora de Serviços, M. Elisa F. S. Nata.

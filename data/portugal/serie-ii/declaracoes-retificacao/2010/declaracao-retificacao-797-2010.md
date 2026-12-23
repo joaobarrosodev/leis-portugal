@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -557,6 +559,6 @@ Revisão
 
 O presente Regulamento poderá ser revisto sempre que se revele necessário, mediante proposta do Administrador dos SASUL, a aprovar pelo Conselho de Gestão.
 
-Serviços de Acção Social da Universidade de Lisboa, 19 de Novembro de 2009. - O Conselho de Gestão: Prof. Doutor António Vasconcelos Tavares, Vice-Reitor da Universidade de Lisboa - Licenciado Luís Alberto Nascimento Fernandes, Administrador para a Acção Social dos SASUL - Licenciada Valentina Maria Azinheira Matoso, Directora de Serviços dos SASUL.
+Serviços de Acção Social da Universidade de Lisboa, 19 de Novembro de 2009. - O Conselho de Gestão: Prof. Doutor António Vasconcelos Tavares, Vice-Reitor da Universidade de Lisboa - Licenciado [nome], Administrador para a Acção Social dos SASUL - Licenciada [nome], Directora de Serviços dos SASUL.
 
 203156387

@@ -4,7 +4,7 @@ id: pt:dre:922317:por
 title: Declaração de Rectificação n.º 1801/2009
 short_title: null
 summary: Rectificação do despacho (extrato) n.º 11148/2009 publicado no Diário da República, 2.ª série, n.º 86, de 5 de Maio,
-  referente a Maria da Conceição Gomes Azevedo
+  referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Rectificação ao [Despacho (extracto) n.º 11148/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11148-2009-2327979), da lista nominativa do pessoal docente dos estabelecimentos de educação e ensino públicos do Ministério da Educação, que optaram voluntariamente pela colocação em mobilidade especial, publicado no Diário da República, 2.ª série, n.º 86, de 5 de Maio de 2009.
 
-Para os devidos efeitos, declara-se que no [Despacho (extracto) n.º 11148/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11148-2009-2327979), publicado no Diário da República, 2.ª série, n.º 86, de 5 de Maio de 2009, na parte referente à Direcção Regional de Educação do Norte, deve ser omitida a referência a "Maria da Conceição Gomes Azevedo, ES/3 Daniel Faria - Baltar 403465, QE/400, Professora, 299 ".
+Para os devidos efeitos, declara-se que no [Despacho (extracto) n.º 11148/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11148-2009-2327979), publicado no Diário da República, 2.ª série, n.º 86, de 5 de Maio de 2009, na parte referente à Direcção Regional de Educação do Norte, deve ser omitida a referência a "[nome], ES/3 [nome] - Baltar [número], QE/400, Professora, 299 ".
 
 6 de Julho de 2009. - A Subdirectora-Geral, Idalete Gonçalves.
 

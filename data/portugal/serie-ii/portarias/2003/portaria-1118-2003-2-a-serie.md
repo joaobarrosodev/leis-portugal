@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Portaria n.º 1118/2003 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º e dos artigos 2.º e 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro:
 
-1.º Nomear o tenente-coronel PILAV 043526-A, Luís Manuel Ferreira Trindade, para o cargo "GT AXX 002 - Deputy Commander" na NAEW&C FC E-3A Component, em Geilenkirchen, Alemanha.
+1.º Nomear o tenente-coronel PILAV [número], [nome], para o cargo "GT AXX 002 - Deputy Commander" na NAEW&C FC E-3A Component, em Geilenkirchen, Alemanha.
 
 2.º A presente portaria produz efeitos a partir de 1 de Setembro de 2003.
 

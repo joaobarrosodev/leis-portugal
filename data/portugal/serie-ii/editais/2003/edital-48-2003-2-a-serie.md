@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 48/2003 (2.ª série)
 
-Edital n.º 48/2003 (2.ª série). - 1 - A presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, por despacho de 27 de Novembro de 2002, faz saber que está aberto, em conformidade com o n.º 1 do artigo 7.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e demais disposições legais em vigor, pelo prazo de 30 dias seguidos, a partir da publicação do presente edital no Diário da República, concurso documental para recrutamento de um professor-adjunto da carreira de pessoal docente do ensino superior politécnico.
+Edital n.º 48/2003 (2.ª série). - 1 - A presidente do conselho directivo da Escola Superior de Enfermagem de [nome], por despacho de 27 de Novembro de 2002, faz saber que está aberto, em conformidade com o n.º 1 do artigo 7.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e demais disposições legais em vigor, pelo prazo de 30 dias seguidos, a partir da publicação do presente edital no Diário da República, concurso documental para recrutamento de um professor-adjunto da carreira de pessoal docente do ensino superior politécnico.
 
 2 - O concurso é aberto na área científica de Enfermagem de Saúde Mental e Psiquiátrica.
 
@@ -100,7 +102,7 @@ Edital n.º 48/2003 (2.ª série). - 1 - A presidente do conselho directivo da E
 
 5 - Formalização das candidaturas:
 
-5.1 - As candidaturas deverão ser formalizadas mediante requerimento de admissão ao concurso, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de D. Ana Guedes, sita na Rua do Professor Álvaro Rodrigues, 4100-040 Porto, dele constando os seguintes elementos:
+5.1 - As candidaturas deverão ser formalizadas mediante requerimento de admissão ao concurso, dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sita na Rua do Professor Álvaro Rodrigues, 4100-040 Porto, dele constando os seguintes elementos:
 
 a) Nome completo;
 
@@ -138,7 +140,7 @@ a) Grau de mestre em Psiquiatria e Saúde Mental;
 
 b) Experiência do exercício da docência numa escola superior de enfermagem de pelo menos três anos;
 
-c) Envolvimento em projectos da Escola Superior de Enfermagem de D. Ana Guedes;
+c) Envolvimento em projectos da Escola Superior de Enfermagem de [nome];
 
 d) Entrevista.
 
@@ -148,18 +150,18 @@ d) Entrevista.
 
 10 - O júri terá a seguinte composição:
 
-Presidente - Maria Júlia Guedes Silva Lopes Rodrigues, professora-coordenadora da Escola Superior de Enfermagem de D. Ana Guedes.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
 Vogais efectivos:
 
-Wilson Jorge Correia Pinto de Abreu, professor-coordenador da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
-Maria Olga de Castro e Silva, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Ana Paula da Silva Rocha Cantante, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
-Berta Maria Pinto Martins Salazar de Almeida, professora-adjunta da Escola Superior de Enfermagem de D. Ana Guedes.
+[nome], professora-adjunta da Escola Superior de Enfermagem de [nome].
 
 17 de Dezembro de 2002. - A Presidente do Conselho Directivo, Maria Teresa Braga Maia.

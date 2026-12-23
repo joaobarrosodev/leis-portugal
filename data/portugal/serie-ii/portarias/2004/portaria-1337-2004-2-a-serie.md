@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,24 +86,24 @@ validation:
 
 Portaria n.º 1337/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo Estatuto, os seguintes segundos-tenentes da classe de marinha (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2004, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto:
 
-20894, 2TEN Elias Joaquim Véstia Cagarrinho.
+[número], 2TEN [nome].
 
-20294, 2TEN Mónica Alexandra Pereira Martins.
+[número], 2TEN [nome].
 
-21794, 2TEN Marco António Neto Mendes Coimbra.
+[número], 2TEN [nome].
 
-20194, 2TEN Mário Miguel Cortes Sanches.
+[número], 2TEN [nome].
 
-25193, 2TEN Gonçalo Larcher Baganha Fernandes.
+[número], 2TEN [nome].
 
-23694, 2TEN Diogo Gonçalo Barata da Silva Ramos Wanzeller.
+[número], 2TEN [nome].
 
-24393, 2TEN Luís Alberto Fernandes Pimentel.
+[número], 2TEN [nome].
 
-20994, 2TEN Rui Manuel Zambujo Madeira.
+[número], 2TEN [nome].
 
-21394, 2TEN Eduardo Luís Pousadas Godinho.
+[número], 2TEN [nome].
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 21293, primeiro-tenente da classe de marinha Cláudio Sérgio Sousa Dias.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número], primeiro-tenente da classe de marinha [nome].
 
 13 de Dezembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

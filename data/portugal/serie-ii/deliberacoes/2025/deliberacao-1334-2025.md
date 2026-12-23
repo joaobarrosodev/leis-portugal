@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:941373235:por
 title: Deliberação n.º 1334/2025
 short_title: null
-summary: Nomeia a licenciada Filomena Maria Jesus Cabral, em regime de substituição, como diretora de serviços do Centro de
-  Competências Jurídicas de Migração (CJM), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento
-  de Procedimentos Administrativos e Qualidade (DPAQ), da AIMA, I. P.
+summary: Nomeia a licenciada [nome], em regime de substituição, como diretora de serviços do Centro de Competências Jurídicas
+  de Migração (CJM), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos
+  Administrativos e Qualidade (DPAQ), da AIMA, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim, o conselho diretivo da AIMA, IP, na sua sessão, de 10 de outubro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, delibera:
 
-Proceder à nomeação da licenciada Filomena Maria Jesus Cabral, em regime de substituição, como Diretora de Serviços do Centro de Competências Jurídicas de Migração (CJM), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos Administrativos e Qualidade (DPAQ), da AIMA, IP.
+Proceder à nomeação da licenciada [nome], em regime de substituição, como Diretora de Serviços do Centro de Competências Jurídicas de Migração (CJM), cargo de direção intermédia de 2.º grau, na dependência hierárquica do Departamento de Procedimentos Administrativos e Qualidade (DPAQ), da AIMA, IP.
 
 A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular em anexo à presente deliberação, da qual faz parte integrante.
 
@@ -112,26 +114,6 @@ Mais deliberou o Conselho Diretivo que a nomeação da Diretora de Serviços do 
 
 Nota curricular
 
-Filomena Maria Jesus Cabral, nascida em 1973, natural de Aveiro, licenciada em Direito, na variante de Ciências Jurídico-Comerciais, pela Universidade Lusíada do Porto (1995) e técnica superior da Agência para a Integração, Migrações e Asilo - AIMA, IP.
-
-Concluiu o Estágio profissional de advocacia em 1998, com a respetiva agregação à Ordem dos Advogados Portugueses.
-
-Em 2010/2011 frequentou o 1.º Ciclo de estudos do Mestrado de Direito no Ramo de Ciências Jurídico-Criminais, ministrado pelo I. L. Pós-Graduações/ULP.
-
-Em 2005, concluiu com aproveitamento o Curso de formação pedagógica inicial de formadores, com a emissão de CAP.
-
-Em 2004, concluiu com aproveitamento o Curso de Direito Administrativo, ministrado pelo CEFA, em Coimbra.
-
-Em 2004, concluiu com aproveitamento o Curso de Técnico Superior de Segurança e Higiene no Trabalho, com a emissão de CAP.
-
-Experiência Profissional:
-
-Desde 1 de fevereiro de 2024, até à presente data, por deliberação do Conselho Diretivo da AIMA, IP, é nomeada, em regime de substituição, como Coordenadora de Unidade de Apoio à Gestão das Lojas AIMA Norte e Centro IV (UAGLANC IV), que compreende as Lojas AIMA de Aveiro e Viseu, na dependência hierárquica da Direção de Serviços de Gestão das Lojas AIMA Norte e Centro (DS GLANC), do Departamento de Acesso OMNICANAL da AIMA, I. P. Desde 29 de outubro de 2023, até 1 de fevereiro de 2024, desempenhou funções, na categoria de Técnico Superior, como Orientadora da Loja AIMA de Aveiro, nas suas vertentes de atendimento ao público; instrução e decisão de procedimentos, ao serviço da AIMA, I. P. - Agência para Integração, Migrações e Asilo.
-
-Desde 01 de janeiro de 2017, até 28 de outubro de 2023, desempenhou funções ao serviço do SEF - Serviço de Estrangeiros e Fronteiras, afeta à Delegação Regional de Aveiro, predominantemente na área documental e instrução complexa, com a análise técnico-jurídica de procedimentos relativos a cidadãos estrangeiros.
-
-Exercício de funções ao serviço do IRN, I. P. - Instituto dos Registos e do Notariado, na Loja do Cidadão de Aveiro (2000 a 2016).
-
-Exercício da Advocacia, predominantemente nas áreas de direito penal, civil, comercial, direito do trabalho e direito da família, bem como, na área do Direito dos Registos e do Notariado, no ramo imobiliário, como consultora/documentalista, com a análise e gestão documental, tendente à elaboração de atos notariais, respetivo registo predial e cumprimento de obrigações fiscais. Inscrição suspensa na Ordem dos Advogados Portugueses a seu pedido.
+[…]
 
 319670935

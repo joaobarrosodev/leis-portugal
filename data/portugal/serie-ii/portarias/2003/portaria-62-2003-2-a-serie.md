@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Portaria n.º 62/2003 (2.ª série). - Manda o Chefe do Estado-Maior da Força A
 
 Quadro de oficiais PILAV:
 
-COR PILAV RES-QPfe 000228 D, Edgar Rodrigues Cardoso da Costa, CRMOB.
+COR PILAV RES-QPfe [número] D, [nome], CRMOB.
 
 Conta esta situação desde 29 de Dezembro de 2002.
 
 Transita para o ARQC desde a mesma data.
 
-30 de Dezembro de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+30 de Dezembro de 2002. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

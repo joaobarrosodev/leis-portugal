@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 Regulamento do Programa de Doutoramento em Biociências Moleculares
 
-A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA) e da Faculdade de Ciências e Tecnologia (FCT NOVA) ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL, em cumprimento do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a última alteração e republicação em anexo ao [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, confere o grau de Doutor. Nos termos da lei, ao abrigo do Despacho n.º 855/2010, de 17 de dezembro, ouvido o Colégio de Diretores e homologado por Despacho pelo Senhor Reitor da Universidade Nova de Lisboa, publica-se em anexo as normas regulamentares do ciclo de estudos intitulado Programa de Doutoramento Biociências Moleculares da NOVA.
+A Universidade Nova de Lisboa (NOVA), através do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA) e da Faculdade de Ciências e Tecnologia (FCT NOVA) ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL, em cumprimento do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a última alteração e republicação em anexo ao [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, confere o grau de Doutor. Nos termos da lei, ao abrigo do Despacho n.º 855/2010, de 17 de dezembro, ouvido o Colégio de Diretores e homologado por Despacho pelo Senhor Reitor da Universidade Nova de Lisboa, publica-se em anexo as normas regulamentares do ciclo de estudos intitulado Programa de Doutoramento Biociências Moleculares da NOVA.
 
 7 de abril de 2017. - O Diretor, Prof. Doutor Cláudio M. Soares.
 
@@ -142,7 +144,7 @@ Regulamento do 3.º Ciclo de estudos superiores em Biociências Moleculares
 
 Preâmbulo
 
-O presente regulamento estabelece as regras que regem o ciclo de estudo intitulado Programa de Doutoramento em Biociências Moleculares, promovido pela Universidade Nova de Lisboa, através do Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA) e da Faculdade de Ciências e Tecnologia (FCT NOVA).
+O presente regulamento estabelece as regras que regem o ciclo de estudo intitulado Programa de Doutoramento em Biociências Moleculares, promovido pela Universidade Nova de Lisboa, através do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA) e da Faculdade de Ciências e Tecnologia (FCT NOVA).
 
 Este regulamento foi elaborado com base na legislação em vigor, com as especificidades indicadas nos artigos que se seguem, nomeadamente:
 
@@ -160,7 +162,7 @@ e) Regulamento Geral dos Ciclos de Estudos da FCT NOVA conducentes ao Grau de Do
 
 ###### Artigo 1.º — Criação
 
-A Universidade Nova de Lisboa (UNL), através do Instituto de Tecnologia Química e Biológica António Xavier (ITQB NOVA) e da Faculdade de Ciências e Tecnologia (FCT NOVA) confere o grau de doutor através do ciclo de estudos intitulado Programa de Doutoramento em Biociências Moleculares (Programa), tendo parceria com o Instituto de Biologia Experimental e Tecnológica (IBET) e o Instituto Gulbenkian de Ciência (IGC).
+A Universidade Nova de Lisboa (UNL), através do Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA) e da Faculdade de Ciências e Tecnologia (FCT NOVA) confere o grau de doutor através do ciclo de estudos intitulado Programa de Doutoramento em Biociências Moleculares (Programa), tendo parceria com o Instituto de Biologia Experimental e Tecnológica (IBET) e o Instituto Gulbenkian de Ciência (IGC).
 
 ###### Artigo 2.º — Área científica
 

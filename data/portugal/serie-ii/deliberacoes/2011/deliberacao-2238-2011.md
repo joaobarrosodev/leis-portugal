@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2401852:por
 title: Deliberação n.º 2238/2011
 short_title: null
-summary: Engenheiro Nuno Henrique de Picado Santos - renovação da comissão de serviço
+summary: Engenheiro [nome] - renovação da comissão de serviço
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 30 de Setembro de 2011:
 
-Engenheiro Nuno Henrique de Picado Santos - autorizada a renovação da comissão de serviço no cargo de chefe da Divisão de Informática, com efeitos a partir de 1 de Dezembro de 2011, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
+Engenheiro [nome] - autorizada a renovação da comissão de serviço no cargo de chefe da Divisão de Informática, com efeitos a partir de 1 de Dezembro de 2011, nos termos das disposições conjugadas dos artigos 23.º e 24.º, n.º 1 do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto.
 
 11 de Novembro de 2011. - O Director do Departamento de Administração Geral, Carlos Dias.
 

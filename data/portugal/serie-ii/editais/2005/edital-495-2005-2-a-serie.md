@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +146,12 @@ h) Listagem de toda a documentação que acompanha a candidatura.
 
 14 - O júri terá a constituição que a seguir se refere, sendo o presidente substituído nas suas faltas e ou impedimentos pelo 1.º vogal:
 
-Presidente - Hugo Martins Gonçalves Ferrão, professor associado da Faculdade de Belas Artes da Universidade de Lisboa.
+Presidente - [nome], professor associado da Faculdade de Belas Artes da Universidade de Lisboa.
 
 Vogais:
 
-Fernando Manuel Raposo, professor-adjunto da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
+[nome], professor-adjunto da Escola Superior de Artes Aplicadas do Instituto Politécnico de Castelo Branco.
 
-Doutora Maria Manuela da Silva Torres Matos Neves, professora associada do Departamento de Engenharia Têxtil da Universidade do Minho.
+Doutora [nome], professora associada do Departamento de Engenharia Têxtil da Universidade do Minho.
 
 30 de Março de 2005. - A Presidente, em exercício, Ana Maria Batista Oliveira Dias Malva Vaz.

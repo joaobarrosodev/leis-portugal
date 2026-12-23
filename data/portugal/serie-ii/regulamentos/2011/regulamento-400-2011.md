@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ Anulação de Publicação do Regulamento da Bolsa De Professores Classificadore
 
 Por ter saído com inexactidão a publicação do Regulamento da Bolsa de Professores Classificadores referente ao [Regulamento n.º 388/2011](https://diariodarepublica.pt/dr/detalhe/regulamento/388-2011-3452547), no Diário da República, 2.ª série n.º 121 de 27 de Junho de 2011, procede -se à anulação da referida publicação.
 
-27-06-11. - O Director, Helder Diniz de Sousa.
+27-06-11. - O Director, [nome].
 
 204847302

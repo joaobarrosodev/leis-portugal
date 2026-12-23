@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Edital n.º 87/2003 (2.ª série)
 
-Edital n.º 87/2003 (2.ª série). - Para os legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 2 de Janeiro de 2003, é dada sem efeito a supsensão da Dr.ª Mónica da Mota Lemos, edital n.º 1363/2002, publicado no Diário da República, 2.ª série, n.º 258, de 8 de Novembro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 87/2003 (2.ª série). - Para os legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 2 de Janeiro de 2003, é dada sem efeito a supsensão da Dr.ª [nome], edital n.º 1363/2002, publicado no Diário da República, 2.ª série, n.º 258, de 8 de Novembro de 2002, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 2 de Janeiro de 2003. - O Bastonário, José Miguel Júdice.

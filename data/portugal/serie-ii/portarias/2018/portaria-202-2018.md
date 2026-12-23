@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 # Portaria n.º 202/2018
 
-A Ponte Românica de Vilar Maior permite o acesso a esta localidade através da travessia do rio Cesarão. Situada num território reconquistado em 1139 pelo rei de Leão, e só recuperado pela coroa portuguesa em finais do século XIII, é seguramente de origem muito anterior à sua representação na obra quinhentista de Duarte d'Armas. É mesmo possível que se trate de uma ponte romana integrada num itinerário com origem em Viseu, com posteriores reconstruções trecentistas e quatrocentistas.
+A Ponte Românica de Vilar Maior permite o acesso a esta localidade através da travessia do rio Cesarão. Situada num território reconquistado em 1139 pelo rei de Leão, e só recuperado pela coroa portuguesa em finais do século XIII, é seguramente de origem muito anterior à sua representação na obra quinhentista de [nome]. É mesmo possível que se trate de uma ponte romana integrada num itinerário com origem em Viseu, com posteriores reconstruções trecentistas e quatrocentistas.
 
 Apesar de ter sofrido uma intervenção no século XX, a sua feição atual faz dela um dos poucos exemplares de pontes românicas existentes em Portugal em razoável estado de conservação. As cronologias das reconstruções são testemunhadas pelos diversos aparelhos que compõem os paramentos e os três enormes arcos de volta perfeita, com dois robustos talha-mares triangulares, que suportam o longo tabuleiro calcetado.
 

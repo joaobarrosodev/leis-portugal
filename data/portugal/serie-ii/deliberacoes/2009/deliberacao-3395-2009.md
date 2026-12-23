@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Deliberação n.º 3395/2009
 
-1 - Nos termos dos artigos 35.º, n.º 1 do CPA, 5.º, n.º 4, do [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, e 28.º, n.º 2, alínea u), da Portaria Conjunta n.º 638/2007, de 30 de Maio, o Conselho Directivo do Instituto da Segurança Social, I. P., delibera delegar no Director Adjunto de Segurança Social do Centro Distrital de Faro do mesmo Instituto, Arnaldo José Tainha de Oliveira, com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico do respectivo centro distrital, praticar os seguintes actos:
+1 - Nos termos dos artigos 35.º, n.º 1 do CPA, 5.º, n.º 4, do [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, e 28.º, n.º 2, alínea u), da Portaria Conjunta n.º 638/2007, de 30 de Maio, o Conselho Directivo do Instituto da Segurança Social, I. P., delibera delegar no Director Adjunto de Segurança Social do Centro Distrital de Faro do mesmo Instituto, [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito geográfico do respectivo centro distrital, praticar os seguintes actos:
 
 1.1 - Em matéria de gestão em geral, de gestão financeira e contabilidade e de administração e património, desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas sobre a matéria:
 
@@ -249,7 +251,7 @@ validation:
 
 1.3.30 - Designar os representantes do ISS, I. P. nos núcleos de inserção social (NLI) bem como noutras estruturas locais de acção social;
 
-2 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do Código do Procedimento Administrativo e do artigo 5.º, n.os 2, alínea h) e 4 da orgânica do Instituto da Segurança Social, I. P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, o Conselho Directivo delibera delegar no Director Adjunto de Segurança Social do Centro Distrital de Faro do mesmo Instituto, Arnaldo José Tainha de Oliveira, com a faculdade de subdelegação nos dirigentes dos serviços por onde correm termos os processos de contra-ordenação, os poderes necessários para, no seu âmbito geográfico de actuação, aplicar admoestações, coimas e sanções acessórias pela prática de infracções ao direito da segurança social no âmbito das relações jurídicas de vinculação contributiva e prestacional, bem como para despachar e arquivar aqueles processos.
+2 - Nos termos do disposto conjugadamente no artigo 35.º, n.º 1 do Código do Procedimento Administrativo e do artigo 5.º, n.os 2, alínea h) e 4 da orgânica do Instituto da Segurança Social, I. P., aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, com a redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, o Conselho Directivo delibera delegar no Director Adjunto de Segurança Social do Centro Distrital de Faro do mesmo Instituto, [nome], com a faculdade de subdelegação nos dirigentes dos serviços por onde correm termos os processos de contra-ordenação, os poderes necessários para, no seu âmbito geográfico de actuação, aplicar admoestações, coimas e sanções acessórias pela prática de infracções ao direito da segurança social no âmbito das relações jurídicas de vinculação contributiva e prestacional, bem como para despachar e arquivar aqueles processos.
 
 3 - Mais delega, ao abrigo das disposições legais mencionadas no ponto anterior, e também com o poder de subdelegar, no dirigente identificado em 2, a competência para, para além de despachar e arquivar os processos, aplicar admoestações e coimas pela prática de contra-ordenações no âmbito dos estabelecimentos de apoio social.
 

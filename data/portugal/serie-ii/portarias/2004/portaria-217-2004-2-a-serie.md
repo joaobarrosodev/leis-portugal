@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 217/2004 (2.ª série)
 
-Portaria n.º 217/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao cabo de infantaria n.º 1880808, Nuno dos Santos Lourenço Silva, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 217/2004 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao cabo de infantaria n.º [número], [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 30 de Janeiro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-Cabo de infantaria n.º 1880808, Nuno dos Santos Lourenço Silva. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto do Funchal em 5 de Abril de 2003, onde, ao aperceber-se que um indivíduo do sexo masculino se encontrava dentro de água em sérias dificuldades, gritando por socorro, lançou-se de imediato à água, vestido, trazendo para terra o referido indivíduo, tendo assim resgatado com vida esse sinistrado, constituindo esta acção um importante serviço na salvação de náufragos.
+Cabo de infantaria n.º [número], [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada no porto do Funchal em 5 de Abril de 2003, onde, ao aperceber-se que um indivíduo do sexo masculino se encontrava dentro de água em sérias dificuldades, gritando por socorro, lançou-se de imediato à água, vestido, trazendo para terra o referido indivíduo, tendo assim resgatado com vida esse sinistrado, constituindo esta acção um importante serviço na salvação de náufragos.

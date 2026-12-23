@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,95 +94,95 @@ Nos termos do disposto no n.º 6 do artigo 36.º da [Portaria n.º 83-A/2009](ht
 
 Candidato Aprovado:
 
-Ana Maria Amaral Martins Esteves - 18,60
+[nome] - 18,60
 
 Candidatos Excluídos:
 
-Susana Margarida Fonseca Marques - 17,20
+[nome] - 17,20
 
-Luís Miguel de Almeida Figueiredo - 17,00
+[nome] - 17,00
 
-Paula Sofia Gonçalves do Coito - 15,80
+[nome] - 15,80
 
-Mónica Cecília Ferreira Rodrigues - 15,00
+[nome] - 15,00
 
-Maria Armanda Damasceno Lemos Esteves - 12,90
+[nome] - 12,90
 
-Lina Manuela Almeida Fernandes de Carvalho - 12,90
+[nome] - 12,90
 
-Maria do Céu Marques Matos Costa - 12,20
+[nome] - 12,20
 
-José Miguel de Carvalho Gomes - 11,40
+[nome] - 11,40
 
-Paula Cristina da Costa Mendes Azevedo - 11,40
+[nome] - 11,40
 
-Rosa Maria Jesus Carvalho - 10,70
+[nome] - 10,70
 
-Sara Maria Lopes Ventura - 10,70
+[nome] - 10,70
 
-Elsa Maria Correia Leitão Rodrigues - 10,10
+[nome] - 10,10
 
-Andreia Isabel Mota - 10,10
+[nome] - 10,10
 
-Ana Maria Ferreira do Santos Martins - 10,00
+[nome] - 10,00
 
-Sandra Cristina da Costa Esteves - 10,00
+[nome] - 10,00
 
-Olga Cristina Correia Carvalho - 10,00
+[nome] - 10,00
 
-Pedro Jorge Cardoso Pinto - 9,90
+[nome] - 9,90
 
-Luís Filipe Loureiro Cunha - 9,30
+[nome] - 9,30
 
-Mónica da Conceição Soeiro dos Santos - 9,30
+[nome] - 9,30
 
-Marco Paulo Guerra Rosa - 9,20
+[nome] - 9,20
 
-Patrícia Alexandra Almeida Mendes Figueiredo - 8,60
+[nome] - 8,60
 
-Maria Elisabete Ferreira de Oliveira - 8,50
+[nome] - 8,50
 
-Fernando António Pinto Lopes Rodrigues - 8,50
+[nome] - 8,50
 
-Lúcia Maria Oliveira Lopes - 8,50
+[nome] - 8,50
 
-Liliana Margarida Ferreira de Almeida - 7,80
+[nome] - 7,80
 
-João Manuel Sancho Monteiro - 7,80
+[nome] - 7,80
 
-Carlos Alberto Rodrigues dos Santos - 7,80
+[nome] - 7,80
 
-Maria de Fátima Sancho Monteiro - 7,20
+[nome] - 7,20
 
-Sónia Maria Correia Henriques Barata - 7,10
+[nome] - 7,10
 
-Liliana Machado da Costa - 7,10
+[nome] - 7,10
 
-Ana Cristina Domingues de Pina - 7,10
+[nome] - 7,10
 
-Pedro Filipe Quitério Amaral - 7,10
+[nome] - 7,10
 
-Henrique Manuel Martins de Jesus - 7,10
+[nome] - 7,10
 
-Ana Patrícia da Costa Amaral - 5,70
+[nome] - 5,70
 
-Sofia de Almeida a)
+[nome] a)
 
-Ana Sofia Ferreira Neves a)
+[nome] a)
 
-Adelaide Sofia Gonçalves Cardoso a)
+[nome] a)
 
-Joaquim Alexandre Rodrigues Marques a)
+[nome] a)
 
-Maria Lucília da Silva Cardoso a)
+[nome] a)
 
-Nuno André Resende de Campos a)
+[nome] a)
 
-Maria Elisabete Ferreira Rodrigues Fernandes a)
+[nome] a)
 
-Cruz Maria Martins Casique a)
+[nome] a)
 
-Ana Teresa de Figueiredo Maria Pinto a)
+[nome] a)
 
 a) Faltou à entrevista
 

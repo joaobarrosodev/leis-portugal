@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14 de Abril de 2009, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 19520200 Abílio Henrique de Almeida Rodrigues - UnAp/EME;
+ASP RC NIM [número] [nome] - UnAp/EME;
 
-ASP RC NIM 18138298 Daniel Ribeiro Patriarca - UnAp/EME.
+ASP RC NIM [número] [nome] - UnAp/EME.
 
-29 de Junho de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, em regime de substituição, José Dias Lages, TCOR INF.
+29 de Junho de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, em regime de substituição, [nome], TCOR INF.
 
 202111737

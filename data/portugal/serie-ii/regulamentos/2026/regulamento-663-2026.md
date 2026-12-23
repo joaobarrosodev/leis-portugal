@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,9 +171,9 @@ Este Regulamento tem como objeto a fixação de disposições complementares às
 
 1 - O presente Regulamento tem como objetivo fixar as especificações pelas quais se rege o FC_PUQNNE, bem como a sua comissão de gestão (CGFC_PUQNNE), de modo a atingir os seguintes objetivos:
 
-a) atingir a operacionalização plena, eficaz e eficiente do FC_PUQNNE e da CGFC_PUQNNE;
+a) atingir a operacionalização plena, eficaz e eficiente do [nome];
 
-b) garantir a legalidade e a transparência de todos os processos e procedimentos inerentes ao funcionamento do FC_PUQNNE e da CGFC_PUQNNE;
+b) garantir a legalidade e a transparência de todos os processos e procedimentos inerentes ao funcionamento do [nome];
 
 c) oferecer as melhores condições para o exercício do escrutínio ao FC_PUQNNE e à CGFC_PUQNNE por parte de qualquer entidade ou interessado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 372/2003 (2.ª série) - AP
 
-Edital n.º 372/2003 (2.ª série) - AP. -Maria Irene da Conceição Barata Joaquim, presidente da Câmara Municipal de Vila de Rei:
+Edital n.º 372/2003 (2.ª série) - AP. -[nome], presidente da Câmara Municipal de Vila de Rei:
 
 Torna público, no uso da competência que lhe confere a alínea v) do n.º 1 do artigo 68.º, conjugado com o artigo 91.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Câmara Municipal de Vila de Rei, em reunião realizada a 7 de Março de 2003, deliberou aprovar duas propostas de alteração ao Regulamento de Liquidação e Cobranças das Taxas e Tarifas pela Concessão de Licenças e Prestação de Serviços pela Câmara Municipal de Vila de Rei, e, bem assim, submeter as mesmas a apreciação pública, em cumprimento do n.º 1 do artigo 118.º do Código do Procedimento Administrativo ([Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850) de 31 de Janeiro).
 

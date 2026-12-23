@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por terem sido publicados com inexatidão o Despacho n.º 5036/2025, o Despacho 
 
 Onde, nos mencionados despachos, se lê:
 
-«Jorge Pinto Leitão, Professor Coordenador Principal da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança»
+«[nome], Professor Coordenador Principal da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança»
 
 deve ler-se:
 
-«Paulo Jorge Pinto Leitão, Professor Coordenador Principal da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança»
+«[nome], Professor Coordenador Principal da Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Bragança»
 
 29 de abril de 2025. - O Vice-Presidente, Prof. Doutor Albano Agostinho Gomes Alves.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 A antiga ponte de Santo Antoninho e respectivo padrão, sita sobre a ribeira de Caldeias, em Constância, edificada em 1825, num vale onde, por ser mais largo e mais caudalosa a corrente da ribeira em época de chuvas, facilitou em meados do século xix a construção de uma nova estrada, que ligava Constância a Abrantes, e levou à construção da ponte para obviar os problemas resultantes pelas constantes cheias do rio Tejo.
 
-A ponte, construída em alvenaria de pedra, possui uma certa elegância resultante de alguma influência clássica, denunciada pelo cuidado do trabalho no seu arco de volta perfeita, com aduelas e guardas com cantaria gateada com ferro. Constitui hoje um importante documento histórico, como conjunto único que testemunha a vivência e as comunicações do primeiro quartel do século xix, e uma obra de arte que congrega valor arquitectónico e técnico-construtivo, enquanto exemplar notável na tipologia de arquitectura civil e de equipamentos públicos, com o valor de testemunho histórico presente no padrão, em forma de obelisco, em cuja base se encontra uma inscrição que alude ao patrocínio de D. João VI na construção da ponte.
+A ponte, construída em alvenaria de pedra, possui uma certa elegância resultante de alguma influência clássica, denunciada pelo cuidado do trabalho no seu arco de volta perfeita, com aduelas e guardas com cantaria gateada com ferro. Constitui hoje um importante documento histórico, como conjunto único que testemunha a vivência e as comunicações do primeiro quartel do século xix, e uma obra de arte que congrega valor arquitectónico e técnico-construtivo, enquanto exemplar notável na tipologia de arquitectura civil e de equipamentos públicos, com o valor de testemunho histórico presente no padrão, em forma de obelisco, em cuja base se encontra uma inscrição que alude ao patrocínio de [nome] na construção da ponte.
 
 A fixação da zona especial de protecção (ZEP) da ponte de Santo Antoninho assegura e protege a zona rural/florestal na envolvente próxima do imóvel, salvaguardando o seu enquadramento, enfiamento visual e pontos de vista, relevantes para a defesa do contexto rural do bem imóvel classificado.
 

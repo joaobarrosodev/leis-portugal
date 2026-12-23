@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,21 +90,21 @@ validation:
 
 Deliberação n.º 350/2005 - AP. - Por deliberação de 25 de Novembro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, foram autorizadas as concessões de regime de horário acrescido, para o Centro de Saúde do Barreiro, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro de 1992, tendo o regime de trabalho referido sido atribuído às profissionais a seguir indicadas, com efeitos a partir de 7 de Janeiro de 2005:
 
-Ana Rosa Saraiva Barrancos Costa - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Anabela Alves Patrício Borralho - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Helena Paula Conceição Lança Dias - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Ilda Maria Cochicho da Avó - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Isaura Sequeira Carrasquinho - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Lucinda Lopes Barreiros Rocha - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Natércia Maria de Horta dos Ramos - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Sónia Carla Costa de Oliveira - enfermeira graduada.
+[nome] - enfermeira graduada.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

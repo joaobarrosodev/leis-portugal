@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 945/2005
 
-Deliberação n.º 945/2005. - 1 - Ao abrigo do disposto no n.º 2 do artigo 8.º do [Decreto-Lei n.º 422/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1999-667357), de 21 de Outubro (Lei Orgânica do Laboratório Nacional de Engenharia Civil) e dos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delega-se no investigador-coordenador engenheiro Luís Fernando Arriaga da Cunha, como chefe de estrutura de projecto, a competência para, no âmbito dessa estrutura que se designa Centro de Tecnologias da Informação, praticar os seguintes actos:
+Deliberação n.º 945/2005. - 1 - Ao abrigo do disposto no n.º 2 do artigo 8.º do [Decreto-Lei n.º 422/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1999-667357), de 21 de Outubro (Lei Orgânica do Laboratório Nacional de Engenharia Civil) e dos n.os 1 e 2 do artigo 35.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações decorrentes do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delega-se no investigador-coordenador engenheiro [nome], como chefe de estrutura de projecto, a competência para, no âmbito dessa estrutura que se designa Centro de Tecnologias da Informação, praticar os seguintes actos:
 
 1.1 - Coordenar a respectiva actividade de acordo com as orientações emanadas pela direcção do LNEC.
 

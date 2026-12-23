@@ -4,7 +4,7 @@ id: pt:dre:1268281:por
 title: Deliberação n.º 2143/2010
 short_title: null
 summary: Delegação de poderes no vogal responsável pelo pelouro dos recursos humanos e pelas áreas do atendimento, da qualidade
-  e auditoria e do apoio técnico em matéria de arquitectura e engenharia, António Manuel Soares Nogueira de Lemos
+  e auditoria e do apoio técnico em matéria de arquitectura e engenharia, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Acresce que, na esteira, aliás, de uma dos grandes objectivos das orientações
 
 E aproveitou-se o ensejo para proceder à actualização da delegação das demais matérias no mesmo vogal pelo Conselho Directivo através da deliberação citada, não sendo de registar, porém, mudanças de grande relevo.
 
-1 - Nestes moldes, o Conselho Directivo delibera, ao abrigo do preceituado no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, delegar no Vogal António Manuel Nogueira de Lemos, como responsável que é pelo pelouro dos recursos humanos, com a faculdade de subdelegação, os poderes necessários para, no âmbito da matéria do Departamento de Recursos Humanos (DRH), que, nos termos do artigo 11.º, n.º 1, alínea a) dos estatutos anexos à Portaria n.º 638/2007, de 30 de Maio, com as alterações que lhe foram introduzidas pela [Portaria n.º 1460-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1460-a-2009-233709), de 31 de Dezembro, integra as áreas de administração geral, praticar, designadamente, os seguintes actos:
+1 - Nestes moldes, o Conselho Directivo delibera, ao abrigo do preceituado no artigo 35.º, n.º 1 do CPA e do artigo 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na redacção que lhe foi dada pelo [Decreto-Lei n.º 163/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2008-455128), de 8 de Agosto, delegar no Vogal [nome], como responsável que é pelo pelouro dos recursos humanos, com a faculdade de subdelegação, os poderes necessários para, no âmbito da matéria do Departamento de Recursos Humanos (DRH), que, nos termos do artigo 11.º, n.º 1, alínea a) dos estatutos anexos à Portaria n.º 638/2007, de 30 de Maio, com as alterações que lhe foram introduzidas pela [Portaria n.º 1460-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1460-a-2009-233709), de 31 de Dezembro, integra as áreas de administração geral, praticar, designadamente, os seguintes actos:
 
 1.1 - No âmbito nacional:
 

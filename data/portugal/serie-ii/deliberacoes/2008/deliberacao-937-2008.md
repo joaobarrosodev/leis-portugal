@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141350:por
 title: Deliberação n.º 937/2008
 short_title: null
-summary: Nomeação de Maria Inês Chilonga Comboio para a Categoria de Enfermeira do quadro de pessoal da Maternidade Dr. Alfredo
-  da Costa
+summary: Nomeação de [nome] para a Categoria de Enfermeira do quadro de pessoal da Maternidade Dr. Alfredo da Costa
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ Concurso Interno Geral de Ingresso para provimento de 10 lugares na categoria de
 
 Por deliberação do Conselho de Administração da Maternidade Dr. Alfredo da Costa de 11 de Março de 2008:
 
-Maria Inês Chilonga Comboio, Enfermeira, escalão 1 - índice 114 em regime de contrato administrativo de provimento na Administração Regional de Saúde de Lisboa e Vale do Tejo, foi nomeada para a Categoria de Enfermeira, escalão 1 - índice 114 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
+[nome], Enfermeira, escalão 1 - índice 114 em regime de contrato administrativo de provimento na Administração Regional de Saúde de Lisboa e Vale do Tejo, foi nomeada para a Categoria de Enfermeira, escalão 1 - índice 114 do quadro de pessoal da Maternidade Dr. Alfredo da Costa.
 
 Esta nomeação produz efeito à data da respectiva aceitação.
 

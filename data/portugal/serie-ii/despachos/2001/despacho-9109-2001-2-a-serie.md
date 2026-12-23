@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho n.º 9109/2001 (2.ª série)
 
-Despacho n.º 9109/2001 (2.ª série). - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, determino, a seu pedido, a cessão do exercício de funções do Dr. Vítor Manuel Soares Pereira, nomeado encarregado de missão para chefiar o projecto qualificação e implementação estrutural e técnica das agências de desenvolvimento regional no âmbito do PPDR, através da resolução n.º 114/99 (2.ª série), de 9 de Agosto.
+Despacho n.º 9109/2001 (2.ª série). - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, determino, a seu pedido, a cessão do exercício de funções do Dr. [nome], nomeado encarregado de missão para chefiar o projecto qualificação e implementação estrutural e técnica das agências de desenvolvimento regional no âmbito do PPDR, através da resolução n.º 114/99 (2.ª série), de 9 de Agosto.
 
 O presente despacho produz efeitos desde a data da assinatura.
 

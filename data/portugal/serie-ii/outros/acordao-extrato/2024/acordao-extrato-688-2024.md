@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +105,11 @@ c) Julgar o recurso improcedente.
 
 Sem custas, face à isenção aplicável (artigo 84.º, n.º 1 e n.º 2, a contrario, da LTC).
 
-O relator, António José da Ascensão Ramos, que participou na sessão por meios telemáticos, atesta o voto de conformidade ao presente acórdão do Senhor Conselheiro José Eduardo Figueiredo Dias, das Senhoras Conselheiras Dora Lucas Neto e Mariana Canotilho e do Senhor Conselheiro Vice-Presidente Gonçalo de Almeida Ribeiro. António José da Ascensão Ramos
+O relator, [nome], que participou na sessão por meios telemáticos, atesta o voto de conformidade ao presente acórdão do Senhor [nome], das [nome] e do Senhor [nome]. [nome]
 
 Retificado pelo Acórdão n.º 755/24.
 
-Lisboa, 9 de outubro de 2024. - António José da Ascensão Ramos.
+Lisboa, 9 de outubro de 2024. - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -513,7 +515,7 @@ e) Que os gatos capturados são esterilizados e marcados com um pequeno corte na
 
 12 - Após a entrada do pedido de aprovação do Programa CED é realizada uma avaliação prévia do local de manutenção dos gatos, para a decisão sobre a elegibilidade do local e dos animais neste âmbito.
 
-13 - Os gatos incluídos nos Programas CED, com potencial de adoção, devem ser encaminhados para esse efeito, mediante indicação do Médico Veterinário Municipal.
+13 - Os gatos incluídos nos [nome], com potencial de adoção, devem ser encaminhados para esse efeito, mediante indicação do Médico Veterinário Municipal.
 
 ###### Artigo 21.º — Parques Caninos
 

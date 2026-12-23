@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 2524/2009
 
-Nos termos do Regulamento aprovado pelo Despacho Normativo n.º 349/2007/SEAP, de 2 de Abril, o Conselho Directivo, por Deliberação de 2 de Abril de 2009, renovou, por um ano, a partir da data da Deliberação, a nomeação da licenciada Magda Maria Miranda Canduzeiro como Chefe de Equipa Multidisciplinar de Formação de Quadros Administrativos, com o estatuto remuneratório equiparado a chefe de divisão.
+Nos termos do Regulamento aprovado pelo Despacho Normativo n.º 349/2007/SEAP, de 2 de Abril, o Conselho Directivo, por Deliberação de 2 de Abril de 2009, renovou, por um ano, a partir da data da Deliberação, a nomeação da licenciada [nome] como Chefe de Equipa Multidisciplinar de Formação de Quadros Administrativos, com o estatuto remuneratório equiparado a chefe de divisão.
 
 2 de Abril de 2009. - O Presidente do Conselho Directivo, em substituição, Rui Afonso Lucas.
 

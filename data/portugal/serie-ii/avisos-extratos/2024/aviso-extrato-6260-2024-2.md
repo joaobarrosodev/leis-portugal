@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Importa esclarece que, não são submetidas a consulta pública, pela sua ausên
 
 Mais se informa que, os documentos ora submetidos a consulta pública encontram-se disponíveis na sede da CCDR Algarve IP, sita na Praça da Liberdade, 2, 8000-164 Faro, todos os dias úteis das 9h30 às 12h30 e das 14h30 às 16h30, na página da internet em www.ccdr-alg.pt, bem como no Portal Participa em http://participa.pt/.
 
-Neste sentido, os interessados deverão dirigir por escrito, as suas sugestões, reclamações ou informações, ao Presidente do Conselho Diretivo da CCDR Algarve IP, Dr. José Apolinário Nunes Portada, ou por correio eletrónico, para o seguinte endereço: presidencia@ccdr-alg.pt
+Neste sentido, os interessados deverão dirigir por escrito, as suas sugestões, reclamações ou informações, ao Presidente do Conselho Diretivo da CCDR Algarve IP, Dr. José Apolinário Nunes Portada, ou por correio eletrónico, para o seguinte endereço: [número]
 
 1 de março de 2024. - O Vice-Presidente do Conselho Diretivo da Comissão de Coordenação e Desenvolvimento Regional do Algarve, I. P., José António Faísca Duarte Pacheco.
 

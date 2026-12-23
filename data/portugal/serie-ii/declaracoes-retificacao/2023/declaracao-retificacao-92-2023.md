@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 989/2023](https://diariodarepublica.pt/dr/detalhe/despacho/989-2023-206347164), publicado no Diário da República, 2.ª série, n.º 15, parte C, de 20 de janeiro de 2023, retifica-se que, no n.º 2, onde se lê:
 
-«A nomeação do Capitão-de-Mar-e-Guerra João Paulo da Silva Pereira para o cargo de chefe do Centro de Informações e Segurança Militares.»
+«A nomeação do Capitão-de-Mar-e-Guerra [nome] para o cargo de chefe do Centro de Informações e Segurança Militares.»
 
 deve ler-se:
 
-«A nomeação do Capitão-de-Mar-e-Guerra João Paulo Silva Pereira para o cargo de chefe do Centro de Informações e Segurança Militares.»
+«A nomeação do Capitão-de-Mar-e-Guerra [nome] para o cargo de chefe do Centro de Informações e Segurança Militares.»
 
 24 de janeiro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

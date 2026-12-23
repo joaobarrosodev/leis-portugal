@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ validation:
 
 # Edital n.º 547/2005 (2.ª série)
 
-Edital n.º 547/2005 (2.ª série). - Por despacho de 8 de Abril de 2005 do vice-reitor da Universidade Técnica de Lisboa, Prof. Doutor António Romão, proferido por delegação, é constituído, de acordo com o estabelecido no [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, o júri das provas de acesso à categoria de investigador auxiliar da licenciada Maria Cecília Nunes Farinha Rego, assistente de investigação do Laboratório de Patologia Vegetal Veríssimo de Almeida, do Instituto Superior de Agronomia desta Universidade, nos seguintes termos:
+Edital n.º 547/2005 (2.ª série). - Por despacho de 8 de Abril de 2005 do vice-reitor da Universidade Técnica de Lisboa, Prof. Doutor António Romão, proferido por delegação, é constituído, de acordo com o estabelecido no [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, o júri das provas de acesso à categoria de investigador auxiliar da licenciada [nome], assistente de investigação do Laboratório de Patologia Vegetal Veríssimo de Almeida, do Instituto Superior de Agronomia desta Universidade, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Ana Maria Beja Neves Nazaré Pereira, professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
+Doutora [nome], professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor Alan John Lander Philips, investigador principal da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], investigador principal da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutora Joana Maria Canelhas Palminha Duclos, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Antero Lopes Martins, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutora Maria Helena Mendes da Costa Ferreira Correia de Oliveira, professora associada do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Arlindo Lima, professor auxiliar do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor auxiliar do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

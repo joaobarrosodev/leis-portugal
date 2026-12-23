@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 663/2000. - Por deliberação de 25 de Maio de 2000 do conselho directivo:
 
-Maria Teresa Pedrais Catarino, técnica profissional de 2.ª classe do quadro de pessoal do Instituto de Investigação Científica Tropical - nomeada, após concurso, definitivamente na categoria de técnico profissional de 1.ª classe da carreira técnico-profissional do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria e do quadro de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 2.ª classe do quadro de pessoal do Instituto de Investigação Científica Tropical - nomeada, após concurso, definitivamente na categoria de técnico profissional de 1.ª classe da carreira técnico-profissional do quadro de pessoal deste Centro Nacional, aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro, considerando-se automaticamente exonerada da categoria e do quadro de origem. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 26 de Maio de 2000. - Pelo Conselho Directivo, o Vice-Presidente, Joaquim Coelho Lima.

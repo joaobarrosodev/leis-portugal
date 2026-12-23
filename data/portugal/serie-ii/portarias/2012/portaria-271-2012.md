@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1829545:por
 title: Portaria n.º 271/2012
 short_title: null
-summary: Nomeia o Capitão-de-mar-e-guerra M António Manuel de Carvalho Coelho Cândido, para o cargo de chefe do Departamento
-  Marítimo do Centro e, em acumulação, capitão do Porto de Lisboa
+summary: Nomeia o Capitão-de-mar-e-guerra M [nome], para o cargo de chefe do Departamento Marítimo do Centro e, em acumulação,
+  capitão do Porto de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 271/2012
 
-Manda o Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o 21178 Capitão-de-mar-e-guerra da classe de Marinha António Manuel de Carvalho Coelho Cândido, para o cargo de chefe do Departamento Marítimo do Centro e, em acumulação, capitão do Porto de Lisboa em substituição do 24580 Capitão-de-mar-e-guerra da classe de Marinha José António Peixoto de Queiroz, que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], para o cargo de chefe do Departamento Marítimo do Centro e, em acumulação, capitão do Porto de Lisboa em substituição do [número] Capitão-de-mar-e-guerra da classe de Marinha [nome], que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 22-09-2011. - O Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

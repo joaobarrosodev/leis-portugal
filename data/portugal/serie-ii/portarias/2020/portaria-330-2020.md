@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 330/2020
 
-A Ponte Velha de Silves, lançada sobre o rio Arade e implantada a eixo da Porta de Almedina da muralha da cidade, é uma edificação cuja origem remontará a meados do século xiv, tendo a estrutura atual resultado de uma série de intervenções quatrocentistas, nomeadamente do reinado de D. Afonso V, época que testemunhou uma renovada atenção pela antiga capital do Barlavento algarvio.
+A Ponte Velha de Silves, lançada sobre o rio Arade e implantada a eixo da Porta de Almedina da muralha da cidade, é uma edificação cuja origem remontará a meados do século xiv, tendo a estrutura atual resultado de uma série de intervenções quatrocentistas, nomeadamente do reinado de [nome] V, época que testemunhou uma renovada atenção pela antiga capital do Barlavento algarvio.
 
 Esta datação é confirmada tanto pelas fontes históricas como pelas características arquitetónicas do imóvel, que desmentem a cronologia romana ainda hoje presente no imaginário das populações locais. A ponte era originalmente composta por tabuleiro em cavalete ligeiro, assente sobre seis arcos de volta perfeita intercalados por imponentes talha-mares com guardas laterais e mirante central, conservando-se nela alguns silhares siglados que igualmente comprovam a construção tardo-medieval.
 

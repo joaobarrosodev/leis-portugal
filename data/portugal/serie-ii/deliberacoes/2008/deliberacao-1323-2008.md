@@ -4,7 +4,7 @@ id: pt:dre:2113866:por
 title: Deliberação n.º 1323/2008
 short_title: null
 summary: Nomeação por urgente conveniência de serviço dos directores das unidades orgânicas existentes nos Serviços Centrais
-  do INRB, I. P., e dos directores dos Núcleos de Apoio à Gestão e ao Utente do IPIMAR e do LNIV
+  do INRB, I. P., e dos directores dos Núcleos de Apoio à Gestão e ao Utente do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ O Conselho Directivo do INRB, I.P, reunido em 2 de Abril de 2008, deliberou:
 
 1 - Por urgente conveniência de serviço, e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 4 do artigo 3.º da [Portaria n.º 1416/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1416-2007-628847), de 30 de Outubro, que aprovou os Estatutos do INRB, I.P. nomear, desde já, Directores das duas unidades orgânicas existentes nos Serviços Centrais do INRB.IP., os seguintes técnicos superiores:
 
-a) Dra. Maria Isabel Ribeiro Robalo - Directora do Gabinete de Supervisão Administrativa, Financeira e Patrimonial
+a) Dra. [nome] - Directora do Gabinete de Supervisão Administrativa, Financeira e Patrimonial
 
-b) Dr. Jorge Manuel Firmino Pousadas - Director do Gabinete de Gestão de Sistemas de Informação
+b) Dr. [nome] - Director do Gabinete de Gestão de Sistemas de Informação
 
 2 - Por urgente conveniência de serviço, e até à competente contratação em regime de comissão de serviço, conforme previsto no n.º 5 do artigo 2.º da [Portaria n.º 1416/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1416-2007-628847), de 30 de Outubro, que aprovou os Estatutos do INRB, I.P. nomear, desde já, Directores dos Núcleos de Apoio à Gestão e ao Utente (NAGU), os seguintes técnicos superiores:
 
-a) Dr. Ramiro Augusto Lopes Gomes - Director do NAGU do Laboratório de Investigação das Pescas e do Mar (IPIMAR);
+a) Dr. [nome] - Director do NAGU do Laboratório de Investigação das Pescas e do Mar (IPIMAR);
 
-b) Dra. Maria Helena Ribeiro de Magalhães Cardoso - Directora do NAGU do Laboratório Nacional de Investigação Veterinária (LNIV);
+b) Dra. [nome] - Directora do NAGU do Laboratório Nacional de Investigação Veterinária (LNIV);
 
 3 - Aos directores referidos nos n.º s 1 e 2, são abonadas as remunerações e outros abonos fixados na lei para o cargo de Director de Serviços.
 

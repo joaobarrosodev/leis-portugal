@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74903604:por
 title: Regulamento n.º 636/2016
 short_title: null
-summary: Regulamento da Agro Basto Exposição/Feira das Atividades Económicas de Basto
+summary: Regulamento da Agro [nome]/Feira das Atividades Económicas [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Regulamento n.º 636/2016
 
-Francisco Luís Teixeira Alves, presidente da Câmara Municipal de Cabeceiras de Basto, torna público, que a Assembleia Municipal na sua reunião de 24 de junho de 2016, e sob proposta da Câmara Municipal aprovada na sua reunião de 13 de maio 2016, deliberou aprovar o Regulamento da Agro Basto Exposição/Feira das Atividades Económicas de Basto, que se publica em anexo.
+Francisco Luís Teixeira Alves, presidente da Câmara Municipal de Cabeceiras de Basto, torna público, que a Assembleia Municipal na sua reunião de 24 de junho de 2016, e sob proposta da Câmara Municipal aprovada na sua reunião de 13 de maio 2016, deliberou aprovar o Regulamento da Agro [nome]/Feira das Atividades Económicas [nome], que se publica em anexo.
 
 O referido regulamento entra em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República.
 
@@ -94,7 +96,7 @@ Regulamento da Agro-Basto
 
 1 - Generalidades e organização
 
-A Agro-Basto é uma Exposição/Feira das Atividades Económicas de Basto que, para além de uma grande mostra de equipamentos, produtos e serviços, visa a promoção socioeconómica, cultural e turística das Terras de Basto em geral e de Cabeceiras de Basto em particular. A organização e gestão da Agro-Basto são da responsabilidade da Câmara Municipal de Cabeceiras de Basto.
+A Agro-Basto é uma Exposição/Feira das Atividades Económicas [nome] que, para além de uma grande mostra de equipamentos, produtos e serviços, visa a promoção socioeconómica, cultural e turística das Terras de Basto em geral e de Cabeceiras de Basto em particular. A organização e gestão da Agro-Basto são da responsabilidade da Câmara Municipal de Cabeceiras de Basto.
 
 2 - Local e data da realização
 
@@ -102,7 +104,7 @@ A Exposição/Feira das Atividades Económicas, decorre, simultaneamente com as 
 
 3 - Inscrições
 
-3.1 - Podem inscrever-se como expositores, entidades singulares ou coletivas nacionais ou estrangeiras (da área industrial, comercial, serviços ou agro pecuária), cuja atividade e/ou produtos a expor se relacionem ou sirvam os objetivos da Agro Basto.
+3.1 - Podem inscrever-se como expositores, entidades singulares ou coletivas nacionais ou estrangeiras (da área industrial, comercial, serviços ou agro pecuária), cuja atividade e/ou produtos a expor se relacionem ou sirvam os objetivos da [nome].
 
 Parágrafo único . - Os produtos ou serviços expostos terão que obedecer às disposições legais, sob pena de a Organização ter de aplicar medida ou sanção ditada pelos organismos competentes. Terão ainda que cumprir a legislação em vigor quanto à propriedade e direitos de autor.
 
@@ -190,7 +192,7 @@ Pavilhões cobertos: 2,4 m x 2,6 m
 
 11 - Montagem e exposição dos produtos
 
-11.1 - A montagem da Agro Basto é autorizada durante o dia que antecede a inauguração e a manhã do próprio dia e todos os serviços devem ser concluídos até 3h00 antes do ato de inauguração.
+11.1 - A montagem da [nome] é autorizada durante o dia que antecede a inauguração e a manhã do próprio dia e todos os serviços devem ser concluídos até 3h00 antes do ato de inauguração.
 
 11.2 - É proibida a exposição de produtos ou serviços fora do espaço atribuído, salvo nos casos em que por solicitação dos interessados e quando devidamente justificados, a Organização decida autorizar.
 

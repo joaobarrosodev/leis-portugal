@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ d) Área da Contratação Pública;
 
 e) Área da Gestão do Património Imobiliário, incluindo o afeto ao Regime de Renda Apoiada, e Obras Públicas.
 
-3 - No Vogal do Conselho Diretivo, licenciado José Manuel Martins Lucas, a competência para a prática de todos os atos necessários à gestão e coordenação das áreas ou projetos:
+3 - No Vogal do Conselho Diretivo, licenciado [nome], a competência para a prática de todos os atos necessários à gestão e coordenação das áreas ou projetos:
 
 a) Área de Gestão dos Recursos Humanos;
 
@@ -148,7 +150,7 @@ c) Área dos Sistemas de Informação;
 
 d) Área administrativa.
 
-3.1 - Mais deliberou o Conselho Diretivo delegar no Vogal do Conselho Diretivo, licenciado José Manuel Martins Lucas, a competência para a prática dos seguintes atos:
+3.1 - Mais deliberou o Conselho Diretivo delegar no Vogal do Conselho Diretivo, licenciado [nome], a competência para a prática dos seguintes atos:
 
 a) Autorizar a constituição de fundos permanentes das dotações do respetivo orçamento, nos termos legais;
 
@@ -180,7 +182,7 @@ i) Na Presidente até ao montante de 199.519,159 (euros);
 
 ii) Na Vice-Presidente e no Vogal até ao montante de 149.634,144 (euros).
 
-b) Delegar no Vogal do Conselho Diretivo, licenciado José Manuel Martins Lucas, as competências para autorizar pagamentos, cuja despesa tenha sido previamente autorizada, em conjunto com trabalhador detentor de contrato de trabalho em funções públicas com funções na área da tesouraria as quais na ausência daquele, se consideram delegadas na Presidente do Conselho Diretivo.
+b) Delegar no Vogal do Conselho Diretivo, licenciado [nome], as competências para autorizar pagamentos, cuja despesa tenha sido previamente autorizada, em conjunto com trabalhador detentor de contrato de trabalho em funções públicas com funções na área da tesouraria as quais na ausência daquele, se consideram delegadas na Presidente do Conselho Diretivo.
 
 6 - Em matéria de faltas, ausências e impedimentos dos membros do conselho diretivo, observar-se-á o seguinte:
 

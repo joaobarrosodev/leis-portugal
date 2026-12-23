@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2328074:por
 title: Declaração de Rectificação n.º 1201/2009
 short_title: null
-summary: Rectifica o grau académico da Doutora Lucília Maria Cardoso Salgado Mexia Gomes e do Doutor Marcelino de Sousa Lopes
+summary: Rectifica o grau académico da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexactidão a categoria dos elementos do júri no [Edital n.
 
 Onde se lê:
 
-Mestre Lucília Salgado - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico de Coimbra;
+Mestre [nome] - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico de Coimbra;
 
-Mestre Marcelino de Sousa Lopes - Professor Auxiliar da Universidade de Trás-os- Montes e Alto Douro;
+Mestre [nome] - Professor Auxiliar da Universidade de Trás-os- Montes e Alto Douro;
 
 Deve ler-se:
 
-Doutora Lucília Maria Cardoso Salgado Mexia Alves - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico de Coimbra;
+Doutora [nome] - Professora Adjunta da Escola Superior de Educação do Instituto Politécnico de Coimbra;
 
-Doutor Marcelino de Sousa Lopes - Professor Auxiliar da Universidade de Trás-os- Montes e Alto Douro;
+Doutor [nome] - Professor Auxiliar da Universidade de Trás-os- Montes e Alto Douro;
 
 28 de Abril de 2009. - A Presidente do Conselho Directivo, Maria Cristina da Cunha Santos Loureiro.
 

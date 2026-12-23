@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Regimento do Departamento de Recursos Naturais, Ambiente e Território (DRAT)
 
-O regimento de cada Departamento, do Instituto Superior de Agronomia, é elaborado pelo Conselho Coordenador, aprovado pelo Conselho de Departamento e homologado pelo Presidente do Instituto Superior de Agronomia, nos termos do n.º 11 dos Estatutos ISA, homologados pelo [Despacho n.º 2968/2018](https://diariodarepublica.pt/dr/detalhe/despacho/2968-2018-114903908), de 5 de março, publicados no Diário da República, 2.ª série, n.º 58, de 22 de março;
+O regimento de cada Departamento, do Instituto Superior de Agronomia, é elaborado pelo Conselho Coordenador, aprovado pelo Conselho de Departamento e homologado pelo Presidente do Instituto Superior de Agronomia, nos termos do n.º 11 dos [nome], homologados pelo [Despacho n.º 2968/2018](https://diariodarepublica.pt/dr/detalhe/despacho/2968-2018-114903908), de 5 de março, publicados no Diário da República, 2.ª série, n.º 58, de 22 de março;
 
 Considerando que o presente Regimento foi elaborado pelo Conselho Coordenador do DRAT em 20 de dezembro de 2018 e aprovado pelo Conselho do Departamento em 29 de março de 2019;
 
@@ -359,7 +361,7 @@ Mestrado em Gestão e Conservação dos Recursos Naturais (parceria com ECT-U É
 
 Mestrado em Ciências Gastronómicas (parceria com a FCT-Universidade Nova de Lisboa)
 
-Mestrado internacional Erasmus Mundus, Mediterranean Forest and Natural Resources Management
+Mestrado internacional [nome], Mediterranean Forest and Natural Resources Management
 
 3.º Ciclo
 
@@ -533,7 +535,7 @@ Genómica Funcional
 
 Gestão da Caça e Pesca
 
-Gestão da Fauna Silvestre
+Gestão da [nome]
 
 Gestão de Florestas Mediterrânicas: Problemas de Investigação e Casos de Estudo
 
@@ -645,7 +647,7 @@ Uso e Gestão do Território e da Água (D Restauro e Gestão Fluviais)
 
 À data da aprovação deste Regimento, as atividades de investigação do DRAT estão coordenadas com as Unidades de Investigação financiadas pelo SCTN:
 
-Centro de Ecologia Aplicada Professor Baeta Neves (CEABN)
+Centro de Ecologia Aplicada Professor [nome] (CEABN)
 
 Centro de Investigação em Agronomia, Alimentos, Ambiente e Paisagem (LEAF)
 

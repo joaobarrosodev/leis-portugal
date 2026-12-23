@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2655083:por
 title: Deliberação n.º 1402/2011
 short_title: null
-summary: Autorizada a concessão de uma nova licença sem remuneração ao assistente graduado de anestesiologia Pedro Manuel
-  Araújo de Sousa Branca, do quadro de pessoal médico deste Centro Hospitalar, com efeitos a 1 de Março de 2011
+summary: Autorizada a concessão de uma nova licença sem remuneração ao assistente graduado de anestesiologia [nome], do quadro
+  de pessoal médico deste Centro Hospitalar, com efeitos a 1 de Março de 2011
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 1402/2011
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 02-06-2011, no uso de competência delegada, foi autorizada a concessão de uma nova licença sem remuneração ao Assistente Graduado de Anestesiologia Pedro Manuel Araújo de Sousa Branca, do quadro de pessoal médico deste Centro Hospitalar com efeitos a 1 de Março de 2011, a fim de poder manter-se no exercício de funções em regime de contrato individual de trabalho, na ULS de Matosinhos, E. P. E., nos termos dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01, do artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12 e de harmonia com o previsto na alínea a) do n.º 4 do artigo 35.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010) de 4 de Agosto.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., de 02-06-2011, no uso de competência delegada, foi autorizada a concessão de uma nova licença sem remuneração ao Assistente [nome], do quadro de pessoal médico deste Centro Hospitalar com efeitos a 1 de Março de 2011, a fim de poder manter-se no exercício de funções em regime de contrato individual de trabalho, na ULS de Matosinhos, E. P. E., nos termos dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15/01, do artigo 18.º do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29/12 e de harmonia com o previsto na alínea a) do n.º 4 do artigo 35.º do [Decreto-Lei n.º 177/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010) de 4 de Agosto.
 
 30 de Junho de 2011. - A Directora do Serviço de Gestão de Recursos Humanos, Maria Fernanda Ferreira de Oliveira Manarte.
 

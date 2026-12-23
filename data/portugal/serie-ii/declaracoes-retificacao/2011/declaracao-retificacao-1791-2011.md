@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1791/2011
 
-Para os devidos efeitos se rectifica que no aviso n.º 22 170/2011, desta Junta de Freguesia, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, onde se lê «Constituição do júri: - Presidente: Mónica Maria Oliveira Correia, 1.º vogal efectivo António José Silva Ribeiro que substituirá o Presidente do Júri nas suas faltas e impedimentos; 2.º vogal efectivo António Manuel Emídio» deve ler-se «Constituição do júri: - presidente: Mónica Maria Oliveira Correia; - 1.º vogal efectivo: Hélder da Silva Guerreiro, que substituirá o presidente do júri nas suas faltas e impedimentos; - 2.º vogal efectivo: António Manuel Emídio.».
+Para os devidos efeitos se rectifica que no aviso n.º 22 170/2011, desta Junta de Freguesia, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, onde se lê «Constituição do júri: - Presidente: [nome], 1.º vogal efectivo [nome] que substituirá o Presidente do Júri nas suas faltas e impedimentos; 2.º vogal efectivo [nome]» deve ler-se «Constituição do júri: - presidente: [nome]; - 1.º vogal efectivo: [nome], que substituirá o presidente do júri nas suas faltas e impedimentos; - 2.º vogal efectivo: [nome].».
 
 10 de Novembro de 2011. - O Presidente, Mário Neves.
 

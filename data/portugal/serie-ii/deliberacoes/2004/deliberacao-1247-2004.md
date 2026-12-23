@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,18 +96,18 @@ validation:
 
 # Deliberação n.º 1247/2004
 
-Deliberação n.º 1247/2004. - Considerando que, no decurso de análises efectuadas na Direcção de Comprovação da Qualidade do INFARMED, se detectou, nos blisters do medicamento Ranitidina Bexal 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, comprimidos amarelos e comprimidos brancos;
+Deliberação n.º 1247/2004. - Considerando que, no decurso de análises efectuadas na Direcção de Comprovação da Qualidade do INFARMED, se detectou, nos blisters do medicamento [nome] 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, comprimidos amarelos e comprimidos brancos;
 
 Considerando que o defeito de qualidade se verificou no lote n.º 32VO01, validade Abril de 2006, do medicamento em causa;
 
-Considerando que o detentor da autorização de introdução no mercado (AIM) do medicamento Ranitidina Bexal 300 mg, comprimidos revestidos, em Portugal, é a sociedade Bexal, Produtos Farmacêuticos, S. A.;
+Considerando que o detentor da autorização de introdução no mercado (AIM) do medicamento [nome] 300 mg, comprimidos revestidos, em Portugal, é a sociedade [nome], Produtos Farmacêuticos, S. A.;
 
-Considerando que a sociedade Bexal, Produtos Farmacêuticos, S. A., comunicou ao INFARMED que o lote n.º 32VO01, validade Abril de 2006, do medicamento Ranitidina Bexal 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, só foi distribuído em Portugal;
+Considerando que a sociedade [nome], Produtos Farmacêuticos, S. A., comunicou ao INFARMED que o lote n.º 32VO01, validade Abril de 2006, do medicamento [nome] 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, só foi distribuído em Portugal;
 
-Considerando que a sociedade Bexal, Produtos Farmacêuticos, S. A., confirmou ao INFARMED a intenção de proceder à recolha voluntária do medicamento Ranitidina Bexal 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, lote n.º 32VO01, validade Abril de 2006;
+Considerando que a sociedade [nome], Produtos Farmacêuticos, S. A., confirmou ao INFARMED a intenção de proceder à recolha voluntária do medicamento [nome] 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, lote n.º 32VO01, validade Abril de 2006;
 
-Considerando que em face do exposto se verifica o incumprimento das boas práticas de fabrico, designadamente quanto à conformidade do produto acabado com as especificações aprovadas, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote n.º 32VO01, validade Abril de 2006, do medicamento Ranitidina Bexal 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, com registo no INFARMED n.º 2729499, cujo titular da AIM é Bexal, Produtos Farmacêuticos, S. A., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
+Considerando que em face do exposto se verifica o incumprimento das boas práticas de fabrico, designadamente quanto à conformidade do produto acabado com as especificações aprovadas, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote n.º 32VO01, validade Abril de 2006, do medicamento [nome] 300 mg, comprimidos revestidos, embalagem de 60 comprimidos revestidos, com registo no INFARMED n.º 2729499, cujo titular da AIM é [nome], Produtos Farmacêuticos, S. A., bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
 
-A presente deliberação deve ser notificada à sociedade Bexal, Produtos Farmacêuticos, S. A.
+A presente deliberação deve ser notificada à sociedade [nome], Produtos Farmacêuticos, S. A.
 
 29 de Setembro de 2004. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

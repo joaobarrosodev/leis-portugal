@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1190078290:por
 title: Deliberação n.º 1231/2026
 short_title: null
-summary: Designa a licenciada Clara Cristina Simões Lopes, em regime de substituição, como coordenadora da Unidade de Assessoria
-  de Imprensa, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Comunicação,
-  Marketing e Assessoria de Imprensa.
+summary: Designa a licenciada [nome], em regime de substituição, como coordenadora da Unidade de Assessoria de Imprensa, cargo
+  de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Comunicação, Marketing e Assessoria
+  de Imprensa.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Nos termos do disposto na Orgânica da Agência para a Integração, Migrações
 
 Assim o conselho diretivo da AIMA, I. P., na sua sessão de 12 outubro de 2026, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e com o artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, deliberou:
 
-1 - Proceder à designação da licenciada, Clara Cristina Simões Lopes, em regime de substituição, como Coordenadora da Unidade de Assessoria de Imprensa, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Comunicação, Marketing e Assessoria de Imprensa.
+1 - Proceder à designação da licenciada, [nome], em regime de substituição, como Coordenadora da Unidade de Assessoria de Imprensa, cargo de direção intermédia de 3.º grau, na dependência hierárquica da Direção de Serviços de Comunicação, Marketing e Assessoria de Imprensa.
 
 2 - A nomeada possui os requisitos legais exigidos, bem como capacidades adequadas e experiência profissional, evidenciados na síntese curricular anexa à presente deliberação.
 
@@ -114,10 +116,6 @@ Assim o conselho diretivo da AIMA, I. P., na sua sessão de 12 outubro de 2026, 
 
 Nota curricular
 
-Clara Cristina Simões Lopes, nascida em [data], é licenciada em Comunicação Social (1993-1998).
-
-Formação complementar: formação nas áreas de comunicação autárquica, marketing digital, coaching, liderança e gestão de equipas e gestão autárquica.
-
-Experiência profissional: desde abril de 2000, exerce funções na CIMLT/CULT/AMLT, assegurando a comunicação institucional, o planeamento de eventos, a relação com os órgãos de comunicação social, a produção de conteúdos e a gestão da presença digital, em articulação com municípios e parceiros institucionais.
+[…]
 
 320057519

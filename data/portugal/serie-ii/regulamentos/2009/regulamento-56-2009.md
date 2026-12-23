@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -260,11 +262,11 @@ Aprovado pela Assembleia de Freguesia de São Bento na sessão ordinária de ...
 
 Aprovado em reunião do Órgão executivo a 26 de Março de 2008.
 
-João Fernando Gonçalves Avelar, presidente - Francisco Alberto Barcelos Trovão, secretário - José Soares Pereira, tesoureiro.
+[nome], presidente - [nome], secretário - [nome], tesoureiro.
 
 Aprovado na primeira sessão ordinária do Órgão Deliberativo a 11 de Abril de 2008 tendo assinado os seguintes membros:
 
-Paulo Manuel Coelho Moules, presidente - João Manuel Ribeiro de Freitas, primeiro-secretário - Luís Leonel Teixeira Salvador, segundo-secretário.
+Paulo Manuel Coelho Moules, presidente - [nome], primeiro-secretário - [nome], segundo-secretário.
 
 11 de Abril de 2008. - O Presidente da Assembleia de Freguesia, Paulo Manuel Coelho Moules. - O Primeiro-Secretário, João Manuel Ribeiro de Freitas. - O Segundo-Secretário, Luís Leonel Teixeira Salvador.
 

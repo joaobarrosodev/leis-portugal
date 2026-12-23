@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 677/2009
 
-Por ter sido publicado com inexactidão, solicita-se a rectificação do despacho (extracto) n.º 28 752/2008, publicado no Diário da República, 2.ª série, n.º 217, de 7 de Novembro de 2008, p. 45 946, onde se lê «Mestre Ester Maria dos Reis Gomes da Silva, Assistente Convidada» deve ler-se «Mestre Ester Maria dos Reis Gomes da Silva, assistente» mantendo-se o restante inalterável.
+Por ter sido publicado com inexactidão, solicita-se a rectificação do despacho (extracto) n.º 28 752/2008, publicado no Diário da República, 2.ª série, n.º 217, de 7 de Novembro de 2008, p. 45 946, onde se lê «Mestre [nome], Assistente Convidada» deve ler-se «Mestre [nome], assistente» mantendo-se o restante inalterável.
 
 25 de Fevereiro de 2009. - O Director, Jorge Fernandes Alves.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1106,7 +1108,7 @@ d) Peças desenhadas de todos os pisos, com a indicação de todas as fracções
 
 1 - O dono da obra é obrigado a efectuar a reposição dos pavimentos, infra-estruturas e equipamentos públicos danificados em consequência da execução da mesma.
 
-2 - Na vila de Castro Daire, na área de intervenção do Plano de Urbanização, na Avenida Principal da vila de Mões e Termas do Carvalhal, o dono da obra, no acto do licenciamento ou admissão de comunicação prévia, deverá prestar caução, cujo valor será calculado pelos serviços técnicos municipais competentes, de acordo com o disposto no Regulamento e Tabela de Taxas e Licenças.
+2 - Na vila de Castro Daire, na área de intervenção do Plano de Urbanização, na Avenida Principal da vila de [nome], o dono da obra, no acto do licenciamento ou admissão de comunicação prévia, deverá prestar caução, cujo valor será calculado pelos serviços técnicos municipais competentes, de acordo com o disposto no Regulamento e Tabela de Taxas e Licenças.
 
 3 - Nos restantes aglomerados populacionais, deverá ser prestada caução, calcula em função das infra-estruturas existentes, em conformidade com o disposto no Regulamento e Tabela de Taxas e Licenças.
 

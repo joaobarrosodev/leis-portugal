@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 967/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Julho de 2003:
 
-Raquel Maria Simões Correia, Arminda Sofia Pinheiro Martins, Teresa Cristina Santos Moura, Vera Adelaide Amaral Correia, Sofia Lopes Vieira Sílvia Firmino Lopes Queta, Patrícia Almazan Aguilera, Maria Cristina Queiroz Vaz Pereira, Juan Manuel Diaz Marente e Cláudia Sofia de Albuquerque Cardoso Gonçalves, enfermeiros - nomeados, precedendo concurso, enfermeiros do nível 1, escalão 1, índice 110, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros - nomeados, precedendo concurso, enfermeiros do nível 1, escalão 1, índice 110, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 21 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

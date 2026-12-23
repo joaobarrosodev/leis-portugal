@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 1057/2025/2
 
-Por ter sido publicado com inexatidão o extrato do Aviso n.º 27973/2025/2, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado, como Professora Auxiliar, no Diário da República, 2.ª série, n.º 217, de 10 de novembro de 2025, se retifica onde se lê «Doutora Ada Sofia Pessanha de Sousa Moreno» deve ler-se «Doutora Alda Sofia Pessanha de Sousa Moreno».
+Por ter sido publicado com inexatidão o extrato do Aviso n.º 27973/2025/2, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado, como Professora Auxiliar, no Diário da República, 2.ª série, n.º 217, de 10 de novembro de 2025, se retifica onde se lê «Doutora [nome]» deve ler-se «Doutora [nome]».
 
 11 de novembro de 2025. - O Diretor da Faculdade, Prof. Doutor José Júlio Alves Alferes.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:900347451:por
 title: Deliberação n.º 1620/2024
 short_title: null
-summary: Cessação da comissão de serviço, em regime de substituição, da licenciada Miriam Raquel Gonzaga da Cunha Ribeiro
-  como diretora de serviços de Acolhimento.
+summary: Cessação da comissão de serviço, em regime de substituição, da licenciada [nome] como diretora de serviços de Acolhimento.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 28 de novembro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à cessação da comissão de serviço, em regime de substituição, da licenciada Miriam Raquel Gonzaga da Cunha Ribeiro, como Diretora de Serviços de Acolhimento, na dependência hierárquica do Conselho Diretivo, a pedido da própria.
+1 - Proceder à cessação da comissão de serviço, em regime de substituição, da licenciada [nome], como Diretora de Serviços de Acolhimento, na dependência hierárquica do Conselho Diretivo, a pedido da própria.
 
 2 - Mais deliberou o Conselho Diretivo que a cessação da nomeação da Diretora de Serviços de Acolhimento, da AIMA, IP produz efeitos a partir de 30 de novembro de 2024.
 

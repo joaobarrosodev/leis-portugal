@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, o Conselho de Ministros resolve:
 
-1 - Nomear encarregada de missão a Dr.ª Maria Irene Marques Veloso, que auferirá a remuneração correspondente ao nível B1 do Estatuto Remuneratório do Gestor Público.
+1 - Nomear encarregada de missão a Dr.ª [nome], que auferirá a remuneração correspondente ao nível B1 do Estatuto Remuneratório do Gestor Público.
 
 2 - A presente resolução produz efeitos a partir de 1 de Setembro de 2000.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 111/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exérci
 
 Passagem à situação de reserva:
 
-MAJ SGE NIM 01879463, Alfredo de Almeida Rodrigues, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 25 de Agosto de 2000, ficando com a remuneração mensal de 456 079$00. Conta 48 anos e 1 mês de serviço, nos termos do artigo 45.º do EMFAR.
+MAJ SGE NIM [número], [nome], nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 25 de Agosto de 2000, ficando com a remuneração mensal de 456 079$00. Conta 48 anos e 1 mês de serviço, nos termos do artigo 45.º do EMFAR.
 
 8 de Janeiro de 2001. - Pelo Chefe do Estado-Maior do Exército, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

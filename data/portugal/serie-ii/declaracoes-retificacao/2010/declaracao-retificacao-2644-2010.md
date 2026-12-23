@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2644/2010
 
-Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, a deliberação (extracto) n.º 1207/2009, rectifica-se que onde se lê «foi autorizada a celebração de Contrato Trabalho em Funções Públicas por tempo indeterminado, com Martinha Ferreira Anastácio e com Maria Dulce Ribeiro de Sousa Guerra, na categoria de Técnicas de 1.ª classe de Análises Clínicas e Saúde Pública da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal deste Hospital.» deve ler-se «foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Martinha Ferreira Anastácio na categoria de técnica de 1.ª classe de análises clínicas e saúde pública da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal deste Hospital.».
+Por ter sido publicada com inexactidão no Diário da República, 2.ª série, n.º 79, de 23 de Abril de 2009, a deliberação (extracto) n.º 1207/2009, rectifica-se que onde se lê «foi autorizada a celebração de Contrato Trabalho em Funções Públicas por tempo indeterminado, com [nome] e com [nome], na categoria de Técnicas de 1.ª classe de Análises Clínicas e Saúde Pública da carreira de Técnico de Diagnóstico e Terapêutica, do mapa de pessoal deste Hospital.» deve ler-se «foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de técnica de 1.ª classe de análises clínicas e saúde pública da carreira de técnico de diagnóstico e terapêutica, do mapa de pessoal deste Hospital.».
 
 17 de Dezembro de 2010. - O Administrador, Licínio Oliveira de Carvalho.
 

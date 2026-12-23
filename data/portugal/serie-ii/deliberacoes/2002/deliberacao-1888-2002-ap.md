@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1888/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 31 de Julho de 2002:
 
-Hermínia Amélia Vidigal Amaro de Lacerda, chefe de serviço de anestesiologia do quadro do Hospital de D. Estefânia - autorizada a redução de uma hora no seu horário de quarenta e duas horas semanais, ao abrigo do n.º 10 do artigo 31.º do Decreto-Lei n.º 73/901, de 6 de Março, com efeitos a partir de 16 de Agosto de 2002.
+[nome], chefe de serviço de anestesiologia do quadro do Hospital de D. Estefânia - autorizada a redução de uma hora no seu horário de quarenta e duas horas semanais, ao abrigo do n.º 10 do artigo 31.º do Decreto-Lei n.º 73/901, de 6 de Março, com efeitos a partir de 16 de Agosto de 2002.
 
 21 de Agosto de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

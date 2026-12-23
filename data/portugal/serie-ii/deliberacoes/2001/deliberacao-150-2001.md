@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,45 +98,45 @@ validation:
 
 Deliberação n.º 150/2001. - Por deliberação de 29 de Dezembro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, ao abrigo do despacho conjunto dos Ministros das Finanças, do Trabalho e da Solidariedade e da Reforma do Estado e da Administração Pública de 17 de Maio de 2000, foram celebrados contratos administrativos de provimento, ao abrigo do n.º 1 do artigo 3.º do [Decreto-Lei n.º 27-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-a-2000-157600), de 3 de Março, e do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção introduzida pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, na categoria de técnico superior de 2.ª classe de serviço social com:
 
-Alda Maria Ferreira Amado - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Anabela Alves Rodrigues - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Catarina Maria Santos Fernandes - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Elisabete Maria Marques Pina Duarte - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Helena Paula Miranda Soares - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Irene Maria Abreu Loureiro Costa - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Maria Antonieta Batista Gomes Maurício - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Maria João Matos Neves Rosa - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Maria João Santa Pratas Geraldo Serrado - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Maria Teresa Sá Henriques Coimbra - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Natércia Maria Santos Mirão Vicente - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Sandra Marina Conceição Cardoso - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Teresa Alexandra Fonseca Nunes - efeitos a 15 de Dezembro de 2000.
+[nome] - efeitos a 15 de Dezembro de 2000.
 
-Teresa Maria Couceiro Marques - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
 E na categoria de assistente administrativo com:
 
-Alexandra Sofia Domingues Pina - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Isabel Cristina de Sousa Ferreira - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Maria Helena Matos de Almeida - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Maria Manuela Costa Andrade Morais - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
-Paula Cristina Santos Abrantes - efeitos a 24 de Novembro de 2000.
+[nome] - efeitos a 24 de Novembro de 2000.
 
 (Isento de visto do Tribunal de Contas.)
 

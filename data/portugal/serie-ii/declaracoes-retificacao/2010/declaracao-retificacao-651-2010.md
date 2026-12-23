@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,15 +163,15 @@ CF = (AC + 2 x EAC)/3
 
 8 - Júri do concurso:
 
-Presidente: Maria Luísa Pinho Teixeira das Neves Tavares Moreira;
+Presidente: [nome];
 
-Vogal efectivo: Lucinda Rosa Barros da Costa Ferreira, adjunta da directora e coordenadora das Novas Oportunidades do Agrupamento de Escolas Campo Aberto-Beiriz.;
+Vogal efectivo: [nome], adjunta da directora e coordenadora das Novas Oportunidades do Agrupamento de Escolas Campo Aberto-Beiriz.;
 
-Vogal efectivo: Jorge Alexandre Abreu de Jesus, coordenador do Centro Novas Oportunidades da Escola E.B. 2,3 de Beiriz;
+Vogal efectivo: [nome], coordenador do Centro Novas Oportunidades da Escola E.B. 2,3 de Beiriz;
 
-Vogal suplente: Davide Gonçalves Simões Barbosa, subdirector do Agrupamento de Escolas Campo Aberto-Beiriz;
+Vogal suplente: [nome], subdirector do Agrupamento de Escolas Campo Aberto-Beiriz;
 
-Vogal suplente: Lúcia Maria Araújo Rodrigues Coelho, adjunta da directora do Agrupamento de Escolas Campo Aberto-Beiriz;
+Vogal suplente: [nome], adjunta da directora do Agrupamento de Escolas Campo Aberto-Beiriz;
 
 9 - O presidente de júri será substituído nas suas faltas e impedimentos por um dos vogais efectivos.
 

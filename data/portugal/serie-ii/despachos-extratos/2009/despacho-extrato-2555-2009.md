@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Por despacho do Conselho de Administração dos H.U.C. de 29/08/2008, são contratados em R.C.F.P. como Técnico Superior, em mobilidade intercarreiras, os seguintes profissionais, nos termos do artigo 60.º e 62.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27/02 (mobilidade intercarreiras), com efeitos a partir de 15/01/2009:
 
-Dr. Vítor Manuel Salgueiro Silva Parola;
+Dr. [nome];
 
-Dr. Mário Quaresma Gama;
+Dr. [nome];
 
-Dr.ª Fernanda Maria Lopes Marques;
+Dr.ª [nome];
 
-Dr.ª Paula Alexandra Cardoso Macedo.
+Dr.ª [nome].
 
 (Não carece de fiscalização prévia do T.C.)
 

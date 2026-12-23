@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2624288:por
 title: Portaria n.º 376/2012
 short_title: null
-summary: Promoção ao posto de COR do TCOR MED 079117-C, Manuel dos Santos Domingos
+summary: Promoção ao posto de COR do TCOR MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado seja promovido ao posto que lhe vai indicado, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º, na alínea e) do n.º 1 do artigo 217.º e no n.º 6 do artigo 254.º do mesmo Estatuto e em conformidade com o Despacho n.º 9878 - B/2012 de 20 de julho do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Coronel:
 
-TCOR MEDQ 079117-C Manuel dos Santos Domingos HFA
+TCOR MEDQ [número] [nome]
 
-Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR MED079116-E Carlos Manuel Caroco Balhana, verificada em 13 de abril de 2012.
+Preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR MED079116-E [nome], verificada em 13 de abril de 2012.
 
 Conta a antiguidade desde 13 de abril de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação do presente de
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de agosto de 2012. - O Chefe do Estado-Maior em exercício de funções, [nome], TGEN/PILAV.
 
 206320092

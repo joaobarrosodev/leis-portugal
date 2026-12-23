@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3513117:por
 title: Declaração de Rectificação n.º 1418/2010
 short_title: null
-summary: Renovação de comissão de serviço do licenciado Leonel José Miguel da Silva
+summary: Renovação de comissão de serviço do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1418/2010
 
-Em 13 de Agosto de 2008 foi publicado no Diário da República, 2.ª série, com inexactidão o aviso n.º 21 914/2008, referente à renovação de comissão de serviço do licenciado Leonel José Miguel da Silva como director municipal.
+Em 13 de Agosto de 2008 foi publicado no Diário da República, 2.ª série, com inexactidão o aviso n.º 21 914/2008, referente à renovação de comissão de serviço do licenciado [nome] como director municipal.
 
 Assim, onde se lê «produz efeitos a partir de 30 de Julho de 2008, data da deliberação que lhe corresponde da Câmara Municipal de Loulé» deve ler-se «produz efeitos a partir de 25 de Outubro de 2008, por um período de três anos, conforme deliberação da Câmara Municipal de Loulé de 30 de Julho de 2008.», conforme deliberação da Câmara Municipal de Loulé de 19 de Maio de 2010, que aprovou a rectificação à proposta do presidente da Câmara de 28 de Outubro de 2009.
 

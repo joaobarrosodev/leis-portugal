@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 198/2004 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 27 de Novembro de 2003:
 
-Dr. Manuel José Costa Espírito Santo - nomeado, ao abrigo da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, chefe de serviço da carreira médica de clínica geral, lugar criado no Centro de Saúde de Vila Pouca de Aguiar, Sub-Região de Saúde de Vila Real, com efeitos a partir de 21 de Setembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome] - nomeado, ao abrigo da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, chefe de serviço da carreira médica de clínica geral, lugar criado no Centro de Saúde de Vila Pouca de Aguiar, Sub-Região de Saúde de Vila Real, com efeitos a partir de 21 de Setembro de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 6 de Janeiro de 2004. - O Coordenador, Álvaro Redondo Moreira de Sousa.

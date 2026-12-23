@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3256,7 +3258,7 @@ Por outro lado, o [Regulamento da CMVM n.º 4/2007](https://diariodarepublica.pt
 
 O presente regulamento foi objeto de consulta pública, sendo o relatório desta consulta disponibilizado no sítio da CMVM na Internet.
 
-Assim, ao abrigo do disposto no n.º 2 do artigo 23.º do [Decreto-Lei n.º 40/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), de 18 de Março, do artigo 15.º do Regime Jurídico das Contrapartes Centrais aprovado pelo referido diploma, e do n.º 1 do artigo 369.º do Código dos Valores Mobiliários, após submetido o projeto de regulamento a consulta pública e depois de ouvidos o Banco de Portugal, a Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., a Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., o OMIP - Operador do Mercado Ibérico de Energia (pólo português), S. A., a OMIClear - C.C., S. A., a OPEX - Sociedade Gestora de Sistema de Negociação Multilateral, S. A., o Conselho de Administração da CMVM aprovou o seguinte regulamento:
+Assim, ao abrigo do disposto no n.º 2 do artigo 23.º do [Decreto-Lei n.º 40/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), de 18 de Março, do artigo 15.º do Regime Jurídico das Contrapartes Centrais aprovado pelo referido diploma, e do n.º 1 do artigo 369.º do Código dos Valores Mobiliários, após submetido o projeto de regulamento a consulta pública e depois de ouvidos o Banco de Portugal, a Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., a Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., o OMIP - Operador do Mercado Ibérico de Energia (pólo português), S. A., a OMIClear - C.C., S. A., a OPEX - Sociedade Gestora de Sistema de Negociação Multilateral, S. A., o Conselho de Administração da CMVM aprovou o seguinte regulamento:
 
 ### CAPÍTULO I — ÂMBITO E REGISTO
 

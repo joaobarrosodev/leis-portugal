@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,10 +162,10 @@ Presidente - Maria da Conceição Saraiva da Silva Costa Bento, presidente do co
 
 Vogais efectivos:
 
-Maria do Carmo Martins Fernandes, professora-adjunta.
+[nome], professora-adjunta.
 
-Firmino Cataluna Filipe, professor-adjunto.
+[nome], professor-adjunto.
 
-Vogal suplente - Maria da Conceição Gonçalves Marques Alegre de Sá, professora-adjunta.
+Vogal suplente - [nome], professora-adjunta.
 
 30 de Dezembro de 2003. - A Presidente do Conselho Directivo, Maria da Conceição Saraiva da Silva Costa Bento.

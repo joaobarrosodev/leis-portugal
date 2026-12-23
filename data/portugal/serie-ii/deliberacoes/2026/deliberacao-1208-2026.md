@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1208/2026
 
-De acordo com a autorização expressa constante da [Deliberação n.º 1165/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/1165-2026-1180100635) de Delegação de Competências do Conselho de Administração do Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (Modatex), publicado no Diário da República, 2.ª série, n.º 199 de 14 de outubro de 2026, e ao abrigo do disposto no n.º 2 do artigo 46.º do Código do Procedimento Administrativo, subdelego na Delegada de Lisboa, Dra. Maria Antónia Varela Monteiro Vaz as seguintes competências que me foram delegadas:
+De acordo com a autorização expressa constante da [Deliberação n.º 1165/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/1165-2026-1180100635) de Delegação de Competências do Conselho de Administração do Centro de Formação Profissional da Indústria Têxtil, Vestuário, Confecção e Lanifícios (Modatex), publicado no Diário da República, 2.ª série, n.º 199 de 14 de outubro de 2026, e ao abrigo do disposto no n.º 2 do artigo 46.º do Código do Procedimento Administrativo, subdelego na Delegada de Lisboa, Dra. [nome] as seguintes competências que me foram delegadas:
 
 1 - Em matéria de gestão corrente:
 

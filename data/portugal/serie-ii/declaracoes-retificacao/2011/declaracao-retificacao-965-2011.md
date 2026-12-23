@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,75 +91,75 @@ Para os devidos e legais efeitos, e tendo-se verificado a existência de incorre
 
 «determina a alteração do posicionamento remuneratório, com efeitos a 01 de Janeiro de 2010, dos seguintes trabalhadores:
 
-Maria de Lourdes da Costa Serôdio Barata, Chefe de Serviços de Administração Escolar, escalão 6.º, índice 500;
+[nome], Chefe de Serviços de Administração Escolar, escalão 6.º, índice 500;
 
-Mário Barata Garcia, Técnico Superior, 27.º nível remuneratório, 5.ª posição remuneratória;
+[nome], Técnico Superior, 27.º nível remuneratório, 5.ª posição remuneratória;
 
-Cândida Maria de Jesus Sanches Marques Silva, Assistente Técnica, 7.º nível remuneratório, 2.ª posição remuneratória;
+[nome], Assistente Técnica, 7.º nível remuneratório, 2.ª posição remuneratória;
 
-Marco Sérgio Garcia Alvarinhas, Assistente Técnico, 7.º nível remuneratório, 2.ª posição remuneratória;
+[nome], Assistente Técnico, 7.º nível remuneratório, 2.ª posição remuneratória;
 
-José Manuel Paiva Marques, Assistente Técnico, 14.º nível remuneratório, 9.ª posição remuneratória;
+[nome], Assistente Técnico, 14.º nível remuneratório, 9.ª posição remuneratória;
 
-Isabelina Prazeres Barata, Assistente Operacional, 6.º nível remuneratório, 6.ª posição remuneratória;
+[nome], Assistente Operacional, 6.º nível remuneratório, 6.ª posição remuneratória;
 
-Cidália Maria Claro Gonçalves Moreira, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Ana Paula Lopes Barata, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Ana Maria Alves Nunes Almeida, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Maria de Fátima Nunes Neves, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Olímpia Jesus Alves Ribeiro, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Francisco Barata Fernandes Carvalho, Assistente Operacional, 2.º nível remuneratório, 2.ª posição remuneratória;
+[nome], Assistente Operacional, 2.º nível remuneratório, 2.ª posição remuneratória;
 
-Dina Maria Martins Tomás, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Anabela Barata Castanheira Neves Martins, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Maria Helena Santos Marques, Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória.»
+[nome], Assistente Operacional, 3.º nível remuneratório, 3.ª posição remuneratória.»
 
 deve ler-se:
 
 «determina a alteração do posicionamento remuneratório, com efeitos a 1 de Janeiro de 2010, dos seguintes trabalhadores:
 
-Maria de Lourdes da Costa Serôdio Barata, chefe de serviços de administração escolar, escalão 6.º, índice 500;
+[nome], chefe de serviços de administração escolar, escalão 6.º, índice 500;
 
-Mário Barata Garcia, técnico superior, 27.º nível remuneratório, 5.ª posição remuneratória;
+[nome], técnico superior, 27.º nível remuneratório, 5.ª posição remuneratória;
 
-Cândida Maria de Jesus Sanches Marques Silva, assistente técnica, 7.º nível remuneratório, 2.ª posição remuneratória;
+[nome], assistente técnica, 7.º nível remuneratório, 2.ª posição remuneratória;
 
-José Manuel Paiva Marques, assistente técnico, 14.º nível remuneratório, 9.ª posição remuneratória;
+[nome], assistente técnico, 14.º nível remuneratório, 9.ª posição remuneratória;
 
-Isabelina Prazeres Barata, assistente operacional, 6.º nível remuneratório, 6.ª posição remuneratória;
+[nome], assistente operacional, 6.º nível remuneratório, 6.ª posição remuneratória;
 
-Cidália Maria Claro Gonçalves Moreira, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Ana Paula Lopes Barata, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Ana Maria Alves Nunes Almeida, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Maria de Fátima Nunes Neves, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Olímpia Jesus Alves Ribeiro, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Francisco Barata Fernandes Carvalho, assistente operacional, 2.º nível remuneratório, 2.ª posição remuneratória;
+[nome], assistente operacional, 2.º nível remuneratório, 2.ª posição remuneratória;
 
-Dina Maria Martins Tomás, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Anabela Barata Castanheira Neves Martins, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Maria Helena Santos Marques, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Maria do Natal Palminha Rodrigues, assistente operacional, 7.º nível remuneratório, 7.ª posição;
+[nome], assistente operacional, 7.º nível remuneratório, 7.ª posição;
 
-Maria Madalena Silva Matos Neves, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória;
 
-Maria do Céu Baeta Neves Santos, assistente operacional, 4.º nível remuneratório, 4.ª posição remuneratória;
+[nome], assistente operacional, 4.º nível remuneratório, 4.ª posição remuneratória;
 
-Maria de Lurdes Conceição Barata, assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória.»
+[nome], assistente operacional, 3.º nível remuneratório, 3.ª posição remuneratória.»
 
 24 de Maio de 2011. - A Presidente da Câmara, Maria de Lurdes de Oliveira Castanheira.
 

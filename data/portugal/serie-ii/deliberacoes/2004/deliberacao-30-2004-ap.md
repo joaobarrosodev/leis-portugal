@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 30/2004 - AP. - Por deliberação de 20 de Novembro de 2003 do conselho de administração do Hospital do Conde do Bracial:
 
-Francisco António Peralta dos Santos, enfermeiro, contratado a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março - rescindido o contrato a seu pedido, com efeitos à data de 30 de Novembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro, contratado a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março - rescindido o contrato a seu pedido, com efeitos à data de 30 de Novembro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Novembro de 2003. - O Vogal do Conselho de Administração, Varandas de Sousa.

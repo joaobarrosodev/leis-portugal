@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,19 +250,19 @@ b) Prova pública de discussão curricular, com apreciação e discussão do pro
 
 17 - Composição e identificação do Júri:
 
-Presidente: João Ernesto Teles Pires - Enfermeiro Gestor em funções de Enfermeiro Diretor do Hospital Magalhães Lemos, E. P. E.;
+Presidente: [nome] - Enfermeiro Gestor em funções de Enfermeiro Diretor do Hospital Magalhães Lemos, E. P. E.;
 
 Vogais efetivos/as:
 
-1.º Maria Filomena Passos Teixeira Cardoso, Enfermeira Gestora, em funções de Enfermeira Diretora do Centro Hospitalar Universitário de S. João, E. P. E.;
+1.º [nome], Enfermeira Gestora, em funções de Enfermeira Diretora do Centro Hospitalar Universitário de S. João, E. P. E.;
 
-2.º Urbano José Castilho Rodrigues, Enfermeiro Gestor em funções de Enfermeiro Diretor da Unidade Local de Saúde do Nordeste, E. P. E.
+2.º Urbano [nome], Enfermeiro Gestor em funções de Enfermeiro Diretor da Unidade Local de Saúde do Nordeste, E. P. E.
 
 Vogais suplementes:
 
-1.º Belmiro Manuel Pereira da Rocha, Enfermeiro Gestor do Centro Hospitalar Gaia/Espinho, E. P. E.;
+1.º [nome], Enfermeiro Gestor do Centro Hospitalar Gaia/Espinho, E. P. E.;
 
-2.º Delmina da Conceição Afonso, Enfermeira Gestora do Hospital de Magalhães Lemos, E. P. E.
+2.º [nome], Enfermeira Gestora do Hospital de Magalhães Lemos, E. P. E.
 
 17.1 - Em caso de impedimento do presidente do júri, o mesmo será substituído pelo 1.º vogal efetivo. Os vogais efetivos, nas suas faltas e impedimentos, serão substituídos pelos vogais suplentes, pela respetiva ordem.
 

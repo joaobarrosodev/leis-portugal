@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,46 +92,46 @@ validation:
 
 # Deliberação n.º 1794/2003
 
-Deliberação n.º 1794/2003. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 13 de Outubro de 2003, foram nomeados definitivamente, por urgente conveniência de serviço, os candidatos ao concurso interno geral de ingresso para a categoria de enfermeiro do nível 1 do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos do n.º 2 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeito às datas a seguir indicadas:
+Deliberação n.º 1794/2003. - Por deliberação do conselho de administração do Hospital de Sousa [nome], Guarda, de 13 de Outubro de 2003, foram nomeados definitivamente, por urgente conveniência de serviço, os candidatos ao concurso interno geral de ingresso para a categoria de enfermeiro do nível 1 do quadro de pessoal do Hospital de Sousa [nome], Guarda, nos termos do n.º 2 do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeito às datas a seguir indicadas:
 
 Nomes ... Categoria ... Com efeitos ... Escalão - Índice
 
-António Manuel A. Tavares Sequeira ... Enfermeiro ... 20-10-2003 ... 2/117
+[nome] ... Enfermeiro ... 20-10-2003 ... 2/117
 
-Isabel Maria dos Santos Neves ... Enfermeira ... 20-10-2003 ... 2/117
+[nome] ... Enfermeira ... 20-10-2003 ... 2/117
 
-Carlos Alexandre de A. Tavares Sequeira ... Enfermeiro ... 20-10-2003 ... 2/117
+[nome] ... Enfermeiro ... 20-10-2003 ... 2/117
 
-Jó Eduardo Esteves de Andrade ... Enfermeiro ... 20-10-2003 ... 1/112
+[nome] ... Enfermeiro ... 20-10-2003 ... 1/112
 
-Arlete Monteiro Fernandes ... Enfermeira ... 20-10-2003 ... 1/112
+[nome] ... Enfermeira ... 20-10-2003 ... 1/112
 
-Gina Isabel Martins Monteiro ... Enfermeira ... 3-11-2003 ... 1/112
+[nome] ... Enfermeira ... 3-11-2003 ... 1/112
 
-Adelina Maria Lemos M. Gonçalves ... Enfermeira ... 27-10-2003 ... 1/112
+[nome] ... Enfermeira ... 27-10-2003 ... 1/112
 
-Maria da Graça Lopes Cunha ... Enfermeira ... 3-11-2003 ... 1/112
+[nome] ... Enfermeira ... 3-11-2003 ... 1/112
 
-Carla Manuela da Fonte T. C. da Silva ... Enfermeira ... 20-10-2003 ... 1/112
+[nome] ... Enfermeira ... 20-10-2003 ... 1/112
 
-Sofia Alexandra Gonçalves Faria ... Enfermeira ... 27-10-2003 ... 1/112
+[nome] ... Enfermeira ... 27-10-2003 ... 1/112
 
-Sónia Isabel Oliveira Rosa G. Lobo ... Enfermeira ... 27-10-2003 ... 1/112
+[nome] ... Enfermeira ... 27-10-2003 ... 1/112
 
-Paulo Jorge Lopes Matos ... Enfermeiro ... 20-10-2003 ... 1/112
+[nome] ... Enfermeiro ... 20-10-2003 ... 1/112
 
-Ângela Marta Madeira Martins ... Enfermeira ... 20-10-2003 ... 1/112
+[nome] ... Enfermeira ... 20-10-2003 ... 1/112
 
-Abílio Jacinto Capelão Cardoso ... Enfermeiro ... 3-11-2003 ... 1/112
+[nome] ... Enfermeiro ... 3-11-2003 ... 1/112
 
-Catarina Marques Martins ... Enfermeira ... 3-11-2003 ... 1/112
+[nome] ... Enfermeira ... 3-11-2003 ... 1/112
 
-José António da Rita Pires ... Enfermeiro ... 3-11-2003 ... 2/117
+[nome] ... Enfermeiro ... 3-11-2003 ... 2/117
 
-Ana Paula Santos Silva Santos ... Enfermeira ... 3-11-2003 ... 1/112
+[nome] ... Enfermeira ... 3-11-2003 ... 1/112
 
-Maria Judite de Sousa Monteiro ... Enfermeira ... 3-11-2003 ... 2/117
+[nome] ... Enfermeira ... 3-11-2003 ... 2/117
 
-Carla Maria Alves Póvoa da Costa ... Enfermeira graduada ... 20-10-2003 ... 1/125
+[nome] ... Enfermeira graduada ... 20-10-2003 ... 1/125
 
 13 de Novembro de 2003. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1179025:por
 title: Deliberação n.º 861/2007
 short_title: null
-summary: Licença sem vencimento de longa duração do chefe do serviço de anestesiologia, Dr. Luís José Rosa Casqueiro
+summary: Licença sem vencimento de longa duração do chefe do serviço de anestesiologia, Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 861/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 10 de Abril de 2007, proferida por competência subdelegada, foi autorizado o pedido de licença sem vencimento de longa duração ao chefe do serviço de anestesiologia do quadro de pessoal desta Maternidade, Dr. Luís José Rosa Casqueiro, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, e produção de efeitos a partir de 14 de Maio de 2007.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 10 de Abril de 2007, proferida por competência subdelegada, foi autorizado o pedido de licença sem vencimento de longa duração ao chefe do serviço de anestesiologia do quadro de pessoal desta Maternidade, Dr. [nome], nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, e produção de efeitos a partir de 14 de Maio de 2007.
 
 30 de Abril de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

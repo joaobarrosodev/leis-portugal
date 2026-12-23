@@ -4,8 +4,7 @@ id: pt:dre:864404:por
 title: Portaria n.º 296/2012
 short_title: null
 summary: Constitui a comissão de delimitação do domínio público marítimo na confrontação com três prédios sitos junto ao rio
-  Minho, lugar de São Sebastião, freguesia de Seixas, concelho de Caminha, requerida por Carlos Jorge Valadares da Costa e
-  outros
+  Minho, lugar de São Sebastião, freguesia de Seixas, concelho de Caminha, requerida por [nome] e outros
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +100,7 @@ validation:
 
 De acordo com o n.º 1 do artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de outubro, que disciplina o procedimento de delimitação do domínio público hídrico, os processos de delimitação do domínio público hídrico pendentes em 27 de outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de novembro.
 
-Encontra-se pendente, desde data anterior a 27 de outubro de 2007, o processo de delimitação do domínio público marítimo na confrontação com três prédios sitos junto ao rio Minho, lugar de São Sebastião, freguesia de Seixas, concelho de Caminha, requerida por Carlos Jorge Valadares da Costa e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4561/10.
+Encontra-se pendente, desde data anterior a 27 de outubro de 2007, o processo de delimitação do domínio público marítimo na confrontação com três prédios sitos junto ao rio Minho, lugar de São Sebastião, freguesia de Seixas, concelho de Caminha, requerida por [nome] e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4561/10.
 
 Tendo a Comissão do Domínio Público Marítimo emitido parecer favorável ao prosseguimento do processo, cumpre proceder à constituição da correspondente comissão de delimitação.
 
@@ -109,7 +110,7 @@ Nos termos do n.º 2 do artigo 17.º da [Lei n.º 54/2005](https://diariodarepub
 
 ###### Artigo 1.º — Constituição da comissão de delimitação
 
-1 - Na sequência do parecer n.º 6248, de 5 de maio de 2011, da Comissão do Domínio Público Marítimo, é constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com três prédios sitos junto ao rio Minho, lugar de São Sebastião, freguesia de Seixas, concelho de Caminha, requerida por Carlos Jorge Valadares da Costa e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4561/10.
+1 - Na sequência do parecer n.º 6248, de 5 de maio de 2011, da Comissão do Domínio Público Marítimo, é constituída a comissão de delimitação do processo de delimitação do domínio público marítimo na confrontação com três prédios sitos junto ao rio Minho, lugar de São Sebastião, freguesia de Seixas, concelho de Caminha, requerida por [nome] e outros, que corre termos na Comissão do Domínio Público Marítimo sob o n.º 4561/10.
 
 2 - A comissão de delimitação referida no número anterior é composta por:
 

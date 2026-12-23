@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ Nos termos do disposto no n.º 2 do artigo 27.º EPD, a designação em regime d
 
 Considerando:
 
-A cessação de funções, a seu pedido, do Coordenador do DPAN, em substituição, Licenciado Ângelo Machado Barroso, com efeitos a 31 de janeiro de 2025;
+A cessação de funções, a seu pedido, do Coordenador do DPAN, em substituição, Licenciado [nome], com efeitos a 31 de janeiro de 2025;
 
 A necessidade de assegurar a regularidade de funcionamento do Departamento de Programas de Apoio do Norte do Instituto, até à concretização dos procedimentos necessários ao recrutamento para o respetivo cargo de dirigente intermédio de 2.º grau do IHRU, I. P.;
 
-Que o Mestre Albino José do Espírito Santo Nóbrega Rodrigues, a desempenhar funções na carreira de técnico superior no Departamento Programas de Apoio do Norte, possui:
+Que o Mestre [nome], a desempenhar funções na carreira de técnico superior no Departamento Programas de Apoio do Norte, possui:
 
 Mestrado integrado em Engenharia Civil, pela Faculdade de Engenharia da Universidade do Porto;
 
@@ -119,7 +121,7 @@ Reconhecida competência técnica e aptidão para o exercício de funções de c
 
 O Conselho Diretivo delibera:
 
-1 - Designar, em regime de substituição, para o cargo de direção intermédia de 2.º Grau de Coordenador do Departamento de Programas de Apoio do Norte, o Mestre Albino José do Espírito Santo Nóbrega Rodrigues, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
+1 - Designar, em regime de substituição, para o cargo de direção intermédia de 2.º Grau de Coordenador do Departamento de Programas de Apoio do Norte, o Mestre [nome], ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação.
 
 2 - Que a presente designação produza efeitos, a 1 de fevereiro de 2025.
 
@@ -127,168 +129,6 @@ O Conselho Diretivo delibera:
 
 Nota Curricular
 
-Identificação:
-
-Albino José do Espírito Santo Nóbrega Rodrigues
-
-Habilitações académicas e profissionais: Licenciatura em Engenharia Civil pela Faculdade de Engenharia da Universidade do Porto.
-
-Mestrado integrado em Engenharia Civil pela Faculdade de Engenharia da Universidade do Porto, com média de 13 valores.
-
-Pós-Graduação em Avaliação e Análise do Investimento Imobiliário pelo Instituto Superior de Engenharia do Porto, com média de 16 valores.
-
-Experiência Profissional:
-
-De 06/2022 ao presente momento - Técnico superior, afeto ao Departamento de Programas de Apoio do Norte, do Instituto da Habitação e da Reabilitação Urbana, I. P.;
-
-De 01/2021 - 05/22 - Responsável Técnico, Granvir na empresa Granitos de Vila Real, L.da:
-
-De 01/2018 - 12/2020 - Coordenador do Departamento de Orçamentação na empresa S. Pintos - Engenharia & Construção, S. A.:
-
-De 03/2009 - 03/2015 - Responsável Técnico, na empresa Ambiobjecto - Granito, Estudos e Projetos, L.da:
-
-De 09/2008 - 02/2009 - Diretor de Obra na empresa José Nóbrega Unipessoal, L.da:
-
-De 04/2006 - 08/2008 - Diretor de Obra na empresa Celoribasto Construções, S. A.
-
-De 12/1996 - 09/2000 - Projeto de Vias de Comunicação e Fiscalização, na empresa TG7 - Controlo e Gestão de Obras, S. A.
-
-De 10/1995 - 11/1996 - Estagiário no Departamento de Vias de Comunicação na empresa Norvia - Consultores de Engenharia, L.da.
-
-Formação Profissional:
-
-Complementar
-
-Curso de Iniciação Arquimedes e Controlo de obra, lecionado pela Top - Informática, L.da.
-
-Seminário de Iniciação + iWork (REMAX Portugal);
-
-SALES TRAINING + TECNOLOGIA REMAX II (REMAX Portugal);
-
-Gestão da Qualidade e Auditorias Internas (ISO 9001 e 19011) - (CERTFORM - Escola de Formação Prática);
-
-Colóquio “Saber Manter os Edifícios: Pensar, Desenhar, Construir” - (CEES - Centro de Estudos de Edifícios em Serviço e CEAU - Centro de Estudos de Arquitetura e Urbanismo);
-
-Certificado de Competências Pedagógicas (CCP) - Formação Pedagógica Inicial de Formadores;
-
-Iniciativa “Business Break - Finanças para não Financeiros”, subordinada ao tema “Empreendedorismo”;
-
-Iniciativa “Linkedin na Procura de Emprego”, subordinada ao tema “@Cdp”;
-
-AUTODESK - AutoCAD 2018 - Projeto de Arquitetura;
-
-Formação Modular - CAD “Projeto de Arquitetura”;
-
-Formação Modular - Planeamento de Obra;
-
-AUTODESK REVIT 2018 - Projeto de Arquitetura;
-
-Formação Modular - CAD 3D “Projeto de Arquitetura”;
-
-Webinário “Sistemas de Gestão de Segurança e Saúde no Trabalho - ISO 45001”;
-
-Webinário “Abordagem à Metodologia SIX SIGMA”;
-
-Webinário “Domótica Aplicada a Edifícios”;
-
-Webinário “Inteligência Emocional”;
-
-Webinário “Implementação da Metodologia 5S”;
-
-Webinário “Comportamento Térmico de Edifícios de Habitação”;
-
-Webinário “Trabalhos em Atmosferas Explosivas”;
-
-Webinário “Sustentabilidade na Construção”;
-
-Webinário “Reabilitação de Edifícios”;
-
-Webinário “Acessibilidade para Tod@as”;
-
-Webinário “Sinalização de Segurança e Saúde”;
-
-Webinário “Riscos Tecnológicos”;
-
-Webinário “Marketing para Negócios Locais”;
-
-Webinário “Reabilitação de Estruturas de Betão Armado no Início do Século XX”;
-
-Webinário “Investimento no Capital Humano das Organizações”;
-
-Webinário “Metodologia e Recomendações Associados à Caraterização e Controlo de Obras no Âmbito da Geotecnia”;
-
-Webinário “A Mulher no Setor da Construção”;
-
-Webinário “Digitalização na Construção - CAD_CAM na Carpintaria”;
-
-Webinário “Direitos e Deveres dos Trabalhadores”;
-
-Webinário “Vigilância da Qualidade das Águas Balneares e Requisitos de Segurança”;
-
-Webinário “A Topografia - A Profissão do Futuro”;
-
-Webinário “Aplicação das Disposições Legais Relativas ao Fabrico do Betão e à Execução de Estruturas de Betão Armado”;
-
-Webinário “Digitalização da Construção - Utilização de Tecnologias na Reabilitação Urbana 4.0 (BIM)”;
-
-Webinário “Sustentabilidade na Construção 2023”;
-
-Webinário “Trabalhar com Segurança e Saúde na Era Digital”;
-
-Webinário “Campanha Europeia 2024: Prevenção dos Acidentes de Trabalho”;
-
-Webinário “Construções nZEB - Edifícios Mais Sustentáveis”;
-
-Webinário “Passaportes Digitais de Produtos da Construção”;
-
-Webinário “(Re)Construir a Aprendizagem”;
-
-Workshop “Regime dos Trabalhadores da Administração Pública - IHRU”;
-
-Workshop “Edoc à Quarta - IHRU”;
-
-Workshop “Edoc à Quarta - IHRU”;
-
-Workshop “SIGA - Sistema Integrado de Gestão Aplicacional - IHRU”;
-
-Workshop “PRR - Investimentos na Componente C2 - Habitação - IHRU”;
-
-“Excel Intermédio”_INA;
-
-“Excel Avançado”_INA;
-
-“MS Project - O Planeamento na Gestão de Projetos”_Ordem dos Engenheiros;
-
-“Excel Intermédio”_Ordem dos Engenheiros;
-
-“Avaliação de Propriedades Rústicas_3.ª Ed.”_Ordem dos Engenheiros;
-
-“Excel - Tables & Pivot Tables”_Ordem dos Engenheiros;
-
-“RGPD para Cidadãos Atentos”_INA;
-
-“Curso Cidadão Ciberseguro”_CNCS;
-
-“Curso Cidadão Ciberinformado”CNCS;
-
-Masterclass - “Riscos na Contratação Pública - O caso específico do PRR”_INA;
-
-“Ação de Formação PRR - Ética e Integridade III - Estrutura de Missão Recuperar Portugal” - Academia PRR”;
-
-WEBINAR EDOC “Plataforma de Gestão Documental”;
-
-“Portal Base - Contratos Públicos Online”;
-
-“Tabelas Dinâmicas em Folha de Cálculo (Excel): Análise de Gestão de Dados: 2.3”;
-
-“Gestão Avançada de Base de Dados em Folha de Cálculo (Excel): Análise de Gestão de Dados: 2.2”;
-
-“Apoio à Tomada de Decisão em Folha de Cálculo (Excel): Análise de Gestão de Dados: 2.4”;
-
-Ação de Formação SIGA “Sistema Integr. de Gestão Aplicacional”;
-
-“Ação de Formação PRR - SIGA-BF - Estrutura de Missão Recuperar Portugal” - Academia PRR”; e
-
-“Cálculo de Pontes Térmicas” - “Ação de Formação promovida pelo LNEG, no âmbito do projeto europeu nZEB READY”.
+[…]
 
 319236661

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Declaração de rectificação n.º 1126/2010
 
 Por se ter verificado alteração na constituição do júri do procedimento concursal para recrutamento para o cargo de direcção intermédia de 2.º grau de chefe de unidade da Área de Relações Comunitárias, do Gabinete de Planeamento e Relações Comunitárias, publicado no aviso n.º 18 315/2009 no Diário da República, 2.ª série, n.º 201, de 16 de Outubro de 2009, na bolsa de emprego público (BEP), n.º OE200910/0387, e no Diário de Notícias, de 20 de Outubro de 2009, publica-se a rectificação da composição do júri que passou a ser a seguinte:
 
-Presidente - Dr.ª Maria do Rosário Gama Martins dos Santos, directora do Gabinete de Planeamento e Relações Comunitárias.
+Presidente - Dr.ª [nome], directora do Gabinete de Planeamento e Relações Comunitárias.
 
-Vogal - Prof. Doutor Raul da Fonseca Fernandes Jorge, professor associado do Instituto Superior de Agronomia.
+Vogal - Prof. [nome], professor associado do Instituto Superior de Agronomia.
 
-Vogal - mestre Luís Bruno Dimas Fernandes, director-adjunto do Gabinete de Planeamento e Políticas.
+Vogal - mestre [nome], director-adjunto do Gabinete de Planeamento e Políticas.
 
 Mantêm-se válidas as candidaturas entregues no âmbito do aviso n.º 18 315/2009, publicado no Diário da República, 2.ª série, n.º 201, de 16 de Outubro de 2009.
 

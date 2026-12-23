@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -332,7 +334,7 @@ g) Três advertências escritas;
 
 2 - Os estudantes que se encontrem em situação referida no número anterior, poderão candidatar-se de novo ao alojamento, em igualdade de circunstâncias com os candidatos que concorrem pela primeira vez.
 
-###### Artigo 29.º — Saída da Residência
+###### Artigo 29.º — [nome]
 
 1 - No final do ano letivo, o residente deve desocupar inteiramente o aposento que lhe foi destinado.
 

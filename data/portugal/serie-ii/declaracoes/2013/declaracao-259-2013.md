@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132161:por
 title: Declaração n.º 259/2013
 short_title: null
-summary: Louvor pelos serviços prestados pelo tenente-coronel Armando José Soares da Costa nesta Autoridade
+summary: Louvor pelos serviços prestados pelo tenente-coronel [nome] nesta Autoridade
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,15 +84,15 @@ validation:
 
 # Declaração n.º 259/2013
 
-Considerando que Armando José Soares da Costa, Tenente-Coronel da Guarda Nacional Republicana desempenhou de 16 de agosto de 2010 a 5 de março de 2012, em comissão de serviço na Autoridade de Segurança Alimentar e Económica (ASAE), em regime de acumulação de funções, os cargos de Chefe de Divisão de Análise e Pesquisa de Informações e de Chefe da Unidade Central de Investigação e Fiscalização, tendo sido elaborado, em resultado do seu desempenho, um Louvor pelo Inspetor-Geral à data do exercício das citadas funções, Dr. António Nunes;
+Considerando que [nome], Tenente-Coronel da Guarda Nacional Republicana desempenhou de 16 de agosto de 2010 a 5 de março de 2012, em comissão de serviço na Autoridade de Segurança Alimentar e Económica (ASAE), em regime de acumulação de funções, os cargos de Chefe de Divisão de Análise e Pesquisa de Informações e de Chefe da Unidade Central de Investigação e Fiscalização, tendo sido elaborado, em resultado do seu desempenho, um Louvor pelo Inspetor-Geral à data do exercício das citadas funções, Dr. [nome];
 
 Considerando que se tornou necessário submeter o mencionado Louvor à apreciação de outros órgãos da administração pública, e que por razões de pendência documental, o mesmo não foi posteriormente enviado para publicação em Diário República;
 
-Reconhece-se, que importa tornar agora público o merecido Louvor, pelos serviços prestados pelo Tenente-Coronel Armando José Soares da Costa nesta Autoridade.
+Reconhece-se, que importa tornar agora público o merecido Louvor, pelos serviços prestados pelo Tenente-Coronel [nome] nesta Autoridade.
 
 «Louvor
 
-O Tenente-Coronel Armando José Soares da Costa demonstrou elevado nível de profissionalismo enquanto esteve ao serviço da ASAE, mormente pelas funções desempenhadas na qualidade de Inspetor Chefe da Unidade Central de Investigação e Fiscalização, destacando-se nas ações de combate ao jogo ilícito, abate clandestino, à usurpação de direitos de autor, contrafação e uso ilegal de marca.
+O Tenente-Coronel [nome] demonstrou elevado nível de profissionalismo enquanto esteve ao serviço da ASAE, mormente pelas funções desempenhadas na qualidade de Inspetor Chefe da Unidade Central de Investigação e Fiscalização, destacando-se nas ações de combate ao jogo ilícito, abate clandestino, à usurpação de direitos de autor, contrafação e uso ilegal de marca.
 
 Designado em comissão de serviço em agosto de 2010 à Guarda Nacional Republicana, para o desempenho de funções na área das informações, ao nível Direção da Autoridade de Segurança Alimentar e Económica, soube com inegável competência, mesmo quando acumulou diversos cargos de dirigentes, transmitir os vastos conhecimentos que detêm na área da segurança pública, seja ao nível da investigação seja ao nível das intervenções táticas, logrando conciliar, uma vez mais, estas novas e exigentes funções com as atividades que já vinha desenvolvendo, tendo superado os desafios com que se deparou.
 

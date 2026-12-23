@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1107/2001
 
-Deliberação n.º 1107/2001. - Considerando que o INFARMED em 15 de Maio de 2001 fez deslocar uma equipa de inspectores às instalações da sociedade Laboratórios Lencart de Produtos Farmacêuticos, Lda., sita no Parque Industrial Piloto de Celeirós, em Braga;
+Deliberação n.º 1107/2001. - Considerando que o INFARMED em 15 de Maio de 2001 fez deslocar uma equipa de inspectores às instalações da sociedade Laboratórios [nome] de Produtos Farmacêuticos, Lda., sita no Parque Industrial Piloto de Celeirós, em Braga;
 
 Considerando que no decurso da inspecção foram detectadas irregularidades que se prendem com a existência de instalações degradadas, sujas, com infiltrações de humidade e fungos e poças de água no chão, nas quais se procedia ao fabrico de medicamentos e fraccionamento de matérias-primas, tendo-se detectado algum material de embalagem e matérias-primas ensopadas de água;
 
@@ -106,13 +108,13 @@ Considerando que os medicamentos eram fabricados sem controlo de qualidade, em c
 
 Considerando que não existe um responsável pelo controlo de qualidade nem pelo controlo de produção;
 
-Considerando que a sociedade Laboratórios Lencart de Produtos Farmacêuticos, Lda., se encontra em clara violação do preceituado no [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, no que respeita à produção de medicamentos e às normas aprovadas pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro (Guia para o Bom Fabrico de Medicamentos);
+Considerando que a sociedade Laboratórios [nome] de Produtos Farmacêuticos, Lda., se encontra em clara violação do preceituado no [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, no que respeita à produção de medicamentos e às normas aprovadas pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro (Guia para o Bom Fabrico de Medicamentos);
 
-Considerando que em face das graves situações detectadas e em virtude das instalações da referida sociedade Lencart não terem condições para o fabrico de medicamentos, a acção de inspecção, realizada no dia 15 de Maio de 2001, culminou com o encerramento das instalações da sociedade Laboratórios Lencart de Produtos Farmacêuticos, Lda.:
+Considerando que em face das graves situações detectadas e em virtude das instalações da referida sociedade [nome] não terem condições para o fabrico de medicamentos, a acção de inspecção, realizada no dia 15 de Maio de 2001, culminou com o encerramento das instalações da sociedade Laboratórios [nome] de Produtos Farmacêuticos, Lda.:
 
-Assim, por razões de perigo para a saúde pública, em virtude do não cumprimento das obrigações legais para o exercício da actividade nomeadamente no que concerne ao [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e às normas do Guia para o Bom Fabrico de Medicamentos, aprovado pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos do artigo 15.º, n.os 1, alínea d), 5 e 6, do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera revogar as autorizações de introdução no mercado e ordenar a retirada do mercado de todos os medicamentos cujo titular é a sociedade Laboratórios Lencart de Produtos Farmacêuticos, Lda., que constam da lista em anexo à presente deliberação e que dela faz parte integrante.
+Assim, por razões de perigo para a saúde pública, em virtude do não cumprimento das obrigações legais para o exercício da actividade nomeadamente no que concerne ao [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, e às normas do Guia para o Bom Fabrico de Medicamentos, aprovado pela [Portaria n.º 42/92](https://diariodarepublica.pt/dr/detalhe/portaria/42-1992-143325), de 23 de Janeiro, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e nos termos do artigo 15.º, n.os 1, alínea d), 5 e 6, do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera revogar as autorizações de introdução no mercado e ordenar a retirada do mercado de todos os medicamentos cujo titular é a sociedade Laboratórios [nome] de Produtos Farmacêuticos, Lda., que constam da lista em anexo à presente deliberação e que dela faz parte integrante.
 
-A presente deliberação deve ser notificada à sociedade Laboratórios Lencart de Produtos Farmacêuticos, Lda.
+A presente deliberação deve ser notificada à sociedade Laboratórios [nome] de Produtos Farmacêuticos, Lda.
 
 31 de Maio de 2001. - O Conselho de Administração: Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.
 
@@ -126,16 +128,16 @@ Bismunesia ... Comprimido ... (0,07+0,035) mg ... Blister de 3 unidades ... 9519
 
 Fiel-Lax ... Comprimido ... Associação ... Blister de 20 unidades ... 9849000
 
-Pomada Santa Luzia ... Pomada ... Associação ... Bisnaga de 12 g ... 2100592
+Pomada Santa Luzia ... Pomada ... Associação ... Bisnaga de 12 g ... [número]
 
-Rebuçados Metílicos ... Pastilha ... Associação ... Blister de 20 unidades ... 2100691
+[nome] ... Pastilha ... Associação ... Blister de 20 unidades ... [número]
 
 Sais de Frutos ... Pó oral ... Associação ... Frasco de 200 g ... 2100899
 
-Suporol ... Solução cutânea ... (100+300+200) mg/g ... Frasco de 90 ml ... 2101590
+Suporol ... Solução cutânea ... (100+300+200) mg/g ... Frasco de 90 ml ... [número]
 
-Vermifugo Lencart ... Pó cutâneo ... 25 mg+50 mg ... Saqueta de 2 unidades ... 9849307
+[nome] ... Pó cutâneo ... 25 mg+50 mg ... Saqueta de 2 unidades ... [número]
 
-Vermifugo Lencart ... Pó cutâneo ... 25 mg+50 mg ... Saqueta de 6 unidades ... 9849315
+[nome] ... Pó cutâneo ... 25 mg+50 mg ... Saqueta de 6 unidades ... [número]
 
-Vermifugo Lencart ... Pó cutâneo ... 25 mg+50 mg ... Saqueta de 12 unidades ... 9849232
+[nome] ... Pó cutâneo ... 25 mg+50 mg ... Saqueta de 12 unidades ... [número]

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 796/2005 (2.ª série)
 
-Portaria n.º 796/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao 561995, cabo US Nuno Miguel Rodrigues Soares Almeida André constante da relação adjunta desta portaria da qual faz parte integrante.
+Portaria n.º 796/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade ao [número], cabo US [nome] constante da relação adjunta desta portaria da qual faz parte integrante.
 
 22 de Julho de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
@@ -90,4 +92,4 @@ Medalha de cobre de coragem, abnegação e humanidade
 
 Nome ... Serviços prestados
 
-561995, cabo US Nuno Miguel Rodrigues Soares Almeida André. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada em 27 de Outubro de 2004 na praia do Tonel onde, na sequência do encalhe e posterior naufrágio da embarcação de pesca Sinamar, a tripulação do helicóptero Lynx 19202 do NRP Álvares Cabral, da qual o 561995, cabo US Nuno Miguel Rodrigues Soares Almeida André, é mergulhador-recuperador, foi chamada a recuperar o corpo de um malogrado pescador da aludida embarcação que se encontrava enleado em redes de pesca numa enseada muito confinada e alcantilada, tendo essa operação sido efectuado debaixo de condições meteorológicas e de mar muito adversas que conferiram à recuperação um muito elevado risco, conseguindo o 561995, cabo US Nuno Miguel Rodrigues Soares Almeida André, com risco da própria vida, resgatar o corpo às águas revoltas, constituindo esta acção um importante serviço na salvação de náufragos.
+[número], cabo US [nome]. ... Pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada em 27 de Outubro de 2004 na praia do Tonel onde, na sequência do encalhe e posterior naufrágio da embarcação de pesca Sinamar, a tripulação do helicóptero Lynx [número] do NRP [nome], da qual o [número], cabo US [nome], é mergulhador-recuperador, foi chamada a recuperar o corpo de um malogrado pescador da aludida embarcação que se encontrava enleado em redes de pesca numa enseada muito confinada e alcantilada, tendo essa operação sido efectuado debaixo de condições meteorológicas e de mar muito adversas que conferiram à recuperação um muito elevado risco, conseguindo o [número], cabo US [nome], com risco da própria vida, resgatar o corpo às águas revoltas, constituindo esta acção um importante serviço na salvação de náufragos.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2901715:por
 title: Portaria n.º 394/2007
 short_title: null
-summary: Promoção ao posto de tenente-coronel do MAJ Q PILAV 070818-G, António Manuel de Sousa Sampaio
+summary: Promoção ao posto de tenente-coronel do MAJ Q PILAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PILAV:
 
 Tenente-coronel:
 
-MAJ Q PILAV 070818-G, António Manuel de Sousa Sampaio, BA 1.
+MAJ Q PILAV [número], [nome], BA 1.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV 038685-F, Jorge Esteves Pereira Nunes dos Santos, verificada em 12 de Janeiro de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR PILAV [número], [nome], verificada em 12 de Janeiro de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 12 de Janeiro de 2007.
 

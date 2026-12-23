@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1075/2005
 
-Deliberação n.º 1075/2005. - O conselho directivo, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e 35.º, n.º 2, do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no licenciado António Maximino Gomes de Oliveira para, no âmbito das atribuições que incumbem ao Departamento de Gestão Administrativa e Financeira, que dirige:
+Deliberação n.º 1075/2005. - O conselho directivo, nos termos e ao abrigo do disposto nos artigos 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e 35.º, n.º 2, do Código do Procedimento Administrativo, e sem prejuízo do direito de avocação, delibera delegar competências no licenciado [nome] para, no âmbito das atribuições que incumbem ao Departamento de Gestão Administrativa e Financeira, que dirige:
 
 a) Assinar a correspondência e o expediente necessários ao bom funcionamento dos serviços em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e dos demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e aos organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Edital n.º 480/2005 (2.ª série) - AP. - Desafectação do domínio público municipal, de uma parcela de terreno, com a área de 19 m2, sita na Avenida da Liberdade, em Albufeira. - Desidério Jorge da Silva, presidente da Câmara Municipal de Albufeira:
 
-Faz saber, de acordo com o disposto na alínea v) do n.º 1 do artigo 68.º, conjugado com o artigo 91.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Albufeira, em sessão ordinária realizada no dia 30 de Junho de 2005, mediante proposta da Câmara Municipal de Albufeira, aprovou a desafectação do domínio público municipal, de uma parcela de terreno, com a área de 19 m2, sita na Avenida da Liberdade, em Albufeira, que confronta do norte com o Largo do Poço Novo, do sul com Corcovada - Indústria Turística, S. A., do nascente com a Avenida da Liberdade e do poente com a Travessa da Liberdade, destinado à formalização de escritura de compra e venda com Adelino Ribeiro e José Jesus Cabrita, devidamente identificada na planta que se anexa.
+Faz saber, de acordo com o disposto na alínea v) do n.º 1 do artigo 68.º, conjugado com o artigo 91.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que lhe foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, que a Assembleia Municipal de Albufeira, em sessão ordinária realizada no dia 30 de Junho de 2005, mediante proposta da Câmara Municipal de Albufeira, aprovou a desafectação do domínio público municipal, de uma parcela de terreno, com a área de 19 m2, sita na Avenida da Liberdade, em Albufeira, que confronta do norte com o Largo do Poço Novo, do sul com Corcovada - Indústria Turística, S. A., do nascente com a Avenida da Liberdade e do poente com a Travessa da Liberdade, destinado à formalização de escritura de compra e venda com [nome], devidamente identificada na planta que se anexa.
 
 Para constar e devidos efeitos se publica este e outros de igual teor que vão ser afixados nos locais do costume, publicado no boletim mensal Informação Municipal da Câmara Municipal de Albufeira, nos jornais locais e na 2.ª série do Diário da República.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2271393:por
 title: Deliberação n.º 17/2007
 short_title: null
-summary: Nomeação do Dr. Victor Manuel Paz Silva como director do serviço de medicina interna
+summary: Nomeação do Dr. [nome] como director do serviço de medicina interna
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 17/2007
 
-Por deliberação do conselho de administração de 24 de Novembro de 2006, foi o assistente graduado de medicina interna Dr. Victor Manuel Paz Silva, do quadro de pessoal deste Hospital, nomeado director do serviço de medicina interna, de acordo com o n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), sob proposta fundamentada do directo clínico, com efeitos a partir de 24 de Novembro de 2006.
+Por deliberação do conselho de administração de 24 de Novembro de 2006, foi o assistente graduado de medicina interna Dr. [nome], do quadro de pessoal deste Hospital, nomeado director do serviço de medicina interna, de acordo com o n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), sob proposta fundamentada do directo clínico, com efeitos a partir de 24 de Novembro de 2006.
 
 18 de Dezembro de 2006. - O Presidente do Conselho de Administração, Amílcar Salomão Pires Salgado.

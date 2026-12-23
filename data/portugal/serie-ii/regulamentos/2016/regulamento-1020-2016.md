@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,11 +240,11 @@ d) Alunos do Ensino Básico ou Secundário com necessidades educativas especiais
 
 O Município de Boticas assegurará o financiamento do Transporte escolar nas seguintes situações:
 
-1 - Alunos do Pré-Escolar, 1.º, 2.º e 3.º ciclos e que residam a mais de 3 km do Agrupamento de Escolas Gomes Monteiro;
+1 - Alunos do Pré-Escolar, 1.º, 2.º e 3.º ciclos e que residam a mais de 3 km do Agrupamento de Escolas [nome];
 
 2 - Alunos que frequentem escolas fora da área de residência, em função dos anos de escolaridade, nomeadamente e 10.º, 11.º , 12.º e Cursos Técnicos Superiores Profissionais, nos termos do Plano de Transporte anualmente aprovado;
 
-3 - Alunos que frequentem o Agrupamento de Escolas Gomes Monteiro cuja distância é inferior à prevista no n.º 1 do artigo 5.º, mas que relativamente ao qual o percurso a efetuar a pé seja considerado de perigosidade elevada;
+3 - Alunos que frequentem o Agrupamento de Escolas [nome] cuja distância é inferior à prevista no n.º 1 do artigo 5.º, mas que relativamente ao qual o percurso a efetuar a pé seja considerado de perigosidade elevada;
 
 ###### Artigo 6.º — Financiamento
 
@@ -294,7 +296,7 @@ Constituem obrigações do Município no âmbito do Transporte Escolar:
 
 Organizar e executar, anualmente, o Plano de Transportes Escolares, conjugando a procura verificada em cada ano letivo com os horários de funcionamento dos estabelecimentos de ensino, com a rede de transportes públicos e planos de transportes aprovados para ao Concelho;
 
-###### Artigo 11.º — Obrigações dos Agrupamentos de Escolas Gomes Monteiro
+###### Artigo 11.º — Obrigações dos Agrupamentos de Escolas [nome]
 
 Constituem obrigações dos estabelecimentos de ensino:
 

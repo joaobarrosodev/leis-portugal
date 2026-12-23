@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,13 +164,13 @@ g) Publicações e documentos que facilitem a formação de um juízo sobre as a
 
 10 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - Doutora Rosa Maria Cabral Salgado da Cunha Fernandes, professora-coordenadora da Escola Superior Agrária do Instituto Politécnico de Beja.
+Presidente - Doutora [nome], professora-coordenadora da Escola Superior Agrária do Instituto Politécnico de Beja.
 
 Vogais:
 
-Doutor João da Silva Boavida Canada, professor-coordenador da Escola Superior Agrária do Instituto Politécnico de Beja.
+Doutor [nome], professor-coordenador da Escola Superior Agrária do Instituto Politécnico de Beja.
 
-Dr.ª Olga Maria Reis Pacheco de Amaral, professora-adjunta da Escola Superior Agrária do Instituto Politécnico de Beja.
+Dr.ª [nome], professora-adjunta da Escola Superior Agrária do Instituto Politécnico de Beja.
 
 11 - Da decisão do júri não cabe recurso, salvo no caso de vício de forma.
 

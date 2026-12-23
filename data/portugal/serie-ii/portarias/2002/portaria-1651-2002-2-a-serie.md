@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1651/2002 (2.ª série)
 
-Portaria n.º 1651/2002 (2.ª série). - Considerando que o licenciado José Guilherme Ribeiro Graça, técnico superior principal do quadro da Direcção-Geral de Transportes Terrestres, do Ministério das Obras Públicas, Transportes e Habitação, a exercer funções dirigentes como chefe de divisão, reúne os requisitos legais para acesso à categoria de assessor principal, da carreira técnica superior, e requereu a criação do lugar ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
+Portaria n.º 1651/2002 (2.ª série). - Considerando que o licenciado [nome], técnico superior principal do quadro da Direcção-Geral de Transportes Terrestres, do Ministério das Obras Públicas, Transportes e Habitação, a exercer funções dirigentes como chefe de divisão, reúne os requisitos legais para acesso à categoria de assessor principal, da carreira técnica superior, e requereu a criação do lugar ao abrigo do n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

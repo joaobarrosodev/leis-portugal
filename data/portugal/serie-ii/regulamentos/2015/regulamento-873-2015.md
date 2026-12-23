@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72939432:por
 title: Regulamento n.º 873/2015
 short_title: null
-summary: Publicação do Regulamento Municipal do "Programa Macedo Educar"
+summary: Publicação do Regulamento Municipal do "Programa [nome]"
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 873/2015
 
-Manuel Duarte Fernandes Moreno, presidente da câmara municipal de Macedo de Cavaleiros, para os efeitos do disposto no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (CPA), torna público que a câmara municipal, na sua reunião ordinária realizada no dia 02 de novembro de 2015, ao abrigo da competência que lhe confere a alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e a assembleia municipal, na sua sessão ordinária realizada no dia 27 de novembro de 2015, ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, depois de submetido a consulta pública, com respetiva publicação do [Aviso n.º 10066/2015](https://diariodarepublica.pt/dr/detalhe/aviso/10066-2015-70179104), no Diário da República, 2.ª série, N.º 172, de 3 de setembro, aprovaram o Regulamento Municipal do "Programa Macedo Educar".
+Manuel Duarte Fernandes Moreno, presidente da câmara municipal de Macedo de Cavaleiros, para os efeitos do disposto no artigo 139.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro (CPA), torna público que a câmara municipal, na sua reunião ordinária realizada no dia 02 de novembro de 2015, ao abrigo da competência que lhe confere a alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e a assembleia municipal, na sua sessão ordinária realizada no dia 27 de novembro de 2015, ao abrigo do disposto na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, depois de submetido a consulta pública, com respetiva publicação do [Aviso n.º 10066/2015](https://diariodarepublica.pt/dr/detalhe/aviso/10066-2015-70179104), no Diário da República, 2.ª série, N.º 172, de 3 de setembro, aprovaram o Regulamento Municipal do "Programa [nome]".
 
 Mais se torna público que pode ser consultado na página institucional da câmara municipal, em www.cm-macedodecavaleiros.pt.
 
@@ -112,7 +114,7 @@ O Regulamento Municipal entra em vigor nos termos previstos no artigo 139.º do 
 
 4 de dezembro de 2015. - O Presidente da Câmara Municipal, Manuel Duarte Fernandes Moreno.
 
-Regulamento Municipal do "Programa Macedo Educar"
+Regulamento Municipal do "Programa [nome]"
 
 Preâmbulo
 
@@ -120,7 +122,7 @@ Aos municípios é atribuída a salvaguarda dos interesses próprios das respeti
 
 Neste contexto, um dos membros importantes da comunidade educativa, é o aluno. Este, como consta do Estatuto do Aluno e Ética Escolar, tem direito a ver reconhecidos e valorizados o mérito, a dedicação, a assiduidade e o esforço no trabalho e no desempenho escolar e ser estimulado nesse sentido, usufruindo para o efeito, de prémios ou apoios e meios complementares que reconheçam e distingam o mérito, bem como a beneficiar, no âmbito dos serviços de ação social escolar, de um sistema de apoios que lhe permitam superar ou compensar as carências do tipo sociofamiliar, económico ou cultural que dificultem o acesso à escola ou o processo educativo.
 
-Assim, tendo em conta as competências da Câmara Municipal no domínio da ação social escolar, é elaborado o regulamento do programa "Macedo Educar", no qual se consagra a oferta de manuais escolares a todos os alunos do 1.º Ciclo do Ensino Básico e a eventualidade de complementar, em casos excecionais, o apoio que o Estado já atribui, para esse efeito, aos alunos integrados no 1.º e 2.º escalão do 2.º, 3.º Ciclos do Ensino Básico e do Ensino Secundário. É instituído o prémio de mérito para os dois alunos com a melhor média na classificação final de cada Ciclo do Ensino Básico e do Ensino Secundário, bem como a atribuição de bolsas de estudo aos alunos mais carenciados que ingressem ou frequentem o Ensino Superior.
+Assim, tendo em conta as competências da Câmara Municipal no domínio da ação social escolar, é elaborado o regulamento do programa "[nome]", no qual se consagra a oferta de manuais escolares a todos os alunos do 1.º Ciclo do Ensino Básico e a eventualidade de complementar, em casos excecionais, o apoio que o Estado já atribui, para esse efeito, aos alunos integrados no 1.º e 2.º escalão do 2.º, 3.º Ciclos do Ensino Básico e do Ensino Secundário. É instituído o prémio de mérito para os dois alunos com a melhor média na classificação final de cada Ciclo do Ensino Básico e do Ensino Secundário, bem como a atribuição de bolsas de estudo aos alunos mais carenciados que ingressem ou frequentem o Ensino Superior.
 
 São ainda transpostas para este regulamento, por questões de sistematização e coerência, as normas relativas ao transporte escolar, ao apoio económico para aquisição de material escolar, à alimentação, às Atividades da Componente de Apoio à Família, às Atividades de Animação e de Apoio à Família e às Atividades de Tempos Livres.
 
@@ -668,7 +670,7 @@ O presente regulamento revoga, expressamente:
 
 2 - Os números 1 e 4 do artigo 71.º referentes aos preços insertos na Tabela de Taxas anexa ao Regulamento de Taxas e Outras Receitas Municipais em vigor no Município de Macedo de Cavaleiros.
 
-3 - O Regulamento Interno da Ludoteca Salta Pocinhas, aprovado em 2008-11-10, pela Câmara Municipal e em 2008-12-30, pela Assembleia Municipal.
+3 - O Regulamento Interno da [nome], aprovado em 2008-11-10, pela Câmara Municipal e em 2008-12-30, pela Assembleia Municipal.
 
 ###### Artigo 57.º — Entrada em vigor
 

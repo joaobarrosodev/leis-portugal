@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por diuturnidade ao posto de primeiro-tenente, em conformidade com o previsto na alínea d) do artigo 216.º do mesmo estatuto, os segundos-tenentes da classe de Técnicos Superiores Navais:
 
-913889, Luís Miguel Nunes da Glória Manuel;
+[número], [nome];
 
-804396, Gil Salvador Peso;
+[número], [nome];
 
-905789, João Miguel Louro Marques;
+[número], [nome];
 
-9100401, Mara Lisa Miranda Saramago;
+[número], [nome];
 
-9102400, João Carlos Monteiro Gomes Nobre Rodrigues;
+[número], [nome];
 
-9101505, Sara Sofia Matias Reino;
+[número], [nome];
 
-9102405, Luís Alexandre do Carmo Cabrita Branco;
+[número], [nome];
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de setembro de 2013, data a partir da qual lhes conta a respetiva antiguidade, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto. As promoções são efetuadas ao abrigo da faculdade prevista no n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfação de necessidades de caráter operacional da Marinha, designadamente de desempenho de funções de chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional. Após efetuadas as promoções, continuará a existir uma carência de 28,45 % de efetivos no posto de primeiro-tenente. As promoções produzem efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocados na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9100604 primeiro-tenente da classe de Técnicos Superiores Navais Rui Pedro Gonçalves de Deus.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] primeiro-tenente da classe de Técnicos Superiores Navais [nome].
 
 23-10-2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

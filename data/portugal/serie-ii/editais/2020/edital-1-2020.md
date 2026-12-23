@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,15 +232,15 @@ Presidente: Reitor da Universidade de Lisboa
 
 Vogais:
 
-Doutor Jorge Manuel Vala Salvador, Investigador Coordenador do Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutor [nome], Investigador Coordenador do Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutora Maria Luísa Soares Almeida Pedroso de Lima, Professora Catedrática do ISCTE-IUL - Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa;
+Doutora [nome], Professora Catedrática do ISCTE-IUL - Instituto Superior de Ciências do Trabalho e da Empresa - Instituto Universitário de Lisboa;
 
-Doutora Teresa Maria Freitas Teixeira de Morais Garcia Marques, Professora Catedrática do ISPA - Instituto Universitário de Ciências Psicológicas, Sociais e da Vida;
+Doutora [nome], Professora Catedrática do ISPA - Instituto Universitário de Ciências Psicológicas, Sociais e da Vida;
 
-Doutora Ana Cristina Monteiro Quelhas, Professora Catedrática do ISPA - Instituto Universitário de Ciências Psicológicas, Sociais e da Vida;
+Doutora [nome], Professora Catedrática do ISPA - Instituto Universitário de Ciências Psicológicas, Sociais e da Vida;
 
-Doutor Óscar Filipe Coelho Neves Gonçalves, Professor Catedrático da Escola de Psicologia da Universidade do Minho.
+Doutor [nome], Professor Catedrático da Escola de Psicologia da Universidade do Minho.
 
 9 de dezembro de 2019. - O Diretor, Prof. Doutor Luís Curral.
 

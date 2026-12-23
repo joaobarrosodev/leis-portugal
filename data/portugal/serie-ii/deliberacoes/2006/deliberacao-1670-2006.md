@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ O curso destina-se a transmitir conhecimentos fundamentais nas áreas da sociolo
 
 Coordenação
 
-A comissão científica da pós-graduação é composta pelo Prof. Doutor Paulo Pereira de Almeida e pelo Prof. Doutor Marinús Pires de Lima. O Prof. Doutor Paulo Pereira de Almeida é ainda o coordenador científico da pós-graduação.
+A comissão científica da pós-graduação é composta pelo Prof. [nome] e pelo Prof. [nome]. O Prof. [nome] é ainda o coordenador científico da pós-graduação.
 
 4.º
 

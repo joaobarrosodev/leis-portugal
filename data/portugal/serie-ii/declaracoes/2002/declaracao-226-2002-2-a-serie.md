@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,8 +74,8 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:117246266:por
-  label: Declarada a extinção da Fundação Frédéric Velge reconhecida pela presente declaração, pelo(a) Despacho n.º 11720/2018
-    - Diário da República n.º 236/2018, Série II de 2018-12-07
+  label: Declarada a extinção da Fundação [nome] reconhecida pela presente declaração, pelo(a) Despacho n.º 11720/2018 - Diário
+    da República n.º 236/2018, Série II de 2018-12-07
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/11720-2018-117246266
   date: '2018-12-07'
 - type: cites
@@ -96,6 +98,6 @@ validation:
 
 # Declaração n.º 226/2002 (2.ª série)
 
-Declaração n.º 226/2002 (2.ª série). - O Primeiro-Ministro, por despacho de 15 de Junho de 2002, ao abrigo do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, declarou de utilidade pública a Fundação Frederic Velge, com sede em Lousal, Azinheira dos Barros, Grândola.
+Declaração n.º 226/2002 (2.ª série). - O Primeiro-Ministro, por despacho de 15 de Junho de 2002, ao abrigo do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, declarou de utilidade pública a Fundação [nome], com sede em Lousal, Azinheira dos Barros, Grândola.
 
 8 de Julho de 2002. - O Secretário-Geral, José M. Sousa Rego.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,83 +102,83 @@ validation:
 
 Deliberação n.º 1864/2003. - Delegação de competências. - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho delega nos directores de serviços, delegados-coordenadores, delegados e subdelegados a seguir indicados, com a faculdade de subdelegação, e sem prejuízo do poder de avocação, as competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, especificadas no n.º 1, no âmbito das respectivas unidades orgânicas:
 
-Director de serviços de Apoio à Gestão - Luís Eduardo Minga Jerónimo;
+Director de serviços de Apoio à Gestão - [nome];
 
-Directora de serviços de Desenvolvimento e Avaliação de Programas - Angélica da Graça Miguel;
+Directora de serviços de Desenvolvimento e Avaliação de Programas - [nome];
 
-Directora de serviços de Prevenção de Riscos Profissionais - Maria Alice Coelho da Costa Rodrigues;
+Directora de serviços de Prevenção de Riscos Profissionais - [nome];
 
-Delegado-coordenador de Lisboa - António Norberto Rodrigues;
+Delegado-coordenador de Lisboa - [nome];
 
-Delegado-coordenador do Porto - Aurélio Paulino Pereira;
+Delegado-coordenador do Porto - [nome];
 
-Delegado em Almada - Mário Rui Almeida e Costa;
+Delegado em Almada - [nome];
 
-Delegado em Aveiro - Mário José Dias dos Santos;
+Delegado em Aveiro - [nome];
 
-Delegado em Beja - Carlos Manuel da Fonseca Graça;
+Delegado em Beja - [nome];
 
-Delegado em Braga - Manuel Jacinto de Carvalho Nunes de Sá;
+Delegado em Braga - [nome];
 
-Delegado em Bragança - Rui Manuel Arrifana Rodrigues Pereira;
+Delegado em Bragança - [nome];
 
-Delegada em Coimbra - Maria Amália de Carvalho Barreira Alves Correia;
+Delegada em Coimbra - [nome];
 
-Delegado na Covilhã - José Afonso Nogueira Ayres de Sá;
+Delegado na Covilhã - [nome];
 
-Delegada em Évora - Ana Isabel Respeita Canejo Machado;
+Delegada em Évora - [nome];
 
-Delegada em Faro - Eduarda Cristina Correia Canelas;
+Delegada em Faro - [nome];
 
-Delegado na Guarda - João Luís de Figueiredo Monteiro;
+Delegado na Guarda - [nome];
 
-Delegado em Guimarães - António da Silva Pereira;
+Delegado em Guimarães - [nome];
 
-Delegada em Leiria - Maria Ângela Camossa Coelho Paulo Neto;
+Delegada em Leiria - [nome];
 
-Delegada em Lisboa, área inspectiva - Maria Isabel Fonseca Monteiro Pinheiro de Lima;
+Delegada em Lisboa, área inspectiva - [nome];
 
-Delegada em Lisboa, área técnica - Maria Manuela Figueiredo Ferreira do Nascimento;
+Delegada em Lisboa, área técnica - [nome];
 
-Delegada em Portalegre - Maria Adelaide da Rosa Simeão Godinho Russo;
+Delegada em Portalegre - [nome];
 
-Delegado no Porto, área inspectiva - José Soares de Pina;
+Delegado no Porto, área inspectiva - [nome];
 
-Delegado no Porto, área técnica - Luís Manuel Marques de Almeida;
+Delegado no Porto, área técnica - [nome];
 
-Delegado em Santarém - Rui Manuel Ferreira Rodrigues Machado;
+Delegado em Santarém - [nome];
 
-Delegada em São João da Madeira - Vanda Lia de Oliveira Amado Caramelo;
+Delegada em São João da Madeira - [nome];
 
-Delegado em Setúbal - João dos Santos Rodrigues;
+Delegado em Setúbal - [nome];
 
-Delegado em Viana do Castelo - Luís Loureiro de Castro;
+Delegado em Viana do Castelo - [nome];
 
-Delegada em Vila Real - Susana Maria Rodrigues Duarte;
+Delegada em Vila Real - [nome];
 
-Delegada em Viseu - Domitília do Carmo Pires Carvalho Gomes;
+Delegada em Viseu - [nome];
 
-Subdelegada no Barreiro - Maria de Fátima Cameirão Ramalho Pisco;
+Subdelegada no Barreiro - [nome];
 
-Subdelegada nas Caldas da Rainha - Catarina do Anjo Ganhão Sardinha;
+Subdelegada nas Caldas da Rainha - [nome];
 
-Subdelegado em Castelo Branco - Joaquim Paulo Pintado Nunes;
+Subdelegado em Castelo Branco - [nome];
 
-Subdelegado na Figueira da Foz - João Alcino Gordo Dias;
+Subdelegado na Figueira da Foz - [nome];
 
-Subdelegado em Lamego - Joaquim José Jorge da Silva;
+Subdelegado em Lamego - [nome];
 
-Subdelegado em Penafiel - António das Neves Soares Ferreira;
+Subdelegado em Penafiel - [nome];
 
-Subdelegada em Portimão - Ana Maria Duarte Silva;
+Subdelegada em Portimão - [nome];
 
-Subdelegado em Tomar - Pedro Nuno Pimenta Braz;
+Subdelegado em Tomar - [nome];
 
-Subdelegada em Torres Vedras - Maria José dos Santos Vicente Madeira Tiago;
+Subdelegada em Torres Vedras - [nome];
 
-Subdelegada em Vila Franca de Xira - Esmeraldina Rita Ferro Péguinho;
+Subdelegada em Vila Franca de Xira - [nome];
 
-Subdelegada em Vila Nova de Famalicão - Maria da Conceição Ferreira Henriques.
+Subdelegada em Vila Nova de Famalicão - [nome].
 
 1 - Competências delegadas nos dirigentes acima referidos:
 
@@ -200,7 +202,7 @@ Subdelegada em Vila Nova de Famalicão - Maria da Conceição Ferreira Henriques
 
 1.10 - Gerir de forma eficaz e eficiente a utilização, manutenção e conversão dos equipamentos afectos ao respectivo serviço.
 
-2 - Para além das previstas no n.º 1, são também delegadas no director de serviços de Apoio à Gestão, Luís Eduardo Minga Jerónimo, com a faculdade de subdelegar, as seguintes competências próprias, igualmente constantes no mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
+2 - Para além das previstas no n.º 1, são também delegadas no director de serviços de Apoio à Gestão, [nome], com a faculdade de subdelegar, as seguintes competências próprias, igualmente constantes no mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 
 2.1 - Autorizar o exercício de funções a tempo parcial relativamente a funcionários que se encontrem na sua dependência funcional directa;
 
@@ -224,4 +226,4 @@ Subdelegada em Vila Nova de Famalicão - Maria da Conceição Ferreira Henriques
 
 8 - Ficam, desde já, ratificados todos os actos entretanto praticados em conformidade com a presente delegação de competências.
 
-14 de Novembro de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - Nuno Ângelo Rainho Ataíde das Neves, inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.
+14 de Novembro de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - [nome], inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.

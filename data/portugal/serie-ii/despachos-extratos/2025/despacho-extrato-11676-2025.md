@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 221/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Joao Paulo Nicodemos da Silva | 24/06/1984 |
-| Glaucio Alves de Sousa | 25/06/1998 |
-| Gabriel Jose Ferreira Trigo | 29/07/1979 |
-| João Augusto Batista | 13/06/1991 |
-| Evandro Martins Santos | 26/07/1984 |
-| Edna Santos Reis | 26/11/1967 |
-| Sidney Rogério Mariano Prolungatti | 14/04/1979 |
-| Zelinda da Silva Coelho | 07/12/1976 |
-| Dayana Silva de Oliveira Gonçalves | 23/09/1993 |
-| Oliver Junqueira Graça | 23/09/1992 |
-| Rafael da Silva Soares Melo | 23/02/1991 |
-| Franciane Silva Sousa de Carvalho | 06/10/1997 |
-| Nelson da Silva Teixeira Junior | 29/01/1978 |
-| Isaias Cunha | 26/09/1965 |
-| Noemia Alves de Araujo Cunha | 01/02/1974 |
-| Jose Canuto Leite Neto | 10/06/1991 |
-| Deivson Francelino Gomes | 30/04/1985 |
-| Victor Hugo Ramos Schiavi | 13/09/1989 |
-| Clarissa Machado Camara | 20/11/1987 |
-| Daniel Rogerio de Oliveira Chaparro | 16/07/1976 |
-| Rodrigo Marques Cordeiro | 11/12/1986 |
-| Estéfhani da Silva Ramos | 08/08/2002 |
-| Giúlia Karolina Lima Dias | 28/04/2002 |
-| Viviane Pereira do Nascimento | 12/06/1977 |
-| Jacira Carbonell Corrêa | 11/10/1985 |
-| Camila Pereira Marques | 10/09/1988 |
-| Gabriel Felipe Moura Donato | 20/07/1995 |
-| Tales Silveira da Silva | 29/03/1982 |
-| Marco Aurelio Ricardo | 01/01/1987 |
-| Igor do Nascimento | 23/01/1980 |
-| Alexandre Henrique Meneses Bertolino | 13/03/1994 |
-| Elaine Mendes Rezende | 30/05/1993 |
-| Gabriela Veras de Lima | 26/02/1995 |
-| Alex Sandro Pinheiro da Silva | 12/02/1983 |
-| Edson Pereira Malaquias | 06/08/1976 |
-| Euripedes Barsanulfo da Silva Galvão | 22/04/1968 |
-| Giselle de Saboia Caldonazzi | 25/07/1962 |
-| Gabriel Carvalho Beltrão | 27/11/1997 |
-| Raphaela Regina Rosa | 01/04/2000 |
-| Mariana de Assis Camargo Galvão | 09/12/1992 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

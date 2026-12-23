@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 771/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 25 de Fevereiro de 2000:
 
-Raquel Lucas Ramalho Reis, assistente administrativa do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 18 de Novembro, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 400, com efeitos a partir de 1 de Maio de 2000.
+[nome], assistente administrativa do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 18 de Novembro, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 400, com efeitos a partir de 1 de Maio de 2000.
 
-Paula Alexandra de Oliveira Monteiro, assistente administrativa, do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 400, com efeitos a partir de 1 de Maio de 2000.
+[nome], assistente administrativa, do quadro de pessoal deste Hospital - reclassificada, nos termos do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 400, com efeitos a partir de 1 de Maio de 2000.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

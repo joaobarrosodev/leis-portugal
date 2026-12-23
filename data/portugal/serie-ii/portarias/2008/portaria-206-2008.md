@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1920302:por
 title: Portaria n.º 206/2008
 short_title: null
-summary: O MDN concede a medalha dos serviços distintos ao TEN GEN Luís Nélson Pereira dos Santos
+summary: O MDN concede a medalha dos serviços distintos ao TEN [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ validation:
 
 # Portaria n.º 206/2008
 
-Louvo o tenente-general Luís Nelson Ferreira Dos Santos pela forma extraordinariamente competente, leal e empenhada como exerceu o cargo de Director do Instituto de Estudos Superiores Militares (IESM), desde 12 de Janeiro de 2007, no momento em que cessa funções por exigência do importante cargo que assumirá na estrutura superior do Exército.
+Louvo o tenente-general [nome] pela forma extraordinariamente competente, leal e empenhada como exerceu o cargo de Director do Instituto de Estudos Superiores Militares (IESM), desde 12 de Janeiro de 2007, no momento em que cessa funções por exigência do importante cargo que assumirá na estrutura superior do Exército.
 
-Pude testemunhar, ao longo deste ano, a excelência do desempenho do tenente-general Luís Nelson Ferreira dos Santos, a forma serena, diligente e muito determinada como abraçou a sua missão, colocando todo o seu saber e empenho em benefício do Instituto de Estudos Superiores Militares, como demonstra a intensa actividade leva a cabo durante este último ano e que sucintamente se descreve.
+Pude testemunhar, ao longo deste ano, a excelência do desempenho do tenente-general [nome], a forma serena, diligente e muito determinada como abraçou a sua missão, colocando todo o seu saber e empenho em benefício do Instituto de Estudos Superiores Militares, como demonstra a intensa actividade leva a cabo durante este último ano e que sucintamente se descreve.
 
 De facto, para além do conjunto muito diversificado de conferências regularmente proporcionadas pelo IESM, relevo, como exemplos da determinação do seu Director na prossecução dos objectivos definidos, a realização do "Seminário de Estratégia 2007 - A proliferação e o combate à proliferação de armas de destruição massiva", em 24/25 de Maio de 2007 e, bem assim, o "Curso de Estudos Africanos - State Building e Operações de Paz" realizado no passado mês de Setembro.
 
 Para além do interessante programa proporcionado a SS. Ex.ª o Presidente da República, por ocasião da sua primeira visita realizada ao IESM, em 2 de Maio de 2007, acresce ainda referir, a mais-valia e inovação que introduziu, dentre os outros cursos ministrados pelo IESM, por ter posto em funcionamento o 1.º curso de Estado-Maior Conjunto 2007-2008 iniciado no passado mês de Outubro.
 
-Soube assim, o tenente-general Luís Nelson Ferreira dos Santos interpretar as orientações recebidas, imprimindo um impulso essencial no recém-criado IESM, contribuindo decisivamente para a consolidação do seu funcionamento e notoriedade, em reafirmação do papel que cumpre a esse Instituto de Ensino Superior Militar junto da comunidade académica nacional.
+Soube assim, o tenente-general [nome] interpretar as orientações recebidas, imprimindo um impulso essencial no recém-criado IESM, contribuindo decisivamente para a consolidação do seu funcionamento e notoriedade, em reafirmação do papel que cumpre a esse Instituto de Ensino Superior Militar junto da comunidade académica nacional.
 
-A tudo isto, o tenente-general Luís Nelson Ferreira dos Santos acrescenta reconhecidas qualidades pessoais e de trato, elevado carácter, sentido de lealdade e correcção.
+A tudo isto, o tenente-general [nome] acrescenta reconhecidas qualidades pessoais e de trato, elevado carácter, sentido de lealdade e correcção.
 
-Pelo que antecede, é com grato prazer que manifesto o meu reconhecimento público pelos serviços prestados pelo tenente-general Luís Nelson Ferreira dos Santos ao Instituto de Estudos Superiores Militares e ao Ministério de Defesa Nacional, reveladores de elevada competência, extraordinário desempenho e relevantes qualidades pessoais, considerando que o valor dos serviços por si prestados devem ser considerados extraordinários, distintíssimos e relevantes, dos quais resultou honra e lustre para a Instituição Militar e para o Ministério Defesa Nacional.
+Pelo que antecede, é com grato prazer que manifesto o meu reconhecimento público pelos serviços prestados pelo tenente-general [nome] ao Instituto de Estudos Superiores Militares e ao Ministério de Defesa Nacional, reveladores de elevada competência, extraordinário desempenho e relevantes qualidades pessoais, considerando que o valor dos serviços por si prestados devem ser considerados extraordinários, distintíssimos e relevantes, dos quais resultou honra e lustre para a Instituição Militar e para o Ministério Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 13.º e 14.º do mesmo diploma, concedo a Medalha de Serviços Distintos - grau Ouro ao tenente-general Luís Nelson Ferreira dos Santos.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, atento o disposto nos artigos 13.º e 14.º do mesmo diploma, concedo a Medalha de Serviços Distintos - grau Ouro ao tenente-general [nome].
 
 3 de Dezembro de 2007. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

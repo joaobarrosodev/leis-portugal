@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ O conselho diretivo da Agência para a Integração Migrações e Asilo, I. P. (
 
 Assim, delibera o conselho diretivo da AIMA, I. P., proceder à distribuição das responsabilidades respeitantes aos diversos Departamentos, Direções e Unidades Orgânicas da AIMA, I. P., e à delegação de competências nos seus membros, nos termos dos números seguintes e ao abrigo do disposto nos artigos 44.º a 47.º, do Código do Procedimento Administrativo, conjugado com o artigo 21.º, n.º 1, alínea a), da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual e com o n.º 3 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho, sem prejuízo da faculdade de avocação:
 
-1 - Atribuir ao Vogal do conselho diretivo, José António Teixeira Pinheiro Moreira, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+1 - Atribuir ao Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Departamento de Administração Geral (DAG), sem prejuízo dos Pontos 1.2 e 1.2.1 da sua Estrutura Orgânica;
 
@@ -222,9 +224,9 @@ g) Autorizar, nos termos das disposições da Lei do Orçamento do Estado aplic�
 
 h) Autorizar, nos termos da Lei do Orçamento do Estado aplicável, em situações excecionais e devidamente fundamentadas e desde que demonstrada a impossibilidade de satisfação das necessidades por via de recursos próprios, a aquisição de serviços cujo objeto sejam estudos, pareceres, projetos, serviços de consultoria ou outros trabalhos especializados.
 
-4 - Nos casos de ausência, falta ou impedimento, o Vogal do conselho diretivo, José António Teixeira Pinheiro Moreira, é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
+4 - Nos casos de ausência, falta ou impedimento, o Vogal do conselho diretivo, [nome], é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
 
-5 - Atribuir à Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+5 - Atribuir à Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Direção de Serviços de Contratação Pública (DSCP);
 
@@ -264,11 +266,11 @@ r) Unidade de Proteção de Dados (UPD);
 
 s) Provedoria dos Utentes dos Serviços da AIMA (PROVEDORIA).
 
-6 - Atribuir à Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro, conjuntamente com a Vogal do conselho diretivo, Sónia Alexandra Gaspar Pereira, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas à seguinte unidade orgânica da AIMA, I. P.:
+6 - Atribuir à Vogal do conselho diretivo, [nome], conjuntamente com a Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas à seguinte unidade orgânica da AIMA, I. P.:
 
 a) Centro Nacional para o Asilo e Refugiados AIMA (CNAR AIMA).
 
-7 - Atribuir à Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro, conjuntamente com o Vogal do conselho diretivo, Nuno Manuel Lázaro Fonseca, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+7 - Atribuir à Vogal do conselho diretivo, [nome], conjuntamente com o Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT);
 
@@ -288,7 +290,7 @@ e) Assegurar o cumprimento das atribuições de natureza administrativa prevista
 
 i) A tramitação e decisão administrativa nos procedimentos de prorrogação de permanência, de concessão e de renovação de autorizações de residência, incluindo o reagrupamento familiar, a autorização de residência CPLP e o estatuto de residente de longa duração;
 
-ii) A instauração, tramitação e decisão administrativa nos procedimentos de afastamento coercivo, de readmissão e de retorno, incluindo proceder à indicação de um cidadão estrangeiro no SII UCFE ou no SIS, para efeitos de regresso e de recusa de entrada e de permanência;
+ii) A instauração, tramitação e decisão administrativa nos procedimentos de afastamento coercivo, de readmissão e de retorno, incluindo proceder à indicação de um cidadão estrangeiro no [nome] ou no SIS, para efeitos de regresso e de recusa de entrada e de permanência;
 
 iii) A concessão em território nacional de documentos de viagem para cidadãos estrangeiros, e, bem assim, visar os documentos de viagem emitidos em território nacional pelas missões diplomáticas, postos ou secções consulares dos cidadãos estrangeiros não residentes e autenticar listas de estudantes residentes no país para saída de território nacional em viagem escolar;
 
@@ -296,7 +298,7 @@ iv) A aplicação das coimas e sanções acessórias no âmbito dos processos de
 
 f) Assegurar o cumprimento das atribuições previstas na lei sobre o direito de livre circulação e residência dos cidadãos da União Europeia e dos seus familiares em território nacional ([Lei n.º 37/2006](https://diariodarepublica.pt/dr/detalhe/lei/37-2006-538604), de 9 de agosto, na sua redação atual), designadamente, a instauração, tramitação e decisão administrativa atinentes à emissão de certificado de residência permanente dos cidadãos da União Europeia e à concessão de cartão de residência de familiar do cidadão da União Europeia, nacional de Estado terceiro, incluindo cartão de residência permanente;
 
-g) Assegurar o cumprimento das atribuições previstas no Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, designadamente, a tramitação e decisão nos procedimentos de concessão de títulos de residência;
+g) Assegurar o cumprimento das atribuições previstas no Acordo sobre a [nome] Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, designadamente, a tramitação e decisão nos procedimentos de concessão de títulos de residência;
 
 h) Assegurar o cumprimento das atribuições previstas na lei sobre as condições e procedimentos de concessão de asilo ou proteção subsidiária e os estatutos de requerente de asilo, de refugiado e de proteção subsidiária ([Lei n.º 27/2008](https://diariodarepublica.pt/dr/detalhe/lei/27-2008-456263), de 30 de junho, na sua redação atual), designadamente, instruir e decidir o procedimento de concessão de asilo, de proteção subsidiária, incluindo decidir sobre a aceitação da análise dos pedidos e proceder à instrução dos processos de concessão, de determinação do Estado responsável pela análise dos respetivos pedidos e da transferência dos candidatos entre os Estados-Membros da União Europeia;
 
@@ -306,9 +308,9 @@ j) Assegurar o cumprimento das atribuições previstas no Tratado de Amizade, Co
 
 k) Assegurar o cumprimento das atribuições previstas na lei no âmbito de processos de nacionalidade portuguesa.
 
-9 - Nos casos de ausência, falta ou impedimento, a Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro, é substituída, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
+9 - Nos casos de ausência, falta ou impedimento, a Vogal do conselho diretivo, [nome], é substituída, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
 
-10 - Atribuir à Vogal do conselho diretivo, Sónia Alexandra Gaspar Pereira, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+10 - Atribuir à Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Departamento de Relações Internacionais e Cooperação (DRIC);
 
@@ -348,13 +350,13 @@ r) Direção de Planeamento, Estudos e Estatística (DPEE);
 
 s) Observatório das Migrações (OM).
 
-11 - Atribuir à Vogal do conselho diretivo, Sónia Alexandra Gaspar Pereira, conjuntamente com a Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas à seguinte unidade orgânica da AIMA, I. P.:
+11 - Atribuir à Vogal do conselho diretivo, [nome], conjuntamente com a Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas à seguinte unidade orgânica da AIMA, I. P.:
 
 a) Centro Nacional para o Asilo e Refugiados AIMA (CNAR AIMA).
 
-12 - Nos casos de ausência, falta ou impedimento, a Vogal do conselho diretivo, Sónia Alexandra Gaspar Pereira, é substituída, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
+12 - Nos casos de ausência, falta ou impedimento, a Vogal do conselho diretivo, [nome], é substituída, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
 
-13 - Atribuir ao Vogal do conselho diretivo, Nuno Manuel Lázaro Fonseca, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+13 - Atribuir ao Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Departamento de Sistemas de Informação (DSI);
 
@@ -408,13 +410,13 @@ y) Unidade de Design e Comunicação (UDC);
 
 z) Equipas multidisciplinares.
 
-14 - Atribuir ao Vogal do conselho diretivo, Nuno Manuel Lázaro Fonseca, conjuntamente com a Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro, os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
+14 - Atribuir ao Vogal do conselho diretivo, [nome], conjuntamente com a Vogal do conselho diretivo, [nome], os poderes necessários, com a faculdade de delegar e subdelegar, para a prática dos atos e a gestão das matérias atribuídas às seguintes unidades orgânicas da AIMA, I. P.:
 
 a) Direção de Serviços de Proteção de Dados, Auditoria e Prevenção da Corrupção (AUDIT);
 
 b) Unidade de Auditoria (UA).
 
-15 - Nos casos de ausência, falta ou impedimento, o Vogal do conselho diretivo, Nuno Manuel Lázaro Fonseca, é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
+15 - Nos casos de ausência, falta ou impedimento, o Vogal do conselho diretivo, [nome], é substituído, no exercício das competências ora delegadas, previstas nos números anteriores, por dois Vogais do conselho diretivo ou pelo Presidente do conselho diretivo.
 
 16 - São delegadas nos membros do conselho diretivo as seguintes competências comuns, a exercer de acordo com as áreas e serviços atrás delegados, sem prejuízo das competências previstas na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, nomeadamente no seu artigo 7.º e no respetivo anexo l:
 
@@ -428,9 +430,9 @@ d) Autorizar a inscrição e participação dos trabalhadores afetos às Unidade
 
 e) Autorizar no âmbito das áreas que superintende as informações de necessidade relativas à aquisição de bens e serviços;
 
-f) Aprovar as peças de procedimento da fase da formação de contratos, bem como as minutas de contrato das áreas que superintende em conjunto com a Vogal Ana de Oliveira e Silva de Oliveira Monteiro.
+f) Aprovar as peças de procedimento da fase da formação de contratos, bem como as minutas de contrato das áreas que superintende em conjunto com a Vogal [nome].
 
-17 - Nos casos de ausência, falta ou impedimento, o Presidente do conselho diretivo, Luís Filipe Loureiro Goes Pinheiro, é substituído, no exercício das suas competências pela Vogal do conselho diretivo, Ana de Oliveira e Silva de Oliveira Monteiro.
+17 - Nos casos de ausência, falta ou impedimento, o Presidente do conselho diretivo, [nome], é substituído, no exercício das suas competências pela Vogal do conselho diretivo, [nome].
 
 18 - A presente Deliberação produz efeitos a partir da data da sua assinatura, considerando-se ratificados, nos termos do artigo 164.º do Código do Procedimento Administrativo, todos os atos individualmente praticados desde o dia 29 de outubro de 2023, pelos membros do conselho diretivo, quer no âmbito das competências próprias do conselho diretivo quer no âmbito das competências ora delegadas.
 

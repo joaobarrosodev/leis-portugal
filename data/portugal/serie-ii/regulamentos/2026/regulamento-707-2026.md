@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -574,7 +576,7 @@ Locarno Film Festival
 
 International Film Festival Rotterdam
 
-Festival de San Sebastián
+Festival de [nome]
 
 Sundance Film Festival
 
@@ -584,9 +586,9 @@ Venice International Film Festival
 
 Grupo II
 
-Ann Arbor Film Festival
+[nome]
 
-Bafici - Buenos Aires Festival Internacional de Cine Independiente
+Bafici - [nome] Internacional de Cine Independiente
 
 Busan International Film Festival
 
@@ -618,15 +620,15 @@ Zinebi - Festival Internacional de Cine Documentary y Cortometraje de Bilbao
 
 Prémios
 
-Annie Awards
+[nome]
 
 BAFTA - British Academy Film Awards
 
 César du Cinéma
 
-European Animation Awards - Emile Awards
+European Animation Awards - [nome]
 
-Emmy Awards
+[nome]
 
 European Film Awards - EFA
 
@@ -634,13 +636,13 @@ Golden Globe Awards
 
 Oscar (Academy Awards)
 
-Premios Ariel
+[nome]
 
 Premios Goya
 
-Prémios Quirino
+[nome]
 
-Rose d’Or Awards
+[nome]
 
 Festivais Internacionais em Território Nacional
 
@@ -740,7 +742,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -770,7 +772,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Não foi condenado(a) por sentença transitada em julgado por algum dos seguintes crimes:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -820,7 +822,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou já ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -4608,9 +4610,9 @@ Outras Secções Competitivas ou não Competitivas - 2 000,00 €
 
 Festival International du Film d’Animation de Bruxelles - ANIMA
 
-Longas-Metragens ― Selection Officielle - Concurso - 5 000,00 €
+Longas-Metragens ― [nome] - Concurso - 5 000,00 €
 
-Curtas-Metragens ― Selection Officielle - Concurso - 2 500,00 €
+Curtas-Metragens ― [nome] - Concurso - 2 500,00 €
 
 Outras Secções Competitivas ou não Competitivas - 2 000,00 €
 
@@ -4642,29 +4644,29 @@ Longas-Metragens ― Generation - 7 000,00 €
 
 Longas-Metragens ― Fora de Competição - 10 000,00 €
 
-Series Market Selects - 7 000,00 €
+[nome] - 7 000,00 €
 
 Outras Secções Competitivas ou não Competitivas - 4 000,00 €
 
 Festival International du Film de Cannes
 
-Longas-Metragens ― Compétition - 40 000,00 €
+Longas-Metragens ― [nome] - 40 000,00 €
 
-Longas-Metragens ― Hors Compétition - 20 000,00 €
+Longas-Metragens ― [nome] - 20 000,00 €
 
-Curtas-Metragens ― Compétition - 9 000,00 €
+Curtas-Metragens ― [nome] - 9 000,00 €
 
-Longas-Metragens ― Un Certain Regard - 20 000,00 €
+Longas-Metragens ― [nome] - 20 000,00 €
 
 Longas-Metragens ― Quinzaine des Réalisateurs - 20 000,00 €
 
 Curtas-Metragens ― Quinzaine des Réalisateurs - 7 500,00 €
 
-Longas-Metragens ― Semaine Internationale de la Critique - 20 000,00 €
+Longas-Metragens ― [nome] - 20 000,00 €
 
-Curtas-Metragens ― Semaine Internationale de la Critique - 7 500,00 €
+Curtas-Metragens ― [nome] - 7 500,00 €
 
-Cinéfondation Seleccion (Competição para Filmes de Escolas) - 5 000,00 €
+[nome] (Competição para Filmes de Escolas) - 5 000,00 €
 
 Outras Secções Competitivas ou não Competitivas - 4 000,00 €
 
@@ -4672,7 +4674,7 @@ Cannes Series - 5 000,00 €
 
 Festival International du Court Métrage de Clermont-Ferrand
 
-Compétition - 5 000,00 €
+[nome] - 5 000,00 €
 
 Outras Secções Competitivas ou não Competitivas - 2 000,00 €
 
@@ -4686,7 +4688,7 @@ Locarno Film Festival
 
 Longas-Metragens ― Concorso Internazionale - 20 000,00 €
 
-Longas-Metragens ― Fuori Concorso - 10 000,00 €
+Longas-Metragens ― [nome] - 10 000,00 €
 
 Longas-Metragens ― Cineasti del Presente - 7 500,00 €
 
@@ -4704,7 +4706,7 @@ Longas-Metragens em qualquer Secção - 10 000,00 €
 
 Curtas-Metragens em qualquer Secção - 5 000,00 €
 
-Festival de San Sebastián
+Festival de [nome]
 
 Longas-Metragens - Secção Oficial a Concurso - 10 000,00 €
 
@@ -4740,19 +4742,19 @@ Longas-Metragens ― Orizzonti - 15 000,00 €
 
 Curtas-Metragens ― Orizzonti - 5 000,00 €
 
-Longas-Metragens ― Settimana Internazionale Della Critica - 10 000,00 €
+Longas-Metragens ― [nome] - 10 000,00 €
 
 Longas-Metragens ― Giornatte degli Autori - 10 000,00 €
 
 Outras Secções Competitivas ou Não Competitivas - 4 000,00 €
 
-Ann Arbour Film Festival
+[nome]
 
 Secções Competitivas - 10 000,00 €
 
 Outras Secções Competitivas ou não Competitivas - 4 000,00 €
 
-Bafici - Buenos Aires Festival Internacional de Cine Independiente
+Bafici - [nome] Internacional de Cine Independiente
 
 Longas-Metragens em Competição - 10 000,00 €
 
@@ -4776,9 +4778,9 @@ Outras Secções Competitivas ou não Competitivas - 2 000,00 €
 
 CPH: DOX - Copenhagen International Documentary Film Festival
 
-Longas-metragens ― Sélection Officielle - 5 000,00 €
+Longas-metragens ― [nome] - 5 000,00 €
 
-Curtas-metragens ― Sélection Officielle - 2 500,00 €
+Curtas-metragens ― [nome] - 2 500,00 €
 
 Outras Secções Competitivas ou Não Competitivas - 2 000,00 €
 
@@ -4814,9 +4816,9 @@ Outras Secções Competitivas ou Não Competitivas - 2 000,00 €
 
 FIDMarseille ― Festival International de Cinéma de Marseille
 
-Longas-metragens ― Sélection Officielle - 5 000,00 €
+Longas-metragens ― [nome] - 5 000,00 €
 
-Curtas-metragens ― Sélection Officielle - 2 500,00 €
+Curtas-metragens ― [nome] - 2 500,00 €
 
 Outras Secções Competitivas ou Não Competitivas - 2 000,00 €
 
@@ -4846,11 +4848,11 @@ Longas-metragens - 10 000,00 €
 
 Curtas-metragens - 4 000,00 €
 
-Serial Killer - International Festival of TV and Web Series - 5.000,00 €
+[nome] - International Festival of TV and Web Series - 5.000,00 €
 
 Seriencamp Festival - 7 000,00 €
 
-Series Mania - 7 000,00 €
+[nome] - 7 000,00 €
 
 Sheffield Doc/Fest - MeetMarket - 5 000,00 €
 
@@ -4880,7 +4882,7 @@ Outras Secções Competitivas ou Não Competitivas - 1 000,00 €
 
 Prémios Internacionais
 
-Annie Awards
+[nome]
 
 Longas-Metragens: Qualquer categoria em que sejam nomeadas - 5 000,00 €
 
@@ -4894,11 +4896,11 @@ César du Cinéma
 
 Qualquer obra selecionada - 3 000,00 €
 
-European Animation Awards - Emile Awards - 5 000,00 €
+European Animation Awards - [nome] - 5 000,00 €
 
 Qualquer obra selecionada
 
-Emmy Awards
+[nome]
 
 Programa nomeado para as categorias: Arts Programming, Comedy, Documentary, Drama, Series, TV Movies/Mini-Series - 5 000,00 €
 
@@ -4924,7 +4926,7 @@ Categoria de melhor filme internacional a):
 
 60 000,00 €/máx.
 
-Premios Ariel
+[nome]
 
 Qualquer LM nacional previamente selecionada - 3 000,00 €
 
@@ -4932,17 +4934,17 @@ Premios Goya
 
 Qualquer LM nacional previamente selecionada - 3 000,00 €
 
-Premios Quirino
+[nome]
 
 Qualquer obra selecionada - 3 000,00 €
 
-Rose d’Or
+[nome]
 
 Programas finalistas na categoria Arts (documentaires) - 3 000,00 €
 
-Rose D’Or - Drama, Documentary; Children & Youth - 3 000,00 €
+[nome] - Drama, Documentary; Children & Youth - 3 000,00 €
 
-Rose D’Or Latinos - Série de Drama; Mini Serie ou Série Limitada; Documental ou Docuserie; Película TV ou Streaming - 3 000,00 €
+[nome] - Série de Drama; Mini Serie ou Série Limitada; Documental ou Docuserie; Película TV ou Streaming - 3 000,00 €
 
 a) O apoio a atribuir na categoria de melhor filme internacional de longa-metragem pode ascender a 60 000,00 € caso o candidato angarie financiamento em montante idêntico ao atribuído pelo ICA, permitindo uma majoração de 50 %.
 

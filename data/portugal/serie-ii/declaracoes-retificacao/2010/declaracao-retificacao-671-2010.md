@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 671/2010
 
-Por ter saído com inexactidão o aviso n.º 5782/2010, publicado no Diário da República, 2.ª série, n.º 55, de 19 de Março de 2010, relativo à abertura do concurso para provimento do cargo de director, rectifica-se que onde se lê «Agrupamento de Escolas Marquês de Pombal» deve ler-se «Agrupamento de Escolas de Pombal» e onde se lê «quadriénio 2010-2013» deve ler-se «período 2010-2014».
+Por ter saído com inexactidão o aviso n.º 5782/2010, publicado no Diário da República, 2.ª série, n.º 55, de 19 de Março de 2010, relativo à abertura do concurso para provimento do cargo de director, rectifica-se que onde se lê «Agrupamento de Escolas Marquês de Pombal» deve ler-se «Agrupamento de Escolas [nome]» e onde se lê «quadriénio 2010-2013» deve ler-se «período 2010-2014».
 
 30 de Março de 2010. - O Presidente do Conselho Geral Transitório, Manuel Domingos Casinhas Ferreira.
 

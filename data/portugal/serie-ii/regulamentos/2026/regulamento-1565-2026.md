@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -340,7 +342,7 @@ b) Pagamento de uma mensalidade.
 
 13 - Promover a realização de sela IV, com o n.º de inscrições mínimo e máximo.
 
-14 - O Centro Hípico dinamizará através do projeto Glória Hípica um percurso expositivo acerca da tradição equestre.
+14 - O Centro Hípico dinamizará através do projeto [nome] um percurso expositivo acerca da tradição equestre.
 
 ###### Artigo 10.º — Vestuário e equipamento
 
@@ -477,7 +479,7 @@ O presente regulamento entrará em vigor após a publicação nos termos legais.
 | 1x/semana - 30 minutos | 41,00 € | 31,00 € |
 | Sela IV |  |  |
 | Inscrições | 100 € | 75 € |
-| Projeto Glória Hípica |  |  |
+| Projeto [nome] |  |  |
 | Percurso expositivo individual | 10 € | 7,5 € |
 | Percurso expositivo Familiar (4 a 9 pessoas) | 8 € | 6 € |
 | Percurso expositivo Grupos (10 pessoas ou mais) | 6 € | 4,5 € |

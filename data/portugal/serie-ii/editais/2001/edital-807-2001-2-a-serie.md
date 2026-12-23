@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,776 +88,776 @@ Edital n.º 807/2001 (2.ª série). - Listas de candidatos às eleições para o
 
 Lista A - Conselho Geral:
 
-Bastonário - Dr. Carlos M. Candal.
+Bastonário - Dr. [nome].
 
 Vogais:
 
-Dr. Adolfo Varanda.
+Dr. [nome].
 
-Dr. Álvaro da Costa e Sá.
+Dr. [nome].
 
-Dr. Dario Matos.
+Dr. [nome].
 
-Dr. Eduardo Allen.
+Dr. [nome].
 
-Dr. Fausto Maia.
+Dr. [nome].
 
-Dr. Gomes Ferreira.
+Dr. [nome].
 
-Dr.ª Isabel Gonçalves Silva.
+Dr.ª [nome].
 
-Dr.ª Isabel Mendes Londral.
+Dr.ª [nome].
 
-Dr.ª Ivone Cármen Brazão.
+Dr.ª [nome].
 
 Dr. J. de Castro Madeira.
 
-Dr. João Carlos Gralheiro.
+Dr. [nome].
 
-Dr. João Marcelo.
+Dr. [nome].
 
-Dr. José Acácio Barbosa.
+Dr. [nome].
 
-Dr. José da Silva Miguel.
+Dr. [nome].
 
-Dr. Luís Pena.
+Dr. [nome].
 
-Dr. Luciano Vilhena Pereira.
+Dr. [nome].
 
-Dr. Manuel Severino.
+Dr. [nome].
 
-Dr.ª Maria Helena Pimenta.
+Dr.ª [nome].
 
-Dr.ª Nídia Sousa Lamas.
+Dr.ª [nome].
 
-Dr. Pita da Costa.
+Dr. [nome].
 
 Lista A - Conselho Superior:
 
-Presidente - Prof. Doutor José Lebre de Freitas.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Dr. Alcino Barreto.
+Dr. [nome].
 
-Dr. António Esteves.
+Dr. [nome].
 
-Dr. António Luzio Vaz.
+Dr. [nome].
 
-Dr. António Rocha Andrade.
+Dr. [nome].
 
-Dr. Carlos Trincão Marques.
+Dr. [nome].
 
-Dr.ª Dulce de Oliveira Campos.
+Dr.ª [nome].
 
-Dr. Heitor Peixoto.
+Dr. [nome].
 
-Dr. Jorge Pegado Liz.
+Dr. [nome].
 
-Dr. José Biscaia Pereira.
+Dr. [nome].
 
-Dr. Luís Eustáquio da Silva Andrade.
+Dr. [nome].
 
-Dr. Luís Pinto da Silva.
+Dr. [nome].
 
-Dr. Luís Resende.
+Dr. [nome].
 
-Dr. Manuel Gonçalves Silva.
+Dr. [nome].
 
-Dr. Manuel Machado.
+Dr. [nome].
 
-Dr. Mário de Deus Branco.
+Dr. [nome].
 
-Dr. Miguel João Rodrigues Bastos.
+Dr. [nome].
 
-Dr. Noé Rodrigues.
+Dr. [nome].
 
-Dr. Orlando Marcelo Curto.
+Dr. [nome].
 
-Dr. Salgado Areias.
+Dr. [nome].
 
 Lista B - Conselho Geral:
 
-Bastonário - Dr. José Miguel Alarcão Júdice.
+Bastonário - Dr. [nome].
 
 Vogais:
 
-Dr. Adriano Garcia.
+Dr. [nome].
 
-Dr. Amadeu Morais.
+Dr. [nome].
 
-Dr. António da Costa Basto.
+Dr. [nome].
 
-Dr. António Marinho Pinto.
+Dr. [nome].
 
-Dr.ª Arménia Coimbra.
+Dr.ª [nome].
 
-Dr. Fernando Sousa Magalhães.
+Dr. [nome].
 
-Dr. Francisco Félix de Sousa.
+Dr. [nome].
 
-Dr. Jaime Medeiros.
+Dr. [nome].
 
-Dr. João Correia.
+Dr. [nome].
 
-Dr. João Miguel Barros.
+Dr. [nome].
 
-Dr. Jorge Bleck.
+Dr. [nome].
 
-Dr. José Pereira da Costa.
+Dr. [nome].
 
-Dr.ª Leonor Chastre.
+Dr.ª [nome].
 
-Dr. Luís Niza.
+Dr. [nome].
 
-Dr. Manuel Cavaleiro Brandão.
+Dr. [nome].
 
-Dr. Miguel Cerqueira Gomes.
+Dr. [nome].
 
-Dr. Miguel Eiró.
+Dr. [nome].
 
-Dr.ª Paula Teixeira da Cruz.
+Dr.ª [nome].
 
-Dr. Pedro Veloso.
+Dr. [nome].
 
-Dr. Rui Delgado.
+Dr. [nome].
 
 Lista B - Conselho Superior:
 
-Presidente - Dr. Alfredo Castanheira Neves.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Luís Neiva Santos.
+Dr. [nome].
 
-Dr. Vítor Miragaia.
+Dr. [nome].
 
-Dr. Robin de Andrade.
+Dr. [nome].
 
-Dr. Abílio Neto.
+Dr. [nome].
 
-Dr. Álvaro Pina.
+Dr. [nome].
 
-Dr. Antunes Ferreira.
+Dr. [nome].
 
-Dr. Augusto Aguiar-Branco.
+Dr. [nome].
 
-Dr. Gustavo Fernandes.
+Dr. [nome].
 
-Dr. Ilime Portela.
+Dr. [nome].
 
-Dr.ª Isabel Duarte.
+Dr.ª [nome].
 
-Dr. José António Barreiros.
+Dr. [nome].
 
-Dr. José Carlos Soares Machado.
+Dr. [nome].
 
-Dr. Luís Loureiro.
+Dr. [nome].
 
-Dr. Luís Teixeira e Melo.
+Dr. [nome].
 
-Dr.ª Luísa Quitério.
+Dr.ª [nome].
 
-Dr. Melo Bento.
+Dr. [nome].
 
-Dr. Orlando Maçarico.
+Dr. [nome].
 
-Dr. Óscar Gomes.
+Dr. [nome].
 
-Dr. Rodolfo Lavrador.
+Dr. [nome].
 
 Lista B - Conselho Distrital de Lisboa:
 
-Presidente - Dr. Rogério Alves.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr.ª Ana Paula Ferreira dos Reis.
+Dr.ª [nome].
 
-Dr. Ângelo d'Almeida Ribeiro (filho).
+Dr. [nome] (filho).
 
-Dr. António Faustino.
+Dr. [nome].
 
-Dr. António Pinto Pereira.
+Dr. [nome].
 
-Dr. António Manuel Raposo Subtil.
+Dr. [nome].
 
-Dr. Ascensão Arriaga.
+Dr. [nome].
 
-Dr. Bernardo Diniz Ayala.
+Dr. [nome].
 
-Dr. Fernando Veiga Gomes.
+Dr. [nome].
 
-Dr.ª Helena Solipa.
+Dr.ª [nome].
 
-Dr. João Amaral e Almeida.
+Dr. [nome].
 
-Dr. João Perry da Câmara.
+Dr. [nome].
 
-Dr. J. M. Ferreira de Almeida.
+Dr. [nome].
 
-Dr. Luís Filipe Carvalho.
+Dr. [nome].
 
-Dr.ª Maria António Gouveia.
+Dr.ª [nome].
 
-Dr.ª Maria Noémia Coelho.
+Dr.ª [nome].
 
-Dr. Miguel de Almeida Motta.
+Dr. [nome].
 
-Dr. Miguel Cardoso Matias.
+Dr. [nome].
 
-Dr. Pedro Raposo.
+Dr. [nome].
 
-Dr. Tiago Ferreira de Lima.
+Dr. [nome].
 
-Dr. Victor Alves Coelho.
+Dr. [nome].
 
 Lista B - Conselho Distrital do Porto:
 
-Presidente - Dr. José Pedro de Aguiar Branco.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr.ª Adelina Portela.
+Dr.ª [nome].
 
-Dr. Adriano Encarnação.
+Dr. [nome].
 
-Dr. Almeida Correia.
+Dr. [nome].
 
-Dr. António Esteves.
+Dr. [nome].
 
-Dr. Augusto Pedro Lopes Cardoso.
+Dr. [nome].
 
-Dr. Cunha do Vale.
+Dr. [nome].
 
-Dr.ª Ivone Rocha.
+Dr.ª [nome].
 
-Dr.ª Filomena Neto.
+Dr.ª [nome].
 
-Dr.ª Joana Reis.
+Dr.ª [nome].
 
-Dr. João Correia Rebelo.
+Dr. [nome].
 
-Dr. José Pedro Morais de Carvalho.
+Dr. [nome].
 
-Dr. José Tarroso Gomes.
+Dr. [nome].
 
-Dr. Manuel Veiga de Faria.
+Dr. [nome].
 
-Dr. Mota Prego.
+Dr. [nome].
 
-Dr. Pedro Marinho Falcão.
+Dr. [nome].
 
 Lista C - Conselho Geral:
 
-Bastonário - Dr. Luís Laureano Santos.
+Bastonário - Dr. [nome].
 
 Vogais:
 
-Dr. A. Crespos Couto.
+Dr. [nome].
 
-Dr. Alberto Jorge Silva.
+Dr. [nome].
 
-Dr. António Garcia Pereira.
+Dr. [nome].
 
-Dr. António Luís Furtado dos Santos.
+Dr. [nome].
 
-Dr. A. Pinto de Paiva.
+Dr. [nome].
 
-Dr. Carlos Guimarães.
+Dr. [nome].
 
-Dr. Fernando Fontinha.
+Dr. [nome].
 
-Dr. Fernando Fragoso Marques.
+Dr. [nome].
 
-Dr. Fernando Moura.
+Dr. [nome].
 
-Dr. Hernâni Rodrigues.
+Dr. [nome].
 
-Dr. Jerónimo Martins.
+Dr. [nome].
 
-Dr. Jorge Bacelar Gouveia.
+Dr. [nome].
 
-Dr. José Luís Nunes.
+Dr. [nome].
 
-Dr. José Reina.
+Dr. [nome].
 
-Dr.ª Luísa Novo Vaz.
+Dr.ª [nome].
 
-Dr. Macedo Varela.
+Dr. [nome].
 
-Dr. Madeira Lopes.
+Dr. [nome].
 
-Dr. Manuel Ramires Fernandes.
+Dr. [nome].
 
-Dr.ª Maria de Lourdes da Silva.
+Dr.ª [nome].
 
-Dr. Soares Ramos.
+Dr. [nome].
 
 Lista C - Conselho Superior:
 
-Presidente - Prof. Doutor Germano Marques da Silva.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Dr. A. E. Ribeiro de Carvalho.
+Dr. [nome].
 
-Dr. Alberto Sousa Lamy.
+Dr. [nome].
 
-Dr. Amaro Pereira Jorge.
+Dr. [nome].
 
-Dr.ª Ana Maria Martinho do Rosário.
+Dr.ª [nome].
 
-Dr. Carlos de Vasconcelos.
+Dr. [nome].
 
-Dr. Carlos Santos.
+Dr. [nome].
 
-Dr. Fausto Leite.
+Dr. [nome].
 
-Dr. Fernando Cabrita.
+Dr. [nome].
 
-Dr. Florindo Madeira.
+Dr. [nome].
 
-Dr. Gonçalo Capitão.
+Dr. [nome].
 
-Dr. João Mendes Ferreira.
+Dr. [nome].
 
-Dr. José Manuel Monteiro da Rocha.
+Dr. [nome].
 
-Dr. José Maria Machado Ruivo.
+Dr. [nome].
 
-Dr. José Martins Ascensão.
+Dr. [nome].
 
-Dr. José Rodrigues Braga.
+Dr. [nome].
 
-Dr. Levy Baptista.
+Dr. [nome].
 
-Dr. Lopes de Almeida.
+Dr. [nome].
 
-Dr. Mário de Carvalho.
+Dr. [nome].
 
-Dr. Nuno Cambezes.
+Dr. [nome].
 
 Lista C - Conselho Distrital de Lisboa:
 
-Presidente - Dr. Nuno Correia Ferro.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr.ª Dina Duarte.
+Dr.ª [nome].
 
-Dr. Diogo Ortigão Ramos.
+Dr. [nome].
 
-Dr. Edgar Leal.
+Dr. [nome].
 
-Dr.ª Isabel Calisto.
+Dr.ª [nome].
 
-Dr.ª Ivone Cordeiro.
+Dr.ª [nome].
 
-Dr. João Afonso Fialho.
+Dr. [nome].
 
-Dr. João Caniço Gomes.
+Dr. [nome].
 
-Dr. Linhares de Carvalho.
+Dr. [nome].
 
-Dr. Luís Carvalho.
+Dr. [nome].
 
-Dr. Luís Pinto Gomes.
+Dr. [nome].
 
-Dr.ª Madalena Marques Santos.
+Dr.ª [nome].
 
-Dr.ª Madalena Paquim Zenha.
+Dr.ª [nome].
 
-Dr.ª Manuela Frias.
+Dr.ª [nome].
 
-Dr.ª Manuela Machado Garcia.
+Dr.ª [nome].
 
-Dr.ª Maria José Oliveira e Carmo.
+Dr.ª [nome].
 
-Dr.ª Maria de Lourdes Senra Bessa Monteiro.
+Dr.ª [nome].
 
-Dr. Oliveira Figueiredo.
+Dr. [nome].
 
-Dr. Pedro de Sá Nogueira.
+Dr. [nome].
 
-Dr. Rui Correia de Sousa.
+Dr. [nome].
 
-Dr. Rui Frade.
+Dr. [nome].
 
 Lista C - Conselho Distrital do Porto:
 
-Presidente - Dr. João Pedro Pereira de Melo Ferreira.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Silva Correia.
+Dr. [nome].
 
-Dr. Ruy de Albuquerque.
+Dr. [nome].
 
-Dr.ª Elisabete Granjeia.
+Dr.ª [nome].
 
-Dr.ª Paula Ribeiro.
+Dr.ª [nome].
 
-Dr. Amadeu Teixeira de Sousa.
+Dr. [nome].
 
-Dr. Paulo Leal.
+Dr. [nome].
 
-Dr. Nogueira da Costa.
+Dr. [nome].
 
-Dr. Rocha Neves.
+Dr. [nome].
 
-Dr. João Mariz.
+Dr. [nome].
 
-Dr. Correia Araújo.
+Dr. [nome].
 
-Dr. Capela Dias.
+Dr. [nome].
 
-Dr. Fernando Cunha.
+Dr. [nome].
 
-Dr. José Moniz da Cunha.
+Dr. [nome].
 
-Dr. Martins de Freitas.
+Dr. [nome].
 
-Dr.ª Rosa Sousa Lamy.
+Dr.ª [nome].
 
 Lista D - Conselho Distrital de Coimbra:
 
-Presidente - Dr. José Augusto Moreira Ferreira da Silva.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Álvaro Augusto de Gouveia Tenreiro de Matos.
+Dr. [nome].
 
-Dr.ª Ana Maria Coelho da Silva Andrade Ferreira.
+Dr.ª [nome].
 
-Dr.ª Ana Maria da Silva Vasconcelos e Cruz.
+Dr.ª [nome].
 
-Dr. Carlos Manuel Ferrer Lemos dos Santos.
+Dr. [nome].
 
-Dr. Daniel Alexandre da Silva Andrade.
+Dr. [nome].
 
-Dr.ª Júlia da Conceição Correia Alves.
+Dr.ª [nome].
 
-Dr.ª Maria da Conceição Aguiar Martins de Carvalho.
+Dr.ª [nome].
 
-Dr.ª Maria Paula da Graça Cardoso.
+Dr.ª [nome].
 
 Lista E - Conselho Distrital de Évora:
 
-Presidente - Dr. João Vaz Rodrigues.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Cândido Casimiro.
+Dr. [nome].
 
-Dr. João Paulo Falcão e Silva.
+Dr. [nome].
 
-Dr. A. Pereira Gomes.
+Dr. [nome].
 
-Dr. Carlos d'Almeida.
+Dr. [nome].
 
-Dr. Francisco José Cravo.
+Dr. [nome].
 
 Lista F - Conselho Distrital de Faro:
 
-Presidente - Dr. António Cabrita.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Amadeu Carrilho.
+Dr. [nome].
 
-Dr.ª Ana Paula Campina.
+Dr.ª [nome].
 
-Dr. Carlos Lopes.
+Dr. [nome].
 
-Dr. José Leiria.
+Dr. [nome].
 
-Dr. Vítor Cunha Gomes.
+Dr. [nome].
 
 Lista G - Conselho Distrital dos Açores:
 
-Presidente - Dr. Eduardo Silva Vieira.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. José Adriano Borges de Carvalho.
+Dr. [nome].
 
-Dr. Emílio Monteverde.
+Dr. [nome].
 
-Dr. Pedro Bretão Rego.
+Dr. [nome].
 
-Dr. Jorge Alexandre Espírito Santo Delfim.
+Dr. [nome].
 
-Dr. Paulo Almeida Páscoa.
+Dr. [nome].
 
 Lista H - Conselho Distrital da Madeira:
 
-Presidente - Dr. Sérgio Carreira Rebelo.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Fernando de Jesus Aguiar Campos.
+Dr. [nome].
 
-Dr. José António de França Pitão.
+Dr. [nome].
 
-Dr. José Jardim Mendonça Prada.
+Dr. [nome].
 
-Dr. Jorge Alexandre de Freitas Jesus.
+Dr. [nome].
 
-Dr. Pedro Moreira da Cruz Quintas.
+Dr. [nome].
 
 Lista B - Conselho de Deontologia de Lisboa:
 
-Presidente - Dr. João Pedro Pereira da Rosa.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. José de Athayde de Tavares.
+Dr. [nome].
 
-Dr. Rui Santos.
+Dr. [nome].
 
-Dr. Mário Pinto e Castro.
+Dr. [nome].
 
-Dr. João Teles Branco.
+Dr. [nome].
 
-Dr.ª Nicolina Cabrita.
+Dr.ª [nome].
 
-Dr. Eduardo Correia de Azevedo.
+Dr. [nome].
 
-Dr. José Filipe Nogueira.
+Dr. [nome].
 
-Dr. Luís Paulo Relógio.
+Dr. [nome].
 
-Dr.ª Paula Cabral.
+Dr.ª [nome].
 
-Dr. Fernando Valente.
+Dr. [nome].
 
-Dr.ª Dina Lopes Paulo.
+Dr.ª [nome].
 
-Dr. Vasco Marques Correia.
+Dr. [nome].
 
-Dr. Ricardo Spínola.
+Dr. [nome].
 
-Dr. Francisco Cunha Leal Carmo.
+Dr. [nome].
 
-Dr. José Alberto Sardinha.
+Dr. [nome].
 
-Dr. Francisco Perestrelo Caldas.
+Dr. [nome].
 
-Dr. António Marques Baptista.
+Dr. [nome].
 
-Dr. António Torres Raposo.
+Dr. [nome].
 
-Dr. Rui Ventura.
+Dr. [nome].
 
 Lista C - Conselho de Deontologia de Lisboa:
 
-Presidente - Dr. Renato Ivo da Silva.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. José António Albuquerque Dias.
+Dr. [nome].
 
-Dr. Esteves de Almeida.
+Dr. [nome].
 
-Dr. Florentino Marabuto.
+Dr. [nome].
 
-Dr. Vladimir J. Roque Laia.
+Dr. [nome].
 
-Dr. Fernando Quintais Lopes.
+Dr. [nome].
 
-Dr.ª Sandra Vieira da Silva.
+Dr.ª [nome].
 
-Dr. Mário Diogo Luz.
+Dr. [nome].
 
-Dr. Augusto Gomes.
+Dr. [nome].
 
-Dr.ª Maria Susete Freitas.
+Dr.ª [nome].
 
-Dr.ª Raquel Pereira.
+Dr.ª [nome].
 
-Dr. António Augusto Xavier.
+Dr. [nome].
 
-Dr. Rui Veiga Pinto.
+Dr. [nome].
 
-Dr.ª Ana Rodrigues.
+Dr.ª [nome].
 
-Dr. João Miguel Amaral.
+Dr. [nome].
 
-Dr. António Eva Ferreira.
+Dr. [nome].
 
-Dr. Manuel Teles Loureiro.
+Dr. [nome].
 
-Dr. Silvino Teixeira.
+Dr. [nome].
 
-Dr.ª Hortense Matos.
+Dr.ª [nome].
 
-Dr. Jorge Calisto.
+Dr. [nome].
 
 Lista B - Conselho de Deontologia do Porto:
 
-Presidente - Dr. João Resende Neiva.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Jorge Andrade da Silva.
+Dr. [nome].
 
-Dr. Rui da Silva Leal.
+Dr. [nome].
 
-Dr. António A. Salazar.
+Dr. [nome].
 
-Dr. Leopoldo Carvalhães.
+Dr. [nome].
 
-Dr. Carlos Ribas.
+Dr. [nome].
 
-Dr.ª Manuela Domingues.
+Dr.ª [nome].
 
-Dr. Edilberto Cardoso.
+Dr. [nome].
 
-Dr. Gonçalo Gama Lobo.
+Dr. [nome].
 
-Dr.ª Dália Martins.
+Dr.ª [nome].
 
-Dr. Rio Tinto Costa.
+Dr. Rio Tinto [nome].
 
-Dr.ª Maria Inês Araújo.
+Dr.ª [nome].
 
-Dr. Rui Freitas Rodrigues.
+Dr. [nome].
 
-Dr. Paulo Mourão Pulido.
+Dr. [nome].
 
-Dr.ª Elisabete Rocha.
+Dr.ª [nome].
 
 Lista C - Conselho de Deontologia do Porto:
 
-Presidente - Dr. A. Sousa Pereira.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr.ª Margarida Malvar.
+Dr.ª [nome].
 
-Dr. Luís Monteiro.
+Dr. [nome].
 
-Dr. Carlos Assumpção Monteiro.
+Dr. [nome].
 
-Dr. Joaquim Luís Sousa Pereira.
+Dr. [nome].
 
-Dr. Bolota Belchior.
+Dr. [nome].
 
-Dr.ª Germana Sanhudo.
+Dr.ª [nome].
 
-Dr. Óscar Jordão Pires.
+Dr. [nome].
 
-Dr.ª Piedade Esteves.
+Dr.ª [nome].
 
-Dr. José Trocado Costa.
+Dr. [nome].
 
-Dr. Castro Faria.
+Dr. [nome].
 
-Dr.ª Manuela Blanc Melo.
+Dr.ª [nome].
 
-Dr. António Sarmento Oliveira.
+Dr. [nome].
 
-Dr. Francisco Morais da Fonte.
+Dr. [nome].
 
-Dr. Raul Peixoto.
+Dr. [nome].
 
 Lista D - Conselho de Deontologia de Coimbra:
 
-Presidente - Dr. António Horta Fernandes Pinto.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. António Manuel Neto Brandão.
+Dr. [nome].
 
-Dr. Artur de Aguilar Seguro Pereira.
+Dr. [nome].
 
-Dr. Carlos Alberto Cabral Adão de Sá Correia.
+Dr. [nome].
 
-Dr. José Alberto Jacob Simões.
+Dr. [nome].
 
-Dr. Manuel Crespo dos Reis.
+Dr. [nome].
 
-Dr.ª de Lurdes da Cruz Marques.
+Dr.ª de [nome].
 
-Dr.ª Luísa de Sousa Ferreira Marques.
+Dr.ª [nome].
 
-Dr. Pedro Pereira Alves.
+Dr. [nome].
 
-Dr. Rui Pedrosa de Magalhães.
+Dr. [nome].
 
 Lista E - Conselho de Deontologia de Évora:
 
-Presidente - Dr. Eurico Heitor Consciência.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr.ª Conceição Cavaco Bismarck.
+Dr.ª [nome].
 
-Dr. Nuno Vacas.
+Dr. [nome].
 
-Dr.ª Ana Isabel Barona.
+Dr.ª [nome].
 
-Dr. Victor Hugo do Carmo.
+Dr. [nome].
 
 Lista F - Conselho de Deontologia de Faro:
 
-Presidente - Dr.ª Eva Linda Prudêncio.
+Presidente - Dr.ª [nome].
 
 Vogais:
 
-Dr. Fernando Paulo Custódio.
+Dr. [nome].
 
-Dr. Rui Borges de Avelar.
+Dr. [nome].
 
-Dr.ª Dina Barata.
+Dr.ª [nome].
 
-Dr. Carlos Silva e Sousa.
+Dr. [nome].
 
 Lista G - Conselho de Deontologia dos Açores:
 
-Presidente - Dr. Milton Morais Sarmento.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Carlos Alberto Pires Mosca.
+Dr. [nome].
 
-Dr. Simão César de Vasconcelos Barbosa.
+Dr. [nome].
 
-Dr. Frederico Oliveira.
+Dr. [nome].
 
-Dr. Almerindo dos Cedros Leandro.
+Dr. [nome].
 
 Lista H - Conselho de Deontologia da Madeira:
 
-Presidente - Dr. Alfredo Cândido Vieira Cravo.
+Presidente - Dr. [nome].
 
 Vogais:
 
-Dr. Rui Firmino Faria Nepumuceno.
+Dr. [nome].
 
-Dr. João Luís Barreto Gonçalves.
+Dr. [nome].
 
-Dr. António Júlio Pinheiro Gonçalves.
+Dr. [nome].
 
-Dr. João Manuel Fernandes Viveiros.
+Dr. [nome].
 
 Lista de candidatura à Caixa de Previdência dos Advogados e Solicitadores - triénio de 2002-2004:
 
-Presidente - Dr. António Soares de Oliveira.
+Presidente - Dr. [nome].
 
 Vogais efectivos:
 
-Dr.ª Ema Neves.
+Dr.ª [nome].
 
-Dr. José Ferreira de Almeida.
+Dr. [nome].
 
-Dr. José Vilar.
+Dr. [nome].
 
 Vogais suplentes:
 
-Dr. José Manteigas Martins.
+Dr. [nome].
 
-Dr. João Nogueira da Rocha.
+Dr. [nome].
 
 27 de Novembro de 2001. - A Secretária-Geral, Cristina Salgado.

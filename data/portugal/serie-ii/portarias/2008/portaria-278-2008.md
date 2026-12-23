@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3150373:por
 title: Portaria n.º 278/2008
 short_title: null
-summary: Promoção ao posto de TEN dos ALF PA 120643-F Pedro Miguel de Matos Tavares e do TENG PA 131760-B Ricardo Nuno Simões
-  de Vilhena
+summary: Promoção ao posto de TEN dos ALF PA [número] [nome] [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,12 +98,12 @@ Quadro de Oficiais PA
 
 Tenente, os:
 
-ALF PA 120643 F Pedro Miguel de Matos Tavares CFMTFA
+ALF PA [número] F [nome]
 
-TENG PA 131760 B Ricardo Nuno Simões de Vilhena BA4
+TENG PA [número] B [nome] BA4
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 
 O primeiro militar é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto e o segundo mantém o escalão remuneratório em que se encontra.
 
-6 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+6 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ De acordo com o n.º 3, com o n.º 6 do artigo 364.º e com a alínea a) do n.º
 
 Paulo Alexandre Nascimento Cafofo, na qualidade de Presidente da Câmara Municipal do Funchal, com sede na Praça do Município, 9004-512 Funchal, Pessoa Coletiva n.º 511 217 315, João Cunha e Silva, Vice-Presidente do Governo Regional da Madeira, na qualidade de membro do governo regional responsável pela área da Administração Pública e José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, na qualidade de membro do governo regional responsável pela área das finanças;
 
-Ricardo Miguel Frade de Gouveia e Ricardo Vieira Cardoso, na qualidade de Presidente e de Vice-Presidente da Direção do STFP - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira, respetivamente, Pessoa Coletiva n.º 511 017 235.
+[nome], na qualidade de Presidente e de Vice-Presidente da Direção do STFP - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira, respetivamente, Pessoa Coletiva n.º 511 017 235.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -746,9 +748,9 @@ Paulo Alexandre Nascimento Cafôfo, na qualidade de Presidente da Câmara Munici
 
 Pela associação sindical:
 
-Ricardo Miguel Frade Gouveia, na qualidade de Presidente do STFP - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
+[nome], na qualidade de Presidente do STFP - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
 
-Ricardo Vieira Cardoso, na qualidade de Vice-Presidente do STFP - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
+[nome], na qualidade de Vice-Presidente do STFP - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
 
 Depositado em 9 de dezembro de 2014, ao abrigo do artigo 368.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 159/2014, a fls. 32 do Livro n.º 1.
 

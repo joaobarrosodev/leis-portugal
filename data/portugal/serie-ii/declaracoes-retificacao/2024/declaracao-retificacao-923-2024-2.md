@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 923/2024/2
 
-No Diário da República, 2.ª série, n.º 193, de 4 de outubro de 2024, foi publicado com inexatidão o [Aviso n.º 22083/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/22083-2024-889939519), relativo à conclusão com sucesso do período experimental, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, da trabalhadora Bárbara Filipa da Palma Cravinho Sabino. Assim, onde se lê:
+No Diário da República, 2.ª série, n.º 193, de 4 de outubro de 2024, foi publicado com inexatidão o [Aviso n.º 22083/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/22083-2024-889939519), relativo à conclusão com sucesso do período experimental, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, da trabalhadora [nome]. Assim, onde se lê:
 
 "[…] tendo-lhe sido atribuída a avaliação final de 15,25 valores, a qual foi homologada por meu despacho de 16 de setembro de 2024[…]"
 

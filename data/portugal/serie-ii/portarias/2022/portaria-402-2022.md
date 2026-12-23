@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181249187:por
 title: Portaria n.º 402/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à mestre Nicole Escudeiro Gabriel
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à mestre [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 402/2022
 
-Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, a mestre Nicole Escudeiro Gabriel pela forma muito competente, dedicada e eficiente como desempenhou as funções de técnica especialista na área jurídica do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
+Louvo, por proposta da Secretária de Estado de Recursos Humanos e Antigos Combatentes, a mestre [nome] pela forma muito competente, dedicada e eficiente como desempenhou as funções de técnica especialista na área jurídica do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
 
 Possuidora de vastos conhecimentos e sólida experiência jurídica, demonstrou em todas as circunstâncias uma notável capacidade de trabalho, de organização e rigor técnico, tornando-se um elemento fundamental para o acompanhamento e concretização de alguns processos relevantes na atividade da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
@@ -90,9 +92,9 @@ Destaca-se, em particular, o apoio aos processos legislativos no âmbito dos efe
 
 Ao seu elevado profissionalismo e permanente disponibilidade aliam-se as suas excelentes qualidades humanas, de que destaco a determinação, perseverança e o espírito de equipa que em muito contribuíram para a coesão e eficácia do Gabinete da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
 
-Pelas razões enunciadas, expresso o meu público reconhecimento à mestre Nicole Gabriel, pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, que contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
+Pelas razões enunciadas, expresso o meu público reconhecimento à mestre [nome], pela elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, que contribuiu significativamente para a eficiência, prestígio e cumprimento da missão da Secretaria de Estado de Recursos Humanos e Antigos Combatentes.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à mestre Nicole Escudeiro Gabriel.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dre/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à mestre [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

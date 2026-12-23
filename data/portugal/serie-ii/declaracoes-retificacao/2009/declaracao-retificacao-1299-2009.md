@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1299/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 11304/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11304-2009-3360753), inserido no Diário da República 2.ª Série, n.º 88, de 7 de Maio de 2009, página 18138, relativo a Jorge Manuel Alves de Faria, Professor Coordenador da ESGTS, deste Instituto, rectifica-se:
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 11304/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11304-2009-3360753), inserido no Diário da República 2.ª Série, n.º 88, de 7 de Maio de 2009, página [número], relativo a [nome], Professor Coordenador da ESGTS, deste Instituto, rectifica-se:
 
 Onde se lê: "com a remuneração correspondente ao escalão 1, índice 230";
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,19 +101,19 @@ Para os devidos efeitos se declara que o [Despacho n.º 10308/2022](https://diar
 
 Onde se lê:
 
-«Sumário: Designação da Dr.ª Magda Andrea Gonçalves Borges, em regime de comissão de serviço, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, em acumulação com as funções de professor, na estrutura de coordenação de França.»
+«Sumário: Designação da Dr.ª [nome], em regime de comissão de serviço, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, em acumulação com as funções de professor, na estrutura de coordenação de França.»
 
 deve ler-se:
 
-«Sumário: Designação da Dr.ª Magda Andrea Gonçalves Borges, em regime de comissão de serviço, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, na estrutura de coordenação de França.»
+«Sumário: Designação da Dr.ª [nome], em regime de comissão de serviço, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, na estrutura de coordenação de França.»
 
 Onde se lê:
 
-«1 - Designo a Doutora Magda Andrea Gonçalves Borges, em regime de comissão de serviço, pelo período de três anos, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, em acumulação com as funções de professor, na estrutura de coordenação de França, constante do Anexo I da [Portaria n.º 1191/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1191-2010-308711), de 19 de novembro, alterada pela Portaria n.º 198/2017, de 26 de junho.»
+«1 - Designo a Doutora [nome], em regime de comissão de serviço, pelo período de três anos, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, em acumulação com as funções de professor, na estrutura de coordenação de França, constante do Anexo I da [Portaria n.º 1191/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1191-2010-308711), de 19 de novembro, alterada pela Portaria n.º 198/2017, de 26 de junho.»
 
 deve ler-se:
 
-«1 - Designo a Doutora Magda Andrea Gonçalves Borges, em regime de comissão de serviço, pelo período de três anos, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, na estrutura de coordenação de França, constante do Anexo I da [Portaria n.º 1191/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1191-2010-308711), de 19 de novembro, alterada pela Portaria n.º 198/2017, de 26 de junho.»
+«1 - Designo a Doutora [nome], em regime de comissão de serviço, pelo período de três anos, para exercer as funções de adjunto de coordenação do ensino português no estrangeiro, na estrutura de coordenação de França, constante do Anexo I da [Portaria n.º 1191/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1191-2010-308711), de 19 de novembro, alterada pela Portaria n.º 198/2017, de 26 de junho.»
 
 31 de agosto de 2022. - O Presidente do Conselho Diretivo, João Ribeiro de Almeida.
 

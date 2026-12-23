@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 557/2022
 
-Por ter saído com inexatidão o [Aviso (extrato) n.º 11309/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11309-2022-184357062), publicado no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, onde se lê «foi renovada a comissão de serviço do inspetor tributário e aduaneiro Rui Miguel Estorninho Simão Tomaz dos Santos Lima, no cargo de Chefe de Divisão de Inspeção Tributária (DIT) da Direção de Finanças de Portalegre,» deve ler-se «foi renovada a comissão de serviço do inspetor tributário e aduaneiro Rui Miguel Estorninho Simão, no cargo de chefe de divisão de Inspeção Tributária (DIT) da Direção de Finanças de Portalegre,».
+Por ter saído com inexatidão o [Aviso (extrato) n.º 11309/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11309-2022-184357062), publicado no Diário da República, 2.ª série, n.º 108, de 3 de junho de 2022, onde se lê «foi renovada a comissão de serviço do inspetor tributário e aduaneiro [nome], no cargo de Chefe de Divisão de Inspeção Tributária (DIT) da Direção de Finanças de Portalegre,» deve ler-se «foi renovada a comissão de serviço do inspetor tributário e aduaneiro [nome], no cargo de chefe de divisão de Inspeção Tributária (DIT) da Direção de Finanças de Portalegre,».
 
 7 de junho de 2022. - O Chefe de Divisão, Manuel Silvares Pinheiro.
 

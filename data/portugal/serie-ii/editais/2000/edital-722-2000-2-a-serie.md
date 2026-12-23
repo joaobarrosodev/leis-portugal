@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,15 +184,15 @@ e) Outras experiências consideradas relevantes.
 
 16 - O júri terá a seguinte composição:
 
-Presidente - Isaura Maria Bata Henriques Peixoto Branco, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
 
 Vogais efectivos:
 
-Maria Aurora Gonçalves Pereira e Clementina dos Prazeres Fernandes de Sousa Longarito, professoras-adjuntas da Escola Superior de Enfermagem de Viana do Castelo.
+[nome], professoras-adjuntas da Escola Superior de Enfermagem de Viana do Castelo.
 
 Vogais suplentes:
 
-Florbela Maria Teixeira da Conceição Matias Sampaio e Cidália Maria de Barros Ferraz Amorim, professoras-adjuntas da Escola Superior de Enfermagem de Viana do Castelo.
+[nome], professoras-adjuntas da Escola Superior de Enfermagem de Viana do Castelo.
 
 17 - No caso de impedimento, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

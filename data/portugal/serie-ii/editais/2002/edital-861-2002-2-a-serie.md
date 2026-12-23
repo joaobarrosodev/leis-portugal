@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Edital n.º 861/2002 (2.ª série). - Por meu despacho de 16 de Março:
 
-Maria Margarida da Palma Goes - celebrado contrato administrativo de provimento como equiparada a assistente do 1.º triénio para a Escola Superior de Enfermagem deste Instituto Politécnico, auferindo a remuneração mensal ilíquida correspondente ao escalão 1, índice 100, com efeitos a partir de 11 de Março de 2002 e até 28 de Fevereiro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - celebrado contrato administrativo de provimento como equiparada a assistente do 1.º triénio para a Escola Superior de Enfermagem deste Instituto Politécnico, auferindo a remuneração mensal ilíquida correspondente ao escalão 1, índice 100, com efeitos a partir de 11 de Março de 2002 e até 28 de Fevereiro de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Junho de 2002. - O Presidente, José Luís Ildefonso Ramalho.

@@ -4,7 +4,7 @@ id: pt:dre:2461492:por
 title: Regulamento n.º 48/2014
 short_title: null
 summary: Regulamento dos regimes de reingresso, mudança de curso, transferência e do concurso especial de acesso para titulares
-  de cursos superiores da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+  de cursos superiores da Escola Superior de Enfermagem Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ A portaria n.º 401/2007, de 5 de abril, o [Decreto-Lei n.º 393-B/99](https://d
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento estabelece as normas relativas aos regimes de reingresso, mudança de curso e transferência e do concurso especial para titulares de cursos superiores para o acesso ao ciclo de estudos conducente ao grau de licenciado em enfermagem na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado (ESEDJTMM).
+1 - O presente regulamento estabelece as normas relativas aos regimes de reingresso, mudança de curso e transferência e do concurso especial para titulares de cursos superiores para o acesso ao ciclo de estudos conducente ao grau de licenciado em enfermagem na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM).
 
 2 - O disposto no presente regulamento aplica-se ao Curso de Licenciatura em Enfermagem (CLE) e, com as necessárias adaptações, aos restantes cursos em funcionamento na ESEDJTMM.
 
@@ -226,7 +228,7 @@ f) Nota biográfica de acesso ao ensino superior onde conste, de acordo com o ap
 
 i) Certidão de um curso do ensino secundário (12 anos de escolaridade) ou de habilitação legalmente equivalente ou do 10.º/11.º e do 12.º ano de escolaridade, com a respetiva classificação final;
 
-ii) Documento comprovativo das classificações nos exames nacionais/provas específicas exigidas no n.º 2 do artigo 5.º do presente regulamento (Ficha ENES);
+ii) Documento comprovativo das classificações nos exames nacionais/provas específicas exigidas no n.º 2 do artigo 5.º do presente regulamento ([nome]);
 
 iii) No caso dos estudantes oriundos de sistemas de ensino superior estrangeiros, documento que permita atestar que o candidato reúne as condições previstas no n.º 2 do artigo 5.º;
 

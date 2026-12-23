@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Assim, onde se lê "Electricistas: [...] Primeiro ou segundo-sargento [...] 1" d
 
 Acrescentar, nas notas, "(d) Pode ser ETS.".
 
-2.º A lotação normal e completa do NRP Almeida Carvalho, estabelecidas por portaria do almirante Chefe do Estado-Maior da Armada de 27 de Julho de 1988, com a alteração introduzida pelo despacho, do almirante Chefe do Estado-Maior da Armada, n.º 12/93, de 9 de Fevereiro, e pela portaria, do almirante Chefe de Estado-Maior da Armada, n.º 1693/2000 (2.ª série), de 21 de Setembro, é alterada da seguinte forma:
+2.º A lotação normal e completa do NRP [nome], estabelecidas por portaria do almirante Chefe do Estado-Maior da Armada de 27 de Julho de 1988, com a alteração introduzida pelo despacho, do almirante Chefe do Estado-Maior da Armada, n.º 12/93, de 9 de Fevereiro, e pela portaria, do almirante Chefe de Estado-Maior da Armada, n.º 1693/2000 (2.ª série), de 21 de Setembro, é alterada da seguinte forma:
 
 Assim, onde se lê "Engenheiros maquinistas navais" deve ler-se "Engenheiros navais - mecânica".
 
-3.º A lotação completa e normal do NRP Schultz Xavier, estabelecida pela portaria, do almirante Chefe do Estado-Maior da Armada, n.º 997/2001 (2.ª série), de 23 de Maio, é corrigida da seguinte forma:
+3.º A lotação completa e normal do NRP [nome], estabelecida pela portaria, do almirante Chefe do Estado-Maior da Armada, n.º 997/2001 (2.ª série), de 23 de Maio, é corrigida da seguinte forma:
 
 Assim, onde se lê "Radaristas: [...] Cabo [...] 1" deve ler-se "Radaristas:".
 

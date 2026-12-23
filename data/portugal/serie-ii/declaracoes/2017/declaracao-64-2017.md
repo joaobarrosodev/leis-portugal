@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,6 +107,6 @@ O Conselho dos Julgados de Paz, atento o disposto no artigo 65.º n.º 3 h) da [
 
 Publique-se na 2.ª série do Diário da República
 
-21 de julho de 2017. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+21 de julho de 2017. - O Presidente, [nome], Juiz Conselheiro.
 
 310659482

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Mediante declaração da entidade emitente e em virtude de por erro de interpretação dos Serviços Administrativos ter sido publicada a deliberação (extracto) n.º 3191 de 2009, no Diário da República, 2.ª série, n.º 230, de 26 de Novembro de 2009, declara-se aquela publicação como nula e de nenhum efeito.
 
-20.01.2010. - O Vogal Executivo: Dr. Nuno Lopes.
+20.01.2010. - O Vogal Executivo: Dr. [nome].
 
 202818569

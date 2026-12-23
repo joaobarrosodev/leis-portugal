@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 447/2004. - Por deliberações do Conselho Superior dos Tribunais Administrativos e Fiscais de 8 e de 29 de Março de 2004:
 
-Dr. Carlos Luís Medeiros de Carvalho, juiz de direito a exercer funções no 1.º juízo liquidatário do Tribunal Administrativo e Fiscal do Porto - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
+Dr. [nome], juiz de direito a exercer funções no 1.º juízo liquidatário do Tribunal Administrativo e Fiscal do Porto - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
 
-Dr. Jorge Miguel Barroso de Aragão Seia, juiz de direito a exercer funções no 1.º juízo liquidatário do Tribunal Administrativo e Fiscal do Porto - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
+Dr. [nome], juiz de direito a exercer funções no 1.º juízo liquidatário do Tribunal Administrativo e Fiscal do Porto - nomeado, em comissão permanente de serviço, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo Norte.
 
 Nota. - A execução deste movimento só produzirá efeitos desde que seja obtido o respectivo cabimento orçamental.
 

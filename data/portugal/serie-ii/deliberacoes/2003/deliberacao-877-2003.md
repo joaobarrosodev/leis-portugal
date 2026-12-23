@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,4 +96,4 @@ Assim, a pedido da sociedade PENTAFARMA - Sociedade Técnico-Medicinal, S. A., e
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 
-29 de Abril de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - Manuel M. Neves Dias, Vogal - Alexandra Bordalo, vogal.
+29 de Abril de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - [nome], Vogal - Alexandra Bordalo, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 814/2004. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 5 de Maio de 2004:
 
-Maria Helena Pereira Costa Leal, assistente principal de saúde do quadro de pessoal deste Centro, em regime de horário acrescido, com quarenta e duas horas semanais - cessa o regime de horário acrescido, conforme o disposto na alínea a) do n.º 1 do artigo 31.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, a partir do dia 7 de Maio de 2004. (Isento de declaração de conformidade do Tribunal de Contas).
+[nome], assistente principal de saúde do quadro de pessoal deste Centro, em regime de horário acrescido, com quarenta e duas horas semanais - cessa o regime de horário acrescido, conforme o disposto na alínea a) do n.º 1 do artigo 31.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, a partir do dia 7 de Maio de 2004. (Isento de declaração de conformidade do Tribunal de Contas).
 
 20 de Maio de 2004. - A Administradora, Marta Araújo.

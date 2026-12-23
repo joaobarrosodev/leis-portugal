@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,10 +87,10 @@ validation:
 
 Manda o Chefe de Estado Maior do Exército promover ao posto de alferes desde 10 de Julho de 2007, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial a seguir mencionados:
 
-ASP RC NIM 00923898, Joana Isabel da Soledade Vilas Boas, CMEFD.
+ASP RC NIM [número], [nome], CMEFD.
 
-ASP RC NIM 03264199, Vera Marisa Morais Coelho Dias, UALE.
+ASP RC NIM [número], [nome], UALE.
 
-ASP RC NIM 05302701, Fanny Assunção Dinis Silva, RG1.
+ASP RC NIM [número], [nome], RG1.
 
-9 de Agosto de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, em regime de substituição, Nuno Correia Neves, TCOR INF.
+9 de Agosto de 2007. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, em regime de substituição, [nome], TCOR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,4 +92,4 @@ Por deliberação do Conselho de Administração deste Hospital de 30.07.2008, f
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2008/08/155000000/3581335813.pdf)
 
-31 de Julho de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+31 de Julho de 2008. - A Técnica Superior de Recursos Humanos, [nome].

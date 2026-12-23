@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 70/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 22 de Novembro de 2000:
 
-Sílvia Alexandra Serrano Serafim, Sandra Cristina e Silva Caniço, Marta Sofia Correia Dourado Saias, Sandra Isabel Canha Ferrão Tique e Cláudia Alexandra Ângelo Marques - nomeadas, precedendo concurso, técnicas de 2.ª classe de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], [nome], [nome], [nome] - nomeadas, precedendo concurso, técnicas de 2.ª classe de análises clínicas e de saúde pública da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 11 de Dezembro de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

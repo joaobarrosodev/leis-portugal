@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2303/2010
 
-No Diário da República, 2.ª série, n.º 115, de 16 de Junho de 2010, a p. 33119, o aviso n.º 12064/2010 do Município de Óbidos, verificaram-se inexactidões, pelo que onde se lê «Vítor Manuel da Cruz de Sousa, Assistente operacional, Posição 12» dever ler-se «Vítor Manuel da Cruz de Sousa, encarregado operacional, posição 5» e onde se lê «Joaquim Claudino de Sousa Simões, Assistente operacional» deve ler-se «Joaquim Claudino de Sousa Simões, encarregado operacional».
+No Diário da República, 2.ª série, n.º 115, de 16 de Junho de 2010, a p. [número], o aviso n.º 12064/2010 do Município de Óbidos, verificaram-se inexactidões, pelo que onde se lê «[nome], Assistente operacional, Posição 12» dever ler-se «[nome], encarregado operacional, posição 5» e onde se lê «[nome], Assistente operacional» deve ler-se «[nome], encarregado operacional».
 
 30 de Setembro de 2010. - O Vereador, em regime de tempo inteiro, por delegação de competências, Ricardo José Pedras R. Ribeiro.
 

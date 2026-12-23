@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Manutenção da Equipa Multidisciplinar de Monitorização Costeira e Risco (EMM
 
 Considerando o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto e pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 3 de dezembro e a Portaria n.º 108/2013, de 15 de março, com a redação que lhe foi conferida pela Portaria n.º 170/2019, de 31 de maio, que aprovaram, respetivamente a Lei Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
-Considerando a criação, por intermédio da [Deliberação n.º 465/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/465-2017-107476814), publicada no Diário da República, 2.ª Série, n.º 109, de 6 de junho, da Equipa Multidisciplinar de Monitorização Costeira, abreviadamente designada por EMMCR, na dependência do Departamento do Litoral e Proteção Costeira, pelo período de 3 anos e correspondente designação do Mestre Celso Pedro Palmeiro Aleixo Ferradeira Pinto como Chefe daquela Equipa equiparado, para efeitos remuneratórios, a dirigente intermédio de 2.º grau;
+Considerando a criação, por intermédio da [Deliberação n.º 465/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/465-2017-107476814), publicada no Diário da República, 2.ª Série, n.º 109, de 6 de junho, da Equipa Multidisciplinar de Monitorização Costeira, abreviadamente designada por EMMCR, na dependência do Departamento do Litoral e Proteção Costeira, pelo período de 3 anos e correspondente designação do Mestre [nome] como Chefe daquela Equipa equiparado, para efeitos remuneratórios, a dirigente intermédio de 2.º grau;
 
 Considerando que, por intermédio da [Deliberação n.º 517/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/517-2020-132431539), publicada no Diário da República, 2.ª Serie, n.º 81, de 24 de abril, foi determinada a manutenção da Equipa em causa e bem assim o exercício em funções do Chefe designado;
 
@@ -141,7 +143,7 @@ O Conselho Diretivo da APA, I. P., o abrigo do disposto no n.º 2 do artigo 5.º
 
 1 - Manter a Equipa Multidisciplinar de Monitorização Costeira e Risco, abreviadamente designada por EMMCR, na dependência do Departamento do Litoral e Proteção Costeira, com as mesmas competências, pelo período de 3 anos a iniciar em 1 de março de 2023;
 
-2 - Renovar a designação do Mestre Celso Pedro Palmeiro Aleixo Ferradeira Pinto como Chefe da Equipa Multidisciplinar de Monitorização Costeira e Risco, ficando equiparado, para efeitos remuneratórios, a dirigente intermédio de 2.º grau, porquanto o designado possui o perfil adequado à prossecução das atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
+2 - Renovar a designação do Mestre [nome] como Chefe da Equipa Multidisciplinar de Monitorização Costeira e Risco, ficando equiparado, para efeitos remuneratórios, a dirigente intermédio de 2.º grau, porquanto o designado possui o perfil adequado à prossecução das atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
 3 - Determinar que, além das competências inerentes à coordenação da respetiva equipa, o designado possui ainda as competências fixadas na [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, para os titulares de cargos de direção intermédia de 2.º grau e ainda as competências que lhe forem delegadas ou subdelegadas.
 
@@ -149,63 +151,7 @@ O Conselho Diretivo da APA, I. P., o abrigo do disposto no n.º 2 do artigo 5.º
 
 Nota curricular
 
-Dados Pessoais
-
-Nome: Celso Pedro Palmeiro Aleixo Ferradeira Pinto
-
-Data de Nascimento: [data]
-
-Naturalidade: Lisboa
-
-Habilitações Académicas
-
-Licenciatura (2000) em Geologia Aplicada e do Ambiente pela Faculdade de Ciências da Universidade de Lisboa
-
-Mestrado (2007) em Geologia Económica e Aplicada pela Faculdade de Ciências da Universidade de Lisboa
-
-Formação Profissional
-
-2021 - 3.º Curso Técnico de Dragagens - Dragagens e Ambiente. Universidade de Aveiro.
-
-2019 - Curso de "Obras Marítimas e Portuárias". Laboratório Nacional de Engenharia Civil. Lisboa.
-
-2019 - Curso "Ciência e Decisão Política em Portugal". Fundação Gulbenkian.
-
-2018/19 - Curso "PROGRAMA DE FORMAÇÃO EM GESTÃO PÚBLICA (FORGEP) - 2.ª Edição (SGMAMB).
-
-2015 - Sustainable sediment solutions for Ports and Waterways and Designing Coastal Protection (Curso Técnico - PIANC USA - Dredging 2015 Conference). Savannah, Geórgia, EUA.
-
-2015 - Beneficial use of Dredged Materials and Sediment Dewatering with Geotextile Tubes (Curso Técnico - PIANC USA - Dredging 2015 Conference). Savannah, Geórgia, EUA.
-
-2013 - 2.º Curso Técnico de Dragagens - Dragagens e Ambiente. Universidade de Aveiro.
-
-2011 - Sessão Técnica "Riscos Ambientais: Caso de Estudo de Erosão Costeira". Laboratório Nacional de Engenharia Civil.
-
-2011 - 1.º Curso Intensivo em Análise de Risco de Sistemas Costeiros Associação Portuguesa de Recursos Hídricos (APRH). Ilha da Boavista. Cabo Verde.
-
-2009 - 1.º Curso Técnico em Dragagens - Condições físicas de Dragagem. Universidade de Aveiro.
-
-2007 - Curso de GEOMEDIA avançado (SIG) - Intergraph Portugal.
-
-2006 - Curso de Especialização e Aperfeiçoamento - Curso sobre "Dinâmica Litoral". Laboratório Nacional de Engenharia Civil. Lisboa.
-
-2003 - Curso de Especialização - Estabilidade de taludes e vertentes. Universidade de Lisboa. Faculdade de Ciências. Departamento de Geologia.
-
-2000 - Curso de Formação "Gestão das Zonas Costeiras. Operacionalidade dos Instrumentos de Licenciamento". Associação EUROCOAST - Portugal. Universidade de Aveiro
-
-Atividade Profissional
-
-De 2000 a 2004: Geólogo (na área do litoral) na Direção Regional do Ambiente e Ordenamento do Território/Comissão de Coordenação e Desenvolvimento Regional do Algarve;
-
-De 2005 a 2006: Bolseiro de Investigação na Universidade do Algarve;
-
-De 2006 a 2012: Técnico Superior (Geólogo) na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo e Administração da Região Hidrográfica do Tejo;
-
-De 2012 a 28 de fevereiro de 2017: Técnico Superior (Geólogo) no Departamento do Litoral e Proteção Costeira na Agência Portuguesa do Ambiente;
-
-De 1 de março de 2017 à atualidade: Chefe de Equipa Multidisciplinar do Núcleo de Monitorização Costeira e Risco na Agência Portuguesa do Ambiente.
-
-É licenciado em Geologia Aplicada e do Ambiente e Mestre em Geologia Económica e Aplicada pela Faculdade de Ciências da Universidade de Lisboa, tendo-se especializado na área da geologia e geomorfologia costeira, morfodinâmica de praias, sedimentologia aplicada e processos costeiros. Iniciou a sua atividade profissional em 2000, tendo-se especializado na gestão do risco e monitorização costeira, no acompanhamento e avaliação de projetos e intervenções realizadas em arribas, no planeamento e ordenamento costeiro (zonas de risco) e na avaliação do comportamento de intervenções de alimentação artificial de praias. É atualmente o Coordenador e responsável pelo desenvolvimento e implementação do programa COSMO (Programa de Monitorização da Faixa Costeira de Portugal Continental). Foi coordenador dos Projetos CHIMERA (Caracterização de Manchas de Empréstimo na Plataforma Continental para Alimentação Artificial de Troços Costeiros - 2018/2019 e CISML (Criação e implementação de um sistema de monitorização do litoral abrangido pela área de jurisdição da ARH Tejo - 2010/2013. Colaborou com trabalhos específicos no âmbito do Grupo de Trabalho do Litoral (2014) e integrou a equipa do Grupo de Trabalho dos Sedimentos (2015). Durante o seu percurso profissional tem publicados como primeiro autor e coautor vários artigos técnicos e científicos em revistas da especialidade e em atas de congressos/seminários. É frequentemente orador convidado em conferências, seminários e aulas de licenciatura e mestrado sobre gestão costeira, erosão, riscos e monitorização costeira.
+[…]
 
 2 de março de 2023. - O Presidente do Conselho Diretivo da APA, I. P., Nuno Lacasta.
 

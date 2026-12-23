@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,33 +92,33 @@ Após homologação em 18 de julho de 2013 pelo Conselho de Administração do C
 
 Candidatos aprovados:
 
-1.º Helena Isabel Leitão Ferreira Rios - 19,35 valores.
+1.º [nome] - 19,35 valores.
 
-2.º Vanessa Sofia Barreiros Portugal Peerally Antunes - 19,25 valores.
+2.º [nome] - 19,25 valores.
 
-3.º Hernâni Fernando da Costa Brito - 19,05 valores.
+3.º [nome] - 19,05 valores.
 
-4.º Ana Isabel Barros de Castro - 18,9 valores.
+4.º [nome] - 18,9 valores.
 
-5.º Alexandre Macedo Braga - 18,5 valores.
+5.º [nome] - 18,5 valores.
 
-6.º Marco Paulo de Araújo Pereira - 18,25 valores.
+6.º [nome] - 18,25 valores.
 
-7.º Rute Israel Salgado Moura - 18,1 valores.
+7.º [nome] - 18,1 valores.
 
-8.º Isabel Maria Amorim Dias Soro - 17,3 valores.
+8.º [nome] - 17,3 valores.
 
-9.º Maria da Conceição Magalhães Costa Nunes de Azevedo - 16,9 valores.
+9.º [nome] - 16,9 valores.
 
 Candidatos excluídos por não comparecerem à entrevista:
 
-Ana Raquel Neves Ramalho.
+[nome].
 
-Joana Cristina do Couto Vieira Pinto.
+[nome].
 
-Teresa Isabel Bento de Mesquita Guimarães.
+[nome].
 
-Tiago João Mateus Prazeres Marques.
+[nome].
 
 19 de julho de 2013. - O Presidente do Conselho de Administração, António Henrique Machado Capelas.
 

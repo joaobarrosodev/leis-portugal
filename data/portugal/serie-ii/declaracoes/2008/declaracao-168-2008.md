@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3558542:por
 title: Declaração n.º 168/2008
 short_title: null
-summary: Registo da alteração dos estatutos da instituição particular de solidariedade social Centro Social Júlio Antunes
+summary: Registo da alteração dos estatutos da instituição particular de solidariedade social Centro Social [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ O registo foi lavrado pelo averbamento n.º 2, à inscrição n.º 31/96, a fls.
 
 Dos estatutos consta, nomeadamente, o seguinte:
 
-Denominação - Centro Social Júlio Antunes
+Denominação - Centro Social [nome]
 
 Sede - Freguesia de Vermoil, Pombal - Leiria
 

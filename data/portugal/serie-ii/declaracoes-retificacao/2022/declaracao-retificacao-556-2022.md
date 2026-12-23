@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 «Especialista informática
 
-Celestina Maria Esquetim da Rosa Guimarães - Informática - 3.º escalão, índice 580 - grau 2, nível 2»
+[nome] - Informática - 3.º escalão, índice 580 - grau 2, nível 2»
 
 deve ler-se:
 
 «Técnico de informática
 
-Celestina Maria Esquetim da Rosa Guimarães - Informática - 3.º escalão, índice 580 - grau 2, nível 2»
+[nome] - Informática - 3.º escalão, índice 580 - grau 2, nível 2»
 
 27 de maio de 2022. - O Conselho Diretivo: Maria Manuela Faria, presidente - Eugénio Rosa, vogal - Maria Eugénia Pires, vogal.
 

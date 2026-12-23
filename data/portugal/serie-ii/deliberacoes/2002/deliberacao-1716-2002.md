@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1716/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 28 de Novembro de 2002:
 
-Carolina Maria de Jesus Alves Narciso Rosa Ribeiro, assistente administrativa, escalão 3, índice 211, do quadro de vinculação de Setúbal do Ministério da Educação, afecta à Escola E. B. 2 3 Frei André da Veiga de Santiago do Cacém - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 2, índice 225, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
+[nome], assistente administrativa, escalão 3, índice 211, do quadro de vinculação de Setúbal do Ministério da Educação, afecta à Escola E. B. 2 3 [nome] - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 2, índice 225, considerando-se exonerada do anterior lugar a partir da data da aceitação da nomeação.
 
-Ana Cristina Rodrigues Adriano, vinculada em regime de contrato ao Ministério da Defesa Nacional, com o posto de cabo-adjunto, na especialidade de secretariado e apoio dos serviços, sendo o respectivo contrato considerado equivalente ao contrato administrativo de provimento, nos termos do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se rescindido o respectivo contrato a partir da data da posse do referido lugar
+[nome], vinculada em regime de contrato ao Ministério da Defesa Nacional, com o posto de cabo-adjunto, na especialidade de secretariado e apoio dos serviços, sendo o respectivo contrato considerado equivalente ao contrato administrativo de provimento, nos termos do [Decreto-Lei n.º 289/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041), de 14 de Novembro - nomeada, na sequência de concurso de provimento para o quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, na categoria de assistente administrativo principal, escalão 1, índice 215, considerando-se rescindido o respectivo contrato a partir da data da posse do referido lugar
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

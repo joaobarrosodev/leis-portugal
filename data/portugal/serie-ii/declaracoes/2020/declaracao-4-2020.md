@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por eleição realizada no dia 17 de dezembro de 2019:
 
-Dr.ª Teresa Maria Sena Ferreira de Sousa Juiz Conselheira da Secção do Contencioso Administrativo do Supremo Tribunal Administrativo - eleita Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
+Dr.ª [nome] Juiz Conselheira da Secção do Contencioso Administrativo do Supremo Tribunal Administrativo - eleita Vice-Presidente do mesmo tribunal, nos termos dos artigos 13.º n.º 2 e 19.º do Estatuto dos Tribunais Administrativos e Fiscais ([Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19/2).
 
 6 de janeiro de 2020. - A Presidente do Supremo Tribunal Administrativo, Dulce Manuel Conceição Neto.
 

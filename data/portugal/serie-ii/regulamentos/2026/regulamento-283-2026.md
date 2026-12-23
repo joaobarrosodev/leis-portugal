@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1272,7 +1274,7 @@ d) Colaborar e dar apoio administrativo a iniciativas particulares que se insira
 
 1 - A Subunidade Orgânica de Apoio Administrativo ao AEJIA - Agrupamento de Escolas de Arruda dos Vinhos, integra um coordenador técnico, diretamente dependente do chefe da UECTJ, em articulação com o agrupamento de escolas.
 
-2 - À Subunidade Orgânica de Apoio Administrativo ao AEJIA, compete prestar apoio administrativo ao Agrupamento de Escolas de Arruda dos Vinho-AEJIA.
+2 - À Subunidade Orgânica de Apoio Administrativo ao AEJIA, compete prestar apoio administrativo ao Agrupamento de Escolas de [nome].
 
 ###### Artigo 42.º — Subunidade de Gestão Administrativa do Pessoal Não Docente
 

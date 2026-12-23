@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,9 +174,9 @@ Presidente - Prof. Doutor João Pedro Antas de Barros, presidente do Instituto S
 
 Vogais efectivos:
 
-Prof. Doutor Fernando José Pires Santana, professor catedrático da FCT/Universidade Nova de Lisboa.
+Prof. [nome], professor catedrático da FCT/Universidade Nova de Lisboa.
 
-Prof. Doutor Armando da Costa Duarte, professor catedrático da Universidade de Aveiro.
+Prof. [nome], professor catedrático da Universidade de Aveiro.
 
 Professor-coordenador Luís Manuel Vicente Ferreira, presidente do Instituto Politécnico de Lisboa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Esta parcela de terreno encontra-se omissa na matriz mas a ela participada atrav
 
 Para constar e devidos efeitos se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos e do costume, publicado no jornal mais lido na área do concelho e no Diário da República, 2.ª série.
 
-E eu, Manuel Gamboa Santos, director do Departamento Municipal de Administração Geral e Finanças, o subscrevo.
+E eu, [nome], director do Departamento Municipal de Administração Geral e Finanças, o subscrevo.
 
 3 de Janeiro de 2001. - O Presidente da Câmara, Carlos Pinto.
 

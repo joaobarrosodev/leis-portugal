@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 751/2004 (2.ª série)
 
-Edital n.º 751/2004 (2.ª série). - A Doutora Maria José Ferro Tavares, professora catedrática e reitora da Universidade Aberta, no uso da competência que lhe foi conferida pelo artigo 29.º dos Estatutos da Universidade Aberta, conjugado com o artigo 20.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, nos termos do disposto no artigo 12.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação em vigor, faz saber que, pelo prazo de 15 dias úteis contados a partir da data da publicação do presente edital no Diário da República, se encontra aberto concurso documental para recrutamento de um docente em regime de substituição, durante a dispensa de serviço docente da mestre Ana Paula Fernandes, com a categoria de assistente para a Universidade Aberta, para a área científica de Ciências do Ambiente do Departamento de Ciências Exactas e Tecnológicas.
+Edital n.º 751/2004 (2.ª série). - A Doutora Maria José Ferro Tavares, professora catedrática e reitora da Universidade Aberta, no uso da competência que lhe foi conferida pelo artigo 29.º dos Estatutos da Universidade Aberta, conjugado com o artigo 20.º da [Lei n.º 108/88](https://diariodarepublica.pt/dr/detalhe/lei/108-1988-355494), de 24 de Setembro, nos termos do disposto no artigo 12.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação em vigor, faz saber que, pelo prazo de 15 dias úteis contados a partir da data da publicação do presente edital no Diário da República, se encontra aberto concurso documental para recrutamento de um docente em regime de substituição, durante a dispensa de serviço docente da mestre [nome], com a categoria de assistente para a Universidade Aberta, para a área científica de Ciências do Ambiente do Departamento de Ciências Exactas e Tecnológicas.
 
 O presente concurso é válido para a vaga indicada, caducando com o seu preenchimento.
 
@@ -164,18 +166,18 @@ g) Curriculum vitae detalhado, datado e assinado donde constem graus académicos
 
 7 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Presidente - Prof.ª Doutora Cristina Carapeto, professora associada do Departamento de Ciências Exactas e Tecnológicas da Universidade Aberta.
+Presidente - Prof.ª [nome], professora associada do Departamento de Ciências Exactas e Tecnológicas da Universidade Aberta.
 
 Vogais efectivos:
 
-Prof.ª Doutora Carla Padrel de Oliveira, professora associada de nomeação definitiva do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora associada de nomeação definitiva do Departamento de Ciências Exactas e Tecnológicas.
 
-Prof. Doutora Paula Bacelar Nicolau, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof. [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
 Vogais suplentes:
 
-Prof.ª Doutora Filomena Amador, professora auxiliar de nomeação definitiva do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora auxiliar de nomeação definitiva do Departamento de Ciências Exactas e Tecnológicas.
 
-Prof.ª Doutora Ana Pinto de Moura, professora auxiliar de nomeação definitiva do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora auxiliar de nomeação definitiva do Departamento de Ciências Exactas e Tecnológicas.
 
 7 de Maio de 2004. - A Reitora, Maria José Ferro Tavares.

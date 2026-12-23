@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -722,7 +724,7 @@ b) ZEP da Igreja de Nossa Senhora da Purificação - Paroquial de Cachoeiras;
 
 c) ZEP conjunta do Pelourinho de Vila Franca de Xira e do conjunto constituído pelo Celeiro da Patriarcal;
 
-d) ZEP do Marco da IV Légua da estrada real Lisboa-Santarém;
+d) [nome] da estrada real Lisboa-Santarém;
 
 e) As que vierem a ser criadas e publicadas em Portaria.
 
@@ -736,7 +738,7 @@ c) Quinta e Palácio de Nossa Senhora da Piedade, incluindo todos os elementos q
 
 d) Dois obeliscos, um de cada lado da EN 12-1 (atual EN 10), ao km 13,895;
 
-e) Igreja Paroquial de Nossa Senhora da Assunção de Vialonga, incluindo os elementos de talha, pintura sobre tela, azulejos e imagens que fazem parte integrante do seu revestimento interior;
+e) Igreja Paroquial de Nossa Senhora da [nome], incluindo os elementos de talha, pintura sobre tela, azulejos e imagens que fazem parte integrante do seu revestimento interior;
 
 f) Quinta de Santo António, incluindo o convento, igreja, pequena capela, tanque e muros azulejados;
 

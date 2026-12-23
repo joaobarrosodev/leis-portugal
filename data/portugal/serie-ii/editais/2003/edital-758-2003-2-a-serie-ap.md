@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Nota justificativa
 
 O [Decreto-Lei n.º 264/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2002-448163), de 25 de Novembro, transfere para as câmaras municipais competências em matérias consultivas, informativas e de licenciamento, que até então pertenciam aos governos civis.
 
-Pese embora o [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, estabeleça o Regime Jurídico da Actividade de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão, de acordo com o artigo 53.º do mesmo diploma o exercício das actividades nele previstas será objecto de regulamentação municipal.
+Pese embora o [Decreto-Lei n.º 310/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693), de 18 de Dezembro, estabeleça o Regime Jurídico da Actividade de Exploração de Máquinas Automáticas, Mecânicas, [nome], de acordo com o artigo 53.º do mesmo diploma o exercício das actividades nele previstas será objecto de regulamentação municipal.
 
 Com o presente Regulamento Municipal pretende-se, pois, estabelecer as condições de exercício de tal actividade, cumprindo-se o desiderato legal.
 
@@ -156,7 +158,7 @@ O presente Regulamento tem como lei habilitante os Decretos-Leis n.os [264/2002]
 
 ###### Artigo 2.º — Objecto
 
-O presente Regulamento estabelece o Regime do Exercício da Actividade de Exploração de Máquinas Automáticas, Mecânicas, Eléctricas e Electrónicas de Diversão.
+O presente Regulamento estabelece o Regime do Exercício da Actividade de Exploração de Máquinas Automáticas, Mecânicas, [nome].
 
 ###### Artigo 3.º — Âmbito
 

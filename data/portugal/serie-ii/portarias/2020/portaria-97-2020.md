@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:128563048:por
 title: Portaria n.º 97/2020
 short_title: null
-summary: Classifica como monumento de interesse público o prédio onde se situa a Casa-Museu João de Deus, incluindo o património
+summary: Classifica como monumento de interesse público o prédio onde se situa a Casa-Museu [nome], incluindo o património
   móvel integrado da mesma, na Rua de João de Deus, 5 a 11, esquina com a Travessa da Oliveira à Estrela, Lisboa, freguesia
   da Estrela, concelho e distrito de Lisboa
 jurisdiction: portugal
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Portaria n.º 97/2020
 
-A Casa-Museu João de Deus, na Estrela, em Lisboa, situa-se no 1.º andar de um prédio construído na transição do século xix para o século xx, onde viveu e veio a falecer o jornalista, poeta e pedagogo João de Deus (1888-1896).
+A Casa-Museu [nome], na Estrela, em Lisboa, situa-se no 1.º andar de um prédio construído na transição do século xix para o século xx, onde viveu e veio a falecer o jornalista, poeta e pedagogo [nome] (1888-1896).
 
-A musealização da casa ocorreu em 1982, com o intuito de preservar o local tal como se encontrava à época do seu falecimento, com todo o mobiliário e objetos de uso pessoal, sendo constituída pela sala de jantar, escritório, sala de estar, oratório, quarto, cozinha, logradouro e dependências menores. Era um lugar de vida familiar, mas também de atividades pedagógicas, saraus musicais e tertúlias com escritores e personalidades da cultura da época, promovidas pelo poeta e sua esposa, Guilhermina das Mercês Battaglia.
+A musealização da casa ocorreu em 1982, com o intuito de preservar o local tal como se encontrava à época do seu falecimento, com todo o mobiliário e objetos de uso pessoal, sendo constituída pela sala de jantar, escritório, sala de estar, oratório, quarto, cozinha, logradouro e dependências menores. Era um lugar de vida familiar, mas também de atividades pedagógicas, saraus musicais e tertúlias com escritores e personalidades da cultura da época, promovidas pelo poeta e sua esposa, [nome].
 
-A classificação do Prédio onde se situa a Casa-Museu João de Deus, incluindo o património móvel integrado da mesma, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos e à sua importância do ponto de vista da investigação histórica ou científica.
+A classificação do Prédio onde se situa a Casa-Museu [nome], incluindo o património móvel integrado da mesma, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos e à sua importância do ponto de vista da investigação histórica ou científica.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida Lei e no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -110,7 +112,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o prédio onde se situa a Casa-Museu João de Deus, incluindo o património móvel integrado da mesma, na Rua de João de Deus, 5 a 11, esquina com a Travessa da Oliveira à Estrela, Lisboa, freguesia da Estrela, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o prédio onde se situa a Casa-Museu [nome], incluindo o património móvel integrado da mesma, na Rua de João de Deus, 5 a 11, esquina com a Travessa da Oliveira à Estrela, Lisboa, freguesia da Estrela, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 4 de dezembro de 2019. - A Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho Ferreira.
 

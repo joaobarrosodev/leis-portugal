@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,127 +93,127 @@ Portaria n.º 1495/2003 (2.ª série). - Por portaria do GEN CEME de 15 de Outub
 
 Infantaria:
 
-TEN INF 35764591, Pedro Miguel Moreira Ribeiro de Faria.
+TEN INF [número], [nome].
 
-TEN INF 14944391, Óscar Manuel Verdelho Fontoura.
+TEN INF [número], [nome].
 
-TEN INF 22020292, Rui Jorge Roma Pais dos Santos.
+TEN INF [número], [nome].
 
-TEN INF 22934493, Hugo Miguel Moutinho Fernandes.
+TEN INF [número], [nome].
 
-TEN INF 26910792, Hélder Jorge Prata Pinto.
+TEN INF [número], [nome].
 
-TEN INF 33205492, João Luís Barreira.
+TEN INF [número], [nome].
 
-TEN INF 29636693, Luís António Miguéns Louro Pereira Mamão.
+TEN INF [número], [nome].
 
-TEN INF 36280093, Carlos Filipe Nunes Lobão Dias Afonso.
+TEN INF [número], [nome].
 
-TEN INF 04356893, António José Macedo Estrela Bastos.
+TEN INF [número], [nome].
 
-TEN INF 18689290, Ascendino da Silva Bernardes.
+TEN INF [número], [nome].
 
-TEN INF 02890793, Raul Alexandre Ferreira Silva Sousa Pinto.
+TEN INF [número], [nome].
 
-TEN INF 25982592, Dinis Bento Vicente Duarte.
+TEN INF [número], [nome].
 
-TEN INF 32469392, Bruno André Assunção Marques Lopes.
+TEN INF [número], [nome].
 
-TEN INF 39748391, Luís Carlos Gonçalves Rodrigues.
+TEN INF [número], [nome].
 
-TEN INF 30706992, Miguel Pascoal Costa Saldanha Seabra.
+TEN INF [número], [nome].
 
-TEN INF 39269791, Osvaldo Daniel Pereira da Rocha e Silva.
+TEN INF [número], [nome].
 
-TEN INF 16857391, Carlos Manuel Paulos Cordeiro.
+TEN INF [número], [nome].
 
 Artilharia:
 
-TEN ART 04107090, João Pedro Fernandes Almeida Machás.
+TEN ART [número], [nome].
 
-TEN ART 22480593, António José Fernandes Martins de Sá.
+TEN ART [número], [nome].
 
-TEN ART 38516793, Ângelo Miguel Marques Simões.
+TEN ART [número], [nome].
 
-TEN ART 29947893, Agostinho José Caldas de Freitas.
+TEN ART [número], [nome].
 
-TEN ART 31839792, Sérgio Bruno Quintas Rosado Gião.
+TEN ART [número], [nome].
 
-TEN ART 37175292, Pedro Jorge Veloso do Carmo Azevedo.
+TEN ART [número], [nome].
 
-TEN ART 39220592, Carlos Manuel Peixoto Prata.
+TEN ART [número], [nome].
 
-TEN ART 30399192, Nélson José Mendes Rego.
+TEN ART [número], [nome].
 
 Cavalaria:
 
-TEN CAV 01678090, António Augusto Guerra Costa.
+TEN CAV [número], [nome].
 
-TEN CAV 05174193, Jorge Manuel Faustino Rainha.
+TEN CAV [número], [nome].
 
-TEN CAV 39578693, Luís Filipe Quinteiros Morais.
+TEN CAV [número], [nome].
 
-TEN CAV 04771992, João António Carvalho Baptista.
+TEN CAV [número], [nome].
 
-TEN CAV 20825991, Nuno Miguel Gonçalves Alves.
+TEN CAV [número], [nome].
 
-TEN CAV 22305392, Pedro Miguel Guedes de Carvalho.
+TEN CAV [número], [nome].
 
 Engenharia:
 
-TEN ENG 18852292, Paulo Jorge Correia Lamego.
+TEN ENG [número], [nome].
 
-TEN ENG 25937091, Carlos Miguel Fernandes Vítor Dias.
+TEN ENG [número], [nome].
 
-TEN ENG 31188293, José Manuel Almeida Henriques.
+TEN ENG [número], [nome].
 
-TEN ENG 25574791, Victor Manuel Mendes Lopes Felisberto.
+TEN ENG [número], [nome].
 
-TEN ENG 23222293, Artur Jorge Espada Caracho.
+TEN ENG [número], [nome].
 
 Transmissões:
 
-TEN TM 01510193, Paulo Jorge Ribeiro Lopes.
+TEN TM [número], [nome].
 
-TEN TM 06134093, Pedro Miguel Simões Roque Pena Madeira.
+TEN TM [número], [nome].
 
-TEN TM 21119892, Carlos Alberto Boggio Sequeira.
+TEN TM [número], [nome].
 
-TEN TM 08233988, Alexandre Miguel Gil Fernandes.
+TEN TM [número], [nome].
 
 Administração militar:
 
-TEN ADMIL 29294191, Domingos Manuel Lameira Lopes.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 27067393, David Miguel Pascoal Rosado.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 16068190, Pedro Manuel Carriço Pinheiro.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 22754492, Filipa Mota Gonçalves.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 35836393, Carla Susana Torres Fernandes Ramos.
+TEN ADMIL [número], [nome].
 
-TEN ADMIL 06920993, Maria Armanda Lopes Regadas.
+TEN ADMIL [número], [nome].
 
 Material:
 
-TEN MAT 25130092, Luís António Torres da Costa.
+TEN MAT [número], [nome].
 
-TEN MAT 01047193, Humberto Afonso Carreiras Martins.
+TEN MAT [número], [nome].
 
-TEN MAT 27424492, Carlos Parente Felgueira.
+TEN MAT [número], [nome].
 
 Medicina:
 
-TEN MED 25450291, Sónia Nogueira Lima da Silva.
+TEN MED [número], [nome].
 
-TEN MED 00940093, Isabel Maria Dias Guerreiro.
+TEN MED [número], [nome].
 
-TEN MED 31420392, Carlos Augusto Rodrigo Baleia.
+TEN MED [número], [nome].
 
 Medicina dentária:
 
-TEN DENT 01723384, Manuel Nogueira da Mota.
+TEN DENT [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 1 de Outubro de 2003, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos da n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

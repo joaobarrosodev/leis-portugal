@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Deliberação n.º 1980/2000 - AP. - Por deliberação de 17 de Agosto de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Zuilda Maria Cordeiro Avelino Fernandes, chefe de secção de processamentos - prorrogada a nomeação como chefe de repartição em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 19 de Agosto de 2000.
+[nome], chefe de secção de processamentos - prorrogada a nomeação como chefe de repartição em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 19 de Agosto de 2000.
 
-Miguel Leite, assistente administrativo especialista - prorrogada a nomeação como chefe de secção de movimentação de pessoal em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 19 de Agosto de 2000.
+[nome], assistente administrativo especialista - prorrogada a nomeação como chefe de secção de movimentação de pessoal em regime de substituição, nos termos da segunda parte do n.º 3 do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a partir de 19 de Agosto de 2000.
 
 17 de Outubro de 2000. - O Director dos Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

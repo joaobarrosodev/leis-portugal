@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395795:por
 title: Declaração de Rectificação n.º 455/2009
 short_title: null
-summary: Rectificação da nomeação da Dr.ª Maria Elvira Rasteiro Magalhães Castela Branquinho Ruivo
+summary: Rectificação da nomeação da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 455/2009
 
-Por ter saído com inexactidão na 2.ª Série do D.R. n.º 17 de 26/01/2009, [Despacho (extracto) n.º 3426/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3426-2009-1852944), relativamente à nomeação da Dr.ª Maria Elvira Rasteiro Magalhães Castela Branquinho Ruivo, onde se lê:
+Por ter saído com inexactidão na 2.ª Série do D.R. n.º 17 de 26/01/2009, [Despacho (extracto) n.º 3426/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3426-2009-1852944), relativamente à nomeação da Dr.ª [nome], onde se lê:
 
 Assessor Principal de Administração.
 

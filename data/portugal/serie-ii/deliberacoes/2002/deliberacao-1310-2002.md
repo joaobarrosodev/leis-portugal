@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 1310/2002. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social de 17 de Julho de 2002:
 
-Isabel Maria Henriques da Silva, Maria Teresa Leal Brazuna dos Santos Pereira e Celercisa Rosa Monteiro da Conceição Silvestre Niza, assistentes administrativas principais, escalão 6, índice 280, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 4, índice 205, considerando-se exoneradas do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], [nome], assistentes administrativas principais, escalão 6, índice 280, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 4, índice 205, considerando-se exoneradas do lugar anterior a partir da data da aceitação do novo lugar.
 
-Margarida da Conceição Polónio Angélico e Ana Maria Carneiro Afonso Domingues de Carvalho, assistentes administrativas principais, escalão 2, índice 225, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 1, índice 260, considerando-se exoneradas do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistentes administrativas principais, escalão 2, índice 225, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeadas, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 1, índice 260, considerando-se exoneradas do lugar anterior a partir da data da aceitação do novo lugar.
 
-Eduardo do Nascimento Neto, assistente administrativo principal, escalão 4, índice 245, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeado, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 1, índice 260, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativo principal, escalão 4, índice 245, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeado, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 1, índice 260, considerando-se exonerado do lugar anterior a partir da data da aceitação do novo lugar.
 
-Elisabete Martins Matos da Costa, assistente administrativa principal, escalão 4, índice 245, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 2, índice 270, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 4, índice 245, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeada, no mesmo quadro de pessoal, para a categoria de assistente administrativo especialista, escalão 2, índice 270, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
-Maria Gracinda dos Santos, assistente administrativa principal, escalão 6, índice 280, do quadro de pessoal dos Serviços Sociais do Ministério da Segurança Social e do Trabalho - nomeada, no quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, para a categoria de assistente administrativo especialista, escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
+[nome], assistente administrativa principal, escalão 6, índice 280, do quadro de pessoal dos Serviços Sociais do Ministério da Segurança Social e do Trabalho - nomeada, no quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, para a categoria de assistente administrativo especialista, escalão 4, índice 305, considerando-se exonerada do lugar anterior a partir da data da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

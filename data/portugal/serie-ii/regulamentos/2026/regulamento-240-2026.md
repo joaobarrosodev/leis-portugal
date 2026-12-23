@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Os animais que dão entrada no Hospital são atendidos por equipas de professore
 
 Para além do ensino e serviços à comunidade, tem também um papel relevante na promoção e desenvolvimento da investigação nas áreas científicas para que está vocacionado.
 
-Face ao exposto, e considerando a necessidade de operacionalizar o disposto no artigo 10.º do [Regulamento n.º 1000/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/1000-2021-175504168), que aprova o “Regulamento do Hospital Veterinário «Professor Doutor Joaquim Lima Pereira» da Universidade de Trás-os-Montes e Alto Douro”, ao abrigo do artigo 11.º do mesmo regulamento, serve o presente regulamento para definir o conjunto de regras a aplicar à prática de atividades clínicas por docentes da UTAD e a sua compensação.
+Face ao exposto, e considerando a necessidade de operacionalizar o disposto no artigo 10.º do [Regulamento n.º 1000/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/1000-2021-175504168), que aprova o “Regulamento do Hospital Veterinário «Professor Doutor [nome]» da Universidade de Trás-os-Montes e Alto Douro”, ao abrigo do artigo 11.º do mesmo regulamento, serve o presente regulamento para definir o conjunto de regras a aplicar à prática de atividades clínicas por docentes da UTAD e a sua compensação.
 
 ###### Artigo 1.º — Objeto e âmbito
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Edital n.º 54/2002 (2.ª série) - AP. - Regulamento de Controlo Interno. - Reg
 
 Torna público que, em sessão de 30 de Novembro de 2001 da Assembleia Municipal de Terras de Bouro, foi aprovado o Regulamento de Controlo Interno de Contabilidade, conforme edital que se publica.
 
-E eu, Jacinta Fátima Cerqueira Coelho, chefe de secção, o subscrevi.
+E eu, [nome], chefe de secção, o subscrevi.
 
 18 de Dezembro de 2001. - O Presidente da Câmara, José António de Araújo.
 

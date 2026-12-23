@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Natércia Julieta Fernandes Teixeira Serra Rodeia, professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Maria Ivone Esteves da Clara, professora catedrática da Universidade de Évora.
+Doutora [nome], professora catedrática da Universidade de Évora.
 
-Doutora Ana Maria Araújo de Beja Neves Nazaré Pereira, professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
+Doutora [nome], professora catedrática da Universidade de Trás-os-Montes e Alto Douro.
 
-Doutor António Manuel Sebastião Silva Fernandes, professor catedrático do Instituto Superior de Agronomia.
+Doutor [nome], professor catedrático do Instituto Superior de Agronomia.
 
-Doutora Joana Maria Canelhas Palminha Duclos, professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor Mário Fernandes Lousã, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Doutor António Maria Marques Mexia, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

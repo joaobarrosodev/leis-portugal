@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1365/2001
 
-Deliberação n.º 1365/2001. - A empresa Yamanouchi Pharma, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Omnicd, cápsula dura de libertação prolongada, 0,4 mg, consubstanciada na autorização com os registos n.os 2444784, 2444883, 2444982 e 2445088, concedida em 27 de Setembro de 1996.
+Deliberação n.º 1365/2001. - A empresa [nome], Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Omnicd, cápsula dura de libertação prolongada, 0,4 mg, consubstanciada na autorização com os registos n.os 2444784, 2444883, 2444982 e 2445088, concedida em 27 de Setembro de 1996.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular pelo menos 90 dias antes do termo da autorização.
 

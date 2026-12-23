@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1889056:por
 title: Portaria n.º 869/2013
 short_title: null
-summary: Promoção ao posto de MAJ do CAP ENGEL Q-e 112062 L, Gonçalo Correia Fernandes Beato de Carvalho
+summary: Promoção ao posto de MAJ do CAP ENGEL Q-e [número] L, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Quadro de Oficiais ENGEL
 
 Major:
 
-CAP ENGEL Q-e 112062 L, Gonçalo Correia Fernandes Beato de Carvalho - DI.
+CAP ENGEL Q-e [número] L, [nome] - DI.
 
-2 - Ocupa a vaga em aberto pela promoção ao posto imediato do MAJ ENGEL 083356-J Delfim Zambujo das Dores, verificada em 1 de outubro de 2012.
+2 - Ocupa a vaga em aberto pela promoção ao posto imediato do MAJ ENGEL [número] [nome], verificada em 1 de outubro de 2012.
 
 3 - A presente promoção é realizada ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -126,6 +128,6 @@ CAP ENGEL Q-e 112062 L, Gonçalo Correia Fernandes Beato de Carvalho - DI.
 
 6 - É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-25 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+25 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207432563

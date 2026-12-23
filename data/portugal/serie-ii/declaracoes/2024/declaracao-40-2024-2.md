@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:867194129:por
 title: Declaração n.º 40/2024/2
 short_title: null
-summary: Eleição do juiz conselheiro João Eduardo Cura Mariano Esteves como presidente do Supremo Tribunal de Justiça.
+summary: Eleição do juiz conselheiro [nome] como presidente do Supremo Tribunal de Justiça.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração n.º 40/2024/2
 
-Eleição do Juiz Conselheiro João Eduardo Cura Mariano Esteves como Presidente do Supremo Tribunal de Justiça
+Eleição do Juiz Conselheiro [nome] como Presidente do Supremo Tribunal de Justiça
 
-Por eleição realizada no dia 15 de maio de 2024, foi o Excelentíssimo Senhor Juiz Conselheiro João Eduardo Cura Mariano Esteves eleito como presidente do Supremo Tribunal de Justiça, nos termos do n.º 1 do artigo 59.º, da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
+Por eleição realizada no dia 15 de maio de 2024, foi o Excelentíssimo Senhor [nome] eleito como presidente do Supremo Tribunal de Justiça, nos termos do n.º 1 do artigo 59.º, da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
 
 16 de maio de 2024. - O Administrador do Supremo Tribunal de Justiça, António Nolasco.
 

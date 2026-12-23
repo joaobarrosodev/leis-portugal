@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 58/2001 (2.ª série)
 
-Declaração n.º 58/2001 (2.ª série). - Torna-se público que, por despacho da Ministra da Saúde de 26 de Janeiro de 2001, foi abatida à lista de classificação final do concurso para provimento do cargo de chefe de divisão de Gestão de Recursos Humanos da Sub-Região de Saúde de Setúbal, aberto pelo aviso n.º 7021/2000, publicado no Diário da República, 2.ª série, n.º 92, de 18 de Abril de 2000, a 1.ª classificada, licenciada Maria Luísa de Carvalho Lopes.
+Declaração n.º 58/2001 (2.ª série). - Torna-se público que, por despacho da Ministra da Saúde de 26 de Janeiro de 2001, foi abatida à lista de classificação final do concurso para provimento do cargo de chefe de divisão de Gestão de Recursos Humanos da Sub-Região de Saúde de Setúbal, aberto pelo aviso n.º 7021/2000, publicado no Diário da República, 2.ª série, n.º 92, de 18 de Abril de 2000, a 1.ª classificada, licenciada [nome].
 
 2 de Fevereiro de 2001. - A Presidente do Conselho de Administração, Manuela Lima.

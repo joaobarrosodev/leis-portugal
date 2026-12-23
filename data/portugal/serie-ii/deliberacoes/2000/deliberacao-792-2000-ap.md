@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 792/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 16 de Março de 2000 e por deliberação do conselho de administração do Hospital de São Marcos de 29 de Março de 2000:
 
-Cristina Paula Silva Oliveira, técnica de 1.ª classe de análises clínicas e saúde pública do Hospital de São Marcos, Braga - autorizada a acumular funções neste Hospital, em regime de 18 horas semanais. (Não carece de visto do Tribunal de Contas.)
+[nome], técnica de 1.ª classe de análises clínicas e saúde pública do Hospital de São Marcos, Braga - autorizada a acumular funções neste Hospital, em regime de 18 horas semanais. (Não carece de visto do Tribunal de Contas.)
 
 14 de Abril de 2000. - O Presidente do Conselho de Administração, Luís António Castanheira Nunes.

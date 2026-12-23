@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:993035:por
 title: Declaração de Rectificação n.º 802/2009
 short_title: null
-summary: Pena disciplinar de demissão - auxiliar de apoio e vigilância Afonso Manuel Henriques Francisco
+summary: Pena disciplinar de demissão - auxiliar de apoio e vigilância [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Por ter sido mandado publicar com inexactidão o aviso (extracto) n.º 4758/2009, rectifica-se que onde se lê:
 
-«Nos termos do disposto nos n.º s 2 e 3 do artigo 49.º do Estatuto Disciplinar dos Trabalhadores que Exercem Funções Públicas, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014) de 9 de Setembro, é avisado Afonso Manuel Henrique Francisco, Auxiliar de Apoio e Vigilância do Hospital de Faro, E.P.E., com última morada conhecida Rua Sacor, n.º 2 - 8005 - 141 Faro, de que contra ele se encontra pendente procedimento disciplinar, devendo apresentar a sua defesa no prazo de 60 dias contados da data da publicação do presente aviso.»
+«Nos termos do disposto nos n.º s 2 e 3 do artigo 49.º do Estatuto Disciplinar dos Trabalhadores que Exercem Funções Públicas, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014) de 9 de Setembro, é avisado [nome], Auxiliar de Apoio e Vigilância do Hospital de Faro, E.P.E., com última morada conhecida Rua Sacor, n.º 2 - 8005 - 141 Faro, de que contra ele se encontra pendente procedimento disciplinar, devendo apresentar a sua defesa no prazo de 60 dias contados da data da publicação do presente aviso.»
 
 deve ler-se:
 
-«Nos termos do n.º 1 do artigo 57.º do Estatuto Disciplinar, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9/9, notifica-se que por despacho da Ministra da Saúde de 29.12.2008, foi aplicada a pena disciplinar de demissão ao Auxiliar de Apoio e Vigilância Afonso Manuel Henriques Francisco, na sequência de processo disciplinar.»
+«Nos termos do n.º 1 do artigo 57.º do Estatuto Disciplinar, aprovado pela [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9/9, notifica-se que por despacho da Ministra da Saúde de 29.12.2008, foi aplicada a pena disciplinar de demissão ao Auxiliar de Apoio e Vigilância [nome], na sequência de processo disciplinar.»
 
-5 de Março de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+5 de Março de 2009. - A Técnica Superior de Recursos Humanos, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 501/2000
 
-Deliberação n.º 501/2000. - A sociedade Asta Médica, Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado do medicamento Sidenan, comprimidos, em embalagens de 20 unidades, consubstanciada na autorização com o registo n.º 9719104.
+Deliberação n.º 501/2000. - A sociedade [nome], Produtos Farmacêuticos, Lda., é titular da autorização de introdução no mercado do medicamento Sidenan, comprimidos, em embalagens de 20 unidades, consubstanciada na autorização com o registo n.º 9719104.
 
 A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Sidenan, comprimidos, em embalagens de 20 unidades.
 
-Assim, a pedido da sociedade Asta Médica, Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Sidenan, comprimidos, em embalagens de 20 unidades, consubstanciada no registo n.º 9719104, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], Produtos Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Sidenan, comprimidos, em embalagens de 20 unidades, consubstanciada no registo n.º 9719104, e anular o respectivo registo no INFARMED.
 
 2 de Março de 2000. - Pelo Conselho de Administração: Miguel Andrade, presidente - C. Laranjeira Henriques, vogal - Rosário Sobral, vogal.

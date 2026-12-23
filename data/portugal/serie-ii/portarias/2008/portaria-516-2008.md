@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Portugal, como membro das Nações Unidas, tem satisfeito os compromissos internacionais assumidos no âmbito militar, participando, nomeadamente, em missões humanitárias e de paz, nos termos do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de Dezembro, comprometendo-se a contribuir para o reforço da United Nations Interim Force in Lebanon (UNIFIL), por deliberação do Conselho Superior de Defesa Nacional, de 30 de Agosto de 2006.
 
-A situação que presentemente se vive no Líbano levou as Nações Unidas a solicitar o emprego da EUROMARFOR (EMF) em apoio da operação UNIFIL, estando previsto que a EMF TG (CGEM) assuma o Comando da UNIFIL Maritime Task Force - MTF 448. A activação desta medida irá decorrer sob a égide da ONU - UNSCR 1701 (2006) e 1773 (2007), sendo esta última respeitante à extensão do mandato da UNIFIL até 31 de Agosto de 2008.
+A situação que presentemente se vive no [morada] levou as Nações Unidas a solicitar o emprego da EUROMARFOR (EMF) em apoio da operação UNIFIL, estando previsto que a EMF TG (CGEM) assuma o Comando da UNIFIL Maritime Task Force - MTF 448. A activação desta medida irá decorrer sob a égide da ONU - UNSCR 1701 (2006) e 1773 (2007), sendo esta última respeitante à extensão do mandato da UNIFIL até 31 de Agosto de 2008.
 
 A Assembleia da República é informada nos termos do artigo 3.º da [Lei n.º 46/2003](https://diariodarepublica.pt/dr/detalhe/lei/46-2003-656130), de 22 de Agosto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos se rectifica o [Aviso n.º 29568/2008](https://diariodarepublica.pt/dr/detalhe/aviso/29568-2008-906451), Publicado no Diário da República, 2.ª série, n.º 241, de 15 de Dezembro de 2008:
 
-Na página n.º 50170, no [Aviso n.º 29568/2008](https://diariodarepublica.pt/dr/detalhe/aviso/29568-2008-906451), onde se lê "Olga Maria dos Santos Madeira Gonçalves Guerra", deve ler-se, "Olga Cristina dos Santos Madeira Gonçalves Guerra".
+Na página n.º 50170, no [Aviso n.º 29568/2008](https://diariodarepublica.pt/dr/detalhe/aviso/29568-2008-906451), onde se lê "[nome]", deve ler-se, "[nome]".
 
 12 de Janeiro de 2009. - O Presidente da Câmara, Francisco Maria Moita Flores.
 

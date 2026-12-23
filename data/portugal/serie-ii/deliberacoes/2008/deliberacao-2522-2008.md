@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 05 de Setembro de 2008:
 
-Marieta Kuski Vaz Osório Leão Rosas, assistente hospitalar graduada de psiquiatria, a exercer funções em regime de dedicação exclusiva, 42 horas semanais - autorizada a passagem ao regime de tempo completo, 35 horas semanais, com efeitos a 01 de Outubro de 2008.
+[nome], assistente hospitalar graduada de psiquiatria, a exercer funções em regime de dedicação exclusiva, 42 horas semanais - autorizada a passagem ao regime de tempo completo, 35 horas semanais, com efeitos a 01 de Outubro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de oficiais TMI:
 
 ALF:
 
-1SAR MMT 042210 L, Carlos Francisco Afonso - DI.
+1SAR MMT [número] L, [nome] - DI.
 
-1SAR MMT 057170 K, Adelino Alves - DI.
+1SAR MMT [número] K, [nome] - DI.
 
-1SAR OPSAS 064776 E, Emídio Laranjeira Mendes - DI.
+1SAR OPSAS [número] E, [nome] - DI.
 
 Contam a antiguidade desde 1 de Outubro de 1999 e os efeitos administrativos desde 22 de Novembro de 1999.
 
-São colocados na respectiva lista de antiguidade pela ordem indicada, ficando o último à esquerda do TENG TMI 096796 D, Florindo Miguel de Matos Canas.
+São colocados na respectiva lista de antiguidade pela ordem indicada, ficando o último à esquerda do TENG TMI [número] D, [nome].
 
 Preenchem vagas em aberto no respectivo quadro, excepto o último, que fica na situação de supranumerário, nos termos do n.º 1 do artigo 175.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho.
 

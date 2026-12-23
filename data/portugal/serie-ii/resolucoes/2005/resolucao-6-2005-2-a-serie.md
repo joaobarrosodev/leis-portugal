@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, e ao abrigo do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, conjugado com o artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Rui Manuel Correia Pedras do cargo de gestor do Programa de Incentivos à Modernização da Economia, para o qual havia sido nomeado através da resolução do Conselho de Ministros n.º 14/2004 (2.ª série), de 28 de Janeiro, publicada no Diário da República, 2.ª série, de 17 de Fevereiro de 2004.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de gestor do Programa de Incentivos à Modernização da Economia, para o qual havia sido nomeado através da resolução do Conselho de Ministros n.º 14/2004 (2.ª série), de 28 de Janeiro, publicada no Diário da República, 2.ª série, de 17 de Fevereiro de 2004.
 
 2 - Determinar a produção de efeitos da presente resolução a partir de 10 de Janeiro de 2005.
 

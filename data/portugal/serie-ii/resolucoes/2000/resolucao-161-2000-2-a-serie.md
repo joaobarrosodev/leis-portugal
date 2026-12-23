@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,4 +86,4 @@ validation:
 
 Resolução n.º 161/2000 (2.ª série). - Pela resolução n.º 36/SC/2000 da secção científica do Senado, em reunião de 29 de Novembro de 2000, foi aprovada a criação do ramo de conhecimento em Saúde Mental, em que o Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto, confere o grau de doutor.
 
-12 de Dezembro de 2000. - Pelo Reitor, o Vice-Reitor, Daniel Moura.
+12 de Dezembro de 2000. - Pelo Reitor, o Vice-Reitor, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,13 +156,13 @@ f) Resultado da entrevista.
 
 13 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Professor Francisco Carreira da Costa, professor catedrático da Faculdade de Motricidade Humana.
+Presidente - Professor [nome], professor catedrático da Faculdade de Motricidade Humana.
 
 Vogais:
 
-Professor Carlos Alberto Serrão dos Santos Januário, professor associado da Faculdade de Motricidade Humana.
+Professor [nome], professor associado da Faculdade de Motricidade Humana.
 
-Professor José Manuel Fragoso Alves Diniz, professor associado da Faculdade de Motricidade Humana.
+Professor [nome], professor associado da Faculdade de Motricidade Humana.
 
 14 - As candidaturas deverão ser apresentadas, dentro do prazo do concurso, na Secretaria da Escola Náutica Infante D. Henrique, em Paço de Arcos, Oeiras.
 

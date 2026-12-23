@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:918122839:por
 title: Deliberação n.º 641/2025
 short_title: null
-summary: Delegação de competência na vogal, Dr.ª Sara Ribeiro, no âmbito do Departamento de Gestão da Dívida.
+summary: Delegação de competência na vogal, Dr.ª [nome], no âmbito do Departamento de Gestão da Dívida.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 641/2025
 
-Por deliberação do Conselho Diretivo n.º 30/2024, de 19 de dezembro, foi promovida a distribuição da gestão das áreas de atuação de cada um dos membros e que de acordo com a alínea a) do ponto 1.3 da referida deliberação, sob responsabilidade da Vogal, Sara Ribeiro, ficou afeto o Departamento de Gestão da Dívida;
+Por deliberação do Conselho Diretivo n.º 30/2024, de 19 de dezembro, foi promovida a distribuição da gestão das áreas de atuação de cada um dos membros e que de acordo com a alínea a) do ponto 1.3 da referida deliberação, sob responsabilidade da Vogal, [nome], ficou afeto o Departamento de Gestão da Dívida;
 
 A [Deliberação n.º 107/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/107-2025-904575602), de 13 de janeiro, publicada no Diário da República, 2.ª série, n.º 16, de 23 de janeiro de 2025, do Conselho Diretivo, delegou as competências da gestão das áreas de atuação dos membros do Conselho Diretivo, encontrando-se previstas nos termos do ponto 6.1 as competências delegadas no que ao Departamento de Gestão da Dívida se refere.
 
@@ -102,7 +104,7 @@ Assim,
 
 Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, e no uso das competências cometidas por lei, o Conselho Diretivo do IGFSS, I. P., em reunião ordinária, de 30 de abril de 2025, delibera:
 
-1 - Delegar, na vogal, Sara Ribeiro, a competência para no âmbito do Departamento de Gestão da Dívida autorizar o cancelamento de hipotecas constituídas a favor do IGFSS, I. P., nos processos legalmente previstos;
+1 - Delegar, na vogal, [nome], a competência para no âmbito do Departamento de Gestão da Dívida autorizar o cancelamento de hipotecas constituídas a favor do IGFSS, I. P., nos processos legalmente previstos;
 
 2 - É aditado o ponto 6.1.12 ao ponto 6.1 da [Deliberação n.º 107/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/107-2025-904575602), de 13 de janeiro, 2.ª série, n.º 16, de 23 de janeiro de 2025, com a seguinte redação:
 

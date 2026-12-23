@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 788/2001 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 7 de Março de 2001:
 
-José Pestana Diniz da Fonseca, chefe de serviço de ginecologia e obstetrícia do quadro do Hospital de D. Estefânia - autorizada a renovação da comissão de serviço, nos termos do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 3 de Março, como director do serviço de ginecologia e obstetrícia, com efeitos a 4 de Fevereiro de 2001.
+[nome], chefe de serviço de ginecologia e obstetrícia do quadro do Hospital de D. Estefânia - autorizada a renovação da comissão de serviço, nos termos do artigo 42.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 3 de Março, como director do serviço de ginecologia e obstetrícia, com efeitos a 4 de Fevereiro de 2001.
 
 26 de Março de 2001. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

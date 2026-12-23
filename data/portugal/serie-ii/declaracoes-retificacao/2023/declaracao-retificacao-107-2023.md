@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 588/2023](https://diariodarepublica.pt/dr/detalhe/despacho/588-2023-206037642), publicado no Diário da República, 2.ª série, n.º 9, de 12 de janeiro de 2023, a p. 48, retifica-se que onde se lê:
 
-«7100622 Bernardo Gaspar dos Reis Monteiro.
+«[número] [nome].
 
-7100722 Felipe Martins Moreira de Souza Leão.
+[número] [nome].
 
-7100922 Teresa Ascensão Sá Pinheiro da Costa.»
+[número] [nome].»
 
 deve ler-se:
 
-«7100622 Bernardo Gaspar dos Reis Monteiro.
+«[número] [nome].
 
-7100922 Teresa Ascensão Sá Pinheiro da Costa.
+[número] [nome].
 
-7100722 Felipe Martins Moreira de Souza Leão.»
+[número] [nome].»
 
 24-01-2023. - O Almirante Chefe do Estado-Maior da Armada, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

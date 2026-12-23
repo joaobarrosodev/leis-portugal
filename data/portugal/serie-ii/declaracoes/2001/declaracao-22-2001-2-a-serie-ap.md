@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 22/2001 (2.ª série) - AP
 
-Declaração n.º 22/2001 (2.ª série) - AP. - Nos termos do acórdão e parecer do magistrado do Ministério Público de 17 de Maio de 2001, foi confirmado o despacho de 9 de Novembro de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde que manda anular o despacho de nomeação na categoria de estagiário da carreira de operador de sistemas de 2.ª classe de Armandino Jorge Pereira Rebelo cuja nomeação havia sido publicada no apêndice n.º 16 do Diário da República, 2.ª série, n.º 272, de 24 de Novembro de 2000.
+Declaração n.º 22/2001 (2.ª série) - AP. - Nos termos do acórdão e parecer do magistrado do Ministério Público de 17 de Maio de 2001, foi confirmado o despacho de 9 de Novembro de 2000 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde que manda anular o despacho de nomeação na categoria de estagiário da carreira de operador de sistemas de 2.ª classe de [nome] cuja nomeação havia sido publicada no apêndice n.º 16 do Diário da República, 2.ª série, n.º 272, de 24 de Novembro de 2000.
 
 12 de Julho de 2001. - O Director de Serviços de Administração Geral, Virgílio Lopes Miguel.

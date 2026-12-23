@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -441,6 +443,6 @@ c) A comissão permanente para os recursos humanos actua nas matérias atinentes
 
 O presente Regimento entra em vigor no dia imediatamente a seguir ao da sua publicitação nos termos legais.
 
-Universidade de Aveiro 13 de Janeiro de 2010, Conselho Científico, Prof.ª Doutora Maria Isabel Tavares Pinheiro Martins.
+Universidade de Aveiro 13 de Janeiro de 2010, Conselho Científico, Prof.ª [nome].
 
 202833804

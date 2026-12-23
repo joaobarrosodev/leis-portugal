@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1146/2003 - AP. - Por deliberação de 2 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Centro, ratificada pela mesma deliberação:
 
-Alexandra Carolina Marques Costa Gouveia - autorizado o contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, com início a 7 de Julho de 2003, para o Centro de Saúde de Arganil. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizado o contrato de trabalho a termo certo ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por um período de três meses, com início a 7 de Julho de 2003, para o Centro de Saúde de Arganil. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Agosto de 2003. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

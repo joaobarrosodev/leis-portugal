@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -285,7 +287,7 @@ d) Pertencentes ao Município;
 
 e) De recolha de lixo e limpeza da via pública;
 
-f) Destinados a cargas e descargas, exceto nas Avenidas Ramos Pinto e Diogo Leite, entre a Rua Serpa Pinto e o Largo da Ponte Luiz I.
+f) Destinados a cargas e descargas, exceto nas Avenidas Ramos [nome], entre a Rua Serpa Pinto e o Largo da Ponte Luiz I.
 
 Artigo 4.º
 
@@ -303,7 +305,7 @@ d) De entidades públicas ou privadas que prossigam fins de interesse relevante,
 
 e) Afetos ao transporte em táxi, licenciados pela Câmara Municipal de Gaia;
 
-f) De transportadores ou fornecedores para a realização de cargas e descargas, nas Avenidas Ramos Pinto e Diogo Leite, no período compreendido entre as 6h e as 10h.
+f) De transportadores ou fornecedores para a realização de cargas e descargas, nas Avenidas Ramos [nome], no período compreendido entre as 6h e as 10h.
 
 2 - Os identificadores para acesso e para estacionamento são atribuídos pela Câmara Municipal nos termos do presente regulamento, mediante requerimento das pessoas singulares e coletivas referidas no número anterior.
 
@@ -339,7 +341,7 @@ b) Certidão da Conservatória do Registo Predial da qual conste o registo de pr
 
 c) Título de Registo de Propriedade, a favor do requerente ou seu trabalhador, do veículo a que se destina o identificador de acesso ou autorização.
 
-8 - Os transportadores ou fornecedores, para a realização de cargas e descargas, nas Avenidas Ramos Pinto e Diogo Leite, no período compreendido entre as 6h e as 10h, os profissionais liberais, os serviços e as entidades públicas ou privadas que prossigam fins de interesse relevante, designadamente, culturais, religiosos, sociais e educativos, cuja atividade se desenvolva na Zona, podem requerer a atribuição de identificadores de acesso ou autorização nos mesmos termos e condições dos comerciantes, devendo os documentos a que se refere o número anterior serem adaptados ao seu caso concreto.
+8 - Os transportadores ou fornecedores, para a realização de cargas e descargas, nas Avenidas Ramos [nome], no período compreendido entre as 6h e as 10h, os profissionais liberais, os serviços e as entidades públicas ou privadas que prossigam fins de interesse relevante, designadamente, culturais, religiosos, sociais e educativos, cuja atividade se desenvolva na Zona, podem requerer a atribuição de identificadores de acesso ou autorização nos mesmos termos e condições dos comerciantes, devendo os documentos a que se refere o número anterior serem adaptados ao seu caso concreto.
 
 Artigo 6.º
 
@@ -353,7 +355,7 @@ Preço
 
 4 - A atribuição de identificadores para estacionamento é gratuita.
 
-5 - A atribuição de identificadores de acesso é igualmente gratuita para os veículos que realizam cargas e descargas nas Avenidas Ramos Pinto e Diogo Leite, no período compreendido entre as 6h e as 10h, não sendo tolerada contudo a permanência no perímetro respetivo para além das 10h, sob pena de cessação imediata da validade do identificador em causa, nos termos do artigo 7.º, de sujeição ao seu pagamento no montante de trinta euros e sem prejuízo da responsabilidade contraordenacional a que haja lugar.
+5 - A atribuição de identificadores de acesso é igualmente gratuita para os veículos que realizam cargas e descargas nas Avenidas Ramos [nome], no período compreendido entre as 6h e as 10h, não sendo tolerada contudo a permanência no perímetro respetivo para além das 10h, sob pena de cessação imediata da validade do identificador em causa, nos termos do artigo 7.º, de sujeição ao seu pagamento no montante de trinta euros e sem prejuízo da responsabilidade contraordenacional a que haja lugar.
 
 Artigo 13.º
 
@@ -551,7 +553,7 @@ d) Pertencentes ao Município;
 
 e) De recolha de lixo e limpeza da via pública;
 
-f) Destinados a cargas e descargas, exceto nas Avenidas Ramos Pinto e Diogo Leite, entre a Rua Serpa Pinto e o Largo da Ponte Luiz I.
+f) Destinados a cargas e descargas, exceto nas Avenidas Ramos [nome], entre a Rua Serpa Pinto e o Largo da Ponte Luiz I.
 
 ###### Artigo 4.º — Atribuição de identificadores ou autorizações de acesso
 
@@ -567,7 +569,7 @@ d) De entidades públicas ou privadas que prossigam fins de interesse relevante,
 
 e) Afetos ao transporte em táxi, licenciados pela Câmara Municipal de Gaia;
 
-f) De transportadores ou fornecedores para a realização de cargas e descargas, nas Avenidas Ramos Pinto e Diogo Leite, no período compreendido entre as 6h e as 10h.
+f) De transportadores ou fornecedores para a realização de cargas e descargas, nas Avenidas Ramos [nome], no período compreendido entre as 6h e as 10h.
 
 2 - Os identificadores para acesso e para estacionamento são atribuídos pela Câmara Municipal nos termos do presente regulamento, mediante requerimento das pessoas singulares e coletivas referidas no número anterior.
 
@@ -603,7 +605,7 @@ b) Certidão da Conservatória do Registo Predial da qual conste o registo de pr
 
 c) Título de Registo de Propriedade, a favor do requerente ou seu trabalhador, do veículo a que se destina o identificador de acesso ou autorização.
 
-8 - Os transportadores ou fornecedores, para a realização de cargas e descargas, nas Avenidas Ramos Pinto e Diogo Leite, no período compreendido entre as 6h e as 10h, os profissionais liberais, os serviços e as entidades públicas ou privadas que prossigam fins de interesse relevante, designadamente, culturais, religiosos, sociais e educativos, cuja atividade se desenvolva na Zona, podem requerer a atribuição de identificadores de acesso ou autorização nos mesmos termos e condições dos comerciantes, devendo os documentos a que se refere o número anterior serem adaptados ao seu caso concreto.
+8 - Os transportadores ou fornecedores, para a realização de cargas e descargas, nas Avenidas Ramos [nome], no período compreendido entre as 6h e as 10h, os profissionais liberais, os serviços e as entidades públicas ou privadas que prossigam fins de interesse relevante, designadamente, culturais, religiosos, sociais e educativos, cuja atividade se desenvolva na Zona, podem requerer a atribuição de identificadores de acesso ou autorização nos mesmos termos e condições dos comerciantes, devendo os documentos a que se refere o número anterior serem adaptados ao seu caso concreto.
 
 ###### Artigo 5.º — Identificadores de estacionamento
 
@@ -625,7 +627,7 @@ c) Título de Registo de Propriedade, a favor do requerente ou seu trabalhador, 
 
 4 - A atribuição de identificadores para estacionamento é gratuita.
 
-5 - A atribuição de identificadores de acesso é igualmente gratuita para os veículos que realizam cargas e descargas nas Avenidas Ramos Pinto e Diogo Leite, no período compreendido entre as 6h e as 10h, não sendo tolerada contudo a permanência no perímetro respetivo para além das 10h, sob pena de cessação imediata da validade do identificador em causa, nos termos do artigo 7.º, de sujeição ao seu pagamento no montante de trinta euros e sem prejuízo da responsabilidade contraordenacional a que haja lugar.
+5 - A atribuição de identificadores de acesso é igualmente gratuita para os veículos que realizam cargas e descargas nas Avenidas Ramos [nome], no período compreendido entre as 6h e as 10h, não sendo tolerada contudo a permanência no perímetro respetivo para além das 10h, sob pena de cessação imediata da validade do identificador em causa, nos termos do artigo 7.º, de sujeição ao seu pagamento no montante de trinta euros e sem prejuízo da responsabilidade contraordenacional a que haja lugar.
 
 ###### Artigo 7.º — Validade
 

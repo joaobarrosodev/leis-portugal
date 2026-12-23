@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3814/2005 - AP. - Por deliberação do conselho de administração de 19 de Outubro de 2005, sob proposta da directora clínica:
 
-José António Ferreira de Sousa - nomeado adjunto da direcção clínica, nos termos do despacho n.º 423/2003, do Ministro da Saúde, e do n.º 4 do artigo 12.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto. A nomeação produz efeitos a partir de 24 de Outubro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado adjunto da direcção clínica, nos termos do despacho n.º 423/2003, do Ministro da Saúde, e do n.º 4 do artigo 12.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto. A nomeação produz efeitos a partir de 24 de Outubro de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Outubro de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

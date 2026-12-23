@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,10 +97,10 @@ Insolvente: ARQUITALENTO, Lda.
 
 Requerido: ARQUITALENTO, Lda.
 
-Insolvente: ARQUITALENTO, Lda., NIF 508187273, Endereço: Rua de S. João Monteiro, 2, 6060-141 Idanha-a-Nova, com sede na morada indicada.
+Insolvente: ARQUITALENTO, Lda., NIF 508187273, Endereço: Rua [morada], [morada] Idanha-a-Nova, com sede na morada indicada.
 
 Ficam notificados os devedores da insolvente, bem como todos os credores e demais interessados, de que no anúncio n.º 10256/2010, publicado no Diário da República, 2.ª série, n.º 208, na data de 26 de Outubro de 2010, onde se lê «ARQUITALENTO - Unipessoal, Lda.» deve ler-se «ARQUITALENTO, Lda., contribuinte n.º 508187273», por resultar de lapso na inserção informática do sistema.
 
-18 de Novembro de 2010. - A Juíza de Direito, Dr.ª Sara Louro da Cruz. - O Oficial de Justiça, Maria da Conceição Mendes Mateus Costa.
+18 de Novembro de 2010. - A Juíza de Direito, Dr.ª [nome]. - O Oficial de Justiça, [nome].
 
 303961146

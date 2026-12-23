@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2008/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 28 de Junho de 2002:
 
-Maria Manuela Victor Narciso de Ceita, médica de clínica geral, colocada no Centro de Saúde da Marinha Grande - autorizada a ratificação do contrato de trabalho a termo certo, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do SNS, com efeitos reportados a 1 de Abril de 2002, por um período de seis meses.
+[nome], médica de clínica geral, colocada no Centro de Saúde da Marinha Grande - autorizada a ratificação do contrato de trabalho a termo certo, celebrado ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do SNS, com efeitos reportados a 1 de Abril de 2002, por um período de seis meses.
 
 30 de Setembro de 2002. - O Coordenador, Luís Armando Silva Morato.

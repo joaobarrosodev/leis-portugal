@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 224/2003
 
-Deliberação n.º 224/2003. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) foi alertado para o facto de estar a ser fabricado e comercializado pela sociedade ISOVAL, Instituto Soro-Vacínico, Lda., as vacinas Vacina Antitetânica Diftérica (TD), Vacina Antitetânica Diftérica Pertussis (TDP), Vacina Antitetânica Diftérica Tífica (TDT) e Vacina Antitetânica Tífica TAB (TT) sem a respectiva autorização de introdução no mercado, de acordo com o disposto no artigo 4.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual;
+Deliberação n.º 224/2003. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) foi alertado para o facto de estar a ser fabricado e comercializado pela sociedade ISOVAL, Instituto Soro-Vacínico, Lda., as vacinas Vacina Antitetânica Diftérica (TD), Vacina Antitetânica [nome] (TDP), Vacina Antitetânica [nome] (TDT) e Vacina Antitetânica Tífica TAB (TT) sem a respectiva autorização de introdução no mercado, de acordo com o disposto no artigo 4.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual;
 
 Considerando que o INFARMED tomou conhecimento da existência de vacinas do laboratório ISOVAL, Instituto Soro-Vacínico, Lda., no plano de vacinação do Laboratório Militar;
 
@@ -100,7 +102,7 @@ Considerando que nos termos do já mencionado artigo 4.º do [Decreto-Lei n.º 7
 
 Considerando que, em face do exposto, se conclui que o produto apresenta risco para a saúde pública, em virtude de não ter sido sujeito à avaliação da sua qualidade, segurança e eficácia:
 
-O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera ordenar a retirada imediata do mercado de todos os lotes das vacinas Vacina Antitetânica Diftérica (TD), Vacina Antitetânica Diftérica Pertussis (TDP), Vacina Antitetânica Diftérica Tífica (TDT) e Vacina Antitetânica Tífica TAB (TT), fabricadas pelo laboratório ISOVAL, Instituto Soro-Vacínico, Lda.
+O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera ordenar a retirada imediata do mercado de todos os lotes das vacinas Vacina Antitetânica Diftérica (TD), Vacina Antitetânica [nome] (TDP), Vacina Antitetânica [nome] (TDT) e Vacina Antitetânica Tífica TAB (TT), fabricadas pelo laboratório ISOVAL, Instituto Soro-Vacínico, Lda.
 
 A presente deliberação deve ser notificada à sociedade ISOVAL, Instituto Soro-Vacínio, Lda., bem como deve ser objecto de publicação no Diário da República, 2.ª série.
 

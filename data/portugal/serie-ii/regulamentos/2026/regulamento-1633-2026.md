@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -508,7 +510,7 @@ e) Cívico, social, empreendedor ou outro considerado relevante.
 
 Podem ser distinguidos estudantes:
 
-a) Residentes em Penafiel;
+a) Residentes em [morada];
 
 b) Matriculados em instituição de ensino superior pública ou privada;
 
@@ -616,13 +618,13 @@ d) Da adequação e proporcionalidade do apoio.
 
 5 - O pagamento ou execução do apoio aprovado reveste caráter prioritário.
 
-### CAPÍTULO VII — EIXO VI - INTERNACIONALIZAÇÃO BOLSA PENAFIEL ERASMUS+
+### CAPÍTULO VII — EIXO VI - INTERNACIONALIZAÇÃO BOLSA [nome]+
 
 ###### Artigo 36.º — Beneficiários
 
 Podem candidatar-se estudantes de qualquer nacionalidade:
 
-a) Residentes em Penafiel nos termos do artigo 5.º;
+a) Residentes em [morada] nos termos do artigo 5.º;
 
 b) Matriculados em instituição de ensino superior pública ou privada;
 

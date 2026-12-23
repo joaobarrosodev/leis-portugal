@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ validation:
 
 # Declaração n.º 41/2018
 
-A Sr.ª Dr.ª Joana Rita Oliveira Sampaio foi nomeada e colocada Juíza de Paz titular no Julgado de Paz do Oeste. Porém, encontra-se ausente do serviço por gravidez de risco.
+A Sr.ª Dr.ª [nome] foi nomeada e colocada Juíza de Paz titular no Julgado de Paz do Oeste. Porém, encontra-se ausente do serviço por gravidez de risco.
 
-Como assim e face à urgência, o Conselho dos Julgados de Paz nomeia Juíza de Paz auxiliar do Julgado do Oeste, para substituir a Sr.ª Dr.ª Joana Sampaio, durante a respetiva ausência do serviço na medida do contexto referido, a Sr.ª Dr.ª Maria Elena Burgoa y Arenales Macedo Dias: artigos 25.º, n.º 2, e 65.º, n.º 3, alínea a), da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), revista pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; artigo 8.º, n.º 1, alínea a), do Regulamento Geral do Conselho dos Julgados de Paz; artigo 3.º, n.º 1, da Portaria 253/2014, de 02.12, e artigo 3, n.º 1, proémio, e alínea b), do Regulamento aprovado por aquela Portaria.
+Como assim e face à urgência, o Conselho dos Julgados de Paz nomeia Juíza de Paz auxiliar do Julgado do Oeste, para substituir a Sr.ª Dr.ª [nome], durante a respetiva ausência do serviço na medida do contexto referido, a Sr.ª Dr.ª [nome]: artigos 25.º, n.º 2, e 65.º, n.º 3, alínea a), da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), revista pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07; artigo 8.º, n.º 1, alínea a), do Regulamento Geral do Conselho dos Julgados de Paz; artigo 3.º, n.º 1, da Portaria 253/2014, de 02.12, e artigo 3, n.º 1, proémio, e alínea b), do Regulamento aprovado por aquela Portaria.
 
-28 de agosto de 2018. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+28 de agosto de 2018. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 311687989

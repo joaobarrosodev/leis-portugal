@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 92/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 21 de Novembro de 2001, foi autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, por um período de três meses, com início em 1 de Novembro de 2001 e terminus a 31 de Janeiro de 2002, aos seguintes técnicos de diagnóstico e terapêutica de análises clínicas e saúde pública:
 
-Maria José de Castro Fidalgo Machado.
+[nome].
 
-Sandra Cristina Mendes dos Santos.
+[nome].
 
 17 de Dezembro de 2001. - A Administradora-Delegada, Maria do Rosário Sabino.

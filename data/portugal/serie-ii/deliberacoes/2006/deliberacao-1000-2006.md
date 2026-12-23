@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 1000/2006
 
-A firma Laboratórios Andrómaco, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+A firma Laboratórios [nome], Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Loratadina Andrómaco 10 mg Comprimidos, concedida em 3 de Outubro de 2003, consubstanciada na autorização com os registos n.os 4803797, 4803896 e 4803995;
+[nome] 10 mg Comprimidos, concedida em 3 de Outubro de 2003, consubstanciada na autorização com os registos n.os [número], 4803896 e 4803995;
 
 Inesprin 100, Pó para Solução Oral a 180 mg, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com o registo n.º 3066198;
 

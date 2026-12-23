@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Balizada pela bilateralidade que o próprio conceito de taxa implica, a criaçã
 
 Seis anos depois da implementação da Ecotaxa Turística no Concelho de Santa Cruz, entendemos ser a altura certa para uma atualização da taxa em vigor para valores mais coincidentes com as dinâmicas de mercado, com a atualização da inflação e com todas as flutuações dos parâmetros financeiros ocorridas desde a criação da referida taxa em 2016.
 
-Paralelamente, consideramos ser indiscutível que desde a implementação da Ecotaxa Turística verificaram-se melhorias decorrentes de investimentos camarários que valorizaram pontos de interesse turístico e melhoraram índices de qualidade ambiental. A título de exemplo, podemos aqui referir a reabilitação da Promenade dos Reis Magos, no Caniço, e do Largo da Achada, na Camacha, bem como o redimensionamento da Estação Elevatória dos Reis Magos.
+Paralelamente, consideramos ser indiscutível que desde a implementação da Ecotaxa Turística verificaram-se melhorias decorrentes de investimentos camarários que valorizaram pontos de interesse turístico e melhoraram índices de qualidade ambiental. A título de exemplo, podemos aqui referir a reabilitação da [nome], no Caniço, e do Largo da Achada, na Camacha, bem como o redimensionamento da Estação Elevatória dos [nome].
 
 De salientar ainda a criação de novos cartazes turísticos e culturais, como o Santa Cruz em Flor e Natal em Santa Cruz.
 

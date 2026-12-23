@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,50 +98,50 @@ Autorizada a celebração de contratos de trabalho a termo certo, por um períod
 
 Com efeitos a 1 de Abril de 2002:
 
-Ana Paula Rodrigues Gomes Faia.
+[nome].
 
-António Picon Ramos.
+[nome].
 
-Maria Isabel Ruiz Blazquez.
+[nome].
 
-Pedro Miguel Morais Mendes.
+[nome].
 
-Virginia Rego Mariño.
+[nome].
 
 Com efeitos a 4 de Abril de 2002:
 
-Sílvia Cristina da Conceição Rufino.
+[nome].
 
-Tânia Alexandra da Silva Alves.
+[nome].
 
 Com efeitos a 10 de Abril de 2002:
 
-Elena Garcia Molina.
+[nome].
 
 Com efeitos a 15 de Abril de 2002:
 
-José Luís Márquez Maqueda.
+[nome].
 
-Maria Teresa Clemente Vazquez.
+[nome].
 
 Com efeitos a 22 de Abril de 2002:
 
-Rebeca Garrido Vicente.
+[nome].
 
 Com efeitos a 25 de Abril de 2002:
 
-Maria Pilar Perez Salas.
+[nome].
 
 Com efeitos a 1 de Maio de 2002:
 
-Maria Del Mar Villanueva Rofa.
+[nome].
 
 Com efeitos a 2 de Maio de 2002:
 
-Manuela da Conceição Nunes Varandas.
+[nome].
 
 Com efeitos a 5 de Maio de 2002:
 
-Milagros Cojo Sánchez.
+[nome].
 
 16 de Maio de 2002. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,25 +97,25 @@ Por ter saído com inexactidão procede-se à republicação integral do aviso n
 
 Admitidos:
 
-Cristina Maria Alves Roxo - 18 valores.
+[nome] - 18 valores.
 
-Maria Odete Ribeiro Martins - 18 valores.
+[nome] - 18 valores.
 
-Francisca Quitéria da Cruz Spencer Borges - 17,50 valores.
+[nome] - 17,50 valores.
 
-Maria Augusta Nunes Pereira - 15,50 valores.
+[nome] - 15,50 valores.
 
 Excluídos:
 
-Esperança Sofia Pires Silva - 14,50 valores.
+[nome] - 14,50 valores.
 
-Ana Cristina da Silva Vieira Pereira - 12,50 valores.
+[nome] - 12,50 valores.
 
-Patrícia Vanessa Venerando Pombo - 12,50 valores.
+[nome] - 12,50 valores.
 
-Teresa Maria Barbosa da Silva - 10,50 valores.
+[nome] - 10,50 valores.
 
-A referida lista foi homologada por despacho da directora Ana Maria Nabais Campos Amaral em 18 de Janeiro de 2010, tendo sido afixada no placard dos serviços administrativos desta escola e publicada na respectiva página electrónica.
+A referida lista foi homologada por despacho da directora [nome] em 18 de Janeiro de 2010, tendo sido afixada no placard dos serviços administrativos desta escola e publicada na respectiva página electrónica.
 
 18 de Janeiro de 2010. - A Directora, Ana Maria Nabais Campos Amaral.»
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206269278:por
 title: Despacho n.º 895/2023
 short_title: null
-summary: Cessação de funções da licenciada Patrícia Alexandra Honoré Diniz da Silva no cargo de chefe de divisão de Documentação
-  e Informação Jurídica
+summary: Cessação de funções da licenciada [nome] no cargo de chefe de divisão de Documentação e Informação Jurídica
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -29,6 +28,8 @@ legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE lista este diploma como consolidado mas não tem texto consolidado em nenhuma data (verificado em
   2026-11-20).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,9 +101,9 @@ validation:
 
 # Despacho n.º 895/2023
 
-Torna-se público que cessa funções, após o termo da comissão de serviço para a qual foi designada por Despacho n.º 1739/2020, de 06/02, a licenciada Patrícia Alexandra Honoré Diniz da Silva, no cargo de Chefe de Divisão de Documentação e Informação Jurídica do Supremo Tribunal de Justiça.
+Torna-se público que cessa funções, após o termo da comissão de serviço para a qual foi designada por Despacho n.º 1739/2020, de 06/02, a licenciada [nome], no cargo de Chefe de Divisão de Documentação e Informação Jurídica do Supremo Tribunal de Justiça.
 
-Nesta oportunidade, quero manifestar publicamente o meu reconhecimento pessoal e institucional pela dedicação e disponibilidade com a licenciada Patrícia Alexandra Honoré Diniz da Silva desempenhou as suas funções, contribuindo para a boa concretização dos objetivos da Divisão de Documentação e Informação Jurídica.
+Nesta oportunidade, quero manifestar publicamente o meu reconhecimento pessoal e institucional pela dedicação e disponibilidade com a licenciada [nome] desempenhou as suas funções, contribuindo para a boa concretização dos objetivos da Divisão de Documentação e Informação Jurídica.
 
 A referida cessação de funções produz efeitos a 31 de janeiro de 2023.
 

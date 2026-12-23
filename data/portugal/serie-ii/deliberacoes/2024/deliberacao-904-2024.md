@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:872108126:por
 title: Deliberação n.º 904/2024
 short_title: null
-summary: Extensão de encargos. Requalificação da Residência Universitária Jayme Rios de Souza.
+summary: Extensão de encargos. Requalificação da Residência Universitária [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ CG. 09/06/2024
 
 Extensão de Encargos
 
-A Universidade do Porto pretende contratar uma empreitada tendo em vista a requalificação da Residência Universitária Jayme Rios de Souza, inserida no projeto Jayme Rios de Souza, no âmbito do Programa Nacional de Alojamento para o Ensino Superior, apoiado pelo Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU, designadamente ao abrigo do Contrato-Programa de Financiamento celebrado com a Agência Nacional Erasmus+ Educação e Formação, para a realização do referido projeto.
+A Universidade do Porto pretende contratar uma empreitada tendo em vista a requalificação da Residência Universitária [nome], inserida no projeto [nome], no âmbito do Programa Nacional de Alojamento para o Ensino Superior, apoiado pelo Plano de Recuperação e Resiliência e pelos Fundos Europeus NextGeneration EU, designadamente ao abrigo do Contrato-Programa de Financiamento celebrado com a Agência Nacional Erasmus+ Educação e Formação, para a realização do referido projeto.
 
 Considerando que:
 

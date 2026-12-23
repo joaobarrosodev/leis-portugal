@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 Deliberação n.º 191/2003. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 30 de Dezembro de 2002, foi ratificada a deliberação do conselho de administração de 30 de Outubro de 2002 que autorizou a celebração do contrato de trabalho a termo certo, ao abrigo dos n.os 3 e 4 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, por um período de três meses, com efeitos a partir de 1 de Novembro de 2002 e com os seguintes auxiliares de acção médica:
 
-Carla Cristina Fernandes Pais.
+[nome].
 
-Eunice Paula Rocha Campos Loureiro Carmo.
+[nome].
 
-Maria Blandina Jesus.
+[nome].
 
-Rosa Maria Soares Marques Tomás.
+[nome].
 
-Sandra Aurora Silva Carvalho Albuquerque.
+[nome].
 
 (Isento de visto do Tribunal de Contas.)
 

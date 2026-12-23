@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolveu:
 
-Nomear, ao abrigo do artigo 9.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 251/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-1997-659506), de 26 de Setembro, sob proposta do Ministro das Finanças, o Dr. Rodrigo Fernandes Homem de Lucena para o cargo de vogal do conselho directivo do Instituto de Seguros de Portugal, com efeitos a partir da data da assinatura da presente resolução.
+Nomear, ao abrigo do artigo 9.º do Estatuto do Instituto de Seguros de Portugal, aprovado pelo [Decreto-Lei n.º 251/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-1997-659506), de 26 de Setembro, sob proposta do Ministro das Finanças, o Dr. [nome] para o cargo de vogal do conselho directivo do Instituto de Seguros de Portugal, com efeitos a partir da data da assinatura da presente resolução.
 
 21 de Setembro de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

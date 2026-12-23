@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ Delegação de competências na vogal, na DSIFCO e núcleos de fiscalização e 
 
 Ao abrigo do disposto no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335),de 30 de Agosto, [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, e [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, nos artigos 35.º a 40.º do Código do Procedimento Administrativo e tendo em conta o disposto nas alíneas f) e g) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril e no n.º 1 do artigo 15.º dos Estatutos aprovados pela Portaria n.º 545/2007, de 30 de Abril, o conselho directivo do Instituto da Mobilidade e dos Transportes Terrestres delibera, delegar, sem faculdade de subdelegação:
 
-1 - Na Vogal, licenciada Maria Isabel de Jesus da Silva Marques Vicente, os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, IP, aplicar sanções acessórias;
+1 - Na Vogal, licenciada [nome], os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, IP, aplicar sanções acessórias;
 
-2 - No Director de Serviços de Inspecção, Fiscalização e Contra-Ordenações, licenciado José Vítor Rebelo do Nascimento, os poderes para apreciar recursos, decidir o arquivamento de processos e para, no âmbito da gestão do sistema contra-ordenacional do IMTT, IP, assegurar a coordenação da actividade dos Núcleos de Fiscalização e Contra-Ordenações;
+2 - No Director de Serviços de Inspecção, Fiscalização e Contra-Ordenações, licenciado [nome], os poderes para apreciar recursos, decidir o arquivamento de processos e para, no âmbito da gestão do sistema contra-ordenacional do IMTT, IP, assegurar a coordenação da actividade dos Núcleos de Fiscalização e Contra-Ordenações;
 
-3 - Nos Coordenadores dos Núcleos de Fiscalização e Contra-Ordenações do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve, respectivamente, licenciados Maria Odete Mendes Monteiro Ferreira, Ana Cristina Rijo de Araújo e Silva, Manuel José Costa Doce Salsinha, Rosa D'Assunção Calado Carrilho Sequeira Calado, Ana Teresa Barrinhas Pacheco Rosa, os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, I. P., e nas respectivas áreas de jurisdição, promover a instrução dos processos de contra-ordenação, aplicar as correspondentes coimas e, no que respeita aos processos contra-ordenacionais previstos na [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de Julho, decidir o seu arquivamento;
+3 - Nos Coordenadores dos Núcleos de Fiscalização e Contra-Ordenações do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve, respectivamente, licenciados [nome], [nome], [nome], [nome], [nome], os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, I. P., e nas respectivas áreas de jurisdição, promover a instrução dos processos de contra-ordenação, aplicar as correspondentes coimas e, no que respeita aos processos contra-ordenacionais previstos na [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de Julho, decidir o seu arquivamento;
 
 4 - Igualmente são delegadas, nos termos acima indicados, as competências em matéria contra-ordenacional, conferidas por lei ao Presidente do IMTT;
 

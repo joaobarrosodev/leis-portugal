@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ De acordo com o artigo 37.º do [Decreto-Lei n.º 75/2008](https://diariodarepub
 
 a) O diretor, que preside - José Casimiro Martins Caldas;
 
-b) A subdiretora - Georgina Maria Bengala Cardoso Teixeira;
+b) A subdiretora - [nome];
 
-c) A chefe dos serviços de administração escolar - Maria de Fátima Almeida Sousa Ferreira.
+c) A chefe dos serviços de administração escolar - [nome].
 
 Este Conselho Administrativo tem início de funções a 17 de setembro de 2013.
 

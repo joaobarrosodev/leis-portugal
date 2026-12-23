@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de utilidade pública
 
 José João Henriques Coelho, Presidente da Assembleia Municipal de Coruche, torna público que, a Assembleia Municipal de Coruche, por deliberação datada de 27 de novembro de 2015, e a requerimento da Câmara Municipal de Coruche, declarou:
 
-A utilidade pública da expropriação do direito ao arrendamento de uma parcela de terreno do prédio, com a área de 477.218 m2, inscrito na matriz predial rústica sob parte do artigo 17 da secção EEE, e descrito na Conservatória do Registo Predial de Coruche sob o n.º 8151/20150925 que proveio do n.º 402/020805, sito na Herdade do Monte da Barca, pertencente à Freguesia de Coruche propriedade do Município de Coruche, de que é arrendatária a Casa Agrícola Cecílio, Lda., a qual é identificada na planta anexa.
+A utilidade pública da expropriação do direito ao arrendamento de uma parcela de terreno do prédio, com a área de 477.218 m2, inscrito na matriz predial rústica sob parte do artigo [número] da secção EEE, e descrito na Conservatória do Registo Predial de Coruche sob o n.º [número] que proveio do n.º 402/020805, sito na Herdade do Monte da Barca, pertencente à Freguesia de Coruche propriedade do Município de Coruche, de que é arrendatária a Casa Agrícola Cecílio, Lda., a qual é identificada na planta anexa.
 
 Que a expropriação do direito de arrendamento tem como objetivo a execução do Plano de Pormenor da Zona Industrial do Monte da Barca - Norte, sendo a utilidade pública declarada com base no interesse público municipal, para a execução do Plano supra mencionado.
 

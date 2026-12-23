@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 270/2000. - Por deliberação do conselho de administração 
 
 Homologada a classificação final do internato complementar de cirurgia geral, nos termos da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, do médico abaixo mencionado, conferindo-lhe o grau de especialidade na referida área, desde 28 de Fevereiro de 2000:
 
-João Luís Rodrigues Alves Meira.
+[nome].
 
 9 de Março de 2000. - O Administrador-Delegado, Vasconcellos Guimarães.

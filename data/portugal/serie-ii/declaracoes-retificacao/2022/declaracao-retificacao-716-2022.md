@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2012](
 
 No sumário, onde se lê:
 
-«Designa a Dr.ª Helena Nunes para presidente do conselho de administração do CATIM - Centro de Apoio Tecnológico à Indústria Metalomecânica.»
+«Designa a Dr.ª [nome] para presidente do conselho de administração do CATIM - Centro de Apoio Tecnológico à Indústria Metalomecânica.»
 
 dever ler-se:
 
-«Designa a Dr.ª Helena Nunes para vogal do conselho de administração do CATIM - Centro de Apoio Tecnológico à Indústria Metalomecânica.»
+«Designa a Dr.ª [nome] para vogal do conselho de administração do CATIM - Centro de Apoio Tecnológico à Indústria Metalomecânica.»
 
 Onde se lê:
 

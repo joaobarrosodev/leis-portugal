@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107117265:por
 title: Regulamento n.º 300/2017
 short_title: null
-summary: Publicação do Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Saúde Ribeiro Sanches
+summary: Publicação do Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -41,7 +41,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:122142324:por#art-25'
     detail: O presente regulamento revoga o [Regulamento n.º 300/2017], publicado na 2.ª série do Diário da República n.º
       106, de 01 de junho de 2017.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ validation:
 
 # Regulamento n.º 300/2017
 
-Escola Superior Ribeiro Sanches, S. A., entidade instituidora da Escola Superior de Saúde Ribeiro Sanches, procede nos termos do n.º 4 do artigo 40.º-F, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
+Escola Superior Ribeiro [nome], S. A., entidade instituidora da Escola Superior de Saúde [nome], procede nos termos do n.º 4 do artigo 40.º-F, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, à publicação do Regulamento dos Cursos Técnicos Superiores Profissionais.
 
 11 de maio de 2017. - O Presidente do Conselho de Administração, Manuel de Almeida Damásio.
 
-Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Saúde Ribeiro Sanches - ERISA
+Regulamento dos Cursos Técnicos Superiores Profissionais da Escola Superior de Saúde [nome] - ERISA
 
 No cumprimento do estipulado no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março na redação dada pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, ouvido o Conselho Pedagógico, foi aprovado pelo Conselho Técnico-Científico o presente Regulamento dos Cursos Técnicos Superiores Profissionais.
 

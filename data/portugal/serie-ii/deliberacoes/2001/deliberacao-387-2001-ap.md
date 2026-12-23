@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 387/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 21 de Dezembro de 2000:
 
-Francisco José Oliveira Freitas - nomeado, precedendo concurso público, técnico de 2.ª classe de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 22 de Dezembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso público, técnico de 2.ª classe de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos reportados a 22 de Dezembro de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 22 de Janeiro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

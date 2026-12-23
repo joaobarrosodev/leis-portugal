@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1967/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 4 de Outubro de 2001:
 
-Ilídio José Albuquerque Beirão, chefe de serviço de radiologia, da carreia médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado no cargo de director do serviço de radiologia, para o próximo triénio, nos termos do n.º 3 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, com efeitos a partir de 1 de Outubro de 2001. (Isento de visto do Tribunal de Contas.)
+[nome], chefe de serviço de radiologia, da carreia médica hospitalar, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeado no cargo de director do serviço de radiologia, para o próximo triénio, nos termos do n.º 3 do artigo 41.º do [Decreto-Lei n.º 396/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-1993-674025), de 24 de Novembro, com efeitos a partir de 1 de Outubro de 2001. (Isento de visto do Tribunal de Contas.)
 
 9 de Outubro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

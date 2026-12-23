@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,6 +146,6 @@ Também o seu estatuto editorial cumpre as exigências do n.º 4 do artigo 8.º 
 
 3.7 - Nestes termos, a Alta Autoridade para a Comunicação Social, analisado o processo relativo ao pedido de transmissão do alvará de radiodifusão sonora com a denominação "Sagres FM", da Onda Atlântica - Cooperativa de Som, C. R. L., a favor de PAJOVIR - Espectáculos, Marketing e Publicidade, Lda., delibera, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do disposto no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará.
 
-Esta deliberação foi aprovada por unanimidade, com votos a favor de José Maria Gonçalves Pereira, Artur Portela, Sebastião Lima Rego, José Garibaldi, Fátima Resende, Rui Assis Ferreira, Maria de Lurdes Monteiro e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade, com votos a favor de [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 13 de Julho de 2000. - O Presidente, José Maria Gonçalves Pereira.

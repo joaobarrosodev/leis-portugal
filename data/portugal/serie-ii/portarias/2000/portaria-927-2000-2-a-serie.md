@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 927/2000 (2.ª série)
 
-Portaria n.º 927/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior da Força Aérea exonerar, a contar de 4 de Abril de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 13963-H TCOR PILAV, Carlos Manuel dos Santos Gaudêncio, do cargo C-321 (VNC) AIR OPS EXERCISE OFFICER (cargo extinto em 1 de Setembro de 1999), no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 927/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior da Força Aérea exonerar, a contar de 4 de Abril de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número] TCOR PILAV, [nome], do cargo C-321 (VNC) AIR OPS EXERCISE OFFICER (cargo extinto em 1 de Setembro de 1999), no Quartel-General Regional Sul do Atlântico.
 
 14 de Junho de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante. - O Chefe do Estado-Maior da Força Aérea, Manuel José Alvarenga de Sousa Santos, general.

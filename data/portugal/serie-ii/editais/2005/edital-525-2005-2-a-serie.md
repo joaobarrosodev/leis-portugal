@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Jacques Bruno Marie Malchaire, professor catedrático da Universidade Católica de Lovaina.
+Doutor [nome], professor catedrático da Universidade Católica de Lovaina.
 
-Doutora Marianne Hélène Lacomblez, professora catedrática da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
+Doutora [nome], professora catedrática da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
 
-Doutora Ana Paula Paiva Barata de Almeida Batalha, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria Leonor Frazão Moniz Pereira da Silva, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Pedro Augusto Cordeiro Sarmento, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Francisco Alberto Arruda Carreiro da Costa, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Ferreira Neto, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

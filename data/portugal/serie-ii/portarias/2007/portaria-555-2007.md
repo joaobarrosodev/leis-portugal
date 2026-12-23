@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2924070:por
 title: Portaria n.º 555/2007
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ ADMAER (079249-H) José Inocêncio Correia Vieira
+summary: Promoção ao posto de TCOR do MAJ ADMAER ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais ADMAER:
 
 Tenente-coronel:
 
-MAJ ADMAER Q (079249-H) José Inocêncio Correia Vieira, ISFA.
+MAJ ADMAER Q ([número]) [nome], ISFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER (071777-A) Manuel da Silva Raimundo, verificada em 10 de Abril de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR ADMAER ([número]) [nome], verificada em 10 de Abril de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 10 de Abril de 2007.
 

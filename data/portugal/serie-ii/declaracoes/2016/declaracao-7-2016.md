@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Despacho de designação de auxiliar
 
-1 - Ao abrigo do disposto no n.º 2 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de auxiliar no meu Gabinete, a assistente operacional do mapa de pessoal do Ministério dos Negócios Estrangeiros, Maria Rosa Santos Marques.
+1 - Ao abrigo do disposto no n.º 2 do artigo 3.º, nos n.os 1, 2 e 3 do artigo 11.º e do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo para exercer as funções de auxiliar no meu Gabinete, a assistente operacional do mapa de pessoal do Ministério dos Negócios Estrangeiros, [nome].
 
 2 - Os encargos com a remuneração da designada são assegurados pela Secretaria-Geral do Ministério dos Negócios Estrangeiros e pelo orçamento do meu Gabinete, nos termos do n.º 14 do artigo 13.º do mesmo decreto-lei.
 
@@ -105,14 +107,6 @@ Despacho de designação de auxiliar
 
 ## ANEXO — Nota Curricular
 
-Titular da 4.ª classe.
-
-Trabalhadora da Administração Pública, desde 1 de agosto de 1975:
-
-No Matadouro Industrial de Lisboa, em 1975.
-
-No Ministério dos Negócios Estrangeiros, em 2 de janeiro de 1995.
-
-No Gabinete do Secretário de Estado das Comunidades Portuguesas, desde 2005.
+[…]
 
 209292194

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,12 +106,12 @@ Quadro de oficiais TMMA:
 
 Tenente-coronel:
 
-MAJ TMMA ADCN 006189-B, Hélder Ferreira Borges - IASFA.
+MAJ TMMA ADCN [número], [nome] - IASFA.
 
-Nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, mantém-se na situação de adido em comissão normal, pelo que não preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMA 007072-G, Luís Armando Faria Costa, verificada em 1 de Setembro de 2000.
+Nos termos do artigo 192.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, mantém-se na situação de adido em comissão normal, pelo que não preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR TMMA [número], [nome], verificada em 1 de Setembro de 2000.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Setembro de 2000.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-16 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+16 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Deliberação n.º 716/2005. - Por deliberação do conselho de administração de 6 de Abril de 2005, foi prorrogado por mais seis meses a partir das datas indicadas o regime de horário acrescido concedido ao pessoal de enfermagem abaixo referido:
 
-Fernanda Cremilde Sousa Pinto, enfermeira-chefe - 6 de Maio de 2005.
+[nome], enfermeira-chefe - 6 de Maio de 2005.
 
-Luís Manuel Pombeiro Barriga Negra, enfermeiro-chefe - 6 de Maio de 2005.
+[nome], enfermeiro-chefe - 6 de Maio de 2005.
 
-Maria Albertina Almeida Pereira Canastra, enfermeira-chefe - 6 de Maio de 2005.
+[nome], enfermeira-chefe - 6 de Maio de 2005.
 
-Maria Fernanda Vale Ferreira, enfermeira-chefe - 6 de Maio de 2005.
+[nome], enfermeira-chefe - 6 de Maio de 2005.
 
-Maria Isabel Carmo Feliciano, enfermeira-chefe - 6 de Maio de 2005.
+[nome], enfermeira-chefe - 6 de Maio de 2005.
 
-Maria Isabel San José Velasquez, enfermeira-chefe - 6 de Maio de 2005.
+[nome], enfermeira-chefe - 6 de Maio de 2005.
 
-Maria José Regas Roseira Ribeiro, enfermeira-chefe - 6 de Maio de 2005.
+[nome], enfermeira-chefe - 6 de Maio de 2005.
 
-Sílvia Cristina Sá Moutinho, enfermeira especialista - 10 de Maio de 2005.
+[nome], enfermeira especialista - 10 de Maio de 2005.
 
-Ana Luísa Magalhães Guedes, enfermeira graduada - 12 de Maio de 2005.
+[nome], enfermeira graduada - 12 de Maio de 2005.
 
-Ângela Carla Silva Nogueira Pontes Santos, enfermeira especialista - 17 de Maio de 2005.
+[nome], enfermeira especialista - 17 de Maio de 2005.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

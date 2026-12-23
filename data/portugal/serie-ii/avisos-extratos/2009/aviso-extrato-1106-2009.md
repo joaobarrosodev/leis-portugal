@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3411455:por
 title: Aviso (extracto) n.º 1106/2009
 short_title: null
-summary: Nomeação, na sequência do concurso externo aberto pelo Aviso n.º 26306/2007, dos licenciados Alexandre Nuno dos Santos
-  Antunes Capucha, Helder Luís Matoso Pires, Maria João Braga e Castro, Maria Manuel Martins Batalha e Miguel José de Sá Paes
+summary: Nomeação, na sequência do concurso externo aberto pelo Aviso n.º 26306/2007, dos licenciados [nome], [nome], [nome],
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,17 +105,17 @@ Por despacho de 30 de Dezembro de 2008, do Inspector-Geral dos Serviços de Just
 
 Candidatos sem vínculo à função pública:
 
-Helder Luís Matoso Pires (a);
+[nome] (a);
 
-Maria João Braga e Castro (a);
+[nome] (a);
 
-Maria Manuel Correia Martins Batalha (a);
+[nome] (a);
 
-Miguel José de Sá Pães (a).
+[nome] (a).
 
 É nomeado em comissão de serviço, em período experimental o candidato com vínculo à função pública:
 
-Alexandre Nuno dos Santos Antunes Capucha (b).
+[nome] (b).
 
 As referidas nomeações têm efeitos imediatos, por urgente conveniência de serviço.
 

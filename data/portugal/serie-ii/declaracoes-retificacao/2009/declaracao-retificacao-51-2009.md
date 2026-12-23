@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,43 +90,43 @@ validation:
 
 Rectificação ao [Aviso n.º 30752/2008](https://diariodarepublica.pt/dr/detalhe/aviso/30752-2008-1033217), publicado na 2.ª Série do Diário da República, n.º 252 de 31 de Dezembro de 2008. Onde se lê:
 
-"José Francisco de Almeida Martins para o lugar de Fiscal Municipal Especialista;
+"[nome] para o lugar de Fiscal Municipal Especialista;
 
-António Daniel Ferreira Pereira para o lugar de Técnico Profissional de Construção Civil Especialista Principal;
+[nome] para o lugar de Técnico Profissional de Construção Civil Especialista Principal;
 
-Ana Maria Nogueira de Matos para o lugar de Técnico Superior de 1.ª classe Engenheiro Civil;
+[nome] para o lugar de Técnico Superior de 1.ª classe Engenheiro Civil;
 
-Fernando Manuel Domingues Pereira para o lugar de Operário Qualificado Principal Electricista;
+[nome] para o lugar de Operário Qualificado Principal Electricista;
 
-António Manuel Fernandes Vidal para o lugar de Operário Qualificado Principal Carpinteiro;
+[nome] para o lugar de Operário Qualificado Principal Carpinteiro;
 
-José Manuel Ribeiro da Silva e Domingos Dário Santos Monteiro para os lugares de Operário Qualificado Principal Pedreiro;
+[nome] para os lugares de Operário Qualificado Principal Pedreiro;
 
-João da Cruz Ferreira para o lugar Técnico Profissional de 1.ª classe Topógrafo;
+[nome] para o lugar Técnico Profissional de 1.ª classe Topógrafo;
 
-Marco António Marques Ferreira, para o lugar de Técnico Superior Principal, Engenheiro Civil;
+[nome], para o lugar de Técnico Superior Principal, Engenheiro Civil;
 
-Victor Manuel Abrantes Silva para o lugar de Fiscal Municipal Especialista Principal."
+[nome] para o lugar de Fiscal Municipal Especialista Principal."
 
 deve ler-se:
 
-"José Francisco de Almeida Martins para o lugar de Fiscal Municipal Especialista;
+"[nome] para o lugar de Fiscal Municipal Especialista;
 
-António Daniel Ferreira Pereira para o lugar de Técnico Profissional de Construção Civil Especialista Principal;
+[nome] para o lugar de Técnico Profissional de Construção Civil Especialista Principal;
 
-Ana Maria Nogueira de Matos para o lugar de Técnico Superior de 1.ª classe Engenheiro Civil;
+[nome] para o lugar de Técnico Superior de 1.ª classe Engenheiro Civil;
 
-Fernando Manuel Domingues Pereira para o lugar de Operário Qualificado Principal Electricista;
+[nome] para o lugar de Operário Qualificado Principal Electricista;
 
-António Manuel Fernandes Vidal para o lugar de Operário Qualificado Principal Carpinteiro;
+[nome] para o lugar de Operário Qualificado Principal Carpinteiro;
 
-José Manuel Ribeiro da Silva e Domingos Dário Santos Monteiro para os lugares de Operário Qualificado Principal Pedreiro;
+[nome] para os lugares de Operário Qualificado Principal Pedreiro;
 
-João da Cruz Ferreira para o lugar Técnico Profissional de 1.ª classe Topógrafo;
+[nome] para o lugar Técnico Profissional de 1.ª classe Topógrafo;
 
-António José Teixeira Calamote, Glória Helena Fonseca Calado Costa Marado, Marco António Marques Ferreira e Maria do Carmo Clemente Ramos Meneses para os lugares de Técnico Superior Principal, Engenheiro Civil;
+[nome], [nome], [nome] para os lugares de Técnico Superior Principal, Engenheiro Civil;
 
-Victor Manuel Abrantes Silva para o lugar de Fiscal Municipal Especialista Principal."
+[nome] para o lugar de Fiscal Municipal Especialista Principal."
 
 31 de Dezembro de 2008. - O Vice-Presidente da Câmara, Jorge Almeida.
 

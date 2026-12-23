@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,323 +106,323 @@ O Conselho Diretivo, após auscultação e proposta do Conselho Científico, nos
 
 Júri - Concurso 1
 
-Presidente: Investigadora Principal Ana Rosa Pombo Botelho (INIAV)
+Presidente: Investigadora Principal [nome] (INIAV)
 
 Vogais:
 
-Investigadora Principal Sandra Cristina Pires dos Santos Cavaco Gonçalves (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Investigadora Principal Maria Teresa Ferreira de Oliveira Barreto Goulão Crespo (ITQB/UNL)
+Investigadora Principal [nome] (ITQB/UNL)
 
-Professor Associado Virgílio da Silva Almeida (FMV/ULisboa)
+Professor Associado [nome] (FMV/ULisboa)
 
-Professora Associada Célia Maria Manaia Rodrigues (ESB/UCP)
+Professora Associada [nome] (ESB/UCP)
 
-Professora Catedrática Patrícia Alexandra Curado Quintas Dinis Poeta (ECAV/UTAD) - suplente
+Professora Catedrática [nome] (ECAV/UTAD) - suplente
 
 Júri - Concurso 2
 
-Presidente: Investigadora Principal Sandra Cristina Pires dos Santos Cavaco Gonçalves (INIAV, I. P.)
+Presidente: Investigadora Principal [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Ana Rosa Pombo Botelho (INIAV, I. P.);
+Investigadora Principal [nome] (INIAV, I. P.);
 
-Investigador Principal Ricardo Pedro Moreira Dias (FCUL/ULisboa);
+Investigador Principal [nome] (FCUL/ULisboa);
 
-Investigadora Principal Maria Manuela Marin Caniça (INSA);
+Investigadora Principal [nome] (INSA);
 
-Professora Associada Maria Manuela Castilho Monteiro de Oliveira (FMV/ULisboa);
+Professora Associada [nome] (FMV/ULisboa);
 
-Professora Associada Elsa Maria Leclerc Duarte (ECT/UÉvora) - suplente
+Professora Associada [nome] (ECT/UÉvora) - suplente
 
 2 - Na área científica de Saúde Animal (perfil Parasitologia) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Principal Maria Margarida Nunes Rosa Dias Duarte (INIAV, I. P.)
+Presidente: Investigadora Principal [nome] (INIAV, I. P.)
 
 Vogais:
 
-Professor Associado João Rodrigo Gonçalves Goiana Mesquita (ICBAS/UP);
+Professor Associado [nome] (ICBAS/UP);
 
-Investigadora Principal com Agregação Doutora Ana Paula Martins dos Reis Arez (IHMT/UNL);
+Investigadora Principal com Agregação [nome] (IHMT/UNL);
 
-Investigadora Principal Maria de Fátima Carvalho Nogueira (IHMT/UNL);
+Investigadora Principal [nome] (IHMT/UNL);
 
-Professora Catedrática Anabela Cordeiro-da-Silva (FF/UP);
+Professora Catedrática [nome] (FF/UP);
 
-Professor Catedrático Luís Madeira de Carvalho (FMV/ULisboa) - suplente
+Professor Catedrático [nome] (FMV/ULisboa) - suplente
 
 3 - Na área científica de Saúde Animal (perfil Patologia) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Professora Associada Ana Isabel Simões Pereira Duarte (INIAV, I. P.)
+Presidente: Professora Associada [nome] (INIAV, I. P.)
 
 Vogais:
 
-Professora Associada com Agregação Maria dos Anjos Pires (UTAD);
+Professora Associada com Agregação [nome] (UTAD);
 
-Professora Associada Adelina Maria Gaspar Gama Quaresma (UTAD);
+Professora Associada [nome] (UTAD);
 
-Professora Associada com Agregação Irina Ferraz Amorim Cruz (ICBAS/UP)
+Professora Associada com Agregação [nome] (ICBAS/UP)
 
-Professora Coordenadora com Agregação Helena Maria Vala Correia (ESAV/IPV)
+Professora Coordenadora com Agregação [nome] (ESAV/IPV)
 
-Professora Associada com Agregação Maria Madalena Vieira Pinto (UTAD) - suplente
+Professora Associada com Agregação [nome] (UTAD) - suplente
 
 4 - Na área científica de Proteção de Plantas (perfil Entomologia) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Doutora Maria da Conceição Pinto Baptista Goncalves (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigador Principal Edmundo Manuel Rodrigues Sousa (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professora Associada Manuela Rodrigues Branco (ISA/ULisboa)
+Professora Associada [nome] (ISA/ULisboa)
 
-Professor Coordenador Principal Albino António Bento (IPB/ESAB)
+Professor Coordenador Principal [nome] (IPB/ESAB)
 
-Professora Coordenadora Teresa Maria Pinto Coelho Amado Vasconcelos (ESAC)
+Professora Coordenadora [nome] (ESAC)
 
-Investigador Principal Maria de Lurdes Inácio (INIAV, I. P.) - suplente
+Investigador Principal [nome] (INIAV, I. P.) - suplente
 
 5 - Na área científica de Proteção de Plantas (perfil Nematologia) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Maria da Conceição Pinto Baptista Goncalves (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Maria de Lurdes Inácio (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Investigador Principal Edmundo Manuel Rodrigues Sousa (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professor Catedrático Aposentado Manuel Galvão de Melo e Mota (UÉvora)
+Professor Catedrático [nome] (UÉvora)
 
-Professor Coordenador João Pedro Martins da Luz (IPCB/ESACB)
+Professor Coordenador [nome] (IPCB/ESACB)
 
-Professora Coordenadora Teresa Maria Pinto Coelho Amado Vasconcelos (IPC/ESAC) - suplente
+Professora Coordenadora [nome] (IPC/ESAC) - suplente
 
 6 - Na área científica de Proteção de Plantas (perfil Fitovirologia) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Maria da Conceição Pinto Baptista Goncalves (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigador Principal Edmundo Manuel Rodrigues Sousa (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Investigadora Principal Maria de Lurdes Inácio (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Professora Catedrática Aposentada Maria Ivone Clara (UÉvora)
+Professora Catedrática [nome] (UÉvora)
 
-Professor Coordenador João Pedro Martins da Luz (ESACB/IPCB)
+Professor Coordenador [nome] (ESACB/IPCB)
 
-Professora Coordenadora Teresa Maria Pinto Coelho Amado Vasconcelos (ESAC/IPC) - suplente
+Professora Coordenadora [nome] (ESAC/IPC) - suplente
 
 7 - Na área científica de Proteção de Plantas (perfil Apicultura) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Maria da Conceição Pinto Baptista Goncalves (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigador Principal Edmundo Manuel Rodrigues Sousa (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Investigador Principal Jorge Henriques Capelo Gonçalves (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professora Associada Manuela Rodrigues Branco (ISA/ULisboa)
+Professora Associada [nome] (ISA/ULisboa)
 
-Professora Coordenadora Teresa Maria Pinto Coelho Amado Vasconcelos (ESAC/IPC)
+Professora Coordenadora [nome] (ESAC/IPC)
 
-Professora Coordenadora Maria Alice da Silva Pinto (ESAB/IPB) - suplente
+Professora Coordenadora [nome] (ESAB/IPB) - suplente
 
 8 - Na área científica de Ciência e Tecnologia dos Alimentos (perfil apoio à indústria agroalimentar) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Carla Maria Cadete Martins Moita Brites (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Marta Maria Moniz Nogueira Abreu (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Investigadora Coordenadora Sara Maria Almeida Lopes Canas (INIAV, I. P.)
+Investigadora Coordenadora [nome] (INIAV, I. P.)
 
-Professor Coordenador Principal José Alberto Pereira (IPB)
+Professor Coordenador Principal [nome] (IPB)
 
-Professor Associado Vitor Manuel Delgado Alves (ISA/ULisboa)
+Professor Associado [nome] (ISA/ULisboa)
 
-Professora Associada Anabela Cristina da Silva Naret Moreira Raymundo (ISA/ULisboa) - suplente
+Professora Associada [nome] (ISA/ULisboa) - suplente
 
 9 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (perfil Melhoramento e Conservação dos Recursos Genéticos Florestais) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Rita Lourenço Costa (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigador Principal Edmundo Manuel Rodrigues Sousa (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Investigadora Principal Carlota Vaz Patto (ITQB/UNL)
+Investigadora Principal [nome] (ITQB/UNL)
 
-Professora Associada Ana Paula Soares Marques de Carvalho (ISA/ULisboa)
+Professora Associada [nome] (ISA/ULisboa)
 
-Professor Associado José Manuel Moutinho Pereira (UTAD)
+Professor Associado [nome] (UTAD)
 
-Investigador Coordenador Abel Martins Rodrigues (INIAV, I. P.) - suplente
+Investigador Coordenador [nome] (INIAV, I. P.) - suplente
 
 10 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (perfil Melhoramento de cereais praganosos) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Carla Maria Cadete Martins Moita Brites (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Paula Scotti Lorenzini Borges Campos (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Investigador Principal Benvindo Martins Maçãs (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professor Catedrático Fernando José Cebola Lidon (FCT/UNL)
+Professor Catedrático [nome] (FCT/UNL)
 
-Professor Coordenador Manuel Joaquim Marques Patanita (ESAB/IPB)
+Professor Coordenador [nome] (ESAB/IPB)
 
-Professor Catedrático Fernando Henrique da Silva Reboredo (FCT/UNL) - suplente
+Professor Catedrático [nome] (FCT/UNL) - suplente
 
 11 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (perfil Melhoramento genético/ resistência às doenças) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Doutora Carla Maria Cadete Martins Moita Brites (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Doutora Paula Scotti Lorenzini Borges Campos (INIAV, I. P.)
+Investigadora Principal Doutora [nome] (INIAV, I. P.)
 
-Investigador Principal Benvindo Martins Maçãs (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professor Catedrático Fernando Henrique da Silva Reboredo (FCT/UNL)
+Professor Catedrático [nome] (FCT/UNL)
 
-Professor Coordenador Manuel Joaquim Marques Patanita (ESAB/IPB)
+Professor Coordenador [nome] (ESAB/IPB)
 
-Professor Catedrático Fernando José Cebola Lidon (FCT/UNL) - suplente
+Professor Catedrático [nome] (FCT/UNL) - suplente
 
 12 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (perfil Melhoramento do Arroz) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Carla Maria Cadete Martins Moita Brites (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Paula Scotti Lorenzini Borges Campos (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Investigador Principal Benvindo Martins Maçãs (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professor Catedrático Fernando José Cebola Lidon (FCT/UNL)
+Professor Catedrático [nome] (FCT/UNL)
 
-Professor Catedrático Fernando Henrique da Silva Reboredo (FCT/UNL)
+Professor Catedrático [nome] (FCT/UNL)
 
-Professor Coordenador Manuel Joaquim Marques Patanita (ESAB/IPB) - suplente
+Professor Coordenador [nome] (ESAB/IPB) - suplente
 
 13 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (perfil Data Science) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigador Principal Benvindo Martins Maçãs (INIAV, I. P.)
+Presidente: Investigador Principal [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigador Coordenador Abel Martins Rodrigues (INIAV, I. P.)
+Investigador Coordenador [nome] (INIAV, I. P.)
 
-Investigadora Principal Paula Scotti Lorenzini Borges Campos (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Professor Catedrático José Barata Oliveira (UNL)
+Professor Catedrático [nome] (UNL)
 
-Professor Coordenador Pedro Miguel Ribeiro de Castro (ESTG/IPVC)
+Professor Coordenador [nome] (ESTG/IPVC)
 
-Professor Associado Miguel de Castro Simões Ferreira Neto (UNL) - suplente
+Professor Associado [nome] (UNL) - suplente
 
 14 - Na área científica de Horticultura, Fruticultura e Olivicultura (perfil Recursos Genéticos e Melhoramento genético da Oliveira) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Carla Maria Cadete Martins Moita Brites (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Paula Scotti Lorenzini Borges Campos (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Investigador Principal Benvindo Martins Maçãs (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professor Coordenador José Manuel Rato Nunes (ESBE/IPP)
+Professor Coordenador [nome] (ESBE/IPP)
 
-Professor Coordenador Manuel Joaquim Marques Patanita (ESAB/IPB)
+Professor Coordenador [nome] (ESAB/IPB)
 
-Professor Catedrático Fernando José Cebola Lidon (FCT/UNL) - suplente
+Professor Catedrático [nome] (FCT/UNL) - suplente
 
 15 - Na área científica de Horticultura, Fruticultura e Olivicultura (perfil Conservação e Valorização dos Recursos Genéticos Vegetais) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigadora Coordenadora Corina Luísa Videira Abreu Fernandes Carranca (INIAV, I. P.)
+Presidente: Investigadora Coordenadora [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigador Principal Benvindo Martins Maçãs (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Investigador Principal Miguel António Leão de Sousa (INIAV, I. P.)
+Investigador Principal [nome] (INIAV, I. P.)
 
-Professora Catedrática Cristina Maria Moniz Simões de Oliveira (ISA/ULisboa)
+Professora Catedrática [nome] (ISA/ULisboa)
 
-Professora Catedrática Ana Paula Calvão Moreira da Silva (UTAD)
+Professora Catedrática [nome] (UTAD)
 
-Professor Catedrático Fernando Henrique da Silva Reboredo (FCT/UNL) - suplente
+Professor Catedrático [nome] (FCT/UNL) - suplente
 
 16 - Na área científica de Sistemas de Produção Animal: Nutrição, Alimentação e Produto (perfil Nutrição/Sistemas de Produção) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigador Coordenador Aposentado João Manuel de Carvalho Ramalho Ribeiro (INIAV, I. P.)
+Presidente: Investigador Coordenador Aposentado [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Olga Mafalda Salvador Conde Moreira (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Professor Catedrático Alfredo Emílio Silveira de Borba (UAçores)
+Professor Catedrático [nome] (UAçores)
 
-Professor Associado Rui José Branquinho de Bessa (FMV/ULisboa)
+Professor Associado [nome] (FMV/ULisboa)
 
-Professora Coordenadora Antónia Teresa Zorro Nobre Macedo (ESAB/IPB)
+Professora Coordenadora [nome] (ESAB/IPB)
 
-Professor Catedrático Rui Manuel de Vasconcelos e Horta Caldeira (FMV/ULisboa) - suplente
+Professor Catedrático [nome] (FMV/ULisboa) - suplente
 
 17 - Na área científica de Sistemas de Produção Animal: Nutrição, Alimentação e Produto (perfil Agricultura Circular/Produção Animal) (1 lugar de investigador auxiliar)
 
 Júri:
 
-Presidente: Investigador Coordenador Aposentado José Manuel Bento Santos Silva (INIAV, I. P.)
+Presidente: Investigador Coordenador Aposentado [nome] (INIAV, I. P.)
 
 Vogais:
 
-Investigadora Principal Olga Mafalda Salvador Conde Moreira (INIAV, I. P.)
+Investigadora Principal [nome] (INIAV, I. P.)
 
-Professor Associado Rui José Branquinho de Bessa (FMV/ULisboa)
+Professor Associado [nome] (FMV/ULisboa)
 
-Professor Catedrático Fernando José Cebola Lidon (FCT/UNL)
+Professor Catedrático [nome] (FCT/UNL)
 
-Professora Catedrática Maria Manuela Estevez Pintado (ESB/UCP)
+Professora Catedrática [nome] (ESB/UCP)
 
-Professor Catedrático Rui Manuel de Vasconcelos e Horta Caldeira (FMV/ULisboa) - suplente
+Professor Catedrático [nome] (FMV/ULisboa) - suplente
 
 (em suplência do Presidente do Conselho Diretivo. Artigo 22.º, n.º 1, do Cód. Proc. Administrativo)
 

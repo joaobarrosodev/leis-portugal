@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Procedimento Concursal de Recrutamento e contratação de Doutorado
 
-Nos termos do disposto do artigo 11.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, torna-se público que a Universidade de Aveiro vai proceder à abertura, pelo prazo de 20 dias úteis a contar da presente publicação, do concurso Ref.ª CDL-CTTRI-66-SGRH/2024, de âmbito internacional, para recrutamento de um lugar de Investigador Doutorado de Nível Inicial para o exercício de atividades de investigação nas áreas científicas de Engenharia Biomédica, Biotecnologia, Bioquímica, e áreas afins com vista ao desenvolvimento e implementação de materiais celulares, suportado pelos orçamentos do Projeto CellFi - Exploring the Regenerative and Translational Potential of Cellular Fibers (ref. PTDC/BTM-ORG/3215/2020), na sua componente FEDER, e da Fundação para a Ciência e a Tecnologia, na sua componente de Orçamento de Estado.
+Nos termos do disposto do artigo 11.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, torna-se público que a Universidade de Aveiro vai proceder à abertura, pelo prazo de 20 dias úteis a contar da presente publicação, do concurso Ref.ª CDL-CTTRI-66-SGRH/2024, de âmbito internacional, para recrutamento de um lugar de Investigador Doutorado de Nível Inicial para o exercício de atividades de investigação nas áreas científicas de Engenharia Biomédica, Biotecnologia, Bioquímica, e áreas afins com vista ao desenvolvimento e implementação de materiais celulares, suportado pelos orçamentos do Projeto CellFi - Exploring the Regenerative and Translational Potential of [nome] (ref. PTDC/BTM-ORG/3215/2020), na sua componente FEDER, e da Fundação para a Ciência e a Tecnologia, na sua componente de Orçamento de Estado.
 
 O aviso integral deste procedimento estará disponível na Bolsa de Emprego Público, no sítio eletrónico da FCT: http://www.euraxess.pt/ e no sítio eletrónico da Universidade de Aveiro: https://www.ua.pt/pt/sgrh/pessoal-investigador-novos-concursos-e-ofertas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 829/2009
 
-Por ter sido publicado com inexactidão no D.R. 2.ª série, n.º 46, de 06.03.2009, o Despacho n.º 7093/2009, rectifica-se que, onde se lê: "... com Ana Raquel Vieira da Silva Monteiro, Mário Cornélis Adrianus Vander Hoeven Borges ..." deve ler-se "... com Ana Raquel Gonçalves Lima Vieira da Silva Monteiro, Mário Cornelis Adrianus Van Der Hoeven Borges..."
+Por ter sido publicado com inexactidão no D.R. 2.ª série, n.º 46, de 06.03.2009, o Despacho n.º 7093/2009, rectifica-se que, onde se lê: "... com [nome], [nome] ..." deve ler-se "... com [nome], [nome]..."
 
 9 de Março de 2009. - O Administrador, António José Carvalho Marques.

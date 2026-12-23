@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,19 +156,19 @@ g) Lista completa dos documentos apresentados.
 
 8 - Constituição do júri:
 
-Presidente - Professora-coordenadora Nídia Maria Dias Azinheira Rebelo Braz.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-coordenadora Maria Alice dos Santos Curado, da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa.
+Professora-coordenadora [nome], da Escola Superior de Enfermagem de Calouste Gulbenkian de Lisboa.
 
-Professora-coordenadora Maria José Baltazar dos Reis de Pinto Gouveia.
+Professora-coordenadora [nome].
 
 Vogais suplentes:
 
-Professora-adjunta Celeste Isabel Ferreira.
+Professora-adjunta [nome].
 
-Professora-adjunta Maria Isabel Mateus da Silva Gonçalves Martins.
+Professora-adjunta [nome].
 
 A presidente do júri será substituída nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

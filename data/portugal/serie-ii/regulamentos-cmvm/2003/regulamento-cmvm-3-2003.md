@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Regulamento da CMVM n.º 3/2003. - Alteração do artigo 35.º do regulamento da
 
 Visando um adequado compromisso entre as obrigações dos intermediários financeiros, resultantes da regulamentação vigente, e aqueles princípios, limita-se o âmbito da obrigação da abertura de contas individualizadas aos valores mobiliários detidos por instituições de investimento colectivo e fundos de pensões. Sem prejuízo do disposto na alínea d) do n.º 1 do artigo 13.º do regulamento da CMVM n.º 14/2000, deixam de estar abrangidas pela obrigação as contas de que sejam titulares os restantes investidores institucionais, as sociedades abertas, titulares de participações qualificadas e consultores autónomos.
 
-Assim, nos termos da alínea b) do artigo 353.º do Código dos Valores Mobiliários, ouvidos o Instituto de Seguros de Portugal, a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades Corretoras e Financeiras de Corretagem, a Associação Portuguesa das Sociedades Gestoras de Patrimónios e de Fundos de Investimento e a Interbolsa - Sociedades Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
+Assim, nos termos da alínea b) do artigo 353.º do Código dos Valores Mobiliários, ouvidos o Instituto de Seguros de Portugal, a Associação Portuguesa de Bancos, a Associação Portuguesa de Sociedades [nome], a Associação Portuguesa das Sociedades Gestoras de Patrimónios e de Fundos de Investimento e a Interbolsa - Sociedades Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
 
 ###### Artigo 1.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -666,7 +668,7 @@ a) Não é permitida a alteração dos alinhamentos dos planos marginais de fach
 
 b) A cércea máxima é de dois, três ou quatro pisos consoante o definido em planta de cérceas;
 
-b1) Na praça Catarina Eufémia, poderá admitir-se a Cércea de 3 pisos e aproveitamento do sótão, desde que previamente seja executado e aprovado um estudo das fachadas e coberturas, que recorra à construção de mansardas para iluminação e ventilação;
+b1) Na praça [nome], poderá admitir-se a Cércea de 3 pisos e aproveitamento do sótão, desde que previamente seja executado e aprovado um estudo das fachadas e coberturas, que recorra à construção de mansardas para iluminação e ventilação;
 
 c) Nos terrenos já construídos não é admitida a redução das superfícies de pátios, jardins ou quaisquer outros espaços livres ao nível do piso térreo, para áreas inferiores a 25 % da área do terreno, incluindo anexos.
 

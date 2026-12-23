@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Retifica o [Aviso n.º 24681/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/24681-2024-895650492), publicado no Diário da República, 2.ª série, n.º 215, de 6 de novembro de 2024
 
-Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 215, de 6 de novembro de 2024, o [Aviso n.º 24681/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/24681-2024-895650492), relativamente à cessação da relação jurídica de emprego público, retifica-se que onde se lê «Margarida Isabel Duarte Sousa Brito - Técnica Superior» deve ler-se «Margarida Isabel Duarte Sousa Brito - Assistente Técnica».
+Por ter sido publicado com inexatidão, no Diário da República, 2.ª série, n.º 215, de 6 de novembro de 2024, o [Aviso n.º 24681/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/24681-2024-895650492), relativamente à cessação da relação jurídica de emprego público, retifica-se que onde se lê «[nome] - Técnica Superior» deve ler-se «[nome] - Assistente Técnica».
 
 27 de novembro de 2024. - O Presidente da Câmara Municipal, Álvaro Gil Ferreira Martins Coimbra.
 

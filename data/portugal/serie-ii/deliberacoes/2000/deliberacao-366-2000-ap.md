@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 366/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 24 de Janeiro de 2000, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Maria das Graças Cosmo Soares, enfermeira, escalão 2, índice 109 do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada enfermeira especialista em enfermagem de saúde materna e obstétrica, escalão 1, índice 143 do NSR, precedendo concurso, com efeitos a partir de 25 de Novembro de 2000.
+[nome], enfermeira, escalão 2, índice 109 do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada enfermeira especialista em enfermagem de saúde materna e obstétrica, escalão 1, índice 143 do NSR, precedendo concurso, com efeitos a partir de 25 de Novembro de 2000.
 
 27 de Janeiro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

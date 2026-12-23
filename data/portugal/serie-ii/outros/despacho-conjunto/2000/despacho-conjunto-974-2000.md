@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Despacho conjunto n.º 974/2000. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que Rogério Baptista Saraiva, técnico superior principal da carreira de jurista do quadro de pessoal da Direcção-Geral de Viação, exerceu ininterruptamente funções de chefia na Administração Pública de Macau no período compreendido entre 7 de Agosto de 1990 e 31 de Dezembro de 1997;
+Considerando que [nome], técnico superior principal da carreira de jurista do quadro de pessoal da Direcção-Geral de Viação, exerceu ininterruptamente funções de chefia na Administração Pública de Macau no período compreendido entre 7 de Agosto de 1990 e 31 de Dezembro de 1997;
 
 Considerando que, reunindo os requisitos exigidos para o provimento na categoria de assessor, nos termos do n.º 1 do artigo 2.º e dos n.os 1 e 3 do artigo 3.º do citado diploma legal, requereu a criação do respectivo lugar:
 

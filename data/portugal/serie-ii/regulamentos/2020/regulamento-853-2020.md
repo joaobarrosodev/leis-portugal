@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,11 +221,11 @@ Direito dos Conflitos
 
 Bibliografia:
 
-Carvalho, Orlando de, Teoria Geral do Direito Civil, Coimbra, Coimbra Editora, 2012 - Pinto, Carlos Alberto da Mota, Teoria Geral do Direito Civil, (4.ª ed., atualizada por António Pinto Monteiro e Paulo Mota Pinto), Coimbra, Coimbra Editora, 2005
+Carvalho, Orlando de, Teoria Geral do Direito Civil, Coimbra, Coimbra Editora, 2012 - [nome], [nome], Teoria Geral do Direito Civil, (4.ª ed., atualizada por [nome]), Coimbra, Coimbra Editora, 2005
 
-Ramos, Rui Moura, Estudos de Direito Internacional Privado da União Europeia, Coimbra, IUC, 2016
+Ramos, [nome], Estudos de Direito Internacional Privado da União Europeia, Coimbra, IUC, 2016
 
-Correia, António Ferrer, Lições de direito internacional privado, Coimbra, Almedina, 2000
+Correia, [nome], Lições de direito internacional privado, Coimbra, Almedina, 2000
 
 2 - Direito Civil - Direito das Obrigações
 
@@ -233,9 +235,9 @@ Incumprimento das obrigações. - Contratos. - Responsabilidade civil.
 
 Bibliografia:
 
-Menezes Cordeiro, Tratado de Direito Civil.
+[nome], Tratado de Direito Civil.
 
-Menezes Leitão, Direito das Obrigações.
+[nome], Direito das Obrigações.
 
 3 - Direito Civil - Direitos Reais
 
@@ -245,9 +247,9 @@ Posse - Direito reais de gozo - Direitos reais de garantia
 
 Bibliografia:
 
-António Santos Justo, Direitos reais. ISBN: 978-972-32-1991-3
+[nome], Direitos reais. ISBN: 978-972-32-1991-3
 
-Pires de Lima/Antunes Varela, Código Civil Anotado vol. III
+[nome]/[nome], Código Civil Anotado vol. III
 
 4 - Direito Civil - Direito da Família
 
@@ -261,9 +263,9 @@ Estabelecimento da filiação
 
 Bibliografia:
 
-Pereira Coelho e Guilherme de Oliveira, Curso de direito da família. Volume I. Introdução. Direito Matrimonial, Imprensa da Universidade de Coimbra, 2016
+[nome], Curso de direito da família. Volume I. Introdução. Direito Matrimonial, Imprensa da Universidade de Coimbra, 2016
 
-Pereira Coelho e Guilherme de Oliveira, Curso de direito da família. Volume II. Direito da Filiação, Coimbra, Coimbra Editora, 2006
+[nome], Curso de direito da família. Volume II. Direito da Filiação, Coimbra, Coimbra Editora, 2006
 
 5 - Direito Civil - Direito das Sucessões
 
@@ -277,9 +279,9 @@ Colação
 
 Bibliografia:
 
-Rabindranath Capelo de Sousa, Lições de direito das Sucessões, Vol. I, Coimbra, Coimbra Editora, 2000
+[nome], Lições de direito das Sucessões, Vol. I, Coimbra, Coimbra Editora, 2000
 
-Rabindranath Capelo de Sousa, Lições de direito das Sucessões, Vol. II, Coimbra, Coimbra Editora, 2002
+[nome], Lições de direito das Sucessões, Vol. II, Coimbra, Coimbra Editora, 2002
 
 6 - Direito Administrativo
 
@@ -293,9 +295,9 @@ Mecanismos (administrativos) de garantia dos administrados.
 
 Bibliografia:
 
-Diogo Freitas do Amaral, Manual de Direito Administrativo, vol. I, Almedina, 2016
+[nome], Manual de Direito Administrativo, vol. I, Almedina, 2016
 
-Paulo Otero, Direito do Procedimento, vol I, Almedina, 2016
+[nome], Direito do Procedimento, vol I, Almedina, 2016
 
 7 - Atos normativos da UE
 
@@ -309,9 +311,9 @@ A questão do primado dos atos normativos da UE
 
 Bibliografia:
 
-Miguel Gorjão-Henriques, Direito da União - História, Direito, Cidadania, Mercado Interno e Concorrência, Almedina, 9.ª ed., 2019.
+[nome], Direito da União - História, Direito, Cidadania, Mercado Interno e Concorrência, Almedina, 9.ª ed., 2019.
 
-Maria Luísa Duarte, União Europeia - Estática e Dinâmica da Ordem Jurídica Eurocomunitária, Vol. I, Almedina, 2017
+[nome], União Europeia - Estática e Dinâmica da Ordem Jurídica Eurocomunitária, Vol. I, Almedina, 2017
 
 8 - Direito Comercial
 
@@ -325,13 +327,13 @@ Sociedades comerciais.
 
 Bibliografia:
 
-Jorge Manuel Coutinho de Abreu, Curso de Direito Comercial, Vol I (Introdução, Atos de comércio, Comerciantes, Empresas, Sinais distintivos), 11.ª ed., Almedina, Coimbra, 2018;
+[nome], Curso de Direito Comercial, Vol I (Introdução, Atos de comércio, Comerciantes, Empresas, Sinais distintivos), 11.ª ed., Almedina, Coimbra, 2018;
 
-Jorge Manuel Coutinho de Abreu, Curso de Direito Comercial, Vol II (Das Sociedades), 6.ª ed., Almedina, Coimbra, 2019;
+[nome], Curso de Direito Comercial, Vol II (Das Sociedades), 6.ª ed., Almedina, Coimbra, 2019;
 
-Alexandre Soveral Martins, Um curso de Direito da Insolvência, 2.ª ed., Almedina, Coimbra, 2017;
+[nome], Um curso de Direito da Insolvência, 2.ª ed., Almedina, Coimbra, 2017;
 
-Carolina Cunha, Manual de letras e livranças, Almedina, Coimbra, 2016.
+[nome], Manual de letras e livranças, Almedina, Coimbra, 2016.
 
 9 - Direito Constitucional
 
@@ -345,9 +347,9 @@ Fiscalização da constitucionalidade
 
 Bibliografia:
 
-Jorge Miranda, Manual de Direito Constitucional, Tomo II e Tomo VI, Coimbra, Coimbra Editora, 2013
+[nome], Manual de Direito Constitucional, [nome], Coimbra, Coimbra Editora, 2013
 
-José Carlos Vieira de Andrade, Os direitos fundamentais na constituição portuguesa de 1976, Coimbra, Almedina, 2019.
+[nome], Os direitos fundamentais na constituição portuguesa de 1976, Coimbra, Almedina, 2019.
 
 10 - Direito Penal
 
@@ -361,6 +363,6 @@ Os crimes negligentes e os crimes de omissão.
 
 Bibliografia:
 
-J. Figueiredo Dias, Direito Penal. Parte Geral, Tomo I, 2.ª edição, Coimbra: Coimbra Editora, 2007, pp. 235-509 e pp. 859-965.
+[nome], Direito Penal. Parte Geral, Tomo I, 2.ª edição, Coimbra: Coimbra Editora, 2007, pp. 235-509 e pp. 859-965.
 
 313582367

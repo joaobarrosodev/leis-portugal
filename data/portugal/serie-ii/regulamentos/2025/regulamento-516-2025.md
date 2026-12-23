@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ e) Pessoas individuais que enquadrem grupos informais de praticantes da atividad
 
 1 - O Pavilhão funciona por época desportiva, a qual é compreendida entre os meses de setembro e junho de cada ano civil e ainda em atividades promovidas/autorizadas pela Câmara Municipal fora deste período.
 
-2 - A utilização do Pavilhão Desportivo das 8h00 às 17h30, nos dias letivos de acordo com o calendário escolar, publicado anualmente, destina-se exclusivamente aos alunos do Agrupamento de Escolas Fernão do Pó.
+2 - A utilização do Pavilhão Desportivo das 8h00 às 17h30, nos dias letivos de acordo com o calendário escolar, publicado anualmente, destina-se exclusivamente aos alunos do Agrupamento de Escolas [nome].
 
 3 - A utilização do Pavilhão Desportivo após o horário referido no n.º 2 do presente artigo e aos sábados, domingos e feriados será definida anualmente mediante a apresentação de candidaturas para a prática desportiva por Clubes, Associações, Coletividades e por particulares.
 
@@ -268,7 +270,7 @@ O Pavilhão Desportivo Municipal do Bombarral destina-se, prioritariamente, ao d
 
 1 - Na gestão do pavilhão, procurar-se-á servir todos os interessados, no sentido de rentabilizar a sua utilização, de acordo com a seguinte ordem de preferência:
 
-1.º Atividades de Educação Física curriculares e extracurriculares do Agrupamento de Escolas Fernão do Pó;
+1.º Atividades de Educação Física curriculares e extracurriculares do Agrupamento de Escolas [nome];
 
 2.º Atividades desportivas promovidas/apoiadas pela Câmara Municipal e Juntas de Freguesia;
 

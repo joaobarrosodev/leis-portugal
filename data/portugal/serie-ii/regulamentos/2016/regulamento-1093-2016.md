@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ f) «Aeronave não tripulada», aeronave que se destina a operar sem piloto a bo
 
 g) «Aeronaves de Estado», as aeronaves usadas nos serviços militares, aduaneiros e policiais;
 
-h) «Aeronave pilotada remotamente (RPA, Remotely Piloted Aircraft)», aeronave não tripulada que é pilotada a partir de uma estação de piloto remoto;
+h) «Aeronave pilotada remotamente (RPA, [nome])», aeronave não tripulada que é pilotada a partir de uma estação de piloto remoto;
 
 i) «Área perigosa», espaço aéreo de dimensões definidas, dentro do qual possam existir, em momentos específicos, atividades perigosas para o voo de aeronaves;
 
@@ -252,7 +254,7 @@ v) «Operação à linha de vista (VLOS, Visual Line-of-Sight)», operação seg
 
 w) «Operação além da linha de vista (BVLOS, Beyond Visual Line-of-Sight)», operação onde nem o piloto remoto nem o observador de aeronave pilotada remotamente conseguem manter contacto visual direto, sem ajuda, com a respetiva aeronave;
 
-x) «Pacote de Informação Aeronáutica Integrada (IAIP, Integrated Aeronautical Information Publication)», pacote constituído pelos seguintes elementos:
+x) «Pacote de Informação Aeronáutica Integrada (IAIP, [nome])», pacote constituído pelos seguintes elementos:
 
 i) Publicações de informação aeronáutica, incluindo o serviço de alterações;
 
@@ -272,7 +274,7 @@ aa) «Serviço de controlo de tráfego aéreo», serviço prestado com o objetiv
 
 bb) «Serviço de informação de voo», serviço prestado com o objetivo de formular recomendações e fornecer informações úteis para que os voos sejam conduzidos de uma forma eficiente e segura;
 
-cc) «Sistema de aeronave pilotada remotamente (RPAS, Remotely Piloted Aircraft System)», sistema que compreende a aeronave pilotada remotamente, a estação de piloto remoto associada, os canais de comunicação para comando e controlo requeridos e quaisquer outros componentes, conforme especificado no projeto do sistema;
+cc) «Sistema de aeronave pilotada remotamente (RPAS, [nome] System)», sistema que compreende a aeronave pilotada remotamente, a estação de piloto remoto associada, os canais de comunicação para comando e controlo requeridos e quaisquer outros componentes, conforme especificado no projeto do sistema;
 
 dd) «Substâncias psicoativas», álcool, opiáceos, canabinóides, sedativos e hipnóticos, cocaína, outros psicoestimulantes, alucinogénios e solventes voláteis, com exceção do café e do tabaco;
 
@@ -394,7 +396,7 @@ e) O voo seja realizado em espaço delimitado que evite o risco de colisão com 
 
 3 - Carece de autorização expressa da ANAC a operação de sistemas de aeronaves civis pilotadas remotamente com massa máxima operacional superior a 25 kg.
 
-4 - Nos casos em que, nos termos dos números anteriores e do disposto no Anexo ao presente Regulamento, seja necessário solicitar à ANAC autorização para um ou vários voos em concreto, os respetivos pedidos devem ser apresentados com uma antecedência mínima de 12 dias úteis, preferencialmente através do endereço de email drones@anac.pt, contendo, nomeadamente, as seguintes informações:
+4 - Nos casos em que, nos termos dos números anteriores e do disposto no Anexo ao presente Regulamento, seja necessário solicitar à ANAC autorização para um ou vários voos em concreto, os respetivos pedidos devem ser apresentados com uma antecedência mínima de 12 dias úteis, preferencialmente através do endereço de email [número], contendo, nomeadamente, as seguintes informações:
 
 a) Características da aeronave e da EPR;
 
@@ -536,7 +538,7 @@ Meridiano de referência: Greenwich (0,0)
 
 c) Projeção e datum utilizado para os seguintes aeródromos:
 
-Aeroporto João Paulo II (Ponta Delgada);
+Aeroporto [nome] (Ponta Delgada);
 
 Aeroporto de Santa Maria;
 
@@ -786,7 +788,7 @@ b) No interior da presente área são permitidos voos de RPA até 60 metros acim
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/12/238000000/3661336622.pdf)
 
-Definição da Área de Proteção Operacional do Aeroporto João Paulo II (Ponta Delgada)
+Definição da Área de Proteção Operacional do Aeroporto [nome] (Ponta Delgada)
 
 1 - Área Proibida:
 

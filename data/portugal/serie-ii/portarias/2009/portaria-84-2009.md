@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, que concluíram o curso de Licenciatura em Ciências Militares Aeronáuticas da especialidade de Piloto Aviador em 15 de Agosto de 2008, tenham o posto e ingressem no quadro que lhes vai indicado, desde 16 de Agosto de 2008, nos termos do n.º 1 e 2 do artigo 213.º e do artigo 248.º do EMFAR aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto.
 
-Quadro de Oficiais PILAV ALF, os:
+Quadro de Oficiais [nome], os:
 
-ALFG PILAV 131532 D José António das Neves FReire Higino Rebelo BA6
+ALFG PILAV [número] D [nome] FReire [nome] BA6
 
-ALFG PILAV 130756 J Ariel Simão Fernandes Morgado Abreu BA11
+ALFG PILAV [número] J [nome] BA11
 
-ALFG PILAV 130757 G João Pedro Inês BA11
+ALFG PILAV [número] G [nome] BA11
 
-ALFG PILAV 131453 L Bruno Manuel Valadas Rebocho BA6
+ALFG PILAV [número] L [nome] BA6
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2007.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 77/2009
 
-Rectifica-se o despacho n.º 14 026/2008, de 30 de Abril, publicado no Diário da República, n.º 97, 2.ª série, de 20 de Maio de 2008, p. 22 573, onde se lê «grupo 110», no nome Maria de Fátima Loureiro Peralta Cordeiro, deve ler-se «grupo 500», no nome Maria de Fátima Loureiro Peralta Cordeiro.
+Rectifica-se o despacho n.º 14 026/2008, de 30 de Abril, publicado no Diário da República, n.º 97, 2.ª série, de 20 de Maio de 2008, p. 22 573, onde se lê «grupo 110», no nome [nome], deve ler-se «grupo 500», no nome [nome].
 
 23 de Dezembro de 2008. - A Presidente do Conselho Executivo, Teresa Maria Silva Cabeça Vicente Rodrigues.

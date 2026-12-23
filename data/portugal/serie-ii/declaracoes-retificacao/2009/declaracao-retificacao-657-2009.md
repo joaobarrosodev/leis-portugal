@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 657/2009
 
-Por ter sido publicada incorrectamente no Diário da República n.º 65, 2.ª série, de 18 de Março de 1994, dados referentes à docente Cília Maria Jesus Seixo que realizou a profissionalização em serviço no biénio 1991-1993, nos termos do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê:
+Por ter sido publicada incorrectamente no Diário da República n.º 65, 2.ª série, de 18 de Março de 1994, dados referentes à docente [nome] que realizou a profissionalização em serviço no biénio 1991-1993, nos termos do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, rectifica-se que onde se lê:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/03/042000000/0810808109.pdf)
 

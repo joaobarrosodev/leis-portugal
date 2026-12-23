@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Nos termos do [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/
 
 Onde se lê:
 
-«[...] Júlia Maria Morais Nunes [...]»
+«[...] [nome] [...]»
 
 deve ler-se:
 
-«[...] Juliana Maria Morais Nunes [...]»
+«[...] [nome] [...]»
 
 13 de fevereiro de 2026. - O Primeiro-Secretário da Comunidade Intermunicipal do Tâmega e Sousa, Telmo Manuel Medeiros Pinto.
 

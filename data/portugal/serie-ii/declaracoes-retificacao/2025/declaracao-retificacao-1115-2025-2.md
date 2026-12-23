@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Por ter saído com inexatidão o Despacho n.º 11706/2025, publicado no Diário 
 
 Onde se lê:
 
-«907689 Fernando Paulo Carvalho Fortaleza (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 8 de setembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do 6200391 Capitão-de-fragata da classe do Serviço Técnico Alexandre Jorge Martins Sequeira. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 850688 Capitão-de-fragata da classe do Serviço Técnico Manuel Francisco Felizardo Carvalho.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 8 de setembro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de adido ao quadro do [número] Capitão-de-fragata da classe do Serviço Técnico [nome]. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe do Serviço Técnico [nome].»
 
 deve ler-se:
 
-«907689, Fernando Paulo Carvalho Fortaleza (no quadro)
+«[número], [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 1 de agosto de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da atualização dos quadros especiais, em vigor, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 63/2025, de 20 de novembro. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 850688, Capitão-de-Fragata da classe do Serviço Técnico Manuel Francisco Felizardo Carvalho.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 1 de agosto de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da atualização dos quadros especiais, em vigor, conforme despacho do Almirante Chefe do Estado-Maior da Armada, n.º 63/2025, de 20 de novembro. Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], Capitão-de-Fragata da classe do Serviço Técnico [nome].»
 
 28 de novembro de 2025. - O Almirante Chefe do Estado-Maior da Armada, Jorge Nobre de Sousa, Almirante.
 

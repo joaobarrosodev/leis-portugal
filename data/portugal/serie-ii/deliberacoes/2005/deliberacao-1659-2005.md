@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1659/2005
 
-Deliberação n.º 1659/2005. - 1 - Pela deliberação n.º 16 349/2005, de 6 de Julho (Diário da República, 2.ª série, n.º 143), o CD deste Instituto procedeu à delegação de diversas competências, sem a faculdade de subdelegar, nos licenciados Alice da Conceição Zamora Luzio, Isabel Maria Vilela dos Santos e Miguel Rego Costa Soares de Oliveira. Importa proceder a algumas alterações à referida delegação de competências, nos seguintes termos:
+Deliberação n.º 1659/2005. - 1 - Pela deliberação n.º 16 349/2005, de 6 de Julho (Diário da República, 2.ª série, n.º 143), o CD deste Instituto procedeu à delegação de diversas competências, sem a faculdade de subdelegar, nos licenciados [nome], [nome]. Importa proceder a algumas alterações à referida delegação de competências, nos seguintes termos:
 
 a) Os n.os 2, 3 e 6 da delegação de competências passam a ter a seguinte redacção:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 149/2010
 
-A publicação inserta no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a p. 399, aviso n.º 231/2010, saiu com uma incorrecção. Assim, rectifica-se que onde se lê «1.º Vogal: Ana Paula Brites Cordeiro de Sousa - Técnica Especialista - Terapia Ocupacional, dos Hospitais da Universidade de Coimbra, E. P. E.» deve ler-se «1.º vogal: Ana Paula Brites Escudeiro de Sousa - técnica especialista - terapia ocupacional, dos Hospitais da Universidade de Coimbra».
+A publicação inserta no Diário da República, 2.ª série, n.º 3, de 6 de Janeiro de 2010, a p. 399, aviso n.º 231/2010, saiu com uma incorrecção. Assim, rectifica-se que onde se lê «1.º Vogal: [nome] - Técnica Especialista - Terapia Ocupacional, dos Hospitais da Universidade de Coimbra, E. P. E.» deve ler-se «1.º vogal: [nome] - técnica especialista - terapia ocupacional, dos Hospitais da Universidade de Coimbra».
 
 20 de Janeiro de 2010. - O Presidente do Conselho de Administração, Fernando Almeida.
 

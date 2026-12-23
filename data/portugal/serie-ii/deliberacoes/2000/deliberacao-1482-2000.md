@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ validation:
 
 # Deliberação n.º 1482/2000
 
-Deliberação n.º 1482/2000. - Delegação e subdelegação de competências. - 1 - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, dos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração delega e subdelega na administradora-delegada, Dr.ª Elizabete da Silva Castela, a competência para a prática dos seguintes actos:
+Deliberação n.º 1482/2000. - Delegação e subdelegação de competências. - 1 - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, dos artigos 35.º a 41.º do Código do Procedimento Administrativo e no uso da faculdade conferida pelo despacho n.º 5562/2000, de 4 de Fevereiro, da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 59, de 10 de Março de 2000, o conselho de administração delega e subdelega na administradora-delegada, Dr.ª [nome], a competência para a prática dos seguintes actos:
 
 1.1 - Praticar todos os actos subsequentes à abertura dos concursos de pessoal, nomear, promover e exonerar o pessoal do quadro;
 
@@ -212,7 +214,7 @@ Deliberação n.º 1482/2000. - Delegação e subdelegação de competências. -
 
 2 - Tendo em vista assegurar o normal funcionamento deste estabelecimento, as presentes delegações e subdelegações de competências ficam igualmente delegadas no director deste Hospital, Dr. António Manuel Marques Luís, nas faltas e impedimentos da administradora-delegada.
 
-3 - Ocorrendo faltas e impedimentos simultâneos dos supracitados elementos do conselho de administração, as mesmas ficam delegadas no enfermeiro-director de serviço de enfermagem, António Fernando Guedes Taveira.
+3 - Ocorrendo faltas e impedimentos simultâneos dos supracitados elementos do conselho de administração, as mesmas ficam delegadas no enfermeiro-director de serviço de enfermagem, [nome].
 
 Esta deliberação produz efeitos desde 1 de Novembro de 1999, ficando por ela ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados pelos referidos dirigentes.
 

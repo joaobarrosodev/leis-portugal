@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1152475:por
 title: Despacho (extracto) n.º 9282/2009
 short_title: null
-summary: Equiparação a bolseiro - Gonçalo Laima Vilhena Mendonça
+summary: Equiparação a bolseiro - [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho do Presidente do Conselho Directivo, da Faculdade de Motricidade Humana, de 29 de Abril de 2008, proferido por delegação de competências, publicado no D. R. 2.ª série n.º 101, de 2007/05/25.
 
-Licenciado Gonçalo Laima Vilhena Mendonça, Assistente Convidado - concedida equiparação a bolseiro no estrangeiro no período de 6 de Junho a 3 de Julho de 2008.
+Licenciado [nome], Assistente Convidado - concedida equiparação a bolseiro no estrangeiro no período de 6 de Junho a 3 de Julho de 2008.
 
 3 de Março de 2009. - O Secretário, João Mendes Jacinto.
 

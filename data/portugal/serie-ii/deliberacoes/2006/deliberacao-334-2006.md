@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 334/2006. - Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 13 de Janeiro de 2006:
 
-José Carlos Rocha Camarinho, enfermeiro graduado do quadro de pessoal deste Hospital - autorizada a acumulação de funções de 17 horas e 30 minutos semanais no Centro de Atendimento de Toxicodependentes da Figueira da Foz por um ano. (Não carece de visto do Tribunal de Contas.)
+[nome], enfermeiro graduado do quadro de pessoal deste Hospital - autorizada a acumulação de funções de 17 horas e 30 minutos semanais no Centro de Atendimento de Toxicodependentes da Figueira da Foz por um ano. (Não carece de visto do Tribunal de Contas.)
 
 14 de Fevereiro de 2006. - A Vogal Executiva, Isabel Bento.

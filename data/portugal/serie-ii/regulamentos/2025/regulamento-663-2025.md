@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -715,11 +717,11 @@ b) As propostas poderão ter a vigência de 1 a 3 anos, conforme os casos, defin
 
 3 - A FATACIL admite três categorias de Patrocinadores, a escolher mediante procedimento contratual adequado e a desenvolver pela Câmara Municipal de Lagoa:
 
-a) Platinum Sponsors para valores atribuídos em espécie ou monetários superiores a € 10 000;
+a) [nome] para valores atribuídos em espécie ou monetários superiores a € 10 000;
 
-b) Gold Sponsors para valores atribuídos em espécie ou monetários entre os € 7 500 e os € 10 000;
+b) Gold [nome] para valores atribuídos em espécie ou monetários entre os € 7 500 e os € 10 000;
 
-c) Silver Sponsors para valores atribuídos em espécie ou monetários entre os € 5 000 e os € 7 500.
+c) Silver [nome] para valores atribuídos em espécie ou monetários entre os € 5 000 e os € 7 500.
 
 4 - As contrapartidas dadas aos patrocinadores de espaços de publicidade estática e áudio visual, de exposição e outras são definidas pelo programa de procedimento respetivo.
 

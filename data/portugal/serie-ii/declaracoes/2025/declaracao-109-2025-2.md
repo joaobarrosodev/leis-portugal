@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,55 +109,55 @@ Declara-se que fica sem efeito a inclusão dos subscritores abaixo referidos, na
 
 [Aviso n.º 18162/2020](https://diariodarepublica.pt/dr/detalhe/aviso/18162-2020-148085427) (DR n.º 219, 2.ª série, de 10 de novembro de 2020).
 
-Ernesto Peixoto Rodrigues, agente principal da Polícia de Segurança Pública;
+[nome], agente principal da Polícia de Segurança Pública;
 
 [Aviso n.º 3703/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/3703-2025-906543125) (DR n.º 27, 2.ª série, de 7 de fevereiro de 2025).
 
-Carlos Avelino Perestrelo Freitas Remesso, assistente operacional do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.;
+[nome], assistente operacional do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.;
 
-Maria Fátima Oliveira Cerqueira, assistente técnica, com direito à pensão desde 2024-02-01;
+[nome], assistente técnica, com direito à pensão desde 2024-02-01;
 
 [Aviso n.º 6158/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/6158-2025-909652645) (DR n.º 46, 2.ª série, de 6 de março de 2025).
 
-José Francisco Santos Arvanas, enfermeiro especialista da Unidade Local de Saúde do Baixo Alentejo, E. P. E.;
+[nome], enfermeiro especialista da Unidade Local de Saúde do Baixo Alentejo, E. P. E.;
 
-Maria Fernanda Silva Teixeira Cardoso, técnica auxiliar de saúde da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+[nome], técnica auxiliar de saúde da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-Pedro Miguel Ferreira Santos Levy, assistente graduado, com direito à pensão desde 2025-02-01;
+[nome], assistente graduado, com direito à pensão desde 2025-02-01;
 
 [Aviso n.º 9209/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9209-2025-913816472) (DR n.º 68, 2.ª série, de 7 de abril de 2025).
 
-José Manuel Valentim Santos, assistente técnico do Município de Mafra;
+[nome], assistente técnico do Município de Mafra;
 
-José Valente Alves, técnico superior do Município de Odivelas;
+[nome], técnico superior do Município de Odivelas;
 
-Maria Fernanda Patrocínio Moroso, técnica superior do Município de Odivelas;
+[nome], técnica superior do Município de Odivelas;
 
-Orlando Gomes Machado, assistente operacional do Município de Torres Vedras;
+[nome], assistente operacional do Município de Torres Vedras;
 
 [Aviso n.º 11595/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/11595-2025-917105585) (DR n.º 87, 2.ª série, de 7 de maio de 2025).
 
-Estela Anjos Martins Velez, assistente operacional do Município de Oeiras;
+[nome], assistente operacional do Município de Oeiras;
 
-Fernando José Mira Coelho, técnico proc. material aeronáutico da OGMA - Indústria Aeronáutica Portugal, S. A.;
+[nome], técnico proc. material aeronáutico da OGMA - Indústria Aeronáutica Portugal, S. A.;
 
-Fernando Manuel Andrade Monteiro, assistente operacional do Município de Soure;
+[nome], assistente operacional do Município de Soure;
 
-Florindo António Rodrigues Santos, encarregado operacional do Município de Lisboa;
+[nome], encarregado operacional do Município de Lisboa;
 
-Idalina Santos Silva, professora do Agrupamento Escolas Ovar;
+[nome], professora do Agrupamento Escolas Ovar;
 
-João Manuel Silva Ramos, assistente operacional da Secretaria Regional da Agricultura e Alimentação;
+[nome], assistente operacional da Secretaria Regional da Agricultura e Alimentação;
 
-Joaquim Gonçalves Peireso, assistente operacional do Município de Montalegre;
+[nome], assistente operacional do Município de Montalegre;
 
-Jorge Avelino Almeida Bicas, assistente graduado do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.;
+[nome], assistente graduado do Serviço de Saúde da Região Autónoma da Madeira, E. P. E.;
 
-José Marques Faria Alves, encarregado operacional do Município de Gondomar;
+[nome], encarregado operacional do Município de Gondomar;
 
-Manuel Martins, assistente operacional do Município de Amadora;
+[nome], assistente operacional do Município de Amadora;
 
-Narciso Luís Alves Marques, encarregado operacional do Município de Tondela.
+[nome], encarregado operacional do Município de Tondela.
 
 30 de maio de 2025. - O Diretor Central, Vasco Sérgio Costa.
 

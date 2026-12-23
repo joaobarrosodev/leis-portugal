@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Portaria n.º 957/2006 (2.ª série)
 
-Portaria n.º 957/2006 (2.ª série). - Atento o louvor concedido pelo director-geral de Política da Defesa Nacional em 15 de Março de 2006 ao técnico especialista principal Armando Rodrigues Carreira, considero que as funções por si exercidas e o valor dos serviços prestados durante a sua permanência no Ministério da Defesa Nacional satisfazem os requisitos expressos no artigo 25.º do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, porquanto a sua acção no âmbito da cooperação técnico-militar com os países de expressão portuguesa contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Portaria n.º 957/2006 (2.ª série). - Atento o louvor concedido pelo director-geral de Política da Defesa Nacional em 15 de Março de 2006 ao técnico especialista principal [nome], considero que as funções por si exercidas e o valor dos serviços prestados durante a sua permanência no Ministério da Defesa Nacional satisfazem os requisitos expressos no artigo 25.º do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, porquanto a sua acção no âmbito da cooperação técnico-militar com os países de expressão portuguesa contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no n.º 2 do artigo 27.º, ambos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo, a título póstumo, a medalha da defesa nacional de 2.ª classe ao técnico especialista principal Armando Rodrigues Carreira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no n.º 2 do artigo 27.º, ambos do [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo, a título póstumo, a medalha da defesa nacional de 2.ª classe ao técnico especialista principal [nome].
 
 16 de Maio de 2006. - O Ministro da Defesa Nacional, Luís Filipe Marques Amado.

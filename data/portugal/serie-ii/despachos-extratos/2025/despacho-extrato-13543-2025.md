@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:946150707:por
 title: Despacho (extrato) n.º 13543/2025
 short_title: null
-summary: Autoriza a celebração de contrato de trabalho em funções públicas como professor adjunto convidado com Delfim Pedro
-  Pereira de Jesus Ramos.
+summary: Autoriza a celebração de contrato de trabalho em funções públicas como professor adjunto convidado com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por despacho de 13/10/2025 da Presidente do Instituto Politécnico de Setúbal:
 
-Delfim Pedro Pereira de Jesus Ramos - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 996,52 € como professor adjunto convidado a 45 %, correspondente ao escalão 1, índice 185, pelo período de 01/10/2025 a 31/08/2026, para exercer funções na Escola Superior de Educação.
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, em regime de tempo parcial, com a remuneração mensal de 996,52 € como professor adjunto convidado a 45 %, correspondente ao escalão 1, índice 185, pelo período de 01/10/2025 a 31/08/2026, para exercer funções na Escola Superior de Educação.
 
 6 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

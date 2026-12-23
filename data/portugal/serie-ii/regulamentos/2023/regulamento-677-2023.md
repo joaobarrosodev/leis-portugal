@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Regulamento da Rede de Museus de Monção
 
 Introdução
 
-«As nossas raízes, cultura, memória e história são fatores fundamentais de preservação do passado.» Cassia Guimarães
+«As nossas raízes, cultura, memória e história são fatores fundamentais de preservação do passado.» [nome]
 
 Cada comunidade encerra em si um conjunto de valores identitários da sua história e tradições, testemunhos do património cultural que devem ser objeto especial de proteção e valorização por parte da própria comunidade, mas também das entidades responsáveis pela sua gestão.
 
@@ -153,13 +155,13 @@ O Centro Interpretativo do Castro de S. Caetano, adiante referido como Centro In
 
 ###### Artigo 2.º — Localização
 
-O Centro Interpretativo situa-se no Monte de S. Caetano, lugar de Outeiro, Freguesia de Longos Vales, Concelho de Monção.
+O Centro Interpretativo situa-se no Monte de [nome], lugar de Outeiro, Freguesia de Longos Vales, Concelho de Monção.
 
 ###### Artigo 3.º — Objetivos
 
 O Centro Interpretativo tem por objetivos gerais e fundamentais:
 
-a) A conservação, estudo, inventariação e divulgação dos povoados e do espólio relativo à Cultura Castreja presentes no Concelho de Monção, e em particular do Castro de S. Caetano;
+a) A conservação, estudo, inventariação e divulgação dos povoados e do espólio relativo à Cultura Castreja presentes no Concelho de Monção, e em particular do [nome];
 
 b) A salvaguarda do Património Arqueológico do Concelho, promovendo ações de valorização e preservação do mesmo;
 
@@ -345,7 +347,7 @@ a) 3 pisos com exposição de conteúdos interpretativos da história do Castelo
 
 b) Piso 1: receção ao visitante e painéis com a história dos Primeiros Castelo de Monção e origem do Castelo de Lapela;
 
-c) Piso 2: representação de Duarte d'Armas do Castelo de Lapela com descrição da estrutura militar existente no século XVI;
+c) Piso 2: representação de [nome] com descrição da estrutura militar existente no século XVI;
 
 d) Piso 3: documentário sobre o Castelo de Lapela desde a sua origem até ao presente;
 

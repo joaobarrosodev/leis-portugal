@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Atendendo às especificidades dos serviços que a Comunidade Intermunicipal da L
 
 Aproveita-se, ainda, o presente Acordo para regular aspetos específicos em matéria de segurança e saúde no trabalho.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Ministério das Finanças, representado pelo senhor Secretário de Estado da Administração Pública, José Leite Martins, a Comunidade Intermunicipal da Lezíria do Tejo, representada pelo senhor Presidente do Conselho Intermunicipal, Pedro Miguel César Ribeiro, e o Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP, representado pelos senhores José Joaquim Abraão, na qualidade de Mandatário e Secretário-Geral, e Pedro Manuel Dias Salvado, na qualidade de Dirigente Sindical:
+Neste sentido, é estabelecido o presente Acordo Coletivo de Empregador Público, entre o Ministério das Finanças, representado pelo senhor Secretário de Estado da Administração Pública, José Leite Martins, a Comunidade Intermunicipal da Lezíria do Tejo, representada pelo senhor Presidente do Conselho Intermunicipal, Pedro Miguel César Ribeiro, e o Sindicato dos Trabalhadores da Administração Pública e Entidades com fins Públicos - SINTAP, representado pelos senhores [nome], na qualidade de Mandatário e Secretário-Geral, e [nome], na qualidade de Dirigente Sindical:
 
 ### Capítulo I — Área, Âmbito e Vigência
 
@@ -575,9 +577,9 @@ Dr. Pedro Miguel César Ribeiro, Presidente do Conselho Intermunicipal da Lezír
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e Entidades com Fins Públicos - SINTAP:
 
-José Joaquim Abraão, na qualidade de Mandatário e Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP.
+[nome], na qualidade de Mandatário e Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP.
 
-Pedro Manuel Dias Salvado, na qualidade de Dirigente Sindical do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP.
+[nome], na qualidade de Dirigente Sindical do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos - SINTAP.
 
 Depositado em 08 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 89/2015, a fls. 46 do Livro n.º 1.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,19 +150,19 @@ VIII - A candidatura será admitida caso o candidato apresente, no acto da mesma
 
 IX - A composição do júri é a seguinte:
 
-Presidente - Prof. Doutor João Lobo Antunes.
+Presidente - Prof. [nome].
 
 Vogais:
 
-Prof.ª Doutora Maria do Carmo Salazar Velez Roque Fonseca, professora catedrática da Faculdade de Medicina da Universidade de Lisboa.
+Prof.ª [nome], professora catedrática da Faculdade de Medicina da Universidade de Lisboa.
 
-Prof. Doutor Luís Filipe Sobral Silva Carvalho, professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
 
-Prof.ª Doutora Maria Deolinda Maria Valente Alves Lima Teixeira, professora catedrática da Faculdade de Medicina da Universidade do Porto.
+Prof.ª [nome], professora catedrática da Faculdade de Medicina da Universidade do Porto.
 
-Prof.ª Doutora Maria Leonor Parreira, professora associada com agregação da Faculdade de Medicina da Universidade de Lisboa.
+Prof.ª [nome], professora associada com agregação da Faculdade de Medicina da Universidade de Lisboa.
 
-Prof. Doutor Cláudio Henrique Sunkel Cariola, professor associado com agregação do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Prof. [nome], professor associado com agregação do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
 E para constar se lavrou o presente edital, que vai ser publicado e afixado nos lugares de estilo.
 

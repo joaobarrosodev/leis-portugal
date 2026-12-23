@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 82/2003 (2.ª série)
 
-Edital n.º 82/2003 (2.ª série). - O Dr. Carlos Manuel Baptista Gomes de Abreu, presidente da Região de Turismo do Ribatejo, torna público, de harmonia com a deliberação da comissão executiva tomada em reunião ordinária, realizada no dia 9 de Abril, e em reunião ordinária da Comissão Regional, realizada no dia 23 de Abril 2002, e nos termos do disposto na alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, que o Regulamento do Sistema de Controlo Interno foi aprovado por unanimidade.
+Edital n.º 82/2003 (2.ª série). - O Dr. [nome], presidente da Região de Turismo do Ribatejo, torna público, de harmonia com a deliberação da comissão executiva tomada em reunião ordinária, realizada no dia 9 de Abril, e em reunião ordinária da Comissão Regional, realizada no dia 23 de Abril 2002, e nos termos do disposto na alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na sua actual redacção, que o Regulamento do Sistema de Controlo Interno foi aprovado por unanimidade.
 
 Para constarem os devidos efeitos passou-se o presente edital e outros de igual teor, que vão ser afixados nos lugares de estilo.
 

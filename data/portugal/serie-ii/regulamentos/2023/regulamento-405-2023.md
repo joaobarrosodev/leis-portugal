@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Após a entrada em vigor e com a aplicação concreta das respetivas normas, foi
 
 Cumprindo o procedimento previsto no artigo 98.º do Código do Procedimento Administrativo, o início do procedimento de alteração do presente Regulamento foi publicitado no sítio institucional do Município de Arganil, indicando a forma como se podia processar a constituição como interessados e a apresentação de contributos para a elaboração do respetivo projeto.
 
-Decorrido este prazo, constituíram-se como interessados no procedimento as entidades Centro Social Paroquial de Benfeita, Comissão de Iniciativas da Cerdeira, Filarmónica Pátria Nova, Grupo Folclórico da Região de Arganil, Grupo Mais Além e Sociedade de Melhoramentos de Pomares, cujos contributos foram devidamente ponderados na elaboração do projeto de alteração do regulamento.
+Decorrido este prazo, constituíram-se como interessados no procedimento as entidades Centro Social Paroquial de Benfeita, Comissão de Iniciativas da Cerdeira, [nome], Grupo Folclórico da Região de Arganil, Grupo Mais Além e Sociedade de Melhoramentos de Pomares, cujos contributos foram devidamente ponderados na elaboração do projeto de alteração do regulamento.
 
 A Câmara Municipal de Arganil, ao abrigo da competência prevista na alínea k) do n.º 1 do artigo 33.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 de setembro, na sua atual redação, deliberou, em reunião ordinária realizada no dia 31 de janeiro de 2023, submeter à Assembleia Municipal o projeto de alteração do "Regulamento para a concessão de benefícios públicos.
 

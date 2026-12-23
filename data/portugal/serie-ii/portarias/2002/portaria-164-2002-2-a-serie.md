@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 164/2002 (2.ª série)
 
-Portaria n.º 164/2002 (2.ª série). - Por portaria de 7 de Janeiro de 2002 do GEN CEME foi promovido ao posto de major, nos termos do n.º 1 do artigo 184.º e da alínea c) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea c), e 241.º do referido Estatuto, o CAP INF (07221881) Rui Manuel Mendes Dias. A este oficial é contada a antiguidade do novo posto desde 1 de Outubro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. É promovido para o quadro. Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ INF (05962787) Eduardo Manuel Vieira Pombo.
+Portaria n.º 164/2002 (2.ª série). - Por portaria de 7 de Janeiro de 2002 do GEN CEME foi promovido ao posto de major, nos termos do n.º 1 do artigo 184.º e da alínea c) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea c), e 241.º do referido Estatuto, o CAP INF ([número]) [nome]. A este oficial é contada a antiguidade do novo posto desde 1 de Outubro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. É promovido para o quadro. Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ INF ([número]) [nome].
 
 18 de Janeiro de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

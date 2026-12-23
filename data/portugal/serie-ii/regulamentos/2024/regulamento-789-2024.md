@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -386,7 +388,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 Entre:
 
-Junta de Freguesia de Avenidas Novas, com sede na Avenida de Berna, 1, 1050-036 Lisboa, pessoa coletiva n.º 510 856 861, representada por Daniel da Conceição Gonçalves da Silva, no uso de competência de Presidente de Junta com poderes de representação conferidos pelo Órgão Executivo, na qualidade de empregador público, adiante designada por JFAN;
+Junta de Freguesia de Avenidas Novas, com sede na Avenida de Berna, 1, 1050-036 Lisboa, pessoa coletiva n.º [número], representada por [nome], no uso de competência de Presidente de Junta com poderes de representação conferidos pelo Órgão Executivo, na qualidade de empregador público, adiante designada por JFAN;
 
 E
 

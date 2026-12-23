@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1222/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 24 de Maio de 2001:
 
-Sónia Maria Carmelo Matos Ferreira Leite e Paula Cristina Trindade Lopes da Fonseca Coelho, técnicas superiores de 2.ª classe do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, à categoria de técnicas superiores de 1.ª classe, área de psicologia clínica, da carreira técnica superior do mesmo quadro, com efeitos à data da publicação.
+[nome], técnicas superiores de 2.ª classe do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, à categoria de técnicas superiores de 1.ª classe, área de psicologia clínica, da carreira técnica superior do mesmo quadro, com efeitos à data da publicação.
 
 29 de Maio de 2001. - A Presidente da Direcção Regional do Centro, Maria da Luz Vaz Patto.

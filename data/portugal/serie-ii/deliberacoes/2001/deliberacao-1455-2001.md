@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1455/2001
 
-Deliberação n.º 1455/2001. - Delegação de competências. - O conselho de administração, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º VIII, alínea d) da "Adaptação do protocolo do Centro de Formação Profissional da Indústria Têxtil - CITEX", homologado pela [Portaria n.º 283/88](https://diariodarepublica.pt/dr/detalhe/portaria/283-1988-373602), de 4 de Maio, delega no director do Centro, engenheiro Manuel Barbosa de Carvalho, competência para exercer os seguintes poderes:
+Deliberação n.º 1455/2001. - Delegação de competências. - O conselho de administração, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no n.º VIII, alínea d) da "Adaptação do protocolo do Centro de Formação Profissional da Indústria Têxtil - CITEX", homologado pela [Portaria n.º 283/88](https://diariodarepublica.pt/dr/detalhe/portaria/283-1988-373602), de 4 de Maio, delega no director do Centro, engenheiro [nome], competência para exercer os seguintes poderes:
 
 1 - No âmbito geral:
 

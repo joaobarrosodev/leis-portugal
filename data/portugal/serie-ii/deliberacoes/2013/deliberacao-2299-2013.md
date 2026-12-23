@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -212,7 +214,7 @@ Prazos de Candidatura
 
 5 - No prazo de 2 dias úteis, após o prazo indicado no ponto 4, serão publicadas no site do INR, I. P., as listas definitivas das candidaturas admitidas à 2.ª fase e das candidaturas excluídas.
 
-6 - As ONG que têm candidaturas admitidas para análise devem, no prazo de 5 dias úteis, completar a instrução do processo de acordo com o artigo 6.º
+6 - [nome] que têm candidaturas admitidas para análise devem, no prazo de 5 dias úteis, completar a instrução do processo de acordo com o artigo 6.º
 
 7 - O prazo da avaliação das candidaturas é de 25 dias úteis, a contar do fim do prazo estipulado no número anterior.
 
@@ -284,15 +286,15 @@ Critérios de exclusão e de aceitação condicional das candidaturas
 
 2 - ...
 
-3 - As ONG que, tendo sido financiadas no ano anterior, não entregaram o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de dois anos.
+3 - [nome] que, tendo sido financiadas no ano anterior, não entregaram o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de dois anos.
 
-4 - As ONG que, tendo sido financiadas no ano anterior, entregaram fora de prazo o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de um ano.
+4 - [nome] que, tendo sido financiadas no ano anterior, entregaram fora de prazo o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de um ano.
 
-5 - As ONG financiadas no penúltimo ano que não tenham entregue o relatório de contas aprovado pelo órgão competente serão excluídas sem prévia análise
+5 - [nome] financiadas no penúltimo ano que não tenham entregue o relatório de contas aprovado pelo órgão competente serão excluídas sem prévia análise
 
-6 - As ONG financiadas no penúltimo ano cujos relatórios de contas não estiverem de acordo com o mapa discriminativo de despesas do relatório final de execução do projeto serão impedidas de se candidatar pelo período de dois anos
+6 - [nome] financiadas no penúltimo ano cujos relatórios de contas não estiverem de acordo com o mapa discriminativo de despesas do relatório final de execução do projeto serão impedidas de se candidatar pelo período de dois anos
 
-7 - As ONG financiadas no penúltimo ano e que tenham dívidas ao INR, I. P., por regularizar, serão excluídas sem prévia análise, até que a situação seja regularizada.
+7 - [nome] financiadas no penúltimo ano e que tenham dívidas ao INR, I. P., por regularizar, serão excluídas sem prévia análise, até que a situação seja regularizada.
 
 8 - As candidaturas apresentadas por ONG apoiadas pelo programa de financiamento do INR, I. P. do ano transato, e cujos projetos terminaram até ao dia 31 de dezembro, do ano anterior a que se refere a candidatura, são admitidas condicionalmente, até à entrega dos relatórios finais de execução, que deverá ocorrer no prazo de 30 dias úteis.
 
@@ -362,7 +364,7 @@ c) A transferência da 3.ª tranche só será efetuada após a avaliação posit
 
 5 - Nas tipologias I e II, a transferência da última tranche dos projetos que terminem entre 1 de outubro e 31 de dezembro, dependerá da entrega de uma declaração sob compromisso de honra, de que o projeto será concluído até ao final do ano (anexo 5).
 
-6 - As ONG deverão emitir um recibo em nome do INR, I. P., com a inscrição "Programa de Financiamento a Projetos pelo INR, I. P." até 30 dias após confirmação de bom pagamento de cada tranche.
+6 - [nome] deverão emitir um recibo em nome do INR, I. P., com a inscrição "Programa de Financiamento a Projetos pelo INR, I. P." até 30 dias após confirmação de bom pagamento de cada tranche.
 
 7 - Anterior n.º 11.
 
@@ -380,7 +382,7 @@ Prazos de entrega de Declarações e de Relatórios
 
 1 - ...
 
-2 - Os anexos referidos no artigo anterior, cujos modelos fazem parte integrante da presente deliberação, devem ser enviados para o e-mail inr@inr.msess.pt nos seguintes prazos:
+2 - Os anexos referidos no artigo anterior, cujos modelos fazem parte integrante da presente deliberação, devem ser enviados para o e-mail [número] nos seguintes prazos:
 
 a) O Anexo 2 deve ser entregue no prazo de 3 dias úteis após a publicação da lista dos apoios financeiros;
 
@@ -404,7 +406,7 @@ Artigo 12.º
 
 Divulgação do Apoio
 
-1 - As ONG com projetos apoiados obrigam -se a:
+1 - [nome] com projetos apoiados obrigam -se a:
 
 a) Publicitar e divulgar o apoio financeiro do INR, I. P. em todas as iniciativas e ou produtos do projeto, através da menção expressa: "projeto cofinanciado pelo Programa de Financiamento a Projetos pelo INR, I. P." e proceder à inclusão do logótipo do INR, I. P., disponibilizado em www.inr.pt
 
@@ -416,7 +418,7 @@ Artigo 13.º
 
 Exigências de Gestão do Projeto
 
-1 - As ONG com projetos que sejam financiados devem:
+1 - [nome] com projetos que sejam financiados devem:
 
 a) ...
 
@@ -464,7 +466,7 @@ Artigo 17.º
 
 Esclarecimentos
 
-Todos os pedidos de esclarecimentos deverão ser solicitados, por escrito, para o e-mail inr@inr.msess.pt.
+Todos os pedidos de esclarecimentos deverão ser solicitados, por escrito, para o e-mail [número].
 
 Artigo 18.º
 
@@ -498,9 +500,9 @@ Planos de Pagamento
 
 4 - No caso de não pagamento de uma das prestações previstas no Plano de Pagamento, a ONG é considerada em situação de incumprimento.
 
-5 - As ONG que tenham solicitado o Plano de Pagamento e que este esteja em análise pelo órgão competente são admitidas condicionalmente.
+5 - [nome] que tenham solicitado o Plano de Pagamento e que este esteja em análise pelo órgão competente são admitidas condicionalmente.
 
-6 - As ONG com dividas por regularizar que não tenham solicitado, até ao início das candidaturas, o Plano de Pagamento ao INR, I. P., serão excluídas sem prévia análise.»
+6 - [nome] com dividas por regularizar que não tenham solicitado, até ao início das candidaturas, o Plano de Pagamento ao INR, I. P., serão excluídas sem prévia análise.»
 
 ###### Artigo 3.º
 
@@ -580,7 +582,7 @@ c) Uniões, federações, confederações com projetos em parceria com as suas a
 
 5 - No prazo de 2 dias úteis, após o prazo indicado no ponto 4, serão publicadas no site do INR, I. P., as listas definitivas das candidaturas admitidas à 2.ª fase e das candidaturas excluídas.
 
-6 - As ONG que têm candidaturas admitidas para análise devem, no prazo de 5 dias úteis, completar a instrução do processo de acordo com o artigo 6.º
+6 - [nome] que têm candidaturas admitidas para análise devem, no prazo de 5 dias úteis, completar a instrução do processo de acordo com o artigo 6.º
 
 7 - O prazo da avaliação das candidaturas é de 25 dias úteis, a contar do fim do prazo estipulado no número anterior.
 
@@ -646,19 +648,19 @@ b) 2.ª Fase - Cumprimento do estipulado nos números 4 e 5 do artigo 6.º para 
 
 2 - As candidaturas que não estiverem instruídas de acordo com o artigo 6.º, sem que exista por parte da ONG uma justificação fundamentada, são excluídas sem prévia análise.
 
-3 - As ONG que, tendo sido financiadas no ano anterior, não entregaram o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de dois anos.
+3 - [nome] que, tendo sido financiadas no ano anterior, não entregaram o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de dois anos.
 
-4 - As ONG que, tendo sido financiadas no ano anterior, entregaram fora de prazo o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de um ano.
+4 - [nome] que, tendo sido financiadas no ano anterior, entregaram fora de prazo o relatório final de execução do projeto, contendo em anexo o mapa discriminativo de despesas, o balancete do centro de custos específico do projeto e os produtos serão impedidas de se candidatar pelo período de um ano.
 
-5 - As ONG que, tendo sido financiadas para apoio ao funcionamento no ano anterior, não entregaram o relatório de execução serão impedidas de se candidatar pelo período de dois anos.
+5 - [nome] que, tendo sido financiadas para apoio ao funcionamento no ano anterior, não entregaram o relatório de execução serão impedidas de se candidatar pelo período de dois anos.
 
-6 - As ONG que, tendo sido financiadas para apoio ao funcionamento no ano anterior, entregaram fora de prazo o relatório de execução serão impedidas de se candidatar pelo período de um ano.
+6 - [nome] que, tendo sido financiadas para apoio ao funcionamento no ano anterior, entregaram fora de prazo o relatório de execução serão impedidas de se candidatar pelo período de um ano.
 
-7 - As ONG financiadas no penúltimo ano que não tenham entregue o relatório de contas aprovado pelo órgão competente serão excluídas sem prévia análise.
+7 - [nome] financiadas no penúltimo ano que não tenham entregue o relatório de contas aprovado pelo órgão competente serão excluídas sem prévia análise.
 
-8 - As ONG financiadas no penúltimo ano cujos relatórios de contas não estiverem de acordo com o mapa discriminativo de despesas do relatório final de execução do projeto serão impedidas de se candidatar pelo período de dois anos.
+8 - [nome] financiadas no penúltimo ano cujos relatórios de contas não estiverem de acordo com o mapa discriminativo de despesas do relatório final de execução do projeto serão impedidas de se candidatar pelo período de dois anos.
 
-9 - As ONG financiadas no penúltimo ano e que tenham dívidas ao INR, I. P. por regularizar, serão excluídas sem prévia análise, até que a situação seja regularizada.
+9 - [nome] financiadas no penúltimo ano e que tenham dívidas ao INR, I. P. por regularizar, serão excluídas sem prévia análise, até que a situação seja regularizada.
 
 10 - As candidaturas apresentadas por ONG apoiadas pelo programa de financiamento do INR, I. P. do ano transato, e cujos projetos terminaram até ao dia 31 de dezembro, do ano anterior a que se refere a candidatura, são admitidas condicionalmente, até à entrega dos relatórios finais de execução, que deverá ocorrer no prazo de 30 dias úteis.
 
@@ -674,9 +676,9 @@ b) 2.ª Fase - Cumprimento do estipulado nos números 4 e 5 do artigo 6.º para 
 
 4 - No caso de não pagamento de uma das prestações previstas no Plano de Pagamento, a ONG é considerada em situação de incumprimento.
 
-5 - As ONG que tenham solicitado o Plano de Pagamento e que este esteja em análise pelo órgão competente são admitidas condicionalmente.
+5 - [nome] que tenham solicitado o Plano de Pagamento e que este esteja em análise pelo órgão competente são admitidas condicionalmente.
 
-6 - As ONG com dividas por regularizar que não tenham solicitado, até ao início das candidaturas, o Plano de Pagamento ao INR, I. P. serão excluídas sem prévia análise.
+6 - [nome] com dividas por regularizar que não tenham solicitado, até ao início das candidaturas, o Plano de Pagamento ao INR, I. P. serão excluídas sem prévia análise.
 
 ###### Artigo 9.º — Apoio Financeiro
 
@@ -734,7 +736,7 @@ c) A transferência da 3.ª tranche só será efetuada após a avaliação posit
 
 5 - Nas tipologias I e II, a transferência da última tranche dos projetos que terminem entre 1 de outubro e 31 de dezembro, dependerá da entrega de uma declaração sob compromisso de honra, de que o projeto será concluído até ao final do ano (anexo 5).
 
-6 - As ONG deverão emitir um recibo em nome do INR, I. P. com a inscrição "Programa de Financiamento a Projetos pelo INR, I. P." até 30 dias após confirmação de bom pagamento de cada tranche.
+6 - [nome] deverão emitir um recibo em nome do INR, I. P. com a inscrição "Programa de Financiamento a Projetos pelo INR, I. P." até 30 dias após confirmação de bom pagamento de cada tranche.
 
 7 - Os prazos de pagamento poderão ser alterados em função das regras orçamentais a serem definidas pelo Ministro de Estado e das Finanças em cada ano civil.
 
@@ -742,7 +744,7 @@ c) A transferência da 3.ª tranche só será efetuada após a avaliação posit
 
 1 - A entrega de declarações e relatórios só tem lugar após a publicitação da lista referida no n.º 8 do artigo 5.º
 
-2 - Os anexos referidos no artigo anterior, cujos modelos fazem parte integrante da presente deliberação, devem ser enviados para o e-mail inr@inr.msess.pt nos seguintes prazos:
+2 - Os anexos referidos no artigo anterior, cujos modelos fazem parte integrante da presente deliberação, devem ser enviados para o e-mail [número] nos seguintes prazos:
 
 a) O Anexo 2 deve ser entregue no prazo de 3 dias úteis após a publicação da lista dos apoios financeiros;
 
@@ -764,7 +766,7 @@ b) Para as Tipologia I e II, o relatório final de execução do projeto, conten
 
 ###### Artigo 12.º — Divulgação do Apoio
 
-1 - As ONG com projetos apoiados obrigam -se a:
+1 - [nome] com projetos apoiados obrigam -se a:
 
 a) Publicitar e divulgar o apoio financeiro do INR, I. P., em todas as iniciativas e ou produtos do projeto, através da menção expressa: "projeto cofinanciado pelo Programa de Financiamento a Projetos pelo INR, I. P." e proceder à inclusão do logótipo do INR, I. P., disponibilizado em www.inr.pt
 
@@ -774,7 +776,7 @@ c) Declarar expressamente que os conteúdos e produtos divulgados nos diferentes
 
 ###### Artigo 13.º — Exigências de Gestão do Projeto
 
-1 - As ONG com projetos que sejam financiados devem:
+1 - [nome] com projetos que sejam financiados devem:
 
 a) Criar um Centro de Custos específico, por projeto, para a execução da verba que constitui o apoio financeiro do INR, I. P.;
 
@@ -814,7 +816,7 @@ Não serão permitidas alterações aos projetos apoiados, salvo em situações 
 
 ###### Artigo 17.º — Esclarecimentos
 
-Todos os pedidos de esclarecimentos deverão ser solicitados, por escrito, para o e-mail inr@inr.msess.pt.
+Todos os pedidos de esclarecimentos deverão ser solicitados, por escrito, para o e-mail [número].
 
 ###### Artigo 18.º — Falsas declarações
 
@@ -828,6 +830,6 @@ As dúvidas e omissões resultantes da interpretação, validade ou aplicação 
 
 Os apoios concedidos no âmbito do Programa de Financiamento a Projetos pelo INR, I. P. serão divulgados no Diário da República.
 
-22 de novembro de 2013. - O Conselho Diretivo: José Madeira Serôdio - Deolinda Picado.
+22 de novembro de 2013. - O Conselho Diretivo: [nome] - [nome].
 
 207431048

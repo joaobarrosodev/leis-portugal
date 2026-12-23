@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:125031307:por
 title: Declaração n.º 72/2019
 short_title: null
-summary: Eleição do juiz conselheiro Olindo dos Santos Geraldes como Vice-Presidente do Supremo Tribunal de Justiça
+summary: Eleição do juiz conselheiro [nome] como Vice-Presidente do Supremo Tribunal de Justiça
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração n.º 72/2019
 
-Eleição do Juiz Conselheiro Olindo dos Santos Geraldes como Vice-Presidente do Supremo Tribunal de Justiça
+Eleição do Juiz Conselheiro [nome] como Vice-Presidente do Supremo Tribunal de Justiça
 
-Por eleição realizada no dia 19 de setembro de 2019, foi o Exmo. Senhor Juiz Conselheiro Olindo dos Santos Geraldes eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos do artigo 63.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
+Por eleição realizada no dia 19 de setembro de 2019, foi o Exmo. Senhor [nome] eleito Vice-Presidente do Supremo Tribunal de Justiça, nos termos do artigo 63.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei da Organização do Sistema Judiciário).
 
 25 de setembro de 2019. - O Administrador do Supremo Tribunal de Justiça, Paulo Barreto.
 

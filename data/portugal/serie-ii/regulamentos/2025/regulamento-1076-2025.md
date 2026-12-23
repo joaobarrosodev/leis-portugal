@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Para constar e devidos efeitos se passou o presente e outros de igual teor, que 
 
 Nota justificativa
 
-A Freguesia de Galveias possui um extenso património, tanto rústico quanto urbano, que foi deixado por José Godinho de Campos Marques, último elemento da família Marques Ratão.
+A Freguesia de Galveias possui um extenso património, tanto rústico quanto urbano, que foi deixado por [nome], último elemento da família [nome].
 
 Contudo, a magnitude deste património destaca a urgência de um enquadramento regulamentar abrangente. A ausência de regulamentação clara pode resultar em desafios na gestão eficaz desses recursos valiosos. A implementação de diretrizes específicas assegurará a preservação a longo prazo destes ativos e a sua utilização em benefício da comunidade.
 

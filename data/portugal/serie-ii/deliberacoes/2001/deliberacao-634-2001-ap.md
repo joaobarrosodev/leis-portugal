@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 Deliberação n.º 634/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 15 de Fevereiro de 2001, foram nomeados definitivamente, por urgente conveniência de serviço, com efeitos a 1 de Março de 2001, precedendo concurso, para a categoria de assistente administrativo principal, do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos da alínea a) do n.º 3, do artigo 6.º e do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro e [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro:
 
-Maria Alcina Pereira Borrego Marques - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Maria Ondina Cunha Marques - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Rosa Branca Pereira Costa - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Raquel Marques Madeira Santos - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
-Jorge Manuel Gomes Gonçalves - escalão 1, índice 215.
+[nome] - escalão 1, índice 215.
 
 Os candidatos considerar-se-ão exonerados da anterior categoria à data da produção dos efeitos da presente nomeação.
 

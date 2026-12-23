@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1528/2003. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil, S. A., de 1 de Agosto de 2003, no uso das competências delegadas:
 
-Rui Pedro Chico Pimentel Fernandes e Patrícia Margarida Serens Pires - nomeados provisoriamente, precedidos de concurso, no lugar de enfermeiro do nível I do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isentos de declaração de conformidade do Tribunal de Contas.)
+[nome] - nomeados provisoriamente, precedidos de concurso, no lugar de enfermeiro do nível I do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isentos de declaração de conformidade do Tribunal de Contas.)
 
 5 de Agosto de 2003. - A Administradora, Marta Araújo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1026,7 +1028,7 @@ Por sua vez, o artigo 20.º prescreve:
 
 2 - A criação de taxas pelos municípios está subordinada aos princípios da equivalência jurídica, da justa repartição dos encargos públicos e da publicidade, incidindo sobre utilidades prestadas aos particulares, geradas pela atividade dos municípios ou resultantes da realização de investimentos municipais."
 
-Para Saldanha Sanches e Gama, J. (2004) a definição de taxa na doutrina tem oscilado pouco e não representa um papel decisivo na qualificação de espécies tributárias. Dentro desta unanimidade, define as taxas como receitas tributárias que têm "caráter sinalagmático, não unilateral, o qual por seu turno deriva funcionalmente da natureza do facto constitutivo das obrigações em que se traduzem e que consiste ou na prestação de uma atividade pública ou na utilização de bens do domínio público ou na remoção de um limite jurídico à atividade dos particulares".
+Para [nome], J. (2004) a definição de taxa na doutrina tem oscilado pouco e não representa um papel decisivo na qualificação de espécies tributárias. Dentro desta unanimidade, define as taxas como receitas tributárias que têm "caráter sinalagmático, não unilateral, o qual por seu turno deriva funcionalmente da natureza do facto constitutivo das obrigações em que se traduzem e que consiste ou na prestação de uma atividade pública ou na utilização de bens do domínio público ou na remoção de um limite jurídico à atividade dos particulares".
 
 Vasques, S. (2008) refere que, em contraste com os impostos locais, as taxas devidas a municípios e freguesias caracterizam-se pela sua natureza comutativa ou bilateral. A natureza comutativa das taxas locais manifesta-se na prestação das autarquias efetivamente provocada ou aproveitada pelo sujeito passivo.
 
@@ -1044,7 +1046,7 @@ Na utilização privada de bens do seu domínio público e privado;
 
 Na remoção de um obstáculo jurídico ao comportamento dos particulares, quando tal seja atribuição das autarquias locais, nos termos da lei.
 
-Saldanha Sanches, J.L. (2001) é da opinião que a remoção de um limite jurídico está incluída entre aquilo que podemos chamar as justificações tradicionais para a cobrança de taxas, mas que sobre elas existem reservas a esta forma de legitimação. Refere, ainda, que se a remoção do limite jurídico à atividade dos particulares se não traduzir na utilização individualizada ou efetiva de um bem semipúblico, tem de se concluir que se está perante um imposto ou uma contribuição especial que deve ser tratada como se fosse imposto.
+[nome], J.L. (2001) é da opinião que a remoção de um limite jurídico está incluída entre aquilo que podemos chamar as justificações tradicionais para a cobrança de taxas, mas que sobre elas existem reservas a esta forma de legitimação. Refere, ainda, que se a remoção do limite jurídico à atividade dos particulares se não traduzir na utilização individualizada ou efetiva de um bem semipúblico, tem de se concluir que se está perante um imposto ou uma contribuição especial que deve ser tratada como se fosse imposto.
 
 Segundo o RGTAL, o valor das taxas municipais deverá obedecer a três princípios estruturantes:
 
@@ -1118,7 +1120,7 @@ Costa, T. (2005) é da opinião que os Municípios cobram preços por: aluguer d
 
 O RGTAL nos n.os 1 e 2 do artigo 4.º prescreve "que o valor das taxas é fixado de acordo com o princípio da proporcionalidade e não deve ultrapassar o custo da atividade pública local ou o benefício auferido pelo particular, podendo, no cumprimento do referido princípio da proporcionalidade, fixar-se valores de taxas com base em critérios de desincentivo ou incentivo à prática de certos atos ou operações".
 
-Para clarificar a diferença entre taxa e preço, Sousa Franco citado por Costa, T. (2005), é da opinião que a principal diferença entre ambos os conceitos têm a ver com a consideração do mercado como referencial ou não. Se um bem ou serviços for vendido pelo Estado, em condições de mercado, nunca poderá ser remunerado por uma taxa, mas sim por um preço.
+Para clarificar a diferença entre taxa e preço, [nome] citado por Costa, T. (2005), é da opinião que a principal diferença entre ambos os conceitos têm a ver com a consideração do mercado como referencial ou não. Se um bem ou serviços for vendido pelo Estado, em condições de mercado, nunca poderá ser remunerado por uma taxa, mas sim por um preço.
 
 Com a publicação do RGTAL, o legislador pretendeu introduzir as seguintes orientações:
 

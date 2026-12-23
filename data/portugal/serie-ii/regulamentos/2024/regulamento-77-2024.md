@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1362,7 +1364,7 @@ Os pedidos de renovação formulados nos termos do artigo anterior por agregados
 
 1 - O apoio será pago ao beneficiário mensalmente, entre o dia 17 e o dia 30 de cada mês, por transferência bancária.
 
-2 - Para efeitos do disposto no número anterior deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit ou por via eletrónica para o e-mail rada@bragahabit.pt, cópia do recibo ou comprovativo do pagamento ao senhorio da última renda vencida, sem prejuízo da entrega por carta ou pessoalmente na sede da BragaHabit.
+2 - Para efeitos do disposto no número anterior deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit ou por via eletrónica para o e-mail [número], cópia do recibo ou comprovativo do pagamento ao senhorio da última renda vencida, sem prejuízo da entrega por carta ou pessoalmente na sede da BragaHabit.
 
 ###### Artigo 62.º — Exclusão
 

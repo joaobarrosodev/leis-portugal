@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2171/2002 - AP. - Por deliberação de 22 de Maio de 2002 do director-geral do Departamento de Modernização e Recursos da Saúde:
 
-Olinda Isabel Oliveira de Sousa Caetano, interna do internato complementar de patologia clínica - autorizada a interrupção do internato complementar, ao abrigo do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, pelo período de 1 de Agosto a 30 de Setembro de 2002.
+[nome], interna do internato complementar de patologia clínica - autorizada a interrupção do internato complementar, ao abrigo do artigo 37.º da [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, pelo período de 1 de Agosto a 30 de Setembro de 2002.
 
 23 de Setembro de 2002. - O Administrador Hospitalar, Carlos Gante.

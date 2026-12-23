@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 381/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Baião:
 
-Jorge Manuel Freitas Queirós - início em 13 de Agosto de 2004.
+[nome] - início em 13 de Agosto de 2004.
 
 Centro de Saúde de Campanhã:
 
-Sara Neto Lopes Silva - início em 8 de Junho de 2004.
+[nome] - início em 8 de Junho de 2004.
 
 Centro de Saúde de Paredes e Rebordosa - Unidade de Paredes:
 
-Alfredo Abílio Mendes - início em 11 de Agosto de 2004.
+[nome] - início em 11 de Agosto de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Nino Filipe Silva Campos - início em 1 de Julho de 2004.
+[nome] - início em 1 de Julho de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Gaspar José Oliveira Santos - início em 25 de Junho de 2004.
+[nome] - início em 25 de Junho de 2004.
 
 14 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ i) Execução (implementação e monitorização).
 
 2 - A cada proponente, sendo este cidadão ou instituição sem fins lucrativos, apenas é permitida a apresentação de uma única proposta.
 
-3 - As propostas deverão ser apresentadas por via eletrónica, para o correio eletrónico jfinfantas@gmail.com ou presencialmente na sede da Junta de Freguesia de Infantas, durante o seu horário de funcionamento, até às 23h59 m da data limite do prazo de entrega de propostas.
+3 - As propostas deverão ser apresentadas por via eletrónica, para o correio eletrónico [número] ou presencialmente na sede da Junta de Freguesia de Infantas, durante o seu horário de funcionamento, até às 23h59 m da data limite do prazo de entrega de propostas.
 
 4 - Não são consideradas válidas as propostas entregues por outras vias nem as que excedam o prazo previsto para esse efeito.
 
@@ -260,7 +262,7 @@ i) Contrariem ou sejam incompatíveis com planos e projetos da Junta de Freguesi
 
 3 - Da lista provisória de propostas admitidas e excluídas cabe reclamação, no prazo de 10 dias úteis a contar da data da sua divulgação.
 
-4 - A reclamação dos resultados deve ser efetuada na sede da Junta de Freguesia ou por correio eletrónico para: jfinfantas@gmail.com.
+4 - A reclamação dos resultados deve ser efetuada na sede da Junta de Freguesia ou por correio eletrónico para: [número].
 
 5 - Cabe à Comissão de Acompanhamento analisar as reclamações e emitir um parecer sobre as mesmas, num período máximo de 10 dias úteis, após o término do período de reclamação, assim como notificar os reclamantes da decisão final.
 

@@ -4,7 +4,7 @@ id: pt:dre:2809255:por
 title: Portaria n.º 789/2008
 short_title: null
 summary: Constituição da Comissão de Delimitação do processo de delimitação do domínio público marítimo com três prédios rústicos
-  no sítio da Fajã da Pedreira, Cabo Girão, concelho de Câmara de Lobos
+  no sítio da Fajã da Pedreira, [nome], concelho de Câmara de Lobos
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ validation:
 
 # Portaria n.º 789/2008
 
-De acordo com o artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de Outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro. Encontra-se pendente o processo de delimitação do domínio público marítimo com três prédios rústicos no sítio da Fajã da Pedreira, Cabo Girão, concelho de Câmara de Lobos, que corre os seus termos sob o n.º 4468/04, tendo já sido proferido o parecer prévio da Comissão do Domínio Público Marítimo, pelo que importa proceder à nomeação da correspondente Comissão de Delimitação. Assim, nos termos e para os efeitos do disposto no artigo 17.º, n.º 2, da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro, no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, e no artigo 10.º, n.º 2, do [Decreto-Lei n.º 468/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1971-631400), de 5 de Novembro, manda o Governo, pelo Ministro da Defesa Nacional e pelo Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional:
+De acordo com o artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de Outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro. Encontra-se pendente o processo de delimitação do domínio público marítimo com três prédios rústicos no sítio da Fajã da Pedreira, [nome], concelho de Câmara de Lobos, que corre os seus termos sob o n.º 4468/04, tendo já sido proferido o parecer prévio da Comissão do Domínio Público Marítimo, pelo que importa proceder à nomeação da correspondente Comissão de Delimitação. Assim, nos termos e para os efeitos do disposto no artigo 17.º, n.º 2, da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro, no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, e no artigo 10.º, n.º 2, do [Decreto-Lei n.º 468/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1971-631400), de 5 de Novembro, manda o Governo, pelo Ministro da Defesa Nacional e pelo Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional:
 
-1 - É constituída a Comissão de Delimitação do processo de delimitação do domínio público marítimo com três prédios rústicos no sítio da Fajã da Pedreira, Cabo Girão, concelho de Câmara de Lobos, que corre os seus termos sob o n.º 4468/04, com a seguinte composição:
+1 - É constituída a Comissão de Delimitação do processo de delimitação do domínio público marítimo com três prédios rústicos no sítio da Fajã da Pedreira, [nome], concelho de Câmara de Lobos, que corre os seus termos sob o n.º 4468/04, com a seguinte composição:
 
 a) Um representante do Instituto da Água, que preside;
 

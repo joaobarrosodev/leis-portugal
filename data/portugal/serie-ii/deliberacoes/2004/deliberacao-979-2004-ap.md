@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 979/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 27 de Abril de 2004 (não carece de fiscalização prévia do Tribunal de Contas):
 
-António Serafim Reis de Sousa, motorista do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, a ser prestado três vezes por semana, ao abrigo dos n.os 1 e 2 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com início a 1 de Maio de 2004, por um período de 60 dias.
+[nome], motorista do quadro de pessoal deste Centro Hospitalar - autorizado o regime de trabalho a meio tempo, a ser prestado três vezes por semana, ao abrigo dos n.os 1 e 2 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, com início a 1 de Maio de 2004, por um período de 60 dias.
 
 17 de Maio de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

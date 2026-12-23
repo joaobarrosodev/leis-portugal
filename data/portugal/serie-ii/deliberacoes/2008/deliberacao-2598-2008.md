@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Por deliberação do conselho directivo do Instituto Portuário e dos Transportes Marítimos, I. P., de 14 de Agosto de 2008:
 
-Carlota Amélia e Sousa da Silva Leitão Correia - nomeada, nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, assessora da carreira de técnico superior, do quadro de pessoal transitório, constante do anexo i, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, assessora da carreira de técnico superior, do quadro de pessoal transitório, constante do anexo i, aprovado pela [Portaria n.º 1162/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1162-2001-621144), de 4 de Outubro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 5 de Setembro de 2008. - A Presidente do Conselho Directivo, Natércia Cabral.

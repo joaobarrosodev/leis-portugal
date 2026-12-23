@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 829/2001 (2.ª série). - Por portaria de 8 de Abril de 2001 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de coronel, e reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o seguinte militar:
 
-MAJ CAV (falecido) 45378953, José Cordeiro Araújo.
+MAJ CAV (falecido) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a reconstituição de carreira conforme se indica:
 
@@ -109,7 +111,7 @@ Tenente-coronel, com a antiguidade de 28 de Julho de 1978;
 
 Coronel, com a antiguidade de 15 de Fevereiro de 1984.
 
-Fica posicionado na escala de antiguidade do quadro especial de cavalaria à esquerda do coronel de cavalaria 50127611, João Manuel Duarte Morais Barreto, e à direita do coronel de cavalaria 50432311, Jorge Alberto Gabriel Teixeira.
+Fica posicionado na escala de antiguidade do quadro especial de cavalaria à esquerda do coronel de cavalaria [número], [nome], e à direita do coronel de cavalaria [número], [nome].
 
 Considerando a data de antiguidade no posto de coronel (15 de Fevereiro de 1984) e a data que faleceu (29 de Dezembro de 1987), tem direito aos vencimentos do posto de coronel com 4+AC (diuturnidades), de acordo com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

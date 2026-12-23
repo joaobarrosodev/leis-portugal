@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Para os devidos efeitos, declara-se que o Despacho n.º 13461/2024, publicado no
 
 Onde se lê:
 
-«[...] Major de Infantaria 13610503, Andreia Verónica Martins Freitas [...]»
+«[...] Major de Infantaria [número], [nome] [...]»
 
-«[...] Cap 13308705, Cristóvão José Teixeira Fernandes [...]»
+«[...] Cap [número], [nome] [...]»
 
-«[...] Major de Medicina 16214402, Maria Catarina Gomes Rodrigues Ivo [...]»
+«[...] Major de Medicina [número], [nome] [...]»
 
 deve ler-se:
 
-«[...] Major de Infantaria 11803004, Andreia Verónica Martins Freitas [...]»
+«[...] Major de Infantaria [número], [nome] [...]»
 
-«[...] Cap 02627899, Cristóvão José Teixeira Fernandes [...]»
+«[...] Cap [número], [nome] [...]»
 
-«[...] Major de Medicina 19569605, Maria Catarina Gomes Rodrigues Ivo [...]»
+«[...] Major de Medicina [número], [nome] [...]»
 
 12 de dezembro de 2024. - O Chefe da Divisão de Pessoal Militar, Paulo Jorge Campos de Magalhães, COR INF.
 

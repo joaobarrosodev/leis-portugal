@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 4185/2005 - AP
 
-Deliberação n.º 4185/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 11 de Outubro de 2005, a assistente de anestesiologia Dr.ª Lúcia de Fátima Fraga Martins Crisóstomo, após avaliação curricular, foi nomeada assistente graduada, com efeitos a 26 de Junho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 4185/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 11 de Outubro de 2005, a assistente de anestesiologia Dr.ª [nome], após avaliação curricular, foi nomeada assistente graduada, com efeitos a 26 de Junho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Novembro de 2005. - A Vogal Executiva, Ana Lúcia Castro.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ A Agência Portuguesa do Ambiente, I. P. (APA, I. P.), nos termos do [Decreto-Le
 
 Neste sentido a Agência Portuguesa do Ambiente, I. P., efetuou uma candidatura ao PO SEUR - Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (PO SEUR) que tem como objetivo a proteção e conservação da linha de costa, antecipando riscos e cenários potenciados pelas alterações climáticas, constituída por um conjunto de cinco ações, enquadrando-se no âmbito do Programa de Ordenamento da Orla Costeira Ovar - Marinha Grande, que integra as sugestões formuladas pelo grupo de trabalho do litoral (GTL), no Plano de Ação de Proteção e Valorização do Litoral 2012-2015 (PAPVL) e a Estratégia Nacional para o Mar 2014-2020.
 
-A Agência Portuguesa do Ambiente, I. P., assinou aos 20 dias do mês de junho de 2016 o termo de aceitação da operação com o código POSEUR-02-1809-FC-000014 «Proteção do Litoral na Região Centro entre as Praias do Furadouro e Vieira» aprovada aos 29 dias do mês de abril de 2016, por Deliberação da Comissão Diretiva do PO SEUR.
+A Agência Portuguesa do Ambiente, I. P., assinou aos 20 dias do mês de junho de 2016 o termo de aceitação da operação com o código POSEUR-02-1809-FC-000014 «Proteção do Litoral na Região Centro entre as Praias do [nome]» aprovada aos 29 dias do mês de abril de 2016, por Deliberação da Comissão Diretiva do PO SEUR.
 
 Com base no exposto e com vista à implementação da operação referida, é necessário proceder à celebração do contrato referente à empreitada de «Reconstituição do Cordão Dunar no Cabedelo, a Norte da Praia da Leirosa e a Norte da Praia da Vagueira».
 

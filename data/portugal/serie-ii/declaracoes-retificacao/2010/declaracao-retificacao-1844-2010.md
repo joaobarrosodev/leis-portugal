@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,23 +90,23 @@ Rectifica o aviso n.º 15797/2010, publicado no Diário da República, 2.ª sér
 
 Faz-se público que, no aviso, onde se lê:
 
-«César Augusto Ferreira.
+«[nome].
 
-Bruno Duarte Ferreira.
+[nome].
 
-Sofia Alexandra Pinho Pinto.
+[nome].
 
-Maria Paula dos Santos Cruz.»
+[nome].»
 
 deve ler-se:
 
-«César Augusto Ferreira.
+«[nome].
 
-Bruno Duarte Mendes Eiras.
+[nome].
 
-Sofia Alexandra Pinho Pinto.
+[nome].
 
-Maria Paula dos Santos Cruz.»
+[nome].»
 
 30 de Agosto de 2010. - Pelo Presidente da Câmara, a Directora Municipal de Administração e Desenvolvimento Organizacional, Paula Magalhães Saraiva.
 

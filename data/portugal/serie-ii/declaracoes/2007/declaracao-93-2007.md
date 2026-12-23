@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ José Maria Maia Gomes, 1.º secretário da Assembleia Municipal de Cantanhede, 
 
 O Sr. Presidente da Câmara apresentou a proposta, informando da necessidade da sua aprovação.
 
-Pediu a palavra o Sr. Engenheiro Pedro Carrana para informar que compreendia o âmbito da proposta apresentada, votando, assim, favoravelmente.
+Pediu a palavra o Sr. Engenheiro [nome] para informar que compreendia o âmbito da proposta apresentada, votando, assim, favoravelmente.
 
 Posta à votação, foi a proposta de prorrogação do prazo de vigência por mais um ano das medidas preventivas para a área de intervenção da revisão do Plano de Pormenor da Zona Sul de Cantanhede aprovada por unanimidade. A acta foi aprovada em minuta, quanto a esta parte, para efeitos imediatos."
 

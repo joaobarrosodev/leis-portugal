@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Resolução n.º 35/2001 (2.ª série). - Pela resolução n.º 112/99, de 6 de 
 
 Por motivo da renúncia ao mandato de dois dos vogais da comissão, torna-se necessário proceder à respectiva substituição.
 
-Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve substituir os vogais da comissão, coronéis Manuel Urbano Moreira Dias e Joaquim Manuel Correia Bernardo, pelos coronéis Luciano Ferreira Duarte e António Manuel Duarte Botelho, respectivamente.
+Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve substituir os vogais da comissão, coronéis [nome], pelos coronéis [nome], respectivamente.
 
 7 de Fevereiro de 2001. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

@@ -4,7 +4,7 @@ id: pt:dre:2047606:por
 title: Declaração n.º 42/2012
 short_title: null
 summary: Conclusão com sucesso do período experimental na categoria/carreira de técnico de informática, grau 1, nível 3, de
-  Ana Maria Ribeiro Alves Salgado Pereira
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Declaração de conclusão do período experimental
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força do disposto no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, declara-se que a trabalhadora Ana Maria Ribeiro Alves Salgado Pereira, concluiu, com sucesso, o seu período experimental na carreira de informática/categoria de técnico de informática G1 N3, elaborado nos termos do n.º 4 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, sendo o tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força do disposto no artigo 73.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, declara-se que a trabalhadora [nome], concluiu, com sucesso, o seu período experimental na carreira de informática/categoria de técnico de informática G1 N3, elaborado nos termos do n.º 4 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, sendo o tempo de duração do período experimental contado para efeitos da atual carreira e categoria.
 
 3 de fevereiro de 2012. - O Secretário-Geral, Gustavo André Esteves Alves Madeira.
 

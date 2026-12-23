@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 # Portaria n.º 132/2015
 
-O Seminário das Missões Ultramarinas resulta da refundação do Real Colégio das Missões, fundado em 1791 pelo Príncipe D. João, futuro D. João VI, em terrenos pertencentes ao Priorado do Crato. Nestes mesmos terrenos ficavam os Paços de Bonjardim, pertencentes a D. Álvaro Gonçalves Pereira, Prior da Ordem Militar dos Hospitalários, onde terá presumivelmente nascido, em 1360, seu filho D. Nuno Álvares Pereira, o Santo Condestável.
+O Seminário das Missões Ultramarinas resulta da refundação do Real Colégio das Missões, fundado em 1791 pelo [nome], futuro [nome], em terrenos pertencentes ao Priorado do Crato. Nestes mesmos terrenos ficavam os Paços de Bonjardim, pertencentes a [nome], Prior da Ordem Militar dos Hospitalários, onde terá presumivelmente nascido, em 1360, seu filho D. Nuno Álvares Pereira, o Santo Condestável.
 
-O seminário, cuja longa fachada longitudinal é aberta por um interessante pórtico alpendrado, organiza-se em torno do claustro, centrado por jardim com cisterna. No interior, destacam-se os registos azulejares da Fábrica Aleluia, de Aveiro, para além de um acervo bibliográfico que inclui um importante espólio de música sacra.
+O seminário, cuja longa fachada longitudinal é aberta por um interessante pórtico alpendrado, organiza-se em torno do claustro, centrado por jardim com cisterna. No interior, destacam-se os registos azulejares da [nome], de Aveiro, para além de um acervo bibliográfico que inclui um importante espólio de música sacra.
 
-O templo, com fachada de gosto austero, integra telas pintadas em 1804 por Pedro Alexandrino para os retábulos principal e laterais, tábuas da autoria de Bento Coelho da Silveira, estas provenientes do Mosteiro de Chelas, e um interessante órgão de tubos neoclássico.
+O templo, com fachada de gosto austero, integra telas pintadas em 1804 por [nome] para os retábulos principal e laterais, tábuas da autoria de [nome], estas provenientes do Mosteiro de Chelas, e um interessante órgão de tubos neoclássico.
 
 A classificação do Seminário das Missões Ultramarinas reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

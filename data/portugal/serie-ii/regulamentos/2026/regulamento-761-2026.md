@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ g) Declaração de compromisso e responsabilidade alimentar.
 
 4 - Não serão aceites quaisquer candidaturas submetidas após as 17h30 do último dia do prazo estipulado no número anterior.
 
-5 - As candidaturas terão de ser entregues presencialmente na secretaria da Junta de Freguesia, sita na Rua 25 de Abril, 2130-173 Barrosa ou enviadas para o endereço eletrónico juntabarrosa@sapo.pt.
+5 - As candidaturas terão de ser entregues presencialmente na secretaria da Junta de Freguesia, sita na Rua 25 de Abril, 2130-173 Barrosa ou enviadas para o endereço eletrónico [número].
 
 ###### Artigo 8.º — Participação de Pequenos Produtores e Artesãos Ocasionais
 
@@ -273,7 +275,7 @@ d) Audiência dos Interessados - Direito de os candidatos excluídos reclamarem 
 
 3 - O pagamento poderá ser realizado através de uma das seguintes modalidades:
 
-a) Transferência bancária para o IBAN da Junta de Freguesia PT50 0035 0156 00006157630 98, devendo o respetivo comprovativo ser enviado para o e-mail juntabarrosa@sapo.pt, com indicação do nome do expositor que consta na ficha de inscrição;
+a) Transferência bancária para o IBAN da Junta de Freguesia [número] 98, devendo o respetivo comprovativo ser enviado para o e-mail [número], com indicação do nome do expositor que consta na ficha de inscrição;
 
 b) Presencialmente, nos serviços de tesouraria da Junta de Freguesia da Barrosa, em numerário/cheque.
 

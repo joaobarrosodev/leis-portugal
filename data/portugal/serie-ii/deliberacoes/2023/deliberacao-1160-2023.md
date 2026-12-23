@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegações de poderes
 
-Ao abrigo do disposto na alínea b) do n.º 9 do artigo 16.º e no artigo 18.º, ambos dos estatutos da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), aprovados pelo artigo 3.º do [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro; no n.º 1 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril; bem como nos artigos 44.º a 50.º e 55.º do Código de Procedimento Administrativo, aplicável à ASF por força da alínea a) do n.º 2 do artigo 2.º dos seus estatutos; o Conselho de Administração delibera delegar no Administrador Manuel de Herédia Caldeira Cabral, com a faculdade de subdelegar, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Acidentes de Trabalho (FAT):
+Ao abrigo do disposto na alínea b) do n.º 9 do artigo 16.º e no artigo 18.º, ambos dos estatutos da Autoridade de Supervisão de Seguros e Fundos de Pensões (ASF), aprovados pelo artigo 3.º do [Decreto-Lei n.º 1/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2015-66041391), de 6 de janeiro; no n.º 1 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril; bem como nos artigos 44.º a 50.º e 55.º do Código de Procedimento Administrativo, aplicável à ASF por força da alínea a) do n.º 2 do artigo 2.º dos seus estatutos; o Conselho de Administração delibera delegar no Administrador [nome], com a faculdade de subdelegar, nos termos e condições abaixo enunciados, e com os limites e condições impostos na presente delegação, os seguintes poderes no âmbito da gestão do Fundo de Acidentes de Trabalho (FAT):
 
 1 - Os poderes para representar o FAT, designadamente em juízo, e para exercer os seus direitos e obrigações;
 
@@ -172,7 +174,7 @@ b) Da receita do FAT prevista nas alíneas a) e b) do artigo 3.º do [Decreto-Le
 
 20 - Os poderes para reclamar e aceitar a importância que reverte para o FAT, nos termos do artigo 63.º da [Lei n.º 98/2009](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), de 4 de setembro, quando não haja beneficiários com direito a pensão;
 
-21 - Os poderes para assinar a correspondência e o expediente necessário à execução das deliberações ou decisões tomadas no âmbito do FAT e da ASF, bem como a associada aos seus processos, incluindo a emissão de certidões ou declarações destinadas a autoridades judiciárias, autoridades administrativas e outras entidades, e ainda atribuir credenciais para representação do FAT em diligências judiciais;
+21 - Os poderes para assinar a correspondência e o expediente necessário à execução das deliberações ou decisões tomadas no âmbito do [nome], bem como a associada aos seus processos, incluindo a emissão de certidões ou declarações destinadas a autoridades judiciárias, autoridades administrativas e outras entidades, e ainda atribuir credenciais para representação do FAT em diligências judiciais;
 
 22 - Os poderes referidos na presente delegação abrangem ainda as despesas e atos a praticar ao abrigo de legislação já revogada e ainda aplicável a processos de acidentes de trabalho ocorridos ao abrigo dessa legislação.
 
@@ -182,7 +184,7 @@ Mais se delibera que:
 
 24 - O Conselho de Administração deve ser previamente informado das subdelegações que se pretenda fazer.
 
-25 - Delibera-se, por fim, delegar na Diretora do Departamento Financeiro (DFI) Carla Maria Marques Pereira Ferreira, os seguintes poderes:
+25 - Delibera-se, por fim, delegar na Diretora do Departamento Financeiro (DFI) [nome], os seguintes poderes:
 
 a) Autorizar ou proceder a pagamentos de despesas do FAT que forem devidas nos termos da lei, incluindo despesas de gestão e despesas gerais, desde que previamente aprovadas ou autorizadas nos termos da presente delegação, e após verificação da legalidade do documento de suporte da despesa e da existência de disponibilidade orçamental e de tesouraria;
 

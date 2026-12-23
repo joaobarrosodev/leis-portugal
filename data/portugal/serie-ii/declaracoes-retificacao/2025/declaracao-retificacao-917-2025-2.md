@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Declaração de retificação do [Aviso n.º 24015/2025/2](https://diariodarepub
 
 Por ter saído com inexatidão, retifica-se o [Aviso n.º 24015/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/24015-2025-936963700), publicado no Diário da República, 2.ª série, n.º 187, de 29 de setembro de 2025.
 
-Assim, onde se lê «torna-se publico que a técnica superior, Cátia Sofia dos Santos Folgado» deve ler-se «torna-se público que a assistente operacional Cátia Sofia dos Santos Folgado».
+Assim, onde se lê «torna-se publico que a técnica superior, [nome]» deve ler-se «torna-se público que a assistente operacional [nome]».
 
 29 de setembro de 2025. - O Presidente da Câmara, Pedro Paulo Ramos Ferreira.
 

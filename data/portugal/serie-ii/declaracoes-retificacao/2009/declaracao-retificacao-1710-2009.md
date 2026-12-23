@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1710/2009
 
-Tendo em consideração que a Doutora Alda Maria Simões Pereira, professora auxiliar desta Universidade foi autorizada a deslocar-se a Maastricht para participar na EADTU e na ICDE World Conference, de 7 a 10 de Junho e que por motivos de força maior não pode participar nas respectivas conferências, determino que se anule o Despacho n.º 11499/2009 de 30 de Abril de 2009, publicado no Diário da República, 2.ª série, n.º 91, de 12 de Maio, pagina 18 661.
+Tendo em consideração que a Doutora [nome], professora auxiliar desta Universidade foi autorizada a deslocar-se a Maastricht para participar na EADTU e na ICDE World Conference, de 7 a 10 de Junho e que por motivos de força maior não pode participar nas respectivas conferências, determino que se anule o Despacho n.º 11499/2009 de 30 de Abril de 2009, publicado no Diário da República, 2.ª série, n.º 91, de 12 de Maio, pagina 18 661.
 
 29 de Junho de 2009. - A Vice-Reitora, Carla Padrel de Oliveira.
 

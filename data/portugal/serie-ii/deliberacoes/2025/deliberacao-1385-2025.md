@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:943568297:por
 title: Deliberação n.º 1385/2025
 short_title: null
-summary: Nomeia para o exercício de funções a licenciada Sandra Clara Calheiros Mendes Marques, em regime de substituição,
-  como diretora do Departamento Financeiro e de Recursos Humanos, da AIMA, I. P., cargo de dirigente intermédio de 1.º grau.
+summary: Nomeia para o exercício de funções a licenciada [nome], em regime de substituição, como diretora do Departamento
+  Financeiro e de Recursos Humanos, da AIMA, I. P., cargo de dirigente intermédio de 1.º grau.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da Agência para a Integração, Migrações e Asilo, IP (AIMA, IP), na sua sessão de 02 de outubro de 2025, ao abrigo do disposto no n.º 2 do artigo 5.º, do anexo, ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, ambos na atual redação, delibera:
 
-Proceder à nomeação da licenciada Sandra Clara Calheiros Mendes Marques, em regime de substituição, face à vacatura do lugar, de Diretor do Departamento Financeiro e de Recursos Humanos, da AIMA, IP.
+Proceder à nomeação da licenciada [nome], em regime de substituição, face à vacatura do lugar, de Diretor do Departamento Financeiro e de Recursos Humanos, da AIMA, IP.
 
 Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora do Departamento Financeiro e de Recursos Humanos, da AIMA, IP, o cargo de dirigente intermédio de 1.º grau.
 
@@ -111,52 +113,6 @@ Mais deliberou o Conselho Diretivo que a nomeação da Diretora do Departamento 
 
 Nota curricular
 
-I - Dados Pessoais:
-
-Nome: Sandra Clara Calheiros Mendes Marques
-
-Data de nascimento: [data]
-
-II - Habilitações Académicas:
-
-Licenciatura em Organização e Gestão de Empresas pelo Instituto Superior de Ciências do Trabalho e da Empresa - ISCTE - 1989/1994.
-
-III - Formação específica supletiva:
-
-Curso Avançado de Gestão Pública - FORGEP (2007)
-
-IV - Formação profissional complementar:
-
-Frequência de vários cursos, seminários e outras ações de formação nas áreas financeira, planeamento e estratégia, gestão de projetos, contratação pública, liderança, sistema de avaliação de desempenho, RGPD, entre outros.
-
-V - Percurso e experiência profissional:
-
-Técnica Superior na Estrutura de Missão do Instrumento Financeiro de Reabilitação e Revitalização Urbanas (desde dezembro de 2023);
-
-Técnica Superior nos Serviços Centrais da Casa Pia de Lisboa (agosto a novembro/2023);
-
-Diretora Executiva da Faculdade de Medicina da Universidade de Lisboa (agosto/2022 a agosto/2023);
-
-Diretora de Serviços de Administração de Recursos do Instituto da Mobilidade e dos Transportes, I. P. (janeiro/2018 a agosto/2022);
-
-Diretora de Serviços do Gabinete de Projetos da Reitoria da Universidade de Lisboa (novembro/2016 a dezembro/2017);
-
-Diretora de Serviços do Gabinete de Projetos, Empreendedorismo e Transferência de Conhecimento da Reitoria da Universidade de Lisboa (novembro/2013 a novembro/2016)
-
-Diretora Executiva Adjunta dos Serviços Partilhados da Universidade de Lisboa (janeiro/2011 a novembro 2013), acumulou as funções de Coordenadora da Gestão Administrativa e Financeira dos Museus da Politécnica da Universidade de Lisboa de janeiro/2011 a junho/2012.
-
-Chefe de Divisão da Área de Orçamento dos Serviços Partilhados da Universidade de Lisboa (abril a dezembro/2010);
-
-Chefe de Divisão de Recursos Financeiros da Reitoria da Universidade de Lisboa (dezembro 2008 a abril/2010)
-
-Diretora da Unidade de Assuntos Financeiros dos Serviços Centrais da Casa Pia de Lisboa (fevereiro a dezembro/2008)
-
-Chefe da Divisão de Contabilidade e Património da Provedoria da casa Pia de Lisboa (julho/2002 a janeiro/2008)
-
-Coordenação da Divisão de Contabilidade e Património da Provedoria da Casa Pia de Lisboa (junho/1999 a julho/2002);
-
-Coordenadora da implementação do projeto de inventariação dos bens patrimoniais da Instituição na Provedoria da Casa Pia de Lisboa (abril a maio/1999)
-
-Coordenadora dos Serviços Administrativos no Colégio de Santa Catarina da Casa Pia de Lisboa (dezembro/1998 a março/1999).
+[…]
 
 319701366

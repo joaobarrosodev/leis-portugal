@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 # Portaria n.º 914/2000 (2.ª série)
 
-Portaria n.º 914/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior do Exército, nos termos da alínea e) do n.º 1 do artigo 1.º do artigo 3.º e n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 983/81](https://diariodarepublica.pt/dr/detalhe/portaria/983-1981-568482), de 18 de Novembro, com a redacção dada pela [Portaria n.º 658/94](https://diariodarepublica.pt/dr/detalhe/portaria/658-1994-299604), de 19 de Julho, nomear o sargento-ajudante SGE (10461178), Fernando António Gomes de Amorim, para o cargo de auxiliar do oficial de ligação junto à NAMSA (POLO NAMSA), no Luxemburgo, em substituição do primeiro-sargento ETS (20577), Fernando Luís Lagiosa de Figueiredo, que fica exonerado do referido cargo pela presente portaria, na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Junho de 2000.
+Portaria n.º 914/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior do Exército, nos termos da alínea e) do n.º 1 do artigo 1.º do artigo 3.º e n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 983/81](https://diariodarepublica.pt/dr/detalhe/portaria/983-1981-568482), de 18 de Novembro, com a redacção dada pela [Portaria n.º 658/94](https://diariodarepublica.pt/dr/detalhe/portaria/658-1994-299604), de 19 de Julho, nomear o sargento-ajudante SGE ([número]), [nome], para o cargo de auxiliar do oficial de ligação junto à NAMSA (POLO NAMSA), no Luxemburgo, em substituição do primeiro-sargento ETS ([número]), [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Junho de 2000.
 
 8 de Junho de 2000. - O Ministro de Estado e dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos Castro Caldas.

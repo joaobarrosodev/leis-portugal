@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 9937/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/9937-2026-1154788976), publicado no Diário da República, 2.ª série, n.º 152, de 7 de agosto de 2026, retifica-se que onde se lê:
 
-«[...] é nomeado, na sequência do Concurso n.º 08/2023, na categoria de Agente Principal, o Agente M/142359 M/154332 Carlos Filipe Teixeira Silva, do CM Porto [...]»
+«[...] é nomeado, na sequência do Concurso n.º 08/2023, na categoria de Agente Principal, o Agente M/[número] M/[número] [nome], do CM Porto [...]»
 
 deve ler-se:
 
-«[...] é nomeado, na sequência do Concurso n.º 08/2023, na categoria de agente principal o agente M/154332, Carlos Filipe Teixeira Silva, do CM Porto [...]»
+«[...] é nomeado, na sequência do Concurso n.º 08/2023, na categoria de agente principal o agente M/[número], [nome], do CM Porto [...]»
 
 10 de agosto de 2026. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, superintendente.
 

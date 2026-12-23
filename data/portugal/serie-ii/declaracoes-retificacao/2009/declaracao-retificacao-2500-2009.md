@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ No ponto 4 do aviso, rectifica-se que onde se lê «na [Lei n.º 12-A/2008](http
 
 No ponto 9 do aviso, rectifica-se que onde se lê «para determinação do posicionamento remuneratório, nos termos do [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, indica-se, relativamente aos procedimentos concursais: A - 5.ª posição e o 5.º nível remuneratório da tabela única (683,13 (euro); B - entre a 1.ª e a 2.ª posições e entre o 11.º e o 15.º níveis remuneratórios da tabela única (1012,68 (euro), podendo ser objecto de negociação, de acordo com o disposto no artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro» deve ler-se «é objecto de negociação, de acordo com o disposto no artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro»;
 
-No ponto 10 do aviso, rectifica-se que onde se lê «Vereador Eng.º José Manuel Leitão dos Santos» deve ler-se «Engenheiro Carlos Alberto Paula Pereira Franco, chefe de divisão de Vias e Espaços Públicos».
+No ponto 10 do aviso, rectifica-se que onde se lê «Vereador Eng.º [nome]» deve ler-se «Engenheiro [nome], chefe de divisão de Vias e Espaços Públicos».
 
 30 de Julho de 2009. - O Presidente da Câmara, Armindo B. A. Costa.
 

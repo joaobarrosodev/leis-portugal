@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TMMA:
 
 ALF:
 
-ASPOFG TMMA (062109-K) Rogério Fernandes Afonso Martinho, BA 1.
+ASPOFG TMMA ([número]) [nome], BA 1.
 
-ASPOFG TMMA (057288-J) Hilário Leal Pestana, BA 6.
+ASPOFG TMMA ([número]) [nome], BA 6.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

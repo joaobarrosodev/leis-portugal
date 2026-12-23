@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,14 +148,14 @@ Presidente - Prof.ª Doutora Maria Arminda da Silva Mendes Carneiro da Costa, pr
 
 Vogais efectivos:
 
-Prof. Doutor Artur Manuel Neves Perez Águas, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar.
+Prof. [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar.
 
-Prof. Doutor Manuel Alves Rodrigues, professor-coordenador da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Prof. [nome], professor-coordenador da Escola Superior de Enfermagem do Dr. [nome].
 
-Prof. Doutora Maria de Fátima Pereira Baptista Dias, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+Prof. [nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogal suplente:
 
-Prof. Doutor Wilson Jorge Cardoso Abreu, professor-coordenador da Escola Superior de Enfermagem de D. Ana Guedes.
+Prof. [nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
 20 de Outubro de 2003. - A Presidente do Conselho Directivo, Maria Arminda da Silva Mendes Carneiro da Costa.

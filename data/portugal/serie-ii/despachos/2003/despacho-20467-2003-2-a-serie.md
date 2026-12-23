@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 # Despacho n.º 20467/2003 (2.ª série)
 
-Despacho n.º 20 467/2003 (2.ª série). - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, determino a cessação de funções do engenheiro Luís Manuel de Oliveira Gama Prazeres como encarregado de missão do Gabinete do Metro Sul do Tejo para que havia sido nomeado pela resolução do Conselho de Ministros n.º 76/2002 (2.ª série), de 5 de Novembro, com efeitos a partir de 14 de Outubro de 2003.
+Despacho n.º 20 467/2003 (2.ª série). - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, determino a cessação de funções do engenheiro [nome] como encarregado de missão do Gabinete do Metro Sul do Tejo para que havia sido nomeado pela resolução do Conselho de Ministros n.º 76/2002 (2.ª série), de 5 de Novembro, com efeitos a partir de 14 de Outubro de 2003.
 
 9 de Outubro de 2003. - O Ministro das Obras Públicas, Transportes e Habitação, António Pedro de Nobre Carmona Rodrigues.

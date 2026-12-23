@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ a) Na curva existente a seguir à entrada para o Casal Malpique, colocação de 
 
 b) Na curva existente à entrada da torre, colocação de duas baias direccionais O6a;
 
-c) Na curva situada próximo da casa do coronel Silva Carvalho, colocação de três baias direccionais O6a;
+c) Na curva situada próximo da casa do coronel [nome], colocação de três baias direccionais O6a;
 
 d) Na curva situada próximo da casa de repouso, colocação de duas baias direccionais O6a;
 
@@ -230,13 +232,13 @@ Na Rua Principal, sentido sul-norte, junto da Oficina do Canas:
 
 2) Colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
-Na Rua Principal, sentido norte-sul, frente à Taberna do Manel Dulvina:
+Na Rua Principal, sentido norte-sul, frente à [nome]:
 
 1) Colocar um sinal A16b - travessia de peões à distância de 150 m de cada uma das duas passadeiras de peões;
 
 2) Colocar um sinal H7 - passagem para peões, junto de cada uma das duas passadeiras;
 
-Na Rua Principal, sentido sul-norte, frente à Taberna do Manel Dulvina:
+Na Rua Principal, sentido sul-norte, frente à [nome]:
 
 1) Colocar um sinal A16b - travessia de peões, à distância de 150 m de cada uma das duas passadeiras de peões ali existentes;
 
@@ -312,9 +314,9 @@ a) Em frente da Junta de Freguesia, colocar um sinal A16b - travessia de peões,
 
 b) Em frente da Junta de Freguesia, colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
-c) Em frente do Café Zé da Glória, colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
+c) Em frente do Café [nome], colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
 
-b) Em frente do Café Zé da Glória, colocar um sinal H7 - passagem para peões, junto da referida passadeira;
+b) Em frente do Café [nome], colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
 Na EN 360, sentido nascente-poente:
 
@@ -322,9 +324,9 @@ a) Em frente da Junta de Freguesia, colocar um sinal A16b - travessia de peões,
 
 b) Em frente da Junta de Freguesia, colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
-c) Em frente do Café Zé da Glória, colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
+c) Em frente do Café [nome], colocar um sinal A16b - travessia de peões, 150 m antes da passadeira de peões;
 
-c) Em frente do Café Zé da Glória, colocar um sinal H7 - passagem para peões, junto da referida passadeira;
+c) Em frente do Café [nome], colocar um sinal H7 - passagem para peões, junto da referida passadeira;
 
 Na Rua da Brejoeira, sentido poente-nascente - junto do entroncamento com a EN 360, substituir o sinal B2 - Stop (por se encontrar desactualizado);
 

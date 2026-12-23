@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais TODCI
 
-Alferes graduado em Tenente, o TEN TODCI 133505 H, Tiago Jorge dos Santos Prudêncio - CA.
+Alferes graduado em Tenente, o TEN TODCI [número] H, [nome] - CA.
 
 Conta a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 
 Preenche vaga em aberto no respetivo Quadro.
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda do TEN/TODCI 132813-B Luís António Ruivo Malheiro.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda do TEN/TODCI [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

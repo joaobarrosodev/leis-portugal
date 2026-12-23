@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de S. Ex.ª o Ministro da Administração Interna de 19 de novembro de 2012.
 
-Nuno Manuel Gonçalves Silva, Guarda de Infantaria n.º 1980571, do Comando Territorial de Portalegre da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Grau Prata de Mérito Municipal com que foi agraciado pela Câmara Municipal de Portalegre.
+[nome], Guarda de Infantaria n.º [número], do Comando Territorial de Portalegre da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha de Grau Prata de Mérito Municipal com que foi agraciado pela Câmara Municipal de Portalegre.
 
 18 de janeiro de 2013. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, coronel.
 

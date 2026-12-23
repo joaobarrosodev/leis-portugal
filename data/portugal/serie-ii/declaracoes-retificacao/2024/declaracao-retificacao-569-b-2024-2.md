@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Por ter sido publicado com inexatidão o [Aviso n.º 16339-A/2023](https://diari
 
 "Constituição do Júri
 
-Presidente - João Francisco Torrado Guerreiro, Enfermeiro Gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
+Presidente - [nome], Enfermeiro Gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
 
-1.º Vogal Efetivo - Joaquim Pedro Alegre Mendes, Enfermeiro Gestor do Hospital do Espírito Santo de Évora, E. P. E. (HESE, E. P. E.)
+1.º Vogal Efetivo - [nome], Enfermeiro Gestor do Hospital do Espírito Santo de Évora, E. P. E. (HESE, E. P. E.)
 
-2.º Vogal Efetivo - Ana Maria da Conceição Isidro de Brito, Enfermeira Gestora da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
+2.º Vogal Efetivo - [nome], Enfermeira Gestora da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
 
-1.º Vogal Suplente - Carlos José Maltez Almeida, Enfermeiro Gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
+1.º Vogal Suplente - [nome], Enfermeiro Gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E.
 
-2.º Vogal Efetivo - Maria Cecília Moreira Varandas, Enfermeira Gestora do Hospital do Espírito Santo de Évora, E. P. E. (HESE, E. P. E.)"
+2.º Vogal Efetivo - [nome], Enfermeira Gestora do Hospital do Espírito Santo de Évora, E. P. E. (HESE, E. P. E.)"
 
 deve ler-se:
 
 "Constituição do júri:
 
-Presidente - Mariana Augusta Mata Santos, enfermeira diretora da Unidade Local de Saúde do Algarve, E. P. E. (ULSALG, E. P. E.);
+Presidente - [nome], enfermeira diretora da Unidade Local de Saúde do Algarve, E. P. E. (ULSALG, E. P. E.);
 
-1.º Vogal efetivo - João Francisco Torrado Guerreiro, enfermeiro gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E. (ULSBA, E. P. E.);
+1.º Vogal efetivo - [nome], enfermeiro gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E. (ULSBA, E. P. E.);
 
-2.º Vogal efetivo - Joaquim Pedro Alegre Mendes, enfermeiro gestor da Unidade Local de Saúde do Alentejo Central, E. P. E. (ULSAC, E. P. E.);
+2.º Vogal efetivo - [nome], enfermeiro gestor da Unidade Local de Saúde do Alentejo Central, E. P. E. (ULSAC, E. P. E.);
 
-1.º Vogal suplente - Ana Maria da Conceição Isidro de Brito, enfermeira gestora da Unidade Local de Saúde do Baixo Alentejo, E. P. E. (ULSBA, E. P. E.);
+1.º Vogal suplente - [nome], enfermeira gestora da Unidade Local de Saúde do Baixo Alentejo, E. P. E. (ULSBA, E. P. E.);
 
-2.º Vogal suplente - Carlos José Maltez Almeida, enfermeiro gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E. (ULSBA, E. P. E.)."
+2.º Vogal suplente - [nome], enfermeiro gestor da Unidade Local de Saúde do Baixo Alentejo, E. P. E. (ULSBA, E. P. E.)."
 
 16 de julho de 2024. - A Vogal do Conselho Diretivo, Margarida Fernanda Coelho Murta Rebelo da Silveira.
 

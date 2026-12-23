@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1227/2001
 
-Deliberação n.º 1227/2001. - A firma Novartis Consumer Health - Produtos Farmacêuticos Nutrição, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Viscotiol, comprimido 50 mg, concedida em 12 de Janeiro de 1982, consubstanciada na autorização com o registo n.º 9544403.
+Deliberação n.º 1227/2001. - A firma [nome] - Produtos Farmacêuticos Nutrição, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Viscotiol, comprimido 50 mg, concedida em 12 de Janeiro de 1982, consubstanciada na autorização com o registo n.º 9544403.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Viscotiol, comprimido 50 mg, na apresentação de blister - 30 unidades.
 
-Assim, a pedido da sociedade Novartis Consumer Health - Produtos Farmacêuticos Nutrição, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Viscotiol, comprimido 50 mg, consubstanciada no registo n.º 9544403, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos Nutrição, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Viscotiol, comprimido 50 mg, consubstanciada no registo n.º 9544403, e anular o respectivo registo no INFARMED.
 
 12 de Julho de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

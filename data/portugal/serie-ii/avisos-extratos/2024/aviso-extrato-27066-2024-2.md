@@ -4,7 +4,7 @@ id: pt:dre:898710465:por
 title: Aviso (extrato) n.º 27066/2024/2
 short_title: null
 summary: Cessação da comissão de serviço, em regime de substituição, no cargo de coordenador do Gabinete de Controlo Interno,
-  Qualidade e Auditoria, de Alexandra Filomena Silva Daniel.
+  Qualidade e Auditoria, de [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -107,4 +109,4 @@ validation:
 
 Aviso (extrato)  n.º 27066/2024/2
 
-Em conformidade com o disposto na alínea d) do n.º 1 do artigo 4.º da Lei n.º 35/2014 de 20 de junho, conjugado com o n.º 6 do artigo 27.º da Lei n.º 2/2004, de 15 de janeiro na sua atual redação, adaptada à Administração Local pela Lei n.º 49/2012, de 29 de agosto, na sua redação atual, torna-se público que a trabalhadora Alexandra Filomena Silva Daniel, cessou a comissão de serviço, em regime de substituição, no cargo de direção intermédia de 3.º grau - Coordenadora do Gabinete de Controlo Interno, Qualidade e Auditoria, com efeitos a 14 de novembro de 2024.
+Em conformidade com o disposto na alínea d) do n.º 1 do artigo 4.º da Lei n.º 35/2014 de 20 de junho, conjugado com o n.º 6 do artigo 27.º da Lei n.º 2/2004, de 15 de janeiro na sua atual redação, adaptada à Administração Local pela Lei n.º 49/2012, de 29 de agosto, na sua redação atual, torna-se público que a trabalhadora [nome], cessou a comissão de serviço, em regime de substituição, no cargo de direção intermédia de 3.º grau - Coordenadora do Gabinete de Controlo Interno, Qualidade e Auditoria, com efeitos a 14 de novembro de 2024.

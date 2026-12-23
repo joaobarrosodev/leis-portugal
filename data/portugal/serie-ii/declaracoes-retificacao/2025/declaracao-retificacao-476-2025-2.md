@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por ter saído com inexatidão o [Despacho (extrato) n.º 5148/2025](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5148-2025-916745427), publicado no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, n.º 318914062, retifica-se que, onde se lê «com antiguidade reportada a 10-01-2025 e efeitos remuneratórios a 23-01-2025» deve ler-se «com antiguidade reportada a 25-07-2024 e efeitos remuneratórios a 01-08-2024».
 
-9 de maio de 2025. - O Diretor do DRH, Luís Guerra, Superintendente.
+9 de maio de 2025. - O Diretor do DRH, [nome], Superintendente.
 
 319034647

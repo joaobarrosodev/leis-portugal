@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,6 +97,6 @@ validation:
 
 # Declaração n.º 309/2002 (2.ª série)
 
-Declaração n.º 309/2002 (2.ª série). - Torna-se público que, por despacho do director-geral do Ordenamento do Território e Desenvolvimento Urbano de 26 de Setembro de 2002, foi a chefe de repartição da DGOTDU, Dalila de Fátima Gonçalves Coelho David, reclassificada na categoria de técnica superior de 1.ª classe, nos termos do disposto no artigo 25.º-A, n.º 3, do [Decreto-Lei n.º 8/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2002-585216), de 9 de Janeiro, e do artigo 18.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, na redacção que lhe foi conferida pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
+Declaração n.º 309/2002 (2.ª série). - Torna-se público que, por despacho do director-geral do Ordenamento do Território e Desenvolvimento Urbano de 26 de Setembro de 2002, foi a chefe de repartição da DGOTDU, [nome], reclassificada na categoria de técnica superior de 1.ª classe, nos termos do disposto no artigo 25.º-A, n.º 3, do [Decreto-Lei n.º 8/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2002-585216), de 9 de Janeiro, e do artigo 18.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, na redacção que lhe foi conferida pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
 
 26 de Setembro de 2002. - O Director-Geral, João Biencard Cruz.

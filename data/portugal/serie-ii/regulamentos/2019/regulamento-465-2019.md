@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,13 +197,13 @@ c) Descrição da fotografia.
 
 ###### Artigo 7.º — Exposição dos Trabalhos
 
-1 - A exposição dos trabalhos vencedores decorre na XI Gala do Beato, que terá lugar no Convento do Beato, em data a designar oportunamente;
+1 - A exposição dos trabalhos vencedores decorre na [nome], que terá lugar no Convento do Beato, em data a designar oportunamente;
 
 2 - A montagem e desmontagem da Exposição são da inteira responsabilidade da organização.
 
 3 - A Exposição será constituída pelos 10 melhores trabalhos apresentados a concurso.
 
-4 - Os trabalhos poderão ser ainda apresentados nos meios de comunicação da Junta de Freguesia do Beato (Boletim "O Beato" e nas diferentes plataformas digitais como a Página Oficial da Junta de Freguesia do Beato ou nas Redes Sociais).
+4 - Os trabalhos poderão ser ainda apresentados nos meios de comunicação da Junta de Freguesia do Beato (Boletim "O [nome]" e nas diferentes plataformas digitais como a Página Oficial da Junta de Freguesia do Beato ou nas Redes Sociais).
 
 ###### Artigo 8.º — Vencedores e Prémios
 
@@ -213,13 +215,13 @@ c) Descrição da fotografia.
 
 4 - Todos os participantes receberão um Diploma de Participação.
 
-5 - A entrega dos prémios decorrerá na XI Gala do Beato, que terá lugar no Convento do Beato.
+5 - A entrega dos prémios decorrerá na [nome], que terá lugar no Convento do Beato.
 
 ###### Artigo 9.º — Direitos
 
 1 - Os Participantes cedem à Junta de Freguesia do Beato o direito de utilização e de reprodução dos trabalhos enviados a concurso, para fins próprios, mas sempre com referência à sua autoria.
 
-2 - Os Participantes cedem, igualmente, à Junta de Freguesia do Beato o direito de exibir e difundir as imagens submetidas a concurso nos meios de comunicação da Junta de Freguesia do Beato (Boletim "O Beato" e nas diferentes plataformas digitais como a Página Oficial da Junta de Freguesia do Beato ou nas Redes Sociais).
+2 - Os Participantes cedem, igualmente, à Junta de Freguesia do Beato o direito de exibir e difundir as imagens submetidas a concurso nos meios de comunicação da Junta de Freguesia do Beato (Boletim "O [nome]" e nas diferentes plataformas digitais como a Página Oficial da Junta de Freguesia do Beato ou nas Redes Sociais).
 
 3 - Não existirá qualquer pagamento aos Participantes pela exibição, utilização, difusão ou reprodução dos trabalhos enviados a concurso.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 Portaria n.º 667/2002 (2.ª série). - Manda o Chefe de Estado-Maior do Exército promover ao posto de alferes desde 16 de Dezembro de 2001, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP SP secretariado RC (06070294) António Miguel Couto Rito de Almeida.
+ASP SP secretariado RC ([número]) [nome].
 
-ASP SP secretariado RC (08434994) Fernando Gabriel Nunes Cruz.
+ASP SP secretariado RC ([número]) [nome].
 
-ASP SP secretariado RC (12685497) João Miguel Valadão Matias.
+ASP SP secretariado RC ([número]) [nome].
 
-ASP SP secretariado RC (11747994) Nuno Filipe da Costa Albuquerque Cabral.
+ASP SP secretariado RC ([número]) [nome].
 
-20 de Março de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Manuel Cardoso Ferreira, COR INF CMD.
+20 de Março de 2002. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF CMD.

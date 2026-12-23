@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ e) Assinar toda a correspondência relacionada com os Acordos Quadro celebrados 
 
 f) No âmbito dos procedimentos de celebração de Acordos Quadro, conduzir o processo de habilitação de adjudicatários, incluindo eventuais prorrogações de prazo para apresentação de documentos, ao abrigo do n.º 3 do artigo 86.º do Código dos Contratos Públicos.
 
-2 - Nos termos do n.º 3 do artigo 12.º dos Estatutos da ANCP, o Presidente do Conselho de Administração, Paulo José da Silva Magina, tem a faculdade de subdelegar os poderes que lhe são subdelegados e delegados pela presente deliberação, no todo ou em parte, nos Vogais do Conselho de Administração da ANCP, E. P. E., e, no que respeita aos poderes previstos nas alíneas do n.º 1.2.2 da presente deliberação, com excepção da alínea c), no Director de Compras Públicas da ANCP, E. P. E., Álvaro José Vaz Pinheiro de Almeida.
+2 - Nos termos do n.º 3 do artigo 12.º dos Estatutos da ANCP, o Presidente do Conselho de Administração, Paulo José da Silva Magina, tem a faculdade de subdelegar os poderes que lhe são subdelegados e delegados pela presente deliberação, no todo ou em parte, nos Vogais do Conselho de Administração da ANCP, E. P. E., e, no que respeita aos poderes previstos nas alíneas do n.º 1.2.2 da presente deliberação, com excepção da alínea c), no Director de Compras Públicas da ANCP, E. P. E., [nome].
 
 3 - A presente deliberação produz efeitos desde 28 de Junho de 2011, ficando ratificados os actos entretanto praticados pelo Presidente do Conselho de Administração da ANCP, E. P. E., no âmbito das matérias nela compreendidas.
 

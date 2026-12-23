@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 301/2005. - Nos termos da alínea b) do n.º 1 do artigo 68.º e do artigo 69.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, foi graduado no posto de brigadeiro-general conforme deliberação do Conselho de Chefes de Estado-Maior, em 25 de Novembro de 2004, confirmada pelo Conselho Superior de Defesa Nacional, em 31 de Janeiro de 2005, ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, com a nova redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho:
 
-CORTIR 09989572, Victor Manuel Amaral Vieira.
+CORTIR [número], [nome].
 
 Para efeitos da alínea b) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas, o oficial general graduado, conta a antiguidade do novo posto desde 22 de Novembro de 2004, data a partir da qual lhe são devidos os respectivos vencimentos.
 

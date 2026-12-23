@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2248716:por
 title: Deliberação n.º 1988/2013
 short_title: null
-summary: Extingue a Fundação Gomes Teixeira
+summary: Extingue a Fundação [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1988/2013
 
-Por deliberação do Conselho Geral da Fundação Gomes Teixeira de 18 de julho de 2013, foi extinta a Fundação Gomes Teixeira, por se encontrar esgotada a finalidade para a qual a Fundação foi constituída, nos termos da alínea a) do n.º 1 do artigo 56.º da [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de julho, tendo sido estabelecidos os procedimentos para a sua liquidação que deve ocorrer até 31 de dezembro de 2013.
+Por deliberação do Conselho Geral da Fundação [nome] de 18 de julho de 2013, foi extinta a Fundação [nome], por se encontrar esgotada a finalidade para a qual a Fundação foi constituída, nos termos da alínea a) do n.º 1 do artigo 56.º da [Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571), de julho, tendo sido estabelecidos os procedimentos para a sua liquidação que deve ocorrer até 31 de dezembro de 2013.
 
-17 de outubro de 2013. - A Comissão Liquidatária: Dr.ª Maria Nazaré de Sousa Teixeira e Silva - Dr. Henrique José Coelho de Lacerda.
+17 de outubro de 2013. - A Comissão Liquidatária: Dr.ª [nome] - Dr. [nome].
 
 207331823

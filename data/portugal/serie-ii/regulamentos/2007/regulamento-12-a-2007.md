@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1326,7 +1328,7 @@ b) Renovação do cartão ... 5,00
 
 9 - Exposição para venda de viaturas, por metro quadrado ... 2,00
 
-10 - Terrado durante o período da Expo-Guadiana/Feira Santiago (fora do recinto), por metro quadrado ... 10,00
+10 - Terrado durante o período da Expo-Guadiana/[nome] (fora do recinto), por metro quadrado ... 10,00
 
 ###### Artigo 43.º — Taxa a cobrar por cada dia além do período normal da feira referente às ocupações do artigo anterior ... 25%
 

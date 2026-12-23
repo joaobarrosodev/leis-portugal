@@ -4,7 +4,7 @@ id: pt:dre:3407637:por
 title: Declaração de Rectificação n.º 70/2011
 short_title: null
 summary: Rectifica o despacho n.º 18 057/2010, publicado no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2010,
-  relativo à mobilidade interna do técnico superior José Carlos Marques Ramos
+  relativo à mobilidade interna do técnico superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 70/2011
 
-Por ter saído com inexactidão a publicação do despacho n.º 18 057/2010, de 3 de Dezembro, inserto no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2010, se procede à rectificação da mobilidade interna do técnico superior José Carlos Marques Ramos, que pertence ao mapa de pessoal da ARSLVT, I. P., nos termos do n.º 1 do artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, pelo que onde se lê «Consolidação definitiva da mobilidade interna no Agrupamento da Grande Lisboa I - Lisboa Norte» deve ler-se «consolidação definitiva da mobilidade interna [...] para a ARSLVT, I. P., serviços de âmbito regional».
+Por ter saído com inexactidão a publicação do despacho n.º 18 057/2010, de 3 de Dezembro, inserto no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2010, se procede à rectificação da mobilidade interna do técnico superior [nome], que pertence ao mapa de pessoal da ARSLVT, I. P., nos termos do n.º 1 do artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, pelo que onde se lê «Consolidação definitiva da mobilidade interna no Agrupamento da Grande Lisboa I - Lisboa Norte» deve ler-se «consolidação definitiva da mobilidade interna [...] para a ARSLVT, I. P., serviços de âmbito regional».
 
 15 de Dezembro de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal Vasconcelos Fernandes.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -354,7 +356,7 @@ V - Disposições finais
 
 2.2 - Plano curricular com cargas horárias (sendo bastante o Diário da República).
 
-2.3 - Ficha ENES
+2.3 - [nome]
 
 No caso de ter ingressado no ensino superior através do concurso especial para maiores de 23 anos, declaração com notas discriminadas das provas realizadas.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ validation:
 
 # Edital n.º 399/2005 (2.ª série) - AP
 
-Edital n.º 399/2005 (2.ª série) - AP. - Dr. Carlos Manuel Faia São Martinho Gomes, vice-presidente da Câmara Municipal do Fundão:
+Edital n.º 399/2005 (2.ª série) - AP. - Dr. [nome], vice-presidente da Câmara Municipal do Fundão:
 
 Torna público que a Câmara Municipal do Fundão, em sua reunião ordinária realizada no dia 19 de Maio de 2005, no uso das competências atribuídas pelos artigos 64.º, n.º 6, alínea a), e 53.º, n.º 2, alínea a), da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela Lei n.º 5-A/02, de 11 de Janeiro, aprovou as alterações ao Regulamento do Exercício das Actividades Diversas Sujeitas a Licenciamento Municipal, que a seguir se publica, as quais decorrem da publicação do Decreto Regulamentar n.º 2-A/05, de 24 de Março, que regulamentou o artigo 9.º do Código de Estradas.
 

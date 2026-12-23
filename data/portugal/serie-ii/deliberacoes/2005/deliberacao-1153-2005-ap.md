@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1153/2005 - AP. - Por deliberação de 11 de Fevereiro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Arminda Maria Estêvão Guerra Abreu - autorizada a celebração de contrato de trabalho a termo certo na categoria de enfermeiro (nível 1), do Centro de Saúde de Miranda do Corvo, pelo período de três meses, com efeitos reportados a 28 de Janeiro de 2005, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração de contrato de trabalho a termo certo na categoria de enfermeiro (nível 1), do Centro de Saúde de Miranda do Corvo, pelo período de três meses, com efeitos reportados a 28 de Janeiro de 2005, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, aditado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Março de 2005. - O Coordenador, Luiz Miguel Santiago.

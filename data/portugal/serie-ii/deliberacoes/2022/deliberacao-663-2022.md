@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,27 +111,27 @@ Nos termos conjugados dos artigos 44.º a 50.º do Código do Procedimento Admin
 
 1 - Delegar nos seguintes coordenadores de ensino português no estrangeiro, com faculdade de subdelegação nos adjuntos de coordenação:
 
-Carlos Gomes da Silva - Coordenador de Ensino Português na África do Sul, Namíbia, Suazilândia e Zimbabué;
+[nome] - Coordenador de Ensino Português na África do Sul, Namíbia, Suazilândia e Zimbabué;
 
-Filipa Maria Valido Viegas de Paula Soares - Coordenadora de Ensino Português Em Espanha e Andorra;
+[nome] - Coordenadora de Ensino Português Em Espanha e Andorra;
 
-João Carlos Nunes Caixinha - Coordenador de Ensino Português nos Estados Unidos da América;
+[nome] - Coordenador de Ensino Português nos Estados Unidos da América;
 
-Joaquim José Reduto Prazeres - Coordenador de Ensino Português no Luxemburgo, Bélgica e Países Baixos;
+[nome] - Coordenador de Ensino Português no Luxemburgo, [nome];
 
-José Pedro Abreu Ferreira - Coordenador de Ensino Português no Canadá;
+[nome] - Coordenador de Ensino Português no Canadá;
 
-Maria Adelaide da Silva Cristóvão - Coordenadora de Ensino Português em França;
+[nome] - Coordenadora de Ensino Português em França;
 
-Maria de Lurdes Santos Gonçalves - Coordenadora de Ensino Português na Suíça;
+[nome] - Coordenadora de Ensino Português na Suíça;
 
-Rainer Manuel de Sousa - Coordenador de Ensino Português na Venezuela;
+[nome] - Coordenador de Ensino Português na Venezuela;
 
-Regina Margarida dos Santos Duarte - Coordenadora de Ensino Português no Reino Unido e Ilhas do Canal;
+[nome] - Coordenadora de Ensino Português no Reino Unido e Ilhas do Canal;
 
-Fátima Isabel Guedes da Silva, Coordenadora de Ensino Português na Alemanha;
+[nome], Coordenadora de Ensino Português na Alemanha;
 
-Susana Cristina Freire Pereira Teixeira Pinto - Coordenadora de Ensino Português na Austrália.
+[nome] - Coordenadora de Ensino Português na Austrália.
 
 A competência para a prática dos seguintes atos:
 

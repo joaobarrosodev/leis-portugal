@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:123025746:por
 title: Portaria n.º 421-A/2019
 short_title: null
-summary: Procede ao reconhecimento da Chambre de Commerce et d'Industrie Franco-Portugaise como câmara de comércio e indústria
-  portuguesa no estrangeiro
+summary: Procede ao reconhecimento da Chambre de Commerce et [nome] como câmara de comércio e indústria portuguesa no estrangeiro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ Assim, ao abrigo do disposto no n.º 2 do artigo 5.º do [Decreto-Lei n.º 244/9
 
 ###### Artigo 1.º — Objeto
 
-A presente portaria procede ao reconhecimento da Chambre de Commerce et d'Industrie Franco-Portugaise como câmara de comércio e indústria portuguesa no estrangeiro.
+A presente portaria procede ao reconhecimento da Chambre de Commerce et [nome] como câmara de comércio e indústria portuguesa no estrangeiro.
 
 ###### Artigo 2.º — Produção de efeitos
 

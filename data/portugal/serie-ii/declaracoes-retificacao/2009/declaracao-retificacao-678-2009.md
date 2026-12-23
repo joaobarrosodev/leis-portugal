@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2041323:por
 title: Declaração de Rectificação n.º 678/2009
 short_title: null
-summary: Rectifica a celebração do contrato, precedido de concurso, com Paula Cristina Abraços Moniz Almeida como assessora
-  principal
+summary: Rectifica a celebração do contrato, precedido de concurso, com [nome] como assessora principal
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 678/2009
 
-Por ter sido publicado com inexactidão no D.R. 2.ª Série, N.º 16 de 23 de Janeiro de 2009, o Despacho n.º 3167/2009, rectifica-se onde se lê: "foi autorizada a celebração do contrato administrativo de provimento, precedida de concurso, com Paula Cristina Abraços Moniz Almeida, como Assessora Principal, para o Instituto Politécnico de Lisboa, pelo período de um ano, renovável nos termos da lei, com efeitos a partir de 01.01.2009, por força da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., auferindo a remuneração ilíquida de acordo com o sistema remuneratório em vigor." deve ler-se: "foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., precedida de concurso, com Paula Cristina Abraços Moniz Almeida, como Assessora Principal, para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor."
+Por ter sido publicado com inexactidão no D.R. 2.ª Série, N.º 16 de 23 de Janeiro de 2009, o Despacho n.º 3167/2009, rectifica-se onde se lê: "foi autorizada a celebração do contrato administrativo de provimento, precedida de concurso, com [nome], como Assessora Principal, para o Instituto Politécnico de Lisboa, pelo período de um ano, renovável nos termos da lei, com efeitos a partir de 01.01.2009, por força da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., auferindo a remuneração ilíquida de acordo com o sistema remuneratório em vigor." deve ler-se: "foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, por força do disposto da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27.02., precedida de concurso, com [nome], como Assessora Principal, para o Instituto Politécnico de Lisboa, com efeitos a partir de 01.01.2009, auferindo a remuneração mensal ilíquida de acordo com o sistema remuneratório em vigor."
 
 (Não carece de fiscalização prévia)
 

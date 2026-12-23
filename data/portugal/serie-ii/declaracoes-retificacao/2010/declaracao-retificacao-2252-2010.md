@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,13 +103,13 @@ Pelo presente acto rectifico o texto do despacho (extracto) n.º 16289/2010, pub
 
 Assim, onde se lê:
 
-«Considerando que o [Despacho n.º 26077/2009](https://diariodarepublica.pt/dr/detalhe/despacho/26077-2009-2405471), de 13 de Novembro, publicado no Diário da República, 2.ª série, n.º 231, de 27 de Novembro, que autorizou a colocação em situação de mobilidade especial, por opção voluntária, da assistente operacional Celestina Maria Estevens Colaço Faria, com fundamento nas disposições conjugadas do n.º 5, do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a alínea a), do n.º 1, do [Despacho n.º 6303-B/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6303-b-2009-2013964), de 23 de Fevereiro, enferma de vício de violação de lei, que gera invalidade, na modalidade de anulabilidade, determino a sua revogação, nos termos do artigo 141.º do Código do Procedimento Administrativo, conjugado com o artigo 58.º do Código de Processo dos Tribunais Administrativos.
+«Considerando que o [Despacho n.º 26077/2009](https://diariodarepublica.pt/dr/detalhe/despacho/26077-2009-2405471), de 13 de Novembro, publicado no Diário da República, 2.ª série, n.º 231, de 27 de Novembro, que autorizou a colocação em situação de mobilidade especial, por opção voluntária, da assistente operacional [nome], com fundamento nas disposições conjugadas do n.º 5, do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a alínea a), do n.º 1, do [Despacho n.º 6303-B/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6303-b-2009-2013964), de 23 de Fevereiro, enferma de vício de violação de lei, que gera invalidade, na modalidade de anulabilidade, determino a sua revogação, nos termos do artigo 141.º do Código do Procedimento Administrativo, conjugado com o artigo 58.º do Código de Processo dos Tribunais Administrativos.
 
 O presente despacho produz efeitos a partir de 27 de Julho de 2010.»
 
 deve ler-se:
 
-«Considerando que o despacho n.º 26077/2009, de 13 de Novembro, publicado no Diário da República, 2.ª série, n.º 231, de 27 de Novembro de 2009, que autorizou a colocação em situação de mobilidade especial, por opção voluntária, a assistente operacional Celestina Maria Estevens Colaço Faria, com fundamento nas disposições conjugadas do n.º 5 do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a alínea a) do n.º 1 do despacho n.º 6303-B/2009, de 23 de Fevereiro, enferma de vício de violação de lei, que gera invalidade, na modalidade de anulabilidade, determino a sua revogação, nos termos do artigo 141.º do Código do Procedimento Administrativo, conjugado com o artigo 58.º do Código de Processo dos Tribunais Administrativos.»
+«Considerando que o despacho n.º 26077/2009, de 13 de Novembro, publicado no Diário da República, 2.ª série, n.º 231, de 27 de Novembro de 2009, que autorizou a colocação em situação de mobilidade especial, por opção voluntária, a assistente operacional [nome], com fundamento nas disposições conjugadas do n.º 5 do artigo 11.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com a alínea a) do n.º 1 do despacho n.º 6303-B/2009, de 23 de Fevereiro, enferma de vício de violação de lei, que gera invalidade, na modalidade de anulabilidade, determino a sua revogação, nos termos do artigo 141.º do Código do Procedimento Administrativo, conjugado com o artigo 58.º do Código de Processo dos Tribunais Administrativos.»
 
 28 de Outubro de 2010. - A Directora Regional, Aurora da Conceição Parreira Carapinha.
 

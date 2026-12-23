@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 200/2003 (2.ª série)
 
-Declaração n.º 200/2003 (2.ª série). - Para os devidos efeitos se declara que o deputado Francisco José Fernandes Martins foi designado pela Assembleia da República para integrar o Conselho Superior do Ministério Público, por renúncia do deputado António Alfredo Delgado da Silva Preto, nos termos da alínea f) do n.º 2 do artigo 15.º da [Lei n.º 60/98](https://diariodarepublica.pt/dr/detalhe/lei/60-1998-448680), de 27 de Agosto, e do n.º 1 do artigo 1.º da [Lei n.º 4/2003](https://diariodarepublica.pt/dr/detalhe/lei/4-2003-198689), de 12 de Fevereiro.
+Declaração n.º 200/2003 (2.ª série). - Para os devidos efeitos se declara que o deputado [nome] foi designado pela Assembleia da República para integrar o Conselho Superior do Ministério Público, por renúncia do deputado [nome], nos termos da alínea f) do n.º 2 do artigo 15.º da [Lei n.º 60/98](https://diariodarepublica.pt/dr/detalhe/lei/60-1998-448680), de 27 de Agosto, e do n.º 1 do artigo 1.º da [Lei n.º 4/2003](https://diariodarepublica.pt/dr/detalhe/lei/4-2003-198689), de 12 de Fevereiro.
 
 27 de Maio de 2003. - A Secretária-Geral, Isabel Corte-Real.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1148/2006
 
-Por deliberação do conselho de administração de 14 de Junho de 2006, Carla do Céu Martins Farinha, Cristina Eugénia Ferrão de Sousa, Fernanda Maria Fernandes da Silva e Teresa Maria Ramos, assistentes administrativas do quadro do Hospital Ortopédico Sant'Iago do Outão, foram nomeadas assistentes administrativas principais do quadro residual deste Hospital, após concurso interno de acesso limitado, ficando exoneradas dos lugares anteriores a partir da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 14 de Junho de 2006, [nome], [nome], [nome], assistentes administrativas do quadro do Hospital Ortopédico Sant'[nome], foram nomeadas assistentes administrativas principais do quadro residual deste Hospital, após concurso interno de acesso limitado, ficando exoneradas dos lugares anteriores a partir da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Junho de 2006. - O Vogal do Conselho de Administração, Ricardo Silva Santos.

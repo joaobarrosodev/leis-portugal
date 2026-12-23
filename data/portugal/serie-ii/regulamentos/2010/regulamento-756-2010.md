@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -558,7 +560,7 @@ No Departamento de Desenvolvimento Social, Cultural e de Saúde funciona a Divis
 
 a) Gerir o património municipal, criando e mantendo actualizada a respectiva base de dados;
 
-b) Assegurar a gestão dos equipamentos culturais municipais, designadamente o Cinema Teatro Joaquim de Almeida;
+b) Assegurar a gestão dos equipamentos culturais municipais, designadamente o Cinema Teatro [nome];
 
 c) Apoiar a criação de museus e núcleos museológicos;
 

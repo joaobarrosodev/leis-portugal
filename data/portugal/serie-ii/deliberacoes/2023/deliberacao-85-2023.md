@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 85/2023
 
-1 - Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do IAPMEI - Agência para a Competitividade e Inovação, I. P., adiante designado por IAPMEI, I. P., deliberou delegar na Diretora da Direção de Capacitação Empresarial (DCE), Helena Canha de Almeida, os poderes para a prática dos seguintes atos:
+1 - Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do IAPMEI - Agência para a Competitividade e Inovação, I. P., adiante designado por IAPMEI, I. P., deliberou delegar na Diretora da Direção de Capacitação Empresarial (DCE), [nome], os poderes para a prática dos seguintes atos:
 
 a) Autorizar a realização de despesas, decidir contratar, escolher o procedimento, escolher as entidades convidadas a apresentar proposta nos procedimentos de ajuste direto, aprovar as peças do procedimento, designar o júri do procedimento, aprovar a minuta de contrato e adjudicar, na aquisição de bens e serviços até (euro) 1.500,00, devendo até ao 10.º dia do mês seguinte ser apresentada uma relação dos atos praticados ao abrigo da delegação aqui prevista;
 

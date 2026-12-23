@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2120/2002 - AP. - Por deliberação de 28 de Fevereiro de 2002 do conselho de administração do Hospital do Conde do Bracial, e ratificado por deliberação de 20 de Setembro de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por subdelegação:
 
-Vanda Isabel Oliveira Marreiros, técnica de 2.ª classe de radiologia - autorizada a celebração do contrato de trabalho a termo certo, por três meses, com início a 1 de Março de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de radiologia - autorizada a celebração do contrato de trabalho a termo certo, por três meses, com início a 1 de Março de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Outubro de 2002. - A Administradora-Delegada, Mariana Raposo Correia.

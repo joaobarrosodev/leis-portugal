@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -746,7 +748,7 @@ a) Cidade de Estremoz - corresponde ao espaço urbano, urbanizável e industrial
 
 b) Aglomerados de Veiros, Arcos e Evoramonte - correspondendo aos espaços urbanos, urbanizáveis e industriais, delimitados pelos respetivos perímetros urbanos definidos no PDM;
 
-c) Aglomerados de São Lourenço de Mamporcão, São Bento do Cortiço, Glória/Aldeia de Mourinhos, Santa Vitória do Ameixial, Mamporcão, São Domingos de Ana Loura, Espinheiro, Frandina/Casas Novas, Mártires, Fonte do Imperador, Maria Ruíva e São Bento do Ameixial - correspondendo aos espaços urbanos, urbanizáveis e industriais, delimitados pelos respetivos perímetros urbanos definidos no PDM;
+c) Aglomerados de São Lourenço de Mamporcão, São Bento do Cortiço, Glória/Aldeia de Mourinhos, Santa Vitória do Ameixial, Mamporcão, São Domingos de [nome], Espinheiro, Frandina/Casas Novas, Mártires, Fonte do Imperador, [nome] - correspondendo aos espaços urbanos, urbanizáveis e industriais, delimitados pelos respetivos perímetros urbanos definidos no PDM;
 
 d) Zona Industrial dos Arcos - correspondendo ao espaço industrial delimitado pelo respetivo perímetro definido no PDM;
 
@@ -848,7 +850,7 @@ Na cidade de Estremoz - (cm - ce) x 5 %C;
 
 Nos aglomerados de Veiros, Arcos, Evoramonte e Zona Industrial dos Arcos - (cm - ce) x 3 %C;
 
-Nos aglomerados de São Lourenço de Mamporcão, São Bento do Cortiço, Glória/Aldeia de Mourinhos, Santa Vitória do Ameixial, Mamporcão, São Domingos de Ana Loura, Espinheiro, Frandina/Casas Novas, Mártires, Fonte do Imperador, Maria Ruíva e São Bento do Ameixial - (cm - ce) x 2 %C;
+Nos aglomerados de São Lourenço de Mamporcão, São Bento do Cortiço, Glória/Aldeia de Mourinhos, Santa Vitória do Ameixial, Mamporcão, São Domingos de [nome], Espinheiro, Frandina/Casas Novas, Mártires, Fonte do Imperador, [nome] - (cm - ce) x 2 %C;
 
 b) A compensação deverá ser paga em espécie, através de cedência de lotes urbanos, avaliados de acordo com o n.º 6. Esses lotes integrarão o domínio privado municipal e destinar-se-ão a permitir uma correta gestão municipal de solos.
 
@@ -1276,7 +1278,7 @@ c) Empreendimentos turísticos - (euro)50,00.
 
 1 - Nos casos de deferimento tácito será cobrada uma taxa com o valor de 2/3 da taxa cobrada pelo licenciamento expresso.
 
-2 - Nos casos previstos no artigo 113.º, n.º 3 do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, o interessado poderá proceder ao depósito do valor desta taxa, à ordem da Câmara, na conta n.º 003502940000007893068, da agência de Estremoz da Caixa Geral de Depósitos.
+2 - Nos casos previstos no artigo 113.º, n.º 3 do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, o interessado poderá proceder ao depósito do valor desta taxa, à ordem da Câmara, na conta n.º [número], da agência de Estremoz da Caixa Geral de Depósitos.
 
 3 - O valor da taxa referida no n.º 1, o número de conta bancária, e respetiva localização, referidos no n.º 2, permanentemente atualizados e a referência ao regulamento municipal nos termos do qual são cobradas as taxas, serão mantidos afixados na Tesouraria da Câmara Municipal.
 

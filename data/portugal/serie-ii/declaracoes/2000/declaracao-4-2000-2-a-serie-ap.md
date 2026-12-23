@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 4/2000 (2.ª série) - AP. - Por deliberação do conselho de administração de 10 de Dezembro de 1999:
 
-Rescindido o contrato administrativo de provimento, por iniciativa do próprio, a partir de 3 de Janeiro de 2000, com o enfermeiro, Paulo Aurélio Soares da Silva.
+Rescindido o contrato administrativo de provimento, por iniciativa do próprio, a partir de 3 de Janeiro de 2000, com o enfermeiro, [nome].
 
 3 de Março de 2000. - O Administrador-Delegado, José Manuel Lopes Martins.

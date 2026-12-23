@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1158/2011
 
-Por ter saído inexacta a publicação inserta no Diário da República, 2.ª série, n.º 134, de 14 de Julho de 2011, parte C, rectifica-se que onde se lê «Capitão de Infantaria n.º 1961036 - Pedro Miguel Maltez Duarte Graça» deve ler-se «capitão de infantaria n.º 1961036 - Pedro Miguel Duarte da Graça».
+Por ter saído inexacta a publicação inserta no Diário da República, 2.ª série, n.º 134, de 14 de Julho de 2011, parte C, rectifica-se que onde se lê «Capitão de Infantaria n.º [número] - [nome]» deve ler-se «capitão de infantaria n.º [número] - [nome]».
 
 15 de Julho de 2011. - A Secretária-Geral, Nelza Vargas Florêncio.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,17 +87,17 @@ validation:
 
 Manda S. Exa. o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 30-10-2007, nos termos da alínea a) do Nº. 1 do artigo 305º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC - NIM 02166201 - Alexandre Manuel da Costa Gonçalves - EPT;
+ASP RC - NIM [número] - [nome] - EPT;
 
-ASP RC - NIM 09939601 - Ana Isabel Moreira da Silva - RAAA 1;
+ASP RC - NIM [número] - [nome] - RAAA 1;
 
-ASP RC - NIM 02888899 - Celina Gonçalves Rodrigues - DORH;
+ASP RC - NIM [número] - [nome] - DORH;
 
-ASP RC - NIM 12438997 - Daniel Russo de Vilhena Monteiro - RI 19;
+ASP RC - NIM [número] - [nome] - RI 19;
 
-ASP RC - NIM 15030098 - Filipe Trocado da Costa Fraga Freitas - CTCmds;
+ASP RC - NIM [número] - [nome] - CTCmds;
 
-ASP RC - NIM 06218398 - Rita Vasquez Falcão Reis - RA 5.
+ASP RC - NIM [número] - [nome] - RA 5.
 
 Por subdelegação do Exmo Major General DARH, após subdelegação do Exmo Tenente General AGE, por delegação de S. Exa. o General CEME.
 

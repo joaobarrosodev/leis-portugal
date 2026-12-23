@@ -4,7 +4,7 @@ id: pt:dre:200433768:por
 title: Portaria n.º 655/2022
 short_title: null
 summary: Autoriza a Direção Regional de Cultura do Norte a proceder à assunção de encargos plurianuais decorrentes do contrato
-  de empreitada para reabilitação e ampliação do Museu Terras de Miranda
+  de empreitada para reabilitação e ampliação do Museu Terras [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ validation:
 
 A Direção Regional da Cultura do Norte (adiante DRCN) é um organismo desconcentrado do Ministério da Cultura e tem por missão, na sua área de atuação geográfica e em articulação com os organismos do Ministério da Cultura, a criação de condições de acesso aos bens culturais, o acompanhamento das atividades de fiscalização das estruturas de produção artística financiadas pelos serviços e organismos da área da cultura, o acompanhamento das ações relativas à salvaguarda, valorização e divulgação do património cultural imóvel, móvel e imaterial, e o apoio a museus, nos termos do disposto no artigo 2.º do [Decreto-Lei n.º 114/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2012-177829), de 25 de maio;
 
-Neste âmbito, irá proceder à reabilitação e ampliação do Museu Terras de Miranda, tendo sido objeto de candidatura a financiamento por fundos europeus no âmbito do Programa Operacional Regional do Norte - NORTE 2020, a qual foi aprovada com uma taxa de comparticipação de 85 %, NORTE-04-2114-FEDER000649 - Museu Terra de Miranda.
+Neste âmbito, irá proceder à reabilitação e ampliação do Museu Terras [nome], tendo sido objeto de candidatura a financiamento por fundos europeus no âmbito do Programa Operacional Regional do Norte - NORTE 2020, a qual foi aprovada com uma taxa de comparticipação de 85 %, NORTE-04-2114-FEDER000649 - Museu Terra de Miranda.
 
 Considerando que a realização de investimento implica encargos em mais de um ano económico e que o valor da contrapartida nacional excede o valor previsto no n.º 2 do artigo 46.º do [Decreto-Lei n.º 84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), de 28 de junho, é necessária autorização para assunção de compromissos plurianuais.
 
 Assim, nos termos do disposto no artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, manda o Governo, pela Secretária de Estado do Orçamento e pela Secretária de Estado da Cultura, o seguinte:
 
-1 - Fica a Direção Regional de Cultura do Norte autorizada a proceder à assunção de encargos plurianuais decorrentes do contrato de empreitada para reabilitação e ampliação do Museu Terras de Miranda, até ao montante máximo de 1 081 142,83 euros, sujeito a financiamento europeu, no montante 439 149,54 euros, montantes a que acresce IVA à taxa legal em vigor.
+1 - Fica a Direção Regional de Cultura do Norte autorizada a proceder à assunção de encargos plurianuais decorrentes do contrato de empreitada para reabilitação e ampliação do Museu Terras [nome], até ao montante máximo de 1 081 142,83 euros, sujeito a financiamento europeu, no montante 439 149,54 euros, montantes a que acresce IVA à taxa legal em vigor.
 
 2 - Os encargos financeiros decorrentes do contrato referido no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
 

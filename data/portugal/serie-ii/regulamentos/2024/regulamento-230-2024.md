@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -843,10 +845,10 @@ O presente Regulamento entra em vigor após aprovação pelo órgão deliberativ
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 |  | CAPÍTULO XI<br>Programas de férias |  |  |  |
-| 1. | Sou FAN 55+: |  |  |  |
+| 1. | [nome] 55+: |  |  |  |
 | 1.1. | Inscrição... | Por pessoa | 40,00 (euro) |  |
 | 1.2. | Situação de carência económica... |  | - 30 % |  |
-| 2. | Sou FAN: |  |  |  |
+| 2. | [nome]: |  |  |  |
 | 2.1. | Inscrição de acordo com o Escalão SASE. |  |  |  |
 |  | 1.º Filho | 2.º Filho | 3.º Filho | 4.º Filho |
 | Escalão 1... | 10,00 (euro) | 7,50 (euro) | 5,00 (euro) | 2,50 (euro) |

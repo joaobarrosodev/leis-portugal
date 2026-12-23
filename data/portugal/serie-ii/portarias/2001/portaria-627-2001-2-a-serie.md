@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 627/2001 (2.ª série)
 
-Portaria n.º 627/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do n.º 1 do artigo 247.º do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, prorrogar a comissão de serviço, por mais um triénio, no Tribunal Militar Territorial de Elvas, com efeitos a partir de 18 de Setembro de 2000, ao juiz auditor Joaquim José Felizardo Paiva.
+Portaria n.º 627/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do n.º 1 do artigo 247.º do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, prorrogar a comissão de serviço, por mais um triénio, no Tribunal Militar Territorial de Elvas, com efeitos a partir de 18 de Setembro de 2000, ao juiz auditor [nome].
 
 20 de Fevereiro de 2001. - O Chefe do Estado-Maior do Exército, António Eduardo Queirós Martins Barrento, general.

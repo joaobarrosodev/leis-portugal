@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -432,9 +434,9 @@ g) Menção expressa ao autor do ato e se o mesmo foi praticado no uso de compet
 
 8 - Quando a compensação deva ser paga em espécie e a mesma se refira à construção de um bem imóvel, que não tenha viabilidade de ser executada antes da emissão do alvará, deverá o interessado prestar caução, antes da emissão do mesmo.
 
-9 - Para concretização do disposto no n.º 3, salvo casos especiais, as taxas e outras receitas previstas na Tabela, devem ser pagas na Tesouraria Municipal, em numerário, cheque visado, por multibanco ou transferência bancária para o NIB 0035 0826 00008986430 72 da Caixa Geral de Depósitos, à ordem do Município da Trofa.
+9 - Para concretização do disposto no n.º 3, salvo casos especiais, as taxas e outras receitas previstas na Tabela, devem ser pagas na Tesouraria Municipal, em numerário, cheque visado, por multibanco ou transferência bancária para o NIB [número] da Caixa Geral de Depósitos, à ordem do Município da Trofa.
 
-10 - No caso de pagamento por transferência bancária deverão os interessados remeter o comprovativo do pagamento à Tesouraria, diretamente, por correio ou por via eletrónica, para o endereço tesouraria@mun-trofa.pt, com identificação do assunto a que a taxa ou outra receita municipal diga respeito.
+10 - No caso de pagamento por transferência bancária deverão os interessados remeter o comprovativo do pagamento à Tesouraria, diretamente, por correio ou por via eletrónica, para o endereço [número], com identificação do assunto a que a taxa ou outra receita municipal diga respeito.
 
 ###### Artigo 21.º — Prazo geral
 

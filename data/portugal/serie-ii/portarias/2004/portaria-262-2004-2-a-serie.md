@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 262/2004 (2.ª série)
 
-Portaria n.º 262/2004 (2.ª série). - Considerando que, em 8 de Outubro de 2003, cessou a comissão de serviço o licenciado Victor Henrique Louro de Sá, assessor da carreira de engenheiro do quadro de pessoal da Direcção-Geral das Florestas, à data a exercer o cargo de director de serviços de Valorização do Património Florestal na Direcção-Geral das Florestas;
+Portaria n.º 262/2004 (2.ª série). - Considerando que, em 8 de Outubro de 2003, cessou a comissão de serviço o licenciado [nome], assessor da carreira de engenheiro do quadro de pessoal da Direcção-Geral das Florestas, à data a exercer o cargo de director de serviços de Valorização do Património Florestal na Direcção-Geral das Florestas;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

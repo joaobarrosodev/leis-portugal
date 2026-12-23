@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 314/2000 (2.ª série)
 
-Edital n.º 314/2000 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, faz saber que:
+Edital n.º 314/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, faz saber que:
 
 1 - Autorizado por seu despacho de 13 de Abril de 2000, se encontra aberto, pelo prazo de 30 dias a contar da data da publicação no Diário da República, concurso documental de provas públicas para recrutamento de um professor-coordenador para a área científica de Ciências da Educação, especialidade de Filosofia da Educação, Departamento de Ciências Sociais e da Educação, para integrar o corpo docente da Escola Superior de Educação deste Instituto Politécnico.
 
@@ -144,19 +146,19 @@ e) Residir na região ou demonstrar disponibilidade para nela se fixar pelo praz
 
 9 - O júri do concurso é assim constituído:
 
-Presidente - Dionísio Afonso Gonçalves, professor catedrático e residente do Instituto Politécnico de Bragança.
+Presidente - [nome], professor catedrático e residente do Instituto Politécnico de Bragança.
 
 Vogais efectivos:
 
-Acílio da Silva Estanqueiro da Rocha, professor catedrático da Universidade do Minho.
+[nome], professor catedrático da Universidade do Minho.
 
-Adalberto Dias de Carvalho, professor catedrático da Universidade do Porto.
+[nome], professor catedrático da Universidade do Porto.
 
 Vogais suplentes:
 
-José Pereira da Costa Tavares, professor catedrático da Universidade de Aveiro.
+[nome], professor catedrático da Universidade de Aveiro.
 
-Francisco dos Anjos Cordeiro Alves, professor-coordenador do Instituto Politécnico de Bragança.
+[nome], professor-coordenador do Instituto Politécnico de Bragança.
 
 O primeiro vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

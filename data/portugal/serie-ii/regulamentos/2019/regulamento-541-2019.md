@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -297,7 +299,7 @@ f) Bolsa de estudo - prestação pecuniária de valor variável concedida ao est
 
 g) Bolsa de estudo por mérito - prémio pecuniário atribuído pela ESHTE a estudantes que, independentemente da sua situação socioeconómica, tenham aproveitamento escolar excecional, de acordo com regulamento próprio;
 
-h) Bolsa de mobilidade Erasmus+ - é um apoio atribuído para cobrir despesas suplementares consequentes da realização de um período de mobilidade noutro país, prevendo-se para o efeito o custo das viagens e um ajustamento de despesas resultantes da diferença do custo de vida no país de acolhimento. Esta bolsa equipara-se a um subsídio de apoio, não tendo como objetivo a cobertura na íntegra das despesas habituais de subsistência do beneficiário Erasmus+;
+h) Bolsa de mobilidade [nome]+ - é um apoio atribuído para cobrir despesas suplementares consequentes da realização de um período de mobilidade noutro país, prevendo-se para o efeito o custo das viagens e um ajustamento de despesas resultantes da diferença do custo de vida no país de acolhimento. Esta bolsa equipara-se a um subsídio de apoio, não tendo como objetivo a cobertura na íntegra das despesas habituais de subsistência do beneficiário [nome]+;
 
 i) Caducidade da matrícula - facto que resulta da não inscrição num curso ou ciclo de estudos em que o estudante se encontrava validamente matriculado e inscrito no ano letivo anterior;
 
@@ -305,7 +307,7 @@ j) Calendário escolar - instrumento de organização da ESHTE, que programa as 
 
 k) Carta de curso - documento emitido pelo órgão legal e estatutariamente competente da ESHTE, que comprova a titularidade do grau de licenciado ou de mestre, a que têm acesso os estudantes que a requeiram;
 
-l) Carta de estudante Erasmus+ - documento que define os direitos e deveres do estudante durante o período de mobilidade Erasmus+ e que lhe é entregue aquando da assinatura do contrato de estudos Erasmus+;
+l) Carta de estudante [nome]+ - documento que define os direitos e deveres do estudante durante o período de mobilidade [nome]+ e que lhe é entregue aquando da assinatura do contrato de estudos [nome]+;
 
 m) Cartão de estudante - cartão que identifica o estudante da ESHTE, emitido pela Escola ou por outra entidade autorizada para tal;
 
@@ -2985,7 +2987,7 @@ g) Regulamento de inscrição em «disciplinas extracurriculares» para os estud
 
 h) Regulamento das Unidades Curriculares de Estágio das Licenciaturas;
 
-i) Artigo 13.º do Regulamento Geral de Mobilidades Erasmus+ em vigor.
+i) Artigo 13.º do Regulamento Geral de [nome]+ em vigor.
 
 ###### Artigo 159.º — Entrada em vigor
 

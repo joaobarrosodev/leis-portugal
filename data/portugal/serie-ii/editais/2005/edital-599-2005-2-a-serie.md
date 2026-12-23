@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 599/2005 (2.ª série)
 
-Edital n.º 599/2005 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 599/2005 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Porto, faz saber, nos termos dos artigos 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º, 21.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Está aberto, pelo prazo de 30 dias consecutivos, concurso documental para provimento de uma vaga de professor-adjunto do quadro do Instituto Superior de Engenharia do Instituto Politécnico do Porto, na área científica de Engenharia Civil, grupo de disciplinas de Infra-Estruturas, a que poderão concorrer:
 

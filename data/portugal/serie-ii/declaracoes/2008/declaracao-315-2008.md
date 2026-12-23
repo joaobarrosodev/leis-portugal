@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1515936:por
 title: Declaração n.º 315/2008
 short_title: null
-summary: Punição aplicada ao cabo reformado n.º 1780391, Carlos Alberto Saraiva da Fonseca, adstrito à Brigada n.º 2 da Guarda
-  Nacional Republicana
+summary: Punição aplicada ao cabo reformado n.º [número], [nome], adstrito à Brigada n.º 2 da Guarda Nacional Republicana
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Declaração n.º 315/2008
 
-Por despacho de SS. Ex.ª o Secretário de Estado da Administração Interna de 7 de Agosto de 2008, foi punido com a pena disciplinar de reforma compulsiva, por violação do n.º 1, alínea a), e n.º 2, alínea a), do artigo 11.º, do n.º 1, n.º 2, alínea a), do artigo 12.º, do n.º 1 e n.º 2, alíneas a) e j), do artigo 13.º, do n.º 1 e n.º 2, alíneas a) e l) do artigo 14.º, e do n.º 1 e n.º 2, alínea a), do artigo 17.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, reconduzida à perda de 2 (dois) terços da pensão mensal durante o período de 3 (três) anos, nos termos do n.º 2, alínea b) do artigo 34.º do RDGNR, o cabo reformado n.º 1780391, Carlos Alberto Saraiva da Fonseca, adstrito à Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento.)
+Por despacho de SS. Ex.ª o Secretário de Estado da Administração Interna de 7 de Agosto de 2008, foi punido com a pena disciplinar de reforma compulsiva, por violação do n.º 1, alínea a), e n.º 2, alínea a), do artigo 11.º, do n.º 1, n.º 2, alínea a), do artigo 12.º, do n.º 1 e n.º 2, alíneas a) e j), do artigo 13.º, do n.º 1 e n.º 2, alíneas a) e l) do artigo 14.º, e do n.º 1 e n.º 2, alínea a), do artigo 17.º, todos do Regulamento de Disciplina da Guarda Nacional Republicana, reconduzida à perda de 2 (dois) terços da pensão mensal durante o período de 3 (três) anos, nos termos do n.º 2, alínea b) do artigo 34.º do RDGNR, o cabo reformado n.º [número], [nome], adstrito à Brigada n.º 2 da Guarda Nacional Republicana. (Esta declaração é feita nos termos do n.º 2 do artigo 36 do referido Regulamento.)
 
 22 de Agosto de 2008. - O Chefe do Estado-Maior, José Gabriel Brás Marcos, major-general.

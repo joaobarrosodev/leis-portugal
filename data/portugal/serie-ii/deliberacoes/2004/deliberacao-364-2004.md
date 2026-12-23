@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ O curso inicia o seu funcionamento no ano lectivo de 2004-2005.
 
 1 - A concessão do grau de mestre em Análises Aerobiológicas depende da obtenção, pelo estudante, de um mínimo de 100 ECTS, nas condições seguintes:
 
-a) Aprovação nas unidades curriculares constantes dos quadros I e II do plano de estudos do curso de especialização, num total de 50 ECTS, devendo o aluno obter um mínimo de 40 ECTS de entre as disciplinas do quadro I, com inclusão obrigatória das disciplinas de Análises Aerobiológicas e Alergologia;
+a) Aprovação nas unidades curriculares constantes dos quadros I e II do plano de estudos do curso de especialização, num total de 50 ECTS, devendo o aluno obter um mínimo de 40 ECTS de entre as disciplinas do quadro I, com inclusão obrigatória das disciplinas de Análises [nome];
 
 b) Elaboração de uma dissertação especialmente escrita para o efeito, sua discussão e aprovação, a que correspondem 50 ECTS.
 
@@ -176,7 +178,7 @@ Epidemiologia ... 3 ... Saúde.
 
 Análises Aerobiológicas ... 3 ... Ciências Biológicas.
 
-Alergologia ... 3 ... Saúde.
+[nome] ... 3 ... Saúde.
 
 QUADRO II
 

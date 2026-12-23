@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:114429292:por
 title: Despacho n.º 5/2018
 short_title: null
-summary: Exonera Catarina Vultos Sequeira do cargo de adjunta do Gabinete do Secretário de Estado da Presidência do Conselho
-  de Ministros
+summary: Exonera [nome] do cargo de adjunta do Gabinete do Secretário de Estado da Presidência do Conselho de Ministros
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +94,7 @@ validation:
 
 # Despacho n.º 5/2018
 
-1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero, a seu pedido, a licenciada Catarina Vultos Sequeira, do cargo de Adjunta do meu gabinete.
+1 - Ao abrigo do disposto no n.º 1 do artigo 11.º e na alínea a) do artigo 16.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, exonero, a seu pedido, a licenciada [nome], do cargo de Adjunta do meu gabinete.
 
 2 - O presente despacho produz efeitos a partir de 31 de outubro de 2017.
 

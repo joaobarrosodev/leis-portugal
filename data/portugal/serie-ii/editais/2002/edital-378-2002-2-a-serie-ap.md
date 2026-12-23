@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -782,7 +784,7 @@ e) Cópia transparente A3 - 2,75 euros;
 
 f) Outro formato transparente, por metro quadrado - 12,50 euros.
 
-7 - Cartas do PDM, incluindo cartas da RAN e da REN:
+7 - Cartas do PDM, incluindo cartas da [nome]:
 
 a) Cópia opaca A4 - 2,50 euros;
 

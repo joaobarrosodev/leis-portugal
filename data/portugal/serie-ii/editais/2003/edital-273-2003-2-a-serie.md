@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,18 +144,18 @@ j) Um exemplar de cada trabalho mencionado no curriculum vitae.
 
 8 - O júri tem a seguinte constituição:
 
-Presidente - Maria Manuela Almeida Carvalho Vieira, professora-coordenadora do quadro do Instituto Superior de Engenheira de Lisboa.
+Presidente - [nome], professora-coordenadora do quadro do Instituto Superior de Engenheira de Lisboa.
 
 Vogais efectivos:
 
-Carlos Alberto Correia, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Dora Helena Avelar Gonçalves, professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Fernando Rodrigues Teixeira, professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do quadro do Instituto Superior de Engenharia de Lisboa.
 
-Helena Maria de Sousa Ramos, professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
+[nome], professora-adjunta do quadro do Instituto Superior de Engenharia de Lisboa.
 
 26 de Fevereiro de 2003. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

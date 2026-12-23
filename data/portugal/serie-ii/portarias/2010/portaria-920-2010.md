@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,35 +97,35 @@ Por portaria de 27 de Agosto de 2010 do Major-General Director de Administraçã
 
 Cavalaria
 
-Tenente 16691199 - Rui Jorge Neves Moura
+Tenente [número] - [nome]
 
-Tenente 04573997 - Alberto Joel Santos Carvalho Pinto
+Tenente [número] - [nome]
 
 Engenharia
 
-Tenente 19086798 - Rodrigo Manuel Gomes Breda
+Tenente [número] - [nome]
 
-Tenente 03383999 - Milton Jacinto Pais
+Tenente [número] - [nome]
 
 Transmissões
 
-Tenente 09092797 - Márcio Nuno Malheiro de Sousa Domingues
+Tenente [número] - [nome]
 
 Medicina
 
-Tenente 12211099 - José Miguel Quaresma Nolasco
+Tenente [número] - [nome]
 
-Tenente 08166900 - Ana Catarina Valente dos Santos Pinho
+Tenente [número] - [nome]
 
-Tenente 08188899 - Patrícia Isabel Cardoso Alves da Silva
+Tenente [número] - [nome]
 
-Tenente 0187899 - Rui Miguel Nogueira Pereira
+Tenente [número] - [nome]
 
-Tenente 06159998 - Mário André dos Santos Mateus
+Tenente [número] - [nome]
 
 Medicina Dentária
 
-Tenente 28412292 - Manuel Pedro Fernando Moura Ramos
+Tenente [número] - [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2009, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

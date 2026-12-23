@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:838135403:por
 title: Despacho n.º 614/2024
 short_title: null
-summary: Delegação e subdelegação de competências no subinspetor-geral Hugo José Nunes Sobreira
+summary: Delegação e subdelegação de competências no subinspetor-geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ validation:
 
 # Despacho n.º 614/2024
 
-1 - Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a alteração introduzida pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, do n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro, no uso de competências próprias e delegadas pelo [Despacho n.º 11906/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11906-2023-224661335), de 23 de novembro, delego/subdelego no subinspetor-geral, licenciado Hugo José Nunes Sobreira, nas seguintes atividades de inspeção, as competências previstas no n.º 1 do artigo 15.º do [Decreto-Lei n.º 276/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), de 31 de julho, na redação atual e nas alíneas a), b) e c) do n.º 1 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro:
+1 - Nos termos dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a alteração introduzida pela [Lei n.º 72/2020](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), de 16 de novembro, dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, do n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro, no uso de competências próprias e delegadas pelo [Despacho n.º 11906/2023](https://diariodarepublica.pt/dr/detalhe/despacho/11906-2023-224661335), de 23 de novembro, delego/subdelego no subinspetor-geral, licenciado [nome], nas seguintes atividades de inspeção, as competências previstas no n.º 1 do artigo 15.º do [Decreto-Lei n.º 276/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), de 31 de julho, na redação atual e nas alíneas a), b) e c) do n.º 1 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de janeiro:
 
 a) Sistema de Controlo Interno da Administração Financeira do Estado de estabelecimentos de educação pré-escolar, de ensinos básico e secundário, Instituições de Ensino Superior e Ciência e serviços e organismos das áreas governativas da Ciência, Tecnologia e Ensino Superior e da Educação;
 
@@ -190,9 +192,9 @@ g) Designar o representante em juízo das áreas governativas da Ciência, Tecno
 
 6 - Nas competências delegadas e subdelegadas nos termos dos números anteriores inclui-se a competência para assinar o expediente de comunicação para as equipas multidisciplinares da IGEC e para outras entidades, referente a pareceres, processos de serviço e matérias delegadas e subdelegadas, com exceção do expediente endereçado a gabinetes de membros do Governo, diretores-gerais ou legalmente equiparados, reitores e presidentes de institutos politécnicos, responsáveis de entidades nacionais de coordenação e titulares de órgãos autárquicos.
 
-7 - Designo o subinspetor-geral Hugo José Nunes Sobreira como responsável pelo cumprimento normativo, nos termos do disposto no n.º 2 do artigo 5.º do Regime Geral da Prevenção da Corrupção e representação da IGEC no Conselho Consultivo do Mecanismo Nacional Anticorrupção (MENAC).
+7 - Designo o subinspetor-geral [nome] como responsável pelo cumprimento normativo, nos termos do disposto no n.º 2 do artigo 5.º do Regime Geral da Prevenção da Corrupção e representação da IGEC no Conselho Consultivo do Mecanismo Nacional Anticorrupção (MENAC).
 
-8 - Nas minhas ausências, faltas ou impedimentos, designo, ao abrigo do n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de fevereiro, como substituto legal, o subinspetor-geral, Hugo José Nunes Sobreira.
+8 - Nas minhas ausências, faltas ou impedimentos, designo, ao abrigo do n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 15/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2012-543879), de 27 de fevereiro, como substituto legal, o subinspetor-geral, [nome].
 
 9 - O presente despacho produz efeitos a 1 de novembro de 2023, considerando-se ratificados, nos termos do artigo 164.º do Código de Procedimento Administrativo, todos os atos praticados pelo subinspetor-geral que se incluam no âmbito da presente delegação e subdelegação de competências.
 

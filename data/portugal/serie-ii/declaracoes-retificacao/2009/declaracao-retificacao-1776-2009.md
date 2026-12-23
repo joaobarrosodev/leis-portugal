@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1776/2009
 
-Por ter sido inexacta a publicação no Diário da República, 2.ª série, n.º 128, de 6 de Julho de 2009, despacho n.º 15206/2009, relativamente à data da reunião do Conselho Geral Transitório para tomada de posse, em comissão de serviço da Directora, professora Maria José Pereira Gonçalves Marques, rectifica-se que onde se lê «22 de Maio de 2009» deve ler-se «22 de Junho de 2009».
+Por ter sido inexacta a publicação no Diário da República, 2.ª série, n.º 128, de 6 de Julho de 2009, despacho n.º 15206/2009, relativamente à data da reunião do Conselho Geral Transitório para tomada de posse, em comissão de serviço da Directora, professora [nome], rectifica-se que onde se lê «22 de Maio de 2009» deve ler-se «22 de Junho de 2009».
 
 20 de Julho de 2009. - O Presidente do Conselho Geral Transitório, António José Novais Rebelo Teixeira Basto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ A necessidade de propiciar uma gestão mais célere e desburocratizada dos proce
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 23 de janeiro de 2025, delibera:
 
-1 - Delegar na diretora da Escola Superior de Artes e Design, de Caldas da Rainha (ESAD.CR), Professora Cláudia Alexandra da Cunha Pernencar, as competências para, na esfera das atividades da escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
+1 - Delegar na diretora da Escola Superior de Artes e Design, de Caldas da Rainha (ESAD.CR), Professora [nome], as competências para, na esfera das atividades da escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
 
 1.1 - No âmbito da gestão financeira:
 
@@ -164,7 +166,7 @@ i) Autorizar a saída de bens, equipamentos ou materiais, para utilização exte
 
 4 - As delegações constantes dos números anteriores são efetuadas sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo deste despacho fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 
-5 - Consideram-se ratificados todos os atos, que no âmbito dos poderes ora delegados, sejam praticados pela diretora da ESAD.CR, Professora Cláudia Alexandra da Cunha Pernencar, desde a data da posse, a 15.01.2024, até à publicação da presente deliberação no Diário da República.
+5 - Consideram-se ratificados todos os atos, que no âmbito dos poderes ora delegados, sejam praticados pela diretora da ESAD.CR, Professora [nome], desde a data da posse, a 15.01.2024, até à publicação da presente deliberação no Diário da República.
 
 23 de janeiro de 2025. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, presidente - Pedro António Amado de Assunção, vice-presidente - Paula Marisa Lopes Gomes, administradora. - A Administradora dos Serviços de Ação Social, Cláudia Andreia Cunha Belém Toneca.
 

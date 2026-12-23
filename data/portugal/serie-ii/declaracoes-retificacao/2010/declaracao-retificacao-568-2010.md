@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -192,7 +194,7 @@ Dois
 
 Altura máxima das construções: sete vírgula cinco metros»
 
-Hugo Costa, Director do Departamento de Administração e Finanças.
+[nome], Director do Departamento de Administração e Finanças.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/03/057000000/1472814729.pdf)
 

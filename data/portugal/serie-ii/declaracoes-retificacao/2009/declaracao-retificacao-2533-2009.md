@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2533/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 182, de 18 de Setembro de 2009, o aviso (extracto) n.º 16 251/2009, rectifica-se que onde se lê «Maria Isabel Rodrigues Gaspar [...] CL. serv: S/C» deve ler-se «Maria Isabel Rodrigues Gaspar [...] CL. serv: Bom com Distinção» e onde se lê «Francisco Feijão Rato Cunha...N. ord: S/N Antig: CL. Ser: S/C» deve ler-se «Francisco Feijão Rato Cunha...N. ord: 15/07 Antig: 25 anos 10 meses 11 dias CL. Ser: Muito Bom».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 182, de 18 de Setembro de 2009, o aviso (extracto) n.º 16 251/2009, rectifica-se que onde se lê «[nome] [...] CL. serv: S/C» deve ler-se «[nome] [...] CL. serv: Bom com Distinção» e onde se lê «[nome]...N. ord: S/N Antig: CL. Ser: S/C» deve ler-se «[nome]...N. ord: 15/07 Antig: 25 anos 10 meses 11 dias CL. Ser: Muito Bom».
 
 2 de Outubro de 2009. - O Subdirector-Geral, João Calado Cabrita.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 101/2020
 
-O Teatro Sá da Bandeira, no centro histórico do Porto, constitui a casa de espetáculos mais antiga da cidade. Inaugurado em março de 1874 como Teatro-Circo Príncipe Real, veio substituir o edifício do antigo Teatro Circo, que começara por ser um barracão de madeira para artes circenses. O Príncipe Real, com lotação de mil e setecentos lugares, passou a designar-se oficialmente Teatro Sá da Bandeira em 1910. Ao longo do século xx o imóvel teve diversas obras de ampliação de pequena monta, embora logo em 1880 tivesse sido construída nova fachada, e em 1956 se realizassem remodelações do espaço interior, com provável reconstrução dos átrios, escadas e corredores.
+O Teatro Sá da Bandeira, no centro histórico do Porto, constitui a casa de espetáculos mais antiga da cidade. Inaugurado em março de 1874 como Teatro-Circo [nome], veio substituir o edifício do antigo Teatro Circo, que começara por ser um barracão de madeira para artes circenses. O [nome], com lotação de mil e setecentos lugares, passou a designar-se oficialmente Teatro Sá da Bandeira em 1910. Ao longo do século xx o imóvel teve diversas obras de ampliação de pequena monta, embora logo em 1880 tivesse sido construída nova fachada, e em 1956 se realizassem remodelações do espaço interior, com provável reconstrução dos átrios, escadas e corredores.
 
 Apesar da sua dimensão e tipologia relativamente modestas, com sóbria frontaria neoclássica almadina, harmonizada com as fachadas das casas de habitação que o rodeiam, este espaço recreativo foi projetado seguindo os modelos dos grandes teatros e salas de ópera oitocentistas. A sala principal apresenta planta circular com cobertura em ferro, sendo o elemento de maior destaque a teia, em madeira, que conserva toda a estrutura original de escadas, passadiços e estrados, e o complexo sistema manual de cordas e roldanas que movimenta os cenários.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 Torna público que, nos termos e para efeitos do disposto na alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, e cumpridas as formalidades legais constantes do artigo 118.º do Código do Procedimento Administrativo, a Assembleia Municipal, em sua sessão ordinária de 28 de setembro de 2012, sob proposta da Câmara Municipal, tomada em reunião ordinária de 20 de setembro de 2012, deliberou por unanimidade, aprovar o Regulamento do Conselho Municipal de Juventude de Tábua.
 
-E eu, António José Gonçalves dos Santos Vaz, diretor do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], diretor do Departamento Administrativo e Financeiro, o subscrevi.
 
 O referido Regulamento entra em vigor 30 dias após a sua aprovação na Assembleia Municipal.
 

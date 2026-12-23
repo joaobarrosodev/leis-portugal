@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 9179/2026/2
 
-1 - No exercício das competências subdelegadas através do Despacho NUD/806733/2025/CMP de 5 de dezembro, nos termos e para os efeitos previstos no artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por despacho de 7 de abril de 2026 da Senhora Vereadora do Pelouro da Coesão Social, Saúde e Proteção Civil, Pelouro da Habitação, e Pelouro dos Recursos Humanos, Dra. Gabriela Loureiro Queiroz, se encontra aberto, pelo prazo de 10 dias úteis, a contar da publicação do presente aviso no Diário da República, o procedimento concursal comum para a constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, tendo em vista o preenchimento do posto de trabalho infra identificado do Município do Porto.
+1 - No exercício das competências subdelegadas através do Despacho NUD/806733/2025/CMP de 5 de dezembro, nos termos e para os efeitos previstos no artigo 33.º da Lei Geral do Trabalho em Funções Públicas, aprovada em Anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, por despacho de 7 de abril de 2026 da Senhora Vereadora do Pelouro da Coesão Social, Saúde e Proteção Civil, Pelouro da Habitação, e Pelouro dos Recursos Humanos, Dra. [nome], se encontra aberto, pelo prazo de 10 dias úteis, a contar da publicação do presente aviso no Diário da República, o procedimento concursal comum para a constituição de vínculo de emprego público, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, tendo em vista o preenchimento do posto de trabalho infra identificado do Município do Porto.
 
 2 - Caracterização do posto de trabalho, conforme Mapa de Pessoal de 2026 do Município do Porto, aprovado por deliberação de Reunião de Câmara e de Assembleia Municipal, de 16 e 19 de dezembro de 2025, respetivamente:
 

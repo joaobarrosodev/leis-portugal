@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -272,7 +274,7 @@ Em Jardins-de-Infância que, para além do serviço de alimentação, dispõem d
 
 Em Jardins-de-Infância que, para além do serviço de alimentação, dispõem de serviço de complemento de horário, sendo este último frequentado por um número de crianças superior a 30, a Câmara Municipal de Montijo procederá à colocação de um(a) assistente de acção educativa e de duas auxiliares de acção educativa;
 
-De forma suplementar ao pessoal descrito nos dois pontos anteriores, a Câmara Municipal de Montijo colocará ainda um(a) animador(a) sócio-educativo(a) para prestar apoio aos serviços de complemento de horário prestados nos Jardins-de-Infância integrantes dos Agrupamentos de Escolas de Montijo, de Afonsoeiro e Sarilhos Grandes e Maestro Jorge Peixinho e um(a) animador(a) sócio-educativo(a) para prestar apoio aos serviços de complemento de horário prestados nos Jardins-de-Infância integrantes dos Agrupamentos de Escolas de Canha e Santo Isidro e da Freguesia de Pegões;
+De forma suplementar ao pessoal descrito nos dois pontos anteriores, a Câmara Municipal de Montijo colocará ainda um(a) animador(a) sócio-educativo(a) para prestar apoio aos serviços de complemento de horário prestados nos Jardins-de-Infância integrantes dos Agrupamentos de Escolas de Montijo, de Afonsoeiro e Sarilhos Grandes e [nome] e um(a) animador(a) sócio-educativo(a) para prestar apoio aos serviços de complemento de horário prestados nos Jardins-de-Infância integrantes dos Agrupamentos de Escolas [nome] e da Freguesia de Pegões;
 
 Em Jardins-de-infância que dispõem de serviço de alimentação mas não dispõem de serviço de complemento de horário, a colocação de pessoal auxiliar será efectuada no refeitório escolar que fornece as refeições para as crianças da educação pré-escolar, tendo em conta o número total de almoços aí confeccionados e servidos.
 
@@ -358,7 +360,7 @@ Da comparticipação familiar relativa ao mês seguinte àquele em que a crianç
 
 2 - Os encarregados de educação das crianças que frequentam os Jardins-de-infância integrantes do Agrupamento de Escolas de Montijo deverão proceder ao pagamento das comparticipações relativas ao serviço de complemento de horário na Divisão de Gestão Financeira da Câmara Municipal de Montijo.
 
-3 - Os encarregados de educação das crianças que frequentam os Jardins-de-Infância integrantes dos Agrupamentos de Escolas de Afonsoeiro e Sarilhos Grandes, de Pegões, de Canha e Santo Isidro e Maestro Jorge Peixinho deverão entregar as comparticipações relativas ao serviço de complemento de horário nos Jardins-de-Infância ou aos Conselhos Executivos (cf. orientações a definir por estes últimos). O processo de entrega dos valores das comparticipações familiares à Câmara Municipal de Montijo pelos Conselhos Executivos dos Agrupamentos de Escolas será anualmente objecto de acordo entre as partes.
+3 - Os encarregados de educação das crianças que frequentam os Jardins-de-Infância integrantes dos Agrupamentos de Escolas de Afonsoeiro e Sarilhos Grandes, de Pegões, de Canha e Santo Isidro e Maestro [nome] deverão entregar as comparticipações relativas ao serviço de complemento de horário nos Jardins-de-Infância ou aos Conselhos Executivos (cf. orientações a definir por estes últimos). O processo de entrega dos valores das comparticipações familiares à Câmara Municipal de Montijo pelos Conselhos Executivos dos Agrupamentos de Escolas será anualmente objecto de acordo entre as partes.
 
 4 - Após cobrança dos valores das comparticipações familiares, a Câmara Municipal emitirá os respectivos recibos de pagamento para entrega aos encarregados de educação. No final do ano civil, a Câmara Municipal de Montijo emitirá, a pedido dos encarregados de educação, uma declaração com a totalidade dos valores pagos.
 

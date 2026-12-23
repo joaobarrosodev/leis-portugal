@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 1857/2004 (2.ª série)
 
-Edital n.º 1857/2004 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 14 de Outubro de 2004, aprovou o seguinte júri para apreciar o pedido de reconhecimento de habilitações a nível de mestrado apresentado pelo licenciado Filipe José de Magalhães Pereira:
+Edital n.º 1857/2004 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 14 de Outubro de 2004, aprovou o seguinte júri para apreciar o pedido de reconhecimento de habilitações a nível de mestrado apresentado pelo licenciado [nome]:
 
-Presidente - Doutora Maria Clara Peres Sousa Cabrita dos Santos, professora auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutora [nome], professora auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Filipe Jorge Fernandes Coelho, professor auxiliar da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor auxiliar da Faculdade de Economia da Universidade de Coimbra.
 
-Licenciado José Manuel Fernandes Marques Henriques, professor associado convidado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Licenciado [nome], professor associado convidado do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 14 de Outubro de 2004. - O Presidente do Conselho Científico, Nuno João de Oliveira Valério.

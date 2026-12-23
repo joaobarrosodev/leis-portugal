@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1122/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Março de 2005:
 
-Ricardo Jorge Fuzeta Mira, assistente hospitalar graduado, área funcional de ginecologia e obstetrícia, do Hospital de D. Estefânia - nomeado, precedendo concurso, chefe de serviço, área funcional de ginecologia e obstetrícia, escalão 1, índice 175, do quadro do Hospital de D. Estefânia.
+[nome], assistente hospitalar graduado, área funcional de ginecologia e obstetrícia, do Hospital de D. Estefânia - nomeado, precedendo concurso, chefe de serviço, área funcional de ginecologia e obstetrícia, escalão 1, índice 175, do quadro do Hospital de D. Estefânia.
 
 9 de Março de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

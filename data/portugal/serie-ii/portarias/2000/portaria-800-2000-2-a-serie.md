@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ validation:
 
 # Portaria n.º 800/2000 (2.ª série)
 
-Portaria n.º 800/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, nomear o capitão-de-mar-e-guerra M (48765) Carlos Manuel Brites Nunes para o cargo de adido de defesa junto da Embaixada de Portugal em Londres, Reino Unido, acumulando com idênticas funções em Dublim, República da Irlanda, e na Haia, Holanda, em substituição do capitão-de-mar-e-guerra M (34561) Joaquim Manuel Santana de Mendonça, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2000. (Isenta de visto do Tribunal de contas.)
+Portaria n.º 800/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, nomear o capitão-de-mar-e-guerra M ([número]) [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Londres, Reino Unido, acumulando com idênticas funções em Dublim, República da Irlanda, e na Haia, Holanda, em substituição do capitão-de-mar-e-guerra M ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2000. (Isenta de visto do Tribunal de contas.)
 
 8 de Maio de 2000. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

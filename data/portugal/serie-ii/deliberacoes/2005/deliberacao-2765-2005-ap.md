@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2765/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 16 de Junho de 2005:
 
-Ana Rita Simões, técnica de 2.ª classe, área funcional de farmácia, do quadro do Centro Hospitalar de Lisboa (Zona Central), Hélder Fernando Lameiro Lino, técnico de 2.ª classe, área funcional de farmácia, e Sandra Maria Martinho Ribeiro Elias, técnica de 2.ª classe, área funcional de farmácia, do quadro deste Hospital - nomeados, precedendo concurso, técnicos de 1.ª classe de farmácia, escalão 1, índice 128, do quadro do Hospital de D. Estefânia.
+[nome], técnica de 2.ª classe, área funcional de farmácia, do quadro do Centro Hospitalar de Lisboa (Zona Central), [nome], técnico de 2.ª classe, área funcional de farmácia, e [nome], técnica de 2.ª classe, área funcional de farmácia, do quadro deste Hospital - nomeados, precedendo concurso, técnicos de 1.ª classe de farmácia, escalão 1, índice 128, do quadro do Hospital de D. Estefânia.
 
 23 de Junho de 2005. - Pelo Conselho de Administração, o Presidente, Luís Nunes.

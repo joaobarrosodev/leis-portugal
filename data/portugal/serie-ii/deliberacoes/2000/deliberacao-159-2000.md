@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 159/2000. - Por deliberação dos dirigentes da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência de 13 de Janeiro de 2000:
 
-No uso das competências que estão atribuídas às direcções regionais pelo [Decreto-Lei n.º 43/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1994-516491), de 17 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 67/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1995-230332), de 8 de Abril, dos poderes conferidos pelos despachos n.os 15 041/99 e 15 042/99 do presidente do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência, e ao abrigo do disposto no artigo 29.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e dos artigos 36.º e seguintes do Código do Procedimento Administrativo, deliberou esta direcção subdelegar na chefe de repartição Maria Otília Torres Vieira dos Santos Vicente as competências para a prática dos seguintes actos:
+No uso das competências que estão atribuídas às direcções regionais pelo [Decreto-Lei n.º 43/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1994-516491), de 17 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 67/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-1995-230332), de 8 de Abril, dos poderes conferidos pelos despachos n.os 15 041/99 e 15 042/99 do presidente do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência, e ao abrigo do disposto no artigo 29.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e dos artigos 36.º e seguintes do Código do Procedimento Administrativo, deliberou esta direcção subdelegar na chefe de repartição [nome] as competências para a prática dos seguintes actos:
 
 Assinar a correspondência e o expediente referentes a assuntos correntes, com excepção da correspondência dirigida aos gabinetes dos titulares de órgãos de soberania, Provedor de Justiça e dirigentes da Administração Pública titulares de cargos de nível igual ou superior a subdirector-geral;
 

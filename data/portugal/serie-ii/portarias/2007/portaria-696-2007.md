@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Água Triangular Associação de Ambientalistas da Bacia Hidrográfica do Vouga, da antiga casa florestal do Canto dos Coelhos, Moradia D-134, situada no lugar do Canto dos Coelhos, freguesia da Tocha, concelho de Cantanhede, distrito de Coimbra, inscrita na matriz predial urbana da freguesia de Tocha sob o artigo 3435, descrita na Conservatória do Registo Predial de Cantanhede sob o n.º 03854/150596 e registada, a favor do Estado, pela inscrição G-1.
+1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo à Água Triangular Associação de Ambientalistas da Bacia Hidrográfica do Vouga, da antiga casa florestal do Canto dos Coelhos, Moradia D-134, situada no lugar do Canto dos Coelhos, freguesia da Tocha, concelho de Cantanhede, distrito de Coimbra, inscrita na matriz predial urbana da freguesia de Tocha sob o artigo [número], descrita na Conservatória do Registo Predial de Cantanhede sob o n.º [número] e registada, a favor do Estado, pela inscrição G-1.
 
 2 - Reconhecer o interesse público da cessão uma vez que o imóvel se destina à instalação do segundo núcleo ambiental do projecto Reserva Natural do Cordão Dunar Vagos-Quiaios e onde funcionará, também, o segundo pólo de formação do Curso de Conservadores do Património Natural e Construído da Bacia Hidrográfica do Vouga.
 

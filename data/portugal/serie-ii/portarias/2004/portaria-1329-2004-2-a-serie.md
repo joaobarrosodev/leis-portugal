@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 1329/2004 (2.ª série)
 
-Portaria n.º 1329/2004 (2.ª série). - O tenente-coronel de infantaria, NIM 04273084, Pedro Manuel Monteiro Sardinha desempenhou as funções de chefe do Gabinete do Secretário de Estado da Defesa e dos Antigos Combatentes, no Ministério da Defesa Nacional, desde a tomada de posse do novo Secretário de Estado, em finais de Julho de 2004.
+Portaria n.º 1329/2004 (2.ª série). - O tenente-coronel de infantaria, NIM [número], [nome] desempenhou as funções de chefe do Gabinete do Secretário de Estado da Defesa e dos Antigos Combatentes, no Ministério da Defesa Nacional, desde a tomada de posse do novo Secretário de Estado, em finais de Julho de 2004.
 
-A sua escolha regeu-se então pelas evidentes qualidades profissionais, morais e humanas que o tenente-coronel Sardinha evidenciou durante o período que serviu como meu assessor, bem como pelo profundo conhecimento dos assuntos tutelados por este Ministério.
+A sua escolha regeu-se então pelas evidentes qualidades profissionais, morais e humanas que o tenente-coronel [nome] evidenciou durante o período que serviu como meu assessor, bem como pelo profundo conhecimento dos assuntos tutelados por este Ministério.
 
 Ao longo do período em que exerceu o cargo de chefe do Gabinete, foram notórios o empenho permanente, a dedicação exclusiva e a total disponibilidade, manifestando sempre um insuperável sentido de Estado na forma como preparou e conduziu a edificação deste Gabinete.
 
@@ -96,10 +98,10 @@ A elevadíssima carga horária e a necessidade colocada a si próprio de um perm
 
 Face a circunstâncias pessoais que fogem ao controlo das capacidades de qualquer um, foi levado, com ímpar sentido de responsabilidade e abnegação, a apresentar a sua disponibilidade em relação ao cargo que vinha brilhantemente desempenhando.
 
-Apesar da elevada mágoa na perda de um colaborador tão próximo, cumpre-me em consciência tecer os mais rasgados elogios ao tenente-coronel Sardinha e reconhecer publicamente o conjunto de elevadíssimas qualidades pessoais e profissionais.
+Apesar da elevada mágoa na perda de um colaborador tão próximo, cumpre-me em consciência tecer os mais rasgados elogios ao tenente-coronel [nome] e reconhecer publicamente o conjunto de elevadíssimas qualidades pessoais e profissionais.
 
-Por tudo isto, é da mais elementar justiça louvar o tenente-coronel de infantaria Pedro Manuel Monteiro Sardinha e, assim, dar público testemunho do meu apreço e gratidão pelos elevados serviços prestados como chefe do Gabinete do Secretário de Estado da Defesa e dos Antigos Combatentes, na forma insuperável como conduziu os assuntos de sua tutela e pela conduta leal, competente e de extremo sacrifício pessoal com que sempre pautou o seu empenho, deste resultou honra e lustre para a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintíssimos.
+Por tudo isto, é da mais elementar justiça louvar o tenente-coronel de infantaria [nome] e, assim, dar público testemunho do meu apreço e gratidão pelos elevados serviços prestados como chefe do Gabinete do Secretário de Estado da Defesa e dos Antigos Combatentes, na forma insuperável como conduziu os assuntos de sua tutela e pela conduta leal, competente e de extremo sacrifício pessoal com que sempre pautou o seu empenho, deste resultou honra e lustre para a defesa nacional, as Forças Armadas e para o País, pelo que classifico os serviços prestados como extraordinários, relevantes e distintíssimos.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 13.º e 14.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o tenente-coronel de infantaria Pedro Manuel Monteiro Sardinha com a medalha de ouro de serviços distintos.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos dos artigos 13.º e 14.º e do n.º 1 do artigo 34.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar o tenente-coronel de infantaria [nome] com a medalha de ouro de serviços distintos.
 
 20 de Outubro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

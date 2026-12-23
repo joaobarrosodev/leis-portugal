@@ -4,7 +4,7 @@ id: pt:dre:74617273:por
 title: Acordo Coletivo de Trabalho n.º 344/2016
 short_title: null
 summary: Acordo coletivo de empregador público celebrado entre a União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia,
-  S. Nicolau e Vitória e o STFPSN
+  [nome] e o STFPSN
 jurisdiction: portugal
 territory: null
 document_type: acordo-coletivo-trabalho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ O presente ACEP responde, assim, às necessidades dos trabalhadores e simultanea
 
 Neste sentido, procede-se no presente ACEP à regulamentação da duração e organização do tempo de trabalho, adotando-se o regime semanal do período normal de trabalho de 35 horas, o qual será a modalidade típica, em substituição do período normal de trabalho de 40 horas, sem prejuízo da possibilidade de recurso a tempos médios de trabalho devidamente fundamentados e limitados no tempo, designadamente em caso de interesse pessoal dos trabalhadores, possibilitando a adoção de diversas modalidades de trabalho a estabelecer na União das Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, com vista a uma maior conciliação da vida profissional com a vida pessoal e familiar e, concomitantemente, ao aumento da motivação no desempenho das suas funções. O ACEP dispõe ainda de um conjunto de normas que regulamenta a matéria da segurança, higiene e saúde no trabalho.
 
-Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre a UFCSISMSNV - União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, representado pelo Presidente da Junta, António José Gonçalves Fonseca e o STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, representado por Orlando Sérgio Machado Gonçalves, membro dirigente, na qualidade de mandatário do STFPSN.
+Neste sentido, ao abrigo do disposto nas alíneas a) e b), do n.º 3 e do n.º 6, do artigo 364.º e da alínea a), do n.º 2, do artigo 27.º, ambos da LTFP é estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP, entre a UFCSISMSNV - União de Freguesias de Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, representado pelo Presidente da Junta, António José Gonçalves Fonseca e o STFPSN - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Norte, representado por [nome], membro dirigente, na qualidade de mandatário do STFPSN.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -626,7 +628,7 @@ António José Gonçalves Fonseca, Presidente da Junta de Freguesia.
 
 Pela Associação Sindical:
 
-Orlando Sérgio Machado Gonçalves, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 2 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 192/2016, a fls. 31 do livro n.º 2.
 

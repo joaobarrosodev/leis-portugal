@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Assim, tendo em conta a necessidade de assegurar medidas especiais sobre o patri
 
 A Casa dos Barros, com a sua capela, jardim interior, anexos e terrenos agrícolas, constitui um bom exemplo da casa nobre duriense, que testemunha, para além dos modos construtivos dos séculos xvii e xviii, a importância histórica da família Canavarros de Barros e por inerência os modelos de organização social do antigo regime. Trata-se de um edifício de referência no centro urbano de Sabrosa, que enriquece o território e participa na construção de uma imagem urbana de qualidade.
 
-A Garagem do Jornal O Comércio do Porto, construída em 1928 sob projecto do arquitecto Rogério de Azevedo, é uma realização pioneira do modernismo em Portugal e uma obra já incontornável na história da arquitectura portuguesa.
+A Garagem do Jornal O Comércio do Porto, construída em 1928 sob projecto do arquitecto [nome], é uma realização pioneira do modernismo em Portugal e uma obra já incontornável na história da arquitectura portuguesa.
 
 A construção da Avenida dos Aliados insere-se no movimento de expansão da cidade medieval intramuros às novas áreas urbanas a Norte, que decorreu com intensidade a partir do século xviii e pretendeu criar um centro cívico, político e comercial em sintonia com os modelos urbanísticos modernos adoptados pelas grandes cidades europeias.
 
@@ -130,7 +132,7 @@ b) A Garagem do Jornal O Comércio do Porto, situada na freguesia de Santo Ildef
 
 2 - É classificado como conjunto de interesse público (CIP) o bem imóvel a seguir identificado:
 
-a) O conjunto urbano constituído pela Praça da Liberdade, Avenida dos Aliados e Praça do General Humberto Delgado, incluindo a estátua equestre de D. Pedro IV e todos os restantes elementos escultóricos existentes, nas freguesias da Sé e Santo Ildefonso, concelho e distrito do Porto, cuja fundamentação para a classificação consta do anexo iii à presente portaria, da qual faz parte integrante.
+a) O conjunto urbano constituído pela Praça da Liberdade, Avenida dos Aliados e Praça do General Humberto Delgado, incluindo a estátua equestre de [nome] e todos os restantes elementos escultóricos existentes, nas freguesias da Sé e Santo Ildefonso, concelho e distrito do Porto, cuja fundamentação para a classificação consta do anexo iii à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de protecção
 
@@ -160,7 +162,7 @@ Em síntese, é possível reconhecer no imóvel valor urbanístico, arquitectón
 
 A zona especial de protecção visa garantir a salvaguarda dos valores patrimoniais em presença e da envolvente que estabelece com o imóvel uma relação significativa. O traçado da ZEP partiu da identificação de dois espaços distintos:
 
-O espaço edificado que envolve o solar e que com ele mantém uma íntima relação visual, urbanística e histórica. Destaca-se a Igreja Matriz e os Paços do Concelho a norte, a Casa dos Marinhos a oriente e um grupo de edifícios dispostos em banda a sul, histórica e matricialmente ligados ao solar, que incluem a casa onde supostamente terá nascido Fernão de Magalhães;
+O espaço edificado que envolve o solar e que com ele mantém uma íntima relação visual, urbanística e histórica. Destaca-se a Igreja Matriz e os Paços do Concelho a norte, a Casa dos Marinhos a oriente e um grupo de edifícios dispostos em banda a sul, histórica e matricialmente ligados ao solar, que incluem a casa onde supostamente terá nascido [nome];
 
 A quinta do solar, que se desenvolve em declive para sul e é ocupada por vinha, tal como a maioria dos terrenos envolventes, constituindo a paisagem de enquadramento «natural» para um solar implantado no coração do Douro Vinhateiro. A proximidade e a relação histórica, matricial e paisagística, aconselham que qualquer intervenção nestes terrenos seja objecto de grande reflexão e sujeita a parecer da entidade responsável pela salvaguarda do património arquitectónico.
 
@@ -168,9 +170,9 @@ O traçado proposto apoia-se em limites físicos e matriciais e procura garantir
 
 ## ANEXO II
 
-A Garagem do Jornal O Comércio do Porto, construída em 1928 sob projecto do arquitecto Rogério de Azevedo, é uma realização pioneira do modernismo em Portugal e uma obra já incontornável na história da arquitectura portuguesa.
+A Garagem do Jornal O Comércio do Porto, construída em 1928 sob projecto do arquitecto [nome], é uma realização pioneira do modernismo em Portugal e uma obra já incontornável na história da arquitectura portuguesa.
 
-O projecto surge num período marcado pela tensão entre a tradição académica clássica e as novas propostas de ruptura modernista, que a obra de Rogério de Azevedo exemplifica de forma paradigmática. O edifício conjuga o pleno aproveitamento das potencialidades do betão armado com um programa inédito de garagem e escritórios, que resolve através de um sistema estrutural rádio-concêntrico, organizado em torno de uma rampa central helicoidal. Destaca-se a brilhante articulação volumétrica e espacial e a força plástica do edifício, demonstrativos da segurança com que o autor manipula os novos materiais e as novas linguagens estéticas.
+O projecto surge num período marcado pela tensão entre a tradição académica clássica e as novas propostas de ruptura modernista, que a obra de [nome] exemplifica de forma paradigmática. O edifício conjuga o pleno aproveitamento das potencialidades do betão armado com um programa inédito de garagem e escritórios, que resolve através de um sistema estrutural rádio-concêntrico, organizado em torno de uma rampa central helicoidal. Destaca-se a brilhante articulação volumétrica e espacial e a força plástica do edifício, demonstrativos da segurança com que o autor manipula os novos materiais e as novas linguagens estéticas.
 
 Assim, a classificação da Garagem do Jornal O Comércio do Porto justifica-se pelo valor arquitectónico e urbanístico, pelo valor técnico-construtivo e pelo valor histórico.
 
@@ -178,9 +180,9 @@ Assim, a classificação da Garagem do Jornal O Comércio do Porto justifica-se 
 
 A construção da Avenida dos Aliados insere-se no movimento de expansão da cidade medieval intramuros às novas áreas urbanas a Norte, que decorreu com intensidade a partir do século xviii e pretendeu criar um centro cívico, político e comercial em sintonia com os modelos urbanísticos modernos adoptados pelas grandes cidades europeias.
 
-O primeiro projecto para uma avenida e praça central data de 1889 e tem a autoria do engenheiro Carlos de Pezerat. Em 1915, sob o impulso do autarca Elísio de Melo, é aprovado o Plano Geral de Arruamentos e no mesmo ano é chamado o arquitecto inglês Barry Parker, que elabora o Plano de Renovação do Centro da Cidade.
+O primeiro projecto para uma avenida e praça central data de 1889 e tem a autoria do engenheiro [nome]. Em 1915, sob o impulso do autarca [nome], é aprovado o Plano Geral de Arruamentos e no mesmo ano é chamado o arquitecto inglês [nome], que elabora o Plano de Renovação do Centro da Cidade.
 
-Este Plano será revisto e alterado pelo arquitecto Marques da Silva, que cria mais ligações transversais e define com o seu gosto cosmopolita o desenho das frentes urbanas, permitindo a manutenção de uma ordem de conjunto com um vocabulário rico de marcação académica, que assim se sistematizou.
+Este Plano será revisto e alterado pelo arquitecto [nome], que cria mais ligações transversais e define com o seu gosto cosmopolita o desenho das frentes urbanas, permitindo a manutenção de uma ordem de conjunto com um vocabulário rico de marcação académica, que assim se sistematizou.
 
 Os projectos para os novos edifícios foram objecto de rigoroso escrutínio por parte da Comissão de Estética e tiveram a autoria dos arquitectos mais importantes da época. A uniformidade de desenho e volumes que as normas e a dinâmica do processo imprimiram resultaram numa imagem de unidade arquitectónica que torna o conjunto um verdadeiro exemplo da arquitectura e urbanismo eruditos de pendor eclético, praticados no primeiro quartel do século xx em Portugal.
 

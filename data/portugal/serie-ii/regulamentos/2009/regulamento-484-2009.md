@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Torna público que, em sessão ordinária da Câmara Municipal de 19 de Novembro
 
 O referido regulamento produzirá efeitos desde o dia 01 de Janeiro de 2009, conforme o preceituado no artigo 5 do referido regulamento, e após a sua publicação na 2.ª série do Diário da República.
 
-Terras de Bouro, 25 de Novembro de 2009. - O Presidente da Câmara Municipal (Dr. Joaquim José Cracel Viana).
+Terras de Bouro, 25 de Novembro de 2009. - O Presidente da Câmara Municipal (Dr. [nome]).
 
 Nota justificativa
 

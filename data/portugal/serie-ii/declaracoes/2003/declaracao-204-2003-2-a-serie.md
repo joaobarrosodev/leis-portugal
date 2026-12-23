@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,7 +75,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2446127:por
-  label: Tornada pública a revogação do Plano de Pormenor da Zona Noroeste da Cidade de Águeda, publicado pela Decl. 184/2002
+  label: Tornada pública a revogação do Plano de Pormenor da Zona Noroeste da Cidade [nome], publicado pela Decl. 184/2002
     (2ª Série), de 14-Jun, na redação da presente declaração, pelo AV.3341/2012.01.03.2012.MÁGUEDA, DR.IIS [44] de 01.03.2012
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/3341-2012-2446127
   date: '2012-03-01'
@@ -97,7 +99,7 @@ validation:
 
 # Declaração n.º 204/2003 (2.ª série)
 
-Declaração n.º 204/2003 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 10 de Abril de 2003, foi registada uma alteração ao Plano de Pormenor da Zona Noroeste da Cidade de Águeda, segunda revisão, aprovado pela deliberação da Assembleia Municipal de Águeda de 28 de Dezembro de 2001, publicado no Diário da República, 2.ª série, n.º 135, de 14 de Junho de 2002.
+Declaração n.º 204/2003 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 10 de Abril de 2003, foi registada uma alteração ao Plano de Pormenor da Zona Noroeste da Cidade [nome], segunda revisão, aprovado pela deliberação da Assembleia Municipal de Águeda de 28 de Dezembro de 2001, publicado no Diário da República, 2.ª série, n.º 135, de 14 de Junho de 2002.
 
 Trata-se de uma alteração a regime simplificado que incidiu apenas sobre a planta de implantação e que consiste na subdivisão das parcelas n.os 190, 194, 200, 202, 203, 204, 205 e 206, dando assim lugar a oito novas parcelas, sem que dela resulte qualquer aumento da área bruta de construção, do número de pisos ou do número máximo de fogos estabelecidos pelo plano em vigor.
 
@@ -109,7 +111,7 @@ Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99]
 
 Certidão
 
-Maria Paula da Graça, secretária da mesa da Assembleia Municipal de Águeda, certifica, narrativamente, que esta Assembleia Municipal, em sessão realizada no dia 27 de Dezembro último, cuja acta foi aprovada no final da mesma, deliberou, por maioria, aprovar a proposta aprovada pelo executivo municipal em reunião de 19 do mesmo mês, que altera, em regime simplificado, o Plano de Pormenor da Zona Noroeste da Cidade de Águeda.
+Maria Paula da Graça, secretária da mesa da Assembleia Municipal de Águeda, certifica, narrativamente, que esta Assembleia Municipal, em sessão realizada no dia 27 de Dezembro último, cuja acta foi aprovada no final da mesma, deliberou, por maioria, aprovar a proposta aprovada pelo executivo municipal em reunião de 19 do mesmo mês, que altera, em regime simplificado, o Plano de Pormenor da Zona Noroeste da Cidade [nome].
 
 É quanto me cumpre certificar.
 

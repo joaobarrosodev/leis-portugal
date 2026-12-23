@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 936/2003 - AP. - Por deliberação de 29 de Maio de 2003 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Anabela Sofia Queirós Monteiro, enfermeira graduada - autorizada a transferência do quadro de pessoal do Hospital Geral de Santo António, S. A., para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga, Centro de Saúde de Vizela, com igual categoria. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome], enfermeira graduada - autorizada a transferência do quadro de pessoal do Hospital Geral de Santo António, S. A., para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Braga, Centro de Saúde de Vizela, com igual categoria. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 4 de Julho de 2003. - O Coordenador, Carlos Carvalho Moreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1773/2002 - AP. - Por deliberação do conselho de administração deste Centro de 3 de Julho de 2002:
 
-Maria Irene Rodrigues Caleiras Cardoso, técnico-profissional de 2.ª classe, secretária de serviços de saúde, escalão 3, índice 211 - nomeada, mediante prévia aprovação em concurso, na categoria de técnico profissional de 1.ª classe, escalão 2, índice 220, área funcional de secretária de serviços de saúde, da carreira de técnico profissional do quadro deste Centro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico-profissional de 2.ª classe, secretária de serviços de saúde, escalão 3, índice 211 - nomeada, mediante prévia aprovação em concurso, na categoria de técnico profissional de 1.ª classe, escalão 2, índice 220, área funcional de secretária de serviços de saúde, da carreira de técnico profissional do quadro deste Centro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 3 de Julho de 2002. - O Administrador Hospitalar, Carlos Gante.

@@ -4,7 +4,7 @@ id: pt:dre:213586131:por
 title: Declaração de Retificação n.º 409/2023
 short_title: null
 summary: Retifica o Aviso (extrato) n.º 9154/2023, de 10 de maio, referente à consolidação da mobilidade intercarreiras da
-  trabalhadora Sónia Paula Mesquita Salvador
+  trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Onde se lê:
 
 deve ler-se:
 
-«Consolidação da mobilidade intercarreiras, na carreira geral unicategorial de técnico superior, da trabalhadora Sónia Paula Mesquita Salvador»
+«Consolidação da mobilidade intercarreiras, na carreira geral unicategorial de técnico superior, da trabalhadora [nome]»
 
 12 de maio de 2023. - O Diretor da Unidade de Publicações Oficiais da Imprensa Nacional-Casa da Moeda, S. A., Bruno Pereira.
 

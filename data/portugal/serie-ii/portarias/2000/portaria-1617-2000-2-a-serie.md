@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,41 +91,41 @@ validation:
 
 Portaria n.º 1617/2000 (2.ª série). - Por portaria de 1 de Outubro de 2000 do GEN CEME, ingressaram nos QP da arma de infantaria e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP OF AL 02901494, Cláudio Luís da Silva Ferreira ... 15,20
+ASP OF AL [número], [nome] ... 15,20
 
-ASP OF AL 17669994, Rui Manuel Gonçalves Moura ... 14,64
+ASP OF AL [número], [nome] ... 14,64
 
-ASP OF AL 02533895, Sérgio Alexandre Cascais Martins ... 14,44
+ASP OF AL [número], [nome] ... 14,44
 
-TEN AL 04274793, Hermano Torres Lee Chin ... 14,36
+TEN AL [número], [nome] ... 14,36
 
-ASP OF AL 18673694, Nuno Miguel Brázio Vicente ... 14,34
+ASP OF AL [número], [nome] ... 14,34
 
-ASP OF AL 09117294, Fernando César de Oliveira Ribeiro ... 13,97
+ASP OF AL [número], [nome] ... 13,97
 
-ASP OF AL 03737994, César Miguel Santinho Garcia ... 13,55
+ASP OF AL [número], [nome] ... 13,55
 
-ASP OF AL 04200695, José Luís Marques Cardoso ... 13,50
+ASP OF AL [número], [nome] ... 13,50
 
-ASP OF AL 09266294, Bruno Miguel Clara Fernandes Gaspar Mendes ... 13,49
+ASP OF AL [número], [nome] ... 13,49
 
-ASP OF AL 18018794, Hugo Miguel da Silva Rodrigues ... 13,49
+ASP OF AL [número], [nome] ... 13,49
 
-ASP OF AL 03750294, Ricardo Bruno da Mota Pires ... 13,39
+ASP OF AL [número], [nome] ... 13,39
 
-ASP OF AL 11852594, António José Feliciano Marques ... 13,38
+ASP OF AL [número], [nome] ... 13,38
 
-ASP OF AL 09634095, João Pedro Alves da Loura ... 13,18
+ASP OF AL [número], [nome] ... 13,18
 
-ASP OF AL 07025594, Fernando Alberto de Paiva Ribeiro de Moura ... 13,08
+ASP OF AL [número], [nome] ... 13,08
 
-ASP OF AL 02571394, André Salvador Pereira de Barros ... 12,98
+ASP OF AL [número], [nome] ... 12,98
 
-ASP OF AL 32764593, Rui Jorge das Neves Santos ... 12,85
+ASP OF AL [número], [nome] ... 12,85
 
-ASP OF AL 37931193, João Miguel Chaves dos Santos Pais ... 12,75
+ASP OF AL [número], [nome] ... 12,75
 
-ASP OF AL 18213294, Nuno Filipe da Cunha ... 12,49
+ASP OF AL [número], [nome] ... 12,49
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2000, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes.
 

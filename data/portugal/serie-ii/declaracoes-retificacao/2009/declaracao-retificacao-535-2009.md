@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 535/2009
 
-O despacho n.º 31914/2008, de 15 de Dezembro de 2008, publicado no D.R. 2.ª Série n.º 241, saiu publicado com inexactidão. Sendo assim, onde se lê «Elsa Maria Lobato Catarino da Cruz» deverá ler-se «Elisa Maria Lobato Catarino da Cruz».
+O despacho n.º 31914/2008, de 15 de Dezembro de 2008, publicado no D.R. 2.ª Série n.º 241, saiu publicado com inexactidão. Sendo assim, onde se lê «[nome]» deverá ler-se «[nome]».
 
 13 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Célia Maria Pedroso de Lima Garcia Diogo.

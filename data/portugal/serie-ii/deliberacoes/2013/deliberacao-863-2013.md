@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1148605:por
 title: Deliberação n.º 863/2013
 short_title: null
-summary: Delegação de competências do conselho de administração na vogal Dr.ª Maria Teresa Carneiro
+summary: Delegação de competências do conselho de administração na vogal Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Delegação de poderes
 
-O conselho de administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., na reunião de 7 de março de 2012, em conformidade com o previsto no n.º 3 do artigo 7.º do Estatuto dos Hospitais, E. P. E., publicado em anexo ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, conjugado com n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 2 do artigo 27.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de dezembro, na redação que lhe é dado pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de agosto, que aprova o regime jurídico do setor empresarial do Estado, incluindo as bases gerais do estatuto das empresas públicas, deliberou, com o objetivo de agilizar procedimentos e ganhar em eficiência, delegar na vogal executiva responsável pela área dos recursos humanos, Maria Teresa Fernandes de Jesus de Sousa Carneiro com capacidade de subdelegação, os poderes atribuídos, pela lei, ao conselho de administração quanto à verificação domiciliária da doença e submissão dos trabalhadores às juntas médicas da ADSE.
+O conselho de administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., na reunião de 7 de março de 2012, em conformidade com o previsto no n.º 3 do artigo 7.º do Estatuto dos Hospitais, E. P. E., publicado em anexo ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, conjugado com n.º 1 do artigo 407.º do Código das Sociedades Comerciais, aplicável por força do n.º 2 do artigo 27.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de dezembro, na redação que lhe é dado pelo [Decreto-Lei n.º 300/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2007-640899), de 23 de agosto, que aprova o regime jurídico do setor empresarial do Estado, incluindo as bases gerais do estatuto das empresas públicas, deliberou, com o objetivo de agilizar procedimentos e ganhar em eficiência, delegar na vogal executiva responsável pela área dos recursos humanos, [nome] com capacidade de subdelegação, os poderes atribuídos, pela lei, ao conselho de administração quanto à verificação domiciliária da doença e submissão dos trabalhadores às juntas médicas da ADSE.
 
 Pela presente decisão são ratificados todos os atos praticados no exercício do poder agora delegado.
 

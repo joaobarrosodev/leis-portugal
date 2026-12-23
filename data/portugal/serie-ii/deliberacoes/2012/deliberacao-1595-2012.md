@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 Na sequência do início de funções do conselho diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), considerando a necessidade de garantir o funcionamento dos serviços, e sem prejuízo de alterações decorrentes da implementação da nova estrutura orgânica, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e no âmbito das competências próprias constantes da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação conferida pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, da Portaria n.º 639/2007, de 30 de maio, com as alterações introduzidas pela [Portaria n.º 1329-C/2010](https://diariodarepublica.pt/dr/detalhe/portaria/1329-c-2010-617133), de 30 de dezembro, do [Decreto-Lei n.º 42/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2001-319948), de 9 de fevereiro, do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro que aprovaram, respetivamente, o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, a Lei-Quadro dos Institutos Públicos, o diploma orgânico e os estatutos do IGFSS, I. P., e a respetiva alteração, a criação das secções de processo executivo da segurança social, o regime das despesas públicas e o Código dos Contratos Públicos, o conselho diretivo do mesmo instituto delibera delegar a competência para a prática dos seguintes atos:
 
-1 - Delegar no diretor da direção de recuperação extraordinária do departamento de gestão da dívida, licenciado José António Mota Gomes, a competência para a prática dos seguintes atos, no âmbito da respetiva direção:
+1 - Delegar no diretor da direção de recuperação extraordinária do departamento de gestão da dívida, licenciado [nome], a competência para a prática dos seguintes atos, no âmbito da respetiva direção:
 
 1.1 - Justificar faltas, nos termos legais e regulamentares;
 
@@ -135,7 +137,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 1.6 - Autorizar, no âmbito de processos de regularização de dívidas, a realização de avaliações ao património dos contribuintes por técnicos avaliadores especializados, após prévia assunção pelos mesmos do pagamento das despesas inerentes à avaliação.
 
-2 - Delegar na diretora da direção de recuperação executiva do departamento de gestão da dívida, licenciada Sónia Cristina dos Santos Loureiro Ferreira, a competência para a prática dos seguintes atos, no âmbito da respetiva direção:
+2 - Delegar na diretora da direção de recuperação executiva do departamento de gestão da dívida, licenciada [nome], a competência para a prática dos seguintes atos, no âmbito da respetiva direção:
 
 2.1 - Autorizar as deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo;
 
@@ -161,7 +163,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 2.12 - Assinar os modelos, impressos, requerimentos e declarações para os serviços de finanças, conservatórias, câmaras municipais e outras entidades, qualquer que seja o ato requerido.
 
-3 - Delegar na coordenadora do núcleo de controlo executivo, licenciada Anabela Sofia Gonçalves dos Santos, a competência para a prática dos seguintes atos, no âmbito do respetivo núcleo:
+3 - Delegar na coordenadora do núcleo de controlo executivo, licenciada [nome], a competência para a prática dos seguintes atos, no âmbito do respetivo núcleo:
 
 3.1 - Justificar faltas, nos termos legais e regulamentares;
 
@@ -169,7 +171,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 3.3 - Autorizar o gozo de férias.
 
-4 - Delegar nos coordenadores das secções de processo executivo do sistema de segurança social, adiante abreviadamente designadas por secções de processo, licenciada Rosa Maria Oliveira Almeida (Aveiro), licenciada Paula Cristina das Dores Guerreiro Roque (Beja), licenciada Maria de Fátima Pires Fernandes Ferreira (Braga), licenciada Helena Patrícia Pires Cabral Fortes (Bragança), licenciada Sandra Isabel Nunes Filipe (Castelo Branco), licenciada Sofia Isabel das Neves Domingues (Coimbra), licenciada Carla Maria Pereira da Silva (Évora), licenciada Maria Alexandra Cruz de Sousa (Faro), licenciado António Manuel Pina Fonseca (Guarda), licenciado Mário João Natividade Francisco (Leiria), licenciada Carla Irene Costa Farto (Lisboa I), licenciada Iva Carla Sousa Maia (Lisboa II), licenciada Cristina Maria Biscaya (Portalegre), licenciada Manuela Cristina do Vale Teixeira (Porto I), licenciada Maria João de Oliveira Vieira Barbosa, (Porto II), licenciada Ana Maria Varela Braz (Santarém), licenciada Ana Cristina Viegas Pata Casa Branca (Setúbal), licenciada Maria Filomena Dias Fernandes (Viana do Castelo), licenciada Maria João Rodrigues Fernandes (Vila Real), licenciada Alexandra Maria Viçoso (Viseu) e licenciada Bárbara Plácido Veloso de Jesus Barreiros (SPET100), relativamente ao pessoal e aos serviços das respetivas secções de processo, a competência para a prática dos seguintes atos:
+4 - Delegar nos coordenadores das secções de processo executivo do sistema de segurança social, adiante abreviadamente designadas por secções de processo, licenciada [nome] (Aveiro), licenciada [nome] (Beja), licenciada [nome] (Braga), licenciada [nome] (Bragança), licenciada [nome] (Castelo Branco), licenciada [nome] (Coimbra), licenciada [nome] (Évora), licenciada [nome] (Faro), licenciado [nome] (Guarda), licenciado [nome] (Leiria), licenciada [nome] (Lisboa I), licenciada [nome] (Lisboa II), licenciada [nome] (Portalegre), licenciada [nome] (Porto I), licenciada [nome], (Porto II), licenciada [nome] (Santarém), licenciada [nome] Casa Branca (Setúbal), licenciada [nome] (Viana do Castelo), licenciada [nome] (Vila Real), licenciada [nome] (Viseu) e licenciada [nome] (SPET100), relativamente ao pessoal e aos serviços das respetivas secções de processo, a competência para a prática dos seguintes atos:
 
 4.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da atividade da respetiva unidade orgânica até ao montante de (euro)250,00 (duzentos e cinquenta euros), desde que não se trate de aquisições da competência do departamento de apoio técnico ou a sua urgência o justifique;
 
@@ -217,7 +219,7 @@ Na sequência do início de funções do conselho diretivo do Instituto de Gest�
 
 9 - Determinar que as competências ora delegadas no coordenador da secção de processo SPET100, no âmbito do n.º 4.10 da presente delegação de competências, têm âmbito geográfico nacional.
 
-10 - Determinar que as competências delegadas no âmbito no n.º 4 da presente deliberação podem ser exercidas, relativamente a todas as secções de processo executivo, pela diretora do departamento de gestão da dívida e pela diretora da direção de recuperação executiva, licenciadas Ana Margarida Magalhães Vasques e Sónia Cristina dos Santos Loureiro Ferreira, respetivamente.
+10 - Determinar que as competências delegadas no âmbito no n.º 4 da presente deliberação podem ser exercidas, relativamente a todas as secções de processo executivo, pela diretora do departamento de gestão da dívida e pela diretora da direção de recuperação executiva, licenciadas [nome], respetivamente.
 
 11 - As competências ora delegadas não são suscetíveis de subdelegação.
 

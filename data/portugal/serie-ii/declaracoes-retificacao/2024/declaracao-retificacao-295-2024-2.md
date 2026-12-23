@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexatidão, retifica-se o [Aviso n.º 7006/2024/2](https://d
 
 "Por consolidação de mobilidade:
 
-Fernando Alves Xastre - assistente operacional - 01/05/2023."
+[nome] - assistente operacional - 01/05/2023."
 
 deve ler-se:
 
 "Por consolidação de mobilidade:
 
-Fernando Alves Xastre - técnico superior - 01/05/2023."
+[nome] - técnico superior - 01/05/2023."
 
 2 de abril de 2024. - A Vice-Presidente da Câmara, Maria Isabel Costa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Nomeação de adjunta do Director
 
-Nos termos e para os efeitos do n.º 5, artigo 21.º do Decreto-Lei n.º75/2008 de 22 de Abril, dentro das competências que me são atribuídas, nomeio para o cargo de adjunta do Director da Escola Secundária com 3.º Ciclo do Ensino Básico de Gouveia a professora Sandra Marisa Marques de Almeida, com efeitos a 18 de Junho de 2009.
+Nos termos e para os efeitos do n.º 5, artigo 21.º do Decreto-Lei n.º75/2008 de 22 de Abril, dentro das competências que me são atribuídas, nomeio para o cargo de adjunta do Director da Escola Secundária com 3.º Ciclo do Ensino Básico de Gouveia a professora [nome], com efeitos a 18 de Junho de 2009.
 
 30 de Junho de 2009. - O Director, Armando José dos Santos Almeida.
 

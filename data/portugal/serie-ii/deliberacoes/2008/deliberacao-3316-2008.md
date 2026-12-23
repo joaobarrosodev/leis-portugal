@@ -4,7 +4,7 @@ id: pt:dre:2281604:por
 title: Deliberação n.º 3316/2008
 short_title: null
 summary: Autorizada a nomeação por tempo indeterminado, precedendo concurso de acesso limitado para técnico superior de 1.ª
-  classe de serviço social, a Mariana Paula Silveira Monteiro Leão
+  classe de serviço social, a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por deliberação, de 25 de Novembro de 2008, do Conselho de Administração da Unidade Local de Saúde do Norte Alentejano, EPE, foi autorizada a nomeação por tempo indeterminado, precedendo concurso interno de acesso limitado, para a categoria de Técnico Superior de 1.ª classe de Serviço Social, à funcionária a seguir indicada, para o local de trabalho onde o mesmo se encontra colocado, do quadro residual, do Hospital de Santa Luzia de Elvas, conforme n.º 5 do artigo 13.º do [Decreto-Lei n.º 50-B/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-b-2007-470072), de 28 de Fevereiro:
 
-Mariana Paula Silveira Monteiro Leão
+[nome]
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Tendo-se detetado um lapso no [Despacho n.º 8405/2022](https://diariodarepublic
 
 Onde se lê:
 
-«Doutor José Manuel Gonçalves Marques, Investigador Coordenador do Departamento de Engenharia e Ciências Nucleares do Instituto Superior Técnico da Universidade de Lisboa;»
+«Doutor [nome], Investigador Coordenador do Departamento de Engenharia e Ciências Nucleares do Instituto Superior Técnico da Universidade de Lisboa;»
 
 deve ler-se:
 
-«Doutor José Joaquim Gonçalves Marques, Investigador Coordenador do Departamento de Engenharia e Ciências Nucleares do Instituto Superior Técnico da Universidade de Lisboa;»
+«Doutor [nome], Investigador Coordenador do Departamento de Engenharia e Ciências Nucleares do Instituto Superior Técnico da Universidade de Lisboa;»
 
 19 de julho de 2022. - O Reitor, Luís Manuel dos Anjos Ferreira.
 

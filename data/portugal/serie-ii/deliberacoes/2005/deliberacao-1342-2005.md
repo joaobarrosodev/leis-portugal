@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1342/2005
 
-Deliberação n.º 1342/2005. - Por deliberação de 28 de Julho de 2005, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) do medicamento Dolacen, solução injectável a 75 mg/2 ml, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 2940492 e 4562294, cujo titular é a LABESFAL - Laboratórios Almiro, S. A.
+Deliberação n.º 1342/2005. - Por deliberação de 28 de Julho de 2005, o conselho de administração do INFARMED anulou o registo existente no INFARMED da autorização de introdução no mercado (AIM) do medicamento Dolacen, solução injectável a 75 mg/2 ml, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os [número] e [número], cujo titular é a LABESFAL - [nome], S. A.
 
 No entanto, a referida deliberação revelou-se incorrecta uma vez que a firma não pretendia revogar o medicamento acima mencionado.
 
-Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a deliberação relativa à revogação dos medicamentos Dolacen, supositórios a 25 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com o registo n.º 2940294, Dolacen, supositórios a 100 mg, concedida em 26 de Maio de 1999, consusbtanciada na autorização com o registo n.º 29403932, Dolacen, solução injectável a 75 mg/2 ml, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 2940492 e 4562294 e Dolacen, comprimidos gastroresistentes a 50 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 2940096, 2940195, 4562096 e 4562195, cujo titular é a LABESFAL - Laboratórios Almiro, S. A., presente na acta n.º 49/CA/2005, de 28 de Julho.
+Ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a deliberação relativa à revogação dos medicamentos Dolacen, supositórios a 25 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com o registo n.º 2940294, Dolacen, supositórios a 100 mg, concedida em 26 de Maio de 1999, consusbtanciada na autorização com o registo n.º 29403932, Dolacen, solução injectável a 75 mg/2 ml, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os 2940492 e 4562294 e Dolacen, comprimidos gastroresistentes a 50 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com os registos n.os [número], [número], [número] e [número], cujo titular é a LABESFAL - [nome], S. A., presente na acta n.º 49/CA/2005, de 28 de Julho.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

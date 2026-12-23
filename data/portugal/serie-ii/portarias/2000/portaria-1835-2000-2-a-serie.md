@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Quadro de oficiais ADMAER:
 
 Tenente:
 
-ALF ADMAER (119361-K) Sónia Maria Estêvão Pires dos Santos - AFA.
+ALF ADMAER ([número]) [nome] - AFA.
 
-ALF ADMAER (119366-L) Josefa Duarte - BA6.
+ALF ADMAER ([número]) [nome] - BA6.
 
-ALF ADMAER (119772-L) Pedro Dinis Capinha Maio - COFA.
+ALF ADMAER ([número]) [nome] - COFA.
 
-ALF ADMAER (099750-B) Gonçalo Rodrigo Pinto Cardoso - CTA.
+ALF ADMAER ([número]) [nome] - CTA.
 
-ALF ADMAER (119779-H) Hugo Manuel Teodósio Pinto Pereira - SA-CLAFA.
+ALF ADMAER ([número]) [nome] - SA-CLAFA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2000. São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

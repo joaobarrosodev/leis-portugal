@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 771/2002 (2.ª série)
 
-Edital n.º 771/2002 (2.ª série). - O Doutor Armindo Ribeiro Luís, juiz desembargador Presidente do Tribunal da Relação de Évora e da Comissão de Elaboração da Lista de Gestores e Liquidatários Judiciais do Distrito Judicial de Évora, a que alude o n.º 1 do artigo 6.º do [Decreto-Lei n.º 254/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1993-389638), de 15 de Julho, faz saber que pela Comissão foi fixada a data limite de 30 de Setembro do ano em curso para a recepção dos requerimentos, a formular nos termos dos artigos 2.º, n.º 2, e 8.º do Decreto-Lei 254/93, de 15 de Julho, para a candidatura a gestores e liquidatários judiciais do distrito judicial de Évora para o ano 2003, com vista à actualização da lista actualmente em vigor e que foi publicada no Diário da República, 2.ª série, n.º 69, de 22 de Março findo, bem como para ser formulado o pedido de renovação, por mais cinco anos, dos gestores e liquidatários judiciais inscritos para o ano 1998, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma.
+Edital n.º 771/2002 (2.ª série). - O Doutor [nome], juiz desembargador Presidente do Tribunal da Relação de Évora e da Comissão de Elaboração da Lista de Gestores e Liquidatários Judiciais do Distrito Judicial de Évora, a que alude o n.º 1 do artigo 6.º do [Decreto-Lei n.º 254/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1993-389638), de 15 de Julho, faz saber que pela Comissão foi fixada a data limite de 30 de Setembro do ano em curso para a recepção dos requerimentos, a formular nos termos dos artigos 2.º, n.º 2, e 8.º do Decreto-Lei 254/93, de 15 de Julho, para a candidatura a gestores e liquidatários judiciais do distrito judicial de Évora para o ano 2003, com vista à actualização da lista actualmente em vigor e que foi publicada no Diário da República, 2.ª série, n.º 69, de 22 de Março findo, bem como para ser formulado o pedido de renovação, por mais cinco anos, dos gestores e liquidatários judiciais inscritos para o ano 1998, conforme o previsto no n.º 1 do artigo 3.º do mesmo diploma.
 
 Mais faz saber que os requerimentos para inscrição ou renovação de candidaturas devem, para além de mais, ser acompanhados de declaração, feita sob compromisso de honra dos interessados, comprovativa de que não requereram a sua inscrição nem constam de qualquer lista de gestores ou liquidatários judiciais de outro distrito judicial, conforme exigência do artigo 8.º, n.º 2, do [Decreto-Lei n.º 254/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1993-389638), de 15 de Julho.
 

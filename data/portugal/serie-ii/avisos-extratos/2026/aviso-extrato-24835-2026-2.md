@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Aviso (extrato) n.º 24835/2026/2
 
-Em cumprimento do disposto do artigo 11.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, na sua redação atual, torna-se público que, por despacho da Senhora Subdiretora para a Investigação da NOVA FCSH, Doutora Sónia Vespeira de Almeida, de 1 de outubro de 2026, prolatado no uso de competência subdelegada, foi autorizada a abertura, pelo prazo de 10 dias úteis, a contar do dia útil imediato ao da presente publicação, de um procedimento concursal de seleção internacional para contratação de 1 (um/a) Investigador/a Doutorado/a, através de contrato de trabalho a termo resolutivo incerto, na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, para o exercício de atividades de investigação científica no âmbito do projeto PETROSINES - A Global Microhistory of the Sines Area Project (1971-1999), através do Instituto de História Contemporânea da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, financiado pela Fundação para a Ciência e Tecnologia através de fundos nacionais (2023.17817.ICDT).
+Em cumprimento do disposto do artigo 11.º do [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, na sua redação atual, torna-se público que, por despacho da Senhora Subdiretora para a Investigação da NOVA FCSH, Doutora [nome], de 1 de outubro de 2026, prolatado no uso de competência subdelegada, foi autorizada a abertura, pelo prazo de 10 dias úteis, a contar do dia útil imediato ao da presente publicação, de um procedimento concursal de seleção internacional para contratação de 1 (um/a) Investigador/a Doutorado/a, através de contrato de trabalho a termo resolutivo incerto, na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, para o exercício de atividades de investigação científica no âmbito do projeto PETROSINES - A Global Microhistory of the Sines Area Project (1971-1999), através do Instituto de História Contemporânea da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, financiado pela Fundação para a Ciência e Tecnologia através de fundos nacionais (2023.17817.ICDT).
 
 O aviso integral deste procedimento estará disponível no sítio eletrónico da Faculdade de Ciências Sociais e Humanas: https://www.fcsh.unl.pt/faculdade/concursos_para_investigadores/, na Bolsa de Emprego Público e, no sítio eletrónico da FCT: https://www.euraxess.pt/.
 

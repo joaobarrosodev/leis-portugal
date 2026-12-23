@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Fábrica da Igreja Paroquial da Paróquia de Nossa Senhora do Bom Sucesso de Cacilhas, pessoa colectiva n.º 501402012, do prédio sito na Rua de Trindade Coelho, inscrito na matriz predial urbana da freguesia de Cacilhas sob o artigo 621, descrito na 1.ª Conservatória do Registo Predial de Almada na ficha n.º 00441/130599-Cacilhas e registado a favor do Estado pela inscrição G-2.
+1.º Autorizar, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Fábrica da Igreja Paroquial da Paróquia de Nossa Senhora do Bom Sucesso de Cacilhas, pessoa colectiva n.º 501402012, do prédio sito na Rua de Trindade Coelho, inscrito na matriz predial urbana da freguesia de Cacilhas sob o artigo [número], descrito na 1.ª Conservatória do Registo Predial de Almada na ficha n.º 00441/130599-Cacilhas e registado a favor do Estado pela inscrição G-2.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à instalação de um centro de dia, creche e jardim-de-infância.
 

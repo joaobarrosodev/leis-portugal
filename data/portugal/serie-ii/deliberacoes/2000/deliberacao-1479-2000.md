@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,4 +105,4 @@ Deliberação n.º 1479/2000. - Tendo presente o disposto no n.º 4 do artigo 6.
 
 3 - Autorizar o presidente do conselho administrativo a subdelegar, no todo ou em parte, noutros dirigentes ou funcionários responsáveis por unidades de serviços as competências e poderes delegados e subdelegados que se mostrem necessários ao eficaz funcionamento dos serviços, dentro dos limites desta deliberação.
 
-15 de Novembro de 2000. - O Conselho Administrativo: António José Nunes Ramos - Pedro Jesus da Silva de Pina Manique - Maria Cecília Ramalho Marreiros.
+15 de Novembro de 2000. - O Conselho Administrativo: [nome] - [nome] - [nome].

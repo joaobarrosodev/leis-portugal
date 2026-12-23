@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1572903:por
 title: Regulamento n.º 457/2013
 short_title: null
-summary: Alteração de Estatutos da Fundação Bienal de Arte de Cerveira, F. P.
+summary: Alteração de Estatutos da Fundação Bienal de Arte [nome], F. P.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +84,9 @@ validation:
 
 # Regulamento n.º 457/2013
 
-Fundação Bienal de Arte de Cerveira, F. P. - Alteração dos Estatutos
+Fundação Bienal de Arte [nome], F. P. - Alteração dos Estatutos
 
-Publica-se, no cumprimento do n.º 1 do artigo 60.º da Lei-Quadro das Fundações, Lei N.º 24/2012 de 9 de julho, a alteração dos Estatutos da Fundação Bienal de Arte de Cerveira, F.P., aprovada pela Assembleia Municipal de Vila Nova de Cerveira de 1 de novembro de 2013, que passa a ter a seguinte redação.
+Publica-se, no cumprimento do n.º 1 do artigo 60.º da Lei-Quadro das Fundações, Lei N.º 24/2012 de 9 de julho, a alteração dos Estatutos da Fundação Bienal de Arte [nome], F.P., aprovada pela Assembleia Municipal de Vila Nova de Cerveira de 1 de novembro de 2013, que passa a ter a seguinte redação.
 
 Estatutos
 
@@ -92,7 +94,7 @@ Estatutos
 
 ###### Artigo 1.º — Designação
 
-A Fundação adota a designação de Fundação da Bienal de Arte de Cerveira, F.P., assumindo-se como um tributo às Bienais Internacionais de Arte de Vila Nova de Cerveira, sendo adiante designada por Fundação.
+A Fundação adota a designação de Fundação da Bienal de Arte [nome], F.P., assumindo-se como um tributo às Bienais Internacionais de Arte de Vila Nova de Cerveira, sendo adiante designada por Fundação.
 
 ###### Artigo 2.º — Natureza
 
@@ -130,7 +132,7 @@ A Fundação tem duração ilimitada.
 
 ###### Artigo 4.º — Sede
 
-1 - A Fundação tem a sua sede na Avenida das Comunidades Portuguesas, 4920-275 Vila Nova de Cerveira, no edifício designado Fórum Cultural de Cerveira.
+1 - A Fundação tem a sua sede na Avenida das Comunidades Portuguesas, 4920-275 Vila Nova de Cerveira, no edifício designado Fórum Cultural [nome].
 
 2 - A Fundação poderá também desenvolver a sua ação em qualquer outra localidade e criar delegações onde for julgado necessário ou justificado.
 
@@ -144,7 +146,7 @@ b) A organização das Bienais Internacionais de Arte de Vila Nova de Cerveira;
 
 c) A gestão e conservação adequada do acervo das Bienais de Arte e da Fundação;
 
-d) A gestão e promoção das Indústrias Criativas Bienal de Cerveira;
+d) A gestão e promoção das Indústrias Criativas Bienal [nome];
 
 e) Promover a difusão das artes contemporâneas, com uma programação anual, que inclua ações que contribuam de forma inovadora para o desenvolvimento regional e transfronteiriço;
 
@@ -180,17 +182,17 @@ O património da fundação é constituído:
 
 3 - Pelas obras de arte doadas:
 
-a) Pelos artistas: Henrique Silva, Pintor
+a) Pelos artistas: [nome], Pintor
 
-José Rodrigues, Escultor
+[nome], Escultor
 
-b) Pelo acervo de obras de arte constante da lista anexa, do Pintor Jaime Isidoro, já falecido, doado pela Daniel Isidoro, Unipessoal, Lda., a título póstumo das obras de Jaime Isidoro, Pintor.
+b) Pelo acervo de obras de arte constante da lista anexa, do [nome], já falecido, doado pela [nome], Unipessoal, Lda., a título póstumo das obras de [nome], Pintor.
 
 4 - Pela quantia de (euro) 260.000,00 (duzentos e sessenta mil euros) depositada em conta de depósito bancário titulada em nome da Fundação e aberta na Caixa de Crédito Agrícola do Noroeste, CRL, a qual fica a constituir o património financeiro inicial da Fundação, de acordo com as contribuições concedidas por:
 
 a) Município de Vila Nova de Cerveira, no montante de duzentos e trinta e sete mil euros, depositada em conta de depósito bancário titulada em nome da Fundação.
 
-b) DST - Domingos da Silva Teixeira, SA, no montante de quinze mil euros depositada em conta de depósito bancário titulada em nome da Fundação.
+b) DST - [nome], SA, no montante de quinze mil euros depositada em conta de depósito bancário titulada em nome da Fundação.
 
 c) Caixa de Crédito Agrícola Mútuo do Noroeste, CRL, no montante de cinco mil euros depositada em conta de depósito bancário titulada em nome da Fundação.
 
@@ -378,7 +380,7 @@ Município de Vila Nova de Cerveira
 
 Projeto, Núcleo de Desenvolvimento Cultural
 
-DST - Domingos da Silva Teixeira, SA
+DST - [nome], SA
 
 Caixa de Crédito Agrícola Mútuo do Noroeste, CRL
 
@@ -388,11 +390,11 @@ Fundação Convento da Orada/Escola Superior Gallaecia
 
 COOPETAPE-Cooperativa de Ensino, crl /ETAP Vale do Minho
 
-Daniel Isidoro, Unipessoal, Lda.
+[nome], Unipessoal, Lda.
 
-Henrique Silva, Pintor
+[nome], Pintor
 
-José Rodrigues, Escultor
+[nome], Escultor
 
 2 - Cada pessoa coletiva que tenha a qualidade de membro do Conselho de Fundadores designará um representante, com carácter estável, a represente no órgão, devendo a identidade da mesma ser previamente comunicada à Fundação.
 

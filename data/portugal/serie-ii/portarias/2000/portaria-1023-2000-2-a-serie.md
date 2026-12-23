@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,27 +95,27 @@ validation:
 
 Portaria n.º 1023/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 9 de Maio de 1999, nos termos dos artigos 395.º e 396.º , n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF SP SECRETARIADO RC (21572192) António Luís Carneiro Arcipreste.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (22801091) João Paulo Pinto Ribeiro.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (32173392) José Garcês da Cunha.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (14937591) Juan Carlos Pereira Gomes.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (03638994) Marco Aurélio Simão Feio Sequeira.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (10031991) Miguel Pratas Masqueiro.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (11280894) Nuno Filipe Batista Imperial.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (21190992) Paulo César Gama Gomes.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (14080993) Ricardo Vladymir Lomeno Pinheiro de Sousa y A. C. B. das Vinhas.
+[nome] ([número]) [nome].
 
-ALF SP SECRETARIADO RC (16661894) Romeu Dinis Coutinho de Araújo.
+[nome] ([número]) [nome].
 
-ALF AM ADM. FINANÇAS RC (09941093) Senhorinha de Lourdes Miranda Marques.
+ALF AM ADM. FINANÇAS RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

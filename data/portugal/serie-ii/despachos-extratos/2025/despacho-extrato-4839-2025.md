@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:915788449:por
 title: Despacho (extrato) n.º 4839/2025
 short_title: null
-summary: Autoriza o contrato com Margarida Joana Quaresma Tomás Pontes.
+summary: Autoriza o contrato com [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 4839/2025
 
-Por despacho do Presidente do Instituto Politécnico de Lisboa de 07.02.2025, foi autorizado a adenda ao contrato de trabalho em funções públicas a termo resolutivo certo, de Margarida Joana Quaresma Tomás Pontes, com a categoria de Professora Adjunta Convidada, para a Escola Superior de comunicação Social, em regime de tempo parcial a 50 % no período de 17.02.2025 a 02.10.2025, auferindo o vencimento correspondente ao índice 185, escalão 1 da tabela do pessoal docente do ensino superior politécnico.
+Por despacho do Presidente do Instituto Politécnico de Lisboa de 07.02.2025, foi autorizado a adenda ao contrato de trabalho em funções públicas a termo resolutivo certo, de [nome], com a categoria de Professora Adjunta Convidada, para a Escola Superior de comunicação Social, em regime de tempo parcial a 50 % no período de 17.02.2025 a 02.10.2025, auferindo o vencimento correspondente ao índice 185, escalão 1 da tabela do pessoal docente do ensino superior politécnico.
 
 01-04-2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

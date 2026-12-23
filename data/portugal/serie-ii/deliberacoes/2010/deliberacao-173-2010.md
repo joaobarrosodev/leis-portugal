@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1629683:por
 title: Deliberação n.º 173/2010
 short_title: null
-summary: Delegação de competências do conselho directivo do IGFSS, I. P., no licenciado Paulo Augusto Amaral Gomes
+summary: Delegação de competências do conselho directivo do IGFSS, I. P., no licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Considerando a vacatura do lugar de Director da Direcção de Gestão de Imóveis Norte do Departamento de Património Imobiliário do Instituto de Gestão Financeira da Segurança Social, I. P. bem como a necessidade de assegurar o regular funcionamento dos serviços, o Conselho Directivo do referido Instituto delibera, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo:
 
-1 - Delegar no licenciado Paulo Augusto Amaral Gomes, a competência para a prática dos seguintes actos:
+1 - Delegar no licenciado [nome], a competência para a prática dos seguintes actos:
 
 1.1 - Autorizar despesas com aquisições de bens e serviços decorrentes da actividade da respectiva unidade orgânica até ao montante de (euro) 500,00 (quinhentos euros), desde que não se trate de aquisições da competência do Departamento de Apoio Técnico, ou a sua urgência o justifique;
 
@@ -92,10 +94,10 @@ Considerando a vacatura do lugar de Director da Direcção de Gestão de Imóvei
 
 1.3 - Movimentar a conta bancária do IGFSS, IP referente à Direcção de Gestão de Imóveis Norte, assinando e endossando os respectivos cheques, sempre em conjunto com outro funcionário da Direcção com poderes delegados para o efeito.
 
-2 - Delegar nos licenciados Ricardo Eugénio Duarte Ferreira e António Eusébio Sequeira Saraiva a competência para, em conjunto com o licenciado Paulo Augusto Amaral Gomes, assinar e endossar cheques para movimento da conta bancária do IGFSS, IP referente à Direcção de Gestão de Imóveis Norte,
+2 - Delegar nos licenciados [nome] a competência para, em conjunto com o licenciado [nome], assinar e endossar cheques para movimento da conta bancária do IGFSS, IP referente à Direcção de Gestão de Imóveis Norte,
 
 3 - A presente delegação de competências produz efeitos a 4 de Janeiro de 2010 e vigora pelo período de vacatura do cargo de Director da Direcção de Gestão de Imóveis Norte do Departamento de Património Imobiliário do IGFSS, I. P.
 
-31 de Dezembro de 2009. - O Conselho Directivo: José Augusto Antunes Gaspar -Nelson da Silva Ferreira - Joaquina Maria Franco e Noémia Silva Goulart.
+31 de Dezembro de 2009. - O Conselho Directivo: [nome] -[nome] - [nome].
 
 202804539

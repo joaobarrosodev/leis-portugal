@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 Deliberação n.º 1618/2003 - AP. - Por deliberação de 11 de Setembro de 2003, do conselho de administração do Hospital do Conde do Bracial, ratificado por deliberação de 1 de Outubro de 2003, do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-João Miguel Lourenço Guerreiro, auxiliar de acção médica, contratado a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 29 de Setembro de 2003.
+[nome], auxiliar de acção médica, contratado a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 29 de Setembro de 2003.
 
-Luís Miguel Martins Vaz Freire, operário, contratado a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 29 de Setembro de 2003.
+[nome], operário, contratado a termo certo - autorizada a renovação do contrato, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de três meses, com início a 29 de Setembro de 2003.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

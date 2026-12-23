@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1132759804:por
 title: Deliberação n.º 684/2026
 short_title: null
-summary: Delegação de competência nos responsáveis pelos Projetos MIA Portugal e Gene T para a realização e pagamento de despesas
-  através de fundo de maneio constituído para 2026.
+summary: Delegação de competência nos responsáveis pelos Projetos [nome] T para a realização e pagamento de despesas através
+  de fundo de maneio constituído para 2026.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,8 +108,8 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 | (Em euros) |  |  |  |
 | --- | --- | --- | --- |
 | Unidade Orgânica \| Serviço \| Projeto ou Atividade | Responsável | Valor inicial | Valor anual |
-| MIA Portugal | Doutora Ana Sofia Paulo Varanda | 1 000 | 3 500 |
-| Gene T | Professor Doutor Luís Fernando Morgado Pereira de Almeida | 1 500 | 3 500 |
+| [nome] | Doutora [nome] | 1 000 | 3 500 |
+| Gene T | Professor Doutor [nome] | 1 500 | 3 500 |
 
 2 - Autorizar os/as responsáveis identificados/as no número anterior a realizar e pagar despesas através de fundo de maneio constituído, por conta das seguintes rubricas orçamentais:
 

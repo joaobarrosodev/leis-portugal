@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,23 +101,23 @@ validation:
 
 # Declaração de Retificação n.º 86/2023
 
-Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, publicado no Diário da República, 2.ª série, n.º 243, de 22 de dezembro de 2016, declara-se que o [Despacho (extrato) n.º 11298/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11298-2022-201313078), publicado no Diário da República, 2.ª série, n.º 183, parte C, de 21 de setembro de 2022, que revoga a autorização provisória do exercício da atividade correspondente ao caducado alvará n.º 417 e procede à revogação da carta de estanqueiro n.º 2837, de que é titular a sociedade Moura Silva & Filhos, S. A., saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica, devendo considerar-se todas as referências feitas no referido Despacho ao «alvará n.º 471», como efetuadas ao «alvará n.º 417».
+Ao abrigo do disposto nos n.os 2 e 3 do artigo 12.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 15/2016](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2016-105579672), de 21 de dezembro, publicado no Diário da República, 2.ª série, n.º 243, de 22 de dezembro de 2016, declara-se que o [Despacho (extrato) n.º 11298/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11298-2022-201313078), publicado no Diário da República, 2.ª série, n.º 183, parte C, de 21 de setembro de 2022, que revoga a autorização provisória do exercício da atividade correspondente ao caducado alvará n.º 417 e procede à revogação da carta de estanqueiro n.º 2837, de que é titular a sociedade [nome] & Filhos, S. A., saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica, devendo considerar-se todas as referências feitas no referido Despacho ao «alvará n.º 471», como efetuadas ao «alvará n.º 417».
 
 Assim, no sumário, onde se lê:
 
-«Revogação da autorização provisória de exercício da atividade correspondente ao caducado alvará n.º 471 e consequente revogação da carta de estanqueiro n.º 2837, de que é titular a sociedade Moura Silva & Filhos, S. A.»
+«Revogação da autorização provisória de exercício da atividade correspondente ao caducado alvará n.º 471 e consequente revogação da carta de estanqueiro n.º 2837, de que é titular a sociedade [nome] & Filhos, S. A.»
 
 deve ler-se:
 
-«Revogação da autorização provisória de exercício da atividade correspondente ao caducado alvará n.º 417 e consequente revogação da carta de estanqueiro n.º 2837, de que é titular a sociedade Moura Silva & Filhos, S. A.»
+«Revogação da autorização provisória de exercício da atividade correspondente ao caducado alvará n.º 417 e consequente revogação da carta de estanqueiro n.º 2837, de que é titular a sociedade [nome] & Filhos, S. A.»
 
 No primeiro parágrafo do despacho, onde se lê:
 
-«A empresa Moura Silva & Filhos, S. A. (doravante designada por empresa), é titular do alvará n.º 471 referente uma oficina pirotécnica, localizada no Alto de Simães, União de Freguesias de Fontarcada e Oliveira, concelho de Póvoa de Lanhoso, distrito de Braga.»
+«A empresa [nome] & Filhos, S. A. (doravante designada por empresa), é titular do alvará n.º 471 referente uma oficina pirotécnica, localizada no Alto de Simães, União de Freguesias de Fontarcada e Oliveira, concelho de Póvoa de Lanhoso, distrito de Braga.»
 
 deve ler-se:
 
-«A empresa Moura Silva & Filhos, S. A. (doravante designada por empresa), é titular do alvará n.º 417 referente uma oficina pirotécnica, localizada no Alto de Simães, União de Freguesias de Fontarcada e Oliveira, concelho de Póvoa de Lanhoso, distrito de Braga.»
+«A empresa [nome] & Filhos, S. A. (doravante designada por empresa), é titular do alvará n.º 417 referente uma oficina pirotécnica, localizada no Alto de Simães, União de Freguesias de Fontarcada e Oliveira, concelho de Póvoa de Lanhoso, distrito de Braga.»
 
 No terceiro parágrafo, onde se lê:
 
@@ -149,6 +151,6 @@ deve ler-se:
 
 «Nestes termos, fica vedado o exercício da atividade referente à oficina pirotécnica averbada em nome da empresa Moura, Silva & Filhos, S. A., que se encontrava licenciada pelo caducado alvará n.º 417.»
 
-25 de outubro de 2022. - O Diretor Nacional-Adjunto, Constantino José Mendes de Azevedo Ramos, Superintendente-Chefe.
+25 de outubro de 2022. - O Diretor Nacional-Adjunto, [nome], Superintendente-Chefe.
 
 316098308

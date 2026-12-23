@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 471/2000 (2.ª série)
 
-Edital n.º 471/2000 (2.ª série). - 1 - Armando José Pinheiro Marques, vice-presidente do Instituto Politécnico de Setúbal, no uso de delegação de competências (despacho n.º 15 456/99, publicado no Diário da República, 2.ª série, n.º 185, de 10 de Agosto de 1999), faz saber que, nos termos do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico ([Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho), se encontra aberto, pelo prazo de 30 dias úteis a partir da data de publicação do presente edital no Diário da República, concurso documental para o recrutamento de professor-adjunto para provimento de uma vaga existente no quadro de pessoal docente da Escola Superior de Educação do Instituto Politécnico de Setúbal, aprovado pela [Portaria n.º 4/97](https://diariodarepublica.pt/dr/detalhe/portaria/4-1997-300846), de 2 de Janeiro, para a área científica II - Desporto.
+Edital n.º 471/2000 (2.ª série). - 1 - [nome], vice-presidente do Instituto Politécnico de Setúbal, no uso de delegação de competências (despacho n.º 15 456/99, publicado no Diário da República, 2.ª série, n.º 185, de 10 de Agosto de 1999), faz saber que, nos termos do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico ([Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho), se encontra aberto, pelo prazo de 30 dias úteis a partir da data de publicação do presente edital no Diário da República, concurso documental para o recrutamento de professor-adjunto para provimento de uma vaga existente no quadro de pessoal docente da Escola Superior de Educação do Instituto Politécnico de Setúbal, aprovado pela [Portaria n.º 4/97](https://diariodarepublica.pt/dr/detalhe/portaria/4-1997-300846), de 2 de Janeiro, para a área científica II - Desporto.
 
 2 - Ao referido concurso são admitidos candidatos com o mestrado adequado, nos termos dos artigos 5.º, n.º 1, 7.º e 17.º do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico.
 

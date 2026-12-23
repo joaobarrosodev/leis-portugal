@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,39 +93,39 @@ Por despachos do vice-presidente do Instituto Politécnico de Setúbal, em regim
 
 De 25 de agosto de 2022:
 
-Bruno Miguel Machado Vasconcelos - autorizado, pelo período de 26/08/2022 a 25/08/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 25 % para 40 %, com a remuneração mensal de 441,74 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 26/08/2022 a 25/08/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 25 % para 40 %, com a remuneração mensal de 441,74 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 De 31 de agosto de 2022:
 
-José António Pereira Rousseau - autorizado, pelo período de 01/09/2022 a 30/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial de 40 % para 50 %, com a remuneração mensal de 1 021,52 (euro), correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/09/2022 a 30/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professor adjunto convidado, em regime de tempo parcial de 40 % para 50 %, com a remuneração mensal de 1 021,52 (euro), correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
-José Augusto Moreiras - autorizado, pelo período de 01/09/2022 a 28/02/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de acumulação a tempo parcial de 50 % para 30 %, com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
-
-De 30 de setembro de 2022:
-
-Ângelo Miguel do Nascimento Agostinho da Assunção Batista - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 50 % para 55 % com a remuneração mensal de 607,39 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
-
-António Luís Barreiros da Silva Braz - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 50 %, com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/09/2022 a 28/02/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de acumulação a tempo parcial de 50 % para 30 %, com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 De 30 de setembro de 2022:
 
-Isabel Alexandra Gamito Gomes Trindade - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial de 50 % para 30 % com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 50 % para 55 % com a remuneração mensal de 607,39 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
-Luís Inácio Guerreiro Domingos Sebastião - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 50 %, com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
-
-Maria de Fátima Ramalhinho Martins Fernandes - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial de 55 % para 50 %, com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
-
-Maria Manuela Canastreiro Dias Alves - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 30 % com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
-
-Marlene Alexandra Ferreira Mendes - autorizado, pelo período de 01/10/2022 a 30/09/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial de 30 % para 50 %, com a remuneração mensal de 1 021,52 (euro), correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
-
-Pedro Vieira Sales Pereira - autorizado, pelo período de 01/10/2022 a 30/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 30 % para 50 % com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 50 %, com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 De 30 de setembro de 2022:
 
-Pedro Miguel Elói de Jesus Pombo - autorizado, pelo período de 01/10/2022 a 30/09/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 45 % para 40 %, com a remuneração mensal de 441,74 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial de 50 % para 30 % com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
-Ricardo José Fernandes de Carvalho - autorizado, pelo período de 01/10/2022 a 30/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 30 %, com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+[nome] - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 50 %, com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+
+[nome] - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidada, em regime de tempo parcial de 55 % para 50 %, com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+
+[nome] - autorizado, pelo período de 01/10/2022 a 31/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 30 % com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+
+[nome] - autorizado, pelo período de 01/10/2022 a 30/09/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como professora adjunta convidada, em regime de tempo parcial de 30 % para 50 %, com a remuneração mensal de 1 021,52 (euro), correspondente ao escalão 1, índice 185, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+
+[nome] - autorizado, pelo período de 01/10/2022 a 30/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 30 % para 50 % com a remuneração mensal de 552,18 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+
+De 30 de setembro de 2022:
+
+[nome] - autorizado, pelo período de 01/10/2022 a 30/09/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 45 % para 40 %, com a remuneração mensal de 441,74 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
+
+[nome] - autorizado, pelo período de 01/10/2022 a 30/03/2023, a renovação e alteração do contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial de 55 % para 30 %, com a remuneração mensal de 331,31 (euro), correspondente ao escalão 1, índice 100, para exercer funções na Escola Superior de Ciências Empresariais deste Instituto Politécnico.
 
 23 de fevereiro de 2023. - A Administradora, Doutora Maria de Lurdes Cardina Pedro.
 

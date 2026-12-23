@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ b) Um técnico com experiência na realização de auditorias energéticas, atra
 
 a) Pelo menos, dois peritos qualificados, no âmbito do SCE, um deles obrigatoriamente de RSECE-Energia, cujas competências possibilitem a abrangência das três valências mencionadas na alínea a) do n.º 1 do presente artigo;
 
-b) Um técnico habilitado como Certified Measurement and Verification Professional (CMVP), no âmbito do International Performance Measurementand Verification Protocol (IPMVP);
+b) Um técnico habilitado como Certified Measurement and Verification Professional (CMVP), no âmbito do International Performance [nome] (IPMVP);
 
 c) Um técnico reconhecido no âmbito do SGCIE; e
 

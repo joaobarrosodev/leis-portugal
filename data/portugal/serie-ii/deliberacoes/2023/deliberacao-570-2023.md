@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ e) Direção de Sistemas de Informação II;
 
 f) Direção de Sistemas de Informação III.
 
-3 - Atribuir ao Vogal do Conselho de Administração, Luís Miguel dos Santos Ferreira, a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos:
+3 - Atribuir ao Vogal do Conselho de Administração, [nome], a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos:
 
 a) Direção de Auditoria, Prevenção da Fraude, Conformidade e Segurança da Informação;
 
@@ -120,7 +122,7 @@ c) Direção do Centro de Controlo e Monitorização do SNS;
 
 d) Direção de Sistemas de Informação I;
 
-4 - Atribuir ao Vogal do Conselho de Administração, Nuno Miguel Ramos da Costa, a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos:
+4 - Atribuir ao Vogal do Conselho de Administração, [nome], a gestão e acompanhamento das atividades, com a faculdade de delegar e subdelegar, das seguintes Direções, Unidades e Núcleos:
 
 a) Direção de Administração Geral;
 
@@ -152,7 +154,7 @@ c) Autorizar, em conjunto com um dos membros do Conselho de Administração, a a
 
 d) Autorizar, em conjunto com um dos membros do Conselho de Administração, o pagamento de despesa de montante superior a (euro) 350.000,00 (trezentos e cinquenta mil euros).
 
-7 - Sem prejuízo do disposto no n.º 2 do [Despacho n.º 3719/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3719-2023-210543477), publicado no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, delegar no Vogal do Conselho de Administração, Luís Miguel dos Santos Ferreira, com a faculdade de substabelecer, os poderes para:
+7 - Sem prejuízo do disposto no n.º 2 do [Despacho n.º 3719/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3719-2023-210543477), publicado no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, delegar no Vogal do Conselho de Administração, [nome], com a faculdade de substabelecer, os poderes para:
 
 a) Autorizar abertura de procedimentos e realização de despesa com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de (euro) 350.000,00 (trezentos e cinquenta mil euros) e praticar todos os atos subsequentes aos respetivos procedimentos de aquisição;
 
@@ -162,7 +164,7 @@ c) Autorizar, em conjunto com um dos membros do Conselho de Administração, a a
 
 d) Autorizar, em conjunto com um dos membros do Conselho de Administração, o pagamento de despesa de montante superior a (euro) 350.000,00 (trezentos e cinquenta mil euros).
 
-8 - Sem prejuízo do disposto no n.º 2 do [Despacho n.º 3719/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3719-2023-210543477), publicado no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, delegar no Vogal do Conselho de Administração, Nuno Miguel Ramos da Costa, com a faculdade de subdelegar, os poderes para:
+8 - Sem prejuízo do disposto no n.º 2 do [Despacho n.º 3719/2023](https://diariodarepublica.pt/dr/detalhe/despacho/3719-2023-210543477), publicado no Diário da República, 2.ª série, n.º 59, de 23 de março de 2023, delegar no Vogal do Conselho de Administração, [nome], com a faculdade de subdelegar, os poderes para:
 
 a) Autorizar abertura de procedimentos e realização de despesa com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao limite de (euro) 350.000,00 (trezentos e cinquenta mil euros) e praticar todos os atos subsequentes aos respetivos procedimentos de aquisição;
 

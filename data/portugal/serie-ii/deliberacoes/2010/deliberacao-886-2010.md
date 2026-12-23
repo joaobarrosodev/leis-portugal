@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:809936:por
 title: Deliberação n.º 886/2010
 short_title: null
-summary: Renovação da comissão de serviço da procuradora-geral adjunta, licenciada Maria José Capelo Rodrigues Morgado
+summary: Renovação da comissão de serviço da procuradora-geral adjunta, licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -71,10 +73,9 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3705968:por
-  label: Tornada pública a renovação, com efeitos a 17.04.2013, da comissão de serviço da Procuradora-Geral Adjunta Maria
-    José Capelo Rodrigues Morgado, como Diretora do Departamento de Investigação e Ação Penal de Lisboa, nomeada pela Delib
-    626/2007 de 09-abr, posteriormente renovada pelo presente diploma, pela DELIB-EXT.809/2013.27.03.2013.CSMP-MP, DR.IIS
-    [61] de 27.03.2013
+  label: Tornada pública a renovação, com efeitos a 17.04.2013, da comissão de serviço da [nome], como Diretora do Departamento
+    de Investigação e Ação Penal de Lisboa, nomeada pela Delib 626/2007 de 09-abr, posteriormente renovada pelo presente diploma,
+    pela DELIB-EXT.809/2013.27.03.2013.CSMP-MP, DR.IIS [61] de 27.03.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/deliberacao-extrato/809-2013-3705968
   date: '2013-03-27'
 article_structure:
@@ -97,7 +98,7 @@ Por deliberação do Conselho Superior do Ministério Público, de 30 de Abril d
 
 Renovada, por mais três anos, a comissão de serviço que vem exercendo, a seguinte Magistrada:
 
-Licenciada Maria José Capelo Rodrigues Morgado - Procuradora-Geral Adjunta a exercer funções de Directora do Departamento de Investigação e Acção Penal de Lisboa, com efeitos a partir de 17/04/2010. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciada [nome] - Procuradora-Geral Adjunta a exercer funções de Directora do Departamento de Investigação e Acção Penal de Lisboa, com efeitos a partir de 17/04/2010. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 Lisboa, 4 de Maio de 2010. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

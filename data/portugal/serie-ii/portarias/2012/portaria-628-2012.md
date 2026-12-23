@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2248113:por
 title: Portaria n.º 628/2012
 short_title: null
-summary: Passagem à situação de reforma do MGEN MED RES-QPfe 001439-H, Joaquim Augusto da Silveira Sérgio
+summary: Passagem à situação de reforma do MGEN MED RES-QPfe [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida mencionado passe à situação de reforma, nos termos da alínea a) do n.º 1 do artigo 159.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30 de agosto e pelo Decreto-Lei n.º 166/05, de 23 de setembro, tendo em consideração as disposições transitórias previstas no Artigo 3.º do último diploma e a norma interpretativa estatuída no artigo 2.º do Decreto-Lei n.º 239/06, de 22 de dezembro, e em conjugação com o n.º 10 do artigo 19.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro alterada pelo n.º 1 do artigo 20.º da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro:
 
-Quadro de Oficiais MED:
+Quadro de [nome]:
 
-MGEN MED RES-QPfe 001439-H, Joaquim Augusto da Silveira Sérgio - MOB.
+MGEN MED RES-QPfe [número], [nome] - MOB.
 
 Conta esta situação desde 15 de outubro de 2012.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 691/2005 - AP. - Por deliberação de 7 de Janeiro de 2005 do conselho de administração da Administração Regional de Saúde do Centro, ratificada pela mesma deliberação:
 
-Janete Fernanda Santos Ferreira, enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 20 de Janeiro de 2005, para o Centro de Saúde de Mira.
+[nome], enfermeira do nível 1 - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 20 de Janeiro de 2005, para o Centro de Saúde de Mira.
 
-Catarina Isabel Santos Almeida, motorista de ligeiros - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 10 de Janeiro de 2005, para o Centro de Saúde de Montemor-o-Velho.
+[nome], motorista de ligeiros - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 10 de Janeiro de 2005, para o Centro de Saúde de Montemor-o-Velho.
 
-Sara Margarida Almeida Soares, auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Janeiro de 2005, para o Centro de Saúde de Montemor-o-Velho.
+[nome], auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Janeiro de 2005, para o Centro de Saúde de Montemor-o-Velho.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

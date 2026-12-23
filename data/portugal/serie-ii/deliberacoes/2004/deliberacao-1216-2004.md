@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1216/2004
 
-Deliberação n.º 1216/2004. - Por deliberação do conselho de administração de 1 de Setembro de 2004 da Unidade Local de Saúde de Matosinhos, S. A., foi prorrogado, por mais seis meses, a partir de 1 de Outubro de 2004, o regime de horário acrescido concedido ao técnico especialista de anatomia patológica, citológica e tanatológica José Amaro Oliveira Frutuoso. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1216/2004. - Por deliberação do conselho de administração de 1 de Setembro de 2004 da Unidade Local de Saúde de Matosinhos, S. A., foi prorrogado, por mais seis meses, a partir de 1 de Outubro de 2004, o regime de horário acrescido concedido ao técnico especialista de anatomia patológica, citológica e tanatológica [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Setembro de 2004. - A Administradora, Célia Gouveia Rosa.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Por sua vez, os museus são instituições de caráter permanente, com ou sem pe
 
 Quanto aos municípios, estes comparticipam com o Estado na tarefa fundamental de proteger e valorizar o património cultural do povo português, prosseguido por todos como atribuição comum, ainda que diferenciada nas respetivas concretizações e sem prejuízo da discriminação das competências dos órgãos de cada tipo de entidade. Neste sentido são cometidos aos Municípios atribuições nos domínios do património, da cultura, da ciência e dos tempos livres, conforme dispõe o Artigo 23.º n.º 2 alíneas e) e f) do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação.
 
-Mais concretamente, no âmbito da proteção e valorização do património cultural, o Município de Almodôvar constituiu, no ano de 2011, uma Rede de Museus de Almodôvar, que à data incluía, designadamente, o Museu Severo Portela, e o Museu da Escrita do Sudoeste, tendo, entretanto, assumido a gestão do Museu Arqueológico e Etnográfico Manuel Vicente Guerreiro, por via de um Protocolo celebrado à data com a Casa da Cultura de Santa Clara-a-Nova, e mais recentemente, do Sítio Arqueológico das Mesas do Castelinho. Tem também vindo nos últimos anos a efetuar um investimento considerável, quer na reabilitação daqueles espaços museológicos, quer em outros espaços de interesse cultural no concelho, como é exemplo a reabilitação da Nora situada na Cerca da Presença.
+Mais concretamente, no âmbito da proteção e valorização do património cultural, o Município de Almodôvar constituiu, no ano de 2011, uma Rede de Museus de Almodôvar, que à data incluía, designadamente, o Museu [nome], e o Museu da Escrita do Sudoeste, tendo, entretanto, assumido a gestão do Museu Arqueológico e Etnográfico [nome], por via de um Protocolo celebrado à data com a Casa da Cultura de Santa Clara-a-Nova, e mais recentemente, do Sítio Arqueológico das Mesas do Castelinho. Tem também vindo nos últimos anos a efetuar um investimento considerável, quer na reabilitação daqueles espaços museológicos, quer em outros espaços de interesse cultural no concelho, como é exemplo a reabilitação da Nora situada na Cerca da Presença.
 
 O presente regulamento pretende, assim, uniformizar os procedimentos e funcionamento dos museus e espaços museológicos e arqueológicos existentes e futuros cuja gestão pertença ao Município de Almodôvar, sem prejuízo das especificidades de cada um daqueles espaços, os quais deverão ser dotados de normas de funcionamento específicas, adequadas à respetiva realidade, a aprovar pelo órgão executivo.
 

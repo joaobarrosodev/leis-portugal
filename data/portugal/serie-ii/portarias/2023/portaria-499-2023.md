@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ A Igreja da Misericórdia de Montemor-o-Novo, situada num eixo privilegiado da l
 
 Da igreja manuelina restam o pórtico, de 1539-1540, e a nave, com cobertura em abóbada artesoada, que hoje se conjuga com o cruzeiro e cabeceira barrocos, estilo que também domina a austera fachada. Destaca-se, no interior, o carácter festivo do conjunto ornamental, incluindo talha, imaginária, pintura mural e estuques, estes já executados no primeiro quartel do século xix.
 
-A Casa do Despacho, elemento fundamental do edifício, estabelecendo ligação com a biblioteca e arquivos, partilha da tipologia chã do exterior de todo o conjunto, sendo o seu recheio constituído por mobiliário barroco, de grande qualidade, e pinturas murais de José de Escobar.
+A Casa do Despacho, elemento fundamental do edifício, estabelecendo ligação com a biblioteca e arquivos, partilha da tipologia chã do exterior de todo o conjunto, sendo o seu recheio constituído por mobiliário barroco, de grande qualidade, e pinturas murais de [nome].
 
 A classificação da Igreja da Misericórdia de Montemor-o-Novo, sacristia, sala do despacho, arquivo e anexos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao carácter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico ou material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

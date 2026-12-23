@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1114/2001 (2.ª série). - Pela portaria n.º 221/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 37, de 13 de Fevereiro de 2001, foi autorizada a cessão a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, à Câmara Municipal do Montijo do imóvel do ex-Posto da Polícia de Viação e Trânsito, sito na Praça da República, Montijo, destinado ao funcionamento de um posto de informações turísticas, mediante o pagamento de uma compensação de 1 800 000$00.
 
-O município do Montijo pretende agora dar um fim diferente ao edifício objecto de cessão, não só porque o mesmo não se enquadra no projecto de remodelação da Praça da República como também pela circunstância de nesse local pretenderem colocar uma peça escultórica do mestre Lagoa Henriques, em substituição daquele Posto.
+O município do Montijo pretende agora dar um fim diferente ao edifício objecto de cessão, não só porque o mesmo não se enquadra no projecto de remodelação da Praça da República como também pela circunstância de nesse local pretenderem colocar uma peça escultórica do mestre [nome], em substituição daquele Posto.
 
 Assim:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -203,19 +205,19 @@ g) Cinco exemplares do plano de gestão para discutir na prova prática.
 
 24 - Composição e identificação do júri - O júri do presente procedimento de recrutamento tem a composição seguinte:
 
-Presidente: Professora Doutora Maria Cândida Faustino Gamito Fonseca, Assistente Graduada Sénior de Medicina Interna e Diretora de Serviço do Serviço de Medicina Interna do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+Presidente: Professora [nome], Assistente Graduada Sénior de Medicina Interna e Diretora de Serviço do Serviço de Medicina Interna do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
 Vogais Efetivos:
 
-Dr.ª Isabel Maria Lourenço Azevedo Madruga, Assistente Graduada Sénior de Medicina Interna do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+Dr.ª [nome], Assistente Graduada Sénior de Medicina Interna do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
-Dr. Francisco Gonçalves Silva, Assistente Graduado Sénior de Medicina Interna do Centro Hospitalar de Lisboa Ocidental, E. P. E.
+Dr. [nome], Assistente Graduado Sénior de Medicina Interna do Centro Hospitalar de Lisboa Ocidental, E. P. E.
 
 Vogais Suplentes:
 
-Dr.ª Maria Adelaide Belo Alves Parreira, Assistente Graduada Sénior de Medicina Interna da Unidade de Saúde Local do Litoral Alentejano, E. P. E.
+Dr.ª [nome], Assistente Graduada Sénior de Medicina Interna da Unidade de Saúde Local do Litoral Alentejano, E. P. E.
 
-Dr. Vitor Paixão Dias, Assistente Graduado Sénior de Medicina Interna do Centro Hospitalar Vila Nova de Gaia, E. P. E.
+Dr. [nome], Assistente Graduado Sénior de Medicina Interna do Centro Hospitalar Vila Nova de Gaia, E. P. E.
 
 25 - O primeiro vogal efetivo substitui o presidente nas suas faltas e impedimentos.
 

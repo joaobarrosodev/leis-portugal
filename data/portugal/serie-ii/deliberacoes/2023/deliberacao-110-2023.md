@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Assim, ao abrigo do disposto no n.º 1 do artigo 4.º do Regulamento da CATS, ap
 
 1 - São designados membros da Comissão Executiva da Comissão de Avaliação das Tecnologias de Saúde (CATS), os seguintes membros da CATS:
 
-a) Como Presidente e Vice-presidentes da Comissão Executiva respetivamente o Presidente da CATS Dr. José Manuel e Silva Vinhas Pereira, e os seus Vice-presidentes, Prof. Doutor Julian Alejandro Perelman e o Dr. António Paulo do Nascimento de Melo Gouveia;
+a) Como Presidente e Vice-presidentes da Comissão Executiva respetivamente o Presidente da CATS Dr. [nome], e os seus Vice-presidentes, Prof. [nome] e o Dr. [nome];
 
-b) Como Vogais da Comissão Executiva a Dr.ª Catarina Viegas Dias Munhá Fernandes, a Prof.ª Doutora Diana de Aguiar Dias de Sousa Cardoso, a Dr.ª Patrocínia Maria Pinto de Castro e Rocha, o Dr. Pedro Rafael Saramago Gonçalves e a Dr.ª Sofia de Figueiredo Jorge Cid Torres.
+b) Como Vogais da Comissão Executiva a Dr.ª [nome], a Prof.ª [nome], a Dr.ª [nome], o Dr. [nome] e a Dr.ª [nome].
 
 2 - A presente Deliberação produz efeitos a partir de 4 de janeiro de 2023.
 

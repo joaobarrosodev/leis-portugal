@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 Nos termos no n.º 3 do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21-03, alterado pelo [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16-06, e tendo sido aprovado pelo Senhor Presidente do ISAVE - Instituto Superior de Saúde o Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Ensino Superior dos Maiores de 23 Anos, vem a SINTDEI - Sociedade Internacional de Desenvolvimento, Ensino e Investigação, Lda., entidade instituidora do ISAVE - Instituto Superior de Saúde, proceder à respetiva publicação, para vigorar a partir do ano letivo de 2022-2023 inclusive, substituindo o regulamento n.º 447/2013.
 
-30 de junho de 2022 - O Gerente da SINTDEI, Fausto José Robalo Amaro.
+30 de junho de 2022 - O Gerente da SINTDEI, [nome].
 
 Regulamento das Provas especialmente Adequadas Destinadas a Avaliar a Capacidade para a Frequência do Ensino Superior dos Maiores de 23 Anos
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 4/2000 - AP. - Por deliberação do conselho de administraç�
 
 Nomeados assistentes administrativos principais, por urgente conveniência de serviço, com efeitos a 21 de Outubro de 1999, os seguintes funcionários:
 
-Albina Conceição Carvalho Santos Fonseca - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Alzira Maria Alves de Sousa - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Ana Maria Borges de Sousa - escalão 2, índice 225.
+[nome] - escalão 2, índice 225.
 
-Anabela Meneses e Silva Braga - escalão, 2 índice 225.
+[nome] - escalão, 2 índice 225.
 
-Deolinda Maria Azevedo Ribeiro Ferreira - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Ema Pereira Lopes Ramos - escalão 2, índice 225.
+[nome] - escalão 2, índice 225.
 
-Luís Manuel Noura Grabulho - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Maria Almerinda da Silva Correia Barbosa - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Maria Amália Celeste Gomes - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Maria da Conceição Fonseca Costa - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Maria Luísa Penela Lopes Ribeiro - escalão 2, índice 225.
+[nome] - escalão 2, índice 225.
 
-Maria Teresa Quelhas Costa - escalão 2, índice 225.
+[nome] - escalão 2, índice 225.
 
-Paulo Alexandre Santos Azevedo - escalão 3, índice 235.
+[nome] - escalão 3, índice 235.
 
-Susana Maria Nunes Gonçalves - escalão 3, índice 235. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome] - escalão 3, índice 235. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 18 de Novembro de 1999. - O Director, António Joaquim
 
-Sousa e Silva.
+[nome].

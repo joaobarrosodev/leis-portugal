@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Almada do imóvel denominado "Casa de Reclusão Militar da Trafaria - PM11/Almada", sito na freguesia da Trafaria, concelho de Almada, que se encontra inscrito na matriz predial sob o artigo 348 da mesma freguesia, e registado na Conservatória do Registo Predial, a favor do Estado, com a descrição n.º 00533/120399, e a inscrição G-1.
+1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município de Almada do imóvel denominado "Casa de Reclusão Militar da Trafaria - PM11/Almada", sito na freguesia da Trafaria, concelho de Almada, que se encontra inscrito na matriz predial sob o artigo [número] da mesma freguesia, e registado na Conservatória do Registo Predial, a favor do Estado, com a descrição n.º 00533/120399, e a inscrição G-1.
 
 2 - Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à instalação de um centro de formação na área da hotelaria/restauração.
 

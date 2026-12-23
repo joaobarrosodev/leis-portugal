@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 445/2002 - AP. - Por deliberação do conselho de administração de 10 de Janeiro de 2002:
 
-Jorge Manuel Baptista de Sousa, homologada a acta de comissão de avaliação curricular, com informação favorável à sua progressão à categoria de assistente graduado de cirurgia geral, nos termos do disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), aplicável à carreira médica hospitalar por força do artigo 30.º daquele mesmo diploma, com efeitos a 19 de Julho de 2001. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome], homologada a acta de comissão de avaliação curricular, com informação favorável à sua progressão à categoria de assistente graduado de cirurgia geral, nos termos do disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), aplicável à carreira médica hospitalar por força do artigo 30.º daquele mesmo diploma, com efeitos a 19 de Julho de 2001. (Não está sujeita à fiscalização prévia do Tribunal de Contas, de acordo com o disposto no artigo 46.º, n.º 1, conjugado com o artigo 114.º, n.º 1, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 18 de Janeiro de 2002. - O Administrador Hospitalar, Fernando Neto.

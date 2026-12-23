@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1350100:por
 title: Deliberação (extracto) n.º 2617/2009
 short_title: null
-summary: Celebração de contrato em funções públicas com Maria Isabel Costa
+summary: Celebração de contrato em funções públicas com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extracto
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação (extracto) n.º 2617/2009
 
-Em 02/09/2009, o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E. deliberou, na sequência de concurso interno condicionado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com a Dr.ª Maria Isabel do Nascimento Saraiva da Costa, como assistente graduado sénior de hematologia clínica, da carreira médica hospitalar, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com efeitos reportados a 18 de Maio de 2009.
+Em 02/09/2009, o Conselho de Administração do Centro Hospitalar de Lisboa Central, E. P. E. deliberou, na sequência de concurso interno condicionado, celebrar contrato de trabalho em funções públicas, por tempo indeterminado, com a Dr.ª [nome], como assistente graduado sénior de hematologia clínica, da carreira médica hospitalar, ao abrigo do disposto na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com efeitos reportados a 18 de Maio de 2009.
 
 10 de Setembro de 2009. - A Directora da Área Administrativa de Recursos Humanos, Teresa Alvim.
 

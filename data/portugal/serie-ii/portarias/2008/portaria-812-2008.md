@@ -4,7 +4,7 @@ id: pt:dre:1533047:por
 title: Portaria n.º 812/2008
 short_title: null
 summary: Constituição da comissão de delimitação do processo de delimitação do domínio público marítimo com o prédio sito
-  na Rua de Alves Crespo, 9 e 11, na vila e freguesia de Ericeira, concelho de Mafra
+  na Rua [morada] e 11, na vila e freguesia de Ericeira, concelho de Mafra
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ validation:
 
 # Portaria n.º 812/2008
 
-De acordo com o artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de Outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro. Encontra-se pendente o processo de delimitação do domínio público marítimo com o prédio sito na Rua de Alves Crespo, 9 e 11, na vila e freguesia de Ericeira, concelho de Mafra, que corre os seus termos sob o n.º 4311/96, tendo já sido proferido o parecer prévio da comissão do domínio público marítimo, pelo que importa proceder à nomeação da correspondente comissão de delimitação. Assim, nos termos e para os efeitos do disposto no artigo 17.º, n.º 2, da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro, no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, e no artigo 10.º, n.º 2, do [Decreto-Lei n.º 468/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1971-631400), de 5 de Novembro, manda o Governo, pelo Ministro da Defesa Nacional e pelo Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional:
+De acordo com o artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, os processos de delimitação do domínio público hídrico pendentes em 27 de Outubro de 2007 são apreciados ao abrigo e nos termos das normas procedimentais aplicáveis à data do seu início, sem prejuízo do disposto na [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro. Encontra-se pendente o processo de delimitação do domínio público marítimo com o prédio sito na Rua [morada] e 11, na vila e freguesia de Ericeira, concelho de Mafra, que corre os seus termos sob o n.º 4311/96, tendo já sido proferido o parecer prévio da comissão do domínio público marítimo, pelo que importa proceder à nomeação da correspondente comissão de delimitação. Assim, nos termos e para os efeitos do disposto no artigo 17.º, n.º 2, da [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), de 15 de Novembro, no artigo 12.º do [Decreto-Lei n.º 353/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-2007-628870), de 26 de Outubro, e no artigo 10.º, n.º 2, do [Decreto-Lei n.º 468/71](https://diariodarepublica.pt/dr/detalhe/decreto-lei/468-1971-631400), de 5 de Novembro, manda o Governo, pelo Ministro da Defesa Nacional e pelo Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional:
 
-1 - É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo com o prédio sito na Rua de Alves Crespo, 9 e 11, na vila e freguesia de Ericeira, concelho de Mafra, que corre os seus termos sob o n.º 4311/96, com a seguinte composição:
+1 - É constituída a comissão de delimitação do processo de delimitação do domínio público marítimo com o prédio sito na Rua [morada] e 11, na vila e freguesia de Ericeira, concelho de Mafra, que corre os seus termos sob o n.º 4311/96, com a seguinte composição:
 
 a) Um representante do Instituto da Água, que preside;
 

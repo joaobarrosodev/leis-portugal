@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2592164:por
 title: Deliberação n.º 2527/2008
 short_title: null
-summary: Passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas de Tiago da Costa Godinho
+summary: Passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 17 de Junho de 2008:
 
-Tiago da Costa Godinho, chefe de serviço de otorrinolaringologia da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de dedicação exclusiva de 42 horas semanais, com efeitos a partir de 1 de Setembro de 2008.
+[nome], chefe de serviço de otorrinolaringologia da carreira médica hospitalar deste Hospital - autorizada a passagem ao regime de dedicação exclusiva de 42 horas semanais, com efeitos a partir de 1 de Setembro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

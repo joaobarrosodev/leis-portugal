@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,191 +123,191 @@ deve ler-se:
 
 "b) Da Autoridade Nacional de Emergência e Proteção Civil:
 
-Mário Silvestre;
+[nome];
 
-João José Penteado Barroso Vaz;
+[nome];
 
-Pedro Miguel Santos Morais Teixeira de Carvalho;
+[nome];
 
-Bruno João Antunes Taborda Gil Rito;
+[nome];
 
-Pedro Miguel Antunes Caldeira;
+[nome];
 
-Hugo Miguel Heitor Raposo;
+[nome];
 
-António Aurélio Azevedo Justino;
+[nome];
 
-Vasco Miguel Salgueiro Cabo;
+[nome];
 
-João Luís Gonçalves dos Santos;
+[nome];
 
-Hugo Miguel Farropas Dias;
+[nome];
 
-João Pedro Batista de Sousa;
+[nome];
 
-José Rui Teixeira Gonçalves Ribeiro;
+[nome];
 
-António Belarmino Tavares Ferreira;
+[nome];
 
-José Filipe de Almeida Alexandre;
+[nome];
 
-Sérgio Manuel Mendes de Castro;
+[nome];
 
-Francisco José Simões Gaspar Leitão;
+[nome];
 
-Ramiro Mateus Mendes;
+[nome];
 
-Nuno Miguel Pereira Marques;
+[nome];
 
-Diogo Nunes Fernandes;
+[nome];
 
-João Gonçalo Marques Alves;
+[nome];
 
-Francisco José de Araújo Abreu Branco;
+[nome];
 
-Gonçalo Miguel Lopes Godinho;
+[nome];
 
-Luís Miguel Baguinho Paixão;
+[nome];
 
-João Nunes Soares Manços;
+[nome];
 
-Pedro Manuel Salgueiro Franco Carita;
+[nome];
 
-Nilton César Lopes;
+[nome];
 
-Gabriel Ferreira Rodrigues;
+[nome];
 
-Nuno Miguel Carvalho de Queiroz;
+[nome];
 
-Pedro Miguel Novo Reis Oliveira;
+[nome];
 
-Victor Manuel Ventura Correia Domingos;
+[nome];
 
-Sérgio Gabriel da Silva Sol;
+[nome];
 
-Carlos Manuel Massa Vaz;
+[nome];
 
-João Daniel Farias Joaquim;
+[nome];
 
-Gonçalo dos Santos Ferreira Marques;
+[nome];
 
-João Filipe Lamelas Pestana Baptista Diniz;
+[nome];
 
-Paulo Miguel Curião Trindade;
+[nome];
 
-Marcelo Custódio Salgado Catalão;
+[nome];
 
-Ricardo José Achando da Costa;
+[nome];
 
-Sérgio do Rosário Domingues;
+[nome];
 
-João Carlos Fonseca Nunes;
+[nome];
 
-Henrique Marques Garcia;
+[nome];
 
-Hélder Manuel Neto Branco;
+[nome];
 
-Pedro Miguel Mendes Cordeiro;
+[nome];
 
-Francisco Manuel Oca Clérigo;
+[nome];
 
-Bruno Miguel Agostinho Azenha;"
+[nome];"
 
 deve ler-se:
 
 "b) Da Autoridade Nacional de Emergência e Proteção Civil:
 
-Mário Jorge Henriques Silvestre;
+[nome];
 
-João José Penteado Barroso Vaz;
+[nome];
 
-Pedro Miguel Santos Morais Teixeira de Carvalho;
+[nome];
 
-Bruno João Antunes Taborda Gil Rito;
+[nome];
 
-Pedro Miguel Antunes Caldeira;
+[nome];
 
-Hugo Miguel Heitor Raposo;
+[nome];
 
-Pedro Miguel Nunes Mendes;
+[nome];
 
-Pedro Miguel Rocha Figueiredo;
+[nome];
 
-Vasco Miguel Salgueiro Cabo;
+[nome];
 
-Gabriel Ferreira Rodrigues;
+[nome];
 
-Gonçalo Miguel Lopes Godinho;
+[nome];
 
-Hugo Miguel Farropas Dias;
+[nome];
 
-João Pedro Batista de Sousa;
+[nome];
 
-António Belarmino Tavares Ferreira;
+[nome];
 
-Hélder Manuel Neto Branco;
+[nome];
 
-João Filipe Lamelas Pestana Baptista Diniz;
+[nome];
 
-José Rui Teixeira Gonçalves Ribeiro;
+[nome];
 
-Nuno Miguel Carvalho de Queiroz;
+[nome];
 
-Paulo Miguel Curião Trindade;
+[nome];
 
-Pedro Miguel Rodrigues Machado;
+[nome];
 
-Bruno Miguel Agostinho Azenha;
+[nome];
 
-Carlos Manuel Massa Vaz;
+[nome];
 
-Diogo Nunes Fernandes;
+[nome];
 
-Francisco José de Araújo Abreu Branco;
+[nome];
 
-Francisco José Simões Gaspar Leitão;
+[nome];
 
-Francisco Manuel Oca Clérigo;
+[nome];
 
-Gonçalo dos Santos Ferreira Marques;
+[nome];
 
-Henrique Marques Garcia;
+[nome];
 
-João Carlos Fonseca Nunes;
+[nome];
 
-João Daniel Farias Joaquim;
+[nome];
 
-João Gonçalo Marques Alves;
+[nome];
 
-João Nuno Soares Manços;
+[nome];
 
-José Filipe de Almeida Alexandre;
+[nome];
 
-Luís Miguel Baguinho Paixão;
+[nome];
 
-Marcelo Custódio Salgado Catalão;
+[nome];
 
-Nilton César Lopes;
+[nome];
 
-Nuno Miguel Pereira Marques;
+[nome];
 
-Pedro Manuel Salgueiro Franco Carita;
+[nome];
 
-Pedro Miguel Mendes Cordeiro;
+[nome];
 
-Pedro Miguel Novo Reis Oliveira;
+[nome];
 
-Ramiro Mateus Mendes;
+[nome];
 
-Ricardo José Achando da Costa;
+[nome];
 
-Sérgio do Rosário Domingues;
+[nome];
 
-Sérgio Gabriel da Silva Sol;
+[nome];
 
-Sérgio Manuel Mendes de Castro;
+[nome];
 
-Victor Manuel Ventura Correia Domingos;"
+[nome];"
 
 5 - Na alínea e), onde se lê:
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 230/2023
 
-O Conselho Regional de Coimbra da Ordem dos Advogados, reunido em sessão ordinária de 02 de fevereiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.ª série, n.º 4, de 7 de janeiro de 2015, e do n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, delegar, com efeitos imediatos, na sua Presidente, Senhora Dra. Teresa Letras, e no seu Vice-Presidente, Senhor Dr. Pedro Alves Loureiro, as competências que lhe são atribuídas pela alínea l) do n.º 1 do artigo 54.º do EOA.
+O Conselho Regional de Coimbra da Ordem dos Advogados, reunido em sessão ordinária de 02 de fevereiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.ª série, n.º 4, de 7 de janeiro de 2015, e do n.º 2 do artigo 54.º do Estatuto da Ordem dos Advogados (EOA), aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 09 de setembro, delegar, com efeitos imediatos, na sua Presidente, Senhora Dra. Teresa Letras, e no seu Vice-Presidente, Senhor Dr. [nome], as competências que lhe são atribuídas pela alínea l) do n.º 1 do artigo 54.º do EOA.
 
 Ficam ratificados os atos que, no âmbito das competências ora delegadas, tenham sido praticados desde 24 de janeiro de 2023.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 488/2007
 
-O licenciado Jorge Manuel de Almeida Ferreira Marques de Queirós, clínico geral da carreira médica de clínica geral, nomeado em lugar a extinguir quando vagar no quadro de pessoal do Centro de Saúde de Santa Cruz das Flores, requereu a sua transferência para o quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, Centro de Saúde de Montemor-o-Novo.
+O licenciado [nome], clínico geral da carreira médica de clínica geral, nomeado em lugar a extinguir quando vagar no quadro de pessoal do Centro de Saúde de Santa Cruz das Flores, requereu a sua transferência para o quadro de pessoal da Administração Regional de Saúde do Alentejo, Sub-Região de Saúde de Évora, Centro de Saúde de Montemor-o-Novo.
 
 Considerando que o atraso do processo de criação de lugar se deveu a factos não imputáveis ao funcionário interessado e reconhecendo o interesse da Administração, importa criar um lugar de clínico geral, a extinguir quando vagar, no quadro de pessoal da Administração Regional de Saúde do Alentejo, I. P., Sub-Região de Saúde de Évora, Centro de Saúde de Montemor-o-Novo, para efectivação da requerida transferência.
 

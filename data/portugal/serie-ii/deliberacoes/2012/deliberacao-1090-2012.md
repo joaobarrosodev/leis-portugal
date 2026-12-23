@@ -4,7 +4,7 @@ id: pt:dre:1482946:por
 title: Deliberação n.º 1090/2012
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., na diretora do Departamento
-  de Gestão e Controlo Financeiro, Susana Fernanda da Silva Pereira Moreira Veigas
+  de Gestão e Controlo Financeiro, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 1090/2012
 
-1 - No quadro das orientações definidas no Programa do XIX Governo Constitucional transpostas para a respetiva orgânica, aprovada pelo [Decreto-Lei n.º 86-A/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2011-622306), de 12 de julho, no que respeita à necessidade de se promover uma maior eficácia governativa assente na estrutura dos serviços e organismos atualmente existentes, e uma acrescida eficiência operacional, até que se estabeleçam novos modelos de organização; tendo presente a orgânica do Instituto da Segurança Social, IP (ISS, IP), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, bem como a respetiva missão, atribuições e Estatutos, aprovados em anexo à Portaria n.º 135/2012, de 8 de maio; em consonância com as mencionadas orientações e ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar da Diretora do Departamento de Gestão e Controlo Financeiro, licenciada Susana Fernanda da Silva Pereira Moreira Veigas, com a faculdade de subdelegação nos dirigentes do Departamento, os poderes necessários para:
+1 - No quadro das orientações definidas no Programa do XIX Governo Constitucional transpostas para a respetiva orgânica, aprovada pelo [Decreto-Lei n.º 86-A/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2011-622306), de 12 de julho, no que respeita à necessidade de se promover uma maior eficácia governativa assente na estrutura dos serviços e organismos atualmente existentes, e uma acrescida eficiência operacional, até que se estabeleçam novos modelos de organização; tendo presente a orgânica do Instituto da Segurança Social, IP (ISS, IP), aprovada pelo [Decreto-Lei n.º 83/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2012-553887), de 30 de março, bem como a respetiva missão, atribuições e Estatutos, aprovados em anexo à Portaria n.º 135/2012, de 8 de maio; em consonância com as mencionadas orientações e ao abrigo do disposto no n.º 2 do artigo 35.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar da Diretora do Departamento de Gestão e Controlo Financeiro, licenciada [nome], com a faculdade de subdelegação nos dirigentes do Departamento, os poderes necessários para:
 
 1) Autorizar os planos de recuperação da dívida;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOMET:
 
 Tenente-coronel:
 
-MAJ TOMET Q 017985-L, José Luís Dias - COFA.
+MAJ TOMET Q [número], [nome] - COFA.
 
-Preenche, desde 1 de Janeiro, a vaga de TCOR TOMET que estava sendo transitoriamente ocupada pelo MAJ TOMET 004975-B, Armando Martins, que passa a ocupar a vaga de MAJ deixada em aberto pela promoção ao posto imediato do MAJ TOMET 017985-L, José Luís Dias.
+Preenche, desde 1 de Janeiro, a vaga de TCOR TOMET que estava sendo transitoriamente ocupada pelo MAJ TOMET [número], [nome], que passa a ocupar a vaga de MAJ deixada em aberto pela promoção ao posto imediato do MAJ TOMET [número], [nome].
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Janeiro de 2000.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Fundamentação:
 
 A Nefrologia Pediátrica foi uma das primeiras subespecialidades a diferenciar-se dentro da Pediatria, devido às especificidades técnicas de diagnóstico e de terapêutica.
 
-Em Portugal a Nefrologia Pediátrica começou a desenvolver-se na década de 70 com a criação de cinco polos assistenciais no país, dois em Lisboa, dois no Porto e um em Coimbra promovido pelo Prof. Doutor Torrado da Silva.
+Em Portugal a Nefrologia Pediátrica começou a desenvolver-se na década de 70 com a criação de cinco polos assistenciais no país, dois em Lisboa, dois no Porto e um em Coimbra promovido pelo Prof. [nome].
 
 Em 1985 foi criada a Secção de Nefrologia Pediátrica da Sociedade Portuguesa de Pediatria, congregando os pediatras com especial interesse na área, integrando representantes dos cinco centros de Nefrologia Pediátrica reconhecidos pelo Ministério da Saúde.
 
@@ -153,21 +155,21 @@ e) Corpo Docente:
 
 O Corpo docente responsável pelo Ciclo é composto pelos médicos da Unidade de Nefrologia Pediátrica do Hospital Pediátrico:
 
-Dr. António Jorge Marques Correia, Assistente Graduado Sénior de Pediatria, Subespecialista em Nefrologia Pediátrica, Diretor do Serviço de Pediatria Ambulatória.
+Dr. [nome], Assistente Graduado Sénior de Pediatria, Subespecialista em Nefrologia Pediátrica, Diretor do Serviço de Pediatria Ambulatória.
 
-Dr.ª Clara Maria Silva Gomes Ferreira, Assistente Graduada de Pediatria, Subespecialista em Nefrologia Pediátrica.
+Dr.ª [nome], Assistente Graduada de Pediatria, Subespecialista em Nefrologia Pediátrica.
 
-Dr.ª Carmen do Carmo Carapau Ferreira, Assistente Graduada de Nefrologia, Subespecialista em Nefrologia Pediátrica.
+Dr.ª [nome], Assistente Graduada de Nefrologia, Subespecialista em Nefrologia Pediátrica.
 
 Formação Específica:
 
-Transplante renal: Prof. Doutor Rui Manuel Batista Alves, Assistente Graduado de Nefrologia, Diretor do Serviço de Nefrologia do CHUC, Prof. Associado da Faculdade de Medicina de Coimbra; Dr. Fernando José Gordinho Rocha Maio Macário, Assistente Graduado de Nefrologia, Assistente Convidado da Faculdade de Medicina de Coimbra.
+Transplante renal: Prof. [nome], Assistente Graduado de Nefrologia, Diretor do Serviço de Nefrologia do CHUC, Prof. Associado da Faculdade de Medicina de Coimbra; Dr. [nome], Assistente Graduado de Nefrologia, Assistente Convidado da Faculdade de Medicina de Coimbra.
 
-Anatomia Patológica (histologia renal): Dr. Vítor Manuel Leitão Sousa, Assistente de Anatomia Patológica, Assistente Convidado da Faculdade de Medicina de Coimbra; Dr. Jorge Manuel Leandro Pratas Sousa, Assistente Graduado Sénior de Nefrologia.
+Anatomia Patológica (histologia renal): Dr. [nome], Assistente de Anatomia Patológica, Assistente Convidado da Faculdade de Medicina de Coimbra; Dr. [nome], Assistente Graduado Sénior de Nefrologia.
 
-Cuidados Intensivos Pediátricos: Dr. José Filipe Farela Neves, Assistente Graduado Sénior de Pediatria, Diretor do Serviço de Cuidados Intensivos do Hospital Pediátrico.
+Cuidados Intensivos Pediátricos: Dr. [nome], Assistente Graduado Sénior de Pediatria, Diretor do Serviço de Cuidados Intensivos do Hospital Pediátrico.
 
-Genética: Prof. Doutor Jorge Manuel Tavares Lopes Andrade Saraiva, Assistente Graduado Sénior de Pediatria Médica, Diretor do Serviço de Genética e do Departamento Pediátrico, Professor Associado da Faculdade de Medicina de Coimbra.
+Genética: Prof. [nome], Assistente Graduado Sénior de Pediatria Médica, Diretor do Serviço de Genética e do Departamento Pediátrico, Professor Associado da Faculdade de Medicina de Coimbra.
 
 f) Local e meios técnicos disponíveis:
 
@@ -221,11 +223,11 @@ i) Júri de seleção:
 
 O júri para ordenamento dos candidatos ao acesso ao Ciclo de Estudos Especiais será constituído por:
 
-Dr. António Jorge Marques Correia;
+Dr. [nome];
 
-Dr.ª Clara Maria Silva Gomes Ferreira;
+Dr.ª [nome];
 
-Dr.ª Carmen do Carmo Carapau Ferreira.
+Dr.ª [nome].
 
 j) Avaliação de conhecimentos:
 

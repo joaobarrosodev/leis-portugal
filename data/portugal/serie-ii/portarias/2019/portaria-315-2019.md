@@ -4,8 +4,7 @@ id: pt:dre:122229666:por
 title: Portaria n.º 315/2019
 short_title: null
 summary: Autoriza o Fundo Ambiental a efetuar a repartição dos encargos relativos aos protocolos de colaboração técnica e
-  financeira para a execução do apoio para a recuperação de danos na faixa costeira, sofridos com as tempestades Emma, Félix
-  e Gisele
+  financeira para a execução do apoio para a recuperação de danos na faixa costeira, sofridos com as tempestades Emma, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +142,7 @@ Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 ###### Artigo 1.º
 
-Fica o Fundo Ambiental autorizado a efetuar a repartição de encargos relativos aos protocolos de colaboração técnica e financeira para a execução do apoio para a recuperação de danos na faixa costeira sofridos com as tempestades Emma, Félix e Gisele.
+Fica o Fundo Ambiental autorizado a efetuar a repartição de encargos relativos aos protocolos de colaboração técnica e financeira para a execução do apoio para a recuperação de danos na faixa costeira sofridos com as tempestades Emma, [nome].
 
 ###### Artigo 2.º
 

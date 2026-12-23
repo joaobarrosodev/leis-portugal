@@ -4,7 +4,7 @@ id: pt:dre:992605:por
 title: Declaração de Rectificação n.º 789/2009
 short_title: null
 summary: Rectificação do despacho n.º 6626/2009, publicado no Diário da República, 2.ª série, n.º 42, de 2 de Março de 2009,
-  sobre o reinício de funções da assistente técnica Maria Fernanda Mendes Tovar Barata
+  sobre o reinício de funções da assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

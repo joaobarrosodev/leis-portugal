@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo, à Associação de Ambientalistas da Bacia Hidrográfica do Vouga da casa florestal Canto dos Coelhos (moradia D-138), inscrita na matriz predial urbana da freguesia de Tocha sob o artigo 3435, descrita na Conservatória do Registo Predial de Cantanhede sob o n.º 03854/150596 e inscrição, a favor do Estado, G-1.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo, à Associação de Ambientalistas da Bacia Hidrográfica do Vouga da casa florestal Canto dos Coelhos (moradia D-138), inscrita na matriz predial urbana da freguesia de Tocha sob o artigo [número], descrita na Conservatória do Registo Predial de Cantanhede sob o n.º [número] e inscrição, a favor do Estado, G-1.
 
 2.º Reconhecer a utilidade pública da cessão do imóvel, uma vez que se destina à instalação do segundo núcleo ambiental do projecto "Reserva natural do cordão dunar Vagos-Quiaios", onde funcionará também o segundo pólo de formação do curso de Conservadores do Património Natural e Construído da Bacia Hidrográfica do Vouga.
 

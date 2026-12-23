@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -194,7 +196,7 @@ g) Apresentação pública do projeto vencedor.
 
 a) Na Freguesia de Ourique - 2 projetos, até 10.000€ cada;
 
-b) Nas Freguesias de Garvão, Santa Luzia, Santana da Serra e UF de Panóias e Conceição - 1 projeto, até 10.000€ cada.
+b) Nas Freguesias de Garvão, Santa Luzia, Santana da Serra e [nome] - 1 projeto, até 10.000€ cada.
 
 3 - O valor máximo por projeto é de 10.000€, com IVA incluído.
 
@@ -412,7 +414,7 @@ w) Não apresentem as 15 subscrições obrigatórias;
 
 a) Na Freguesia de Ourique: os 2 projetos mais votados;
 
-b) Nas Freguesias de Garvão, Santa Luzia, Santana da Serra e UF de Panoias e Conceição: o projeto mais votado.
+b) Nas Freguesias de Garvão, Santa Luzia, Santana da Serra e [nome]: o projeto mais votado.
 
 2 - Em caso de empate:
 

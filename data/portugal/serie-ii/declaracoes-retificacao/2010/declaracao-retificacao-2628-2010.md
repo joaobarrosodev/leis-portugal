@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2628/2010
 
-Nos termos e para os efeitos do n.º 3 do artigo 9.º do Regulamento de Publicação da Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, alterado pelo despacho normativo n.º 13/2009, do Gabinete do Secretário de Estado da Presidência do Conselho de Ministros, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, torna-se público que, por lapso, o contrato (extracto) n.º 770/2010, publicado no Diário da República, 2.ª série, n.º 238, de 10 de Dezembro de 2010, referente ao procedimento concursal comum para constituição de relação jurídica de emprego público por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho da carreira/categoria de técnico superior, saiu com incorrecções, que assim se rectificam. Onde se lê «Pedro Manuel Henriques Nunes Mendes» deve ler-se «Pedro Henrique Manuel Nunes Mendes».
+Nos termos e para os efeitos do n.º 3 do artigo 9.º do Regulamento de Publicação da Actos no Diário da República, aprovado pelo despacho normativo n.º 35-A/2008, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 145, de 29 de Julho de 2008, alterado pelo despacho normativo n.º 13/2009, do Gabinete do Secretário de Estado da Presidência do Conselho de Ministros, publicado no Diário da República, 2.ª série, n.º 64, de 1 de Abril de 2009, torna-se público que, por lapso, o contrato (extracto) n.º 770/2010, publicado no Diário da República, 2.ª série, n.º 238, de 10 de Dezembro de 2010, referente ao procedimento concursal comum para constituição de relação jurídica de emprego público por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho da carreira/categoria de técnico superior, saiu com incorrecções, que assim se rectificam. Onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de Dezembro de 2010. - A Directora do Departamento de Serviços Gerais, Maria Teresa Guerreiro Núncio.
 

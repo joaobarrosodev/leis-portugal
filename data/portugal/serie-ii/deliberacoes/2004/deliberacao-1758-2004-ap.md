@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 1758/2004 - AP. - Por deliberação do conselho de administra
 
 Serviços de âmbito sub-regional:
 
-Armando Esperança Santos - início em 5 de Abril de 2004.
+[nome] - início em 5 de Abril de 2004.
 
 Centro de Saúde de Amarante:
 
-Maria Judite Mendes Silva - início em 5 de Abril de 2004.
+[nome] - início em 5 de Abril de 2004.
 
 Centro de Saúde de Campanhã:
 
-Sara Neto Lopes Silva - início em 8 de Março de 2004.
+[nome] - início em 8 de Março de 2004.
 
 Centro de Saúde de Castelo da Maia:
 
-Manuel Silva Coelho - início em 5 de Abril de 2004.
+[nome] - início em 5 de Abril de 2004.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Nuno Filipe Silva Campos - início em 1 de Abril de 2004.
+[nome] - início em 1 de Abril de 2004.
 
 Centro de Saúde de Valongo e Ermesinde - US de Valongo:
 
-Maria Antonieta Santos Marques - início em 5 de Abril de 2004.
+[nome] - início em 5 de Abril de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - US de Vila do Conde:
 
-Gaspar José Oliveira Santos - início em 25 de Março de 2004.
+[nome] - início em 25 de Março de 2004.
 
 6 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

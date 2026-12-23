@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,16 +77,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3144441:por
-  label: "Renovado o mandato de Carlos Alberto Gonçalves da Costa, Alexandre Ulrich Kühl de Oliveira, António Barreira Paulino\
-    \ e José Carlos Costa Infante de la Cerda e exonerado António de Lemos Monteiro Fernandes, pela RES.36/2001(2ªSÉRIE).2001.02.15.PCM,\
-    \ DR.IIS [57] de 08/Mar/2001\0\0"
+  label: "Renovado o mandato de [nome], [nome], [nome] e exonerado [nome], pela RES.36/2001(2ªSÉRIE).2001.02.15.PCM, DR.IIS\
+    \ [57] de 08/Mar/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/36-2001-3144441
   date: '2001-02-15'
 - type: amended_by
   target: pt:dre:3389638:por
-  label: "Renovados o mandato do licenciado Carlos Alberto Gonçalves da Costa, do engenheiro Alexandre Ulrich Kuhl de Oliveira\
-    \ e do engenheiro António Barreira Paulino nomeados pelo presente diploma, pela RES.59/2004(2ªSérie).12.05.2004.PCM, DR.IIS\
-    \ [122] de 25.05.2004\0\0"
+  label: "Renovados o mandato do licenciado [nome], do engenheiro [nome] e do engenheiro [nome] nomeados pelo presente diploma,\
+    \ pela RES.59/2004(2ªSérie).12.05.2004.PCM, DR.IIS [122] de 25.05.2004\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/59-2004-3389638
   date: '2004-05-12'
 article_structure:

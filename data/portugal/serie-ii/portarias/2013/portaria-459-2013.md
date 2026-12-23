@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,11 +110,11 @@ Quadro de Oficiais TOMET
 
 Tenente-coronel:
 
-MAJ TOMET ADCN 059784-J, Pedro Gonçalves Pereira da Encarnação - JFCL
+MAJ TOMET ADCN [número], [nome] - JFCL
 
-MAJ TOMET Q 059753-J, Raúl Afonso Paixão - CA
+MAJ TOMET Q [número], [nome] - CA
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, o segundo preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR TOMET 043597-L Jorge Humberto Robalo Pereira Apolinário, verificada em 31 de dezembro de 2012.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, o segundo preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR TOMET [número] [nome], verificada em 31 de dezembro de 2012.
 
 Contam a antiguidade desde 31 de dezembro de 2012.
 
@@ -120,6 +122,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 São integrados na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207069116

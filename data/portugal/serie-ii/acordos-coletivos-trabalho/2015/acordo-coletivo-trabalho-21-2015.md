@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ Dr. Paulo Jorge Frazão Batista dos Santos, na qualidade de Presidente da Câmar
 
 Pela Associação Sindical:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP);
+[nome], na qualidade de Secretário-Geral do Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP);
 
-Ângelo Feijão Monforte, na qualidade de Membro da Direção Nacional e Mandatário do SINTAP.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário do SINTAP.
 
 Doravante designadas Partes, quando referidas conjuntamente.
 
@@ -471,7 +473,7 @@ Participação dos trabalhadores
 
 2 - Os delegados sindicais têm direito a afixar no interior do órgão ou serviço, em local e área apropriado, para o efeito reservado pelo empregador público, textos, convocatórias, comunicações ou informações relativos à vida sindical e aos interesses socioprofissionais dos trabalhadores bem como proceder à respetiva distribuição, mas sem prejuízo, em qualquer dos casos, do funcionamento normal do órgão ou do serviço.
 
-12 de junho de 2015. - Pelo Empregador Público: Dr. José Leite Martins, Secretário de Estado da Administração Pública - Dr. Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha. - Pela Associação Sindical: José Joaquim Abraão, Secretário-Geral do SINTAP - Ângelo Feijão Monforte, Membro da Direção Nacional e Mandatário do SINTAP.
+12 de junho de 2015. - Pelo Empregador Público: Dr. José Leite Martins, Secretário de Estado da Administração Pública - Dr. Paulo Jorge Frazão Batista dos Santos, Presidente da Câmara Municipal da Batalha. - Pela Associação Sindical: [nome], Secretário-Geral do SINTAP - [nome], Membro da Direção Nacional e Mandatário do SINTAP.
 
 Depositado em 23 de junho de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 18/2015, a fls. 35 do livro n.º 1.
 

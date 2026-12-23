@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1448820:por
 title: Despacho (extracto) n.º 17788/2008
 short_title: null
-summary: Provimento da assessora Maria Luísa de Mello Bragança Jalles na categoria de assessora principal
+summary: Provimento da assessora [nome] na categoria de assessora principal
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Despacho (extracto) n.º 17788/2008
 
-Maria Luísa de Mello Bragança Jalles - Assessora do Quadro I do Pessoal do Ministério dos Negócios Estrangeiros - pessoal Técnico Superior, a exercer o cargo de Chefe de Divisão da Direcção de Serviços de Relações Externas da Direcção-Geral dos Assuntos Europeus.
+[nome] - Assessora do Quadro I do Pessoal do Ministério dos Negócios Estrangeiros - pessoal Técnico Superior, a exercer o cargo de Chefe de Divisão da Direcção de Serviços de Relações Externas da Direcção-Geral dos Assuntos Europeus.
 
 Despacho de S. Exa. o Secretário-Geral de 20 de Maio de 2008, provendo-a na categoria de Assessora Principal da Carreira Técnica Superior do mesmo quadro, nos termos dos artigos 29.º e 30.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, alterado pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, continuando a exercer o referido cargo.
 

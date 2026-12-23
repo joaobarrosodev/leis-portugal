@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 481/2001 - AP
 
-Deliberação n.º 481/2001 - AP. - Por deliberação de 19 de Dezembro de 2000 do conselho de administração do Hospital de Garcia de Orta, foi autorizada a prorrogação da licença especial de assistência a filhos menores de 2 anos, iniciada em 15 de Maio de 1999, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/lei/142-1999-581976), de 31 de Agosto, a partir de 15 de Novembro de 2000, pelo período de um ano, ao auxiliar de alimentação Júlio Raimundo Diogo Marques.
+Deliberação n.º 481/2001 - AP. - Por deliberação de 19 de Dezembro de 2000 do conselho de administração do Hospital de Garcia de Orta, foi autorizada a prorrogação da licença especial de assistência a filhos menores de 2 anos, iniciada em 15 de Maio de 1999, ao abrigo do n.º 3 do artigo 17.º da [Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/lei/142-1999-581976), de 31 de Agosto, a partir de 15 de Novembro de 2000, pelo período de um ano, ao auxiliar de alimentação [nome].
 
 5 de Fevereiro de 2001. - A Chefe de Secção, Maria Carmo Martins.

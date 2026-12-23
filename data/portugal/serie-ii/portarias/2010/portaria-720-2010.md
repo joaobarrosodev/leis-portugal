@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2176846:por
 title: Portaria n.º 720/2010
 short_title: null
-summary: Nomeação do TCOR PILAV Carlos Oliveira para o cargo na Turquia
+summary: Nomeação do [nome] para o cargo na Turquia
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro:
 
-Nomear o tenente-coronel piloto aviador (062314-J) Carlos Manuel Gomes de Oliveira para o cargo OAS OAO 0010 - Section Head, do CC-Air HQ, em Izmir, República da Turquia, em substituição do coronel piloto aviador (062336-K) Alberto Manuel Alves Francisco, que fica exonerado do cargo OAS OCR 0010 - Section Head (Reporting), do mesmo CC-Air HQ, pela presente portaria na data em que o militar agora nomeado assuma funções.
+Nomear o tenente-coronel piloto aviador ([número]) [nome] para o cargo [nome] 0010 - Section Head, do CC-Air HQ, em Izmir, República da Turquia, em substituição do coronel piloto aviador ([número]) [nome], que fica exonerado do cargo OAS OCR 0010 - Section Head (Reporting), do mesmo CC-Air HQ, pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

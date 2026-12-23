@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ h) A Divisão de Áreas Classificadas e Cogestão de Áreas Protegidas do Algarv
 
 4 - Aprovar a reestruturação das unidades orgânicas de 2.º nível dos serviços centrais e territorialmente desconcentrados do ICNF, I. P. e as respetivas competências, nos termos constantes no anexo à presente deliberação, da qual constitui parte integrante.
 
-5 - Manter a comissão de serviço do licenciado Carlos Alberto Marcelino de Albuquerque, no cargo de direção intermédia de 1.º grau, de diretor do Departamento de Conservação da Natureza e Biodiversidade do ICNF, I. P., para que foi designado pela [Deliberação (extrato) n.º 725/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/725-2022-184961515), de 21 de junho.
+5 - Manter a comissão de serviço do licenciado [nome], no cargo de direção intermédia de 1.º grau, de diretor do Departamento de Conservação da Natureza e Biodiversidade do ICNF, I. P., para que foi designado pela [Deliberação (extrato) n.º 725/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/725-2022-184961515), de 21 de junho.
 
 6 - Manter no exercício de funções nos cargos para que foram designados, os demais dirigentes de 1.º e 2.º níveis das unidades orgânicas dos serviços centrais e desconcentradas do ICNF, I. P., que não são objeto de extinção ou de reestruturação pela presente deliberação.
 

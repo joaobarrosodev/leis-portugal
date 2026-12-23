@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Ao abrigo do disposto no n.º 2 do artigo 8.º dos Estatutos da Construção Pública, E. P. E., aprovados e republicados pelo [Decreto-Lei n.º 42/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2023-213918209), de 5 de junho, e nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Administração da Construção Pública, E. P. E., reunido em sessão ordinária, em 23 de setembro de 2026, deliberou aprovar a delegação de poderes de representação para efeitos da Plataforma MyCiber no Diretor de Sistemas de Informação nos termos que se seguem:
 
-1 - Delegar no Diretor de Sistemas de Informação e Inovação, Raul Manuel Dias Félix, poderes para, em representação da Construção Pública, E. P. E., praticar os seguintes atos:
+1 - Delegar no Diretor de Sistemas de Informação e Inovação, [nome], poderes para, em representação da Construção Pública, E. P. E., praticar os seguintes atos:
 
 a) Representar a Construção Pública, E. P. E., perante o Centro Nacional de Cibersegurança (CNCS);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1364/2000 - AP. - Por deliberação do conselho de administração de 30 de Maio de 2000:
 
-Águeda Magalhães Rocha Rodrigues, Andreia Maria Novo Lima e Teresa Madalena Gonçalves Afonso, enfermeiras - contratadas, por contrato de trabalho a termo certo, nos termos dos n.os 3, 4 e 5 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por urgente conveniência de serviço, com efeitos reportados a 5 de Junho de 2000, e por um período de 3 meses, passível de renovação, mediante ratificação de autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, por um único e igual período. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], enfermeiras - contratadas, por contrato de trabalho a termo certo, nos termos dos n.os 3, 4 e 5 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, por urgente conveniência de serviço, com efeitos reportados a 5 de Junho de 2000, e por um período de 3 meses, passível de renovação, mediante ratificação de autorização do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, por um único e igual período. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 17 de Julho de 2000. - O Presidente, Domingos Pinto de Araújo..

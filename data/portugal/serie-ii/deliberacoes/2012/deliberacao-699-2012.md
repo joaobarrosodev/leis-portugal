@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2086263:por
 title: Deliberação n.º 699/2012
 short_title: null
-summary: Autoriza a consolidação definitiva da mobilidade interna na categoria de técnico superior de Maria Alzira Soares
-  da Costa no mapa de pessoal do Instituto Politécnico do Cávado e do Ave
+summary: Autoriza a consolidação definitiva da mobilidade interna na categoria de técnico superior de [nome] no mapa de pessoal
+  do Instituto Politécnico do Cávado e do Ave
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 699/2012
 
-Por deliberação do Conselho de Gestão de 26 de setembro de 2011, foi autorizada a consolidação da mobilidade interna na categoria, segundo o disposto no artigo 64.º da lei n.º 12-A/2008, de 27 de fevereiro, alterado pelo artigo 35.º da lei n.º 64-B/2011, de 30 de dezembro, da trabalhadora Maria Alzira Soares da Costa, proveniente da do Instituto Politécnico de Bragança.
+Por deliberação do Conselho de Gestão de 26 de setembro de 2011, foi autorizada a consolidação da mobilidade interna na categoria, segundo o disposto no artigo 64.º da lei n.º 12-A/2008, de 27 de fevereiro, alterado pelo artigo 35.º da lei n.º 64-B/2011, de 30 de dezembro, da trabalhadora [nome], proveniente da do Instituto Politécnico de Bragança.
 
 Nestes termos, a referida trabalhadora transita para o mapa de pessoal do Instituto Politécnico do Cávado e do Ave, com a remuneração mensal de (euro) 1.750,73, posicionada entre a 4.ª e a 5.ª posição remuneratória, entre o 23.º e 27.º nível remuneratório, da carreira de técnico superior, da categoria de técnico superior.
 

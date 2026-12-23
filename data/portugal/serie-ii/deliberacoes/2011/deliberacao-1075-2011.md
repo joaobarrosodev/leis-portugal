@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 25 de F
 
 i) ...
 
-ii) Dr. A Rui Silva, Dra. Ana Machado Dias e Dr. Costa Amorim, para as inscrições do Porto;
+ii) Dr. A [nome], Dra. [nome]. Costa Amorim, para as inscrições do Porto;
 
 iii) ...
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 225/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Debora Almeida Nunes | 13/08/1991 |
-| Valdir Cosmo da Rocha | 03/08/1974 |
-| Rafael Dourado Oliveira Alves | 20/06/1988 |
-| Bruno Luis de Oliveira Varola | 10/12/2000 |
-| Elioenai de Carvalho Vallejo | 15/09/1976 |
-| Hiniro No | 25/06/1985 |
-| Pablo Ferreira Teixeira | 27/01/1983 |
-| Gabriele Braga Barbosa da Silva | 29/01/1987 |
-| Amanda Grangeiro de Alencar | 04/02/1994 |
-| Eder Martins Pereira | 06/09/1986 |
-| Jennifer Alves Gonzaga | 27/03/1996 |
-| Manoel Rômulo da Silva Filho | 15/11/1991 |
-| Alex Carvalho dos Santos | 09/07/1974 |
-| Sinforoso Jose Negreiros Vallejo | 17/07/1975 |
-| Andre Luiz Lopes | 24/10/1984 |
-| Alan Calixto de Souza | 25/11/1988 |
-| Susye Michelle dos Santos Silva | 01/07/1975 |
-| Bruna Leticia Leonel Araujo | 01/05/1994 |
-| Ruppan da Silva Hermenegildo | 03/04/1994 |
-| Huan Pablo de Sousa da Vitoria | 28/08/2003 |
-| Tacio Castro da Silva | 07/01/1992 |
-| Kessi Magri Capobianco | 09/10/2001 |
-| Madiane Guedes do Carmo | 03/08/1975 |
-| Eliane Aparecida Brito Ribeiro | 03/11/1971 |
-| Majélia do Nascimento Mendonça | 04/02/1997 |
-| Diego Ribeiro Martins | 05/02/1989 |
-| Taina Marvila da Silva | 27/03/1990 |
-| Rafaela Maria Vanderlei | 28/10/1995 |
-| Zairo Soares Neto | 14/09/1976 |
-| Susana Rodrigues Pessoa | 26/12/1975 |
-| Cristina Aparecida Valadao Borges | 05/08/1971 |
-| Lyandra Kristine Borges Nascimento | 24/07/2002 |
-| Jefferson Alexandre da Silva | 02/06/1981 |
-| Marcelo Perdigão Chaves | 10/07/1987 |
-| Leandro do Nascimento Sinfronio | 25/03/1983 |
-| Elvira Ferraz de Almeida | 17/04/1974 |
-| Raimundo Jorge Cardoso dos Santos | 23/04/1975 |
-| Humberto Pereira da Silva | 25/06/1979 |
-| Alex de Oliveira Almeida | 11/03/1992 |
-| Alecsandro Mendes Facundes | 18/03/1975 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 4 de setembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

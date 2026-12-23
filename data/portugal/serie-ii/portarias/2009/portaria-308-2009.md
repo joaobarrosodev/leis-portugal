@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1040923:por
 title: Portaria n.º 308/2009
 short_title: null
-summary: Promoção ao posto de ALF do ASPOF PIL-OFI 134002-G, Emanuel Oliveira Correia
+summary: Promoção ao posto de ALF do ASPOF PIL-OFI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,10 +98,10 @@ Alferes:
 
 Oficiais PIL RC:
 
-ASPOF PIL-OFI 134002-G, Emanuel Oliveira Correia - CFMTFA.
+[nome] [número], [nome] - CFMTFA.
 
 Conta a antiguidade e os efeitos administrativos desde12SET08.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-24 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+24 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

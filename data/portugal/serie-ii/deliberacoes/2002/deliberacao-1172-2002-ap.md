@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1172/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 27 de Fevereiro de 2002:
 
-Anabela da Purificação Rodrigues de Carvalho Lobato, Ana Paula Araújo Fialho Mateus, Ana Paula Salvador Damas Mendes, Catarina Maria Lestro Carvalho Martins, Dulce Maria Marques Ramos Filipe, Francisca Maria Castro Basto, Lucília Maria Martins Mendes, Margarida Maria José Machado Abreu Costa, Maria Alice Cabral Silva Capelo, Maria de Lurdes Fernandes Santos Teodoro e Maria Lurdes Jorge Ricardo Dinis, enfermeiras graduadas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 5 e 7 de Junho de 2002.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiras graduadas do quadro do Hospital de D. Estefânia - autorizada a prorrogação do regime de trabalho de horário acrescido, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com efeitos a 5 e 7 de Junho de 2002.
 
 24 de Abril de 2002. - Pelo Conselho de Administração, a Enfermeira-Directora, Adelina Lopes.

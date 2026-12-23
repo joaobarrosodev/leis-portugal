@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Por deliberação do Conselho de Gestão da Universidade da Madeira datado de 30/03/2023, foi efetuada uma adenda aos contratos de trabalho em funções públicas a termo resolutivo certo, para a Faculdade de Ciências da Vida, com os seguintes docentes:
 
-Mestre Hugo Filipe Mota Dória Martins, como Assistente Convidado em regime de tempo parcial (10 %), a partir de 31 de março de 2023, e termo a 23 de julho de 2023, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (10 %), a partir de 31 de março de 2023, e termo a 23 de julho de 2023, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários;
 
-Mestre Helena Raquel Pimenta da Conceição Silva, como Assistente Convidado em regime de tempo parcial (10 %), a partir de 31 de março de 2023, e termo a 2 de junho de 2023, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários.
+Mestre [nome], como Assistente Convidado em regime de tempo parcial (10 %), a partir de 31 de março de 2023, e termo a 2 de junho de 2023, com a remuneração correspondente ao primeiro escalão, entre o nível remuneratório 36 e 37, da tabela única aplicável aos docentes universitários.
 
 22 de junho de 2023. - O Reitor, Prof. Doutor Sílvio Moreira Fernandes.
 

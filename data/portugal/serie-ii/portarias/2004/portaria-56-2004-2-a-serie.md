@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 56/2004 (2.ª série)
 
-Portaria n.º 56/2004 (2.ª série). - Considerando que o licenciado José da Cunha da Silveira Montenegro Carvalhaes é assessor principal da carreira técnica superior do quadro de pessoal não docente do Instituto Superior de Economia e Gestão, em lugar a extinguir quando vagar, criado pela portaria n.º 1189/2002 (2.ª série), de 17 de Julho, publicada no Diário da República, 2.ª série, n.º 185, de 12 de Agosto de 2002, por força do estatuído no n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
+Portaria n.º 56/2004 (2.ª série). - Considerando que o licenciado [nome] é assessor principal da carreira técnica superior do quadro de pessoal não docente do Instituto Superior de Economia e Gestão, em lugar a extinguir quando vagar, criado pela portaria n.º 1189/2002 (2.ª série), de 17 de Julho, publicada no Diário da República, 2.ª série, n.º 185, de 12 de Agosto de 2002, por força do estatuído no n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
 Considerando que aquele licenciado requereu a sua transferência para o quadro I de pessoal do Ministério dos Negócios Estrangeiros, ao abrigo do estabelecido no artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, alterado pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 

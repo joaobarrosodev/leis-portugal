@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1439/2000 - AP. - Por despacho de 3 de Julho de 2000 do coordenador do Centro de Área Educativa do Porto e deliberação de 19 de Julho de 2000 do conselho de administração do Hospital de Magalhães Lemos:
 
-Arménio da Silva Coutinho Pereira, professor do grupo EVT, da Escola EB 2, 3 Guifões - autorizado a acumular funções docentes neste Hospital, com a carga horária semanal de nove horas, com efeitos a partir de 1 de Agosto de 2000.
+[nome], professor do grupo EVT, da Escola EB 2, 3 Guifões - autorizado a acumular funções docentes neste Hospital, com a carga horária semanal de nove horas, com efeitos a partir de 1 de Agosto de 2000.
 
-Cristina Camargo Araújo Moreira, professora do grupo EVT, da Escola EB 2 Canelas - autorizada a acumular funções docentes neste Hospital, com a carga horária semanal de oito horas, com efeitos a partir de 1 de Agosto de 2000.
+[nome], professora do grupo EVT, da Escola EB 2 Canelas - autorizada a acumular funções docentes neste Hospital, com a carga horária semanal de oito horas, com efeitos a partir de 1 de Agosto de 2000.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,9 +123,9 @@ Dr. Basílio Horta, na qualidade de Presidente do Conselho de Administração do
 
 Pela FESAP, Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Sr. Jorge Nobre dos Santos, na qualidade de Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+Sr. [nome], na qualidade de Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
-Sr. José Joaquim Abraão, na qualidade de mandatário e Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+Sr. [nome], na qualidade de mandatário e Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
 ### CAPÍTULO I — Âmbito de aplicação e vigência
 
@@ -489,9 +491,9 @@ Pela Associação Sindical:
 
 Pela Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-Jorge Nobre dos Santos, na qualidade de Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+[nome], na qualidade de Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
-José Joaquim Abraão, na qualidade de mandatário e Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de mandatário e Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 22 de março de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 162/2016, a fls. 26 do Livro n.º 2.
 

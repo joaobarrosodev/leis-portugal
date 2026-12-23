@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,21 +86,21 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-José Maria Cerejo Gonçalves, Enfermeiro, no Laboratório Synlab de Análises Clínicas, em Pias;
+[nome], Enfermeiro, no Laboratório Synlab de Análises Clínicas, em Pias;
 
-Vítor Hugo Meireles Camões do Rego, Técnico Superior de Diagnóstico e Terapêutica - Área de Radiologia, no Centro de Radiologia de Beja;
+[nome], Técnico Superior de Diagnóstico e Terapêutica - Área de Radiologia, no Centro de Radiologia de Beja;
 
-Nádia Sofia Romana Brito, Médica Interna de Formação Especifica de Medicina Geral e Familiar, no Centro Social e Paroquial de Nossa Senhora da Luz - Santa Clara do Louredo;
+[nome], Médica Interna de Formação Especifica de Medicina Geral e Familiar, no Centro Social e Paroquial de Nossa Senhora da Luz - Santa Clara do Louredo;
 
-Telo Fialho Nunes Bettencourt de Faria, Assistente Graduado Hospitalar de Medicina Interna, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Assistente Graduado Hospitalar de Medicina Interna, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-José Custódio Marques Lucas, Enfermeiro, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeiro, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Paula Cristina Rodrigues de Jesus, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-António Marciano Graça Lopes, Técnico Superior, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
+[nome], Técnico Superior, na Escola Superior de Saúde, do Instituto Politécnico de Beja;
 
-Carina Isabel Martins Rodrigues, Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja.
+[nome], Enfermeira, na Escola Superior de Saúde, do Instituto Politécnico de Beja.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

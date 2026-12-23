@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2602870:por
 title: Deliberação n.º 2905/2008
 short_title: null
-summary: Acumulação de funções públicas da técnica especialista de análises clínicas e de saúde pública Maria de Jesus Teixeira
-  de Melo Patrício
+summary: Acumulação de funções públicas da técnica especialista de análises clínicas e de saúde pública [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +86,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 26.09.2008:
 
-Maria de Jesus Teixeira de Melo Patrício, Técnica Especialista de Análises Clínicas e de Saúde Pública do Quadro deste Hospital - autorizada a acumular funções públicas na Escola Superior de Saúde de Faro da Universidade do Algarve, com horário de 6 horas semanais, pelo período de dois anos, com efeitos a partir de 01 de Setembro de 2008.
+[nome], Técnica Especialista de Análises Clínicas e de Saúde Pública do Quadro deste Hospital - autorizada a acumular funções públicas na Escola Superior de Saúde de Faro da Universidade do Algarve, com horário de 6 horas semanais, pelo período de dois anos, com efeitos a partir de 01 de Setembro de 2008.
 
 (Isento de fiscalização prévia do TC)
 
-23 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, Jacinta Charneca.
+23 de Outubro de 2008. - A Técnica Superior de 1.ª Classe de Recursos Humanos, [nome].

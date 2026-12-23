@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 182/2002 (2.ª série):
 
-José Alberto dos Santos Carrulo, assistente administrativo do quadro do Ministério da Educação, candidato classificado no concurso interno de acesso misto para assistente administrativo principal do quadro do Instituto da Conservação da Natureza (referência B), cujo aviso n.º 8051/2000 foi publicado no Diário da República, 2.ª série, n.º 140, de 19 de Junho de 2001 - considerado anulado o despacho de nomeação por promoção publicado no Diário da República, 2.ª série, n.º 102, de 3 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativo do quadro do Ministério da Educação, candidato classificado no concurso interno de acesso misto para assistente administrativo principal do quadro do Instituto da Conservação da Natureza (referência B), cujo aviso n.º 8051/2000 foi publicado no Diário da República, 2.ª série, n.º 140, de 19 de Junho de 2001 - considerado anulado o despacho de nomeação por promoção publicado no Diário da República, 2.ª série, n.º 102, de 3 de Maio de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de Maio de 2002. - O Director de Serviços Administrativos e Financeiros, Jacinto M. Bernardo.

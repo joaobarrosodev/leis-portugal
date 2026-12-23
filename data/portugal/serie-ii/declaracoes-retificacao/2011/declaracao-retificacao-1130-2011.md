@@ -5,7 +5,7 @@ title: Declaração de Rectificação n.º 1130/2011
 short_title: null
 summary: Rectifica o aviso n.º 13 352/2011, publicado no Diário da República, 2.ª série, n.º 122, de 28 de Junho de 2011,
   referente a oferta de trabalho para um técnico de diagnóstico e encaminhamento e três profissionais de RVC - Agrupamento
-  de Escolas Poeta Joaquim Serra
+  de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

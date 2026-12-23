@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 870/2004. - Por deliberação do Conselho Superior do Ministério Público de 7 de Junho de 2004:
 
-Licenciado António José Martins Miranda de Pacheco, procurador-geral-adjunto nos supremos tribunais - renovada por mais três anos, com efeitos a partir de 10 de Maio de 2004, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto nos supremos tribunais - renovada por mais três anos, com efeitos a partir de 10 de Maio de 2004, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Junho de 2004. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

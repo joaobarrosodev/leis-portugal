@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Preâmbulo
 
 O Regime do Contrato de Trabalho em Funções Públicas (doravante abreviadamente denominado «RCTFP», aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, prevê que determinadas matérias possam ser objeto de regulamentação coletiva de trabalho.
 
-Atendendo às especificidades dos serviços que a Freguesia de Águas Livres presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia de Águas Livres, representada pelo Sr. Presidente, Jaime Pereira Garcia, e o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, José Leite Martins, e o STAL Sindicato Nacional dos Trabalhadores da Administração Local, neste ato representada por Frederico Nuno Silva Vilas Santos Simões e Ludgero Paulo Nascimento Pintão.
+Atendendo às especificidades dos serviços que a Freguesia de Águas Livres presta aos seus fregueses e utentes, aos meios disponíveis para a prossecução dos objetivos, e ainda aos interesses legítimos dos trabalhadores, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública entre a Junta de Freguesia de Águas Livres, representada pelo Sr. Presidente, [nome], e o Ministério das Finanças, representado pelo Senhor Secretário de Estado da Administração Pública, José Leite Martins, e o STAL Sindicato Nacional dos Trabalhadores da Administração Local, neste ato representada por [nome].
 
 ### Capítulo I — Área, Âmbito e Vigência
 
@@ -559,13 +561,13 @@ Amadora, 07 de Março de 2014
 
 Pelo Empregador Público
 
-Jaime Pereira Garcia - Presidente da Junta de Freguesia de Aguas Livres
+[nome] - Presidente da Junta de Freguesia de Aguas Livres
 
 Pela Associação Sindical
 
-Frederico Nuno Silva Vilas Santos Simões - Membro da Direção Nacional e mandatário do STAL
+[nome] - Membro da Direção Nacional e mandatário do STAL
 
-Ludgero Paulo Nascimento Pintão - Membro da Direção Nacional e mandatário do STAL
+[nome] - Membro da Direção Nacional e mandatário do STAL
 
 Depositado em 24 de outubro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 267/2016, a fls. 41 do Livro n.º 2.
 

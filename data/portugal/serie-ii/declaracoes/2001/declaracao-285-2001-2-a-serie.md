@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 285/2001 (2.ª série)
 
-Declaração n.º 285/2001 (2.ª série). - Considerado sem efeito o despacho (extracto) n.º 18 627/2001 (2.ª série) publicado no Diário da República, 2.ª série, n.º 206, de 5 de Setembro de 2001, verificada a renúncia de aceitação, após concurso externo de ingresso, do lugar de técnico profissional de 2.ª classe para a área de manutenção de estruturas e equipamentos da Escola Superior de Tecnologia, Gestão, Arte e Design do Instituto Politécnico de Leiria, pelo candidato António João Monteiro Veríssimo.
+Declaração n.º 285/2001 (2.ª série). - Considerado sem efeito o despacho (extracto) n.º 18 627/2001 (2.ª série) publicado no Diário da República, 2.ª série, n.º 206, de 5 de Setembro de 2001, verificada a renúncia de aceitação, após concurso externo de ingresso, do lugar de técnico profissional de 2.ª classe para a área de manutenção de estruturas e equipamentos da Escola Superior de Tecnologia, Gestão, Arte e Design do Instituto Politécnico de Leiria, pelo candidato [nome].
 
 12 de Setembro de 2001. - O Presidente, Luciano Santos Rodrigues de Almeida.

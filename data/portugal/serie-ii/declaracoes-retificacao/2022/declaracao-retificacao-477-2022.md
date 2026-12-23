@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,37 +94,37 @@ Por ter saído com inexatidão o [Aviso n.º 9185/2022](https://diariodarepublic
 
 «13 - Composição do júri:
 
-Presidente: Dr. Rui Marcelino Lopes Dias, assistente graduado sénior do Hospital Francisco Zagalo, em Ovar.
+Presidente: Dr. [nome], assistente graduado sénior do Hospital Francisco Zagalo, em Ovar.
 
 Vogais efetivos:
 
-Dr. Paulo Jorge Ramos Carrola, assistente graduado sénior do Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.
+Dr. [nome], assistente graduado sénior do Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.
 
-Dr.ª Isabel Maria de Castro Valério de Jesus, assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim - Vila do Conde, E. P. E.
+Dr.ª [nome], assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim - Vila do Conde, E. P. E.
 
 Vogais suplentes:
 
-Dr.ª Teresa Maria da Costa Cardoso, assistente graduada sénior do Centro Hospitalar e Universitário do S. João, E. P. E.
+Dr.ª [nome], assistente graduada sénior do Centro Hospitalar e Universitário do S. João, E. P. E.
 
-Dr.ª Teresa Maria Cardoso Pereira Silva, assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim/Vila do Conde, E. P. E»
+Dr.ª [nome], assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim/Vila do Conde, E. P. E»
 
 deve ler-se:
 
 «13 - Composição do júri:
 
-Presidente: Dr. Rui Marcelino Lopes Dias, assistente graduado sénior do Hospital Francisco Zagalo, em Ovar.
+Presidente: Dr. [nome], assistente graduado sénior do Hospital Francisco Zagalo, em Ovar.
 
 Vogais efetivos:
 
-Dr.ª Isabel Maria de Castro Valério de Jesus, assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim/Vila do Conde, E. P. E.
+Dr.ª [nome], assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim/Vila do Conde, E. P. E.
 
-Dr. Paulo Jorge Ramos Carrola, assistente graduado sénior do Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.
+Dr. [nome], assistente graduado sénior do Centro Hospitalar de Trás-os-Montes e Alto Douro, E. P. E.
 
 Vogais suplentes:
 
-Dr.ª Maria Teresa Cardoso Pereira da Silva, assistente graduada sénior do Centro Hospitalar e Universitário do S. João, E. P. E.
+Dr.ª [nome], assistente graduada sénior do Centro Hospitalar e Universitário do S. João, E. P. E.
 
-Dr.ª Maria Teresa Novais do Vale Pinto Alves da Costa, assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim/Vila do Conde, E. P. E.»
+Dr.ª [nome], assistente graduada sénior do Centro Hospitalar da Póvoa do Varzim/Vila do Conde, E. P. E.»
 
 13 de maio de 2022. - O Presidente do Conselho de Administração, Dr. Carlos Alberto Vaz.
 

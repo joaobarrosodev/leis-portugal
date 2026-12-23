@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ d) Serviço de Gestão Financeira;
 
 e) Gabinete Jurídico.
 
-2 - Ao Presidente do Conselho Directivo, Dr. Manuel Ferreira Teixeira e ao Vogal do Conselho Directivo, Dr. José Carlos Ferreira Caiado, cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Financiamento e Contratualização.
+2 - Ao Presidente do Conselho Directivo, Dr. Manuel Ferreira Teixeira e ao Vogal do Conselho Directivo, Dr. [nome], cabe a responsabilidade conjunta de coordenação e a gestão partilhada da Unidade Operacional de Financiamento e Contratualização.
 
 3 - Ao Vice-Presidente do Conselho Directivo, Eng. João Gerardo Maurício Wemans fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
@@ -113,13 +115,13 @@ c) Unidade Operacional de Investimentos em Instalações e Equipamentos;
 
 d) Unidade Operacional de Licenciamento.
 
-4 - Ao Vice-Presidente, Sr. Fernando Manuel Cardoso Alves da Mota, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+4 - Ao Vice-Presidente, Sr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Normalização e Certificação de Sistemas e Tecnologias da Informação;
 
 b) Unidade Operacional de Gestão de Sistemas e Tecnologias de Informação e Comunicação.
 
-5 - Ao Vogal do Conselho Directivo, Dr. José Carlos Ferreira Caiado, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+5 - Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Gestão Financeira;
 
@@ -127,7 +129,7 @@ b) Unidade Operacional de Estudos e Planeamento;
 
 c) Gabinete de Risco e Auditoria com excepção das competências relativas ao desenvolvimento da auditoria interna na ACSS, I. P.
 
-6 - Ao Vogal do Conselho Directivo, Dr. Miguel Teixeira Garcia da Rocha Rodrigues, fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
+6 - Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão dos seguintes serviços e áreas funcionais:
 
 a) Unidade Operacional de Regulação Profissional e Regimes de Trabalho;
 

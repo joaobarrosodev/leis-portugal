@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 25703/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/25703-2024-896830262), de 18 de novembro, referente à homologação da lista unitária de ordenação final do procedimento concursal comum para preenchimento de um posto de trabalho na categoria de assistente graduado sénior de cirurgia geral da carreira médica e especial médica hospitalar, aberto pelo [Aviso n.º 13875/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/13875-2024-871048323), publicado no Diário da República, 2.ª série, n.º 129, de 5 de julho de 2024, retifica-se que onde se lê:
 
-«Rosa Maria Suarez Gonzalez - 11,52 valores»
+«[nome] - 11,52 valores»
 
 deve ler-se:
 
-«Rosa Maria Suarez Gonzalez - 12,22 valores»
+«[nome] - 12,22 valores»
 
 22 de novembro de 2024. - O Vogal do Conselho de Administração, Dr. Carlos Alberto Coelho Gil.
 

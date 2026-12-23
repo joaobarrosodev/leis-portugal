@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 115/2004 (2.ª série)
 
-Portaria n.º 115/2004 (2.ª série). - Considerando que a licenciada Ana Paula de Brito Soeiro, técnica superior principal da carreira técnica superior de reinserção social, a exercer, em comissão de serviço, o cargo de directora do Centro Educativo de S. José, do quadro de pessoal do Instituto de Reinserção Social, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar, independentemente da cessação do exercício de funções dirigentes;
+Portaria n.º 115/2004 (2.ª série). - Considerando que a licenciada [nome], técnica superior principal da carreira técnica superior de reinserção social, a exercer, em comissão de serviço, o cargo de directora do Centro Educativo de S. José, do quadro de pessoal do Instituto de Reinserção Social, reúne os requisitos necessários para o acesso à categoria de assessor principal da mesma carreira e requereu a criação do respectivo lugar, independentemente da cessação do exercício de funções dirigentes;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 4, 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

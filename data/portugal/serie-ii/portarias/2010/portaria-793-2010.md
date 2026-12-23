@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2555249:por
 title: Portaria n.º 793/2010
 short_title: null
-summary: Passagem à situação de reforma do MAJ QTS NIM 00135866, José Martins Carreto
+summary: Passagem à situação de reforma do MAJ QTS NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Portaria n.º 793/2010
 
-Manda o Chefe do Estado-Maior do Exército que o MAJ QTS NIM 00135866 José Martins Carreto transite para a situação de reforma nos termos da alínea a) do n.º 1 do artigo 159.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05 de 23 de Setembro, devendo ser considerado nesta situação desde 27 de Junho de 2010.
+Manda o Chefe do Estado-Maior do Exército que o MAJ QTS NIM [número] [nome] transite para a situação de reforma nos termos da alínea a) do n.º 1 do artigo 159.º do EMFAR, conjugado com o Decreto-Lei n.º 166/05 de 23 de Setembro, devendo ser considerado nesta situação desde 27 de Junho de 2010.
 
-28 de Outubro de 2010. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+28 de Outubro de 2010. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 203891316

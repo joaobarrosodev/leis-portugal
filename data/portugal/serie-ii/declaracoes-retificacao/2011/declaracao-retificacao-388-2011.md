@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 388/2011
 
 Por ter sido publicado com inexactidão na deliberação n.º 358/2011, publicada no Diário da República, 2.ª série, n.º 25, de 4 de Fevereiro de 2011, a p. 6751, rectifica-se que onde se lê:
 
-«UCSP Aljustrel - Licenciada Maria de Lourdes Martins Dias Maruta Martins
+«UCSP Aljustrel - Licenciada [nome]
 
-UCSP Almodôvar - Licenciada Celeste de Fátima Robalo Allen Revez»
+UCSP Almodôvar - Licenciada [nome]»
 
 deve ler-se:
 
-«UCSP Aljustrel - licenciada Celeste de Fátima Robalo Allen Revez;
+«UCSP Aljustrel - licenciada [nome];
 
-UCSP Almodôvar - licenciada Maria de Lourdes Martins Dias Maruta Martins.»
+UCSP Almodôvar - licenciada [nome].»
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

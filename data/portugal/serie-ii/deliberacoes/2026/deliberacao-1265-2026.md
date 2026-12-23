@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -483,7 +485,7 @@ d) Registo Central de Beneficiário efetivo.
 
 7 - Os dados pessoais recolhidos poderão ser utilizados de forma anonimizada, impossibilitando a identificação dos respetivos titulares, em estudos estatísticos.
 
-8 - A CCDR Lisboa e Vale do Tejo, I. P. garante às entidades que os dados são somente tratados pelo período necessário para a prossecução da finalidade para a qual foram recolhidos, podendo a entidade candidata, querendo, contactar o Encarregado de Proteção de Dados (EPD), através de correspondência endereçada para o seguinte endereço eletrónico: privacidade@ccdr-lvt.pt, ou para o telefone 213837100, para os seguintes efeitos: exercer os seus direitos de informação e acesso; retificação ou atualização dos dados pessoais; apagamento/esquecimento; limitação; retirar o consentimento prestado; opor-se ao tratamento quando admissível; receber em formato digital os dados pessoais que lhe digam respeito e que tenham sido fornecidos, tratados por meios automatizados e solicitar, por escrito, a respetiva transmissão diretamente para outro responsável, sempre que tal se mostre tecnicamente possível; direito de não ficar sujeito a nenhuma decisão tomada exclusivamente com base no tratamento automatizado e apresentar reclamação junto da Autoridade competente - Comissão Nacional de Proteção de Dados (CNPD) - Av. D. Carlos I, 134, 1.º, 1200-651 Lisboa - Tel.: 213928400/Fax: 213976832/E-mail: geral@cnpd.pt/Website: www.cnpd.pt
+8 - A CCDR Lisboa e Vale do Tejo, I. P. garante às entidades que os dados são somente tratados pelo período necessário para a prossecução da finalidade para a qual foram recolhidos, podendo a entidade candidata, querendo, contactar o Encarregado de Proteção de Dados (EPD), através de correspondência endereçada para o seguinte endereço eletrónico: [número], ou para o telefone [número], para os seguintes efeitos: exercer os seus direitos de informação e acesso; retificação ou atualização dos dados pessoais; apagamento/esquecimento; limitação; retirar o consentimento prestado; opor-se ao tratamento quando admissível; receber em formato digital os dados pessoais que lhe digam respeito e que tenham sido fornecidos, tratados por meios automatizados e solicitar, por escrito, a respetiva transmissão diretamente para outro responsável, sempre que tal se mostre tecnicamente possível; direito de não ficar sujeito a nenhuma decisão tomada exclusivamente com base no tratamento automatizado e apresentar reclamação junto da Autoridade competente - Comissão Nacional de Proteção de Dados (CNPD) - Av. [morada], [morada] Lisboa - Tel.: [número]/Fax: [número]/E-mail: geral@cnpd.pt/Website: www.cnpd.pt
 
 9 - Para melhor compreensão do supra exposto, aconselha-se a leitura da Política de Privacidade da CCDR Lisboa e Vale do Tejo, I. P., que pode ser consultada em: https://www.ccdr-lvt.pt/politica-privacidade/
 

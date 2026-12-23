@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 137/2001 (2.ª série)
 
-Declaração n.º 137/2001 (2.ª série). - Nos termos e para os efietos do disposto no artigo 275.º do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, indica-se a adjudicação de obra efectuada no ano 2000 pelo Instituto de Genética Médica Doutor Jacinto de Magalhães:
+Declaração n.º 137/2001 (2.ª série). - Nos termos e para os efietos do disposto no artigo 275.º do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março, indica-se a adjudicação de obra efectuada no ano 2000 pelo Instituto de Genética Médica [nome]:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/04/096000000/0723907239.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 262/2002 - AP. - Por deliberação do conselho de administração de 18 de Outubro de 2001, foi concedido o regime de trabalho e horário acrescido para o período compreendido entre 2 de Novembro e 31 de Dezembro de 2001 aos seguintes enfermeiros:
 
-Fernando Manuel Duarte Branquinho.
+[nome].
 
-Deolinda do Carmo Coelho Pinto.
+[nome].
 
-Cristina Paula de Sousa Araújo Batista.
+[nome].
 
-Paula Cristina Fernandes Graça.
+[nome].
 
-Isabel Maria Correia Medeiros Monteiro.
+[nome].
 
-Maria José Martinho Costa Marado.
+[nome].
 
-Paula Cristina Rodrigues Melo.
+[nome].
 
-João Paulo Silva Barreira.
+[nome].
 
-Mónica Isabel Oliveira Esperanço.
+[nome].
 
 27 de Dezembro de 2001. - O Director, António Manuel Marques Luís.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Atrair e fixar médicos é um problema complexo, envolto em motivações intrín
 
 O Município de Castelo de Paiva tem vindo a colaborar com a Administração Central, assumindo um papel interventivo e efetivo, cooperando com os agentes do setor da saúde, além de fomentar e capacitar as pessoas para uma vida saudável através de iniciativas diversas;
 
-Perante o elevado número de utentes inscritos na Unidade de Saúde Familiar Paiva Douro (USF) e na Unidade de Cuidados de Saúde Personalizados de Oliveira do Arda (UCSP), é essencial e de inequívoco interesse público, a implementação de medidas de incentivo à fixação dos médicos de medicina geral e familiar nestas unidades de saúde, que combinem incentivos financeiros e não financeiros;
+Perante o elevado número de utentes inscritos na Unidade de Saúde [nome] (USF) e na Unidade de Cuidados de Saúde Personalizados de [nome] (UCSP), é essencial e de inequívoco interesse público, a implementação de medidas de incentivo à fixação dos médicos de medicina geral e familiar nestas unidades de saúde, que combinem incentivos financeiros e não financeiros;
 
 No que concerne à ponderação de custos e benefícios das medidas projetadas, exigida pelo artigo 99.º do Código do Procedimento Administrativo, aprovado em Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, os benefícios decorrentes da execução do presente Regulamento são claramente superiores aos custos que lhe estão associados, estando em causa, designadamente, a promoção e salvaguarda dos interesses da população abrangida, assim se cumprindo as atribuições que estão cometidas ao Município;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 946/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 5 de Abril de 2001:
 
-José Luís Gomes, António Cristóvão Ferreira dos Santos e Maria Cassilda Pereira das Neves, enfermeiros-chefes, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros-supervisores do quadro deste Hospital, com início de funções a 1 de Abril de 2001, por conveniência de serviço, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
+[nome], [nome], enfermeiros-chefes, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeados, precedendo concurso público, enfermeiros-supervisores do quadro deste Hospital, com início de funções a 1 de Abril de 2001, por conveniência de serviço, com exoneração das anteriores funções nesta data. (Isento de visto do Tribunal de Contas.)
 
 9 de Abril de 2001. - O Chefe de Repartição, António Martins da Silva.

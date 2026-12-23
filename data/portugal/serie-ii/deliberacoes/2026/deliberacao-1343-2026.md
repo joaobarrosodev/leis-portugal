@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Nos termos da Lei Orgânica e dos Estatutos do Instituto de Informática, IP (II
 
 Neste âmbito, e em conformidade com o disposto no artigo 2.º da referida [Portaria n.º 232/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/232-2026-1126594012), através da [Deliberação n.º 17/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2026-994000305), de 28 de maio, foram criadas as unidades orgânicas flexíveis, designadas por unidades, entre as quais se inclui a Unidade de Transformação Digital, pelo que compete, a fim de assegurar o regular funcionamento dos serviços, designar o respetivo Dirigente.
 
-Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada Filipa da Cruz Melo Marques, para exercer, em regime de substituição, o cargo de Diretora da Unidade de Transformação Digital.
+Nestes termos, e ao abrigo das disposições conjugadas do artigo 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, o Conselho Diretivo, após análise curricular e por reconhecer a competência técnica, aptidão, experiência profissional e formação adequada para o exercício do cargo, conforme nota curricular anexa, delibera designar, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, a licenciada [nome], para exercer, em regime de substituição, o cargo de Diretora da Unidade de Transformação Digital.
 
 A presente deliberação produz efeitos a 1 de setembro de 2026, inclusive.
 
@@ -119,16 +121,6 @@ A presente deliberação produz efeitos a 1 de setembro de 2026, inclusive.
 
 Nota curricular
 
-Filipa Marques é licenciada em Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (ISCSP), tendo iniciado o seu percurso académico na licenciatura em Gestão e Administração Pública, posteriormente adaptada ao Processo de Bolonha. Frequentou o Mestrado em Políticas de Desenvolvimento dos Recursos Humanos na mesma instituição.
-
-Iniciou funções na Administração Pública em 2010, no Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa (ISCSP), onde exerceu funções como bolseira de apoio à gestão entre 2010 e 2014, transitando posteriormente para a carreira de técnica superior.
-
-Em 2018 ingressou na Agência para a Modernização Administrativa, I. P. (AMA), atualmente Agência para a Reforma Tecnológica do Estado, I. P. (ARTE), onde exerce funções de técnica superior na área da transformação digital da Administração Pública.
-
-Ao longo do seu percurso profissional, tem participado na conceção, desenvolvimento e implementação de projetos estratégicos de âmbito nacional e europeu nas áreas da transformação digital, interoperabilidade, simplificação administrativa e modernização dos serviços públicos.
-
-No exercício das suas funções, desenvolve atividade no âmbito da implementação do Regulamento (UE) 2018/1724, relativo ao Single Digital Gateway (SDG), assegurando a articulação com entidades nacionais, a representação de Portugal em grupos de trabalho da Comissão Europeia e a implementação do Once-Only Technical System (OOTS).
-
-Possui experiência na gestão e acompanhamento de projetos de transformação digital, na monitorização da execução de iniciativas estratégicas, na articulação com entidades nacionais e internacionais e na promoção da colaboração interinstitucional, contribuindo para a modernização da Administração Pública, a simplificação administrativa e a melhoria dos serviços públicos digitais.
+[…]
 
 320066356

@@ -4,7 +4,7 @@ id: pt:dre:2247562:por
 title: Declaração de Rectificação n.º 1637/2011
 short_title: null
 summary: Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 198, de 14 de Outubro de 2011, o contrato (extracto)
-  n.º 1009/2011, da enfermeira Isabel Alexandra Carita de Almeida
+  n.º 1009/2011, da enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1637/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 198, de 14 de Outubro de 2011, o contrato (extracto) n.º 1009/2011, rectifica-se que onde se lê «Torna-se público que aos sete dias do mês de Julho de dois mil e onze [...] Isabel Alexandra Carita de Almeida [...]» deve ler-se «Torna-se público que em 4 de Julho de 2011 [...] Isabel Alexandra Carita de Almeida [...]».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 198, de 14 de Outubro de 2011, o contrato (extracto) n.º 1009/2011, rectifica-se que onde se lê «Torna-se público que aos sete dias do mês de Julho de dois mil e onze [...] [nome] [...]» deve ler-se «Torna-se público que em 4 de Julho de 2011 [...] [nome] [...]».
 
 14 de Outubro de 2011. - O Presidente do Conselho Directivo, Rui Portugal.
 

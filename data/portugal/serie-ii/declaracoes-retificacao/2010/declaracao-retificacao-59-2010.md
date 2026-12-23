@@ -4,7 +4,7 @@ id: pt:dre:2365468:por
 title: Declaração de Rectificação n.º 59/2010
 short_title: null
 summary: Rectifica a publicação inserta no Diário da República, 2.ª série, n.º 240, de 14 de Dezembro de 2008, relativa à
-  assistente operacional Maria da Silva Gomes
+  assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 59/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 26 812/2009, publicado no Diário da República, 2.ª série, n.º 240, de 14 de Dezembro de 2009, a p. 50 237, relativo à alteração obrigatória de posicionamento remuneratório, rectifica-se que onde se lê «Maria da Silva Gomes, assistente operacional, posição remuneratória 8, nível remuneratório 8» deve ler-se «Maria da Silva Gomes, assistente operacional, posição remuneratória 9, nível remuneratório 9».
+Por ter saído com inexactidão o despacho (extracto) n.º 26 812/2009, publicado no Diário da República, 2.ª série, n.º 240, de 14 de Dezembro de 2009, a p. 50 237, relativo à alteração obrigatória de posicionamento remuneratório, rectifica-se que onde se lê «[nome], assistente operacional, posição remuneratória 8, nível remuneratório 8» deve ler-se «[nome], assistente operacional, posição remuneratória 9, nível remuneratório 9».
 
 06/01/2010. - O Director de Serviços de Gestão de Recursos Humanos, Vasco Manuel de Carvalho Costa Ramos.
 

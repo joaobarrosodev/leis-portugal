@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Foi dado cumprimento à [Resolução do Conselho de Ministros n.º 20/83](https:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar o Instituto do Emprego e Formação Profissional a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o imóvel sito em Lisboa, na Avenida de 24 de Julho, 160-A e 160-B, tornejando para a Rua do Tenente Valadim, 2, 4, 4-A e 4-B, inscrito na matriz predial urbana da freguesia de Santos-o-Velho sob o artigo 504, descrito na 3.ª Conservatória do Registo Predial de Lisboa na ficha 771/991001 e registado a favor da vendedora pela inscrição G 199910010007-AP, 7, de 4 de Novembro de 1999, pela importância de 400 000 000$00, correspondente a 1 995 191,59 euros.
+1 - Autorizar o Instituto do Emprego e Formação Profissional a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o imóvel sito em Lisboa, na Avenida de 24 de Julho, 160-A e 160-B, tornejando para a Rua [morada], 4, 4-A e 4-B, inscrito na matriz predial urbana da freguesia de Santos-o-Velho sob o artigo [número], descrito na 3.ª Conservatória do Registo Predial de Lisboa na ficha 771/991001 e registado a favor da vendedora pela inscrição G [número]-AP, 7, de 4 de Novembro de 1999, pela importância de 400 000 000$00, correspondente a 1 995 191,59 euros.
 
 2 - O montante da aquisição é suportado por verbas inscritas no orçamento do Instituto do Emprego e Formação Profissional.
 

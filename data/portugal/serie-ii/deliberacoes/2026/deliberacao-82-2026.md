@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Subdelegação de competências no Diretor de Serviços do Serviço de Gestão de Compras do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-Ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no inciso inicial do n.º 4 do artigo 81.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, também na sua redação atual, na [Resolução n.º 3/2022-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2022-181847611), de 29 de março, na sua redação atual, na [Resolução n.º 4/2022-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/4-2022-181704620), de 29 de março, e na [Resolução n.º 5/2021-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/5-2021-165950853), de 25 de junho, todas do Tribunal de Contas e, ainda, nos termos do Despacho n.º 2105/2025, de 14 de fevereiro, Gustavo Paraíso do Nascimento Antunes Ferreira, na qualidade de Vogal Executivo do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega no Diretor de Serviços do Serviço de Gestão de Compras, Dr. Nuno Miguel Capela Fragoso, a competência para a prática dos seguintes atos:
+Ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no inciso inicial do n.º 4 do artigo 81.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, também na sua redação atual, na [Resolução n.º 3/2022-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/3-2022-181847611), de 29 de março, na sua redação atual, na [Resolução n.º 4/2022-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/4-2022-181704620), de 29 de março, e na [Resolução n.º 5/2021-PG](https://diariodarepublica.pt/dr/detalhe/resolucao/5-2021-165950853), de 25 de junho, todas do Tribunal de Contas e, ainda, nos termos do Despacho n.º 2105/2025, de 14 de fevereiro, [nome], na qualidade de Vogal Executivo do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega no Diretor de Serviços do Serviço de Gestão de Compras, Dr. [nome], a competência para a prática dos seguintes atos:
 
 1) Quanto aos trabalhadores afetos ao respetivo Serviço:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 1 - Divulga que, o Conselho de Administração Unidade Local de Saúde de Santa Maria, E. P. E. (ULSSM), reunido a 23 de setembro de 2024, deliberou, nos termos dos artigos 44.º e seguintes do Novo Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, e de harmonia com o disposto nos artigos 71.º e 72.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprovou o Estatuto do Serviço Nacional de Saúde, na sua redação atual, por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, reformular a Deliberação de 1 de fevereiro de 2024, exarada em Ata n.º 06/2024, da distribuição de tutela interna de órgãos, departamentos, serviços, unidades, gabinetes e áreas, aos membros, bem como delegar, e subdelegar, de entre os limites da Lei, com a faculdade de subdelegar:
 
-1.1 - No Presidente, Carlos José das Neves Martins:
+1.1 - No Presidente, [nome]:
 
 1.1.1 - Centro Académico de Medicina de Lisboa;
 
@@ -193,7 +195,7 @@ validation:
 
 2:
 
-2.1 - No Vogal Executivo e Diretor Clínico para a Área dos Cuidados de Saúde Hospitalares, Rui António Rocha Tato Marinho:
+2.1 - No Vogal Executivo e Diretor Clínico para a Área dos Cuidados de Saúde Hospitalares, [nome]:
 
 2.1.1 - Direção Clínica;
 
@@ -279,7 +281,7 @@ validation:
 
 3:
 
-3.1 - Na Vogal Executiva e Diretora Clínica para a Área dos Cuidados de Saúde Primários, Eunice Isabel do Nascimento Carrapiço:
+3.1 - Na Vogal Executiva e Diretora Clínica para a Área dos Cuidados de Saúde Primários, [nome]:
 
 3.1.1 - Direção Clínica da Área de Cuidados de Saúde Primários;
 
@@ -313,7 +315,7 @@ validation:
 
 4:
 
-4.1 - Na Vogal Executiva e Enfermeira Diretora, Carla Cristina de Matos Apolinário Martins Ribeiro:
+4.1 - Na Vogal Executiva e Enfermeira Diretora, [nome]:
 
 4.1.1 - Direção de Enfermagem;
 
@@ -351,7 +353,7 @@ validation:
 
 5:
 
-5.1 - No Vogal Executivo, Francisco António Alvelos de Sousa Matoso:
+5.1 - No Vogal Executivo, [nome]:
 
 5.1.1 - Serviço de Instalações e Equipamentos;
 
@@ -371,7 +373,7 @@ validation:
 
 5.2 - E, ainda:
 
-5.2.1 - Substituir o Vogal Miguel Jorge de Figueiredo Carpinteiro, nas suas ausências e impedimentos;
+5.2.1 - Substituir o Vogal [nome], nas suas ausências e impedimentos;
 
 5.2.2 - As competências de gestão corrente dos serviços sob a sua direção, gestão e coordenação, incluindo as relativas, a:
 
@@ -395,7 +397,7 @@ validation:
 
 5.2.2.10 - Autorizar a participação de trabalhadores em júris de concursos noutras instituições;
 
-6 - No Vogal Executivo, Miguel Jorge de Figueiredo Carpinteiro:
+6 - No Vogal Executivo, [nome]:
 
 6.1 - Serviço de Gestão Financeira;
 
@@ -433,7 +435,7 @@ validation:
 
 6.6.1.11 - Autorizar a assistência médica de grande especialização no estrangeiro, nos termos da legislação em vigor;
 
-6.6.1.12 - Substituir o Vogal Francisco António Alvelos de Sousa Matoso, nas suas ausências e impedimentos.
+6.6.1.12 - Substituir o Vogal [nome], nas suas ausências e impedimentos.
 
 6.6.2 - Relativamente às áreas e serviços sob a sua gestão:
 
@@ -455,7 +457,7 @@ validation:
 
 9 - As competências acima delegadas compreendem os poderes para representar a ULSSM na outorga dos respetivos contratos, quando a estes houver lugar, nos termos dos artigos 76.º e 71.º do n.º 2, ambos do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto.
 
-10 - As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, são exercidas pelo Vogal Francisco António Alvelos de Sousa Matoso, ou por quem nas suas ausências ou impedimentos vier a ser designado.
+10 - As competências do Presidente do Conselho de Administração, nas suas ausências ou impedimentos, são exercidas pelo Vogal [nome], ou por quem nas suas ausências ou impedimentos vier a ser designado.
 
 11 - As áreas e serviços não clínicos não contemplados na presente deliberação consideram-se no âmbito de competência do Presidente do Conselho de Administração.
 

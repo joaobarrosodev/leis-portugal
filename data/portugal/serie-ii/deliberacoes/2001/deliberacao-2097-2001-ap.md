@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2097/2001 - AP. - Por deliberação do conselho de administração de 15 de Novembro de 2001:
 
-Raquel Carlos Rodrigues Quelhas Lima, assistente hospitalar de Pedopsiquiatria - autorizada a cessação das suas funções neste Hospital, com efeitos a 9 de Novembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente hospitalar de Pedopsiquiatria - autorizada a cessação das suas funções neste Hospital, com efeitos a 9 de Novembro de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 20 de Novembro de 2001. - O Director do Serviço de Gestão de Recursos Humanos, Fernando Neto.

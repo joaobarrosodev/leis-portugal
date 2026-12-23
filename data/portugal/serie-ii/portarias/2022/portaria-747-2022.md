@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203043630:por
 title: Portaria n.º 747/2022
 short_title: null
-summary: Nomeação do COM Paulo Jorge da Conceição Lopes para o cargo de chefe do Departamento Marítimo dos Açores
+summary: Nomeação do COM [nome] para o cargo de chefe do Departamento Marítimo dos Açores
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 3 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o 22984 COM Paulo Jorge da Conceição Lopes para o cargo de Chefe do Departamento Marítimo dos Açores, com efeitos a 23 de junho de 2022, em substituição do 26085 Comodoro José Rafael Ferreira de Oliveira Rodrigues Pinto que ficou exonerado do referido cargo na mesma data.
+Ao abrigo do disposto no n.º 3 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o [número] COM [nome] para o cargo de Chefe do Departamento Marítimo dos Açores, com efeitos a 23 de junho de 2022, em substituição do [número] [nome] que ficou exonerado do referido cargo na mesma data.
 
 25-10-2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

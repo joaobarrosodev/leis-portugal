@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ O documento encontra-se disponível, para consulta, no site da Câmara Municipal
 
 Nota Justificativa
 
-O concelho de Matosinhos pretende levar a efeito uma maior promoção turística da sua restauração, das suas praias, monumentos e locais de interesse histórico, cultural, arquitetónico ou paisagístico. Nesse âmbito está em curso a requalificação urbanística da quadra marítima da cidade de Matosinhos, nomeadamente nas Ruas Serpa Pinto e Heróis de França, através do alargamento dos passeios para dimensões que comportem a colocação de esplanadas e de todos os sistemas publicitários e outros de que os estabelecimentos comerciais aí instalados necessitem.
+O concelho de Matosinhos pretende levar a efeito uma maior promoção turística da sua restauração, das suas praias, monumentos e locais de interesse histórico, cultural, arquitetónico ou paisagístico. Nesse âmbito está em curso a requalificação urbanística da quadra marítima da cidade de Matosinhos, nomeadamente nas Ruas [nome], através do alargamento dos passeios para dimensões que comportem a colocação de esplanadas e de todos os sistemas publicitários e outros de que os estabelecimentos comerciais aí instalados necessitem.
 
 Uma vez que o local está a ser objeto de um arranjo urbanístico promovido pela autarquia de que resultou uma valorização do espaço público, das atividades económicas locais, na relação destes com a envolvente urbana e de praia, pretende-se agora que todo o mobiliário urbano, a instalar nesta zona, obedeça a normas definidas pela autarquia.
 

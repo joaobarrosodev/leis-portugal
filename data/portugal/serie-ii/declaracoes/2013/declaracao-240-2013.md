@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ validation:
 
 Por ter sido publicada com inexatidão a composição do júri do concurso documental internacional, destinado ao preenchimento de um posto de trabalho da categoria de professor auxiliar, para a área disciplinar de Ciências Farmacêuticas, especialidade de Farmacologia, da Faculdade de Farmácia desta Universidade, publicado no Diário da República, 2.ª série, n.º 169, de 3 de setembro de 2013, através do [Edital n.º 864/2013](https://diariodarepublica.pt/dr/detalhe/edital/864-2013-1966278), de novo se publicita a constituição do respetivo júri:
 
-Presidente: Prof. Doutor Francisco José de Baptista Veiga, Professor Catedrático e Diretor da Faculdade de Farmácia da Universidade de Coimbra.
+Presidente: Prof. [nome], Professor Catedrático e Diretor da Faculdade de Farmácia da Universidade de Coimbra.
 
 Vogais:
 
-Prof. Doutor Patrício Soares da Silva - Professor Catedrático da Faculdade de Medicina da Universidade do Porto;
+Prof. [nome] - Professor Catedrático da Faculdade de Medicina da Universidade do Porto;
 
-Prof. Doutor Jorge Manuel Moreira Gonçalves - Professor Catedrático da Faculdade de Farmácia da Universidade do Porto;
+Prof. [nome] - Professor Catedrático da Faculdade de Farmácia da Universidade do Porto;
 
-Prof.ª Doutora Maria Beatriz da Silva Lima - Professora Catedrática da Faculdade de Farmácia da Universidade de Lisboa;
+Prof.ª [nome] - Professora Catedrática da Faculdade de Farmácia da Universidade de Lisboa;
 
-Prof.ª Doutora Maria Margarida Duarte Ramos Caramona - Professora Catedrática da Faculdade de Farmácia da Universidade de Coimbra;
+Prof.ª [nome] - Professora Catedrática da Faculdade de Farmácia da Universidade de Coimbra;
 
-Prof. Doutor Amílcar Celta Falcão Ramos Ferreira - Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra.
+Prof. [nome] - Professor Catedrático da Faculdade de Farmácia da Universidade de Coimbra.
 
 31 de outubro de 2013. - O Reitor, Prof. Doutor João Gabriel Monteiro de Carvalho e Silva.
 

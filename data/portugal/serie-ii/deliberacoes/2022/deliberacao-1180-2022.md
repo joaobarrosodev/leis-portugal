@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 Delegação de Competências do Conselho de Gestão no Presidente e nos Diretores das Escolas
 
-Considerando a homologação da eleição do Presidente do Instituto Politécnico de Leiria (Politécnico de Leiria), por [Despacho n.º 10581/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10581-2022-200477380), de 22 de agosto, de Sua Excelência, a Senhora Ministra da Ciência, Tecnologia e Ensino Superior, publicado na 2.ª série do Diário da República, n.º 168, de 31 de agosto de 2022, a tomada de posse do Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão e consequentemente:
+Considerando a homologação da eleição do Presidente do Instituto Politécnico de Leiria (Politécnico de Leiria), por [Despacho n.º 10581/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10581-2022-200477380), de 22 de agosto, de Sua Excelência, a Senhora Ministra da Ciência, Tecnologia e Ensino Superior, publicado na 2.ª série do Diário da República, n.º 168, de 31 de agosto de 2022, a tomada de posse do Presidente do Politécnico de Leiria, Professor [nome] e consequentemente:
 
 A aprovação da nova composição do Conselho de Gestão, efetuada pelo [Despacho n.º 224/2022](https://diariodarepublica.pt/dr/detalhe/despacho/224-2022-177203804), de 22 de setembro;
 
@@ -138,7 +140,7 @@ O Conselho de Gestão do Politécnico de Leiria, reunido em 6 de outubro de 2022
 
 1 - No âmbito da gestão patrimonial:
 
-1.1 - Delegar no Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão, com a faculdade de subdelegar, a competência para, em relação aos espaços e bens móveis do Politécnico de Leiria que não se encontrem afetos às Escolas ou aos Serviços de Ação Social:
+1.1 - Delegar no Presidente do Politécnico de Leiria, Professor [nome], com a faculdade de subdelegar, a competência para, em relação aos espaços e bens móveis do Politécnico de Leiria que não se encontrem afetos às Escolas ou aos Serviços de Ação Social:
 
 a) Autorizar a cedência temporária de espaços a entidades terceiras para a realização de eventos ou outras iniciativas, mediante compensação financeira, nos termos da tabela aprovada;
 
@@ -152,13 +154,13 @@ e) Autorizar a cedência temporária de bens móveis à comunidade académica ou
 
 f) Autorizar a arrecadação da receita proveniente das cedências referidas nas alíneas anteriores.
 
-1.2 - Delegar no Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão, com a faculdade de subdelegar, a competência para aceitar doações de bens móveis efetuadas ao Politécnico de Leiria até ao valor de (euro) 35.000;
+1.2 - Delegar no Presidente do Politécnico de Leiria, Professor [nome], com a faculdade de subdelegar, a competência para aceitar doações de bens móveis efetuadas ao Politécnico de Leiria até ao valor de (euro) 35.000;
 
-1.3 - Delegar no Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão, com a faculdade de subdelegar, a competência para autorizar a saída de bens, equipamentos ou materiais do Politécnico de Leiria, que não se encontrem afetos às Escolas ou aos Serviços de Ação Social, para utilização externa ou com vista à sua reparação, conservação ou manutenção.
+1.3 - Delegar no Presidente do Politécnico de Leiria, Professor [nome], com a faculdade de subdelegar, a competência para autorizar a saída de bens, equipamentos ou materiais do Politécnico de Leiria, que não se encontrem afetos às Escolas ou aos Serviços de Ação Social, para utilização externa ou com vista à sua reparação, conservação ou manutenção.
 
 2 - Nos termos do n.º 3 do artigo 42.º do CPA, a delegação constante dos números anteriores é extensiva aos Vice-Presidentes do Politécnico de Leiria, quando no exercício de funções em regime de suplência.
 
-3 - Delegar no Diretor da Escola Superior de Educação e Ciências Sociais, Professor Pedro Gil Frade Morouço; no Diretor da Escola Superior de Tecnologia e Gestão, Professor Carlos Alexandre Bento Capela; no Diretor da Escola Superior de Artes e Design das Caldas da Rainha, Professor João Pedro Faustino dos Santos; no Diretor da Escola Superior de Turismo e Tecnologia do Mar, Professor Sérgio Miguel Franco Martins Leandro e no Diretor da Escola Superior de Saúde, Professor Rui Manuel da Fonseca Pinto, as competências para:
+3 - Delegar no Diretor da Escola Superior de Educação e Ciências Sociais, Professor [nome]; no Diretor da Escola Superior de Tecnologia e Gestão, Professor [nome]; no Diretor da Escola Superior de Artes e Design das Caldas da Rainha, Professor [nome]; no Diretor da Escola Superior de Turismo e Tecnologia do Mar, Professor [nome] e no Diretor da Escola Superior de Saúde, Professor [nome], as competências para:
 
 3.1 - No âmbito da gestão financeira:
 
@@ -194,7 +196,7 @@ i) Autorizar a saída de bens, equipamentos ou materiais, afetos à respetiva Es
 
 3.6 - Até ao 10.º dia do mês seguinte será apresentada uma relação dos atos praticados ao abrigo da delegação de competência prevista no n.º 3.4., alíneas f) e g).
 
-4 - Considerando a previsão do n.º 2 do artigo 5.º e do n.º 1 do artigo 10.º do Regulamento do uso de veículos do Politécnico de Leiria, e a afetação de veículos, integrantes do Parque de Veículos do Estado, pelo Conselho de Gestão do Politécnico de Leiria, às Escolas e Serviços de Ação Social, delegar no Diretor da Escola Superior de Tecnologia e Gestão, Professor Carlos Alexandre Bento Capela, a competência prevista no n.º 1 do artigo 10.º do Regulamento do uso de veículos do Politécnico de Leiria, no que se refere aos autocarros afetos à Escola.
+4 - Considerando a previsão do n.º 2 do artigo 5.º e do n.º 1 do artigo 10.º do Regulamento do uso de veículos do Politécnico de Leiria, e a afetação de veículos, integrantes do Parque de Veículos do Estado, pelo Conselho de Gestão do Politécnico de Leiria, às Escolas e Serviços de Ação Social, delegar no Diretor da Escola Superior de Tecnologia e Gestão, Professor [nome], a competência prevista no n.º 1 do artigo 10.º do Regulamento do uso de veículos do Politécnico de Leiria, no que se refere aos autocarros afetos à Escola.
 
 4.1 - O exercício da competência prevista no número anterior fica dependente da aprovação pelo Conselho de Gestão das tabelas de valores a propor pela ESTG, ou, na ausência de tabela aprovada, de proposta específica de valor para a situação concreta.
 

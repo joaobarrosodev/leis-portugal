@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,6 +146,6 @@ Pode ser aprovado plano de insolvência, com vista ao pagamento dos créditos so
 
 Podem apresentar proposta de plano de insolvência o administrador da insolvência, o devedor, qualquer pessoa responsável pelas dívidas da insolvência ou qualquer credor ou grupo de credores que representem um quinto do total dos créditos não subordinados reconhecidos na sentença de graduação de créditos ou, na falta desta, na estimativa do juiz (artigo 193.º do CIRE).
 
-30 de Janeiro de 2007. - O Juiz de Direito, Filipe Afonso Aguiar. - O Oficial de Justiça, Maria Alice Miranda Martins.
+30 de Janeiro de 2007. - O Juiz de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 1000310716

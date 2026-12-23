@@ -4,7 +4,7 @@ id: pt:dre:206351099:por
 title: Deliberação n.º 94/2023
 short_title: null
 summary: Delegação de competências do conselho diretivo na diretora executiva do Centro de Educação e Desenvolvimento de Santa
-  Clara, Raquel Menezes Carvalho Mendes do Campo Trindade
+  Clara, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 94/2023
 
-Torna-se público, que em reunião ordinária realizada no dia 17 de novembro de 2022, em que estiveram presentes todos os seus membros, o Conselho Diretivo da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua versão atualizada, deliberou delegar, com a faculdade de subdelegar, na Diretora Executiva (DE) do Centro de Educação e Desenvolvimento (CED) de Santa Clara, Raquel Menezes Carvalho Mendes do Campo Trindade a competência para, no âmbito de atuação do respetivo CED, a prática dos seguintes atos:
+Torna-se público, que em reunião ordinária realizada no dia 17 de novembro de 2022, em que estiveram presentes todos os seus membros, o Conselho Diretivo da Casa Pia de Lisboa, I. P. (CPL, IP), nos termos e ao abrigo das disposições conjugadas dos artigos 44.º a 50.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua versão atualizada, deliberou delegar, com a faculdade de subdelegar, na Diretora Executiva (DE) do Centro de Educação e Desenvolvimento (CED) de Santa Clara, [nome] a competência para, no âmbito de atuação do respetivo CED, a prática dos seguintes atos:
 
 1 - Em matéria de gestão de Recursos Humanos, e desde que observados os condicionalismos legais, os regulamentos aplicáveis e as orientações do Conselho Diretivo sobre a matéria:
 
@@ -119,7 +121,7 @@ Torna-se público, que em reunião ordinária realizada no dia 17 de novembro de
 
 4 - Autorizar o movimento dos fundos permanentes de acordo com as normas vigentes.
 
-5 - A presente deliberação produz efeitos imediatos, ficando ratificados todos os atos que se incluam no âmbito da presente delegação praticados pela DE do CED de Santa Clara, Raquel Menezes Carvalho Mendes do Campo Trindade, desde o dia 12 de setembro de 2022.
+5 - A presente deliberação produz efeitos imediatos, ficando ratificados todos os atos que se incluam no âmbito da presente delegação praticados pela DE do [nome], [nome], desde o dia 12 de setembro de 2022.
 
 29/12/2022. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 

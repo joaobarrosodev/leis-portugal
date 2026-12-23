@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Tabela de taxas aplicadas ao público para o ano de 2023
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2023/03/048000000/0028200282.pdf)
 
-12 de dezembro de 2022. - O Tesoureiro, Zélia Rosa Soares Prates do Rosário.
+12 de dezembro de 2022. - O Tesoureiro, [nome].
 
 316203007

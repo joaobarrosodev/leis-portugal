@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,22 +90,22 @@ Com efeitos a 1 de Janeiro de 2001:
 
 Cirurgia pediátrica:
 
-José Manuel Banquart Dias Leitão.
+[nome].
 
 Patologia clínica:
 
-Isabel Maria Rodrigues Iglésias.
+[nome].
 
-Maria Esmeralda Azevedo Rodrigues Neves.
+[nome].
 
 Radiologia:
 
-Guilherme Fernando Cunha de Magalhães Menezes.
+[nome].
 
 Com efeitos a 2 de Julho de 2001:
 
 Estomatologia:
 
-Maria Teresa Moreira da Silva Bastos Oliveira.
+[nome].
 
 5 de Julho de 2001. - A Administradora-Delegada, Maria Regina Vieira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2051/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 3 de Novembro de 2000, proferida por competência própria e por urgente conveniência de serviço:
 
-Maria Ofélia Lobo Lopes Sousa Vieira, enfermeira-chefe, escalão 7, índice 275 do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada enfermeira supervisora, escalão 6, índice 300 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 13 de Novembro de 2000.
+[nome], enfermeira-chefe, escalão 7, índice 275 do NSR, com nomeação definitiva do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada enfermeira supervisora, escalão 6, índice 300 do NSR, do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 13 de Novembro de 2000.
 
 6 de Novembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

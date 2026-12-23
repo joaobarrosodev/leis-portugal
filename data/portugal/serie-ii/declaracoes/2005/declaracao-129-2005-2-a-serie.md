@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,7 +74,7 @@ relationships:
 - type: amended_by
   target: pt:dre:632891:por
   label: Declarada a renúncia ao mandato de presidente da Comissão Nacional de Eleições, pelo juíz conselheiro jubilado, designado
-    pela presente declaração, pela Decl DECL.12/2006.09.05.2006.AR, DR.IS-B [98] de 22.05.2006
+    pela presente declaração, pela [nome].12/2006.09.05.2006.AR, DR.IS-B [98] de 22.05.2006
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/12-2006-632891
   date: '2006-05-09'
 - type: cites
@@ -99,6 +101,6 @@ validation:
 
 # Declaração n.º 129/2005 (2.ª série)
 
-Declaração n.º 129/2005 (2.ª série). - Para os devidos efeitos se declara que o plenário do Conselho Superior da Magistratura, na sessão de 26 de Abril de 2005, designou o juiz conselheiro jubilado António de Sousa Guedes como presidente da Comissão Nacional de Eleições, nos termos da alínea a) do artigo 2.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril.
+Declaração n.º 129/2005 (2.ª série). - Para os devidos efeitos se declara que o plenário do Conselho Superior da Magistratura, na sessão de 26 de Abril de 2005, designou o juiz conselheiro jubilado [nome] como presidente da Comissão Nacional de Eleições, nos termos da alínea a) do artigo 2.º da [Lei n.º 71/78](https://diariodarepublica.pt/dr/detalhe/lei/71-1978-325307), de 27 de Dezembro, alterada pela [Lei n.º 4/2000](https://diariodarepublica.pt/dr/detalhe/lei/4-2000-495748), de 12 de Abril.
 
 12 de Maio de 2005. - A Secretária-Geral, Isabel Corte-Real.

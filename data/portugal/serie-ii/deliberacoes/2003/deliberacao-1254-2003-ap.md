@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1254/2003 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 6 de Agosto de 2003, proferida no âmbito das competências subdelegadas pelo Secretário de Estado Adjunto do Ministro da Saúde (despacho n.º 18 925/2002, de 26 de Agosto):
 
-Maria Daniela Antunes Sobral Silva Rebelo, Irene Josefina Caro Cano, Luísa Maria Gomes Pargana Guerreiro, Ana Luísa Fernandes Chung e Lisa Marina Fragoas Nunes - ratificada a renovação dos contratos de trabalho a termo certo celebrados ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médico com grau de assistente de ginecologia/obstetrícia, pelo período de mais três meses, com produção de efeitos a 4 de Julho de 2003. [Processos isentos de fiscalização prévia do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.]
+[nome], [nome], [nome], [nome] - ratificada a renovação dos contratos de trabalho a termo certo celebrados ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto de Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médico com grau de assistente de ginecologia/obstetrícia, pelo período de mais três meses, com produção de efeitos a 4 de Julho de 2003. [Processos isentos de fiscalização prévia do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.]
 
 21 de Agosto de 2003. - O Administrador-Delegado, Amândio Antunes.

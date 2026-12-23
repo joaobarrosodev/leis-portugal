@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 936/2001
 
-Deliberação n.º 936/2001. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora, com a denominação ECO FM, de que é titular Alcoojor - Cooperativa Jornalística e Radiofónica de Alcochete, CRL. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação ECO FM, na frequência de 104,8 MHz do concelho de Alcochete, de que é titular Alcoojor - Cooperativa Jornalística e Radiofónica de Alcochete, CRL para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
+Deliberação n.º 936/2001. - Deliberação sobre a renovação do alvará para o exercício de radiodifusão sonora, com a denominação ECO FM, de que é titular Alcoojor - Cooperativa [nome], CRL. - 1 - A Alta Autoridade para a Comunicação Social (AACS) recebeu, a coberto de ofício do Instituto da Comunicação Social, o processo relativo ao pedido de renovação do alvará para o exercício de radiodifusão sonora, com a denominação ECO FM, na frequência de 104,8 MHz do concelho de Alcochete, de que é titular Alcoojor - Cooperativa [nome], CRL para, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, ser emitida a devida deliberação.
 
 2 - A AACS, para cumprimento desta sua competência, analisou, de acordo com o estipulado no [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, os seguintes elementos:
 
@@ -116,7 +118,7 @@ Deliberação n.º 936/2001. - Deliberação sobre a renovação do alvará para
 
 2.9 - Informação relativa às contas dos últimos dois anos de exercício.
 
-3 - Da análise dos referidos elementos conclui-se que a Alcoojor - Cooperativa Jornalística e Radiofónica, CRL:
+3 - Da análise dos referidos elementos conclui-se que a Alcoojor - Cooperativa [nome], CRL:
 
 3.1 - Requereu à AACS a renovação do seu alvará para o exercício de radiodifusão sonora, com a denominação de Eco FM, de acordo com o estabelecido no artigo 13.º do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689);
 
@@ -136,8 +138,8 @@ Deliberação n.º 936/2001. - Deliberação sobre a renovação do alvará para
 
 3.9 - Analisada a documentação económico-financeira remetida para apreciação, verifica-se que a empresa está em fase de recuperação económica tendo recorrido ao Plano Mateus como forma de regularizar a sua situação de dívida pública.
 
-4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa, e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora, com a denominação Eco FM, de que é titular a Alcoojor - Cooperativa Jornalística e Radiofónica de Alcochete, CRL.
+4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa, e encontrando-se satisfeitas as normas legais atinentes, a Alta Autoridade para a Comunicação Social, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora, com a denominação Eco FM, de que é titular a Alcoojor - Cooperativa [nome], CRL.
 
-Esta deliberação foi aprovada por unanimidade, com votos a favor de Fátima Resende (relatora), Artur Portela, Sebastião Lima Rego, José Garibaldi, Amândio de Oliveira, Joel Silveira, Maria de Lurdes Monteiro, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade, com votos a favor de [nome] (relatora), [nome], [nome], [nome], [nome], [nome], [nome], [nome].
 
 4 de Maio de 2001. - O Presidente, em exercício, Artur Portela.

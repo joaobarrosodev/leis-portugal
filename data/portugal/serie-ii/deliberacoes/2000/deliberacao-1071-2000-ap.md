@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Deliberação n.º 1071/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a transição dos ajudantes de enfermaria para a categoria de auxiliares de acção médica, do grupo de pessoal auxiliar do quadro de pessoal deste Hospital, de acordo com o previsto no artigo 3.º, n.º 2, alínea a), do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro, com efeitos reportados a 1 de Julho de 1999:
 
-Maria Alice Soares.
+[nome].
 
-Maria Celestina Ferreira da Ponte.
+[nome].
 
-Marília Narciso Rodrigues Santos.
+[nome].
 
 30 de Maio de 2000. - O Chefe de Repartição de Pessoal, António Martins da Silva.

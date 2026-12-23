@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TODCI:
 
 Major:
 
-CAP TODCI Q 059724-E, António Firmino de Sousa Mendes, COFA.
+CAP TODCI Q [número], [nome], COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TODCI 035834-H, Paulo Jorge Ribeiro da Fonseca dos Santos Mendes, verificada em 14 de Novembro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TODCI [número], [nome], verificada em 14 de Novembro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 14 de Novembro de 2005.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Entre:
 
 Primeira outorgante: Câmara Municipal do Município do Cartaxo, o qual é detentor do NIPC 506 780 902, e tem sede na Praça 15 de dezembro, na cidade do Cartaxo, neste ato representado pelo Presidente da Câmara Municipal, Pedro Miguel Magalhães Ribeiro, no uso das competências previstas nas alíneas a) e c) do n.º 1 e na alínea f) do n.º 2 do artigo 35.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e
 
-Segunda outorgante: Junta de Freguesia de Valada a qual é detentora do NIPC 507 164 474, e tem sede na Rua 25 de Abril, em Valada, neste ato representada pelo Presidente da Junta de Freguesia, Manuel Alfredo Moreira Fabiano, no uso das competências previstas nas alíneas a) e g) do n.º 1 do artigo 18.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro,
+Segunda outorgante: Junta de Freguesia de Valada a qual é detentora do NIPC 507 164 474, e tem sede na Rua 25 de Abril, em Valada, neste ato representada pelo Presidente da Junta de Freguesia, [nome], no uso das competências previstas nas alíneas a) e g) do n.º 1 do artigo 18.º do anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro,
 
 É celebrada a presente adenda ao Acordo de Execução entre a Câmara Municipal do Cartaxo e a Junta de Freguesia de Valada, sendo atualizado pelas cláusulas seguintes:
 
@@ -230,7 +232,7 @@ A presente Adenda foi elaborada em duplicado, na presença de todos os outorgant
 
 A primeira outorgante, Pedro Magalhães Ribeiro
 
-A segunda outorgante, Manuel Alfredo Moreira Fabiano
+A segunda outorgante, [nome]
 
 22 de dezembro de 2016. - O Presidente da Câmara Municipal, Pedro Magalhães Ribeiro.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Nestes termos e em conformidade com o disposto no artigo 22.º do [Decreto-Lei n
 
 Manda o Governo, pela Ministra de Estado e das Finanças e pelo Ministro da Administração Interna, o seguinte:
 
-1.º É autorizada a Direção-Geral de Infraestruturas e Equipamentos a celebrar um protocolo com o Município de Reguengos de Monsaraz, com vista à reabilitação dos prédios urbanos inscritos na matriz predial sob os artigos 2758, 1100, 1101, 1837 integrados no prédio rústico, inscrito na matriz respetiva sob o artigo 87, secção 014, freguesia de Reguengos de Monsaraz e descrito como prédio misto na Conservatória do Registo predial de Reguengos de Monsaraz, sob o n.º 02998, até ao montante global de (euro) 2.667.918,56, o qual inclui o IVA nos termos legais.
+1.º É autorizada a Direção-Geral de Infraestruturas e Equipamentos a celebrar um protocolo com o Município de Reguengos de Monsaraz, com vista à reabilitação dos prédios urbanos inscritos na matriz predial sob os artigos [número] integrados no prédio rústico, inscrito na matriz respetiva sob o artigo [número], secção [número], freguesia de Reguengos de Monsaraz e descrito como prédio misto na Conservatória do Registo predial de Reguengos de Monsaraz, sob o n.º 02998, até ao montante global de (euro) 2.667.918,56, o qual inclui o IVA nos termos legais.
 
 2.º O encargo orçamental resultante da execução do presente diploma não poderá, em cada ano económico, exceder as seguintes importâncias:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1140/2004 - AP. - Por deliberação do conselho de administração de 19 de Maio de 2004:
 
-Alzira Manuela Silva Madureira, Cristina Mafalda Ildefonso da Silva Oliveira, Hélder Guilherme Ribeiro Rocha, Marlene Patrícia Cardoso Oliveira e Rui Filipe Teixeira Gomes - nomeados definitivamente, precedendo concurso, assistentes administrativos, do quadro de pessoal deste Hospital, com a remuneração correspondente ao escalão 1, índice 199. Estas nomeações produzem efeitos a 1 de Junho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - nomeados definitivamente, precedendo concurso, assistentes administrativos, do quadro de pessoal deste Hospital, com a remuneração correspondente ao escalão 1, índice 199. Estas nomeações produzem efeitos a 1 de Junho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Maio de 2004. - O Vogal Executivo, Nuno Valença Ferreira.

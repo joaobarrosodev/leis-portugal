@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -176,7 +178,7 @@ O presente regulamento estabelece as regras e procedimentos gerais a que deve ob
 
 ###### Artigo 2.º — Provas e exames - Regras gerais
 
-1 - A avaliação externa das aprendizagens nos ensinos básico e secundário, objeto do presente regulamento, tem por referência o Perfil dos Alunos à Saída da Escolaridade Obrigatória (PA) e as Aprendizagens Essenciais (AE) relativas à totalidade dos anos em que as disciplinas são lecionadas.
+1 - A avaliação externa das aprendizagens nos ensinos básico e secundário, objeto do presente regulamento, tem por referência o Perfil dos Alunos à [nome] (PA) e as Aprendizagens Essenciais (AE) relativas à totalidade dos anos em que as disciplinas são lecionadas.
 
 2 - O período de realização das provas ModA, provas finais do ensino básico e provas de equivalência à frequência do ensino básico, exames finais nacionais e provas de equivalência à frequência do ensino secundário, doravante designadas por provas e exames, encontra-se fixado no Despacho que estabelece o calendário das provas e exames de publicação anual.
 
@@ -710,7 +712,7 @@ g) Outros documentos considerados relevantes, quando aplicável.
 
 1 - As provas a nível de escola do ensino básico são destinadas a alunos para os quais tenham sido mobilizadas medidas seletivas e ou adicionais à exceção de «adaptações curriculares significativas», expressas num RTP, cujas provas necessitam de alterações específicas de estrutura e ou de itens, bem como do tempo de duração e ou desdobramento dos momentos de realização.
 
-2 - As provas a que se refere o número anterior não se aplicam às situações de dislexia, de PEL e de Perturbação de Hiperatividade com Défice de Atenção (PHDA), realizando estes alunos as provas finais do ensino básico.
+2 - As provas a que se refere o número anterior não se aplicam às situações de dislexia, de [nome] com Défice de Atenção (PHDA), realizando estes alunos as provas finais do ensino básico.
 
 3 - As provas a nível de escola devem respeitar as adaptações ao processo de avaliação constantes do RTP de cada aluno, tendo como referência os documentos curriculares em vigor para as disciplinas.
 
@@ -1416,7 +1418,7 @@ f) Outros documentos considerados relevantes, quando aplicável.
 
 1 - As provas a nível de escola do ensino secundário são destinadas a alunos para os quais tenham sido mobilizadas medidas seletivas e ou adicionais à exceção de «adaptações curriculares significativas», expressas num RTP, cujas provas necessitam de alterações específicas de estrutura e ou de itens, bem como do tempo de duração e ou desdobramento dos momentos de realização.
 
-2 - As provas a que se refere o número anterior não se aplicam às situações de dislexia, de PEL e de Perturbação de Hiperatividade com Défice de Atenção (PHDA), realizando estes alunos os exames finais nacionais, quando aplicável.
+2 - As provas a que se refere o número anterior não se aplicam às situações de dislexia, de [nome] com Défice de Atenção (PHDA), realizando estes alunos os exames finais nacionais, quando aplicável.
 
 3 - A realização de provas a nível de escola no ensino secundário depende da autorização do presidente do JNE.
 

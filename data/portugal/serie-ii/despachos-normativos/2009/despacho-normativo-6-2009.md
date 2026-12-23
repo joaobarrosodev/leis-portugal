@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -673,7 +675,7 @@ O DSG é responsável pela venda das publicações do INAG e pela proposta de ac
 
 2 - Toda a correspondência que não faça menção ao INAG ou a Departamentos do mesmo é considerada particular, não se aplicando o disposto no número anterior.
 
-3 - À correspondência electrónica aplica-se, com as devidas adaptações, o disposto no n.º 1, devendo a mesma ser remetida para o endereço de correio electrónico gesdoc@inag.pt.
+3 - À correspondência electrónica aplica-se, com as devidas adaptações, o disposto no n.º 1, devendo a mesma ser remetida para o endereço de correio electrónico [número].
 
 4 - Sem prejuízo do procedimento previsto no n.º 1, dos e-mails recebidos no inforag@inag.pt deve ser dado conhecimento imediato ao Departamento destinatário,
 

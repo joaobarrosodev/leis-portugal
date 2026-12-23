@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ O presente regulamento, sob a designação de Regulamento do Conselho de Gestão
 
 2 - Compete ao Conselho de Gestão, designadamente:
 
-a) Elaborar o Plano e o Relatório de Atividades do ISA e submeter à aprovação do Conselho de Escola do ISA;
+a) Elaborar o Plano e o Relatório de Atividades [nome] e submeter à aprovação do Conselho de Escola do ISA;
 
 b) Elaborar o orçamento anual, a submeter pelo Presidente do Conselho de Gestão ao Conselho de Escola do ISA, e assegurar a respetiva execução;
 
@@ -186,11 +188,11 @@ ii) Pela assinatura de um procurador nos termos do respetivo mandato.
 
 4 - O Presidente do Conselho de Gestão, ou quem o substituir, pode reagir judicialmente contra deliberações tomadas pelo órgão a que preside quando as considere ilegais, impugnando atos administrativos ou normas regulamentares ou pedindo a declaração de ilegalidade por omissão de normas, bem como requerer as providências cautelares adequadas.
 
-5 - Nas suas faltas e impedimentos, o Presidente do Conselho de Gestão é substituído pelo Vice-Presidente do ISA e do Conselho de Gestão por ele designado.
+5 - Nas suas faltas e impedimentos, o Presidente do Conselho de Gestão é substituído pelo Vice-Presidente do [nome] de Gestão por ele designado.
 
 ###### Artigo 7.º — Secretário
 
-Compete ao Secretário dar execução às decisões do Presidente do ISA e do Conselho de Gestão, superintendendo o funcionamento dos Serviços administrativos ou outros, sem prejuízo das competências que nele vierem a ser delegadas.
+Compete ao Secretário dar execução às decisões do Presidente do [nome] de Gestão, superintendendo o funcionamento dos Serviços administrativos ou outros, sem prejuízo das competências que nele vierem a ser delegadas.
 
 ###### Artigo 8.º — Direitos e deveres dos membros
 

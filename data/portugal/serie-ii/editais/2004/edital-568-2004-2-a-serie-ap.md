@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Em conformidade com o princípio da simplificação que orientou o citado diplom
 
 Dentro desta orientação, definem-se, em texto escrito, as características de cada tipo de estabelecimento e as respectivas categorias, bem como os conceitos e os princípios gerais a que devem obedecer a sua instalação e funcionamento.
 
-Atendendo ao articulado 117.º do Código do Procedimento Administrativo, foi ouvida e introduzidas sugestões apresentadas pela Associação de Proprietários e Inquilinos de Alojamento Particular Turístico da Nazaré.
+Atendendo ao articulado 117.º do Código do Procedimento Administrativo, foi ouvida e introduzidas sugestões apresentadas pela Associação de Proprietários e Inquilinos de Alojamento Particular Turístico [nome].
 
 Assim, ao abrigo do disposto no artigo 79.º do [Decreto-Lei n.º 167/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-1997-156001), de 4 de Julho, na redacção que lhe foi dada pelo [Decreto-Lei n.º 305/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-1999-426157), de 6 de Agosto, e pelo [Decreto-Lei n.º 55/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2002-250607), de 11 de Março, bem como da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, é aprovado o presente Regulamento.
 
@@ -224,7 +226,7 @@ c) Um representante do Serviço Nacional de Bombeiros;
 
 d) Um representante da Região de Turismo Leiria/Fátima;
 
-e) Um representante da Associação de Proprietários e Inquilinos de Alojamento Particular Turístico da Nazaré, salvo se o requerente indicar no pedido de vistoria uma associação patronal que o represente.
+e) Um representante da Associação de Proprietários e Inquilinos de Alojamento Particular Turístico [nome], salvo se o requerente indicar no pedido de vistoria uma associação patronal que o represente.
 
 3 - O requerente da licença ou autorização de utilização, os autores dos projectos e o técnico responsável pela direcção técnica da obra participam na vistoria, sem direito a voto.
 

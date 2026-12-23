@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ validation:
 
 # Regulamento n.º 319/2014
 
-Eng.º José António de Carvalhosa Soares da Mota, vice-presidente da Câmara Municipal de Marco de Canaveses:
+Eng.º [nome], vice-presidente da Câmara Municipal de Marco de Canaveses:
 
 Torna público, nos termos da alínea t) do n.º 1 do artigo 35.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, e para efeitos do artigo 56.º do diploma legal atrás citado, que a Câmara Municipal de Marco de Canaveses, na sua reunião de 12 de junho de 2014 e sancionada pela Assembleia Municipal de Marco de Canaveses, na reunião ordinária realizada a 28 de junho de 2014, aprovou o Regulamento dos Serviços de Abastecimento Público de Água e de Saneamento de Águas Residuais Urbanas do Município do Marco de Canaveses.
 

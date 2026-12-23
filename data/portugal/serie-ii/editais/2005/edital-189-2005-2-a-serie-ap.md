@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ De referir ainda que, sempre que se verifiquem alterações ao projecto inicial,
 
 Para constar e inteiro conhecimento de todos se publica o presente edital, que vai ser afixado nos lugares de estilo.
 
-E eu, Jorge Manuel Ferreira dos Santos, chefe de Divisão da DOPU, o subscrevi.
+E eu, [nome], chefe de Divisão da DOPU, o subscrevi.
 
 22 de Fevereiro de 2005. - O Presidente da Câmara, Fernando Pereira Campos.
 

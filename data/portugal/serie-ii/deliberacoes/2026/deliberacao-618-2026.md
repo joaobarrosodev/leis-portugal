@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Nos termos do disposto no n.º 5 do artigo 5.º do Anexo do [Decreto-Lei n.º 99/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2025-933527232), de 28 de agosto, nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na alínea a) do n.º 2 do artigo 6.º e nos n.os1 e 6 do artigo 21.º, ambos da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e no n.º 6 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril, todos na sua redação atual, e na sequência de deliberação, adota em reunião ordinária de 9 de março, o conselho diretivo da Agência para a Gestão do Sistema Educativo (AGSE), I. P., torna público, para os devidos efeitos e nos termos das disposições conjugadas dos artigos 47.º, n.º 2, e 159.º do Código do Procedimento Administrativo, que deliberou, por unanimidade:
 
-1 - Delegar, com faculdade de subdelegação, no presidente do conselho diretivo da AGSE, I. P., mestre António Raúl da Costa Tôrres Capaz Coelho, a competência para a prática dos seguintes atos:
+1 - Delegar, com faculdade de subdelegação, no presidente do conselho diretivo da AGSE, I. P., mestre [nome], a competência para a prática dos seguintes atos:
 
 a) Autorizar a acumulação de funções e atividades públicas ou privadas por parte do pessoal docente e não docente em exercício de funções no respetivo agrupamento de escolas ou escola não agrupada, nos termos da legislação aplicável, sendo as respetivas decisões tramitadas através da aplicação informática disponibilizada pela AGSE, I. P.;
 
@@ -110,7 +112,7 @@ c) Autorizar permutas entre docentes colocados em Agrupamentos de Escolas ou Esc
 
 d) Autorizar a concessão de equiparação a bolseiro ao pessoal docente e não docente em exercício de funções no respetivo Agrupamento de Escolas ou Escola não Agrupada, nos termos da legislação aplicável, quando tal não implique encargos adicionais para o serviço, sem prejuízo das competências legalmente atribuídas ao município.
 
-2 - A presente deliberação produz efeitos no dia seguinte ao da sua publicação, considerando-se ratificados, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo presidente do conselho diretivo da AGSE, I. P., mestre António Raúl da Costa Tôrres Capaz Coelho, desde o dia 9 de março de 2026.
+2 - A presente deliberação produz efeitos no dia seguinte ao da sua publicação, considerando-se ratificados, nos termos do disposto no artigo 164.º do Código do Procedimento Administrativo, todos os atos que, no âmbito dos poderes ora delegados, tenham sido praticados pelo presidente do conselho diretivo da AGSE, I. P., mestre [nome], desde o dia 9 de março de 2026.
 
 21 de maio de 2026. - O Presidente, António Raúl da Costa Tôrres Capaz Coelho. - A Vice-Presidente, Salomé Augusto Branco. - A Vogal, Maria da Purificação Cavaleiro Afonso Pais. - A Vogal, Florbela Maria da Cruz Mendes Valente. - O Vogal, Tiago Torres Antunes Lino Craveiro.
 

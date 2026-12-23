@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 833/2011
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1, do artigo 167.º, no posto de guarda-marinha da classe de Fuzileiros, a contar de 01 de Outubro de 2011, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas, os seguintes aspirantes do Curso "Comandante Nunes Ribeiro":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1, do artigo 167.º, no posto de guarda-marinha da classe de Fuzileiros, a contar de 01 de Outubro de 2011, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas, os seguintes aspirantes do Curso "Comandante [nome]":
 
-20406 Fernando Manuel de Sousa da Conceição Batista.
+[número] [nome].
 
-25306 Carlos Manuel Jesus Silva.
+[número] [nome].
 
-Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do 22005 guarda-marinha da classe de Fuzileiros Tiago André da Silva e Maia.
+Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda do [número] guarda-marinha da classe de Fuzileiros [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2011, nos termos do n.º 2, do Artigo 68.º, do Estatuto dos Militares das Forças Armadas.
 

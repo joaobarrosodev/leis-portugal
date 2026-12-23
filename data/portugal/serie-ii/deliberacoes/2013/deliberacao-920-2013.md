@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando o [Decreto-Lei n.º 147/2012](https://diariodarepublica.pt/dr/detal
 
 Considerando ainda a Portaria n.º 386/2012, de 19 de novembro que aprovou o novo modelo de organização interna do INPI, IP bem como o [Despacho n.º 2961/2013](https://diariodarepublica.pt/dr/detalhe/despacho/2961-2013-1047159), de 25 de fevereiro que definiu a sua estrutura nuclear e as suas competências;
 
-Considerado finalmente a necessidade de assegurar o normal funcionamento dos serviços em função da estrutura orgânica aprovada, o Conselho Diretivo deliberou, nos termos do disposto nos artigos 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, nomear, em regime de substituição, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, Chefe do Departamento de Patentes e Modelos de Utilidade da Direção de Marcas e Patentes, do Instituto Nacional da Propriedade Industrial, IP, a licenciada Maria Inês Cristóvão da Silva, que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo.
+Considerado finalmente a necessidade de assegurar o normal funcionamento dos serviços em função da estrutura orgânica aprovada, o Conselho Diretivo deliberou, nos termos do disposto nos artigos 27.º e 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), com a redação conferida pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, que estabelece o Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, nomear, em regime de substituição, e até à conclusão do procedimento concursal para recrutamento e provimento do cargo, sem prejuízo do direito de opção pelo respetivo vencimento ou retribuição base da função, cargo ou categoria de origem, Chefe do Departamento de Patentes e Modelos de Utilidade da Direção de Marcas e Patentes, do Instituto Nacional da Propriedade Industrial, IP, a licenciada [nome], que detém a competência técnica e aptidão para o exercício das funções, conforme evidencia a respetiva nota curricular em anexo.
 
 A presente deliberação produz efeitos a partir de 1 de fevereiro de 2013.
 
@@ -111,32 +113,6 @@ A presente deliberação produz efeitos a partir de 1 de fevereiro de 2013.
 
 Nota curricular
 
-Identificação:
-
-Nome: Maria Inês Cristóvão da Silva
-
-Data de nascimento: [data]
-
-Formação Académica:
-
-Licenciada em Biologia Aplicada aos Recursos Animais - variante Recursos Marinhos na Faculdade de Ciências da Universidade de Lisboa.
-
-Em 2003 iniciou os estudos doutorais na área da Biologia Genética, tendo-lhe sido atribuída uma bolsa de doutoramento pela Fundação para a Ciência e a Tecnologia. A sua investigação foi desenvolvida na Faculdade de Ciências da Universidade de Lisboa e no Reino Unido, no laboratório "The Marine Biological Association of the UK".
-
-Formadora certificada pelo Instituto do Emprego e Formação Profissional, I. P.
-
-Realizou em 2011/2012 o Mestrado Executivo em Gestão Empresarial ministrado pelo INDEG Business School.
-
-Percurso Profissional Relevante:
-
-Iniciou em 2009 as suas funções, no Instituto Nacional da Propriedade Industrial, I. P. (INPI) como examinadora de patentes estagiária.
-
-Em 2010, já como técnica superior exerceu funções de examinadora de patentes na área da Biotecnologia, tendo como principais responsabilidades o exame de patentes, modelos de utilidade e certificados complementares de proteção;
-
-Interveio, como formadora e oradora em ações de formação e seminários em Universidades e Empresas;
-
-Procedeu ao acompanhamento dos desenvolvimentos da Propriedade Industrial a nível europeu e internacional;
-
-Participou também como delegada Portuguesa em reuniões bilaterais com os Estados-Membros do Instituto Europeu de Patentes.
+[…]
 
 206883205

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 4/2006 (2.ª série) - AP. - O engenheiro Jorge Codinha Antunes Barroso, presidente do conselho de administração dos Serviços Municipalizados da Câmara Municipal do Concelho da Nazaré, torna público que o conselho de administração em sua reunião de 27 de Março de 2006 deliberou aprovar a declaração que seguidamente se transcreve:
 
-"Considerando que o senhor José Joaquim Limpinho Silvério se encontra a terminar o período de desempenho de funções nos Serviços Municipalizados da Nazaré, por efeitos de reforma, não queria deixar de manifestar o meu reconhecimento pelos seguintes aspectos: o funcionário José Silvério, durante mais de 30 anos, demonstrou um legítimo interesse e dedicação pelos assuntos relacionados com esta casa. As suas recomendações, alertas e opiniões sempre mereceram a melhor atenção e acolhimento. E, pese embora as públicas e conhecidas divergências de natureza pública existentes, sempre houve um relacionamento cordial e um entendimento correcto entre hierarquias, que cumpre agora enaltecer. Assim, pelo empenho e dedicação postos à disposição do serviço público e dos municípes da nossa terra, bem como, sempre que necessário, aos conselhos de administração a que presidi, o meu sentido obrigado. - O Presidente do Conselho de Administração".
+"Considerando que o senhor [nome] se encontra a terminar o período de desempenho de funções nos Serviços Municipalizados da Nazaré, por efeitos de reforma, não queria deixar de manifestar o meu reconhecimento pelos seguintes aspectos: o funcionário [nome], durante mais de 30 anos, demonstrou um legítimo interesse e dedicação pelos assuntos relacionados com esta casa. As suas recomendações, alertas e opiniões sempre mereceram a melhor atenção e acolhimento. E, pese embora as públicas e conhecidas divergências de natureza pública existentes, sempre houve um relacionamento cordial e um entendimento correcto entre hierarquias, que cumpre agora enaltecer. Assim, pelo empenho e dedicação postos à disposição do serviço público e dos municípes da nossa terra, bem como, sempre que necessário, aos conselhos de administração a que presidi, o meu sentido obrigado. - O Presidente do Conselho de Administração".
 
 30 de Março de 2006. - O Presidente do Conselho de Administração, Jorge Codinha Antunes Barroso.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 375/2004
 
-Deliberação n.º 375/2004. - Por deliberação do conselho de administração deste Hospital de 8 de Março de 2004, foi anulado o despacho de nomeação de 5 de Janeiro de 2004 referente a Alberto Guerra Venâncio, classificado em 1.º lugar no concurso para assistente administrativo principal do quadro de pessoal deste Hospital, aberto por aviso publicado na circular informativa n.º 32, de 17 de Setembro de 2003, em virtude de ter recusado o provimento a que tinha direito, devendo ser abatido à lista de classificação do referido concurso.
+Deliberação n.º 375/2004. - Por deliberação do conselho de administração deste Hospital de 8 de Março de 2004, foi anulado o despacho de nomeação de 5 de Janeiro de 2004 referente a [nome], classificado em 1.º lugar no concurso para assistente administrativo principal do quadro de pessoal deste Hospital, aberto por aviso publicado na circular informativa n.º 32, de 17 de Setembro de 2003, em virtude de ter recusado o provimento a que tinha direito, devendo ser abatido à lista de classificação do referido concurso.
 
 9 de Março de 2004. - O Presidente do Conselho de Administração, António Ventura Fernandes dos Santos.

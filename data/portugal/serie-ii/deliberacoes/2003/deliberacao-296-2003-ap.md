@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,24 +94,24 @@ validation:
 
 Deliberação n.º 296/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 23 de Dezembro de 2002, foram nomeadas provisoriamente, por urgente conveniência de serviço, com efeitos reportados a 1 de Janeiro de 2003, precedendo concurso, na categoria de assistente administrativo do quadro de pessoal do Hospital de Sousa Martins, Guarda, nos termos dos n.os 1 e 2 dos artigos 6.º e 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, a que corresponde o escalão 1, índice 192:
 
-Maria Luísa Reis Gomes Santos.
+[nome].
 
-Rosa Maria de Jesus Dias.
+[nome].
 
-Julieta Augusta Marques Gonçalves.
+[nome].
 
-Célia Alexandra Correia Delgado Albino.
+[nome].
 
-Elisa Cândida Nobre.
+[nome].
 
-Elisabete Maria Proença Santiago.
+[nome].
 
-Dorinda Maria Matias Morgado.
+[nome].
 
-Cláudia Susana Fernandes Amaral Costa.
+[nome].
 
-Susana Maria Pissarra da Costa.
+[nome].
 
-Susete Carvalho Henriques da Cruz.
+[nome].
 
 16 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,74 +102,74 @@ Alferes:
 
 a) RHL-OFI:
 
-ASPOF RHL-OFI 134032-J, Petra Alexandre Miguel Marques, CPSIFA.
+[nome] [número], [nome], CPSIFA.
 
-ASPOF RHL-OFI 134034-E, Ana Patrícia Correia Gomes, CPSIFA.
+[nome] [número], [nome], CPSIFA.
 
-ASPOF RHL-OFI 134033-G, Daniela Patrícia Monteiro Freixo, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOF RHL-OFI 133988-F, Pedro Miguel Carvalho Pimentel, AHFA.
+[nome] [número], [nome], AHFA.
 
-ASPOF RHL-OFI 133991-F, Jorge Manuel Melenas da Palma, DI.
+[nome] [número], [nome], DI.
 
-ASPOF RHL-OFI 133990-H, Jorge Alexandre Pereira Lopes, GEAFA.
+[nome] [número], [nome], GEAFA.
 
-ASPOF RHL-OFI 133439-F, Rui Pedro Portugal Mestre, AM1.
+[nome] [número], [nome], AM1.
 
 b) TINF:
 
-ASPOF TINF 133915-L, Rui Pedro Alves Pereira, BA4.
+ASPOF TINF [número], [nome], BA4.
 
 c) TMMA:
 
-ASPOF TMMA 133929-L, Rute Margarida Ferreira Leal, BA5.
+ASPOF TMMA [número], [nome], BA5.
 
-ASPOF TMMA 133919-C, Ana Luísa Viana de Meneses, DMA.
+ASPOF TMMA [número], [nome], DMA.
 
-ASPOF TMMA 133928-B, Ruben Ramos Pedro, BA11.
+ASPOF TMMA [número], [nome], BA11.
 
-ASPOF TMMA 133923-A, Igor da Fonseca Quintano Baltazar, BA11.
+ASPOF TMMA [número], [nome], BA11.
 
-ASPOF TMMA 133927-D, José Pedro dos Santos Carvalho Gomes, BA4.
+ASPOF TMMA [número], [nome], BA4.
 
-ASPOF TMMA 133914-B, Ricardo Jorge Pita Cardoso, MUSAR.
+ASPOF TMMA [número], [nome], MUSAR.
 
 d) TMMT:
 
-ASPOF TMMT 133924-K, Francisco Araújo Morais, BALUM.
+ASPOF TMMT [número], [nome], BALUM.
 
-ASPOF TMMT 133925-H, João Nuno Fernandes Lopes Clemente, RT.
+ASPOF TMMT [número], [nome], RT.
 
-ASPOF TMMT 134031-L, José Luís de Moura Soeiro Fonseca, BA11.
+ASPOF TMMT [número], [nome], BA11.
 
-ASPOF TMMT 133926-F, Filipe José Rodrigues de Barros, CFMTFA.
+ASPOF TMMT [número], [nome], CFMTFA.
 
 e) TMMEL:
 
-ASPOF TMMEL 133913-D, Luís Filipe Murra Inácio, GAEMFA.
+ASPOF TMMEL [número], [nome], GAEMFA.
 
-ASPOF TMMEL 133917-G, José Alberto Cardoso Bezerra, DE.
+ASPOF TMMEL [número], [nome], DE.
 
-ASPOF TMMEL 133920-G, João Paulo da Paz Pereira de Avelar, CTA.
+ASPOF TMMEL [número], [nome], CTA.
 
-ASPOF TMMEL 133986-K, Pedro Jorge Teixeira Nabuco, CFMTFA.
+ASPOF TMMEL [número], [nome], CFMTFA.
 
-ASPOF TMMEL 133918-E, Martinho António Ramos Cocheira, BA11.
+ASPOF TMMEL [número], [nome], BA11.
 
-ASPOF TMMEL 133987-H, Paulo Jorge Bacha Simões, BA4.
+ASPOF TMMEL [número], [nome], BA4.
 
 f) TMAEQ:
 
-ASPOF TMAEQ 133985-A, Luís Miguel Cabeca Marques, CFMTFA.
+ASPOF TMAEQ [número], [nome], CFMTFA.
 
-ASPOF TMAEQ 133948-G, Ricardo Daniel dos Santos Pimentel, CFMTFA.
+ASPOF TMAEQ [número], [nome], CFMTFA.
 
-ASPOF TMAEQ 133984-C, Paulo António Alves Ribeirinha, BA5.
+ASPOF TMAEQ [número], [nome], BA5.
 
-ASPOF TMAEQ 133930-D, Hugo Miguel de Frias Vicente, BA5.
+ASPOF TMAEQ [número], [nome], BA5.
 
 Contam a antiguidade e os efeitos administrativos desde 17 de Dezembro de 2006.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-22 de Janeiro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+22 de Janeiro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

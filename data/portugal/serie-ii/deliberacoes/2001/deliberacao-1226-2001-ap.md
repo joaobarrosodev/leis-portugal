@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1226/2001 - AP. - Por deliberação de 21 de Novembro de 2000 da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência:
 
-Fátima Alexandra Rodrigues Simões Leandro, enfermeira do quadro de pessoal desta Direcção Regional - autorizada a renovação do horário acrescido, quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Dezembro de 2000.
+[nome], enfermeira do quadro de pessoal desta Direcção Regional - autorizada a renovação do horário acrescido, quarenta e duas horas semanais, pelo período de um ano, com efeitos a partir de 1 de Dezembro de 2000.
 
 31 de Maio de 2001. - A Presidente da Direcção Regional do Centro, Maria da Luz Vaz Patto.

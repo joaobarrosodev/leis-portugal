@@ -4,7 +4,7 @@ id: pt:dre:1963198:por
 title: Deliberação n.º 1734/2007
 short_title: null
 summary: Requisição para o Instituto de Gestão Financeira da Segurança Social, I. P., do técnico profissional especialista
-  principal Augusto Silva Martins Moura
+  principal [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 # Deliberação n.º 1734/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e por despacho da secretária-geral do Ministério da Saúde, foi autorizada a requisição, nos termos do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, do técnico profissional especialista principal Augusto Silva Martins Moura, do quadro de pessoal da Direcção-Geral das Instalações e Equipamentos de Saúde, para exercer funções de igual categoria neste Instituto, pelo período de um ano, com efeitos a partir de 6 de Agosto de 2007.
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., e por despacho da secretária-geral do Ministério da Saúde, foi autorizada a requisição, nos termos do artigo 6.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, do técnico profissional especialista principal [nome], do quadro de pessoal da Direcção-Geral das Instalações e Equipamentos de Saúde, para exercer funções de igual categoria neste Instituto, pelo período de um ano, com efeitos a partir de 6 de Agosto de 2007.
 
 13 de Agosto de 2007. - A Directora, Maria Isabel Galvão Grilo.

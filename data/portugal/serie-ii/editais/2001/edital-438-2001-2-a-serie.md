@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 438/2001 (2.ª série)
 
-Edital n.º 438/2001 (2.ª série). - Faz-se saber que, perante a Reitoria desta Universidade, pelo período de 30 dias úteis a contar da data da publicação do presente edital no Diário da República, se encontra aberto concurso documental para recrutamento de um professor associado para o quadro de pessoal docente desta Universidade para a disciplina de Problemática da Tradução Literária (mestrado em Literaturas e Poéticas Comparadas).
+Edital n.º 438/2001 (2.ª série). - Faz-se saber que, perante a Reitoria desta Universidade, pelo período de 30 dias úteis a contar da data da publicação do presente edital no Diário da República, se encontra aberto concurso documental para recrutamento de um professor associado para o quadro de pessoal docente desta Universidade para a disciplina de Problemática da Tradução Literária (mestrado em [nome]).
 
 Em conformidade com os artigos 37.º, 38.º e 41.º a 44.º do Estatuto da Carreira Docente Universitária, anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação aplicável, observar-se-ão as seguintes disposições:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 995/2001 - AP. - Por deliberação do conselho de administração deste Centro de 19 de Abril de 2001:
 
-Adriano Pires Falcão e Ana Cristina Dias Ribeiro Pires, técnicos de 2.ª classe de radioterapia do quadro de pessoal do Centro Regional de Coimbra do Instituto Português de Oncologia de Francisco Gentil - nomeados, mediante prévia aprovação em concurso, na categoria de técnicos de 1.ª classe de radioterapia, escalão 1, índice 125, da carreira de técnico diagnóstico e terapêutica do quadro deste Centro. (Isento de fiscaliação prévia do Tribunal de Contasl.)
+[nome], técnicos de 2.ª classe de radioterapia do quadro de pessoal do Centro Regional de Coimbra do Instituto Português de Oncologia de Francisco Gentil - nomeados, mediante prévia aprovação em concurso, na categoria de técnicos de 1.ª classe de radioterapia, escalão 1, índice 125, da carreira de técnico diagnóstico e terapêutica do quadro deste Centro. (Isento de fiscaliação prévia do Tribunal de Contasl.)
 
 24 de Abril de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

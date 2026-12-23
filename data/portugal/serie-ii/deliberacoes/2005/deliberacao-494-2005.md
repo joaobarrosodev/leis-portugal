@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,15 +108,15 @@ Considerando que a referida portaria foi entretanto aprovada e publicada em 6 de
 
 Considerando que, por deliberação deste conselho de administração de 2 de Julho de 2004, publicada no Diário da República, 2.ª série, de 26 de Agosto de 2004, foram nomeados os seguintes directores de escolas:
 
-Licenciada Maria Madalena Ribeiro Carrito, directora da Escola de Hotelaria e Turismo de Coimbra;
+Licenciada [nome], directora da Escola de Hotelaria e Turismo de Coimbra;
 
-Licenciada Maria Clara Nobre Freitas, directora da Escola de Hotelaria e Turismo de Lisboa;
+Licenciada [nome], directora da Escola de Hotelaria e Turismo de Lisboa;
 
-Licenciada Elisabete Maria Nunes Mendes, directora da Escola de Hotelaria e Turismo do Estoril;
+Licenciada [nome], directora da Escola de Hotelaria e Turismo do Estoril;
 
-Doutor Manuel Almeida dos Ramos Faustino, director da Escola de Hotelaria e Turismo do Algarve;
+Doutor [nome], director da Escola de Hotelaria e Turismo do Algarve;
 
-Considerando ainda que, por deliberação do conselho de administração de 26 de Julho de 2004, foi nomeado director da Escola de Hotelaria e Turismo do Porto o licenciado Paulo Miguel Rodrigues de Morais Vaz;
+Considerando ainda que, por deliberação do conselho de administração de 26 de Julho de 2004, foi nomeado director da Escola de Hotelaria e Turismo do Porto o licenciado [nome];
 
 Considerando, finalmente, que no dia 9 de Março de 2005 foi publicado o despacho n.º 5101/2005, de 19 de Janeiro, de subdelegação de competências do Secretário de Estado Adjunto do Ministro do Turismo:
 

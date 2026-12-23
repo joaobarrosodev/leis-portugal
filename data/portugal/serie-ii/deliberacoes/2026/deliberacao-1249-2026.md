@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1192158509:por
 title: Deliberação n.º 1249/2026
 short_title: null
-summary: 79.ª deliberação da Secção Permanente de Coordenação Estatística ― atualização da Norma ISO Alpha 2 para utilização
+summary: 79.ª deliberação da Secção Permanente de Coordenação Estatística ― atualização da Norma [nome] 2 para utilização
   no âmbito do Sistema Estatístico Nacional.
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 # Deliberação n.º 1249/2026
 
-79.ª deliberação da secção permanente de coordenação estatística atualização da Norma ISO Alpha 2 para utilização no âmbito do Sistema Estatístico Nacional
+79.ª deliberação da secção permanente de coordenação estatística atualização da Norma [nome] 2 para utilização no âmbito do Sistema Estatístico Nacional
 
-Considerando que a Nomenclatura de Países - Norma ISO Alpha 2 foi aprovada para utilização no Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE e divulgada por publicação no Diário da República (D.R. n.º 280/2000, de 5 de dezembro, 2.ª série), tendo posteriormente sido objeto de diversas atualizações;
+Considerando que a Nomenclatura de Países - Norma [nome] 2 foi aprovada para utilização no Sistema Estatístico Nacional (SEN) pela 198.ª Deliberação do CSE e divulgada por publicação no Diário da República (D.R. n.º 280/2000, de 5 de dezembro, 2.ª série), tendo posteriormente sido objeto de diversas atualizações;
 
 Considerando que a nível internacional a responsabilidade de efetuar alterações a esta Nomenclatura é assegurada pela International Standard Organization (ISO), sendo necessário proceder posteriormente à respetiva transposição para adoção pelo SEN;
 
@@ -100,15 +102,15 @@ Considerando ainda que das atualizações que venham a ser adotadas deverá ser 
 
 A Secção Permanente de Coordenação Estatística, nos termos das suas competências previstas no n.º 2 do Anexo B da 76.ª Deliberação do CSE, do mecanismo previsto no artigo 25.º do Regulamento Interno do Conselho e respeitando ainda a sua 1.ª Deliberação, delibera:
 
-a) Adotar, para utilização pelo Sistema Estatístico Nacional com efeitos a 1 de janeiro de 2027, a seguinte alteração, introduzida a nível internacional na Nomenclatura de Países - Norma ISO Alpha 2:
+a) Adotar, para utilização pelo Sistema Estatístico Nacional com efeitos a 1 de janeiro de 2027, a seguinte alteração, introduzida a nível internacional na Nomenclatura de Países - Norma [nome] 2:
 
-| Antiga designação em português | Antiga designação em inglês | Nova designação em português | Nova designação em inglês | Código ISO Alpha 2 |
+| Antiga designação em português | Antiga designação em inglês | Nova designação em português | Nova designação em inglês | Código ISO [nome] 2 |
 | --- | --- | --- | --- | --- |
 | Nauru | Nauru | Naoero | Naoero | NR |
 
 b) Divulgar, nos termos da [Lei n.º 22/2008](https://diariodarepublica.pt/dr/detalhe/lei/22-2008-249237) de 13 de maio e do Regulamento Interno do CSE, esta Deliberação através de publicitação no Diário da República.
 
-A versão integral atualizada da Nomenclatura de Países - Norma ISO Alpha 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em http://smi.ine.pt, a partir de 1 de janeiro de 2027.
+A versão integral atualizada da Nomenclatura de Países - Norma [nome] 2 ficará disponível no Portal de Estatísticas Oficiais do Instituto Nacional de Estatística em http://smi.ine.pt, a partir de 1 de janeiro de 2027.
 
 3 de novembro de 2026. - A Presidente da Secção, Maria João Zilhão. - A Secretária do CSE, Cláudia da Conceição Mendes Antunes Pina.
 

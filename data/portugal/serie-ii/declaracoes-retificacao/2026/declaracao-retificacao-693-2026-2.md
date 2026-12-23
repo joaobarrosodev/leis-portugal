@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 9665/2026](htt
 
 Onde se lê:
 
-«[...] declara-se que o trabalhador Carlos Miguel Jordão Marques conclui com sucesso, o período experimental»
+«[...] declara-se que o trabalhador [nome] conclui com sucesso, o período experimental»
 
 deve ler-se:
 
-«[...] declara-se que o trabalhador Carlos Miguel Jordão Fernandes conclui com sucesso, o período experimental»
+«[...] declara-se que o trabalhador [nome] conclui com sucesso, o período experimental»
 
 4 de agosto de 2026. - O Vogal do Conselho Diretivo, Rui Vilar.
 

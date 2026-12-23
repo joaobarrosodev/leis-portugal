@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,15 +126,15 @@ Assim, ao abrigo das referidas disposições legais, conjugadas com o disposto n
 
 1 - A renovação das comissões de serviço dos seguintes membros do conselho diretivo da ESPAP, I. P.:
 
-a) Presidente, mestre César Augusto Gundersen Rodrigues Pestana;
+a) Presidente, mestre [nome];
 
-b) Vice-presidente, mestre Maria Teresa Salgueiro Girbal Rodrigues;
+b) Vice-presidente, mestre [nome];
 
-c) Vogal, mestre Eugénio Manuel de Lima Antunes;
+c) Vogal, mestre [nome];
 
-d) Vogal, licenciado Tiago Luís Dias Joanaz de Melo.
+d) Vogal, licenciado [nome].
 
-2 - O designado César Augusto Gundersen Rodrigues Pestana pode optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, aplicável por força do disposto no artigo 9.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho.
+2 - O designado [nome] pode optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, aplicável por força do disposto no artigo 9.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho.
 
 3 - O presente despacho produz efeitos a 15 de janeiro de 2025.
 

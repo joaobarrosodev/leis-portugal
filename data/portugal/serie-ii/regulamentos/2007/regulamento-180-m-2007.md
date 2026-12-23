@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:2451746:por
-title: Regulamento n.º 180-M/2007
+title: Regulamento n.º 180-M/[número]
 short_title: null
 summary: Alteração do RMEUT - Regulamento Municipal de Edificação, Urbanização e Taxas Urbanísticas do Concelho de Vendas
   Novas
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
   errors: []
 ---
 
-# Regulamento n.º 180-M/2007
+# Regulamento n.º 180-M/[número]
 
 Nos termos do n.º 3 do artigo 3.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações que lhe foram introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, em conjugação com o n.º 1 do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterado pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, após consulta pública e aprovação na reunião de Câmara Municipal realizada em 20 de Junho de 2007, e da Assembleia Municipal de Vendas Novas em 28 de Junho de 2007, publica-se a alteração do RMEUT - Regulamento Municipal de Edificação, Urbanização e Taxas Urbanísticas do concelho de Vendas Novas.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:184106179:por
 title: Despacho (extrato) n.º 6817/2022
 short_title: null
-summary: Nomeação da licenciada Telma Sofia Matos da Silva
+summary: Nomeação da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 6817/2022
 
-Em conformidade com o estipulado na alínea a) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência de aprovação em estágio para ingresso na carreira de técnico verificador superior do corpo especial de fiscalização e controlo, com vista ao preenchimento de 25 lugares da categoria de técnico verificador superior de 2.ª classe, da carreira de técnico verificador superior, do corpo especial de fiscalização e controlo, do mapa de pessoal da Direção-Geral do Tribunal de Contas (sede), por meu despacho de 17 de maio de 2022 procedi à nomeação da licenciada Telma Sofia Matos da Silva, ficando posicionada no escalão 1, índice 145, da respetiva categoria, a que corresponde a remuneração base de 1.816,51(euro).
+Em conformidade com o estipulado na alínea a) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, na sequência de aprovação em estágio para ingresso na carreira de técnico verificador superior do corpo especial de fiscalização e controlo, com vista ao preenchimento de 25 lugares da categoria de técnico verificador superior de 2.ª classe, da carreira de técnico verificador superior, do corpo especial de fiscalização e controlo, do mapa de pessoal da Direção-Geral do Tribunal de Contas (sede), por meu despacho de 17 de maio de 2022 procedi à nomeação da licenciada [nome], ficando posicionada no escalão 1, índice 145, da respetiva categoria, a que corresponde a remuneração base de 1.816,51(euro).
 
 18 de maio de 2022. - O Diretor-Geral, Fernando Oliveira Silva.
 

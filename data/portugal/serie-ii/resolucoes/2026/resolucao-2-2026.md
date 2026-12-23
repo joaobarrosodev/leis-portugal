@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Considerando o disposto no n.º 2 do artigo 24.º dos Estatutos do Instituto Superior de Contabilidade e Administração do Porto (ISCAP) do Instituto Politécnico do Porto (IPP), homologados pelo Despacho n.º 15834/2009, de 10 de julho, publicados na 2.ª série do Diário da República, n.º 132, da mesma data, nos artigos 96.º, 106.º, n.º 5, 109.º, n.º 1 e 290.º-A do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação atual, adiante designado pelo Códigos dos Contratos Públicos, e no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação atual, o Conselho de Administração do ISCAP, em reunião de 3 de junho de 2026, resolveu:
 
-1 - Delegar no Presidente do ISCAP, Manuel Fernando Moreira da Silva, as competências que lhe estão atribuídas para:
+1 - Delegar no Presidente do ISCAP, [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 
@@ -111,7 +113,7 @@ e) Autorizar o pagamento de despesas, verificando a legalidade dos respetivos pr
 
 f) Proceder à verificação regular dos fundos em cofre e em depósito.
 
-2 - Delegar em cada um dos Vice-presidentes do ISCAP, Manuela Maria Ribeiro da Silva Patrício, Armando Jorge Mendes Nogueira da Silva e Luís António da Silva Rodrigues, as competências que lhe estão atribuídas para:
+2 - Delegar em cada um dos Vice-presidentes do ISCAP, [nome], [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 
@@ -123,7 +125,7 @@ d) Autorizar o pagamento de despesas, verificando a legalidade dos respetivos pr
 
 e) Proceder à verificação regular dos fundos em cofre e em depósito.
 
-3 - Delegar no Secretário do ISCAP, Pedro Miguel da Costa Soares, as competências que lhe estão atribuídas para:
+3 - Delegar no Secretário do ISCAP, [nome], as competências que lhe estão atribuídas para:
 
 a) Promover a arrecadação de receitas;
 

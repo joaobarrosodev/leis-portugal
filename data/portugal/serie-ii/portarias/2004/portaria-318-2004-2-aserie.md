@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Portaria n.º 318/2004 (2.ª série)
 
-Portaria n.º 318/2004 (2.ª série). - Pela [Portaria n.º 680/75](https://diariodarepublica.pt/dr/detalhe/portaria/680-1975-310415), de 19 de Novembro, foi expropriado o prédio rústico denominado "Passarinhos", com a área de 301,6750 ha, inscrito na matriz cadastral sob o artigo 2 da secção I da freguesia de Benavila, conselho de Avis, propriedade de Francisco Manuel Pina.
+Portaria n.º 318/2004 (2.ª série). - Pela [Portaria n.º 680/75](https://diariodarepublica.pt/dr/detalhe/portaria/680-1975-310415), de 19 de Novembro, foi expropriado o prédio rústico denominado "Passarinhos", com a área de 301,6750 ha, inscrito na matriz cadastral sob o artigo [número] da secção I da freguesia de Benavila, conselho de Avis, propriedade de [nome].
 
-Na sequência do pedido de reversão do lote 6, com a área de 47,79 ha, apresentado por Helena da Graça Pina, na qualidade de legítima herdeira do sujeito passivo da expropriação, arrendado a Arnaldo Correia Piçarra, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado estarem preenchidos os requisitos para a reversão, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
+Na sequência do pedido de reversão do lote 6, com a área de 47,79 ha, apresentado por [nome], na qualidade de legítima herdeira do sujeito passivo da expropriação, arrendado a [nome], foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado estarem preenchidos os requisitos para a reversão, nos termos do n.º 2 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro.
 
 Nestes termos:
 

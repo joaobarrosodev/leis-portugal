@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836630779:por
 title: Portaria n.º 55/2024
 short_title: null
-summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica Carmelita Maria Rodrigues Simões
-  de Carvalho Mendão
+summary: Louva e concede a Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +88,15 @@ validation:
 
 # Portaria n.º 55/2024
 
-Louvo a assistente técnica Carmelita Maria Rodrigues Simões de Carvalho Mendão pela elevada competência profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas nas funções de apoio técnico-administrativo que lhe foram confiadas no meu Gabinete.
+Louvo a assistente técnica [nome] pela elevada competência profissional, extraordinário desempenho e relevantes qualidades pessoais demonstradas nas funções de apoio técnico-administrativo que lhe foram confiadas no meu Gabinete.
 
 Revelou excecionais qualidades de trabalho, um apurado sentido de dever, competência e brio profissional, que, associados a excelentes qualidades pessoais, simpatia, dinamismo e grande capacidade de aprendizagem, contribuíram decisivamente para o cumprimento integral das suas funções de preparação e tratamento de textos, e registo e arquivo documental.
 
 De assinalar em particular o trabalho prestado no apoio ao atendimento telefónico dos Gabinetes da Ministra da Defesa Nacional e do Secretário de Estado da Defesa Nacional, no qual demonstrou um considerável profissionalismo e uma conduta irrepreensível. Estas qualidades, a par do admirável relacionamento humano, permitiram-lhe granjear o apreço, a estima e a consideração de todos que com ela privaram diariamente.
 
-Pelas razões expostas, e atentas as notáveis qualidades pessoais e profissionais reveladas no cumprimento das suas funções, manifesto o meu reconhecimento público, dando igualmente público conhecimento da minha elevada consideração pela forma louvável como a assistente técnica Carmelita Maria Rodrigues Simões de Carvalho Mendão soube, em permanência, desempenhar as tarefas que lhe foram cometidas, das quais adveio um importante suporte para a atividade do meu Gabinete, devendo os serviços por si prestados ser reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, e atentas as notáveis qualidades pessoais e profissionais reveladas no cumprimento das suas funções, manifesto o meu reconhecimento público, dando igualmente público conhecimento da minha elevada consideração pela forma louvável como a assistente técnica [nome] soube, em permanência, desempenhar as tarefas que lhe foram cometidas, das quais adveio um importante suporte para a atividade do meu Gabinete, devendo os serviços por si prestados ser reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica Carmelita Maria Rodrigues Simões de Carvalho Mendão.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, à assistente técnica [nome].
 
 22 de dezembro de 2023. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

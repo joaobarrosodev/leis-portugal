@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Deliberação n.º 1067/2005. - A deliberação da então comissão executiva de
 
 Ao então gestor, ora director, foram fixadas, nessas deliberações, as respectivas atribuições no sentido de assegurar o cumprimento dos objectivos definidos no Subprograma, agora Programa, adoptando os instrumentos e modelos técnicos mais adequados para conduzir a gestão administrativa e financeira do projecto e garantir os seus acompanhamento, controlo e avaliação.
 
-Nestes termos, o ora conselho directivo, ao abrigo do disposto nos artigos 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar, sem prejuízo do direito de avocação, no director da estrutura de gestão para o Programa REDE, engenheiro Francisco Dinis Melo Vasconcelos, a competência para:
+Nestes termos, o ora conselho directivo, ao abrigo do disposto nos artigos 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, I. P., aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e 35.º, n.º 2, do Código do Procedimento Administrativo, delibera delegar, sem prejuízo do direito de avocação, no director da estrutura de gestão para o Programa REDE, engenheiro [nome], a competência para:
 
 a) Assinar a correspondência e o expediente necessários ao bom funcionamento do Programa REDE em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e dos demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 

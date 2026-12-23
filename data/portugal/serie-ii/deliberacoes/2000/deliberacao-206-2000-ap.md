@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 206/2000 - AP. - Por deliberações do conselho de administração de 15 de Dezembro de 1999:
 
-Angelina Maria Correia Tavares, assistente graduada de ginecologia/obstetrícia - autorizada a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 1 de Janeiro de 2000.
+[nome], assistente graduada de ginecologia/obstetrícia - autorizada a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 1 de Janeiro de 2000.
 
-António José Silva Bahia Ribeiro, chefe de anestesiologia - autorizado a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 1 de Janeiro de 2000.
+[nome], chefe de anestesiologia - autorizado a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 1 de Janeiro de 2000.
 
-Maria da Graça Mendes Silva, assistente de pedopsiquiatria - autorizada a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 31 de Dezembro de 1999.
+[nome], assistente de pedopsiquiatria - autorizada a praticar o regime de trabalho de dedicação exclusiva, com horário de 42 horas semanais, com efeitos a 31 de Dezembro de 1999.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

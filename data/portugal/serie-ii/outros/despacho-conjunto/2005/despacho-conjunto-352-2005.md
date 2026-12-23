@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +93,9 @@ validation:
 
 # Despacho Conjunto n.º 352/2005
 
-Despacho conjunto n.º 352/2005. - Considerando que o técnico profissional Valério Paiva Duarte Serra foi afectado ao quadro de supranumerários, criado junto do Departamento de Modernização e Recursos da Saúde, pelo despacho conjunto n.º 1057/2003, de 1 de Novembro, publicado no Diário da República, 2.ª série, n.º 274, de 26 de Novembro de 2003, nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 193/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2002-647501), de 25 de Setembro;
+Despacho conjunto n.º 352/2005. - Considerando que o técnico profissional [nome] foi afectado ao quadro de supranumerários, criado junto do Departamento de Modernização e Recursos da Saúde, pelo despacho conjunto n.º 1057/2003, de 1 de Novembro, publicado no Diário da República, 2.ª série, n.º 274, de 26 de Novembro de 2003, nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 193/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2002-647501), de 25 de Setembro;
 
-Considerando que o Instituto de Desenvolvimento Rural e Hidráulica requereu a integração do técnico profissional Valério Paiva Duarte Serra:
+Considerando que o Instituto de Desenvolvimento Rural e Hidráulica requereu a integração do técnico profissional [nome]:
 
 Assim, ao abrigo do disposto na alínea b) do n.º 1 do artigo 14.º, conjugado com o n.º 5 do mesmo artigo, ambos do [Decreto-Lei n.º 193/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2002-647501), de 25 de Setembro;
 

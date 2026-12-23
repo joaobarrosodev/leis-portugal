@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1385/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2000:
 
-António Fernando Estevens Baptista - nomeado técnico profissional de 2.ª classe da carreira de secretariado dos serviços de saúde do quadro de pessoal deste Hospital, tendo precedido concurso externo geral de ingresso. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado técnico profissional de 2.ª classe da carreira de secretariado dos serviços de saúde do quadro de pessoal deste Hospital, tendo precedido concurso externo geral de ingresso. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 21 de Julho de 2000. - A Administradora Hospitalar, Maria de Lourdes C. Bastos.

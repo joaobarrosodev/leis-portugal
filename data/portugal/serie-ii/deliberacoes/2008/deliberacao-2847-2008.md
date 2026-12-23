@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2847/2008
 
-Por deliberação do Conselho Directivo, datada de 02.10.2008, proferida ao abrigo da alínea g) do n.º1 do despacho n.º10 823/08, de 03.04, subdelegação de competências, publicado no Diário da República n.º73, 2.ª série, de 14.04.2008, foi autorizada a renovação da licença especial para exercício de funções transitórias em Macau, por um ano, ao abrigo do n.º1, do artigo 1.º do Decreto-Lei n.º89-G/98, de 13.04, com efeitos a 01.10.2008, relativamente ao licenciado Carlos Manuel Rangel Silvano Fernandes.
+Por deliberação do Conselho Directivo, datada de 02.10.2008, proferida ao abrigo da alínea g) do n.º1 do despacho n.º10 823/08, de 03.04, subdelegação de competências, publicado no Diário da República n.º73, 2.ª série, de 14.04.2008, foi autorizada a renovação da licença especial para exercício de funções transitórias em Macau, por um ano, ao abrigo do n.º1, do artigo 1.º do Decreto-Lei n.º89-G/98, de 13.04, com efeitos a 01.10.2008, relativamente ao licenciado [nome].
 
 6 de Outubro de 2008. - O Presidente do Conselho Directivo, João Castel-Branco Goulão.

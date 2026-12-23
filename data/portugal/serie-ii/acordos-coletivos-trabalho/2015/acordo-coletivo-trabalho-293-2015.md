@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Acordo Coletivo de Empregador Público celebrado entre o Município de Vila Velha de Ródão e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-Acordo coletivo de empregador público, sobre duração e organização do tempo de trabalho, celebrado entre o Município de Vila Velha de Ródão, representado pelo Presidente da Câmara Municipal, Dr. Luís Miguel Ferro Pereira, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins representado pelos Srs. José Alberto Valente Rocha e Guilhermina Maria Homem Bispo Leite Marques, dirigentes nacionais do STAL na qualidade de mandatários.
+Acordo coletivo de empregador público, sobre duração e organização do tempo de trabalho, celebrado entre o Município de Vila Velha de Ródão, representado pelo Presidente da Câmara Municipal, Dr. Luís Miguel Ferro Pereira, e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins representado pelos Srs. [nome], dirigentes nacionais do STAL na qualidade de mandatários.
 
 Área, âmbito e vigência
 
@@ -573,9 +575,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-José Alberto Valente Rocha, Dirigente Nacional do STAL, na qualidade de mandatário, conforme credencial que se junta ao presente Acordo.
+[nome], Dirigente Nacional do STAL, na qualidade de mandatário, conforme credencial que se junta ao presente Acordo.
 
-Guilhermina Maria Homem Bispo Leite Marques, Dirigente Nacional do STAL, na qualidade de mandatária, conforme credencial que se junta ao presente Acordo.
+[nome], Dirigente Nacional do STAL, na qualidade de mandatária, conforme credencial que se junta ao presente Acordo.
 
 Depositado em 20 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 306/2015, a fls. 75, do Livro n.º 1.
 

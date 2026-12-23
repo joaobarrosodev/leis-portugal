@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Por portaria de 08 de Janeiro de 2009 de S. Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de Saúde - medicina veterinária e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º, n.º 1 do artigo 236.º e da alínea c) do n.º 1 do artigo 68.º todos do EMFAR, os seguintes militares:
 
-Tenente aluno 11557401 - Paulo Jorge Frade Morouço - 13,57
+Tenente aluno [número] - [nome] - 13,57
 
-Tenente aluno 07637601 - Carlos Eduardo De Sousa Alonso - 13,15
+Tenente aluno [número] - [nome] - 13,15
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2006.
 

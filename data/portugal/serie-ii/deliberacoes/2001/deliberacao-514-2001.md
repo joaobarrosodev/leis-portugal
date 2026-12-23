@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Deliberou:
 
 I - Delegar:
 
-1 - No seu presidente, licenciado Vitorino Vieira Dias, secretário nacional, e nos seus membros licenciado Fernando da Costa Silva, secretário nacional-adjunto para a área administrativa, financeira e patrimonial, e licenciado José António de Sousa Alves, secretário nacional-adjunto para a área da reabilitação e integração das pessoas com deficiência, a competência para a prática, individualmente, dos seguintes actos:
+1 - No seu presidente, licenciado [nome], secretário nacional, e nos seus membros licenciado [nome], secretário nacional-adjunto para a área administrativa, financeira e patrimonial, e licenciado [nome], secretário nacional-adjunto para a área da reabilitação e integração das pessoas com deficiência, a competência para a prática, individualmente, dos seguintes actos:
 
 1.1 - Conceder licenças por períodos superiores a 30 dias, bem como autorizar o regresso à actividade;
 
@@ -116,19 +118,19 @@ I - Delegar:
 
 1.4 - Empossar o pessoal.
 
-2 - No seu membro licenciado José António de Sousa Alves, secretário nacional-adjunto para a área da reabilitação e integração das pessoas com deficiência, a competência para a prática dos seguintes actos:
+2 - No seu membro licenciado [nome], secretário nacional-adjunto para a área da reabilitação e integração das pessoas com deficiência, a competência para a prática dos seguintes actos:
 
-2.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Informação e Formação Maria Cândida da Cunha.
+2.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos e ao Centro de Informação e Formação [nome].
 
-3 - No seu membro licenciado Fernando da Costa Silva, secretário nacional-adjunto para a área administrativa, financeira e patrimonial, a competência para a prática dos seguintes actos:
+3 - No seu membro licenciado [nome], secretário nacional-adjunto para a área administrativa, financeira e patrimonial, a competência para a prática dos seguintes actos:
 
 3.1 - Despachar os assuntos correntes relativos à Direcção de Serviços Administrativos e Financeiros.
 
-4 - No seu presidente, licenciado Vitorino Vieira Dias, secretário nacional, a competência para:
+4 - No seu presidente, licenciado [nome], secretário nacional, a competência para:
 
 4.1 - Despachar os assuntos correntes relativos ao Gabinete de Relações Internacionais e Assuntos Europeus, ao Gabinete de Apoio Jurídico, ao Núcleo de Relações Públicas e ao Núcleo de Organização e Informática;
 
-4.2 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos, ao Centro de Informação e Formação Maria Cândida da Cunha e à Direcção de Serviços Administrativos e Financeiros, nas faltas e impedimentos dos membros em que foi delegada essa competência.
+4.2 - Despachar os assuntos correntes relativos à Direcção de Serviços Técnicos, ao Centro de Informação e Formação [nome] e à Direcção de Serviços Administrativos e Financeiros, nas faltas e impedimentos dos membros em que foi delegada essa competência.
 
 5 - As competências são delegadas sem prejuízo de o conselho directivo avocar, para reapreciação, qualquer processo despachado ou de as entidades delegadas, sempre que o entenderem conveniente, poderem submeter à apreciação do conselho quaisquer processos que lhes sejam submetidos a despacho ao abrigo das delegações concedidas.
 
@@ -152,8 +154,8 @@ III - As requisições de fundos a submeter à autorização de pagamento da com
 
 IV - Que a conta bancária do Secretariado Nacional para a Reabilitação e Integração das Pessoas com Deficiência pode ser movimentada por dois dos membros que compõem o presente conselho.
 
-A referida conta será movimentada durante as ausências e impedimentos de dois dos seus membros pelo membro do conselho directivo presente e pelo licenciado José Manuel Braga Madeira Serôdio, chefe de divisão.
+A referida conta será movimentada durante as ausências e impedimentos de dois dos seus membros pelo membro do conselho directivo presente e pelo licenciado [nome], chefe de divisão.
 
 V - A presente deliberação, exarada em acta, produz efeitos, independentemente da sua publicação no Diário da República, a partir da presente data.
 
-1 de Março de 2001. - O Conselho Directivo: Vitorino Vieira Dias - Fernando da Costa Silva - José António de Sousa Alves.
+1 de Março de 2001. - O Conselho Directivo: [nome] - [nome] - [nome].

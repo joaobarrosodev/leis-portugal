@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ A Casa Pia de Lisboa, IP (CPL,IP),tem necessidade de adquirir um serviço durant
 
 O serviço será prestado no acolhimento de crianças e jovens, abrangendo crianças e jovens e adultos surdos e surdocegos que necessitam de frequentar as respostas especializadas prestadas pela CPL, IP.
 
-As referidas respostas necessitam de acompanhamento de educadores 24 horas, 365 dias por ano, em unidades de acolhimento distribuídas pelos Centros de Educação e Desenvolvimento (CED) de Santa Clara, de Santa Catarina, de António Aurélio da Costa Ferreira e Jacob Rodrigues Pereira.
+As referidas respostas necessitam de acompanhamento de educadores 24 horas, 365 dias por ano, em unidades de acolhimento distribuídas pelos Centros de Educação e Desenvolvimento (CED) de Santa Clara, de Santa Catarina, de [nome].
 
 Os encargos decorrentes relativos à referida aquisição de serviços estimam-se em (euro)247.894,05 (duzentos e quarenta e sete mil oitocentos e noventa e quatro euros e cinco cêntimos) com IVA incluído, à taxa em vigor.
 

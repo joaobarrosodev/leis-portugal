@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:210441028:por
 title: Deliberação n.º 299/2023
 short_title: null
-summary: Designação do licenciado Paulo Jorge Teixeira Paiva, em comissão de serviço pelo período de três anos, renovável,
-  no cargo de diretor de Serviços de Administração de Recursos
+summary: Designação do licenciado [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de diretor
+  de Serviços de Administração de Recursos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Pelo [Aviso n.º 19888/2022](https://diariodarepublica.pt/dr/detalhe/aviso/19888-2022-202345687), publicitado no Diário da República, n.º 201, de 18 de outubro e divulgado na Bolsa de Emprego Público com a ref: OE202210/0469, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor de Serviços de Administração de Recursos do IMT, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, designar, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor de Serviços da Direção de Serviços de Administração de Recursos, o licenciado Paulo Jorge Teixeira Paiva, com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, designar, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor de Serviços da Direção de Serviços de Administração de Recursos, o licenciado [nome], com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes;
 
@@ -109,46 +111,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados Pessoais:
-
-Nome: Paulo Jorge Teixeira Paiva.
-
-Data de nascimento: [data].
-
-II - Habilitações Académicas:
-
-Pós-Graduação em E-BUSINESS, ISEG - Instituto Superior de Economia e Gestão/IDEFE da Universidade de Lisboa (2001).
-
-Licenciatura em Gestão de Empresas, pela Universidade Lusíada de Lisboa (1996).
-
-III - Formação específica supletiva:
-
-Curso Avançado de Gestão Pública - FORGEP (2012).
-
-IV - Formação profissional complementar:
-
-Frequência de vários cursos, seminários e outras ações de formação nas áreas financeira, planeamento, contratação pública e gestão de projetos.
-
-V - Percurso e experiência profissional:
-
-Chefe de Departamento de Recursos Patrimoniais do Instituto da Mobilidade e dos Transportes, I. P. (desde 22/3/2019 - até 2023).
-
-Assessor do Gabinete do Vice-Presidente da Câmara Municipal de Lisboa para a área financeira (2018-2019).
-
-Diretor do Departamento de Aprovisionamentos da Câmara Municipal de Lisboa (2017-2018). Coordenador da Área de Compras e Aprovisionamento do Departamento de Património e Compras dos Serviços Centrais da Universidade de Lisboa (2013-2017).
-
-Chefe de divisão da Área de Compras do Centro de Recursos Comuns e Serviços Partilhados da Universidade de Lisboa (2010-2013).
-
-Técnico Superior na Direção de Serviços Financeiros da Reitoria da Universidade de Lisboa (2006-2010).
-
-Técnico Superior na Direção de Serviços Financeiros do Instituto Politécnico Lisboa (2004-2006). Consultor FSE - Prodep - Programa Operacional Educação e POSI - Programa Operacional Ciência do Conhecimento - (2003-2004).
-
-Consultor SAP - SAP Expert Certification - Certificado em SAP R/3 FI (Financial) - implementação de vários projetos (2001-2003).
-
-Técnico Superior Unidade de Gestão do DAFSE e do Instituto do Fundo Social Europeu - funções na área de gestão financeira e orçamental do FSE (2001-1998).
-
-Gestor de Pequenas e Médias Empresas no Banco Espírito Santo (1997-1998).
-
-Contabilista (1996-1997).
+[…]
 
 316234939

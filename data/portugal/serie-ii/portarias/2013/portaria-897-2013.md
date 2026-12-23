@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2967261:por
 title: Portaria n.º 897/2013
 short_title: null
-summary: Concessão da medalha de filantropia e dedicação, grau cobre, ao cabo AP MEF RES João Fernandes Pinheiro
+summary: Concessão da medalha de filantropia e dedicação, grau cobre, ao cabo AP MEF RES [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O Almirante Autoridade Marítima Nacional, nos termos definidos na [Portaria n.�
 
 ###### Artigo único
 
-É concedida a medalha de filantropia e dedicação, grau cobre, ao 165182 Cabo AP MEF RES João Fernandes Pinheiro, pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
+É concedida a medalha de filantropia e dedicação, grau cobre, ao [número] Cabo AP MEF RES [nome], pelos importantes serviços prestados ao Instituto de Socorros a Náufragos.
 
 29-11-2013. - O Almirante Autoridade Marítima Nacional, José Carlos Torrado Saldanha Lopes, almirante.
 

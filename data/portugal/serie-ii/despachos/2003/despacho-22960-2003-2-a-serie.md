@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Despacho n.º 22960/2003 (2.ª série)
 
-Despacho n.º 22 960/2003 (2.ª série). - Nos termos e ao abrigo do disposto no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findo, a seu pedido, o exercício de funções da licenciada Maria Alexandra dos Santos Vilela como coordenadora da Unidade de Missão, Inovação e Conhecimento, cargo para que havia sido nomeada pela resolução do Conselho de Ministros n.º 77/2002, publicada no Diário da República, 2.ª série, de 21 de Novembro de 2002, com efeitos a partir de 1 de Outubro de 2003.
+Despacho n.º 22 960/2003 (2.ª série). - Nos termos e ao abrigo do disposto no n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, dou por findo, a seu pedido, o exercício de funções da licenciada [nome] como coordenadora da Unidade de Missão, Inovação e Conhecimento, cargo para que havia sido nomeada pela resolução do Conselho de Ministros n.º 77/2002, publicada no Diário da República, 2.ª série, de 21 de Novembro de 2002, com efeitos a partir de 1 de Outubro de 2003.
 
 6 de Novembro de 2003. - O Ministro Adjunto do Primeiro-Ministro, José Luís Fazenda Arnaut Duarte.

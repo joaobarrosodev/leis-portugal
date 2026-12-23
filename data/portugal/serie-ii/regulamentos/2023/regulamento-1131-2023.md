@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,7 +330,7 @@ A emissão de pareceres sobre medidas de autoproteção.
 | 7 - Com guindastes, gruas e semelhantes, instalados em propriedade privada, pela ocupação aérea, por unidade e por mês ou fração... | 50,00 (euro) |
 | 8 - Outras ocupações por motivos de obras, por m2 e por dia ou fração... | 0,50 (euro) |
 | 9 - Se a ocupação ocorrer em zona de estacionamento de duração limitada, acresce por lugar e por dia ou fração: | - |
-| a) Utilização dos espaços de estacionamento, incluindo Bolsas de Baixa Rotação e Bolsas de Alta Rotação, nas seguintes ruas: Serpa Pinto, Conselheiro Veloso da Cruz, General Torres, de Jau, Luís de Camões, Avenida Diogo Leite, Avenida Ramos Pinto... | 19,20 (euro) |
+| a) Utilização dos espaços de estacionamento, incluindo Bolsas de Baixa Rotação e Bolsas de Alta Rotação, nas seguintes ruas: Serpa Pinto, Conselheiro [nome], General [nome], de Jau, Luís de Camões, Avenida Diogo Leite, Avenida Ramos Pinto... | 19,20 (euro) |
 | b) Utilização dos espaços de estacionamento, não indicados na alínea anterior, incluindo Bolsas de Baixa Rotação e Bolsas de Alta Rotação... | 6,00 (euro) |
 | 10 - Pela prorrogação do prazo da licença de ocupação do espaço público: | - |
 | 10.1 - Valor individual relativo ao tipo de ocupação, nos termos dos pontos anteriores, por unidade e por mês ou fração | - |
@@ -410,7 +412,7 @@ A emissão de pareceres sobre medidas de autoproteção.
 | 9.4 - Por m2 e por dia... | 1.50 (euro) |
 | 9.5 - Quando se trate de ocupação do subsolo, por m3 e por ano ou fração... | 4,50 (euro) |
 | 10 - Se a ocupação for de caráter temporário e ocorrer em zona de estacionamento de duração limitada, acresce por lugar e por dia | - |
-| a) Utilização dos espaços de estacionamento, incluindo Bolsas de Baixa Rotação e Bolsas de Alta Rotação, nas seguintes ruas: Serpa Pinto, Conselheiro Veloso da Cruz, General Torres, de Jau, Luís de Camões, Avenida Diogo Leite, Avenida Ramos Pinto... | 19,20 (euro) |
+| a) Utilização dos espaços de estacionamento, incluindo Bolsas de Baixa Rotação e Bolsas de Alta Rotação, nas seguintes ruas: Serpa Pinto, Conselheiro [nome], General [nome], de Jau, Luís de Camões, Avenida Diogo Leite, Avenida Ramos Pinto... | 19,20 (euro) |
 | b) Utilização dos espaços de estacionamento, não indicados na alínea anterior, incluindo Bolsas de Baixa Rotação e Bolsas de Alta Rotação... | 6,00 (euro) |
 | Nota. - Para efeitos de determinação da área do suporte publicitário referido no n.º 8 do presente artigo, considera-se o polígono envolvente da superfície publicitária. |  |
 | Para efeitos da determinação da saliência à fachada corresponde o afastamento do suporte ao paramento, acrescido da sua espessura. | - |

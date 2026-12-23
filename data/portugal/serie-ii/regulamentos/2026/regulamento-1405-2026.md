@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,9 +144,9 @@ b) [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-751704
 
 c) Portaria n.º 146/2017, de 26 de abril, que regulamenta a criação de uma rede efetiva de centros de recolha oficial de animais de companhia, fixa as normas que regulam o destino dos animais acolhidos nestes centros e estabelece as normas para o controlo de animais errantes, prevendo no seu artigo 9.º a autorização de colónias CED (Captura - Esterilização - Devolução), como forma de gestão da população de gatos errantes, nos casos em que se justifique.
 
-###### Artigo 2.º — Conceito de Colónia CED e Objetivos
+###### Artigo 2.º — Conceito de Colónia [nome]
 
-1 - Colónias CED são colónias de gatos, localizadas em locais especialmente designados para o efeito, no âmbito de Programas de Captura, Esterilização e Devolução (CED) ao local de origem, como forma de gestão da população de gatos errantes.
+1 - [nome] são colónias de gatos, localizadas em locais especialmente designados para o efeito, no âmbito de Programas de Captura, Esterilização e Devolução (CED) ao local de origem, como forma de gestão da população de gatos errantes.
 
 2 - As colónias CED têm como objetivos basilares o controlo da reprodução e da sanidade dos gatos que as integram, bem como das condições de “alojamento” dos mesmos, com vista à melhoria das condições de salubridade dos espaços públicos (face à situação prévia), respeitando estes animais, muitas vezes assilvestrados, até que ocorra naturalmente a extinção da colónia.
 
@@ -268,11 +270,11 @@ e) A aquisição de comedouros, bebedouros, camas, materiais de enriquecimento a
 
 3 - Constituem encargos financeiros da responsabilidade da Junta de Freguesia territorialmente competente as despesas relacionadas com a preparação do local de implantação da colónia, nomeadamente, nivelamento ou limpeza inicial do local, controlo de infestantes nas imediações da colónia ou outras ações relevantes.
 
-### CAPÍTULO III — AUTORIZAÇÃO DE COLÓNIA CED E CONDIÇÕES DE FUNCIONAMENTO
+### CAPÍTULO III — AUTORIZAÇÃO DE COLÓNIA [nome]
 
-###### Artigo 9.º — Procedimento de Autorização e Registo de Colónia CED
+###### Artigo 9.º — Procedimento de Autorização e Registo de [nome]
 
-1 - O cuidador (ou grupo de cuidadores) que se propõe a assumir a responsabilidade de assegurar a manutenção da colónia CED apresenta ao Município (junto do Balcão Único ou através do email: ced@cm-sabugal.pt) um pedido de autorização de colónia CED, em modelo documental próprio devidamente preenchido, acompanhado da seguinte documentação:
+1 - O cuidador (ou grupo de cuidadores) que se propõe a assumir a responsabilidade de assegurar a manutenção da colónia CED apresenta ao Município (junto do Balcão Único ou através do email: [número]) um pedido de autorização de colónia CED, em modelo documental próprio devidamente preenchido, acompanhado da seguinte documentação:
 
 a) Cartão de cidadão;
 

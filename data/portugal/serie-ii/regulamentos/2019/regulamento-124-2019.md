@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ a) Ter classificação final de licenciatura igual ou superior a 16 (dezasseis) 
 
 b) Ter ingressado pela primeira vez, no primeiro ano dos cursos de mestrado da IBS, no ano letivo em que os prémios são atribuídos;
 
-c) Ter concluído a respetiva licenciatura numa faculdade ou escola de gestão nacional ou internacional com pelo menos uma das acreditações Triple Crown (AACSB ou EQUIS ou AMBA) nos últimos três anos;
+c) Ter concluído a respetiva licenciatura numa faculdade ou escola de gestão nacional ou internacional com pelo menos uma das acreditações [nome] (AACSB ou EQUIS ou AMBA) nos últimos três anos;
 
 d) Excetuam-se do disposto na alínea anterior os estudantes que ingressam no Mestrado em Gestão de Empresas (MSc in Business Administration) por ser destinado a estudantes licenciados em outras áreas que não Gestão;
 

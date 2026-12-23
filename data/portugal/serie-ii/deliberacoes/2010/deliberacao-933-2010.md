@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Alteração do posicionamento remuneratório
 
-Para os efeitos previstos no n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, torna-se público que o Executivo da Junta de Freguesia de Tôr, reunido em 19 de Abril de 2010, deliberou como medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º do supra mencionado diploma, proceder à alteração do posicionamento remuneratório na sua categoria, da funcionária Cristel Sandrina da Silva Guerreiro, para a 7.ª posição, nível 12 da categoria de Assistente Técnico.
+Para os efeitos previstos no n.º 4 do artigo 48.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro, torna-se público que o Executivo da Junta de Freguesia de Tôr, reunido em 19 de Abril de 2010, deliberou como medida gestionária que assiste a este Organismo, o disposto no n.º 2 do artigo 48.º do supra mencionado diploma, proceder à alteração do posicionamento remuneratório na sua categoria, da funcionária [nome], para a 7.ª posição, nível 12 da categoria de Assistente Técnico.
 
 Fundamentação: Reunidas as condições legais, nos termos definidos pelo artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) e considerando os resultados das avaliações de desempenho obtidos, esta funcionária demonstrou, no decorrer do seu percurso profissional, uma atitude de sentido de serviço público, agindo sempre com reserva e descrição, isenção e imparcialidade, legalidade, empenho, dedicação e responsabilidade. Evidencia excelentes qualidades profissionais, quer em matéria de empenho e disponibilidade para os serviços, quer no que se refere às competências e capacidades profissionais exigidas para o exercício da função, revela um interesse permanente em adquirir novos conhecimentos que a permita estar actualizada. Perante os seus deveres profissionais resulta, empenho, zelo e dedicação. Através do seu trabalho manual e intelectual tem contribuído para o melhoramento dos serviços e o bom funcionamento da Junta de Freguesia.
 

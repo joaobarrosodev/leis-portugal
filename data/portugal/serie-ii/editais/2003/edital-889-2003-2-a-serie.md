@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,4 +128,4 @@ Os resultados do presente concurso serão divulgados através de edital, a afixa
 
 As reclamações à lista poderão ser apresentadas através de exposição fundamentada dirigida ao director da Escola.
 
-24 de Julho de 2003. - O Vice-Presidente, Rui da Costa Marques Sant' Ovaia.
+24 de Julho de 2003. - O Vice-Presidente, [nome]' Ovaia.

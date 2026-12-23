@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ António Luís Monteiro Ruas, Presidente da Câmara Municipal de Pinhel, torna p
 
 Assim, os interessados deverão no prazo de 30 dias a contar da data da publicação do presente Edital no Diário da República, dirigir as suas sugestões ao referido projecto de alteração.
 
-O Projecto de Regulamento da Biblioteca Municipal encontra-se disponível para consulta na Loja do Munícipe de Pinhel, todos os dias úteis, nas horas normais de expediente.
+O Projecto de Regulamento da Biblioteca Municipal encontra-se disponível para consulta na [nome], todos os dias úteis, nas horas normais de expediente.
 
 Preâmbulo
 
@@ -342,7 +344,7 @@ Existem obras sobre Filosofia, Psicologia, Religião, Matemática, Física, Info
 
 Podem-se consultar enciclopédias, dicionários e atlas.
 
-Tem, também, um espaço destinado ao fundo local, onde pode consultar obras relacionadas com Pinhel, pelo autor, o tema ou o lugar de publicação.
+Tem, também, um espaço destinado ao fundo local, onde pode consultar obras relacionadas com [nome], pelo autor, o tema ou o lugar de publicação.
 
 Sector de Audiovisuais
 

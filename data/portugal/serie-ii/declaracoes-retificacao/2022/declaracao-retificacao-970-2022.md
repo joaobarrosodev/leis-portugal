@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 970/2022
 
-Tendo o [Despacho (extrato) n.º 11869/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11869-2022-202015206), publicado no Diário da República, 2.ª série, n.º 195, de 10 de outubro de 2022, em que se torna pública a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a docente Maria Graciete da Purificação Reis Henriques Honrado, sido publicado com uma incorreção, determina-se o seguinte:
+Tendo o [Despacho (extrato) n.º 11869/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/11869-2022-202015206), publicado no Diário da República, 2.ª série, n.º 195, de 10 de outubro de 2022, em que se torna pública a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a docente [nome], sido publicado com uma incorreção, determina-se o seguinte:
 
 Onde se lê:
 

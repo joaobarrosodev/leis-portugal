@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2592166:por
 title: Deliberação n.º 2529/2008
 short_title: null
-summary: Licença sem vencimento de António Lino Rodrigues Mascarenhas, assistente de neurocirurgia
+summary: Licença sem vencimento de [nome], assistente de neurocirurgia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I. P., de 23 de Julho de 2008:
 
-António Lino Rodrigues Mascarenhas, assistente de neurocirurgia da carreira médica hospitalar deste Hospital - autorizada a licença sem vencimento, ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com efeitos a partir de 18 de Agosto de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de neurocirurgia da carreira médica hospitalar deste Hospital - autorizada a licença sem vencimento, ao abrigo dos artigos 21.º e 22.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com efeitos a partir de 18 de Agosto de 2008. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 5 de Setembro de 2008. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

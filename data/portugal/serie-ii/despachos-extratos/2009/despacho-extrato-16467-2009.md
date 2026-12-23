@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extracto) n.º 16467/2009
 
-No âmbito da autonomia conferida às Instituições do Ensino Superior, por Despacho do Exmo. Presidente do Instituto Politécnico de Coimbra, Professor Doutor José Manuel Torres Farinha de 20 de Maio de 2009, está autorizada a renovação da comissão de serviço do Licenciado José Paulo de Almeida Santos Cardoso, no cargo de Secretário da Escola Superior de Tecnologia da Saúde de Coimbra - cargo de direcção intermédia do 1.º grau, equiparado a Director de Serviços - pelo período de três anos, com efeitos a partir de 17 de Julho de 2009.
+No âmbito da autonomia conferida às Instituições do Ensino Superior, por Despacho do Exmo. Presidente do Instituto Politécnico de Coimbra, Professor Doutor José Manuel Torres Farinha de 20 de Maio de 2009, está autorizada a renovação da comissão de serviço do Licenciado [nome], no cargo de Secretário da Escola Superior de Tecnologia da Saúde de Coimbra - cargo de direcção intermédia do 1.º grau, equiparado a Director de Serviços - pelo período de três anos, com efeitos a partir de 17 de Julho de 2009.
 
 10 de Julho de 2009. - O Administrador, Artur Cardoso Furtado.
 

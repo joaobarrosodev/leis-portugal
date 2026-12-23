@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1127995158:por
 title: Aviso (extrato) n.º 13149/2026/2
 short_title: null
-summary: Renovação da comissão de serviço do Dr. António Manuel Ramalho Pires.
+summary: Renovação da comissão de serviço do Dr. [nome].
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Aviso (extrato) n.º 13149/2026/2
 
-Por Despacho Reitoral n.º 106/R/2026, datado de 27 de março de 2026, do Reitor da Universidade da Madeira, Prof. Doutor José Sílvio Moreira Fernandes, e ao abrigo da conjugação das disposições legais do n.º 9 do artigo 21.º e com o n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, e após análise circunstanciada do respetivo desempenho dos resultados obtidos, que teve como referência o processo de avaliação e o relatório de demonstração das atividades prosseguidas e dos resultados obtidos, é renovada a Comissão de Serviços do Dr.º António Manuel Ramalho Pires, no Cargo de Diretor de Serviços de Divisão da Unidade de Comunicação e Informática da Universidade da Madeira, com efeitos a partir de 21 de junho de 2026.
+Por Despacho Reitoral n.º 106/R/2026, datado de 27 de março de 2026, do Reitor da Universidade da Madeira, Prof. Doutor José Sílvio Moreira Fernandes, e ao abrigo da conjugação das disposições legais do n.º 9 do artigo 21.º e com o n.º 2 do artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, e após análise circunstanciada do respetivo desempenho dos resultados obtidos, que teve como referência o processo de avaliação e o relatório de demonstração das atividades prosseguidas e dos resultados obtidos, é renovada a Comissão de Serviços do Dr.º [nome], no Cargo de Diretor de Serviços de Divisão da Unidade de Comunicação e Informática da Universidade da Madeira, com efeitos a partir de 21 de junho de 2026.
 
 22 de maio de 2026. - O Reitor, Prof. Doutor José Sílvio Moreira Fernandes.
 

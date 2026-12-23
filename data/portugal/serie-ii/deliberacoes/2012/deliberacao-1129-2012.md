@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2624327:por
 title: Deliberação n.º 1129/2012
 short_title: null
-summary: Mobilidade interna na categoria de Maria Fernanda Pinto da Silva, médica do mapa de pessoal do ACES Baixo Mondego
-  III para o mapa de pessoal do ACES Baixo Vouga I
+summary: Mobilidade interna na categoria de [nome], médica do mapa de pessoal do ACES Baixo Mondego III para o mapa de pessoal
+  do ACES Baixo Vouga I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da A.R.S.C., I. P. de 13 de julho de 2012:
 
-Autorizada a consolidação da mobilidade interna na categoria de Maria Fernanda Pinto da Silva, Médica do mapa de pessoal do ACES Baixo Mondego III para o mapa de pessoal do ACES Baixo Vouga I.
+Autorizada a consolidação da mobilidade interna na categoria de [nome], Médica do mapa de pessoal do ACES Baixo Mondego III para o mapa de pessoal do ACES Baixo Vouga I.
 
 9 de agosto de 2012. - O Presidente do Conselho de Diretivo da ARSC, I. P., Dr. José Manuel Azenha Tereso.
 

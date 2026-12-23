@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -306,7 +308,7 @@ Os casos omissos e duvidosos são resolvidos pelo Diretor do ISTEC, ouvido o Pre
 
 O presente regulamento entra em vigor no dia a seguir ao da sua publicação no sítio do ISTEC (www.istec.pt) e nos demais locais habituais.
 
-Aprovado em reunião do Conselho Técnico-Científico no dia 16 de outubro de 2019 (Presidente do Conselho Técnico-Científico: Pedro Ramos dos Santos Brandão)
+Aprovado em reunião do Conselho Técnico-Científico no dia 16 de outubro de 2019 (Presidente do Conselho Técnico-Científico: [nome])
 
 21 de outubro de 2019. - O Diretor, José António da Silva Carriço.
 

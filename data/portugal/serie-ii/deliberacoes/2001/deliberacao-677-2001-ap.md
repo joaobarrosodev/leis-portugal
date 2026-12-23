@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 677/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta de 28 de Novembro de 2000:
 
-Catarina Manuela dos Santos Milheiro, auxiliar de acção médica desta instituição - autorizada licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a partir de 15 de Dezembro de 2000.
+[nome], auxiliar de acção médica desta instituição - autorizada licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a partir de 15 de Dezembro de 2000.
 
 7 de Março de 2001. - O Administrador, Carlos Viegas.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205049415:por
 title: Portaria n.º 930/2022
 short_title: null
-summary: Concessão da Medalha de Defesa Nacional, 2.ª classe, à Dr.ª Susana Margarida Augusto Gouveia
+summary: Concessão da Medalha de Defesa Nacional, 2.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 930/2022
 
-A Dr.ª Susana Margarida Augusto Gouveia desempenhou as exigentes funções de coordenadora da Unidade de Acolhimento de Emergência do Grupo Afghanistan National Institute of Music (ANIM) no antigo Hospital Militar de Belém, com enorme competência, profissionalismo, dedicação e elevado sentido de humanidade.
+A Dr.ª [nome] desempenhou as exigentes funções de coordenadora da Unidade de Acolhimento de Emergência do Grupo Afghanistan National Institute of Music (ANIM) no antigo Hospital Militar de Belém, com enorme competência, profissionalismo, dedicação e elevado sentido de humanidade.
 
 Detentora de sólidos conhecimentos técnicos na área de resposta humanitária, elevada capacidade de trabalho e um compromisso inabalável com a identificação de soluções imediatas para as situações complexas que teve de gerir, soube manifestar uma ação diligente, assertiva, pragmática e determinante.
 
 Destacam-se, em particular, a sua capacidade de análise da missão, a sua prudência e compreensão transversal das múltiplas áreas que esta operação exigia, bem como a sensibilidade para articular com todos os organismos públicos e privados envolvidos. Merece ainda especial destaque a sua permanente disponibilidade para o serviço e elevada capacidade de trabalho.
 
-Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 2.ª classe, à Dr.ª Susana Margarida Augusto Gouveia.
+Face ao que antecede e reconhecendo que os serviços por si prestados contribuíram significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º do Regulamento da Medalha Militar e da Medalha Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Defesa Nacional, de 2.ª classe, à Dr.ª [nome].
 
 9 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

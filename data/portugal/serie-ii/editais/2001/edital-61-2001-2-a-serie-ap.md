@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ validation:
 
 Edital n.º 61/2001 (2.ª série) - AP. - Isabel Damasceno Campos, presidente da Câmara Municipal do concelho de Leiria:
 
-Torna público que, em cumprimento da deliberação tomada em reunião de 22 de Novembro de 2000 e do artigo 118.º do Código do Procedimento Administrativo, se submete a apreciação pública, pelo prazo de 30 dias a contar da data da publicação do presente edital, o projecto de Regulamento de Cedência e Utilização do Pavilhão Desportivo da Escola E. B. 2/3 Dr. Correia Alexandre - Caranguejeira.
+Torna público que, em cumprimento da deliberação tomada em reunião de 22 de Novembro de 2000 e do artigo 118.º do Código do Procedimento Administrativo, se submete a apreciação pública, pelo prazo de 30 dias a contar da data da publicação do presente edital, o projecto de Regulamento de Cedência e Utilização do Pavilhão Desportivo da Escola E. B. 2/3 Dr. [nome] - Caranguejeira.
 
 Para esse efeito, poderá o projecto de Regulamento ser consultado na Divisão de Desporto da Câmara Municipal de Leiria, nos dias úteis durante as horas normais de funcionamento.
 
@@ -133,7 +135,7 @@ Para constar e cumprimento legal se publica o presente edital e outros de igual 
 
 5 de Janeiro de 2001. - A Presidente da Câmara, Isabel Damasceno Campos.
 
-Projecto de Regulamento de Cedência e Utilização do Pavilhão Desportivo da Escola E. B. 2/3 Dr. Correia Alexandre - Caranguejeira.
+Projecto de Regulamento de Cedência e Utilização do Pavilhão Desportivo da Escola E. B. 2/3 Dr. [nome] - Caranguejeira.
 
 I
 
@@ -141,11 +143,11 @@ Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
-O presente Regulamento estabelece normas gerais e as condições de cedência e de utilização do Pavilhão Desportivo da Escola E. B. 2/3 Dr. Correia Alexandre - Caranguejeira, e tem como norma habilitante a alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
+O presente Regulamento estabelece normas gerais e as condições de cedência e de utilização do Pavilhão Desportivo da Escola E. B. 2/3 Dr. [nome] - Caranguejeira, e tem como norma habilitante a alínea a) do n.º 7 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro.
 
 ###### Artigo 2.º — Propriedade, gestão, administração e manutenção
 
-1 - A Câmara Municipal de Leiria, proprietária da instalação, é a responsável pela gestão, administração e manutenção do Pavilhão Desportivo da Escola E. B. 2/3 Dr. Correia Alexandre - Caranguejeira, adiante designado por Pavilhão.
+1 - A Câmara Municipal de Leiria, proprietária da instalação, é a responsável pela gestão, administração e manutenção do Pavilhão Desportivo da Escola E. B. 2/3 Dr. [nome] - Caranguejeira, adiante designado por Pavilhão.
 
 2 - A Câmara Municipal de Leiria nomeará o responsável técnico pela instalação desportiva, procedendo à sua inscrição anual no Centro de Estudos e Formação Desportiva, de acordo com o disposto no [Decreto-Lei n.º 385/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/385-1999-667973), de 28 de Setembro.
 
@@ -161,7 +163,7 @@ Ordem de preferência na utilização
 
 Durante períodos escolares (de segunda-feira a sexta-feira, das 8 horas e 30 minutos às 17 horas e 30 minutos.)
 
-Este período é regulamentado pela Escola E. B. 2/3 Dr. Correia Alexandre - Caranguejeira.
+Este período é regulamentado pela Escola E. B. 2/3 Dr. [nome] - Caranguejeira.
 
 Fora de períodos escolares (após as 17 horas e 30 minutos, feriados, fins-de-semana e férias escolares):
 
@@ -173,7 +175,7 @@ a) Sem instalações desportivas próprias;
 
 b) Com instalações desportivas próprias.
 
-3.º Treinos e competições desportivas de escolas da freguesia da Caranguejeira, com prioridade para a Escola E. B. 2/3 Dr. Correia Alexandre.
+3.º Treinos e competições desportivas de escolas da freguesia da Caranguejeira, com prioridade para a Escola E. B. 2/3 Dr. [nome].
 
 4.º Treinos e competições por entidades desportivas do concelho participantes em quadros competitivos federados:
 

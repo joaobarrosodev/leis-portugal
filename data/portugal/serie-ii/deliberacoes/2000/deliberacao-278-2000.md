@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 278/2000. - Por deliberação de 29 de Fevereiro de 2000 do conselho directivo:
 
-Paulo Jorge dos Reis Mota, a estagiar na carreira técnica superior de informática neste Centro Regional, em regime de contrato administrativo de provimento - nomeado, após concurso, definitivamente, na categoria de técnico superior de informática de 2.ª classe da carreira técnica superior de informática no quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, com as alterações constantes da [Portaria n.º 909/95](https://diariodarepublica.pt/dr/detalhe/portaria/909-1995-461998), de 18 de Julho, cessando aquele contrato a partir da data da posse nesta categoria. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], a estagiar na carreira técnica superior de informática neste Centro Regional, em regime de contrato administrativo de provimento - nomeado, após concurso, definitivamente, na categoria de técnico superior de informática de 2.ª classe da carreira técnica superior de informática no quadro de pessoal deste Centro Regional, aprovado pela [Portaria n.º 1056/93](https://diariodarepublica.pt/dr/detalhe/portaria/1056-1993-668945), de 21 de Outubro, com as alterações constantes da [Portaria n.º 909/95](https://diariodarepublica.pt/dr/detalhe/portaria/909-1995-461998), de 18 de Julho, cessando aquele contrato a partir da data da posse nesta categoria. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Março de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

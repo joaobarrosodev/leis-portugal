@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo I do [Decr
 
 Onde se lê:
 
-«[...] é concedida a renovação de licença sem vencimento a Paula Cristina Franco Silveira, técnico superior, com início a 05 de novembro de 2022.»
+«[...] é concedida a renovação de licença sem vencimento a [nome], técnico superior, com início a 05 de novembro de 2022.»
 
 deve ler-se:
 
-«[...] é concedida a renovação de licença sem vencimento a Paula Cristina Franco Silveira, assistente técnico, com início a 05 de novembro de 2022.»
+«[...] é concedida a renovação de licença sem vencimento a [nome], assistente técnico, com início a 05 de novembro de 2022.»
 
 12 de março de 2026. - O Subdiretor-Geral, José Maria Sande e Castro Salgado.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1168/2000 - AP. - Por deliberação de 25 de Maio de 2000 do 
 
 Autorizado o regime de horário acrescido, por um período de quatro meses, com início em 1 de Junho de 2000, às seguintes enfermeiras:
 
-Cristina Maria Cunha Oliveira - enfermeira graduada até 4 de Junho de 2000; enfermeira especialista a partir de 5 de Junho de 2000.
+[nome] - enfermeira graduada até 4 de Junho de 2000; enfermeira especialista a partir de 5 de Junho de 2000.
 
-Cristina Maria Sousa Teixeira - enfermeira graduada até 12 de Junho de 2000; enfermeira especialista a partir de 13 de Junho de 2000.
+[nome] - enfermeira graduada até 12 de Junho de 2000; enfermeira especialista a partir de 13 de Junho de 2000.
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

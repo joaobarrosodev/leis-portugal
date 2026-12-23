@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Retifica o [Aviso (extrato) n.º 22674/2024/2](https://diariodarepublica.pt/dr/d
 
 Onde se lê:
 
-«Torno público que foi autorizada a mobilidade na categoria, com efeitos a 01/10/2024, da assistente técnica, Carla Maria Oliveira Catarino»
+«Torno público que foi autorizada a mobilidade na categoria, com efeitos a 01/10/2024, da assistente técnica, [nome]»
 
 deve ler-se:
 
-«Torno público que foi autorizada a mobilidade na categoria, com efeitos a 01/12/2024, da assistente técnica, Carla Maria Oliveira Catarino»
+«Torno público que foi autorizada a mobilidade na categoria, com efeitos a 01/12/2024, da assistente técnica, [nome]»
 
 16 de dezembro de 2024. - A Vereadora, Maria João Regalo.
 

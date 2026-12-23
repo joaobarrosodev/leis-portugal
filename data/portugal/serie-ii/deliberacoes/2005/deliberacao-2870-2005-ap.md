@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2870/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 24 de Junho de 2005:
 
-Mafalda de Almeida Lopes Fernandes - autorizada a renovação do contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Viseu 3, pelo período de três meses, a partir de 4 de Julho de 2005.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Viseu 3, pelo período de três meses, a partir de 4 de Julho de 2005.
 
 20 de Julho de 2005. - Pelo Coordenador, o Director de Serviços, Gonçalo Barros.

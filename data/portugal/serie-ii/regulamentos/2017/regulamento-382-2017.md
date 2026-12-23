@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ Regulamento de Uso da Marca «Espinho Surf Destination»
 
 Nota Justificativa e Preâmbulo
 
-A Câmara Municipal de Espinho, desde 2014 organiza o evento desportivo «Espinho Surf Destination», realizando nesse âmbito eventos e competições regionais, nacionais e internacionais na área do surf, bodyboard e modalidades conexas com destaque para a etapa do Circuito Pro Junior Europeu de Surf organizado pela World Surf League (WSL). Os principais objetivos que estiveram na base da criação da Marca focaram-se na promoção de desportos náuticos de deslize e na projeção internacional da cidade de Espinho como destino internacional para a prática, em especial, da modalidade de surf. Este evento, assinala de uma forma inequívoca o arranque da divulgação e promoção da marca internacional «Espinho Surf Destination».
+A Câmara Municipal de Espinho, desde 2014 organiza o evento desportivo «Espinho Surf Destination», realizando nesse âmbito eventos e competições regionais, nacionais e internacionais na área do surf, bodyboard e modalidades conexas com destaque para a etapa do Circuito Pro [nome] organizado pela World Surf League (WSL). Os principais objetivos que estiveram na base da criação da Marca focaram-se na promoção de desportos náuticos de deslize e na projeção internacional da cidade de Espinho como destino internacional para a prática, em especial, da modalidade de surf. Este evento, assinala de uma forma inequívoca o arranque da divulgação e promoção da marca internacional «Espinho Surf Destination».
 
 O Município de Espinho registou a marca «Espinho Surf Destination» no Instituto Nacional da Propriedade Industrial, I. P (INPI): Marca Nacional n.º 541219 (Classe 3541); pedido publicado no Boletim da Propriedade Industrial n.º 2015/01/19 (012/2015) de 19 de janeiro de 2015; marca concedida por despacho de 28/0/2015 conforme publicação no Boletim da Propriedade Industrial n.º 2015/07/31 (148/2015) de 31 de julho de 2015. Sendo a marca em questão composta pela respetiva imagem do logo e pela expressão "«ESPINHO SURF DESTINATION» A WORLD CLASS WAVE IN A FRIENDLY CITY".
 

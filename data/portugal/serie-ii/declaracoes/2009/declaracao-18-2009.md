@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 # Declaração n.º 18/2009
 
-Nos termos do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, ao abrigo do disposto no n.º 2 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro, delego na docente Maria da Conceição Abelho C.P.C. Vicente, professora titular em exercício de funções neste Agrupamento, no âmbito do processo de avaliação do desempenho dos docentes:
+Nos termos do [Despacho n.º 7465/2008](https://diariodarepublica.pt/dr/detalhe/despacho/7465-2008-2202612), de 13 de Março, ao abrigo do disposto no n.º 2 do artigo 12.º do [Decreto Regulamentar n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2008-386830), de 10 de Janeiro, delego na docente [nome], professora titular em exercício de funções neste Agrupamento, no âmbito do processo de avaliação do desempenho dos docentes:
 
-José Luís Fernando Pereira
+[nome]
 
-Teresa Maria Marques Pereira
+[nome]
 
-Fernanda de Jesus Abelho Dias
+[nome]
 
-Cristina Maria Fonto Rosado
+[nome]
 
-Ana Cristina Viegas Lucas
+[nome]
 
-Maria João Parreira Ferrão Santos
+[nome]
 
-Nilde Fernandes da Silva Gomes
+[nome]
 
-Leonor de Fátima P.O.C. Ferro Choças
+[nome] P.O.C. Ferro Choças
 
 a competência para a prática dos actos referentes aos seguintes parâmetros classificativos:
 

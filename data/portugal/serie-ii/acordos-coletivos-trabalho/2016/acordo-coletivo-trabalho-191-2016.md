@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ Considerando que a Freguesia de Rio Tinto, empenhada na maior eficácia e efici�
 
 É estabelecido, neste contexto, o presente Acordo Coletivo de Empregador Público, entre:
 
-Junta de Freguesia de Rio Tinto, representada por Nuno Filipe Brito Fonseca, Presidente da Junta de Freguesia de Rio Tinto e
+Junta de Freguesia de Rio Tinto, representada por [nome], Presidente da Junta de Freguesia de Rio Tinto e
 
-STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, representado por Maria Helena Rodrigues, na qualidade de Presidente e Cláudia Eugénia Jorge Ferreira, na qualidade de dirigente mandatado pela Direção.
+STE - Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos, representado por [nome], na qualidade de Presidente e [nome], na qualidade de dirigente mandatado pela Direção.
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -551,11 +553,11 @@ Rio Tinto, 05 de janeiro de 2016.
 
 Pelo Empregador Público:
 
-Nuno Filipe Brito da Fonseca, na qualidade de Presidente da Junta de Freguesia de Rio Tinto.
+[nome], na qualidade de Presidente da Junta de Freguesia de Rio Tinto.
 
 Pela Associação Sindical:
 
-Maria Helena Rodrigues, na qualidade de Presidente, e Cláudia Eugénia Jorge Ferreira, na qualidade de dirigente mandatado pela Direção.
+[nome], na qualidade de Presidente, e [nome], na qualidade de dirigente mandatado pela Direção.
 
 Depositado em 18 de janeiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 56/2016, a fls. 11 do Livro n.º 2.
 

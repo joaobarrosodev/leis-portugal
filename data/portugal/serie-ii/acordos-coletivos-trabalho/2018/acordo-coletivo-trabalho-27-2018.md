@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ De acordo com o n.º 3, com o n.º 6 do artigo 364.º e com a alínea a) do n.º
 
 O Município do Funchal, representado por Paulo Alexandre Nascimento Cafofo, na qualidade de Presidente da Câmara Municipal do Funchal, com sede na Praça do Município, 9004-512 Funchal, Pessoa Coletiva n.º 511217315;
 
-E o SNBP - Sindicato Nacional dos Bombeiros Profissionais, representado por Sérgio Rui Martins Carvalho, na qualidade de Presidente e de mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, e por Sancho Eusébio Gonçalves Teixeira, na qualidade de Dirigente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, com sede na Avenida D. Carlos I, n.º 89, R/C, 1200-647 Lisboa, Pessoa Coletiva n.º 503226394.
+E o SNBP - Sindicato Nacional dos Bombeiros Profissionais, representado por [nome], na qualidade de Presidente e de mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, e por [nome], na qualidade de Dirigente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, com sede na Avenida D. Carlos I, n.º 89, R/C, 1200-647 Lisboa, Pessoa Coletiva n.º 503226394.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -727,9 +729,9 @@ Pela Associação Sindical:
 
 Pelo SNBP - Sindicato Nacional dos Bombeiros Profissionais:
 
-Sérgio Rui Martins Carvalho, na qualidade de Presidente e de mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais.
+[nome], na qualidade de Presidente e de mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais.
 
-Sancho Eusébio Gonçalves Teixeira, na qualidade de Dirigente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, com sede na Avenida D. Carlos I, n.º 89-R/C, 1200-647 Lisboa, Pessoa Coletiva n.º 503226394.
+[nome], na qualidade de Dirigente e mandatário do SNBP - Sindicato Nacional dos Bombeiros Profissionais, com sede na Avenida D. Carlos I, n.º 89-R/C, 1200-647 Lisboa, Pessoa Coletiva n.º 503226394.
 
 Depositado em 14 de novembro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 168/2017, a fls. 70 do Livro n.º 2.
 

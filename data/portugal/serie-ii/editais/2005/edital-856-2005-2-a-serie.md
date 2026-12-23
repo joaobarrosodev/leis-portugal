@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Mário Lino Barata Raposo, professor catedrático da Universidade da Beira Interior.
+Doutor [nome], professor catedrático da Universidade da Beira Interior.
 
-Doutor João Álvaro Soares Brandão de Carvalho, professor catedrático da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático da Escola de Engenharia da Universidade do Minho.
 
-Doutor Elízio Fernando Moreira Brandão, professor catedrático da Faculdade de Economia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade do Porto.
 
-Doutor João da Silva Ferreira, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Jorge Alberto Sousa de Vasconcelos e Sá, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Vítor Fernando da Conceição Gonçalves, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Carlos Manuel Pereira da Silva, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor João Carlos Carvalho das Neves, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor João Luís Correia Duque, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

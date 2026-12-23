@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ r) Avaliar o cumprimento por parte das empresas e entidades subcontratantes ou r
 
 Assim, o Conselho Diretivo do IGeFE, reunido no dia 27 de novembro de 2024, determinou:
 
-1 - Designar, no cumprimento do disposto no n.º 1 do artigo 6.º do artigo 37.º do RGPD, Ana Paula Antunes Casimiro como encarregada da proteção de dados do IGeFE, trabalhadora com contrato de trabalho em funções públicas por tempo indeterminado, por reconhecidamente deter as qualidades profissionais e as aptidões necessárias ao desempenho dessas funções.
+1 - Designar, no cumprimento do disposto no n.º 1 do artigo 6.º do artigo 37.º do RGPD, [nome] como encarregada da proteção de dados do IGeFE, trabalhadora com contrato de trabalho em funções públicas por tempo indeterminado, por reconhecidamente deter as qualidades profissionais e as aptidões necessárias ao desempenho dessas funções.
 
 2 - Revogar o n.º 1 da [Deliberação n.º 308/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/308-2024-854634284), de 21 de fevereiro, do Conselho Diretivo do IGeFE, publicada no Diário da República, 2.ª série, n.º 50, de 11 de março de 2024.
 

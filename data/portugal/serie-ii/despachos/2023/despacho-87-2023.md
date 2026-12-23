@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Despacho n.º 87/2023
 
-A Federação Portugal Taekwondo, pessoa coletiva de direito privado n.º 515054755, com sede na rua Damião de Góis, n.º 11, rés-do-chão esquerdo, freguesia de Belém, concelho de Lisboa, distrito de Lisboa, requereu a atribuição de estatuto de utilidade pública desportiva, nos termos e para os efeitos previstos no artigo 16.º do [Decreto-Lei n.º 248-B/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), de 31 de dezembro, na sua atual redação.
+A Federação Portugal Taekwondo, pessoa coletiva de direito privado n.º [número], com sede na [morada], requereu a atribuição de estatuto de utilidade pública desportiva, nos termos e para os efeitos previstos no artigo 16.º do [Decreto-Lei n.º 248-B/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), de 31 de dezembro, na sua atual redação.
 
 O processo de atribuição do estatuto de utilidade pública desportiva foi instruído nos termos prescritos pela Portaria n.º 345/2012, de 29 de outubro.
 

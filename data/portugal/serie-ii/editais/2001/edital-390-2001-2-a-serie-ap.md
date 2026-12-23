@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Edital n.º 390/2001 (2.ª série) - AP
 
-Edital n.º 390/2001 (2.ª série) - AP. - Dr. António Francisco das Neves Vieira, vice-presidente da Câmara Municipal de Ílhavo:
+Edital n.º 390/2001 (2.ª série) - AP. - Dr. [nome], vice-presidente da Câmara Municipal de Ílhavo:
 
 Torna público, nos termos da alínea u) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e para os efeitos do artigo 91.º do mesmo diploma legal, que a Assembleia Municipal de Ílhavo, na sua sessão de 12 de Julho de 2001, aprovou por unanimidade, o Regulamento do Conselho Municipal de Segurança.
 

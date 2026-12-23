@@ -4,7 +4,7 @@ id: pt:dre:1239072:por
 title: Declaração de Rectificação n.º 1922/2009
 short_title: null
 summary: Rectificação do despacho de nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Oleiros,
-  de Carla Mariza Antunes Nunes
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1922/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 3436/2009, publicado no D. R. n.º 29, de 11.02.09, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Oleiros, a técnica de administração tributária adjunta, nível 2, Carla Mariza Antunes Nunes, por vacatura do lugar, rectifica-se que onde se lê "com efeitos a 01.01.09", deve ler-se "com efeitos a 09.02.09".
+Por ter saído com inexactidão o aviso (extracto) n.º 3436/2009, publicado no D. R. n.º 29, de 11.02.09, relativo à nomeação, em regime de substituição, no cargo de chefe do Serviço de Finanças de Oleiros, a técnica de administração tributária adjunta, nível 2, [nome], por vacatura do lugar, rectifica-se que onde se lê "com efeitos a 01.01.09", deve ler-se "com efeitos a 09.02.09".
 
 28 de Julho de 2009. - A Chefe de Divisão, Ângela Santos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207629366:por
 title: Deliberação n.º 191/2023
 short_title: null
-summary: Delegação de competências do Conselho Geral no Dr. Alberto Barreiros e na Dr.ª Andrea Oliveira Santos
+summary: Delegação de competências do Conselho Geral no Dr. [nome] e na Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 191/2023
 
-O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, da alínea cc), do n.º 1, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, delegar no Senhor Dr. Alberto Barreiros e na Senhora Dr.ª Andrea Oliveira Santos a competência conferida ao Conselho Geral para decidir os recursos das decisões dos Conselhos Regionais previstas no artigo 59.º do [Regulamento n.º 913-C/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/913-c-2015-72963318), de 28 de dezembro - Regulamento de Inscrição de Advogados e Advogados Estagiários.
+O Conselho Geral da Ordem dos Advogados, reunido em sessão plenária de 10 de janeiro de 2023, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, da alínea cc), do n.º 1, e do n.º 2, do artigo 46.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), de 9 de setembro, delegar no Senhor Dr. [nome] e na Senhora Dr.ª [nome] a competência conferida ao Conselho Geral para decidir os recursos das decisões dos Conselhos Regionais previstas no artigo 59.º do [Regulamento n.º 913-C/2015](https://diariodarepublica.pt/dr/detalhe/regulamento/913-c-2015-72963318), de 28 de dezembro - Regulamento de Inscrição de Advogados e Advogados Estagiários.
 
 7 de fevereiro de 2023. - A Presidente do Conselho Geral, Fernanda de Almeida Pinheiro.
 

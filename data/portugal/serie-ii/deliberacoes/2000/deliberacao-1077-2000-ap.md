@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1077/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 29 de Maio de 2000:
 
-Dr. Fernando Arruda Soares, chefe de serviço de gastrenterologia - reconduzido no cargo de director de serviço de gastrenterologia, com efeitos reportados a 1 de Junho de 2000.
+Dr. [nome], chefe de serviço de gastrenterologia - reconduzido no cargo de director de serviço de gastrenterologia, com efeitos reportados a 1 de Junho de 2000.
 
 31 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

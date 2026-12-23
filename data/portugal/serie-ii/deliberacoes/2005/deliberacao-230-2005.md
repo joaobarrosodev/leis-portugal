@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Deliberação n.º 230/2005. - 284.ª deliberação do Conselho Superior de Estatística. - Aprovação, para fins estatísticos, de alterações à tabela de crimes registados. - A tabela de crimes registados foi aprovada para utilização no âmbito do Sistema Estatístico Nacional (SEN) pela 148.ª deliberação do Conselho Superior de Estatística (CSE), de 8 de Janeiro de 1998, tendo sido objecto de aditamentos posteriores, aprovados pela 160.ª deliberação do Conselho Superior de Estatística, de 6 de Novembro do mesmo ano.
 
-Considerando a actual necessidade de adequar a tabela a um conjunto de alterações legais, resultantes quer da actualização da legislação em que esta se baseia quer do novo modelo de recolha de dados estatísticos do Gabinete de Política Legislativa e Planeamento (Projecto Hermes);
+Considerando a actual necessidade de adequar a tabela a um conjunto de alterações legais, resultantes quer da actualização da legislação em que esta se baseia quer do novo modelo de recolha de dados estatísticos do Gabinete de Política Legislativa e Planeamento ([nome]);
 
 Considerando o imperativo de coordenação de todos os intervenientes na produção estatística no âmbito do SEN e a necessidade de normalização dos vários instrumentos técnico-científicos, designadamente ao nível das nomenclaturas;
 

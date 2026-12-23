@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,43 +92,43 @@ validation:
 
 # Declaração de rectificação n.º 1698/2011
 
-Para os devidos efeitos se rectifica a composição do júri do concurso documental para professor associado da área disciplinar de Psicologia da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, aberto pelo edital n.º 456/2011, publicado no Diário da República, 2.ª série, n.º 96, de 18 de Maio de 2011, na sequência do pedido de escusa apresentado pelo Prof. Doutor Leandro Silva Almeida, professor catedrático do Instituto de Educação da Universidade do Minho e vogal do júri do referido concurso, tendo em vista o cumprimento do princípio da externalidade na composição dos júris dos concursos, preceituado no artigo 46.º, n.º 1, alínea d) do Estatuto da Carreira Docente Universitária (na redacção que lhe foi dado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de Agosto, alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de Maio), nos seguintes termos:
+Para os devidos efeitos se rectifica a composição do júri do concurso documental para professor associado da área disciplinar de Psicologia da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, aberto pelo edital n.º 456/2011, publicado no Diário da República, 2.ª série, n.º 96, de 18 de Maio de 2011, na sequência do pedido de escusa apresentado pelo Prof. [nome], professor catedrático do Instituto de Educação da Universidade do Minho e vogal do júri do referido concurso, tendo em vista o cumprimento do princípio da externalidade na composição dos júris dos concursos, preceituado no artigo 46.º, n.º 1, alínea d) do Estatuto da Carreira Docente Universitária (na redacção que lhe foi dado pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de Agosto, alterado pela [Lei n.º 8/2010](https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031), de 13 de Maio), nos seguintes termos:
 
 Onde se lê:
 
-«Presidente - Prof.ª Doutora Maria de Lurdes Correia Fernandes, vice-reitora da Universidade do Porto.
+«Presidente - Prof.ª [nome], vice-reitora da Universidade do Porto.
 
 Vogais:
 
-Doutora Maria Luísa Barros, professora catedrática da Faculdade de Psicologia da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Psicologia da Universidade de Lisboa.
 
-Doutora Maria Benedita Vassalo Pereira Bastos Monteiro, professora catedrática do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutora [nome], professora catedrática do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Doutor Saul Neves de Jesus, professor catedrático da Universidade do Algarve.
+Doutor [nome], professor catedrático da Universidade do Algarve.
 
-Doutor Leandro Silva Almeida, professor catedrático do Instituto de Educação da Universidade do Minho.
+Doutor [nome], professor catedrático do Instituto de Educação da Universidade do Minho.
 
-Doutor Jorge Nuno Negreiros de Carvalho, professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
-Doutor José da Conceição Mendes Marques, professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
-Doutora Maria Emília Teixeira Costa, professora catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.»
+Doutora [nome], professora catedrática da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.»
 
 deve ler-se:
 
-«Presidente - Prof.ª Doutora Maria de Lurdes Correia Fernandes, vice-reitora da Universidade do Porto.
+«Presidente - Prof.ª [nome], vice-reitora da Universidade do Porto.
 
 Vogais:
 
-Doutora Maria Luísa Barros, professora catedrática da Faculdade de Psicologia da Universidade de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Psicologia da Universidade de Lisboa.
 
-Doutora Maria Benedita Vassalo Pereira Bastos Monteiro, professora catedrática do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutora [nome], professora catedrática do Instituto Superior de Ciências do Trabalho e da Empresa.
 
-Doutor Saul Neves de Jesus, professor catedrático da Universidade do Algarve.
+Doutor [nome], professor catedrático da Universidade do Algarve.
 
-Doutor Jorge Nuno Negreiros de Carvalho, professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
 
-Doutor José da Conceição Mendes Marques, professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.»
+Doutor [nome], professor catedrático da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.»
 
 2 de Novembro de 2011. - O Reitor, José C. D. Marques dos Santos.
 

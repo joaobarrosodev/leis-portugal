@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Entrevista.
 
 As condições de contratação são as que se encontrem definidas no diploma letal supra-referido.
 
-Os candidatos devem apresentar na Secretaria da Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa, Alameda da Universidade, 1649-013 Lisboa, telefone 217934554, dentro do prazo do concurso, os requerimentos devidamente instruídos com os seguintes documentos:
+Os candidatos devem apresentar na Secretaria da Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa, Alameda da Universidade, 1649-013 Lisboa, telefone [número], dentro do prazo do concurso, os requerimentos devidamente instruídos com os seguintes documentos:
 
 a) Certidão de registo de nascimento;
 

@@ -4,7 +4,7 @@ id: pt:dre:2859694:por
 title: Declaração de Rectificação n.º 249/2009
 short_title: null
 summary: Rectificação do aviso publicado no Diário da República, 2.ª série, n.º 7, de 12 de Janeiro de 2009, referente à transferência
-  do funcionário Rubim José Gouveia Martins Capelinha para lugar da categoria de agente municipal de 2.ª classe
+  do funcionário [nome] para lugar da categoria de agente municipal de 2.ª classe
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 249/2009
 
-Por ter sido redigido incorrectamente, rectifica-se o aviso relativo à transferência do funcionário Rubim José Gouveia Martins Capelinha, para lugar da categoria de Agente Municipal de 2.ª Classe, do mapa de pessoal do Município de Albufeira, publicado no Diário da República, 2.ª Série, n.º 7, de 12 de Janeiro de 2009.
+Por ter sido redigido incorrectamente, rectifica-se o aviso relativo à transferência do funcionário [nome], para lugar da categoria de Agente Municipal de 2.ª Classe, do mapa de pessoal do Município de Albufeira, publicado no Diário da República, 2.ª Série, n.º 7, de 12 de Janeiro de 2009.
 
 Assim onde se lê «oriundo do quadro de pessoal do Município de Beja» deve ler-se «oriundo do quadro de pessoal do Município de Oeiras».
 

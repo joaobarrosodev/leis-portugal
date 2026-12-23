@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ O conselho directivo da Agência para a Modernização Administrativa, I. P. (AM
 
 1 - Atribuir os pelouros da AMA, I. P. nos seguintes termos:
 
-a) Ao presidente do conselho directivo, Mestre Elísio Borges Maia:
+a) Ao presidente do conselho directivo, Mestre [nome]:
 
 (i) Gestão e desenvolvimento da Rede Nacional de Serviços de Atendimento;
 
@@ -132,7 +134,7 @@ a) Ao presidente do conselho directivo, Mestre Elísio Borges Maia:
 
 (iv) Sistema de apoio à modernização administrativa do Programa Operacional Factores de Competitividade.
 
-b) Ao vogal do conselho directivo, Eng.º Gonçalo Caseiro:
+b) Ao vogal do conselho directivo, Eng.º [nome]:
 
 (i) Administração electrónica e sistemas de informação;
 
@@ -140,7 +142,7 @@ b) Ao vogal do conselho directivo, Eng.º Gonçalo Caseiro:
 
 (iii) Planeamento e gestão da qualidade.
 
-c) À vogal do conselho directivo, Dra. Rita Granado Antunes:
+c) À vogal do conselho directivo, Dra. [nome]:
 
 (i) Gabinete Jurídico;
 
@@ -150,13 +152,13 @@ c) À vogal do conselho directivo, Dra. Rita Granado Antunes:
 
 2 - Determinar que nos casos de ausência ou impedimento dos titulares dos pelouros, vigoram as seguintes regras de substituição:
 
-a) O presidente, Elísio Borges Maia, é substituído pela vogal, Rita Granado Antunes;
+a) O presidente, [nome], é substituído pela vogal, [nome];
 
-b) O vogal, Gonçalo Caseiro, é substituído pela vogal, Rita Granado Antunes;
+b) O vogal, [nome], é substituído pela vogal, [nome];
 
-c) A vogal, Rita Granado Antunes, é substituída pelo presidente, Elísio Borges Maia.
+c) A vogal, [nome], é substituída pelo presidente, [nome].
 
-3 - Delegar no presidente do conselho directivo, Elísio Borges Maia:
+3 - Delegar no presidente do conselho directivo, [nome]:
 
 a) Na área da gestão geral, praticar os seguintes actos da competência dos titulares dos cargos de direcção superior do 1.º grau previstos no artigo 7.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada pelas Leis n.º 51/2005, de 30 de Agosto e 64-A/2008, de 31 de Dezembro:
 
@@ -218,7 +220,7 @@ c) Na área de gestão do pessoal:
 
 (v) Autorizar deslocações em serviço, nos termos do disposto no [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou de títulos de transporte e de ajudas de custo, antecipadas ou não.
 
-4 - Delegar no vogal do conselho directivo, Gonçalo Caseiro:
+4 - Delegar no vogal do conselho directivo, [nome]:
 
 a) Na área da gestão geral:
 
@@ -258,7 +260,7 @@ que ocorram dentro ou fora do território nacional, e o pagamento das necessári
 
 (iv) Autorizar deslocações em serviço, nos termos do disposto no [Decreto-Lei n.º 106/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1998-176328), de 24 de Abril, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou de títulos de transporte e de ajudas de custo, antecipadas ou não, salvo as que se realizem no estrangeiro.
 
-5 - Delegar na vogal do conselho directivo, Rita Granado Antunes:
+5 - Delegar na vogal do conselho directivo, [nome]:
 
 a) Na área da gestão geral:
 
@@ -306,6 +308,6 @@ c) Na área de gestão do pessoal:
 
 7 - A presente deliberação produz efeitos a partir de 25 de Novembro de 2010.
 
-25 de Novembro de 2010. - O Conselho Directivo da AMA, I. P.: Elísio Borges Maia - Gonçalo Caseiro - Rita Granado Antunes.
+25 de Novembro de 2010. - O Conselho Directivo da AMA, I. P.: [nome] - [nome] - [nome].
 
 204060143

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ a) O acesso ao espaço Internet da Junta de Freguesia de Amareleja está sujeito
 
 b) O acesso à Internet e a todos os seus recursos é inteiramente gratuito;
 
-c) O espaço Internet de Amareleja está instalado na Rua Engenheiro Luis Guinapo Feronha n.º 21, e está aberto ao público todos os dias úteis das 9h00 às 12h30 e das 14h00 às 17h30;
+c) O espaço Internet de Amareleja está instalado na Rua [morada], e está aberto ao público todos os dias úteis das 9h00 às 12h30 e das 14h00 às 17h30;
 
 d) O funcionamento do espaço Internet está limitado ao horário de funcionamento da Junta de Freguesia;
 

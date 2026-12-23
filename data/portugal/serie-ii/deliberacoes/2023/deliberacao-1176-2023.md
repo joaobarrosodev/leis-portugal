@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:224966852:por
 title: Deliberação n.º 1176/2023
 short_title: null
-summary: Designação nas funções de coordenação regional do internato médico (Delegação do Sul) - Zoi Argyropoulou
+summary: Designação nas funções de coordenação regional do internato médico (Delegação do Sul) - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1176/2023
 
-Torna-se público que o Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., em sessão de 26 de outubro de 2023, deliberou designar como Coordenadora Regional do Internato Médico (Delegação do Sul) a assistente de medicina legal Zoi Argyropoulou, nos termos do n.º 6 do artigo 13.º da Portaria n.º 79/2018 de 16 de março com efeitos a 1 de janeiro de 2024. (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
+Torna-se público que o Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses, I. P., em sessão de 26 de outubro de 2023, deliberou designar como Coordenadora Regional do Internato Médico (Delegação do Sul) a assistente de medicina legal [nome], nos termos do n.º 6 do artigo 13.º da Portaria n.º 79/2018 de 16 de março com efeitos a 1 de janeiro de 2024. (Não carece de visto ou declaração de conformidade do Tribunal de Contas.)
 
 7 de novembro de 2023. - O Diretor do Departamento de Administração Geral, Nuno Ferreira de Almeida.
 

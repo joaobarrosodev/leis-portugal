@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,16 +158,16 @@ c) Possuir experiência profissional na leccionação de Metodologia Específica
 
 Júri do concurso:
 
-Presidente - Mestre António Ferreira Gomes (professor-adjunto da ESEV).
+Presidente - Mestre [nome] (professor-adjunto da ESEV).
 
 Vogais efectivos:
 
-Prof.ª Doutora Esperança do Rosário Jales Ribeiro, (professora-adjunta da ESEV).
+Prof.ª [nome], (professora-adjunta da ESEV).
 
-Mestre Jorge António Matos Correia (professor-adjunto da ESEV).
+Mestre [nome] (professor-adjunto da ESEV).
 
 Vogal suplente:
 
-Mestre Emília da Conceição Figueiredo Martins (professora-adjunta ESEV).
+Mestre [nome] (professora-adjunta ESEV).
 
 17 de Julho de 2002. - Pelo Presidente, (Assinatura ilegível.)

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,396 +208,396 @@ B/N - 20.
 
 Bastonário e conselho geral
 
-Rogério Alves.
+[nome].
 
-Almeida Correia.
+[nome].
 
-Ana Isabel Barona.
+[nome].
 
-António Costeira Faustino.
+[nome].
 
-Bernardo Diniz de Ayala.
+[nome].
 
-Carlos Marouço.
+[nome].
 
-Carlos Santos.
+[nome].
 
-Fernando Moura.
+[nome].
 
-João Ferreira.
+[nome].
 
-João Perry da Câmara.
+[nome].
 
-João Vieira de Almeida.
+[nome].
 
-José de Freitas.
+[nome].
 
-José Reina.
+[nome].
 
-Luís Filipe Carvalho.
+[nome].
 
-Luís Miguel Cortes Martins.
+[nome].
 
-Macedo Varela.
+[nome].
 
-Maria Castelos.
+[nome].
 
-Miguel de Almeida Motta.
+[nome].
 
-Miguel Pereira Monteiro.
+[nome].
 
-Rogério Paulo Moura.
+[nome].
 
-Vítor S. Guedes.
+[nome].
 
 Conselho superior
 
-Luís Laureano Santos.
+[nome].
 
-Alberto Jorge Silva.
+[nome].
 
-António Ribeiro de Carvalho.
+[nome].
 
-Augusto Aguiar-Branco.
+[nome].
 
-Carlos Aguiar.
+[nome].
 
-Carlos Guimarães.
+[nome].
 
-Eurico Heitor Consciência.
+[nome].
 
-Fernando Cabrita.
+[nome].
 
-Jorge de Abreu.
+[nome].
 
-José Lebre de Freitas.
+[nome].
 
-José Rodrigues Braga.
+[nome].
 
-Luísa Novo Vaz.
+[nome].
 
-Luís Telles de Abreu.
+[nome].
 
-Manuel Castelo-Branco.
+[nome].
 
-Maria Clara Lopes.
+[nome].
 
-Miguel Gaivão Teles.
+[nome].
 
-Rui Chancerelle de Machete.
+[nome].
 
-Sérvulo Correia.
+[nome].
 
-Vasco Vieira de Almeida.
+[nome].
 
-Virgílio Vasconcelos Ribeiro.
+[nome].
 
 Caixa de Previdência dos Advogados e Solicitadores
 
-António Soares de Oliveira.
+[nome].
 
-Maria de Lourdes da Silva.
+[nome].
 
-Maria Veiga Xavier.
+[nome].
 
-José Vilar.
+[nome].
 
 Conselho distrital de Lisboa
 
-A. Raposo Subtil.
+[nome].
 
-Ângelo d'Almeida Ribeiro.
+[nome].
 
-Carlos Lacerda Barata.
+[nome].
 
-Catarina Costa Lopes.
+[nome].
 
-João Espanha.
+[nome].
 
-João Reis Mendes.
+[nome].
 
-Joaquim António Guerra Maneta.
+[nome].
 
-José Alberto C. Vieira.
+[nome].
 
-Lino Torgal.
+[nome].
 
-Luís Manuel Rodrigues da Silva.
+[nome].
 
-Luís Menezes Leitão.
+[nome].
 
-Maria António Ambrósio.
+[nome].
 
-Maria Ascensão Rocha.
+[nome].
 
-Miguel Cardoso Matias.
+[nome].
 
-Miguel Ventura.
+[nome].
 
-Nuno Azevedo Neves.
+[nome].
 
-Nuno Pinto Coelho de Faria.
+[nome].
 
-Olga da Cruz Landim.
+[nome].
 
-Pedro Pereira dos Santos.
+[nome].
 
-Pedro Raposo.
+[nome].
 
-Teresa Alves de Azevedo.
+[nome].
 
 Conselho de deontologia de Lisboa
 
-Vera Adão e Silva.
+[nome].
 
-Rui Santos.
+[nome].
 
-Manteigas Martins.
+[nome].
 
-Helena Esteves Felgas.
+[nome].
 
-António M. Santos Vicente.
+[nome].
 
-Valentina Crisóstomo Teixeira.
+[nome].
 
-Linhares de Carvalho.
+[nome].
 
-Manuel Sebastião.
+[nome].
 
-Mark Kirkby.
+[nome].
 
-Maria do Rosário Santiago Neves.
+[nome].
 
-Pedro Dias Ferreira.
+[nome].
 
-Amélia Silva.
+[nome].
 
-Luís Paulo Relógio.
+[nome].
 
-José António de Albuquerque Dias.
+[nome].
 
-Maria José Bravo.
+[nome].
 
-Florentino Marabuto.
+[nome].
 
-Fernando Arrobas da Silva.
+[nome].
 
-Paula Cabral.
+[nome].
 
-Maria Susete Freitas.
+[nome].
 
-Augusto Gomes.
+[nome].
 
 Conselho distrital do Porto
 
-Rui da Silva Leal (filho).
+[nome] (filho).
 
-Carlos Mateus.
+[nome].
 
-Augusto Pedro Lopes Cardoso.
+[nome].
 
-Carlos Grijó.
+[nome].
 
-Pedro Almeida e Sousa.
+[nome].
 
-Rui Costa.
+[nome].
 
-Ivone Rocha.
+[nome].
 
-Miguel Torres.
+[nome].
 
-Domingos Ferreira.
+[nome].
 
-Pedro Machado Ruivo.
+[nome].
 
-João Correia Rebelo.
+[nome].
 
-Nuno Aguiar Branco.
+[nome].
 
-Cristina Correia.
+[nome].
 
-José M. Alves.
+[nome].
 
-Helena Paredes da Silva.
+[nome].
 
-José Manuel Tarroso Gomes.
+[nome].
 
 Conselho de deontologia do Porto
 
-António A. Salazar.
+[nome].
 
-Gustavo Fernandes.
+[nome].
 
-Joaquim Luís Sousa Pereira.
+[nome].
 
-Augusto Cardoso.
+[nome].
 
-Manuela Domingues.
+[nome].
 
-José Morais.
+[nome].
 
-Leopoldo Carvalhaes.
+[nome].
 
-António Roque.
+[nome].
 
-Edilberto Cardoso.
+[nome].
 
-Bolota Belchior.
+[nome].
 
-Miguel Sousa Guimarães.
+[nome].
 
-Gonçalo Gama Lobo.
+[nome].
 
-Emília Cargueira.
+[nome].
 
-Rui Rodrigues.
+[nome].
 
-José António Nogueira.
+[nome].
 
 Conselho distrital de Coimbra
 
-Daniel Andrade.
+[nome].
 
-Carlos Ferrer Santos.
+[nome].
 
-Ana Ferreira.
+[nome].
 
-A. Crespos Couto.
+[nome].
 
-António Sá Gonçalves.
+[nome].
 
-M. Ana Alves Henriques.
+[nome].
 
-Manuel Leite da Silva.
+[nome].
 
-Paula Forjaz.
+[nome].
 
-Seguro Pereira.
+[nome].
 
 Conselho de deontologia de Coimbra
 
-A. Horta Pinto.
+[nome].
 
-António Neto Brandão.
+[nome].
 
-M. Luísa Ferreira Marques.
+[nome].
 
-Jacob Simões.
+[nome].
 
-Rui Magalhães.
+[nome].
 
-Lurdes Marques.
+[nome].
 
-Margarida Vasco.
+[nome].
 
-Luís Curado.
+[nome].
 
-Luís Pereira.
+[nome].
 
-Luís Fiadeiro.
+[nome].
 
 Conselho distrital de Évora
 
-Carlos d'Almeida.
+[nome].
 
-João Paulo Falcão e Silva.
+[nome].
 
-A. Pereira Gomes.
+[nome].
 
-Victor Tomás.
+[nome].
 
-Francisco José Cravo.
+[nome].
 
-Manuel G. Henriques.
+[nome].
 
 Conselho de deontologia de Évora
 
-Conceição Cavaco Bismarck.
+[nome].
 
-Nuno Vacas.
+[nome].
 
-Victor Hugo do Carmo.
+[nome].
 
-Ana Martinho do Rosário.
+[nome].
 
-Jorge Lobo.
+[nome].
 
 Conselho distrital de Faro
 
-António Cabrita.
+[nome].
 
-Amadeu Carrilho.
+[nome].
 
-José Leiria.
+[nome].
 
-Carlos Lopes.
+[nome].
 
-Gilda Barreto.
+[nome].
 
-Zuleida Rio Seco.
+[nome].
 
 Conselho de deontologia de Faro
 
-Eva-Linda Prudêncio.
+[nome].
 
-Rui Avelar.
+[nome].
 
-Dina Barata.
+[nome].
 
-Ana Paula Campina.
+[nome].
 
-Alice Ferreira.
+[nome].
 
 Conselho distrital da Madeira
 
-Sérgio Rebelo.
+[nome].
 
-Pedro Quintas.
+[nome].
 
-José Prada.
+[nome].
 
-Jorge de Jesus.
+[nome].
 
-Fernando Campos.
+[nome].
 
-Ricardo Vieira.
+[nome].
 
 Conselho de deontologia da Madeira
 
-A. Vieira Cravo.
+[nome].
 
-Isabel Mendes Londral.
+[nome].
 
-João L. Gonçalves.
+[nome].
 
-António Pinheiro Gonçalves.
+[nome].
 
-Patrícia Silveira.
+[nome].
 
 Conselho distrital dos Açores
 
-Eduardo Vieira.
+[nome].
 
-Jorge Delfim.
+[nome].
 
-Pedro Corvelo.
+[nome].
 
-Pedro Bretão Rego.
+[nome].
 
-Caldos Mosca.
+[nome].
 
-Paulo Linhares Dias.
+[nome].
 
 Conselho de deontologia dos Açores
 
-Frederico de Oliveira.
+[nome].
 
-Rosa Ponte.
+[nome].
 
-Humberto São João.
+[nome].
 
-Almerindo Leandro.
+[nome].
 
-Faria e Castro.
+[nome].
 
 14 de Janeiro de 2005. - A Directora-Geral, Cristina Salgado.

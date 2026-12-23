@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Assim, a comissão mista permanente da Faculdade de Medicina da Universidade do 
 
 3 - As listas a que se referem os números anteriores são publicadas em anexo à presente deliberação na parte a que respeitam as alterações introduzidas.
 
-20 de Fevereiro de 2001. - A Comissão Mista Permanente: Manuel Miranda Magalhães, presidente do conselho directivo da Faculdade de Medicina da Universidade do Porto - Jaime dos Reis Duarte, director do Hospital de São João - Francisco José Zarco Carneiro Chaves, presidente do conselho científico da Faculdade de Medicina da Universidade do Porto - Luís Manuel da Cunha Ribeiro, director clínico do Hospital de São João.
+20 de Fevereiro de 2001. - A Comissão Mista Permanente: Manuel Miranda Magalhães, presidente do conselho directivo da Faculdade de Medicina da Universidade do Porto - [nome], director do Hospital de São João - Francisco José Zarco Carneiro Chaves, presidente do conselho científico da Faculdade de Medicina da Universidade do Porto - [nome], director clínico do Hospital de São João.
 
 ## ANEXO
 

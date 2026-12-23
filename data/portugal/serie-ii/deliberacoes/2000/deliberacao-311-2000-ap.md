@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 311/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 26 de Janeiro de 2000:
 
-Anulada a nomeação do assistente administrativo principal, do quadro deste Hospital, Rui Alberto David Veloso do Nascimento (na situação de requisitado na Administração Regional de Saúde de Lisboa), publicada no Diário da República, 2.ª serie, n.º 283, de 6 de Dezembro de 1999.
+Anulada a nomeação do assistente administrativo principal, do quadro deste Hospital, [nome] (na situação de requisitado na Administração Regional de Saúde de Lisboa), publicada no Diário da República, 2.ª serie, n.º 283, de 6 de Dezembro de 1999.
 
 31 de Janeiro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

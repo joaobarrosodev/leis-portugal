@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1659/2000 - AP. - Por deliberação de 15 de Dezembro de 1999 do conselho de administração do Centro Hospitalar de Vila Nova de Gaia e despacho de 21 de Junho de 2000 da chefe da Divisão de Gestão de Recursos Humanos, no uso de competência subdelegada:
 
-Maria Gorete Ribeiro Magalhães Caetano, enfermeira especialista - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 1 de Setembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Arcozelo, em regime de doze horas semanais.
+[nome], enfermeira especialista - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 1 de Setembro de 2000, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Arcozelo, em regime de doze horas semanais.
 
 6 de Setembro de 2000. - Pelo Coordenador da Sub-Região, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

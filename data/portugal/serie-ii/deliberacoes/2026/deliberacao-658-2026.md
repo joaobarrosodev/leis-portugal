@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ e) Tal como decorre do disposto no n.º 5 do artigo 13.º do Anexo ao [Decreto-L
 
 O Conselho Diretivo, em sua reunião ordinária datada de 2 de junho de 2026, deliberou delegar:
 
-1 - Na Senhora Vice-Presidente Margarida Isabel Mano Tavares Simões Lopes, a prossecução das atribuições do Instituto em matéria de Educação, plasmadas nas subalíneas cc) a gg) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação e as competências estatuídas no artigo 12.º do Anexo à [Portaria n.º 237/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/237-2026-1128002424), de 29 de maio.
+1 - Na Senhora [nome], a prossecução das atribuições do Instituto em matéria de Educação, plasmadas nas subalíneas cc) a gg) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação e as competências estatuídas no artigo 12.º do Anexo à [Portaria n.º 237/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/237-2026-1128002424), de 29 de maio.
 
-2 - Na Senhora Vice-Presidente Anabela Mendes Garcia Barata, a prossecução das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a v) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação e as competências estatuídas no artigo 13.º do Anexo à [Portaria n.º 237/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/237-2026-1128002424), de 29 de maio.
+2 - Na Senhora [nome], a prossecução das atribuições do Instituto em matéria de Saúde, plasmadas nas alíneas l) a v) do n.º 1 do artigo 4.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio na sua atual redação e as competências estatuídas no artigo 13.º do Anexo à [Portaria n.º 237/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/237-2026-1128002424), de 29 de maio.
 
 3 - Mais deliberou este Conselho Diretivo, delegar nas Vice-Presidentes referidas em 1) e 2) as seguintes competências:
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2307404:por
 title: Deliberação n.º 237/2007
 short_title: null
-summary: Nomeação de Paula Alexandra Assunção Farias Roque na categoria de assistente administrativo especialista do quadro
-  de pessoal deste Instituto
+summary: Nomeação de [nome] na categoria de assistente administrativo especialista do quadro de pessoal deste Instituto
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 237/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 26 de Janeiro de 2006, foi Paula Alexandra Assunção Farias Roque, assistente administrativa especialista do quadro de pessoal do Instituto Nacional de Medicina Legal, nomeada em idêntica categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 26 de Janeiro de 2006, foi [nome], assistente administrativa especialista do quadro de pessoal do Instituto Nacional de Medicina Legal, nomeada em idêntica categoria do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., remunerada pelo escalão 1, índice 269, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2007. - A Directora de Carreiras e Desenvolvimento, Isabel Grilo.

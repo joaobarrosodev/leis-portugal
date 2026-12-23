@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,9 +123,9 @@ Projecto de Regulamento do Cine-Teatro Municipal
 
 Preâmbulo
 
-É conhecida a tradição teatral do concelho cujos primórdios datam de 1870, altura em que se construiu o velho edifício do Teatro Riomaiorense. Ainda no século XIX, a constituição de grupos amadores patrocinados pela Assembleia Riomaiorense levam à cena peças de costumes, comédias, monólogos, cançonetas e operetas como se dizia na época; depois, a fundação da Tuna Riomaiorense, em 1920, grupo musical ligado ao teatro e dirigido por António da Conceição Duarte; logo de seguida o Grupo Dramático Riomaiorense, em 1930, dirigido por Eugénio Casimiro; finalmente, o Grupo Cénico Zé Pereira, com peças originais de autores riomaiorenses, como Amílcar Barbosa, Georgette Goucha e Laureano Santos.
+É conhecida a tradição teatral do concelho cujos primórdios datam de 1870, altura em que se construiu o velho edifício do Teatro Riomaiorense. Ainda no século XIX, a constituição de grupos amadores patrocinados pela Assembleia [nome] levam à cena peças de costumes, comédias, monólogos, cançonetas e operetas como se dizia na época; depois, a fundação da [nome], em 1920, grupo musical ligado ao teatro e dirigido por [nome]; logo de seguida o Grupo [nome], em 1930, dirigido por [nome]; finalmente, o Grupo Cénico [nome], com peças originais de autores riomaiorenses, como [nome], [nome].
 
-No final dos anos 30 o cinema fez a sua entrada em Rio Maior, ainda na sua fase ambulante, constituindo-se em 1944 a sociedade Cinema Riomaiorense, cuja exploração decorreu até 1984, altura em que foi inaugurado o Cinema-Estúdio Casimiros. No entretanto, o celulóide reúne-se em torno de um cine-clube, nascido em 1952, pujante e dinâmico, que promove, divulga e produz um conjunto de películas de extraordinária importância sócio-cultural e hoje, aliás, testemunho ímpar de uma época.
+No final dos anos 30 o cinema fez a sua entrada em Rio Maior, ainda na sua fase ambulante, constituindo-se em 1944 a sociedade Cinema [nome], cuja exploração decorreu até 1984, altura em que foi inaugurado o Cinema-Estúdio Casimiros. No entretanto, o celulóide reúne-se em torno de um cine-clube, nascido em 1952, pujante e dinâmico, que promove, divulga e produz um conjunto de películas de extraordinária importância sócio-cultural e hoje, aliás, testemunho ímpar de uma época.
 
 Hoje são, igualmente, conhecidas as dificuldades de investimento e manutenção de espaços culturais polivalentes, com características de cine-teatro, a exigirem somas avultadas. Daí que a Câmara Municipal tenha tomado a seu cargo a responsabilidade de concretizar o presente equipamento cultural, oferecendo-o para usufruto da comunidade riomaiorense nas condições que este Regulamento determina.
 
@@ -559,7 +561,7 @@ Quantidade ... Marca ... Modelo ... Descrição
 
 1 ... Behringer ... MDX2600 ... Compressor.
 
-1 ... Behringer ... MDX400 ... Noise Gate
+1 ... Behringer ... MDX400 ... [nome]
 
 1 ... PAV/ASystems ... 1023A/B ... Crossover activo.
 
@@ -679,7 +681,7 @@ Quantidade ... Descrição
 
 1 ... Equipamento de controlo.
 
-1 ... Mesa de luz - Strand Lighting 300 125 canais.
+1 ... Mesa de luz - [nome] [número] canais.
 
 1 ... Monitores VGA - Sumsung SM 793 Sl.
 
@@ -695,19 +697,19 @@ Quantidade ... Descrição
 
 3 ... Dimmers portáteis de 6 x 2,4 KW Brick 6
 
-7 ... Projectores de ciclorama assimétrico - Strand Lighting Coda 1 KW.
+7 ... Projectores de ciclorama assimétrico - [nome] 1 KW.
 
 1 ... Follow Spot - LDR Canto 1,2KW MSR.
 
 10 ... Projectores PC - Selecon - Rama 150 PO x3).
 
-10 ... Projectores PC - Strand Lighting Alto PC.
+10 ... Projectores PC - [nome] Alto PC.
 
-10 ... Projectores PC - Strand Lighting Alto F.
+10 ... Projectores PC - [nome] Alto F.
 
-6 ... Projectores de recorte Strand Lighting SL 15/32.
+6 ... Projectores de recorte [nome] 15/32.
 
-7 ... Projectores de recorte Strand Lighting SL 23/50.
+7 ... Projectores de recorte [nome] 23/50.
 
 30 ... Projector PAR 64 - LDR Palco 64.
 
@@ -739,17 +741,17 @@ Quantidade ... Descrição
 
 3 - Cinema
 
-1 ... Projector Christie P35GP/MT.
+1 ... [nome] P35GP/MT.
 
 1 ... Consola Chriestie SLCM 20.
 
-1 ... Lâmpada Chriestie CXL 20.
+1 ... [nome] 20.
 
 1 ... Mascara de manuseamento da lâmpada.
 
-1 ... Objectiva Schneider cinemascope.
+1 ... [nome] cinemascope.
 
-2 ... Objectiva Schneider primárias.
+2 ... [nome] primárias.
 
 1 ... Enroladeira eléctrica para filmes 35 mm.
 
@@ -757,7 +759,7 @@ Quantidade ... Descrição
 
 1 ... Bobina desmontável
 
-1 ... Coladeira CIR.
+1 ... [nome].
 
 12 ... Rolos de fita para coladeira.
 

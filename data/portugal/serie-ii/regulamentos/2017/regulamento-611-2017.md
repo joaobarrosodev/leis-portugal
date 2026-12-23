@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ d) Dos valores existentes em saldo na conta-cliente de solicitador.
 
 ###### Artigo 11.º — Norma Revogatória
 
-É revogado o Regulamento Interno n.º 57/2003, Regulamento da conta-clientes de solicitador, publicado no Diário da República n.º 253/2003, Série II de 31/10/2003.
+É revogado o Regulamento Interno n.º 57/2003, Regulamento da conta-clientes de solicitador, publicado no Diário da República n.º [número], Série II de 31/10/2003.
 
 ###### Artigo 12.º — Entrada em vigor
 

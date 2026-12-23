@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Edital n.º 6/2009
 
-Doutor António José Marques Guimarães Rodrigues, professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente Edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de Professor Associado no grupo disciplinar de Ciência e Engenharia de Polímeros, da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático e reitor da Universidade do Minho, faz saber que, pelo prazo de 30 dias úteis contados do dia imediato àquele em que o presente Edital for publicado no Diário da República, se abre concurso documental para provimento de um lugar de Professor Associado no grupo disciplinar de Ciência e Engenharia de Polímeros, da Escola de Engenharia da Universidade do Minho.
 
 Em conformidade com o disposto no Estatuto da Carreira Docente Universitária (E.C.D.U.) aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Dezembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, observar-se-ão as seguintes disposições:
 
@@ -147,17 +149,17 @@ Presidente - Reitor da Universidade do Minho.
 
 Vogais:
 
-Doutor António Torres Marques, Professor Catedrático, Departamento de Engenharia Mecânica e Gestão Industrial, da Faculdade de Engenharia da Universidade do Porto;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Mecânica e Gestão Industrial, da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Joaquim Manuel Sampaio Cabral, Professor Catedrático, Departamento de Engenharia Química e Biológica, Instituto Superior Técnico, Universidade Técnica de Lisboa;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Química e Biológica, Instituto Superior Técnico, Universidade Técnica de Lisboa;
 
-Doutor António Augusto Magalhães da Cunha, Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho;
 
-Doutor António Sérgio Duarte Pouzada, Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho;
 
-Doutor Carlos António Alves Bernardo, Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho;
 
-Doutor José António Colaço Gomes Covas, Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho.
+Doutor [nome], Professor Catedrático do Departamento de Engenharia de Polímeros, da Universidade do Minho.
 
 V - Os critérios de avaliação e ordenação dos candidatos aprovados pelo júri, são os seguintes:
 

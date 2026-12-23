@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ Pessoas adultas, em situação de isolamento ou carência social, com autonomia 
 
 1.3 - Unidade de Cuidados de Saúde Personalizados de Marvila e Unidade de Saúde Familiar dos Lóios;
 
-1.4 - Unidades Locais de Saúde da Santa Casa da Misericórdia de Lisboa (Dr. José Domingos Barreiro e Armador);
+1.4 - Unidades Locais de Saúde da Santa Casa da Misericórdia de Lisboa (Dr. [nome]);
 
 1.5 - Centros de diagnóstico e de análises clínicas (das freguesias de Marvila, Olivais, Beato e Parque das Nações);
 
@@ -212,7 +214,7 @@ Pelouro Ação Social
 
 Av. Paulo VI, n.º 60, 1950-231 Lisboa
 
-Telefone: 218 310 350
+Telefone: [número]
 
 2.2 - info@jf-marvila.pt.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 3919/2005 - AP. - Por deliberação de 28 de Outubro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Elsa Margarida de Carvalho Vilão, técnica superior de 1.ª classe de serviço social do quadro do pessoal do Hospital de São João - autorizada a sua transferência para o quadro de pessoal da conselho de administração da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, Centro de Saúde de Eiras, com efeitos a 1 de Novembro de 2005, com a mesma categoria, ficando posicionada no escalão 1, índice 460 (quadro de pessoal constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, alterado pela [Portaria n.º 982/2005](https://diariodarepublica.pt/dr/detalhe/portaria/982-2005-157784), de 6 de Outubro). (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 1.ª classe de serviço social do quadro do pessoal do Hospital de São João - autorizada a sua transferência para o quadro de pessoal da conselho de administração da Administração Regional de Saúde do Centro, Sub-Região de Saúde de Coimbra, Centro de Saúde de Eiras, com efeitos a 1 de Novembro de 2005, com a mesma categoria, ficando posicionada no escalão 1, índice 460 (quadro de pessoal constante da [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro, alterado pela [Portaria n.º 982/2005](https://diariodarepublica.pt/dr/detalhe/portaria/982-2005-157784), de 6 de Outubro). (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 11 de Novembro de 2005. - A Coordenadora, Isabel Maria Dinis dos Santos Alves Ventura.

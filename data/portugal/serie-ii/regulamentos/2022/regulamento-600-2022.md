@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -274,9 +276,9 @@ f) Exercer as demais funções que lhe sejam cometidas.
 
 4.1.3 - Histotecnia e Microscopia Digital do Laboratório de Histologia e Embriologia
 
-4.1.4 - Diagnóstico Citológico e Hematológico do Laboratório de Histologia e Embriologia
+4.1.4 - Diagnóstico [nome] do Laboratório de Histologia e Embriologia
 
-4.1.5 - Diagnóstico de Ciliopatias e Doenças Plaquetárias
+4.1.5 - Diagnóstico de [nome]
 
 4.1.6 - Laboratório de Patologia Veterinária
 

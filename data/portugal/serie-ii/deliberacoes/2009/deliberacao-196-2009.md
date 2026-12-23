@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371769:por
 title: Deliberação n.º 196/2009
 short_title: null
-summary: Nomeação de Violante Maria Rogado Pós de Mina Janeiro e Mariana Conceição Malagueta Cataluna, como técnicas especialistas
-  de 1.ª classe de análises clínicas e de saúde pública
+summary: Nomeação de [nome] Janeiro e [nome], como técnicas especialistas de 1.ª classe de análises clínicas e de saúde pública
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E., de 30 de Dezembro de 2008:
 
-Violante Maria Rogado Pós de Mina Janeiro e Mariana Conceição Malagueta Cataluna, foram nomeadas definitivamente na categoria de técnico especialista de 1.ª classe de análises clínicas e de saúde pública, do quadro de pessoal residual do ex-Hospital de São Paulo - Serpa, tendo precedido concurso interno de acesso limitado, ficando exoneradas da anterior categoria à data da tomada de posse.
+[nome] Janeiro e [nome], foram nomeadas definitivamente na categoria de técnico especialista de 1.ª classe de análises clínicas e de saúde pública, do quadro de pessoal residual do ex-Hospital de São Paulo - Serpa, tendo precedido concurso interno de acesso limitado, ficando exoneradas da anterior categoria à data da tomada de posse.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

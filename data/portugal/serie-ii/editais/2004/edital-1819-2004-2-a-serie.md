@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,17 +206,17 @@ Presidente - Ana Filomena de Matos Natividade Carvalho, professora-adjunta e pre
 
 Vogais efectivos:
 
-Maria Helena de Agrela Gonçalves Jardim, professora-coordenadora e presidente do conselho científico da Escola Superior de Enfermagem da Madeira.
+[nome], professora-coordenadora e presidente do conselho científico da Escola Superior de Enfermagem da Madeira.
 
-Maria Teresa Calvário Antunes Martins, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
-Maria Ascenção Calvário Antunes, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
 Vogais suplentes:
 
-Águeda da Assunção Gonçalves, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
-Maria Zita Rodrigues Alves, professora-coordenadora da Escola Superior de Enfermagem de Bragança.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bragança.
 
 11.1 - No caso de impedimento, o presidente será substituído pelo 1.º vogal efectivo.
 

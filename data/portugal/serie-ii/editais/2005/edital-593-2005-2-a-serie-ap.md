@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1010,7 +1012,7 @@ Dispositivos de entrada - digitalizadores, dispositivos de leitura óptica, magn
 
 1.2.4) Comunicação com serviços remotos - são utilizados circuitos digitais alugados com larguras de banda entre 64 Kbps e 1 Mbps;
 
-1.2.5) Comunicação com exterior - Frame Relay 5I2 Kbps simétricos e circuitos ADSL com 1024 Kbps e 256 Kbps.
+1.2.5) Comunicação com exterior - [nome] 5I2 Kbps simétricos e circuitos ADSL com 1024 Kbps e 256 Kbps.
 
 2) Software:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -328,4 +330,4 @@ São revogados os artigos 4.º, 48.º e 49.º do [Regulamento da CMVM n.º 10/20
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-18 de Julho de 2002. - Os Vogais do Conselho Directivo: Rui Ambrósio Tribolet - Carlos Costa Pina.
+18 de Julho de 2002. - Os Vogais do Conselho Directivo: [nome] - [nome].

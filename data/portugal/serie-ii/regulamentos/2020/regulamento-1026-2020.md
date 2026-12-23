@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ f) orçamento previsto para o ano a que respeita o apoio, da ONGPD filiada, no c
 
 2 - O INR, I. P. pode solicitar às candidatas, por escrito, que seja complementado o processo de candidatura, designadamente através da prestação de informações ou da apresentação de documentos, nos termos e condições para o efeito fixados.
 
-3 - No caso das candidatas que tenham estatuto de cooperativa, o INR, I. P. procederá oficiosamente à verificação da sua credenciação junto da CASES - Cooperativa António Sérgio para a Economia Social.
+3 - No caso das candidatas que tenham estatuto de cooperativa, o INR, I. P. procederá oficiosamente à verificação da sua credenciação junto da CASES - Cooperativa [nome] para a Economia Social.
 
 ###### Artigo 9.º — Despesas elegíveis
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1515685:por
 title: Deliberação n.º 1623/2010
 short_title: null
-summary: Cessação de regime de horário acrescido do técnico especialista de 1.ª classe de radiologia José Mendonça Dias
+summary: Cessação de regime de horário acrescido do técnico especialista de 1.ª classe de radiologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 27 de Julho de 2010.
 
-José Mendonça Dias, Técnico Especialista de 1.ª Classe de Radiologia do mapa de pessoal do Centro de Saúde de Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi aprovada a cessação do regime de horário acrescido de 42 horas, a partir de 1 de Outubro de 2010.
+[nome], Técnico Especialista de 1.ª Classe de Radiologia do mapa de pessoal do Centro de Saúde de Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi aprovada a cessação do regime de horário acrescido de 42 horas, a partir de 1 de Outubro de 2010.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

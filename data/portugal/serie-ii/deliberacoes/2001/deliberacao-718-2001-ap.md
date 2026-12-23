@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 718/2001 - AP
 
-Deliberação n.º 718/2001 - AP. - Declaração comprovativa de que reúne condições para o cargo. - Maria da Glória Marques Portela Garcia, na qualidade de presidente da Comissão Provisória desta Escola, declara que ao designar como chefe de serviços de administração escolar a funcionária, Gracinda Marques Santos Inácio, a mesma reúne todas as condições necessárias para o exercício do cargo que lhe é atribuído.
+Deliberação n.º 718/2001 - AP. - Declaração comprovativa de que reúne condições para o cargo. - [nome], na qualidade de presidente da Comissão Provisória desta Escola, declara que ao designar como chefe de serviços de administração escolar a funcionária, [nome], a mesma reúne todas as condições necessárias para o exercício do cargo que lhe é atribuído.
 
 26 de Setembro de 2000. - A Presidente da Comissão Provisória, Maria da Glória Marques Portela Garcia.

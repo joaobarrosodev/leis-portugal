@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,8 +95,8 @@ Lista de classificação final
 
 | Candidatos/as | Classificação Final |
 | --- | --- |
-| Raquel Maria Pereira Pinto Oliveira Dias | 11,60 valores |
-| Nuno Fernando Aurélio Azenha | 11,26 valores |
+| [nome] | 11,60 valores |
+| [nome] | 11,26 valores |
 
 11 de março de 2025. - A Presidente do Conselho de Administração, Ana Raquel Farias Correia Santos Andrade.
 

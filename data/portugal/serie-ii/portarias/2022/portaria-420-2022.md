@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459051:por
 title: Portaria n.º 420/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, a Albano Manuel Marques José
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Louvo, por proposta do Secretário de Estado Adjunto e da Defesa Nacional, Alban
 
 Com uma inexcedível disponibilidade para o serviço, pautou a sua conduta por excelentes qualidades que apraz relevar, nomeadamente a forma extremamente competente, cuidadosa e dedicada como exerceu as suas funções, bem como pela sua discrição, bom senso, cordialidade e humildade. No desempenho da sua função revelou vincado sentido de responsabilidade e perícia, garantindo o cumprimento de todas as missões atribuídas, de modo irrepreensível, com imenso zelo e segurança.
 
-Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados por Albano José que, pela sua elevada competência técnicoprofissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira justiça manifestar o meu reconhecimento público pelos serviços prestados por [nome] que, pela sua elevada competência técnicoprofissional, extraordinário desempenho e relevantes qualidades pessoais manifestadas, contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
 Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, a Albano Manuel Marques José.
 

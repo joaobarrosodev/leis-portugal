@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Para a definição desse modelo o Conselho Directivo teve em conta a natureza da
 
 Assim, o Conselho Directivo deliberou o seguinte:
 
-1 - Delegar no Presidente, Eng.º José dos Santos Soeiro, a direcção da actividade dos seguintes serviços:
+1 - Delegar no Presidente, Eng.º [nome], a direcção da actividade dos seguintes serviços:
 
 a) Núcleo de Auditoria Interna, quando constituído;
 
@@ -108,7 +110,7 @@ c) Unidade de Sistemas de Informação;
 
 e) Unidade de Controlo e Auditoria.
 
-2 - Delegar na Vice-Presidente, Dra. Dina Ferreira, a direcção da actividade dos seguintes serviços:
+2 - Delegar na Vice-Presidente, Dra. [nome], a direcção da actividade dos seguintes serviços:
 
 a) Unidade de Coordenação Financeira;
 
@@ -116,7 +118,7 @@ b) Unidade de Coordenação da Gestão Operacional, excepto no que respeita aos 
 
 c) Unidade de Certificação.
 
-3 - Delegar no Vice-Presidente, Dr. Eliseu Fernandes, a direcção da actividade dos seguintes serviços:
+3 - Delegar no Vice-Presidente, Dr. [nome], a direcção da actividade dos seguintes serviços:
 
 a) Unidade de Apoio à Gestão Institucional;
 
@@ -126,7 +128,7 @@ c) Núcleo de Documentação Técnica.
 
 4 - Delegar na directora da Unidade de Coordenação da Gestão Operacional a competência relativa aos processos de validação de despesa que decorrem da actividade desta Unidade.
 
-5 - Sem prejuízo do disposto na alínea c) do ponto 1 a coordenação dos trabalhos relacionados com o SIFEC e, de um modo geral, a orientação da actividade da Equipa de Projecto SIFEC é assegurada pela Vice-Presidente, Dra. Dina Ferreira.
+5 - Sem prejuízo do disposto na alínea c) do ponto 1 a coordenação dos trabalhos relacionados com o SIFEC e, de um modo geral, a orientação da actividade da Equipa de Projecto SIFEC é assegurada pela Vice-Presidente, Dra. [nome].
 
 6 - A presente deliberação produz efeitos a partir do dia 1 de Maio de 2007.
 

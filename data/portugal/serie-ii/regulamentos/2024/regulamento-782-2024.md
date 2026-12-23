@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -501,7 +503,7 @@ vi) Igreja Nova do Sobral;
 
 vii) Dornes (na União de Freguesias de Nossa Senhora do Pranto);
 
-viii) Paio Mendes (na União de Freguesias de Nossa Senhora do Pranto).
+viii) [nome] (na União de Freguesias de Nossa Senhora do Pranto).
 
 b) No Município de Mação, as freguesias:
 

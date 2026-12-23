@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1096/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 31 de Maio de 2000:
 
-Dr. António Manuel Gomes Branco, assistente graduado da carreira médica de clínica geral, do quadro da Sub-Região de Saúde de Santarém, Centro de Saúde de Tomar - promovido à categoria de chefe de serviço da carreira médica de clínica geral, em lugar a extinguir quando vagar, do mesmo Centro de Saúde, produzindo efeitos a 1 de Fevereiro de 1999, considerando-se exonerado da anterior categoria na data de aceitação do novo lugar.
+Dr. [nome], assistente graduado da carreira médica de clínica geral, do quadro da Sub-Região de Saúde de Santarém, Centro de Saúde de Tomar - promovido à categoria de chefe de serviço da carreira médica de clínica geral, em lugar a extinguir quando vagar, do mesmo Centro de Saúde, produzindo efeitos a 1 de Fevereiro de 1999, considerando-se exonerado da anterior categoria na data de aceitação do novo lugar.
 
 15 de Junho de 2000. - A Presidente do Conselho de Administração, Ana Jorge.

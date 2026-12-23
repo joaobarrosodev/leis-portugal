@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:951189156:por
 title: Regulamento n.º 1243/2025
 short_title: null
-summary: Regulamento de Organização e Funcionamento do Arquivo Municipal Eduardo Campos.
+summary: Regulamento de Organização e Funcionamento do Arquivo Municipal [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ validation:
 
 # Regulamento n.º 1243/2025
 
-Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e em cumprimento e para os efeitos do disposto no artigo 56.º do mesmo Anexo e do artigo 139.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, torna público que o presente regulamento foi apresentado à Câmara Municipal de Abrantes, na reunião do executivo de 07 de janeiro de 2025 que deliberou por unanimidade, aprovar o projeto de alteração do Regulamento de Organização e Funcionamento do Arquivo Municipal Eduardo Campos tendo sido submetida a proposta a consulta pública, pelo período de trinta dias.
+Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e em cumprimento e para os efeitos do disposto no artigo 56.º do mesmo Anexo e do artigo 139.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, torna público que o presente regulamento foi apresentado à Câmara Municipal de Abrantes, na reunião do executivo de 07 de janeiro de 2025 que deliberou por unanimidade, aprovar o projeto de alteração do Regulamento de Organização e Funcionamento do Arquivo Municipal [nome] tendo sido submetida a proposta a consulta pública, pelo período de trinta dias.
 
 Mais torna público que, na sequência da consulta pública realizada a versão final do presente Regulamento foi aprovada por deliberações da Câmara Municipal e da Assembleia Municipal da Abrantes dos dias 19 de agosto e 29 de setembro, respetivamente.
 
@@ -142,7 +144,7 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 Preâmbulo/Nota Explicativa
 
-O Município de Abrantes detém e administra um importante e inestimável Arquivo, composto pela informação e documentação produzida e recebida no âmbito das suas funções, e preservadas a título de prova ou informação, que se afiguram fundamentais para a gestão corrente, assim como para a preservação e disseminação da memória e identidade coletiva do concelho, bem como inúmera documentação de pessoas e instituições do concelho e que constituem o Arquivo Municipal Eduardo Campos, adiante designado por AMEC.
+O Município de Abrantes detém e administra um importante e inestimável Arquivo, composto pela informação e documentação produzida e recebida no âmbito das suas funções, e preservadas a título de prova ou informação, que se afiguram fundamentais para a gestão corrente, assim como para a preservação e disseminação da memória e identidade coletiva do concelho, bem como inúmera documentação de pessoas e instituições do concelho e que constituem o Arquivo Municipal [nome], adiante designado por AMEC.
 
 A elaboração deste regulamento resulta da necessidade de atualização do regulamento atualmente em vigor, adequando as regras gerais de funcionamento do AMEC às exigências dos dias de hoje, no que respeita à introdução de processos de inovação e transformação digital e à legislação em vigor, assim como à regulação dos procedimentos administrativos e técnico-científicos, à implementação de normas, standards e boas práticas reconhecidas nacional e internacionalmente inerentes à boa gestão de informação e documentação, independente da sua data, forma ou suporte.
 
@@ -803,7 +805,7 @@ Responsável pela receção (Assinatura)
 
 … (designação)
 
-Aos … (Data: dia, mês, ano), compareceram no Arquivo Municipal Eduardo Campos sita na Rua Fausto Sacramento Marques, Zona Industrial Norte, em Abrantes/Alferrarede, como:
+Aos … (Data: dia, mês, ano), compareceram no Arquivo Municipal [nome] sita na Rua Fausto Sacramento Marques, Zona Industrial Norte, em Abrantes/Alferrarede, como:
 
 Primeiro outorgante o Arquivo Municipal representada pelo Chefe de Divisão de Sistemas de Informação …
 
@@ -811,7 +813,7 @@ Segundo outorgante … (Pessoa singular ou coletiva, pública ou privada).
 
 Os outorgantes acordam, entre si, nos termos do presente documento, o seguinte:
 
-1 - O segundo outorgante declara doar ao Arquivo Municipal Eduardo Campos … (breve descrição do espólio doado);
+1 - O segundo outorgante declara doar ao Arquivo Municipal [nome] … (breve descrição do espólio doado);
 
 2 - O património doado foi selecionado pelo segundo outorgante como sendo espólio cultural a preservar;
 
@@ -821,7 +823,7 @@ Os outorgantes acordam, entre si, nos termos do presente documento, o seguinte:
 
 5 - A lista anexa, com identificação dos bens doados, faz parte deste ato de doação.
 
-Abrantes, Arquivo Municipal Eduardo Campos, (data).
+Abrantes, Arquivo Municipal [nome], (data).
 
 Pelo Arquivo
 

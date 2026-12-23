@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 4/2024
 
-Declara-se que fica sem efeito a inclusão de Lucília Maria Pessoa Tavares Santos, professora associada da Universidade Aveiro, publicada no Diário da República, n.º 195, 2.ª série, de 9 de outubro de 2023 ([Aviso n.º 19307/2023](https://diariodarepublica.pt/dr/detalhe/aviso/19307-2023-222514944)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], professora associada da Universidade Aveiro, publicada no Diário da República, n.º 195, 2.ª série, de 9 de outubro de 2023 ([Aviso n.º 19307/2023](https://diariodarepublica.pt/dr/detalhe/aviso/19307-2023-222514944)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2023-12-29. - O Diretor Central, Vasco Sérgio Costa.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 653/2023
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 147, de 31 de julho de 2023, o Aviso (extrato) n.º 14412/2023, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira geral de técnico superior (artes plásticas), com a trabalhadora Sandra Isabel Valente Antunes, retifica-se que onde se lê «com a remuneração de 1333,35 (euro) correspondente à 2.ª posição e nível 16.º remuneratório, de acordo com a Tabela Remuneratória Única» deve ler-se «com a remuneração de 1754,41 (euro), correspondente à 4.ª posição e nível 24.º remuneratório, de acordo com a tabela remuneratória única».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 147, de 31 de julho de 2023, o Aviso (extrato) n.º 14412/2023, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado, na carreira geral de técnico superior (artes plásticas), com a trabalhadora [nome], retifica-se que onde se lê «com a remuneração de 1333,35 (euro) correspondente à 2.ª posição e nível 16.º remuneratório, de acordo com a Tabela Remuneratória Única» deve ler-se «com a remuneração de 1754,41 (euro), correspondente à 4.ª posição e nível 24.º remuneratório, de acordo com a tabela remuneratória única».
 
 7 de agosto de 2023. - A Vereadora, Dr.ª Célia Correia.
 

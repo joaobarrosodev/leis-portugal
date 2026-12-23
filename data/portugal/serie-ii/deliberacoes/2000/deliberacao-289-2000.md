@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Deliberação n.º 289/2000. - Por deliberação de 29 de Fevereiro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro:
 
-José Manuel Oliveira Nunes Mósca, técnico de 1.ª classe do quadro de pessoal deste Centro Regional - nomeado técnico especialista, da carreira técnica do mesmo quadro, para ocupar o lugar criado pela Portaria n.º 1239/99, de 12 de Outubro, publicada no Diário da República, 2.ª série, n.º 277, de 27 de Novembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 1.ª classe do quadro de pessoal deste Centro Regional - nomeado técnico especialista, da carreira técnica do mesmo quadro, para ocupar o lugar criado pela Portaria n.º 1239/99, de 12 de Outubro, publicada no Diário da República, 2.ª série, n.º 277, de 27 de Novembro de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Março de 2000. - Pelo Director, a Chefe de Repartição, Maria Estela Santos.

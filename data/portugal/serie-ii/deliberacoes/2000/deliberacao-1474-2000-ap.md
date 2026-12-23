@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1474/2000 - AP. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 13 de Julho de 2000, no uso das competências delegadas:
 
-Fernanda Margarida Mendes Ponte - promovida, precedida de concurso, no lugar de assessor superior, ramo de física hospitalar, da carreira de técnico superior de saúde, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação do novo lugar.
+[nome] - promovida, precedida de concurso, no lugar de assessor superior, ramo de física hospitalar, da carreira de técnico superior de saúde, do quadro de pessoal deste Centro, ficando exonerada do lugar anterior à data de aceitação do novo lugar.
 
-Teresa Fernanda Mesquita Capela Costa - nomeada definitivamente, precedida de concurso, no lugar de assistente de cirurgia geral, de clínica oncológica II, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro.
+[nome] - nomeada definitivamente, precedida de concurso, no lugar de assistente de cirurgia geral, de clínica oncológica II, da carreira médica hospitalar, em regime de dedicação exclusiva com quarenta e duas horas semanais, do quadro de pessoal deste Centro.
 
-Isabel da Graça de Castro Ferreira Lopes - nomeada provisoriamente, precedida de concurso, no lugar de técnico de medicina nuclear de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro.
+[nome] - nomeada provisoriamente, precedida de concurso, no lugar de técnico de medicina nuclear de 2.ª classe, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal deste Centro.
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1219/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Alice Cristina Vilhena Pateiro - nomeada definitivamente, após concurso interno de acesso limitado, técnica principal de análises clínicas e saúde pública do quadro deste Hospital, ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada definitivamente, após concurso interno de acesso limitado, técnica principal de análises clínicas e saúde pública do quadro deste Hospital, ficando exonerada do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Março de 2005. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

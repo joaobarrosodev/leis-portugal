@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ Quadro de Oficiais PILAV
 
 ALF, GRAD em TEN, o:
 
-TEN TOMET 128153 E, Hélder Bruno de Sousa Ferreira, BA6
+TEN TOMET [número] E, [nome], BA6
 
 ALF, os:
 
-ALFG PILAV 132128 F, José Emídio Nóbrega Fernandes, BA11
+ALFG PILAV [número] F, [nome], BA11
 
-ALFG PILAV 132159 F, Daniel Filipe Ferreira da Silva, BA11
+ALFG PILAV [número] F, [nome], BA11
 
-ALFG PILAV 131534 L, João Henrique Ferreira Maia, BA6
+ALFG PILAV [número] L, [nome], BA6
 
-ALFG PILAV 132140 E, José Edgar Queirós da Rocha, BA11
+ALFG PILAV [número] E, [nome], BA11
 
-ALFG PILAV 132149 J, Carlos Eduardo Guerreiro Fialho, BA6
+ALFG PILAV [número] J, [nome], BA6
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 

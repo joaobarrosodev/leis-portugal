@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1559,7 +1561,7 @@ k) A conta corrente do contrato de forma que, em qualquer momento, se possa conh
 
 3 - Os documentos referidos nos números anteriores são remetidos à DAC que providenciará o respetivo registo nas fichas de existências.
 
-###### Artigo 91.º — Saída de Bens
+###### Artigo 91.º — [nome]
 
 1 - A saída de bens dos armazéns só é permitida mediante a apresentação da correspondente requisição interna, devidamente visada pelo responsável da Unidade Orgânica requisitante ou por quem ele tenha delegado.
 

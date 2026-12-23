@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,15 +127,15 @@ validation:
 
 O Conselho Diretivo, sem prejuízo do direito de avocação, nos termos e ao abrigo do disposto no artigo 6.º, n.º 3, do [Decreto-Lei n.º 143/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2012-179782), de 11 de julho, na redação em vigor, de 16 de fevereiro, que aprova a orgânica do Instituto do Emprego e Formação Profissional, abreviadamente designado por IEFP, I. P., na redação em vigor, bem como do estabelecido no artigo 44.º do Código do Procedimento Administrativo, no uso das competências próprias, deliberou delegar em cada um(a) dos(as) delegados(as) Regionais a seguir indicados:
 
-Delegado Regional da Delegação Regional do Norte, Doutor César Manuel Oliveira Ferreira
+Delegado Regional da Delegação Regional do Norte, Doutor [nome]
 
-Delegado Regional da Delegação Regional do Centro, Licenciado João Carlos Figueiredo Antunes
+Delegado Regional da Delegação Regional do Centro, Licenciado [nome]
 
-Delegada Regional da Delegação Regional de Lisboa e Vale do Tejo, Mestre Elsa Maria Teixeira Lopes Mano
+Delegada Regional da Delegação Regional de Lisboa e Vale do Tejo, Mestre [nome]
 
-Delegado Regional da Delegação Regional do Alentejo, Licenciado Luís Miguel Casqueiro Romão
+Delegado Regional da Delegação Regional do Alentejo, Licenciado [nome]
 
-Delegada Regional da Delegação Regional do Algarve, Licenciada Elsa Maria Simas Cordeiro
+Delegada Regional da Delegação Regional do Algarve, Licenciada [nome]
 
 Competência para, no âmbito das respetivas Delegações Regionais, exercerem os seguintes poderes:
 
@@ -321,9 +323,9 @@ b) Todos os atos praticados pelos Delegados Regionais das Delegações Regionais
 
 5.6 - Ficam expressamente ratificados todos os atos praticados, entre 1 e 31 de maio de 2026, pelos dirigentes a seguir identificados, que, nesse período, exerciam as funções igualmente indicadas, desde que conformes com a presente delegação de competências:
 
-Licenciada Paula Cristina Dias Urbano Antunes - Subdelegada Regional da Delegação Regional do Centro.
+Licenciada [nome] Urbano [nome] - Subdelegada Regional da Delegação Regional do Centro.
 
-Licenciado António Manuel dos Santos Palma - Diretor de Serviços da Direção de Serviços de Emprego Formação Profissional da Delegação Regional do Algarve.
+Licenciado [nome] - Diretor de Serviços da Direção de Serviços de Emprego Formação Profissional da Delegação Regional do Algarve.
 
 26-10-2026. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

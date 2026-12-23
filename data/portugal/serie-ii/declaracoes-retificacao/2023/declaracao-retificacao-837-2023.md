@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 14959/2023](https://diariodarepublica.pt/dr/detalhe/aviso/14959-2023-217600536), de 9 de agosto, publicado no Diário da República, 2.ª série, n.º 154, de 9 de agosto de 2023, procede-se à sua retificação:
 
-Onde se lê «foi celebrado em 30 de junho de 2023 contrato de trabalho em funções públicas a termo resolutivo incerto com a mestre Joana Gião Santana de Oliveira e Silva» deve ler-se «foi celebrado em 30 de junho de 2023 contrato de trabalho em funções públicas a termo resolutivo incerto com a licenciada Joana Luísa Carvalhal Silva».
+Onde se lê «foi celebrado em 30 de junho de 2023 contrato de trabalho em funções públicas a termo resolutivo incerto com a mestre [nome]» deve ler-se «foi celebrado em 30 de junho de 2023 contrato de trabalho em funções públicas a termo resolutivo incerto com a licenciada [nome]».
 
 18 de setembro de 2023. - Pelo Conselho Diretivo, o Presidente, Nuno Canada.
 

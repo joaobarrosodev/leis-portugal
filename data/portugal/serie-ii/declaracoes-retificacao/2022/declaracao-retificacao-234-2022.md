@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 2967/2022](https://diariodarepublica.pt/dr/detalhe/despacho/2967-2022-180198515), publicado no Diário da República, 2.ª série, n.º 48, de 9 de março de 2022, a p. 50, retifica-se o mesmo.
 
-No n.º 2, onde se lê «Maria Isabel Igreja de Sousa Magalhães» deve ler-se «Maria Isabel Igreja Magalhães Sousa».
+No n.º 2, onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de março de 2022. - O Diretor Regional de Mobilidade e Transportes do Norte, Jorge Manuel de Resende Cardoso.
 

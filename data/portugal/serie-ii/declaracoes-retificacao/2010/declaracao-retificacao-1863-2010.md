@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Para os devidos efeitos se declara que o despacho n.º 13 305/2010, publicado no
 
 Na alínea a) do ponto 1, onde se lê «Comando da Zona Aérea dos Açores.» deve ler-se «Aeródromo de Manobra n.º 3.».
 
-31 de Agosto de 2010. - O Comandante, José Joaquim Ramos Tareco, TGEN/PILAV.
+31 de Agosto de 2010. - O Comandante, [nome], TGEN/PILAV.
 
 203664735

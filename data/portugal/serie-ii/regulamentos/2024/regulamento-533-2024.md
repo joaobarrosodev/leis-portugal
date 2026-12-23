@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Não obstante o regime do Primeiro Ano como Membro Efetivo ser objeto de regulam
 
 O novo Regulamento de Admissão e Qualificação da Ordem, que se apresenta, não poderia, assim, deixar de continuar a refletir a mais recente legislação e regulamentação nacionais sobre o ensino superior e sobre as qualificações profissionais, bem como as recomendações europeias e de organizações internacionais. Os licenciados em engenharia em ciclo de estudos pré-Bolonha continuam, legal e estatutariamente, equiparados a mestre pós-Bolonha, nos termos do artigo 3.º da [Lei n.º 123/2015](https://diariodarepublica.pt/dr/detalhe/lei/123-2015-70171988), de 2 de setembro.
 
-A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: consultapublica@oep.pt.
+A presente versão encontra-se patente no portal da Ordem dos Engenheiros para efeito de recolha de sugestões no âmbito de consulta pública, facto que é também objeto de divulgação no Diário da República, 2.ª série, e cujos contributos podem ser enviados para o endereço eletrónico: [número].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 

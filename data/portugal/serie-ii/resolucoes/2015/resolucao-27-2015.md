@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,26 +138,8 @@ Nos termos do n.º 1 do artigo 5.º e do artigo 12.º do [Decreto-Lei n.º 55/20
 
 16 de abril de 2015. - O Primeiro-Ministro, Pedro Passos Coelho.
 
-## ANEXO — Nota curricular de Maria Arménia Abreu Fonseca Carvalho Teixeira Carrondo
+## ANEXO — Nota curricular de [nome]
 
-Maria Arménia Carrondo é desde 1998 Professora Catedrática do Instituto de Tecnologia Química e Biológica (ITQB) da Universidade Nova de Lisboa, onde coordena a Unidade de Cristalografia Macromolecular e o grupo de investigação em Genómica Estrutural.
-
-De 1996 a 2005 foi Subdiretora do ITQB com o pelouro das áreas administrativa e financeira.
-
-Entre 2007 e 2013 foi Vice-Reitora da Universidade Nova de Lisboa para a Investigação Científica, Planeamento e Desenvolvimento Institucional. Coordenou a área das Relações Internacionais e foi também responsável pela Qualidade do Ensino do 1.º e 2.º ciclos de estudo. Coordenou a realização de estudos sobre a produção científica da UNL e liderou a participação da universidade em projetos no âmbito do Espaço Europeu de Ensino Superior, designadamente U-Map e U-Multirank.
-
-Licenciou-se em Engenharia Química pela Faculdade de Engenharia da Universidade do Porto e, em 1978, concluiu o Doutoramento em Cristalografia Química pelo Imperial College of Science and Technology, Londres.
-
-Entre 1979 e 1998 foi docente do Instituto Superior Técnico (IST), onde desempenhou as funções de membro do Conselho Diretivo (1984 - 1987) e obteve o título de agregada em 1989.
-
-Criou e liderou o grupo de investigação em Cristalografia Química de moléculas orgânicas, inorgânicas e organometálicas no Centro de Química Estrutural do IST.
-
-É coautora de 154 artigos científicos publicados em revistas com revisão por pares que contam com 4093 citações e um h-index de 38. Possui uma larga experiência na área da pós-graduação, tendo orientado 14 estudantes de doutoramento e 12 de pós-doutoramento.
-
-Assumiu responsabilidades na área editorial, sendo editora do Journal of Biological Inorganic Chemistry desde 2001.
-
-Participou na avaliação de várias instituições científicas internacionais, nomeadamente o European Molecular Biology Laboratory (EMBL) em Hamburgo (Alemanha) e o Laboratório Max-IV em Lund (Suécia). Organizou o processo de adesão de Portugal ao ESRF European Synchrotron Radiation Facility (ESRF). Coordenou a adesão de Portugal ao INSTRUCT, projeto europeu do European Strategy Forum on Research Infrastructures (ESFRI). Foi membro de comissões de avaliação científica do European Research Council (ERC), da Academy of Finland e de comissões de avaliação de propostas para sincrotrões europeus, nomeadamente o ESRF, o EMBL-Hamburgo e a Swiss Light Source (SLS).
-
-Foi nomeada, em 2015, para integrar o conjunto de 20 mulheres distinguidas na Exposição "Mulheres na Ciência" organizada pela Agência Ciência Viva. Distinguida, em 2008, com o Prémio Câmara Pestana atribuído pelo Instituto Câmara Pestana da Universidade de Lisboa. Distinguida pela Editorial Verbo na publicação Annuallia 2005-2006 e agraciada com "Medalhas de Honra" atribuídas pelos municípios de Oeiras em 2007 e Vila Nova de Famalicão em 2006. Distinguida com o Prémio "Estimulo à Excelência" atribuído pelo Ministério da Ciência, Tecnologia e Ensino Superior, em 2004. Galardoada, em 2004, com a Medalha Europeia em Química Bio-Inorgânica (EUROBIC Medal). Eleita membro da European Molecular Biology Organization (EMBO) em 2000.
+[…]
 
 208592419

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 99/2001 - AP. - Por deliberação do conselho de administraç
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2001/01/021009000/0001800018.pdf)
 
-Fernanda de Jesus Silva Canteiro, auxiliar de acção médica do quadro de pessoal do Hospital de Santa Marta, escalão 2 - reclassificada, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de cozinheira, escalão 2, índice 147, do quadro deste mesmo Hospital, com efeitos a partir de 1 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica do quadro de pessoal do Hospital de Santa Marta, escalão 2 - reclassificada, nos termos do disposto no artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, para a categoria de cozinheira, escalão 2, índice 147, do quadro deste mesmo Hospital, com efeitos a partir de 1 de Novembro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Novembro de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

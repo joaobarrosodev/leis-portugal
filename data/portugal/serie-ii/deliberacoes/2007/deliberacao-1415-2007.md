@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2427405:por
 title: Deliberação n.º 1415/2007
 short_title: null
-summary: Nomeação por concurso na categoria de assistente administrativo especialista de Maria de Lurdes Lopes de Almeida
-  Bento
+summary: Nomeação por concurso na categoria de assistente administrativo especialista de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 1415/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 8 de Junho de 2007, foi Maria de Lurdes Lopes de Almeida Bento, assistente administrativa especialista do quadro de pessoal do Centro Nacional de Pensões, nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., precedendo concurso, remunerada pelo escalão 5, índice 337, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 8 de Junho de 2007, foi [nome], assistente administrativa especialista do quadro de pessoal do Centro Nacional de Pensões, nomeada na categoria de assistente administrativo especialista do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., precedendo concurso, remunerada pelo escalão 5, índice 337, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Junho de 2007. - A Directora do Gabinete de Recursos Humanos, Isabel Grilo.

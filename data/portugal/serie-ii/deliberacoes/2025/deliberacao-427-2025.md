@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 427/2025
 
-Com a cessação do mandato do diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor Pedro Gil Frade Morouço, por renúncia, e a sua substituição, nos termos estatutariamente previstos, pela Professora Dina dos Santos Tavares, na qualidade de diretora interina, com início dia 28 de fevereiro de 2025, teve lugar a caducidade da delegação de competências constante da [Deliberação n.º 1247/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1247-2024-888687059), publicada no Diário da República, 2.ª série, n.º 185, de 24 de setembro de 2024, por mudança de titularidade do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA).
+Com a cessação do mandato do diretor da Escola Superior de Educação e Ciências Sociais, de Leiria, Professor [nome], por renúncia, e a sua substituição, nos termos estatutariamente previstos, pela Professora [nome], na qualidade de diretora interina, com início dia 28 de fevereiro de 2025, teve lugar a caducidade da delegação de competências constante da [Deliberação n.º 1247/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/1247-2024-888687059), publicada no Diário da República, 2.ª série, n.º 185, de 24 de setembro de 2024, por mudança de titularidade do órgão delegado, nos termos da alínea b) do artigo 50.º do Código do Procedimento Administrativo (CPA).
 
 À delegação de competências nos diretores das escolas subjaz o objetivo de agilizar os processos de decisão, ajustando a distribuição de competências, de forma a facilitar os procedimentos relativos à gestão corrente do Instituto Politécnico de Leiria e respetivas unidades orgânicas, tornando-a mais eficiente.
 
@@ -119,7 +121,7 @@ A necessidade de propiciar uma gestão mais célere e desburocratizada dos proce
 
 O Conselho de Gestão do Instituto Politécnico de Leiria, reunido em 6 de março de 2025, delibera:
 
-1 - Delegar na diretora interina da Escola Superior de Educação e Ciências Sociais, de Leiria (ESECS), Professora Dina dos Santos Tavares, as competências para, na esfera das atividades da Escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
+1 - Delegar na diretora interina da Escola Superior de Educação e Ciências Sociais, de Leiria (ESECS), Professora [nome], as competências para, na esfera das atividades da Escola e unidades de investigação a esta associadas sem estatuto de unidade orgânica:
 
 1.1 - No âmbito da gestão financeira:
 
@@ -165,7 +167,7 @@ l) Autorizar a saída de bens, equipamentos ou materiais, para utilização exte
 
 4 - As delegações constantes dos números anteriores são efetuadas sem prejuízo dos poderes de avocação e superintendência, devendo os atos praticados ao abrigo deste despacho fazer menção do uso da competência delegada, nos termos do artigo 48.º do CPA.
 
-5 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pela diretora interina da ESECS, Professora Dina dos Santos Tavares, desde a data de início de funções, a 28 de fevereiro de 2025, até à publicação da presente deliberação no Diário da República.
+5 - Consideram-se ratificados todos os atos praticados, no âmbito dos poderes agora delegados, pela diretora interina da ESECS, Professora [nome], desde a data de início de funções, a 28 de fevereiro de 2025, até à publicação da presente deliberação no Diário da República.
 
 6 de março de 2025. - O Conselho de Gestão: Carlos Manuel da Silva Rabadão, presidente - Pedro António Amado de Assunção, vice-presidente - Paula Marisa Lopes Gomes, administradora - Cláudia Andreia Cunha Belém Toneca, administradora dos Serviços de Ação Social.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182679746:por
 title: Portaria n.º 486/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª Alexandra Elvira Couto da Costa
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 486/2022
 
-Louvo a Dr.ª Alexandra Elvira Couto da Costa pela forma empenhada, entusiasta e competente como desempenhou as funções de minha secretária pessoal e demais atividades de apoio ao meu Gabinete.
+Louvo a Dr.ª [nome] pela forma empenhada, entusiasta e competente como desempenhou as funções de minha secretária pessoal e demais atividades de apoio ao meu Gabinete.
 
 Dotada de importantes qualidades profissionais, sentido de missão e uma atitude serena, sensata e correta, mostrou-se sempre disponível para encontrar as melhores respostas para as solicitações que lhe foram feitas. Assegurou com brio e cordialidade os inúmeros contactos e interações com outros gabinetes e entidades da defesa e externas, garantindo o melhor seguimento dos processos que lhe foram atribuídos.
 
 Funcionária íntegra e leal, evidenciou sempre rigor e consistência na sua ação e um elevado sentido de responsabilidade, permanente disponibilidade e proatividade no desempenho do seu cargo.
 
-Pelas qualidades demonstradas, considero ser de inteira e elementar justiça dar público conhecimento do meu muito apreço pela forma meritória como a Dr.ª Alexandra Elvira Couto da Costa soube sempre executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a atividade regular do meu Gabinete.
+Pelas qualidades demonstradas, considero ser de inteira e elementar justiça dar público conhecimento do meu muito apreço pela forma meritória como a Dr.ª [nome] soube sempre executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a atividade regular do meu Gabinete.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª Alexandra Elvira Couto da Costa.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 3.ª classe, à Dr.ª [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

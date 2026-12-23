@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Por deliberação do Conselho Directivo do Instituto Nacional de Medicina Legal, I. P., em sessão de 30/09/2009:
 
-Licenciado António Pedro Carvalho Amorim Afonso - cessa a comissão de serviço como coordenador do Gabinete Médico-Legal de Portalegre, a seu pedido, com efeitos a 30 de Setembro de 2009.
+Licenciado [nome] - cessa a comissão de serviço como coordenador do Gabinete Médico-Legal de Portalegre, a seu pedido, com efeitos a 30 de Setembro de 2009.
 
-Licenciado Luís Manuel Maia Silva e Couto - nomeado coordenador do Gabinete Médico-Legal de Portalegre, em comissão de serviço, por um período de três anos a partir de 1 de Outubro de 2009, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
+Licenciado [nome] - nomeado coordenador do Gabinete Médico-Legal de Portalegre, em comissão de serviço, por um período de três anos a partir de 1 de Outubro de 2009, nos termos do n.º 1 do artigo 13.º do [Decreto-Lei n.º 131/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2007-521004), de 27 de Abril.
 
 14 de Outubro de 2009. - O Presidente do Conselho Directivo, Duarte Nuno Pessoa Vieira.
 

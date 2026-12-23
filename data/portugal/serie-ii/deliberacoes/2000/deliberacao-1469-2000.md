@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1469/2000. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 14 de Novembro de 2000, no uso das competências delegadas:
 
-Manuel António Tavares Pereira - equiparado a bolseiro no período de 1 de Novembro de 2000 a 1 de Novembro de 2001. (Isento de declaração de conformidade do Tribunal de Contas.)
+[nome] - equiparado a bolseiro no período de 1 de Novembro de 2000 a 1 de Novembro de 2001. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 20 de Novembro de 2000. - O Administrador-Delegado, Manuel Andrade.

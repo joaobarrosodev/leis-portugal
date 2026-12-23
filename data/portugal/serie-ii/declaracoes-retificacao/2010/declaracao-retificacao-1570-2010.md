@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1570/2010
 
-No louvor n.º 368/2010, da Escola Secundária com 3.º Ciclo do Ensino Básico de Valpaços, publicado no Diário da República, 2.ª série, n.º 146, de 29 de Julho de 2010, relativo ao louvor a Jorge Manuel Delgado Pires, rectifica-se que onde se lê «a professora» deve ler-se «o professor».
+No louvor n.º 368/2010, da Escola Secundária com 3.º Ciclo do Ensino Básico de Valpaços, publicado no Diário da República, 2.ª série, n.º 146, de 29 de Julho de 2010, relativo ao louvor a [nome], rectifica-se que onde se lê «a professora» deve ler-se «o professor».
 
 30 de Julho de 2010. - O Director, Abel Augusto Conde Ribeiro.
 

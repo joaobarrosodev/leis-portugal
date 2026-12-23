@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -480,7 +482,7 @@ O presente regulamento entra em vigor após a sua aprovação em reunião de Exe
 
 Aprovado em reunião de Executivo de Freguesia no dia 4 de dezembro de 2024
 
-4 de dezembro de 2024. - O Presidente da Junta da Freguesia de Moinhos da Gândara, Gilberto Fajardo Oliveira. - O Secretário, José Augusto Simões Oliveira. - A Tesoureira, Célia Catarina Querido Oliveira.
+4 de dezembro de 2024. - O Presidente da Junta da Freguesia de Moinhos da Gândara, Gilberto Fajardo Oliveira. - O Secretário, José Augusto Simões Oliveira. - A Tesoureira, [nome].
 
 ## ANEXO I
 

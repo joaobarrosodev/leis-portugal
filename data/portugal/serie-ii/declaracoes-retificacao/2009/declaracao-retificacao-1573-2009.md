@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ Prova Prática - Catalogação de monografias e material não-livro.
 
 Ref. B) [Lei n.º 5/97](https://diariodarepublica.pt/dr/detalhe/lei/5-1997-561219), de 10 de Fevereiro; [Decreto-Lei n.º 147/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-1997-358959), de 11 de Junho; Despacho conjunto n.º 268/97, de 25 de Agosto; Despacho conjunto n.º 258/97, de 21 de Agosto; [Decreto-Lei n.º 184/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396), de 29 de Julho e [Lei n.º 58/2008](https://diariodarepublica.pt/dr/detalhe/lei/58-2008-454014), de 9 de Setembro;
 
-19 de Junho de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, Maria Paula Cordeiro Ascensão.
+19 de Junho de 2009. - Por subdelegação de competências do Vereador dos Recursos Humanos, a Directora do Departamento de Administração Geral, [nome].
 
 301929804

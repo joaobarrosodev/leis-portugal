@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2427846:por
 title: Deliberação n.º 1429/2007
 short_title: null
-summary: Nomeação de Maria Amélia Magna Sousa Marques como assessora - ramo de farmácia
+summary: Nomeação de [nome] como assessora - ramo de farmácia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1429/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 3 de Maio de 2007, foi Maria Amélia Magna Sousa Marques nomeada assessora - ramo de farmácia, 1.º escalão, índice 160, com efeitos a 3 de Maio de 2007.
+Por deliberação do conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E. P. E., de 3 de Maio de 2007, foi [nome] nomeada assessora - ramo de farmácia, 1.º escalão, índice 160, com efeitos a 3 de Maio de 2007.
 
 8 de Maio de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

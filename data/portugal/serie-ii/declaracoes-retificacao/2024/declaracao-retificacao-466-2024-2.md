@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Nos termos do artigo 20.º do [Decreto-Lei n.º 165/2006](https://diariodarepubl
 
 | Nome | País | Data de produção de efeitos |
 | --- | --- | --- |
-| Sofia Augusta de C. O. da Cruz | San José | 01/09/2023 |
+| [nome] | [nome] | 01/09/2023 |
 
 deve ler-se:
 
@@ -106,7 +108,7 @@ Nos termos do artigo 20.º do [Decreto-Lei n.º 165/2006](https://diariodarepubl
 
 | Nome | País | Data de produção de efeitos |
 | --- | --- | --- |
-| Sofia Augusta de C. O. da Cruz | San José | 01/01/2024 |
+| [nome] | [nome] | 01/01/2024 |
 
 4 de junho de 2024. - A Vogal do Conselho Diretivo, Paula Pedro Loureiro.
 

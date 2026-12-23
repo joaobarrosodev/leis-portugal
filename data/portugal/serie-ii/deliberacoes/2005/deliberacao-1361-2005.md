@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1361/2005
 
-Deliberação n.º 1361/2005. - A firma Leo Pharmaceutical Products, titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 1361/2005. - A firma [nome], titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Heparina Leo, solução injectável a 5000 U. I./5 ml, concedida em 17 de Setembro de 1991, consubstanciada na autorização com o registo n.º 8790303; e
+[nome], solução injectável a 5000 U. I./5 ml, concedida em 17 de Setembro de 1991, consubstanciada na autorização com o registo n.º [número]; e
 
-Heparina Leo, solução injectável a 5000 U. I./0,2 ml, concedida em 17 de Setembro de 1991, consubstanciada na autorização com o registo n.º 8790329;
+[nome], solução injectável a 5000 U. I./0,2 ml, concedida em 17 de Setembro de 1991, consubstanciada na autorização com o registo n.º 8790329;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofício de 15 de Julho de 2005.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 260/2006 - AP. - Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 11 de Janeiro de 2006:
 
-Aida Rosalina da Silva e Sousa - nomeada técnica especialista de audiologia, 1.º escalão, índice 175, com efeitos a 11 de Janeiro de 2006.
+[nome] - nomeada técnica especialista de audiologia, 1.º escalão, índice 175, com efeitos a 11 de Janeiro de 2006.
 
-Sílvia Paula Carvalho de Castro Morim - nomeada técnica principal, fisioterapeuta, 1.º escalão, índice 155, com efeitos a 11 de Janeiro de 2006.
+[nome] - nomeada técnica principal, fisioterapeuta, 1.º escalão, índice 155, com efeitos a 11 de Janeiro de 2006.
 
-Maria Irene Silva Rodrigues e Luís Paulo Moreira Ornelas - nomeados técnicos de 1.ª classe de análises clínicas e saúde pública, 1.º escalão, índice 128, com efeitos a 11 de Janeiro de 2006.
+[nome] - nomeados técnicos de 1.ª classe de análises clínicas e saúde pública, 1.º escalão, índice 128, com efeitos a 11 de Janeiro de 2006.
 
 (Não carece de fisalização prévia do Tribunal de Contas.)
 

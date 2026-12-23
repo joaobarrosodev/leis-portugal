@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 172/2003 (2.ª série)
 
-Declaração n.º 172/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de Pedro Almeida Pereira Carmo, aferidor municipal da Câmara Municipal de São João da Madeira, no Diário da República, 2.ª série, n.º 200, de 30 de Agosto de 2002, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 172/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], aferidor municipal da Câmara Municipal de São João da Madeira, no Diário da República, 2.ª série, n.º 200, de 30 de Agosto de 2002, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 16 de Abril de 2003. - O Presidente do Conselho de Administração, Alexandre Manuel de Pinho Sobral Torres.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -245,7 +247,7 @@ A verificação dos requisitos formais de admissibilidade das candidaturas é re
 
 3 - O plano de ação visa dotar a infraestrutura de investigação dos meios necessários para implementar a sua estratégia e objetivos com vista a constituir um pilar importante no desenvolvimento de investigação de excelência a nível nacional e internacional, permitindo também, numa lógica de otimização e racionalização de recursos, assegurar a sua prestação de serviços à comunidade científica, educacional, empresarial e industrial.
 
-4 - O plano de ação deve promover a participação das infraestruturas de investigação e das instituições de investigação associadas em projetos internacionais, designadamente no âmbito do programa Europeu Horizonte 2020, assim como a integração ou colaboração com infraestruturas Europeias, incluindo as que fazem parte do Roadmap ESFRI.
+4 - O plano de ação deve promover a participação das infraestruturas de investigação e das instituições de investigação associadas em projetos internacionais, designadamente no âmbito do programa Europeu Horizonte 2020, assim como a integração ou colaboração com infraestruturas Europeias, incluindo as que fazem parte do [nome].
 
 ###### Artigo 9.º — Plano de financiamento plurianual
 

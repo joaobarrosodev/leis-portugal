@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,22 +150,22 @@ l) Lista completa da documentação apresentada.
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciada Maria da Graça Pinheiro das Neves Veloso Paes de Faria, professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa, por subdelegação do presidente do conselho directivo do ISEL, nos termos conjugados dos artigos 22.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 35.º do Código do Procedimento Administrativo.
+Presidente - Licenciada [nome], professora-coordenadora do quadro transitório do Instituto Superior de Engenharia de Lisboa do Instituto Politécnico de Lisboa, por subdelegação do presidente do conselho directivo do ISEL, nos termos conjugados dos artigos 22.º e 23.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 35.º do Código do Procedimento Administrativo.
 
 Vogais efectivos:
 
-Doutor Adolfo Steiger Garção, professor catedrático da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Universidade Nova de Lisboa.
 
-Doutor José Manuel Nunes Leitão, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor Paulo Jorge Ferreira, professor associado da Universidade de Aveiro.
+Doutor [nome], professor associado da Universidade de Aveiro.
 
-Doutora Maria Manuela de Almeida Carvalho Vieira, professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
+Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Arnaldo Joaquim de Castro Abrantes, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 Vogal suplente:
 
-Doutor Manuel Martins Barata, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 16 de Janeiro de 2001. - O Presidente do Conselho Directivo, Luís Manuel Vicente Ferreira Simões.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 4017/2005 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 14 de Outubro de 2005:
 
-Manuela Conceição Nunes Varandas, enfermeira de nível 1, com contrato administrativo de provimento no Hospital de D. Estefânia - autorizado o pedido de equiparação a bolseiro, ao abrigo do disposto nos artigos 1.º e 2.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 23 de Agosto, no ano lectivo de 2005-2006.
+[nome], enfermeira de nível 1, com contrato administrativo de provimento no Hospital de D. Estefânia - autorizado o pedido de equiparação a bolseiro, ao abrigo do disposto nos artigos 1.º e 2.º do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 23 de Agosto, no ano lectivo de 2005-2006.
 
 16 de Novembro de 2005. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

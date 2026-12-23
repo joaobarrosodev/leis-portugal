@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1017/2001 - AP. - Por deliberação do conselho de administração de 24 de Abril de 2001:
 
-Maria Estela Nunes Monteiro, enfermeira graduada (escalão 5, índice 180) do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de horário acrescido - promovida, precedendo concurso, a enfermeira-chefe (escalão 2, índice 195) do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, ficando exonerada do anterior lugar desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada (escalão 5, índice 180) do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de horário acrescido - promovida, precedendo concurso, a enfermeira-chefe (escalão 2, índice 195) do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, ficando exonerada do anterior lugar desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 8 de Maio de 2001. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

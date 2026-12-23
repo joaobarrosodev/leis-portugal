@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2504842:por
 title: Portaria n.º 495/2013
 short_title: null
-summary: Nomeia o tenente-coronel ADMER António Manuel Marques da Silva para o cargo de «Adido de Defesa» junto da Embaixada
-  de Portugal em Argel, na República Democrata e Popular da Argélia, em substituição do coronel CAV José Maria Rebocho Pais
-  de Paula Santos
+summary: Nomeia o tenente-coronel ADMER [nome] para o cargo de «Adido de Defesa» junto da Embaixada de Portugal em Argel,
+  na República Democrata e Popular da Argélia, em substituição do coronel CAV [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,9 +83,8 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2585694:por
-  label: "Exonerado, na data da assunção de funções do ora nomeado, José Maria Rebocho Pais de Paula Santos, do cargo de Adido\
-    \ de Defesa, nomeado pela presente Portaria,revogada na data supra citada, pela PORT.845/2013.03.12.2013.MNE, DR.IIS [234]\
-    \ de 03.12.2013\03\0"
+  label: "Exonerado, na data da assunção de funções do ora nomeado, [nome], do cargo de Adido de Defesa, nomeado pela presente\
+    \ Portaria,revogada na data supra citada, pela PORT.845/2013.03.12.2013.MNE, DR.IIS [234] de 03.12.2013\03\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/845-2013-2585694
   date: '2013-12-03'
 - type: cites
@@ -127,7 +127,7 @@ validation:
 
 # Portaria n.º 495/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º e 9.º e do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi dada pela pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho, e 117/2010, de 2 de fevereiro, nomear o tenente-coronel ADMAER (077214-D) António Manuel Marques da Silva para o cargo de «Adido de Defesa» junto da Embaixada de Portugal em Argel, na República Democrata e Popular da Argélia, em substituição do coronel de cavalaria (05592279) José Maria Rebocho Pais de Paula Santos, que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º e 9.º e do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e pela [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), de 31 de dezembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de novembro, com a nova redação que lhe foi dada pela pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de novembro, [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de junho, e 117/2010, de 2 de fevereiro, nomear o tenente-coronel ADMAER ([número]) [nome] para o cargo de «Adido de Defesa» junto da Embaixada de Portugal em Argel, na República Democrata e Popular da Argélia, em substituição do coronel de cavalaria ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que o militar agora nomeado assuma funções.
 
 Nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de março, a duração normal da comissão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao decurso normal da mesma.
 

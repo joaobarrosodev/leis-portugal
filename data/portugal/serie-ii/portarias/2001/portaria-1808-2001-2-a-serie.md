@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,43 +98,43 @@ validation:
 
 Portaria n.º 1808/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o estipulado na alínea a) do n.º 4 do artigo 223.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com a redacção que lhe foi dada pela [Lei n.º 25/2000](https://diariodarepublica.pt/dr/detalhe/lei/25-2000-324143), de 23 de Agosto, ingressar na categoria de oficial, na classe de oficiais do serviço técnico, nos ramos indicados, os seguintes militares:
 
-318384, 1SAR MQ Carlos Alberto Bandeira de Abreu (STMEC).
+[número], 1SAR MQ [nome] (STMEC).
 
-114679, 1SAR CM Joaquim Manuel Mendes Grilo (STP).
+[número], 1SAR CM [nome] (STP).
 
-196879, 1SAR U Luís Manuel Mateus Vaz (STU).
+[número], 1SAR U [nome] (STU).
 
-340678, CAB CCT José António Pastorinho Trindade (STC).
+[número], CAB CCT [nome] (STC).
 
-190880, 1SAR ETC Porfírio Vitorino de Oliveira Marinho (STAEL).
+[número], 1SAR ETC [nome] (STAEL).
 
-108279, 2SAR A José dos Santos Domingues (STP).
+[número], 2SAR A [nome] (STP).
 
-169777, 1SAR T Manuel José Borralho Albano (STAEL).
+[número], 1SAR T [nome] (STAEL).
 
-93574, 1SAR ETC José Tomás Bento Grazina Martinho (STC).
+[número], 1SAR ETC [nome] (STC).
 
-256080, 1SAR ETC Joaquim António Caldeira Silvério (STP).
+[número], 1SAR ETC [nome] (STP).
 
-417081, 1SAR ETC Francisco Pedro Marques Mourato (STH).
+[número], 1SAR ETC [nome] (STH).
 
-235081, 1SAR ETC Paulo Jorge Dias Martinho Monteiro (STAEL).
+[número], 1SAR ETC [nome] (STAEL).
 
-727383, CAB FZ Eduardo Matias Calvo (STFZ).
+[número], CAB FZ [nome] (STFZ).
 
-161177, 1SAR E José Manuel Machado Marques (STAEL).
+[número], 1SAR E [nome] (STAEL).
 
-197780, 2SAR M Francisco Manuel Conduto Pereira (STH).
+[número], 2SAR M [nome] (STH).
 
-199278, 1SAR CM João António Gomes Cardoso (STMEC).
+[número], 1SAR CM [nome] (STMEC).
 
-184179, CAB L Vítor Manuel Carrança Luís (STL).
+[número], CAB L [nome] (STL).
 
-501882, 1SAR ETI Paulo Batista Maia Marques (STH).
+[número], 1SAR [nome] (STH).
 
-251481, 1SAR MQ Diamantino Fortio Lopes (STMEC).
+[número], 1SAR MQ [nome] (STMEC).
 
-112080, 1SAR ETA José Ascenço Pereira (STP).
+[número], 1SAR ETA [nome] (STP).
 
 Ingressam no posto de subtenente, tal como vão ordenados, a contar de 1 de Outubro de 2001, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos, de acordo com o n.º 2 do artigo 214.º e para efeitos do disposto no n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório previsto nos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

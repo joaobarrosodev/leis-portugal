@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1235/2006
 
-Por deliberação de 11 de Agosto de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi dada por finda, a seu pedido, a comissão de serviço da enfermeira Maria Manuela Neves Morais da Silva Mendes como coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde de Gondomar e Foz do Sousa, nos termos do n.º 5 do artigo 11.º do [Decreto-Lei n.º 60/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2003-232365), de 1 de Abril, com remissão ao disposto na alínea c) do n.º 4, do artigo 8.º do mesmo diploma, produzindo efeitos a partir de 6 de Agosto de 2006.
+Por deliberação de 11 de Agosto de 2006 do conselho de administração da Administração Regional de Saúde do Norte, foi dada por finda, a seu pedido, a comissão de serviço da enfermeira [nome] como coordenadora da Unidade de Apoio à Comunidade e de Enfermagem do Centro de Saúde de Gondomar e Foz do Sousa, nos termos do n.º 5 do artigo 11.º do [Decreto-Lei n.º 60/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2003-232365), de 1 de Abril, com remissão ao disposto na alínea c) do n.º 4, do artigo 8.º do mesmo diploma, produzindo efeitos a partir de 6 de Agosto de 2006.
 
 1 de Setembro de 2006. - Pela Coordenadora, (Assinatura ilegível.)

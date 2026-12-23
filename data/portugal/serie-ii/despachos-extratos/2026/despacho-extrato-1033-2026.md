@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1028040947:por
 title: Despacho (extrato) n.º 1033/2026
 short_title: null
-summary: Conclusão com sucesso do período experimental de Telmo José Daniel Lopes.
+summary: Conclusão com sucesso do período experimental de [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Torna-se público que, nos termos dos artigos 45.º e seguintes da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, o período experimental de funções na categoria de Técnico Superior, na sequência da celebração de contrato de trabalho em funções públicas por tempo indeterminado, com o Instituto Politécnico de Lisboa, foi concluído com sucesso. O resultado deste período experimental foi homologado por despacho do Presidente do Instituto Politécnico de Lisboa de 20.09.2025, com efeitos a 04.07.2025, ao seguinte trabalhador:
 
-Telmo José Daniel Lopes.
+[nome].
 
 21.11.2025. - A Administradora do IPL, Dr.ª Sílvia Sousa Alves.
 

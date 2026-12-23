@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 1768/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 29 de Agosto de 2001:
 
-Ana Margarida Alves Corte, enfermeira do quadro de pessoal do Centro Hospitalar da Cova da Beira, Covilhã - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeira do quadro de pessoal do Centro Hospitalar da Cova da Beira, Covilhã - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por urgente conveniência de serviço.
 
-Cármen Lúcia Bohrer Monteiro, enfermeira do quadro de pessoal do Hospital de Santa Luzia de Viana do Castelo - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeira do quadro de pessoal do Hospital de Santa Luzia de Viana do Castelo - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por urgente conveniência de serviço.
 
-Cristina Isabel Pereira Duarte Ferreira, enfermeira do quadro de pessoal do Hospital de São Marcos, Braga - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeira do quadro de pessoal do Hospital de São Marcos, Braga - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 1 de Setembro de 2001, por urgente conveniência de serviço.
 
 (Isenta de visto do Tribunal de Contas.)
 

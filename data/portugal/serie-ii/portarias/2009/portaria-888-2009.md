@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1592935:por
 title: Portaria n.º 888/2009
 short_title: null
-summary: Passagem à situação de reserva do MGEN ENGAED 014398-H Carlos Alberto de Morais Neves Brás
+summary: Passagem à situação de reserva do MGEN ENGAED [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais ENGAED
 
-MGEN ENGAED ADCN 014398-H, Carlos Alberto de Morais Neves Brás - IASFA
+MGEN ENGAED ADCN [número], [nome] - IASFA
 
 Conta esta situação desde 10 de Maio de 2009.
 

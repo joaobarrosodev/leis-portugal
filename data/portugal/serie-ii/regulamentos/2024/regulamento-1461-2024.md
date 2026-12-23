@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -3169,185 +3171,185 @@ Afetação/Reafetação do Mapa de Pessoal da Câmara Municipal da Horta
 
 | Unidade Orgânica | Cargo/carreira/categoria | Trabalhadores |
 | --- | --- | --- |
-| Gabinete de Apoio aos Órgãos Autárquicos e Movimento Associativo | Assistente Técnico | Anabela da Rosa Silva |
-| Gabinete de Tecnologias, Comunicação e Relações Institucionais | Especialista Sistemas e Tecnologia de Informação | Néri Filipe da Costa Goulart |
-|  | Técnico de Sistemas e Tecnologias de Informação | Bruno Filipe de Matos Castro |
-|  | Bruno Miguel Abreu Furtado |  |
-|  |  | Carlos Fernando Capela Rebelo |
-|  | Técnico Superior | Luís Filipe Pires de Freitas |
+| Gabinete de Apoio aos Órgãos Autárquicos e Movimento Associativo | Assistente Técnico | [nome] |
+| Gabinete de Tecnologias, Comunicação e Relações Institucionais | Especialista Sistemas e Tecnologia de Informação | [nome] |
+|  | Técnico de Sistemas e Tecnologias de Informação | [nome] |
+|  | [nome] |  |
+|  |  | [nome] |
+|  | Técnico Superior | [nome] |
 | Divisão Administração Geral e Finanças |  |  |
-| Secção de Administração Geral, Expediente e Arquivo | Técnico Superior | Susana Catarina da Silveira Garcia |
-|  | Assistente Técnico | Sara Isabel Fernandes de Brum Vieira |
-|  | Assistente Operacional | Maria Amélia Garcia de Faria |
-|  |  | Francisco Manuel da Silva |
-|  |  | Maria José Aguiar Jorge Miguel |
-|  |  | Josefina Martins de Lima Faria |
-| Gabinete de Atendimento ao Munícipe | Coordenador Técnico | Cármen Isabel de Vargas Freitas Furtado |
-|  | Assistente Técnico | Hildeberta Maria Peixoto de Vargas Garcia |
-|  |  | Dora Zulmira Cunha da Silva |
-|  |  | Tânia Carina Alves Soares Bettencourt |
-|  |  | Ivone Maria Dutra Dias |
-|  |  | Mara Célia de Vargas Freitas |
-|  |  | Anabela Bulcão Rosa |
-|  |  | Eduarda Maria da Rosa Medeiros Freitas |
-| Secção de Recursos Humanos | Técnico Superior | Ana Cristina Palma Valério |
-|  | Assistente Técnico | Tatiana Sofia Oliveira Abreu |
-| Gabinete de Apoio Jurídico, Contencioso e Contratação Pública | Técnico Superior | Cláudia Arlene de Brum Alvernaz |
-| Secção de Contabilidade, Património e Cadastro Municipal | Técnico Superior | Maria de Jesus Escobar da Silva Tomé |
-|  | Assistente Técnico | Adélia da Ascensão Santos Azevedo |
-|  |  | Liliana da Rosa Correia |
-|  |  | Cecília de Fátima Alves Quadros Raposo de Medeiros |
-|  |  | Emanuel Eleutério da Silveira |
-| Secção de Tesouraria | Coordenador Técnico | Ana Paula Gonçalves Soares Luís e Maciel |
-| Secção de Gestão de Stocks e Aprovisionamento | Assistente Operacional | Jorge Alberto Garcia da Rosa |
-|  |  | Luís Paulo Ávila Santos |
-|  |  | Alexandre Manuel Maciel Gomes |
+| Secção de Administração Geral, Expediente e Arquivo | Técnico Superior | [nome] |
+|  | Assistente Técnico | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Gabinete de Atendimento ao Munícipe | Coordenador Técnico | [nome] |
+|  | Assistente Técnico | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Recursos Humanos | Técnico Superior | [nome] |
+|  | Assistente Técnico | [nome] |
+| Gabinete de Apoio Jurídico, Contencioso e Contratação Pública | Técnico Superior | [nome] |
+| Secção de Contabilidade, Património e Cadastro Municipal | Técnico Superior | [nome] |
+|  | Assistente Técnico | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Tesouraria | Coordenador Técnico | [nome] |
+| Secção de Gestão de Stocks e Aprovisionamento | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
 | Divisão de Urbanismo e Obras Municipais |  |  |
-| Secção de Estudos, Projetos e Obras Municipais | Assistente Técnico | Isalino Manuel da Silva |
-|  | Técnico Superior | Tânia Sofia da Silva Maciel |
-|  |  | André Tomás Madruga |
-| Secção de Gestão Urbanística | Técnico Superior | Bruna de Azevedo e Castro Amaral Rocha |
-|  | Assistente Técnico | Mário Luís Brum Madruga Pinto |
-|  |  | Luis António Fernandes Gonçalves da Rosa |
-| Secção de Engenharia e Infraestruturas | Técnico Superior | Vasco Gil da Rocha de Azevedo Rosa |
-|  | Assistente Técnico | Luís Bruno Costa Fialho |
-| Secção de Planeamento, Mobilidade e Trânsito | Técnico Superior | Vítor Fernando da Silveira Daniel |
-| Secção de Fiscalização Municipal | Especial de Fiscalização/Fiscal | Cidália Maria da Silveira |
-|  |  | Andreia Cristina Felisberto de Sousa |
-| Secção de Topografia e Sistemas de Informação Geográfica | Técnico Superior | Margarida Alexandra Menezes Teixeira Portela Viegas |
-|  | Assistente Técnico | Francisco José Furtado de Medeiros Gonçalves |
-| Secção de Administração Urbanística, Taxas e Licenças | Assistente Técnico | Neuza Maria das Neves Andrade |
+| Secção de Estudos, Projetos e Obras Municipais | Assistente Técnico | [nome] |
+|  | Técnico Superior | [nome] |
+|  |  | [nome] |
+| Secção de Gestão Urbanística | Técnico Superior | [nome] |
+|  | Assistente Técnico | [nome] |
+|  |  | [nome] |
+| Secção de Engenharia e Infraestruturas | Técnico Superior | [nome] |
+|  | Assistente Técnico | [nome] |
+| Secção de Planeamento, Mobilidade e Trânsito | Técnico Superior | [nome] |
+| Secção de Fiscalização Municipal | Especial de Fiscalização/Fiscal | [nome] |
+|  |  | [nome] |
+| Secção de Topografia e Sistemas de Informação Geográfica | Técnico Superior | [nome] |
+|  | Assistente Técnico | [nome] |
+| Secção de Administração Urbanística, Taxas e Licenças | Assistente Técnico | [nome] |
 | Divisão de Assuntos Sociais, Educação, Cultura, Desporto, Juventude e Bem-Estar Animal |  |  |
-| Secção de Cultura | Técnico Superior | Estela Maria da Conceição Costa Silveira |
-|  |  | Carla da Conceição Duarte Lobão |
-|  |  | Carla Marisa Soares Dias |
-| Secção de Educação e Ensino | Técnico Superior | Cláudia Valentina Duarte Ferreira da Silveira Gregório |
-| Gabinete de Serviços Veterinários e Bem-Estar Animal | Técnico Superior | Ana Catarina Porto da Silva Carvalho |
+| Secção de Cultura | Técnico Superior | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Educação e Ensino | Técnico Superior | [nome] |
+| Gabinete de Serviços Veterinários e Bem-Estar Animal | Técnico Superior | [nome] |
 | Divisão de Águas, Equipamentos Municipais e Sustentabilidade Ambiental |  |  |
-| Secção de Águas e Serviços Urbanos | Técnico Superior | Hugo Miguel Ferreira Teixeira Pacheco |
-|  |  | Paulo Miguel Melo Cristo da Silva |
-|  |  | Carlos Manuel Nunes Raposo Moniz |
-|  |  | Denison de Oliveira Carlos |
-|  |  | Humberta Luísa Silveira da Silva |
-|  | Assistente Técnico | Ana Sofia da Terra Pimentel |
-|  | Encarregado Operacional | Vítor Manuel da Silva Serpa |
-|  |  | José Hélio Vargas Garcia |
-|  | Assistente Operacional | José Leonildo Garcia Dias |
-|  |  | António Armelim Brasil Alves |
-|  |  | Basílio Deoclésio Duarte Gomes |
-|  |  | Luís Carlos Garcia da Silveira |
-|  |  | José Alberto Jorge Norte |
-|  |  | Hélio Manuel da Terra Carlos |
-|  |  | Rodrigo Jorge Pacheco Sousa |
-|  |  | Paulo Ricardo Paiva Carvalho |
-|  |  | Sérgio Filipe Silva |
-|  |  | Paulo Jorge Gonçalves Ferreira |
-|  |  | Rodrigo Faria Santos |
-|  |  | Luís Miguel Pavão de Freitas |
-|  |  | Nuno Fernandes da Silva Gomes |
-|  |  | António Manuel Garcia da Rosa |
-|  |  | Carlos Manuel Duarte de Sousa |
-|  |  | Mário Elias Bettencourt Faria |
-|  |  | José Jorge Medeiros Gomes |
-|  |  | Carlos Alberto Reis Ventura |
-|  |  | Elísio Manuel Garcia da Rosa |
-|  |  | Emanuel da Rosa Raposo |
-|  |  | Hélder Manuel de Melo da Silva |
-|  |  | João Carlos Brasil Cerqueira |
-|  |  | José Alvarino Nunes |
-|  |  | Lázaro do Vale Dias Machado |
-|  |  | Marco Paulo da Silva Rocha |
-|  |  | Mário Luciano Brasil Cerqueira |
-|  |  | Luis António Maciel Gomes |
-|  |  | Gilberto Peixoto de Faria |
-|  |  | Tércio Jesus da Silva Rocha |
-|  |  | Valdemar da Rosa Raposo |
-|  |  | Carlos Eduardo de Faria Melo |
-|  |  | Gilberto Augusto da Rosa Pinheiro |
-|  |  | José Manuel de Andrade |
-|  |  | Fábio Machado Pereira |
-|  |  | Samuel da Rosa Raposo |
-|  |  | Benjamim Reis de Sousa Mário |
-|  |  | Daniel de Jesus Raposo |
-|  |  | Carlos Silvério Cordeiro Tavares Rocha |
-|  |  | Nélia da Conceição Viveiros Pontes |
-|  |  | Herman José Pacheco Dias |
-| Secção de Manutenção de Edifícios e Espaços Públicos | Encarregado Operacional | Manuel José Garcia da Silva |
-|  |  | Paulo Jorge Mendonça Castelo |
-|  | Assistente Operacional | Vítor José Garcia Correia |
-|  |  | Flávio Madruga da Rosa |
-|  |  | Fernando Manuel da Rocha Duarte |
-|  |  | Vítor Manuel da Silva |
-|  |  | Fernando Manuel Mota |
-|  |  | João Paulo de Oliveira Braga |
-|  |  | António Serafim Caldeira Baptista |
-|  |  | Luís Fernando de Vargas Salgado |
-|  |  | Eduardo Fernando Vieira Cabaça |
-|  |  | José Alberto Faria |
-|  |  | Manuel Paulino da Silveira Salgueiro |
-|  |  | José Vítor da Terra Pereira |
-|  |  | Francisco Samuel da Silva Cardoso |
-|  |  | Nelson Gonçalves Pereira da Silva |
-| Secção de Manutenção de Vias e Sinalização | Encarregado Operacional | António Manuel da Silveira Salgueiro |
-|  | Assistente Operacional | Gabriel da Silva Borges Silveira |
-|  |  | Carlos Manuel Goulart da Silva |
-|  |  | Armando José Aguiar Jorge |
-|  |  | Florival António Pedro Soares |
-|  |  | Mário António Silveira Lobão |
-|  |  | José Valdemar Dias Machado |
-| Secção de Ambiente e Transição Energética | Técnico Superior | Ana Sofia Santana Sequeira de Matos |
-|  |  | Fátima Maria Simas da Silveira |
-|  | Assistente Operacional | Armando Manuel Medeiros da Costa |
-|  |  | Hélder Manuel Correia da Silva |
-|  |  | Ilídio Paulo Garcia Correia |
-|  |  | Jorge Manuel Goulart Miguel |
-|  |  | Antero Manuel Garcia Correia |
-|  |  | Francisco José dos Santos Ávila |
-|  |  | Hélio António da Silva |
-|  |  | Paul George Dias |
-|  |  | Vítor Hugo da Silva Domingues |
-|  |  | António Goulart de Oliveira |
-|  |  | Alexandrino Manuel Cardoso da Silveira |
-|  |  | Luis Carlos de Morais Alves |
-| Secção Parque de Máquinas e Oficinas | Encarregado Geral | Albino José da Costa Ramos |
-|  | Encarregado Operacional | Manuel Fernando dos Santos Correia |
-|  | Assistente Operacional | Eduardo Manuel Alves |
-|  |  | Inácio Brasil Oliveira |
-|  |  | Carlos Alves Duarte Brum |
-|  |  | Mário Jorge da Silva Fialho |
-|  |  | Manuel Fernando Bettencourt de Faria |
-|  |  | Carlos Filipe Gil da Costa Medeiros |
-|  |  | José Manuel Martins Goulart |
-|  |  | Domingos António de Vargas Quadrado |
-|  |  | Nuno Miguel Duarte de Faria |
-|  |  | João Manuel Lourenço da Silveira |
-|  |  | Jorge Manuel Pereira |
-|  |  | Carlos Filipe Reis de Oliveira |
-|  |  | José Eduardo Correia Garcia |
-|  |  | Mário César Cardoso da Silva |
-|  |  | Hélio Ricardo Luís Correia |
-|  |  | Lázaro Manuel Andrade Rosa |
-|  |  | José Alberto Simas da Silveira |
-|  |  | Herculano Andrade de Vargas |
-|  |  | Luís Fernando Garcia Vieira |
-|  |  | José Maria Duarte da Rosa |
-|  |  | Rui Manuel Garcia Correia |
-|  |  | Paulo Fernando Duarte Moniz |
-|  |  | Luís Carlos da Silva Vieira |
-|  |  | Eduíno Manuel Garcia Rodrigues |
-|  |  | Francisco Manuel Ferreira |
-|  |  | Renato Manuel Serpa Morais |
-|  |  | Paulo Marcelino Silva |
-|  |  | João Fernando Mendonça Castelo |
-| Secção do Cemitério | Técnico Superior | Marla Patrícia Garcia de Lima da Silva Rosa |
-|  | Assistente Operacional | Rui Humberto Macedo Machado |
-|  |  | Carlos Eduardo Vieira Cabaça |
-|  |  | Carlos Manuel Garcia Dias |
-|  |  | Raul José Teixeira dos Santos |
-| Secção de Metrologia | Assistente Técnico | Rui Pedro Silveira Fontes |
+| Secção de Águas e Serviços Urbanos | Técnico Superior | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  | Assistente Técnico | [nome] |
+|  | Encarregado Operacional | [nome] |
+|  |  | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Manutenção de Edifícios e Espaços Públicos | Encarregado Operacional | [nome] |
+|  |  | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Manutenção de Vias e Sinalização | Encarregado Operacional | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Ambiente e Transição Energética | Técnico Superior | [nome] |
+|  |  | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção Parque de Máquinas e Oficinas | Encarregado Geral | [nome] |
+|  | Encarregado Operacional | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção do Cemitério | Técnico Superior | [nome] |
+|  | Assistente Operacional | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+|  |  | [nome] |
+| Secção de Metrologia | Assistente Técnico | [nome] |
 | Divisão de Economia, Habitação e Fundos Estruturais |  |  |
-| Gabinete de Gestão de Programas de Financiamento | Coordenador Técnico | Carlos André Bettencourt Gomes |
-| Gabinete Municipal de Turismo | Técnico Superior | Dalila Marisa da Rosa Silva |
+| Gabinete de Gestão de Programas de Financiamento | Coordenador Técnico | [nome] |
+| Gabinete Municipal de Turismo | Técnico Superior | [nome] |
 
 Organograma
 

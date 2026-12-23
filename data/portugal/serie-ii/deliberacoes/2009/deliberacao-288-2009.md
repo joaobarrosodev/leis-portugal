@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ Dezembro de 2008, na categoria de Técnico Profissional Principal, escalão 1, �
 
 2.ª série, de 1 de Abril de 2003:
 
-Susana Isabel Coelho Messias Vila.
+[nome].
 
-Telma Luísa Gonçalves Viana.
+[nome].
 
-Ana Lúcia Duarte da Silva.
+[nome].
 
-Pedro Miguel de Jesus Silva.
+[nome].
 
-Cidália Rodrigues Marques.
+[nome].
 
-Maria Manuela Rocha Cristina.
+[nome].
 
-Lília Maria Jerónimo Rodrigues.
+[nome].
 
 (Isento de Fiscalização Prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,36 +88,36 @@ Deliberação n.º 1759/2004 - AP. - Por deliberação do conselho de administra
 
 Serviços de âmbito sub-regional:
 
-Alexandre José Gomes Soares - início em 22 de Março de 2004.
+[nome] - início em 22 de Março de 2004.
 
-Isabel Conceição Pinto Monteiro Palha - início em 20 de Abril de 2004.
+[nome] - início em 20 de Abril de 2004.
 
 Centro de Saúde de Arcozelo e Boa Nova, US, de Boa Nova:
 
-Anabela Abreu Silva - início em 22 de Março de 2004.
+[nome] - início em 22 de Março de 2004.
 
-Maria Helena Silva Leal - início em 22 de Março de 2004.
+[nome] - início em 22 de Março de 2004.
 
-Mimosa Rodrigues Alves Torgo Martins - início em 15 de Março de 2004.
+[nome] - início em 15 de Março de 2004.
 
 Centro de Saúde da Maia e Águas Santas:
 
-Maria Emília Morais - início em 8 de Março de 2004.
+[nome] - início em 8 de Março de 2004.
 
 Centro de Saúde da Póvoa do Varzim:
 
-Leonédia Augusto Santos Niz - início em 23 de Março de 2004.
+[nome] - início em 23 de Março de 2004.
 
 Centro de Saúde de Santo Tirso:
 
-Maria Emília Ferreira Silva Morais - início em 4 de Março de 2004.
+[nome] - início em 4 de Março de 2004.
 
-Maria José Nogueira Teixeira - início em 5 de Março de 2004.
+[nome] - início em 5 de Março de 2004.
 
-Maria La Salete Borges Santos - início em 4 de Março de 2004.
+[nome] - início em 4 de Março de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente:
 
-Isaura Natalina Rocha Cancela - início em 22 de Março de 2004.
+[nome] - início em 22 de Março de 2004.
 
 6 de Agosto de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

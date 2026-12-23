@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2535063:por
 title: Portaria n.º 613/2007
 short_title: null
-summary: Cessão a título definitivo do imóvel sito na Rua do Breyner, 164 e 170, na freguesia de Cedofeita, concelho e distrito
-  do Porto - prorrogação do prazo até 31 de Dezembro de 2009
+summary: Cessão a título definitivo do imóvel sito na Rua [morada] e 170, na freguesia de Cedofeita, concelho e distrito do
+  Porto - prorrogação do prazo até 31 de Dezembro de 2009
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

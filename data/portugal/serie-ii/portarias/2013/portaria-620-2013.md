@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2529377:por
 title: Portaria n.º 620/2013
 short_title: null
-summary: Classifica como monumento de interesse público a Casa e capela de José Guilherme Pessoa Pereira, ou Solar dos Seabra
-  Beltrão, jardim e fontanário, na Rua Principal, Cassurrães, freguesia de Santiago de Cassurrães, concelho de Mangualde,
-  distrito de Viseu, e fixa a zona especial de proteção do mesmo monumento
+summary: Classifica como monumento de interesse público a Casa e capela de [nome], ou Solar dos [nome], jardim e fontanário,
+  na Rua Principal, Cassurrães, freguesia de Santiago de Cassurrães, concelho de Mangualde, distrito de Viseu, e fixa a zona
+  especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 620/2013
 
-A Casa de José Guilherme Pessoa Pereira, antigo Solar dos Seabra Beltrão, configura um imponente edifício senhorial tipicamente beirão, fundado em data desconhecida e reconstruído no século XVIII, com capela instituída em 1682 e refeita em 1784-85.
+A Casa de José Guilherme Pessoa [nome], antigo Solar dos [nome], configura um imponente edifício senhorial tipicamente beirão, fundado em data desconhecida e reconstruído no século XVIII, com capela instituída em 1682 e refeita em 1784-85.
 
 A fachada principal, estruturada em dois pisos, é ritmada pela distinta molduração das janelas, articuladas em secções definidas por pilastras e ladeando o imponente portão central. A fachada sul, voltada para o jardim, apresenta três pisos, sendo o térreo reservado a lojas e adega. Uma escadaria de pedra dupla, com bica central e um amplo alpendre, dá acesso ao piso nobre, em cujo interior se destaca a escadaria em pedra em dois lances e os salões do andar superior, com tetos em masseira e lambris de azulejo oitocentista coimbrão com cenas bucólicas, para além de um interessante recheio.
 
@@ -113,7 +115,7 @@ A capela, curiosamente edificada diante da fachada voltada para o jardim, onde s
 
 O conjunto arquitetónico é envolvido pelo amplo jardim murado, acessível por portão de aparato encimado por pináculos, e anteriormente dominado por um monumental chafariz brasonado de características barrocas, situado diante da fachada principal e hoje separado da propriedade pela via pública.
 
-A classificação da Casa e capela de José Guilherme Pessoa Pereira, ou Solar dos Seabra Beltrão, jardim e fontanário reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação da Casa e capela de [nome], ou Solar dos [nome], jardim e fontanário reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao valor estético, técnico e material intrínseco do bem, à sua conceção arquitetónica, urbanística e paisagística e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a integração do imóvel na malha urbana, conservando a escala e algumas construções de qualidade, bem como a envolvente rural, e a sua fixação visa assegurar o enquadramento paisagístico do conjunto edificado, as perspetivas da sua contemplação e os pontos de vista que constituem a bacia visual na qual se integra.
 
@@ -127,7 +129,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-São classificados como monumento de interesse público a Casa e capela de José Guilherme Pessoa Pereira, ou Solar dos Seabra Beltrão, jardim e fontanário, na Rua Principal, Cassurrães, freguesia de Santiago de Cassurrães, concelho de Mangualde, distrito de Viseu, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+São classificados como monumento de interesse público a Casa e capela de [nome], ou Solar dos [nome], jardim e fontanário, na Rua Principal, Cassurrães, freguesia de Santiago de Cassurrães, concelho de Mangualde, distrito de Viseu, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 15/2005 (2.ª série) - AP
 
-Declaração n.º 15/2005 (2.ª série) - AP. - Para os devidos efeitos se informa que a publicação inserta no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2005, apêndice n.º 61, a p. 14, despacho n.º 2690/2005 (2.ª série) - AP, fica sem efeito relativamente à assistente administrativa Carmen Maria Luís Carreto Justino.
+Declaração n.º 15/2005 (2.ª série) - AP. - Para os devidos efeitos se informa que a publicação inserta no Diário da República, 2.ª série, n.º 87, de 5 de Maio de 2005, apêndice n.º 61, a p. 14, despacho n.º 2690/2005 (2.ª série) - AP, fica sem efeito relativamente à assistente administrativa [nome].
 
-6 de Maio de 2005. - O Técnico Superior Assessor, José António Basílio.
+6 de Maio de 2005. - O Técnico Superior Assessor, [nome].

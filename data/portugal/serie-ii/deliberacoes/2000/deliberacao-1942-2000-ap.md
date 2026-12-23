@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1942/2000 - AP. - Por deliberação do conselho de administração de 19 de Outubro de 2000:
 
-António da Conceição Antunes, assistente de pneumologia - nomeado chefe de serviço de pneumologia, por urgente conveniência de serviço, com efeitos a 15 de Outubro de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
+[nome], assistente de pneumologia - nomeado chefe de serviço de pneumologia, por urgente conveniência de serviço, com efeitos a 15 de Outubro de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar. (Não carece de visto do Tribunal de Contas.)
 
-António José da Silva Guimarães, engenheiro técnico principal - nomeado engenheiro técnico especialista, por urgente conveniência de serviço, com efeitos a 15 de Outubro de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], engenheiro técnico principal - nomeado engenheiro técnico especialista, por urgente conveniência de serviço, com efeitos a 15 de Outubro de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
 
-Vítor José Lapa Ribeiro, engenheiro técnico principal - nomeado engenheiro técnico especialista, por urgente conveniência de serviço, com efeitos a 15 de Outubro de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], engenheiro técnico principal - nomeado engenheiro técnico especialista, por urgente conveniência de serviço, com efeitos a 15 de Outubro de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
 
 24 de Outubro de 2000. - A Administradora-Delegada, Isabel Neves.

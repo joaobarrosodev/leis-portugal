@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1311/2006
 
-Por deliberação do conselho de administração do Hospital de Santo André, E. P. E., de 18 de Julho de 2006, foi autorizada a acumulação de funções públicas, funções docentes, na Escola Superior de Saúde de Leiria a Carlos Alberto Gomes António, administrador de 2.ª classe deste Hospital, no período de 1 de Outubro de 2006 a 31 de Julho de 2007.
+Por deliberação do conselho de administração do Hospital de Santo André, E. P. E., de 18 de Julho de 2006, foi autorizada a acumulação de funções públicas, funções docentes, na Escola Superior de Saúde de Leiria a [nome], administrador de 2.ª classe deste Hospital, no período de 1 de Outubro de 2006 a 31 de Julho de 2007.
 
 4 de Setembro de 2006. - O Administrador, Licínio Oliveira de Carvalho.

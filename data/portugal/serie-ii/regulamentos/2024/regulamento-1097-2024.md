@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Preâmbulo
 
 O presente Regulamento tem o seu enquadramento jurídico estabelecido na [Lei n.º 71/98](https://diariodarepublica.pt/dr/detalhe/lei/71-1998-223016), de 3 de novembro com o objetivo de promover e garantir a todos/as os/as cidadãos/ãs a participação solidária em ações de voluntariado, definido como o conjunto de ações de interesse social e comunitário realizadas de forma desinteressada por pessoas, no âmbito de projetos, programas e outras formas de intervenção ao serviço de indivíduos, famílias e comunidade, desenvolvidas sem fins lucrativos por entidades públicas ou privadas.
 
-O Banco Local de Voluntariado de Carregal do Sal foi criado no ano de 2008 no âmbito da Rede Social em parceria com o Conselho Nacional para a Promoção do Voluntariado. Em 2023, o Banco passa a integrar-se no âmbito das estruturas da Cooperativa António Sérgio para a Economia Social, CIPRL, adiante designada por CASES, por meio da plataforma digital Portugal Voluntário.
+O Banco Local de Voluntariado de Carregal do Sal foi criado no ano de 2008 no âmbito da Rede Social em parceria com o Conselho Nacional para a Promoção do Voluntariado. Em 2023, o Banco passa a integrar-se no âmbito das estruturas da Cooperativa [nome] para a Economia Social, CIPRL, adiante designada por CASES, por meio da plataforma digital Portugal Voluntário.
 
 Desta forma, este documento pretende reger o Banco Local de Voluntariado de Carregal do Sal definindo as suas normas de funcionamento e as relações entre os diferentes intervenientes, designadamente a entidade instaladora/enquadradora (Município de Carregal do Sal), cidadãos/ãs voluntários/as e as organizações promotoras de voluntariado, baseando-se sempre no âmbito de orientações da CASES.
 
@@ -291,11 +293,11 @@ i) O modo de resolução de conflitos entre a organização promotora e o/a volu
 
 4 - A suspensão ou cessação da colaboração do/a voluntário/a determina a obrigatoriedade da devolução dos cartões de identificação de voluntário/a. Neste caso, a organização promotora deverá dar conhecimento do facto e devolver os cartões de identificação de voluntário/a à entidade responsável pela sua emissão.
 
-### CAPÍTULO IV — RELAÇÃO ENTRE ENTIDADE ENQUADRADORA E A COOPERATIVA ANTÓNIO SÉRGIO PARA A ECONOMIA SOCIAL (CASES)
+### CAPÍTULO IV — RELAÇÃO ENTRE ENTIDADE ENQUADRADORA E A COOPERATIVA [nome] A ECONOMIA SOCIAL (CASES)
 
 ###### Artigo 14.º — Protocolo de Colaboração
 
-1 - Para formalização dos compromissos das partes, no quadro das respetivas obrigações, a Cooperativa António Sérgio para a Economia Social, CIPRL celebra, no âmbito do presente Regulamento, um Protocolo de Colaboração com a entidade enquadradora, tendo como objeto a criação e o funcionamento do BLV.
+1 - Para formalização dos compromissos das partes, no quadro das respetivas obrigações, a Cooperativa [nome] para a Economia Social, CIPRL celebra, no âmbito do presente Regulamento, um Protocolo de Colaboração com a entidade enquadradora, tendo como objeto a criação e o funcionamento do BLV.
 
 2 - Para além de outras obrigações que estejam previstas no Protocolo de Colaboração o BLV obriga-se ao envio à CASES de relatórios de progresso anuais, de acordo com a metodologia a fornecer e outros dados de natureza estatística que lhe sejam solicitados.
 

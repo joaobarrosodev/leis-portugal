@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,21 +87,21 @@ validation:
 
 Declaração de rectificação n.º 1676/2009
 
-Concurso Interno Geral de Acesso para a Categoria de Enfermeiro Especialista de Saúde Materna e Obstétrica do Mapa de pessoal da Maternidade Dr. Alfredo da Costa, aberto por aviso n.º 22102/2008, publicado no Diário da República, 2.ª série n.º 159 de 19 de Agosto de 2008.
+Concurso Interno Geral de Acesso para a Categoria de Enfermeiro [nome] de pessoal da Maternidade Dr. Alfredo da Costa, aberto por aviso n.º 22102/2008, publicado no Diário da República, 2.ª série n.º 159 de 19 de Agosto de 2008.
 
 Lista de Classificação Final
 
 Onde se lê:
 
-«Eugénia Margarida Loureiro Cardoso de Campos dos Santos - 7,95
+«[nome] - 7,95
 
-Vanda Cristina de Carvalho Pinto Santos - 19,90 c)»
+[nome] - 19,90 c)»
 
 deverá ler-se:
 
-«Eugénia Margarida Loureiro Cardoso de Campos dos Santos - 17,95
+«[nome] - 17,95
 
-Vanda Cristina de Carvalho Pinto Santos - 17,90 c)»
+[nome] - 17,90 c)»
 
 3 de Julho de 2009. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

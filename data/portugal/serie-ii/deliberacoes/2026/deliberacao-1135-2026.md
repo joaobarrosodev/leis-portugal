@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1177471084:por
 title: Deliberação n.º 1135/2026
 short_title: null
-summary: Delibera expressar louvor ao licenciado Pedro Manuel Guerreiro da Silva Costa.
+summary: Delibera expressar louvor ao licenciado [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1135/2026
 
-Quando cessa funções como Diretor de Serviços da Direção de Serviços de Gestão de Contratos e Concessões (DSGCC), o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.) vem expressar público louvor ao Licenciado Pedro Manuel Guerreiro da Silva Costa, pela invulgar dedicação, elevada competência e notável zelo no exercício não só daquele cargo dirigente, mas também ao longo da sua carreira de serviço público.
+Quando cessa funções como Diretor de Serviços da Direção de Serviços de Gestão de Contratos e Concessões (DSGCC), o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.) vem expressar público louvor ao Licenciado [nome], pela invulgar dedicação, elevada competência e notável zelo no exercício não só daquele cargo dirigente, mas também ao longo da sua carreira de serviço público.
 
 Licenciado em Economia pela Faculdade de Economia da Universidade Nova de Lisboa, pós-graduado em Economia e Políticas Públicas pelo ISCTE - Instituto Universitário de Lisboa - e em Mercados Financeiros pelo Instituto Superior de Gestão Bancária, aliou uma sólida formação académica à experiência de uma carreira dedicada ao setor das infraestruturas de transportes, permitindo-lhe desenvolver um profundo conhecimento técnico e estratégico destas áreas.
 
@@ -94,7 +96,7 @@ Foi ainda membro de diversas Comissões de Negociação e de Acompanhamento rela
 
 Os seus elevados padrões de profissionalismo, integridade, lealdade institucional e ética, bem como o bom senso, tranquilidade perante adversidades e um subtil sentido de humor, caracterizam o desempenho das suas funções enquanto diretor da DSGCC, e na gestão da sua equipa ao longo de 11 anos.
 
-O Conselho Diretivo do IMT, I. P. vem, assim, manifestar publicamente o seu reconhecimento institucional ao Dr. Pedro Manuel Guerreiro da Silva Costa pelo seu extraordinário contributo para o setor da mobilidade e dos transportes em Portugal.
+O Conselho Diretivo do IMT, I. P. vem, assim, manifestar publicamente o seu reconhecimento institucional ao Dr. [nome] pelo seu extraordinário contributo para o setor da mobilidade e dos transportes em Portugal.
 
 29 de setembro de 2026. - O Conselho Diretivo: João Jesus Caetano, presidente - Pedro Miguel Silva, vogal.
 

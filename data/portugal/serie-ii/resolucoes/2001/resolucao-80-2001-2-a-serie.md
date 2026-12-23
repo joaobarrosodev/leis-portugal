@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,7 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1843599:por
-  label: "Exonerada Elsa Maria Ronon Santos, pela RES.74/2002.2002.10.11.PCM, DR.IIS [254] de 4/Nov/2002\0\0"
+  label: "Exonerada [nome], pela RES.74/2002.2002.10.11.PCM, DR.IIS [254] de 4/Nov/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/74-2002-1843599
   date: '2002-10-11'
 - type: cites
@@ -120,9 +122,9 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o licenciado Abel Fernando Vinagre e Silva do cargo de vogal do conselho de administração da REFER, E. P.
+1 - Exonerar, a seu pedido, o licenciado [nome] do cargo de vogal do conselho de administração da REFER, E. P.
 
-2 - Nomear para vogal do conselho de administração da REFER, E. P., a licenciada Elsa Maria Roncon Santos, que para o efeito é requisitada ao IPE - Investimentos e Participações Empresariais, S. A., nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+2 - Nomear para vogal do conselho de administração da REFER, E. P., a licenciada [nome], que para o efeito é requisitada ao IPE - Investimentos e Participações Empresariais, S. A., nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 3 - A presente resolução produz efeitos a partir do dia 1 de Julho de 2001.
 

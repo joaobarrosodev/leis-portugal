@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:908735136:por
 title: Regulamento n.º 274/2025
 short_title: null
-summary: Aprova o Regulamento de Gestão da Paisagem Protegida Regional das Lagoas de ­Bertiandos e São Pedro de Arcos.
+summary: Aprova o Regulamento de Gestão da Paisagem Protegida Regional das Lagoas de Bertiandos e São Pedro de Arcos.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -382,7 +384,7 @@ n) A abertura de novas estradas, acessos ou caminhos rodoviários, exceto se os 
 
 o) O exercício da caça ou de atos venatórios, com exceção do previsto na Portaria 1140/2001, de 26 de setembro e para ações de eliminação de espécies exóticas, com parecer da Comissão Diretiva da PPRLBSPA;
 
-p) A pesca profissional e desportiva, em qualquer linha ou massa de água, exceto no rio Estorãos, a montante da ponte, da rua da Veiga Nova, que permite a travessia do mesmo, exceto para ações de eliminação de espécies exóticas, com parecer da Comissão Diretiva da PPRLBSPA;
+p) A pesca profissional e desportiva, em qualquer linha ou massa de água, exceto no rio Estorãos, a montante da ponte, da rua da [nome], que permite a travessia do mesmo, exceto para ações de eliminação de espécies exóticas, com parecer da Comissão Diretiva da PPRLBSPA;
 
 q) O corte de vegetação arbórea e arbustiva ripícolas, exceto quando estiverem em causa razões fitossanitárias ou limpezas de linhas de água autorizadas pela Comissão Diretiva e demais entidades competentes na matéria;
 
@@ -402,7 +404,7 @@ x) A abertura de novas valas de drenagem e a alteração da rede de valas e linh
 
 y) O lançamento de foguetes ou balões com mecha acesa, bem como outras atividades pirotécnicas;
 
-z) A circulação de veículos motorizados no interior da PPRLBSPA, com exceção para a circulação na Estrada Municipal 1232, nos acessos ao Centro de Interpretação Ambiental e na Estrada Municipal 1234, para a circulação de veículos ao serviço da PPRLBSPA ou dos proprietários de terrenos sitos na mesma, assim como de veículos utilizados em ações de vigilância, fiscalização e socorro;
+z) A circulação de veículos motorizados no interior da PPRLBSPA, com exceção para a circulação na Estrada [morada], nos acessos ao Centro de Interpretação Ambiental e na Estrada Municipal 1234, para a circulação de veículos ao serviço da PPRLBSPA ou dos proprietários de terrenos sitos na mesma, assim como de veículos utilizados em ações de vigilância, fiscalização e socorro;
 
 aa) O estacionamento de veículos motorizados fora dos locais previstos para o efeito, exceto se afetos às infraestruturas de acolhimento de visitantes da PPRLBSPA, assim como no âmbito de ações de vigilância, fiscalização e socorro;
 
@@ -546,7 +548,7 @@ c) A instalação ou ampliação de explorações agropecuárias ou silvo-pastor
 
 ###### Artigo 18.º — Áreas de Proteção Complementar do Tipo I
 
-1 - As Áreas de Proteção Complementar do Tipo I, correspondem a espaços que estabelecem o enquadramento, transição ou amortecimento de impactes relativamente a áreas de Proteção Parcial, mas que também incluem elementos naturais e paisagísticos relevantes. Englobam as áreas de agricultura mais intensiva da PPRLBSPA, correspondendo basicamente às Veigas do Sobreiro e de Bertiandos.
+1 - As Áreas de Proteção Complementar do Tipo I, correspondem a espaços que estabelecem o enquadramento, transição ou amortecimento de impactes relativamente a áreas de Proteção Parcial, mas que também incluem elementos naturais e paisagísticos relevantes. Englobam as áreas de agricultura mais intensiva da PPRLBSPA, correspondendo basicamente às [nome].
 
 2 - Nas Áreas de Proteção Complementar do Tipo I, em simultâneo ao disposto no artigo 12.º, é ainda interdita a destruição ou degradação das sebes de compartimentação das pastagens e campos agrícolas, das galerias ripícolas e das formações arbóreas ou arbustivas autóctones que subsistem no mosaico agrícola.
 

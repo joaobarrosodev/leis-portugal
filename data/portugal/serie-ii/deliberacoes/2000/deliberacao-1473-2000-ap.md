@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1473/2000 - AP. - Por deliberação do conselho de administra
 
 Nomeadas provisoriamente, precedidos de concurso, no lugar de técnicos de radioterapia de 2.ª classe, da carreira técnica de diagnóstico e terapêutica, do quadro de pessoal deste Centro:
 
-Rosalina Maria Gonçalves Mendes.
+[nome].
 
-Sandra Isabel da Silva Cruz Ferreira.
+[nome].
 
 (Isenta de declaração de conformidade do Tribunal de Contas.)
 

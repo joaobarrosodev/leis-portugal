@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 2130/2000 - AP. - Nomeados adjuntos da direcção clínica os médicos abaixo mencionados, com efeitos a 20 de Julho de 2000:
 
-Dr. Carlos Amadeu Ferreira Enes Oliveira.
+Dr. [nome].
 
-Dr.ª Maria Fernanda Morais Leitão Teixeira.
+Dr.ª [nome].
 
-Dr.ª Dorinda Inês Marques Lopes.
+Dr.ª [nome].
 
-Dr.ª Manuela do Nascimento Freitas Fernandes Machado da Silva.
+Dr.ª [nome].
 
-Dr.ª Sílvia Alcina Carvalho Álvares.
+Dr.ª [nome].
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

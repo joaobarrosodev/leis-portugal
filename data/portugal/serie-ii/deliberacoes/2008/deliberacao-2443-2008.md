@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1515970:por
 title: Deliberação n.º 2443/2008
 short_title: null
-summary: Licença sem vencimento do Dr. Jorge Jardim
+summary: Licença sem vencimento do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração deste Hospital de 07/05/2008 e deliberação do Conselho Directivo da ARS Algarve I.P. de 13/08/2008, no uso da delegação de competências;
 
-Jorge Manuel Jardim Fernandes, Chefe de Serviço Hospitalar, do Quadro deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo do artigo 21 e 22 do DL n.º 11/93 do Estatuto Nacional de Saúde, com início 01/06/2008.
+[nome], Chefe de Serviço Hospitalar, do Quadro deste Hospital - autorizada a licença sem vencimento de longa duração ao abrigo do artigo 21 e 22 do DL n.º 11/93 do Estatuto Nacional de Saúde, com início 01/06/2008.
 
 29 de Agosto de 2008. - A Chefe de Repartição, Maria Noémia R. Sequeira Santos.

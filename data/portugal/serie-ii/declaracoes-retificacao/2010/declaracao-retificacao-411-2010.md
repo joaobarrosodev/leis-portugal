@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 411/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 27 566/2009, no Diário da República, 2.ª série, n.º 248, de 24 de Dezembro de 2009, a p. 51 942, rectifica-se que onde se lê «Ana Paula Fernandes Cabral» deve ler-se «Maria Paula Fernandes Cabral».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 27 566/2009, no Diário da República, 2.ª série, n.º 248, de 24 de Dezembro de 2009, a p. 51 942, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de Fevereiro de 2010. - O Presidente do Conselho Directivo, Luís Meneses.
 

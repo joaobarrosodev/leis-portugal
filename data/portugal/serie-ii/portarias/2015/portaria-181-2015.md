@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:66751603:por
 title: Portaria n.º 181/2015
 short_title: null
-summary: Fixa a zona especial de proteção, zona non aedificandi, do Cromeleque de Vale de Maria do Meio, na Herdade de Vale
-  de Maria do Meio, freguesia de Nossa Senhora da Graça do Divor, concelho e distrito de Évora
+summary: Fixa a zona especial de proteção, zona non aedificandi, do Cromeleque de Vale de [nome], na Herdade de Vale de [nome],
+  freguesia de Nossa Senhora da Graça do Divor, concelho e distrito de Évora
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ validation:
 
 # Portaria n.º 181/2015
 
-O Cromeleque de Vale de Maria do Meio encontra-se classificado como monumento nacional, conforme o [Decreto n.º 15/2013](https://diariodarepublica.pt/dr/detalhe/decreto/15-2013-496900), publicado no Diário da República, 1.ª série, n.º 119, de 24 de junho.
+O Cromeleque de Vale de [nome] encontra-se classificado como monumento nacional, conforme o [Decreto n.º 15/2013](https://diariodarepublica.pt/dr/detalhe/decreto/15-2013-496900), publicado no Diário da República, 1.ª série, n.º 119, de 24 de junho.
 
-O Cromeleque de Vale de Maria do Meio, composto por 34 menires de dimensões diferenciadas, constitui um dos maiores e mais singulares recintos megalíticos da região de Évora, correspondendo, provavelmente, ao contexto crono-cultural do início da neolitização do interior alentejano, nos VI-V milénios a. n. e. (a. C.), detendo vários paralelos com os recintos dos Almendres e da Portela de Mogos.
+O Cromeleque de Vale de [nome], composto por 34 menires de dimensões diferenciadas, constitui um dos maiores e mais singulares recintos megalíticos da região de Évora, correspondendo, provavelmente, ao contexto crono-cultural do início da neolitização do interior alentejano, nos VI-V milénios a. n. e. (a. C.), detendo vários paralelos com os recintos dos [nome].
 
 Encontra-se implantado numa paisagem dominada pelo montado e rodeada por linhas de água provenientes da Ribeira de São Matias, definida a oeste pela cidade de Évora, sendo possível que tenha integrado um sistema de caráter ritual com funções de balizamento territorial.
 
@@ -127,7 +129,7 @@ Ao abrigo do disposto no n.º 2 do artigo 43.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Zona especial de proteção
 
-1 - É fixada a zona especial de proteção do Cromeleque de Vale de Maria do Meio, na Herdade de Vale de Maria do Meio, freguesia de Nossa Senhora da Graça do Divor, concelho e distrito de Évora, classificado como monumento nacional, conforme o [Decreto n.º 15/2013](https://diariodarepublica.pt/dr/detalhe/decreto/15-2013-496900), publicado no Diário da República, 1.ª série, n.º 119, de 24 de junho, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+1 - É fixada a zona especial de proteção do Cromeleque de Vale de [nome], na Herdade de Vale de [nome], freguesia de Nossa Senhora da Graça do Divor, concelho e distrito de Évora, classificado como monumento nacional, conforme o [Decreto n.º 15/2013](https://diariodarepublica.pt/dr/detalhe/decreto/15-2013-496900), publicado no Diário da República, 1.ª série, n.º 119, de 24 de junho, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 2 - Nos termos da alínea a) do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Leis n.os [115/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2011-145271), de 5 de dezembro, e [265/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-2012-190388), de 28 de dezembro, toda a área é considerada zona non aedificandi, apenas sendo autorizados trabalhos de investigação ou de conservação, ou trabalhos de natureza agrícola que não impliquem alterações à atual topografia do terreno, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ A distribuição dos alunos que vão frequentar o 5.º ano de escolaridade nas e
 
 a) EB Enxertos, Caldas de Vizela (S. João);
 
-b) EB Joaquim Pinto, Caldas de Vizela (S. João);
+b) EB [nome], Caldas de Vizela (S. João);
 
 c) EB Devesinha, Santa Eulália;
 
@@ -254,7 +256,7 @@ b) EB Tagilde, Tagilde.
 
 4 - Devem frequentar o Colégio de Vizela, os alunos oriundos de:
 
-a) EB Maria Lurdes Sampaio Melo, Vizela (Santo Adrião);
+a) EB [nome], Vizela (Santo Adrião);
 
 b) EB Monte, Santa Eulália.
 

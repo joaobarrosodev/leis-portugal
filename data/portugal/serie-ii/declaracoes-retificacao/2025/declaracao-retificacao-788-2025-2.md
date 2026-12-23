@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 788/2025/2
 
-Por ter saído com inexatidão a nota curricular anexa ao despacho de designação, em regime de comissão de serviço, de Luísa Alexandra Inácio Varandas Santos, no cargo de chefe da Divisão de Monitorização e Cibersegurança, publicado pelo Aviso n.º 11442/2025, no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, retifica-se que onde se lê «Habilitações - Licenciatura em Informática de Gestão, Universidade Moderna - 2004» deve ler-se «Habilitações - licenciatura em Informática de Gestão, Universidade Moderna - 2001».
+Por ter saído com inexatidão a nota curricular anexa ao despacho de designação, em regime de comissão de serviço, de [nome], no cargo de chefe da Divisão de Monitorização e Cibersegurança, publicado pelo Aviso n.º 11442/2025, no Diário da República, 2.ª série, n.º 85, de 5 de maio de 2025, retifica-se que onde se lê «Habilitações - Licenciatura em Informática de Gestão, Universidade Moderna - 2004» deve ler-se «Habilitações - licenciatura em Informática de Gestão, Universidade Moderna - 2001».
 
 Por subdelegação de competências do vereador, conferida pelo Despacho n.º 1-EQN/2024, de 25 de junho.
 

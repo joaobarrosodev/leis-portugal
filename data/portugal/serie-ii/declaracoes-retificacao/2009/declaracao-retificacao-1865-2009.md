@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ deverá ler-se
 
 "...CF=70 %MO+30 %EPS..."
 
-9 - "Notificação para métodos de selecção: Consideram-se notificados, para a realização da prova de conhecimentos que terá lugar no dia 3 de Agosto pelas 10h30 na Escola E.B. 2/3 Luís Sttau Monteiro, sito na Rua Guilherme Henrique Soromenho, em Loures, todos os candidatos admitidos ao presente concurso." deverá ler-se: "Notificação para métodos de selecção: Consideram-se notificados, para a realização da prova de conhecimentos que terá lugar no dia 3 de Agosto pelas 10h 30 (referência 2) e pelas 12h00 (referência 1) na Escola E.B. 2/3 Luís Sttau Monteiro, sito na Rua Guilherme Henrique Soromenho, em Loures, todos os candidatos admitidos ao presente concurso."
+9 - "Notificação para métodos de selecção: Consideram-se notificados, para a realização da prova de conhecimentos que terá lugar no dia 3 de Agosto pelas 10h30 na Escola E.B. 2/3 [nome], sito na Rua Guilherme Henrique Soromenho, em Loures, todos os candidatos admitidos ao presente concurso." deverá ler-se: "Notificação para métodos de selecção: Consideram-se notificados, para a realização da prova de conhecimentos que terá lugar no dia 3 de Agosto pelas 10h 30 (referência 2) e pelas 12h00 (referência 1) na Escola E.B. 2/3 [nome], sito na Rua Guilherme Henrique Soromenho, em Loures, todos os candidatos admitidos ao presente concurso."
 
 13 - "A lista unitária de ordenação final dos candidatos, após homologação, será publicitada na página electrónica do serviço e, objecto de notificação aos candidatos, incluindo os que tenham sido excluídos no decurso da aplicação dos métodos de selecção." deverá ler-se "A lista unitária de ordenação final dos candidatos, após homologação, será publicada na 2.ª série do Diário da República, publicitada na página electrónica do serviço e, objecto de notificação aos candidatos, incluindo os que tenham sido excluídos no decurso da aplicação dos métodos de selecção."
 

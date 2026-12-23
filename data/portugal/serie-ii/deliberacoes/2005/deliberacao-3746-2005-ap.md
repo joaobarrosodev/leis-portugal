@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3746/2005 - AP. - Por deliberação de 4 de Fevereiro de 2004 do conselho e administração da Administração Regional de Saúde do Norte:
 
-Francisco Gaspar da Veiga e Silva Gonçalves, assistente graduado de clínica geral do Centro de Saúde do Professor Arnaldo Sampaio, Guimarães - autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal, com início em 1 de Setembro de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
+[nome], assistente graduado de clínica geral do Centro de Saúde do Professor Arnaldo Sampaio, Guimarães - autorizada a passagem ao regime de dedicação exclusiva de quarenta e duas horas de trabalho semanal, com início em 1 de Setembro de 2005. (Não carece de fiscalização prévia. Não são devidos emolumentos.)
 
 10 de Outubro de 2005. - O Coordenador, José Agostinho Dias de Castro e Freitas.

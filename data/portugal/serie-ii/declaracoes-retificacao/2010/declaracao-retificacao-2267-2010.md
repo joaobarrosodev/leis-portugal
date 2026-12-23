@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2267/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 211, de 29 de Outubro de 2010, o aviso n.º 21 928/2010, rectifica-se que onde se lê «Rita Sofia Martins Lindeza [...] Nível remuneratório actual 2» deve ler-se «Nível remuneratório actual 7».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 211, de 29 de Outubro de 2010, o aviso n.º 21 928/2010, rectifica-se que onde se lê «[nome] [...] Nível remuneratório actual 2» deve ler-se «Nível remuneratório actual 7».
 
 2 de Novembro de 2010. - O Director, José César Lindeza Miranda.
 

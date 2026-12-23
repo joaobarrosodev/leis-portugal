@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,16 +95,16 @@ Assim, onde se lê:
 | Nome | Situação a 1 de janeiro de 2025 | Situação a 1 de abril de 2025 |  |  |
 | --- | --- | --- | --- | --- |
 | Carreira/Categoria | Posição Remuneratória e Nível remuneratório da TRU | Carreira/Categoria | Posição Remuneratória e Nível remuneratório da TRU |  |
-| Carlos Manuel dos Reis Alves Pereira | TS | Posição 8 - Nível 46 | TSECTAPP | Posição 8 - Nível 47 |
-| Sara Alexandra Carvalho Serrano Sara Cristina Silva Rocha Dos Santos Coelho | TS | Posição 3 - Nível 26 | TSECTAPP | Posição 3 - Nível 27 |
+| [nome] | TS | Posição 8 - Nível 46 | TSECTAPP | Posição 8 - Nível 47 |
+| [nome] | TS | Posição 3 - Nível 26 | TSECTAPP | Posição 3 - Nível 27 |
 
 deve ler-se:
 
 | Nome | Situação a 1 de janeiro de 2025 | Situação a 1 de abril de 2025 |  |  |
 | --- | --- | --- | --- | --- |
 | Carreira/Categoria | Posição Remuneratória e Nível remuneratório da TRU | Carreira/Categoria | Posição Remuneratória e Nível remuneratório da TRU |  |
-| Carlos Manuel dos Reis Alves Pereira | TS | Posição 7-A - Nível 43 | TSECTAPP | Posição 8 - Nível 47 |
-| Sara Cristina Silva Rocha dos Santos Coelho | TS | Posição 3 - Nível 26 | TSECTAPP | Posição 3 - Nível 27 |
+| [nome] | TS | Posição 7-A - Nível 43 | TSECTAPP | Posição 8 - Nível 47 |
+| [nome] | TS | Posição 3 - Nível 26 | TSECTAPP | Posição 3 - Nível 27 |
 
 18 de agosto de 2025. - A Presidente do Conselho Diretivo, Luísa Neto.
 

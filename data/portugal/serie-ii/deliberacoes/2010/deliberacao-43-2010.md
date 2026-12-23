@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,33 +98,33 @@ Empreitada: "Ampliação do Jardim de Infância do Olival Basto"
 
 Transcreve-se a deliberação da Câmara Municipal de Odivelas que consta da minuta da Acta da 3.ª Reunião Ordinária:
 
-"Deliberado, por unanimidade, de acordo com o proposto na informação n.º interno/2009/14820, de 09-11-26, com despacho do Senhor Vereador Hugo Martins e da Senhora Presidente, aprovar o seguinte:
+"Deliberado, por unanimidade, de acordo com o proposto na informação n.º interno/2009/14820, de 09-11-26, com despacho do Senhor [nome] Presidente, aprovar o seguinte:
 
 1 - O Projecto de Execução da obra mencionada em epígrafe;
 
-2 - O convite às empresas GRAVINER, Projectos e Construções, Lda.; Alves Ribeiro, SA e Construtora Abrantina, SA;
+2 - O convite às empresas GRAVINER, Projectos e Construções, Lda.; [nome], [nome], SA;
 
 3 - A constituição do Júri:
 
-Engenheiro Luis Jorge, Director de Departamento - Presidente;
+Engenheiro [nome], Director de Departamento - Presidente;
 
-Engenheiro António Lopes, Chefe Divisão, que substituirá o Presidente nas suas faltas ou impedimentos;
+Engenheiro [nome], Chefe Divisão, que substituirá o Presidente nas suas faltas ou impedimentos;
 
-Arq. Orlando Silva, Chefe Divisão;
+Arq. [nome], Chefe Divisão;
 
-Dr.ª Rosa Patrão, Técnica Superior;
+Dr.ª [nome], Técnica Superior;
 
-Dr.ª Andreia Mendes, Técnica Superior;
+Dr.ª [nome], Técnica Superior;
 
-Engenheiro Vitor Almeida, Técnico Superior;
+Engenheiro [nome], Técnico Superior;
 
-Teresa Alves, Assistente Técnica;
+[nome], Assistente Técnica;
 
-Engenheira Sofia Magalhães, Técnica Superior, como membro suplente;
+Engenheira [nome], Técnica Superior, como membro suplente;
 
-Arq.ª Sónia Baiona, Técnica Superior, como membro suplente;
+Arq.ª [nome], Técnica Superior, como membro suplente;
 
-Vanda Valério, Assistente Técnica, como membro suplente;
+[nome], Assistente Técnica, como membro suplente;
 
 - A delegação no júri da competência para responder a reclamações ou dúvidas sobre as peças patenteadas no concurso e pronunciar-se sobre os erros e omissões identificados pelos interessados."
 

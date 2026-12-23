@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Assim, ao abrigo do poder regulamentar que decorre da autonomia administrativa q
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece as regras para atribuição de apoio financeiro pelo Instituto de Tecnologia Química e Biológica António Xavier da Universidade Nova de Lisboa (ITQB NOVA) na forma de apoios financeiros enquadrados no projeto +AGRODIGITECH@SUL, do Plano de Recuperação e Resiliência (PRR) no âmbito das medidas do Programa “Impulso mais Digital - Reforma e Modernização das Ciências Agrárias”.
+O presente Regulamento estabelece as regras para atribuição de apoio financeiro pelo Instituto de Tecnologia Química e Biológica [nome] (ITQB NOVA) na forma de apoios financeiros enquadrados no projeto +AGRODIGITECH@SUL, do Plano de Recuperação e Resiliência (PRR) no âmbito das medidas do Programa “Impulso mais Digital - Reforma e Modernização das Ciências Agrárias”.
 
 ###### Artigo 2.º — Âmbito
 

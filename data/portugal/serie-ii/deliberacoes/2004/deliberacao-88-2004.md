@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 88/2004. - Por deliberação do conselho de administração de 5 de Novembro de 2003, foi prorrogado, por mais seis meses, a partir das datas indicadas, o regime de horário acrescido concedido ao pessoal de enfermagem abaixo referido:
 
-Maria Manuela Rodrigues Mendes, enfermeira graduada - 11 de Janeiro de 2004.
+[nome], enfermeira graduada - 11 de Janeiro de 2004.
 
-Mónica Alexandra Almeida Rodrigues e Paulo Jorge Silva Freitas, enfermeiros graduados - 12 de Janeiro de 2004.
+[nome], enfermeiros graduados - 12 de Janeiro de 2004.
 
-Sílvia Alexandra Barbosa Teixeira, enfermeira - 12 de Janeiro de 2004.
+[nome], enfermeira - 12 de Janeiro de 2004.
 
-Paula Isabel Carvalho Queirós, enfermeira graduada - 13 de Janeiro de 2004.
+[nome], enfermeira graduada - 13 de Janeiro de 2004.
 
-Henriqueta Isabel Ribeiro Pinto Santos, enfermeira graduada - 18 de Janeiro de 2004.
+[nome], enfermeira graduada - 18 de Janeiro de 2004.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

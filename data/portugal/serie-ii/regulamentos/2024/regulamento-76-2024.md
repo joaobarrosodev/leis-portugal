@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -446,7 +448,7 @@ O subsídio é atribuído por um período de 12 (doze) meses.
 
 1 - O apoio será pago ao beneficiário mensalmente, entre o dia 17 e o dia 30 de cada mês, por transferência bancária.
 
-2 - Para efeitos do pagamento do apoio, deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit, EM., por carta ou por via eletrónica para o e-mail rade@bragahabit.pt, cópia do comprovativo do pagamento à entidade bancária da última prestação vencida.
+2 - Para efeitos do pagamento do apoio, deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit, EM., por carta ou por via eletrónica para o e-mail [número], cópia do comprovativo do pagamento à entidade bancária da última prestação vencida.
 
 ###### Artigo 12.º — Exclusão
 

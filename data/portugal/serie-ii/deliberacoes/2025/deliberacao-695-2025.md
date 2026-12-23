@@ -4,7 +4,7 @@ id: pt:dre:918999169:por
 title: Deliberação n.º 695/2025
 short_title: null
 summary: Subdelegação de poderes na diretora do Departamento de Administração Geral do Instituto de Gestão Financeira da Educação,
-  I. P. (IGeFE, I. P.), Maria Catarina Lopes Alves Mendes.
+  I. P. (IGeFE, I. P.), [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 695/2025
 
-No uso da faculdade conferida pelo n.º 3 do artigo 5.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, que aprova a orgânica do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), na redação que lhe foi conferida pelo [Decreto-Lei n.º 38/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), de 30 de maio, e em obediência ao regime estabelecido nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Diretivo do IGeFE, I. P., reunido a 15 de maio de 2025, deliberou subdelegar na Diretora de Departamento de Administração Geral do IGeFE, I. P., Maria Catarina Lopes Alves Mendes, relativamente aos pedidos apresentados pelos agrupamentos de escolas/escolas não agrupadas da rede pública de ensino não superior, o exercício da competência elencada na alínea b) do n.º 3 da delegação de poderes do Senhor Ministro da Educação, Ciência e Inovação no Conselho Diretivo do IGeFE, I. P., constante do Despacho n.º 3606/2025, publicado em DR, 2.ª série, n.º 57, de 21.03.2025. Do poder ora subdelegado deverá ser feito reporte mensal ao subdelegante mediante listagem informativa dos atos praticados ao abrigo do referido poder.
+No uso da faculdade conferida pelo n.º 3 do artigo 5.º do [Decreto-Lei n.º 96/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949), de 29 de maio, que aprova a orgânica do Instituto de Gestão Financeira da Educação, I. P. (IGeFE, I. P.), na redação que lhe foi conferida pelo [Decreto-Lei n.º 38/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), de 30 de maio, e em obediência ao regime estabelecido nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho Diretivo do IGeFE, I. P., reunido a 15 de maio de 2025, deliberou subdelegar na Diretora de Departamento de Administração Geral do IGeFE, I. P., [nome], relativamente aos pedidos apresentados pelos agrupamentos de escolas/escolas não agrupadas da rede pública de ensino não superior, o exercício da competência elencada na alínea b) do n.º 3 da delegação de poderes do Senhor Ministro da Educação, Ciência e Inovação no Conselho Diretivo do IGeFE, I. P., constante do Despacho n.º 3606/2025, publicado em DR, 2.ª série, n.º 57, de 21.03.2025. Do poder ora subdelegado deverá ser feito reporte mensal ao subdelegante mediante listagem informativa dos atos praticados ao abrigo do referido poder.
 
 16 de maio de 2025. - A Presidente do Conselho Diretivo, Fernanda Maria Duarte Nogueira.
 

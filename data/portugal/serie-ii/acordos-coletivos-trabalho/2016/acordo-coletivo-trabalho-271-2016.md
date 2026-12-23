@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,9 +126,9 @@ Dr. Basílio Horta, na qualidade de Presidente da Câmara Municipal de Sintra;
 
 Pelo Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas (STFPSSRA):
 
-Sr.ª Luísa Catarina Corado Simão, na qualidade de membro da Direção;
+Sr.ª [nome], na qualidade de membro da Direção;
 
-Sr. João Manuel Brito Santos, na qualidade de membro da Direção.
+Sr. [nome], na qualidade de membro da Direção.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -590,9 +592,9 @@ Pela Associação Sindical:
 
 Pelo Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas (STFPSSRA)
 
-Luísa Catarina Corado Simão, na qualidade de membro da Direção
+[nome], na qualidade de membro da Direção
 
-João Manuel Brito Santos, na qualidade de membro da Direção
+[nome], na qualidade de membro da Direção
 
 Depositado em 24 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 120/2016, a fls. 20 do Livro n.º 2.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,6 +115,6 @@ Delegação de competências no chefe de divisão de Recursos Humanos e Administ
 
 [...]
 
-Direcção de Serviços Administrativos e Financeiros, 27 de Janeiro de 2009, a Directora de Serviços Administrativos e Financeiros, Ana Maria Jordão Macedo."
+Direcção de Serviços Administrativos e Financeiros, 27 de Janeiro de 2009, a Directora de Serviços Administrativos e Financeiros, [nome]."
 
 27 de Janeiro de 2009. - A Secretária-Geral, Adelina Sá Carvalho.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Nota Justificativa
 
 Pertencem aos municípios atribuições nos domínios do desenvolvimento local em matéria de património cultural e de turismo, nos termos do disposto nas e) e n) do n.º 1 do artigo 13.º, nas als. e) e f) do n.º 1 do artigo 28.º e nas als. b) e g) do n.º 1 do artigo 20.º, todas da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562), de 14 de Setembro, assistindo aos seus órgãos executivos competências em matéria de divulgação do património natural, cultural e urbanístico do município, bem como a realização de eventos relacionados com actividades de interesse municipal de natureza económica, social, cultural, recreativa e outra, como estatuem as als. l) e m) do n.º 2 e a alínea b) do n.º 4 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção das Leis n.os [5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro e [67/2007](https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004), de 31 de Dezembro, da lei das Autarquias Locais (doravante designada LAL).
 
-O Centro Histórico da Cidade da Guarda integra um conjunto de construções que, em virtude da sua arquitectura, unidade e integração na paisagem urbana da cidade, enriquece o património cultural do Município da Guarda; Integram este conjunto diversos monumentos arquitectónicos como a Sé Catedral da Guarda, as Portas e Muralhas da Cidade, a Igreja de São Vicente, a Torre de Menagem, a Judiaria e o Solar de Alarcão, entre outros monumentos de interesse público. Além dos edificados no Centro Histórico outros monumentos existem na Cidade - de que são exemplo a Alameda de Santo André, os antigos Seminário e Paço Episcopal, a Igreja da Misericórdia ou a Capela do Mileu - e no Concelho, que também detém um rico património natural.
+O Centro Histórico da Cidade da Guarda integra um conjunto de construções que, em virtude da sua arquitectura, unidade e integração na paisagem urbana da cidade, enriquece o património cultural do Município da Guarda; Integram este conjunto diversos monumentos arquitectónicos como a Sé Catedral da Guarda, as Portas e Muralhas da Cidade, a Igreja de São Vicente, a Torre de Menagem, a Judiaria e o Solar de Alarcão, entre outros monumentos de interesse público. Além dos edificados no Centro Histórico outros monumentos existem na Cidade - de que são exemplo a Alameda de Santo André, os antigos Seminário e [nome], a Igreja da Misericórdia ou a Capela do Mileu - e no Concelho, que também detém um rico património natural.
 
 Este património além de constituir um testemunho material com valor histórico relevante para a identidade da cidade da Guarda, é composto por bens culturais de fruição pública de manifesto interesse para o turismo.
 
@@ -180,7 +182,7 @@ O incumprimento reiterado do disposto no n.º 4 do artigo 6.º, por qualquer int
 
 ###### Artigo 9.º — Normas Transitórias
 
-Até que ocorra a publicação prevista no n.º 2 do artigo 6.º do presente Regulamento os visitantes podem enviar os requerimentos de agendamento para os seguintes contactos: turismo@mun-guarda.pt, torre.menagem@mun-guarda.pt, Turismo da Guarda, Praça Luís de Camões, n.º 21, 6300-725 Guarda; podendo ser solicitadas informações telefónicas em +351 271 205 530 ou +351 271 224 372.
+Até que ocorra a publicação prevista no n.º 2 do artigo 6.º do presente Regulamento os visitantes podem enviar os requerimentos de agendamento para os seguintes contactos: turismo@mun-guarda.pt, [número], Turismo da Guarda, Praça Luís de Camões, n.º 21, 6300-725 Guarda; podendo ser solicitadas informações telefónicas em +351 271 205 530 ou +351 271 224 372.
 
 ###### Artigo 10.º — Vigência
 

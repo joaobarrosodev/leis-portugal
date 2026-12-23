@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 352/2001 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 29 de Dezembro de 2000:
 
-Maria de Lurdes Pimenta Ferreira da Mota e Felisbina Maria Pereira Rodrigues, enfermeiras graduadas - cessam o regime de acumulação de funções que vinham exercendo na unidade de Vila do Conde a partir de 1 de Janeiro de 2001.
+[nome], enfermeiras graduadas - cessam o regime de acumulação de funções que vinham exercendo na unidade de Vila do Conde a partir de 1 de Janeiro de 2001.
 
 17 de Janeiro de 2001. - O Administrador-Delegado, Barcelos Monteiro.

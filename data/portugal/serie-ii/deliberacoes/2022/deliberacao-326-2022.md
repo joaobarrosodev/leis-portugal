@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:180473848:por
 title: Deliberação n.º 326/2022
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Sara dos Santos Magalhães no cargo de diretora do Departamento
-  de Gestão e Administração Geral
+summary: Designação, em regime de substituição, da licenciada [nome] no cargo de diretora do Departamento de Gestão e Administração
+  Geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Com a vacatura do cargo de Diretor do Departamento de Gestão e Administração 
 
 Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 31 de janeiro de 2022, deliberou:
 
-1 - Designar, em regime de substituição, a licenciada Sara dos Santos Magalhães, no cargo de diretora do Departamento de Gestão e Administração Geral da Administração Central do Sistema de Saúde, I. P., possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Designar, em regime de substituição, a licenciada [nome], no cargo de diretora do Departamento de Gestão e Administração Geral da Administração Central do Sistema de Saúde, I. P., possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente designação produz efeitos a partir de 1 de fevereiro de 2022.
 
@@ -113,26 +115,6 @@ Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 31 de janeiro de 2
 
 ## ANEXO — Nota Curricular
 
-Dados Biográficos:
-
-Nome: Sara dos Santos Magalhães
-
-Nacionalidade: Portuguesa
-
-Habilitações académicas:
-
-Licenciada em Direito pela Universidade Católica Portuguesa, Pós-Graduada em Administração Pública, especialização em Gestão Pública, pela Universidade do Minho, MBA Executivo da Porto Business School.
-
-Experiência Profissional:
-
-Iniciou a sua atividade profissional como Jurista no Serviço Sub-Regional do Porto/ Penafiel, do Centro Regional de Segurança Social do Norte. Posteriormente foi Coordenadora do Setor de Formação Financiada do Instituto de Soldadura e Qualidade, Delegação Norte.
-
-Em 2002 ingressou no Ministério da Saúde como Técnica Superior da Divisão de Recursos Humanos da Administração Regional de Saúde do Norte.
-
-Em 2007 foi nomeada Chefe da Divisão Municipal Social (posteriormente designada Divisão Municipal de Segurança e Saúde no Trabalho), da Direção Municipal de Recursos Humanos da Câmara Municipal do Porto, sendo responsável, no âmbito da gestão e desenvolvimento dos recursos humanos, pela promoção da comunicação interna, promoção de parcerias que contemplam benefícios e regalias para os trabalhadores, por controlar e avaliar periodicamente os índices de absentismo, gerir os serviços de segurança, higiene e saúde no trabalho, assegurar as verificações médicas e juntas médicas por motivo de doença, organizar os processos de acidentes de trabalho, gerir a área de intervenção social, promover e implementar projetos de desenvolvimento de recursos humanos e intervenção socioprofissional tendo em vista melhorar a qualidade de vida no trabalho, articular com IEFP estágios, programas de integração de desempregados e de reinserção, gerir os refeitórios e bares, gerir o jardim-de-infância e ATL da autarquia, articular com as organizações representativas dos trabalhadores os processos na área dos recursos humanos.
-
-Em 2012 foi nomeada Chefe de Divisão de Gestão da Qualidade da Câmara Municipal do Porto, com responsabilidades no desenvolvimento de um painel de indicadores de suporte à decisão, avaliação de performance e de avaliação do grau de satisfação das partes interessadas, monitorização e acompanhamento do projeto de reclamações do município, proposta e implementação da estratégia de melhoria continua dos serviços, numa lógica orientada para o cliente interno e externo e coordenação do sistema de gestão integrada do Município (ISO 9001 e NP 4427).
-
-Desde 1 de janeiro de 2015, exerce funções de Chefe de Divisão Administrativa da Junta de Freguesia de Alvalade, com responsabilidades de direção do Gabinete Jurídico (coordenação dos processos de contratação pública), do Serviço de Recursos Humanos (destaque para a criação e implementação de instrumentos de gestão, recrutamento dos trabalhadores, implementação do SIADAP, negociação de Acordos Coletivos de Trabalho, definição e implementação de plano de formação, criação de ferramentas de gestão e desenvolvimentos dos recursos humanos), do Serviço de Sistemas de Informação (destaque para o desenvolvimento e implementação de um ERP e CRM, criação de um balcão virtual e desmaterialização processual) e da Subunidade Orgânica Serviços Gerais (criação e gestão de dois espaços cidadão e qualificação do atendimento presencial, telefónico e on-line prestado pela autarquia).
+[…]
 
 315093024

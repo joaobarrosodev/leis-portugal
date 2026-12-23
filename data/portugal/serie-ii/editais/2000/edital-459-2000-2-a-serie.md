@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 459/2000 (2.ª série)
 
-Edital n.º 459/2000 (2.ª série). - José Eduardo Lopes Nunes, professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, faz saber que:
+Edital n.º 459/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico do Cávado e do Ave, faz saber que:
 
 1 - Nos termos do disposto nos artigos 15.º e 16.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e demais disposições legais em vigor, encontra-se aberto concurso documental, pelo prazo de 30 dias consecutivos a partir da data da publicação do presente edital no Diário da República, para efeitos de recrutamento de assistentes do 1.º triénio para a Escola Superior de Gestão deste Instituto para as seguintes áreas científicas:
 

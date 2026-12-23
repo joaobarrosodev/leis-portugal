@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611660:por
 title: Portaria n.º 634/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional ao licenciado Carlos António Rico da Costa Neves
+summary: Concessão da medalha da defesa nacional ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Portaria n.º 634/2011
 
-Ao cessar as funções de Chefe do Gabinete do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, é de louvar a acção do licenciado Carlos António Rico da Costa Neves pela lealdade, competência e profissionalismo com que exerceu este cargo.
+Ao cessar as funções de Chefe do Gabinete do Secretário de Estado da Defesa Nacional e dos Assuntos do Mar, é de louvar a acção do licenciado [nome] pela lealdade, competência e profissionalismo com que exerceu este cargo.
 
-O seu desempenho e conhecimento dos dossiers, a par de uma versatilidade assinalável, foi crucial para o trabalho nele desenvolvido e para o pleno cumprimento das minhas próprias funções. Com uma grande experiência e sentido de serviço ao Estado, os seus conhecimentos diplomáticos revelaram-se sempre de uma profunda utilidade em matéria de contactos internacionais a que o exercício destas funções obriga, incluindo, em 2009 e 2010, a promoção da candidatura de Portugal ao Conselho de Segurança das Nações Unidas. Foi ainda um excelente coordenador da equipa que trabalhou no meu Gabinete. Por estas razões, o licenciado Carlos Costa Neves é altamente credor deste louvor público.
+O seu desempenho e conhecimento dos dossiers, a par de uma versatilidade assinalável, foi crucial para o trabalho nele desenvolvido e para o pleno cumprimento das minhas próprias funções. Com uma grande experiência e sentido de serviço ao Estado, os seus conhecimentos diplomáticos revelaram-se sempre de uma profunda utilidade em matéria de contactos internacionais a que o exercício destas funções obriga, incluindo, em 2009 e 2010, a promoção da candidatura de Portugal ao Conselho de Segurança das Nações Unidas. Foi ainda um excelente coordenador da equipa que trabalhou no meu Gabinete. Por estas razões, o licenciado [nome] é altamente credor deste louvor público.
 
-Atento quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como o licenciado Carlos António Rico da Costa Neves desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como o licenciado [nome] desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao licenciado Carlos António Rico da Costa Neves.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto nos artigos 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional de 1.ª classe ao licenciado [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

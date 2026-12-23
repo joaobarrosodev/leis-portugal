@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220216456:por
 title: Portaria n.º 458/2023
 short_title: null
-summary: Nomeação do 22598, Capitão-de-Fragata José Manuel Marques Coelho, para o cargo de Capitão do Porto de Cascais
+summary: Nomeação do [número], Capitão-de-Fragata [nome], para o cargo de Capitão do Porto de Cascais
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear o 22598 Capitão-de-fragata José Manuel Marques Coelho para o cargo de Capitão do Porto de Cascais, com efeitos à data de tomada da posse, em substituição do 850790 Capitão-de-fragata Paulo Sérgio Gomes Agostinho, que fica exonerado do referido cargo naquela data.
+Ao abrigo do disposto no n.º 4, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-de-fragata [nome] para o cargo de Capitão do Porto de Cascais, com efeitos à data de tomada da posse, em substituição do [número] Capitão-de-fragata [nome], que fica exonerado do referido cargo naquela data.
 
 27-07-2023. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

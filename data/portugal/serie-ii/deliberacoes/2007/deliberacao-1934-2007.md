@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 31 de Julho de 2007:
 
-Foi José Miguel Bento Dias Ferreira, chefe de serviço de imagiologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizado a acumular funções privadas na Clínica de Imagiologia da Lapa, na ECOMÉDICA, no Centro Médicos de Diagnóstico, no Gabinete Radiológico do Centro e na Diagnosticum - Clínica de Diagnóstico da Figueira da Foz, Lda.
+Foi [nome], chefe de serviço de imagiologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizado a acumular funções privadas na Clínica de Imagiologia da Lapa, na ECOMÉDICA, no Centro Médicos de Diagnóstico, no Gabinete Radiológico do Centro e na Diagnosticum - Clínica de Diagnóstico da Figueira da Foz, Lda.
 
-Foi Maria Eugénia Marques Correia Moreira, assistente graduada de oftalmologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizada a acumular funções privadas no SAMS Centro, no Centro Médico e Enfermagem da Figueira da Foz e no Centro Médico Fernão Mendes Pinto de Montemor-o-Velho.
+Foi [nome], assistente graduada de oftalmologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizada a acumular funções privadas no SAMS Centro, no Centro Médico e Enfermagem da Figueira da Foz e no Centro Médico [nome]-o-Velho.
 
-Foi Emília Maria Rodrigues Cardoso, assistente de oftalmologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizada a acumular funções privadas na Clínica Leite e Leite, Lda., e na PENAMÉDICA.
+Foi [nome], assistente de oftalmologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizada a acumular funções privadas na Clínica Leite e Leite, Lda., e na PENAMÉDICA.
 
-Foi Maria da Conceição Jacinto Martins, médica anestesiologista em regime de contrato individual de trabalho sem termo neste Hospital, autorizada a acumular funções privadas no Centro Hospitalar São Francisco.
+Foi [nome], médica anestesiologista em regime de contrato individual de trabalho sem termo neste Hospital, autorizada a acumular funções privadas no Centro Hospitalar São Francisco.
 
-Foi Maria Helena Abreu Santos Serra, assistente graduada de obstetrícia/ginecologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizada a acumular funções na Diagnosticum - Clínica de Diagnóstico da Figueira da Foz, Lda., e no Consultório Polivalente de São Julião.
+Foi [nome], assistente graduada de obstetrícia/ginecologia do quadro de pessoal do Hospital Distrital da Figueira da Foz, E. P. E., autorizada a acumular funções na Diagnosticum - Clínica de Diagnóstico da Figueira da Foz, Lda., e no Consultório Polivalente de São Julião.
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

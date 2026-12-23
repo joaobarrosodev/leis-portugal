@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,16 +90,16 @@ Ratificados os contratos de trabalho a termo certo, pelo período de três meses
 
 Centro de Saúde do Bonfim:
 
-Sílvia Maria Pereira Mesquita Pereira - com início em 28 de Abril de 2003.
+[nome] - com início em 28 de Abril de 2003.
 
 Centro de Saúde de Foz do Douro:
 
-Sónia Maria Monteiro Correia Reis - com início em 19 de Maio de 2003.
+[nome] - com início em 19 de Maio de 2003.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Carla Sofia Gonçalves Delgado - com início em 27 de Maio de 2003.
+[nome] - com início em 27 de Maio de 2003.
 
-Vera Lúcia Sá Lopes - com início em 15 de Abril de 2003.
+[nome] - com início em 15 de Abril de 2003.
 
 24 de Novembro de 2003. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

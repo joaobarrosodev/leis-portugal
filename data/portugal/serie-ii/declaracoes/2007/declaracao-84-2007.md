@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 84/2007
 
-Por despacho do reitor de 5 de Março de 2007 e nos termos dos artigos 133.º, n.os 1 e 2, alínea f), e 134.º, n.º 2, do Código do Procedimento Administrativo, foi declarada a nulidade do despacho de 7 de Dezembro de 2004 do administrador dos Serviços de Acção Social, praticado ao abrigo da delegação de poderes que renovou a comissão de serviços como chefe de divisão do técnico superior de 2.ª classe Dr. Fernando Manuel da Silva Parente.
+Por despacho do reitor de 5 de Março de 2007 e nos termos dos artigos 133.º, n.os 1 e 2, alínea f), e 134.º, n.º 2, do Código do Procedimento Administrativo, foi declarada a nulidade do despacho de 7 de Dezembro de 2004 do administrador dos Serviços de Acção Social, praticado ao abrigo da delegação de poderes que renovou a comissão de serviços como chefe de divisão do técnico superior de 2.ª classe Dr. [nome].
 
 5 de Março de 2007. - O Director de Serviços, Luís Carlos Ferreira Fernandes.

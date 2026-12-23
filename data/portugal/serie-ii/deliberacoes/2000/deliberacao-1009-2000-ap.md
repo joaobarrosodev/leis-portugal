@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1009/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 18 de Maio de 2000:
 
-Nomeada, precedendo concurso, com efeitos a partir do dia 12 de Junho de 2000, para a categoria de enfermeira especialista, escalão 1, índice 143, em enfermagem de saúde infantil e pediátrica do quadro de pessoal deste Hospital, a enfermeira classificada em 12.º lugar, Fernanda da Conceição Nascimento Cortinhas Santos, em substituição da candidata classificada em 11.º lugar, Maria da Conceição Monteiro Martins Logrado, que declarou desistir da sua nomeação. Esta nomeação é feita nos termos do n.º 3 do artigo 11.º e da alínea b) do artigo 12.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, alterado pelo [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Outubro.
+Nomeada, precedendo concurso, com efeitos a partir do dia 12 de Junho de 2000, para a categoria de enfermeira especialista, escalão 1, índice 143, em enfermagem de saúde infantil e pediátrica do quadro de pessoal deste Hospital, a enfermeira classificada em 12.º lugar, [nome], em substituição da candidata classificada em 11.º lugar, [nome], que declarou desistir da sua nomeação. Esta nomeação é feita nos termos do n.º 3 do artigo 11.º e da alínea b) do artigo 12.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, alterado pelo [Decreto-Lei n.º 411/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1999-667135), de 15 de Outubro.
 
 26 de Maio de 2000. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

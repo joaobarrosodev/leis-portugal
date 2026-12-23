@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,18 +96,18 @@ validation:
 
 # Deliberação n.º 1363/2004
 
-Deliberação n.º 1363/2004. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) recebeu da firma UCB Pharma (Produtos Farmacêuticos), Lda., a comunicação de que foi detectada uma embalagem da vacina MMR II, lote HU78540, com a validade de 5 de Dezembro de 2005, contendo no seu interior um frasco com a vacina liofilizada correspondente ao lote HU59250, com a validade de 27 de Agosto de 2004;
+Deliberação n.º 1363/2004. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) recebeu da firma [nome] (Produtos Farmacêuticos), Lda., a comunicação de que foi detectada uma embalagem da vacina MMR II, lote HU78540, com a validade de 5 de Dezembro de 2005, contendo no seu interior um frasco com a vacina liofilizada correspondente ao lote HU59250, com a validade de 27 de Agosto de 2004;
 
 Considerando que em Portugal foi distribuído o lote HU78540, com a validade de 5 de Dezembro de 2005;
 
 Considerando que o detentor de autorização de introdução no mercado (AIM) do medicamento MMR II em Portugal é a sociedade Aventis Pasteur MSD;
 
-Considerando que o responsável pela distribuição do medicamento MMR II em Portugal é a firma UCB Pharma (Produtos Farmacêuticos), Lda.;
+Considerando que o responsável pela distribuição do medicamento MMR II em Portugal é a firma [nome] (Produtos Farmacêuticos), Lda.;
 
-Considerando que a sociedade UCB Pharma (Produtos Farmacêuticos), Lda., confirmou ao INFARMED a intenção de proceder à recolha voluntária do lote HU78540, com a validade de 5 de Dezembro de 2005:
+Considerando que a sociedade [nome] (Produtos Farmacêuticos), Lda., confirmou ao INFARMED a intenção de proceder à recolha voluntária do lote HU78540, com a validade de 5 de Dezembro de 2005:
 
 Assim, por razões de precaução e zelo pela saúde pública, o conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 2, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, nos termos do artigo 15.º, n.º 1, alínea d), do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, alterado pelo [Decreto-Lei n.º 272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, delibera ordenar a retirada do mercado do lote HU78540, com a validade de 5 de Dezembro de 2005, do medicamento MMR II, cujo titular de AIM é a sociedade Aventis Pasteur MSD, bem como comunicar às entidades envolvidas no circuito de distribuição deste medicamento a suspensão da sua comercialização.
 
-A presente deliberação deve ser notificada à sociedade UCB Pharma (Produtos Farmacêuticos), Lda., bem como à sociedade Aventis Pasteur MSD.
+A presente deliberação deve ser notificada à sociedade [nome] (Produtos Farmacêuticos), Lda., bem como à sociedade Aventis Pasteur MSD.
 
 5 de Novembro de 2004. - O Conselho de Administração: Rui Santos Ivo, presidente - Alexandra Bordalo, vogal - Manuel Neves Dias, vogal.

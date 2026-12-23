@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Declaração n.º 207/2002 (2.ª série). - Para efeitos do disposto no [Decreto
 
 1 - A geometria do traçado do nó de Modivas, integrado no lanço do IC1 - Porto-Viana do Castelo, foi aprovada por despacho do Secretário de Estado das Obras Públicas em 23 de Maio de 2002.
 
-2 - A referida geometria de traçado estará patente para consulta, durante 30 dias, na Euroscut Norte - Sociedade Concessionária da SCUT Norte Litoral, S. A.
+2 - A referida geometria de traçado estará patente para consulta, durante 30 dias, na [nome] - Sociedade Concessionária da [nome], S. A.
 
 7 de Junho de 2002. - O Presidente do Conselho de Administração, Pedro Cunha Serra.

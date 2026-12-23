@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,43 +104,43 @@ Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 250,
 
 Unidades funcionais dos ACES:
 
-USF Alviela - Rua do Comendador José Gonçalves Pereira, 2000-493 Pernes.
+USF Alviela - Rua [morada]-493 Pernes.
 
-USF Almeida Garrett - Rua do Comendador Ladislau Teles Botas, 2005-259 São Domingos.
+USF Almeida Garrett - Rua [morada] São Domingos.
 
-USF Cartaxo Terra Viva - Rua do Progresso, 2, 2070-085 Cartaxo.
+USF Cartaxo Terra Viva - Rua [morada], [morada] Cartaxo.
 
-USF D. Sancho I - Rua do Moinho Grande, 2070-416 Pontével.
+USF D. Sancho I - Rua [morada] Pontével.
 
-USF Planalto - Avenida dos Combatentes da Grande Guerra, 9, 2005-361 Santarém.
+USF Planalto - Avenida [morada], [morada] Santarém.
 
-USF São Domingos - Rua do Comendador Ladislau Teles Botas, 2005-259 São Domingos.
+USF São Domingos - Rua [morada]-259 São Domingos.
 
-USF Salinas de Rio Maior - Casal Serôdio, 2040-349 Rio Maior.
+USF Salinas de Rio Maior - [nome], [morada] Rio Maior.
 
-UCSP Azambuja - Rua do Centro de Saúde, 3, 2050-271 Azambuja.
+UCSP Azambuja - Rua [morada], [morada] Azambuja.
 
-UCSP Cartaxo - Rua do Progresso, 2, 2070-085 Cartaxo.
+UCSP Cartaxo - Rua [morada], [morada] Cartaxo.
 
-UCSP Golegã - Rua de José Relvas, 99, 2150-200 Golegã.
+UCSP Golegã - Rua [morada], [morada] Golegã.
 
-UCSP Rio Maior - Casal Serôdio, 2040-349 Rio Maior.
+UCSP Rio Maior - [nome], [morada] Rio Maior.
 
-UCSP Santarém - Rua do Comendador Ladislau Teles Botas, 2005-259 São Domingos, Santarém.
+UCSP Santarém - Rua [morada]-259 São Domingos, Santarém.
 
-UCC Azambuja - Rua do Centro de Saúde, 3, 2050-271 Azambuja.
+UCC Azambuja - Rua [morada], [morada] Azambuja.
 
-UCC Cartaxo - Rua do Progresso, 2, 2070-085 Cartaxo.
+UCC Cartaxo - Rua [morada], [morada] Cartaxo.
 
-UCC Golegã/Saúde Lusitana - Rua Santarena, 2150-046 Azambuja.
+UCC Golegã/Saúde Lusitana - Rua [morada] Azambuja.
 
-UCC Rio Maior - Casal Serôdio, 2040-349 Rio Maior.
+UCC Rio Maior - [nome], [morada] Rio Maior.
 
-UCC Santarém - Rua do Comendador Ladislau Teles Botas, 2005-259 São Domingos, Santarém.
+UCC Santarém - Rua [morada]-259 São Domingos, Santarém.
 
-USP - Rua do Centro de Saúde, 3, 2050-271 Azambuja.
+USP - Rua [morada], [morada] Azambuja.
 
-URAP - Rua do Comendador Ladislau Teles Botas, 2005-259 São Domingos, Santarém.»
+URAP - Rua do Comendador Ladislau Teles Botas, [morada] São Domingos, Santarém.»
 
 21 de Janeiro de 2011. - O Presidente do Conselho Directivo, Rui de Portugal e Vasconcelos Fernandes.
 

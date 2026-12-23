@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 36/2005. - Por deliberação do conselho de administração deste Centro de 30 de Novembro de 2004:
 
-Maria Irene Rodrigues Caleiras Cardoso, técnica profissional de 1.ª classe, secretária de serviços de saúde, do quadro deste Centro - atribuído o acréscimo remuneratório previsto no n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, nos termos do n.º 3 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, alterado pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro, com efeitos a partir de 2 de Dezembro de 2004, pelo exercício de funções de secretária do conselho de administração.
+[nome], técnica profissional de 1.ª classe, secretária de serviços de saúde, do quadro deste Centro - atribuído o acréscimo remuneratório previsto no n.º 4 do artigo 11.º do [Decreto-Lei n.º 353-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-a-1989-291808), de 16 de Outubro, nos termos do n.º 3 do artigo 35.º do [Decreto-Lei n.º 248/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1985-183426), de 15 de Julho, alterado pelo artigo 6.º do [Decreto-Lei n.º 393/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1990-565270), de 11 de Dezembro, com efeitos a partir de 2 de Dezembro de 2004, pelo exercício de funções de secretária do conselho de administração.
 
 20 de Dezembro de 2004. - O Administrador, Carlos Santos.

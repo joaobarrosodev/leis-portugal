@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Deliberação n.º 649/2001
 
-Deliberação n.º 649/2001. - Por deliberação de 6 de Março de 2001 do administrador-delegado regional do Centro do ISSS e com a anuência do presidente do conselho de administração do Centro Hospitalar de Vila Nova de Gaia, foi autorizada a transferência da assistente administrativa Maria de Lurdes Quelho Branco Oliveira, com igual categoria, para este Centro Distrital, nos termos do n.º 2 do artigo 22.º e do n.º 1 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 649/2001. - Por deliberação de 6 de Março de 2001 do administrador-delegado regional do Centro do ISSS e com a anuência do presidente do conselho de administração do Centro Hospitalar de Vila Nova de Gaia, foi autorizada a transferência da assistente administrativa [nome], com igual categoria, para este Centro Distrital, nos termos do n.º 2 do artigo 22.º e do n.º 1 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 28 de Março de 2001. - O Director, Mário M. Guedes Teixeira Ruivo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 1953/2010
 
 Por impedimento do presidente do júri, informa-se que, por deliberação do conselho directivo de 23 de Agosto de 2010, foi autorizada a alteração do júri do procedimento concursal aberto pelo aviso n.º 15 856/2010, publicado no Diário da República, 2.ª série, n.º 153, de 9 de Agosto de 2010, passando a ser constituído de acordo com o seguinte:
 
-Presidente - Sílvia Maria Moura Nunes Rodrigues da Costa Fonseca, assistente técnica da Administração Regional de Saúde do Alentejo, I. P.
+Presidente - [nome], assistente técnica da Administração Regional de Saúde do Alentejo, I. P.
 
-1.º vogal efectivo - Ana Paula Valadas Antunes Abelha, assistente técnica da Administração Regional de Saúde do Alentejo, I. P., que substituirá o presidente nas suas faltas e impedimentos.
+1.º vogal efectivo - [nome], assistente técnica da Administração Regional de Saúde do Alentejo, I. P., que substituirá o presidente nas suas faltas e impedimentos.
 
-2.º vogal efectivo - Margarida Jacinta Arranja Piteira dos Santos, assistente técnica da Administração Regional de Saúde do Alentejo, I. P.
+2.º vogal efectivo - [nome], assistente técnica da Administração Regional de Saúde do Alentejo, I. P.
 
-1.º vogal suplente - Maria Luísa Lopes Mendes, coordenadora técnica da Administração Regional de Saúde do Alentejo, I. P.
+1.º vogal suplente - [nome], coordenadora técnica da Administração Regional de Saúde do Alentejo, I. P.
 
-2.º vogal suplente - Paulo Alexandre Leirão Caraça, assistente técnico da Administração Regional de Saúde do Alentejo, I. P.
+2.º vogal suplente - [nome], assistente técnico da Administração Regional de Saúde do Alentejo, I. P.
 
 16 de Setembro de 2010. - O Vogal do Conselho Directivo, José Fernando Correia Gomes Esteves.
 

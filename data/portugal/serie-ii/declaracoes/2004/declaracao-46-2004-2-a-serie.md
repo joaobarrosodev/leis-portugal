@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração n.º 46/2004 (2.ª série). - Declara-se que nos termos dos artigos 21.º e 22.º do despacho n.º 5957/2000 (2.ª série), de 24 de Fevereiro (Estatutos da Escola Superior de Comunicação Social), foi eleito o conselho directivo da Escola Superior de Comunicação Social, cujos resultados foram homologados em 6 de Fevereiro de 2004:
 
-Presidente - António José da Cruz Belo, professor-adjunto.
+Presidente - [nome], professor-adjunto.
 
-Vice-presidente - Maria Emília Fialho de Sousa, professora-coordenadora.
+Vice-presidente - [nome], professora-coordenadora.
 
-Vice-presidente - Adelino Baptista da Cruz, equiparado a professor-adjunto.
+Vice-presidente - [nome], equiparado a professor-adjunto.
 
-Representante do pessoal não docente - Victor Manuel Figueiredo Macieira, assessor principal.
+Representante do pessoal não docente - [nome], assessor principal.
 
-Representante do pessoal discente - Francisco José Luís Simões.
+Representante do pessoal discente - [nome].
 
 (Não carece de fiscalização prévia.)
 

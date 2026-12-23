@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,18 +102,18 @@ Quadro de Oficiais TOCART
 
 Tenente-coronel:
 
-MAJ TOCART ADCN 045139-J, José Francisco Pereira Carvalho, DGIE.
+MAJ TOCART ADCN [número], [nome], DGIE.
 
-MAJ TOCART ADCN 045058-J, André Martinho Marques, INAC.
+MAJ TOCART ADCN [número], [nome], INAC.
 
-MAJ TOCART ADCN 045107-L, João Manuel Marreiros Sintra, IASFA.
+MAJ TOCART ADCN [número], [nome], IASFA.
 
-MAJ TOCART Q 043599-G, Paulo Jorge Machado Dias Gonçalves, GCEMFA.
+MAJ TOCART Q [número], [nome], GCEMFA.
 
-Os primeiros três oficiaias mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCART 014303-A Jaime de Gouveia Miranda Xavier, verificada em 23OUT08.
+Os primeiros três oficiaias mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TOCART [número] [nome], verificada em 23OUT08.
 
 Contam a antiguidade e os efeitos administrativos desde 23OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-23 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+23 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

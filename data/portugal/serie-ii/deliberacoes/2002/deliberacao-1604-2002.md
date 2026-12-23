@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1604/2002
 
-Deliberação n.º 1604/2002. - Por deliberação do Conselho Superior do Ministério Público de 30 de Outubro de 2002, foi renovada, por mais três anos, com efeitos a partir de 30 de Outubro do corrente ano, a comissão de serviço que vem exercendo o magistrado licenciado João Dias Borges, procurador-geral distrital de Lisboa. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1604/2002. - Por deliberação do Conselho Superior do Ministério Público de 30 de Outubro de 2002, foi renovada, por mais três anos, com efeitos a partir de 30 de Outubro do corrente ano, a comissão de serviço que vem exercendo o magistrado licenciado [nome], procurador-geral distrital de Lisboa. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Novembro de 2002. - O Secretário, Jorge Albino Alves Costa.

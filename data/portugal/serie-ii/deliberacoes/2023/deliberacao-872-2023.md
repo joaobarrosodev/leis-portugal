@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Lista de classificação final
 | Nome do candidato | Classificação final |
 | --- | --- |
 |  |  |
-| Vânia Cristina Almeida Luís... | 18,14 Valores. |
-| Célia de Fátima de Oliveira Mestre... | 17,99 Valores. |
-| Martinha Rosa Varela Silveira... | 16,80 Valores. |
-| Maria Magdalena Ornelas Vieira... | 15,69 Valores. |
-| Maria Helena Brás Moreira... | 14,48 Valores. |
-| Ângela Alexandra de Oliveira Almeida Sousa... | 14,10 Valores. |
-| Margarida Maria Cintrão Marques... | 13,92 Valores. |
-| Noélia Natália Freitas Vieira... | 13,31 Valores. |
-| Ana Cecília Alpalhão Pires... | 11,81 Valores. |
+| [nome] | 18,14 Valores. |
+| [nome] | 17,99 Valores. |
+| [nome] | 16,80 Valores. |
+| [nome] | 15,69 Valores. |
+| [nome] | 14,48 Valores. |
+| [nome] | 14,10 Valores. |
+| [nome] | 13,92 Valores. |
+| [nome] | 13,31 Valores. |
+| [nome] | 11,81 Valores. |
 
 Referência B - Enfermagem de Saúde Infantil e Pediátrica (11 postos de trabalho)
 
@@ -113,18 +115,18 @@ Lista de classificação final
 | Nome do candidato | Classificação final |
 | --- | --- |
 |  |  |
-| Joana Andreia Costa Pinto Marques... | 16,16 Valores. |
-| Carla Isabel Florêncio Tomé... | 15,64 Valores. |
-| Patrícia Maria Piteira Santos Galvão... | 15,22 Valores. |
-| Marisa Alexandra Fernandes Inácio da Silva... | 15,05 Valores. |
-| Tânia Rute Correia Mendes... | 14,57 Valores. |
-| Joana Carolina Mendes Jardim Meirinho Moura... | 14,40 Valores. |
-| Mónica Isabel Pardal Lopes Barra... | 13,75 Valores |
-| Patrícia Margarida Batista Cotrim... | 13,45 Valores. |
-| Ana Margarida Sacramento Marques... | 13,31 Valores. |
-| Ana Sofia Alpalhão Pires... | 12,90 Valores. |
-| Sónia Isabel Amorim Serrafo (*)... | 12,73 Valores. |
-| Inês Martins Parreira (*)... | 12,73 Valores. |
+| [nome] | 16,16 Valores. |
+| [nome] | 15,64 Valores. |
+| [nome] | 15,22 Valores. |
+| [nome] | 15,05 Valores. |
+| [nome] | 14,57 Valores. |
+| [nome] | 14,40 Valores. |
+| [nome] | 13,75 Valores |
+| [nome] | 13,45 Valores. |
+| [nome] | 13,31 Valores. |
+| [nome] | 12,90 Valores. |
+| [nome] | 12,73 Valores. |
+| [nome] | 12,73 Valores. |
 
 (*) Ordenação final conforme critérios de desempate publicados na Portaria n.º 153/2020, de 23 de junho.
 
@@ -135,22 +137,22 @@ Lista de classificação final
 | Nome do candidato | Classificação final |
 | --- | --- |
 |  |  |
-| Márcio Manuel Figueiredo Lopes... | 17,16 Valores. |
-| João Pedro Martins dos Santos... | 16,98 Valores. |
-| Ana Patrícia Louro Marques... | 16,36 Valores. |
-| Inês Isabel Pereira dos Santos Prates... | 15,70 Valores. |
-| Célia Maria Gonçalves de Sousa... | 15,31 Valores. |
-| João Manuel Aguiar Antunes... | 15,11 Valores. |
-| Joana Antunes Castanheira... | 14,44 Valores. |
-| Ana Margarida Santos Delgado... | 14,39 Valores. |
-| Ana Isabel Carvalhais Santos... | 14,21 Valores. |
-| Inês Margarida Pereira Loureiro... | 13,98 Valores. |
-| Anabela Maria Cunha da Silva... | 13,96 Valores. |
-| Liliana de Jesus Marques Barbas... | 13,87 Valores. |
-| Barbara Rodrigues Saloio... | 13,74 Valores. |
-| Mara Lúcia Ferreira Nunes... | 13,07 Valores. |
-| Marta Lindo Miguel... | 11,87 Valores. |
-| Marta Tatiana Ribeiro Canais... | 11,47 Valores. |
+| [nome] | 17,16 Valores. |
+| [nome] | 16,98 Valores. |
+| [nome] | 16,36 Valores. |
+| [nome] | 15,70 Valores. |
+| [nome] | 15,31 Valores. |
+| [nome] | 15,11 Valores. |
+| [nome] | 14,44 Valores. |
+| [nome] | 14,39 Valores. |
+| [nome] | 14,21 Valores. |
+| [nome] | 13,98 Valores. |
+| [nome] | 13,96 Valores. |
+| [nome] | 13,87 Valores. |
+| [nome] | 13,74 Valores. |
+| [nome] | 13,07 Valores. |
+| [nome] | 11,87 Valores. |
+| [nome] | 11,47 Valores. |
 
 Referência D - Enfermagem Médico-Cirúrgica (20 postos de trabalho)
 
@@ -159,27 +161,27 @@ Lista de classificação final
 | Nome do candidato | Classificação final |
 | --- | --- |
 |  |  |
-| Joana Filipa Rodrigues da Silva Nunes... | 17,06 Valores. |
-| António Pedro dos Reis Nogueira... | 16,90 Valores. |
-| Marisa Carina Piscalho de Paula... | 16,67 Valores. |
-| Márcia Odete Freixieiro da Silva... | 16,55 Valores. |
-| Miguel Loureiro Neves... | 16,05 Valores. |
-| Ana Sofia Fernandes Marques... | 15,49 Valores. |
-| Ana Margarida Soares Almeida... | 15,23 Valores. |
-| Ana Rita Palmeiro Abreu... | 15,08 Valores. |
-| Ana Rita Pacheco Alves Pratas... | 15,02 Valores. |
-| Sara Vanessa Serrão Jacob... | 14,96 Valores |
-| Patrícia Isabel Pedro do Carmo... | 14,90 Valores. |
-| Elisabete Guerra Garcia... | 14,89 Valores. |
-| Ana Catarina Figueiredo da Silva... | 14,77 Valores. |
-| Márcia Maria das Neves Morte... | 14,41 Valores. |
-| Alda Isabel da Silva Catela... | 14,37 Valores. |
-| Marta Margarida Vicente Montez... | 14,29 Valores. |
-| Vera Sofia Pedrosa da Conceição Pedro... | 13,79 Valores. |
-| Carlos Eduardo dos Santos Lourenço... | 13,77 Valores. |
-| Catarina Isabel Rodrigues Madeira... | 13,64 Valores. |
-| Andreia Filipa Carreira Cordeiro... | 13,57 Valores. |
-| César Alexandre Martins Gomes... | 11,52 Valores. |
+| [nome] | 17,06 Valores. |
+| [nome] | 16,90 Valores. |
+| [nome] | 16,67 Valores. |
+| [nome] | 16,55 Valores. |
+| [nome] | 16,05 Valores. |
+| [nome] | 15,49 Valores. |
+| [nome] | 15,23 Valores. |
+| [nome] | 15,08 Valores. |
+| [nome] | 15,02 Valores. |
+| [nome] | 14,96 Valores |
+| [nome] | 14,90 Valores. |
+| [nome] | 14,89 Valores. |
+| [nome] | 14,77 Valores. |
+| [nome] | 14,41 Valores. |
+| [nome] | 14,37 Valores. |
+| [nome] | 14,29 Valores. |
+| [nome] | 13,79 Valores. |
+| [nome] | 13,77 Valores. |
+| [nome] | 13,64 Valores. |
+| [nome] | 13,57 Valores. |
+| [nome] | 11,52 Valores. |
 
 Referência E - Enfermagem de Saúde Materna e Obstetrícia (5 postos de trabalho)
 
@@ -188,14 +190,14 @@ Lista de classificação final
 | Nome do candidato | Classificação final |
 | --- | --- |
 |  |  |
-| Alexandra Mendes Godinho... | 16,08 Valores. |
-| Marlene Sofia Rodrigues Fernandes... | 15,71 Valores. |
-| Bruna Filipa Santos da Silveira... | 14,41 Valores. |
-| Bruna Filipa Lopes Santos... | 14,39 Valores. |
-| Joana da Silva Mendonça Pereira de Carvalho... | 14,04 Valores. |
-| Tatiana Isabel Nogueira Alexandre... | 13,69 Valores. |
-| Rita Catarina Agostinho Bonifácio Ramos... | 11,84 Valores. |
-| Susana Madeira Luís... | a) |
+| [nome] | 16,08 Valores. |
+| [nome] | 15,71 Valores. |
+| [nome] | 14,41 Valores. |
+| [nome] | 14,39 Valores. |
+| [nome] | 14,04 Valores. |
+| [nome] | 13,69 Valores. |
+| [nome] | 11,84 Valores. |
+| [nome] | a) |
 
 a) Não compareceu à Entrevista Profissional de Seleção.
 
@@ -206,11 +208,11 @@ Lista de classificação final
 | Nome do candidato | Classificação final |
 | --- | --- |
 |  |  |
-| Marco Ruben Martins Correia... | 17,17 Valores. |
-| Joana Filipa Carreira da Conceição... | 16,36 Valores. |
-| Rui Pedro Nunes Ramos... | 12,62 Valores. |
-| Amélia Maria Tomé Marques da Rosa... | 12,29 Valores. |
-| Vanessa Custódia dos Santos... | a) |
+| [nome] | 17,17 Valores. |
+| [nome] | 16,36 Valores. |
+| [nome] | 12,62 Valores. |
+| [nome] | 12,29 Valores. |
+| [nome] | a) |
 
 a) Desistência da candidata.
 

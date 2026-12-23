@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,11 +113,11 @@ Verificando-se a necessidade de entrada em funcionamento do Observatório do QCA
 
 Determino:
 
-1 - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e tendo em atenção o disposto na parte final do n.º 4 da [Resolução do Conselho de Ministros n.º 141/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/141-1998-220729), publicada no Diário da República, 2.ª série, n.º 207, de 8 de Setembro de 1998, dou por finda a missão de que foi encarregue por esta RCM e determino, a seu pedido, a cessação do exercício das funções de supervisora do QCA, pela licenciada Maria Eugénia Côrte-Real Beirão Magro Novais dos Reis.
+1 - Nos termos do n.º 2 do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e tendo em atenção o disposto na parte final do n.º 4 da [Resolução do Conselho de Ministros n.º 141/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/141-1998-220729), publicada no Diário da República, 2.ª série, n.º 207, de 8 de Setembro de 1998, dou por finda a missão de que foi encarregue por esta RCM e determino, a seu pedido, a cessação do exercício das funções de supervisora do QCA, pela licenciada [nome].
 
 2 - O fim da missão determinado pelo número anterior acarreta o fim do mandato do supervisor do QCA, para efeitos do disposto no n.º 1 do artigo 2.º da [Portaria n.º 541/99](https://diariodarepublica.pt/dr/detalhe/portaria/541-1999-352564), de 23 de Julho.
 
-3 - Pelo presente despacho é ainda exonerada, a seu pedido, a licenciada Maria Adelaide Fernandes Alves Ferreira, chefe de projecto do Secretariado de Apoio Técnico do Supervisor do QCA, nomeada pelo despacho n.º 8012/99, de 6 de Abril, publicado no Diário da República, 2.ª série, de 21 de Abril de 1999.
+3 - Pelo presente despacho é ainda exonerada, a seu pedido, a licenciada [nome], chefe de projecto do Secretariado de Apoio Técnico do Supervisor do QCA, nomeada pelo despacho n.º 8012/99, de 6 de Abril, publicado no Diário da República, 2.ª série, de 21 de Abril de 1999.
 
 4 - O presente despacho produz efeitos a partir de 31 de Dezembro de 2000.
 

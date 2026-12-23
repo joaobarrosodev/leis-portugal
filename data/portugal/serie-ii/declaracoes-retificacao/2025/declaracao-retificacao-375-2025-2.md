@@ -4,9 +4,8 @@ id: pt:dre:914888740:por
 title: Declaração de Retificação n.º 375/2025/2
 short_title: null
 summary: Retifica o Despacho n.º 3132/2025, de 11 de março, publicado no Diário da República, 2.ª série, n.º 49, de 11 de
-  março de 2025, que delega e subdelega nos subdiretores-gerais a competência para a prática de vários atos e designa Ana
-  Sofia Fernandes Figueiredo Martins para substituir o diretor do Centro de Planeamento e de Avaliação de Políticas Públicas,
-  nas suas faltas, ausências ou impedimentos.
+  março de 2025, que delega e subdelega nos subdiretores-gerais a competência para a prática de vários atos e designa [nome]
+  para substituir o diretor do Centro de Planeamento e de Avaliação de Políticas Públicas, nas suas faltas, ausências ou impedimentos.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +98,11 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo I do [Decr
 
 No n.º 9, onde se lê:
 
-«[...], pelo subdiretor-geral, mestre Cupertino Osório de Barros [...]»
+«[...], pelo subdiretor-geral, mestre [nome] [...]»
 
 deve ler-se:
 
-«[...], pelo subdiretor-geral, mestre Gabriel Cupertino Osório de Barros [...]»
+«[...], pelo subdiretor-geral, mestre [nome] [...]»
 
 8 de abril de 2025. - A Secretária-Geral Adjunta, Fátima Costa Ferreira.
 

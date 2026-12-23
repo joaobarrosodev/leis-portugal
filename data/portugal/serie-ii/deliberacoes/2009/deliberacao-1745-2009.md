@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1745/2009
 
-Alberto Rui Monteiro da Silva, director do Agrupamento nomeia para subdirector, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o professor Fernando Manuel Caniço Gomes, com início no dia 12 de Junho de 2009.
+[nome], director do Agrupamento nomeia para subdirector, ao abrigo do disposto no artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o professor [nome], com início no dia 12 de Junho de 2009.
 
 17 de Junho de 2009. - O Director, Alberto Rui Monteiro da Silva.
 

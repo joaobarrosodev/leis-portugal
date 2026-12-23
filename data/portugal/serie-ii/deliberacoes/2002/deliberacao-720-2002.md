@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 720/2002. - Por deliberação de 6 de Março de 2002 do conselho directivo:
 
-Américo Tomás Pinto e Rui Simões de Sousa, técnicos do grau 1, nível 2, da carreira de técnico de informática do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeados, precedendo concurso, nos termos do n.º 6 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com a alínea a) do n.º 2 do artigo 128.º do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 26.º e do mapa V anexo ao [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, na categoria de técnico do grau 2, nível 1, da carreira de técnico de informática do quadro de pessoal deste Centro, com efeitos reportados ao dia seguinte ao termo do estágio. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnicos do grau 1, nível 2, da carreira de técnico de informática do quadro de pessoal do ex-Centro Regional de Segurança Social de Lisboa e Vale do Tejo - nomeados, precedendo concurso, nos termos do n.º 6 do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, conjugado com a alínea a) do n.º 2 do artigo 128.º do [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e do artigo 26.º e do mapa V anexo ao [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, na categoria de técnico do grau 2, nível 1, da carreira de técnico de informática do quadro de pessoal deste Centro, com efeitos reportados ao dia seguinte ao termo do estágio. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Abril de 2002. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

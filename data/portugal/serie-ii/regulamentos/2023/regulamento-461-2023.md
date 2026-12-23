@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Com a popularização de trabalhos que podem ser realizados online e profissiona
 
 Por sua vez, também é importante fomentar processos de inovação que possibilitem o desenvolvimento pessoal, a criação de novas experiências e a colocação em prática de novas ideias ou projetos. Nesta abordagem ganham cada vez mais importância os Espaços Maker que permitem que qualquer pessoa possa criar, experimentar e compartilhar soluções. Estes espaços são um convite ao protagonismo de novas ideias e criações, permitindo o desenvolvimento de competências como criatividade, autonomia e empatia.
 
-Tendo por base as atribuições do Município no âmbito do desenvolvimento, está em execução o Projeto 0531_Emprende_Makers_1_E, desenvolvido com o apoio do POCTEP/INTERREG no sentido de inserir Melgaço na rede de centros maker do norte de Portugal e Galiza e, dessa forma, promover a criação e desenvolvimento de uma rede de empreendedorismo, baseada nos centros de produção digital e prototipagem da eurorregião Galiza-Norte de Portugal. Neste espaço comum de inovação tecnológica e criativa, os interessados podem aceder a ferramentas que os ajudem a desenvolver uma ideia de projeto tecnológico e criativa, desde a respetiva conceção, passando pela prototipagem, teste de produto e de adaptação às necessidades de mercado com vista ao seu lançamento com sucesso. O Espaço maker Melgaço será o local privilegiado para fomento da abordagem DIY e «learning by doing», e estímulo a um ambiente empreendedor que fomente as iniciativas empresariais de carácter inovador na eurorregião. O desenvolvimento deste projeto visa, também, servir de embrião para uma futura estrutura de maior dimensão capacitada para apoiar processos de transferência de conhecimento para as empresas já instaladas no concelho e aquelas que se instalarão, em particular na nova Zona Empresarial em construção.
+Tendo por base as atribuições do Município no âmbito do desenvolvimento, está em execução o Projeto 0531_[nome]_1_E, desenvolvido com o apoio do POCTEP/INTERREG no sentido de inserir Melgaço na rede de centros maker do norte de Portugal e Galiza e, dessa forma, promover a criação e desenvolvimento de uma rede de empreendedorismo, baseada nos centros de produção digital e prototipagem da eurorregião Galiza-Norte de Portugal. Neste espaço comum de inovação tecnológica e criativa, os interessados podem aceder a ferramentas que os ajudem a desenvolver uma ideia de projeto tecnológico e criativa, desde a respetiva conceção, passando pela prototipagem, teste de produto e de adaptação às necessidades de mercado com vista ao seu lançamento com sucesso. O Espaço maker Melgaço será o local privilegiado para fomento da abordagem DIY e «learning by doing», e estímulo a um ambiente empreendedor que fomente as iniciativas empresariais de carácter inovador na eurorregião. O desenvolvimento deste projeto visa, também, servir de embrião para uma futura estrutura de maior dimensão capacitada para apoiar processos de transferência de conhecimento para as empresas já instaladas no concelho e aquelas que se instalarão, em particular na nova Zona Empresarial em construção.
 
 Assim, aberto a novas dinâmicas que imprimam vivacidade a projetos e a ideias inovadoras num plano de empreendedorismo, o Município de Melgaço considerou adequada a abertura de dois espaços: um espaço Maker - o Espaço Makers Melgaço e um espaço de Coworking - o Coworking Melgaço.
 
@@ -173,7 +175,7 @@ Podem usufruir do Espaço Makers Melgaço quaisquer pessoas singulares, escolas 
 
 ###### Artigo 7.º — Custos de utilização
 
-1 - A utilização dos equipamentos é gratuita durante o decorrer do projeto Emprende Makers.
+1 - A utilização dos equipamentos é gratuita durante o decorrer do projeto [nome].
 
 2 - Os consumíveis existentes no Espaço Makers Melgaço servem apenas para as ações formativas e para testes, não podendo ser utilizados para produção, em larga escala, por parte dos utilizadores.
 
@@ -411,7 +413,7 @@ Reserva de recursos:
 
 Contactos:
 
-Telefone de contacto: +351 251 410 100
+Telefone de contacto: +[número]
 
 E-mail de contacto: emakersmelgaco@cm-melgaco.pt
 
@@ -427,7 +429,7 @@ Horário em vigor no Coworking Melgaço:
 
 Contactos:
 
-Telefone de contacto: +351 251 410 100
+Telefone de contacto: +[número]
 
 E-mail de contacto: coworkingmelgaco@cm-melgaco.pt
 

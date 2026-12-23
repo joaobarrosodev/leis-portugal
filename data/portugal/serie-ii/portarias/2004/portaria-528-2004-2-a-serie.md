@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 528/2004 (2.ª série)
 
-Portaria n.º 528/2004 (2.ª série). - O sargento-mor CE José Maria Coelho de Oliveira desempenha há quatro anos as funções de controlador e arquivista-chefe e adjunto do chefe do Sub-Registo OTAN do Ministério da Defesa Nacional, de forma excepcionalmente competente e leal.
+Portaria n.º 528/2004 (2.ª série). - O sargento-mor CE [nome] desempenha há quatro anos as funções de controlador e arquivista-chefe e adjunto do chefe do Sub-Registo OTAN do Ministério da Defesa Nacional, de forma excepcionalmente competente e leal.
 
 A acção que vem desenvolvendo credita-o como um precioso e decisivo auxiliar do chefe do Sub-Registo, contribuindo de forma muito relevante para o cumprimento de missão deste serviço.
 
 A grande correcção, apurado sentido das responsabilidades e camaradagem têm-lhe grangeado o respeito e consideração da sua chefia e constituindo-se assim referência, quer no plano humano quer no militar, para todos com quem trabalha.
 
-Atendendo às qualidades enumeradas e ainda à capacidade de iniciativa, determinação e firmeza patenteadas, o Ministro de Estado e da Defesa Nacional louva o sargento-mor CE José Maria Coelho de Oliveira pela forma como desempenhou as funções que lhe foram cometidas no Sub-Registo OTAN do Ministério da Defesa Nacional, considerando os serviços prestados de relevantes e de elevado mérito.
+Atendendo às qualidades enumeradas e ainda à capacidade de iniciativa, determinação e firmeza patenteadas, o Ministro de Estado e da Defesa Nacional louva o sargento-mor CE [nome] pela forma como desempenhou as funções que lhe foram cometidas no Sub-Registo OTAN do Ministério da Defesa Nacional, considerando os serviços prestados de relevantes e de elevado mérito.
 
-Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, ao abrigo dos artigos 34.º, 25.º e 27.º, n.º 1, alínea c), do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 3.ª classe o sargento-mor CE José Maria Coelho de Oliveira.
+Assim, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, ao abrigo dos artigos 34.º, 25.º e 27.º, n.º 1, alínea c), do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 3.ª classe o sargento-mor CE [nome].
 
 29 de Abril de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

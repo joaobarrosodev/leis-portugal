@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -309,7 +311,7 @@ Expostas as questões suscitadas, cumpre emitir parecer.
 
 II - Como enquadramento do objeto desta consulta, interessa examinar, em breve apontamento, as figuras do urbanismo e do ordenamento do território.
 
-Refere Fernando Alves Correia que o urbanismo, enquanto facto social, «expressa o fenómeno secular do crescimento da cidade, devido à atração que a vida desta exerce sobre as populações rurais» (2), configurando-se, por isso, como técnica de criação, reforma e de desenvolvimento das cidades.
+Refere [nome] que o urbanismo, enquanto facto social, «expressa o fenómeno secular do crescimento da cidade, devido à atração que a vida desta exerce sobre as populações rurais» (2), configurando-se, por isso, como técnica de criação, reforma e de desenvolvimento das cidades.
 
 No sentido de ciência, o urbanismo é considerado como o conjunto de conhecimentos relativos à investigação e ao ordenamento dos aglomerados urbanos.
 
@@ -325,7 +327,7 @@ O direito do urbanismo, que realiza os fins da ciência urbanística, consubstan
 
 Numa aceção lata, o direito do urbanismo é entendido como a disciplina jurídica que abrange «o conjunto de normas e de institutos respeitantes à ocupação, uso e transformação do solo, isto é, ao complexo das intervenções e das formas de utilização deste bem (para fins de urbanização e de construção, agrícolas e florestais, de valorização e proteção da natureza, de recuperação dos centros históricos, etc.)» (7) (8).
 
-Segundo Fernando Alves Correia, «o objeto do direito do urbanismo [...] engloba os seguintes cinco grandes setores: as regras jurídicas que disciplinam a ocupação, uso e transformação do solo, ou seja, as normas que determinam os tipos ou modalidades de utilização dos solos, as quais podem ter como fonte a lei (-) ou (como sucede mais frequentemente) os planos territoriais (designados pelo legislador 'instrumentos de gestão territorial'), no âmbito dos quais assumem uma importância particular os planos municipais de ordenamento do território; o direito e política dos solos (que inclui, entre o mais, o regime urbanístico do direito de propriedade privada do solo e os mecanismos da intervenção da Administração Pública nos solos urbanos); os sistemas e instrumentos de execução dos planos (sendo os primeiros os sistemas de compensação, de cooperação e de imposição administrativa e contando-se, entre os segundos, como figuras principais, a expropriação por utilidade pública, o direito de preferência urbanística, o reparcelamento do solo urbano e o licenciamento e autorização de operações de loteamento urbano e de obras de urbanização e de obras de edificação); o direito administrativo da construção, que abrange as regras técnicas e jurídicas a que deve obedecer a construção de edifícios [não somente normas respeitantes à segurança, salubridade e estética das edificações, mas também normas que visam garantir, de acordo com os princípios do Estado de Direito Social, que as habitações sejam saudáveis e apresentem os requisitos (de espaço, luminosidade, conforto, etc.) necessários para que se tornem verdadeiramente dignas do homem] (-); e o contencioso do urbanismo» (9).
+Segundo [nome], «o objeto do direito do urbanismo [...] engloba os seguintes cinco grandes setores: as regras jurídicas que disciplinam a ocupação, uso e transformação do solo, ou seja, as normas que determinam os tipos ou modalidades de utilização dos solos, as quais podem ter como fonte a lei (-) ou (como sucede mais frequentemente) os planos territoriais (designados pelo legislador 'instrumentos de gestão territorial'), no âmbito dos quais assumem uma importância particular os planos municipais de ordenamento do território; o direito e política dos solos (que inclui, entre o mais, o regime urbanístico do direito de propriedade privada do solo e os mecanismos da intervenção da Administração Pública nos solos urbanos); os sistemas e instrumentos de execução dos planos (sendo os primeiros os sistemas de compensação, de cooperação e de imposição administrativa e contando-se, entre os segundos, como figuras principais, a expropriação por utilidade pública, o direito de preferência urbanística, o reparcelamento do solo urbano e o licenciamento e autorização de operações de loteamento urbano e de obras de urbanização e de obras de edificação); o direito administrativo da construção, que abrange as regras técnicas e jurídicas a que deve obedecer a construção de edifícios [não somente normas respeitantes à segurança, salubridade e estética das edificações, mas também normas que visam garantir, de acordo com os princípios do Estado de Direito Social, que as habitações sejam saudáveis e apresentem os requisitos (de espaço, luminosidade, conforto, etc.) necessários para que se tornem verdadeiramente dignas do homem] (-); e o contencioso do urbanismo» (9).
 
 Uma das finalidades prosseguidas pelo direito do urbanismo é, pois, sem dúvida, a atribuição de afetações ao espaço, ou seja, a decisão sobre o uso do espaço, a determinação dos diferentes tipos de ocupação do solo, construção, loteamento, espaços verdes, etc., que podem ser admitidos ou não em determinada zona, interessando-lhe particularmente três setores de normas.
 
@@ -339,7 +341,7 @@ O direito urbanístico está intensamente conexionado com o direito do ordenamen
 
 Como se pondera no parecer n.º 152/2004, «através do ordenamento do território são prosseguidos objetivos globais, que visam uma organização integrada dos espaços; por seu turno, o urbanismo, enquanto disciplina jurídica, estabelece as normas sobre intervenção e utilização dos solos, sobretudo no que respeita à edificação e à infraestruturação que se mostram condicionadas, a montante, 'por um variado e heterogéneo conjunto de regimes que devem obter uma expressão unitária, e operativa, no chamado direito do ordenamento do território' [(11)]».
 
-Nesta linha, apontando um dos aspetos que podem diferenciar estas duas figuras, escreve João Miranda, que «o urbanismo distingue-se do ordenamento do território por ter em vista matérias com uma incidência, sobretudo local. Assim se compreende a sua atribuição às autarquias locais, uma vez que é a estas que deve caber prosseguir os interesses próprios das comunidades locais. O ordenamento do território aponta mais para um âmbito supralocal, pois só a esse nível são realizáveis os seus objetivos» (12).
+Nesta linha, apontando um dos aspetos que podem diferenciar estas duas figuras, escreve [nome], que «o urbanismo distingue-se do ordenamento do território por ter em vista matérias com uma incidência, sobretudo local. Assim se compreende a sua atribuição às autarquias locais, uma vez que é a estas que deve caber prosseguir os interesses próprios das comunidades locais. O ordenamento do território aponta mais para um âmbito supralocal, pois só a esse nível são realizáveis os seus objetivos» (12).
 
 Para os fins desta consulta, interessa considerar a perspetiva de definição dos objetivos e meios de ordenamento do território, enquanto conjunto de regras e de instrumentos de natureza pública que visam definir os parâmetros de uso, ocupação e transformação dos solos.
 
@@ -349,7 +351,7 @@ A Carta Europeia do Ordenamento do Território, aprovada pelo Conselho da Europa
 
 O ordenamento do território é suscetível de ser caracterizado como a disciplina tendente à otimização do espaço em função das necessidades primárias, designadamente as de natureza económica, social, cultural e ecológica (14).
 
-Para João Caupers, «a ideia de ordenar o território significa habitualmente atribuir aos espaços físicos funções económicas, sociais e culturais determinadas, de acordo com uma certa conceção global sobre o ambiente (habitat) humano. É, acima de tudo, uma conceção funcional, no sentido de que somente aceita o espaço afeto a uma finalidade determinada» (15).
+Para [nome], «a ideia de ordenar o território significa habitualmente atribuir aos espaços físicos funções económicas, sociais e culturais determinadas, de acordo com uma certa conceção global sobre o ambiente (habitat) humano. É, acima de tudo, uma conceção funcional, no sentido de que somente aceita o espaço afeto a uma finalidade determinada» (15).
 
 Retenha-se que a lei de Bases do Ambiente (16) define o ordenamento do território como «processo integrado da organização do espaço biofísico, tendo como objetivo o uso e a transformação do território, de acordo com as suas capacidades e vocações, e a permanência dos valores de equilíbrio biológico e de estabilidade geológica, numa perspetiva de aumento da sua capacidade de suporte de vida» [artigo 5.º, n.º 2, alínea b)].
 
@@ -485,7 +487,7 @@ b) Os planos municipais de ordenamento do território estabelecerão, no quadro 
 
 c) Os planos especiais de ordenamento do território estabelecerão usos preferenciais, condicionados e interditos, determinados por critérios de conservação da natureza e da biodiversidade, por forma a compatibilizá-la com a fruição pelas populações.»
 
-3 - Como salienta Fernanda Paula Oliveira, «[o] ordenamento do território e o urbanismo são matérias que convocam simultaneamente interesses gerais (estaduais ou nacionais), e interesses locais» (19). A complexa tipologia dos instrumentos de gestão territorial vigente entre nós é reveladora, segundo a mesma autora, da «multiplicidade de entidades públicas envolvidas, com interesses públicos diferenciados».
+3 - Como salienta [nome], «[o] ordenamento do território e o urbanismo são matérias que convocam simultaneamente interesses gerais (estaduais ou nacionais), e interesses locais» (19). A complexa tipologia dos instrumentos de gestão territorial vigente entre nós é reveladora, segundo a mesma autora, da «multiplicidade de entidades públicas envolvidas, com interesses públicos diferenciados».
 
 A concorrência de atribuições entre o Estado e as autarquias locais neste domínio determina a imputação de instrumentos de gestão territorial a distintas entidades públicas com a consequente possibilidade de ocorrência de sobreposição territorial entre os planos, tornando-se «indispensável identificar as formas de relacionamento entre eles, de modo a evitar colisões de normas e conflitos normativos» (20).
 
@@ -507,13 +509,13 @@ Para os efeitos previstos no presente diploma, os planos especiais de ordenament
 
 Os planos especiais de ordenamento do território estão dotados de eficácia plurisubjectiva por força da vinculação direta e imediata das suas prescrições, quer em relação às entidades públicas, quer em relação aos particulares (artigos 11.º da LBPOTU e 3.º do RJIGT).
 
-A vinculatividade destes planos especiais relativamente aos particulares advém - como sublinha Fernanda Paula Oliveira - «não da capacidade de fixação de regras de ocupação e uso do solo - tarefa que cabe aos planos municipais -, mas da determinação de regimes de salvaguarda de recursos e valores naturais e de regimes de gestão das suas áreas compatíveis com a utilização sustentável do território» (23). «O que significa - prossegue esta autora - que os planos especiais apenas podem proceder à indicação das atividades permitidas, condicionadas e proibidas com vista à salvaguarda dos recursos e dos valores naturais das áreas sobre que incidem.» (24)
+A vinculatividade destes planos especiais relativamente aos particulares advém - como sublinha [nome] - «não da capacidade de fixação de regras de ocupação e uso do solo - tarefa que cabe aos planos municipais -, mas da determinação de regimes de salvaguarda de recursos e valores naturais e de regimes de gestão das suas áreas compatíveis com a utilização sustentável do território» (23). «O que significa - prossegue esta autora - que os planos especiais apenas podem proceder à indicação das atividades permitidas, condicionadas e proibidas com vista à salvaguarda dos recursos e dos valores naturais das áreas sobre que incidem.» (24)
 
 5 - Os planos municipais de ordenamento do território são também instrumentos de natureza regulamentar, aprovados pelos municípios, que estabelecem o regime de uso do solo, definindo modelos de evolução previsível da ocupação humana e da organização de redes e sistemas urbanos e, na escala adequada, parâmetros de aproveitamento do solo e de garantia da qualidade ambiental (artigo 69.º do RJIGT).
 
 As disposições dos planos municipais de ordenamento do território são vinculativas para o próprio município que o elabora, para as demais entidades públicas e para os administrados. Assumem, pois, tal como sucede com os planos especiais de ordenamento do território, uma eficácia plurisubjectiva.
 
-Discorrendo sobre a eficácia jurídica dos planos, considera Fernando Alves Correia que, sob esse ponto de vista, «todos os planos vinculam a entidade pública que os elaborou e aprovou e ainda todas as outras entidades públicas (autoplanificação e heteroplanificação), mas só alguns deles - precisamente, os planos especiais e municipais de ordenamento do território - vinculam direta e imediatamente os particulares, tendo, por isso, eficácia plurisubjectiva. Os planos desprovidos de eficácia plurisubjectiva são planos de orientação e de coordenação, vinculativos para as entidades públicas, mas que não produzem efeitos diretos e imediatos perante os particulares. Eles não são, por isso, idóneos para servirem de fundamento à prática de atos administrativos de gestão urbanística pelos órgãos municipais. [...] Ao invés, os planos dotados de eficácia plurisubjectiva são planos que definem, eles mesmos, os modos de ocupação dos solos (planos de afetação), que servem de parâmetro à prática de atos administrativos de gestão urbanística, isto é, de todos os atos administrativos praticados no âmbito da realização de operações de transformação urbanística do solo, em especial, no controlo de operações urbanísticas» (25).
+Discorrendo sobre a eficácia jurídica dos planos, considera [nome] que, sob esse ponto de vista, «todos os planos vinculam a entidade pública que os elaborou e aprovou e ainda todas as outras entidades públicas (autoplanificação e heteroplanificação), mas só alguns deles - precisamente, os planos especiais e municipais de ordenamento do território - vinculam direta e imediatamente os particulares, tendo, por isso, eficácia plurisubjectiva. Os planos desprovidos de eficácia plurisubjectiva são planos de orientação e de coordenação, vinculativos para as entidades públicas, mas que não produzem efeitos diretos e imediatos perante os particulares. Eles não são, por isso, idóneos para servirem de fundamento à prática de atos administrativos de gestão urbanística pelos órgãos municipais. [...] Ao invés, os planos dotados de eficácia plurisubjectiva são planos que definem, eles mesmos, os modos de ocupação dos solos (planos de afetação), que servem de parâmetro à prática de atos administrativos de gestão urbanística, isto é, de todos os atos administrativos praticados no âmbito da realização de operações de transformação urbanística do solo, em especial, no controlo de operações urbanísticas» (25).
 
 Os objetivos dos planos municipais estão definidos no artigo 70.º do RJIGT, sendo de destacar, atenta a sua especial repercussão nas atividades de urbanização e de edificação, os que se reportam aos princípios e às regras de garantia da qualidade ambiental e da preservação do património cultura [alínea f)], aos princípios e critérios subjacentes a opções de localização de infraestruturas, equipamentos, serviços e funções [alínea g)], aos critérios de localização e distribuição das atividades industriais, turísticas, comerciais e de serviços [alínea h)] e aos parâmetros de uso do solo [alínea i)].
 
@@ -533,7 +535,7 @@ A mesma sanção é cominada no artigo 103.º do mesmo diploma para os atos prat
 
 IV - 1 - Resulta do quadro normativo exposto que os instrumentos das políticas de ambiente, de ordenamento do território e de urbanismo são essencialmente de dois tipos: normas legais, que contêm um regime jurídico específico para certas categorias de solos e que não pressupõem, aliás, a elaboração de planos; e normas de valor infralegal, constantes dos diversos instrumentos de gestão territorial.
 
-As referidas normas jurídicas, seguindo a lição de Fernando Alves Correia, «constituem o primeiro pilar do direito do urbanismo e contêm uma disciplina jurídica dos solos que deve ser observada pelos planos - funcionando, por isso, como limites à discricionaridade de planeamento - e, simultaneamente, um conjunto de prescrições diretamente vinculativas da atividade da Administração e dos particulares com reflexos na ocupação, uso e transformação do solo, em todas as áreas não abrangidas por qualquer plano de ordenamento do território» (27).
+As referidas normas jurídicas, seguindo a lição de [nome], «constituem o primeiro pilar do direito do urbanismo e contêm uma disciplina jurídica dos solos que deve ser observada pelos planos - funcionando, por isso, como limites à discricionaridade de planeamento - e, simultaneamente, um conjunto de prescrições diretamente vinculativas da atividade da Administração e dos particulares com reflexos na ocupação, uso e transformação do solo, em todas as áreas não abrangidas por qualquer plano de ordenamento do território» (27).
 
 Observa-se, na verdade, um elevado número de normas legais «que prescrevem limitações à liberdade de modelação do conteúdo dos planos, estabelecendo para alguns tipos de bens imóveis um regime jurídico particular, de tal modo que é ilegal uma previsão do plano incompatível com ele» (28).
 
@@ -587,11 +589,11 @@ Planos de ordenamento de áreas protegidas
 
 3 - Os regimes jurídicos dos instrumentos de gestão territorial e da proteção da natureza e da biodiversidade ilustram bem a concorrência de atribuições entre o Estado e as autarquias locais nos domínios do ordenamento do território e urbanismo.
 
-Como já se referiu, citando-se Fernanda Paula Oliveira, o ordenamento do território e o urbanismo são matérias que convocam simultaneamente interesses gerais (estaduais ou nacionais) e interesses locais (33). Torna-se, por isso, necessário e imprescindível, segundo a mesma autora, «que se proceda a uma correta distribuição de tarefas entre as várias entidades públicas portadoras desses interesses. Com efeito, ao nível do ordenamento do território e do urbanismo existe uma multiplicidade de entidades públicas envolvidas, com interesses públicos diferenciados, o que implica a necessidade de se proceder à partilha do poder por essas entidades» (34).
+Como já se referiu, citando-se [nome], o ordenamento do território e o urbanismo são matérias que convocam simultaneamente interesses gerais (estaduais ou nacionais) e interesses locais (33). Torna-se, por isso, necessário e imprescindível, segundo a mesma autora, «que se proceda a uma correta distribuição de tarefas entre as várias entidades públicas portadoras desses interesses. Com efeito, ao nível do ordenamento do território e do urbanismo existe uma multiplicidade de entidades públicas envolvidas, com interesses públicos diferenciados, o que implica a necessidade de se proceder à partilha do poder por essas entidades» (34).
 
 Essa concorrência de atribuições, quando se está perante interesses nacionais e não exclusivamente locais, justifica a possibilidade de que o Estado dispõe de elaborar e aprovar planos especiais de ordenamento sempre que considere que os mesmos são necessários para a salvaguarda de valores de interesse nacional, o que acontecerá quando outros níveis de planeamento mais adequado não acautelarem de forma considerada adequada, a defesa de tais valores (35).
 
-Como sublinha Cláudio Monteiro, «[n]ão existe, no quadro legislativo atual, um interesse público urbanístico uno e indivisível que se possa extrair diretamente da lei e contrapor aos interesses privados dos cidadãos. Aquele interesse é o resultado da ponderação de um conjunto díspar de interesses fragmentados, distintos não apenas na sua materialidade como também na sua titularidade.» (36) Para o mesmo autor, «[c]abe ao Direito do Urbanismo, essencialmente através de instrumentos de planeamento, e no quadro do sistema de gestão territorial, estabelecer os mecanismos de ponderação dos vários interesses inerentes ao aproveitamento urbanístico do território, por forma a garantir o correto ordenamento da sua ocupação, utilização e transformação.» (37)
+Como sublinha [nome], «[n]ão existe, no quadro legislativo atual, um interesse público urbanístico uno e indivisível que se possa extrair diretamente da lei e contrapor aos interesses privados dos cidadãos. Aquele interesse é o resultado da ponderação de um conjunto díspar de interesses fragmentados, distintos não apenas na sua materialidade como também na sua titularidade.» (36) Para o mesmo autor, «[c]abe ao Direito do Urbanismo, essencialmente através de instrumentos de planeamento, e no quadro do sistema de gestão territorial, estabelecer os mecanismos de ponderação dos vários interesses inerentes ao aproveitamento urbanístico do território, por forma a garantir o correto ordenamento da sua ocupação, utilização e transformação.» (37)
 
 Nos procedimentos de controlo prévio de operações urbanísticas, essa ponderação de interesses, essa tutela de «interesses públicos diferenciados», é prosseguida, em muitos casos, através da sujeição da realização de tais operações «à prévia obtenção de pareceres, aprovações ou autorizações prévias de diferentes serviços da administração central, direta ou indireta do Estado, exigíveis ora em função do tipo ou natureza das operações a realizar, atendendo nomeadamente ao destino a dar às edificações e demais construções nela previstas, ora em função da sua localização» (38).
 
@@ -667,13 +669,13 @@ Conforme estabelece o n.º 1 do citado preceito, «o interessado na consulta a e
 
 A consulta a tais entidades constitui um mecanismo de ponderação dos vários interesses distintos e fragmentados envolvidos no aproveitamento urbanístico do território, «por forma a garantir o correto ordenamento da sua ocupação, utilização e transformação» (43).
 
-Daí que, segundo André Folque, a licença tenha uma natureza confederadora ou coordenadora na medida em que «pretende reunir e coordenar no mesmo procedimento todos os atos permissivos necessários, mesmo que recaiam nas atribuições de outras pessoas coletivas públicas, em razão do local, da matéria ou da natureza do projeto» (44).
+Daí que, segundo [nome], a licença tenha uma natureza confederadora ou coordenadora na medida em que «pretende reunir e coordenar no mesmo procedimento todos os atos permissivos necessários, mesmo que recaiam nas atribuições de outras pessoas coletivas públicas, em razão do local, da matéria ou da natureza do projeto» (44).
 
 Prosseguindo, pondera este autor: «são autorizações, aprovações, pareceres enxertados no procedimento administrativo, não de natureza tutelar, pois não incidem sobre a decisão ou deliberação municipal, mas expressão de interesses públicos diferenciados do conjunto das atribuições municipais, seja em relação de superioridade ou de especialidade» (45), devendo sublinhar-se, ao mesmo tempo, que no domínio urbanístico, a necessária intervenção de entidades exteriores ao município, designadamente com a emissão dos pareceres exigidos, desempenha uma verdadeira função de prevenção da legalidade pela verificação do cumprimento das disposições legais e regulamentares vigentes e aplicáveis à situação.
 
 3 - No procedimento administrativo, os pareceres exprimem uma intervenção intercalar através da formulação de um específico juízo de valor por parte da entidade consultada.
 
-Para Diogo Freitas do Amaral, os pareceres são «atos opinativos elaborados por peritos especializados em certos ramos do saber, ou por órgãos colegiais de natureza consultiva» (46).
+Para [nome], os pareceres são «atos opinativos elaborados por peritos especializados em certos ramos do saber, ou por órgãos colegiais de natureza consultiva» (46).
 
 De acordo com o disposto no artigo 98.º do Código do Procedimento Administrativo (CPA), os pareceres são obrigatórios ou facultativos, conforme a lei imponha ou não a necessidade de eles serem emitidos, e vinculativos ou não vinculativos, conforme a lei imponha ou não a necessidade de as suas conclusões serem seguidas pelo órgão decisório competente.
 
@@ -705,11 +707,11 @@ Para a vinculatividade dos pareceres exige-se ainda no n.º 6 do artigo 13.º qu
 
 Examinemos os efeitos que um parecer obrigatório mas não vinculativo assume para com a entidade decisora - o caso, por exemplo, de um parecer recebido fora do prazo legalmente estabelecido.
 
-Nestes casos, consideram Fernanda Paula Oliveira, Maria José Castanheira Neves, Dulce Lopes e Fernanda Maçãs que a entidade decisora pode concordar ou não com o mesmo, sendo que, se não seguir as suas conclusões, tem obrigatoriamente de fundamentar as razões da sua discordância, nos termos do disposto na alínea c) do n.º 1 do artigo 124.º do CPA (52).
+Nestes casos, consideram [nome], [nome], [nome] que a entidade decisora pode concordar ou não com o mesmo, sendo que, se não seguir as suas conclusões, tem obrigatoriamente de fundamentar as razões da sua discordância, nos termos do disposto na alínea c) do n.º 1 do artigo 124.º do CPA (52).
 
 Nas hipóteses em que o parecer não venha a ser sequer emanado, determina o n.º 5 do artigo 13.º que se considera concordante com a pretensão formulada.
 
-Porém, previnem as autoras citadas, «esta concordância está sujeita à livre apreciação da entidade competente para a tomada de decisão, uma vez que, em regra, os pareceres não são vinculativos, quando de conteúdo favorável» (53). Como, a este propósito, também sublinha Cláudio Monteiro, «a falta do 'parecer' das entidades consultadas, em regra, não obstará à tutela dos interesses materiais protegidos pela sua exigência legal, uma vez que o ato de licenciamento urbanístico não deixará de ser inválido quando viole as normas legais e regulamentares que poderiam fundamentar uma decisão negativa vinculada» (54).
+Porém, previnem as autoras citadas, «esta concordância está sujeita à livre apreciação da entidade competente para a tomada de decisão, uma vez que, em regra, os pareceres não são vinculativos, quando de conteúdo favorável» (53). Como, a este propósito, também sublinha [nome], «a falta do 'parecer' das entidades consultadas, em regra, não obstará à tutela dos interesses materiais protegidos pela sua exigência legal, uma vez que o ato de licenciamento urbanístico não deixará de ser inválido quando viole as normas legais e regulamentares que poderiam fundamentar uma decisão negativa vinculada» (54).
 
 5 - O artigo 13.º do RJUE, como a doutrina tem entendido, é, presentemente, «aquele que regula, em exclusivo, o relacionamento da câmara municipal com as entidades exteriores ao município no que concerne aos procedimentos de controlo preventivo das operações urbanísticas (licenciamentos e comunicação prévias)» (55).
 
@@ -849,11 +851,11 @@ O princípio do tempus regit actum interpretado com este alcance legitima a apli
 
 O argumento comummente utilizado para fundamentar esta construção assenta no pressuposto de que a lei nova tutela melhor o interesse público que à Administração cabe prosseguir do que a lei antiga.
 
-Nas palavras de Afonso Queiró, 'como as situações administrativas são, regra geral, de trato sucessivo e não instantâneas, resulta daí que, normalmente, as situações jurídicas estão sujeitas à evolução do ordenamento jurídico administrativo, ao direito novo, presumivelmente mais justo e mais progressivo - sem que tal importe retroatividade desse direito' [(69)].»
+Nas palavras de [nome], 'como as situações administrativas são, regra geral, de trato sucessivo e não instantâneas, resulta daí que, normalmente, as situações jurídicas estão sujeitas à evolução do ordenamento jurídico administrativo, ao direito novo, presumivelmente mais justo e mais progressivo - sem que tal importe retroatividade desse direito' [(69)].»
 
 O princípio tempus regit actum é expressamente acolhido na legislação urbanística. Assim, o artigo 67.º do RJUE estabelece que a validade das licenças, admissão das comunicações prévias ou autorizações de utilização das operações urbanísticas depende da sua conformidade com as normas legais e regulamentares aplicáveis em vigor à data da sua prática.
 
-Perante a sucessão de instrumentos de planeamento territorial, considera Fernanda Paula Oliveira que «terão de se pautar pelo novo instrumento de planeamento todas as utilizações do espaço que estejam pendentes (de procedimento administrativo ainda não decidido) e, por maioria de razão, os que venham a ser requeridos e decididos após a entrada em vigor daquele instrumento» (70).
+Perante a sucessão de instrumentos de planeamento territorial, considera [nome] que «terão de se pautar pelo novo instrumento de planeamento todas as utilizações do espaço que estejam pendentes (de procedimento administrativo ainda não decidido) e, por maioria de razão, os que venham a ser requeridos e decididos após a entrada em vigor daquele instrumento» (70).
 
 Neste sentido, decidiu o Supremo Tribunal Administrativo que «tendo um PDM natureza jurídica de regulamento administrativo e consubstanciando normas jurídicas gerais e abstratas, é aplicável a pedidos de licenciamento de construções pendentes mas ainda não deferidas, por força da aplicabilidade imediata das normas administrativas, dado o seu caráter de normas de interesse público» (71).
 
@@ -873,7 +875,7 @@ O ato não produz quaisquer efeitos jurídicos, independentemente da declaraçã
 
 A nulidade é invocável a todo o tempo por qualquer interessado e pode ser declarada também a todo o tempo, por qualquer órgão administrativo ou por qualquer tribunal - artigo 134.º, n.º 2, do CPA.
 
-Nas palavras de Diogo Freitas do Amaral:
+Nas palavras de [nome]:
 
 «1) O ato nulo é totalmente ineficaz desde o início, não produz qualquer efeito [...]. Por isso é que algumas leis chamam a estes atos 'atos nulos e de nenhum efeito'.
 
@@ -921,7 +923,7 @@ Todavia, uma lei não retroativa já não pode tornar legal um ato administrativ
 
 [...]
 
-A este propósito, escreveram Pedro Gonçalves e Fernanda Paula Oliveira [(76)]:
+A este propósito, escreveram [nome] [(76)]:
 
 '4.2.2 - Alteração do direito aplicável - a conservação integral do status quo corresponde por vezes a um interesse essencial, sobretudo na medida em que a adequação da operação das normas em vigor (por via de demolições parciais) pode ter consequências graves: pense-se no caso do licenciamento de um prédio de 6 pisos numa área onde o PDM apenas permite a construção de 3 pisos; a legalização da obra exigiria a demolição dos 3 pisos excedentes: Se pensarmos que, por cada piso, o prédio pode ter 3 frações autónomas que já foram vendidas e já estão habitadas, facilmente se conclui que a demolição (parcial) comporta consequências sociais graves, pondo em causa o direito à habitação de particulares de boa fé.
 
@@ -977,7 +979,7 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (2) Manual de Direito do Urbanismo, volume I, 3.ª edição, Almedina, 2006, p. 22.
 
-(3) Ob. cit., pp. 33, 51 e 56. Do mesmo Autor, v. O Plano Urbanístico e o Princípio da Igualdade, Coimbra, 1989, pp. 26 a 49. Num registo dos conceitos técnicos operativos no domínio da urbanização, do urbanismo e do planeamento, entre outros, cf. Manuel Costa Lobo, «Noções fundamentais. Conceitos técnicos. Habitação e seus espaços de vivência», Direito do Urbanismo, INA - Instituto Nacional de Administração, 1989, pp. 17-36.
+(3) Ob. cit., pp. 33, 51 e 56. Do mesmo Autor, v. O Plano Urbanístico e o Princípio da Igualdade, Coimbra, 1989, pp. 26 a 49. Num registo dos conceitos técnicos operativos no domínio da urbanização, do urbanismo e do planeamento, entre outros, cf. [nome], «Noções fundamentais. Conceitos técnicos. Habitação e seus espaços de vivência», Direito do Urbanismo, INA - Instituto Nacional de Administração, 1989, pp. 17-36.
 
 (4) V., de entre outros, os pareceres n.os 34/90, de 21 de fevereiro de 1991, 71/93, de 14 de janeiro de 1994 (Diário da República, 2.ª série, n.º 212, de 13 de setembro de 1994), 68/94, de 7 de fevereiro de 1996, 45/2004, e 64/2004, ambos de 14 de outubro de 2004, 152/2004, de 27 de julho de 2006, e 10/2010, de 1 de julho de 2010 (Diário da República, 2.ª série, n.º 200, de 14 de outubro de 2010), que se vem seguindo de muito perto.
 
@@ -985,21 +987,21 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (6) I. Jacognou, Le Droit de l'Urbanisme, Paris, 1987, pág. 12, citado no referido parecer.
 
-(7) Fernando Alves Correia, Direito do Urbanismo, cit., p. 58. Sobre o conceito, amplo e restrito, de direito do urbanismo e sua natureza, v., do mesmo Autor, Alguns Conceitos de Direito Administrativo, 2.ª edição, Almedina, 2001, pp. 33-37.
+(7) [nome], Direito do Urbanismo, cit., p. 58. Sobre o conceito, amplo e restrito, de direito do urbanismo e sua natureza, v., do mesmo Autor, Alguns Conceitos de Direito Administrativo, 2.ª edição, Almedina, 2001, pp. 33-37.
 
-(8) Numa aceção mais restrita, acolhida por Freitas do Amaral, o direito do urbanismo é limitado ao domínio da urbe (v. «Ordenamento do Território, urbanismo e ambiente: objeto, autonomia e distinções», Revista Jurídica do Urbanismo e do Ambiente, n.º 1, 1994, p. 17). Sobre as diversas aceções de direito do urbanismo, cf. Fernanda Paula Oliveira, Direito do Urbanismo, 2.ª edição - reimpressão, Centro de Estudos e Formação Autárquica, Coimbra, 2003, pp. 9-11.
+(8) Numa aceção mais restrita, acolhida por [nome], o direito do urbanismo é limitado ao domínio da urbe (v. «Ordenamento do Território, urbanismo e ambiente: objeto, autonomia e distinções», Revista Jurídica do Urbanismo e do Ambiente, n.º 1, 1994, p. 17). Sobre as diversas aceções de direito do urbanismo, cf. [nome], Direito do Urbanismo, 2.ª edição - reimpressão, Centro de Estudos e Formação Autárquica, Coimbra, 2003, pp. 9-11.
 
 (9) Direito do Urbanismo, cit., pp. 61-62.
 
 (10) Acompanhou-se, neste segmento expositivo, o parecer n.º 68/94.
 
-(11) Cf. António Cordeiro, Proteção de Terceiros em Face de Decisões Urbanísticas, Coimbra, Almedina, 1995, página 22 e seguintes. [...]
+(11) Cf. [nome], Proteção de Terceiros em Face de Decisões Urbanísticas, Coimbra, Almedina, 1995, página 22 e seguintes. [...]
 
-(12) «As relações entre planos territoriais - alguns problemas», Revista Jurídica, n.º 22, março 1998, nova série, Associação Académica da Faculdade de Direito, Lisboa, p. 101. Sobre este tópico, v. António José dos Santos Lopes de Brito, A Proteção do Ambiente e os Planos Regionais de Ordenamento do Território, Almedina, Coimbra, 1997, pp. 139-140.
+(12) «As relações entre planos territoriais - alguns problemas», Revista Jurídica, n.º 22, março 1998, nova série, Associação Académica da Faculdade de Direito, Lisboa, p. 101. Sobre este tópico, v. [nome], A Proteção do Ambiente e os Planos Regionais de Ordenamento do Território, Almedina, Coimbra, 1997, pp. 139-140.
 
 (13) Citado parecer n.º 71/93.
 
-(14) Nuno da Silva Salgado, «Ordenamento do território e cumprimento da lei», Boletim da Inspeção-Geral da Administração do Território, Ano 4, n.º 1, março de 1991, p. 4.
+(14) [nome], «Ordenamento do território e cumprimento da lei», Boletim da Inspeção-Geral da Administração do Território, Ano 4, n.º 1, março de 1991, p. 4.
 
 (15) «Estado de Direito, Ordenamento do Território e Direito da Propriedade», Revista Jurídica do Urbanismo e do Ambiente, n.º 3, junho de 1995, Almedina, Coimbra, p. 89.
 
@@ -1011,11 +1013,11 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (19) «Os princípios da nova lei do ordenamento do território: Da hierarquia à coordenação», RevCEDOUA, Revista do Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, Ano III, 1.2000, p. 24.
 
-(20) Fernanda Paula Oliveira, Direito do Urbanismo. Do Planeamento à Gestão, CEJUR - Centro de Estudos Jurídicos do Minho, março de 2010, p. 63.
+(20) [nome], Direito do Urbanismo. Do Planeamento à Gestão, CEJUR - Centro de Estudos Jurídicos do Minho, março de 2010, p. 63.
 
-(21) Sobre o tema das relações entre os instrumentos de gestão territorial e dos princípios aí operativos, v. Fernando Alves Correia, Manual de Direito do Urbanismo, volume I, 4.ª edição, Almedina, 2008, pp. 496 e segs. Do mesmo autor, v. «O contencioso dos planos municipais de ordenamento do território», Revista Jurídica do Urbanismo e do Ambiente, n.º 1, junho 1994, Almedina, pp. 23 e segs. e «Problemas atuais do direito do urbanismo», RevCEDOUA, Revista do Centro de estudos de Direito do Ordenamento, do Urbanismo e do Ambiente Ano I, 2, 1998, pp. 15-19, João Miranda, «As relações entre planos territoriais - alguns problemas», Revista Jurídica, n.º 22, cit., pp. 115 e segs., Fernando dos Reis Condesso, Ordenamento do Território, ISCSP, Lisboa, 2005, p. 572, e Isabel Abalada Matos, «POOC e PMOT: Notas sobre a relação entre os seus conteúdos materiais», Revista Jurídica do Urbanismo e do Ambiente, n.os 18/19, dezembro/2002 - junho/2003, Almedina, pp. 41 e segs.
+(21) Sobre o tema das relações entre os instrumentos de gestão territorial e dos princípios aí operativos, v. [nome], Manual de Direito do Urbanismo, volume I, 4.ª edição, Almedina, 2008, pp. 496 e segs. Do mesmo autor, v. «O contencioso dos planos municipais de ordenamento do território», Revista Jurídica do Urbanismo e do Ambiente, n.º 1, junho 1994, Almedina, pp. 23 e segs. e «Problemas atuais do direito do urbanismo», RevCEDOUA, Revista do Centro de estudos de Direito do Ordenamento, do Urbanismo e do Ambiente Ano I, 2, 1998, pp. 15-19, [nome], «As relações entre planos territoriais - alguns problemas», Revista Jurídica, n.º 22, cit., pp. 115 e segs., [nome], Ordenamento do Território, ISCSP, Lisboa, 2005, p. 572, e [nome], «POOC e PMOT: Notas sobre a relação entre os seus conteúdos materiais», Revista Jurídica do Urbanismo e do Ambiente, n.os 18/19, dezembro/2002 - junho/2003, Almedina, pp. 41 e segs.
 
-(22) Os planos de ordenamento dos estuários foram aditados pela [Lei n.º 58/2005](https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068), de 29 de dezembro (Lei da Água). Podem-se integrar ainda na categoria destes planos especiais os planos de ordenamento de parques arqueológicos, referenciados no artigo 75.º, n.º 7, da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro (Lei do Património Cultural), e no [Decreto-Lei n.º 131/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2002-368264), de 11 de maio. Sobre este tema, v. Fernando Alves Correia, Manual de Direito do Urbanismo, cit., p. 374 (nota 47), Fernanda Paula Oliveira, Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 30, e José Casalta Nabais, «A legislação do património arqueológico e sua evolução», Revista de Legislação e de Jurisprudência, ano 140.º, n.º 3966, janeiro-fevereiro 2011, pp. 161-169.
+(22) Os planos de ordenamento dos estuários foram aditados pela [Lei n.º 58/2005](https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068), de 29 de dezembro (Lei da Água). Podem-se integrar ainda na categoria destes planos especiais os planos de ordenamento de parques arqueológicos, referenciados no artigo 75.º, n.º 7, da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro (Lei do Património Cultural), e no [Decreto-Lei n.º 131/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2002-368264), de 11 de maio. Sobre este tema, v. [nome], Manual de Direito do Urbanismo, cit., p. 374 (nota 47), [nome], Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 30, e [nome], «A legislação do património arqueológico e sua evolução», Revista de Legislação e de Jurisprudência, ano 140.º, n.º 3966, janeiro-fevereiro 2011, pp. 161-169.
 
 (23) Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 32.
 
@@ -1023,11 +1025,11 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (25) «Tendências Atuais do Direito do Urbanismo Português e Europeu e o 'Estado da Arte' do Ordenamento Jurídico Urbanístico da Região Administrativa Especial de Macau», Revista de Legislação e de Jurisprudência, ano 139.º, n.º 3963, julho-agosto 2010, pp. 323-345 [325].
 
-(26) Fernando dos Reis Condesso, Ordenamento do Território, cit., p. 575.
+(26) [nome], Ordenamento do Território, cit., p. 575.
 
 (27) Manual de Direito do Urbanismo, cit., p. 261.
 
-(28) Fernando Alves Correia, «O contencioso dos planos municipais de ordenamento do território», Revista Jurídica do Urbanismo e do Ambiente, n.º 1, junho 1994, cit., p. 28.
+(28) [nome], «O contencioso dos planos municipais de ordenamento do território», Revista Jurídica do Urbanismo e do Ambiente, n.º 1, junho 1994, cit., p. 28.
 
 (29) Retificado pela Declaração de Retificação n.º 53-A/2008 (Diário da República, 1.ª série, n.º 183, de 22 de setembro de 2008).
 
@@ -1035,19 +1037,19 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (31) O ICNB é um instituto público integrado na administração indireta do Estado, prosseguindo atribuições do então Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, integrando a respetiva estrutura orgânica aprovada pelo [Decreto-Lei n.º 207/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2006-545642), de 27 de outubro. Os estatutos do ICNB foram aprovados pela Portaria n.º 530/2007, de 30 de abril, aí constando em anexo.
 
-(32) Sobre o regime jurídico da rede nacional de áreas protegidas no domínio do [Decreto-Lei n.º 19/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1993-584781), de 23 de janeiro, v. Fernando Alves Correia, Manual de Direito do Urbanismo, cit., pp. 280-294.
+(32) Sobre o regime jurídico da rede nacional de áreas protegidas no domínio do [Decreto-Lei n.º 19/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1993-584781), de 23 de janeiro, v. [nome], Manual de Direito do Urbanismo, cit., pp. 280-294.
 
 (33) V. supra, ponto III.3.
 
 (34) «Os princípios da nova lei do ordenamento do território: Da hierarquia à coordenação», RevCEDOUA, Revista do Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, Ano III, 1.2000, cit., p. 27.
 
-(35) Isabel Abalada Matos, «POOC e PMOT: Notas sobre a relação entre os seus conteúdos materiais», Revista Jurídica do Urbanismo e do Ambiente, cit., pp. 47 e 52-53.
+(35) [nome], «POOC e PMOT: Notas sobre a relação entre os seus conteúdos materiais», Revista Jurídica do Urbanismo e do Ambiente, cit., pp. 47 e 52-53.
 
 (36) «Urbanismo e interesses públicos diferenciados», Direito Regional e Local, n.º 04, outubro/dezembro 2008, p. 12.
 
 (37) Idem, ibidem.
 
-(38) Cláudio Monteiro, «Urbanismo e interesses públicos diferenciados», Direito Regional e Local, cit., p. 13.
+(38) [nome], «Urbanismo e interesses públicos diferenciados», Direito Regional e Local, cit., p. 13.
 
 (39) V., a título de exemplo, o artigo 8.º, n.º 1, do Regulamento do Plano de Ordenamento do Parque Natural da Peneda-Gerês, aprovado pela [Resolução do Conselho de Ministros n.º 11-A/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-a-2011-337242), publicada no Diário da República, 1.ª série, n.º 25, de 4 de fevereiro de 2011. O preceito enumera os atos e atividades sujeitos a parecer do ICNB, constando do n.º 2 a indicação dos atos e atividades sujeitos a autorização da mesma entidade. A realização de obras de escassa relevância fica sujeita a comunicação prévia ao ICNB (n.º 3).
 
@@ -1057,23 +1059,23 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (42) Conferida pelo [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), de 30 de março.
 
-(43) Cláudio Monteiro, ob. cit., p. 12.
+(43) [nome], ob. cit., p. 12.
 
 (44) Curso de Direito da Urbanização e da Edificação, Coimbra Editora, 2007, p. 122.
 
 (45) Idem.
 
-(46) Curso de Direito Administrativo, volume ii, 2011, 2.ª edição, com a colaboração de Pedro Machete e Lino Torgal, Almedina, p. 304.
+(46) Curso de Direito Administrativo, volume ii, 2011, 2.ª edição, com a colaboração de [nome], Almedina, p. 304.
 
-(47) Sobre a temática dos pareceres e sua inserção na instrução do procedimento administrativo, v. José Eduardo Figueiredo Dias e Fernanda Paula Oliveira, Noções Fundamentais de Direito Administrativo, Reimpressão, Almedina, 2006, pp. 187-188, e António Francisco de Sousa, Código do Procedimento Administrativo - Anotado e Comentado, QJ - Quid Juris, Sociedade Editora, 2009, pp. 280-282.
+(47) Sobre a temática dos pareceres e sua inserção na instrução do procedimento administrativo, v. [nome], Noções Fundamentais de Direito Administrativo, Reimpressão, Almedina, 2006, pp. 187-188, e [nome], Código do Procedimento Administrativo - Anotado e Comentado, QJ - Quid Juris, Sociedade Editora, 2009, pp. 280-282.
 
-(48) Fernanda Paula Oliveira, Maria José Castanheira Neves, Dulce Lopes e Fernanda Maçãs, Regime Jurídico da Urbanização e Edificação Comentado, 2.ª edição, Almedina, 2009, p. 200.
+(48) [nome], [nome], [nome], Regime Jurídico da Urbanização e Edificação Comentado, 2.ª edição, Almedina, 2009, p. 200.
 
 (49) O artigo 24.º, n.º 1, alínea c), dispõe que o pedido de licenciamento é indeferido quando «tiver sido objeto de parecer negativo [...] de qualquer entidade consultada nos termos do presente diploma cuja decisão seja vinculativa para os órgãos municipais». O artigo 68.º contempla os casos de nulidade dos atos de licenciamento, estabelecendo-se na alínea c) que são nulos os que não tenham sido precedidos de consulta das entidades cujos pareceres, autorizações ou aprovações sejam legalmente exigíveis, «bem como quando não estejam em conformidade com esses pareceres autorizações ou aprovações».
 
-(50) Acompanhou-se, neste trecho, Fernanda Paula Oliveira, Maria José Castanheira Neves, Dulce Lopes e Fernanda Maçãs, Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 200.
+(50) Acompanhou-se, neste trecho, [nome], [nome], [nome], Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 200.
 
-(51) Assim, Fernanda Paula Oliveira, Direito do Urbanismo. Do Planeamento à Gestão, cit., pp. 170-175, e «Repetição devida ou indevida? - Comentário ao Acórdão do Supremo Tribunal Administrativo de 9 de julho de 1998, 1.ª subsecção do CA, Processo n.º 43867», RevCEDOUA, Revista do Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, Ano VII, 2. 2004, pp. 115-124 [122].
+(51) Assim, [nome], Direito do Urbanismo. Do Planeamento à Gestão, cit., pp. 170-175, e «Repetição devida ou indevida? - Comentário ao Acórdão do Supremo Tribunal Administrativo de 9 de julho de 1998, 1.ª subsecção do CA, Processo n.º 43867», RevCEDOUA, Revista do Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, Ano VII, 2. 2004, pp. 115-124 [122].
 
 (52) Ob. cit., p. 201.
 
@@ -1081,33 +1083,33 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (54) «Urbanismo e interesses públicos diferenciados», Direito Regional e Local, cit., p. 15.
 
-(55) Fernanda Paula Oliveira, Maria José Castanheira Neves, Dulce Lopes e Fernanda Maçãs, Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 195, e Fernanda Paula Oliveira, Direito do Urbanismo. Do Planeamento à Gestão, cit., pp. 170-175, Fernanda Paula Oliveira, «Os silêncios que não valem ouro: Relações interadministrativas no âmbito dos Parques Naturais», RevCEDOUA, Revista do Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, 1. 2006, p. 107, e Cláudio Monteiro, «Urbanismo e interesses públicos diferenciados», Direito Regional e Local, cit., p. 16.
+(55) [nome], [nome], [nome], Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 195, e [nome], Direito do Urbanismo. Do Planeamento à Gestão, cit., pp. 170-175, [nome], «Os silêncios que não valem ouro: Relações interadministrativas no âmbito dos Parques Naturais», RevCEDOUA, Revista do Centro de Estudos de Direito do Ordenamento, do Urbanismo e do Ambiente, 1. 2006, p. 107, e [nome], «Urbanismo e interesses públicos diferenciados», Direito Regional e Local, cit., p. 16.
 
 (56) Ob. cit., p. 198.
 
 (57) O procedimento de decisão da administração central previsto neste preceito está regulado na Portaria n.º 349/2008, de 5 de maio.
 
-(58) Acompanham-se novamente Fernanda Paula Oliveira, Maria José Castanheira Neves, Dulce Lopes e Fernanda Maçãs, Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 199, e Fernanda Paula Oliveira, Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 170-171.
+(58) Acompanham-se novamente [nome], [nome], [nome], Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 199, e [nome], Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 170-171.
 
 (59) Os regulamentos dos planos de ordenamento de áreas protegidas editados após a publicação do [Decreto-Lei n.º 26/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), diploma que conferiu a atual redação ao artigo 13.º-A do RJUE, já preveem o prazo de 40 dias úteis para emissão de autorizações e pareceres pelo ICNB (v. artigo 84.º, n.º 3, do Regulamento do Plano de Ordenamento do Parque Natural do Sudoeste Alentejano e Costa Vicentina, aprovado pela [Resolução do Conselho de Ministros n.º 11-B/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243), de 4 de fevereiro) ou não preveem qualquer prazo, aplicando-se, então, os prazos fixados no artigo 23.º, n.º 7, do [Decreto-Lei n.º 142/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502) ou, se for o caso, no artigo 13.º-A, n.º 4, alínea b), do RJUE (v. o Regulamento do Plano de Ordenamento do Parque Natural das Serras de Aire e Candeeiros, aprovado pela [Resolução do Conselho de Ministros n.º 57/2010](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/57-2010-342856), de 12 de agosto, e o Regulamento do Plano de Ordenamento do Parque Nacional da Peneda-Gerês, aprovado pela [Resolução do Conselho de Ministros n.º 11-A/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-a-2011-337242), de 4 de fevereiro).
 
-(60) Sobre este tópico, v. João Batista Machado, Introdução ao Direito e ao Discurso Legitimador (17.ª reimpressão), Almedina, 2008, p. 169.
+(60) Sobre este tópico, v. [nome], Introdução ao Direito e ao Discurso Legitimador (17.ª reimpressão), Almedina, 2008, p. 169.
 
-(61) V. José Eduardo Figueiredo Dias e Fernanda Paula Oliveira, Noções Fundamentais de Direito Administrativo, Reimpressão, Almedina, 2006, p. 127.
+(61) [nome], Noções Fundamentais de Direito Administrativo, Reimpressão, Almedina, 2006, p. 127.
 
-(62) V. Fernanda Paula Oliveira, Maria José Castanheira Neves, Dulce Lopes e Fernanda Maçãs, Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 198, e Fernanda Paula Oliveira, Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 170-171.
+(62) [nome], [nome], [nome], Regime Jurídico da Urbanização e Edificação Comentado, cit., p. 198, e [nome], Direito do Urbanismo. Do Planeamento à Gestão, cit., p. 170-171.
 
-(63) V. Mário Aroso de Almeida, Anulação dos Atos Administrativos e Relações Jurídicas Emergentes, Almedina, 2002, pp. 706 e segs.
+(63) [nome], Anulação dos Atos Administrativos e Relações Jurídicas Emergentes, Almedina, 2002, pp. 706 e segs.
 
 (64) De 19 de abril de 2007, inédito.
 
 (65) De 2 de maio de 2002, inédito. Sobre este princípio, v., de entre outros, os pareceres do Conselho Consultivo n.os 68/98, de 13 de janeiro de 2000, 45/2004, de 14 de outubro de 2004, e 16/2011, de 30 de junho de 2011, inéditos. Na jurisprudência do Supremo Tribunal Administrativo, v. os acórdãos de 1 de outubro de 2002 (processo n.º 696/02), de 3 de abril de 2003 (processo n.º 02046/02), de 22 de maio de 2007 (processo n.º 0125/07), e de 7 de abril de 2011 (processo n.º 0601/10), disponíveis, em texto integral, em www.dgsi.pt/jsta.
 
-(66) Neste sentido, v. também Jose Antonio Garcia-Trevijano, Los Atos Administrativos, 2.ª ed., Editorial Civitas, S. A., 1991, pp. 342/43.
+(66) Neste sentido, v. também [nome], Los Atos Administrativos, 2.ª ed., Editorial Civitas, S. A., 1991, pp. 342/43.
 
-(67) Mário Aroso de Almeida, [Anulação dos Atos Administrativos e Relações Jurídicas Emergentes, Almedina, 2002], pp. 711-712.
+(67) [nome], [Anulação dos Atos Administrativos e Relações Jurídicas Emergentes, Almedina, 2002], pp. 711-712.
 
-(68) Mário Aroso de Almeida, ob. cit., p. 707.
+(68) [nome], ob. cit., p. 707.
 
 (69) [Lições de Direito Administrativo], Coimbra, 1976, policopiadas, p. 521.
 
@@ -1115,9 +1117,9 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (71) Acórdão de 1 de outubro de 2002, citado na nota 52.
 
-(72) Paulo Otero, Legalidade e Administração Pública - O Sentido da Vinculação Administrativa à Juridicidade, Almedina, 2003, p. 1023.
+(72) [nome], Legalidade e Administração Pública - O Sentido da Vinculação Administrativa à Juridicidade, Almedina, 2003, p. 1023.
 
-(73) Curso de Direito Administrativo, volume ii, 2.ª edição, com a colaboração de Pedro Machete e Lino Torgal, Almedina, 2011, pp. 442-443.
+(73) Curso de Direito Administrativo, volume ii, 2.ª edição, com a colaboração de [nome], Almedina, 2011, pp. 442-443.
 
 (74) Parecer relativo à eventual existência de matéria suficiente para comunicação de factos ao Ministério Público, «tendo em vista a apreciação dos mesmos com o objetivo da propositura de ação de perda de mandato de titulares de órgão autárquico por factos culposos, decorrentes da prática de atos nulos, face a PDM então vigente, e que, em virtude de alterações a esse PDM, já não integrariam tal vício.
 
@@ -1127,7 +1129,7 @@ VIII - Em face do exposto, formulam-se as seguintes conclusões:
 
 (77) Acórdão de 3 de abril de 2003 (processo n.º 0246/02).
 
-Este parecer foi votado na sessão do conselho consultivo da Procuradoria-Geral da República, de 15 de setembro de 2011. - Fernando José Matos Pinto Monteiro - Manuel Pereira Augusto de Matos (relator) - Fernando Bento - António Leones Dantas - Maria Manuela Flores Ferreira - Paulo Joaquim da Mota Osório Dá Mesquita - Maria de Fátima da Graça Carvalho - Lourenço Gonçalves Nogueiro.
+Este parecer foi votado na sessão do conselho consultivo da Procuradoria-Geral da República, de 15 de setembro de 2011. - [nome] - [nome] (relator) - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Este parecer foi homologado por despacho de S. Ex.ª o Secretário de Estado das Florestas e Desenvolvimento Rural, de 23 de fevereiro de 2012.
 

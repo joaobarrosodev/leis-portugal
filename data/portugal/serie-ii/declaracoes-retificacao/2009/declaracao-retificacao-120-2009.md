@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2153472:por
 title: Declaração de Rectificação n.º 120/2009
 short_title: null
-summary: Rectifica o aviso n.º 25143/2008, relativo à celebração de contrato de trabalho por tempo indeterminado com Carina
-  Patrícia Cardoso Morais
+summary: Rectifica o aviso n.º 25143/2008, relativo à celebração de contrato de trabalho por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 120/2009
 
-Para os devidos efeitos torna-se público que no aviso publicado no Diário da República, 2.ª série, n.º 201 de 16 de Outubro, onde se lê «(...) foi celebrado contrato de trabalho por tempo indeterminado, com período experimental, nos termos do artigo 117.º, n.º s 2, al. b), 3, 6, 7, alínea a) e 8 da LVCR, entre a Câmara Municipal de Porto de Mós e a candidata classificada em 1.º lugar, Carina Patrícia Cardoso Morais, com a remuneração correspondente ao índice 321 do regime geral da função pública» dever-se-á ler «(...) foi celebrado contrato de trabalho por tempo indeterminado, com dispensa do período experimental (ao abrigo do artigo 110.º, n.º 2, do Código do Trabalho) (...), com a remuneração correspondente ao índice 400 do regime geral da função pública.
+Para os devidos efeitos torna-se público que no aviso publicado no Diário da República, 2.ª série, n.º 201 de 16 de Outubro, onde se lê «(...) foi celebrado contrato de trabalho por tempo indeterminado, com período experimental, nos termos do artigo 117.º, n.º s 2, al. b), 3, 6, 7, alínea a) e 8 da LVCR, entre a Câmara Municipal de Porto de Mós e a candidata classificada em 1.º lugar, [nome], com a remuneração correspondente ao índice 321 do regime geral da função pública» dever-se-á ler «(...) foi celebrado contrato de trabalho por tempo indeterminado, com dispensa do período experimental (ao abrigo do artigo 110.º, n.º 2, do Código do Trabalho) (...), com a remuneração correspondente ao índice 400 do regime geral da função pública.
 
 15 de Dezembro de 2008. - O Presidente da Câmara, João Salgueiro.
 

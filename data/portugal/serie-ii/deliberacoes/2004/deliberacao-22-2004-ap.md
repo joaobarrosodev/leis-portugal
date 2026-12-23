@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 22/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar das Caldas da Rainha de 20 de Novembro de 2003:
 
-Maria da Conceição Santos Luís Neves, operadora de lavandaria do quadro de pessoal deste Centro Hospitalar - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 26 de Novembro de 2003. (Isento de fiscalização do Tribunal de Contas.)
+[nome], operadora de lavandaria do quadro de pessoal deste Centro Hospitalar - autorizada a licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 26 de Novembro de 2003. (Isento de fiscalização do Tribunal de Contas.)
 
 2 de Dezembro de 2003. - O Presidente, Vasco Rui Rodrigues de Noronha Trancoso.

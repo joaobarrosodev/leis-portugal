@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1607/2001 - AP. - Por deliberação de 29 de Março de 2001 do conselho de administração do Hospital de São José de Fafe:
 
-Maria Madalena Santos Lopes, Arminda Sousa Moura Pereira e Maria de Fátima Teixeira Veloso - contratadas pelo período de três meses, eventualmente renovável, sujeito a ratificação do Ministro da Saúde, a partir de 16 de Julho de 2001, com a categoria de auxiliar de acção médica, escalão 1, índice 134.
+[nome], [nome] - contratadas pelo período de três meses, eventualmente renovável, sujeito a ratificação do Ministro da Saúde, a partir de 16 de Julho de 2001, com a categoria de auxiliar de acção médica, escalão 1, índice 134.
 
 27 de Julho de 2001. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

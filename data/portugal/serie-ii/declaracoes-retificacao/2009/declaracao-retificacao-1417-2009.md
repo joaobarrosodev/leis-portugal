@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1417/2009
 
-No aviso (extracto) n.º 4763/2009, publicado no Diário da República, 2.ª série, n.º 43, de 3 de Março de 2009, foi indicado, por lapso, o seguinte: "...Francisco Augusto Pimenta Soares, para a categoria de Coordenador Técnico, com efeitos a 01 de Janeiro de 2008, ...". Assim, onde se lê: "Coordenador Técnico, com efeitos a 01 de Janeiro de 2008", deve ler -se: "Coordenador Técnico, com efeitos a 01 de Janeiro de 2009".
+No aviso (extracto) n.º 4763/2009, publicado no Diário da República, 2.ª série, n.º 43, de 3 de Março de 2009, foi indicado, por lapso, o seguinte: "...[nome], para a categoria de Coordenador Técnico, com efeitos a 01 de Janeiro de 2008, ...". Assim, onde se lê: "Coordenador Técnico, com efeitos a 01 de Janeiro de 2008", deve ler -se: "Coordenador Técnico, com efeitos a 01 de Janeiro de 2009".
 
 12 de Março de 2009. - O Presidente da Câmara, José Lopes Gonçalves Barbosa.
 

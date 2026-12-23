@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 673/2010
 
-Por deliberação de 4 de Março de 2010, e ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Fernando Manuel Ferreira Araújo, o seu Vice-presidente, António José da Silva Pimenta Marinho, a sua Vogal Maria Filomena Passos Teixeira Cardoso e o seu Vogal Luís Carlos Fontoura Porto Gomes, decidem subdelegar:
+Por deliberação de 4 de Março de 2010, e ao abrigo do disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo n.º 4 do artigo 5.º do [Decreto-Lei n.º 222/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), de 29 de Maio, os membros do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], o seu Vice-presidente, [nome], a sua Vogal [nome] e o seu Vogal [nome], decidem subdelegar:
 
 1 - Na Directora do Departamento de Saúde Pública, no Director do Departamento de Estudos e Planeamento, na Directora do Departamento de Contratualização, na Directora do Departamento de Gestão e Administração Geral, no Director do Departamento de Instalações e Equipamentos e na Coordenadora do Gabinete Jurídico, as seguintes competências:
 
@@ -132,6 +134,6 @@ Por deliberação de 4 de Março de 2010, e ao abrigo do disposto nos artigos 36
 
 4 - A presente subdelegação de competências produz efeitos desde 15 de Dezembro de 2009, ficando por este meio ratificados todos aqueles actos que no âmbito destas competências tenham sido praticados pelos dirigentes.
 
-Data: 05/04/2010. - Nome: Maria Judite de Castro Oliveira, Cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 05/04/2010. - Nome: [nome]: Directora do Departamento de Gestão e Administração Geral.
 
 203120487

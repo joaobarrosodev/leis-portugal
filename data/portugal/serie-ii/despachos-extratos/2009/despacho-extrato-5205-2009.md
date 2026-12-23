@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1395230:por
 title: Despacho (extracto) n.º 5205/2009
 short_title: null
-summary: Nomeação de Ana Cristina de Sousa Evangelista para a categoria de assessor principal da carreira de economista
+summary: Nomeação de [nome] para a categoria de assessor principal da carreira de economista
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Por despacho da Presidente do Conselho Directivo do IFAP,IP de 27 de Janeiro de 2008:
 
-Ana Cristina de Sousa Evangelista - nomeada para a categoria de Assessor Principal, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 710, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
+[nome] - nomeada para a categoria de Assessor Principal, da carreira de Economista, do quadro de pessoal do ex-INGA, escalão 1 e índice 710, considerando-se exonerada da anterior categoria a partir da aceitação deste lugar.
 
 (Não carece de Visto do Tribunal de Contas.)
 
-6 de Fevereiro de 2009. - O Conselho Directivo: Francisco Brito Onofre - José Egídio Barbeito.
+6 de Fevereiro de 2009. - O Conselho Directivo: [nome] - [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1896/2001 (2.ª série)
 
-Portaria n.º 1896/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada nomear, a contar de 24 de Setembro de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 903890, 1MAR TFD Paulo Jorge Gonçalves dos Santos, para o cargo SE-2203 Mess Caterer Assistant, no Quartel-General Regional do Sul do Atlântico (RHQ-Southlant).
+Portaria n.º 1896/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada nomear, a contar de 24 de Setembro de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], 1MAR TFD [nome], para o cargo SE-2203 [nome], no Quartel-General Regional do Sul do Atlântico (RHQ-Southlant).
 
 8 de Novembro de 2001. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

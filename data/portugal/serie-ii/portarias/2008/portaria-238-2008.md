@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,31 +86,31 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR) conjugado com o n.º 3 do artigo 69.º e alínea c) do número 1 do artigo 68.º do mesmo Estatuto, graduar no posto de aspirante a oficial os cadetes da classe de Fuzileiros em Regime de Contrato
 
-22506 Nuno Fontoura de Oliveira
+[número] [nome]
 
-9604107 Fábio André Lourenço Francisco
+[número] [nome]
 
-9605207 Marco António Ferreira de Oliveira
+[número] [nome]
 
-9605107 Jóni Oliveira da Costa
+[número] [nome]
 
-9605007 João Filipe dos Santos Marçal Sequeira Patinhas
+[número] [nome]
 
-9603607 José Pedro Bordelo de Jesus Parra
+[número] [nome]
 
-9603707 Álvaro Miguel Damas Delgado
+[número] [nome]
 
-9604807 Luís Gonçalo dos Santos Silva
+[número] [nome]
 
-9604307 Tiago Daniel Sousa da Silva
+[número] [nome]
 
-9604707 Tiago José Garcia Ramos
+[número] [nome]
 
-9604207 João Pedro Ribeiros Marques
+[número] [nome]
 
-9603407 Rúben Daniel do Monte Neto
+[número] [nome]
 
-9604907 Jorge Miguel Neves Sobreiro
+[número] [nome]
 
 que concluíram com aproveitamento o curso de Formação Básica de Oficiais, em 25 de Janeiro de 2008, data a partir da qual lhes são devidos os vencimentos do posto de graduação, de acordo com o disposto no número 2 do artigo 68.º do EMFAR.
 

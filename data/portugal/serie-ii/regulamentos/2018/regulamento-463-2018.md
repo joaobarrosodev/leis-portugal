@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -159,7 +161,7 @@ c) Arquivo Histórico, em que os documentos, tendo, em geral, subtraído profici
 
 ###### Artigo 3.º — Constituição
 
-O Arquivo Municipal da Nazaré está incorporado na estrutura orgânica da Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré e Assembleia Municipal da Nazaré.
+O Arquivo Municipal da Nazaré está incorporado na estrutura orgânica da Câmara Municipal da Nazaré, Serviços Municipalizados da [nome] Municipal da Nazaré.
 
 ###### Artigo 4.º — Funções e Atribuições
 

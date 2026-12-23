@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1482028:por
 title: Portaria n.º 689/2011
 short_title: null
-summary: Passagem à situação de reserva do MGEN NIM 08593074, António Joaquim de Aguiar Pereira Cardoso
+summary: Passagem à situação de reserva do MGEN NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 689/2011
 
-Manda o Chefe do Estado-Maior do Exército que o MGEN NIM 08593074 António Joaquim de Aguiar Pereira Cardoso, transite para a situação de reserva nos termos da alínea b) do n.º 1 do Artigo 154.º do EMFAR, devendo ser considerado nesta situação desde 01 de Junho de 2011.
+Manda o Chefe do Estado-Maior do Exército que o MGEN NIM [número] [nome], transite para a situação de reserva nos termos da alínea b) do n.º 1 do Artigo 154.º do EMFAR, devendo ser considerado nesta situação desde 01 de Junho de 2011.
 
 21 de Julho de 2011. - Por delegação do Chefe do Estado-Maior do Exército, o Comandante do Pessoal do Exército, Luís Miguel de Negreiros Morais de Medeiros, tenente-general.
 

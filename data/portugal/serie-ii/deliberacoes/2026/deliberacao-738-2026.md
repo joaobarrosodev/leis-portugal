@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1143141380:por
 title: Deliberação n.º 738/2026
 short_title: null
-summary: Ratifica todos os atos praticados pela então diretora executiva do Centro de Educação e Desenvolvimento Francisco
-  Margiochi, licenciada Paula Cristina Casimiro Ruivo.
+summary: Ratifica todos os atos praticados pela então diretora executiva do Centro de Educação e Desenvolvimento [nome], licenciada
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 738/2026
 
-Torna-se público que, em reunião ordinária realizada no dia 3 de junho de 2026, em que estiveram presentes todos os seus membros, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), deliberou, nos termos do n.º 3 do artigo 164.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, ratificar todos os atos praticados pela então Diretora Executiva do Centro de Educação e Desenvolvimento Francisco Margiochi, licenciada Paula Cristina Casimiro Ruivo, no período compreendido entre o dia 1 de abril e o dia 12 de maio de 2026, e que se insiram no âmbito das competências delegadas nos pontos 1 a 4 da [Deliberação n.º 422/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/422-2026-1082603759), publicada na 2.ª série do Diário da República n.º 67, de 17 de abril de 2026.
+Torna-se público que, em reunião ordinária realizada no dia 3 de junho de 2026, em que estiveram presentes todos os seus membros, o Conselho Diretivo, da Casa Pia de Lisboa, I. P. (CPL, IP), deliberou, nos termos do n.º 3 do artigo 164.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, ratificar todos os atos praticados pela então Diretora Executiva do Centro de Educação e Desenvolvimento [nome], licenciada [nome], no período compreendido entre o dia 1 de abril e o dia 12 de maio de 2026, e que se insiram no âmbito das competências delegadas nos pontos 1 a 4 da [Deliberação n.º 422/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao/422-2026-1082603759), publicada na 2.ª série do Diário da República n.º 67, de 17 de abril de 2026.
 
 26/06/2026. - A Diretora da Unidade de Desenvolvimento do Potencial Humano, Maria João Martins Ferreira.
 

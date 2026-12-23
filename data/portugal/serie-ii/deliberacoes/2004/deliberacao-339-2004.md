@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 339/2004. - Através do aviso n.º 9547/2003, publicado no Di
 
 Na sequência das candidaturas apresentadas, o 1.º vogal efectivo do respectivo júri ficou impedido de intervir no procedimento do mencionado concurso.
 
-Nestas circunstâncias, e para o cumprimento do disposto no n.º 41 da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026), de 3 de Novembro, o conselho directivo do INML deliberou, em reunião de 12 de Fevereiro de 2004, que o presidente do júri do referido concurso seja substituído nas suas faltas e impedimento pelo vogal efectivo Prof. Doutor Armando Lopes Porto.
+Nestas circunstâncias, e para o cumprimento do disposto no n.º 41 da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026), de 3 de Novembro, o conselho directivo do INML deliberou, em reunião de 12 de Fevereiro de 2004, que o presidente do júri do referido concurso seja substituído nas suas faltas e impedimento pelo vogal efectivo Prof. Doutor [nome].
 
 23 de Fevereiro de 2004. - O Presidente do Conselho Directivo, Duarte Nuno Vieira.

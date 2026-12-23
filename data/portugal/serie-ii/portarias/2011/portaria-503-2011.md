@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2167409:por
 title: Portaria n.º 503/2011
 short_title: null
-summary: Ingressa no QP e promove, por reconstituição de carreira, o capitão graduado miliciano de infantaria (DFA) (NIM 09960668)
-  João Mendonça
+summary: Ingressa no QP e promove, por reconstituição de carreira, o capitão graduado miliciano de infantaria (DFA) (NIM [número])
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 # Portaria n.º 503/2011
 
-Por Portaria de 29 de Março de 2011 do General Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Quadro Especial de Infantaria o, CAP GRAD MIL INF (DFA) 09960668 - João Manuel de Moraes Lamas Silveira Mendonça, desde 08 de Maio de 1997, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985) de 09Mai, no posto de Alferes com antiguidade reportada a 01Nov71 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25JUN, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 19Dec2001 reformado pelo acórdão de 06Mai2004 do Tribunal Central Administrativo, com promoção aos seguintes postos:
+Por Portaria de 29 de Março de 2011 do General Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente do Quadro Especial de Infantaria o, CAP GRAD MIL INF (DFA) [número] - [nome], desde 08 de Maio de 1997, data da declaração de opção pelo serviço activo em regime que dispense plena validez, ao abrigo do n.º 2 do artigo 7.º do [Decreto-Lei n.º 210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985) de 09Mai, no posto de Alferes com antiguidade reportada a 01Nov71 e à reconstituição de carreira, de acordo com a alínea a) do n.º 1 do artigo 54.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000) de 25JUN, conjugado com a [Portaria n.º 94/76](https://diariodarepublica.pt/dr/detalhe/portaria/94-1976-507658), e para execução do acórdão de 19Dec2001 reformado pelo acórdão de 06Mai2004 do Tribunal Central Administrativo, com promoção aos seguintes postos:
 
 Tenente, com antiguidade de 01 de Dezembro de 1972;
 
@@ -120,7 +122,7 @@ Tenente-coronel, com antiguidade de 01 de Julho de 1992;
 
 Coronel, com antiguidade de 13 de Outubro de 1998.
 
-Fica intercalado na Lista Geral de Antiguidades da sua arma, à esquerda do então COR INF 03862868 - Emídio dos Santos Garcia, promovido com a mesma antiguidade.
+Fica intercalado na Lista Geral de Antiguidades da sua arma, à esquerda do então COR INF [número] - [nome], promovido com a mesma antiguidade.
 
 Foi qualificado de DFA por despacho de 21Mar75 do CEME, nos termos do [Decreto-Lei n.º 43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028) de 20 de Janeiro.
 

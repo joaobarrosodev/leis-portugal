@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 2005/2010
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, o aviso (extracto) n.º 15627/2010, a p. 42158, rectifica-se que deverá ser acrescentada à lista nominativa dos trabalhadores que celebraram contrato de trabalho em funções públicas por tempo indeterminado com o IPQ, com efeitos a 1 de Janeiro de 2010, em virtude de alteração de posição remuneratória por opção de gestão «[...] Ana Maria Fortuna de Andrade - carreira e categoria de técnico superior - 9.ª posição remuneratória».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, o aviso (extracto) n.º 15627/2010, a p. 42158, rectifica-se que deverá ser acrescentada à lista nominativa dos trabalhadores que celebraram contrato de trabalho em funções públicas por tempo indeterminado com o IPQ, com efeitos a 1 de Janeiro de 2010, em virtude de alteração de posição remuneratória por opção de gestão «[...] [nome] - carreira e categoria de técnico superior - 9.ª posição remuneratória».
 
 20 de Setembro de 2010. - O Presidente do Conselho Directivo, Jorge Marques dos Santos.
 

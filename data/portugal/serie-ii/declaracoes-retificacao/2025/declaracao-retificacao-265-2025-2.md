@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,31 +98,31 @@ Vogais:
 
 Doutor Francesc Godia, Universitat Autònoma d Barcelona, Espanha
 
-Doutora Eleftherios T. Papoutsakis, University of Delaware, Estados Unidos da América
+[nome], University of Delaware, Estados Unidos da América
 
-Doutora Paula Macedo, NMS, Universidade Nova de Lisboa, Portugal
+Doutora [nome], NMS, Universidade Nova de Lisboa, Portugal
 
-Doutor Miguel Prazeres, Instituto Superior Técnico, Universidade de Lisboa, Portugal
+Doutor [nome], Instituto Superior Técnico, Universidade de Lisboa, Portugal
 
-Doutor Manuel Carrondo, FCT NOVA, Universidade Nova de Lisboa, Portugal»
+Doutor [nome], FCT NOVA, Universidade Nova de Lisboa, Portugal»
 
 deve ler-se:
 
 «8) Composição do Júri de Seleção:
 
-Presidente: Diretor do Instituto de Tecnologia Química e Biológica António Xavier - ITQB NOVA, Universidade Nova de Lisboa, por delegação de competência do Reitor
+Presidente: Diretor do Instituto de Tecnologia Química e Biológica [nome] - ITQB NOVA, Universidade Nova de Lisboa, por delegação de competência do Reitor
 
 Vogais:
 
 Doutor Francesc Godia, Universitat Autònoma d Barcelona, Espanha
 
-Doutora Eleftherios T. Papoutsakis, University of Delaware, Estados Unidos da América
+[nome], University of Delaware, Estados Unidos da América
 
-Doutora Paula Macedo, NMS, Universidade Nova de Lisboa, Portugal
+Doutora [nome], NMS, Universidade Nova de Lisboa, Portugal
 
-Doutor Miguel Prazeres, Instituto Superior Técnico, Universidade de Lisboa, Portugal
+Doutor [nome], Instituto Superior Técnico, Universidade de Lisboa, Portugal
 
-Doutor Manuel Carrondo, FCT NOVA, Universidade Nova de Lisboa, Portugal»
+Doutor [nome], FCT NOVA, Universidade Nova de Lisboa, Portugal»
 
 11 de março de 2025. - O Diretor do ITQB NOVA, Prof. Doutor João Paulo Serejo Goulão Crespo.
 

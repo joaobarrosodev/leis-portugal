@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 7256/2024
 
-Licenciado José Carlos Vieira Maia Florindo, Procurador da República nos Juízos de Execução e Local Cível de Chaves, Comarca de Vila Real, cessa funções por efeito de aposentação/jubilação, com efeitos a partir de 01 de julho de 2024.
+Licenciado [nome], Procurador da República nos Juízos de Execução e Local Cível de Chaves, Comarca de Vila Real, cessa funções por efeito de aposentação/jubilação, com efeitos a partir de 01 de julho de 2024.
 
 17 de junho de 2024. - A Secretária-Geral da Procuradoria-Geral da República, Cristina Vicente.
 

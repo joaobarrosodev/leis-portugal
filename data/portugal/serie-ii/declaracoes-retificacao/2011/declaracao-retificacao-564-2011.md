@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 564/2011
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 632/2011, publicada no Diário da República, 2.ª série, n.º 45, de 4 de Março de 2011, rectifica-se que onde se lê «O Licenciado, João Leocádio Correia Ricardo, no cargo de Vice-Coordenador Regional da Comissão de Recursos, adstrito à estrutura da Delegação Regional do Alentejo, equiparado, para efeitos remuneratórios, a Director de Serviços, cargo de direcção intermédia de 1.º grau.» deve ler-se «João Leocádio Correia Ricardo, no cargo de vice-coordenador regional da Comissão de Recursos, adstrito à estrutura da Delegação Regional do Alentejo, equiparado, para efeitos remuneratórios, a director de serviços, cargo de direcção intermédia de 1.º grau.».
+Por ter saído com inexactidão a deliberação (extracto) n.º 632/2011, publicada no Diário da República, 2.ª série, n.º 45, de 4 de Março de 2011, rectifica-se que onde se lê «O Licenciado, [nome], no cargo de Vice-Coordenador Regional da Comissão de Recursos, adstrito à estrutura da Delegação Regional do Alentejo, equiparado, para efeitos remuneratórios, a Director de Serviços, cargo de direcção intermédia de 1.º grau.» deve ler-se «[nome], no cargo de vice-coordenador regional da Comissão de Recursos, adstrito à estrutura da Delegação Regional do Alentejo, equiparado, para efeitos remuneratórios, a director de serviços, cargo de direcção intermédia de 1.º grau.».
 
 11 de Março de 2011. - A Directora de Serviços, Maria Teresa Gonçalves de Matos Vitorino.
 

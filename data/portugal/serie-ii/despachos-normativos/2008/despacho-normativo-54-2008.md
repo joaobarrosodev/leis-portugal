@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,9 +168,9 @@ A Universidade de Évora proporciona condições para o exercício da liberdade 
 
 O património da Universidade de Évora é constituído pelo conjunto dos bens e direitos que lhe foram transmitidos pelo Estado e por outras entidades, públicas e privadas, bem como pelos bens por si adquiridos.
 
-###### Artigo 5.º — Fundação Luis de Molina
+###### Artigo 5.º — Fundação [nome]
 
-A Universidade de Évora é apoiada nas suas actividades pela Fundação Luis de Molina, Instituição de utilidade pública e de direito privado, criada em 1996 ao abrigo dos anteriores Estatutos, com a sede em Évora.
+A Universidade de Évora é apoiada nas suas actividades pela Fundação [nome], Instituição de utilidade pública e de direito privado, criada em 1996 ao abrigo dos anteriores Estatutos, com a sede em Évora.
 
 ###### Artigo 6.º — Serviços de Acção Social
 
@@ -1308,7 +1310,7 @@ c) O Hospital Veterinário;
 
 d) A Orquestra da Universidade de Évora;
 
-e) A Universidade Sénior Túlio Espanca;
+e) A Universidade Sénior [nome];
 
 f) O Centro de Tecnologias Educativas;
 
@@ -1364,11 +1366,11 @@ c) Participar na representação cultural e artística externa da Universidade.
 
 2 - A orientação geral da Orquestra incumbe ao Director artístico, a nomear pelo Reitor.
 
-###### Artigo 82.º — Universidade Sénior Túlio Espanca
+###### Artigo 82.º — Universidade Sénior [nome]
 
-1 - A Universidade Sénior Túlio Espanca é uma unidade científico-pedagógica que tem por objectivos fundamentais garantir aos cidadãos oportunidades diversificadas de formação ao longo da vida, no âmbito da estratégia de entrosamento da Universidade com a sociedade envolvente.
+1 - A Universidade Sénior [nome] é uma unidade científico-pedagógica que tem por objectivos fundamentais garantir aos cidadãos oportunidades diversificadas de formação ao longo da vida, no âmbito da estratégia de entrosamento da Universidade com a sociedade envolvente.
 
-2 - A orientação geral da Universidade Sénior Túlio Espanca incumbe a um Director, nomeado pelo Reitor, ouvido o Senado.
+2 - A orientação geral da Universidade Sénior [nome] incumbe a um Director, nomeado pelo Reitor, ouvido o Senado.
 
 ###### Artigo 83.º — Centro de Tecnologias Educativas
 

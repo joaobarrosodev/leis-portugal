@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,67 +92,67 @@ Assim onde se lê:
 
 «Candidatos Aprovados:
 
-1.º Holger Quéli Martins de Melo - 18,40 valores
+1.º [nome] - 18,40 valores
 
-2.º João Fernando Toste Miranda - 17,88 valores
+2.º [nome] - 17,88 valores
 
-3.º Sérgio Bruno Castro Silva - 17,20 valores
+3.º [nome] - 17,20 valores
 
-4.º João Luís Fonseca da Silva - 16,92 valores
+4.º [nome] - 16,92 valores
 
-5.º Francisco Alexandre Azevedo Furtado - 16,88 valores
+5.º [nome] - 16,88 valores
 
-5.º Luís Carlos Costa Ferreira - 16,88 valores
+5.º [nome] - 16,88 valores
 
-7.º César Miguel Pacheco Cunha - 16,64 valores
+7.º [nome] - 16,64 valores
 
-8.º Filipe Alexandre Ávila Fabrício - 16,44 valores
+8.º [nome] - 16,44 valores
 
-9.º Délcio Gabriel da Silva Pimentel - 16,24 valores
+9.º [nome] - 16,24 valores
 
-10.º Iuri Taciano Pereira Gomes - 16,00 valores»
+10.º [nome] - 16,00 valores»
 
 deve ler-se:
 
 «Candidatos aprovados:
 
-1.º Holger Quéli Martins de Melo - 18,40 valores;
+1.º [nome] - 18,40 valores;
 
-2.º João Fernando Toste Miranda - 17,88 valores;
+2.º [nome] - 17,88 valores;
 
-3.º Sérgio Bruno Castro Silva - 17,20 valores;
+3.º [nome] - 17,20 valores;
 
-4.º João Luís Fonseca da Silva - 16,92 valores;
+4.º [nome] - 16,92 valores;
 
-5.º Francisco Alexandre Azevedo Furtado - 16,88 valores;
+5.º [nome] - 16,88 valores;
 
-5.º Luís Carlos Costa Ferreira - 16,88 valores;
+5.º [nome] - 16,88 valores;
 
-7.º César Miguel Pacheco Cunha - 16,64 valores;
+7.º [nome] - 16,64 valores;
 
-8.º Filipe Alexandre Ávila Fabrício - 16,44 valores;
+8.º [nome] - 16,44 valores;
 
-9.º Délcio Gabriel da Silva Pimentel - 16,24 valores;
+9.º [nome] - 16,24 valores;
 
-10.º Iuri Taciano Pereira Gomes - 16,00 valores;
+10.º [nome] - 16,00 valores;
 
-11.º César Miguel da Silva Melo - 15,96 valores;
+11.º [nome] - 15,96 valores;
 
-12.º Luís Filipe Dias Sousa - 15,72 valores;
+12.º [nome] - 15,72 valores;
 
-13.º Tiago Manuel Caetano de Sousa - 15,48 valores;
+13.º [nome] - 15,48 valores;
 
-14.º João Manuel Lima Martins - 15,02 valores;
+14.º [nome] - 15,02 valores;
 
-15.º Abel Manuel Aguiar Rodrigues - 14,56 valores;
+15.º [nome] - 14,56 valores;
 
-16.º Gilberto Manuel Cardoso Bárbara - 14,08 valores;
+16.º [nome] - 14,08 valores;
 
-17.º Sérgio Rui Pires de Oliveira - 13,86 valores;
+17.º [nome] - 13,86 valores;
 
-18.º Paulo Jorge Fagundes Inácio - 11,52 valores;
+18.º [nome] - 11,52 valores;
 
-19.º Luís António Parreira Evangelho - 11,28 valores.»
+19.º [nome] - 11,28 valores.»
 
 26 de Novembro de 2010. - O Presidente do Conselho de Administração, Francisco Cota Rodrigues.
 

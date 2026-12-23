@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Deliberação n.º 1238/2001. - Em cumprimento do preceituado no artigo 38.º do
 
 ... Valores
 
-1 - Maria de Fátima Lima Monteiro ........... 18,60
+1 - [nome] ........... 18,60
 
-2 - Edite Maria Gemelgo Russo ............... 18,14
+2 - [nome] ............... 18,14
 
-3 - Florbela de Jesus Freire Cardante Vaz ... 17,82
+3 - [nome] ... 17,82
 
-4 - Flora Socorro Monteiro .................. 17,49
+4 - Flora [nome] .................. 17,49
 
-5 - Nélia Maria Caeiro Espada Serrano ....... 17,18
+5 - [nome] ....... 17,18
 
-6 - Maria Goretti Pereira da Silva .......... 17,15
+6 - [nome] .......... 17,15
 
-7 - Helena Maria Roque Marchão .............. 15,83
+7 - [nome] .............. 15,83
 
 Nos termos do n.º 1 do artigo 39.º do mesmo decreto-lei, da homologação cabe recurso, com efeito suspensivo, para o Secretário de Estado dos Recursos Humanos e da Modernização da Saúde, no prazo de 10 dias úteis contados nos termos do CPA, devendo o mesmo ser apresentado no local onde foram entregues os requerimentos das candidaturas.
 

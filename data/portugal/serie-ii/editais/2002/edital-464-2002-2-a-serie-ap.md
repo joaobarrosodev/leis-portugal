@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Edital n.º 464/2002 (2.ª série) - AP. - Projecto de Arquitectura de Operação de Loteamento. - Dr. Jacinto António Franco Leandro, presidente da Câmara Municipal de Torres Vedras:
 
-Torna público que, por deliberação desta Câmara Municipal tomada na reunião ordinária de 16 de Julho de 2002, e para cumprimento do artigo 22.º do Decreto-Lei n.º 555/1999, de 16 de Dezembro, na sua actual redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, está aberto, durante 15 dias, inquérito público sobre o projecto de arquitectura de operação de loteamento para terreno sito em Casal da Cruz, freguesia de A Dos Cunhados, deste concelho, registado na conservatória do registo predial sob o n.º 5097, inscrito na matriz rústica sob o artigo 41-X, cujo titular é CASEL T3 - Habitação Cooperativa, UCRL, a que se refere o processo n.º LT-3/2002, cujo prazo se inicia 8 dias após a publicação no Diário da República.
+Torna público que, por deliberação desta Câmara Municipal tomada na reunião ordinária de 16 de Julho de 2002, e para cumprimento do artigo 22.º do Decreto-Lei n.º 555/1999, de 16 de Dezembro, na sua actual redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, está aberto, durante 15 dias, inquérito público sobre o projecto de arquitectura de operação de loteamento para terreno sito em Casal da Cruz, freguesia de A Dos Cunhados, deste concelho, registado na conservatória do registo predial sob o n.º 5097, inscrito na matriz rústica sob o artigo [número]X, cujo titular é CASEL T[número] - Habitação Cooperativa, UCRL, a que se refere o processo n.º LT-3/2002, cujo prazo se inicia 8 dias após a publicação no Diário da República.
 
 Quaisquer reclamações, observações ou sugestões sobre o referido projecto poderão ser apresentadas, por escrito, através de requerimento dirigido ao presidente da Câmara, na Secção de Apoio Administrativo à Divisão de Gestão Urbanística da Câmara Municipal de Torres Vedras e na sede da Junta de Freguesia de A Dos Cunhados, onde o projecto estará exposto durante o horário normal de expediente.
 
 Para constar e devidos efeitos, se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Acácio Manuel Carvalhal Cunha, director do Departamento de Administração Geral e Finanças, o subscrevi.
+E eu, [nome], director do Departamento de Administração Geral e Finanças, o subscrevi.
 
 22 de Agosto de 2002. - O Presidente da Câmara, Jacinto António Franco Leandro.

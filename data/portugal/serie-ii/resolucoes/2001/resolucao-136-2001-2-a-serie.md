@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Desafectar do domínio público militar parte do prédio militar n.º 65/Lisboa, designado "Colégio de Campolide", situado na Rua do Marquês de Fronteira, freguesia de São Sebastião da Pedreira, município de Lisboa, parte essa, com a área de 71 560 m2, inscrita na matriz predial urbana da referida freguesia sob o artigo 3134, descrita na 8.ª Conservatória do Registo Predial de Lisboa sob o n.º 2683/990401/S, inscrito a favor do Estado sob o n.º 619990401017-AP.17, confrontando a norte com Francisco Cacho e quinta de Ernesto de Andrade e irmão, a sul com o Estabelecimento Prisional de Lisboa e José Sabido, a nascente com propriedade do Estado e a poente com Carlos Maria Teixeira de Sampaio, Augusto dos Santos Lima e José Lima e irmão.
+1 - Desafectar do domínio público militar parte do prédio militar n.º 65/Lisboa, designado "Colégio de Campolide", situado na Rua do Marquês de Fronteira, freguesia de São Sebastião da Pedreira, município de Lisboa, parte essa, com a área de 71 560 m2, inscrita na matriz predial urbana da referida freguesia sob o artigo [número], descrita na 8.ª Conservatória do Registo Predial de Lisboa sob o n.º 2683/990401/S, inscrito a favor do Estado sob o n.º [número]-AP.17, confrontando a norte com [nome] e quinta de [nome] e irmão, a sul com o Estabelecimento Prisional de Lisboa e [nome], a nascente com propriedade do Estado e a poente com [nome], [nome] e irmão.
 
 2 - Esta desafectação do domínio público militar tem em vista a futura reafectação do imóvel considerado excedentário, mantendo-se afecto ao Ministério da Defesa Nacional, enquanto não for reafectado.
 

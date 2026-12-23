@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Pela Junta de Freguesia de Almancil, Joaquim João Pinheiro Pinto, Presidente
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário do SINTAP
+[nome], na qualidade de Secretario Nacional e mandatário do SINTAP
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -642,10 +644,10 @@ Pela associação sindical:
 
 Pelo Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos (SINTAP):
 
-João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretario Nacional e mandatário do SINTAP.
 
 Depositado em 17 de maio de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 199/ 2016, a fl. 32, do Livro n.º 2.
 
-17 de maio de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no DR, 2.ª série, de 30 de outubro), Sílvia Gonçalves.
+17 de maio de 2016. - A Subdiretora-Geral (no âmbito da competência delegada - [Despacho n.º 13824/2013](https://diariodarepublica.pt/dr/detalhe/despacho/13824-2013-2248449), de 16 de outubro, publicado no DR, 2.ª série, de 30 de outubro), [nome].
 
 209602301

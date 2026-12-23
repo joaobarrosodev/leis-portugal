@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração n.º 68/2003 (2.ª série)
 
-Declaração n.º 68/2003 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 24 de Janeiro de 2003, foi registada uma alteração ao Plano de Pormenor de Cerro das Eiras, em Gomes Aires, no município de Almodôvar, ratificado pela [Portaria n.º 265/97](https://diariodarepublica.pt/dr/detalhe/portaria/265-1997-469649), publicada no Diário da República, 1.ª série-B, n.º 90, de 17 de Abril de 1997.
+Declaração n.º 68/2003 (2.ª série). - Torna-se público que, por despacho do subdirector-geral de 24 de Janeiro de 2003, foi registada uma alteração ao Plano de Pormenor de Cerro das Eiras, em [nome], no município de Almodôvar, ratificado pela [Portaria n.º 265/97](https://diariodarepublica.pt/dr/detalhe/portaria/265-1997-469649), publicada no Diário da República, 1.ª série-B, n.º 90, de 17 de Abril de 1997.
 
 Trata-se de uma alteração com incidência nos artigos 3.º, 5.º e 6.º do Regulamento e na respectiva planta de implantação e que consiste num aumento de área de construção por forma a rentabilizar as infra-estruturas existentes, aumentando o número de fogos de 10 para 12, resultando os fogos aumentados da alteração para uso habitacional de duas parcelas destinadas a equipamento.
 
@@ -103,13 +105,13 @@ Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99]
 
 Declaração
 
-Francisco Lourenço Teixeira, presidente da Assembleia Municipal de Almodôvar, declara que, sob proposta da Câmara e de acordo com o preceituado no artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, foi presente o Plano de Pormenor do Cerro das Eiras, em Gomes Aires, alteração, à sessão ordinária de 27 de Setembro de 2002 da Assembleia Municipal e aprovado por unanimidade.
+Francisco Lourenço Teixeira, presidente da Assembleia Municipal de Almodôvar, declara que, sob proposta da Câmara e de acordo com o preceituado no artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, foi presente o Plano de Pormenor do Cerro das Eiras, em [nome], alteração, à sessão ordinária de 27 de Setembro de 2002 da Assembleia Municipal e aprovado por unanimidade.
 
 Por ser verdade e ter sido pedida mandei passar a presente certidão, que assino e faço autenticar com o selo branco em uso neste município.
 
 2 de Outubro de 2002. - Pelo Presidente da Assembleia Municipal, (Assinatura ilegível.)
 
-Regulamento do Plano de Pormenor de Cerro das Eiras, Gomes Aires - Revisão
+Regulamento do Plano de Pormenor de Cerro das Eiras, [nome] - Revisão
 
 ###### Artigo 3.º
 

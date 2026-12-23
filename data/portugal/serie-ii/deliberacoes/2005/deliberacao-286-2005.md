@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Deliberação n.º 286/2005. - Ao abrigo do disposto nos artigos 35.º, 36.º e 
 
 1 - Distribuir pelo presidente do conselho de administração e pela vogal executiva a coordenação das áreas de gestão da Maternidade do Dr. Alfredo da Costa, de acordo com o abaixo indicado:
 
-Ao presidente do conselho de administração, Prof. Doutor Jorge da Cunha Branco, a gestão corrente e a coordenação das áreas médicas, órgãos de apoio técnico e outras comissões, serviços farmacêuticos, serviços complementares de diagnóstico e terapêutica, Gabinete de Estudos e Planeamento, Serviço de Instalações e Equipamentos e Biblioteca e, na ausência ou impedimento da vogal executiva ou da enfermeira-directora, a responsabilidade pelas áreas e serviços do hospital que lhes estão habitualmente confiados;
+Ao presidente do conselho de administração, Prof. [nome], a gestão corrente e a coordenação das áreas médicas, órgãos de apoio técnico e outras comissões, serviços farmacêuticos, serviços complementares de diagnóstico e terapêutica, Gabinete de Estudos e Planeamento, Serviço de Instalações e Equipamentos e Biblioteca e, na ausência ou impedimento da vogal executiva ou da enfermeira-directora, a responsabilidade pelas áreas e serviços do hospital que lhes estão habitualmente confiados;
 
-À vogal executiva do conselho de administração, mestre Margarida Moura Theias, a responsabilidade pela gestão corrente e coordenação das áreas do Serviço de Admissões e Informações, Serviços Financeiros, Serviço de Sistemas de Informação, Serviço de Aprovisionamento, Serviço de Recursos Humanos e Serviços Hoteleiros e Gerais e, na ausência ou impedimento do presidente do conselho de administração, a responsabilidade pelas áreas e serviços do hospital que lhe estão habitualmente confiados.
+À vogal executiva do conselho de administração, mestre [nome], a responsabilidade pela gestão corrente e coordenação das áreas do Serviço de Admissões e Informações, Serviços Financeiros, Serviço de Sistemas de Informação, Serviço de Aprovisionamento, Serviço de Recursos Humanos e Serviços Hoteleiros e Gerais e, na ausência ou impedimento do presidente do conselho de administração, a responsabilidade pelas áreas e serviços do hospital que lhe estão habitualmente confiados.
 
-2 - Delegar e subdelegar no presidente do conselho de administração, Prof. Doutor Jorge da Cunha Branco, competências para a prática dos seguintes actos, nas áreas sob a sua coordenação, com excepção das competências expressamente delegadas nos outros órgãos:
+2 - Delegar e subdelegar no presidente do conselho de administração, Prof. [nome], competências para a prática dos seguintes actos, nas áreas sob a sua coordenação, com excepção das competências expressamente delegadas nos outros órgãos:
 
 2.1 - Autorizar o gozo de férias, inclusive nas situações de acumulação, e aprovar os respectivos planos anuais;
 
@@ -124,7 +126,7 @@ Ao presidente do conselho de administração, Prof. Doutor Jorge da Cunha Branco
 
 2.12 - Autorizar despesas com aquisição de bens e serviços relativamente a procedimentos que não excedam o montante de Euro 25 000 previstos nos n.os 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-3 - Delegar e subdelegar na vogal executiva do conselho de administração, mestre Margarida Moura Theias, competências para a prática dos seguintes actos, nas áreas sob a sua coordenação, com excepção das competências expressamente delegadas nos outros órgãos.
+3 - Delegar e subdelegar na vogal executiva do conselho de administração, mestre [nome], competências para a prática dos seguintes actos, nas áreas sob a sua coordenação, com excepção das competências expressamente delegadas nos outros órgãos.
 
 3.1 - Autorizar o gozo de férias e aprovar os respectivos planos anuais;
 
@@ -200,4 +202,4 @@ Ao presidente do conselho de administração, Prof. Doutor Jorge da Cunha Branco
 
 Esta deliberação produz efeitos imediatos, ficando por este meio ratificados todos os actos que, no seu âmbito tenham sido entretanto praticados pelo presidente do conselho de administração e pela vogal executiva.
 
-4 de Janeiro de 2005. - O Conselho de Administração: Jorge Branco, presidente - Margarida Moura Theias, vogal executiva - Abílio Lacerda, director clínico - Maria Gabriela Croft Moura, enfermeira-directora.
+4 de Janeiro de 2005. - O Conselho de Administração: Jorge Branco, presidente - Margarida Moura Theias, vogal executiva - [nome], director clínico - [nome], enfermeira-directora.

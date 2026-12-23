@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1328/2010
 
-Por ter saído com inexactidão o aviso n.º 1124/2010, no Diário da República, 2.ª série, n.º 121, de 24 de Junho de 2010, rectifica-se que onde se lê «Helena Isabel Rodrigues Lages» deve ler-se «Helena Isabel Rodrigo Lages».
+Por ter saído com inexactidão o aviso n.º 1124/2010, no Diário da República, 2.ª série, n.º 121, de 24 de Junho de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 1 de Julho de 2010. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.
 

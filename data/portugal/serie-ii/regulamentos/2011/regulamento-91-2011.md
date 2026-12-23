@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ Departamento de Cultura, Turismo e Actividades Económicas
 
 Secretariado do Salão de Artesanato
 
-R Dr. Manuel de Arriaga, 24 - R/C
+R Dr. [nome], 24 - R/C
 
 2600-186 Vila Franca de Xira ou por correio electrónico: turismo@cm-vfxira.pt
 

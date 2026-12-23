@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1303/2001 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do regime de horário acrescido, quarenta e duas horas semanais, por mais um ano, na Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde de Aldoar, às seguintes enfermeiras:
 
-Ermelinda Esteves Gorgueira Nicolau - com efeitos a partir de 25 de Abril de 2001.
+[nome] - com efeitos a partir de 25 de Abril de 2001.
 
-Fátima Judite Correia Pires - com efeitos a partir de 2 de Maio de 2001.
+[nome] - com efeitos a partir de 2 de Maio de 2001.
 
 18 de Junho de 2001. - O Coordenador, Francisco Rocha Pinto.

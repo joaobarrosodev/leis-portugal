@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Assim, onde se lê:
 
 Efetivos
 
-Presidente - Almerinda Alves, Farmacêutica Assessora Sénior, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+Presidente - [nome], Farmacêutica Assessora Sénior, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-1.ª vogal efetiva - Ana Isabel da Costa Marques Pereira Lino Ferreira, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E., que substituiu a presidente nas suas faltas e impedimentos
+1.ª vogal efetiva - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E., que substituiu a presidente nas suas faltas e impedimentos
 
-2.ª vogal efetiva - Ana Resende Oliveira Barbosa Leão, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Gaia e Espinho, E. P. E.;
+2.ª vogal efetiva - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Gaia e Espinho, E. P. E.;
 
 Suplentes
 
-1.ª vogal suplente - Maria Isabel Pinto Ferreira, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Direção Executiva do Serviço Nacional de Saúde - Unidade de Gestão do Medicamento e Tecnologias de Saúde;
+1.ª vogal suplente - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Direção Executiva do Serviço Nacional de Saúde - Unidade de Gestão do Medicamento e Tecnologias de Saúde;
 
-2.º vogal suplente - Pedro Manuel Lourenço Campos, Farmacêutico Assessor, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E.»
+2.º vogal suplente - [nome], Farmacêutico Assessor, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E.»
 
 deve ler-se:
 
@@ -114,15 +116,15 @@ deve ler-se:
 
 Efetivos
 
-Presidente - Ana Resende Oliveira Barbosa Leão, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Gaia e Espinho, E. P.E
+Presidente - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Gaia e Espinho, E. P.E
 
-1.ª vogal efetiva - Ana Isabel da Costa Marques Pereira Lino Ferreira, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E., que substituiu a presidente nas suas faltas e impedimentos
+1.ª vogal efetiva - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E., que substituiu a presidente nas suas faltas e impedimentos
 
-2.ª vogal efetiva - Almerinda Alves, Farmacêutica Assessora Sénior, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
+2.ª vogal efetiva - [nome], Farmacêutica Assessora Sénior, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E.;
 
-1.ª vogal suplente - Maria Isabel Pinto Ferreira, Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Direção Executiva do Serviço Nacional de Saúde - Unidade de Gestão do Medicamento e Tecnologias de Saúde;
+1.ª vogal suplente - [nome], Farmacêutica Assessora, área de Farmácia Hospitalar, do mapa de pessoal da Direção Executiva do Serviço Nacional de Saúde - Unidade de Gestão do Medicamento e Tecnologias de Saúde;
 
-2.º vogal suplente - Pedro Manuel Lourenço Campos, Farmacêutico Assessor, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E.»
+2.º vogal suplente - [nome], Farmacêutico Assessor, área de Farmácia Hospitalar, do mapa de pessoal da Unidade Local de Saúde de Matosinhos, E. P. E.»
 
 1 - O prazo para apresentação de candidaturas estabelecido no aviso de abertura, recomeça a sua contagem de 10 dias úteis a partir da data da publicação da presente retificação.
 

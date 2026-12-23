@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -372,7 +374,7 @@ cmensal: custo mensal necessário para a prestação do serviço.
 
 O Serviço decorre em conformidade com Contrato celebrado com os CTT.
 
-4 - Utilização do Centro de Desenvolvimento D. José Policarpo - A utilização do Centro de Desenvolvimento D. José Policarpo, está sujeita ao Regulamento já existente, bem como as respectivas taxas, na sequência das reuniões havidas à data com as colectividades da Freguesia, que o aprovaram, pelo que os preços a praticar pela utilização deste equipamento, por hora ou fracção, e que constam do Anexo V, são os já constantes na Tabela de Taxas que faz parte do Regulamento de Utilização do mesmo, já aprovada em Assembleia de Freguesia.
+4 - Utilização do Centro de Desenvolvimento [nome] - A utilização do Centro de Desenvolvimento [nome], está sujeita ao Regulamento já existente, bem como as respectivas taxas, na sequência das reuniões havidas à data com as colectividades da Freguesia, que o aprovaram, pelo que os preços a praticar pela utilização deste equipamento, por hora ou fracção, e que constam do Anexo V, são os já constantes na Tabela de Taxas que faz parte do Regulamento de Utilização do mesmo, já aprovada em Assembleia de Freguesia.
 
 4.1 - Os valores indicados referem-se à utilização de uma hora.
 

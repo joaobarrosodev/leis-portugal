@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 818/2002
 
-Deliberação n.º 818/2002. - 1 - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 2 de Janeiro, o conselho de administração do Hospital Nossa Senhora do Rosário - Barreiro delega ao director clínico do mesmo Hospital, Dr. Eurico Nuno de Magalhães Garrido, os seguintes poderes:
+Deliberação n.º 818/2002. - 1 - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 5.º, n.º 2, do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 2 de Janeiro, o conselho de administração do Hospital Nossa Senhora do Rosário - Barreiro delega ao director clínico do mesmo Hospital, Dr. [nome], os seguintes poderes:
 
 1.1 - Assinar termos de responsabilidade respeitantes a exames clínicos que doentes do Hospital devam realizar no exterior;
 

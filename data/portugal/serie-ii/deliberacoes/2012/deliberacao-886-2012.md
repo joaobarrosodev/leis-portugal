@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 11/06/2012, da Presidente do Conselho de Administração do Hospital do Litoral Alentejano, E. P. E.
 
-Setelio Sampaio Pinto da Rua - Assistente Hospitalar de Cirurgia Geral, do Mapa de Pessoal do Hospital do Litoral Alentejano, E. P. E., autorizada a acumulação de funções com a atividade docente na Universidade do Algarve. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome] - Assistente Hospitalar de Cirurgia Geral, do Mapa de Pessoal do Hospital do Litoral Alentejano, E. P. E., autorizada a acumulação de funções com a atividade docente na Universidade do Algarve. (Isento de fiscalização prévia do Tribunal de Contas)
 
 22 de junho de 2012. - A Presidente do Conselho de Administração, Adelaide Belo.
 

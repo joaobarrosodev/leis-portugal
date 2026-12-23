@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 899/2010
 
-Foi publicado no Diário da República, 2.ª série, n.º 49, de 11 de Março de 2010, o despacho n.º 4331/2010, com delegação de competências no adjunto Carlos Alexandre Pestana Gomes Ferreira, no que respeita à realização da avaliação de desempenho dos assistentes operacionais e assistente técnico. Onde se lê «dos Assistentes Operacionais e do Assistente Técnico António Avelino Valinho Luís» deve ler-se «da chefe dos Serviços de Administração Escolar, dos assistentes operacionais e do assistente técnico António Avelino Valinho Luís».
+Foi publicado no Diário da República, 2.ª série, n.º 49, de 11 de Março de 2010, o despacho n.º 4331/2010, com delegação de competências no adjunto [nome], no que respeita à realização da avaliação de desempenho dos assistentes operacionais e assistente técnico. Onde se lê «dos Assistentes Operacionais e do Assistente Técnico [nome]» deve ler-se «da chefe dos Serviços de Administração Escolar, dos assistentes operacionais e do assistente técnico [nome]».
 
 28 de Abril de 2010. - A Directora, Olinda Maria de Oliveira Guedes dos Santos.
 

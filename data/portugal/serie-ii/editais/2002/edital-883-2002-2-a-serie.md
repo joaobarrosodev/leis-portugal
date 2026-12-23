@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,37 +98,37 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Diogo José Fernandes Homem de Lucena, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Doutor José Manuel Trindade Neves Adelino, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Doutor Rui Manuel Campos Guimarães, professor catedrático da Faculdade de Engenharia da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia da Universidade do Porto.
 
-Doutor João Carlos Namorado Clímaco, professor catedrático da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra.
 
-Doutor José Carlos Dores Zorrinho, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutor José Manuel Pinto Paixão, professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutor António José Marques Guimarães Rodrigues, professor catedrático da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], professor catedrático da Escola de Engenharia da Universidade do Minho.
 
-Doutor Manuel Vítor Moreira Martins, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Fernando Manuel Ramôa Cardoso Ribeiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Ricardo Manuel Simões Bayão Horta, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Luís António de Castro Valadares Tavares, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Nunes Salvador Tribolet, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Heitor Lobato Girão Pina, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Luís António Tadeu dos Santos Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor João José dos Santos Sentieiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Manuel Frederico Tojal de Valsassina Heitor, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

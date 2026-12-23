@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -462,7 +464,7 @@ Anima Mundi (Brasil)
 
 Atx Television Festival
 
-Bafici - Festival Internacional de Cinema Independente de Buenos Aires
+Bafici - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
@@ -518,7 +520,7 @@ Idfa Festival Internacional de Documentários de Amesterdão
 
 Fidmarseille - Festival Internacional de Documentários
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Macau
 
@@ -552,7 +554,7 @@ Holland Animation Film Festival
 
 Hamburg Short Film Festival
 
-Hong Kong International Film Festival
+[nome]
 
 Hotdocs - Canadá
 
@@ -564,7 +566,7 @@ Karlovy Vary Film Festival
 
 Krakow Film Festival
 
-La Rochelle International Film Festival
+[nome]
 
 Melbourne International Film Festival
 
@@ -620,7 +622,7 @@ Zinebi International Festival of Documentary and Short Film
 
 Prémios
 
-Annie Awards
+[nome]
 
 Bafta - British Academy Film Awards
 
@@ -628,19 +630,19 @@ Cartoon d'Or
 
 Golden Globes
 
-Óscar da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (Efa)
 
 Prémios Goya
 
-Rose d'Or
+[nome]
 
-The International Emmy Awards
+The International [nome]
 
-Prémio Ariel Ibero-Americano
+Prémio [nome]
 
-Prémio Sophia
+[nome]
 
 Festivais Internacionais em Território Nacional
 
@@ -698,7 +700,7 @@ Declaração relativa ao previsto no n.º 2 do artigo 11.º do [Decreto-Lei n.º
 
 Pessoa coletiva com fins lucrativos e representante legal
 
-1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
+1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeita a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente, salvo se se encontrar abrangida por um plano de recuperação de empresa previsto na lei;
 
@@ -716,7 +718,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou ainda não ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -730,7 +732,7 @@ vi) Trabalho infantil e outras formas de tráfico de seres humanos, tal como def
 
 Mais declara:
 
-2 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal, com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que:
+2 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de Nome da Firma, pessoa coletiva n.º N.º Identificação fiscal, com sede na Sede da firma, declara, à data da entrega da candidatura, sob compromisso de honra, que:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeito(a) a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente;
 
@@ -748,7 +750,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Não foi condenado(a) por sentença transitada em julgado por algum dos seguintes crimes:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 
@@ -774,7 +776,7 @@ Declaração relativa ao previsto no n.º 3 do artigo 11.º do [Decreto-Lei n.º
 
 Pessoa coletiva sem fins lucrativos
 
-1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na Introduzir Morada, na qualidade de representante legal de pessoa coletiva sem fins lucrativos, pessoa coletiva n.º N.º Identificação fiscal, com sede na sede da pessoa coletiva sem fins lucrativos, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
+1 - Clique aqui para introduzir Nome, titular do Introduzir N.º doc de identificação, residente na [morada], na qualidade de representante legal de pessoa coletiva sem fins lucrativos, pessoa coletiva n.º N.º Identificação fiscal, com sede na sede da pessoa coletiva sem fins lucrativos, declara, à data da entrega da candidatura, sob compromisso de honra, que a sua representada cumpre as seguintes condições:
 
 a) Não se encontra em estado de insolvência, declarada por sentença judicial, em fase de liquidação, dissolução ou cessação de atividade, sujeita a qualquer meio preventivo de liquidação de patrimónios ou em qualquer situação análoga, nem tem o respetivo processo pendente, salvo se se encontrar abrangida por um plano de recuperação de empresa previsto na lei;
 
@@ -792,7 +794,7 @@ g) Não foi objeto de aplicação da sanção acessória prevista na alínea b) 
 
 h) Os titulares dos seus órgãos sociais não foram condenados por sentença transitada em julgado por algum dos seguintes crimes, ou ainda não ocorreu a respetiva reabilitação:
 
-i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008;
+i) Participação numa organização criminosa, tal como definida no n.º 1 do artigo 2.º da Decisão-Quadro 2008/841/[nome], de 24 de outubro de 2008;
 
 ii) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia, no n.º 1 do artigo 2.º da Decisão-Quadro 2003/568/JAI, do Conselho, de 22 de julho de 2003, e nos artigos 372.º a 374.º-B do Código Penal;
 

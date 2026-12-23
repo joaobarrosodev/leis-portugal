@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão o [Despacho (extrato) n.º 12881/2025](https://di
 
 Onde se lê:
 
-«do agente M/154477»
+«do agente M/[número]»
 
 deve ler-se:
 
-«do agente M/157477».
+«do agente M/[número]».
 
 5 de novembro de 2025. - O Diretor do DRH, Luís Guerra, superintendente.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ No parágrafo onde se lê:
 
 [...]
 
-João Manuel Costa Araújo Pereira Coutinho, Professor Catedrático, Universidade de Aveiro
+[nome], Professor Catedrático, Universidade de Aveiro
 
-Maria da Ascensão Carvalho Fernandes Miranda Reis, Professora Catedrática, Universidade Nova de Lisboa
+[nome], Professora Catedrática, Universidade Nova de Lisboa
 
 [...]»
 
@@ -107,9 +109,9 @@ deve ler-se:
 
 [...]
 
-Armando Jorge Domingues Silvestre, Professor Catedrático, Universidade de Aveiro
+[nome], Professor Catedrático, Universidade de Aveiro
 
-Isabel Maria Delgado Jana Marrucho Ferreira, Professora Catedrática, Instituto Superior Técnico
+[nome], Professora Catedrática, Instituto Superior Técnico
 
 [...]»
 

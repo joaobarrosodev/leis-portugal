@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Aprova a 2.ª correção material à 2.ª alteração da 1.ª Revisão do Plano 
 
 Raul Miguel de Castro, na qualidade de Presidente da Câmara Municipal da Batalha, torna público que a Câmara Municipal da Batalha aprovou, por unanimidade, na reunião de 27 de maio de 2024, a 2.ª correção material à 2.ª alteração da 1.ª Revisão do Plano Diretor Municipal (PDM) da Batalha, aprovada e publicada pelo [Aviso n.º 15363/2023](https://diariodarepublica.pt/dr/detalhe/aviso/15363-2023-219973667), na 2.ª série do Diário da República, n.º 158, de 16 de agosto de 2023, nos termos e para efeitos do disposto no artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua atual redação.
 
-Mais se publica, nos termos e para efeitos do previsto do n.º 3 do artigo 122.º do RJIGT, que a 2.ª correção material à 2.ª alteração da 1.ª Revisão do PDM da Batalha foi comunicada à Assembleia Municipal da Batalha, na reunião de 27 de junho de 2024, e posteriormente à Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
+Mais se publica, nos termos e para efeitos do previsto do n.º 3 do artigo 122.º do RJIGT, que a 2.ª correção material à 2.ª alteração da 1.ª Revisão do PDM [nome] foi comunicada à Assembleia Municipal da Batalha, na reunião de 27 de junho de 2024, e posteriormente à Comissão de Coordenação e Desenvolvimento Regional do Centro, I. P.
 
-A 2.ª correção material à 2.ª alteração da 1.ª Revisão do PDM da Batalha incide sobre os seguintes elementos:
+A 2.ª correção material à 2.ª alteração da 1.ª Revisão do PDM [nome] incide sobre os seguintes elementos:
 
 a) Correção do link do Sistema de Submissão Automática dos Instrumentos de Gestão Territorial (SSAIGT), relativo à Planta de Condicionantes II, por lapsos identificados nos temas da Reserva Agrícola Nacional e na Perigosidade de Incêndio Rural da planta publicada com a referência 69187, no [Aviso n.º 15363/2023](https://diariodarepublica.pt/dr/detalhe/aviso/15363-2023-219973667) da 2.ª série do Diário da República, n.º 158, de 16 de agosto de 2023;
 

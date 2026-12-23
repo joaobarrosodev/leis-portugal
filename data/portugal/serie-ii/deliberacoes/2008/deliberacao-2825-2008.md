@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2238964:por
 title: Deliberação n.º 2825/2008
 short_title: null
-summary: Autoriza a equiparação a bolseiro, a tempo parcial, à enfermeira graduada Maria João Marques Oliveira, C. S. Constância,
-  na Escola Superior de Saúde de Portalegre, entre 13 de Outubro de 2008 e 31 de Julho de 2009
+summary: Autoriza a equiparação a bolseiro, a tempo parcial, à enfermeira graduada [nome], [nome], na Escola Superior de Saúde
+  de Portalegre, entre 13 de Outubro de 2008 e 31 de Julho de 2009
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 2825/2008
 
-Maria João Marques Oliveira, enfermeira graduada, a exercer funções no Centro de Saúde de Constância, por deliberação de 26-09-2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., autorizada a equiparação a bolseiro, para frequentar o "10.º curso de Complemento de Formação em Enfermagem", na Escola Superior de Saúde de Portalegre, com início a 13-10-2008 e termo a 31-07-2009, em regime de tempo parcial.
+[nome], enfermeira graduada, a exercer funções no Centro de Saúde de Constância, por deliberação de 26-09-2008, do Conselho Directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., autorizada a equiparação a bolseiro, para frequentar o "10.º curso de Complemento de Formação em Enfermagem", na Escola Superior de Saúde de Portalegre, com início a 13-10-2008 e termo a 31-07-2009, em regime de tempo parcial.
 
 21 de Outubro de 2008. - O Director de Serviços de Administração Geral, Carlos Manuel Marques Ferreira.

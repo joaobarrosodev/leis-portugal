@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 5/2004 (2.ª série) - AP. - Por despachos dos conselhos de administração do Hospital de São Teotónio, S. A., Viseu, e do Hospital de Cândido de Figueiredo, Tondela, de 15 de Dezembro de 2003 e 6 de Janeiro de 2004, respectivamente:
 
-Susana Patrícia Gomes Dias, técnica de análises clínicas e saúde pública de 2.ª classe do Hospital São Teotónio, S. A., Viseu - autorizada a acumulação de funções em regime parcial, com o horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, com efeitos reportados a 11 de Janeiro de 2004, por um período de três meses, podendo ser prorrogada até ao limite de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de análises clínicas e saúde pública de 2.ª classe do Hospital São Teotónio, S. A., Viseu - autorizada a acumulação de funções em regime parcial, com o horário de dezoito horas semanais, no Hospital de Cândido de Figueiredo, com efeitos reportados a 11 de Janeiro de 2004, por um período de três meses, podendo ser prorrogada até ao limite de um ano. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 26 de Janeiro de 2004. - O Presidente do Conselho de Administração, Carlos Fernando Ermida Rebelo.

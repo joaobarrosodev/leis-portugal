@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,9 +146,9 @@ Esta instituição museológica foi inaugurada no dia 02 de Abril de 1996.
 
 Além do interesse arquitectónico do edifício, uma residência familiar de finais do século xix, do gosto ecléctico, o Museu alberga três tipos de colecções: mobiliário, concordante com a época da sua construção (finais do século xix), pintura e escultura.
 
-Enquanto no primeiro piso, o Piso Social, o piso nobre da casa, encontramos o mobiliário e todos os elementos decorativos que caracterizam o gosto ecléctico do arquitecto e também da época, no segundo, o Piso da Intimidade, encontra-se reservado a exposições de longa duração tendo por base a colecção da Autarquia, sendo indispensável a exposição de um dos três artistas relacionados de modo estreito com Matosinhos: António Carneiro (1872-1930), notável retratista e autor de dezenas de marinhas de Leça, de feição simbolista; Agostinho Salgado (1905-1967), natural de Leça, produziu inúmeras paisagens leceiras, de cariz naturalista; Augusto Gomes (1910-1976), pintor ligado ao neo-realismo, enalteceu os usos e costumes dos pescadores de Matosinhos nas suas telas.
+Enquanto no primeiro piso, o Piso Social, o piso nobre da casa, encontramos o mobiliário e todos os elementos decorativos que caracterizam o gosto ecléctico do arquitecto e também da época, no segundo, o Piso da Intimidade, encontra-se reservado a exposições de longa duração tendo por base a colecção da Autarquia, sendo indispensável a exposição de um dos três artistas relacionados de modo estreito com Matosinhos: [nome] (1872-1930), notável retratista e autor de dezenas de marinhas de Leça, de feição simbolista; [nome] (1905-1967), natural de Leça, produziu inúmeras paisagens leceiras, de cariz naturalista; [nome] (1910-1976), pintor ligado ao neo-realismo, enalteceu os usos e costumes dos pescadores de Matosinhos nas suas telas.
 
-Relativamente à escultura exterior o Museu expõe nos seus jardins obras dos Mestres Lagoa Henriques (1923-2009), Siza Vieira e Ruy Anahori, bem como nas antigas cavalariças, actual Espaço Irene Vilar, gessos e esculturas de Irene Vilar (1931-2008).
+Relativamente à escultura exterior o Museu expõe nos seus jardins obras dos Mestres Lagoa Henriques (1923-2009), [nome], bem como nas antigas cavalariças, actual Espaço [nome], gessos e esculturas de [nome] (1931-2008).
 
 ### Capítulo I — Disposições Gerais
 
@@ -154,7 +156,7 @@ Relativamente à escultura exterior o Museu expõe nos seus jardins obras dos Me
 
 O Museu da Quinta de Santiago situa-se na Rua de Vila Franca, n.º 134, Leça da Palmeira, 4450 - 802 Matosinhos.
 
-O número de telefone é 22 995 24 01.
+O número de telefone é 22 [número].
 
 O endereço electrónico é museuqsantiago@cm-matosinhos.pt.
 
@@ -318,7 +320,7 @@ a) As visitas guiadas regulares realizam-se com um número mínimo de 5 e máxim
 
 b) As visitas guiadas especiais realizam-se com um número mínimo de 20 e máximo de 25 participantes de Terça a Sexta-feira.
 
-3 - As visitas deverão ser marcadas com uma antecedência de 15 dias relativamente ao dia pretendido para os seguintes contactos: casadobosque@cm-matosinhos.pt ou para o telefone 229 952 401.
+3 - As visitas deverão ser marcadas com uma antecedência de 15 dias relativamente ao dia pretendido para os seguintes contactos: casadobosque@cm-matosinhos.pt ou para o telefone [número].
 
 4 - O requerente deverá deixar os seguintes elementos: nome, data pretendida, hora pretendida, número de participantes, telefone e e-mail de contacto.
 
@@ -414,9 +416,9 @@ e) Informação sobre o Museu e as colecções em Braille.
 
 5 - Os investigadores externos autorizados poderão também ter acesso a essa documentação, excepto os documentos de avaliação interna, contratos de seguro, condições de depósito, localização dos bens nas instalações do Museu, orçamentos confidenciais, planos de segurança.
 
-###### Artigo 22.º — Espaço Irene Vilar - Auditório e Serviços Educativos
+###### Artigo 22.º — Espaço [nome] - Auditório e Serviços Educativos
 
-1 - O Espaço Irene Vilar, é um espaço polivalente, onde poderão decorrer várias actividades desde conferências a concertos, a acções de formação e acções de serviço educativo. O espaço, as antigas cavalariças da Quinta de Santiago, foi assim denominado em memória da escultora Irene Vilar, que ali teve, durante mais de 20 anos, o seu ateliê.
+1 - O Espaço [nome], é um espaço polivalente, onde poderão decorrer várias actividades desde conferências a concertos, a acções de formação e acções de serviço educativo. O espaço, as antigas cavalariças da Quinta de Santiago, foi assim denominado em memória da escultora [nome], que ali teve, durante mais de 20 anos, o seu ateliê.
 
 2 - O auditório constitui um espaço privilegiado para a promoção de actividades, assim como de outras iniciativas de índole cultural e de manifesto interesse municipal.
 
@@ -576,13 +578,13 @@ b) Exposição de longa duração;
 
 ###### Artigo 26.º — Educação
 
-1 - A Autarquia possui um Serviço Educativo, Casa do Bosque, cujo objectivo é dinamizar não só o Museu da Quinta de Santiago, mas todas as infra-estruturas culturais camarárias (Gabinete Municipal de Arqueologia e História, Galeria Municipal, Galeria Nave, Galeria do Centro Cívico, Galeria Municipal Arménio Losa), sempre que se justifique.
+1 - A Autarquia possui um Serviço Educativo, Casa do Bosque, cujo objectivo é dinamizar não só o Museu da Quinta de Santiago, mas todas as infra-estruturas culturais camarárias (Gabinete Municipal de Arqueologia e História, Galeria Municipal, Galeria Nave, Galeria do Centro Cívico, Galeria Municipal [nome]), sempre que se justifique.
 
 2 - A Casa do Bosque pretende tornar possível uma das linhas estratégicas da política cultural da Autarquia: a criação de novos públicos através do contacto com diferentes expressões culturais e, simultaneamente, a manutenção de públicos já conquistados. Pretende-se que Autarquia, para além de agente cultural, seja vista como actor, detentor de um património vivo, construído por heranças do passado e vivências presentes e futuras.
 
 3 - A Casa do Bosque apresenta uma proposta de Programação Anual que contempla:
 
-a) Visitas Guiadas, ao Museu, Jardim, Cascata Leceira e Exposições;
+a) Visitas Guiadas, ao Museu, Jardim, [nome];
 
 b) O Museu é mais velho do que eu!, festas de aniversário, dos 5 aos 12 anos, com visita guiada e ateliê.
 

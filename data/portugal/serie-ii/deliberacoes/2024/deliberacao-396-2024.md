@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -183,7 +185,7 @@ f) Autorizar a realização de ações de formação específica na área da dis
 
 g) Autorizar a supervisão técnica sobre os membros e os técnicos afetos às comissões;
 
-4 - Os membros do Conselho Diretivo são os Licenciados João Augusto Castel -Branco Goulão e Manuel Ribeiro Cardoso.
+4 - Os membros do Conselho Diretivo são os Licenciados [nome].
 
 5 - No uso da faculdade conferida pelo n.º 2 do artigo 46.º, do Código de Procedimento Administrativo, as competências agora delegadas e subdelegadas podem ser objeto de subdelegação, dentro dos limites previstos na Lei.
 

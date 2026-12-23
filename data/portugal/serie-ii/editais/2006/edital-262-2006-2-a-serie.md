@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,11 +164,11 @@ e) Documentos comprovativos dos requisitos gerais de admissão ao concurso refer
 
 7 - Os métodos de selecção e critérios de ordenação das propostas serão baseados na avaliação curricular, eventualmente completada por outros métodos de selecção a definir pelo júri, que é constituído por:
 
-Prof. Doutor Luís Eduardo Teixeira Rodrigues (DI, FCUL).
+Prof. [nome] (DI, FCUL).
 
-Prof. Doutor Paulo Jorge Esteves Veríssimo (DI, FCUL).
+Prof. [nome] (DI, FCUL).
 
-Prof. Doutor Luís Miguel Parreira e Correia (DI, FCUL).
+Prof. [nome] (DI, FCUL).
 
 8 - O resultado da apreciação do júri será comunicado a todas as propostas por ofício.
 

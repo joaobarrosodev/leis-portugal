@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:224872744:por
 title: Despacho (extrato) n.º 12079/2023
 short_title: null
-summary: Delegação de competências na subdiretora e adjuntas da direção do Agrupamento de Escolas Prof. Arménio Lança, Santiago
-  do Cacém
+summary: Delegação de competências na subdiretora e adjuntas da direção do Agrupamento de Escolas Prof. [nome], Santiago do
+  Cacém
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 De acordo com o disposto no n.º 7 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de abril com as alterações introduzidas pelo [Decreto-Lei n.º 137/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2012-178527) de 2 de julho delego, para os anos letivos de 2023/2024 a 2026/2027, sem possibilidade de subdelegação, nos respetivos elementos do meu Gabinete, as seguintes funções e competências:
 
-Na Subdiretora - Maria Cristina Raposo Monteiro Ramos
+Na Subdiretora - [nome]
 
 1.º Substituir a diretora, na sua ausência e impedimentos, em todos os assuntos de acordo com o previsto na lei;
 
@@ -169,7 +171,7 @@ Na Subdiretora - Maria Cristina Raposo Monteiro Ramos
 
 21.º Justificar as faltas da diretora e autorizar as suas ausências.
 
-Na Adjunta da Diretora - Teresa Alexandra Botelho Duarte
+Na Adjunta da Diretora - [nome]
 
 1.º Substituir e representar a Diretora em todos os assuntos de gestão corrente relativos aos 2.º e 3.º ciclos;
 
@@ -209,7 +211,7 @@ Na Adjunta da Diretora - Teresa Alexandra Botelho Duarte
 
 16.º Realizar outras tarefas para as quais seja nomeada sempre que necessário;
 
-Na Adjunta da Direção - Helena Cristina Dias Gonçalves
+Na Adjunta da Direção - [nome]
 
 1.º Coordenar e organizar a integração no sistema educativo dos alunos estrangeiros que necessitam de beneficiar da frequência de Português Língua Não Materna;
 

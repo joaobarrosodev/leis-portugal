@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1994316:por
 title: Portaria n.º 7/2014
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ NAV Aurélio Almeida
+summary: Promoção ao posto de [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Quadro de Oficiais NAV
 
 Tenente-coronel:
 
-MAJ NAV ADCN-e 049964 B Aurélio António Almeida - CAOC5
+MAJ NAV ADCN-e [número] B [nome] - CAOC5
 
-2 - Não preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR NAV 045098-H Victor Manuel Alves De Almeida, verificada em 25 de novembro de 2013, mantendo-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do Estatuto dos Militares das Forças Armadas.
+2 - Não preenche a vaga em aberto no respetivo quadro especial pela passagem à situação de reserva do TCOR NAV [número] [nome], verificada em 25 de novembro de 2013, mantendo-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do Estatuto dos Militares das Forças Armadas.
 
 3 - Conta a antiguidade desde 25 de novembro de 2013.
 
@@ -120,6 +122,6 @@ MAJ NAV ADCN-e 049964 B Aurélio António Almeida - CAOC5
 
 5 - É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-19 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+19 de dezembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207489815

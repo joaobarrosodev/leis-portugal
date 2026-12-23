@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Nota justificativa
 
 A política municipal para o bem-estar animal desenvolvida pelo Município de Almada tem como objetivo garantir a convivência harmoniosa entre os munícipes e os animais que também habitam o concelho, através da implementação de medidas para o bem-estar animal centradas na educação, sensibilização e preservação da vida animal.
 
-A proteção dos animais de companhia, nomeadamente cães e gatos, mereceu uma significativa evolução nos últimos anos. Simultaneamente, deu-se importante avanço legislativo, conforme estabelecido no n.º 4 do artigo 2.º e no n.º 4 do artigo 3.º, ambos da [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto e no artigo 11.º da Portaria n.º 146/2017, de 26 de abril. Essas medidas visam proibir o abate como método de controle da população de cães e gatos, e promover a criação de uma rede de centros de recolha, que permitam dar resposta às necessidades e possuam práticas de esterilização, bem como da criação de Programas de Controlo da População Felina Errante com Captura, Esterilização e Devolução (doravante designado como Programas CED).
+A proteção dos animais de companhia, nomeadamente cães e gatos, mereceu uma significativa evolução nos últimos anos. Simultaneamente, deu-se importante avanço legislativo, conforme estabelecido no n.º 4 do artigo 2.º e no n.º 4 do artigo 3.º, ambos da [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto e no artigo 11.º da Portaria n.º 146/2017, de 26 de abril. Essas medidas visam proibir o abate como método de controle da população de cães e gatos, e promover a criação de uma rede de centros de recolha, que permitam dar resposta às necessidades e possuam práticas de esterilização, bem como da criação de Programas de Controlo da População Felina Errante com Captura, Esterilização e Devolução (doravante designado como [nome]).
 
 A [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto, estabelece no seu artigo 4.º, que por razões de saúde pública, devem ser concretizados programas de captura, esterilização e devolução (CED) para gatos. A mesma lei determina também no n.º 3 do artigo 2.º, que a administração central do Estado em colaboração com as autarquias locais e movimentos associativos irá promover campanhas de esterilização de animais errantes e adoção de animais abandonados.
 

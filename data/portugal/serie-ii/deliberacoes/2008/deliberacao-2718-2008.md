@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1463512:por
 title: Deliberação n.º 2718/2008
 short_title: null
-summary: Nomeação, por avaliação curricular, da Dr.ª Isabel Nascimento como assistente graduada hospitalar de patologia clínica
+summary: Nomeação, por avaliação curricular, da Dr.ª [nome] como assistente graduada hospitalar de patologia clínica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Por deliberação de 02.10.2008 do Conselho de Administração deste Hospital:
 
-Isabel Maria Martins Nascimento - nomeada definitivamente, com efeito à data de 30 de Setembro de 2008, precedendo avaliação curricular na categoria de assistente graduada de Patologia Clínica, da carreira Médica Hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho com dedicação exclusiva de 42 horas semanais.
+[nome] - nomeada definitivamente, com efeito à data de 30 de Setembro de 2008, precedendo avaliação curricular na categoria de assistente graduada de Patologia Clínica, da carreira Médica Hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho com dedicação exclusiva de 42 horas semanais.
 
 7 de Outubro de 2008. - O Presidente do Conselho de Administração, Álvaro Eiras Carvalho.

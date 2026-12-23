@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,24 +88,24 @@ Deliberação n.º 1914/2001 - AP. - Por deliberação do conselho de administra
 
 De 1 de Outubro a 31 de Dezembro de 2001:
 
-Domingos Novais Duarte, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Laura Maria Fernandes Marafona, enfermeira.
+[nome], enfermeira.
 
-Maria Antonieta Carolino Pires, enfermeira.
+[nome], enfermeira.
 
 De 1 de Novembro de 2001 a 30 de Abril de 2002:
 
-Amândio António Ferreira Oliveira, enfermeiro especialista.
+[nome], enfermeiro especialista.
 
-Carla Sílvia Neves da Nova Fernandes, enfermeira.
+[nome], enfermeira.
 
-Joaquim Fernando da Silva Santos, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Júlio Moreira Alves, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Maria João Leitão Carvalho Martins, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Manuela Ferreira Gueiral, enfermeira.
+[nome], enfermeira.
 
 10 de Outubro de 2001. - O Director, Jorge Manuel Simões Guerra e Paz.

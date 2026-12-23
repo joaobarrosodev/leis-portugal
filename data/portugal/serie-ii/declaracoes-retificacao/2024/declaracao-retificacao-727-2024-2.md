@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:886917071:por
 title: Declaração de Retificação n.º 727/2024/2
 short_title: null
-summary: Retifica o Despacho n.º 9832-C/2024, de 23 de agosto, que nomeia Manuel António da Silva Vieira como Secretário-Geral
-  Adjunto do Sistema de Segurança Interna.
+summary: Retifica o Despacho n.º 9832-C/2024, de 23 de agosto, que nomeia [nome] como Secretário-Geral Adjunto do Sistema
+  de Segurança Interna.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Ao abrigo do disposto na alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.�
 
 ## ANEXO — (republicação do Despacho n.º 9832-C/2024, de 23 de agosto)
 
-"1 - Ao abrigo do disposto na alínea g) do n.º 1 do artigo 9.º da Lei de Segurança Interna, aprovada pela [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, mediante proposta conjunta das Ministras da Justiça e da Administração Interna, e ouvido o Secretário-Geral do Sistema de Segurança Interna, nomeio Secretário-Geral Adjunto do Sistema de Segurança Interna o licenciado Manuel António da Silva Vieira, que reúne as qualificações académicas, profissionais e experiência necessárias ao exercício do cargo, conforme resulta da nota curricular que faz parte integrante do presente despacho.
+"1 - Ao abrigo do disposto na alínea g) do n.º 1 do artigo 9.º da Lei de Segurança Interna, aprovada pela [Lei n.º 53/2008](https://diariodarepublica.pt/dr/detalhe/lei/53-2008-453479), de 29 de agosto, na sua redação atual, mediante proposta conjunta das Ministras da Justiça e da Administração Interna, e ouvido o Secretário-Geral do Sistema de Segurança Interna, nomeio Secretário-Geral Adjunto do Sistema de Segurança Interna o licenciado [nome], que reúne as qualificações académicas, profissionais e experiência necessárias ao exercício do cargo, conforme resulta da nota curricular que faz parte integrante do presente despacho.
 
 2 - O designado fica autorizado a optar pelo vencimento de origem, nos termos do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual.
 
@@ -121,30 +123,6 @@ Ao abrigo do disposto na alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.�
 
 Nota curricular
 
-Manuel António da Silva Vieira nascido em Maia, Porto, 1961.
-
-Licenciatura em Direito, área de Ciências Jurídicas, Faculdade de Direito de Lisboa.
-
-Pós-graduação em Direito da Comunicação pelo Instituto Jurídico da Comunicação da Faculdade de Direito de Coimbra.
-
-Pós-graduação em Estudos Europeus pelo Instituto de Estudos Europeus da Universidade Lusíada - Lisboa.
-
-Pós-graduação em Relações Internacionais pela Universidade Lusíada - Lisboa.
-
-Serviço militar obrigatório (1986).
-
-Advogado estagiário (1988).
-
-Técnico superior no Ministério da Defesa Nacional (1993-1998).
-
-Chefe de divisão e diretor de serviços no Ministério da Defesa Nacional e Presidência do Conselho de Ministros (1998-2010).
-
-Elemento de Ligação no Secretariado Permanente do Gabinete Coordenador de Segurança, que funciona junto do Gabinete do Secretário-Geral do Sistema de Segurança Interna (2010-2019 e 2022-2023).
-
-Adjunto do Gabinete do Secretário de Estado Adjunto e da Administração Interna (2019-2022).
-
-Chefe do Gabinete do Secretário-Geral do Sistema de Segurança Interna (2023-2024).
-
-Tem cursos profissionais de Cibersegurança, Gestão de Crises no Ciberespaço, Liderança, Gestão Estratégica, Gestão Orçamental, Gestão de Projetos, Auditoria Financeira, Feitura de Leis e Contencioso Administrativo, Gestão de Crises e Proteção de Altas Entidades. Instituto Nacional de Administração (INA), Instituto de Defesa Nacional (IDN) e Swedish Defence University. Fez apresentações públicas a convite do Instituto de Estudos Superiores Militares/Instituto Universitário Militar (IESM/IUM), Instituto de Defesa Nacional (IDN), Guarda Nacional Republicana (GNR), Polícia de Segurança Pública (PSP), Ponto Único de Contacto para a Cooperação Policial Internacional (PUCCPI), Câmara Municipal de Câmara de Lobos (RA Madeira) e Observatório de Segurança Criminalidade Organizada e Terrorismo (OSCOT) sobre temas como Cibersegurança, Sistema de Segurança Interna, Sistema de Informações da República Portuguesa, Planeamento Estratégico, Cooperação entre as Forças Armadas e as Forças e Serviços de Segurança no Combate às Ameaças Transnacionais, Operações Interagências e Gestão de Crises."
+[…]
 
 318071119

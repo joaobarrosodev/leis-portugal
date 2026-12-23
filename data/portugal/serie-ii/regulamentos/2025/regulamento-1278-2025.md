@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ Pela presente alteração aditam-se os artigos 18.º-A, 18.º-B, 18.º-C, 18.º-
 
 ###### Artigo 18.º-D — Localização
 
-A “Coruche Empreende” localiza-se na Rua dos Bombeiros Municipais n.º 20, 2100-179 Coruche.
+A “Coruche Empreende” localiza-se na Rua [morada], [morada] Coruche.
 
 ###### Artigo 18.º-E — Tipos de utilização
 

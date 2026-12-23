@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando a premência de instalar os novos órgãos, constituídos em confor
 
 Por iniciativa do Diretor, após a competente pronúncia do Conselho do DAO, emitida por unanimidade na sua reunião ordinária de 19 de novembro de 2025, nos termos da alínea e) do n.º 5 do artigo 39.º dos Estatutos e artigo 23.º do Regulamento do DAO, foi proposta a versão que ora se aprova.
 
-Nesta conformidade, no âmbito das competências do Reitor, designadamente as constantes da alínea m), do n.º 3, do artigo 23.º dos Estatutos, decido aprovar a alteração do Regulamento do DAO da Universidade de Aveiro:
+Nesta conformidade, no âmbito das competências do Reitor, designadamente as constantes da alínea m), do n.º 3, do artigo 23.º dos Estatutos, decido aprovar a alteração do Regulamento do [nome]:
 
 ###### Artigo 1.º — Alterações
 

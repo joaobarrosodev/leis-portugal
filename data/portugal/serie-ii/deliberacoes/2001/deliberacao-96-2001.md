@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 96/2001
 
-Deliberação n.º 96/2001. - A sociedade Desitin Arzeimittel GMBH é titular da autorização de introdução no mercado do medicamento Diazepam, aplicador rectal, em embalagens de 2, 5 e 50 unidades, com as dosagens de 5 mg e 10 mg, consubstanciada na autorização com os registos n.os 2673283(2); 2673382(5); 2673481(50); 2673580(2); 2673689(5); 2673788(50), respectivamente.
+Deliberação n.º 96/2001. - A sociedade [nome] é titular da autorização de introdução no mercado do medicamento Diazepam, aplicador rectal, em embalagens de 2, 5 e 50 unidades, com as dosagens de 5 mg e 10 mg, consubstanciada na autorização com os registos n.os 2673283(2); 2673382(5); 2673481(50); 2673580(2); 2673689(5); 2673788(50), respectivamente.
 
 A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Diazepam, aplicador rectal, em embalagens de 2, 5 e 50 unidades, com as dosagens de 5 mg e 10 mg.
 
-Assim, a pedido da sociedade Desitin Arzeimittel GMBH, e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Diazepam, aplicador rectal, em embalagens de 2, 5 e 50 unidades, com as dosagens de 5 mg e 10 mg, consubstanciada na autorização com os registos n.os 2673283(2); 2673382(5); 2673481(50); 2673580(2); 2673689(5); 2673788(50),respectivamente, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome], e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Diazepam, aplicador rectal, em embalagens de 2, 5 e 50 unidades, com as dosagens de 5 mg e 10 mg, consubstanciada na autorização com os registos n.os 2673283(2); 2673382(5); 2673481(50); 2673580(2); 2673689(5); 2673788(50),respectivamente, e anular o respectivo registo no INFARMED.
 
 19 de Outubro de 2000. - O Conselho de Administração, (Assinaturas ilegíveis.)

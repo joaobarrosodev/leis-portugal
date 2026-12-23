@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1618/2001 - AP. - Por deliberação de 17 de Agosto de 2001 do coordenador da Sub-Região de Saúde de Braga:
 
-Maria de Fátima de Magalhães Dourado, assistente de saúde pública - autorizado o pedido de renúncia ao regime de dedicação exclusiva a partir de 1 de Setembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome], assistente de saúde pública - autorizado o pedido de renúncia ao regime de dedicação exclusiva a partir de 1 de Setembro de 2001. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 17 de Agosto de 2001. - O Coordenador, José Manuel Barros Guerra.

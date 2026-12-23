@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,4 +316,4 @@ c) Rubricar as folhas de prova no canto superior direito.
 
 2.ª época - 29 de Setembro.
 
-5 - Local de inscrição e de prestação de provas - Estrada das Machadas, 2900-465 Setúbal; tel.: 265540700.
+5 - Local de inscrição e de prestação de provas - Estrada [morada]-465 Setúbal; tel.: [número].

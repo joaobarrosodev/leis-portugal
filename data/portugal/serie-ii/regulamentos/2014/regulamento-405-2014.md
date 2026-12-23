@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ b) É a classificação resultante da conversão proporcional da classificação
 
 ###### Artigo 11.º — Pedido de creditação e instrução do processo
 
-1 - Os pedidos de creditação são enviados por correio eletrónico para sacademicos@fd.unl.pt
+1 - Os pedidos de creditação são enviados por correio eletrónico para [número]
 
 2 - Se o pedido tiver por objetivo a creditação de formações académicas, deve ser acompanhado por:
 

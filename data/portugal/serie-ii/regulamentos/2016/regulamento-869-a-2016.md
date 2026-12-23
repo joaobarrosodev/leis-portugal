@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 869-A/2016
 
-Emídio Sousa, Dr., Presidente da Câmara Municipal de Santa Maria da Feira:
+[nome], Dr., Presidente da Câmara Municipal de Santa Maria da Feira:
 
 Torna público que a alteração ao Regulamento do Programa de Apoio a Projetos Culturais foi aprovada pela Assembleia Municipal em sessão ordinária datada de 9 de setembro de 2016, sob proposta da Câmara Municipal, e que entra em vigor no dia seguinte ao da sua publicação.
 

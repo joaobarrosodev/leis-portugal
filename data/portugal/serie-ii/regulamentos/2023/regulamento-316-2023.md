@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -248,7 +250,7 @@ d) Tenham esgotado o limite dos apoios a conceder ao abrigo do presente Regulame
 
 ###### Artigo 10.º — Decisão
 
-1 - A Subunidade AGUS, no prazo de 20 dias a contar da entrega das candidaturas, deverá analisá-las, verificando a existência de alguma causa de exclusão nos termos do artigo anterior, e ainda o cumprimento dos requisitos previstos no presente Regulamento para efeitos de atribuição do apoio, submetendo posteriormente a proposta de decisão, devidamente fundamentada, a deliberação da Câmara Municipal.
+1 - A [nome], no prazo de 20 dias a contar da entrega das candidaturas, deverá analisá-las, verificando a existência de alguma causa de exclusão nos termos do artigo anterior, e ainda o cumprimento dos requisitos previstos no presente Regulamento para efeitos de atribuição do apoio, submetendo posteriormente a proposta de decisão, devidamente fundamentada, a deliberação da Câmara Municipal.
 
 2 - Quando a proposta de decisão seja no sentido da não atribuição do apoio requerido, deverá, antes da decisão final, ser garantida a audiência prévia dos candidatos, nos termos do Código do Procedimento Administrativo.
 
@@ -286,9 +288,9 @@ e) Declaração do médico veterinário responsável pela esterilização com a 
 
 ###### Artigo 12.º — Fiscalização
 
-1 - A fiscalização do disposto no presente Regulamento compete ao Município de Sabrosa, nomeadamente através da Subunidade AGUS.
+1 - A fiscalização do disposto no presente Regulamento compete ao Município de Sabrosa, nomeadamente através da [nome].
 
-2 - A Subunidade AGUS, bem como o serviço de contabilidade, mantêm uma listagem atualizada dos animais de companhia abrangidos pelo apoio à esterilização previsto no presente Regulamento, bem como dos respetivos titulares.
+2 - A [nome], bem como o serviço de contabilidade, mantêm uma listagem atualizada dos animais de companhia abrangidos pelo apoio à esterilização previsto no presente Regulamento, bem como dos respetivos titulares.
 
 ###### Artigo 13.º — Contagem dos prazos
 

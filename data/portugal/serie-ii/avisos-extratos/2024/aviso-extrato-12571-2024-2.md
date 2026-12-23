@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Em cumprimento do disposto na alínea b) do n.º 1 e do n.º 2 do artigo 4.º da
 
 | Nome | Categoria | Posição<br>remuneratória | Nível<br>remuneratório |
 | --- | --- | --- | --- |
-| Adelaide do Fernandes Lage | Assistente Técnico | 7.ª | 13 |
-| Ana Cristina da Costa Ferreira Nel | Assistente Técnico | 7.ª | 13 |
-| Daniel Nunes Mateus | Assistente Técnico | 1.ª | 7 |
-| Daniela Inês Caldeira Florindo | Assistente Técnico | 1.ª | 7 |
-| Leontina de Oliveira Mendes Pereira | Assistente Técnico | 2.ª | 8 |
-| Maria Helena da Cruz Cardoso Relvas | Assistente Técnico | 5.ª | 11 |
-| Mário Jorge Pires Vitorino | Assistente Técnico | 1.ª | 7 |
-| Paula Cristina da Luz Rolão Cunha Paiva | Assistente Técnico | 3.ª | 9 |
+| [nome] | Assistente Técnico | 7.ª | 13 |
+| [nome] | Assistente Técnico | 7.ª | 13 |
+| [nome] | Assistente Técnico | 1.ª | 7 |
+| [nome] | Assistente Técnico | 1.ª | 7 |
+| [nome] | Assistente Técnico | 2.ª | 8 |
+| [nome] | Assistente Técnico | 5.ª | 11 |
+| [nome] | Assistente Técnico | 1.ª | 7 |
+| [nome] | Assistente Técnico | 3.ª | 9 |
 
 21 de maio de 2024. - O Diretor-Geral, Fernando Oliveira Silva.
 

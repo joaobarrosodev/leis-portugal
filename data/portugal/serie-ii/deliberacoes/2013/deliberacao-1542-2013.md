@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,13 +114,13 @@ Considerando que, nos termos do n.º 5 do artigo 4.º do [Decreto-Lei n.º 97/20
 
 Considerando que, nos termos do n.º 6 do artigo 23.º dos Estatutos da UA, o Reitor pode delegar nos Vice-Reitores, Pró-Reitores e Administrador da Universidade, bem como nos órgãos de gestão da Universidade, comuns ou das unidades e serviços, as competências que se revelem necessárias a uma gestão mais eficiente;
 
-Considerando o Despacho n.º 18 - REIT/2013, de 9 de julho de nomeação do Diretor do Departamento de Economia, Gestão e Engenharia Industrial (DEGEI), Senhor Prof. Doutor Carlos Manuel Martins da Costa, após adequado processo formal de seleção, nos termos do artigo 37.º dos Estatutos da UA;
+Considerando o Despacho n.º 18 - REIT/2013, de 9 de julho de nomeação do Diretor do Departamento de Economia, Gestão e Engenharia Industrial (DEGEI), Senhor Prof. Doutor [nome], após adequado processo formal de seleção, nos termos do artigo 37.º dos Estatutos da UA;
 
 Considerando a deliberação n.º 2250/2011, de 11 de outubro, do Conselho de Gestão desta Universidade, publicada no Diário da República, 2.ª série, n.º 232, de 5 de dezembro, de subdelegação de competências nos Diretores das Unidades Orgânicas de Ensino e Investigação da UA;
 
 Neste enquadramento, de harmonia com o disposto no n.º 4 do artigo 92.º do RJIES, no n.º 6 do artigo 23.º dos Estatutos da UA, ao abrigo das disposições conjugadas nos artigos 35.º a 41.º do Código do Procedimento Administrativo e, atenta a deliberação n.º 919/2010, de 16 de abril, do Conselho de Curadores da Fundação UA, publicada no Diário da República, 2.ª série, n.º 98, de 20 de maio, no uso da faculdade que foi conferida ao Conselho de Gestão desta Universidade pelo [Despacho n.º 16478/2011](https://diariodarepublica.pt/dr/detalhe/despacho/16478-2011-1574090), de 7 de outubro, do Reitor da Universidade de Aveiro, publicado no Diário da República, 2.ª série, n.º 232, de 5 de dezembro:
 
-1 - O Conselho de Gestão desta Universidade subdelega, nos termos do n.º 2 do referido Despacho, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, no Diretor do Departamento de Economia, Gestão e Engenharia Industrial, Senhor Prof. Doutor Carlos Manuel Martins da Costa, a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam assegurados a cabimentação e compromisso orçamentais:
+1 - O Conselho de Gestão desta Universidade subdelega, nos termos do n.º 2 do referido Despacho, sem prejuízo dos poderes de avocação e revogação e sem possibilidade de subdelegação, no Diretor do Departamento de Economia, Gestão e Engenharia Industrial, Senhor Prof. Doutor [nome], a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam assegurados a cabimentação e compromisso orçamentais:
 
 a) Autorizar, cumpridos os pressupostos e regras legais, a contratação, o procedimento, a adjudicação e as despesas inerentes a locação e aquisição de bens móveis e serviços, com exceção para a prática dos atos relativos a celebração do contrato, cujo valor global dos mesmos seja inferior a (euro) 50 000;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 383/2008
 
-Tendo o Dr. José Miguel Fernandes solicitado a resignação ao cargo de presidente da Entidade das Contas e Financiamentos Políticos, declara-se que o Tribunal Constitucional, em sessão plenária realizada em 18 de Novembro de 2008, considerou cessadas por sua iniciativa as funções para as quais fora eleito nos termos do artigo 6.º, n.º 1 da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de Janeiro.
+Tendo o Dr. [nome] solicitado a resignação ao cargo de presidente da Entidade das Contas e Financiamentos Políticos, declara-se que o Tribunal Constitucional, em sessão plenária realizada em 18 de Novembro de 2008, considerou cessadas por sua iniciativa as funções para as quais fora eleito nos termos do artigo 6.º, n.º 1 da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de Janeiro.
 
 18 de Novembro de 2008. - O Presidente, Rui Manuel Gens de Moura Ramos.

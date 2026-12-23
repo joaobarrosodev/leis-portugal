@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1443470:por
 title: Deliberação n.º 1440/2007
 short_title: null
-summary: Reclassificação profissional de Maria João Avó Bilro Custódio na categoria de técnica superior de 2.ª classe do regime
-  geral
+summary: Reclassificação profissional de [nome] na categoria de técnica superior de 2.ª classe do regime geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1440/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 22 de Junho 2007, proferida por competência própria, nos termos do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, foi autorizada a reclassificação profissional de Maria João Avó Bilro Custódio, assistente administrativa do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 199, da carreira técnica superior do regime geral, do mesmo quadro de pessoal, com produção de efeitos à data de publicação da presente nomeação.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 22 de Junho 2007, proferida por competência própria, nos termos do artigo 7.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, foi autorizada a reclassificação profissional de [nome], assistente administrativa do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, para a categoria de técnica superior de 2.ª classe, escalão 1, índice 199, da carreira técnica superior do regime geral, do mesmo quadro de pessoal, com produção de efeitos à data de publicação da presente nomeação.
 
 28 de Junho de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

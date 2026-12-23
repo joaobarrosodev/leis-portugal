@@ -4,7 +4,7 @@ id: pt:dre:3032736:por
 title: Declaração de Rectificação n.º 779/2010
 short_title: null
 summary: Rectificação ao despacho n.º 3107/2010, de 9 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 34, de
-  18 de Fevereiro de 2010 - docente Fernando Abílio dos Santos Pereira
+  18 de Fevereiro de 2010 - docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 779/2010
 
-Considera-se sem efeito a publicação do nome do docente Fernando Abílio dos Santos Pereira, no despacho n.º 3107/2010, de 9 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, para dispensa da profissionalização em serviço, ao abrigo do despacho n.º 18040/2008, de 24 de Junho, por já possuir profissionalização em serviço para o mesmo grupo de recrutamento, reconhecida e publicitada no Diário da República, 2.ª série, n.º 97, de 27 de Abril de 1990.
+Considera-se sem efeito a publicação do nome do docente [nome], no despacho n.º 3107/2010, de 9 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro de 2010, para dispensa da profissionalização em serviço, ao abrigo do despacho n.º 18040/2008, de 24 de Junho, por já possuir profissionalização em serviço para o mesmo grupo de recrutamento, reconhecida e publicitada no Diário da República, 2.ª série, n.º 97, de 27 de Abril de 1990.
 
 20 de Março de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

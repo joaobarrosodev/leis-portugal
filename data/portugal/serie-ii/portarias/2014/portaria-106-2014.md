@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 A Igreja de Santa Susana resulta da ampliação seiscentista de uma ermida do século XVI, pertencente à Ordem de Santiago, e da qual ainda resta a estrutura da atual capela-mor. O templo permaneceu numa zona rural até aos anos 20 do século XX, quando foi fundado o pequeno aglomerado urbano onde hoje se integra, e construída a torre sineira.
 
-A fachada principal, antecedida por galilé coberta por abóbada de arestas, é rasgada por portal de verga reta que permite o acesso à nave, com coro alto e púlpito. A capela-mor, aberta por arco triunfal rebaixado, exibe sob a abóbada de cruzaria de ogivas um retábulo-mor com duas notáveis tábuas do primeiro terço do século XVI figurando uma Anunciação e uma Natividade, atribuídas ao Mestre da Lourinhã, pintor recentemente identificado com o luso-flamengo Álvaro Pires.
+A fachada principal, antecedida por galilé coberta por abóbada de arestas, é rasgada por portal de verga reta que permite o acesso à nave, com coro alto e púlpito. A capela-mor, aberta por arco triunfal rebaixado, exibe sob a abóbada de cruzaria de ogivas um retábulo-mor com duas notáveis tábuas do primeiro terço do século XVI figurando uma Anunciação e uma Natividade, atribuídas ao Mestre da Lourinhã, pintor recentemente identificado com o luso-flamengo [nome].
 
 O património integrado da igreja inclui ainda fragmentos quinhentistas de pintura a fresco, diversos exemplares de azulejaria seiscentista e os retábulos em talha dourada e policromada.
 

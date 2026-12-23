@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 2166/2001 (2.ª série)
 
-Portaria n.º 2166/2001 (2.ª série). - Por portaria de 3 de Dezembro de 2001 do general Chefe do Estado-Maior do Exército foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o MAJ MAT (REF) 45563258, José Alberto Oliveira dos Santos Godinho.
+Portaria n.º 2166/2001 (2.ª série). - Por portaria de 3 de Dezembro de 2001 do general Chefe do Estado-Maior do Exército foi promovido ao posto de coronel e reconstituída a carreira do militar nos diferentes postos por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o MAJ MAT (REF) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade, conforme se indica:
 
@@ -111,7 +113,7 @@ Tenente-coronel, com a antiguidade de 6 de Abril de 1970;
 
 Coronel, com a antiguidade de 22 de Fevereiro de 1976.
 
-Fica intercalado na escala de antiguidade do seu serviço à esquerda do então coronel de material 50353811, José Luís Mingot de Almeida, e à direita do coronel de material 50771911, Francisco de Oliveira Faria.
+Fica intercalado na escala de antiguidade do seu serviço à esquerda do então coronel de material [número], [nome], e à direita do coronel de material [número], [nome].
 
 Considerando a antiguidade no posto de coronel (22 de Fevereiro de 1976), a data desde quando foi desligado do serviço pela passagem à situação de reserva a seu pedido (8 de Abril de 1981) e a data desde quando transitou para a situação de reforma (1 de Janeiro de 1991), tem direito à remuneração pelo seu posto no 3.º escalão, índice 480, nos termos do artigo 8.º do [Decreto-Lei n.º 408/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1990-543708), de 31 de Dezembro. Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

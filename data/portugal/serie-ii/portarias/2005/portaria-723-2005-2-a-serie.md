@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Portaria n.º 723/2005 (2.ª série). - 1 - Considerando o disposto no n.º 5 do
 
 S. Paulo Primeiro Eremita;
 
-Atribuível à oficina ou círculo de Mattia Preti (1613-1699);
+Atribuível à oficina ou círculo de [nome] (1613-1699);
 
 Óleo sobre tela;
 
@@ -108,7 +110,7 @@ Proveniência: aquisição (2005);
 
 Museu Nacional de Arte Antiga inv. 2182 Pint;
 
-Pintura a óleo sobre tela, retrata S. Paulo, primeiro eremita, atribuível à oficina ou círculo de Mattia Preti (1613-1699). Considerado o primeiro eremita cristão, S. Paulo de Tebas surge representado na cova do deserto para onde se retirou, tendo diante de si um livro aberto e outro fechado, uma caveira e uma cruz de madeira. O olhar do eremita move-se para o alto, em direcção a um corvo, que dele se aproxima trazendo no bico um pedaço de pão, pormenor que consagra o passo mais conhecido da hagiografia do santo e seu atributo iconográfico distintivo.
+Pintura a óleo sobre tela, retrata S. Paulo, primeiro eremita, atribuível à oficina ou círculo de [nome] (1613-1699). Considerado o primeiro eremita cristão, S. Paulo de Tebas surge representado na cova do deserto para onde se retirou, tendo diante de si um livro aberto e outro fechado, uma caveira e uma cruz de madeira. O olhar do eremita move-se para o alto, em direcção a um corvo, que dele se aproxima trazendo no bico um pedaço de pão, pormenor que consagra o passo mais conhecido da hagiografia do santo e seu atributo iconográfico distintivo.
 
 2 - A peça referida no número anterior integra a colecção de pintura do Museu Nacional de Arte Antiga, com o número de inventário 2182 Pint.
 

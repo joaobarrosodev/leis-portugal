@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,26 +95,26 @@ validation:
 
 Portaria n.º 1108/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes, desde 17 de Junho de 2003, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP E Sap. Engenharia RC (00199196) Bruno Miguel Amado Napoleão Gonçalves.
+ASP E Sap. Engenharia RC ([número]) [nome].
 
-ASP SP Secretariado RC (11359999) Celina Luísa Parra Martins.
+ASP SP Secretariado RC ([número]) [nome].
 
-ASP SP Secretariado RC (03466295) Dulce Filipa da Silva Teixeira Vaz.
+ASP SP Secretariado RC ([número]) [nome].
 
-ASP AM Intendência RC (15941698) Marco Miguel Rodrigues dos Santos.
+ASP AM Intendência RC ([número]) [nome].
 
-ASP A AA Míssil RC (17092497) Maria de Fátima Santos Varela.
+ASP A AA Míssil RC ([número]) [nome].
 
-ASP SP Programador RC (00373898) Miguel Filipe Barbosa da Conceição.
+ASP SP Programador RC ([número]) [nome].
 
-ASP A AA Míssil RC (02162301) Nádia Raquel Martins Carvalho.
+ASP A AA Míssil RC ([número]) [nome].
 
-ASP TP Cond. Auto RC (00395199) Nélson Antunes Barata.
+ASP TP Cond. Auto RC ([número]) [nome].
 
-ASP I Atirador RC (01350696) Roberto Carlos Rocha Freitas.
+ASP I Atirador RC ([número]) [nome].
 
-ASP AM Intendência RC (00966797) Rui Filipe Barreira Mimoso.
+ASP AM Intendência RC ([número]) [nome].
 
-ASP I Atirador RC (16757499) Sérgio Dinarte Rodrigues Moniz.
+ASP I Atirador RC ([número]) [nome].
 
-5 de Agosto de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Jorge Manuel Álvaro Conde Rendeiro, COR INF.
+5 de Agosto de 2003. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

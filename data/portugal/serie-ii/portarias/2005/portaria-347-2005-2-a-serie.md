@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ validation:
 
 # Portaria n.º 347/2005 (2.ª série)
 
-Portaria n.º 347/2005 (2.ª série). - O Dr. João Guilherme Nobre Prata Fragoso Rebelo durante todo o período da legislatura cessante, dando continuidade a um ciclo de envolvimento institucional nos assuntos da defesa, prestou um inestimável apoio no desenvolvimento e concepção das actuais políticas de defesa nacional.
+Portaria n.º 347/2005 (2.ª série). - O Dr. [nome] durante todo o período da legislatura cessante, dando continuidade a um ciclo de envolvimento institucional nos assuntos da defesa, prestou um inestimável apoio no desenvolvimento e concepção das actuais políticas de defesa nacional.
 
 A sua permanente dedicação aos assuntos relacionados com os assuntos da defesa e das Forças Armadas e o atento acompanhamento que dedica ao desenvolvimento da conjuntura internacional permitiram, sempre que para tal foi solicitado, aconselhar e opinar, contribuindo de forma eficiente para o desenvolvimento e esclarecimento das políticas públicas de defesa em sede da Comissão Parlamentar de Defesa. Devo ainda salientar a sua notável preocupação com as temáticas relativas à política de pessoal nas Forças Armadas, à digna questão dos antigos combatentes ou à modernização industrial do sector.
 
 Especialista em assuntos de defesa, é de elementar justiça assinalar, com público reconhecimento, a dedicação e apoio que tem dado ao desenvolvimento e estudo destes assuntos, resultando lustre e honra para as Forças Armadas e para o País.
 
-Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o Dr. João Guilherme Nobre Prata Fragoso Rebelo.
+Assim, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o Dr. [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

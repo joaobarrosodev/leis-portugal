@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -116,7 +118,7 @@ validation:
 
 # Portaria n.º 1399/2002 (2.ª série)
 
-Portaria n.º 1399/2002 (2.ª série). - A Câmara Municipal de Belmonte solicitou a cessão definitiva do edifício do antigo Colégio Nossa Senhora da Esperança, em Belmonte, onde funcionava o anexo à escola E. B. 2, 3 Pedro Álvares Cabral, de Belmonte, que se encontra inscrito na matriz predial da freguesia de Belmonte sob o artigo 1015, descrito na Conservatória do Registo Predial de Belmonte na ficha n.º 00580/110590 e registado a favor do Estado pela inscrição G1.
+Portaria n.º 1399/2002 (2.ª série). - A Câmara Municipal de Belmonte solicitou a cessão definitiva do edifício do antigo Colégio Nossa Senhora da Esperança, em Belmonte, onde funcionava o anexo à escola E. B. 2, 3 [nome], de Belmonte, que se encontra inscrito na matriz predial da freguesia de Belmonte sob o artigo [número], descrito na Conservatória do Registo Predial de Belmonte na ficha n.º [número] e registado a favor do Estado pela inscrição G1.
 
 Assim:
 

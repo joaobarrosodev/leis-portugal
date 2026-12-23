@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ validation:
 
 1.º titular - Hermenegildo Nuno Goinhas Fernandes, Diretor da FLUL;
 
-2.º titular - Catarina Ferrer Dias Viegas Taveira, subdiretora da FLUL;
+2.º titular - [nome], subdiretora da FLUL;
 
-3.º titular - Ricardo Manuel Pereira Sousa Reis, Diretor-Executivo da FLUL;
+3.º titular - [nome], Diretor-Executivo da FLUL;
 
-4.º titular - Margarida Isabel de Matos Mendes Figueiredo, Coordenadora de Divisão de Gestão Financeira da FLUL;
+4.º titular - [nome], Coordenadora de Divisão de Gestão Financeira da FLUL;
 
 2 - Mais deliberou o Conselho de Gestão que, para efeitos da movimentação das contas bancárias seja sempre necessária a intervenção conjunta de dois dos titulares acima indicados.
 

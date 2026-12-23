@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 O Palacete Loures, situado em pleno coração do Chiado, é uma estrutura de matriz pombalina que uma profunda campanha de obras oitocentistas veio transformar num dos melhores palacetes da Lisboa romântica. A instalação do Grémio Literário no imóvel, em 1875, permitiu não só adicionar à história do edifício o peso das notáveis vivências culturais da instituição, mas igualmente proporcionar-lhe um uso concordante com o seu valor patrimonial.
 
-Desta associação resultou ainda a instalação no Palacete Loures de um riquíssimo recheio artístico, bibliográfico e documental, bem como o continuado enriquecimento dos seus interiores. Entre os requintados salões destacam-se a Sala Luís XV e a boiserie, frutos de diversas campanhas decorativas que se conjugam com os elementos arquitetónicos e ornamentais de meados do século XVIII.
+Desta associação resultou ainda a instalação no Palacete Loures de um riquíssimo recheio artístico, bibliográfico e documental, bem como o continuado enriquecimento dos seus interiores. Entre os requintados salões destacam-se a Sala [nome] e a boiserie, frutos de diversas campanhas decorativas que se conjugam com os elementos arquitetónicos e ornamentais de meados do século XVIII.
 
-A ligação entre o edifício e esta zona nobre e burguesa de Lisboa fica ainda realçada pela relação que a fachada posterior estabelece com a cidade, o rio, e o raro e frondoso jardim, já em tempos reconhecido por Eça de Queiroz pelo seu caráter bucólico em pleno Chiado, e onde se conserva o interessante chafariz neoclássico, hoje rodeado por calçada portuguesa, de acordo com o projeto da década de 1960 assinado por Gonçalo Ribeiro Telles.
+A ligação entre o edifício e esta zona nobre e burguesa de Lisboa fica ainda realçada pela relação que a fachada posterior estabelece com a cidade, o rio, e o raro e frondoso jardim, já em tempos reconhecido por Eça de Queiroz pelo seu caráter bucólico em pleno Chiado, e onde se conserva o interessante chafariz neoclássico, hoje rodeado por calçada portuguesa, de acordo com o projeto da década de 1960 assinado por [nome].
 
 A classificação do Palacete Loures, onde se encontra sediado o Grémio Literário, incluindo o jardim e o património integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

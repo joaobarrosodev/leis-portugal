@@ -37,6 +37,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 88.º» entre os artigos 85.º e 87.º; usado o 86.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -225,7 +227,7 @@ O presente Regulamento estabelece e define as regras e as condições a que deve
 
 1 - O município de Faro assegura, nos limites do respectivo concelho, o fornecimento de água de qualidade para consumo humano através de redes fixas a todos quantos, sejam pessoas singulares ou colectivas, públicas ou privadas, se constituam consumidores de tal qualidade de água.
 
-2 - A água fornecida pelo município de Faro é adquirida, na actualidade, à empresa Águas do Sotavento Algarvio, S. A., e por todo o tempo que se encontrar em vigor o contrato de concessão celebrado entre o Estado e aquela empresa.
+2 - A água fornecida pelo município de Faro é adquirida, na actualidade, à empresa [nome], S. A., e por todo o tempo que se encontrar em vigor o contrato de concessão celebrado entre o Estado e aquela empresa.
 
 3 - Ao disposto no n.º 1 aplicam-se, conforme os casos, as seguintes extensões e restrições:
 

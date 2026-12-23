@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:145698869:por
 title: Portaria n.º 610/2020
 short_title: null
-summary: Classifica como monumento de interesse público (MIP) o antigo Liceu Feminino de Maria Amália Vaz de Carvalho, incluindo
-  o património móvel integrado, na Rua de Rodrigo da Fonseca, 115, Lisboa, freguesia das Avenidas Novas, concelho e distrito
-  de Lisboa
+summary: Classifica como monumento de interesse público (MIP) o antigo [nome], incluindo o património móvel integrado, na
+  Rua de Rodrigo da Fonseca, 115, Lisboa, freguesia das Avenidas Novas, concelho e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +97,11 @@ validation:
 
 # Portaria n.º 610/2020
 
-O antigo Liceu Feminino de Maria Amália Vaz de Carvalho, instituído por decreto régio de 1906, e então designado Liceu Maria Pia, foi o primeiro liceu feminino do País, e, a partir de 1933, igualmente o primeiro a ocupar um edifício construído de raiz para esta finalidade. O projeto, da autoria de Miguel Ventura Terra, com algumas alterações introduzidas por António do Couto de Abreu, apresenta um modelo construtivo simples e funcional, denotando clara influência dos modelos franceses dos Lycée, e constituindo, pela sua racionalidade e amplitude, um caso exemplar das construções escolares femininas.
+O antigo [nome], instituído por decreto régio de 1906, e então designado [nome], foi o primeiro liceu feminino do País, e, a partir de 1933, igualmente o primeiro a ocupar um edifício construído de raiz para esta finalidade. O projeto, da autoria de [nome], com algumas alterações introduzidas por [nome], apresenta um modelo construtivo simples e funcional, denotando clara influência dos modelos franceses dos Lycée, e constituindo, pela sua racionalidade e amplitude, um caso exemplar das construções escolares femininas.
 
 Para além de manter a sua vocação educativa, o imóvel conserva ainda quase intacto o programa arquitetónico original, bem como um importante acervo de mobiliário, arquivos documentais e fotográficos, a coleção de instrumentos científicos dos laboratórios de Física e Química, e os espaços dedicados a Geografia e História, onde se conserva diversa cartografia, e a Biologia-Geologia, incluindo o depósito de Geologia e Mineralogia.
 
-A classificação do antigo Liceu Feminino de Maria Amália Vaz de Carvalho, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica e científica.
+A classificação do antigo [nome], incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica e científica.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida Lei e no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -110,7 +111,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o antigo Liceu Feminino de Maria Amália Vaz de Carvalho, incluindo o património móvel integrado, na Rua de Rodrigo da Fonseca, 115, Lisboa, freguesia das Avenidas Novas, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como monumento de interesse público o antigo [nome], incluindo o património móvel integrado, na Rua de Rodrigo da Fonseca, 115, Lisboa, freguesia das Avenidas Novas, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 8 de outubro de 2020. - A Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho Ferreira.
 

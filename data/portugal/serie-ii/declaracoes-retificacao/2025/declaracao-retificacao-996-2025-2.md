@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Retifica o [Aviso n.º 24493/2025/2](https://diariodarepublica.pt/dr/detalhe/avi
 
 Por ter saído com inexatidão o [Aviso n.º 24493/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/24493-2025-937698623), publicado no Diário da República, 2.ª série, n.º 191, de 3 de outubro de 2025, retifica-se os seguintes procedimentos constantes da seguinte forma:
 
-Procedimento concursal comum para a contratação em funções públicas por tempo indeterminado, aberto por aviso publicado no DR n.º 161 de 21 de agosto de 2024, para a categoria de Técnico Superior (na área de intervenção educativa), onde se lê «Rafael Geadas Lupson» deve ler-se «Rafael Geadas Lupson, com efeitos a 15 de julho de 2025».
+Procedimento concursal comum para a contratação em funções públicas por tempo indeterminado, aberto por aviso publicado no DR n.º 161 de 21 de agosto de 2024, para a categoria de Técnico Superior (na área de intervenção educativa), onde se lê «[nome]» deve ler-se «[nome], com efeitos a 15 de julho de 2025».
 
-Procedimento concursal comum para a contratação em funções públicas por tempo indeterminado, aberto por aviso publicado no DR n.º 126 de 1 de julho de 2022, para a categoria de Assistente Operacional (na área de apoio educativo, onde se lê «Sandra Mónica Pombo Ferreira, Marta Isabel Hipólito de Jesus e Aline da Costa Vieira Teixeira da Silva» deve ler-se «Sandra Mónica Pombo Ferreira, Marta Isabel Hipólito de Jesus e Aline da Costa Vieira Teixeira da Silva com efeitos a 1 de abril de 2025».
+Procedimento concursal comum para a contratação em funções públicas por tempo indeterminado, aberto por aviso publicado no DR n.º 126 de 1 de julho de 2022, para a categoria de Assistente Operacional (na área de apoio educativo, onde se lê «[nome], [nome]» deve ler-se «[nome], [nome] com efeitos a 1 de abril de 2025».
 
 3 de outubro de 2025. - A Vereadora Responsável pela Área de Recursos Humanos, Susana Santos Nogueira.
 

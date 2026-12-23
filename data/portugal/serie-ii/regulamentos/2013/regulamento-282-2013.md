@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ validation:
 
 Regulamento de Publicidade e Ocupação do Espaço Público do Município de Elvas
 
-Dr. Carlos Alexandre Henriques Saldanha, Chefe de Divisão de Administração, Urbanismo e Recursos Humanos, no uso da subdelegação de competências conferidas por despacho do Vice-presidente da Câmara Municipal de Elvas.
+Dr. [nome], Chefe de Divisão de Administração, Urbanismo e Recursos Humanos, no uso da subdelegação de competências conferidas por despacho do Vice-presidente da Câmara Municipal de Elvas.
 
 Para os devidos efeitos se torna público o Regulamento de Publicidade e Ocupação do Espaço Público do Município de Elvas, aprovado nos termos da alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886) de 18 de setembro, na redação que lhe foi conferida pela Lei n.º 5-A/02 de 11/1, pela Assembleia Municipal em sessão ordinária de 27 de junho de 2013, na sequência da proposta apresentada ao abrigo da alínea a) do n.º 6 do artigo 64.º da referida lei, pela Câmara Municipal em reunião ordinária realizada no dia 05 de junho de 2013, nos termos do [Decreto-Lei n.º 48/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2013-259962), de 1 de abril, conjugada com o artigo 130.º do Código de Procedimento Administrativo, o qual se pública na íntegra.
 

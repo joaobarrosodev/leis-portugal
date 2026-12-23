@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2363339:por
 title: Portaria n.º 25/2012
 short_title: null
-summary: Nomeação do coronel INF José António Guedes da Silva, em substituição do coronel INF Alfredo Manuel Catarino Carvalhão
-  Tavares
+summary: Nomeação do coronel INF [nome], em substituição do coronel INF [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 # Portaria n.º 25/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o coronel de infantaria (05404981) José António Guedes da Silva para o cargo ASP RSC 0002 - ACOS RSC no HQ NRDC-SP, em Valência, Reino de Espanha, em substituição do coronel de infantaria (18442080) Alfredo Manuel Catarino Carvalhão Tavares, que fica exonerado do cargo ASP OOA 0001 - Chief G3 Air, no mesmo HQ, pela presente portaria, na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o coronel de infantaria ([número]) [nome] para o cargo ASP RSC 0002 - ACOS RSC no HQ NRDC-SP, em Valência, Reino de Espanha, em substituição do coronel de infantaria ([número]) [nome], que fica exonerado do cargo ASP OOA 0001 - Chief G3 Air, no mesmo HQ, pela presente portaria, na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

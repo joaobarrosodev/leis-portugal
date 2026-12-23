@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 629/2011
 
-Por ter saído com inexactidão o aviso n.º 6022/2011, publicado no Diário da República, 2.ª série, n.º 42, de 1 de Março de 2011, respeitante à renovação da comissão de serviço da chefe de divisão Ester Maria Assis de Macedo Vieira, rectifica-se que onde se lê «chefe de divisão do Licenciamento Urbano com acumulação do Planeamento» deve ler-se «chefe de divisão de Planeamento e Licenciamento Urbano».
+Por ter saído com inexactidão o aviso n.º 6022/2011, publicado no Diário da República, 2.ª série, n.º 42, de 1 de Março de 2011, respeitante à renovação da comissão de serviço da chefe de divisão [nome], rectifica-se que onde se lê «chefe de divisão do Licenciamento Urbano com acumulação do Planeamento» deve ler-se «chefe de divisão de Planeamento e Licenciamento Urbano».
 
 1 de Março de 2011. - O Presidente da Câmara, João Salgueiro.
 

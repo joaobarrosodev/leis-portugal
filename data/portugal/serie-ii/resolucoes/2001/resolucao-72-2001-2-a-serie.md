@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar, ao abrigo do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o Instituto Politécnico do Porto a adquirir os prédios situados na Rua da Alegria, 339, 341 e 341-A, na cidade do Porto, inscritos na matriz predial urbana da freguesia do Bonfim sob os artigos 8780 e 9293, descritos na 1.ª Conservatória do Registo Predial do Porto sob o n.º 4114, a fl. 278 v.º do livro B-23.
+1 - Autorizar, ao abrigo do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o Instituto Politécnico do Porto a adquirir os prédios situados na Rua da Alegria, 339, 341 e 341-A, na cidade do Porto, inscritos na matriz predial urbana da freguesia do Bonfim sob os artigos [número], descritos na 1.ª Conservatória do Registo Predial do Porto sob o n.º 4114, a fl. 278 v.º do livro B-23.
 
 2 - A aquisição referida no número anterior é feita pelo montante de 417 500 000$, que será inteiramente satisfeito no acto da correspondente escritura pública.
 

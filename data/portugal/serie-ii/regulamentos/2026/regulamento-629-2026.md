@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -462,7 +464,7 @@ A resolução dos casos omissos, assim como a interpretação em caso de dúvida
 
 ###### Artigo 27.º — Entrada em Vigor
 
-O presente regulamento entra em vigor após parecer vinculativo da Comissão Municipal de Proteção Civil de Pombal (n.º 1 do Artigo 8.º do DL 65/2007, de 12 de novembro, na sua redação atual) e aprovação em Assembleia de Freguesia com publicação posterior em Dário da República.
+O presente regulamento entra em vigor após parecer vinculativo da Comissão Municipal de Proteção Civil de Pombal (n.º 1 do Artigo 8.º do DL 65/2007, de 12 de novembro, na sua redação atual) e aprovação em Assembleia de Freguesia com publicação posterior em [nome].
 
 ## ANEXO I — Organograma da Unidade Local de Proteção Civil da Freguesia de Ilha
 

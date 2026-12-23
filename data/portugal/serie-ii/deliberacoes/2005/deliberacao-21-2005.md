@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Poliartrine, cápsula dura de libertação prolongada 100 mg, concedida em 16 de
 
 Gripul, granulado de libertação prolongada 100 mg, concedida em 15 de Maio de 1991, consubstanciada na autorização com os registos n.os 9781559 e 9781542;
 
-Gripul, granulado de libertação prolongada 200 mg, concedida em 15 de Maio de 1991, consubstanciada na autorização com o registo n.º 9781567;
+Gripul, granulado de libertação prolongada 200 mg, concedida em 15 de Maio de 1991, consubstanciada na autorização com o registo n.º [número];
 
-Fluocaril Bi-Fluoré 250 vitamina E, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4770285, 4770384, 4770483 e 4770582;
+[nome] 250 vitamina E, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4770285, 4770384, 4770483 e [número];
 
-Fluocaril Bi-Fluoré 250 vitamina E, pasta com sabor intenso a hortelã, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4769881, 4769980, 4770087 e 4770186;
+[nome] 250 vitamina E, pasta com sabor intenso a hortelã, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4769881, 4769980, 4770087 e [número];
 
-Fluocaril Bi-Fluoré 250 vitamina E, pasta com sabor a anis, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4770681, 4770780, 4770889 e 4770988;
+[nome] 250 vitamina E, pasta com sabor a anis, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4770681, 4770780, 4770889 e [número];
 
-Fluocaril Bi-Fluoré 250 vitamina E, gel com sabor intenso a hortelã, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4771085, 4771184, 4771283 e 4771382;
+[nome] 250 vitamina E, gel com sabor intenso a hortelã, pasta dentífrica associação, concedida em 4 de Agosto de 2003, consubstanciada na autorização com os registos n.os 4771085, 4771184, 4771283 e 4771382;
 
 Tosnilin, xarope 6 mg/ml, concedida em 14 de Abril de 1992, consubstanciada na autorização com o registo n.º 207499;
 

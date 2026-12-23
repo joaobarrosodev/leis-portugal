@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Ao abrigo do disposto nas alíneas h), k) e l) do n.º 2 do artigo 10.º do [Dec
 
 1 - Ordenar a realização de uma inspecção às instalações da sociedade BIOFRANCO - Indústria Química Fina, S. A.
 
-2 - Para a execução da presente deliberação o conselho de administração do INFARMED credencia os funcionários Maria Fernanda Ralha, Maria Gertrudes Salema de Andrade, Maria de Fátima Faria Oliveira e Costa, Helena Paula Loureiro Candeias Baião, Luís Filipe de Matos Aires, Ana Bela Braga Beirão, Ana Maria Donário Miranda, Ana Maria Diogo Simões Aires, Óscar Pais de Carvalho, Pedro Jorge da Silva Quaresma, António Paulo Melo Gouveia, Ana Luísa Araújo, António Leandro Fernandes de Ponte e Rui Vieira Quaresma, os quais poderão proceder à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondicionamentos primários e secundários de medicamentos, dossiers de AIM, documentação técnica e demais documentos, bem como, em caso de necessidade e como medida cautelar, proceder ao encerramento das instalações, assim como praticar todos os actos que se afigurem necessários à realização da inspecção às mencionadas instalações.
+2 - Para a execução da presente deliberação o conselho de administração do INFARMED credencia os funcionários [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], os quais poderão proceder à fiscalização e ou apreensão de todas as matérias-primas, medicamentos, produtos, produtos acabados, equipamentos, acondicionamentos primários e secundários de medicamentos, dossiers de AIM, documentação técnica e demais documentos, bem como, em caso de necessidade e como medida cautelar, proceder ao encerramento das instalações, assim como praticar todos os actos que se afigurem necessários à realização da inspecção às mencionadas instalações.
 
 21 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

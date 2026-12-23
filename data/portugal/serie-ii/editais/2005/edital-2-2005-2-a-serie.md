@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -206,17 +208,17 @@ Experiência profissional detida, por área, na prestação de cuidados de saúd
 
 11 - Composição do júri:
 
-Presidente - Maria Helena de Agrela Gonçalves Jardim, professora-coordenadora e presidente do conselho científico da Escola Superior de Enfermagem da Madeira.
+Presidente - [nome], professora-coordenadora e presidente do conselho científico da Escola Superior de Enfermagem da Madeira.
 
 Vogais efectivos:
 
-Maria João Barreira Rodrigues, professora-adjunta da Escola Superior de Enfermagem da Madeira.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Madeira.
 
-Maria Gorete Mendonça dos Reis, professora-adjunta da Escola Superior de Enfermagem da Madeira.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Madeira.
 
 Vogal suplente:
 
-Maria Teresa Calvário Antunes Martins, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
 11.1 - No caso de impedimento, a presidente será substituída pela 1.º vogal efectivo.
 

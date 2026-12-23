@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1431,6 +1433,6 @@ Ao abrigo das competências regulamentares da ERSE, é revogado o Regulamento de
 
 4 - As disposições que alteram os produtos de capacidade da RNTIAT ou a sua forma de atribuição apenas produzem efeitos relativamente ao ano gás com início em outubro de 2021.
 
-30 de março de 2021. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+30 de março de 2021. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 314122311

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Considerando a Resolução do Conselho de Ministros de 16 de maio de 2019, que n
 
 I - Afetar a responsabilidade das seguintes áreas e pelouros nos seus membros, de acordo com a seguinte distribuição:
 
-Presidente, Dr. Daniel Ferro
+Presidente, Dr. [nome]
 
 1 - Área de Internacionalização e Cooperação
 
@@ -114,9 +116,9 @@ Presidente, Dr. Daniel Ferro
 
 12 - Conselho Coordenador de Avaliação
 
-13 - Parque de Saúde Pulido Valente
+13 - Parque de Saúde [nome]
 
-Vogal Executivo, Dr. Pedro Reis
+Vogal Executivo, Dr. [nome]
 
 1 - Área dos Planos de Investimento
 
@@ -134,7 +136,7 @@ Vogal Executivo, Dr. Pedro Reis
 
 8 - Gabinete de Segurança
 
-Vogal Executiva, Dr.ª Lourdes Bastos
+Vogal Executiva, Dr.ª [nome]
 
 1 - Área de Contratualização Interna/ Externa e Controle de Gestão
 
@@ -146,7 +148,7 @@ Vogal Executiva, Dr.ª Lourdes Bastos
 
 5 - Gabinete de Planeamento e Informação de Gestão
 
-Vogal Executivo e Diretor Clínico, Dr. Luís dos Santos Pinheiro
+Vogal Executivo e Diretor Clínico, Dr. [nome]
 
 1 - Direção Clínica
 
@@ -194,7 +196,7 @@ Vogal Executivo e Diretor Clínico, Dr. Luís dos Santos Pinheiro
 
 23 - Centros de Referência
 
-Vogal Executiva e Enfermeira Diretora, Enf. Ana Paula Fernandes
+Vogal Executiva e Enfermeira Diretora, Enf. [nome]
 
 1 - Direção de Enfermagem
 

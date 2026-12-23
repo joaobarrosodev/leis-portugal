@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 654/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 12 de Março de 2003:
 
-António Francisco Mendes Pedro, assistente de saúde da carreira de técnico superior de saúde, psicologia clínica, do quadro de pessoal do Hospital de D. Estefânia - autorizado a regressar à modalidade de horário de trabalho de tempo completo (trinta e cinco horas semanais), com efeitos a partir de 1 de Abril de 2003.
+[nome], assistente de saúde da carreira de técnico superior de saúde, psicologia clínica, do quadro de pessoal do Hospital de D. Estefânia - autorizado a regressar à modalidade de horário de trabalho de tempo completo (trinta e cinco horas semanais), com efeitos a partir de 1 de Abril de 2003.
 
 15 de Maio de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

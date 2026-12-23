@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ Centro Recreativo de Estarreja, com sede em Estarreja;
 
 Clube de Dança de Salão do Porto, com sede no Porto;
 
-Clube Recreativo, Cultural e Desportivo dos Brejos Faria, com sede em Alhos Vedros, Moita.
+Clube Recreativo, Cultural e Desportivo dos [nome], com sede em Alhos Vedros, Moita.
 
 16 de Agosto de 2000. - O Secretário-Geral, Alexandre Figueiredo.

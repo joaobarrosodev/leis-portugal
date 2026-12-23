@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 262/2025
 
 | Nome | Data de Nascimento |
 | --- | --- |
-| Ana Karoline Pinto | 15/07/1993 |
-| Juliana Rodrigues Lopes | 06/05/1983 |
-| David Sebastiao dos Santos | 01/03/1987 |
-| Washington Dantas Galdino da Silva | 01/06/1987 |
-| Joilson Rocha Santos | 02/01/2000 |
-| Mateus dos Santos Sobrinho | 22/01/1990 |
-| Nicolas Pereira Fidelis | 13/03/2006 |
-| Fernanda Assuncao Gambetta Clemente | 31/08/1985 |
-| Rafael Coelho Cruz | 18/03/1988 |
-| Francisca Vanessa Felix Gomes | 10/06/1986 |
-| Marlon Couto Mafessoni | 13/02/1999 |
-| Lucas Fabiano Horacio | 10/01/1998 |
-| Claudia Dias da Silva Horácio | 11/06/1976 |
-| Bárbara Nicolly Gonçalves Cabral | 17/04/1997 |
-| Thais Barros Paranhos | 23/02/1985 |
-| Alexandre Zanis | 07/12/1993 |
-| Cleverton Fachini | 23/08/1993 |
-| Michele Lauterjung dos Reis | 28/06/1979 |
-| Marco Antonio Santos Silva | 12/11/1990 |
-| Daniele Cristina dos Santos | 05/02/1993 |
-| Ana Claudia Alves de Souza | 10/12/1975 |
-| Regina Cyrilo Correia da Silva | 30/06/1971 |
-| Edgar Martins Mota Neto | 02/01/1996 |
-| Izabel Colino de Carvalho | 09/04/1995 |
-| Manoel Messias Monteiro de Queiroz | 08/05/1978 |
-| Andre Luis Ramos da Silva | 28/05/1996 |
-| Polini Malagolli de Lima | 08/03/1995 |
-| Cristiane de Oliveira Monte Mor Martins | 14/11/1979 |
-| Matheus Santos Catalani de Menezes | 17/09/1999 |
-| Daniane Christiny Souza da Silva | 07/07/2003 |
-| Matheus Leandro Furst | 01/07/2002 |
-| Claudio Ubirajara Bueno Junior | 19/07/1983 |
-| Eduardo Miranda de Almeida | 23/07/2004 |
-| Carla Nayara da Penha Ribeiro de Souza | 26/01/1987 |
-| Marcelo Costa de Souza | 15/03/1985 |
-| Danilo Ramos de Carvalho | 31/03/1988 |
-| Helen Fernanda Costa Pereira | 05/11/1990 |
-| Kauwã Yuri Sobral Nascimento da Silva | 25/07/2005 |
-| Andressa da Silva Muniz | 01/04/1999 |
-| Lucas Vinicius Jose Lompisano Rocha | 09/09/1995 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de outubro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

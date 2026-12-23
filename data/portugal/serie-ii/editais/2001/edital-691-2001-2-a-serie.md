@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ f) Certificado de habilitações.
 
 8 - O júri que apreciará as candidaturas terá a seguinte constituição:
 
-Presidente - Professora-coordenadora do ISCAC Mestra Maria Estela Mesquita Trigo Gonçalves Ribeiro.
+Presidente - Professora-coordenadora do [nome].
 
-Vogal - Professor auxiliar do Instituto Superior Técnico Doutor Leonel Augusto Seabra de Sousa.
+Vogal - Professor auxiliar do Instituto Superior Técnico Doutor [nome].
 
-Vogal - Professor auxiliar da Faculdade de Engenharia da Universidade do Porto Doutor João António Correia Lopes.
+Vogal - Professor auxiliar da Faculdade de Engenharia da Universidade do Porto Doutor [nome].
 
 9 - Do curriculum vitae deverão constar:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 827/2004 - AP. - Por deliberação do conselho de administra�
 
 Autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Abril a 31 de Dezembro de 2004, às seguintes enfermeiras:
 
-Maria João Almeida Coelho Roque Magalhães Filipe.
+[nome].
 
-Ana Isabel Anjos Fonseca.
+[nome].
 
-Rosa Maria Silva Vicente.
+[nome].
 
-Maria Conceição Rodrigues Severino Ferreira.
+[nome].
 
-Anabela Madeira Lorvão Gomes.
+[nome].
 
 23 de Março de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

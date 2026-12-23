@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Por deliberações do conselho de administração deste Hospital:
 
 De 9 de Agosto de 2006:
 
-Sara Lúcia Almeida Figueiro Teles Lopes foi nomeada, precedendo concurso, para o lugar de assistente de pediatria médica em dedicação exclusiva, sendo exonerada do lugar que ocupava a partir da aceitação. (Não carece de fiscalização prévia.)
+[nome] foi nomeada, precedendo concurso, para o lugar de assistente de pediatria médica em dedicação exclusiva, sendo exonerada do lugar que ocupava a partir da aceitação. (Não carece de fiscalização prévia.)
 
 De 3 de Agosto de 2006:
 
-Carla Sofia Pereira Costa Dias foi nomeada, precedendo concurso, para o lugar de assistente de cardiologia, tempo completo, sendo rescindido o contrato administrativo de provimento a partir da posse. (Não carece de fiscalização prévia.)
+[nome] foi nomeada, precedendo concurso, para o lugar de assistente de cardiologia, tempo completo, sendo rescindido o contrato administrativo de provimento a partir da posse. (Não carece de fiscalização prévia.)
 
 11 de Agosto de 2006. - O Administrador Executivo, Carlos Oliveira.

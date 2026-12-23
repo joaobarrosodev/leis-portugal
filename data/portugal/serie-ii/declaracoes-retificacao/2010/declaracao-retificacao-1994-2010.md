@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,33 +88,33 @@ Declaração de rectificação n.º 1994/2010
 
 Para os devidos efeitos, torna-se pública a alteração da composição do júri dos procedimentos concursais publicados no Diário da República, 2.ª série, n.º 147, de 30 de Julho de 2010 - aviso n.º 15 232/2010. Assim, rectifica-se que, na referência a), onde se lê:
 
-«Presidente Vereadora, Sandra Maria Pereira Pontedeira
+«Presidente Vereadora, [nome]
 
-Vogais efectivos: Chefe da Divisão Administrativa e Financeira, Vitor Manuel Passos Pereira e a técnica superior Isabel Maria Gonçalves Brandão.
+Vogais efectivos: Chefe da Divisão Administrativa e Financeira, [nome] e a técnica superior [nome].
 
-Vogais suplentes: Vereador João Fernando Brito Nogueira, técnica superior Carmen de la Salete Oliveira Araújo e Técnica Superior, Anabela Gonçalves Oliveira.»
+Vogais suplentes: Vereador [nome], técnica superior [nome], [nome].»
 
 deve ler-se:
 
-«Presidente - chefe da Divisão Administrativa e Financeira, Vítor Manuel Passos Pereira.
+«Presidente - chefe da Divisão Administrativa e Financeira, [nome].
 
-Vogais efectivos: técnica superior Isabel Maria Gonçalves Brandão e técnica superior Cármen de La Salete Oliveira Araújo.
+Vogais efectivos: técnica superior [nome] e técnica superior [nome].
 
-Vogais suplentes - técnica superior Anabela Gonçalves Oliveira e coordenador José António Salazar Bento da Silva.»
+Vogais suplentes - técnica superior [nome] e coordenador [nome].»
 
 e, na referência b), onde se lê:
 
-«Presidente: Chefe da Divisão Administrativa e Financeira, Vitor Manuel Passos Pereira e
+«Presidente: Chefe da Divisão Administrativa e Financeira, [nome] e
 
-Vogais efectivos: técnica superior Teresa Cristina Moreira Matos e Técnica Superior, Anabela Gonçalves Oliveira.Vogais suplentes: Vereadora Sandra Maria Barbosa Pontedeira e técnica superior Carmen de la Salete Oliveira Araújo.»
+Vogais efectivos: técnica superior [nome] e Técnica Superior, [nome].Vogais suplentes: Vereadora [nome] e técnica superior [nome].»
 
 deve ler-se:
 
-«Presidente - chefe da Divisão Administrativa e Financeira, Vítor Manuel Passos Pereira.
+«Presidente - chefe da Divisão Administrativa e Financeira, [nome].
 
-Vogais efectivos - técnica superior Teresa Cristina Moreira Matos e técnica superior Anabela Gonçalves Oliveira.
+Vogais efectivos - técnica superior [nome] e técnica superior [nome].
 
-Vogais suplentes - técnica superior Cármen de La Salete Oliveira Araújo e coordenador José António Salazar Bento da Silva.»
+Vogais suplentes - técnica superior [nome] e coordenador [nome].»
 
 13 de Setembro de 2010. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

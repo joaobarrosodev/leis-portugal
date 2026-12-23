@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 424/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 23 de Outubro de 2001:
 
-Ana Maria Ramos Teixeira Monteiro - reclassificada, com efeitos a partir da data da deliberação, como assistente administrativo para o Centro de Saúde da Guarda, cabendo-lhe o escalão 1, índice 191.
+[nome] - reclassificada, com efeitos a partir da data da deliberação, como assistente administrativo para o Centro de Saúde da Guarda, cabendo-lhe o escalão 1, índice 191.
 
-23 de Janeiro 2002. - O Coordenador Sub-Regional, Fernando Monteiro Girão.
+23 de Janeiro 2002. - O Coordenador Sub-Regional, [nome].

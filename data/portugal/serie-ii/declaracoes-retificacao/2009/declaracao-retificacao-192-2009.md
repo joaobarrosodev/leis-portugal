@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3192584:por
 title: Declaração de Rectificação n.º 192/2009
 short_title: null
-summary: Licença sem vencimento de longa duração de José Alberto Ferreira Valente e Maria Manuela Emídio Conceição
+summary: Licença sem vencimento de longa duração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 192/2009
 
-Nos termos do aviso (extracto) n.º 27929/2008 publicado no D.R. 2.ª série n.º 227 de 21/11/2008, onde se lê "...José Alberto Ferreira de Setembro de 2008;..." deve ler-se "...José Alberto Ferreira Valente, Condutor de Máquinas Pesadas e Veículos Especiais, com efeitos a 01/09/2008;..."
+Nos termos do aviso (extracto) n.º 27929/2008 publicado no D.R. 2.ª série n.º 227 de 21/11/2008, onde se lê "...[nome] de 2008;..." deve ler-se "...[nome], Condutor de Máquinas Pesadas e Veículos Especiais, com efeitos a 01/09/2008;..."
 
 23 de Dezembro de 2008. - O Presidente da Câmara, Carlos Humberto de Carvalho.
 

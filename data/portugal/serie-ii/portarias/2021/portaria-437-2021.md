@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:172481189:por
 title: Portaria n.º 437/2021
 short_title: null
-summary: Incremento da participação nacional na Operação SOLACE - Afghan Staff Relocation
+summary: Incremento da participação nacional na Operação SOLACE - [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 O North Atlantic Council ordenou, em 19 de agosto de 2021, a Operação de Extração de Pessoal Elegível para Evacuação (PEEv), uma operação da Organização do Tratado Atlântico Norte (OTAN) para a evacuação de afegãos através de meios aéreos.
 
-Em apoio, foi estabelecida pela OTAN a Operação SOLACE - Afghan Staff Relocation, com intuito de estabelecer uma ponte aérea entre Doha e Ramstein no sentido relocalizar os afegãos elegíveis para evacuação.
+Em apoio, foi estabelecida pela OTAN a Operação SOLACE - [nome], com intuito de estabelecer uma ponte aérea entre [nome] no sentido relocalizar os afegãos elegíveis para evacuação.
 
 Através da [Portaria n.º 398/2021](https://diariodarepublica.pt/dr/detalhe/portaria/398-2021-171441561), de 24 de agosto, publicada no Diário da República, 2.ª série, n.º 182, de 17 de setembro, o Chefe do Estado-Maior-General das Forças Armadas foi autorizado a aprontar, projetar e sustentar um Destacamento Conjunto de Cooperação Civil-Militar 3 (DESTCONJCIMIC3) constituído por onze militares e um Destacamento de Apoio Sanitário (DAS) do Agrupamento Logístico Conjunto (ALC) para apoio ao DeestConjCIMIC, constituído por quatro militares.
 

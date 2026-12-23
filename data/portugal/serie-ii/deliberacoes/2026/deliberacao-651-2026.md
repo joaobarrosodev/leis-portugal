@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Prof. Doutor Artur Manuel Soares da Silva, Reitor da Universidade de Aveiro, que
 
 Prof. Doutor Luís Filipe Pinheiro de Castro, Vice-Reitor;
 
-Dr. Mário Luís Dias Forte Pelaio, Administrador;
+Dr. [nome], Administrador;
 
-Dr.ª Cidalina Martins da Costa, Diretora dos Serviços Financeiros
+Dr.ª [nome], Diretora dos Serviços Financeiros
 
 2.º A presente designação produz efeitos a partir da data de entrada em funções do Senhor Reitor, Professor Doutor Artur Silva, considerando-se ratificados todos os atos entretanto praticados.
 

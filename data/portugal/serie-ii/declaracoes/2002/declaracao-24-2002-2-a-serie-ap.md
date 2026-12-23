@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 24/2002 (2.ª série) - AP
 
-Declaração n.º 24/2002 (2.ª série) - AP. - De ter sido revogado por mútuo acordo, nos termos da alínea b) do n.º 2 do artigo 3.º do regime jurídico da cessação do contrato individual de trabalho e da celebração e caducidade de contrato de trabalho a termo certo, aprovado pelo [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, o contrato de trabalho a termo certo celebrado entre o Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil e Ângela Marina Rodrigues Santos Guerreiro Figueirinhas, técnica superior de 2.ª classe, a partir de 26 de Novembro de 2001.
+Declaração n.º 24/2002 (2.ª série) - AP. - De ter sido revogado por mútuo acordo, nos termos da alínea b) do n.º 2 do artigo 3.º do regime jurídico da cessação do contrato individual de trabalho e da celebração e caducidade de contrato de trabalho a termo certo, aprovado pelo [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro, o contrato de trabalho a termo certo celebrado entre o Centro Regional de Lisboa do Instituto Português de Oncologia de [nome], técnica superior de 2.ª classe, a partir de 26 de Novembro de 2001.
 
 6 de Maio de 2002. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

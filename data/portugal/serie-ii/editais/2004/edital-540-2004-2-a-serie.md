@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,4 +92,4 @@ Edital n.º 540/2004 (2.ª série). - Nos termos do disposto no n.º 2 do artigo
 
 Mais fica notificado de que, nos termos do citado n.º 2 do artigo 59.º do mesmo Estatuto Disciplinar, dispõe do prazo de 30 dias contados a partir da publicação do presente aviso no Diário da República para apresentar a sua defesa, querendo, seguindo-se os demais termos do processo.
 
-15 de Abril de 2004. - A Instrutora, Maria João Capela.
+15 de Abril de 2004. - A Instrutora, [nome].

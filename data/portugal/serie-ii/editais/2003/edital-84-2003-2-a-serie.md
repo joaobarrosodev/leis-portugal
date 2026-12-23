@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,19 +146,19 @@ Entrevista.
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Professor-adjunto Luís Manuel Fé de Pinho, da Escola Superior de Gestão de Santarém.
+Presidente - Professor-adjunto [nome], da Escola Superior de Gestão de Santarém.
 
 Vogais efectivos:
 
-Professor-adjunto Emílio Manuel Quental Mateus, da Escola Superior de Gestão de Santarém.
+Professor-adjunto [nome], da Escola Superior de Gestão de Santarém.
 
-Professor-adjunto Francisco João Caldeira Tomatas, da Escola Superior de Tecnologia e Gestão de Portalegre.
+Professor-adjunto [nome], da Escola Superior de Tecnologia e Gestão de Portalegre.
 
 Vogais suplentes:
 
-Professora-adjunta Matilde da Conceição Estevens, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professora-adjunta [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
-Professor-adjunto Manuel Martins Lourenço, do Instituto Superior de Contabilidade e Administração de Lisboa.
+Professor-adjunto [nome], do Instituto Superior de Contabilidade e Administração de Lisboa.
 
 14 - Em cumprimento da alínea h) do artigo 9.º da Constituição, o Instituto Politécnico de Santarém, enquanto entidade empregadora, promove, activamente, uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

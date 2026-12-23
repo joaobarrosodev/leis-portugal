@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração, de 11 de Julho de 2008:
 
-Rosa Armanda Amaral Gonçalves, Luísa Maria Salgueiro Monteiro Costa e Ricardo Miguel Duarte dos Santos, auxiliares de acção médica - nomeados definitivamente precedendo concurso, auxiliares de acção médica principais, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
+[nome], [nome], auxiliares de acção médica - nomeados definitivamente precedendo concurso, auxiliares de acção médica principais, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas)
 
 15 de Julho de 2008. - A Vogal Executiva, Margarida Madalena Martins França.

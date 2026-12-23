@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,4 +176,4 @@ O regime constante do presente regulamento deve ser revisto anualmente com base 
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-29 de Agosto de 2008. - O Conselho Regulador: Elísio Cabral de Oliveira - Luís Gonçalves da Silva - Maria Estrela Serrano - Rui Assis Ferreira.
+29 de Agosto de 2008. - O Conselho Regulador: [nome] - [nome] - [nome] - [nome].

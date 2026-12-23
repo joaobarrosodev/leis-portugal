@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,13 +101,13 @@ Por ter saído com inexatidão o [Despacho (extrato) n.º 490/2024](https://diar
 
 «Por antiguidade, à categoria de eletricista de 1.ª classe do grupo 4 - TM do QPMM, nos termos do disposto no n.º 4 do artigo 12.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, com a nova redação dada pelo [Decreto-Lei n.º 376/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1985-176991), de 26 setembro, o seguinte eletricista de 2.ª classe do grupo 4 - TM:
 
-34001809, Rui Florival Caneca Chibeles»
+[número], [nome]»
 
 deve ler-se:
 
 «Por escolha, à categoria de eletricista de 1.ª classe do grupo 4 - TM do QPMM, nos termos do disposto no n.º 4 do artigo 12.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, com a nova redação dada pelo [Decreto-Lei n.º 376/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1985-176991), de 26 setembro, o seguinte eletricista de 2.ª classe do grupo 4 - TM:
 
-34001809, Rui Florival Caneca Chibeles»
+[número], [nome]»
 
 19 de janeiro de 2024. - O Diretor de Pessoal, Nuno Sardinha Monteiro, Comodoro.
 

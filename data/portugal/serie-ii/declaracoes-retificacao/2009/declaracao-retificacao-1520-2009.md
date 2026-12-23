@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1520/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 107 de 3 de Junho de 2009, despacho n.º 13 083/2009 (2.ª série), na pág. 22345, onde se lê «Doutora Maria Teresa Carrasco Salvador Gonçalves Santos, professora associada» deve ler-se «Doutora Maria Raquel David Pereira Ventura Lucas, professora associada».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 107 de 3 de Junho de 2009, despacho n.º 13 083/2009 (2.ª série), na pág. [número], onde se lê «Doutora [nome], professora associada» deve ler-se «Doutora [nome], professora associada».
 
 9 de Junho de 2009. - O Administrador, Rui Manuel Gonçalves Pingo.
 

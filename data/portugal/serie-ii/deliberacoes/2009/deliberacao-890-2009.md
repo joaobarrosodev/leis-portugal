@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2613032:por
 title: Deliberação n.º 890/2009
 short_title: null
-summary: Delegação e subdelegação de competências do conselho directivo do ITIJ no presidente, Dr. Luís Filipe Loureiro Goes
-  Pinheiro, e nos vogais, Drs. Zaida Maria dos Anjos Gaspar de Barros Martinho Chora e Ponciano Manuel Castanheira de Oliveira
+summary: Delegação e subdelegação de competências do conselho directivo do ITIJ no presidente, Dr. [nome], e nos vogais, Drs.
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 890/2009
 
-Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I.P. (ITIJ,I.P), delibera delegar e subdelegar no respectivo presidente, Dr. Luís Filipe Loureiro Goes Pinheiro e em cada um dos respectivos vogais Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora e Dr. Ponciano Manuel Castanheira de Oliveira, as seguintes competências:
+Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro e do despacho n.º 18 681/2007, do Secretário de Estado da Justiça, publicado no Diário da República, 2.ª série, n.º 160, de 21 de Agosto de 2007, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I.P. (ITIJ,I.P), delibera delegar e subdelegar no respectivo presidente, Dr. [nome] e em cada um dos respectivos vogais Dr.ª [nome]. [nome], as seguintes competências:
 
 1 - Da gestão orçamental e autorização de despesas:
 
@@ -129,13 +131,13 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 3 - Pela presente delegação o Conselho Directivo do Instituto das Tecnologias de Informação na Justiça, I.P., delibera ainda proceder à distribuição das responsabilidades de coordenação genérica e de gestão corrente das diversas unidades orgânicas, nos seguintes termos:
 
-a) à Vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas;
+a) à Vogal do Conselho Directivo, Dr.ª [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas;
 
 i) Departamento de Desenvolvimento de Sistemas de Informação;
 
 ii) Gabinete de Certificação, Auditoria e Segurança.
 
-b) Ao Vogal do Conselho Directivo, Dr. Ponciano Manuel Castanheira de Oliveira, fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
+b) Ao Vogal do Conselho Directivo, Dr. [nome], fica atribuída a responsabilidade de coordenação e gestão das seguintes unidades orgânicas:
 
 i) Departamento de Administração Geral;
 
@@ -143,9 +145,9 @@ ii) Gabinete de Assessoria Jurídica.
 
 3.1 - Aos Vogais do Conselho Directivo, fica ainda atribuída a responsabilidade conjunta de coordenação e gestão partilhada do Departamento de Fornecimento de Serviços e do Departamento de Infra-estruturas de Administração de Sistemas nos seguintes termos:
 
-a) À vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora a área funcional do Departamento de Fornecimento de Serviços relativa ao relacionamento com os clientes do ITIJ, I.P., e as várias áreas do Departamento de Infra-estruturas de Administração de Sistemas com excepção das relativas ao Núcleo de Gestão e Serviços de Rede;
+a) À vogal do Conselho Directivo, Dr.ª [nome] a área funcional do Departamento de Fornecimento de Serviços relativa ao relacionamento com os clientes do ITIJ, I.P., e as várias áreas do Departamento de Infra-estruturas de Administração de Sistemas com excepção das relativas ao Núcleo de Gestão e Serviços de Rede;
 
-b) Ao vogal do Conselho Directivo, Dr. Ponciano Manuel Castanheira de Oliveira a área funcional do Departamento de Fornecimento de Serviços relativa ao Serviço de Apoio aos Utilizadores e a área funcional do Departamento de Infra-estruturas de Administração de Sistemas relativa ao Núcleo de Gestão e Serviços de Rede;
+b) Ao vogal do Conselho Directivo, Dr. [nome] a área funcional do Departamento de Fornecimento de Serviços relativa ao Serviço de Apoio aos Utilizadores e a área funcional do Departamento de Infra-estruturas de Administração de Sistemas relativa ao Núcleo de Gestão e Serviços de Rede;
 
 Pela presente deliberação ratificam-se todos os actos praticados pelos membros do conselho directivo, no âmbito das competências ora delegadas, desde 1 de Outubro de 2008.
 

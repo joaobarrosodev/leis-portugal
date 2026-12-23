@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 391/2022
 
-Por meu despacho de 03/03/2022, ao abrigo do n.º 4 do artigo 12.º do [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492), de 31 de agosto, alterado pelo [Decreto-Lei n.º 27/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2021-161518656), de 16 de abril, deleguei a presidência do júri das provas para atribuição do título de especialista na área de Turismo e Lazer, requeridas por Patrícia Emanuel Malheiro Araújo, no Vice-Presidente deste Instituto, Professor Doutor João Manuel Vinhas Ramos Marques.
+Por meu despacho de 03/03/2022, ao abrigo do n.º 4 do artigo 12.º do [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492), de 31 de agosto, alterado pelo [Decreto-Lei n.º 27/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2021-161518656), de 16 de abril, deleguei a presidência do júri das provas para atribuição do título de especialista na área de Turismo e Lazer, requeridas por [nome], no Vice-Presidente deste Instituto, Professor Doutor [nome].
 
 8 de março de 2022. - O Presidente do Instituto Politécnico de Viseu, Prof. Doutor José dos Santos Costa.
 

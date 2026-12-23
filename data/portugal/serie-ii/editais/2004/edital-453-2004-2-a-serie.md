@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 453/2004 (2.ª série)
 
-Edital n.º 453/2004 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 453/2004 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Autorizado por seu despacho de 16 de Fevereiro de 2004, encontra-se aberto concurso documental para recrutamento de um assistente do 1.º triénio para a Escola Superior de Tecnologia e Gestão de Mirandela deste Instituto, no Departamento de Ciências Empresariais, área científica de Turismo, pelo prazo de 30 dias seguidos a contar da data de publicação do presente edital no Diário da República.
 
@@ -146,13 +148,13 @@ e) Trabalhos de investigação, técnicos ou didácticos, realizados - os elemen
 
 10 - As candidaturas serão apreciadas por um júri, proposto pelo conselho científico da Escola Superior de Tecnologia e Gestão de Mirandela, e composto por:
 
-Presidente - Carlos Manuel Martins da Costa, professor associado da Universidade de Aveiro.
+Presidente - [nome], professor associado da Universidade de Aveiro.
 
 Vogais:
 
-António Jorge Fernandes, professor associado da Universidade de Aveiro.
+[nome], professor associado da Universidade de Aveiro.
 
-Vítor Fernando da Silva Simões Alves, professor-adjunto da Escola Superior de Tecnologia e Gestão de Mirandela.
+[nome], professor-adjunto da Escola Superior de Tecnologia e Gestão de Mirandela.
 
 11 - A decisão do júri será tornada pública através de edital afixado na Escola Superior de Tecnologia e Gestão de Mirandela.
 

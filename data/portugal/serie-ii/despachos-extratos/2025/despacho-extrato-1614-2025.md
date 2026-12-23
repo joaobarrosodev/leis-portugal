@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,25 +89,25 @@ Torna-se público que por meu despacho de 29.01.2025, foi autorizada a abertura 
 
 Presidente:
 
-Marta Maria Lopes Cordeiro, Professora Coordenadora e Presidente do Conselho Técnico Científico, da Escola Superior de Teatro e Cinema por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
+[nome], Professora Coordenadora e Presidente do Conselho Técnico Científico, da Escola Superior de Teatro e Cinema por delegação de competências do Presidente do Instituto Politécnico de Lisboa.
 
 Vogais Efetivos:
 
-Catarina Alves Costa, Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
+[nome], Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;
 
-Manuela Maria Fernandes Penafria, Professora Associada do Departamento de Artes e Letras da Universidade da Beira Interior;
+[nome], Professora Associada do Departamento de Artes e Letras da Universidade da Beira Interior;
 
-Ana Isabel Candeias Dias Soares, especialista de reconhecido mérito ao abrigo da subalínea iii, da alínea a), do n.º 1 do artigo 12.º, do Despacho n.º 1979/2010 (Regulamento dos concursos para a contratação de pessoal da carreira docente do Instituto Politécnico de Lisboa);
+[nome], especialista de reconhecido mérito ao abrigo da subalínea iii, da alínea a), do n.º 1 do artigo 12.º, do Despacho n.º 1979/2010 (Regulamento dos concursos para a contratação de pessoal da carreira docente do Instituto Politécnico de Lisboa);
 
-Pedro da Silva Ribeiro, especialista de reconhecido mérito ao abrigo da subalínea iii, da alínea a), do n.º 1 do artigo 12.º, do Despacho n.º 1979/2010 (Regulamento dos concursos para a contratação de pessoal da carreira docente do Instituto Politécnico de Lisboa);
+[nome], especialista de reconhecido mérito ao abrigo da subalínea iii, da alínea a), do n.º 1 do artigo 12.º, do Despacho n.º 1979/2010 (Regulamento dos concursos para a contratação de pessoal da carreira docente do Instituto Politécnico de Lisboa);
 
-José Bogalheiro, Professor Coordenador Jubilado da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa.
+[nome], Professor Coordenador Jubilado da Escola Superior de Teatro e Cinema do Instituto Politécnico de Lisboa.
 
 Vogais Suplentes:
 
-António de Sousa Dias de Macêdo, Professor Associado com Agregação da Faculdade de Belas Artes da Universidade de Lisboa;
+[nome], Professor Associado com Agregação da Faculdade de Belas Artes da Universidade de Lisboa;
 
-Manuela Viegas, especialista de reconhecido mérito ao abrigo da sub-alínea iii, da alínea a), do n.º 1 do artigo 12.º, do Despacho n.º 1979/2010 (Regulamento dos concursos para a contratação de pessoal da carreira docente do Instituto Politécnico de Lisboa).
+[nome], especialista de reconhecido mérito ao abrigo da sub-alínea iii, da alínea a), do n.º 1 do artigo 12.º, do Despacho n.º 1979/2010 (Regulamento dos concursos para a contratação de pessoal da carreira docente do Instituto Politécnico de Lisboa).
 
 29 de janeiro de 2025. - O Presidente do Instituto Politécnico de Lisboa, Prof. Doutor Elmano da Fonseca Margato.
 

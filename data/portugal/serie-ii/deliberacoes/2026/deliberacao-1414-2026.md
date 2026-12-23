@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1204380981:por
 title: Deliberação n.º 1414/2026
 short_title: null
-summary: Designação em comissão de serviço da licenciada Ana Graciela Moura Amaro como coordenadora da Unidade de Regimes
-  Jurídicos, Carreiras e Qualificações Profissionais.
+summary: Designação em comissão de serviço da licenciada [nome] como coordenadora da Unidade de Regimes Jurídicos, Carreiras
+  e Qualificações Profissionais.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,34 +91,14 @@ validation:
 
 De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, foi aberto procedimento concursal com vista ao preenchimento do cargo de direção intermédia de 2.º grau, de Coordenador da Unidade de Regimes Jurídicos, Carreiras e Qualificações Profissionais.
 
-Cumpridos os formalismos legais e concluído o procedimento de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata, Ana Graciela Moura Amaro, por reunir os requisitos legais exigidos e corresponder ao perfil e às características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Regimes Jurídicos, Carreiras e Qualificações Profissionais, conforme evidencia a nota curricular que se anexa.
+Cumpridos os formalismos legais e concluído o procedimento de seleção, o júri propôs, fundamentadamente, que a designação para o cargo recaísse sobre a candidata, [nome], por reunir os requisitos legais exigidos e corresponder ao perfil e às características necessárias ao exercício das atribuições e à prossecução dos objetivos da Unidade de Regimes Jurídicos, Carreiras e Qualificações Profissionais, conforme evidencia a nota curricular que se anexa.
 
-Neste sentido, em 12/11/2026, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) deliberou, nos termos dos n.os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Coordenador da Unidade de Regimes Jurídicos, Carreiras e Qualificações Profissionais, a licenciada, Ana Graciela Moura Amaro, em comissão de serviço, pelo período de três anos, renovável por iguais períodos, com efeitos a 12/11/2026.
+Neste sentido, em 12/11/2026, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.) deliberou, nos termos dos n.os 9 a 11 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, designar para o cargo de Coordenador da Unidade de Regimes Jurídicos, Carreiras e Qualificações Profissionais, a licenciada, [nome], em comissão de serviço, pelo período de três anos, renovável por iguais períodos, com efeitos a 12/11/2026.
 
 9 de dezembro de 2026. - O Presidente do Conselho Diretivo, André Trindade.
 
 ## ANEXO — Nota curricular
 
-Dados pessoais:
-
-Nome: Ana Graciela Moura Amaro Data de nascimento: [data] Nacionalidade: Portuguesa
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade de Coimbra, em 2012;
-
-Curso de Pós-graduação em Direito do Emprego Público pelo Instituto de Ciências Jurídico-Políticas (ICJP) da Faculdade de Direito da Universidade de Lisboa, em 2023.
-
-Percurso profissional:
-
-Frequentou o estágio de advocacia durante o 1.º semestre de 2013;
-
-De abril de 2014 a abril de 2015 realizou estágio profissional no Serviço de Recursos Humanos da Unidade Local de Saúde da Guarda, E. P. E.;
-
-De julho de 2015 a maio de 2021 exerceu funções como Técnica Superior no Gabinete Jurídico da Unidade Local de Saúde da Guarda, E. P. E. tendo desempenhado funções de Assessoria jurídica ao Conselho de Administração, Responsável pelo Acesso à Informação e Encarregada de Proteção de Dados;
-
-De junho de 2021 a dezembro de 2025 exerceu funções como Técnica Superior na Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P.
-
-Desde janeiro de 2026 exerce funções como Coordenadora na Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P.
+[…]
 
 320070145

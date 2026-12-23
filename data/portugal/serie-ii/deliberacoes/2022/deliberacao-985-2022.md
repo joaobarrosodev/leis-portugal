@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ Nos termos do disposto no artigo 5.º do [Decreto-Lei n.º 10-A/2020](https://di
 
 A junta médica de avaliação das incapacidades das pessoas com deficiência é constituída pelos seguintes elementos:
 
-Presidente: Dr. José Manuel Martins Valbom, Assistente Graduado Sénior de Saúde Pública;
+Presidente: Dr. [nome], Assistente Graduado Sénior de Saúde Pública;
 
-1.º Vogal Efetivo: Dr. Luís José dos Santos Melo, Assistente Graduado Sénior de Medicina Geral e Familiar;
+1.º Vogal Efetivo: Dr. [nome], Assistente Graduado Sénior de Medicina Geral e Familiar;
 
-2.º Vogal Efetivo: Dr. Lelo António Martins Rodrigues, Assistente Graduado de Medicina Geral e Familiar;
+2.º Vogal Efetivo: Dr. [nome], Assistente Graduado de Medicina Geral e Familiar;
 
-1.º Vogal Suplente: Dr.ª Maria Eugénia Serra Pereira Cavaleiro, Assistente Graduada Sénior de Medicina Geral e Familiar;
+1.º Vogal Suplente: Dr.ª [nome], Assistente Graduada Sénior de Medicina Geral e Familiar;
 
-2.º Vogal Suplente: Dr.ª Adriana Manuela Sousa Silva Gonçalves, Assistente Graduada de Medicina Geral e Familiar.
+2.º Vogal Suplente: Dr.ª [nome], Assistente Graduada de Medicina Geral e Familiar.
 
 9 de setembro de 2022. - O Presidente do Conselho de Administração, Eng.º João Barranca.
 

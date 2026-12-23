@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 42/2001
 
-Deliberação n.º 42/2001. - Por deliberação do conselho de administração deste Hospital de 24 de Novembro de 2000, as candidatas classificadas em 2.º e 4.º lugares ao concurso interno de ingresso para provimento de dois lugares de assistente de pediatria, Maria Guilhermina Sá Reis Veloso e Arménia Maria Seabra Oliveira Veiga Macedo, respectivamente, declararam a desistência do provimento, pelo que o conselho de administração, em 24 de Novembro, deliberou abatê-las à lista de classificação final. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 42/2001. - Por deliberação do conselho de administração deste Hospital de 24 de Novembro de 2000, as candidatas classificadas em 2.º e 4.º lugares ao concurso interno de ingresso para provimento de dois lugares de assistente de pediatria, [nome], respectivamente, declararam a desistência do provimento, pelo que o conselho de administração, em 24 de Novembro, deliberou abatê-las à lista de classificação final. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Dezembro de 2000. - O Director do Hospital, Carlos Manuel Lopes Pinto Ribeiro.

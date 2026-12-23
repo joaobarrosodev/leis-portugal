@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1188766:por
 title: Portaria n.º 213/2014
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao Tenente-Coronel ADMIL Manuel David de Jesus
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao Tenente-Coronel ADMIL [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 213/2014
 
-Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em 28 de janeiro de 2014, ao Tenente-Coronel de Administração Militar, NIM 12287983, Manuel David de Jesus, considero que o seu desempenho nas funções que lhe foram confiadas neste corpo superior de polícia criminal satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento o louvor concedido pelo Diretor-Geral da Polícia Judiciária Militar, em 28 de janeiro de 2014, ao Tenente-Coronel de Administração Militar, NIM [número], [nome], considero que o seu desempenho nas funções que lhe foram confiadas neste corpo superior de polícia criminal satisfaz os requisitos expressos no artigo 25.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, porquanto a sua ação contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Tenente-Coronel de Administração Militar Manuel David de Jesus.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 25.º, 26.º e alínea b) do n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Tenente-Coronel de Administração Militar [nome].
 
 6 de março de 2014. - O Ministro da Defesa Nacional, José Pedro Correia de Aguiar-Branco.
 

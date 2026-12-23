@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 904/2006 (2.ª série)
 
-Portaria n.º 904/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do n.º 1 do artigo 393.º, do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, promover ao posto de subtenente o cadete da classe de técnicos navais em regime de contrato 9101302, CAD TN RC João Carlos Galaio da Silva, que concluiu com aproveitamento o curso de formação básica de oficiais, a contar de 18 de Outubro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 904/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º, conjugado com a alínea a) do n.º 1 do artigo 393.º, do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, promover ao posto de subtenente o cadete da classe de técnicos navais em regime de contrato [número], CAD TN RC [nome], que concluiu com aproveitamento o curso de formação básica de oficiais, a contar de 18 de Outubro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9101401, subtenente da classe de técnicos navais em regime de contrato Rui Pedro Pousadas da Rosa Canha Couteiro.
+Este militar, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], subtenente da classe de técnicos navais em regime de contrato [nome].
 
 Esta portaria anula e substitui as portarias n.os 1681/2002, Diário da República, 2.ª série, n.º 264, de 15 de Novembro de 2002, e 1540/2003, Diário da República, 2.ª série, n.º 294, de 22 de Dezembro de 2003.
 

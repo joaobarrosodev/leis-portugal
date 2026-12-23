@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:225262898:por
 title: Portaria n.º 751/2023
 short_title: null
-summary: Participação nacional na operação militar da União Europeia EUNAVFOR MED IRINI, em 2023
+summary: Participação nacional na operação militar da União Europeia [nome], em 2023
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,25 +104,25 @@ validation:
 
 # Portaria n.º 751/2023
 
-A operação militar da política comum de segurança e defesa (PCSD) da UE no Mediterrâneo, denominada EUNAVFOR MED IRINI, decorre da Decisão (PESC) 2020/472 do Conselho da União Europeia (Conselho), de 31 de março, alterada pela Decisão (PESC) 2023/653 do Conselho, e constitui-se como o contributo concreto da União Europeia para o processo estabelecido pela comunidade internacional a fim de apoiar o regresso à paz e à estabilidade na Líbia.
+A operação militar da política comum de segurança e defesa (PCSD) da UE no Mediterrâneo, denominada [nome], decorre da Decisão (PESC) 2020/472 do Conselho da União Europeia (Conselho), de 31 de março, alterada pela Decisão (PESC) 2023/653 do Conselho, e constitui-se como o contributo concreto da União Europeia para o processo estabelecido pela comunidade internacional a fim de apoiar o regresso à paz e à estabilidade na Líbia.
 
-A EUNAVFOR MED IRINI tem por missão principal contribuir para a prevenção do tráfico de armas de e para a Líbia, mediante a utilização de meios aéreos, marítimos e de satélite. Paralelamente, pretende contribuir para a não exportação ilícita de petróleo proveniente daquele Estado, bem como para desenvolver as capacidades da Guarda Costeira e da Marinha líbias, e contribuir para o desmantelamento de redes clandestinas de tráfico de seres humanos.
+A [nome] tem por missão principal contribuir para a prevenção do tráfico de armas de e para a Líbia, mediante a utilização de meios aéreos, marítimos e de satélite. Paralelamente, pretende contribuir para a não exportação ilícita de petróleo proveniente daquele Estado, bem como para desenvolver as capacidades da Guarda Costeira e da Marinha líbias, e contribuir para o desmantelamento de redes clandestinas de tráfico de seres humanos.
 
-Portugal, enquanto Estado-Membro da União Europeia, reitera o seu empenho no cumprimento dos compromissos assumidos junto desta Organização Internacional, continuando a sua participação na operação EUNAVFOR MED IRINI.
+Portugal, enquanto Estado-Membro da União Europeia, reitera o seu empenho no cumprimento dos compromissos assumidos junto desta Organização Internacional, continuando a sua participação na operação [nome].
 
-Os militares das Forças Armadas envolvidos na operação militar da União Europeia EUNAVFOR MED IRINI são enquadrados pelo estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual.
+Os militares das Forças Armadas envolvidos na operação militar da União Europeia [nome] são enquadrados pelo estatuto dos militares das Forças Armadas envolvidos em missões humanitárias e de paz, fora do território nacional, no quadro dos compromissos internacionais assumidos por Portugal, definido no [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual.
 
-O Conselho Superior de Defesa Nacional, em 23 de dezembro de 2022, emitiu parecer favorável sobre a continuação da participação de Portugal na referida operação, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual. Em 12 de outubro de 2023, foi considerado para execução o empenhamento de uma aeronave P-3C CUP+ na operação EUNAVFOR MED IRINI.
+O Conselho Superior de Defesa Nacional, em 23 de dezembro de 2022, emitiu parecer favorável sobre a continuação da participação de Portugal na referida operação, nos termos da alínea g) do n.º 1 do artigo 17.º da Lei de Defesa Nacional, aprovada pela [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual. Em 12 de outubro de 2023, foi considerado para execução o empenhamento de uma aeronave P-3C CUP+ na operação [nome].
 
 A presente decisão do Governo foi comunicada à Assembleia da República, nos termos do artigo 3.º da [Lei n.º 46/2003](https://diariodarepublica.pt/dr/detalhe/lei/46-2003-656130), de 22 de agosto.
 
 Assim, nos termos do n.º 1 do artigo 12.º e da alínea f) do n.º 3 do artigo 14.º da [Lei Orgânica n.º 1-B/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/52-2009-492378), de 7 de julho, na sua redação atual, e nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 233/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1996-187081), de 7 de dezembro, na sua redação atual, manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar como contributo de Portugal para a operação militar da União Europeia EUNAVFOR MED IRINI, em 2023, uma aeronave P-3C CUP+ e respetiva tripulação com até 46 (quarenta e seis) militares, com 80 (oitenta) horas de voo (excluindo trânsitos), por um período de até 30 (trinta) dias.
+1 - Autorizo o Chefe do Estado-Maior-General das Forças Armadas a empregar e sustentar como contributo de Portugal para a operação militar da União Europeia [nome], em 2023, uma aeronave P-3C CUP+ e respetiva tripulação com até 46 (quarenta e seis) militares, com 80 (oitenta) horas de voo (excluindo trânsitos), por um período de até 30 (trinta) dias.
 
 2 - A participação nacional acima identificada fica na dependência direta do Chefe do Estado-Maior-General das Forças Armadas.
 
-3 - Os encargos decorrentes da participação nacional na operação militar da União Europeia EUNAVFOR MED IRINI são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2023.
+3 - Os encargos decorrentes da participação nacional na operação militar da União Europeia [nome] são suportados pela dotação orçamental inscrita para as Forças Nacionais Destacadas de 2023.
 
 4 - A presente portaria produz efeitos desde 14 de novembro de 2023.
 

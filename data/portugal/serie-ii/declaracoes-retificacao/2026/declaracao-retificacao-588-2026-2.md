@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ Por ter sido publicado com inexatidão o [Aviso n.º 13230-C/2026/2](https://dia
 
 «Referência I - Área de Medicina Intensiva
 
-Presidente: Regina Maria Esteves Henriques Vieira - Assistente Graduada de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
+Presidente: [nome] - Assistente Graduada de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
 
-1.º Vogal Efetivo: Nelson de Melo Cardoso - Assistente de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E., que substitui a presidente nas suas faltas e impedimentos;
+1.º Vogal Efetivo: [nome] - Assistente de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E., que substitui a presidente nas suas faltas e impedimentos;
 
-2.º Vogal Efetivo: David Manuel Esperança Mestre - Assistente de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
+2.º Vogal Efetivo: [nome] - Assistente de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
 
-1.º Vogal Suplente: António Manuel Gomes de Almeida Dias - Assistente Graduado de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
+1.º Vogal Suplente: [nome] - Assistente Graduado de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
 
-2.º Vogal Suplente: Claudiu Traian Guz - Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Alentejo Central, E. P. E.»
+2.º Vogal Suplente: [nome] - Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Alentejo Central, E. P. E.»
 
 deve ler-se:
 
 «Referência I - Área de Medicina Intensiva
 
-Presidente: Regina Maria Esteves Henriques Vieira - Assistente Graduada de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
+Presidente: [nome] - Assistente Graduada de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
 
-1.º Vogal Efetivo: Nelson de Melo Cardoso - Assistente de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E., que substitui a presidente nas suas faltas e impedimentos;
+1.º Vogal Efetivo: [nome] - Assistente de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E., que substitui a presidente nas suas faltas e impedimentos;
 
-2.º Vogal Efetivo: Rui Maximiano Espada Rovisco Matono - Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Alentejo Central, E. P. E.;
+2.º Vogal Efetivo: [nome] - Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Alentejo Central, E. P. E.;
 
-1.º Vogal Suplente: António Manuel Gomes de Almeida Dias - Assistente Graduado de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
+1.º Vogal Suplente: [nome] - Assistente Graduado de Medicina Intensiva da Unidade Local de Saúde do Alentejo Central, E. P. E.;
 
-2.º Vogal Suplente: Claudiu Traian Guz - Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Alentejo Central, E. P. E.»
+2.º Vogal Suplente: [nome] - Assistente Graduado de Medicina Interna da Unidade Local de Saúde do Alentejo Central, E. P. E.»
 
 17 de junho de 2026. - A Diretora do Serviço de Gestão de Recursos Humanos da Unidade Local de Saúde do Alentejo Central, Dr.ª Carmen Sofia Pardelha Alfaiate.
 

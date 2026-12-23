@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Aplicação
 
 A presente deliberação aplica-se a partir do ano lectivo de 2003-2004, inclusive, de acordo com regime de transição previsto no n.º 2 do n.º 2.º
 
-17 de Julho de 20003. - A Directora, Julieta Mateus.
+17 de Julho de [número]. - A Directora, [nome].
 
 ## ANEXO N.º 1 — Curso de licenciatura em Química
 

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,6 +151,6 @@ l) Ano 2026: 408.518 (euro) a que acresce IVA à taxa legal em vigor.
 
 Por delegação de competências, nos termos respetivamente dos despachos n.os [9459/2013](https://diariodarepublica.pt/dr/detalhe/despacho/9459-2013-3095530) e [12100/2013](https://diariodarepublica.pt/dr/detalhe/despacho/12100-2013-1899219).
 
-8 de junho 2015. - O Secretário de Estado Adjunto e do Orçamento, Hélder Manuel Gomes dos Reis. - O Secretário de Estado das Infraestruturas, Transportes e Comunicações, Sérgio Paulo Lopes da Silva Monteiro.
+8 de junho 2015. - O Secretário de Estado Adjunto e do Orçamento, Hélder Manuel Gomes dos Reis. - O Secretário de Estado das Infraestruturas, Transportes e Comunicações, [nome].
 
 208717353

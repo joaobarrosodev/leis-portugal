@@ -4,7 +4,7 @@ id: pt:dre:2014674:por
 title: Deliberação n.º 304/2011
 short_title: null
 summary: Nomeação, em regime de substituição, no cargo de chefe do Departamento de Informação Documental e Publicações, da
-  licenciada Margarida Rosa Pereira Forjaz Henriques Luís
+  licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,58 +111,16 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerando a vacatura do lugar de Chefe do Departamento de Informação Documental e Publicações, unidade orgânica de nível II, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear a licenciada Margarida Rosa Pereira Forjaz Henriques Luis para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
+Considerando a vacatura do lugar de Chefe do Departamento de Informação Documental e Publicações, unidade orgânica de nível II, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear a licenciada [nome] para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
 
 Mais deliberou o Conselho Directivo abrir concurso de recrutamento e selecção com vista ao provimento do referido cargo.
 
 A presente deliberação produz efeitos a partir de 01 de Fevereiro de 2011.
 
-13 de Janeiro de 2011. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do CPA.
+13 de Janeiro de 2011. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do CPA.
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Margarida Rosa Pereira Forjaz Henriques Luís.
-
-Data de nascimento: [data].
-
-II - Habilitações literárias
-
-1994 - Pós-graduação em Ciências Documentais, variante de Biblioteca e Documentação pela Universidade dos Açores.
-
-1984 - Licenciatura em Línguas e Literaturas Modernas, variante de Estudos Portugueses, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
-
-III - Experiência Profissional
-
-Desde 2008 - Coordenadora Informal do Departamento de Informação Documental e Publicações do IMTT, I. P.
-
-2002-2008 - técnica superior de Biblioteca e Documentação da Divisão de Documentação e Informação, na ex-DGTTF e a partir de 2007, no Departamento de Informação Documental e Publicações do IMTT, I. P.
-
-1997-2001 - Responsável pela Área de Periódicos da Divisão de Serviços Especiais da Biblioteca Nacional.
-
-1994-1996 - técnica superior de Biblioteca e Documentação, na Biblioteca Pública e Arquivo Distrital de Angra do Heroísmo.
-
-1983-1993 - Docente do ensino secundário
-
-Coordenação da exposição Uma rede que nos une: 100 anos de transportes e ordenamento do território, 2010
-
-Diploma FORGEP - Programa de Formação em Gestão Pública, INA, 2009
-
-Criação do manual de normas editoriais do IMTT, 2009;
-
-Coordenação do Grupo de Trabalho para a elaboração do Regulamento de Gestão Arquivística do IMTT, desde 2008;
-
-Edição de um desdobrável sobre o Centro de Documentação da DGTT, 2005;
-
-Co-autoria do site da Biblioteca Nacional - 25 de Abril: da efemeridade à História, 2000
-
-Coordenação em co-responsabilidade da exposição Imprensa clandestina portuguesa: 1926-1974", 1999;
-
-Responsável pelo Projecto de conversão retrospectiva do catálogo manual das publicações periódicas da 1.ª metade do século XX. existentes na BN, 1997-1999
-
-Formadora de cursos de preparação de técnico-profissionais de biblioteca e documentação, organizados pela BAD e pelo INETE, 1997-2004;
-
-Colaboração em diversos projectos editoriais na BPADAH e na BN, 1994-2002.
+[…]
 
 204266435

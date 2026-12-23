@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:114425266:por
 title: Regulamento n.º 643/2017
 short_title: null
-summary: Publicação do Regulamento Prémios de Mérito Professor Doutor José Martins dos Santos
+summary: Publicação do Regulamento Prémios de Mérito Professor Doutor [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,29 +88,29 @@ validation:
 
 # Regulamento n.º 643/2017
 
-Ao abrigo do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, a Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde Egas Moniz e do Instituto Superior de Ciências da Saúde Egas Moniz, publica o regulamento Prémios de Mérito Professor Doutor José Martins dos Santos.
+Ao abrigo do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, a Egas Moniz - Cooperativa de Ensino Superior, CRL, entidade instituidora da Escola Superior de Saúde [nome] e do Instituto Superior de Ciências da Saúde [nome], publica o regulamento Prémios de Mérito Professor Doutor [nome].
 
 4 de dezembro de 2017. - O Presidente da Direção da Egas Moniz, CRL, José João Baltazar Mendes.
 
 Regulamento
 
-Prémios de Mérito Professor Doutor José Martins dos Santos
+Prémios de Mérito Professor Doutor [nome]
 
 Preâmbulo
 
-A Egas Moniz - Cooperativa de Ensino Superior, CRL, visando a captação de estudantes de excelência e a promoção do seu desempenho académico, estabelece a atribuição de bolsas aos melhores estudantes dos ciclos de estudos de licenciatura, mestrado integrado e mestrado das Unidades Orgânicas por si tuteladas, Instituto Superior de Ciências da Saúde Egas Moniz e Escola Superior de Saúde Egas Moniz, através do presente regulamento, "Prémios de Mérito Professor Doutor José Martins dos Santos".
+A Egas Moniz - Cooperativa de Ensino Superior, CRL, visando a captação de estudantes de excelência e a promoção do seu desempenho académico, estabelece a atribuição de bolsas aos melhores estudantes dos ciclos de estudos de licenciatura, mestrado integrado e mestrado das Unidades Orgânicas por si tuteladas, Instituto Superior de Ciências da Saúde [nome] e Escola Superior de Saúde [nome], através do presente regulamento, "Prémios de Mérito Professor Doutor [nome]".
 
 ###### Artigo 1.º — Âmbito
 
-1) Os Prémios de Mérito Professor Doutor José Martins dos Santos são atribuídos anualmente pela Egas Moniz - Cooperativa de Ensino Superior, CRL a estudantes dos ciclos de estudo de licenciatura, mestrado e mestrado integrado e destinam-se a galardoar:
+1) Os Prémios de Mérito Professor Doutor [nome] são atribuídos anualmente pela Egas Moniz - Cooperativa de Ensino Superior, CRL a estudantes dos ciclos de estudo de licenciatura, mestrado e mestrado integrado e destinam-se a galardoar:
 
 a) O melhor estudante que se candidate a um dos referidos ciclos de estudo;
 
-b) O estudante que, encontrando-se inscrito no Instituto Superior de Ciências da Saúde ou na Escola Superior de Saúde Egas Moniz na altura da atribuição do prémio, tenha tido o melhor desempenho no ano curricular anterior;
+b) O estudante que, encontrando-se inscrito no Instituto Superior de Ciências da Saúde ou na Escola Superior de Saúde [nome] na altura da atribuição do prémio, tenha tido o melhor desempenho no ano curricular anterior;
 
 c) O estudante que conclui o ciclo de estudos com o melhor desempenho no último ano curricular.
 
-2) Os Prémios de Mérito Professor Doutor José Martins dos Santos não se aplicam:
+2) Os Prémios de Mérito Professor Doutor [nome] não se aplicam:
 
 a) No caso de estudantes que se encontram inscritos no 1.º ano curricular do ciclo de estudos, que se tenham candidatado e sido colocados no ciclo de estudos através de outros regimes que não o de contingente geral do Concurso Nacional de Acesso e Ingresso no Ensino Superior;
 
@@ -116,17 +118,17 @@ b) Aos estudantes em mobilidade out que não cumpram o plano curricular aprovado
 
 ###### Artigo 2.º — Número de bolsas
 
-1) É atribuído um Prémio de Mérito Professor Doutor José Martins dos Santos por todos os ciclos de estudos.
+1) É atribuído um Prémio de Mérito Professor Doutor [nome] por todos os ciclos de estudos.
 
 2) Poderá ser decidida a atribuição de prémios adicionais por decisão da Direção da Egas Moniz - Cooperativa de Ensino Superior, CRL.
 
 ###### Artigo 3.º — Critérios de atribuição dos Prémios de Mérito
 
-Professor Doutor José Martins dos Santos
+Professor Doutor [nome]
 
 aos alunos que ingressam na Unidade Orgânica
 
-Os Prémios de Mérito Professor Doutor José Martins dos Santos serão atribuídos ao melhor aluno que ingressar no 1.º ano curricular do ciclo de estudos de licenciatura, mestrado e mestrado integrado, desde que com inscrição válida, e que reúna cumulativamente os seguintes requisitos:
+Os Prémios de Mérito Professor Doutor [nome] serão atribuídos ao melhor aluno que ingressar no 1.º ano curricular do ciclo de estudos de licenciatura, mestrado e mestrado integrado, desde que com inscrição válida, e que reúna cumulativamente os seguintes requisitos:
 
 a) Escolha do curso em 1.ª opção, na 1.ª fase do Concurso Nacional de Acesso e Ingresso, no contingente geral, no caso das licenciaturas e mestrados integrados;
 
@@ -134,9 +136,9 @@ b) Nota de candidatura ao curso igual ou superior a 16 valores;
 
 c) Ter efetuado matrícula e inscrição na Unidade Orgânica.
 
-###### Artigo 4.º — Critérios de atribuição dos Prémios de Mérito Professor Doutor José Martins dos Santos aos alunos das Unidades Orgânicas
+###### Artigo 4.º — Critérios de atribuição dos Prémios de Mérito Professor Doutor [nome] aos alunos das Unidades Orgânicas
 
-1) Os Prémios de Mérito Professor Doutor José Martins dos Santos serão atribuídos ao melhor aluno dos ciclos de estudos de licenciatura, mestrado e mestrado integrado, desde que:
+1) Os Prémios de Mérito Professor Doutor [nome] serão atribuídos ao melhor aluno dos ciclos de estudos de licenciatura, mestrado e mestrado integrado, desde que:
 
 a) No caso de estudante com inscrição válida no ano curricular subsequente, no ano letivo anterior ao da atribuição do Prémio, tenha obtido aprovação em todas as unidades curriculares que integram o plano de estudos do ano curricular em que se encontrava inscrito;
 
@@ -174,7 +176,7 @@ c) Unidades curriculares pertencentes a anos curriculares avançados relativamen
 
 ###### Artigo 7.º — Procedimentos
 
-1) A lista dos premiados será elaborada e divulgada pelos Serviços Académicos, através do portal académico, até 10 dias úteis antes da realização da cerimónia de entrega dos Prémios de Mérito Professor Doutor José Martins dos Santos.
+1) A lista dos premiados será elaborada e divulgada pelos Serviços Académicos, através do portal académico, até 10 dias úteis antes da realização da cerimónia de entrega dos Prémios de Mérito Professor Doutor [nome].
 
 2) Eventuais reclamações deverão ser apresentadas por escrito, à Direção da Egas Moniz - Cooperativa de Ensino Superior, CRL, através dos Serviços Académicos, no prazo de 5 dias úteis a contar da data de afixação da lista dos premiados, sendo o estudante notificado da decisão proferida pela Direção.
 

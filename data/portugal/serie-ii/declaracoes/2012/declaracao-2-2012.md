@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Declaração de Conclusão do Período Experimental
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que a trabalhadora Clara Luísa da Silva Lemos, concluiu, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado. A presente declaração de conclusão do período experimental foi homologada por despacho de 16/12/2011, do Vogal do Conselho Diretivo Eng.º Souto Barreiros em substituição da Senhora Presidente deste Instituto.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que a trabalhadora [nome], concluiu, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado. A presente declaração de conclusão do período experimental foi homologada por despacho de 16/12/2011, do Vogal do Conselho Diretivo Eng.º [nome] em substituição da Senhora Presidente deste Instituto.
 
 3 de janeiro de 2012. - O Vogal do Conselho Diretivo, Luís Miguel Gaudêncio Simões do Souto Barreiros.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Declaração n.º 271/2013
 
-Por despacho de 05 de novembro de 2013, do Exmº Comandante-Geral da Guarda Nacional Republicana e, após anuência da Exm.ª Secretária-Geral do Ministério da Administração Interna, foi autorizada a mobilidade interna, na categoria de técnico superior, do licenciado António Manuel da Silva Lapa, no mapa de pessoal da Guarda Nacional Republicana, para exercer funções na Divisão de História e Cultura da Guarda, com efeitos reportados a 1 de outubro de 2013, nos termos do disposto nos artigos 59.º a 63.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro, alterada pelas Leis n.os [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747) de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990) de 28 de abril, [34/2010](https://diariodarepublica.pt/dr/detalhe/lei/34-2010-344267) de 2 de setembro, [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, [64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) de 30 de dezembro, [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513) de 31 de dezembro e [66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) de 31 de dezembro.
+Por despacho de 05 de novembro de 2013, do Exmº Comandante-Geral da Guarda Nacional Republicana e, após anuência da Exm.ª Secretária-Geral do Ministério da Administração Interna, foi autorizada a mobilidade interna, na categoria de técnico superior, do licenciado [nome], no mapa de pessoal da Guarda Nacional Republicana, para exercer funções na Divisão de História e Cultura da Guarda, com efeitos reportados a 1 de outubro de 2013, nos termos do disposto nos artigos 59.º a 63.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro, alterada pelas Leis n.os [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747) de 31 de dezembro, [3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990) de 28 de abril, [34/2010](https://diariodarepublica.pt/dr/detalhe/lei/34-2010-344267) de 2 de setembro, [55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de dezembro, [64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) de 30 de dezembro, [66/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513) de 31 de dezembro e [66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448) de 31 de dezembro.
 
 20 de novembro de 2013. - O Comandante do Comando da Administração de Recursos Internos, Luís Filipe Tavares Nunes, major-general.
 

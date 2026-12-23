@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,7 +150,7 @@ b) As pessoas colectivas de direito público ou de utilidade pública administra
 
 c) As entidades ou indivíduos em casos excepcionais, devidamente justificados e comprovados pelos serviços da Câmara Municipal, quando estejam em causa situações de insuficiência económica, de calamidade ou o desenvolvimento económico ou social do Município.
 
-2 - Estão ainda isentos da tarifa devida pela utilização dos Equipamentos Municipais, designadamente dos Complexos Desportivos de Alvor e da Mexilhoeira Grande, do Complexo Municipal de Ténis, dos Polidesportivos, dos Pavilhões Gimnodesportivos; da Área Desportiva da Praia da Rocha e da Piscina Municipal:
+2 - Estão ainda isentos da tarifa devida pela utilização dos Equipamentos Municipais, designadamente dos Complexos Desportivos de Alvor e da Mexilhoeira Grande, do Complexo Municipal de Ténis, dos Polidesportivos, dos Pavilhões Gimnodesportivos; da Área Desportiva da [nome]:
 
 a) As competições e encontros oficiais quando a equipa anfitriã pertence a uma associação sediada ou instalada no Concelho de Portimão;
 
@@ -198,7 +200,7 @@ b) A utilização do acesso à Internet.
 
 ###### Artigo 5.º — (Reduções)
 
-1 - Estão sujeitas a redução as tarifas devidas pela utilização dos Equipamentos Municipais, designadamente dos Complexos Desportivos de Alvor e da Mexilhoeira Grande, do Complexo Municipal de Ténis, dos Polidesportivos, dos Pavilhões Gimnodesportivos; da Área Desportiva da Praia da Rocha e da Piscina Municipal, nos seguintes termos:
+1 - Estão sujeitas a redução as tarifas devidas pela utilização dos Equipamentos Municipais, designadamente dos Complexos Desportivos de Alvor e da Mexilhoeira Grande, do Complexo Municipal de Ténis, dos Polidesportivos, dos Pavilhões Gimnodesportivos; da Área Desportiva da [nome], nos seguintes termos:
 
 a) Redução de 10 % para pagamento anual da época desportiva de Setembro a Junho.
 
@@ -246,7 +248,7 @@ a) A 30 % sobre o valor do Bilhete individual, nos Grupos a partir de 15 de pess
 
 b) A 50 % no bilhete individual para jovens entre os 16 anos e 25 anos inclusive, e para os seniores com 60 ou mais anos.
 
-7 - Estão sujeitos à redução de 50 % as tarifas devidas pelo ingresso no Auditório Municipal de Portimão, no Teatro Municipal de Portimão, no Auditório do Museu e na Casa Manuel Teixeira Gomes:
+7 - Estão sujeitos à redução de 50 % as tarifas devidas pelo ingresso no Auditório Municipal de Portimão, no Teatro Municipal de Portimão, no Auditório do Museu e na Casa Manuel [nome]:
 
 a) Os titulares de Cartão Jovem Municipal, de Passaporte Sénior Municipal e de Cartão Municipal de Pessoa Portadora de Deficiência;
 

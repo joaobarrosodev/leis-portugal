@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -293,17 +295,17 @@ Presidente: Professora Doutora Joana Rita Pinho Resende, Vice-Reitora da Univers
 
 Vogais:
 
-Doutora Lúcia Maria Sá Antunes Costa, Professora Titular da Universidade Federal do Rio de Janeiro;
+Doutora [nome], Professora Titular da Universidade Federal do Rio de Janeiro;
 
-Doutora Maria Amélia Martins-Loução, Professora Catedrática Aposentada, Faculdade de Ciências, Universidade de Lisboa;
+Doutora [nome], Professora Catedrática Aposentada, Faculdade de Ciências, Universidade de Lisboa;
 
-Doutor João Manuel Machado Ferrão, Investigador Coordenador Aposentado, Instituto de Ciências Sociais da Universidade de Lisboa;
+Doutor [nome], Investigador Coordenador Aposentado, Instituto de Ciências Sociais da Universidade de Lisboa;
 
-Doutora Maria Teresa Lencastre de Melo Breiner Andresen, Especialista de Reconhecido Mérito;
+Doutora [nome], Especialista de Reconhecido Mérito;
 
-Doutor Rui Jorge Garcia Ramos, Professor Catedrático da Faculdade de Arquitetura da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Arquitetura da Universidade do Porto;
 
-Doutor Joaquim Carlos Gomes Esteves da Silva, Professor Catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto.
 
 9 - Outras Disposições
 

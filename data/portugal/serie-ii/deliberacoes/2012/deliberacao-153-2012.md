@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ validation:
 
 Delegação de competências
 
-Ao abrigo do disposto nos artigos 15.º e 16.º da [Lei n.º 1/2009](https://diariodarepublica.pt/dr/detalhe/lei/1-2009-396960), de 5 de janeiro, que estabelece o regime jurídico das Autoridades Metropolitanas de Transportes de Lisboa e do Porto, conjugado com o disposto nos artigos 35.º e 37.º do Código do Procedimento Administrativo, o Conselho Executivo da Autoridade Metropolitana de Transportes de Lisboa, AMTL, delibera delegar no seu presidente, Germano Farias Martins, os poderes para a prática dos seguintes atos:
+Ao abrigo do disposto nos artigos 15.º e 16.º da [Lei n.º 1/2009](https://diariodarepublica.pt/dr/detalhe/lei/1-2009-396960), de 5 de janeiro, que estabelece o regime jurídico das Autoridades Metropolitanas de Transportes de Lisboa e do Porto, conjugado com o disposto nos artigos 35.º e 37.º do Código do Procedimento Administrativo, o Conselho Executivo da Autoridade Metropolitana de Transportes de Lisboa, AMTL, delibera delegar no seu presidente, [nome], os poderes para a prática dos seguintes atos:
 
 a) Despachar todos os assuntos de gestão corrente da AMTL, referentes à área de recursos humanos e à área financeira e contabilística;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Para os devidos efeitos, observando o disposto no n.º 2 do artigo 11.º do [Des
 
 Onde se lê:
 
-«9100401 Mara Lisa Miranda Saramago (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 17 de abril de 2026, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva da 9100395 Capitão-de-fragata da classe de Serviço Técnico Ana Alexandra Gago de Brito. Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 804396 Capitão-de-fragata da classe de Serviço Técnico Gil Salvador Peso.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 17 de abril de 2026, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva da [número] Capitão-de-fragata da classe de Serviço Técnico [nome]. Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Serviço Técnico [nome].»
 
 deve ler-se:
 
-«9100401 Mara Lisa Miranda Saramago (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 17 de abril de 2026, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva da 9100395 Capitão-de-fragata da classe de Técnicos Superiores Navais Ana Alexandra Gago de Brito. Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 804396 Capitão-de-fragata da classe de Técnicos Superiores Navais Gil Salvador Peso.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 58.º e 207.º do mencionado Estatuto, a contar de 17 de abril de 2026, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva da [número] Capitão-de-fragata da classe de Técnicos Superiores Navais [nome]. Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Capitão-de-fragata da classe de Técnicos Superiores Navais [nome].»
 
-18 de agosto de 2026. - O Vice-Chefe do Estado-Maior da Armada, Pedro Miguel de Sousa Costa, Vice-Almirante, no exercício das funções de Chefe do Estado-Maior da Armada, em suplência.
+18 de agosto de 2026. - O Vice-Chefe do Estado-Maior da Armada, [nome], Vice-Almirante, no exercício das funções de Chefe do Estado-Maior da Armada, em suplência.
 
 320034618

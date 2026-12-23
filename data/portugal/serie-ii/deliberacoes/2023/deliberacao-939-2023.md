@@ -4,7 +4,7 @@ id: pt:dre:222068964:por
 title: Deliberação n.º 939/2023
 short_title: null
 summary: Delegação de competências do conselho de administração na diretora de serviços do Serviço de Gestão de Compras, Dr.ª
-  Bela Mónica Ramos Paulo
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Subdelegação de poderes
 
-Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, conjugados com a parte final do n.º 7 do artigo 391.º do Código das Sociedades Comerciais, aplicável por força do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, e do disposto no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no inciso inicial do n.º 4 do artigo 81.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, também na sua redação atual, na Resolução n.º 3/2022-PG, de 29 de março, do Tribunal de Contas, publicada no Diário da República, 2.ª série, n.º 70, de 8 de abril de 2022, e demais Resoluções e respetivas instruções deste mesmo tribunal, aplicáveis a processos de fiscalização prévia e concomitante, assim como no [Despacho n.º 8605/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8605-2022-186038916), de 6 de julho, publicado no Diário da República, 2.ª série, n.º 134, de 13 de julho de 2022, no [Despacho n.º 6613/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6613-2023-214560949), de 12 de junho, publicado no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2023, e na [Deliberação n.º 904/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/904-2022-187212924), de 26 de julho, publicada no Diário da República, 2.ª série, n.º 153, de 9 de agosto de 2022, Eva Falcão, na qualidade Presidente do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega na Diretora de Serviços do Serviço de Gestão de Compras, Bela Mónica Ramos Paulo, a competência para a prática dos seguintes atos:
+Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, conjugados com a parte final do n.º 7 do artigo 391.º do Código das Sociedades Comerciais, aplicável por força do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, e do disposto no n.º 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, na sua redação atual, no inciso inicial do n.º 4 do artigo 81.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, também na sua redação atual, na Resolução n.º 3/2022-PG, de 29 de março, do Tribunal de Contas, publicada no Diário da República, 2.ª série, n.º 70, de 8 de abril de 2022, e demais Resoluções e respetivas instruções deste mesmo tribunal, aplicáveis a processos de fiscalização prévia e concomitante, assim como no [Despacho n.º 8605/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8605-2022-186038916), de 6 de julho, publicado no Diário da República, 2.ª série, n.º 134, de 13 de julho de 2022, no [Despacho n.º 6613/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6613-2023-214560949), de 12 de junho, publicado no Diário da República, 2.ª série, n.º 118, de 20 de junho de 2023, e na [Deliberação n.º 904/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/904-2022-187212924), de 26 de julho, publicada no Diário da República, 2.ª série, n.º 153, de 9 de agosto de 2022, Eva Falcão, na qualidade Presidente do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega na Diretora de Serviços do Serviço de Gestão de Compras, [nome], a competência para a prática dos seguintes atos:
 
 1 - Quanto aos trabalhadores do Serviço de Gestão de Compras:
 

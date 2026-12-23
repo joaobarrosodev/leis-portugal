@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1489/2002 - AP. - Por deliberação do conselho de administração de 6 de Junho de 2002:
 
-Dr. José Carlos da Cunha Martins Pereira, assistente de patologia clínica, escalão 3, índice 135, do quadro do Centro Hospitalar das Caldas da Rainha - nomeado, precedendo concurso, assistente de patologia clínica com perfil em microbiologia, escalão 3, índice 135, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de dedicação exclusiva, quarenta e duas horas, ficando exonerado do anterior lugar desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente de patologia clínica, escalão 3, índice 135, do quadro do Centro Hospitalar das Caldas da Rainha - nomeado, precedendo concurso, assistente de patologia clínica com perfil em microbiologia, escalão 3, índice 135, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, em regime de dedicação exclusiva, quarenta e duas horas, ficando exonerado do anterior lugar desde a data de aceitação da nomeação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Junho de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

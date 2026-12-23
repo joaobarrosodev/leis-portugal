@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1225770:por
 title: Deliberação n.º 994/2011
 short_title: null
-summary: Autorizada a acumulação de funções privadas à técnica de 1.ª classe - área de saúde ambiental Mónica Maria Moules
-  Bettencourt
+summary: Autorizada a acumulação de funções privadas à técnica de 1.ª classe - área de saúde ambiental [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 22 de Março de 2011:
 
-Mónica Maria Moules Bettencourt, Técnica de 1.ª Classe - Área de Saúde Ambiental, afecta ao mapa de pessoal da Unidade de Saúde Pública, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções privadas na empresa Universus - Consultores de Gestão, S. A.
+[nome], Técnica de 1.ª Classe - Área de Saúde Ambiental, afecta ao mapa de pessoal da Unidade de Saúde Pública, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções privadas na empresa Universus - Consultores de Gestão, S. A.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

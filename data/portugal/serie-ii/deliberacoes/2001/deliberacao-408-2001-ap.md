@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 408/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 9 de Janeiro de 2001:
 
-Licenciada Ana Teresa Jacinto Oliveira Cruz, técnica superior de 2.ª classe, área de aprovisionamento, do quadro do Hospital de Santa Marta - promovida a técnica superior de 1.ª classe, área de aprovisionamento, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data da aceitação da nomeação.
+Licenciada [nome], técnica superior de 2.ª classe, área de aprovisionamento, do quadro do Hospital de Santa Marta - promovida a técnica superior de 1.ª classe, área de aprovisionamento, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data da aceitação da nomeação.
 
-Licenciada Ana Paula Barbosa Correia Lima Raposo, técnica superior de 2.ª classe, área financeira, do quadro do Hospital de Santa Marta - promovida a técnica superior de 1.ª classe, área financeira, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data da aceitação da nomeação.
+Licenciada [nome], técnica superior de 2.ª classe, área financeira, do quadro do Hospital de Santa Marta - promovida a técnica superior de 1.ª classe, área financeira, do quadro do mesmo Hospital, considerando-se exonerada da anterior categoria a partir da data da aceitação da nomeação.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

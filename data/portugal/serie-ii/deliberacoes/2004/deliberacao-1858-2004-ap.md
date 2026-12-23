@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1858/2004 - AP. - Por deliberação do conselho de administração de 29 de Julho de 2004:
 
-Victor Manuel Barreto Simões Coimbra, chefe de serviço de ortopedia - nomeado, em comissão de serviço, director do serviço de ortopedia III deste Hospital, com efeitos a partir de 1 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de ortopedia - nomeado, em comissão de serviço, director do serviço de ortopedia III deste Hospital, com efeitos a partir de 1 de Setembro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Agosto de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ Para os devidos efeitos, rectifica-se o aviso n.º 5185/2010, publicado no Diár
 
 «14 - Júri do concurso:
 
-Presidente: Carla Maria Silva Palma (Técnica Superior);
+Presidente: [nome] (Técnica Superior);
 
-Vogais efectivos: Vasco José Margalho Capitão, Especialista de Informática, Grau 1, que substitui o presidente nas suas faltas e impedimentos, e Florbela Alexandra Nezário Amaro (Técnico Superior);»
+Vogais efectivos: [nome], Especialista de Informática, Grau 1, que substitui o presidente nas suas faltas e impedimentos, e [nome] (Técnico Superior);»
 
 Deve-se ler:
 
-«Presidente: Vasco José Margalho Capitão, Especialista de Informática, Grau 1;
+«Presidente: [nome], Especialista de Informática, Grau 1;
 
-Vogais efectivos: Carla Maria Silva Palma (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos, e Florbela Alexandra Nezário Amaro (Técnica Superior);
+Vogais efectivos: [nome] (Técnica Superior), que substitui o presidente nas suas faltas e impedimentos, e [nome] (Técnica Superior);
 
 19 de Março de 2010. - O Presidente, Manuel Luís da Rosa Narra.
 

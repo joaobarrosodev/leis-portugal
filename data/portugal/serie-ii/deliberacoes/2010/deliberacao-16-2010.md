@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1998329:por
 title: Deliberação n.º 16/2010
 short_title: null
-summary: Delegação de competências na licenciada Sara Almerinda Ferreira Pinto
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 16/2010
 
-Considerando a ausência do serviço da Coordenadora da Secção de Processo Executivo Porto II, Licenciada Cláudia Maria Moutinho Teixeira Andrade, por motivo de maternidade, o Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I. P. delibera:
+Considerando a ausência do serviço da Coordenadora da Secção de Processo Executivo Porto II, Licenciada [nome], por motivo de maternidade, o Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I. P. delibera:
 
-1 - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, delegar na Licenciada Sara Almerinda Ferreira Pinto, as competências que mediante a deliberação n.º 3056/2009, de 29 de Outubro de 2009, publicada no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, foram delegadas na Coordenadora da Secção de Processo Executivo Porto II;
+1 - Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, delegar na Licenciada [nome], as competências que mediante a deliberação n.º 3056/2009, de 29 de Outubro de 2009, publicada no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, foram delegadas na Coordenadora da Secção de Processo Executivo Porto II;
 
 2 - A presente delegação de competências vigora pelo período de ausência da Coordenadora da Secção de Processo Executivo Porto II, compreendido entre 13 de Agosto de 2009 e 1 de Fevereiro de 2010, ficando ratificados todos os actos entretanto praticados no âmbito das competências ora delegadas.
 
-17 de Dezembro de 2009. - O Conselho Directivo: José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco - Noémia da Silva Goulart.
+17 de Dezembro de 2009. - O Conselho Directivo: [nome] - [nome] - [nome] - [nome].
 
 202726852

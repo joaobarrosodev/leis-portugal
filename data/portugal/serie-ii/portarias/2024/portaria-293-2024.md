@@ -5,7 +5,7 @@ title: Portaria n.º 293/2024
 short_title: null
 summary: Autoriza o Metropolitano de Lisboa, E. P. E., Entidade Pública Reclassificada, a proceder à repartição dos encargos
   relativos ao contrato de «Execução de intervenções para a garantia de acessibilidades a pessoas de mobilidade reduzida da
-  Estação Anjos, da Linha Verde, do Metropolitano de Lisboa, E. P. E.»
+  [nome], da Linha Verde, do Metropolitano de Lisboa, E. P. E.»
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Portaria n.º 293/2024
 
-Considerando que o Metropolitano de Lisboa, E. P. E. (ML), necessita contratar a «Execução de intervenções para a garantia de acessibilidades a pessoas de mobilidade reduzida da Estação Anjos, da Linha Verde, do Metropolitano de Lisboa, E. P. E.», prevendo-se um prazo de execução de 11 (onze) meses, contados da data da assinatura do contrato;
+Considerando que o Metropolitano de Lisboa, E. P. E. (ML), necessita contratar a «Execução de intervenções para a garantia de acessibilidades a pessoas de mobilidade reduzida da [nome], da Linha Verde, do Metropolitano de Lisboa, E. P. E.», prevendo-se um prazo de execução de 11 (onze) meses, contados da data da assinatura do contrato;
 
 Considerando que, nos termos dos n.os 4 e 5 do artigo 2.º da Lei de Enquadramento Orçamental, publicada em anexo à [Lei n.º 151/2015](https://diariodarepublica.pt/dr/detalhe/lei/151-2015-70262477), de 11 de setembro, na sua redação atual, o ML assumiu a natureza de entidade pública reclassificada e foi integrado no setor público administrativo, equiparado a serviço e fundo autónomo;
 
@@ -138,7 +140,7 @@ Nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](ht
 
 ###### Artigo 1.º
 
-Fica o Metropolitano de Lisboa, E. P. E. (ML), Entidade Pública Reclassificada, autorizado a proceder à repartição dos encargos relativos ao contrato de «Execução de intervenções para a garantia de acessibilidades a pessoas de mobilidade reduzida da Estação Anjos, da Linha Verde, do Metropolitano de Lisboa, E. P. E.», até ao montante global de 2 800 000,00 (euro) (dois milhões e oitocentos mil euros), valor ao qual acresce o IVA à taxa legal em vigor.
+Fica o Metropolitano de Lisboa, E. P. E. (ML), Entidade Pública Reclassificada, autorizado a proceder à repartição dos encargos relativos ao contrato de «Execução de intervenções para a garantia de acessibilidades a pessoas de mobilidade reduzida da [nome], da Linha Verde, do Metropolitano de Lisboa, E. P. E.», até ao montante global de 2 800 000,00 (euro) (dois milhões e oitocentos mil euros), valor ao qual acresce o IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

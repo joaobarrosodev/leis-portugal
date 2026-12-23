@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 36/2000. - Por deliberação de 10 de Novembro de 1999 do conselho científico da Escola Superior de Educação do Instituto Politécnico de Viseu:
 
-Dr.ª Maria Teresa de Gouveia Osório Antas de Barros, assistente do 2.º triénio da Escola Superior de Educação, integrada no Instituto Politécnico de Viseu - autorizada a dispensa de serviço a partir de 14 de Fevereiro de 2000 e por um semestre lectivo.
+Dr.ª [nome], assistente do 2.º triénio da Escola Superior de Educação, integrada no Instituto Politécnico de Viseu - autorizada a dispensa de serviço a partir de 14 de Fevereiro de 2000 e por um semestre lectivo.
 
 20 de Dezembro de 1999. - O Vice-Presidente, António Soares de Sousa.

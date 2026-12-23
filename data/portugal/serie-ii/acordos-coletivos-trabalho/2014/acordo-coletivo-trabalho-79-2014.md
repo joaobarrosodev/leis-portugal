@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ O presente acordo consubstancia uma política de respeito pelos direitos laborai
 
 As matérias de segurança, higiene e saúde no trabalho serão objeto de ACEEP específico, que será negociado no espaço de um ano.
 
-Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por Acordo, entre o Município de Ponta Delgada, possuidor do cartão de identificação coletivo n.º 512012814, representado pelo Presidente da Câmara Municipal, José Manuel Cabral Dias Bolieiro, com domicilio profissional no Paços de Concelho, no uso dos poderes que lhe são conferidos por lei, o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por Graça de Fátima Correia Cordeiro Cabral, mandatada com poderes para o ato, o qual vigorará com os termos seguintes:
+Neste sentido, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por Acordo, entre o Município de Ponta Delgada, possuidor do cartão de identificação coletivo n.º 512012814, representado pelo Presidente da Câmara Municipal, José Manuel Cabral Dias Bolieiro, com domicilio profissional no Paços de Concelho, no uso dos poderes que lhe são conferidos por lei, o SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, neste ato representado por [nome], mandatada com poderes para o ato, o qual vigorará com os termos seguintes:
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -482,7 +484,7 @@ José Manuel Cabral Dias Bolieiro, Presidente da Câmara Municipal de Ponta Delg
 
 Pela Associação Sindical:
 
-Graça de Fátima Correia Cordeiro Cabral, na qualidade de mandatária do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de mandatária do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 4 de maio de 2014, ao abrigo do artigo 356.º do Regime do Contrato de Trabalho em Funções Públicas, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, sob o n.º 82/2014, a fls. 19 do Livro n. º 1.
 

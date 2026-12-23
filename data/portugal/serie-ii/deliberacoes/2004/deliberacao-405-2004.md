@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 405/2004. - Por deliberação do conselho de administração deste Hospital de 12 de Março de 2003:
 
-Dr. Pedro José Guimarães Freitas - nomeado director de serviço de pediatria, ao abrigo do disposto nos n.os 2 e seguintes do artigo 41.º e no artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos reportados à data da deliberação.
+Dr. [nome] - nomeado director de serviço de pediatria, ao abrigo do disposto nos n.os 2 e seguintes do artigo 41.º e no artigo 44.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com efeitos reportados à data da deliberação.
 
 10 de Março de 2004. - Pelo Conselho de Administração, o Presidente, António Pinheiro.

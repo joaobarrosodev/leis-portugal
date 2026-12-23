@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -179,7 +181,7 @@ Beraldino José Vilarinho Pinto, Presidente da Câmara Municipal de Macedo de Ca
 
 Assim, torna-se público que o Projecto acima referido e que integra o presente Aviso para todos os efeitos legais, se encontra disponível ao público através de Edital afixado nos lugares de estilo, estando também acessível na página da Câmara Municipal na Internet em www.cm-macedodecavaleiros.pt.
 
-Durante o referido período, poderão os interessados consultar a mencionada proposta de alteração do Regulamento junto da Divisão de Licenciamento Urbanístico deste Município. As sugestões que os interessados entendam formular deverão ser reduzidas a suporte escrito e dirigidas ao Presidente da Câmara Municipal de Macedo de Cavaleiros para a morada: Jardim 1.º de Maio, 5340-218 - Macedo de Cavaleiros, através do Telefax. + 351 278 426 243 ou ainda do endereço de Correio electrónico - dlu.cmmc@gmail.com.
+Durante o referido período, poderão os interessados consultar a mencionada proposta de alteração do Regulamento junto da Divisão de Licenciamento Urbanístico deste Município. As sugestões que os interessados entendam formular deverão ser reduzidas a suporte escrito e dirigidas ao Presidente da Câmara Municipal de Macedo de Cavaleiros para a morada: Jardim 1.º de Maio, 5340-218 - Macedo de Cavaleiros, através do Telefax. + 351 278 426 243 ou ainda do endereço de Correio electrónico - [número].
 
 Podem ainda ser entregues pessoalmente, na Secção de Expediente Geral e Arquivo da Câmara Municipal de Macedo de Cavaleiros, das 9h00 às 12h30 e das 14h00 às 16h00.
 

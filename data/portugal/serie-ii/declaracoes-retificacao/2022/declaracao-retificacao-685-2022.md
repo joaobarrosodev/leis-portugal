@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 9409/2021](https://diariodarepublica.pt/dr/detalhe/despacho/9409-2021-171891151), no Diário da República 2.ª série, n.º 187, de 24 de setembro de 2021, deve proceder-se à sua retificação. Assim, retifica-se que onde se lê:
 
-«Paulo Alexandre Vivas Castanho, como assistente convidado, a termo resolutivo certo, em regime de tempo parcial (50 %), com início em 25 de março de 2021 a 31 de julho de 2021.
+«[nome], como assistente convidado, a termo resolutivo certo, em regime de tempo parcial (50 %), com início em 25 de março de 2021 a 31 de julho de 2021.
 
-Tânia Sofis Bragança Boto, como assistente convidada, a termo resolutivo certo, em regime de tempo parcial (30 %), com início de 10 de março de 2021 e término a 31 de julho de 2021.»
+[nome], como assistente convidada, a termo resolutivo certo, em regime de tempo parcial (30 %), com início de 10 de março de 2021 e término a 31 de julho de 2021.»
 
 deve ler-se:
 
-«Paulo Alexandre Vivas Castanho, como assistente convidado, a termo resolutivo certo, em regime de tempo parcial (50 %), com início em 15 de março de 2021 e término a 31 de julho de 2021.
+«[nome], como assistente convidado, a termo resolutivo certo, em regime de tempo parcial (50 %), com início em 15 de março de 2021 e término a 31 de julho de 2021.
 
-Tânia Sofis Bragança Boto, como assistente convidada, a termo resolutivo certo, em regime de tempo parcial (20 %), com início de 10 de março de 2021 e término a 31 de julho de 2021.»
+[nome], como assistente convidada, a termo resolutivo certo, em regime de tempo parcial (20 %), com início de 10 de março de 2021 e término a 31 de julho de 2021.»
 
 29 de julho de 2022. - O Administrador, José Manuel Gomes.
 

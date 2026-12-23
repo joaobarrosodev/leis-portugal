@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ António Hugo Lindo Santos Caracol, Vogal do Conselho de Administração da APL 
 
 Mais torna público que aquele projeto de Regulamento se encontra em consulta pública pelo prazo de 30 dias úteis, a contar da data da publicação do presente aviso no Diário da República, podendo o mesmo ser consultado na íntegra na APL - Administração do Porto de Lisboa, S. A., durante o horário de expediente, ou na página eletrónica do Porto de Lisboa, em www.portodelisboa.pt.
 
-As eventuais reclamações, observações ou sugestões deverão ser formuladas por escrito até ao final do mencionado período, em requerimento dirigido à Presidente do Conselho de Administração da APL - Administração do Porto de Lisboa, S. A., Gare Marítima de Alcântara, 1350-355 Lisboa.
+As eventuais reclamações, observações ou sugestões deverão ser formuladas por escrito até ao final do mencionado período, em requerimento dirigido à Presidente do Conselho de Administração da APL - Administração do Porto de Lisboa, S. A., [nome], 1350-355 Lisboa.
 
 28 de março de 2025. - O Vogal do Conselho de Administração, António Caracol.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Ao abrigo do disposto nos n.os2 a 4 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, declara-se que o Despacho n.º 5229/2026, publicado no Diário da República, 2.ª série, n.º 78, de 22 de abril de 2026, saiu com a seguinte inexatidão, que, mediante declaração da entidade emitente, assim se retifica:
 
-Onde se lê «ministra plenipotenciária de 2.ª classe Manuela Paula Teixeira Pinto» deve ler-se «ministra plenipotenciária de 1.ª classe Manuela Paula Teixeira Pinto».
+Onde se lê «ministra plenipotenciária de 2.ª classe [nome]» deve ler-se «ministra plenipotenciária de 1.ª classe [nome]».
 
 14 de maio de 2026. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel.
 

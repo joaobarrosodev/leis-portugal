@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1357/2005. - Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 29 de Setembro de 2005:
 
-Maria Albertina Fernandes Vaz Ramos, técnica profissional de 1.ª classe do quadro de pessoal do Hospital de Curry Cabral - nomeada, na sequência de concurso, na categoria de técnico profissional principal, escalão 1, índice 238, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica profissional de 1.ª classe do quadro de pessoal do Hospital de Curry Cabral - nomeada, na sequência de concurso, na categoria de técnico profissional principal, escalão 1, índice 238, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Setembro de 2005. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

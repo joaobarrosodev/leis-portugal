@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -225,19 +227,19 @@ Os critérios de apreciação e ponderação dos métodos de selecção constar�
 
 25 - Composição do júri:
 
-Presidente - licenciada Dulce Nídia Pinheiro da Fonseca Monteiro O'Neill Marques, directora de serviços de Recursos e Sistemas de Informação.
+Presidente - licenciada [nome], directora de serviços de Recursos e Sistemas de Informação.
 
 Vogais efectivos:
 
-1.º Licenciada Rosa Maria Fernandes Lourenço Caetano, directora de serviços de Cooperação e Instituições, a qual substituirá o presidente nas suas ausências e impedimentos.
+1.º Licenciada [nome], directora de serviços de Cooperação e Instituições, a qual substituirá o presidente nas suas ausências e impedimentos.
 
-2.º Licenciada Teresa Maria Tavares da Silva Pereira, técnica superior.
+2.º Licenciada [nome], técnica superior.
 
 Vogais suplentes:
 
-1.º Licenciado Carlos Manuel dos Santos Figueiredo, técnico superior.
+1.º Licenciado [nome], técnico superior.
 
-2.º Licenciada Luíza Maria Laranjeira Corrêa de Mello, técnica superior.»
+2.º Licenciada [nome], técnica superior.»
 
 22 de Outubro de 2009. - O Director-Geral, Hélder Reis.
 

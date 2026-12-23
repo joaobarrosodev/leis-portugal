@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida menci
 
 Quadro de Oficiais TMMT
 
-ALF, o: CADJ MMT 131827 G, António Luís Sousa da Silva CFMTFA ALF GRAD TEN, o: TEN TMMT 131343 G, Sérgio Emanuel Ferreira Vasconcelos CFMTFA Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
+ALF, o: CADJ MMT [número] G, [nome], o: TEN TMMT [número] G, [nome] a antiguidade e os efeitos administrativos desde 01 de Outubro de 2009.
 
 São colocados na respectiva lista de antiguidade pela ordem indicada.
 

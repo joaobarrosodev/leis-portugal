@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -644,9 +646,9 @@ i) Presencial e por correio postal no referido endereço;
 
 ii) E-mail: atendimento@mun-setubal.pt ou
 
-iii) Telefone: 265 541 500.
+iii) Telefone: [número].
 
-b) O Encarregado da Proteção de Dados designado, pode ser contactado por e-mail para epd@mun-setubal.pt ou por telefone para o n.º 265 541 500;
+b) O Encarregado da Proteção de Dados designado, pode ser contactado por e-mail para epd@mun-setubal.pt ou por telefone para o n.º [número];
 
 c) A finalidade do tratamento é o cumprimento do presente regulamento municipal, que foi elaborado ao abrigo do artigo 241.º da Constituição da República Portuguesa, na sua redação atual, das alíneas b) e g) do n.º 1 do artigo 25.º e das alíneas k) e ccc) do n.º 1 do artigo 33.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que estabelece o regime jurídico das autarquias locais, do artigo 28.º da [Lei n.º 50/2018](https://diariodarepublica.pt/dr/detalhe/lei/50-2018-116068877), de 16 de agosto, na redação atual, Lei-quadro da transferência de competências para as autarquias locais e para as entidades intermunicipais, do [Decreto-Lei n.º 98/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2018-117128624), de 27 de novembro, que concretiza essa transferência no domínio da autorização de exploração das modalidades afins dos jogos de fortuna ou azar e outras formas de jogo, do [Decreto-Lei n.º 14/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2009-397363), de 14 de janeiro, na sua redação atual, que estabelece o regime e a cobrança de taxas pela prática de atos administrativos relativos a autorizações para a exploração de modalidades afins de jogos de fortuna ou azar e outras formas de jogo, do [Decreto-Lei n.º 422/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/422-1989-550804), de 2 de dezembro, na sua redação atual, que reformula a Lei do Jogo, dos artigos 14.º, 20.º e 21.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro, na sua redação atual, que aprovou o Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais, dos artigos 3.º, 6.º e 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, na sua redação atual, que aprovou o Regime Geral das Taxas das Autarquias Locais, e do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual;
 

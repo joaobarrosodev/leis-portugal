@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ validation:
 
 # Deliberação n.º 3/2000
 
-Deliberação n.º 3/2000. - Delegação e subdelegação de competências. - 1 - Nos termos dos artigos 35.º e seguintes do Código do Procedimento Administrativo, no uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, sem prejuízo das competências próprias previstas no artigo 17.º do mesmo diploma e no artigo 4.º do [Decreto Regulamentar n.º 35/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/35-1993-668948), de 21 de Outubro, e ainda nos termos do despacho n.º 3049/99, do GSESSRL, publicado no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1999, o conselho directivo do Centro Regional de Segurança Social do Centro delega e ou subdelega nos directores dos Serviços Sub-Regionais de Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu, respectivamente licenciados José de Almeida Vicente, José Joaquim Gonçalves Antunes, José António de Sousa Alves, António Carlos Camejo Martins, Maria Fernanda da Silva Dias e Manuel João Leitão Ferreira Dias, as seguintes competências:
+Deliberação n.º 3/2000. - Delegação e subdelegação de competências. - 1 - Nos termos dos artigos 35.º e seguintes do Código do Procedimento Administrativo, no uso dos poderes que lhe são conferidos pelo artigo 11.º do [Decreto-Lei n.º 260/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-1993-346485), de 23 de Julho, sem prejuízo das competências próprias previstas no artigo 17.º do mesmo diploma e no artigo 4.º do [Decreto Regulamentar n.º 35/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/35-1993-668948), de 21 de Outubro, e ainda nos termos do despacho n.º 3049/99, do GSESSRL, publicado no Diário da República, 2.ª série, n.º 38, de 15 de Fevereiro de 1999, o conselho directivo do Centro Regional de Segurança Social do Centro delega e ou subdelega nos directores dos Serviços Sub-Regionais de Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu, respectivamente licenciados [nome], [nome], [nome], [nome], [nome], as seguintes competências:
 
 1.1 - Em matéria de gestão de regimes de segurança social:
 

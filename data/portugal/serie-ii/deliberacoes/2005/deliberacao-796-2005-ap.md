@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 796/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 12 de Janeiro de 2005:
 
-Júlia Alexandra do Nascimento Teixeira - ratificado o contrato de trabalho a termo certo para exercer funções inerentes à categoria de técnica superior de 2.ª classe, área de serviço social, no Centro de Saúde do Peso da Régua, com início em 2 de Novembro de 2004. (Isento de fiscalização prévia.)
+[nome] - ratificado o contrato de trabalho a termo certo para exercer funções inerentes à categoria de técnica superior de 2.ª classe, área de serviço social, no Centro de Saúde do Peso da Régua, com início em 2 de Novembro de 2004. (Isento de fiscalização prévia.)
 
 4 de Fevereiro de 2005. - Pelo Coordenador, o Director de Serviços de Administração Geral, Virgílio Lopes Miguel.

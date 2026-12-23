@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 905/2000 - AP. - Por deliberação do conselho de administra�
 
 Nomeadas para o quadro deste Hospital para o lugar de enfermeira, sendo exoneradas do lugar que ocupavam a partir da aceitação:
 
-Elisabete Pereira Fernandes.
+[nome].
 
-Maria Luísa Carneiro Ferreira.
+[nome].
 
 Nomeados para o quadro deste Hospital para o lugar de enfermeiro, sendo rescindido o contrato administrativo de provimento a partir da data da posse:
 
-Ana Paula Pereira Ferreira.
+[nome].
 
-Cândido Gabriel Andrade Gomes.
+[nome].
 
-Carla Judite Araújo Branco.
+[nome].
 
-Manuela do Carmo Peixoto Carneiro.
+[nome].
 
-Sandra Sofia Almeida Barros.
+[nome].
 
-Paula Rosária Gonçalves Silva.
+[nome].
 
-Sandra Cristina Gonçalves Garcia.
+[nome].
 
-Sílvia Marta Ferreira Gomes.
+[nome].
 
-Susana Eduarda Ferreira Silva.
+[nome].
 
-Verónica Maria Silva Azevedo.
+[nome].
 
 17 de Maio de 2000. - O Administrador-Delegado, Carlos Alberto Silva.

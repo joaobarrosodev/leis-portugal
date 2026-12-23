@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 # Portaria n.º 241/2020
 
-No Palácio Povolide encontram-se atualmente instalados o Ateneu Comercial de Lisboa e a Cervejaria Solmar que, com o seu património móvel integrado, foi já classificada como monumento de interesse público pela [Portaria n.º 236/2019](https://diariodarepublica.pt/dr/detalhe/portaria/236-2019-122056793), publicada no Diário da República, 2.ª série, n.º 70, de 9 de abril.
+No Palácio Povolide encontram-se atualmente instalados o Ateneu Comercial de Lisboa e a [nome] que, com o seu património móvel integrado, foi já classificada como monumento de interesse público pela [Portaria n.º 236/2019](https://diariodarepublica.pt/dr/detalhe/portaria/236-2019-122056793), publicada no Diário da República, 2.ª série, n.º 70, de 9 de abril.
 
-Sobrevivente do Terramoto, o palácio foi adquirido pelo Conde de Burnay, capitalista nobilitado, aos Condes de Valadares e Povolide, tendo-o alterado profundamente nos anos de 1886-1887, mantendo, apesar de tudo, uma considerável dignidade e qualidade arquitetónicas, sobretudo ao nível da fachada, onde se destaca um dos mais perfeitos e raros portais seiscentistas de Lisboa.
+Sobrevivente do Terramoto, o palácio foi adquirido pelo Conde de Burnay, capitalista nobilitado, aos [nome], tendo-o alterado profundamente nos anos de 1886-1887, mantendo, apesar de tudo, uma considerável dignidade e qualidade arquitetónicas, sobretudo ao nível da fachada, onde se destaca um dos mais perfeitos e raros portais seiscentistas de Lisboa.
 
 Também o interior conserva ainda vários elementos decorativos que importa manter. E, acima de tudo, conserva uma atmosfera que deve ser preservada, trazida pelo Ateneu Comercial de Lisboa que o alugou em 1895, que se encontra igualmente noutras agremiações aproximadamente da mesma época, como o Grémio Literário, o Círculo Eça de Queiroz ou a Sociedade de Geografia de Lisboa.
 

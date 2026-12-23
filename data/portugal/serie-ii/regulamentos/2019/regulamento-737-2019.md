@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -378,6 +380,6 @@ b) Envio à ERSE do registo das comunicações para os levantamentos opcionais d
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação, com exceção da alínea a), do n.º 1 do artigo 9.º referente às obrigações de inventário, aplicáveis aos comercializadores grossistas e retalhistas de GPL engarrafado, que entra em vigor a 1 de janeiro de 2020.
 
-21 de agosto de 2019. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+21 de agosto de 2019. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 312563281

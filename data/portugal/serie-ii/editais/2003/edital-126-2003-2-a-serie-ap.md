@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Edital n.º 126/2003 (2.ª série) - AP. - Carlos Manuel da Cruz Lourenço, presidente da Câmara Municipal de Arruda dos Vinhos:
 
-Torna público que a Câmara Municipal em reunião ordinária de 8 de Janeiro de 2003, após análise do projecto de Regulamento dos Jogos Florais Irene Lisboa, deliberou aprová-lo, e nos termos do artigo 118.º do CPA submeter à apreciação pública para recolha de sugestões, pelo prazo de 30 dias contados a partir da data da publicação do presente edital no Diário da República, 2.ª série.
+Torna público que a Câmara Municipal em reunião ordinária de 8 de Janeiro de 2003, após análise do projecto de Regulamento dos Jogos Florais [nome], deliberou aprová-lo, e nos termos do artigo 118.º do CPA submeter à apreciação pública para recolha de sugestões, pelo prazo de 30 dias contados a partir da data da publicação do presente edital no Diário da República, 2.ª série.
 
 O projecto do Regulamento acima mencionado, encontra-se à disposição do público na Divisão Administrativa e Financeira, durante as horas de expediente, ou seja, das 9 horas às 12 horas e 30 minutos e das 14 horas às 16 horas e 30 minutos, de segunda-feira a sexta-feira.
 
@@ -110,21 +112,21 @@ Para constar e produzir os devidos efeitos se pública o presente edital e outro
 
 9 de Janeiro de 2003. - O Presidente da Câmara, Carlos Manuel da Cruz Lourenço.
 
-Regulamento dos Jogos Florais Irene Lisboa
+Regulamento dos Jogos Florais [nome]
 
 Preâmbulo
 
 A língua, literatura e arte portuguesas são a mais elevada expressão da nossa identidade e cultura. Através das mesmas é reconhecida a universalidade do nosso povo. Cabe também às autarquias a sua preservação e proliferação.
 
-Neste âmbito, a Câmara Municipal de Arruda dos Vinhos realiza os Jogos Florais Irene Lisboa que se destinam a galardoar trabalhos de vários autores.
+Neste âmbito, a Câmara Municipal de Arruda dos Vinhos realiza os Jogos Florais [nome] que se destinam a galardoar trabalhos de vários autores.
 
-A escolha da patrona do evento deve-se à importância ímpar de Irene Lisboa na nossa literatura e pedagogia e porque este é o concelho da sua naturalidade.
+A escolha da patrona do evento deve-se à importância ímpar de [nome] na nossa literatura e pedagogia e porque este é o concelho da sua naturalidade.
 
 Nestes termos, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa e no uso dos poderes que lhe são conferidos pela alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal de Arruda dos Vinhos elaborou este projecto de Regulamento para posterior aprovação pela Assembleia Municipal, nos termos da alínea a) do n.º 2 do artigo 53.º da mesma lei, que submete a apreciação pública e recolha de sugestões nos termos do disposto no artigo 119.º do Código do Procedimento Administrativo.
 
 ###### Artigo 1.º — Periodicidade
 
-Os Jogos Florais Irene Lisboa realizam-se anualmente, no concelho de Arruda dos Vinhos.
+[nome] realizam-se anualmente, no concelho de Arruda dos Vinhos.
 
 ###### Artigo 2.º — Modalidades
 

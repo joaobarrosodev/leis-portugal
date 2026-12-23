@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,35 +95,35 @@ Assim, onde se lê:
 
 «Vogais:
 
-Professor Doutor Manuel Mira Godinho, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Professor Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Professora Doutora Cesaltina Maria Pacheco Pires, Professora Catedrática da Universidade de Évora;
+Professora [nome], Professora Catedrática da Universidade de Évora;
 
-Professor Doutor Joaquim José dos Santos Ramalho, Professor Catedrático do ISCTE - Instituto Universitário Lisboa;
+Professor Doutor [nome], Professor Catedrático do ISCTE - Instituto Universitário Lisboa;
 
-Professora Doutora Joana Vaz Pais, Professora Catedrática do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Professora [nome], Professora Catedrática do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Professora Doutora Ana Maria Matias Santos Balcão Reis Peão da Costa - Professora Catedrática da Nova School of Business and Economics;
+Professora [nome] - Professora Catedrática da Nova School of Business and Economics;
 
-Professora Doutora Aurora Amélia Castro Teixeira - Professora Catedrática da Faculdade de Economia da Universidade do Porto;
+Professora [nome] - Professora Catedrática da Faculdade de Economia da Universidade do Porto;
 
-Professor Doutor João Correia da Silva - Professor Catedrático da Faculdade de Economia da Universidade do Porto.»
+Professor Doutor [nome] - Professor Catedrático da Faculdade de Economia da Universidade do Porto.»
 
 deve ler-se:
 
 «Vogais:
 
-Professor Doutor Manuel Mira Godinho, Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
+Professor Doutor [nome], Professor Catedrático do Instituto Superior de Economia e Gestão da Universidade de Lisboa;
 
-Professora Doutora Cesaltina Maria Pacheco Pires, Professora Catedrática da Universidade de Évora;
+Professora [nome], Professora Catedrática da Universidade de Évora;
 
-Professor Doutor Joaquim José dos Santos Ramalho, Professor Catedrático do ISCTE - Instituto Universitário Lisboa;
+Professor Doutor [nome], Professor Catedrático do ISCTE - Instituto Universitário Lisboa;
 
-Professora Doutora Ana Maria Matias Santos Balcão Reis Peão da Costa - Professora Catedrática da Nova School of Business and Economics;
+Professora [nome] - Professora Catedrática da Nova School of Business and Economics;
 
-Professora Doutora Aurora Amélia Castro Teixeira - Professora Catedrática da Faculdade de Economia da Universidade do Porto;
+Professora [nome] - Professora Catedrática da Faculdade de Economia da Universidade do Porto;
 
-Professor Doutor João Correia da Silva - Professor Catedrático da Faculdade de Economia da Universidade do Porto.»
+Professor Doutor [nome] - Professor Catedrático da Faculdade de Economia da Universidade do Porto.»
 
 29 de novembro de 2023. - O Reitor, António de Sousa Pereira.
 

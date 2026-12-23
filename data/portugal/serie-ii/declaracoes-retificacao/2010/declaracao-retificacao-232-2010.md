@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 232/2010
 
-Para os devidos efeitos, rectifica-se o aviso n.º 1675/2010, publicado no Diário da República, 2.ª série, n.º 16, de 25 de Janeiro de 2010. Assim onde se lê «Bruno Edgar Magalhães» deve ler-se «Bruno Edgar Magalhães Gonçalves».
+Para os devidos efeitos, rectifica-se o aviso n.º 1675/2010, publicado no Diário da República, 2.ª série, n.º 16, de 25 de Janeiro de 2010. Assim onde se lê «[nome]» deve ler-se «[nome]».
 
 25 de Janeiro de 2010. - O Director Municipal de Administração e Finanças, por delegação de competências, A. Carlos de Sousa Pinto.
 

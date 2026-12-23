@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 142/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 16 de Dezembro de 2002:
 
-Dr. Mário Frederico Gonçalves Pereira, juiz desembargador, a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo - nomeado, em comissão permanente de serviço, juiz do mesmo Tribunal e Secção.
+Dr. [nome], juiz desembargador, a exercer funções como juiz auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo - nomeado, em comissão permanente de serviço, juiz do mesmo Tribunal e Secção.
 
-Dr.ª Teresa Maria Sena Ferreira de Sousa, juíza desembargadora, a exercer funções como juíza auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo - nomeada, em comissão permanente de serviço, juíza do mesmo Tribunal e Secção.
+Dr.ª [nome], juíza desembargadora, a exercer funções como juíza auxiliar na Secção de Contencioso Administrativo do Tribunal Central Administrativo - nomeada, em comissão permanente de serviço, juíza do mesmo Tribunal e Secção.
 
 (Prazo para a posse: cinco dias.)
 

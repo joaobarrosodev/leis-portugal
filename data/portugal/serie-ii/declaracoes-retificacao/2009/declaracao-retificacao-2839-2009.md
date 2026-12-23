@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -440,7 +442,7 @@ g) Elaborar e aprovar o seu regulamento interno.
 
 ###### Artigo 21.º — (Composição do Conselho de Direcção)
 
-1 - Integram o Conselho de Direcção o Reitor, os Vice-Reitores, quando existam, os Presidentes dos Conselhos Científico e Pedagógico da UATLA, os Presidentes dos Conselhos Técnico-Científico e Pedagógico da ESSATLA, os Directores das Unidades Orgânicas da UATLA e o Secretário-Geral.
+1 - Integram o Conselho de Direcção o Reitor, os Vice-Reitores, quando existam, os Presidentes dos Conselhos Científico e Pedagógico da UATLA, os Presidentes dos Conselhos Técnico-Científico e Pedagógico da ESSATLA, os [nome] e o Secretário-Geral.
 
 2 - Com excepção do Secretário-Geral, a duração dos mandatos dos membros do Conselho de Direcção é de dois anos, renováveis por iguais períodos.
 

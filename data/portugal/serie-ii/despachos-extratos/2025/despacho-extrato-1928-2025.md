@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:906943790:por
 title: Despacho (extrato) n.º 1928/2025
 short_title: null
-summary: Delegação de competências para avaliação do pessoal não docente em funções no Agrupamento de Escolas Emídio Garcia,
-  Bragança.
+summary: Delegação de competências para avaliação do pessoal não docente em funções no Agrupamento de Escolas [nome], Bragança.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,15 +84,15 @@ validation:
 
 # Despacho (extrato) n.º 1928/2025
 
-Carlos Manuel Nascimento Fernandes, no uso das competências de Diretor do Agrupamento de Escolas Emídio Garcia em Bragança, e em cumprimento do estabelecido no artigo 2.º da Portaria n.º 759/2009, de 16 de julho, delega pelo presente despacho, sem possibilidade de subdelegação as seguintes competências, com efeito a 1 de janeiro de 2025:
+[nome], no uso das competências de Diretor do Agrupamento de Escolas [nome] em Bragança, e em cumprimento do estabelecido no artigo 2.º da Portaria n.º 759/2009, de 16 de julho, delega pelo presente despacho, sem possibilidade de subdelegação as seguintes competências, com efeito a 1 de janeiro de 2025:
 
-No Assessor, Raul Aurélio Brás Gomes, para efetuar a avaliação do desempenho dos Técnicos Superiores, da Coordenadora Técnica, dos Assistentes Técnicos e dos Assistentes Operacionais ao serviço na Escola Secundária Emídio Garcia;
+No Assessor, [nome], para efetuar a avaliação do desempenho dos Técnicos Superiores, da Coordenadora Técnica, dos Assistentes Técnicos e dos Assistentes Operacionais ao serviço na Escola Secundária Emídio [nome];
 
-No Subdiretor, Carlos Alberto Gonçalves Silva, para efetuar a avaliação do desempenho dos Assistentes Operacionais ao serviço na Escola EB 2,3 Paulo Quintela;
+No Subdiretor, [nome], para efetuar a avaliação do desempenho dos Assistentes Operacionais ao serviço na Escola EB 2,3 Paulo Quintela;
 
-Na Assesssora, Alice Dárida Favas Diegues Lopes, para efetuar a avaliação do desempenho dos Assistentes Operacionais ao serviço das Escolas do 1.º Ciclo e Jardins-de-Infância afetas ao Agrupamento;
+Na Assesssora, [nome], para efetuar a avaliação do desempenho dos Assistentes Operacionais ao serviço das Escolas do 1.º Ciclo e Jardins-de-Infância afetas ao Agrupamento;
 
-Na Diretora da Residência Calouste Gulbenkian, Evangelina da Natividade Camelo Bonifácio Correia da Silva, para efetuar a avaliação do desempenho dos Assistentes Operacionais e Assistentes Técnicos ao serviço da Residência Calouste Gulbenkian.
+Na Diretora da Residência Calouste Gulbenkian, [nome], para efetuar a avaliação do desempenho dos Assistentes Operacionais e Assistentes Técnicos ao serviço da Residência Calouste Gulbenkian.
 
 8 de janeiro de 2025. - O Diretor, Carlos Manuel Nascimento Fernandes.
 

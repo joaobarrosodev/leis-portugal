@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:3311945:por
 title: Declaração de Rectificação n.º 2241/2010
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 15699/2010, de 19 de Outubro, que nomeia como técnica de apoio do CEGER, Maria
-  Helena Cardoso Policarpo, em comissão de serviço, pelo período de dois anos, publicado no Diário da República, 2.ª série,
-  n.º 203, de 19 de Outubro de 2010
+summary: Rectifica o despacho (extracto) n.º 15699/2010, de 19 de Outubro, que nomeia como técnica de apoio do CEGER, [nome],
+  em comissão de serviço, pelo período de dois anos, publicado no Diário da República, 2.ª série, n.º 203, de 19 de Outubro
+  de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Declaração de rectificação n.º 2241/2010
 
-Ao abrigo da alínea h) do n.º 1 e do n.º 2 do artigo 4.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, conjugados com o disposto no n.º 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 29 de Julho, e alterado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 1 de Abril, declara-se que o despacho (extracto) n.º 15699/2010, de 19 de Outubro, publicado no Diário da República, 2.ª série, n.º 203, de 19 de Outubro de 2010, saiu com a seguinte inexactidão que, mediante declaração da entidade emitente, assim se rectifica que onde se lê «[...] nomeio como Técnica de Apoio, posicionada no escalão 475, Maria Helena Cardoso Policarpo, em comissão de serviço pelo período de 2 anos, sendo-lhe atribuído» deve ler-se «[...] nomeio como técnica de apoio, posicionada no escalão 475, Maria Helena Cardoso Policarpo, em comissão de serviço pelo período de dois anos, sendo-lhe atribuído um subsídio de disponibilidade permanente no montante de 30 % da renumeração base ilíquida mensal.
+Ao abrigo da alínea h) do n.º 1 e do n.º 2 do artigo 4.º do [Decreto-Lei n.º 162/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2007-521257), de 3 de Maio, conjugados com o disposto no n.º 2 do artigo 9.º do Regulamento de Publicação de Actos no Diário da República, aprovado pelo [Despacho Normativo n.º 35-A/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/35-a-2008-1116545), de 29 de Julho, e alterado pelo [Despacho Normativo n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2009-1142925), de 1 de Abril, declara-se que o despacho (extracto) n.º 15699/2010, de 19 de Outubro, publicado no Diário da República, 2.ª série, n.º 203, de 19 de Outubro de 2010, saiu com a seguinte inexactidão que, mediante declaração da entidade emitente, assim se rectifica que onde se lê «[...] nomeio como Técnica de Apoio, posicionada no escalão 475, [nome], em comissão de serviço pelo período de 2 anos, sendo-lhe atribuído» deve ler-se «[...] nomeio como técnica de apoio, posicionada no escalão 475, [nome], em comissão de serviço pelo período de dois anos, sendo-lhe atribuído um subsídio de disponibilidade permanente no montante de 30 % da renumeração base ilíquida mensal.
 
 A presente nomeação produz efeitos a 1 de Outubro de 2010.».
 

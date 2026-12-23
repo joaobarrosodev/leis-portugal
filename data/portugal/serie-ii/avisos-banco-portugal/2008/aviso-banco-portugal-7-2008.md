@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ Assim, o Banco de Portugal, no uso da competência que lhe é conferida pelas al
 
 a) Total líquido dos montantes resultantes de:
 
-Custo do serviço corrente, apurado com base em método de valorização actuarial adequado, designadamente o Projected Unit Credit Method;
+Custo do serviço corrente, apurado com base em método de valorização actuarial adequado, designadamente o [nome];
 
 Custo dos juros, resultante da multiplicação da taxa de desconto pelo valor actual das responsabilidades por serviços passados, calculado com referência ao início do período;
 

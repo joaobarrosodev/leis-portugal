@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:868956:por
 title: Declaração de Rectificação n.º 787/2010
 short_title: null
-summary: Rectifica o despacho (extracto) n.º 6394/2010, relativo à permuta da escrivã-adjunta Margarida Wissman Madureira
+summary: Rectifica o despacho (extracto) n.º 6394/2010, relativo à permuta da escrivã-adjunta [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 787/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, o despacho (extracto) n.º 6394/2010, rectifica-se que onde se lê «Margarida Isabel Wissmann Braga de Almeida» deve ler-se «Margarida Isabel Wissmann Braga de Madureira».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 70, de 12 de Abril de 2010, o despacho (extracto) n.º 6394/2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 14 de Abril de 2010. - A Directora de Serviços, Helena Almeida.
 

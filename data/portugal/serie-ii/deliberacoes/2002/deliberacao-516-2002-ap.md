@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 516/2002 - AP. - Por deliberação de 28 de Novembro de 2001 do conselho de administração da Unidade Local de Saúde de Matosinhos:
 
-Maria Alexandra Azevedo Silva, interna do internato complementar de cirurgia geral - autorizada a rescisão do contrato administrativo de provimento, por mútuo acordo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], interna do internato complementar de cirurgia geral - autorizada a rescisão do contrato administrativo de provimento, por mútuo acordo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Janeiro de 2002. - O Vogal Executivo, Pedro Esteves.

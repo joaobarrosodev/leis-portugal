@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ Torna-se público, nos termos do disposto na alínea h) do artigo 16.º, conjuga
 
 Mais torna-se público, que o aludido Projeto de Regulamento encontra-se em consulta pública pelo prazo de 30 dias, a contar da data da publicação do presente aviso na 2.ª série do Diário da República, podendo o mesmo ser consultado na íntegra na sede da Junta de Freguesia, durante o período normal de funcionamento ou no sítio institucional da Junta Freguesia de Santa Catarina, em www.santacatarina.pt.
 
-As eventuais reclamações, observações ou sugestões deverão ser formuladas por escrito até ao final do mencionado período, em requerimento ao Presidente da Junta de Freguesia de Santa Catarina, ou através do endereço de e-mail junta@santacatarina.pt.
+As eventuais reclamações, observações ou sugestões deverão ser formuladas por escrito até ao final do mencionado período, em requerimento ao Presidente da Junta de Freguesia de Santa Catarina, ou através do endereço de e-mail [número].
 
 Para constar e para geral conhecimento se publica este e outros de igual teor, os quais serão afixados nos lugares de estilo desta Freguesia e no sítio institucional em www.santacatarina.pt.
 

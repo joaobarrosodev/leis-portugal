@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,16 +91,16 @@ Por ter saído com inexactidão na publicação do extracto da deliberação n.�
 
 A p. 45590:
 
-Onde se lê «Dra. Maria João Marques Pinto de Matos, Juíza de Direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 2.ª Vara» deve ler-se «Dr.ª Maria João Marques Pinto de Matos, juíza de direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 2.ª Vara - mantém comissão de serviço no CEJ.»;
+Onde se lê «Dra. [nome], Juíza de Direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 2.ª Vara» deve ler-se «Dr.ª [nome], juíza de direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 2.ª Vara - mantém comissão de serviço no CEJ.»;
 
-Onde se lê «Dra. Florbela Filomena Moreira Lança de Vieira Martins, Juíza de Direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 7.ª Vara» deve ler-se «Dr.ª Florbela Filomena Moreira Lança de Vieira Martins, juíza de direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 7.ª Vara - mantém comissão de serviço na Rede Judiciária Europeia.»;
+Onde se lê «Dra. [nome], Juíza de Direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 7.ª Vara» deve ler-se «Dr.ª [nome], juíza de direito nas Varas Cíveis de Lisboa - 12.ª Vara, transferida a pedido para Varas Cíveis de Lisboa - 7.ª Vara - mantém comissão de serviço na Rede Judiciária Europeia.»;
 
 A p. 45591:
 
-Onde se lê «Dr. Cisco Figueiredo Coelho, Juiz de Direito, destacado como auxiliar nas Varas Criminais de Lisboa, colocado a pedido nas Varas Mistas de Loures - 1.ª Vara- Mantém-se em funções no C.S.M.» deve ler-se «Dr. Rui Francisco Figueiredo Coelho, juiz de direito, destacado como auxiliar nas Varas Criminais de Lisboa, colocado a pedido nas Varas Mistas de Loures - 1.ª Vara - mantém-se em funções no CSM.»;
+Onde se lê «Dr. [nome], Juiz de Direito, destacado como auxiliar nas Varas Criminais de Lisboa, colocado a pedido nas Varas Mistas de Loures - 1.ª Vara- Mantém-se em funções no C.S.M.» deve ler-se «Dr. [nome], juiz de direito, destacado como auxiliar nas Varas Criminais de Lisboa, colocado a pedido nas Varas Mistas de Loures - 1.ª Vara - mantém-se em funções no CSM.»;
 
-Onde se lê «Dra. Sónia Alexandra Sousa de Moura, Juíza de Direito no Tribunal Cível de Almada - 4.º Juízo, nomeada a pedido para Varas Mistas de Loures - 2.º Vara» deve ler-se «Dr.ª Sónia Alexandra Sousa de Moura, juíza de direito no Tribunal Cível de Almada - 4.º Juízo - mantém comissão de serviço no CEJ.».
+Onde se lê «Dra. [nome], Juíza de Direito no Tribunal Cível de Almada - 4.º Juízo, nomeada a pedido para Varas Mistas de Loures - 2.º Vara» deve ler-se «Dr.ª [nome], juíza de direito no Tribunal Cível de Almada - 4.º Juízo - mantém comissão de serviço no CEJ.».
 
-14 de Fevereiro de 2011. - O Juiz-Secretário, Luís Miguel Vaz da Fonseca Martins.
+14 de Fevereiro de 2011. - O Juiz-Secretário, [nome].
 
 204365628

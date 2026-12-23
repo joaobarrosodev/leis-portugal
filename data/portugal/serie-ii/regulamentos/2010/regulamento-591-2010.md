@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1340,7 +1342,7 @@ Instruções para a georeferenciação de operações urbanísticas nos termos e
 
 3 - Sempre que o prédio se localize próximo dos limites de freguesias ou concelhos, no levantamento topográfico a apresentar, deverá constar esse mesmo limite, o qual deverá corresponder ao limite constante da Carta Administrativa Oficial de Portugal em vigor (Instituto Geográfico de Portugal).
 
-4 - Os levantamentos topográficos devem estar ligados à rede geodésica nacional. O Sistema de Projecção a adoptar deverá ser Hayford de Gauss, Datum de 73, com origem altimétrica o Datum altimétrico de Cascais (Marégrafo de Cascais).
+4 - Os levantamentos topográficos devem estar ligados à rede geodésica nacional. O Sistema de Projecção a adoptar deverá ser [nome], Datum de 73, com origem altimétrica o Datum altimétrico de Cascais (Marégrafo de Cascais).
 
 5 - Listagem e instruções para os elementos a ser fornecidos:
 

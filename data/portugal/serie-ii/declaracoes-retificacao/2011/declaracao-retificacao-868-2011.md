@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1471910:por
 title: Declaração de Rectificação n.º 868/2011
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o assistente operacional João
-  Manuel Martinho Almeida
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com o assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 868/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 43, de 2 de Março de 2011, o aviso n.º 6090/2011, e submissão do acto 442011, que publicita a celebração do contrato de trabalho em funções públicas por tempo indeterminado com o assistente operacional João Manuel Martinho Almeida, no que se refere ao dado da tabela referente ao valor da remuneração base, rectifica-se que onde se lê «487.46» deve ler-se «475».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 43, de 2 de Março de 2011, o aviso n.º 6090/2011, e submissão do acto 442011, que publicita a celebração do contrato de trabalho em funções públicas por tempo indeterminado com o assistente operacional [nome], no que se refere ao dado da tabela referente ao valor da remuneração base, rectifica-se que onde se lê «487.46» deve ler-se «475».
 
 13 de Maio de 2011. - O Director, Rui Manuel Guarda Verdades de Sá.
 

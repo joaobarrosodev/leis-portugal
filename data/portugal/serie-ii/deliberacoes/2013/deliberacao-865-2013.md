@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Equipa Multidisciplinar
 
-Para efeitos do disposto no n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, faz-se público que, por deliberação da Câmara Municipal do dia 13 de fevereiro do corrente ano, sob proposta do presidente de Câmara, foi designada a Equipa Multidisciplinar de Certificação da Qualidade dos Recursos Humanos do Município, constituída pelos trabalhadores efetivos Francisco José Pinto Vieira/coordenador técnico, Sandra Cristina Cardoso Almeida Domingos/técnica superior, Luísa Maria dos Santos Reis Neves Domingos/assistente técnica, Luísa Antónia Velez Galhardo Pirra/assistente técnica, Manuel Pedro Pires Badalo/assistente operacional e Maria Paula dos Santos Marçal/assistente técnica, sendo Francisco José Pinto Vieira designado para chefia da referida equipa multidisciplinar, com o estatuto remuneratório equiparado ao de chefe de divisão municipal nos termos da lei.
+Para efeitos do disposto no n.º 5 do artigo 12.º do [Decreto-Lei n.º 305/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2009-483152), de 23 de outubro, faz-se público que, por deliberação da Câmara Municipal do dia 13 de fevereiro do corrente ano, sob proposta do presidente de Câmara, foi designada a Equipa Multidisciplinar de Certificação da Qualidade dos Recursos Humanos do Município, constituída pelos trabalhadores efetivos [nome]/coordenador técnico, [nome]/técnica superior, [nome]/assistente técnica, [nome]/assistente técnica, [nome]/assistente operacional e [nome]/assistente técnica, sendo [nome] designado para chefia da referida equipa multidisciplinar, com o estatuto remuneratório equiparado ao de chefe de divisão municipal nos termos da lei.
 
 A deliberação produz efeitos a 1 de fevereiro de 2013.
 

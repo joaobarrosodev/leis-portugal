@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF Q 045166-F, Rui Barata de Almeida Brito - COFA.
+CAP TINF Q [número], [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF 035849-F, António Augusto Proença Costa Mota, verificada em 3 de Setembro de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TINF [número], [nome], verificada em 3 de Setembro de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 3 de Setembro de 2001.
 

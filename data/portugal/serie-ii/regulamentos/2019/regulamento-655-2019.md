@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,7 +200,7 @@ f) Qualquer pessoa ou entidade.
 
 1 - Os Cemitérios da União de Freguesias destinam-se à inumação dos cadáveres de indivíduos falecidos na área da União das Freguesias da Mealhada, Ventosa do Bairro e Antes.
 
-2 - A inumação de indivíduos de Antes será feita preferencialmente no Cemitério Velho de Antes ou no Cemitério Novo de Antes, e a inumação de indivíduos de Ventosa do Bairro, Arinhos, Póvoa do Garção e Barregão será feita preferencialmente no Cemitério Paroquial de Ventosa do Bairro ou no Cemitério do Sobral em Arinhos e:
+2 - A inumação de indivíduos de Antes será feita preferencialmente no Cemitério Velho de Antes ou no Cemitério Novo de Antes, e a inumação de indivíduos de Ventosa do Bairro, Arinhos, [nome] será feita preferencialmente no Cemitério Paroquial de Ventosa do Bairro ou no Cemitério do Sobral em Arinhos e:
 
 a) Será conferida obrigatoriedade a este critério, sempre que a Junta assim o entender;
 

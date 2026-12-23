@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Despacho n.º 26170/2002 (2.ª série)
 
-Despacho n.º 26 170/2002 (2.ª série). - 1 - Exonero, nos termos da alínea a) do n.º 3 do artigo 29.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, na redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, por proposta do Chefe do Estado-Maior da Armada interino, o vice-almirante Francisco António Torres Vidal Abreu do cargo de Vice-Chefe do Estado-Maior da Armada.
+Despacho n.º 26 170/2002 (2.ª série). - 1 - Exonero, nos termos da alínea a) do n.º 3 do artigo 29.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, na redacção dada pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, por proposta do Chefe do Estado-Maior da Armada interino, o vice-almirante [nome] do cargo de Vice-Chefe do Estado-Maior da Armada.
 
 2 - Submeta-se à apreciação do Conselho Superior de Defesa Nacional para efeitos de confirmação da nomeação, nos termos do n.º 4 da citada disposição legal.
 

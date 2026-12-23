@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 478/2026
 
-Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E. de 26/06/2025, nomeia-se Cláudia Sofia Chainho Pereira para o cargo de Diretora dos Serviços Farmacêuticos, na sequência do Processo de Acolhimento de Manifestação de Interesse Individual conducente ao recrutamento de Diretor (a) de Serviços Farmacêuticos, publicado em Jornal de Expansão Nacional, de 23 de maio de 2025 aberto por Deliberação do Conselho de Administração de 25/03/2025, com efeitos ao dia 01 de julho de 2025.
+Por deliberação do Conselho de Administração da Unidade Local de Saúde do Litoral Alentejano, E. P. E. de 26/06/2025, nomeia-se [nome] para o cargo de Diretora dos Serviços Farmacêuticos, na sequência do Processo de Acolhimento de Manifestação de Interesse Individual conducente ao recrutamento de Diretor (a) de Serviços Farmacêuticos, publicado em Jornal de Expansão Nacional, de 23 de maio de 2025 aberto por Deliberação do Conselho de Administração de 25/03/2025, com efeitos ao dia 01 de julho de 2025.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

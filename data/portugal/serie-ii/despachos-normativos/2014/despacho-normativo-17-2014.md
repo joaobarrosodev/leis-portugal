@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -244,7 +246,7 @@ O presente Despacho Normativo entra em vigor em 1 de janeiro de 2015.
 
 O articulado do [Despacho Normativo n.º 18-A/2010](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-a-2010-2336625), de 1 de julho, é republicado em anexo ao presente despacho normativo.
 
-19 de dezembro de 2014. - O Secretário de Estado dos Assuntos Fiscais (Por delegação de S.Exa. a MEF, Desp. 9783/2013, DR, 2.ª Série, n.º 142, de 25.07.2013), Paulo de Faria Lince Núncio.
+19 de dezembro de 2014. - O Secretário de Estado dos Assuntos Fiscais (Por delegação de S.Exa. a MEF, Desp. 9783/2013, DR, 2.ª Série, n.º 142, de 25.07.2013), [nome].
 
 ## ANEXO — Republicação do [Despacho Normativo n.º 18-A/2010](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-a-2010-2336625), de 1 de julho (a que se refere o artigo 4.º)
 

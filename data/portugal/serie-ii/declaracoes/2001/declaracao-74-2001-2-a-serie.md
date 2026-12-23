@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ Declaração n.º 74/2001 (2.ª série). - Torna-se público que esta Direcção
 
 Certidão
 
-O Dr. Mário Idílio Paulino de Oliveira, secretário da mesa da Assembleia Municipal de Montemor-o-Velho, certifica que, na acta n.º 6/2000, correspondente à sessão extraordinária desta Assembleia Municipal, realizada no dia 21 de Julho de 2000, se encontra exarado, nomeadamente, o seguinte:
+O Dr. [nome], secretário da mesa da Assembleia Municipal de Montemor-o-Velho, certifica que, na acta n.º 6/2000, correspondente à sessão extraordinária desta Assembleia Municipal, realizada no dia 21 de Julho de 2000, se encontra exarado, nomeadamente, o seguinte:
 
 ...
 
-3 - Aprovar, sob proposta do executivo, a versão final da proposta do Plano de Pormenor do Centro Náutico de Remo de Montemor-o-Velho.
+3 - Aprovar, sob proposta do executivo, a versão final da proposta do Plano de Pormenor do Centro Náutico de [nome]-o-Velho.
 
-Posta à votação, a versão final da proposta do Plano de Pormenor do Centro Náutico de Remo de Montemor-o-Velho foi aprovada por unanimidade, nos termos dos n.os 8 e 9 do artigo 77.º e do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, acompanhada de um relatório elaborado pelo GTL (Gabinete Técnico Local).
+Posta à votação, a versão final da proposta do Plano de Pormenor do Centro Náutico de [nome]-o-Velho foi aprovada por unanimidade, nos termos dos n.os 8 e 9 do artigo 77.º e do n.º 1 do artigo 79.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, acompanhada de um relatório elaborado pelo GTL (Gabinete Técnico Local).
 
 Por ser verdade, passo a presente certidão, que assino e autentico com o selo branco em uso neste município.
 

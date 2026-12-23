@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ O presente regulamento é elaborado e aprovado ao abrigo do poder regulamentar c
 
 ###### Artigo 1.º — Objetivo
 
-A baixa taxa de natalidade registada na Freguesia de Meruge, confirmada pelos Censos 2021, a par do envelhecimento populacional são uma preocupação social e política da Junta de Freguesia. Para obviar a esta situação, a Junta de Freguesia de Meruge, pretende desenvolver um Programa de Apoio à Natalidade, como forma de ajuda às famílias residentes ou que passem a residir na Freguesia, com o objetivo último de proporcionar o bem-estar e qualidade de vida à criança e que designa: CRESCER FELIZ NA FREGUESIA DE MERUGE.
+A baixa taxa de natalidade registada na Freguesia de Meruge, confirmada pelos Censos 2021, a par do envelhecimento populacional são uma preocupação social e política da Junta de Freguesia. Para obviar a esta situação, a Junta de Freguesia de Meruge, pretende desenvolver um Programa de Apoio à Natalidade, como forma de ajuda às famílias residentes ou que passem a residir na Freguesia, com o objetivo último de proporcionar o bem-estar e qualidade de vida à criança e que designa: CRESCER [nome] FREGUESIA DE MERUGE.
 
 ###### Artigo 2.º — Âmbito
 
-O Regulamento do Programa de Apoio à Natalidade, "Crescer Feliz, na Freguesia de Meruge" (CFFM), visa fixar as condições de atribuição do apoio à natalidade na Freguesia de Meruge.
+O Regulamento do Programa de Apoio à Natalidade, "[nome], na Freguesia de Meruge" (CFFM), visa fixar as condições de atribuição do apoio à natalidade na Freguesia de Meruge.
 
 ###### Artigo 3.º — Apoio à Natalidade
 

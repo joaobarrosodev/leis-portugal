@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 907/2002 - AP. - Por despacho do conselho de administração deste Hospital de 15 de Fevereiro de 2001:
 
-Dr. Idálio Martinho Hilário Mendonça, chefe de serviço de medicina interna - nomeado, em comissão de serviço, como director do Serviço de medicina II, com efeitos a partir de 15 de Fevereiro de 2001.
+Dr. [nome], chefe de serviço de medicina interna - nomeado, em comissão de serviço, como director do Serviço de medicina II, com efeitos a partir de 15 de Fevereiro de 2001.
 
 13 de Março de 2002. - A Directora, Beatriz Cabrita.

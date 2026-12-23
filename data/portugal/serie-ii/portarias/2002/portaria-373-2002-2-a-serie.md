@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,21 +114,21 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV ADCN 032204-A, António Afonso dos Santos Allen Revez - IMS.
+TCOR PILAV ADCN [número], [nome] - IMS.
 
-TCOR PILAV ADCN 032200-J, Sílvio José Pimenta Sampaio - DGPDN.
+TCOR PILAV ADCN [número], [nome] - DGPDN.
 
-TCOR PILAV ADCN 032208-D, Amândio Manuel Fernandes Miranda - MDN.
+TCOR PILAV ADCN [número], [nome] - MDN.
 
-TCOR PILAV ADCN 032205-K, Valdemar Oliveira Cabral - MILREP.
+TCOR PILAV ADCN [número], [nome] - MILREP.
 
-TCOR PILAV ADCN 013935-B, Alfredo Anacleto dos Santos - ADBEOSLO.
+TCOR PILAV ADCN [número], [nome] - ADBEOSLO.
 
-TCOR PILAV ADCN 019769-G, Carlos Alberto dos Santos Liberato - ADPRAIA.
+TCOR PILAV ADCN [número], [nome] - ADPRAIA.
 
-TCOR PILAV Q 017971-L, Francisco Maria Gaspar - EMFA.
+TCOR PILAV Q [número], [nome] - EMFA.
 
-Os seis primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o sétimo preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR PILAV 013012-F, Luís Filipe Montes Palma de Figueiredo, verificada em 27 de Dezembro de 2001.
+Os seis primeiros oficiais mantêm-se na situação de adido em comissão normal, nos termos do artigo 192.º do EMFAR, e o sétimo preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do COR PILAV [número], [nome], verificada em 27 de Dezembro de 2001.
 
 Contam a antiguidade e os efeitos administrativos desde 27 de Dezembro de 2001.
 

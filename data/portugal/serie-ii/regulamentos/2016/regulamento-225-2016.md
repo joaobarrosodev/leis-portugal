@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -553,7 +555,7 @@ Granulometria:
 
 (mais ou menos) 2 % - nas percentagens de material que passa nos peneiros ASTM de malha igual ou superior ao n.º 200 (0,075 mm).
 
-Percentagem de desgaste na máquina de Los Angeles:
+Percentagem de desgaste na máquina de [nome]:
 
 + 4 % - quando se trate de inerte granítico;
 
@@ -567,11 +569,11 @@ Percentagem de desgaste na máquina de Los Angeles:
 
 A sua composição granulométrica, obrigatoriamente obtida, pelo menos, a partir de duas frações distintas, será recomposta na instalação ou em obra, de forma a obedecer ao seguinte fuso granulométrico:
 
-A curva granulométrica, dentro dos limites especificados, apresentará ainda uma forma regular: Percentagem máxima de desgaste na máquina de Los Angeles (granulometria F) - 30 % (a); Índice de plasticidade - NP;
+A curva granulométrica, dentro dos limites especificados, apresentará ainda uma forma regular: Percentagem máxima de desgaste na máquina de [nome] (granulometria F) - 30 % (a); Índice de plasticidade - NP;
 
 Equivalente de areia mínimo - 50 % (b).
 
-(a) No caso especial dos granitos a percentagem de desgaste na máquina de Los Angeles pode ser de 38 %.
+(a) No caso especial dos granitos a percentagem de desgaste na máquina de [nome] pode ser de 38 %.
 
 (b) Admitem-se equivalentes de areia até ao mínimo absoluto de 40 %, desde que o índice de azul de metileno seja inferior a 1e a fiscalização do serviço de obras municipais avalize o procedimento.
 
@@ -607,7 +609,7 @@ Pen. de 12,5 mm (1/2") - 2 %
 
 Percentagem mínima de material britado - 85 %;
 
-Percentagem máxima de desgaste na máquina de Los Angeles (granulometria B) - 26 % (a);
+Percentagem máxima de desgaste na máquina de [nome] (granulometria B) - 26 % (a);
 
 Equivalente de areia mínimo da mistura de agregados (sem a adição de filer) - 50 %.
 
@@ -669,7 +671,7 @@ Pen. de 12,5 mm (1/2") - 2 %;
 
 Percentagem mínima de material britado - 90 %;
 
-Percentagem máxima de desgaste na máquina de Los Angeles (granulometria B) - 22 % (a);
+Percentagem máxima de desgaste na máquina de [nome] (granulometria B) - 22 % (a);
 
 Equivalente de areia mínimo da mistura de agregados (sem a adição de filer) - 60 %;
 
@@ -725,7 +727,7 @@ Embora satisfeitas as características mecânicas e volumétricas fixadas nos ar
 
 5.1 - Ligante hidráulico - o ligante hidráulico componente das argamassas e dos betões deve ser o cimento Portland normal, satisfazendo as prescrições fixadas neste caderno de encargos. O cimento deve ser de fabrico recente e acondicionado de forma a ser bem protegido contra a humidade. O cimento deve ser fornecido a granel ou em sacos.
 
-O cimento fornecido a granel deve ser armazenado em silos equipados com termómetros. Quando fornecido em sacos não será permitido o seu armazenamento a céu aberto, devendo ser guardado com todos os cuidados indicados no artigo 20.º do Regulamento de Betões de Ligantes Hidráulicos.
+O cimento fornecido a granel deve ser armazenado em silos equipados com termómetros. Quando fornecido em sacos não será permitido o seu armazenamento a céu aberto, devendo ser guardado com todos os cuidados indicados no artigo 20.º do Regulamento de [nome].
 
 Será rejeitado todo o cimento que se apresente endurecido, com grânulos, ou que se encontre mal acondicionado ou armazenado.
 
@@ -733,7 +735,7 @@ Quando em sacos, será rejeitado todo aquele que seja contido em sacos abertos o
 
 O cimento para uma mesma qualidade de betão, e para um mesmo elemento da obra, deve ser obrigatoriamente da mesma proveniência, devendo esta ser comprovada por certificados de origem.
 
-5.2 - Inertes - os inertes para betões hidráulicos devem satisfazer as prescrições do Regulamento de Betões de Ligantes Hidráulicos em vigor.
+5.2 - Inertes - os inertes para betões hidráulicos devem satisfazer as prescrições do Regulamento de [nome] em vigor.
 
 São obrigatórios todos os estudos e ensaios referidos no citado regulamento.
 
@@ -745,7 +747,7 @@ A areia deve ser convenientemente lavada e cirandada, se tal se mostrar necessá
 
 5.3 - Água - a água a utilizar na obra, tanto na confeção dos betões e argamassas como para a cura do betão, deverá, na generalidade, ser doce, limpa e isenta de matérias estranhas em solução ou suspensão, aceitando-se como utilizável a água que, empregue noutras obras, não tenha produzido eflorescências nem perturbações no processo de presa e endurecimento dos betões e argamassas com ela fabricados.
 
-De qualquer forma a água a utilizar será analisada devendo os resultados obtidos satisfazer os limites indicados no quadro VII do artigo 10.º do Regulamento de Betões de Ligantes Hidráulicos.
+De qualquer forma a água a utilizar será analisada devendo os resultados obtidos satisfazer os limites indicados no quadro VII do artigo 10.º do Regulamento de [nome].
 
 5.4 - Materiais diversos - todos os restantes materiais que tiverem de ser empregues na obra e não se encontrem referidos no presente caderno de encargos deverão apresentar as características definidas pela legislação que lhes for aplicável ou, na falta desta, as que melhor satisfaçam aos fins em vista, devendo os mesmos ser sempre aprovados previamente pela fiscalização do serviço de obras municipais.
 

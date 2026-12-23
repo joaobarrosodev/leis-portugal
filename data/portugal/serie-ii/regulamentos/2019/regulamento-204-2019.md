@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ b) Aos agregados familiares que se encontrem em situação de vulnerabilidade so
 
 c) Aos agregados familiares que utilizem os transportes urbanos na área do concelho da Nazaré e que possuam um rendimento per capita igual ou inferior ao valor mínimo mensal das pensões do regime geral da Segurança Social.
 
-2 - É condição, no âmbito do presente regulamento, que a pessoa beneficiária não tenha quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré, Empresa Municipal "Nazaré Qualifica", Segurança Social e Autoridade Tributária, sendo a apresentação de certidão de não dívida obrigatória.
+2 - É condição, no âmbito do presente regulamento, que a pessoa beneficiária não tenha quaisquer dívidas para com a Câmara Municipal da Nazaré, Serviços Municipalizados da Nazaré, Empresa Municipal "[nome]", Segurança Social e Autoridade Tributária, sendo a apresentação de certidão de não dívida obrigatória.
 
 3 - Os apoios constantes do presente regulamento poderão assumir a forma cumulativa, desde que, a pessoa beneficiária esteja em situação de comprovada vulnerabilidade socioeconómica e preencha as condições de acesso definidas em cada um dos apoios.
 
@@ -350,7 +352,7 @@ c) Comparticipação no pagamento de mensalidades nos equipamentos de apoio na �
 
 d) Aquisição de medicamentos, meios complementares de diagnóstico e de terapêutica ou outras despesas de saúde, de caráter continuado, desde que acompanhados de receita ou declaração médica;
 
-e) Comparticipação no transporte de doentes não urgentes, desde que o serviço seja requisitado às Instituições capacitadas para o efeito, e do concelho da Nazaré (p.e. Associação dos Bombeiros Voluntários da Nazaré e Associação dos Dadores Benévolos de Sangue do Concelho da Nazaré);
+e) Comparticipação no transporte de doentes não urgentes, desde que o serviço seja requisitado às Instituições capacitadas para o efeito, e do concelho da Nazaré (p.e. Associação dos Bombeiros Voluntários da [nome] do Concelho da Nazaré);
 
 f) Aquisição de material escolar, desde que se faça prova que este não faz parte do apoio já facultado pelo Ministério da Educação ou pela Câmara Municipal;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 408/2006 (2.ª série)
 
-Portaria n.º 408/2006 (2.ª série). - Pela portaria n.º 1189/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 158, de 21 de Junho de 2001, foi autorizada a cessão, a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Cascais de uma parcela de terreno com a área de 3287 m2, que faz parte integrante do prédio inscrito na matriz predial rústica sob o artigo 180, secção 79, da freguesia de Carcavelos, e descrito na Conservatória do Registo Predial de Cascais sob o n.º 02186/081091, da mesma freguesia, com a inscrição G-3, a favor do Estado, para construção do troço da estrada da Rebelva - nó com a variante à EN 6-7 da via longitudinal.
+Portaria n.º 408/2006 (2.ª série). - Pela portaria n.º 1189/2001 (2.ª série), publicada no Diário da República, 2.ª série, n.º 158, de 21 de Junho de 2001, foi autorizada a cessão, a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Cascais de uma parcela de terreno com a área de 3287 m2, que faz parte integrante do prédio inscrito na matriz predial rústica sob o artigo [número], secção [número], da freguesia de Carcavelos, e descrito na Conservatória do Registo Predial de Cascais sob o n.º [número], da mesma freguesia, com a inscrição G-3, a favor do Estado, para construção do troço da estrada da Rebelva - nó com a variante à EN 6-7 da via longitudinal.
 
 Pelo n.º 4 da referida portaria concedeu-se àquele município o prazo de dois anos para conferir ao prédio o fim de utilidade pública que justificou a cessão em causa, prazo esse que a citada autarquia solicitou que fosse prorrogado por motivos relacionados com a demora na obtenção das necessárias autorizações dos diferentes proprietários das parcelas de terreno expropriadas.
 

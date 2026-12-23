@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 651/2001. - Por deliberação do conselho de administração de 19 Março de 2001 o júri do concurso institucional interno para a categoria de assistente de patologia clínica com perfil em microbiologia, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, aberto pelo aviso n.º 18 286/98 (2.ª série), publicado no Diário da República, 2.ª série, n.º 269, de 20 de Novembro de 1998, passa a ter a seguinte constituição:
 
-"Presidente - Dr. Victor Manuel Pinto Rodrigues, chefe de serviço de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
+"Presidente - Dr. [nome], chefe de serviço de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
 
 Vogais efectivos:
 
-Dr.ª Maria Ester Abranches Gonçalves Santos, chefe de serviço de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
+Dr.ª [nome], chefe de serviço de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
 
-Dr.ª Maria Graça Gomes Pereira Gouveia, assistente graduada de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
+Dr.ª [nome], assistente graduada de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
 
 Vogais suplentes:
 
-Dr.ª Rita de Cássia Vieira Meireles Corte Real, assistente graduada de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
+Dr.ª [nome], assistente graduada de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro.
 
-Dr.ª Maria Teresa Patrocínio Laranjeira, assistente graduada de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro."
+Dr.ª [nome], assistente graduada de patologia clínica do Subgrupo Hospitalar dos Capuchos e Desterro."
 
 6 de Abril de 2001. - A Administradora, Teresa Ribeiro.

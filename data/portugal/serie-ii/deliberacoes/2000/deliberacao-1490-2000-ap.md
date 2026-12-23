@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1490/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 26 de Julho de 2000:
 
-Luís Manuel de Almeida Nunes, assistente hospitalar graduado de pediatria médica, do quadro do Hospital de D. Estefânia - nomeado precedendo concurso, chefe de serviço de pediatria médica, escalão 1, índice 175, do quadro do mesmo Hospital. A presente nomeação produz efeitos a 26 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço.
+[nome], assistente hospitalar graduado de pediatria médica, do quadro do Hospital de D. Estefânia - nomeado precedendo concurso, chefe de serviço de pediatria médica, escalão 1, índice 175, do quadro do mesmo Hospital. A presente nomeação produz efeitos a 26 de Julho de 2000, por ter sido declarada a urgente conveniência de serviço.
 
 8 de Agosto de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

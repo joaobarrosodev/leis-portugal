@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Por deliberação do Plenário do Conselho Superior do Ministério Público de 21 de janeiro, 4 e 25 de fevereiro de 2026, cessam, a seu pedido, com efeitos a partir de 31 de agosto de 2026, a comissão de serviço que vêm exercendo, regressando aos lugares de origem os seguintes Magistrados do Ministério Público:
 
-Procuradora da República Sandra Isabel da Guia da Costa no DIAP Regional de Évora;
+Procuradora da República [nome] no DIAP Regional de Évora;
 
-Procurador da República Nuno Rodrigo Rosa Paixão no DIAP Regional de Évora;
+Procurador da República [nome] no DIAP Regional de Évora;
 
-Procuradora da República Lígia Maria Moreira Fernandes no DIAP Regional de Lisboa;
+Procuradora da República [nome] no DIAP Regional de Lisboa;
 
-Procuradora da República Joana Isabel Figueira de Sousa Marques na SEIVD do Porto - NAP e NFC;
+Procuradora da República [nome] na SEIVD do Porto - NAP e NFC;
 
-Procuradora da República Sara Andreia Lima dos Anjos Morais na SEIVD do Porto- NAP.
+Procuradora da República [nome] na SEIVD do Porto- NAP.
 
 Por deliberação do Plenário do Conselho Superior do Ministério Público de 15 de julho 226, cessa, a seu pedido, com efeitos a partir de 15 de setembro de 2026, a comissão de serviço que vêm exercendo, regressando ao lugar de origem a Magistrada do Ministério Público:
 
-Procuradora da República Sandra Isabel da Guia da Costa como Diretora do DIAP da Comarca de Leiria.
+Procuradora da República [nome] como Diretora do DIAP da Comarca de Leiria.
 
 20 de agosto de 2026. - A Secretária-Geral da Procuradoria-Geral da República, Carla Costa.
 

@@ -29,7 +29,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Em reunião de 26 de fevereiro de 2026, o Conselho de Administração da Unidade
 
 a) Gabinete de Assessoria ao Conselho de Administração;
 
-b) Gabinete Jurídico (coadjuvada pelos Vogais Executivos, Dr. Nuno Miguel Ramos Costa e Dr. Paulo Alexandre Wolckart Ferreira Freitas);
+b) Gabinete Jurídico (coadjuvada pelos Vogais Executivos, Dr. [nome]. [nome]);
 
 c) Serviço de Gestão de Pessoas e Cultura Organizacional;
 
@@ -146,9 +148,9 @@ f) Serviço de Farmácia;
 
 g) Academia de Formação e Ensino;
 
-h) Grupo de Trabalho para Acompanhamento do Plano de Prevenção de Riscos de Corrupção e Infrações Conexas (coadjuvado pelo Vogal Executivo, Paulo Alexandre Wolckart Ferreira Freitas).
+h) Grupo de Trabalho para Acompanhamento do Plano de Prevenção de Riscos de Corrupção e Infrações Conexas (coadjuvado pelo Vogal Executivo, [nome]).
 
-3 - Atribuir ao Vogal Executivo, Dr. Paulo Alexandre Wolckart Ferreira Freitas, a gestão e o acompanhamento da atividade, bem como a supervisão e coordenação estratégica das seguintes direções/áreas funcionais:
+3 - Atribuir ao Vogal Executivo, Dr. [nome], a gestão e o acompanhamento da atividade, bem como a supervisão e coordenação estratégica das seguintes direções/áreas funcionais:
 
 a) Serviço de Produção;
 
@@ -170,11 +172,11 @@ i) Comissão da Qualidade e Segurança do Doente;
 
 j) Comissão da Sustentabilidade Ambiental.
 
-4 - Atribuir ao Vogal Executivo, Dr. João Tiago Fernandes Serra, Diretor Clínico para a Área dos Cuidados de Saúde Hospitalares, a gestão e o acompanhamento da atividade, bem como a supervisão e coordenação estratégica das áreas da governação clínica de prestação de cuidados de saúde hospitalares, assim como das seguintes estruturas e Comissões de apoio técnico:
+4 - Atribuir ao Vogal Executivo, Dr. [nome], Diretor Clínico para a Área dos Cuidados de Saúde Hospitalares, a gestão e o acompanhamento da atividade, bem como a supervisão e coordenação estratégica das áreas da governação clínica de prestação de cuidados de saúde hospitalares, assim como das seguintes estruturas e Comissões de apoio técnico:
 
-a) Serviço Social (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª Ana Cristina Marques Miranda);
+a) Serviço Social (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª [nome]);
 
-b) GCL-PPCIRA (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª Ana Cristina Marques Miranda);
+b) GCL-PPCIRA (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª [nome]);
 
 c) Comissão de Farmácia e Terapêutica;
 
@@ -182,9 +184,9 @@ d) Comissão de Transfusão Hospitalar;
 
 e) Comissão de Reanimação;
 
-f) Equipa do Programa de Apoio à Prescrição Antibiótica (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª Ana Cristina Marques Miranda);
+f) Equipa do Programa de Apoio à Prescrição Antibiótica (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª [nome]);
 
-g) Comissão de Auditoria Clínica e Registos em Saúde (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª Ana Cristina Marques Miranda);
+g) Comissão de Auditoria Clínica e Registos em Saúde (coadjuvado pela Diretora Clínica para a Área dos Cuidados de Saúde Primários, Dr.ª [nome]);
 
 h) Comissão de Coordenação Oncológica;
 
@@ -202,13 +204,13 @@ n) Núcleo de Coordenação Hospitalar de Doação e Transplantação de Órgão
 
 o) Conselho dos Técnicos Superiores de Diagnóstico e Terapêutica.
 
-5 - Atribuir à Vogal Executiva, Dr.ª Ana Cristina Marques Miranda, Diretora Clínica para a Área dos Cuidados de Saúde Primários, a gestão e o acompanhamento da atividade, bem como a supervisão e coordenação estratégica das áreas da governação clínica de prestação de cuidados de saúde primários, assim como das seguintes estruturas e Comissões de apoio técnico:
+5 - Atribuir à Vogal Executiva, Dr.ª [nome], Diretora Clínica para a Área dos Cuidados de Saúde Primários, a gestão e o acompanhamento da atividade, bem como a supervisão e coordenação estratégica das áreas da governação clínica de prestação de cuidados de saúde primários, assim como das seguintes estruturas e Comissões de apoio técnico:
 
 a) Serviço de Gestão de Cuidados de Saúde Primários;
 
 b) Serviço de Saúde Ocupacional;
 
-c) Comissão de Ética (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. João Tiago Fernandes Serra);
+c) Comissão de Ética (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. [nome]);
 
 d) Unidade de Investigação Clínica;
 
@@ -216,7 +218,7 @@ e) Comissão da Interrupção Voluntária da Gravidez;
 
 f) Comissão de Gestão do Serviço de Atendimento Complementar;
 
-g) Direção do Internato Médico (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. João Tiago Fernandes Serra);
+g) Direção do Internato Médico (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. [nome]);
 
 h) Grupo de Vacinação;
 
@@ -224,13 +226,13 @@ i) Equipa de Coordenação Local do Programa Nacional para a Diabetes (ECL- PND)
 
 j) Equipa Local de Resposta Sazonal em Saúde;
 
-k) Equipa da Unidade de Epidemiologia Clínica e de Saúde Pública (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. João Tiago Fernandes Serra);
+k) Equipa da Unidade de Epidemiologia Clínica e de Saúde Pública (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. [nome]);
 
 l) Equipa Comunitária de Suporte em Cuidados Paliativos PalCo (CSP da Amadora);
 
 m) Equipa Comunitária de Suporte em Cuidados Paliativos Sintra Ocidental.
 
-6 - Atribuir à Vogal Executiva, Enfermeira Graça de Fátima Gonçalves do Nascimento, Enfermeira Diretora, a gestão e o acompanhamento da atividade, bem como a coordenação, supervisão e gestão da atividade de enfermagem, dos técnicos auxiliares de saúde e dos assistentes operacionais no que respeita aos serviços e unidades de prestação de cuidados de saúde, assim como das seguintes estruturas e Comissões de apoio técnico:
+6 - Atribuir à Vogal Executiva, Enfermeira [nome], Enfermeira Diretora, a gestão e o acompanhamento da atividade, bem como a coordenação, supervisão e gestão da atividade de enfermagem, dos técnicos auxiliares de saúde e dos assistentes operacionais no que respeita aos serviços e unidades de prestação de cuidados de saúde, assim como das seguintes estruturas e Comissões de apoio técnico:
 
 a) Comissão de Aleitamento Materno;
 
@@ -240,7 +242,7 @@ c) Comissão de Humanização;
 
 d) Comissão de Normalização de Consumíveis Clínicos;
 
-e) Equipa de Gestão de Camas e de Altas (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. João Tiago Fernandes Serra);
+e) Equipa de Gestão de Camas e de Altas (coadjuvada pelo Diretor Clínica para a Área dos Cuidados de Saúde Hospitalares, Dr. [nome]);
 
 f) Equipa para a Prevenção da Violência em Adultos;
 
@@ -284,7 +286,7 @@ d) Autorizar, em conjunto com um dos membros do Conselho de Administração, as 
 
 9 - Autorizar os membros do Conselho de Administração a subdelegar as competências atribuídas em todos os níveis de pessoal dirigente ou de chefia, nos termos do disposto nos artigos 46.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro.
 
-10 - A Presidente do Conselho de Administração será substituída nas suas ausências e impedimentos pelo Vogal Executivo, Dr. Nuno Miguel Ramos Costa, ou na ausência do mesmo, pelo Vogal Executivo, Dr. Paulo Alexandre Wolckart Ferreira Freitas.
+10 - A Presidente do Conselho de Administração será substituída nas suas ausências e impedimentos pelo Vogal Executivo, Dr. Nuno Miguel Ramos Costa, ou na ausência do mesmo, pelo Vogal Executivo, Dr. [nome].
 
 11 - A presente deliberação produz efeitos a partir de 18 de fevereiro de 2026, ficando por este meio ratificados todos os atos entretanto praticados, no âmbito dos poderes agora delegados.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 883/2004 - AP. - Por deliberação do conselho de administração do Hospital de Joaquim Urbano de 13 de Abril de 2004:
 
-Ana Paula da Silva e Fernando António Loureiro Azevedo - nomeados, definitivamente, precedendo concurso, assistente administrativa especialista, escalão 1, índice 264 e assistente administrativo principal, escalão 1, índice 218, respectivamente. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeados, definitivamente, precedendo concurso, assistente administrativa especialista, escalão 1, índice 264 e assistente administrativo principal, escalão 1, índice 218, respectivamente. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Abril de 2004. - Pelo Conselho de Administração, o Vogal Executivo, Luís Matias.

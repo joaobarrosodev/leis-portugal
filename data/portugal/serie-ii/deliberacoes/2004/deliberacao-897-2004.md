@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,7 +252,7 @@ Medicina Nuclear ... 0,5
 
 Políticas e Gestão da Saúde ... 0,5
 
-Raízes Gregas e Latinas da Medicina e Farmacopeias Portuguesas 1 e 11 ... 0,5 (cada)
+Raízes [nome] da Medicina e Farmacopeias Portuguesas 1 e 11 ... 0,5 (cada)
 
 Reanimação Cárdio-Respiratória: Suporte Básico com Adjuvantes ... 0,5
 

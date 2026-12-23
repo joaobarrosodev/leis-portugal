@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ São objectivos desta revisão, designadamente:
 
 a) Correcção dos erros de base na cartografia;
 
-b) Desafectação dos solos que se encontram dentro dos limites ou perímetros dos aglomerados urbanos definidos pelo PDM, da REN e RAN;
+b) Desafectação dos solos que se encontram dentro dos limites ou perímetros dos aglomerados urbanos definidos pelo PDM, da [nome];
 
 c) Expansão das áreas industriais existentes/criação de novas áreas:
 

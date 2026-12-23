@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ Para constar se publica o presente edital e outros de igual teor que vão ser af
 
 Regulamento Interno do Programa de Campos de Férias
 
-"Sobral Vive as Férias"
+"[nome] as Férias"
 
 (nos termos do n.º 1, do artigo 13.º do [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março)
 
 O Município de Sobral de Monte Agraço desenvolve, há diversos anos, os Campos de Férias, contudo, têm-se verificado um aumento significativo da procura, por parte das famílias, de atividades de ocupação de tempos livres durante o período de verão.
 
-Atento a esta necessidade, o Município decidiu proceder à alteração do regulamento de Campos de Férias existente, criando para o efeito o programa "Sobral Vive as Férias".
+Atento a esta necessidade, o Município decidiu proceder à alteração do regulamento de Campos de Férias existente, criando para o efeito o programa "[nome] as Férias".
 
 O Instituto Português do Desporto e da Juventude, I. P. concedeu o Número de Registo 51/2011/DRLVT, de 11/07/2011, para o acesso e exercício da atividade de organização de Campos de Férias ao Município de Sobral de Monte Agraço.
 
@@ -116,7 +118,7 @@ O Instituto Português do Desporto e da Juventude, I. P. concedeu o Número de R
 
 ###### Artigo 1.º — Enquadramento Legal
 
-1 - O Programa "Sobral Vive as Férias", é um programa de Campos de Férias, organizado tendo por base o disposto no [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março, que aprova o regime jurídico de acesso e de exercício da atividade de organização de campos de férias.
+1 - O Programa "[nome] as Férias", é um programa de Campos de Férias, organizado tendo por base o disposto no [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março, que aprova o regime jurídico de acesso e de exercício da atividade de organização de campos de férias.
 
 2 - O presente regulamento interno visa dar cumprimento ao disposto no n.º 1, do artigo 13.º do [Decreto-Lei n.º 32/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423), de 7 de março.
 
@@ -126,7 +128,7 @@ O Município de Sobral de Monte Agraço organiza os Campos de Férias, cujas ati
 
 ###### Artigo 3.º — Objetivos Gerais
 
-São objetivos gerais do Programa "Sobral Vive as Férias":
+São objetivos gerais do Programa "[nome] as Férias":
 
 a) Promover estilos de vida saudáveis;
 
@@ -136,7 +138,7 @@ c) Promover o bem-estar social da população alvo.
 
 ###### Artigo 4.º — Objetivos Específicos
 
-São objetivos específicos do Programa "Sobral Vive as Férias":
+São objetivos específicos do Programa "[nome] as Férias":
 
 a) Desenvolver atividades de ocupação e dinamização dos tempos livres;
 
@@ -146,7 +148,7 @@ c) Promover o relacionamento interpessoal e social.
 
 ###### Artigo 5.º — Entidade Promotora
 
-1 - O Município de Sobral de Monte Agraço é a entidade promotora do programa "Sobral Vive as Férias".
+1 - O Município de Sobral de Monte Agraço é a entidade promotora do programa "[nome] as Férias".
 
 2 - Para a implementação do programa referido no número anterior pode a entidade promotora proceder à contratação de serviços e/ou estabelecimentos de protocolos que viabilizem a sua implementação.
 
@@ -164,7 +166,7 @@ e) Realizar atividades diversificadas visando a especificidade e faixa etária d
 
 ###### Artigo 6.º — Realização e Duração
 
-1 - O Programa "Sobral Vive as Férias" realiza-se durante o verão, tendo cada turno uma duração correspondente a uma semana útil.
+1 - O Programa "[nome] as Férias" realiza-se durante o verão, tendo cada turno uma duração correspondente a uma semana útil.
 
 2 - Compete ao Presidente da Câmara definir, anualmente:
 
@@ -176,7 +178,7 @@ c) Período anual de inscrições.
 
 ###### Artigo 7.º — Destinatários
 
-1 - O Programa "Sobral Vive as Férias" destina-se a participantes dos 6 aos 14 anos, residentes no concelho.
+1 - O Programa "[nome] as Férias" destina-se a participantes dos 6 aos 14 anos, residentes no concelho.
 
 2 - Caso ainda existam vagas, serão aceites inscrições referentes aos seguintes participantes:
 
@@ -218,7 +220,7 @@ c) Declaração médica comprovativa da necessidade de toma de medicação duran
 
 ###### Artigo 9.º — Processo de Seleção
 
-1 - A seleção para o Programa "Sobral Vive as Férias" será por ordem de inscrição, desde que o pagamento da inscrição tenha sido efetuado, tendo em conta as prioridades previstas no artigo 7.º
+1 - A seleção para o Programa "[nome] as Férias" será por ordem de inscrição, desde que o pagamento da inscrição tenha sido efetuado, tendo em conta as prioridades previstas no artigo 7.º
 
 2 - Serão excluídas as inscrições que não apresentem a totalidade dos documentos obrigatórios.
 

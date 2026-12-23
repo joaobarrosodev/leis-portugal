@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ Onde se lê, no quadro:
 
 | Nome | Carreira/Categoria | Posição Remuneratória | Nível Remuneratório | Data de início do contrato | Data Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Ana Margarida Miragaia Fernandes Pereira Carvalho | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 15 | 02/05/2025 | 05/09/2025 |
+| [nome] | Técnico de Sistemas e Tecnologias de Informação | 1.ª | 15 | 02/05/2025 | 05/09/2025 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição Remuneratória | Nível Remuneratório | Data de início do contrato | Data Despacho |
 | --- | --- | --- | --- | --- | --- |
-| Ana Margarida Miragaia Fernandes Pereira Carvalho | Técnica Superior das Áreas de Diagnóstico e Terapêutica | 1.ª | 15 | 02/05/2025 | 05/09/2025 |
+| [nome] | Técnica Superior das Áreas de Diagnóstico e Terapêutica | 1.ª | 15 | 02/05/2025 | 05/09/2025 |
 
-25/09/2025. - O Chefe da DPC, COR ENG Miguel Pires Rodrigues.
+25/09/2025. - O Chefe da DPC, COR ENG [nome].
 
 319593912

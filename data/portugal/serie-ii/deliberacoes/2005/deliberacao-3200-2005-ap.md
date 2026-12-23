@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3200/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 8 de Agosto de 2005:
 
-Helena de Jesus Moreno Dias Carreira, assistente administrativa - autorizada a ratificação do contrato de trabalho a termo certo celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, com início em 1 de Junho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa - autorizada a ratificação do contrato de trabalho a termo certo celebrado por um período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde de Bragança, com início em 1 de Junho de 2005. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 23 de Agosto de 2005. - O Coordenador, A. Manuel Subtil.

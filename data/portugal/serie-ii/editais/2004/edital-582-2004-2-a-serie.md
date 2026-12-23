@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ c) Os doutores por universidades portuguesas, ou com habilitação equivalente, 
 
 2.1 - Para comprovação deste requisito, o júri poderá propor aos candidatos a realização de uma prova de conhecimentos escrita e ou oral.
 
-2.2 - Sem prejuízo de entendimento em contrário, presumem-se detentores de conhecimentos básicos de língua portuguesa os cidadãos nacionais de países de língua oficial portuguesa e os restantes concorrentes de nacionalidade estrangeira residentes no País há mais de dois anos.
+2.2 - Sem prejuízo de entendimento em contrário, presumem-se detentores de conhecimentos básicos de língua portuguesa os cidadãos nacionais de países de língua oficial portuguesa e os restantes concorrentes de nacionalidade estrangeira residentes no [morada] há mais de dois anos.
 
 2.3 - Os concorrentes que, na sequência da prova a que alude o n.º 2.1, não comprovarem o conhecimento da língua portuguesa nos termos do n.º 2 serão excluídos do presente concurso.
 

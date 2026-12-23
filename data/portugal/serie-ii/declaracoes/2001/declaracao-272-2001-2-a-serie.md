@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Declaração n.º 272/2001 (2.ª série). - Por motivos ponderosos e tendo em atenção o disposto do n.º 6 do artigo 22.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, se declara que a composição do júri do concurso interno de acesso à categoria de assistente administrativo principal, aberto pelo aviso n.º 8051/2001, publicado no Diário da República, 2.ª série, n.º 140, de 19 de Junho de 2001, foi alterada de harmonia com a seguinte indicação:
 
-Presidente - Jorge Manuel de Castro Mena Reis, técnico superior principal.
+Presidente - [nome], técnico superior principal.
 
-1.º vogal efectiva - Maria Paula S. C. Batista de Abreu, técnica superior de 1.ª classe.
+1.º vogal efectiva - [nome], técnica superior de 1.ª classe.
 
-2.º vogal efectiva - Ana Luísa Figueiredo Forte, técnica superior de 1.ª classe.
+2.º vogal efectiva - [nome], técnica superior de 1.ª classe.
 
 Vogais suplentes:
 
-Maria Teresa Nunes Portas e Carlos Manuel Brito Costa, técnicos superiores de 1.ª classe.
+[nome], técnicos superiores de 1.ª classe.
 
 O 1.º vogal efectivo substituirá o presidente nas suas faltas ou impedimentos.
 

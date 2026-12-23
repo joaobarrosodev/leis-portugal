@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ O atual Café Aliança, datado dos anos 30 do século XX, resulta da reconstruç
 
 É o mais antigo café de Faro, somando ao interesse arquitetónico do prédio, com a típica cobertura em açoteia e a estética revivalista que abrange os interiores, o valor de testemunho de diversas vivências coletivas da cidade. Além da tradição que lhe atribui um papel cultural relevante como ponto de encontro de tertúlias artísticas e literárias, o Café Aliança serviu também a curiosa função de bolsa de valores da economia local, onde se reuniam industriais e comerciantes da região para negociarem amêndoa e alfarroba.
 
-O Café Aliança conserva ainda a maior parte dos elementos decorativos originais, inspirados nos cafés Nicola de Lisboa e Majestic do Porto, incluindo mobiliário de época executado por artesãos locais.
+O Café Aliança conserva ainda a maior parte dos elementos decorativos originais, inspirados nos cafés [nome], incluindo mobiliário de época executado por artesãos locais.
 
 A classificação do Café Aliança reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético e material intrínseco do bem, o interesse do bem como testemunho notável de vivências históricas, o que nele se reflete do ponto de vista da memória coletiva, e as circunstâncias suscetíveis de acarretarem diminuição ou perda da integridade do bem.
 

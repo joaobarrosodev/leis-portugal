@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +93,17 @@ Assim, onde se lê:
 
 «Pela Federação Nacional dos Sindicatos da Função Pública:
 
-Luís Pedro Correia Pesca e Paulo.
+[nome].
 
-José Vieira da Cunha Taborda.»
+[nome].»
 
 deve ler-se:
 
 «Pela Federação Nacional dos Sindicatos da Função Pública:
 
-Luís Pedro Correia Pesca.
+[nome].
 
-Paulo José Vieira da Cunha Taborda.»
+[nome].»
 
 12 de Maio de 2011. - A Directora-Geral, Carolina Ferra.
 

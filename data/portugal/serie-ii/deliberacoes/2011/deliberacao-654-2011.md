@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2540368:por
 title: Deliberação n.º 654/2011
 short_title: null
-summary: Nomeação, em regime de substituição, director do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira, do
-  licenciado António José Lopes Ferreira
+summary: Nomeação, em regime de substituição, director do Centro de Educação e Desenvolvimento [nome], do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,67 +96,21 @@ validation:
 
 # Deliberação n.º 654/2011
 
-Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de serviço do cargo de Director do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira,
+Considerando que cessou no seu termo, a 31 de Janeiro de 2011, a comissão de serviço do cargo de Director do Centro de Educação e Desenvolvimento [nome],
 
 Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas,
 
-Considerando que o licenciado António José Lopes Ferreira, técnico superior do mapa de pessoal da Direcção-Geral da Reinserção Social, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira,
+Considerando que o licenciado [nome], técnico superior do mapa de pessoal da Direcção-Geral da Reinserção Social, apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de Director do Centro de Educação e Desenvolvimento [nome],
 
 O Conselho Directivo deliberou, em 3 de Fevereiro 2010, o seguinte:
 
-a) Nomear o licenciado António José Lopes Ferreira, Director do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira, cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
+a) Nomear o licenciado [nome], Director do Centro de Educação e Desenvolvimento [nome], cargo de direcção intermédia de 1.º grau da Administração Pública, conforme o disposto no n.º 4 do artigo 41.º dos Estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de Dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, alterada e republicada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto; e produz efeitos a 1 de Fevereiro de 2011.
 
 Nota curricular
 
-António José Lopes Ferreira,
-
-Formação académica:
-
-1991 - conclusão da licenciatura em Sociologia, com média final de 15 valores, no ISCTE;
-
-1982 - conclusão do curso geral de Enfermagem, com média final de 16 valores, na Escola de Enfermagem Calouste Gulbenkian de Lisboa.
-
-Formação complementar relevante:
-
-2010 - conclusão da Formação em Gestão Pública (FORGEP);
-
-2004 - conclusão do Seminário de Alta Direcção para Dirigentes da Administração Pública, organizado pelo INA;
-
-2001 - conclusão da pós-graduação em Administração e Políticas Públicas no ISCTE;
-
-1998 - conclusão da pós-graduação em Protecção de Menores na Faculdade de Direito da Universidade de Coimbra;
-
-Percurso profissional representativo:
-
-De 2007 a 2010 - Director do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira - Casa Pia de Lisboa,I. P.;
-
-De 2006 a 2007 - Director do Colégio de D. Nuno Álvares Pereira da Casa Pia de Lisboa, I. P.;
-
-De 2001 a 2006 - desempenhou funções de Responsável do Núcleo de Programas e Projectos no extinto Instituto Português da Droga e Toxicodependência e, na sequência da mudança institucional para Instituto da Droga e Toxicodependência em 2002, Responsável do Núcleo de Planeamento e Avaliação do Departamento de Prevenção, ambas as funções equivalentes a chefe de divisão;
-
-De 1995 a 2001 - desempenhou funções de coordenação da equipa de Círculo Judicial de Leiria do Instituto de Reinserção Social, incluindo o apoio ao Estabelecimento Prisional de Leiria e Estabelecimento Prisional Regional de Leiria;
-
-De 1992 a 1995 - desempenhou funções de Técnico Superior de Reinserção Social na equipa de Círculo Judicial de Leiria;
-
-De 1990 a 1992 - integrou a equipa de coordenação do Centro de Formação Profissional do Hospital Pulido Valente;
-
-De 1983 a 1990 - desempenhou funções de enfermeiro no Hospital Pulido Valente, Lisboa;
-
-Categoria profissional actual - Técnico Superior Principal do quadro da actual Direcção-Geral de Reinserção Social.
-
-Outras participações/funções relevantes:
-
-Formador em múltiplas actividades de formação profissional na área das relações humanas, da motivação e liderança em diferentes organizações;
-
-Assistente da cadeira de Sociologia das Classes Sociais na Universidade Autónoma de Lisboa - Pólo de Caldas da Rainha (anos lectivos de 1992-1993 e 1993-1994);
-
-Formador sobre culturas juvenis na pós-graduação sobre toxicodependências, organizado pelo Instituto Superior de Serviço Social de Lisboa;
-
-Revisor do Guia de Prevenção para Pais e Educadores de Crianças dos 3 aos 9 anos, editado em 2003 pelo Instituto da Droga e da Toxicodependência;
-
-Participante no grupo de trabalho para preparação do Plano Estratégico de Luta contra as Drogas 2005-2008, na área da prevenção;
+[…]
 
 17 de Fevereiro de 2011. - A Presidente do Conselho Directivo, Maria Cristina Ricardo Inês Fangueiro.
 

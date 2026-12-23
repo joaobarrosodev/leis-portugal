@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Deliberação n.º 5/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.º 24 931/2000 (2.ª série), de 14 de Novembro de 2000, do Secretário de Estado da Agricultura, publicado no Diário da República, 2.ª série, n.º 281, de 6 de Dezembro de 2000, nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no n.º 6 do artigo 7.º do [Decreto-Lei n.º 106/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-1997-381752), de 2 de Maio, o conselho administrativo, na sua reunião de 7 de Dezembro de 2000, deliberou o seguinte:
 
-1 - Subdelegar na directora de serviços de Gestão e Administração, Dr.ª Aida Sebastião Palminha, as seguintes competências:
+1 - Subdelegar na directora de serviços de Gestão e Administração, Dr.ª [nome], as seguintes competências:
 
 1.1 - Autorizar as despesas resultantes de indemnizações a terceiros ou da recuperação de bens afectos ao serviço danificados por acidentes com intervenção de terceiros, até ao limite de 1000 contos;
 
 1.2 - Autorizar o processamento de despesas resultantes de acidentes em serviço, até ao limite de 1000 contos.
 
-2 - Delegar na directora de serviços de Gestão e Administração, Dr.ª Aida Sebastião Palminha, competências para:
+2 - Delegar na directora de serviços de Gestão e Administração, Dr.ª [nome], competências para:
 
 2.1 - Autorizar despesas correntes e de capital até aos limites de 500 000$00 e 100 000$00, respectivamente, em cada caso, sem prejuízo do cumprimento das disposições legais aplicáveis;
 
@@ -106,4 +108,4 @@ Deliberação n.º 5/2001. - Ao abrigo do disposto nos n.os 2 e 4 do despacho n.
 
 5 - A presente deliberação ratifica todos os actos praticados, no âmbito das competências delegada e subdelegadas, pela directora de serviço de Gestão e Administração.
 
-7 de Dezembro de 2000. - O Conselho Administrativo: Francisco José Capela do Carmo Reis - Henrique Luís Rodrigues Sales Henriques - Aida Sebastião Palminha - José Augusto Cardoso Resende.
+7 de Dezembro de 2000. - O Conselho Administrativo: [nome] - [nome] - [nome] - [nome].

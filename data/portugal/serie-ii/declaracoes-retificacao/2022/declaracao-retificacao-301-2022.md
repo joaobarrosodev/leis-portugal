@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 301/2022
 
-Por ter saído com inexatidão o [Aviso n.º 4264/2022](https://diariodarepublica.pt/dr/detalhe/aviso/4264-2022-179733996), publicado no Diário da República, 2.ª série, n.º 41, de 28 de fevereiro de 2022, a p. 146, retifica-se que, onde se lê «Marta Isabel Silvestre Custódio, data de produção de efeitos: 01 março 2022» deve ler-se «Marta Isabel Silvestre Custódio, data de produção de efeitos: 02 março 2022».
+Por ter saído com inexatidão o [Aviso n.º 4264/2022](https://diariodarepublica.pt/dr/detalhe/aviso/4264-2022-179733996), publicado no Diário da República, 2.ª série, n.º 41, de 28 de fevereiro de 2022, a p. 146, retifica-se que, onde se lê «[nome], data de produção de efeitos: 01 março 2022» deve ler-se «[nome], data de produção de efeitos: 02 março 2022».
 
 1 de abril de 2022. - A Diretora do Departamento de Gestão de Recursos Humanos, Teresa de Almeida Augusto.
 

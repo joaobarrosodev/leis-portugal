@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 3107/2009
 
-Para os devidos efeitos se torna público que, no aviso (extracto) n.º 21 846/2009 deste município, publicado no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2009, onde se lê «Olga Maria Vieira Silva» deve ler-se «Olga Maria Vieira Faria».
+Para os devidos efeitos se torna público que, no aviso (extracto) n.º 21 846/2009 deste município, publicado no Diário da República, 2.ª série, n.º 234, de 3 de Dezembro de 2009, onde se lê «[nome]» deve ler-se «[nome]».
 
 15 de Dezembro de 2009. - O Presidente da Câmara, Dinis Manuel Silva Costa.
 

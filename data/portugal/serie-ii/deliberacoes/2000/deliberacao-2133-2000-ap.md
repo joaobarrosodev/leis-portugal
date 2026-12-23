@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2133/2000 - AP. - Por deliberação do conselho de administração de 12 de Setembro de 2000:
 
-Maria da Glória da Costa Caldas, enfermeira graduada - autorizada a praticar o regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos reportados a 1 de Outubro de 2000, por um período experimental de seis meses, que poderá ser tacitamente prorrogado, mediante avaliação global de desempenho e de resultado.
+[nome], enfermeira graduada - autorizada a praticar o regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos reportados a 1 de Outubro de 2000, por um período experimental de seis meses, que poderá ser tacitamente prorrogado, mediante avaliação global de desempenho e de resultado.
 
-10 de Outubro de 2000. - A Enfermeira-Directora do Serviço de Enfermagem, Maria Manuela de Magalhães Pontes.
+10 de Outubro de 2000. - A Enfermeira-Directora do Serviço de Enfermagem, [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 34/2005 (2.ª série)
 
-Portaria n.º 34/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do serviço técnico os militares 910488, 1SAR ETI António Manuel Barroso Braga, e 501083, 1SAR ETI Paulo Jorge Maria Guerreiro, no posto de subtenente, a contar de 10 de Dezembro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
+Portaria n.º 34/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º e de acordo com o artigo 129.º e o n.º 1 do artigo 213.º do Estatuto dos Militares das Forças Armadas (EMFAR), ingressar na categoria de oficial na classe do serviço técnico os militares [número], 1SAR [nome], e [número], 1SAR [nome], no posto de subtenente, a contar de 10 de Dezembro de 2004, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do 404685, subtenente da classe do serviço técnico João Domingos da Silva Jorge.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do [número], subtenente da classe do serviço técnico [nome].
 
 28 de Dezembro de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

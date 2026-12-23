@@ -4,7 +4,7 @@ id: pt:dre:2109999:por
 title: Declaração de Rectificação n.º 39/2009
 short_title: null
 summary: Rectifica o despacho n.º 6641/2007, publicado no Diário da República, 2.ª série, n.º 67, de 4 de Abril de 2007 -
-  Fátima Pinto & Vítor Freire, Sociedade de Revisores Oficiais de Contas
+  [nome] & [nome], Sociedade de Revisores Oficiais de Contas
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração de rectificação n.º 39/2009
 
-Rectifico o despacho n.º 6641/2007, publicado no Diário da República, 2.ª série, n.º 67, de 4 de Abril de 2007, a pp. 8852 a 8853, pelo que, no n.º 1, onde se lê «a Senhora Dr.ª Maria de Fátima da Silva Pinto, revisora oficial de contas (ROC) n.º 719, cujo curriculum vitae se anexa» deve ler-se «Fátima Pinto & Vítor Freire, Sociedade de Revisores Oficiais de Contas, representada pela Senhora Dr.ª Maria de Fátima da Silva Pinto.»
+Rectifico o despacho n.º 6641/2007, publicado no Diário da República, 2.ª série, n.º 67, de 4 de Abril de 2007, a pp. 8852 a 8853, pelo que, no n.º 1, onde se lê «a Senhora Dr.ª [nome], revisora oficial de contas (ROC) n.º [número], cujo curriculum vitae se anexa» deve ler-se «[nome] & [nome], Sociedade de Revisores Oficiais de Contas, representada pela Senhora Dr.ª [nome].»
 
 19 de Novembro de 2008. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos.

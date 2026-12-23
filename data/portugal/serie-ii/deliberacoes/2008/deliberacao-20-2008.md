@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1624033:por
 title: Deliberação n.º 20/2008
 short_title: null
-summary: Renovação da licença sem vencimento por um ano do enfermeiro graduado Vítor Manuel dos Reis Morais
+summary: Renovação da licença sem vencimento por um ano do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração de 22 de Novembro de 2007:
 
-Vítor Manuel dos Reis Morais, enfermeiro graduado da carreira de enfermagem deste Hospital - autorizada a renovação da licença sem vencimento por um ano, com efeitos a partir de 1 de Dezembro de 2007. (Isento de fiscalização prévia do Tribunal de Contas).
+[nome], enfermeiro graduado da carreira de enfermagem deste Hospital - autorizada a renovação da licença sem vencimento por um ano, com efeitos a partir de 1 de Dezembro de 2007. (Isento de fiscalização prévia do Tribunal de Contas).
 
 5 de Dezembro de 2007. - O Presidente do Conselho de Administração, Lino Mesquita Machado.

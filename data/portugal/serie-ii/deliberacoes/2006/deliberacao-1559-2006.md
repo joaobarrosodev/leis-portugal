@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1559/2006
 
-Por despacho do director da Faculdade de 24 de Outubro de 2006, proferido por delegação, foi concedida equiparação a bolseiro fora do País ao Doutor Fernando Carlos Lander Schmitt, professor associado, no período de 5 a 10 de Novembro de 2006.
+Por despacho do director da Faculdade de 24 de Outubro de 2006, proferido por delegação, foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor associado, no período de 5 a 10 de Novembro de 2006.
 
 25 de Outubro de 2006. - O Secretário, Manuel Sobral Torres.

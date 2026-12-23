@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Assim, nos termos da citada norma da lei de Bases de Proteção Civil, e no resp
 
 1 - Aprovar os Planos Municipais de Emergência de Proteção Civil de Porto de Mós e Reguengos de Monsaraz;
 
-2 - Aprovar os Planos Municipais de Emergência de Proteção Civil de Arouca, Loulé e Moita; com a recomendação que os mesmos sejam revistos no prazo máximo de 1 ano.
+2 - Aprovar os Planos Municipais de Emergência de Proteção Civil de Arouca, [nome]; com a recomendação que os mesmos sejam revistos no prazo máximo de 1 ano.
 
 30 de outubro de 2014. - Pelo Presidente da Comissão Nacional de Proteção Civil, João Pinho de Almeida.
 

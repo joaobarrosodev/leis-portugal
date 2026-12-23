@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 68, de 8 de abril de 2026, o [Aviso (extrato) n.º 7923/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/7923-2026-1082860502), referente à cessação da relação jurídica de emprego público de vários trabalhadores, procede-se à retificação do mesmo. Assim, onde se lê:
 
-«Elsa Maria Gomes de Matos, na Carreira e Categoria de Assistente Operacional, posicionada na 1.ª posição remuneratória e nível remuneratório 5, com efeitos a 01 de janeiro de 2026, por motivo de consolidação definitiva de mobilidade noutro órgão ou serviço;»
+«[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 1.ª posição remuneratória e nível remuneratório 5, com efeitos a 01 de janeiro de 2026, por motivo de consolidação definitiva de mobilidade noutro órgão ou serviço;»
 
 deve ler-se:
 
-«Elsa Maria Gomes de Matos, na Carreira e Categoria de Assistente Operacional, posicionada na 2.ª posição remuneratória e nível remuneratório 6, por motivo de consolidação definitiva de mobilidade noutro órgão ou serviço a 01 de janeiro de 2026;»
+«[nome], na Carreira e Categoria de Assistente Operacional, posicionada na 2.ª posição remuneratória e nível remuneratório 6, por motivo de consolidação definitiva de mobilidade noutro órgão ou serviço a 01 de janeiro de 2026;»
 
 2 de junho de 2026. - A Presidente da Câmara, Maria Helena Rosa de Teodósio e Cruz Gomes de Oliveira.
 

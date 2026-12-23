@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ c) Delegação do Porto, com excepção do Departamento de Gestão do Patrimóni
 
 d) Gabinete de Estratégia, Planeamento e Assessoria.
 
-1.2 - Vogal do Conselho Directivo, Dra. Maria Carminda de Figueiredo Ramos Caria:
+1.2 - Vogal do Conselho Directivo, Dra. [nome]:
 
 a) Direcção de Arrendamento e Gestão do Património e respectivas unidades orgânicas de segundo nível;
 
@@ -122,7 +124,7 @@ d) Direcção Jurídica e respectiva unidade orgânica de segundo nível;
 
 e) Gabinete de Apoio à Gestão de Solos.
 
-1.3 - Vogal do Conselho Directivo, Dr. Hernâni Machado Duarte:
+1.3 - Vogal do Conselho Directivo, Dr. [nome]:
 
 a) Direcção de Gestão Financeira e respectivas unidades orgânicas de segundo nível;
 
@@ -148,7 +150,7 @@ b) Vogais do Conselho Directivo: 100.000 (euro).
 
 5 - Os termos e limites da delegação de competências no Presidente do Conselho Directivo não prejudicam as restantes competências e poderes que lhe cabem nos termos da lei.
 
-6 - O Presidente, Dr. António José Mendes Baptista, será substituído nas suas faltas, ausências ou impedimentos, pelo Vogal Executivo, Dr. Hernâni Machado Duarte.
+6 - O Presidente, Dr. António José Mendes Baptista, será substituído nas suas faltas, ausências ou impedimentos, pelo Vogal Executivo, Dr. [nome].
 
 7 - É revogada a deliberação n.º 1168/2010, de 12 de Março, publicado no Diário da República, 2.ª série, n.º 77, de 21 de Abril.
 

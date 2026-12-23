@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -6186,6 +6188,6 @@ b) O Artigo 46.º
 
 c) O Artigo 47.º
 
-9 de dezembro de 2020. - O Conselho de Administração: Maria Cristina Portugal - Mariana Oliveira - Pedro Verdelho.
+9 de dezembro de 2020. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 313803026

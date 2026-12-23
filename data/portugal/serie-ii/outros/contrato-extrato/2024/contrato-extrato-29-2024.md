@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:857147009:por
 title: Contrato (extrato) n.º 29/2024
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas com a licenciada Clara Alexandra Carrusca Diogo, como técnica
-  superior.
+summary: Celebração de contrato de trabalho em funções públicas com a licenciada [nome], como técnica superior.
 jurisdiction: portugal
 territory: null
 document_type: contrato-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Contrato (extrato) n.º 29/2024
 
-Por despacho de 21 de setembro de 2023 do Reitor da Universidade do Algarve e em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, nos termos do n.º 5, do artigo 25.º, da Portaria n.º 233/2022 de 9 de setembro, com recurso à reserva de recrutamento interna, criada na sequência do procedimento concursal aberto pelo Aviso n.º 19138/2021, publicado no Diário da República, 2.ª série, n.º 197, de 11 de outubro de 2021, e Código de Oferta BEP OE202110/0181, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em período experimental com a duração de 240 dias, com a licenciada Clara Alexandra Carrusca Diogo, para o exercício de funções na carreira e categoria de técnica superior, com efeitos a 2 de janeiro de 2024, tendo sido integrada na 1.ª posição remuneratória, nível 16, da tabela remuneratória única, rescindindo nesta data o contrato anterior.
+Por despacho de 21 de setembro de 2023 do Reitor da Universidade do Algarve e em conformidade com o disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, nos termos do n.º 5, do artigo 25.º, da Portaria n.º 233/2022 de 9 de setembro, com recurso à reserva de recrutamento interna, criada na sequência do procedimento concursal aberto pelo Aviso n.º 19138/2021, publicado no Diário da República, 2.ª série, n.º 197, de 11 de outubro de 2021, e Código de Oferta BEP OE202110/0181, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em período experimental com a duração de 240 dias, com a licenciada [nome], para o exercício de funções na carreira e categoria de técnica superior, com efeitos a 2 de janeiro de 2024, tendo sido integrada na 1.ª posição remuneratória, nível 16, da tabela remuneratória única, rescindindo nesta data o contrato anterior.
 
 01-03-2024. - A Diretora dos Serviços de Recursos Humanos, Maria Carlos Ferreira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,14 +86,14 @@ validation:
 
 Por deliberação do Conselho de administração deste Hospital de 09.11.2007:
 
-Dr. Manuel José Machado Veloso Gomes, Chefe de Serviço de Cardiologia, renovada a comissão de serviço como Director do Serviço de Cardiologia, com efeitos a partir de 28.10.2007.
+Dr. [nome], Chefe de Serviço de Cardiologia, renovada a comissão de serviço como Director do Serviço de Cardiologia, com efeitos a partir de 28.10.2007.
 
-Dr. António Manuel Gomes Ferreira, Chefe de Serviço de Cirurgia Geral, renovada a comissão de serviço como Director do Serviço de Cirurgia Geral, com efeitos a partir de 01.12.2007.
+Dr. [nome], Chefe de Serviço de Cirurgia Geral, renovada a comissão de serviço como Director do Serviço de Cirurgia Geral, com efeitos a partir de 01.12.2007.
 
-Dr. Luís Manuel Pontes de Lima Barradas, Assistente de Estomatologia, renovada a comissão de serviço como Director do Serviço de Estomatologia, com efeitos a partir de 01.01.2008.
+Dr. [nome], Assistente de Estomatologia, renovada a comissão de serviço como Director do Serviço de Estomatologia, com efeitos a partir de 01.01.2008.
 
-Dr. José Pedro Castro Leão Neves, Chefe de Serviço de Nefrologia, renovada a comissão de serviço como Director do Serviço de Nefrologia, com efeitos a partir de 01.11.2007.
+Dr. [nome], Chefe de Serviço de Nefrologia, renovada a comissão de serviço como Director do Serviço de Nefrologia, com efeitos a partir de 01.11.2007.
 
-Dr. Ulisses Saturnino Duarte de Brito, Chefe de Serviço de Pneumologia, renovada a comissão de serviço como Director do Serviço de Pneumologia, com efeitos a partir de 01.12.2007.
+Dr. [nome], Chefe de Serviço de Pneumologia, renovada a comissão de serviço como Director do Serviço de Pneumologia, com efeitos a partir de 01.12.2007.
 
 23 de Novembro de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -437,19 +439,19 @@ Data e Horário:
 
 Número de participantes:
 
-Ficou satisfeito com o espaço cedido? Sim Não
+Ficou satisfeito com o espaço cedido? [nome]
 
-Se respondeu Não, justifique: ___
+Se respondeu [nome], justifique: ___
 
-O espaço cedido estava limpo? Sim Não
+O espaço cedido estava limpo? [nome]
 
-Teve problemas de ordem técnica? Sim Não
+Teve problemas de ordem técnica? [nome]
 
-Se respondeu Não, justifique: ___
+Se respondeu [nome], justifique: ___
 
-Ficou satisfeito com o apoio prestado? Sim Não
+Ficou satisfeito com o apoio prestado? [nome]
 
-Se respondeu Não, indique quais as razões: ___
+Se respondeu [nome], indique quais as razões: ___
 
 Comentários e sugestões:
 

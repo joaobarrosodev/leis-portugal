@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -471,19 +473,19 @@ Pelas Associações Sindicais:
 
 SINTAP - Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas Concessionárias e Afins:
 
-Francisco José dos Santos Braz, na qualidade de Presidente, Membro da Direção Nacional e mandatário.
+[nome], na qualidade de Presidente, Membro da Direção Nacional e mandatário.
 
-Ludovina Maria Gomes de Sousa, na qualidade de Membro da Direção Nacional e mandatária.
+[nome], na qualidade de Membro da Direção Nacional e mandatária.
 
 STFPSN - Sindicato Trabalhadores em Funções Públicas e Sociais do Norte:
 
-Luís Miguel Ramos Novo de Brito Machado, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Jorge Barreiros Caldas, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
 Depositado em 04 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 380/2015, a fls. 85 do Livro n.º 1.
 

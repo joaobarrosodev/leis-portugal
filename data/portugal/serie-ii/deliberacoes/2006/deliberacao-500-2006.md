@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Ao vogal executivo, a gestão corrente e a coordenação da área clínica e ass
 
 A presente delegação produz efeitos a 14 de Março de 2006, ficando desta forma ratificados todos os actos entretanto praticados.
 
-3 - Delegar no director clínico, Dr. Pedro Manuel Simões de Carvalho:
+3 - Delegar no director clínico, Dr. [nome]:
 
 3.1 - Autorizar as comissões gratuitas de serviço do pessoal médico quando devidamente informadas pelos respectivos serviços;
 
@@ -188,7 +190,7 @@ A presente delegação produz efeitos a 14 de Março de 2006, ficando desta form
 
 A presente delegação produz efeitos a 14 de Março de 2006, ficando desta forma ratificados todos os actos entretanto praticados.
 
-4 - Delegar no enfermeiro-director, Jorge Manuel Abrantes de Resende Soares:
+4 - Delegar no enfermeiro-director, [nome]:
 
 4.1 - Autorizar as comissões gratuitas de serviço do pessoal de enfermagem;
 

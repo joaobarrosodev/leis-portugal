@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Procedimento concursal comum com vista ao preenchimento de um posto de trabalho com contrato a termo resolutivo incerto, na carreira/categoria de técnico superior, para o Projeto BRAVIOO
 
-1 - Nos termos do n.º 4 do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Reitor da Universidade da Beira Interior, do dia vinte e oito de junho de dois mil e vinte e quatro, se encontra aberto, pelo prazo de dez dias úteis contados a partir da data de publicação do presente extrato no Diário da República, o procedimento concursal comum com vista ao preenchimento de um posto de trabalho na carreira e categoria de Técnico Superior, no Gabinete de Apoio à Investigação, Inovação e Desenvolvimento, para o exercício de atividades no Projeto BRAVIOO (Building Reinforced and Advanced Capacities in Human Rights between Latin American and European HEIs increasing the Visibility and Institutionalization of Ombudspersons Offices), previsto e não ocupado no mapa de pessoal da Universidade da Beira Interior, na modalidade de relação jurídica de emprego público a constituir por contrato de trabalho em funções públicas a termo resolutivo incerto.
+1 - Nos termos do n.º 4 do artigo 11.º da Portaria n.º 233/2022, de 9 de setembro, torna-se público que, por despacho do Reitor da Universidade da Beira Interior, do dia vinte e oito de junho de dois mil e vinte e quatro, se encontra aberto, pelo prazo de dez dias úteis contados a partir da data de publicação do presente extrato no Diário da República, o procedimento concursal comum com vista ao preenchimento de um posto de trabalho na carreira e categoria de Técnico Superior, no Gabinete de Apoio à Investigação, Inovação e Desenvolvimento, para o exercício de atividades no Projeto BRAVIOO (Building Reinforced and Advanced Capacities in Human Rights between Latin American and European HEIs increasing the Visibility and Institutionalization of [nome]), previsto e não ocupado no mapa de pessoal da Universidade da Beira Interior, na modalidade de relação jurídica de emprego público a constituir por contrato de trabalho em funções públicas a termo resolutivo incerto.
 
 2 - Local de trabalho: Gabinete de Apoio à Investigação, Inovação e Desenvolvimento da Universidade da Beira Interior.
 

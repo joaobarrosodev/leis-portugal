@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,9 +109,9 @@ A Unidade de Fiscalização, Controlo e Transparência, integra a Divisão de Co
 
 As atribuições e competências prosseguidas por esta divisão, resultaram do processo de integração da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, na CCDR Lisboa e Vale do Tejo, I. P. e da efetiva assunção das atribuições e competências daquela Direção Regional por este Instituto no dia 1 de março de 2024, pelo que importa dotar a mencionada divisão com o necessário e adequado dirigente intermédio de 2.º grau.
 
-O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de Marco Santos Nunes, que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Controlo na Agricultura e Pescas, da Unidade de Fiscalização, Controlo e Transparência, deste Instituto.
+O Conselho Diretivo encontra-se habilitado com informação profissional e académica relativa ao percurso de [nome], que mostra reunir o perfil e as condições adequadas, para o desempenho do cargo de Chefe da Divisão de Controlo na Agricultura e Pescas, da Unidade de Fiscalização, Controlo e Transparência, deste Instituto.
 
-Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Controlo na Agricultura e Pescas, da Unidade de Fiscalização, Controlo e Transparência, depois de ponderado o curriculum e desempenho do Licenciado em Engenharia Zootécnica, Marco Santos Nunes, o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
+Assim, e para o preenchimento e exercício do lugar de Chefe, cargo de direção intermédia de 2.º grau, da Divisão de Controlo na Agricultura e Pescas, da Unidade de Fiscalização, Controlo e Transparência, depois de ponderado o curriculum e desempenho do Licenciado em Engenharia Zootécnica, [nome], o Conselho Diretivo, em reunião datada de 1 de março de 2024, deliberou pela sua designação em regime de substituição para o exercício do cargo.
 
 A presente designação em regime de substituição é efetuada em observância do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, produzindo efeitos a 1 de março de 2024.
 
@@ -119,62 +121,6 @@ A nota curricular consta em anexo.
 
 Nota curricular
 
-Marco Santos Nunes
-
-Data de nascimento: [data]
-
-Formação Académica:
-
-Mestrado em Zootecnia pela Universidade de Évora
-
-Licenciatura em Engenharia Zootécnica pela Universidade dos Açores
-
-Experiência Profissional:
-
-2021 a 2024 - Diretor de Serviços de Controlo da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo (DRAPLVT).
-
-2018 a 2021 - Chefe da Divisão de Agricultura, Alimentação e Desenvolvimento Rural da DRAPLVT
-
-2018 - Chefe da Divisão de Apoio à Gestão de Fundos do Instituto de Conservação da Natureza e das Florestas, I. P.
-
-De 2015 a 2017 - Técnico Superior da Divisão de Controlo da DRAPLVT.
-
-De 2012 a 2015 - Diretor de Serviços de Controlo da DRAPLVT.
-
-De 2011 a 2012 - Chefe de Divisão da Delegação Regional do Ribatejo da DRAPLVT.
-
-De 2010 a 2011 - Assessor do Secretário de Estado das Florestas e Desenvolvimento Rural.
-
-De 2007 a 2010 - Técnico Superior do Instituto de Financiamento da Agricultura e Pescas.
-
-De 2003 a 2007 - Técnico Superior do Instituto Nacional de Intervenção e Garantia Agrícola.
-
-De 2001 a 2003 - Técnico de empresa de fabrico de alimentos compostos para animais.
-
-De 2000 a 2001 - Técnico de associação de produtores do setor agropecuário.
-
-De 1999 a 2000 - Estagiário no Instituto de Investigação das Pescas e do Mar.
-
-Formação Profissional:
-
-Participação em ações de formação na qualidade de formador e formando, de onde se destacam:
-
-BTSF - Uso Sustentável de Produtos Fitofarmacêuticos com foco na Proteção Integrada, outubro 2023;
-
-Segurança da Aviação Civil - Nível 13 e 14 (Programa Nacional de Formação em Segurança da Aviação Civil - INAC, I. P.), fevereiro de 2021;
-
-Regime de contrato de trabalho em funções públicas. Instituto de Emprego e Formação Profissional, novembro de 2016;
-
-Sistema de Controlo Interno na Administração Pública. Instituto Superior de Línguas e Administração (ISLA), outubro de 2014;
-
-FORGEP - Programa de Formação em Gestão Pública. Instituto Nacional de Administração (INA), janeiro de 2012;
-
-SIGPV (Sistema de Informação Geográfica do Património Vitícola), dezembro de 2011;
-
-Questões comportamentais. INA, fevereiro de 2011;
-
-Curso de Formação Pedagógica de Formadores. INA. Curso homologado pelo Instituto do Emprego e Formação Profissional, julho de 2006;
-
-Curso de Formação em Segurança Alimentar (HACCP). Área de formação - Indústrias Alimentares. Biogaia, PORLVT, abril de 2006.
+[…]
 
 317481172

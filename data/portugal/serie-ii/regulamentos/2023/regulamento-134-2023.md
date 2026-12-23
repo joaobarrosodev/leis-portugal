@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Nota Justificativa
 
 As Incubadoras de Empresas contribuem de forma clara para o empreendedorismo e para a inovação e são um instrumento de diversificação de atividades e de descentralização, promovendo o aparecimento de empresas e contribuindo, assim, para a renovação do tecido empresarial. Também os espaços coworking são uma ferramenta importante para permitir a prática de trabalho descentralizado e o acesso a novas soluções e serviços.
 
-O presente Regulamento estabelece as regras que disciplinam a instalação, gestão e funcionamento da Incubadora de Empresas e dos espaços de coworking de Vilar Formoso, instalados no Imaculada Business Center, com o propósito de contribuir para a concretização dos seguintes objetivos definidos:
+O presente Regulamento estabelece as regras que disciplinam a instalação, gestão e funcionamento da Incubadora de Empresas e dos espaços de coworking de [nome], instalados no Imaculada Business Center, com o propósito de contribuir para a concretização dos seguintes objetivos definidos:
 
 1 - Promover o empreendedorismo qualificado;
 
@@ -116,7 +118,7 @@ O presente Regulamento estabelece as regras que disciplinam a instalação, gest
 
 4 - Permitir e facilitar o acesso a diversas redes de networking.
 
-Localizado nas antigas instalações da Escola Básica da Imaculada, em Vilar Formoso, o Município de Almeida assume a gestão do espaço, dos serviços prestados às empresas utilizadoras e de um conjunto de serviços de reconhecido interesse para a incubadora ou para as próprias empresas aí instaladas. Também no Imaculada Business Center se instalará o Espaço Empresa, serviço protocolado com o IAPMEI, a AICEP e a AMA, com o objetivo de apoiar os empresários na criação e gestão do seu negócio, oferecendo um atendimento personalizado.
+Localizado nas antigas instalações da Escola Básica da Imaculada, em [nome], o Município de Almeida assume a gestão do espaço, dos serviços prestados às empresas utilizadoras e de um conjunto de serviços de reconhecido interesse para a incubadora ou para as próprias empresas aí instaladas. Também no Imaculada Business Center se instalará o Espaço Empresa, serviço protocolado com o IAPMEI, a AICEP e a AMA, com o objetivo de apoiar os empresários na criação e gestão do seu negócio, oferecendo um atendimento personalizado.
 
 A instalação no Imaculada Business Center depende da celebração entre a Entidade Gestora e cada uma das empresas candidatas a utentes da incubadora de um contrato incubação/aluguer que define a cedência de espaços e a prestação de serviços.
 
@@ -124,7 +126,7 @@ A instalação no Imaculada Business Center depende da celebração entre a Enti
 
 ###### Artigo 1.º — Objeto
 
-Como forma de cumprir com os objetivos definidos, o Imaculada Business Center acolhe e apoia empreendedores, empresários, empresas ou associações empresariais, interessados em criar e consolidar empresas de qualquer ramo de atividade. Deste modo, o presente Regulamento estabelece as regras de funcionamento e as condições para a utilização de espaços e serviços disponibilizados pelo Imaculada Business Center, instalado no antigo edifício da Escola Básica da Imaculada, na Rua do Comércio, em Vilar Formoso.
+Como forma de cumprir com os objetivos definidos, o Imaculada Business Center acolhe e apoia empreendedores, empresários, empresas ou associações empresariais, interessados em criar e consolidar empresas de qualquer ramo de atividade. Deste modo, o presente Regulamento estabelece as regras de funcionamento e as condições para a utilização de espaços e serviços disponibilizados pelo Imaculada Business Center, instalado no antigo edifício da Escola Básica da Imaculada, na Rua do Comércio, em [nome].
 
 ###### Artigo 2.º — Caraterização do Imaculada Business Center
 

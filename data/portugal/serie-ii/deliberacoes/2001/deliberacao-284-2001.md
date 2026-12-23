@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,4 +90,4 @@ A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercia
 
 Assim, a pedido da sociedade Laboratórios Azevedos - Indústria Farmacêutica, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Privamida-R, gotas nasais, solução 0,25 mg/ml + 1 mg/ml + 1 mg/ml, consubstanciada no registo n.º 9995605, e anular o respectivo registo no INFARMED.
 
-12 de Janeiro de 2001. - O Conselho de Administração: Miguel Andrade - Rogério Gaspar - Vasco Maria - C. Laranjeira Henriques - Rosário Sobral.
+12 de Janeiro de 2001. - O Conselho de Administração: [nome] - [nome] - [nome] - [nome] - [nome].

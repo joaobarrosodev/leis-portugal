@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Alunos de Meirim Futebol Clube, com sede em Fânzeres, Gondomar;
 
 Associação Recreativa e Cultural da Barroca, com sede na Barroca, Aveiro;
 
-Clube Recreativo da Cruz de Pau, com sede na Cruz de Pau, Seixal;
+Clube Recreativo da [nome], com sede na [nome], Seixal;
 
-Lisbon Sports Clube, com sede em Belas, Sintra;
+[nome], com sede em Belas, Sintra;
 
 Sporting Clube Banheirense, com sede na Baixa da Banheira, Moita.
 

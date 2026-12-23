@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Deliberação n.º 2474/2009
 
-Considerando a ausência do serviço da Coordenadora da Secção de Processo Executivo de Portalegre, Licenciada Cristina Maria Biscaya, por motivo de gozo de licença de maternidade, o Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I.P. delibera:
+Considerando a ausência do serviço da Coordenadora da Secção de Processo Executivo de Portalegre, Licenciada [nome], por motivo de gozo de licença de maternidade, o Conselho Directivo do Instituto de Gestão Financeira da Segurança Social, I.P. delibera:
 
-1 - Designar a Licenciada Ana Cristina Campos Costa Silva, Coordenadora da Secção de Processo Executivo de Castelo Branco, como substituta da referida Coordenadora, delegando-lhe, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, as competências que mediante a deliberação n.º 1601/2008, de 22 de Maio de 2008, publicada no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2008, foram delegadas na Coordenadora da Secção de Processo Executivo de Portalegre;
+1 - Designar a Licenciada [nome], Coordenadora da Secção de Processo Executivo de Castelo Branco, como substituta da referida Coordenadora, delegando-lhe, ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, as competências que mediante a deliberação n.º 1601/2008, de 22 de Maio de 2008, publicada no Diário da República, 2.ª série, n.º 111, de 11 de Junho de 2008, foram delegadas na Coordenadora da Secção de Processo Executivo de Portalegre;
 
 2 - A presente designação e respectiva delegação de competências vigoram no período de gozo de licença de maternidade pela Coordenadora da Secção de Processo Executivo de Portalegre.
 
-25 de Junho de 2009. - O Conselho Directivo: José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco.
+25 de Junho de 2009. - O Conselho Directivo: [nome] - [nome] - [nome].
 
 202223047

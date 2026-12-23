@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais ENGAED:
 
 Major:
 
-CAP ENGAED Q 082187-L, Luís António Teixeira Martins - GEAFA.
+CAP ENGAED Q [número], [nome] - GEAFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ ENGAED 035204-H, António Maria Bruno da Silva Carmo, verificada em 1 de Julho de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ ENGAED [número], [nome], verificada em 1 de Julho de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Julho de 2001.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:163991827:por
 title: Declaração n.º 48/2021
 short_title: null
-summary: Eleição do juiz conselheiro Henrique Luís de Brito de Araújo para presidente do Supremo Tribunal de Justiça
+summary: Eleição do juiz conselheiro [nome] para presidente do Supremo Tribunal de Justiça
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Declaração n.º 48/2021
 
-Eleição do Juiz Conselheiro Henrique Luís de Brito de Araújo para Presidente do Supremo Tribunal de Justiça
+Eleição do Juiz Conselheiro [nome] para Presidente do Supremo Tribunal de Justiça
 
-Por eleição realizada no dia 18 de maio de 2021, foi o Juiz Conselheiro Henrique Luís de Brito de Araújo eleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 59.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei de Organização do Sistema Judiciário).
+Por eleição realizada no dia 18 de maio de 2021, foi o Juiz Conselheiro [nome] eleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 59.º da [Lei n.º 62/2013](https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514), de 26 de agosto (Lei de Organização do Sistema Judiciário).
 
 18 de maio de 2021. - O Administrador do Supremo Tribunal de Justiça, Miguel Ferreira Martins.
 

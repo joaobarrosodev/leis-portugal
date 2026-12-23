@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2349/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 28 de Abril de 2005:
 
-José António Coelho Vedes - ratificada a autorização do contrato de trabalho a termo certo pelo período de três meses, a partir de 18 de Janeiro de 2005, celebrado ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), para o exercício de funções de clínico geral. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificada a autorização do contrato de trabalho a termo certo pelo período de três meses, a partir de 18 de Janeiro de 2005, celebrado ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), para o exercício de funções de clínico geral. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 23 de Maio de 2005. - A Vogal Executiva, Maria Regina Vieira.

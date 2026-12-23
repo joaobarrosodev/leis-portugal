@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:888364056:por
 title: Regulamento n.º 1053/2024
 short_title: null
-summary: Aprova o Regulamento do Prémio de Inovação Tecnológica Engenheiro Jaime Filipe.
+summary: Aprova o Regulamento do Prémio de Inovação Tecnológica Engenheiro [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Regulamento n.º 1053/2024
 
-Aprova o Regulamento do Prémio de Inovação Tecnológica Engenheiro Jaime Filipe
+Aprova o Regulamento do Prémio de Inovação Tecnológica Engenheiro [nome]
 
 Nota justificativa
 
@@ -108,11 +110,11 @@ Nos termos do n.º 1 do artigo 3.º do [Decreto-Lei n.º 31/2012](https://diario
 
 Constituem, designadamente, atribuições do INR, I. P., o desenvolvimento da formação e investigação na área da reabilitação, bem como a dinamização da cooperação com parceiros sociais e com entidades públicas e privadas com responsabilidades sociais e representativas da sociedade civil, em conformidade com o previsto nas alíneas c) e e) do n.º 2 do artigo 3.º do [Decreto-Lei n.º 31/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2012-543729), de 9 de fevereiro.
 
-O INR, I. P., promove e atribui desde 2000, o Prémio de Inovação Tecnológica Engenheiro Jaime Filipe em homenagem a uma personalidade de reconhecida dedicação e proatividade no exercício da cidadania e da inclusão social das pessoas com deficiência, inventor prestigiado internacionalmente, com medalhas de ouro e prata e com registo nacional de várias patentes de inovação tecnológica de produtos de apoio.
+O INR, I. P., promove e atribui desde 2000, o Prémio de Inovação Tecnológica Engenheiro [nome] em homenagem a uma personalidade de reconhecida dedicação e proatividade no exercício da cidadania e da inclusão social das pessoas com deficiência, inventor prestigiado internacionalmente, com medalhas de ouro e prata e com registo nacional de várias patentes de inovação tecnológica de produtos de apoio.
 
 A Convenção sobre os Direitos das Pessoas com Deficiência, das Nações Unidas, ratificada por Portugal em 2009, insta os Estados Parte a assegurar os Direitos das Pessoas Deficiência, designadamente através do desenvolvimento de tecnologias, soluções e produtos, bem como a partilha e disseminação de conhecimento, que promovam a participação e a qualidade de vida das Pessoas com Deficiência.
 
-A Estratégia Nacional para a Inclusão das Pessoas com Deficiência, ENIPD 2021-2025, no eixo estratégico n.º 8 Conhecimento, investigação, inovação e desenvolvimento, no objetivo específico de promoção do ensino, investigação, divulgação e partilha científica nas áreas da deficiência, inclusão e reabilitação prevê a dinamização e alargamento do Prémio de Inovação Tecnológica Engenheiro Jaime Filipe.
+A Estratégia Nacional para a Inclusão das Pessoas com Deficiência, ENIPD 2021-2025, no eixo estratégico n.º 8 Conhecimento, investigação, inovação e desenvolvimento, no objetivo específico de promoção do ensino, investigação, divulgação e partilha científica nas áreas da deficiência, inclusão e reabilitação prevê a dinamização e alargamento do Prémio de Inovação Tecnológica Engenheiro [nome].
 
 A importância da disseminação e partilha de conhecimentos, quer científicos e técnicos, quer institucionais, a nível nacional e internacional, permite a construção de parcerias e o encontrar de sinergias que contribuam para o desenvolvimento social coeso.
 
@@ -124,11 +126,11 @@ A revisão do regulamento visa melhorar tecnicamente o Prémio, na adequação e
 
 Após ponderação dos custos e dos benefícios das alterações propostas, elaborou-se o presente Regulamento, o qual foi objeto de consulta pública.
 
-Regulamento do Prémio de Inovação Tecnológica Engenheiro Jaime Filipe
+Regulamento do Prémio de Inovação Tecnológica Engenheiro [nome]
 
 ###### Artigo 1.º — Objeto
 
-1 - O Prémio de Inovação Tecnológica Engenheiro Jaime Filipe é de âmbito nacional, tem periodicidade bienal e desenvolve-se na área da inovação tecnológica e social, com o pressuposto de contribuir para a melhoria das condições e qualidade de vida das Pessoas com Deficiência.
+1 - O Prémio de Inovação Tecnológica Engenheiro [nome] é de âmbito nacional, tem periodicidade bienal e desenvolve-se na área da inovação tecnológica e social, com o pressuposto de contribuir para a melhoria das condições e qualidade de vida das Pessoas com Deficiência.
 
 2 - O Instituto Nacional para a Reabilitação, I. P., doravante designado por INR, I. P., é o responsável pela promoção e coordenação deste Prémio, podendo estabelecer acordos de parceria para o seu desenvolvimento e/ou apoio técnico e/ou financeiro.
 
@@ -176,7 +178,7 @@ d) Sensibilizar a sociedade e os setores nacionais do design, da indústria, da 
 
 ###### Artigo 6.º — Pessoas destinatárias
 
-1 - Podem candidatar-se ao Prémio de Inovação Tecnológica Engenheiro Jaime Filipe:
+1 - Podem candidatar-se ao Prémio de Inovação Tecnológica Engenheiro [nome]:
 
 a) Pessoas individuais, com mais de 18 anos, residentes em território nacional;
 
@@ -188,7 +190,7 @@ b) Pessoas coletivas, sedeadas em território nacional.
 
 ###### Artigo 7.º — Procedimento
 
-O Prémio de Inovação Tecnológica Engenheiro Jaime Filipe obedece ao seguinte procedimento:
+O Prémio de Inovação Tecnológica Engenheiro [nome] obedece ao seguinte procedimento:
 
 1 - Deliberação do Conselho Diretivo do INR, I. P., sobre a constituição do júri para a edição em curso.
 
@@ -256,7 +258,7 @@ a) Na falta de algum dos elementos previstos nas alíneas a) a d) do n.º 1, do 
 
 b) Se findo o prazo de cinco dias úteis após a notificação não for apresentada a totalidade dos elementos em falta, a candidatura será excluída.
 
-3 - A candidatura deve ser entregue, em mão, no INR, I. P., durante o horário de funcionamento ou enviada por correio registado, para o Instituto Nacional para a Reabilitação, I. P., Av. Conde de Valbom, 63, 1069-178 Lisboa, com a referência "Prémio de Inovação Tecnológica Engenheiro Jaime Filipe".
+3 - A candidatura deve ser entregue, em mão, no INR, I. P., durante o horário de funcionamento ou enviada por correio registado, para o Instituto Nacional para a Reabilitação, I. P., Av. Conde de Valbom, 63, 1069-178 Lisboa, com a referência "Prémio de Inovação Tecnológica Engenheiro [nome]".
 
 4 - A candidatura pode ser enviada através do endereço de correio eletrónico indicado no formulário de abertura, sempre que esta não pressuponha o envio de objetos físicos.
 
@@ -338,7 +340,7 @@ d) Grau de qualidade do projeto, aferido pela estruturação do projeto e sua ma
 
 2 - Para além da divulgação efetuada nos termos do número anterior, os/as candidatos/as vencedores/as são ainda notificados/as via correio eletrónico.
 
-3 - A cerimónia pública de divulgação dos resultados, entrega do prémio e menções honrosas, decorre em cada biénio, no mês de maio, sempre que possível no dia 31, que corresponde ao nascimento do Engenheiro Jaime Filipe, personalidade homenageada neste prémio.
+3 - A cerimónia pública de divulgação dos resultados, entrega do prémio e menções honrosas, decorre em cada biénio, no mês de maio, sempre que possível no dia 31, que corresponde ao nascimento do Engenheiro [nome], personalidade homenageada neste prémio.
 
 ###### Artigo 15.º — Propriedade intelectual
 

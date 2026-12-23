@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ Na aldeia de Melides a produção oleira remonta, pelo menos, aos meados do séc
 
 No final do século xix e no início do século xx, o centro oleiro de Melides viveu um período de retrocesso, encontrando-se apenas a funcionar uma olaria. Na primeira metade do século xx vieram de São Teotónio alguns oleiros para esta aldeia, o que permitiu a recuperação da atividade, que se manteve até aos decénios de 1970/1980.
 
-Francisco de Matos Almeida, nascido em 1928, foi o último oleiro desta longa tradição, tendo encerrado a sua atividade em 2007.
+[nome], nascido em 1928, foi o último oleiro desta longa tradição, tendo encerrado a sua atividade em 2007.
 
-Em 15 de maio de 2009, o município de Grândola adquiriu a olaria do mestre Francisco pelo seu valor histórico, cultural e patrimonial e, em 2021, iniciou a recuperação do imóvel com vista à sua musealização. No âmbito deste projeto foram construídas duas novas oficinas de cerâmica, nas imediações da olaria, que têm génese nos seguintes princípios:
+Em 15 de maio de 2009, o município de Grândola adquiriu a olaria do mestre [nome] pelo seu valor histórico, cultural e patrimonial e, em 2021, iniciou a recuperação do imóvel com vista à sua musealização. No âmbito deste projeto foram construídas duas novas oficinas de cerâmica, nas imediações da olaria, que têm génese nos seguintes princípios:
 
 Permitir a continuação da tradição oleira que se desenvolveu em Melides, pelo menos desde o século xvii, mesmo que em moldes mais atuais e com técnicas e procedimentos inovadores, possibilitando a construção de um novo legado alicerçado nas memórias do passado;
 

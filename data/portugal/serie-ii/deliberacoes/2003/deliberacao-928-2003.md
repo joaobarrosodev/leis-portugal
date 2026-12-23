@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 928/2003. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 4 de Junho de 2003, no uso das competências delegadas:
 
-Eunice Carla Neves Rodrigues, Juliana Maria da Silva Santos, Célia Augusta Moura dos Santos, Armando Manuel Gonçalves Almeida, Andrea Cristina Ferreira de Sousa Ribeiro, Alexandra Maria Vieira Garcia, Paula Manuela Rodrigues Moreira, Ana Emília Teixeira da Costa e Elisabete Cardoso Soares - nomeados provisoriamente, prececendo concurso, no lugar de enfermeiro de nível I do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isentos de declaração de conformidade do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - nomeados provisoriamente, prececendo concurso, no lugar de enfermeiro de nível I do quadro de pessoal deste Centro, os quais deverão aceitar no prazo de 20 dias a contar da data da publicação do presente aviso no Diário da República. (Isentos de declaração de conformidade do Tribunal de Contas.)
 
 6 de Junho de 2003. - A Administradora, Marta Araújo.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,7 +200,7 @@ g) Existirem verbas disponíveis no orçamento da Freguesia.
 
 4 - O voucher destina-se exclusivamente à aquisição de produtos para o bebé e para a mãe, nos termos do artigo 15.º
 
-5 - O voucher apenas pode ser utilizado na Farmácia do Vale, sita na Estrada Cónego Camacho, n.º 15, 9030-319 Curral das Freiras, única farmácia existente na Freguesia do Curral das Freiras.
+5 - O voucher apenas pode ser utilizado na Farmácia do Vale, sita na Estrada [morada], [morada] Curral das Freiras, única farmácia existente na Freguesia do Curral das Freiras.
 
 6 - A utilização do voucher na Farmácia do Vale visa assegurar a proximidade do apoio às famílias e promover a economia local, contribuindo para a valorização e dinamização dos serviços existentes na freguesia.
 
@@ -370,11 +372,11 @@ l) Outros produtos de saúde, higiene e bem-estar destinados à mãe, previament
 
 a) Denominação: Farmácia do Vale;
 
-b) Morada: Estrada Cónego Camacho, n.º 15, 9030-319 Curral das Freiras;
+b) Morada: Estrada [morada], [morada] Curral das Freiras;
 
-c) Telefone: 291 712 500;
+c) Telefone: [número];
 
-d) Correio eletrónico: farmacia@farmaweb.pt.
+d) Correio eletrónico: [número].
 
 3 - A Farmácia do Vale é a única farmácia existente na Freguesia do Curral das Freiras.
 

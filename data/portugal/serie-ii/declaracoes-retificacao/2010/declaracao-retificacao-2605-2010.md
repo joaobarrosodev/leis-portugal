@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ No anexo ao despacho n.º 6132/2010, publicado no Diário da República, 2.ª s�
 
 «iii) Unidades de Longa Duração e Manutenção de:
 
-Associação Fernão Mendes Pinto;
+Associação [nome];
 
 Associação para o Desenvolvimento e Formação Profissional - Miranda do Corvo;
 
-Cáritas Diocesana de Coimbra;
+[nome];
 
-Cáritas Diocesana de Coimbra - Farol;
+[nome] - Farol;
 
 Centro de Desenvolvimento Educativo de Cantanhede;
 

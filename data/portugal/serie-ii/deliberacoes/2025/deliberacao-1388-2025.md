@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 O Conselho Regional de Faro da Ordem dos Advogados, reunido em sessão plenária de 26 de Maio de 2025, deliberou, ao abrigo das disposições conjugadas do n.º 1, do artigo 44.º, do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), publicado no Diário da República, 1.º Série, n.º 4 de 7 de janeiro e do n.º 2 do artigo 54.º, do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273), publicado no Diário da República, 1.ª série n.º 176 de 9 de setembro, com as alterações subsequentes constantes da [Lei n.º 6/2024](https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326), de 19 de janeiro, delegar, com efeitos imediatos:
 
-a) A competência prevista na línea k) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados - autorizar despesas, nos termos do orçamento e de créditos extraordinários, na Vogal Tesoureira, Sra. Dra. Mónica Neto;
+a) A competência prevista na línea k) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados - autorizar despesas, nos termos do orçamento e de créditos extraordinários, na Vogal Tesoureira, Sra. Dra. [nome];
 
-b) A competência prevista na alínea l) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados, receber e tramitar preparatoriamente as inscrições dos advogados e dos advogados estagiários, no Senhor Presidente Dr. Afonso Ribeiro Café e no Vogal Dr. Ivo Belchior Dias;
+b) A competência prevista na alínea l) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados, receber e tramitar preparatoriamente as inscrições dos advogados e dos advogados estagiários, no Senhor Presidente Dr. Afonso Ribeiro Café e no Vogal Dr. [nome];
 
-c) A competência prevista na alínea u) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados, exercer as competências que lhe são conferidas por lei relativas aos processos de procuradoria ilícita na área da sua região, na Vogal do Conselho Regional de Faro, Dra. Ana Paula Luís.
+c) A competência prevista na alínea u) do n.º 1 do artigo 54.º do Estatuto da Ordem dos Advogados, exercer as competências que lhe são conferidas por lei relativas aos processos de procuradoria ilícita na área da sua região, na Vogal do Conselho Regional de Faro, Dra. [nome].
 
 d) A competência prevista nos n.os1, 2 e 3 do artigo 6.º do Regulamento Nacional de Estágio ([Deliberação n.º 1096-A/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/1096-a-2017-114337028), de 11 de dezembro de 2017), no Senhor Presidente Dr. Afonso Ribeiro Café.
 

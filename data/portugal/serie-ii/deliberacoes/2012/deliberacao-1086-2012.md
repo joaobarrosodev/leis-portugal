@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,39 +88,39 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Nomeados em Comissão de Serviço como Diretores de Serviço nas áreas abaixo indicadas, a partir de 1 de abril de 2012, os seguintes médicos:
 
-Manuel Filipe Dias Cunha Matias da Silva, Chefe de Serviço de Radiologia - serviço de Imagiologia;
+[nome], Chefe de Serviço de Radiologia - serviço de Imagiologia;
 
-Rosa Maria Pimentel Fula Marques Bento, Assistente Graduada de Patologia Clínica - serviço de Patologia Clínica;
+[nome], Assistente Graduada de Patologia Clínica - serviço de Patologia Clínica;
 
-Maria Conceição Martins Vilão, Chefe de Serviço de Cirurgia Geral - serviço de Cirurgia;
+[nome], Chefe de Serviço de Cirurgia Geral - serviço de Cirurgia;
 
-Luís Gabriel Sequeira Pereira, Chefe de Serviço de Cirurgia - Unidade de Cirurgia do Ambulatório;
+[nome], Chefe de Serviço de Cirurgia - Unidade de Cirurgia do Ambulatório;
 
-Maria José Coelho Barroso Alves Janeiro, Chefe de Ginecologia/Obstetrícia - Serviço de Ginecologia/Obstetrícia;
+[nome], Chefe de Ginecologia/Obstetrícia - Serviço de Ginecologia/Obstetrícia;
 
-Luís Manuel Palma, Chefe de Serviço de Ortopedia - Serviço de Ortopedia;
+[nome], Chefe de Serviço de Ortopedia - Serviço de Ortopedia;
 
-João Olajos Hrotkó, Chefe de Serviço de Oftalmologia - serviço de Oftalmologia;
+[nome], Chefe de Serviço de Oftalmologia - serviço de Oftalmologia;
 
-José Sérgio Dores Neves Galhóz, Assistente Graduado de Otorrinolaringologia - serviço de Otorrinolaringologia;
+[nome], Assistente Graduado de Otorrinolaringologia - serviço de Otorrinolaringologia;
 
-Francisco José Holbeche Fino Correia, Chefe de Serviço de Urologia - Unidade de Urologia;
+[nome], Chefe de Serviço de Urologia - Unidade de Urologia;
 
-Aurélio José Lourenço Oliveira Silva, Assistente Graduado de Urologia - Unidade de Técnicas Minimamente Invasivas;
+[nome], Assistente Graduado de Urologia - Unidade de Técnicas Minimamente Invasivas;
 
-Aniceta Nascimento Martins Cavaco, Chefe de Serviço de Pediatria - serviço de Pediatria;
+[nome], Chefe de Serviço de Pediatria - serviço de Pediatria;
 
-Cláudia Maria Santos Norte, Assistente Graduada de Imunohemoterapia - serviço de Imunohemoterapia;
+[nome], Assistente Graduada de Imunohemoterapia - serviço de Imunohemoterapia;
 
-Emanuel Filipe Pires Cavaleiro Ribeiro de Almeida, Chefe de Serviço de Anestesiologia - Serviço de Anestesiologia;
+[nome], Chefe de Serviço de Anestesiologia - Serviço de Anestesiologia;
 
-Sérgio Adriano Vilelas Barroso, Assistente de Oncologia - Unidade de Oncologia Médica;
+[nome], Assistente de Oncologia - Unidade de Oncologia Médica;
 
-Maria José Carolino Bento Sousa Moura Duarte, Chefe de Serviço de Cardiologia - serviço de Cardiologia;
+[nome], Chefe de Serviço de Cardiologia - serviço de Cardiologia;
 
-Anabela Marinho Graça, Assistente Graduada de Medicina Interna - Unidades de Convalescença e Paliativos;
+[nome], Assistente Graduada de Medicina Interna - Unidades de Convalescença e Paliativos;
 
-José Bernardino Martins Cordeiro Vaz, Chefe de Serviço de Medicina Interna - Unidade de Cuidados Intensivos Polivalente.
+[nome], Chefe de Serviço de Medicina Interna - Unidade de Cuidados Intensivos Polivalente.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

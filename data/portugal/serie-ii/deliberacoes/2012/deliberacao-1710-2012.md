@@ -4,7 +4,7 @@ id: pt:dre:1510232:por
 title: Deliberação n.º 1710/2012
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto da Segurança Social, I. P., na diretora de segurança
-  social do Centro Nacional de Pensões, Maria Amélia de Jesus Santos
+  social do Centro Nacional de Pensões, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Deliberação n.º 1710/2012
 
-1 - Nos termos do disposto nos artigos 35.º n.º 1 do Código do Procedimento Administrativo (CPA), o Conselho Diretivo delibera delegar na diretora de segurança social do Centro Nacional de Pensões (CNP), licenciada Maria Amélia de Jesus Santos, com a faculdade de subdelegação, os poderes necessários para, no âmbito da sua intervenção, praticar os seguintes atos:
+1 - Nos termos do disposto nos artigos 35.º n.º 1 do Código do Procedimento Administrativo (CPA), o Conselho Diretivo delibera delegar na diretora de segurança social do Centro Nacional de Pensões (CNP), licenciada [nome], com a faculdade de subdelegação, os poderes necessários para, no âmbito da sua intervenção, praticar os seguintes atos:
 
 1.1 - Em matéria de gestão em geral, de gestão financeira e contabilidade e de administração e património e desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas emitidas sobre a matéria:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,41 +90,41 @@ Assim, onde se lê:
 
 «Presidente:
 
-Doutor João Paulo Serejo Goulão Crespo, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
 Vogais Efetivos:
 
-Doutora Cláudia Filipa Reis Galinha Loureiro, Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutora [nome], Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
-Doutor Sylwin Pawlowski, Investigador Auxiliar da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutor [nome], Investigador Auxiliar da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
 Vogais Suplentes:
 
-Doutora Carla Maria Carvalho Gil Brazinha de Barros Ferreira, Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutora [nome], Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
-Doutora Isabel Maria Rola Coelhoso, Professora Associada com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
+Doutora [nome], Professora Associada com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
 
 deve ler-se:
 
 «Presidente:
 
-Doutor João Paulo Serejo Goulão Crespo, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
 Vogais Efetivos:
 
-Prof. Karel Bouzek, University of Chemistry and Technology Prague (UCT Prague), Czech Republic;
+Prof. [nome], University of Chemistry and Technology Prague (UCT Prague), Czech Republic;
 
-Prof. Efrem Curcio, Universitá della Calabria (UniCal), Italy;
+Prof. [nome], Universitá della Calabria (UniCal), Italy;
 
-Doutora Cláudia Filipa Reis Galinha Loureiro, Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutora [nome], Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
-Doutor Sylwin Pawlowski, Investigador Auxiliar da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutor [nome], Investigador Auxiliar da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
 Vogais Suplentes:
 
-Doutora Carla Maria Carvalho Gil Brazinha de Barros Ferreira, Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
+Doutora [nome], Investigadora da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa;
 
-Doutora Isabel Maria Rola Coelhoso, Professora Associada com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
+Doutora [nome], Professora Associada com Agregação da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa.»
 
 (Isento de fiscalização prévia do TC.)
 

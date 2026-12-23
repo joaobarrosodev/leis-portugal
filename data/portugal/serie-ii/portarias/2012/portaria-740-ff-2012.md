@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,9 +104,9 @@ validation:
 
 # Portaria n.º 740-FF/2012
 
-A Igreja da Misericórdia de Arraiolos foi fundada em 1585, com o patrocínio de D. Teodósio II, duque de Bragança. As obras foram dirigidas pelo mestre pedreiro Manuel Rodrigues, estando concluídas no início do século XVII.
+A Igreja da Misericórdia de Arraiolos foi fundada em 1585, com o patrocínio de [nome], duque de Bragança. As obras foram dirigidas pelo mestre pedreiro [nome], estando concluídas no início do século XVII.
 
-De nave única e exterior austero, a sua tipologia é muito comum nos templos alentejanos. Na fachada sobressai a estrutura do portal, com frontão triangular. No interior destacam-se as campanhas artísticas que decoram o espaço. A nave é revestida por azulejos executados no século XVIII, silhares de albarradas com anjos açafates, datados de 1720, e painéis narrativos com as Obras de Misericórdia, de 1753, atribuídos à oficina de Oliveira Bernardes. A capela-mor alberga retábulo rococó de talha dourada e policromada, da autoria de Sebastião Abreu do Ó.
+De nave única e exterior austero, a sua tipologia é muito comum nos templos alentejanos. Na fachada sobressai a estrutura do portal, com frontão triangular. No interior destacam-se as campanhas artísticas que decoram o espaço. A nave é revestida por azulejos executados no século XVIII, silhares de albarradas com anjos açafates, datados de 1720, e painéis narrativos com as Obras de Misericórdia, de 1753, atribuídos à oficina de [nome]. A capela-mor alberga retábulo rococó de talha dourada e policromada, da autoria de [nome]
 
 A classificação da Igreja da Misericórdia de Arraiolos reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: interesse do bem como testemunho simbólico e religioso; valor estético e técnico do bem.
 

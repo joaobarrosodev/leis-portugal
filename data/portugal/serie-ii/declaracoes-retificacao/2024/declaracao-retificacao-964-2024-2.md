@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Edital n.º 1375/2024](https://diariodarepublica.pt/dr/detalhe/edital/1375-2024-887448593), no Diário da República, 2.ª série, n.º 176, de 11 de setembro de 2024, retifica-se que onde se lê:
 
-«Doutor Luís Manuel Mendonça de Carvalho, Professor Coordenador com Agregação da Escola Superior de Saúde do Instituto Politécnico de Beja.»
+«Doutor [nome], Professor Coordenador com Agregação da Escola Superior de Saúde do Instituto Politécnico de Beja.»
 
 deve ler-se:
 
-«Doutor Luís Manuel Mendonça de Carvalho, Professor Coordenador com Agregação da Escola Superior Agrária do Instituto Politécnico de Beja.»
+«Doutor [nome], Professor Coordenador com Agregação da Escola Superior Agrária do Instituto Politécnico de Beja.»
 
 7 de novembro de 2024. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

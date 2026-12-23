@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Ao abrigo do disposto no artigo 69.º da [Lei n.º 62/2007](https://diariodarepu
 
 O presente despacho entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-21 de Novembro de 2011. - O Secretário de Estado do Ensino Superior, ao abrigo de competência delegada pelo despacho n.º 10043/2011, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, João Filipe Cortez Rodrigues Queiró.
+21 de Novembro de 2011. - O Secretário de Estado do Ensino Superior, ao abrigo de competência delegada pelo despacho n.º 10043/2011, de 28 de Julho, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2011, [nome].
 
 Proposta de alteração dos Estatutos da Universidade de Lisboa aprovada pelo conselho geral em reunião de 26 de Outubro de 2011
 

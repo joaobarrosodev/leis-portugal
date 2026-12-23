@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 1279/2003 (2.ª série)
 
-Portaria n.º 1279/2003 (2.ª série). - Considerando que a Marinha tem necessidade de promover a aquisição de serviços de engenharia de sistemas e engenharia informática para o sistema de combate SEWACO das fragatas da classe Vasco da Gama, bem como para o sistema stand-alone LINK 11 das fragatas da classe João Belo e simulador FERRANTI do Centro de Instrução de Táctica Naval (CITAN);
+Portaria n.º 1279/2003 (2.ª série). - Considerando que a Marinha tem necessidade de promover a aquisição de serviços de engenharia de sistemas e engenharia informática para o sistema de combate SEWACO das fragatas da classe Vasco da Gama, bem como para o sistema stand-alone LINK 11 das fragatas da classe [nome] e simulador FERRANTI do Centro de Instrução de Táctica Naval (CITAN);
 
 Considerando que para satisfazer tal desiderato a Marinha tem necessidade de proceder à abertura de um procedimento por ajuste directo à firma EDISOFT - Empresa de Serviços e Desenvolvimento de Software, S. A., dele decorrendo a celebração de um contrato que dará origem a encargos orçamentais em mais de um ano económico;
 
@@ -100,7 +102,7 @@ Nestes termos e tendo em vista as disposições do artigo 22.º do [Decreto-Lei 
 
 Manda o Governo, pela Ministra de Estado e das Finanças e pelo Ministro de Estado e da Defesa Nacional, o seguinte:
 
-1.º É autorizado o conselho administrativo da Direcção de Navios a abrir um procedimento para celebrar um contrato de aquisição de serviços de engenharia de sistemas e engenharia informática para o sistema de combate SEWACO das fragatas da classe Vasco da Gama, bem como para o sistema stand-alone LINK 11 das fragatas da classe João Belo e simulador FERRANTI do Centro de Instrução de Táctica Naval (CITAN), até ao montante global de Euro 915 000, acrescido de IVA à taxa legal em vigor.
+1.º É autorizado o conselho administrativo da Direcção de Navios a abrir um procedimento para celebrar um contrato de aquisição de serviços de engenharia de sistemas e engenharia informática para o sistema de combate SEWACO das fragatas da classe Vasco da Gama, bem como para o sistema stand-alone LINK 11 das fragatas da classe [nome] e simulador FERRANTI do Centro de Instrução de Táctica Naval (CITAN), até ao montante global de Euro 915 000, acrescido de IVA à taxa legal em vigor.
 
 2.º Os encargos orçamentais decorrentes da assinatura dos contratos e adjudicações a que se refere o número anterior não poderão exceder, em cada ano, as seguintes importâncias, acrescidas de IVA:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1198/2005. - Por deliberação de 6 de Julho de 2005 do conselho de administração:
 
-Alda Rosa Alves Rodrigues Santos, Ana Paula Marques, Lúcia Marques Afonso Monteiro, Maria Margarida Neves Torres e Rosa Maria Pereira Vilarinho Assunção Reis, enfermeiras especialistas da Unidade Local de Saúde de Matosinhos, S. A. - autorizadas a acumular funções a partir de 20 de Agosto de 2005.
+[nome], [nome], [nome], [nome], enfermeiras especialistas da Unidade Local de Saúde de Matosinhos, S. A. - autorizadas a acumular funções a partir de 20 de Agosto de 2005.
 
-Maria Glória Moreira Andrade Pinto Silva, enfermeira graduada da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 20 de Agosto de 2005.
+[nome], enfermeira graduada da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções a partir de 20 de Agosto de 2005.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

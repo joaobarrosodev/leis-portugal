@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1289-A/2009
 
-Por ter saído com inexactidão o anúncio n.º 3576-A/2009, publicado no DR n.º 86 de 5 de Maio, onde se lê no n.º 5 e 6 alínea b"Agrupamento" deve ler-se "Escola Secundária c/ 3.º Ciclo D. Manuel I, Beja", e na parte final das assinaturas onde se lê "Presidente do Conselho Executivo Maria Teresa Rebelo da Penha Gonçalves Burnay" deve ser retirado e onde se lê "A Presidente do Geral Transitório" deve ler-se "Presidente do Conselho Geral Transitório".
+Por ter saído com inexactidão o anúncio n.º 3576-A/2009, publicado no DR n.º 86 de 5 de Maio, onde se lê no n.º 5 e 6 alínea b"Agrupamento" deve ler-se "Escola Secundária c/ 3.º Ciclo [nome] I, Beja", e na parte final das assinaturas onde se lê "Presidente do Conselho Executivo [nome]" deve ser retirado e onde se lê "A Presidente do Geral Transitório" deve ler-se "Presidente do Conselho Geral Transitório".
 
 8 de Maio de 2009. - A Presidente do Conselho Geral Transitório, Maria Angélica Figueira Serra Azedo.
 

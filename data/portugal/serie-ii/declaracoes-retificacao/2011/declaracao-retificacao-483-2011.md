@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 483/2011
 
-Para os devidos efeitos se declara que o despacho n.º 3097/2011, de 15 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, saiu com a seguinte incorrecção, que assim se rectifica: no primeiro parágrafo, onde se lê «Maria João Serrano Capucho» deve ler-se «Maria João Serrano Cachucho».
+Para os devidos efeitos se declara que o despacho n.º 3097/2011, de 15 de Fevereiro, publicado no Diário da República, 2.ª série, n.º 32, de 15 de Fevereiro de 2011, saiu com a seguinte incorrecção, que assim se rectifica: no primeiro parágrafo, onde se lê «[nome]» deve ler-se «[nome]».
 
 22 de Fevereiro de 2011. - Pela Directora da Unidade, o Chefe de Área, António Barbosa.
 

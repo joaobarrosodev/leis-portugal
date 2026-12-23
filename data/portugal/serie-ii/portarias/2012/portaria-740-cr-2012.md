@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ A classificação da Villa Romana de Nossa Senhora da Tourega reflete os critér
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, e nos termos das alíneas b) e c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, toda a área agora classificada é considerada zona non aedificandi, apenas podendo ser aprovadas intervenções de estudo, conservação ou valorização do sítio.
 
-A zona especial de proteção (ZEP) visa garantir a preservação das ruínas arqueológicas da villa romana, a salvaguarda de áreas de elevado potencial arqueológico localizadas na envolvente e, ainda, a proteção de um importante conjunto de elementos patrimoniais associados ao sítio, tanto pela sua relação em termos históricos, como pela unidade paisagística e estética. Esses elementos incluem parte de uma antiga via romana que ligava Ebora Uberalitas lulia (Évora) a Salacia (Alcácer do Sal), a Igreja Paroquial de Nossa Senhora da Tourega e respetivo cemitério, cujas origens remontam pelo menos ao século XV, as ruínas do Palácio do Cardeal classificadas como sendo do século XVI e, ainda, a ermida e fonte de Santa Comba que, para além do seu interesse como estruturas arquitetônicas igualmente datáveis do século XVI, possuem um valor imaterial do domínio das tradições e expressões orais, tendo em conta a lenda dos Santos Mártires, onde se inclui Santa Comba, presente na imaginária do templo, bem como, os efeitos miraculosos da água da sua fonte.
+A zona especial de proteção (ZEP) visa garantir a preservação das ruínas arqueológicas da villa romana, a salvaguarda de áreas de elevado potencial arqueológico localizadas na envolvente e, ainda, a proteção de um importante conjunto de elementos patrimoniais associados ao sítio, tanto pela sua relação em termos históricos, como pela unidade paisagística e estética. Esses elementos incluem parte de uma antiga via romana que ligava [nome] lulia (Évora) a Salacia (Alcácer do Sal), a Igreja Paroquial de Nossa Senhora da Tourega e respetivo cemitério, cujas origens remontam pelo menos ao século XV, as ruínas do Palácio do Cardeal classificadas como sendo do século XVI e, ainda, a ermida e fonte de Santa Comba que, para além do seu interesse como estruturas arquitetônicas igualmente datáveis do século XVI, possuem um valor imaterial do domínio das tradições e expressões orais, tendo em conta a lenda dos [nome], onde se inclui Santa Comba, presente na imaginária do templo, bem como, os efeitos miraculosos da água da sua fonte.
 
 Assim, nos termos da alínea b) do n.º 1 do artigo 43.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, dentro dos limites da ZEP, quaisquer intervenções que impliquem alterações no subsolo, incluindo modificações ao uso agrícola, ao coberto vegetal ou às cotas do terreno, deverão ser objeto de parecer prévio das entidades competentes que determinarão as condicionantes a que tais intervenções ficarão sujeitas.
 

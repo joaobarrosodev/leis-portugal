@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2296789:por
 title: Deliberação n.º 718/2007
 short_title: null
-summary: Transferência da enfermeira graduada Cláudia Cristina Correia Gomes
+summary: Transferência da enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 718/2007
 
-Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Janeiro de 2007 e por despacho da vogal do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Fevereiro de 2007, foi a Cláudia Cristina Correia Gomes, enfermeira graduada, autorizada a transferência do quadro de pessoal do Hospital de Santa Maria, E. P. E., para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Alijó.
+Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 17 de Janeiro de 2007 e por despacho da vogal do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 13 de Fevereiro de 2007, foi a [nome], enfermeira graduada, autorizada a transferência do quadro de pessoal do Hospital de Santa Maria, E. P. E., para o quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde de Vila Real, Centro de Saúde de Alijó.
 
 2 de Abril de 2007. - O Coordenador, José Maria Paixão Afonso Andrade.

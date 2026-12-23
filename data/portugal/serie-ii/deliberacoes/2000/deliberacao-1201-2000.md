@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1201/2000. - Por deliberação do Conselho Superior do Ministério Público de 15 de Junho de 2000:
 
-Vasco António Pereira Albino da Silva, procurador-adjunto na comarca de Lisboa - desligado do serviço, para efeitos de aposentação, com efeitos a partir de 15 de Junho de 2000.
+[nome], procurador-adjunto na comarca de Lisboa - desligado do serviço, para efeitos de aposentação, com efeitos a partir de 15 de Junho de 2000.
 
 25 de Setembro de 2000. - O Secretário, José Luís Lopes da Mota.

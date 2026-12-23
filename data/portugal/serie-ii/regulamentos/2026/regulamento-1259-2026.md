@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1362,7 +1364,7 @@ O presente Regulamento e Tabelas de Taxas entram em vigor 15 dias após a sua pu
 | 450 |  |  | 2.2 - 2.ª Via | 1,85 € |
 | 451 |  |  | 2.3 - 3.ª Via e seguintes | 3,65 € |
 | 452 |  | SECÇÃO IV |  |  |
-| 453 |  | AUDITÓRIO DO CENTRO CULTURAL ALFREDO KEIL |  |  |
+| 453 |  | AUDITÓRIO DO CENTRO CULTURAL [nome] |  |  |
 | 454 |  | Artigo 42.º |  |  |
 | 455 |  | 1 - | Utilização do Auditório do Centro de Coletividades: |  |
 | 456 |  |  | 1.1 - Até às 20 horas: por hora ou fração | Grátis |

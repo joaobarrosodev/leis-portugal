@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1462/2009
 
 Para os devidos efeitos se rectifica o despacho n.º 9741/2009, inserido no Diário da República, 2.ª Série n.º 69, de 8 de Abril de 2009, onde se lê:
 
-«Maria Paula Bento dos Santos André»
+«[nome]»
 
 deve ler-se:
 
-«Maria Paula Bento Santos André».
+«[nome]».
 
 2 de Junho de 2009. - O Inspector-Geral, Fernando César Augusto.
 

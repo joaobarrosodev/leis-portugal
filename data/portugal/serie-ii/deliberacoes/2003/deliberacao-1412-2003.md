@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1412/2003
 
-Deliberação n.º 1412/2003. - Aditamento às deliberações n.os 418/2003, 235/2003, 416/2003, 417/2003, 419/2003 e 420/2003, todas do conselho directivo. - Por deliberações proferidas na sua sessão ordinária de 27 do Dezembro do ano transacto, o conselho directivo, ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, delegou, com poderes de subdelegação, no respectivo vice-presidente, licenciado José Nuno Rangel Cid Proença, e nos seus vogais, licenciados Maria Madalena de Sousa Monteiro Oliveira e Silva, Carlos Fernando Escaleira dos Anjos, Maria Isabel de Manique Ferreira Braga Tavares Branco, José Eduardo Amorim Guia Perdigão e Maria Joaquina Ruas Madeira, a competência para, nas áreas de actuação que lhes foi distribuída pelo despacho do respectivo presidente de 2 de Agosto de 2001, cujo texto ficou anexado à acta n.º 27/2002, de 7 de Agosto, proceder à coordenação da actividade e do funcionamento dos departamentos e gabinetes sob sua dependência, emitir instruções relacionadas com as correspondentes matérias e superintender, despachar e decidir todos os processos e assuntos que integram as competências legalmente cometidas aos mesmos departamentos e gabinetes.
+Deliberação n.º 1412/2003. - Aditamento às deliberações n.os 418/2003, 235/2003, 416/2003, 417/2003, 419/2003 e 420/2003, todas do conselho directivo. - Por deliberações proferidas na sua sessão ordinária de 27 do Dezembro do ano transacto, o conselho directivo, ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, delegou, com poderes de subdelegação, no respectivo vice-presidente, licenciado [nome], e nos seus vogais, licenciados [nome], [nome], [nome], [nome], a competência para, nas áreas de actuação que lhes foi distribuída pelo despacho do respectivo presidente de 2 de Agosto de 2001, cujo texto ficou anexado à acta n.º 27/2002, de 7 de Agosto, proceder à coordenação da actividade e do funcionamento dos departamentos e gabinetes sob sua dependência, emitir instruções relacionadas com as correspondentes matérias e superintender, despachar e decidir todos os processos e assuntos que integram as competências legalmente cometidas aos mesmos departamentos e gabinetes.
 
 Precedidas da necessária renumeração, essas deliberações vieram depois a ser publicadas no jornal oficial: a segunda sob o n.º 235/2003, no Diário da República, 2.ª série, n.º 41, de 18 de Fevereiro de 2003, e as restantes sob os n.os 418/2003, 416/2003, 417/2003, 419/2003 e 420/2003, no Diário da República, 2.ª série, n.º 60, de 12 de Março de 2003.
 

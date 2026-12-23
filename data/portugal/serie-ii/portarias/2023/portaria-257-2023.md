@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214065255:por
 title: Portaria n.º 257/2023
 short_title: null
-summary: Autoriza a reprogramação dos encargos plurianuais do projeto «Restore Storm Damage on NATO Pier» (7NB08999)
+summary: Autoriza a reprogramação dos encargos plurianuais do projeto «[nome] on NATO Pier» (7NB08999)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Portaria n.º 257/2023
 
-Considerando que o Cais do Depósito POL NATO de Ponta Delgada (DPNPD) faz parte do inventário das Infraestruturas NATO e que é a única instalação militar dotada de condições para o reabastecimento de navios/submarinos militares entre o Oeste e Este do Oceano Atlântico;
+Considerando que o Cais do Depósito [nome] (DPNPD) faz parte do inventário das Infraestruturas NATO e que é a única instalação militar dotada de condições para o reabastecimento de navios/submarinos militares entre o Oeste e Este do Oceano Atlântico;
 
 Considerando que esta infraestrutura foi sujeita a uma intervenção faseada, onde a primeira fase teve por objetivo recuperar o muro-cortina, a proteção do intradorso e do extradorso do molhe, concluída em abril de 2019, cuja destruição ocorreu na sequência da tempestade que assolou a ilha de S. Miguel no inverno de 2015, ficando para uma segunda fase a recuperação do terrapleno do cais e infraestruturas conexas;
 
-Considerando que a Direção-Geral de Recursos da Defesa Nacional (DGRDN) é a entidade responsável pela promoção em território nacional dos projetos aprovados pela Aliança e nessa qualidade desenvolveu o projeto de engenharia que dará corpo à empreitada de «Restabelecimento das condições de segurança e operacionalidade do Cais do Depósito POL NATO de Ponta Delgada-Fase 2», com execução de contrato plurianual;
+Considerando que a Direção-Geral de Recursos da Defesa Nacional (DGRDN) é a entidade responsável pela promoção em território nacional dos projetos aprovados pela Aliança e nessa qualidade desenvolveu o projeto de engenharia que dará corpo à empreitada de «Restabelecimento das condições de segurança e operacionalidade do Cais do Depósito [nome] 2», com execução de contrato plurianual;
 
-Considerando que a [Resolução do Conselho de Ministros (RCM) n.º 125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), publicada no Diário da República, 1.ª série, n.º 173, de 6 de setembro de 2021, autorizou a realização da despesa para a execução do projeto «Restore Storm Damage on NATO Pier» (7NB08999), até ao máximo de 3 975 733,00 (euro), e a repartição dos respetivos encargos plurianuais com os valores de 250 000,00 (euro), 2 400 000 (euro) e 1 325 733 (euro), para 2021, 2022 e 2023 respetivamente;
+Considerando que a [Resolução do Conselho de Ministros (RCM) n.º 125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), publicada no Diário da República, 1.ª série, n.º 173, de 6 de setembro de 2021, autorizou a realização da despesa para a execução do projeto «[nome] on NATO Pier» (7NB08999), até ao máximo de 3 975 733,00 (euro), e a repartição dos respetivos encargos plurianuais com os valores de 250 000,00 (euro), 2 400 000 (euro) e 1 325 733 (euro), para 2021, 2022 e 2023 respetivamente;
 
 Considerando que não foi possível executar o referido projeto de acordo com a programação financeira preconizado na RCM suprarreferida;
 
@@ -120,7 +122,7 @@ Considerando que, nos termos do n.º 10 do referido artigo 45.º, a referida aut
 
 Assim, nos termos e ao abrigo dos n.os 9 e 10 do artigo 45.º do [Decreto-Lei n.º 10/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2023-207177836), de 8 de fevereiro, e dos artigos 36.º, 38.º e 109.º, n.º 1, todos do Código dos Contratos Públicos (CCP), manda o Governo, pela Ministra da Defesa Nacional, o seguinte:
 
-1 - Autorizar a reprogramação dos encargos plurianuais previamente autorizados pela RCM n.º [125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), de 6 de setembro, para a execução do projeto da NATO aí identificado como «Restore Storm Damage on NATO Pier» (7NB08999), até ao montante máximo de 3 975 733,00 (euro), que inclui o valor de 3 595 588,00 (euro) previsto para a execução da empreitada e o valor de 380 145,00 (euro) para despesas de engenharia e arquitetura inerentes à condução da mesma, com a seguinte repartição anual:
+1 - Autorizar a reprogramação dos encargos plurianuais previamente autorizados pela RCM n.º [125/2021](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/125-2021-170794625), de 6 de setembro, para a execução do projeto da NATO aí identificado como «[nome] on NATO Pier» (7NB08999), até ao montante máximo de 3 975 733,00 (euro), que inclui o valor de 3 595 588,00 (euro) previsto para a execução da empreitada e o valor de 380 145,00 (euro) para despesas de engenharia e arquitetura inerentes à condução da mesma, com a seguinte repartição anual:
 
 a) Em 2023, 2 400 000,00 (euro);
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 77, de 21 de abril de 2026, o [Despacho (extrato) n.º 5210/2026](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/5210-2026-1087366175), retifica-se que onde se lê:
 
-«Jorge Domingos Carapinha Veríssimo, Professor Coordenador da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
+«[nome], Professor Coordenador da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
 
 deve ler-se:
 
-«Jorge Domingos Carapinha Veríssimo, Professor Coordenador Principal da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
+«[nome], Professor Coordenador Principal da Escola Superior de Comunicação Social, do Instituto Politécnico de Lisboa, por delegação de competências do Presidente do Instituto Politécnico de Lisboa.»
 
 21 de abril de 2026. - O Presidente do IPL, Prof. Doutor António José da Cruz Belo.
 

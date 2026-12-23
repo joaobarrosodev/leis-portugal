@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear no cargo de encarregado da missão criada pelo [Resolução do Conselho de Ministros n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2001-238800) o licenciado José Ricardo Marques da Silva Nunes, sendo equiparado a director de serviços para efeitos remuneratórios e de representação.
+1 - Nomear no cargo de encarregado da missão criada pelo [Resolução do Conselho de Ministros n.º 1/2001](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-2001-238800) o licenciado [nome], sendo equiparado a director de serviços para efeitos remuneratórios e de representação.
 
 2 - O exercício de funções a que se refere o número anterior considera-se, para efeitos do disposto na alínea c) do n.º 1 do artigo 19.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, de reconhecido interesse público.
 

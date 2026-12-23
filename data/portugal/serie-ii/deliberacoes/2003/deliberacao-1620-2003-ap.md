@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1620/2003 - AP. - Por deliberação de 23 de Outubro de 2003 do conselho de administração do Hospital do Conde do Bracial:
 
-João Fernando de Castro Costa, técnico de 2.ª classe de radiologia - autorizada a equiparação a bolseiro a tempo parcial (50%) para frequentar o mestrado de Imagiologia Médica, na Faculdade de Ciências e Tecnologia da Universidade do Algarve, excepto no período das pausas lectivas, a partir de 1 de Outubro de 2003, pelo período de um ano. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico de 2.ª classe de radiologia - autorizada a equiparação a bolseiro a tempo parcial (50%) para frequentar o mestrado de Imagiologia Médica, na Faculdade de Ciências e Tecnologia da Universidade do Algarve, excepto no período das pausas lectivas, a partir de 1 de Outubro de 2003, pelo período de um ano. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 28 de Outubro de 2003. - O Vogal do Conselho de Administração, Varandas de Sousa.

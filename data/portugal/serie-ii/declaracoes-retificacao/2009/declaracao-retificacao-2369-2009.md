@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2672935:por
 title: Declaração de Rectificação n.º 2369/2009
 short_title: null
-summary: Reinício de funções a título transitório de Isabel Maria da Silva Mendes
+summary: Reinício de funções a título transitório de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2369/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 149, de 4 de Agosto de 2009, a p. 31 054, o despacho (extracto) n.º 17 934/2009, rectifica-se que onde se lê «Cristina Maria Costa Garrido de Matos Santa e Maria Isabel Silva Mendes, [...]» deve ler-se «Cristina Maria Costa Garrido de Matos Santa e Isabel Maria Silva Mendes, [...]».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 149, de 4 de Agosto de 2009, a p. 31 054, o despacho (extracto) n.º 17 934/2009, rectifica-se que onde se lê «[nome], [...]» deve ler-se «[nome], [...]».
 
 17 de Setembro de 2009. - O Vogal do Conselho Directivo, José Mendes Ribeiro.
 

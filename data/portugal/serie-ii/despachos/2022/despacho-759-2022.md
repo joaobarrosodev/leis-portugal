@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:177796643:por
 title: Despacho n.º 759/2022
 short_title: null
-summary: Delegação de competências no Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, Almirante Henrique Eduardo
-  Passaláqua de Gouveia e Melo
+summary: Delegação de competências no Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, Almirante [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,13 +225,13 @@ validation:
 
 # Despacho n.º 759/2022
 
-1 - Nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, delego no Chefe do Estado-Maior da Armada e, por inerência, Autoridade Marítima Nacional (AMN), Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, a competência para, no âmbito do respetivo ramo e dos órgãos da AMN:
+1 - Nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, delego no Chefe do Estado-Maior da Armada e, por inerência, Autoridade Marítima Nacional (AMN), Almirante [nome], a competência para, no âmbito do respetivo ramo e dos órgãos da AMN:
 
 a) Autorizar os processamentos relativos a deslocações em missão oficial ao estrangeiro, após prévia concordância do Ministro da Defesa Nacional;
 
 b) Licenciar obras em áreas na sua direta dependência, sujeitas a servidão militar, nos termos do disposto na alínea t) do n.º 3 do artigo 14.º da Lei de Defesa Nacional, aprovada pela Lei Orgânica n.º 1-B/2009, de 7 de julho, na sua redação atual.
 
-2 - Delego ainda no Chefe do Estado-Maior da Armada, Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, e, por inerência, Autoridade Marítima Nacional, a competência para autorizar despesas:
+2 - Delego ainda no Chefe do Estado-Maior da Armada, Almirante [nome], e, por inerência, Autoridade Marítima Nacional, a competência para autorizar despesas:
 
 a) Com locação e aquisição de bens e serviços, até (euro) 1 250 000,00, de acordo com o previsto na alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual;
 
@@ -240,7 +241,7 @@ c) Relativas à execução de planos ou programas plurianuais legalmente aprovad
 
 d) Com indemnizações a terceiros, resultantes de decisão judicial ou de acordo com o indemnizado, decorrentes de acidentes em serviço ocorridos no âmbito da Marinha.
 
-3 - Delego ainda no Chefe do Estado-Maior da Armada, Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, a competência para:
+3 - Delego ainda no Chefe do Estado-Maior da Armada, Almirante [nome], a competência para:
 
 a) Autorizar as visitas ou arribadas, a portos nacionais, de navios de propulsão nuclear, nos termos do disposto no n.º 1 do artigo 16.º do [Decreto-Lei n.º 2/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2017-105711787), de 6 de janeiro;
 
@@ -252,9 +253,9 @@ d) Decidir, no âmbito do respetivo ramo, da tramitação subsequente ou arquiva
 
 e) Autorizar o uso de condecorações estrangeiras a militares da Marinha, nos termos do artigo 64.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro.
 
-4 - Delego, com a faculdade de subdelegação, no Chefe do Estado-Maior da Armada, Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, a competência para a prática:
+4 - Delego, com a faculdade de subdelegação, no Chefe do Estado-Maior da Armada, Almirante [nome], a competência para a prática:
 
-a) Dos atos previstos no n.º 3 do [Despacho n.º 2665/2016](https://diariodarepublica.pt/dr/detalhe/despacho/2665-2016-73658964), de 3 de fevereiro de 2016, publicado no Diário da República, 2.ª série, n.º 36, de 22 de fevereiro de 2016 (edificação das capacidades na área das comunicações das fragatas da classe Bartolomeu Dias);
+a) Dos atos previstos no n.º 3 do [Despacho n.º 2665/2016](https://diariodarepublica.pt/dr/detalhe/despacho/2665-2016-73658964), de 3 de fevereiro de 2016, publicado no Diário da República, 2.ª série, n.º 36, de 22 de fevereiro de 2016 (edificação das capacidades na área das comunicações das fragatas da classe [nome]);
 
 b) Dos atos previstos na alínea b) do n.º 3 do [Despacho n.º 2666/2016](https://diariodarepublica.pt/dr/detalhe/despacho/2666-2016-73658965), de 3 de fevereiro de 2016, publicado no Diário da República, 2.ª série, n.º 36, de 22 de fevereiro de 2016 (Evolved SeaSparrow Missile Block 2);
 
@@ -268,7 +269,7 @@ f) Dos atos previstos no n.º 3 do [Despacho n.º 4484/2017](https://diariodarep
 
 g) Dos atos previstos nos n.os 2 e 3 do [Despacho n.º 9012/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9012-2019-125096769), de 25 de setembro de 2019, publicado no Diário da República, 2.ª série, n.º 194, de 9 de outubro de 2019 (aquisição de duas embarcações salva-vidas à Arsenal do Alfeite, S. A.);
 
-h) Dos atos previstos nos n.os 1 e 2 do [Despacho n.º 363/2019](https://diariodarepublica.pt/dr/detalhe/despacho/363-2019-117656632), de 14 de dezembro de 2018, publicado no Diário da República, 2.ª série, n.º 6, de 9 de janeiro de 2019 (adesão ao MoU Turbinas RoIIs-Royce Spey SM1A);
+h) Dos atos previstos nos n.os 1 e 2 do [Despacho n.º 363/2019](https://diariodarepublica.pt/dr/detalhe/despacho/363-2019-117656632), de 14 de dezembro de 2018, publicado no Diário da República, 2.ª série, n.º 6, de 9 de janeiro de 2019 (adesão ao MoU Turbinas RoIIs-[nome] SM1A);
 
 i) Dos atos previstos no n.º 2 do [Despacho n.º 9398/2020](https://diariodarepublica.pt/dr/detalhe/despacho/9398-2020-144246133), de 14 de setembro de 2020, publicado no Diário da República, 2.ª série, n.º 192, de 1 de outubro de 2020 (trabalhos complementares no âmbito da RI01 + D01 NRP Arpão - AA, S. A.);
 
@@ -302,7 +303,7 @@ w) Dos atos previstos no [Despacho n.º 9082/2020](https://diariodarepublica.pt/
 
 x) Dos atos previstos na alínea g) do n.º 1 do [Despacho n.º 8655/2021](https://diariodarepublica.pt/dr/detalhe/despacho/8655-2021-170503727), de 25 de agosto de 2021, publicado no Diário da República, 2.ª série, n.º 170, de 1 de setembro de 2021 (aquisição de licenciamento Microsoft para a manutenção da infraestrutura tecnológica da Marinha).
 
-5 - Delego ainda na Autoridade Marítima Nacional, Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, a competência para:
+5 - Delego ainda na Autoridade Marítima Nacional, Almirante [nome], a competência para:
 
 a) Conceder, nos termos do n.º 3 do artigo 1.º da [Portaria n.º 310/95](https://diariodarepublica.pt/dr/detalhe/portaria/310-1995-229355), de 13 de abril, na sua redação atual, a medalha de coragem, abnegação e humanidade, o diploma de louvor e a medalha de filantropia e dedicação;
 
@@ -310,7 +311,7 @@ b) Nomear, após a prévia concordância do Chefe do Estado-Maior da Armada, os 
 
 6 - Autorizo a subdelegação das competências referidas nos n.os 1, 2, na alínea b) do n.º 3 e no n.º 4 no Vice-Chefe do Estado-Maior da Armada e nos Oficiais Generais que, na direta dependência do Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, desempenhem funções de comando, direção ou chefia.
 
-7 - O presente despacho produz os seus efeitos a partir da data da sua assinatura, ficando por este meio ratificados todos os atos praticados pelo Chefe do Estado-Maior da Armada, Almirante Henrique Eduardo Passaláqua de Gouveia e Melo, e, por inerência, Autoridade Marítima Nacional que se incluam no âmbito desta delegação de competências e que tenham sido praticados desde o dia 27 de dezembro de 2021.
+7 - O presente despacho produz os seus efeitos a partir da data da sua assinatura, ficando por este meio ratificados todos os atos praticados pelo Chefe do Estado-Maior da Armada, Almirante [nome], e, por inerência, Autoridade Marítima Nacional que se incluam no âmbito desta delegação de competências e que tenham sido praticados desde o dia 27 de dezembro de 2021.
 
 11 de janeiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74557715:por
 title: Regulamento n.º 531/2016
 short_title: null
-summary: Prémio Regional Maria Veleda - Publicação de Regulamento
+summary: Prémio Regional [nome] - Publicação de Regulamento
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ validation:
 
 # Regulamento n.º 531/2016
 
-O Prémio Regional «Maria Veleda» é uma iniciativa da Direção Regional de Cultura do Algarve, que se propõe destacar e reconhecer a atividade cultural de personalidades algarvias, protagonistas de intervenções particularmente relevantes e inovadoras na Região e, também, dar um contributo à medida «Mulheres criadoras de cultura», preconizada no V Plano Nacional para a Igualdade de Género, Cidadania e não Discriminação a decorrer no período 2014-2017.
+O Prémio Regional «[nome]» é uma iniciativa da Direção Regional de Cultura do Algarve, que se propõe destacar e reconhecer a atividade cultural de personalidades algarvias, protagonistas de intervenções particularmente relevantes e inovadoras na Região e, também, dar um contributo à medida «Mulheres criadoras de cultura», preconizada no V Plano Nacional para a Igualdade de Género, Cidadania e não Discriminação a decorrer no período 2014-2017.
 
-## ANEXO — Regulamento do Prémio Regional «Maria Veleda» | 2016
+## ANEXO — Regulamento do Prémio Regional «[nome]» | 2016
 
 ###### Artigo 1.º
 
-O Prémio Regional Maria Veleda é uma iniciativa da Direção Regional de Cultura do Algarve. Com esta distinção propõe-se destacar e reconhecer o mérito de personalidades algarvias cujo longo percurso cultural e cívico as tenha revelado como protagonistas de intervenções particularmente relevantes e inovadoras na Região. O prémio pretende também inscrever-se no âmbito da resposta às medidas previstas no programa "Mulheres criadora de cultura", preconizadas no V Plano Nacional para a Igualdade de Género, Cidadania e não Discriminação, a decorrer no período de 2014-2017.
+O Prémio Regional [nome] é uma iniciativa da Direção Regional de Cultura do Algarve. Com esta distinção propõe-se destacar e reconhecer o mérito de personalidades algarvias cujo longo percurso cultural e cívico as tenha revelado como protagonistas de intervenções particularmente relevantes e inovadoras na Região. O prémio pretende também inscrever-se no âmbito da resposta às medidas previstas no programa "Mulheres criadora de cultura", preconizadas no V Plano Nacional para a Igualdade de Género, Cidadania e não Discriminação, a decorrer no período de 2014-2017.
 
-Assim, o Prémio Regional Maria Veleda enquadra projetos e atividades que se destaquem:
+Assim, o Prémio Regional [nome] enquadra projetos e atividades que se destaquem:
 
 a) No âmbito da cidadania e igualdade de género, ou no combate à exclusão social;
 
@@ -140,23 +142,23 @@ O Júri terá plena liberdade para eleger uma das propostas de candidatura recec
 
 1 - A decisão sobre a atribuição do Prémio será da competência do Júri, constituído pelas seguintes individualidades, com mandato de dois (2) anos:
 
-Alexandra Rodrigues Gonçalves - Diretora Regional da DRC Algarve
+[nome] - Diretora Regional da DRC Algarve
 
-Ana Paula Amendoeira - Diretora Regional da DRC Alentejo
+[nome] - Diretora Regional da DRC Alentejo
 
-António Branco - Reitor da UAlg.
+[nome] - Reitor da UAlg.
 
-Idálio Revez - Jornalista
+[nome] - Jornalista
 
-José Carlos Barros - Arqt.º Paisagista
+[nome] - Arqt.º Paisagista
 
-Lídia Jorge - Escritora
+[nome] - Escritora
 
-Mirian Nogueira Tavares - Professora e Investigadora
+[nome] - Professora e Investigadora
 
-Natividade Monteiro - Professora e Investigadora
+[nome] - Professora e Investigadora
 
-Paulo Cunha - Professor
+[nome] - Professor
 
 2 - O Presidente do Júri é eleito de entre os jurados, cabendo-lhe, entre outras funções que se mostrem necessárias, a direção dos trabalhos do Júri.
 
@@ -176,7 +178,7 @@ Paulo Cunha - Professor
 
 ###### Artigo 6.º
 
-O Prémio Regional «Maria Veleda» será entregue à personalidade galardoada, ou seu/sua representante, em cerimónia pública e solene.
+O Prémio Regional «[nome]» será entregue à personalidade galardoada, ou seu/sua representante, em cerimónia pública e solene.
 
 20 de abril de 2016. - A Diretora Regional de Cultura do Algarve, Alexandra Rodrigues Gonçalves.
 

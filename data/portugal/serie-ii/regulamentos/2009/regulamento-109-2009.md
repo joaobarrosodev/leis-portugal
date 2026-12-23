@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 Alteração ao Regulamento de Bolsas de Estudo e Bolsas de Investigação
 
-Gilberto Repolho dos Reis Viegas Presidente da Câmara Municipal de Vila do Bispo, torna público:
+[nome] Municipal de Vila do Bispo, torna público:
 
 Que a Assembleia Municipal de Vila do Bispo aprovou na sessão ordinária de 19 de Setembro de 2008, e nos termos e sob proposta da Câmara conforme deliberação da sua Reunião Ordinária de 02 de Setembro, a Alteração ao Regulamento de Atribuição de Bolsas de Estudo e Bolsas de Investigação do Concelho de Vila do Bispo, e tendo o mesmo sido objecto de Apreciação Pública durante 30 dias úteis para cumprimento dos n.º s 1 e 2 do artigo 118.º do CPA, e não houve sobre o mesmo quaisquer sugestões e ou reclamações.
 

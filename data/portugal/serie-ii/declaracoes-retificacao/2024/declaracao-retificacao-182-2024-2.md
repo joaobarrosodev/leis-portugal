@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,27 +93,27 @@ Por ter sido publicada com inexatidão, no Diário da República, 2.ª série, n
 
 No n.º 2.3, Tribunal Central Administrativo Sul - Secção de Contencioso Administrativo, onde se lê:
 
-"Luís Fernando Borges Freitas - nomeado Juiz Desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Administrativo."
+"[nome] - nomeado Juiz Desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Administrativo."
 
 deve ler-se:
 
-"Luís Fernando Borges Freitas - nomeado juiz desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Administrativo. Mantém o exercício de funções, em comissão de serviço, como chefe do Gabinete da Presidente do Supremo Tribunal Administrativo."
+"[nome] - nomeado juiz desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Administrativo. Mantém o exercício de funções, em comissão de serviço, como chefe do Gabinete da Presidente do Supremo Tribunal Administrativo."
 
 No n.º 2.4, Tribunal Central Administrativo Sul - Secção de Contencioso Tributário, onde se lê:
 
-"Tiago Filipe Pereira Brandão de Pinho - nomeado Juiz Desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário."
+"[nome] - nomeado Juiz Desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário."
 
 deve ler-se:
 
-"Tiago Filipe Pereira Brandão de Pinho - nomeado juiz desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário. Mantém o exercício de funções, em comissão de serviço, como docente no Centro de Estudos Judiciários."
+"[nome] - nomeado juiz desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário. Mantém o exercício de funções, em comissão de serviço, como docente no Centro de Estudos Judiciários."
 
 E onde se lê:
 
-"Filipe Gonçalo Duarte Carvalho Esteves das Neves - nomeado Juiz Desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário."
+"[nome] - nomeado Juiz Desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário."
 
 deve ler-se:
 
-"Filipe Gonçalo Duarte Carvalho Esteves das Neves - nomeado juiz desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário. Mantém o exercício de funções, em comissão de serviço, como docente no Centro de Estudos Judiciários."
+"[nome] - nomeado juiz desembargador e colocado no Tribunal Central Administrativo Sul, Secção de Contencioso Tributário. Mantém o exercício de funções, em comissão de serviço, como docente no Centro de Estudos Judiciários."
 
 19 de fevereiro de 2024. - A Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Dulce Manuel da Conceição Neto.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:108000644:por
 title: Regulamento n.º 437/2017
 short_title: null
-summary: Bolsa de mérito académico e desportivo «Ricardo Quaresma»
+summary: Bolsa de mérito académico e desportivo «[nome]»
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 # Regulamento n.º 437/2017
 
-Cria a Bolsa de Mérito Académico e Desportivo "Ricardo Quaresma"
+Cria a Bolsa de Mérito Académico e Desportivo "[nome]"
 
-Eduardo Vítor Rodrigues, Presidente da Câmara Municipal de Vila Nova de Gaia, torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Câmara Municipal, em reunião pública realizada no dia 19 de junho de 2017, e a Assembleia Municipal de Vila Nova de Gaia, em reunião ordinária de 13 de julho de 2017, deliberaram aprovar, após consulta pública, o Regulamento que cria a Bolsa de Mérito Académico e Desportivo "Ricardo Quaresma", que se publica, nos termos e para os efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o qual entra em vigor no dia seguinte à sua publicação no Diário da República, sem prejuízo de tal publicação ser igualmente feita no Boletim Municipal e na Internet no sítio institucional do Município.
+Eduardo Vítor Rodrigues, Presidente da Câmara Municipal de Vila Nova de Gaia, torna público, ao abrigo da competência que lhe confere a alínea t) do n.º 1 do artigo 35.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 setembro, que a Câmara Municipal, em reunião pública realizada no dia 19 de junho de 2017, e a Assembleia Municipal de Vila Nova de Gaia, em reunião ordinária de 13 de julho de 2017, deliberaram aprovar, após consulta pública, o Regulamento que cria a Bolsa de Mérito Académico e Desportivo "[nome]", que se publica, nos termos e para os efeitos do disposto no artigo 139.º do Código do Procedimento Administrativo, o qual entra em vigor no dia seguinte à sua publicação no Diário da República, sem prejuízo de tal publicação ser igualmente feita no Boletim Municipal e na Internet no sítio institucional do Município.
 
 21 de julho de 2017. - O Presidente da Câmara, Eduardo Vítor Rodrigues.
 
@@ -123,7 +125,7 @@ Não raras vezes tais dificuldades de conciliação levam a que os jovens vencid
 
 Importa, assim, que o Município no quadro das suas atribuições legais adote instrumentos destinados a incentivar a prática desportiva regular por todos jovens adolescentes de Gaia, em idade escolar, premiando, ainda que simbolicamente, todos aqueles jovens que, em cada ano, se distingam pela sua perseverança e pela excelência da conjugação com sucesso das referidas atividades motivando, simultaneamente, com o seu exemplo, os demais alunos do sistema educativo a prosseguir as suas boas práticas.
 
-Prosseguindo tal desiderato o Município de Vila Nova de Gaia escolheu o campeão europeu Ricardo Quaresma, enquanto referência nacional e internacional incontornável do desporto para os jovens gaienses, para dar o nome a uma bolsa de mérito académico e desportivo que, em cada ano letivo, nos termos do presente Regulamento, premeie com 500 euros os jovens do concelho, com idades compreendidas entre os 12 e os 14 anos, que apresentem as melhores conjugações de bons resultados escolares e desportivos.
+Prosseguindo tal desiderato o Município de Vila Nova de Gaia escolheu o campeão europeu [nome], enquanto referência nacional e internacional incontornável do desporto para os jovens gaienses, para dar o nome a uma bolsa de mérito académico e desportivo que, em cada ano letivo, nos termos do presente Regulamento, premeie com 500 euros os jovens do concelho, com idades compreendidas entre os 12 e os 14 anos, que apresentem as melhores conjugações de bons resultados escolares e desportivos.
 
 Tal prémio monetário ao procurar minorar as despesas acrescidas inerentes à prática desportiva pretende igualmente ser um incentivo para que as famílias dos jovens estudantes-desportistas melhor sucedidos continuem a apoiar os seus filhos na boa prática conjunta das referidas atividades.
 
@@ -135,11 +137,11 @@ A Câmara Municipal de Vila Nova de Gaia, ao abrigo das alíneas k) e u) do n.º
 
 ###### Artigo 1.º — Objeto e Lei Habilitante
 
-O presente Regulamento cria a bolsa de mérito académico e desportivo "Ricardo Quaresma", doravante designada "Bolsa Ricardo Quaresma"e é emitido no uso da competência regulamentar conferida pelos artigos 112.º, n.º 7 e 241.º da Constituição da República Portuguesa, pelas alíneas d) do n.º 2 do artigo 23.º, g) do n.º 1 do artigo 25.º e k), u) e hh) do n.º 1 do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O presente Regulamento cria a bolsa de mérito académico e desportivo "[nome]", doravante designada "Bolsa Ricardo [nome]"e é emitido no uso da competência regulamentar conferida pelos artigos 112.º, n.º 7 e 241.º da Constituição da República Portuguesa, pelas alíneas d) do n.º 2 do artigo 23.º, g) do n.º 1 do artigo 25.º e k), u) e hh) do n.º 1 do artigo 33.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 2.º — Missão e Princípios da Bolsa Ricardo Quaresma
 
-A atribuição da Bolsa Ricardo Quaresma tem por missão o fomento da prática desportiva regular pelos alunos em idade escolar de Vila Nova de Gaia com vista à promoção do sucesso académico, de estilos de vida saudáveis, bem como de valores e princípios associados a uma cidadania ativa, designadamente:
+A atribuição da Bolsa Ricardo [nome] tem por missão o fomento da prática desportiva regular pelos alunos em idade escolar de Vila Nova de Gaia com vista à promoção do sucesso académico, de estilos de vida saudáveis, bem como de valores e princípios associados a uma cidadania ativa, designadamente:
 
 a) Responsabilidade;
 
@@ -163,7 +165,7 @@ j) Dedicação.
 
 ###### Artigo 3.º — Conceito e Âmbito da Bolsa
 
-1 - A Bolsa Ricardo Quaresma é atribuída anualmente pelo Município de Vila Nova de Gaia a jovens estudantes residentes no concelho, com idades compreendidas entre os 12 e os 14 anos, que no final do ano letivo apresentem a melhor conjugação de resultados escolares e de prática desportiva.
+1 - A Bolsa Ricardo [nome] é atribuída anualmente pelo Município de Vila Nova de Gaia a jovens estudantes residentes no concelho, com idades compreendidas entre os 12 e os 14 anos, que no final do ano letivo apresentem a melhor conjugação de resultados escolares e de prática desportiva.
 
 2 - Para efeitos do disposto no presente regulamento, entende-se por bolsa a prestação pecuniária no valor de 500(euro) (quinhentos euros) concedida anualmente pela Câmara Municipal de Vila Nova de Gaia, como incentivo à compatibilização da atividade escolar dos jovens estudantes com a prática desportiva regular.
 
@@ -171,7 +173,7 @@ j) Dedicação.
 
 ###### Artigo 4.º — Condições de Candidatura
 
-Pode ser candidato à atribuição da Bolsa Ricardo Quaresma o estudante que demonstre, no ano letivo em causa, o preenchimento dos seguintes requisitos:
+Pode ser candidato à atribuição da Bolsa Ricardo [nome] o estudante que demonstre, no ano letivo em causa, o preenchimento dos seguintes requisitos:
 
 a) Certificação de residência no concelho de Vila Nova de Gaia, no mínimo há dois anos, emitida pela respetiva Junta de Freguesia;
 
@@ -203,7 +205,7 @@ c) A instrução incompleta da candidatura atentas as normas de formalização p
 
 ###### Artigo 6.º — Formalização da Candidatura
 
-1 - Têm legitimidade para efetuar a apresentação da candidatura de um estudante-desportista à Bolsa Ricardo Quaresma:
+1 - Têm legitimidade para efetuar a apresentação da candidatura de um estudante-desportista à Bolsa Ricardo [nome]:
 
 a) O encarregado de educação;
 
@@ -249,7 +251,7 @@ f) Comprovativo do Número de Identificação Bancária (facultativo).
 
 ###### Artigo 8.º — Forma de Atribuição
 
-As Bolsas "Ricardo Quaresma"são atribuídas aos estudantes-desportistas melhor classificados em função da ordenação referida no artigo anterior juntamente com um diploma de mérito académico e desportivo, de modelo a aprovar pela Câmara Municipal de Vila Nova de Gaia, em cerimónia pública e solene adequadamente publicitada, a realizar, preferencialmente, até ao final de junho de cada ano.
+As Bolsas "Ricardo [nome]"são atribuídas aos estudantes-desportistas melhor classificados em função da ordenação referida no artigo anterior juntamente com um diploma de mérito académico e desportivo, de modelo a aprovar pela Câmara Municipal de Vila Nova de Gaia, em cerimónia pública e solene adequadamente publicitada, a realizar, preferencialmente, até ao final de junho de cada ano.
 
 ###### Artigo 9.º — Normas Finais
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 866/2003 (2.ª série) - AP
 
-Edital n.º 866/2003 (2.ª série) - AP. - Porfírio António Sousa Carvalho, licenciado, chefe da Divisão Administrativa e Financeira da Câmara Municipal de Oliveira de Frades:
+Edital n.º 866/2003 (2.ª série) - AP. - [nome], licenciado, chefe da Divisão Administrativa e Financeira da Câmara Municipal de Oliveira de Frades:
 
 Torna público que nos termos dos artigos 117.º e 118.º do Código do Procedimento Administrativo se encontra para apreciação pública, pelo prazo de 30 dias, a contar da data de publicação do presente no Diário da República, 2.ª série, o projecto de Regulamento para Atribuição de Bolsas de Estudo ao abrigo do disposto na alínea a) do n.º 7, e alínea c) do n.º 4 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, e aprovado em reunião de Câmara de 23 de Setembro de 2003.
 

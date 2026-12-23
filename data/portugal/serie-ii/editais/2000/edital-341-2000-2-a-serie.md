@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Edital n.º 341/2000 (2.ª série)
 
-Edital n.º 341/2000 (2.ª série). - Por despacho de 3 de Maio de 2000 do reitor da Universidade da Madeira, é constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de doutoramento, cujo tema é Narrative Technique in Postmodernist British Fiction - A Narratological Analysis of Selected Novels by John Fowles and Peter Ackroyd: The Collector (1963), The French Lieutenant's Woman (1969), A Maggot (1985), Hawksmoor (1985), requeridas pela mestre Dominique Marie Figueira Curado Castanheira da Costa:
+Edital n.º 341/2000 (2.ª série). - Por despacho de 3 de Maio de 2000 do reitor da Universidade da Madeira, é constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte o júri das provas de doutoramento, cujo tema é [nome] in Postmodernist British Fiction - A Narratological Analysis of [nome] by [nome] and [nome]: The Collector (1963), The [nome] (1969), A Maggot (1985), Hawksmoor (1985), requeridas pela mestre [nome]:
 
-Presidente - Prof.ª Doutora Maria Alexandra de Freitas Branco, professora-coordenadora e M I vice-reitora em representação do reitor da Universidade da Madeira.
+Presidente - Prof.ª [nome], professora-coordenadora e M I vice-reitora em representação do reitor da Universidade da Madeira.
 
 Vogais:
 
-Prof. Doutor Joaquim Manuel Magalhães, professor catedrático da Faculdade de Letras da Universidade de Lisboa.
+Prof. [nome], professor catedrático da Faculdade de Letras da Universidade de Lisboa.
 
-Prof.ª Doutora Marina de Nóbrega Correia, professora associada do Instituto de Letras e Ciências Humanas da Universidade do Minho.
+Prof.ª [nome], professora associada do Instituto de Letras e Ciências Humanas da Universidade do Minho.
 
-Prof.ª Doutora Luísa Maria Rodrigues Flora, professora associada da Faculdade de Letras da Universidade de Lisboa.
+Prof.ª [nome], professora associada da Faculdade de Letras da Universidade de Lisboa.
 
-Prof. Doutor Joseph Eugene Mullin, professor associado do Instituto de Letras e Ciências Humanas da Universidade do Minho.
+Prof. [nome], professor associado do Instituto de Letras e Ciências Humanas da Universidade do Minho.
 
 8 de Maio de 2000. - A Administradora, Maria da Graça Moniz.

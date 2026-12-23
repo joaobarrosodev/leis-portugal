@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Por deliberação de 11 de Novembro de 2008 do presidente do conselho directivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I.P., foi autorizada a concessão do regime de horário acrescido, com efeitos a 24 de Novembro de 2008, às enfermeiras abaixo indicadas, do Centro de Saúde de Quinta da Lomba, USF da Quinta da Lomba, ao abrigo do artigo n.º 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro:
 
-Carla Marina Serenho Canhoto;
+[nome];
 
-Florbela de Jesus Salcedas Duarte;
+[nome];
 
-Izabela Pereira Silveira Cardoso;
+[nome];
 
-Rosa Maria Canelas Ferreira Silva Custódio;
+[nome];
 
-Sandra Cristina Silva Machado;
+[nome];
 
-Sílvia Maria Macedo Pacheco Tavares;
+[nome];
 
-Sílvia Maria Rosa Lopes Fernandes.
+[nome].
 
 26 de Fevereiro de 2009. - A Chefe de Divisão de Gestão de Recursos Humanos, Arlete da Fonseca Mendes.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:213069613:por
 title: Regulamento n.º 528/2023
 short_title: null
-summary: Aprova o Regulamento do Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos
+summary: Aprova o Regulamento do Prémio Nacional de Educação, Arte e Cidadania [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,15 +118,15 @@ validation:
 
 # Regulamento n.º 528/2023
 
-Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se o [Regulamento n.º 2/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/2-2023-205639936) - Regulamento Municipal Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos, aprovada pela assembleia municipal na sua sessão ordinária de 2023/04/27, sob proposta da câmara municipal, aprovada na sua reunião ordinária de 2022/02/08, cujo projeto foi submetido a consulta pública mediante publicação do [Aviso n.º 16481/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16481-2022-200139586) no Diário da República, 2.ª série, n.º 162, de 2022/08/23, conforme consta do edital n.º 332/2023, datado de 2022/05/03
+Nos termos do artigo 139.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07/01, publica-se o [Regulamento n.º 2/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/2-2023-205639936) - Regulamento Municipal Prémio Nacional de Educação, Arte e Cidadania [nome], aprovada pela assembleia municipal na sua sessão ordinária de 2023/04/27, sob proposta da câmara municipal, aprovada na sua reunião ordinária de 2022/02/08, cujo projeto foi submetido a consulta pública mediante publicação do [Aviso n.º 16481/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16481-2022-200139586) no Diário da República, 2.ª série, n.º 162, de 2022/08/23, conforme consta do edital n.º 332/2023, datado de 2022/05/03
 
-[Regulamento n.º 2/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/2-2023-205639936) - Regulamento do Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos
+[Regulamento n.º 2/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/2-2023-205639936) - Regulamento do Prémio Nacional de Educação, Arte e Cidadania [nome]
 
 Preâmbulo
 
-A Câmara Municipal de Vila Franca de Xira pretende instituir o Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos, destinado a valorizar trabalhos académicos, ensaios inéditos e outros projetos de intervenção elaborados em língua portuguesa e implementados em território nacional, relativos à interseção das áreas da Educação, Arte e Cidadania.
+A Câmara Municipal de Vila Franca de Xira pretende instituir o Prémio Nacional de Educação, Arte e Cidadania [nome], destinado a valorizar trabalhos académicos, ensaios inéditos e outros projetos de intervenção elaborados em língua portuguesa e implementados em território nacional, relativos à interseção das áreas da Educação, Arte e Cidadania.
 
-Através deste Prémio bienal, a Câmara Municipal presta homenagem à memória de Arquimedes da Silva Santos (1921-2019) pelo seu notável percurso de vida, enquanto cidadão, pedagogo e precursor da educação pela arte. Arquimedes da Silva Santos nasceu e viveu grande parte da sua vida na Póvoa de Santa Iria, no concelho de Vila Franca de Xira. Licenciou-se em Medicina e interessou-se desde cedo por literatura, música, teatro e outras formas de arte, manifestando também um profundo sentido cívico. No Concelho de Vila Franca de Xira, teve uma participação ativa na constituição da Comissão Instaladora do Museu do Neo-Realismo (1988) e da sua Associação Promotora (1989) e na criação do próprio Museu do Neo-Realismo (1993).
+Através deste Prémio bienal, a Câmara Municipal presta homenagem à memória de [nome] (1921-2019) pelo seu notável percurso de vida, enquanto cidadão, pedagogo e precursor da educação pela arte. [nome] nasceu e viveu grande parte da sua vida na Póvoa de Santa Iria, no concelho de Vila Franca de Xira. Licenciou-se em Medicina e interessou-se desde cedo por literatura, música, teatro e outras formas de arte, manifestando também um profundo sentido cívico. No Concelho de Vila Franca de Xira, teve uma participação ativa na constituição da Comissão Instaladora do Museu do Neo-Realismo (1988) e da sua Associação Promotora (1989) e na criação do próprio Museu do Neo-Realismo (1993).
 
 Os prémios a atribuir aos vencedores são justificados pelo reconhecimento que o município atribui à importância da Arte na Educação e na Cidadania, enquanto elemento-chave para o desenvolvimento de um sentido crítico, imaginação, memória, lógica, poder de análise e de reflexão e consciência cívica.
 
@@ -138,7 +140,7 @@ Após o termo do período legal para a apreciação pública, foram rececionados
 
 ###### Artigo 1.º — Objeto
 
-O Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos (doravante designado por Prémio), de caráter bienal, visa galardoar os trabalhos académicos, ensaios inéditos e portefólios de projetos de intervenção que articulem as dimensões "Educação", "Arte" e "Cidadania", prestando assim homenagem à memória de Arquimedes da Silva Santos, figura de referência no domínio da Educação pela Arte.
+O Prémio Nacional de Educação, Arte e Cidadania [nome] (doravante designado por Prémio), de caráter bienal, visa galardoar os trabalhos académicos, ensaios inéditos e portefólios de projetos de intervenção que articulem as dimensões "Educação", "Arte" e "Cidadania", prestando assim homenagem à memória de [nome], figura de referência no domínio da Educação pela Arte.
 
 ###### Artigo 2.º — Modalidades
 
@@ -174,17 +176,17 @@ Os trabalhos concorrentes nas modalidades referidas no artigo anterior devem ser
 
 a) Loja do Munícipe de Vila Franca de Xira, Praça Bartolomeu Dias, n.º 9 - Quinta da Mina, 2600-076 Vila Franca de Xira;
 
-b) Loja do Munícipe de Alverca do Ribatejo, Avenida Capitão Meleças, n.º 38, 2615-049 Alverca do Ribatejo;
+b) Loja do Munícipe de Alverca do Ribatejo, Avenida [morada], [morada] Alverca do Ribatejo;
 
 c) Loja do Munícipe da Póvoa de Santa Iria, Palácio Quinta da Piedade, Avenida Dom Vicente Afonso Valente, n.º 26, 2625-215 Póvoa de Santa Iria.
 
-4 - Quando entregue em formato digital, a ficha de inscrição e o trabalho concorrente devem ser enviados para o e-mail lojadomunicipe@cm-vfxira.pt, indicando no assunto do mesmo "Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos", o nome do autor e a modalidade à qual concorre.
+4 - Quando entregue em formato digital, a ficha de inscrição e o trabalho concorrente devem ser enviados para o e-mail lojadomunicipe@cm-vfxira.pt, indicando no assunto do mesmo "Prémio Nacional de Educação, Arte e Cidadania [nome]", o nome do autor e a modalidade à qual concorre.
 
 ###### Artigo 6.º — Modo de apresentação dos trabalhos
 
 1 - Os trabalhos devem ser entregues do seguinte modo:
 
-a) Quando entregues em papel, as candidaturas devem ser apresentadas em envelope fechado que identifique no exterior "Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos", o nome do autor e a modalidade à qual concorre;
+a) Quando entregues em papel, as candidaturas devem ser apresentadas em envelope fechado que identifique no exterior "Prémio Nacional de Educação, Arte e Cidadania [nome]", o nome do autor e a modalidade à qual concorre;
 
 b) Para além da ficha de inscrição, quando apresentadas em papel as candidaturas devem ser compostas por cinco (5) exemplares assinados, apresentando as páginas devidamente agrupadas e encapadas, contendo ainda na capa o título da obra, o autor e a modalidade em que concorrem;
 
@@ -258,7 +260,7 @@ b) Modalidade B: 5.000,00 (euro) (cinco mil euros).
 
 2 - A apresentação das candidaturas deve ser realizada nos termos do artigo 5.º do presente Regulamento, sendo necessário o consentimento para a recolha e tratamento dos dados pessoais, nomeadamente o endereço eletrónico e o contacto telefónico, devendo para o efeito o titular dos dados dar o consentimento de forma livre, específica, informada e inequívoca no momento da apresentação da ficha de inscrição, conforme anexo.
 
-3 - Na ficha de inscrição deverá ser assinalado o consentimento do titular dos dados cujo texto terá a seguinte redação: "Declaro que, ao abrigo do disposto no Regulamento Geral sobre a Proteção de Dados, e em conformidade com a Política de Privacidade do Município de Vila Franca de Xira, dou o meu consentimento de forma livre, específica, informada e inequívoca para a recolha e tratamento dos meus dados pessoais, nomeadamente o endereço eletrónico e o contacto telefónico, por parte do município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo de a necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem".
+3 - Na ficha de inscrição deverá ser assinalado o consentimento do titular dos dados cujo texto terá a seguinte redação: "Declaro que, ao abrigo do disposto no Regulamento Geral sobre a Proteção de Dados, e em conformidade com a Política de Privacidade do Município de Vila Franca de Xira, dou o meu consentimento de forma livre, específica, informada e inequívoca para a recolha e tratamento dos meus dados pessoais, nomeadamente o endereço eletrónico e o contacto telefónico, por parte do município de Vila Franca de Xira, abrangendo todas as atividades de tratamento realizadas com a finalidade de participar no Prémio Nacional de Educação, Arte e Cidadania [nome] e que enquanto titular dos dados pessoais, tenho conhecimento que a qualquer momento poderei retirar o consentimento agora facultado, não comprometendo a licitude do tratamento efetuado com base no mesmo e sem prejuízo de a necessidade desses dados se manterem arquivados, sempre que se justifique, pelo período legal adequado às razões que o determinem".
 
 4 - Em caso de ausência de consentimento para a recolha e tratamento dos dados pessoais por parte dos participantes ou membros de júri, informa-se que serão apenas recolhidos os dados obrigatórios, sem que os dados opcionais sejam alvo de registo.
 
@@ -270,7 +272,7 @@ b) Modalidade B: 5.000,00 (euro) (cinco mil euros).
 
 8 - Os concorrentes e elementos do júri que participem do evento da entrega de prémios ficam informados que o município irá proceder à captação e divulgação de imagens, fotografia e/ou vídeo, assim como incorporar estes mesmos conteúdos no seu arquivo fotográfico e audiovisual.
 
-9 - A recolha dos dados pessoais solicitados tem por finalidade a participação no Prémio Nacional de Educação, Arte e Cidadania Arquimedes da Silva Santos, não sendo comunicados ou transmitidos para qualquer outra entidade.
+9 - A recolha dos dados pessoais solicitados tem por finalidade a participação no Prémio Nacional de Educação, Arte e Cidadania [nome], não sendo comunicados ou transmitidos para qualquer outra entidade.
 
 10 - O dirigente da unidade orgânica do município com competência para a presente iniciativa fica responsável pelos dados pessoais agora recolhidos.
 
@@ -294,7 +296,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 4 de maio de 2023. - O Presidente da Câmara Municipal, Fernando Paulo Ferreira.
 
-Prémio Nacional "Educação, Arte e Cidadania Arquimedes da Silva Santos"
+Prémio Nacional "Educação, Arte e Cidadania [nome]"
 
 Ficha de Inscrição
 

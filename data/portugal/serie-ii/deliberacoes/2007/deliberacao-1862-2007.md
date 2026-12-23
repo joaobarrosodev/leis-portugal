@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1346101:por
 title: Deliberação n.º 1862/2007
 short_title: null
-summary: Nomeação, em comissão de serviço, de Maria Amélia Cardoso Rebelo Tavares Quintans no cargo de directora de serviço
-  de anestesiologia
+summary: Nomeação, em comissão de serviço, de [nome] no cargo de directora de serviço de anestesiologia
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 1862/2007
 
-Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferida por competência própria, Maria Amélia Cardoso Rebelo Tavares Quintans, chefe de serviço de anestesiologia, da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi nomeada, em comissão de serviço, no cargo de directora de serviço de anestesiologia, pelo período de três anos, nos termos do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, com efeitos reportados a 4 de Abril de 2007.
+Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Agosto de 2007, proferida por competência própria, [nome], chefe de serviço de anestesiologia, da carreira médica hospitalar, do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, foi nomeada, em comissão de serviço, no cargo de directora de serviço de anestesiologia, pelo período de três anos, nos termos do artigo 20.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, com efeitos reportados a 4 de Abril de 2007.
 
 5 de Setembro de 2007. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

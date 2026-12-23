@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais PILAV:
 
 Coronel:
 
-TCOR PILAV Q 039613-D, José Alberto Fangueiro da Mata, EMFA.
+TCOR PILAV Q [número], [nome], EMFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV 020844-C, José Nunes de Brito Oliveira, verificada em 23 de Dezembro de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR PILAV [número], [nome], verificada em 23 de Dezembro de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 23 de Dezembro de 2005.
 

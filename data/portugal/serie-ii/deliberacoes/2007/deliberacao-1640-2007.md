@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -337,7 +339,7 @@ b) Para o presidente do conselho superior, no que respeita às eleições para o
 
 ###### Artigo 44.º — Do resultado oficial do apuramento
 
-O resultado oficial do apuramento será obtido após a recepção, pelas mesas da assembleia geral ordinária eleitoral, das actas de todas as secções eleitorais, as quais poderão ser transmitidas por telefax, ou para o endereço de correio electrónico do bastonário - bastonario@cg.oa.pt -, sem prejuízo do envio subsequente do original.
+O resultado oficial do apuramento será obtido após a recepção, pelas mesas da assembleia geral ordinária eleitoral, das actas de todas as secções eleitorais, as quais poderão ser transmitidas por telefax, ou para o endereço de correio electrónico do bastonário - [número] -, sem prejuízo do envio subsequente do original.
 
 ###### Artigo 45.º — Da publicação oficial dos resultados eleitorais
 

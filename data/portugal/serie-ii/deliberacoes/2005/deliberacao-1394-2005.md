@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1394/2005
 
-Deliberação n.º 1394/2005. - O conselho de direcção dos Serviços Sociais da Guarda Nacional Republicana, em sua sessão de 16 de Agosto de 2005, deliberou, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delegar no chefe da Repartição Administrativa e Financeira, capitão de administração militar António Manuel de Oliveira Bogas, a competência para mandar instruir, analisar e decidir os processos de inscrição, suspensão e exclusão de beneficiários, nos termos dos artigos 40.º, 41.º e 42.º, n.os 4 e 5, do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, bem como decidir as eventuais reclamações que aquelas decisões suscitarem, e comunicar aos interessados o teor dessas decisões.
+Deliberação n.º 1394/2005. - O conselho de direcção dos Serviços Sociais da Guarda Nacional Republicana, em sua sessão de 16 de Agosto de 2005, deliberou, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, delegar no chefe da Repartição Administrativa e Financeira, capitão de administração militar [nome], a competência para mandar instruir, analisar e decidir os processos de inscrição, suspensão e exclusão de beneficiários, nos termos dos artigos 40.º, 41.º e 42.º, n.os 4 e 5, do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, bem como decidir as eventuais reclamações que aquelas decisões suscitarem, e comunicar aos interessados o teor dessas decisões.
 
 A delegação de competência a que se refere esta deliberação entende-se sem prejuízo dos poderes de avocação e superintendência.
 

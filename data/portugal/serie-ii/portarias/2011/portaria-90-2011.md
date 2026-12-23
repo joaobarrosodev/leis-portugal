@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Situação de reforma.
 
 Nos termos da alínea c) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Dec Lei n.º 166/05 de 23Set., devendo ser considerado nesta situação desde as datas aí consignadas.
 
-28 de Dezembro de 2010 - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+28 de Dezembro de 2010 - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/01/006000000/0131201312.pdf)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Resolução n.º 34/2001 (2.ª série). - A [Resolução do Conselho de Ministro
 
 Assim, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear Nuno Castelo Gonçalo Vitorino presidente da Missão para a Organização e Funcionamento da Administração do Estado.
+1 - Nomear [nome] presidente da Missão para a Organização e Funcionamento da Administração do Estado.
 
 2 - Para efeitos remuneratórios e de representação, é o nomeado equiparado a director-geral, sendo aquela remuneração acrescida em 25%.
 

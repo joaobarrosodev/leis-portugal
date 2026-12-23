@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Custo do Equipamento
 
 De referir que o terreno onde se encontra implantada a infraestrutura do Mercadinho da Camacha não tem registo contabilístico valorizado, atendendo à antiguidade da sua titularidade pelo município e, por se considerar que o valor da taxa é significativamente inferior ao valor do custo da sua execução, o mesmo não foi avaliado para efeitos de imputação ao valor da taxa em fundamentação.
 
-No que se refere aos custos com pessoal e imputação de custos diretos, foi tomado como base o apuramento dos custos minuto por categoria de pessoal realizado pela empresa Albino Jacinto & Pereira da Silva, SROC (APS), aquando da elaboração da última fundamentação económico-financeira de atualização do regulamento de taxas. Considerou-se que o apuramento efetuado pela empresa supramencionada não seria superior aos custos atuais da autarquia, atendendo que atualmente os custos com pessoal serão superiores por já não está em vigor a redução remuneratória para os funcionários da administração pública.
+No que se refere aos custos com pessoal e imputação de custos diretos, foi tomado como base o apuramento dos custos minuto por categoria de pessoal realizado pela empresa [nome] & [nome], SROC (APS), aquando da elaboração da última fundamentação económico-financeira de atualização do regulamento de taxas. Considerou-se que o apuramento efetuado pela empresa supramencionada não seria superior aos custos atuais da autarquia, atendendo que atualmente os custos com pessoal serão superiores por já não está em vigor a redução remuneratória para os funcionários da administração pública.
 
 Por conseguinte, foram apurados os tempos necessários para a prestação do serviço associado à presente taxa e que compreendem as várias etapas da mesma, nomeadamente a liquidação, cobrança, manutenção, limpeza e fiscalização. Deste modo, com base nos tempos inerentes às várias etapas mencionadas anteriormente, procurou-se imputar o custo de execução da taxa (vide quadro 2).
 

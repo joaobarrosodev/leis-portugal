@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,27 +108,27 @@ E onde se lê:
 
 «9 - Júri dos concursos:
 
-Presidente: Cristina Manuel Cardoso Tenreiro, Adjunto Vereador;
+Presidente: [nome], Adjunto Vereador;
 
-Vogais efectivos: Nuno Miguel Ribeiro Dias Pinho, Secretário Vereador e Rui Manuel Conceição Melo, Técnica Superior;
+Vogais efectivos: [nome], Secretário Vereador e [nome], Técnica Superior;
 
-Vogais suplentes: Andreia Daniela Coelho Santos e Clara Susete Dias Conceição, ambas Técnicos Superiores.»
+Vogais suplentes: [nome], ambas Técnicos Superiores.»
 
 deve ler-se:
 
 «9 - Júri dos concursos:
 
-a) Presidente - Nuno Miguel Silva Heitor Marques Pinho, técnico de informática.
+a) Presidente - [nome], técnico de informática.
 
-Vogais efectivos - Sérgio Augusto Dias Sousa, técnico de informática, e Sérgio Guilherme Amorim Pereira, assistente técnico.
+Vogais efectivos - [nome], técnico de informática, e [nome], assistente técnico.
 
-Vogais suplentes - Ana Maria Oliveira Moreira Ramos e Elsa Maria Alves Sousa ambas técnicas superiores.
+Vogais suplentes - [nome] ambas técnicas superiores.
 
-b) e c) Presidente - Nuno Miguel Ribeiro Dias Pinho, assistente técnico.
+b) e c) Presidente - [nome], assistente técnico.
 
-Vogais efectivos - Rui Manuel Conceição Melo e Ercília Maria Gomes Duarte, ambos técnicos superiores.
+Vogais efectivos - [nome], ambos técnicos superiores.
 
-Vogais suplentes - Andreia Daniela Coelho Santos e Ana Maria Oliveira Moreira Ramos, ambas técnicas superiores.»
+Vogais suplentes - [nome], ambas técnicas superiores.»
 
 18 de Novembro de 2009. - O Vereador, Celestino Augusto Soares Portela.
 

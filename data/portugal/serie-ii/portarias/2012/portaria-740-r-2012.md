@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213945:por
 title: Portaria n.º 740-R/2012
 short_title: null
-summary: Classifica como monumento de interesse público o Paço dos Bandeira, no Largo da Igreja, Ladário, freguesia de São
-  Miguel de Vila Boa, concelho de Sátão, distrito de Viseu
+summary: Classifica como monumento de interesse público o [nome], no Largo da Igreja, Ladário, freguesia de São Miguel de
+  Vila Boa, concelho de Sátão, distrito de Viseu
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ validation:
 
 # Portaria n.º 740-R/2012
 
-A fundação do Paço dos Bandeira remonta ao século XV, com a construção da casa-torre que constitui o núcleo do conjunto edificado. Foi em torno deste torreão que, nos séculos seguintes se construíram os restantes corpos da casa formando uma planta em L.
+A fundação do [nome] remonta ao século XV, com a construção da casa-torre que constitui o núcleo do conjunto edificado. Foi em torno deste torreão que, nos séculos seguintes se construíram os restantes corpos da casa formando uma planta em L.
 
 O torreão medieval ergue-se em três pisos, com pouca fenestração e com portal, rodeado pelos edifícios seiscentistas, de apenas um piso, com janelas de molduras simples e o brasão dos Bandeira sobre a porta principal. Destaca-se ainda o pátio interior com a grande chaminé e a "Fonte de Chafurdo", implantada junto à casa, com tanque rematado por frontão interrompido, espaldar e carranca.
 
-A classificação do Paço dos Bandeira reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético do bem e a sua concepção arquitectónica e paisagística.
+A classificação do [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o valor estético do bem e a sua concepção arquitectónica e paisagística.
 
 A zona especial de proteção do bem imóvel agora classificado é fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -116,7 +118,7 @@ Sob proposta dos serviços competentes, ao abrigo do disposto nos artigos 15.º,
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Paço dos Bandeira, no Largo da Igreja, Ladário, freguesia de São Miguel de Vila Boa, concelho de Sátão, distrito de Viseu, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
+É classificado como monumento de interesse público o [nome], no Largo da Igreja, Ladário, freguesia de São Miguel de Vila Boa, concelho de Sátão, distrito de Viseu, conforme planta constante do anexo à presente portaria e que dela faz parte integrante.
 
 5 de dezembro de 2012. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

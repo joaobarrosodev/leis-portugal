@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Eleição realizada a 26 de setembro de 2024:
 
-Dr. Jorge Miguel Barroso Aragão Seia, Vice-Presidente e Juiz Conselheiro da Secção de Contencioso Tributário - eleito Presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 1, 19.º n.º 1 e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de fevereiro).
+Dr. [nome], Vice-Presidente e Juiz Conselheiro da Secção de Contencioso Tributário - eleito Presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 1, 19.º n.º 1 e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de fevereiro).
 
 26 de setembro de 2024. - A Secretária do Supremo Tribunal Administrativo, Maria Zita Paula.
 

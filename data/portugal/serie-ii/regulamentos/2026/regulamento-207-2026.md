@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -581,7 +583,7 @@ Transmissão de dados pessoais: Os dados pessoais serão partilhados com entidad
 
 Prazo de conservação dos dados pessoais: Os dados pessoais serão conservados durante o prazo de vigência do contrato de permanência no “Condomínio Solidário” e, uma vez este terminado, a sua conservação manter-se-á pelos prazos legais obrigatórios ou até que prescrevam, nos termos da lei.
 
-Direitos dos titulares dos dados: Direito de acesso (art. 15.º, do RGPD); Direito de retificação (art. 16.º, do RGPD; Direito de apagamento (art. 17.º, do RGPD); Direito à limitação do tratamento (art. 18.º, do RGPD); O direito a obter do responsável pelo tratamento informação sobre os destinatários dos dados (art. 19.º, do RGPD); Direito de portabilidade dos dados (art. 20.º, do RGPD); Direito de oposição (art. 21.º, do RGPD); Direito de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado; Direito a ter uma resposta do responsável pelo tratamento nos prazos legais; Direito ao conhecimento de uma violação de dados; Direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt., ou por carta dirigida para a Av. D. Carlos I, 134, 1.º, 1200-651 Lisboa e os contactos de Telef. 213 928 400, Fax 213 976 832, e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.
+Direitos dos titulares dos dados: Direito de acesso (art. 15.º, do RGPD); Direito de retificação (art. 16.º, do RGPD; Direito de apagamento (art. 17.º, do RGPD); Direito à limitação do tratamento (art. 18.º, do RGPD); O direito a obter do responsável pelo tratamento informação sobre os destinatários dos dados (art. 19.º, do RGPD); Direito de portabilidade dos dados (art. 20.º, do RGPD); Direito de oposição (art. 21.º, do RGPD); Direito de retirar o consentimento, a qualquer momento, sem comprometer a licitude do tratamento efetuado com base no consentimento previamente dado; Direito a ter uma resposta do responsável pelo tratamento nos prazos legais; Direito ao conhecimento de uma violação de dados; Direito a apresentar reclamação perante a Comissão Nacional de Proteção de Dados (CNPD) através do sítio www.cnpd.pt., ou por carta dirigida para a Av. [morada], [morada] Lisboa e os contactos de Telef. [número], Fax [número], e-mail geral@cnpd.pt ou de recorrer aos tribunais comuns.
 
 O titular poderá, a todo o tempo, retirar o consentimento, revogando a autorização concedida, o que não compromete o tratamento já efetuado, bem como solicitar o acesso, a alteração, retificação, apagamento, limitação portabilidade ou oposição ao tratamento de qualquer um dos seus dados pessoais para o contacto: dpofunchal@funchal.pt.
 

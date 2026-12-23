@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -177,6 +179,6 @@ O presente regulamento foi elaborado, e rege-se, de acordo com as leis portugues
 
 Ao aceitar estes termos e condições, o utilizador concorda com a Política de Privacidade do Município de Mondim de Basto, publicada no sítio institucional https://municipio.mondimdebasto.pt/index.php/politica-privacidade.html.
 
-Para o esclarecimento de qualquer questão relacionada com a sua aplicação e condições de utilização, pode o utilizador contactar a Câmara Municipal de Mondim de Basto, através do email: bu@cm-mondimdebasto.pt ou do telefone n.º 255389300. O presente regulamento aplica-se no dia seguinte ao da sua publicação no Diário da República.
+Para o esclarecimento de qualquer questão relacionada com a sua aplicação e condições de utilização, pode o utilizador contactar a Câmara Municipal de Mondim de Basto, através do email: bu@cm-mondimdebasto.pt ou do telefone n.º [número]. O presente regulamento aplica-se no dia seguinte ao da sua publicação no Diário da República.
 
 317180305

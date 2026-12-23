@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 241/2000 - AP. - Por deliberação do conselho de administração de 16 de Dezembro de 1999:
 
-Jorge Manuel Baptista de Sousa, assistente de cirurgia geral - dada por finda a comissão de serviço, a seu pedido, do cargo de chefe de equipa de urgência, a partir de 1 de Janeiro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de cirurgia geral - dada por finda a comissão de serviço, a seu pedido, do cargo de chefe de equipa de urgência, a partir de 1 de Janeiro de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 31 de Dezembro de 1999. - O Administrador-Delegado, Vasconcellos Guimarães.

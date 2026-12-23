@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 871/2006. - Por deliberação de 7 de Março de 2006 do conselho de administração deste Hospital:
 
-Maria Manuela Filipe Rebelo, assistente administrativa especialista do quadro público do Hospital Garcia de Orta, E. P. E. - nomeada chefe de secção em regime de substituição, ao abrigo do disposto no artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, e na alínea f) do n.º 1 do artigo 7.º dos Estatutos do Hospital Garcia de Orta, E. P. E.
+[nome], assistente administrativa especialista do quadro público do Hospital Garcia de Orta, E. P. E. - nomeada chefe de secção em regime de substituição, ao abrigo do disposto no artigo 23.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, e na alínea f) do n.º 1 do artigo 7.º dos Estatutos do Hospital Garcia de Orta, E. P. E.
 
 13 de Junho de 2006. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

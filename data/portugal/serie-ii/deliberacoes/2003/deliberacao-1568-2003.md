@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,49 +88,49 @@ Deliberação n.º 1568/2003. - Por deliberação de 25 de Junho de 2003 do cons
 
 Enfermeira-chefe:
 
-Maria Helena Ferreira Vieira Domingues.
+[nome].
 
 Enfermeiros especialistas:
 
-António José Fernandes Sousa Pereira.
+[nome].
 
-Lúcia Marques Afonso Monteiro.
+[nome].
 
-Maria Alexandra Gomes Costa.
+[nome].
 
-Maria Fernanda Dias Vieira.
+[nome].
 
 Enfermeiros graduados:
 
-Ana Paula Feliz Branco.
+[nome].
 
-Arlindo Manuel Ferreira Cruz.
+[nome].
 
-Ema Adosinda Oliveira Silva.
+[nome].
 
-Laura Maria Conceição Pinto.
+[nome].
 
-Maria Albertina Tomás Mota Freitas.
+[nome].
 
-Maria Céu Soares Válega.
+[nome].
 
-Maria Fátima Gomes Nogueira.
+[nome].
 
-Maria Fátima Sousa Campos.
+[nome].
 
-Maria Mercedes Munhós Samúdio Leite Pereira.
+[nome].
 
-Patrícia Fernandes Rocha.
+[nome].
 
-Paula Leonor Fernandes Botelho.
+[nome].
 
-Rui Manuel Lebreiro Gaspar Araújo.
+[nome].
 
 Enfermeiras:
 
-Ana Paula Morais Machado Silva.
+[nome].
 
-Maria Manuela Constantino Jesus Pereira Conceição.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

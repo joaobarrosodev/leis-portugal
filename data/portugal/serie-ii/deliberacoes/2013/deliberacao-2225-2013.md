@@ -4,7 +4,7 @@ id: pt:dre:898040:por
 title: Deliberação n.º 2225/2013
 short_title: null
 summary: Celebração de contrato na categoria de investigadora auxiliar, da atual carreira de investigação científica do mapa
-  de pessoal INIAV, I. P. - Raquel Soveral Dias Mano
+  de pessoal INIAV, I. P. - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Em cumprimento do disposto na alínea b) do n.º 1 e n.º 2 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, conjugado com o n.º 3 do artigo 17.º da lei preambular que aprova o RCTFP - [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de setembro, torna-se público que por Deliberação de 3 de setembro de 2013, do Conselho Diretivo do INIAV, I. P., e na sequência da obtenção do grau académico de Doutor, foi autorizada a celebração de contrato na categoria de investigadora auxiliar, da atual carreira de investigação científica do mapa de pessoal INIAV, I. P., à seguinte assistente de investigação:
 
-Doutora Raquel Soveral Dias Mano - contratada em regime de contrato de trabalho em funções públicas, por tempo indeterminado e em regime de dedicação exclusiva, como investigadora auxiliar, com a remuneração correspondente ao escalão 1, índice 195.
+Doutora [nome] - contratada em regime de contrato de trabalho em funções públicas, por tempo indeterminado e em regime de dedicação exclusiva, como investigadora auxiliar, com a remuneração correspondente ao escalão 1, índice 195.
 
 O referido contrato produz efeitos a 1 de janeiro de 2013.
 

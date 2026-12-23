@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,28 +90,28 @@ De 19 de Maio de 2005:
 
 Concedida equiparação a bolseiro fora do País:
 
-Ao Doutor José Luís Medina Vieira, professor catedrático - no período de 3 a 9 de Junho de 2005.
+[nome], professor catedrático - no período de 3 a 9 de Junho de 2005.
 
 De 20 de Maio de 2005:
 
 Concedida equiparação a bolseiro no País:
 
-Ao Doutor Luís Alberto Martins Gomes de Almeida, professor associado - no período de 3 a 7 de Junho de 2005.
+[nome], professor associado - no período de 3 a 7 de Junho de 2005.
 
 De 23 de Maio de 2005:
 
 Concedida equiparação a bolseiro no País:
 
-Ao Doutor Francisco José Zarco Carneiro Chaves, professor catedrático - no período de 8 a 10 de Junho de 2005.
+[nome], professor catedrático - no período de 8 a 10 de Junho de 2005.
 
-Ao Doutor Abel Victorino Trigo Cabral, professor associado - nos dias 6 e 7 de Junho de 2005.
+[nome], professor associado - nos dias 6 e 7 de Junho de 2005.
 
-Ao Doutor Fernando Gilberto de Melo Costa, professor auxiliar - nos dias 6 e 7 de Junho de 2005.
+[nome], professor auxiliar - nos dias 6 e 7 de Junho de 2005.
 
 De 24 de Maio de 2005:
 
 Concedida equiparação a bolseiro fora do País:
 
-Ao Doutor Mário Alberto Espiga de Macedo, professor auxiliar - no período de 17 a 21 de Junho de 2005.
+[nome], professor auxiliar - no período de 17 a 21 de Junho de 2005.
 
 25 de Maio de 2005. - O Secretário, Manuel Sobral Torres.

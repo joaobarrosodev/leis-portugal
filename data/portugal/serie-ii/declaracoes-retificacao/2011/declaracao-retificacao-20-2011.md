@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 20/2011
 
 Para os devidos efeitos, torna-se público que o aviso n.º 25979/2010, publicado no Diário da República, 2.ª série, n.º 239, parte H, de 13 de Dezembro de 2010, saiu com inexactidão.
 
-Assim, no quadro de lista unitária de ordenação final onde se lê «António Francisco Torrão Gonçalves» deve ler-se «Luís Francisco Torrão Gonçalves».
+Assim, no quadro de lista unitária de ordenação final onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Dezembro de 2010. - O Presidente da Câmara, João Manuel Rocha da Silva.
 

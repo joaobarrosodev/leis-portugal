@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 426/2002 - AP. - Por deliberação de 8 de Janeiro de 2002 do
 
 Autorizada a prorrogação do regime de trabalho de horário acrescido atribuído aos enfermeiros do Centro de Saúde de Armamar abaixo indicados, pelo período de seis meses, a partir de 1 de Janeiro de 2002:
 
-Maria Augusta de Jesus Andrade, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Alice Maria Teixeira Cardoso Nogueira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Celina Lages de Morais Silva, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Rosa Maria Faia Branquinho Marta, enfermeira.
+[nome], enfermeira.
 
 21 de Janeiro de 2002. - O Coordenador, Fernando Alberto Tomás Nascimento Girão.

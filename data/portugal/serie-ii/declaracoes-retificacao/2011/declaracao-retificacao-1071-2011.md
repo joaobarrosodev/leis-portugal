@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1071/2011
 
-Para os devidos efeitos, rectifica-se o aviso n.º 12035/2011, publicado no Diário da República, 2.ª série, n.º 106, de 1 de Junho de 2011, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com José António Galhofas Zorro. Assim, onde se lê «remuneração base de (euro) 532,08, posição 2, nível 2» deve ler-se «remuneração base de (euro) 485, posição 1, nível 1».
+Para os devidos efeitos, rectifica-se o aviso n.º 12035/2011, publicado no Diário da República, 2.ª série, n.º 106, de 1 de Junho de 2011, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome]. Assim, onde se lê «remuneração base de (euro) 532,08, posição 2, nível 2» deve ler-se «remuneração base de (euro) 485, posição 1, nível 1».
 
 3 de Junho de 2011. - O Presidente da Junta, Luís Manuel Carretas Grilo.
 

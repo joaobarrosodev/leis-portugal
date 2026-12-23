@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 8.º dos Estatutos da Agência Nacional de Compras Públicas, E. P. E., aprovados pelo [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de Fevereiro, e nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o mestre Francisco Velez Roxo, o Doutor Manuel Paulo de Oliveira Ricou e o licenciado Armando Bernardo Sousa Guedes nos cargos, respectivamente, de presidente e de vogais do conselho de administração da Agência Nacional de Compras Públicas, E. P. E.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o mestre [nome], o Doutor [nome] e o licenciado [nome] nos cargos, respectivamente, de presidente e de vogais do conselho de administração da Agência Nacional de Compras Públicas, E. P. E.
 
 2 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

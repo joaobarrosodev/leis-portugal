@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 885/2002 - AP. - Por deliberação de 20 de Fevereiro de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Paula Clara Ribeiro Santos, técnica principal de fisioterapia da carreira técnica de diagnóstico e terapêutica - designada coordenadora técnica de diagnóstico e terapêutica da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde do Bonfim, com efeitos a partir de 20 de Fevereiro de 2002.
+[nome], técnica principal de fisioterapia da carreira técnica de diagnóstico e terapêutica - designada coordenadora técnica de diagnóstico e terapêutica da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde do Bonfim, com efeitos a partir de 20 de Fevereiro de 2002.
 
 18 de Março de 2002. - Pelo Coordenador, a Chefe da Divisão de Recursos Humanos, Maria Leonor Eirado.

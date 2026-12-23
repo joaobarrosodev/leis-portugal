@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,8 +75,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1035958:por
-  label: Exonerado Joaquim Gomes Vitorino pelo(a) Resolução n.º 20/93 (2.ª Série) - Diário da República n.º 165/1993, Série
-    II de 1993-07-16
+  label: Exonerado [nome] pelo(a) Resolução n.º 20/93 (2.ª Série) - Diário da República n.º 165/1993, Série II de 1993-07-16
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/20-1993-1035958
   date: '1993-07-16'
 article_structure:

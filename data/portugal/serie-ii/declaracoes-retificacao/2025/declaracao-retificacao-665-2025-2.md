@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«Presidente: Dr.ª Ana Isabel Vieira do Espírito Santo - Assistente Graduado Sénior - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.;»
+«Presidente: Dr.ª [nome] - Assistente Graduado Sénior - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.;»
 
 deve ler-se:
 
-«Presidente: Prof.ª Doutora Ana Isabel Vieira do Espírito Santo - Assistente Graduado Sénior - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.;»
+«Presidente: Prof.ª Doutora [nome] - Assistente Graduado Sénior - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.;»
 
 Onde se lê:
 
-«2.º Vogal - Dr. Álvaro Manuel Catarino Pereira da Silva - Assistente Graduado - Unidade Local de Saúde de São João, E. P. E.;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado - Unidade Local de Saúde de São João, E. P. E.;»
 
 deve ler-se:
 
-«2.º Vogal - Dr. Álvaro Manuel Catarino Pereira da Silva - Assistente Graduado Sénior - Unidade Local de Saúde de São João, E. P. E.;»
+«2.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de São João, E. P. E.;»
 
 Onde se lê:
 
-«2.º Vogal - Dr.ª Maria Amélia Ferreira Estevão - Assistente Graduado - Unidade Local de Saúde de Coimbra, E. P. E.;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduado - Unidade Local de Saúde de Coimbra, E. P. E.;»
 
 deve ler-se:
 
-«2.º Vogal - Dr.ª Maria Amélia Ferreira Estevão - Assistente Graduado Sénior - Unidade Local de Saúde de Coimbra, E. P. E.;»
+«2.º Vogal - Dr.ª [nome] - Assistente Graduado Sénior - Unidade Local de Saúde de Coimbra, E. P. E.;»
 
 10 de julho de 2025. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

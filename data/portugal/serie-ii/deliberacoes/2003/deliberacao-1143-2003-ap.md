@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ validation:
 
 Deliberação n.º 1143/2003 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 10 de Maio de 2002, com ratificação de 28 de Junho de 2002 do Secretário de Estado Adjunto do Ministro da Saúde e autorização da Ministra de Estado e das Finanças de 20 de Março de 2003:
 
-Olga Maria Rodrigues Salgado - autorizada a renovação do contrato de trabalho a termo certo, para o exercício de funções correspondentes às de assistente da carreira de clínica geral, por seis meses, com início a 1 de Maio de 2002, ao abrigo do artigo 2.º do [Decreto-Lei n.º 118/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2000-300835), de 4 de Julho, do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo n.º 2 do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo artigo 1.º do [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, para o exercício de funções correspondentes às de assistente da carreira de clínica geral, por seis meses, com início a 1 de Maio de 2002, ao abrigo do artigo 2.º do [Decreto-Lei n.º 118/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2000-300835), de 4 de Julho, do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, aditado pelo n.º 2 do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e do n.º 3 do artigo 18.º do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo artigo 1.º do [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-4 de Agosto de 2003. - A Subdelegada, Ana Paula Baptista da Costa Patrão Miraldo.
+4 de Agosto de 2003. - A Subdelegada, [nome].

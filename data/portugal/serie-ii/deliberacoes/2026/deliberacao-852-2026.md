@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1152682609:por
 title: Deliberação n.º 852/2026
 short_title: null
-summary: Designação do licenciado João Carlos de Carvalho Branco Perdigão Marquês para exercer, em regime de substituição,
-  o cargo de direção intermédia de 1.º grau ― diretor de unidade de Educação, da Comissão de Coordenação e Desenvolvimento
-  Regional do Alentejo, I. P.
+summary: Designação do licenciado [nome] para exercer, em regime de substituição, o cargo de direção intermédia de 1.º grau
+  ― diretor de unidade de Educação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +95,7 @@ validation:
 
 Considerando que a [Portaria n.º 238/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/238-2026-1128002425), de 29 de maio, que aprovou os novos Estatutos da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., procedeu à criação da Unidade de Educação, e que atenta a natureza das competências atribuídas a esta unidade orgânica operacional, previstas no artigo 12.º da referida Portaria, importa proceder à designação, em regime de substituição, do respetivo dirigente.
 
-Assim, deliberou o Conselho Diretivo, por unanimidade, na sua reunião ordinária de 30 de junho de 2026, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atualizada, designar o Doutor João Carlos de Carvalho Branco Perdigão Marquês, para exercer o cargo de direção intermédia de 1.º grau - Diretor de Unidade de Educação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., em regime de substituição, tendo em conta que o mesmo detém o perfil adequado para o exercício das referidas funções, conforme nota curricular em anexo.
+Assim, deliberou o Conselho Diretivo, por unanimidade, na sua reunião ordinária de 30 de junho de 2026, ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atualizada, designar o Doutor [nome], para exercer o cargo de direção intermédia de 1.º grau - Diretor de Unidade de Educação, da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., em regime de substituição, tendo em conta que o mesmo detém o perfil adequado para o exercício das referidas funções, conforme nota curricular em anexo.
 
 Mais deliberou o Conselho Diretivo que a designação produz efeitos a 6 de julho de 2026.
 
@@ -102,68 +103,6 @@ Mais deliberou o Conselho Diretivo que a designação produz efeitos a 6 de julh
 
 Nota Curricular
 
-Nome: João Carlos de Carvalho Branco Perdigão Marquês.
-
-Habilitações Académicas:
-
-Licenciatura em Física e Química (via ensino), Universidade de Évora, 1998;
-
-Mestrado em Astronomia e Astrofísica (Evolução Estelar), Faculdade de Ciências da Universidade de Lisboa, 2008;
-
-Pós-Graduação em Direito das Autarquias Locais, Faculdade de Direito da Universidade de Lisboa, 2009;
-
-Doutoramento em Ciências da Terra e do Espaço (Física da Atmosfera e do Clima), Universidade de Évora, 2021;
-
-Pós-Graduação em Administração Pública e Direito Administrativo, Universidade Autónoma de Lisboa, 2025.
-
-Formação Profissional Complementar:
-
-Curso de Fundamentos de Gestão Geral e Estratégia, Porto Business School, 2026;
-
-Elaboração de materiais pedagógicos STEM com recurso a IA, 2026;
-
-Excel aplicado à avaliação das aprendizagens, 2025;
-
-Excel: organização e tratamento de dados em STEM, 2023;
-
-Ensino da Matemática e da Física e Química com TI-Nspire CX II, 2022;
-
-TI-Python: desenvolvimento de aprendizagens e competências, 2022;
-
-Utilização do modelo WRF (Weather Research & Forecasting), Universidade de Évora, 2011;
-
-Formação de Professores EU-HOU (3.ª e 4.ª edições), 2007;
-
-Curso de Introdução à Astronomia (Nível II), Universidade de Lisboa, Museu de Ciência, 2001;
-
-Curso Básico de Ótica para Astrónomos Amadores, Universidade de Lisboa, Museu de Ciência, 2000;
-
-Curso de Introdução à Astronomia (Nível I), Universidade de Lisboa, Museu de Ciência, 2000;
-
-Internet e o Correio Eletrónico na Atividade Docente, 2000;
-
-Projeto Educativo de Escola, 2000.
-
-Atividade Profissional:
-
-Docente do Ensino Básico e Secundário, do Quadro de Nomeação Definitiva - Agrupamento de Escolas de Vendas Novas (Set/1997-presente), com as seguintes funções:
-
-Docente de Física e Química no ensino Básico e Secundário (cursos científico-humanístico, TIC, CEF, PIEF e ensino profissional); Coordenação ao nível de turma; Coordenação de projetos educativos (científicos e interdisciplinares); Participação em órgãos escolares (Conselho Pedagógico e Assembleia de Escola); Envolvimento em processos de planeamento, organização, acompanhamento e avaliação; Exercício regular de funções como corretor de exames nacionais, no âmbito da avaliação externa, com aplicação de critérios nacionais.
-
-Experiência Institucional:
-
-Deputado na Assembleia Municipal, Mandatos 2005-2009, 2017-2021 e 2021-2025;
-
-Vogal da Direção da Santa Casa da Misericórdia de Vendas Novas, 2019;
-
-Presidente da Assembleia Intermunicipal do Alentejo Central (CIMAC), Mandato 2025-2029;
-
-Presidente da Assembleia Municipal de Vendas Novas, Mandato atual 2025-2029;
-
-Deputado na Assembleia Intermunicipal, Mandato 2021-2025.
-
-Outros:
-
-Certificado de formador (CCPFC/RFO - 27111/10), atribuído pelo Conselho Científico-Pedagógico da Formação Contínua de Professores, na área e domínio A06/Astronomia; Autor de publicações em revistas científicas internacionais, no domínio da Física da Atmosfera, bem como participação em conferências científicas nacionais e internacionais, enquanto autor e/ou orador, em áreas relacionadas com o clima; Palestrante, na área da Astronomia e Alterações Climáticas, em escolas públicas/privadas.
+[…]
 
 320025767

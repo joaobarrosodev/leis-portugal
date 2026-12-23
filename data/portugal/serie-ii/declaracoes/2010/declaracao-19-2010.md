@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Declaração n.º 19/2010
 
-O docente Rui Manuel Gonçalves Paiva CorreiA, do Grupo 610 (Música), conclui com aproveitamento no ano lectivo 2004/2005, o 1.º ano de profissionalização em serviço na Universidade de Aveiro, tendo ficado dispensado do 2.º ano, ao abrigo do disposto no n.º 1 do art. 43 do Decreto Lei n.º 287/88 de 19 de Agosto, com a redacção dada pelo Decreto Lei n.º 345/89 de 11 de Outubro.
+O docente [nome]A, do Grupo 610 (Música), conclui com aproveitamento no ano lectivo 2004/2005, o 1.º ano de profissionalização em serviço na Universidade de Aveiro, tendo ficado dispensado do 2.º ano, ao abrigo do disposto no n.º 1 do art. 43 do Decreto Lei n.º 287/88 de 19 de Agosto, com a redacção dada pelo Decreto Lei n.º 345/89 de 11 de Outubro.
 
 A classificação de 13 valores produz efeitos a 01 de Setembro de 2005.
 
-Data: 01 de Fevereiro de 2010. - Nome: António de Almeida Morgado, Cargo: Director, Responsável: António de Almeida Morgado.
+Data: 01 de Fevereiro de 2010. - Nome: [nome]: Director, Responsável: [nome].
 
 202864171

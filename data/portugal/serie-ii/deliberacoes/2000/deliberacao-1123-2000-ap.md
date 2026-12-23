@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1123/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizados a praticar o regime de horário acrescido de 42 horas semanais, pelo período de um ano, com efeitos a partir de 1 de Julho de 2000, os seguintes enfermeiros do quadro deste Hospital:
 
-José Manuel dos Santos Roseiro.
+[nome].
 
-Maria Edite Alves Nunes.
+[nome].
 
-Maria Helena de Brito Valente Rocha.
+[nome].
 
-Maria Oliveira Augusto.
+[nome].
 
-Maria Teresa Lopes dos Anjos Machado.
+[nome].
 
 8 de Junho de 2000. - O Director, Alfredo Lacerda Cabral.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 1437/2000. - Por deliberação do conselho de administração
 
 Valores
 
-1.º Sandra Manuel Pereira Rodrigues ... 14,325
+1.º [nome] ... 14,325
 
-2.º Maria Nazaré Malta de Carvalho ... 13,975
+2.º [nome] ... 13,975
 
-3.º Júlia Maria Carriço Pires ... 13,7
+3.º [nome] ... 13,7
 
 Da presente lista há direito a recurso nos termos legais.
 

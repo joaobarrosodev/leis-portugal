@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1270/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 30 de Abril de 2002:
 
-Paula Cristina Figueiredo Videira Nogueira, enfermeira do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Maio de 2002, por conveniência de serviço, com exoneração das anteriores funções naquela data. (Isento de visto do Tribunal de Contas.)
+[nome], enfermeira do quadro de pessoal da Sub-Região de Saúde de Viseu - nomeada, precedendo concurso público, enfermeira da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 1 de Maio de 2002, por conveniência de serviço, com exoneração das anteriores funções naquela data. (Isento de visto do Tribunal de Contas.)
 
 6 de Maio de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 344/2009
 
-Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 12, de 19 de Janeiro de 2009, na página 2783, o despacho (extracto) n.º 2523/2009, relativo à nomeação do técnico de informática de grau 3 nível 1 do mapa de pessoal deste Instituto, Sérgio Alexandre Minas Matos Mendes, rectifica-se:
+Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 12, de 19 de Janeiro de 2009, na página 2783, o despacho (extracto) n.º 2523/2009, relativo à nomeação do técnico de informática de grau 3 nível 1 do mapa de pessoal deste Instituto, [nome], rectifica-se:
 
 onde se lê:
 

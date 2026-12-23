@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, do n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 1 do artigo 109.º do Código dos Contratos Públicos, o Conselho Diretivo do Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.), e sem prejuízo do disposto no artigo 5.º do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, no uso das competências que lhe forem cometidas por lei, ou nele delegadas ou subdelegadas por membro do Governo, e em conformidade com a deliberação n.º 30/CD/2024, de dezanove de dezembro, que procedeu à distribuição dos pelouros, delibera delegar as competências da gestão das áreas de atuação, nos seguintes termos:
 
-1 - No presidente do Conselho Diretivo, Doutor Nuno Venes, no vice-presidente do Conselho Diretivo, Doutor Pedro Serrasqueiro, na vogal do Conselho Diretivo, licenciada Sara Ribeiro e na vogal do Conselho Diretivo, licenciada Margarida Filipe, no âmbito dos respetivos pelouros:
+1 - No presidente do Conselho Diretivo, Doutor Nuno Venes, no vice-presidente do Conselho Diretivo, Doutor Pedro Serrasqueiro, na vogal do Conselho Diretivo, licenciada [nome] e na vogal do Conselho Diretivo, licenciada [nome], no âmbito dos respetivos pelouros:
 
 1.1 - Emitir orientações e diretrizes específicas;
 
@@ -125,7 +127,7 @@ c) Autorizar o gozo de férias, o seu início e gozo interpolado, bem como a sua
 
 d) Autorizar deslocações em serviço em território nacional, ainda que delas resulte o direito a ajudas de custo.
 
-2 - No presidente do Conselho Diretivo, Doutor Nuno Venes, no vice-presidente do Conselho Diretivo, Doutor Pedro Serrasqueiro, na vogal do Conselho Diretivo, licenciada Sara Ribeiro e na vogal do Conselho Diretivo, licenciada Margarida Filipe, os poderes necessários para:
+2 - No presidente do Conselho Diretivo, Doutor Nuno Venes, no vice-presidente do Conselho Diretivo, Doutor Pedro Serrasqueiro, na vogal do Conselho Diretivo, licenciada [nome] e na vogal do Conselho Diretivo, licenciada [nome], os poderes necessários para:
 
 2.1 - Autorizar a abertura, atualização, encerramento e movimentação de contas bancárias, assinar e endossar cheques, vales e vales de correio para crédito das contas de que o IGFSS, I. P., é titular, autorizar transferências e emitir outras ordens de pagamento, para cumprimento das obrigações do instituto e de acordo com as decisões tomadas nos respetivos processos, em conjunto com outro membro do conselho diretivo ou com um dirigente ou trabalhador com poderes delegados ou subdelegados para o efeito;
 
@@ -135,7 +137,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 2.4 - Constituir mandatários do instituto, em juízo e fora dele, incluindo conferir o poder de substabelecer.
 
-3 - No presidente do Conselho Diretivo, Doutor Nuno Venes, no vice-presidente do Conselho Diretivo, Doutor Pedro Serrasqueiro, na vogal do Conselho Diretivo, licenciada Sara Ribeiro, na vogal do Conselho Diretivo, licenciada Margarida Filipe, na diretora do departamento de gestão financeira, licenciada Anabela de Almeida e Costa e nos diretores de direção do departamento de gestão financeira, licenciados Pedro Manuel Correia Casimiro, Fátima do Rosário Gaspar de Moura e Sónia Alexandra Alves Fraga, autorizar pagamentos nos seguintes termos:
+3 - No presidente do Conselho Diretivo, Doutor Nuno Venes, no vice-presidente do Conselho Diretivo, Doutor Pedro Serrasqueiro, na vogal do Conselho Diretivo, licenciada [nome], na vogal do Conselho Diretivo, licenciada [nome], na diretora do departamento de gestão financeira, licenciada [nome] e nos diretores de direção do departamento de gestão financeira, licenciados [nome], [nome], autorizar pagamentos nos seguintes termos:
 
 3.1 - Qualquer montante superior a Euro 1.000.000,00 (um milhão de euros), conjuntamente pelo Presidente ou pelo Vice-Presidente e por qualquer outro elemento do Conselho Diretivo;
 
@@ -231,7 +233,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 5.3.5 - Gerir o parque de viaturas do IGFSS.
 
-6 - Na vogal do Conselho Diretivo, licenciada Sara Ribeiro, os poderes necessários para:
+6 - Na vogal do Conselho Diretivo, licenciada [nome], os poderes necessários para:
 
 6.1 - No âmbito do departamento de gestão da dívida (DGD), decidir todos os processos e assuntos relacionados com as matérias previstas nas alíneas a) a c) e e) a g) do artigo 4.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 
@@ -263,7 +265,7 @@ d) Autorizar deslocações em serviço em território nacional, ainda que delas 
 
 6.2.2 - Autorizar os pagamentos relacionados com custas processuais e a solicitadores de execução no âmbito dos processos em curso na direção jurídica e de contencioso.
 
-7 - Na vogal do Conselho Diretivo, licenciada Margarida Filipe, os poderes necessários para:
+7 - Na vogal do Conselho Diretivo, licenciada [nome], os poderes necessários para:
 
 7.1 - No âmbito do departamento de património imobiliário (DPI), decidir todos os processos e assuntos relacionados com as matérias previstas no artigo 5.º dos Estatutos do IGFSS, I. P., superintender, coordenar e dirigir a atividade do serviço, praticando todos os atos e emitindo as orientações e instruções que tiver por adequadas à sua prossecução, designadamente, para:
 

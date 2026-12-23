@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Aprova o Manual de Procedimentos da Gestão Global do Sistema do setor elétrico
 
 O Manual de Procedimentos da Gestão Global do Sistema do setor elétrico (MPGGS) estabelece as disposições aplicáveis ao funcionamento da atividade de Gestão Global do Sistema (GGS) desenvolvida pelo operador da rede de transporte, designadamente no que respeita a critérios de segurança e funcionamento da operação do Sistema Elétrico Nacional (SEN) e regras de funcionamento dos mercados de serviços de sistema.
 
-O MPGGS é aprovado pela ERSE ao abrigo do Regulamento de Operação das Redes (ROR), aprovado pelo [Regulamento n.º 816/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/816-2023-216251912), de 27 de julho, e do Regulamento de Relações Comerciais (RRC), aprovado pelo [Regulamento n.º 827/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/827-2023-216305857), de 28 de julho. A revisão do ROR em julho de 2023 incorporou o desenho europeu dos mercados de balanço do sistema elétrico e especifica que a GGS deve adotar os produtos normalizados de balanço, nomeadamente, os produtos de Reservas de Restabelecimento da Frequência com ativação Manual ("mFRR") e de Reservas de Restabelecimento da Frequência com ativação Automática ("aFRR"), aderindo às respetivas plataformas europeias, MARI e PICASSO, respetivamente. Os produtos normalizados de balanço estão previstos no Regulamento (UE) 2017/1485 da Comissão de 2 de agosto de 2017, que estabelece orientações sobre a operação de redes de transporte de eletricidade, e no Regulamento (UE) 2017/2195 da Comissão de 23 de novembro de 2017, que estabelece orientações relativas ao equilíbrio do sistema elétrico (Regulamento EB).
+O MPGGS é aprovado pela ERSE ao abrigo do Regulamento de Operação das Redes (ROR), aprovado pelo [Regulamento n.º 816/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/816-2023-216251912), de 27 de julho, e do Regulamento de Relações Comerciais (RRC), aprovado pelo [Regulamento n.º 827/2023](https://diariodarepublica.pt/dr/detalhe/regulamento/827-2023-216305857), de 28 de julho. A revisão do ROR em julho de 2023 incorporou o desenho europeu dos mercados de balanço do sistema elétrico e especifica que a GGS deve adotar os produtos normalizados de balanço, nomeadamente, os produtos de Reservas de Restabelecimento da Frequência com ativação Manual ("mFRR") e de Reservas de Restabelecimento da Frequência com ativação Automática ("aFRR"), aderindo às respetivas plataformas europeias, [nome], respetivamente. Os produtos normalizados de balanço estão previstos no Regulamento (UE) 2017/1485 da Comissão de 2 de agosto de 2017, que estabelece orientações sobre a operação de redes de transporte de eletricidade, e no Regulamento (UE) 2017/2195 da Comissão de 23 de novembro de 2017, que estabelece orientações relativas ao equilíbrio do sistema elétrico (Regulamento EB).
 
 Conforme decorre do ROR, a GGS apresentou à ERSE uma proposta de alteração do MPGGS, para implementação dos códigos de rede europeus, incluindo, entre outros temas, a implementação do produto normalizado de mFRR. A implementação do processo de mFRR é o principal elemento da presente alteração do MPGGS.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 740-CD/2012
 
-A Capela de Nossa Senhora dos Meninos do Bairro da Ponte foi edificada em 1555 por ordem de D. Manuel de Noronha, bispo de Lamego. A sua invocação deve-se à devoção popular que atribuía à padroeira vários milagres por salvar os meninos arrastados pelas correntes do rio Balsemão.
+A Capela de Nossa Senhora dos Meninos do Bairro da Ponte foi edificada em 1555 por ordem de [nome], bispo de Lamego. A sua invocação deve-se à devoção popular que atribuía à padroeira vários milagres por salvar os meninos arrastados pelas correntes do rio Balsemão.
 
 A capela apresenta um modelo de gosto clássico, inspirado na tratadística quinhentista. De planta retangular, é composta pelos volumes da nave única, com coro-alto, e da capela-mor. A sacristia e o campanário foram adossados à fachada lateral esquerda.
 
-Na fachada principal foi rasgado um portal de volta perfeita inserido num pórtico, ladeado por duas janelas gradeadas e rematado com a pedra de armas do fundador. O espaço interior é coberto por teto de caixotões pintados com cenas da Vida de Cristo e da Virgem, com paredes revestidas por azulejos de padrão executados nos século XVII e XVIII. O retábulo-mor é de talha dourada de estilo nacional.
+Na fachada principal foi rasgado um portal de volta perfeita inserido num pórtico, ladeado por duas janelas gradeadas e rematado com a pedra de armas do fundador. O espaço interior é coberto por teto de caixotões pintados com cenas da Vida de [nome], com paredes revestidas por azulejos de padrão executados nos século XVII e XVIII. O retábulo-mor é de talha dourada de estilo nacional.
 
 A classificação da Capela de Nossa Senhora dos Meninos do Bairro da Ponte reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o interesse do bem como testemunho religioso; o valor estético do bem; a conceção arquitetónica.
 

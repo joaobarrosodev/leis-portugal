@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração n.º 15/2000 (2.ª série) - AP. - Por deliberação do conselho de administração deste Hospital de 4 de Maio de 2000:
 
-Autorizada a prorrogação de horário acrescido de 42 horas semanais, à enfermeira especialista, Anabela Nunes Gomes Viegas, por mais um ano, com início a 15 de Abril de 2000. (Isento de fiscalização do Tribunal de Contas.)
+Autorizada a prorrogação de horário acrescido de 42 horas semanais, à enfermeira especialista, [nome], por mais um ano, com início a 15 de Abril de 2000. (Isento de fiscalização do Tribunal de Contas.)
 
 11 de Maio de 2000. - O Administrador-Delegado, José Manuel Lopes Martins.

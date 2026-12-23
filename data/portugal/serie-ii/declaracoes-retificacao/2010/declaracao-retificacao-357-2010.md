@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 357/2010
 
-Por ter saído com inexactidão o despacho n.º 24 427/2009, publicado no Diário da República, 2.ª série, n.º 246, de 22 de Dezembro de 2009, a p. 51 642, rectifica-se que onde se lê «2.ª Alexandra Manuel Gouveia Gomes - 16,63 valores» deve ler-se «2.ª Alexandra Manuela Gouveia Gomes - 16,63 valores».
+Por ter saído com inexactidão o despacho n.º 24 427/2009, publicado no Diário da República, 2.ª série, n.º 246, de 22 de Dezembro de 2009, a p. 51 642, rectifica-se que onde se lê «2.ª [nome] - 16,63 valores» deve ler-se «2.ª [nome] - 16,63 valores».
 
 28 de Dezembro de 2009. - A Vice-Presidente, Ana Maria Pereira Abrunhosa.
 

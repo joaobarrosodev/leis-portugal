@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,25 +102,25 @@ Quadro de oficiais PILAV:
 
 Major:
 
-CAP PILAV Q (086047-G) Luís Miguel Gomes Graça, BA 1.
+CAP PILAV Q ([número]) [nome], BA 1.
 
-CAP PILAV Q (086038-H) Paula Cristina de Paiva Ferreira e Costa, AFA.
+CAP PILAV Q ([número]) [nome], AFA.
 
-CAP PILAV Q (086026-D) Miguel Afonso Troni de Pedreira Carneiro, BA 6.
+CAP PILAV Q ([número]) [nome], BA 6.
 
-CAP PILAV Q (086044-B) António Manuel Gomes Moldão, BA 6.
+CAP PILAV Q ([número]) [nome], BA 6.
 
-CAP PILAV Q (086078-G) Eugénio José Correia da Rocha, BA 5.
+CAP PILAV Q ([número]) [nome], BA 5.
 
-CAP PILAV Q (086040-K) Rui Manuel de Jesus Romão, BA 11.
+CAP PILAV Q ([número]) [nome], BA 11.
 
-CAP PILAV Q (085116-H) Paulo Américo Oliveira da Costa, BA 6.
+CAP PILAV Q ([número]) [nome], BA 6.
 
-CAP PILAV Q (086053-A) Jacinto Paulo Ferreira Alturas, BA 4.
+CAP PILAV Q ([número]) [nome], BA 4.
 
-CAP PILAV Q (086023-K) Filipe José Pereira Azinheira, BA 11.
+CAP PILAV Q ([número]) [nome], BA 11.
 
-CAP PILAV Q (082160-J) Jorge Manuel da Silva Moura, BA 1.
+CAP PILAV Q ([número]) [nome], BA 1.
 
 Preenchem vagas em aberto no respectivo quadro especial.
 

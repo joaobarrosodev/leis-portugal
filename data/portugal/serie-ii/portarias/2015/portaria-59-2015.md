@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:66247251:por
 title: Portaria n.º 59/2015
 short_title: null
-summary: Concessão de autorização para que o Cônsul Honorário de Portugal em Palm Coast, Estados Unidos da América, possa
-  exercer as competências próprias dos funcionários consulares
+summary: Concessão de autorização para que o Cônsul Honorário de Portugal em [nome], Estados Unidos da América, possa exercer
+  as competências próprias dos funcionários consulares
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 O Regulamento Consular, aprovado pelo [Decreto-Lei n.º 71/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2009-603208), de 31 de março, veio harmonizar as regras relativas às funções e competências dos cônsules honorários que se encontravam repartidas por vários diplomas, adequando-as à realidade existente. Mais se prevê, no n.º 3 do artigo 25.º do referido Regulamento Consular, que, em circunstâncias devidamente justificadas, o Ministro dos Negócios Estrangeiros pode autorizar os cônsules honorários a exercerem as competências próprias dos funcionários consulares relativamente a operações de recenseamento eleitoral, atos de registo civil e de notariado e emissão de documentos de viagem.
 
-Considerando que o Consulado Honorário de Portugal em Palm Coast preenche os fatores que nos termos das alíneas a), b) e c) do n.º 4 do artigo 25.º do Regulamento Consular constituem causa de "circunstâncias excecionais" e que justificam a concessão de autorização para que o respetivo Cônsul Honorário possa exercer as competências próprias dos funcionários consulares, importa proceder à necessária autorização.
+Considerando que o Consulado Honorário de Portugal em [nome] preenche os fatores que nos termos das alíneas a), b) e c) do n.º 4 do artigo 25.º do Regulamento Consular constituem causa de "circunstâncias excecionais" e que justificam a concessão de autorização para que o respetivo Cônsul Honorário possa exercer as competências próprias dos funcionários consulares, importa proceder à necessária autorização.
 
 Assim:
 
@@ -97,7 +99,7 @@ Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros, ao abrigo
 
 ###### Artigo único
 
-O Cônsul Honorário de Portugal em Palm Coast, Estados Unidos da América, fica autorizado a praticar os atos necessários relativamente às seguintes competências:
+O Cônsul Honorário de Portugal em [nome], Estados Unidos da América, fica autorizado a praticar os atos necessários relativamente às seguintes competências:
 
 a) Atos de registo civil e notariado;
 

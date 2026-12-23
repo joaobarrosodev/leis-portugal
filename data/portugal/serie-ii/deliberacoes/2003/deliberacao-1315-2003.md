@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ A Directiva n.º 2001/83/CE, de 6 de Novembro, prevê no seu artigo 29.º que, c
 
 O Comité das Especialidades Farmacêuticas formulou pareceres favoráveis em 20 de Fevereiro de 2003, que haviam sido solicitados em 3 de Setembro de 2002, nos termos do artigo 29.º da Directiva n.º 2001/83/CE;
 
-A Comissão Europeia proferiu em 25 de Junho de 2003 a Decisão C (2003) 2083 que determina a alteração da autorização de introdução no mercado do medicamento de uso humano "Botox - Complexo de neurotoxina do tipo A de Clostridium Botulinum", constante do anexo I, com base nas conclusões científicas e nos fundamentos que constam do seu anexo II e no resumo das características do medicamento que consta do seu anexo III;
+A Comissão Europeia proferiu em 25 de Junho de 2003 a Decisão C (2003) 2083 que determina a alteração da autorização de introdução no mercado do medicamento de uso humano "Botox - Complexo de neurotoxina do tipo A de [nome]", constante do anexo I, com base nas conclusões científicas e nos fundamentos que constam do seu anexo II e no resumo das características do medicamento que consta do seu anexo III;
 
 delibera alterar a autorização de introdução no mercado do medicamento Botox, 100 unidades, pó para solução injectável, em conformidade com a Decisão C (2003) 2083, de 25 de Junho de 2003.
 

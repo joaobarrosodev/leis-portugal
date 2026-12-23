@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrati
 
 1 - Delegar no Vice-Presidente do Conselho Diretivo, Nuno Gonçalves, com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Proximidade Regional e Licenciamento (DPR); Departamento de Informação de Gestão e Transformação (DpIG), bem como a gestão do apoio ao Conselho Diretivo;
 
-2 - Delegar no Vogal do Conselho Diretivo, Paulo Mauritti, com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Planeamento e de Políticas de Empresa (DPE) e Departamento de Comunicação e Imagem (DpCI);
+2 - Delegar no Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, os poderes para a prática dos atos necessários à direção, orientação e acompanhamento das atividades das seguintes unidades orgânicas: Direção de Planeamento e de Políticas de Empresa (DPE) e Departamento de Comunicação e Imagem (DpCI);
 
-3 - Delegar, ainda, no Vogal do Conselho Diretivo, Paulo Mauritti, com a faculdade de subdelegar, as competências do IAPMEI previstas no [Decreto-Lei n.º 372/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/372-2007-629439), de 6 de novembro, na sua redação atual;
+3 - Delegar, ainda, no Vogal do Conselho Diretivo, [nome], com a faculdade de subdelegar, as competências do IAPMEI previstas no [Decreto-Lei n.º 372/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/372-2007-629439), de 6 de novembro, na sua redação atual;
 
 4 - Delegar em todos os membros do Conselho Diretivo no âmbito da sua área de atuação, a competência para autorizar as deslocações em serviço, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não.
 

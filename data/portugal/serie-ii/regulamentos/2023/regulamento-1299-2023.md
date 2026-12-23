@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -463,7 +465,7 @@ h) Pronunciar-se quanto à utilização do Regulamento sempre que surjam ativida
 
 1 - O Regulamento Municipal de Fardamento e EPI é de conhecimento obrigatório de todos os trabalhadores e colaboradores do Município, devendo ser promovidas as adequadas medidas de divulgação, sensibilização e formação sobre a necessidade e modo de utilização, manutenção e conservação do fardamento e EPI, assim como sobre os riscos profissionais a que os trabalhadores estão sujeitos face ao incumprimento das regras de segurança.
 
-2 - O presente Regulamento é divulgado através de cada Divisão/Serviço, logo que aprovado e aos novos trabalhadores no momento de cada primeira entrega do Fardamento e/ou EPI, e publicado na página eletrónica do Município de santa Marta de Penaguião.
+2 - O presente Regulamento é divulgado através de cada Divisão/Serviço, logo que aprovado e aos novos trabalhadores no momento de cada primeira entrega do Fardamento e/ou EPI, e publicado na página eletrónica do Município de santa [nome].
 
 ###### Artigo 21.º — Proibições
 

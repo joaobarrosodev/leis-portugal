@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,31 +88,31 @@ Após homologação em 09 de maio de 2013 pelo Conselho de Administração do Ce
 
 Candidatas Aprovadas:
 
-1.ª Glória Isabel Teixeira Mendes - 19.72 valores;
+1.ª [nome] - 19.72 valores;
 
-2.ª Joana Maria da Costa Freitas - 19.68 valores;
+2.ª [nome] - 19.68 valores;
 
-3.ª Mónica Maria Martins Tavares - 19.68 valores;
+3.ª [nome] - 19.68 valores;
 
-4.ª Sandrina Isabel Silva Casal Martins - 19.16 valores;
+4.ª [nome] - 19.16 valores;
 
-5.ª Daniela Edite Silva Alves - 19.12 valores;
+5.ª [nome] - 19.12 valores;
 
-6.ª Ana Cristina Roçadas Lourenço Gomes - 18.60 valores;
+6.ª [nome] - 18.60 valores;
 
-7.ª Maria da Glória Sá Cabral Damas da Silva - 18.32 valores.
+7.ª [nome] - 18.32 valores.
 
 a) Critério de desempate - classificação ponderada, baseada na média ponderada final.
 
 Candidatas excluídas por não comparecerem à entrevista:
 
-Ana Rute Pinheiro Pina Barreto.
+[nome].
 
-Andreia Manuela Tavares Castro Lopes.
+[nome].
 
-Bárbara Sofia Gonçalves Oliveira Pereira.
+[nome].
 
-Sandra Cristina Teixeira Tavares Rebimbas Pereira.
+[nome].
 
 14 de maio de 2013. - O Presidente do Conselho de Administração, António Henrique Machado Capelas.
 

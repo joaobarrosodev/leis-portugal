@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Consolidação Definitiva da Mobilidade na Categoria
 
-Em cumprimento do disposto na alínea b) do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, torna-se público que por deliberação do Senhor Diretor-Geral da Administração Escolar, de catorze de agosto de 2012, foi autorizada a consolidação da mobilidade na categoria do Assistente Operacional António Augusto Rodrigues, no mapa de pessoal deste Agrupamento de Escolas de São Gonçalo, mantendo a mesma posição remuneratória do serviço de origem, a Secretaria-Geral do Ministério da Agricultura, Mar, Ambiente e do Ordenamento do Território.
+Em cumprimento do disposto na alínea b) do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, torna-se público que por deliberação do Senhor Diretor-Geral da Administração Escolar, de catorze de agosto de 2012, foi autorizada a consolidação da mobilidade na categoria do Assistente Operacional [nome], no mapa de pessoal deste Agrupamento de Escolas de São Gonçalo, mantendo a mesma posição remuneratória do serviço de origem, a Secretaria-Geral do Ministério da Agricultura, Mar, Ambiente e do Ordenamento do Território.
 
 26 de setembro de 2013. - O Presidente da Comissão Administrativa Provisória, Vítor Manuel Teodoro dos Santos.
 

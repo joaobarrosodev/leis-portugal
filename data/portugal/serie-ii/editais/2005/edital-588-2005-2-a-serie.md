@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,14 +162,14 @@ Actividade profissional de engenharia - participação em projectos, nível de r
 
 10 - O júri tem a seguinte constituição:
 
-Presidente - Doutora Maria Manuela de Almeida Carvalho Vieira, professora-coordenadora com agregação do quadro do Instituto Superior de Engenharia.
+Presidente - Doutora [nome], professora-coordenadora com agregação do quadro do Instituto Superior de Engenharia.
 
 Vogais efectivos:
 
-Doutor Carlos Eduardo Menezes Ribeiro, professor-coordenador do quadro do Instituto Superior de Engenharia.
+Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia.
 
-Mestre Fernando Manuel Gomes de Sousa, professor-coordenador do quadro do Instituto Superior de Engenharia.
+Mestre [nome], professor-coordenador do quadro do Instituto Superior de Engenharia.
 
-Vogal suplente - Doutor Hélder Jorge Pinheiro Pita, professor-coordenador do quadro do Instituto Superior de Engenharia.
+Vogal suplente - Doutor [nome], professor-coordenador do quadro do Instituto Superior de Engenharia.
 
 22 de Abril de 2005. - A Presidente do Conselho Directivo, Maria Ana Carvalho Viana Baptista.

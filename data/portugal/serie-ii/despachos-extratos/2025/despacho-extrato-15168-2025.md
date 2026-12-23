@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,46 +102,46 @@ Lista 332/2025
 
 | Nome | Data de nascimento |
 | --- | --- |
-| Moises Neto Saldanha | 03/07/1989 |
-| Jair Lemos da Silva | 14/10/1989 |
-| Samira Araújo Silva | 22/06/2002 |
-| Glenio Henrique Alves Gomes | 08/01/1986 |
-| Aline Dias Nonato de Oliveira | 29/04/1987 |
-| Giuliana Avelar Finochio | 13/04/2005 |
-| Mirian de Eufrasio Boer | 27/10/1966 |
-| Hellen Cristhina dos Santos Vieira | 16/09/2005 |
-| Fernanda Linhares de Carvalho Pereira | 20/05/1993 |
-| Ana Paula Gomes de Sousa | 15/11/1980 |
-| Wilson José da Silva | 28/02/1978 |
-| Evilly D’arck Lopes Cunha | 16/07/2003 |
-| Alessandro Menezes de Melo | 18/03/1989 |
-| Livia Rezende Pereira | 26/05/2003 |
-| Flavia Carolina Faria Macedo | 13/03/1981 |
-| Fabio Henrique Ferreira Alves | 03/04/1997 |
-| Victor Vilas Boas da Hora | 18/01/1995 |
-| Victor Brandão Giuntoli | 04/03/1989 |
-| Pascoal Alexandre dos Santos Simão | 30/03/1975 |
-| Dafnis Miotto Araujo | 22/03/1985 |
-| Viviane de Oliveira Tostes | 03/04/1975 |
-| João Vitor Euzebio da Silva | 02/04/2001 |
-| Ramon Santos da Matta | 24/08/1987 |
-| Quesia Matias da Silva Amorim | 22/08/1985 |
-| Mauro Sergio Amorim | 26/01/1980 |
-| Nathana Biehl Pereira da Silva | 11/01/1991 |
-| Rozenir Branco de Souza | 07/04/1969 |
-| Tiago Soares Figueiredo | 06/11/1998 |
-| Danielly Lopes Soares D’achille | 12/01/1989 |
-| Rosangela Lopes Soares | 02/08/1957 |
-| André Lima Mendes D’achille | 24/08/1987 |
-| Lidiane Lopes Soares Nogueira | 19/11/1977 |
-| Márcio Aparecido Gabriel | 11/02/1969 |
-| Ana Luiza Vasconcellos | 19/10/1966 |
-| Ana Maria Vasconcellos | 14/10/1943 |
-| Priscila Vasconcellos Trevisan | 28/09/1984 |
-| Bianca Monique Jesus de Paula | 27/11/1990 |
-| Carlos Lima da Silva Junior | 07/07/1999 |
-| Alexandre Pereira Lopes | 08/05/1974 |
-| Sandra Cristiana Felix Lopes | 15/08/1972 |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
+| [nome] | [data] |
 
 10 de dezembro de 2025. - O Presidente do Conselho Diretivo, Pedro Portugal Gaspar.
 

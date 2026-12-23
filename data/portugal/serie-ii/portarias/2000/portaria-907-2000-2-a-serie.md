@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 907/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-CAP MED (19013583) Carlos Francisco Pinto Lopes Martins de Freitas - passagem à situação de reserva, nos termos do n.º 9 do artigo 31.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, devendo ser considerado nesta situação desde 1 de Setembro de 1999, ficando com a remuneração mensal de 160 236$00. Conta 20 anos e 9 meses de serviço, nos termos do artigo 45.º do EMFAR.
+CAP MED ([número]) [nome] - passagem à situação de reserva, nos termos do n.º 9 do artigo 31.º da [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, devendo ser considerado nesta situação desde 1 de Setembro de 1999, ficando com a remuneração mensal de 160 236$00. Conta 20 anos e 9 meses de serviço, nos termos do artigo 45.º do EMFAR.
 
 3 de Abril de 2000. - Por Subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração e Mobilização do Pessoal, António Luciano Fontes Ramos, major-general.

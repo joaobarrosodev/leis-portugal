@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:863762277:por
 title: Deliberação n.º 617/2024
 short_title: null
-summary: Nomeação, em comissão de serviço, de Dulce Maria de Almeida Cunha como coordenadora do Núcleo de Remunerações e Proteção
-  Social.
+summary: Nomeação, em comissão de serviço, de [nome] como coordenadora do Núcleo de Remunerações e Proteção Social.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,15 +94,15 @@ Considerando que a [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei
 
 Considerando que, por despacho de 1 de junho de 2023, foi aberto procedimento concursal para recrutamento e seleção do cargo de Coordenador do Núcleo de Remunerações e Proteção Social, cargo de direção intermédia de 3.º grau, previsto no n.º 2 do artigo 38.º do Regulamento;
 
-Considerando que, na sequência desse procedimento, o respetivo júri, nos termos do n.º 5 do artigo 21.º da citada [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, propôs a nomeação, para o cargo em causa, Dulce Maria de Almeida Cunha, em ata datada de 6 de dezembro de 2024.
+Considerando que, na sequência desse procedimento, o respetivo júri, nos termos do n.º 5 do artigo 21.º da citada [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, propôs a nomeação, para o cargo em causa, [nome], em ata datada de 6 de dezembro de 2024.
 
-Ao abrigo do n.º 8 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na redação conferida pela Leis n.os 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-A/2010, de 28 de abril e 64/20011, de 22 de dezembro e do n.º 2 do artigo 38.º do Regulamento de Organização e Funcionamento dos Serviços de Natureza Administrativa e Apoio Técnico do Instituto Superior Técnico, nomeio Dulce Maria de Almeida Cunha, Técnica Superior do IST, Coordenadora do Núcleo de Remunerações e Proteção Social, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a partir da data do despacho.
+Ao abrigo do n.º 8 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na redação conferida pela Leis n.os 51/2005, de 30 de agosto, 64-A/2008, de 31 de dezembro, 3-A/2010, de 28 de abril e 64/20011, de 22 de dezembro e do n.º 2 do artigo 38.º do Regulamento de Organização e Funcionamento dos Serviços de Natureza Administrativa e Apoio Técnico do Instituto Superior Técnico, nomeio [nome], Técnica Superior do IST, Coordenadora do Núcleo de Remunerações e Proteção Social, do Instituto Superior Técnico, em comissão de serviço, pelo período de três anos, com efeitos a partir da data do despacho.
 
 15 de março de 2024. - O Presidente do Instituto Superior Técnico, Rogério Anacleto Cordeiro Colaço.
 
-Nota curricular de Dulce Maria de Almeida Cunha
+Nota curricular de [nome]
 
-Habilitações Académicas:
+[…]
 
 24/10/2008 - Licenciatura em Engenharia de Produção Animal;
 

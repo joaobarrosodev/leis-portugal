@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Edital n.º 163/2000 (2.ª série) - AP. - Dr. Abel Lima Baptista, presidente da Câmara Municipal do concelho de Ponte de Lima:
 
-Faz público que a Câmara Municipal de Ponte de Lima, em sua reunião ordinária de 6 de Setembro de 1999, deliberou, por unanimidade, aprovar o Regulamento de Cedência do Teatro Diogo Bernardes, o qual foi aprovado pela Assembleia Municipal em sessão realizada no dia 18 de Dezembro de 1999.
+Faz público que a Câmara Municipal de Ponte de Lima, em sua reunião ordinária de 6 de Setembro de 1999, deliberou, por unanimidade, aprovar o Regulamento de Cedência do Teatro [nome], o qual foi aprovado pela Assembleia Municipal em sessão realizada no dia 18 de Dezembro de 1999.
 
 Mais certifica que o Regulamento entra em vigor 15 dias após a publicação no Diário da República.
 
@@ -92,25 +94,25 @@ E para constar se publica este e outros de igual teor que vão ser afixados nos 
 
 17 de Fevereiro de 2000. - O Presidente da Câmara, Abel Lima Baptista.
 
-Regulamento de Cedência do Teatro Diogo Bernardes
+Regulamento de Cedência do Teatro [nome]
 
-Tendo por base a rentabilização cultural dos espaços municipais e possibilitar o acesso das diferentes instituições públicas e privadas a esses mesmos espaços, de forma equilibrada, houve necessidade de criar um Regulamento do Teatro Diogo Bernardes, que tem como principal objectivo regular as condições de cedência em harmonia com os custos fixos de cada utilização diária e com as possíveis capacidades de cada entidade.
+Tendo por base a rentabilização cultural dos espaços municipais e possibilitar o acesso das diferentes instituições públicas e privadas a esses mesmos espaços, de forma equilibrada, houve necessidade de criar um Regulamento do Teatro [nome], que tem como principal objectivo regular as condições de cedência em harmonia com os custos fixos de cada utilização diária e com as possíveis capacidades de cada entidade.
 
-Por outro lado, definem-se as opções para a programação do Teatro Diogo Bernardes e articulam-se as diferentes valências deste teatro com a procura que vier a surgir.
+Por outro lado, definem-se as opções para a programação do Teatro [nome] e articulam-se as diferentes valências deste teatro com a procura que vier a surgir.
 
 Assim, foi elaborado o presente Regulamento, o qual foi aprovado em reunião de Câmara do dia 3 de Maio de 1999.
 
 ###### Artigo 1.º
 
-A cedência do Teatro Diogo Bernardes (TDB), para a realização de espectáculos, exposições, congressos, assembleias ou outro tipo de actividade, rege-se pelas disposições constantes do presente Regulamento e faz-se mediante o pagamento das taxas estabelecidas na tabela anexa, que faz parte integrante do mesmo.
+A cedência do Teatro [nome] (TDB), para a realização de espectáculos, exposições, congressos, assembleias ou outro tipo de actividade, rege-se pelas disposições constantes do presente Regulamento e faz-se mediante o pagamento das taxas estabelecidas na tabela anexa, que faz parte integrante do mesmo.
 
 ###### Artigo 2.º
 
-1 - A cedência de qualquer espaço do Teatro Diogo Bernardes está dependente da autorização da Câmara Municipal, após parecer da direcção do teatro e das características da actividade que se pretende desenvolver.
+1 - A cedência de qualquer espaço do Teatro [nome] está dependente da autorização da Câmara Municipal, após parecer da direcção do teatro e das características da actividade que se pretende desenvolver.
 
 2 - Para efeito do disposto no número anterior, deverá o cessionário apresentar pormenorizada informação por escrito sobre a actividade que pretende levar a efeito e da qual deve, nomeadamente, constar:
 
-a) Indicação precisa dos espaços do Teatro Diogo Bernardes que pretende utilizar;
+a) Indicação precisa dos espaços do Teatro [nome] que pretende utilizar;
 
 b) Instalações e meios técnicos que se pretendem utilizar;
 
@@ -210,7 +212,7 @@ Para apreciação de qualquer litígio emergente do contrato de cedência, será
 
 Proposta de taxas de utilização dos espaços culturais
 
-Teatro Diogo Bernardes
+Teatro [nome]
 
 Taxas
 

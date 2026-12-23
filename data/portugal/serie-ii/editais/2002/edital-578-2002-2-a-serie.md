@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,11 +142,11 @@ e) Cursos de pós-graduação na área da tecnologia dos alimentos.
 
 10 - O júri do concurso terá a seguinte composição:
 
-Presidente - Prof. Doutor Fernando Manuel de Almeida Bernardo, professor associado da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa;
+Presidente - Prof. [nome], professor associado da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa;
 
 Vogais:
 
-Prof. Doutor Carlos Fernando Santiago Neto Brandão, professor-coordenador da Escola Superior de Hotelaria e Turismo do Estoril.
+Prof. [nome], professor-coordenador da Escola Superior de Hotelaria e Turismo do Estoril.
 
 Mestre Eunice Rute Gonçalves, professora-adjunta de nomeação definitiva da Escola Superior de Hotelaria e Turismo do Estoril.
 

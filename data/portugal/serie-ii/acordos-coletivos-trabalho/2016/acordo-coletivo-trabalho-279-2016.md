@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:74032110:por
 title: Acordo Coletivo de Trabalho n.º 279/2016
 short_title: null
-summary: Acordo coletivo de empregador público celebrado entre a União de Freguesias de Almargem do Bispo, Pêro Pinheiro e
-  Montelavar e o STAL
+summary: Acordo coletivo de empregador público celebrado entre a União de Freguesias de Almargem do Bispo, [nome] e o STAL
 jurisdiction: portugal
 territory: null
 document_type: acordo-coletivo-trabalho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +97,7 @@ validation:
 
 # Acordo coletivo de trabalho n.º 279/2016
 
-Acordo Coletivo de Empregador Público entre a União das Freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+Acordo Coletivo de Empregador Público entre a União das Freguesias de Almargem do Bispo, [nome] e o STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
 ### Capítulo I — Âmbito e Vigência
 
@@ -104,7 +105,7 @@ Cláusula 1.ª
 
 Âmbito de aplicação
 
-1 - O presente Acordo Coletivo de Empregador Público, adiante designado por ACEP, obriga por um lado, União das Freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar, adiante designado por Empregador Público (EP) e por outro, a totalidade dos trabalhadores do EP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
+1 - O presente Acordo Coletivo de Empregador Público, adiante designado por ACEP, obriga por um lado, União das Freguesias de Almargem do Bispo, [nome], adiante designado por Empregador Público (EP) e por outro, a totalidade dos trabalhadores do EP filiados no STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, no momento do início do processo negocial, bem como os que se venham a filiar neste sindicato durante o período de vigência do presente ACEP.
 
 2 - O presente ACEP é celebrado ao abrigo do disposto no artigo 14.º n.º 2 da Lei Geral do Trabalho em Funções Públicas, doravante designada LGTFP, aplica-se no âmbito territorial abrangido pelo EP, constituindo um todo orgânico e vinculando, reciprocamente, as partes outorgantes ao seu cumprimento integral.
 
@@ -318,17 +319,17 @@ Almargem do Bispo, 19 de janeiro de 2016.
 
 Pelo Empregador Público:
 
-União de Freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar:
+União de Freguesias de Almargem do Bispo, [nome]:
 
-Rui Alexandre de Jesus Maximiano, na qualidade de Presidente da União de Freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar.
+Rui Alexandre de Jesus Maximiano, na qualidade de Presidente da União de Freguesias de Almargem do Bispo, [nome].
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Carlos Quintino Samina Coelho, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
-Carlos Manuel Faia Fernandes, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45.º n.º 2 alínea e) dos Estatutos do STAL.
 
 Depositado em 22 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 117/2016, a fls. 20 do Livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 Deliberação n.º 362/2003. - Delegação de competências. - I - Nos termos do artigo 7.º do [Decreto-Lei n.º 109/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1992-516768), de 2 de Junho, o conselho de direcção delibera delegar, com poderes de subdelegação:
 
-1) Na presidente, licenciada Gertrudes da Conceição Loureiro, para além das competências próprias expressas no artigo 8.º do [Decreto-Lei n.º 109/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1992-516768), a competência para gerir o pessoal das áreas jurídica e de informática e a gestão dos assuntos de pessoal;
+1) Na presidente, licenciada [nome], para além das competências próprias expressas no artigo 8.º do [Decreto-Lei n.º 109/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1992-516768), a competência para gerir o pessoal das áreas jurídica e de informática e a gestão dos assuntos de pessoal;
 
-2) Na vogal, licenciada Maria Teresa Pereira Ribeiro da Costa Marta, a competência para gerir a Repartição Administrativa, com excepção do pessoal, e a Repartição Financeira e Patrimonial;
+2) Na vogal, licenciada [nome], a competência para gerir a Repartição Administrativa, com excepção do pessoal, e a Repartição Financeira e Patrimonial;
 
-3) Na vogal, licenciada Maria de Fátima Barroso da Cunha Costa Andrade, a competência para gerir a Divisão de Acção Social e a Repartição de Prestações Sociais.
+3) Na vogal, licenciada [nome], a competência para gerir a Divisão de Acção Social e a Repartição de Prestações Sociais.
 
 II - De acordo com o n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, poderá a presidente autorizar despesas com locação e aquisição de serviços até Euro 99 759,58.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2213921:por
 title: Portaria n.º 740-DI/2012
 short_title: null
-summary: Classifica como sítio de interesse público a Villa Romana da Quinta da Bolacha, freguesia da Falagueira, concelho
-  da Amadora, distrito de Lisboa, e fixa a zona especial de proteção do mesmo sítio
+summary: Classifica como sítio de interesse público a [nome], freguesia da Falagueira, concelho da Amadora, distrito de Lisboa,
+  e fixa a zona especial de proteção do mesmo sítio
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Portaria n.º 740-DI/2012
 
-Descoberta em 1979 durante uma prospeção ao percurso do aqueduto romano da Amadora, a Villa Romana da Quinta da Bolacha foi alvo de várias campanhas de escavação arqueológica. Existem nas proximidades vestígios da que terá sido a necrópole da villa, bem como um troço do supracitado aqueduto romano. No que diz respeito à cronologia de ocupação da villa, a informação disponível aponta de forma consistente para os séculos III e IV d.C, encontrando-se em aberto a provável existência de uma primeira ocupação, datável dos séculos I/II d.C, como parecem indicar os materiais recolhidos em contextos de revolvimento.
+Descoberta em 1979 durante uma prospeção ao percurso do aqueduto romano da Amadora, a [nome] foi alvo de várias campanhas de escavação arqueológica. Existem nas proximidades vestígios da que terá sido a necrópole da villa, bem como um troço do supracitado aqueduto romano. No que diz respeito à cronologia de ocupação da villa, a informação disponível aponta de forma consistente para os séculos III e IV d.C, encontrando-se em aberto a provável existência de uma primeira ocupação, datável dos séculos I/II d.C, como parecem indicar os materiais recolhidos em contextos de revolvimento.
 
 É inegável a importância dos vestígios da villa romana da Quinta da Bolacha para o conhecimento da área rural pertencente ao ager de Olisipo (Lisboa). Entre as estruturas identificadas inclui-se um tanque impermeabilizado com argamassa, os restos da caleira de um aqueduto, provavelmente um ramal subsidiário do sistema de abastecimento de Olisipo, bem como as paredes estucadas daquela que constituiria a área residencial da villa, complementando a zona essencialmente agrícola deste complexo latifundiário. Merece destaque a qualidade de alguns materiais escavados, como copos e taças de vidro, mosaicos e louça fina de mesa.
 
 Do âmbito da classificação do sítio é excluído um imóvel, uma vez que as campanhas de escavação preventivas confirmaram a inexistência de vestígios arqueológicos.
 
-A classificação da Villa Romana da Quinta da Bolacha reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos à importância do bem do ponto de vista da investigação histórica e científica e ao seu interesse como testemunho de vivências ou factos históricos.
+A classificação da [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos à importância do bem do ponto de vista da investigação histórica e científica e ao seu interesse como testemunho de vivências ou factos históricos.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória colectiva, e nos termos das alíneas b) e c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, são aprovadas duas áreas:
 
@@ -130,7 +132,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-1 - É classificada como sítio de interesse público a Villa Romana da Quinta da Bolacha..., freguesia da Falagueira, concelho da Amadora, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+1 - É classificada como sítio de interesse público a [nome]..., freguesia da Falagueira, concelho da Amadora, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 2 - Nos termos das alíneas b) e c) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, são aprovadas duas áreas:
 

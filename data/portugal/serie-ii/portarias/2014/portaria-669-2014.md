@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:56056383:por
 title: Portaria n.º 669/2014
 short_title: null
-summary: Integração do Dr. Luís Filipe Alves Monteiro na comissão de acompanhamento do Fundo de Acidentes de Trabalho como
-  presidente
+summary: Integração do Dr. [nome] na comissão de acompanhamento do Fundo de Acidentes de Trabalho como presidente
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +97,11 @@ validation:
 
 # Portaria n.º 669/2014
 
-Pela [Portaria n.º 1828/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1828-2006-2407612) de 25 de outubro, publicada no Diário da República, n.º 231, 2.ª série, de 30 de novembro de 2006, foi nomeado o Dr. António Baia Engana como representante do Ministério das Finanças na comissão de acompanhamento do Fundo de Acidentes de Trabalho, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril.
+Pela [Portaria n.º 1828/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1828-2006-2407612) de 25 de outubro, publicada no Diário da República, n.º 231, 2.ª série, de 30 de novembro de 2006, foi nomeado o Dr. [nome] como representante do Ministério das Finanças na comissão de acompanhamento do Fundo de Acidentes de Trabalho, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril.
 
 Revelando-se necessário proceder à sua substituição, haverá que alterar a referida portaria em conformidade.
 
-Atento o exposto, manda o Governo, pela Ministra de Estado e das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passe a integrar o Dr. Luís Filipe Alves Monteiro como representante do Ministério das Finanças, que presidirá.
+Atento o exposto, manda o Governo, pela Ministra de Estado e das Finanças, nos termos do n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de abril, que a comissão de acompanhamento do Fundo de Acidentes de Trabalho passe a integrar o Dr. [nome] como representante do Ministério das Finanças, que presidirá.
 
 6 de agosto de 2014. - A Ministra de Estado e das Finanças, Maria Luís Casanova Morgado Dias de Albuquerque.
 

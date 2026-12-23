@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 849/2001 - AP. - Por deliberação do conselho de administração deste Hospital de 22 de Fevereiro de 2001:
 
-Maria de Jesus Mateos Calvo, enfermeira - renovado por seis meses o contrato de trabalho a termo certo, celebrado ao abrigo Do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Abril de 2001.
+[nome], enfermeira - renovado por seis meses o contrato de trabalho a termo certo, celebrado ao abrigo Do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com efeitos a partir de 1 de Abril de 2001.
 
 4 de Abril de 2001. - A Administradora-Delegada, Ana Palmira Antunes de Almeida.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,19 +148,19 @@ c) Curriculum vitae (três exemplares);
 
 10 - Composição do júri:
 
-Presidente - Maria José Pereira de Figueiredo e Silva - Assessora Principal
+Presidente - [nome] - Assessora Principal
 
 Vogais efectivos:
 
-Maria Inês América Antunes Azevedo Afonso Barbosa - Técnica Superior Principal
+[nome] - Técnica Superior Principal
 
-Maria de Lurdes Ferreira Silva - Técnica Superior Principal
+[nome] - Técnica Superior Principal
 
 Vogais suplentes:
 
-Ana Sofia Teixeira Morais Ferreira Girão - Técnica Superior Principal
+[nome] - Técnica Superior Principal
 
-Celeste do Carmo Araújo - Assessora
+[nome] - Assessora
 
 Todos os elementos do júri são funcionárias deste Hospital.
 

@@ -4,7 +4,7 @@ id: pt:dre:2372902:por
 title: Declaração de Rectificação n.º 94/2009
 short_title: null
 summary: Rectifica o despacho (extracto) n.º 23 803/2008, publicado no Diário da República, 2.ª série, n.º 183, de 22 de Setembro
-  de 2008, referente ao motorista de transportes colectivos do QPCE Joaquim José Farrobista
+  de 2008, referente ao motorista de transportes colectivos do QPCE [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

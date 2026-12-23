@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando que a Junta de Freguesia de Alvor, empenhada na maior eficácia e e
 
 Pela Junta de Freguesia de Alvor:
 
-Ivo Miguel Inácio Carvalho (Presidente)
+[nome] (Presidente)
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
@@ -639,7 +641,7 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de Alvor:
 
-Ivo Miguel Inácio Carvalho (Presidente)
+[nome] (Presidente)
 
 Pela Associação Sindical:
 

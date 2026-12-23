@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -547,11 +549,11 @@ a) Unidade A - Cidade de Peniche (toda a área das freguesias de Ajuda, Conceiç
 
 b) Unidade B - Toda a área da freguesia de Ferrel
 
-c) Unidade C - Zona litoral da freguesia de Atouguia da Baleia (S. Bernardino, Geraldes, Casais do Júlio, Consolação, Estrada, Casal Moinho e Casal da Vala);
+c) Unidade C - Zona litoral da freguesia de Atouguia da Baleia ([nome], Geraldes, Casais do Júlio, Consolação, Estrada, [nome]);
 
 d) Unidade D - Vila de Atouguia da Baleia e Coimbrã;
 
-e) Unidade E - Zona norte da freguesia de Atouguia da Baleia (Reinaldes, Casais Brancos e Casais de Mestre Mendo).
+e) Unidade E - Zona norte da freguesia de Atouguia da Baleia (Reinaldes, [nome]).
 
 f) Unidade F - Zona sul da freguesia de Atouguia da Baleia (Bufarda, Ribafria, Bolhos, Paço, Carqueja e Carnide).
 

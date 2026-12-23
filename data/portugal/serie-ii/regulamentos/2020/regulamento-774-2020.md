@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -785,7 +787,7 @@ Sem prejuízo da legislação aplicável, a interpretação e os casos omissos a
 
 ###### Artigo 40.º — Revogação
 
-O presente regulamento revoga tacitamente o anterior regulamento em vigor sobre a utilização das habitações sociais do Município de santa Marta de Penaguião, [Regulamento n.º 236/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/236-2010-2541870), publicado no Diário da República, 2.ª série, n.º 49, a 11 de março de 2010.
+O presente regulamento revoga tacitamente o anterior regulamento em vigor sobre a utilização das habitações sociais do Município de santa [nome], [Regulamento n.º 236/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/236-2010-2541870), publicado no Diário da República, 2.ª série, n.º 49, a 11 de março de 2010.
 
 ###### Artigo 41.º — Aplicação no tempo
 

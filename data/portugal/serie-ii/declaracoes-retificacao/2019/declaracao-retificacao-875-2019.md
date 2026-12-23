@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Obtenção do título de utilização dos recursos hídricos para a captação d
 
 1.3.1 - Desconformidade da pretensão com o artigo 26.º relativo a «Espaços Agrícolas - RAN», com o artigo 55.º relativo a «Depósitos de sucata, ferro-velho e veículos inutilizados», com o artigo 12.º relativo a «Servidões rodoviárias» do PDM de Tomar, recaindo ainda o local sobre Rede Natura 2000.
 
-2 - Jorge Oliveira - Reciclagem, Lda.:
+2 - [nome] - Reciclagem, Lda.:
 
 2.1 - Atividade económica: gestão de resíduos.
 
@@ -161,7 +163,7 @@ A atividade deve permanecer idêntica ao licenciado no título anterior, ficando
 
 2.3.1 - Desconformidade da pretensão com os artigos 25.º e 26.º do PDM de Tomar, relativos a «Espaços agrícolas - RAN».
 
-3 - Carlos de Jesus Rodrigues Pouseiro:
+3 - [nome]:
 
 3.1 - Atividade económica: pecuária.
 
@@ -251,7 +253,7 @@ Aperfeiçoamento do processo no registo apresentado no anexo ii - Formulário de
 
 6.3.1 - Desconformidade da pretensão com o artigo 54.º do PDM de Tomar relativo a «Pecuárias» e com as disposições regulamentares estabelecidas para solo classificado como «RAN» (artigo 26.º) e «Espaço florestal» (artigo 29.º).
 
-7 - José Maria Silva Rodrigues:
+7 - [nome]:
 
 7.1 - Atividade económica: pecuária.
 
@@ -267,7 +269,7 @@ Licenciamento, na plataforma de licenciamento online SILiAmb, do poço existente
 
 A nitreira terá de ser obrigatoriamente impermeabilizada, coberta em toda a sua extensão e dotada de rede de recolha para encaminhamento das escorrências a destino final adequado, de forma a cumprir o disposto na medida do PGRH do Tejo e Ribeiras do Oeste com o código PTE1P06M08_RH5 (aplicar os critérios para construção e reabilitação de nitreiras); a nitreira deverá ser construída em betão ou alvenaria e a cobertura deverá ser efetuada com recurso a estruturas fixas, não sendo admissível o uso de lona ou material equivalente;
 
-Exclusão das parcelas 1722865767001 e 172286236600, uma vez que, de acordo com o P3, são constituídas apenas por áreas sociais e sem qualquer área onde seja passível a valorização agrícola dos efluentes pecuários;
+Exclusão das parcelas 1722865767001 e [número], uma vez que, de acordo com o P3, são constituídas apenas por áreas sociais e sem qualquer área onde seja passível a valorização agrícola dos efluentes pecuários;
 
 Respeitar uma faixa tampão de 10 m relativamente às linhas de água, contada a partir da linha limite do leito dos cursos de água, devendo nesta faixa tampão ser assegurada a presença e a manutenção da galeria ripícola ou da vegetação ribeirinha;
 
@@ -277,7 +279,7 @@ Respeitar um raio de proteção de 5 m relativamente à captação com a ref.ª 
 
 7.3.1 - Desconformidade da pretensão com o artigo 54.º do PDM de Tomar relativo a «Pecuárias».
 
-8 - Maria da Assunção Oliveira Lopes Dias:
+8 - [nome]:
 
 8.1 - Atividade económica: pecuária.
 
@@ -295,7 +297,7 @@ Licenciamento, na plataforma de licenciamento online SILiAmb, da captação de �
 
 8.3.1 - Desconformidade da pretensão com o artigo 26.º do PDM de Tomar relativo a «Espaços agrícolas - RAN».
 
-9 - Paulo Fernando Alves Fernandes:
+9 - [nome]:
 
 9.1 - Atividade económica: pecuária.
 

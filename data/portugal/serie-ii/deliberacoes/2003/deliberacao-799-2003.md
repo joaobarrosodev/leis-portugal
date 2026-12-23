@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 799/2003. - Por deliberação de 13 de Maio de 2003 do conselho de administração deste Centro:
 
-Graça Maria Simões Rigueiro, estagiária da carreira técnica superior de regime geral, área funcional de planeamento, em regime de CAP neste Centro - nomeada, definitivamente, técnica superior de 2.ª classe, da carreira técnica superior do regime geral, área de planeamento, escalão 1, índice 400, do quadro deste Centro, mediante conclusão e prévia aprovação em estágio.
+[nome], estagiária da carreira técnica superior de regime geral, área funcional de planeamento, em regime de CAP neste Centro - nomeada, definitivamente, técnica superior de 2.ª classe, da carreira técnica superior do regime geral, área de planeamento, escalão 1, índice 400, do quadro deste Centro, mediante conclusão e prévia aprovação em estágio.
 
 16 de Maio de 2003. - O Administrador Hospitalar, Carlos Gante.

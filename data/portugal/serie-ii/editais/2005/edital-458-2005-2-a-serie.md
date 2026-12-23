@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,24 +148,24 @@ j) Seis exemplares da lição no âmbito do Projecto de Engenharia.
 
 8 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutora Maria Ana de Carvalho Viana Baptista, presidente do conselho directivo do Instituto Superior de Engenharia de Lisboa.
+Presidente - Doutora [nome], presidente do conselho directivo do Instituto Superior de Engenharia de Lisboa.
 
 Vogais efectivos:
 
-Doutor Joaquim Manuel Sampaio Cabral, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor José António Couto Teixeira, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Amin Mahamed S. Vissangi Karmali, professor-coordenador com agregação do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador com agregação do Instituto Superior de Engenharia de Lisboa.
 
-Doutor José Virgílio de Sousa Coelho Prata, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor José Augusto Paixão Coelho, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 Vogais suplentes:
 
-Doutor João Miguel Alves da Silva, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Manuel José Matos, professor-coordenador do Instituto Superior de Engenharia de Lisboa
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa
 
 3 de Março de 2005. - A Presidente do Conselho Directivo, Maria Ana Carvalho Viana Baptista.

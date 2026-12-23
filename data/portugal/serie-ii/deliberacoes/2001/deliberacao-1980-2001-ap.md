@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1980/2001 - AP. - Por deliberação do conselho de administração de 21 de Maio de 2001:
 
-Carla Maria Correia Alves da Costa, enfermeira especialista do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa - autorizada a transferência para idêntica categoria do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa a partir da data da aceitação do lugar, após publicação no Diário da República, no prazo de 20 dias úteis. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
+[nome], enfermeira especialista do quadro de pessoal da Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa - autorizada a transferência para idêntica categoria do quadro de pessoal deste Hospital, ficando exonerada do lugar que ocupa a partir da data da aceitação do lugar, após publicação no Diário da República, no prazo de 20 dias úteis. (Isento de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 
 9 de Outubro de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

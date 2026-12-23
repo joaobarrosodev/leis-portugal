@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -705,7 +707,7 @@ De acordo com o artigo 4.º do RGTAL, o valor das taxas das autarquias locais é
 
 O Regulamento Geral de Taxas e Preços Municipais (RGTPM) tem subjacente o levantamento e fundamentação económico-financeira do valor das taxas e preços municipais, dando cumprimento, especificamente, ao disposto na alínea c), do n.º 2, do artigo 8.º do RGTAL, onde se estabelece que o regulamento que crie taxas municipais contém obrigatoriamente, entre outros itens, a fundamentação económico-financeira relativa ao valor das taxas, designadamente os custos diretos e indiretos, os encargos financeiros, amortizações e futuros investimentos realizados ou a realizar pela autarquia local.
 
-As taxas e os preços municipais gozam e partilham da mesma natureza e regime jurídicos para efeitos de aplicação do RGTAL, da Lei Geral Tributária, bem como do Código de Procedimento e Processo Tributário, pese embora, no que concerne a tal regime jurídico-legal, não sejam de descurar algumas particularidades respeitantes à titularidade e exercício das competências dos órgãos autárquicos nesta matéria [v. ANTÓNIO MALHEIRO DE MAGALHÃES, O Regime Jurídico dos Preços Municipais, Almedina, 2012, pág. 45].
+As taxas e os preços municipais gozam e partilham da mesma natureza e regime jurídicos para efeitos de aplicação do RGTAL, da Lei Geral Tributária, bem como do Código de Procedimento e Processo Tributário, pese embora, no que concerne a tal regime jurídico-legal, não sejam de descurar algumas particularidades respeitantes à titularidade e exercício das competências dos órgãos autárquicos nesta matéria [v. [nome], O Regime Jurídico dos Preços Municipais, Almedina, 2012, pág. 45].
 
 B - Objetivos do presente documento
 

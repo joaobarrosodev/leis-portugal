@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -675,7 +677,7 @@ Não é permitido aos trabalhadores do Município de Almodôvar partilhar palavr
 
 5 - Sempre que possível, o acesso remoto deve ser efetuado através de canais de acesso seguros controlados pelo Município de Almodôvar, como é o caso de acesso VPN disponibilizado pela firewall.
 
-6 - É proibida a utilização de computadores pessoais para acesso aos serviços do município, exceto quando tal utilização seja autorizada pelo Dirigente Máximo do Serviço, e o equipamento fique sob gestão, controlo e monitorização do Serviço de Informática e Telecomunicações, nomeadamente ao nível da análise ao computador antes de este ser ligado via VPN para análise de malware, antivírus atualizado, atualizações de segurança do sistema operativo e aplicações, análise ao software instalado, entre outros procedimentos internos ao Serviço de Informática e Telecomunicações.
+6 - É proibida a utilização de computadores pessoais para acesso aos serviços do município, exceto quando tal utilização seja autorizada pelo Dirigente [nome], e o equipamento fique sob gestão, controlo e monitorização do Serviço de Informática e Telecomunicações, nomeadamente ao nível da análise ao computador antes de este ser ligado via VPN para análise de malware, antivírus atualizado, atualizações de segurança do sistema operativo e aplicações, análise ao software instalado, entre outros procedimentos internos ao Serviço de Informática e Telecomunicações.
 
 ###### Artigo 33.º — Acesso VPN
 
@@ -701,7 +703,7 @@ Não é permitido aos trabalhadores do Município de Almodôvar partilhar palavr
 
 2 - Em viagem, os computadores portáteis devem ser tratados como a bagagem de mão e deve-se assegurar que estão escondidos ou disfarçados.
 
-3 - Não devem ser armazenados dados considerados sensíveis em dispositivos móveis como disco externo, pen USB, etc., a não ser que sejam protegidos por mecanismos de encriptação aprovados pelo Serviço de Informática e Telecomunicações (ex: BitLocker Drive Encryption da Microsoft, ou equivalente).
+3 - Não devem ser armazenados dados considerados sensíveis em dispositivos móveis como disco externo, pen USB, etc., a não ser que sejam protegidos por mecanismos de encriptação aprovados pelo Serviço de Informática e Telecomunicações (ex: [nome], ou equivalente).
 
 4 - A utilização para fins pessoais de dispositivos móveis atribuídos pelo Município deve ser reduzida e nunca deve comprometer a segurança do dispositivo e a confidencialidade e integridade da informação armazenada no mesmo.
 

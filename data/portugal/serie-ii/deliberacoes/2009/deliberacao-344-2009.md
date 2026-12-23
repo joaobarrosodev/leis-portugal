@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ I - Delegar na Presidente do Conselho Directivo do Instituto de Gestão do Fundo
 
 11 - Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços que superintende, cumprindo as normas legais e de relacionamento interinstitucional.
 
-II - Delegar no Vogal do Conselho Directivo do IGFSE, Joaquim Rafael Costa de Oliveira Moura, os poderes necessários para a prática dos seguintes actos:
+II - Delegar no Vogal do Conselho Directivo do IGFSE, [nome], os poderes necessários para a prática dos seguintes actos:
 
 1 - Despachar e decidir os assuntos relativos à Unidade de Auditoria, à Unidade de Sistemas de Informação e à Unidade de Apoio à Gestão;
 
@@ -162,9 +164,9 @@ III - No uso da faculdade conferida pelo n.º 2 do artigo 36.º do Código do Pr
 
 IV - A delegação de poderes a que se refere a presente deliberação entende-se sempre feita sem prejuízo dos poderes de avocação e supervisão.
 
-V - Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, conferir mandato em representação do Conselho Directivo do IGFSE à licenciada Rosa Maria Simões da Silva e, nas suas ausências, faltas ou impedimentos, ao licenciado Joaquim Rafael Costa de Oliveira Moura, para a movimentação electrónica das contas abertas pelo IGFSE no Instituto de Gestão da Tesouraria e do Crédito Público, I. P., em execução do regime da tesouraria do Estado, aprovado pelo [Decreto-Lei n.º 191/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1999-310379), de 5 de Junho, sem prejuízo da observância prévia das disposições legais em matéria de autorização de despesas.
+V - Ao abrigo do disposto no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, conferir mandato em representação do Conselho Directivo do IGFSE à licenciada Rosa Maria Simões da Silva e, nas suas ausências, faltas ou impedimentos, ao licenciado [nome], para a movimentação electrónica das contas abertas pelo IGFSE no Instituto de Gestão da Tesouraria e do Crédito Público, I. P., em execução do regime da tesouraria do Estado, aprovado pelo [Decreto-Lei n.º 191/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1999-310379), de 5 de Junho, sem prejuízo da observância prévia das disposições legais em matéria de autorização de despesas.
 
-VI - No uso dos poderes conferidos pelos n.os 1 e 3 do artigo 41.º do Código do Procedimento Administrativo, nos casos de ausência, falta ou impedimento da Presidente do Conselho Directivo, designar como seu substituto o Vogal Joaquim Rafael Costa de Oliveira Moura.
+VI - No uso dos poderes conferidos pelos n.os 1 e 3 do artigo 41.º do Código do Procedimento Administrativo, nos casos de ausência, falta ou impedimento da Presidente do Conselho Directivo, designar como seu substituto o Vogal [nome].
 
 VII - Nos termos do n.º 1 do artigo 137.º do Código do Procedimento Administrativo, ficam ratificados todos os actos praticados, a partir de 31 de Dezembro de 2008, pela Presidente do Conselho Directivo, Rosa Maria Simões da Silva, no âmbito das atribuições e competências do IGFSE.
 

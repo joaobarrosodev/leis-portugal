@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 261/2012
 
-O interesse histórico da Igreja de Nossa Senhora da Porta do Céu de Telheiras, primeira da sua invocação no país, está indissociavelmente ligado à expansão marítima seiscentista, dado que o templo foi fundado por D. João de Cândia, príncipe do Ceilão refugiado em Portugal.
+O interesse histórico da Igreja de Nossa Senhora da Porta do [nome], primeira da sua invocação no país, está indissociavelmente ligado à expansão marítima seiscentista, dado que o templo foi fundado por [nome], príncipe do Ceilão refugiado em Portugal.
 
 A igreja data de meados do século xvii e resulta da ampliação do oratório destinado a servir a pequena comunidade de frades franciscanos instalada no convento anexo. Reconstruída após o terramoto de 1755, por iniciativa régia e do Marquês de Pombal, terá no entanto conservado parte da traça da primitiva igreja, de gosto tardo-maneirista.
 

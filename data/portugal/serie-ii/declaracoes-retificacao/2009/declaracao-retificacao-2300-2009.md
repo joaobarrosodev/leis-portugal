@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ validation:
 
 Por ter sido publicado com inexactidão o [Aviso n.º 15770/2009](https://diariodarepublica.pt/dr/detalhe/aviso/15770-2009-2019696) publicado no Diário da República, 2.ª série, n.º 174 de 08 de Setembro de 2009, onde se lê:
 
-«3.º classificado - Filinto José Teixeira Alves - 10,62 valores polivalente /área funcional de manutenção-obras»
+«3.º classificado - [nome] - 10,62 valores polivalente /área funcional de manutenção-obras»
 
 deve ler-se:
 
 «Polivalente /área funcional de manutenção-obras
 
-1.º classificado - Filinto José Teixeira Alves - 13,50 valores
+1.º classificado - [nome] - 13,50 valores
 
-2.º classificado - João Alves de Moura - 13,00 valores».
+2.º classificado - [nome] - 13,00 valores».
 
 9 de Setembro de 2009. - O Presidente, Armindo Pires Fernandes.
 

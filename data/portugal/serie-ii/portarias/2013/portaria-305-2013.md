@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2087472:por
 title: Portaria n.º 305/2013
 short_title: null
-summary: Classifica como monumento de interesse público o Elevador do Bom Jesus do Monte, no lugar do Bom Jesus, freguesia
-  de Tenões, concelho e distrito de Braga
+summary: Classifica como monumento de interesse público o Elevador do [nome], no lugar do Bom Jesus, freguesia de Tenões,
+  concelho e distrito de Braga
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ validation:
 
 # Portaria n.º 305/2013
 
-O Elevador do Bom Jesus do Monte, inaugurado em 1882, foi o primeiro funicular construído na Península Ibérica, permanecendo ainda hoje como o mais antigo em serviço no mundo a utilizar o sistema de contrapesos de água. O projeto, da autoria do suíço Nikolaus Riggenbach, foi realizado sob supervisão de Raul Mesnier de Ponsard, engenheiro português de ascendência francesa posteriormente envolvido na construção dos elevadores lisboetas do Lavra, da Glória e de Santa Justa.
+O Elevador do [nome], inaugurado em 1882, foi o primeiro funicular construído na Península Ibérica, permanecendo ainda hoje como o mais antigo em serviço no mundo a utilizar o sistema de contrapesos de água. O projeto, da autoria do suíço [nome], foi realizado sob supervisão de [nome], engenheiro português de ascendência francesa posteriormente envolvido na construção dos elevadores lisboetas do Lavra, da Glória e de Santa Justa.
 
-Trata-se de um ascensor de sistema funicular ou de corda, composto por duas cabinas independentes montadas sobre carris, assentes no plano inclinado da colina, e ligadas por cabo de aço, servindo de contrapeso uma à outra através de um depósito de água. Operado pela Confraria do Bom Jesus do Monte, o elevador liga a parte alta da cidade de Braga ao Santuário da mesma invocação, vencendo um desnível de mais de cem metros de altura e seguindo um percurso paralelo ao Escadório do Bom Jesus.
+Trata-se de um ascensor de sistema funicular ou de corda, composto por duas cabinas independentes montadas sobre carris, assentes no plano inclinado da colina, e ligadas por cabo de aço, servindo de contrapeso uma à outra através de um depósito de água. Operado pela [nome], o elevador liga a parte alta da cidade de Braga ao Santuário da mesma invocação, vencendo um desnível de mais de cem metros de altura e seguindo um percurso paralelo ao [nome].
 
-Esta estrutura, quase única na Europa, bem como a colina na qual se insere, faz parte integrante do conjunto de exceção do Santuário do Bom Jesus do Monte. Ao seu valor tecnológico vem assim juntar-se o seu notável enquadramento paisagístico, bem como a sua íntima ligação ao Santuário, em cuja zona de proteção o imóvel se encontra.
+Esta estrutura, quase única na Europa, bem como a colina na qual se insere, faz parte integrante do conjunto de exceção do [nome]. Ao seu valor tecnológico vem assim juntar-se o seu notável enquadramento paisagístico, bem como a sua íntima ligação ao Santuário, em cuja zona de proteção o imóvel se encontra.
 
-A classificação do Elevador do Bom Jesus do Monte reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica ou científica.
+A classificação do Elevador do [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica ou científica.
 
 A zona especial de proteção do monumento agora classificado será fixada por portaria, nos termos do disposto no artigo 43.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro.
 
@@ -126,7 +128,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Elevador do Bom Jesus do Monte, no lugar do Bom Jesus, freguesia de Tenões, concelho e distrito de Braga, conforme planta constante do anexo à presente portaria, da qual é parte integrante.
+É classificado como monumento de interesse público o Elevador do [nome], no lugar do Bom Jesus, freguesia de Tenões, concelho e distrito de Braga, conforme planta constante do anexo à presente portaria, da qual é parte integrante.
 
 14 de maio de 2013. - O Secretário de Estado da Cultura, Jorge Barreto Xavier.
 

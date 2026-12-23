@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Regulamento do curso de Mestrado em Lógica Computacional
 
 ###### Artigo 1.º — Normas regulamentares aplicáveis
 
-1 - Este curso integra o Mestrado Europeu em Lógica Computacional, que é um curso promovido pela Comissão Euriopeia ao abrigo do programa europeu Erasmus Mundus criado através da Decisão N.º 2317/2003/CE do Parlamento Europeu e do Conselho de 5 de Dezembro de 2003 e actualizado pela Decisão N.º 1298/2008/CE do Parlamento Europeu e do Conselho de 16 de Dezembro de 2008.
+1 - Este curso integra o Mestrado Europeu em Lógica Computacional, que é um curso promovido pela Comissão Euriopeia ao abrigo do programa europeu [nome] criado através da Decisão N.º 2317/2003/CE do Parlamento Europeu e do Conselho de 5 de Dezembro de 2003 e actualizado pela Decisão N.º 1298/2008/CE do Parlamento Europeu e do Conselho de 16 de Dezembro de 2008.
 
 2 - As Universidades participantes estabeleceram um Acordo de Cooperação, assinado pelos seus reitores, em que se comprometem a oferecer um programa integrado conjunto, baseado em programas locais de mestrado em Lógica Computacional.
 
@@ -172,7 +174,7 @@ QUADRO N.º 1
 
 Observações:
 
-O curso é oferecido por um consórcio de 5 Universidades Europeias incluindo, para além da Universidade Nova de Lisboa, a Universidad Politécnica de Madrid em Espanha, a Free University of Bozen-Bolzano em Itália, a Technische Universität Wien na Áustria e a Technische Universität Dresden na Alemanha, sendo ainda reconhecido pela Comissão Europeia no âmbito do programa Erasmus Mundus. A oferta de unidades curriculares optativas que abaixo se apresenta é a disponível na Universidade Nova de Lisboa. Aos alunos poderão, em conformidade com o acordo entre as 5 universidades, ser creditados créditos obtidos em unidades curriculares optativas de uma das outras universidades.
+O curso é oferecido por um consórcio de 5 Universidades Europeias incluindo, para além da Universidade Nova de Lisboa, a Universidad Politécnica de Madrid em Espanha, a Free University of Bozen-Bolzano em Itália, a [nome] na Áustria e a [nome] na Alemanha, sendo ainda reconhecido pela Comissão Europeia no âmbito do programa [nome]. A oferta de unidades curriculares optativas que abaixo se apresenta é a disponível na Universidade Nova de Lisboa. Aos alunos poderão, em conformidade com o acordo entre as 5 universidades, ser creditados créditos obtidos em unidades curriculares optativas de uma das outras universidades.
 
 II - Plano de estudos
 

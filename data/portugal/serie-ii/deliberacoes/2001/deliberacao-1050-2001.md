@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1050/2001. - Deliberação do Conselho Superior do Ministéri
 
 Renovadas, com efeitos a partir de 22 de Junho do corrente ano, as comissões de serviço que vêm exercendo, os seguintes magistrados:
 
-Licenciado Veríssimo Luís Machado Mata, procurador-geral-adjunto nos Supremos Tribunais.
+Licenciado [nome], procurador-geral-adjunto nos Supremos Tribunais.
 
-Licenciado António Francisco de Araújo Lima Cluny, procurador-geral-adjunto nos Supremos Tribunais.
+Licenciado [nome], procurador-geral-adjunto nos Supremos Tribunais.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

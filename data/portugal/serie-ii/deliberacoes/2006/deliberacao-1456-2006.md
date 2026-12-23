@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1456/2006
 
-Por deliberação de 14 de Setembro de 2006 do conselho de administração do Centro Hospitalar de Vila Real/Peso da Régua, E. P. E., foi José Joaquim Costa nomeado, precedendo concurso de habilitação ao grau de consultor, assistente graduado de imuno-hemoterapia do quadro de pessoal do Centro Hospitalar de Vila Real/Peso da Régua, E. P. E., escalão 1, índice 145, com efeitos a 9 de Maio de 2006, ficando exonerado do lugar que vem ocupando com efeitos à data de aceitação do lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 14 de Setembro de 2006 do conselho de administração do Centro Hospitalar de Vila Real/Peso da Régua, E. P. E., foi [nome] nomeado, precedendo concurso de habilitação ao grau de consultor, assistente graduado de imuno-hemoterapia do quadro de pessoal do Centro Hospitalar de Vila Real/Peso da Régua, E. P. E., escalão 1, índice 145, com efeitos a 9 de Maio de 2006, ficando exonerado do lugar que vem ocupando com efeitos à data de aceitação do lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Setembro de 2006. - O Director de Recursos Humanos, Fausto Alexandre Gonçalves Ramos.

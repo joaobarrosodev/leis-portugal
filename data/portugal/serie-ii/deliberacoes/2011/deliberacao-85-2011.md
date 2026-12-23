@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,16 +100,16 @@ Com efeito, a falta de motoristas que afecta este hospital aliada à necessidade
 
 Acontece que, a deliberação do Conselho de Administração, que autorizou essa condução aos diversos profissionais de saúde integrados nas equipas supra aludidas e cuja fundamentação se dá aqui por integralmente reproduzida, não contemplou logo todo o universo dos trabalhadores que, de uma forma directa ou indirecta, estão integrados e ou colaborem com esse relevante projecto.
 
-Neste contexto, torna-se indispensável alargar o rol dos trabalhadores do nosso Departamento de Psiquiatria e Saúde Mental que deverão, igualmente, ser autorizados a conduzir as viaturas automóveis de matrícula 17-IO-66 e de matrícula 17-IO-64 (ambas da marca "Peugeot")
+Neste contexto, torna-se indispensável alargar o rol dos trabalhadores do nosso Departamento de Psiquiatria e Saúde Mental que deverão, igualmente, ser autorizados a conduzir as viaturas automóveis de matrícula [número] e de matrícula [número] (ambas da marca "Peugeot")
 
 Assim sendo, nos termos do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro, e do [Despacho Conjunto n.º 64/2005](https://diariodarepublica.pt/dr/detalhe/despacho-conjunto/64-2005-1911834) (2.ª série, n.º 13, de 19 de Janeiro de 2005), o Conselho de Administração determina o seguinte:
 
-1)É conferida a permissão de condução da viatura automóvel de matrícula 17-IO-66 e a de matrícula 17-IO-64 aos seguintes trabalhadores: Carla Sofia Martins Ferreira (Terapeuta Ocupacional de 1.ª Classe); Nancy Costa Ribeiro (Terapeuta Ocupacional de 2.ª Classe); Luísa Gomes Meireles (Terapeuta Ocupacional de 2.º Classe); Dra. Maria do Carmo Soares Alves Marcelino (Pedopsiquiatra); Dra. Andreia Sofia Ramos Pacheco (Psicóloga); Maria de Deus Rocha Medeiros (Enfermeira Graduada) e Ângelo João Viegas Cruz (Assistente Operacional).
+1)É conferida a permissão de condução da viatura automóvel de matrícula [número] e a de matrícula [número] aos seguintes trabalhadores: [nome] (Terapeuta Ocupacional de 1.ª Classe); [nome] (Terapeuta Ocupacional de 2.ª Classe); [nome] (Terapeuta Ocupacional de 2.º Classe); Dra. [nome] (Pedopsiquiatra); Dra. [nome] (Psicóloga); [nome] (Enfermeira Graduada) e [nome] (Assistente Operacional).
 
 2)A permissão conferida no número anterior aplica-se às deslocações em serviço no âmbito do projecto desenvolvido pelas "Equipas de Saúde Mental Comunitária" e em tarefas conexas/afins.
 
 3)A permissão conferida nos números anteriores caduca, para cada um dos trabalhadores agora autorizados, com o termo das funções nessas equipas.
 
-21.12.2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+21.12.2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 204120845

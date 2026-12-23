@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1109913:por
 title: Resolução n.º 74/2001 (2.ª série)
 short_title: null
-summary: Renova o mandato do licenciado Carlos Manuel Inácio Figueiredo como presidente do conselho de administração do Instituto
-  de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas
+summary: Renova o mandato do licenciado [nome] como presidente do conselho de administração do Instituto de Financiamento
+  e Apoio ao Desenvolvimento da Agricultura e Pescas
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ Assim:
 
 Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar o mandato do presidente do conselho de administração do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP), licenciado Carlos Manuel Inácio Figueiredo, pertencente ao quadro do Departamento de Prospectiva e Planeamento do Ministério do Planeamento, de acordo com o n.º 1 do artigo 7.º do Estatuto do IFADAP, aprovado pelo [Decreto-Lei n.º 414/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1993-541441), de 23 de Dezembro, sendo para o efeito requisitado, por três anos, conforme o n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1 - Renovar o mandato do presidente do conselho de administração do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP), licenciado [nome], pertencente ao quadro do Departamento de Prospectiva e Planeamento do Ministério do Planeamento, de acordo com o n.º 1 do artigo 7.º do Estatuto do IFADAP, aprovado pelo [Decreto-Lei n.º 414/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1993-541441), de 23 de Dezembro, sendo para o efeito requisitado, por três anos, conforme o n.º 1 do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 2 - Determinar que a produção de efeitos da presente resolução se reporte a 3 de Abril de 2001.
 

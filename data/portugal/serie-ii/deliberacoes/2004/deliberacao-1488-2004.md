@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1488/2004. - Por deliberação do conselho de administração de 17 de Novembro de 2004:
 
-Alberto José Domingues Pires, técnico especialista de saúde ambiental - concedido, a partir de 1 de Dezembro de 2004, o regime de horário acrescido, pelo prazo de seis meses. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico especialista de saúde ambiental - concedido, a partir de 1 de Dezembro de 2004, o regime de horário acrescido, pelo prazo de seis meses. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Novembro de 2004. - O Presidente do Conselho de Administração, Nuno Morujão.

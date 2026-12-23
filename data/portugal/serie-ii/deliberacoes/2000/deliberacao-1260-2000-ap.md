@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1260/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 21 de Junho de 2000:
 
-Paula Cristina Antunes Bastos, enfermeira do nível 1, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeada enfermeira do nível 1 do quadro do mesmo Hospital, com efeitos a partir de 21 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do nível 1, em regime de contrato de trabalho a termo certo no Hospital de Santa Marta - nomeada enfermeira do nível 1 do quadro do mesmo Hospital, com efeitos a partir de 21 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Junho de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Isabel Pinto Monteiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 11/2000
 
-Deliberação n.º 11/2000. - No uso dos poderes que lhe são conferidos pelo artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugado com o disposto na alínea b) do n.º 1 do artigo 17.º do mesmo diploma, o conselho directivo do Centro Regional de Segurança Social do Norte delega, com faculdade de subdelegação, nos directores dos Serviços Sub-Regionais de Braga, de Bragança, do Porto e de Penafiel, de Viana do Castelo e de Vila Real, licenciados Luís Antero do Vale, Alice Augusta da Vera-Cruz Ferreira, Fernando Diogo Martins Pinheiro, Agostinho Boalhosa de Freitas e Manuel Maria Antunes Pimentel, respectivamente, a competência para:
+Deliberação n.º 11/2000. - No uso dos poderes que lhe são conferidos pelo artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, conjugado com o disposto na alínea b) do n.º 1 do artigo 17.º do mesmo diploma, o conselho directivo do Centro Regional de Segurança Social do Norte delega, com faculdade de subdelegação, nos directores dos Serviços Sub-Regionais de Braga, de Bragança, do Porto e de Penafiel, de Viana do Castelo e de Vila Real, licenciados [nome], [nome], [nome], [nome], respectivamente, a competência para:
 
 1 - Autorizar a realização de despesas com a aquisição de bens ou serviços, até ao limite de 10 000 000$00, com excepção das relativas a bens ou serviços de informática, cujo limite será de 5 000 000$00.
 

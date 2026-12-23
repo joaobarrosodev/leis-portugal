@@ -4,7 +4,7 @@ id: pt:dre:3250611:por
 title: Declaração de Rectificação n.º 1113/2011
 short_title: null
 summary: Declaração de rectificação do despacho de delegação de competências do presidente do IPAD, I. P., no vice-presidente
-  Artur Lami
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Declaração de rectificação n.º 1113/2011
 
-Declaração de rectificação do despacho de delegação de competências do presidente do IPAD, I. P., no vice-presidente Artur Lami
+Declaração de rectificação do despacho de delegação de competências do presidente do IPAD, I. P., no vice-presidente [nome]
 
-Considerando a necessidade de clarificar o âmbito dos poderes de competências do vice-presidente Artur Lami, operada pelo despacho n.º 17443/2010, publicado no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, procede-se à respectiva alteração, com o objectivo de tornar mais compreensiva a formulação da alínea a) do n.º 1.1.8.
+Considerando a necessidade de clarificar o âmbito dos poderes de competências do vice-presidente [nome], operada pelo despacho n.º 17443/2010, publicado no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, procede-se à respectiva alteração, com o objectivo de tornar mais compreensiva a formulação da alínea a) do n.º 1.1.8.
 
 Assim:
 
@@ -97,7 +99,7 @@ Nos termos e ao abrigo do disposto nos artigos 35.º a 40.º do Código do Proce
 
 1 - Na alínea a) do n.º 1.1.8 do despacho n.º 17443/2010, publicado no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, onde se lê «[a]utorizar a realização de despesas com a aquisição ou locação de bens e serviços e com empreitadas de obras públicas» deve ler-se «[a]utorizar a realização de empreitadas de obras públicas, a aquisição ou locação de bens e serviços e demais despesas».
 
-2 - O presente despacho produz efeitos à data de produção de efeitos do despacho n.º 17443/2010, publicado no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, ficando por este meio ratificados os actos entretanto praticados pelo vice-presidente Artur Lami abrangidos pelo mesmo.
+2 - O presente despacho produz efeitos à data de produção de efeitos do despacho n.º 17443/2010, publicado no Diário da República, 2.ª série, n.º 226, de 22 de Novembro de 2010, ficando por este meio ratificados os actos entretanto praticados pelo vice-presidente [nome] abrangidos pelo mesmo.
 
 3 de Junho de 2011. - O Presidente, Augusto Manuel Correia.
 

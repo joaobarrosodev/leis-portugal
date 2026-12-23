@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -339,7 +341,7 @@ A decisão de que as candidaturas reúnem as condições estabelecidas no presen
 
 2 - Analisadas as candidaturas é feita a seleção dos candidatos a bolseiros, sendo publicada uma lista provisória, no portal da autarquia, e a respetiva notificação a cada um dos candidatos.
 
-3 - No prazo de 10 (dez) dias úteis a contar da data de publicação da lista provisória, poderá qualquer concorrente pronunciar-se, através da exposição, por escrito, devidamente fundamentada e dirigida à Comissão de análise, através do e-mail (educacaoecultura@lagoa-acores.pt), que decidirá, no prazo de 10 (dez) dias úteis, de acordo e nos termos do presente regulamento.
+3 - No prazo de 10 (dez) dias úteis a contar da data de publicação da lista provisória, poderá qualquer concorrente pronunciar-se, através da exposição, por escrito, devidamente fundamentada e dirigida à Comissão de análise, através do e-mail ([número]), que decidirá, no prazo de 10 (dez) dias úteis, de acordo e nos termos do presente regulamento.
 
 4 - Da decisão tomada pela Comissão de análise caberá recurso para a Câmara Municipal de Lagoa.
 

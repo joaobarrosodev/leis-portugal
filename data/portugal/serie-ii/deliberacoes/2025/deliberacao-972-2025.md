@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,23 +119,23 @@ Foram ainda deliberados os mapas finais de universalidades, direitos e obrigaç�
 
 Os mapas finais foram aprovados por unanimidade pelos membros da Comissão de Extinção da União de Freguesias de Airão Santa Maria, Airão São João e Vermil em reunião realizada a 12 de junho de 2025 e colocados à apreciação da Assembleia de Freguesia em proposta subscrita por todos os membros da comissão, nomeadamente:
 
-Tiago José Xavier da Silva, na qualidade de Presidente da Comissão de Extinção;
+[nome], na qualidade de Presidente da Comissão de Extinção;
 
-Miguel Duarte da Silva Dias, na qualidade de Vogal da Comissão de Extinção;
+[nome], na qualidade de Vogal da Comissão de Extinção;
 
-Eduarda Adriana Machado Pereira, na qualidade de Vogal da Comissão de Extinção;
+[nome], na qualidade de Vogal da Comissão de Extinção;
 
-Domingos Forte Ferreira, na qualidade de Vogal da Comissão de Extinção;
+[nome], na qualidade de Vogal da Comissão de Extinção;
 
-António Carlos Pereira de Carvalho, na qualidade de Vogal da Comissão de Extinção;
+[nome], na qualidade de Vogal da Comissão de Extinção;
 
-José Pedro Ribeiro Lemos, na qualidade de Vogal da Comissão de Extinção;
+[nome], na qualidade de Vogal da Comissão de Extinção;
 
-Carlos Alexandre da Silva Almeida, na qualidade de Vogal da Comissão de Extinção;
+[nome], na qualidade de Vogal da Comissão de Extinção;
 
-Bruno Manuel Oliveira Matos, na qualidade de Vogal da Comissão de Extinção:
+[nome], na qualidade de Vogal da Comissão de Extinção:
 
-Anabela da Silva Peixoto, na qualidade de Vogal da Comissão de Extinção.
+[nome], na qualidade de Vogal da Comissão de Extinção.
 
 17 de julho de 2025. - O Presidente da Junta de Freguesia da União das Freguesias de Airão Santa Maria, Airão São João e Vermil, Tiago José Xavier da Silva.
 
@@ -309,7 +311,7 @@ Anabela da Silva Peixoto, na qualidade de Vogal da Comissão de Extinção.
 | 166 | Carrinho de Mão | 2 |
 | 167 | Mangueira | 1 |
 | 168 | Engaço | 1 |
-| 169 | Carrinha 9 Lug Renault Trafic AB-63-AP | 1 |
+| 169 | Carrinha 9 Lug Renault Trafic [número] | 1 |
 | 170 | Roçadora Stihl FS 235 R | 1 |
 | 171 | Multifunções HP Laserjet Pro M28W Mono | 1 |
 | 172 | Impressora Térmica | 1 |
@@ -672,7 +674,7 @@ Anabela da Silva Peixoto, na qualidade de Vogal da Comissão de Extinção.
 | 57 | Colunas de Som LOGITECH | 4 |
 | 58 | Selo Branco | 1 |
 | 59 | SWITCH TP-LINK N.º13987606386 | 1 |
-| 60 | Tripé ADAM HALL | 1 |
+| 60 | Tripé [nome] | 1 |
 | 61 | Torre SIEMENS (n.º série: WVJG0351848461) | 1 |
 | 62 | Monitor SIEMENS (n.º série: PZ106464) | 1 |
 | 63 | Tripla Elétrica | 1 |
@@ -786,16 +788,16 @@ Anabela da Silva Peixoto, na qualidade de Vogal da Comissão de Extinção.
 | 178 | Iglo para Crianças | 1 |
 | 179 | Tabuletas Indicativas de WC | 1 |
 | 282 | Caixote do Lixo Preto | 1 |
-| 283 | Balde Preto | 1 |
+| 283 | [nome] | 1 |
 | 284 | Tubo PEAD | 1 |
 | 285 | Vaso de Plástico | 1 |
-| 286 | Balde de Plástico Preto | 2 |
+| 286 | [nome] | 2 |
 | 287 | Palco | 1 |
 | 288 | Estrutura de Madeira - Tenda | 1 |
 | 289 | Outdoor | 1 |
 | 290 | Bandeira de Plástico | 1 |
 | 291 | Mangueira | 1 |
-| 292 | Pipa de Plástico | 1 |
+| 292 | [nome] | 1 |
 | 293 | Sinal de Trânsito Condicionado | 2 |
 | 294 | Tigela para Raça | 1 |
 | 300 | Casa Mortuária de Vermil | 1 |
@@ -808,7 +810,7 @@ Anabela da Silva Peixoto, na qualidade de Vogal da Comissão de Extinção.
 
 | N.º | Nome | Categoria | Local de trabalho |
 | --- | --- | --- | --- |
-| 1 | Maria Alexandra Lopes Simões Ferreira | Assistente Técnico | Espaço de Cidadão de Airão Santa Maria |
+| 1 | [nome] | Assistente Técnico | Espaço de Cidadão de Airão Santa Maria |
 
 ## ANEXO V — Mapa de universalidades, direitos e obrigações a transferir para a freguesia de Airão Santa Maria
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1507/2011
 
-Por ter saído com inexactidão o aviso n.º 19257/2011, publicado no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, referente ao procedimento concursal comum de recrutamento para a ocupação de dois postos de trabalho em regime de contrato de trabalho em funções públicas a termo resolutivo certo, a tempo parcial, para a carreira e categoria de assistente operacional, rectifica-se que onde se lê «A referida lista foi homologada por despacho do Director, Luís António Gonçalves de Brito, de 21 de Setembro de 2001, tendo sido afixada no placard da entrada principal da Escola e publicada na página electrónica do Agrupamento» deve ler-se «A referida lista foi homologada por despacho do director, Luís António Gonçalves de Brito, de 21 de Setembro de 2011, tendo sido afixada no placard da entrada principal da Escola e publicada na página electrónica do Agrupamento.».
+Por ter saído com inexactidão o aviso n.º 19257/2011, publicado no Diário da República, 2.ª série, n.º 187, de 28 de Setembro de 2011, referente ao procedimento concursal comum de recrutamento para a ocupação de dois postos de trabalho em regime de contrato de trabalho em funções públicas a termo resolutivo certo, a tempo parcial, para a carreira e categoria de assistente operacional, rectifica-se que onde se lê «A referida lista foi homologada por despacho do Director, [nome], de 21 de Setembro de 2001, tendo sido afixada no placard da entrada principal da Escola e publicada na página electrónica do Agrupamento» deve ler-se «A referida lista foi homologada por despacho do director, [nome], de 21 de Setembro de 2011, tendo sido afixada no placard da entrada principal da Escola e publicada na página electrónica do Agrupamento.».
 
 28 de Setembro de 2011. - O Director, Luís António Gonçalves de Brito.
 

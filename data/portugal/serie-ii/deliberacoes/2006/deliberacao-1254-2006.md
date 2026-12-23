@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1254/2006
 
-Por deliberação de 27 de Julho de 2006 do conselho de administração da Administração Regional de Saúde (ARS) do Centro, foi autorizada a transferência, com a mesma categoria, de Lúcia Narciso das Neves Dias, técnica de saúde ambiental de 2.ª classe, do quadro da ARS do Algarve, Sub-Região de Saúde de Faro, para lugar do quadro de pessoal da ARS do Centro, Sub-Região de Saúde de Coimbra, Centro de Saúde da Pampilhosa da Serra, com efeitos desde 16 de Setembro de 2006, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, ficando posicionada no escalão 1, índice 114. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 27 de Julho de 2006 do conselho de administração da Administração Regional de Saúde (ARS) do Centro, foi autorizada a transferência, com a mesma categoria, de [nome], técnica de saúde ambiental de 2.ª classe, do quadro da ARS do Algarve, Sub-Região de Saúde de Faro, para lugar do quadro de pessoal da ARS do Centro, Sub-Região de Saúde de Coimbra, Centro de Saúde da Pampilhosa da Serra, com efeitos desde 16 de Setembro de 2006, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, ficando posicionada no escalão 1, índice 114. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 4 de Setembro de 2006. - A Directora de Serviços de Administração Geral, Adelaide Maria Carvalho China.

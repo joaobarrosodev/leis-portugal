@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -249,7 +251,7 @@ Para efeito do presente Regulamento consideram-se as seguintes definições:
 
 14 - "Interrupção de serviço" - interrupção do serviço aos utilizadores, planeada, não planeada (mesmo se notificada), com uma duração medida desde o início da interrupção até ao restabelecimento total do serviço.
 
-15 - "Marco de Água" - órgão destinado ao combate a incêndio, vulgarmente designado como marco de incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio.
+15 - "[nome]" - órgão destinado ao combate a incêndio, vulgarmente designado como marco de incêndio, caracterizado por ter diversas saídas de água, em regra, de maior diâmetro que a boca-de-incêndio.
 
 16 - "Ponto de entrega" - ponto onde se efetua a medição da água;
 

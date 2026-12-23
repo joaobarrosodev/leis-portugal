@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,13 +79,13 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2186236:por
-  label: "Substiuído o Dr. José Agostinho Gomes Pereira de Gouveia, das funções de vogal pela RES.43/2001(2ªSÉRIE).2001.03.15.PCM\
-    \ DR.IIS [76] DE 30/MAR/2001\0\0"
+  label: "Substiuído o Dr. [nome], das funções de vogal pela RES.43/2001(2ªSÉRIE).2001.03.15.PCM DR.IIS [76] DE 30/MAR/2001\0\
+    \0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/43-2001-2186236
   date: '2001-03-15'
 - type: amended_by
   target: pt:dre:3614281:por
-  label: "Exonerado José Carlos das Dores Zorinho pela RES.62/2001.2001.05.03.PCM, DR.IIS [120] de 24/Mai/2001\0\0"
+  label: "Exonerado [nome] pela RES.62/2001.2001.05.03.PCM, DR.IIS [120] de 24/Mai/2001\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/62-2001-3614281
   date: '2001-05-03'
 - type: cites
@@ -148,7 +150,7 @@ Isaltino de Morais, presidente da Câmara Municipal de Oeiras;
 
 João Soares, presidente da Câmara Municipal de Lisboa;
 
-José Carlos das Dores Zorrinho, membro da Assembleia Municipal de Évora;
+[nome], membro da Assembleia Municipal de Évora;
 
 José Macário Correia, presidente da Câmara Municipal de Tavira;
 

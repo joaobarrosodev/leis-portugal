@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 141/2000 - AP. - Por deliberação do conselho de administração de 15 de Julho de 1999, precedendo autorização da Ministra da Saúde de 5 de Julho de 1999:
 
-João Carlos Neves da Glória Teixeira - celebrado, por urgente conveniência de serviço, com efeitos desde 2 de Junho de 1999, contrato de trabalho a termo certo, como técnico de fisioterapia, pelo período de seis meses, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - celebrado, por urgente conveniência de serviço, com efeitos desde 2 de Junho de 1999, contrato de trabalho a termo certo, como técnico de fisioterapia, pelo período de seis meses, ao abrigo do n.º 1 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Dezembro de 1999. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

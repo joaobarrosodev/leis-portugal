@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -322,7 +324,7 @@ a) Escudo: de azul com um leão-marinho alado, de ouro, animado, lampassado e ar
 
 b) Timbre: leão-marinho alado do escudo, sainte;
 
-c) Listel: de prata enrolado com a legenda em letras negras maiúsculas, tipo elzevir: «QUE QUEM QUIS SEMPRE PÔDE»;
+c) Listel: de prata enrolado com a legenda em letras negras maiúsculas, tipo elzevir: «QUE QUEM [nome]»;
 
 d) Coronel: de ouro, constituído por um aro liso, com virola nos bordos superior e inferior, encimado por cinco pelouros aparentes.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 679/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-COR INF (09373569) Manuel da Silva Rodas - passagem à situação de reserva, nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 15 de Março de 2005. Fica com a remuneração mensal de Euro 3443,85. Conta 44 anos, 8 meses e 19 dias de serviço, nos termos do artigo 45.º do EMFAR.
+COR INF ([número]) [nome] - passagem à situação de reserva, nos termos da alínea a) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 15 de Março de 2005. Fica com a remuneração mensal de Euro 3443,85. Conta 44 anos, 8 meses e 19 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 2 de Maio de 2005. - Pelo Chefe do Estado-Maior do Exército, por subdelegação, o Director, Joaquim Formeiro Monteiro, MGEN.

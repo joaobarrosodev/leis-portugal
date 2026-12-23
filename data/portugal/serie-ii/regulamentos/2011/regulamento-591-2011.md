@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -338,7 +340,7 @@ ii) Coordenação do Gabinete de Documentação, Biblioteca e Reprografia;
 
 iii) Coordenação do Gabinete de Mobilidade e Relações Internacionais;
 
-f) Critério de Cargos na Clínica Professor Fernando Peres:
+f) Critério de Cargos na Clínica Professor [nome]:
 
 i) Direcção;
 
@@ -532,11 +534,11 @@ Equação 11 - Cálculo da pontuação relativa ao critério de cargos em cursos
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/11/213000000/4413044141.pdf)
 
-4 - A fórmula de cálculo da pontuação relativa ao critério de cargos na Clínica Professor Fernando Peres e em Laboratórios é:
+4 - A fórmula de cálculo da pontuação relativa ao critério de cargos na Clínica Professor [nome] e em Laboratórios é:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/11/213000000/4413044141.pdf)
 
-Equação 12 - Cálculo da pontuação relativa ao critério de cargos na Clínica Professor Fernando Peres e em Laboratórios
+Equação 12 - Cálculo da pontuação relativa ao critério de cargos na Clínica Professor [nome] e em Laboratórios
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/11/213000000/4413044141.pdf)
 
@@ -608,7 +610,7 @@ i) A ponderação do critério Cargos em Órgãos pode variar entre 30 % e 100 %
 
 ii) A ponderação do critério Cargos em Cursos e Gabinetes pode variar entre 0 % e 40 %;
 
-iii) A ponderação do critério Cargos na Clínica Professor Fernando Peres e em Cargos de Direcção em Laboratórios pode variar entre 0 % e 40 %;
+iii) A ponderação do critério Cargos na Clínica Professor [nome] e em Cargos de Direcção em Laboratórios pode variar entre 0 % e 40 %;
 
 iv) A ponderação do critério Cargos em Comissões pode variar entre 0 % e 40 %;
 

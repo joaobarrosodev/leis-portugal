@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,11 +124,11 @@ f) Certificado de habilitações.
 
 8 - O júri que apreciará as candidaturas terá a seguinte constituição:
 
-Presidente - Professora-adjunta do ISCAC mestra Maria João Pinto Cardoso de Pina Cabral.
+Presidente - Professora-adjunta do ISCAC mestra [nome].
 
-Vogal - Professora associada da Faculdade de Economia da Universidade de Coimbra Doutora Elvira Maria de Sousa e Silva.
+Vogal - Professora associada da Faculdade de Economia da Universidade de Coimbra Doutora [nome].
 
-Vogal - Professor auxiliar da Universidade Católica Portuguesa Doutor Pedro Duarte Neves.
+Vogal - Professor auxiliar da Universidade Católica Portuguesa Doutor [nome].
 
 9 - Do curriculum vitae deverão constar:
 

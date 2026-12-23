@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1144/2011
 
-Por ter saído com inexactidão a portaria n.º 1000/2010, no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2010, rectifica-se que onde se lê «[o]s três primeiros-oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA 024739-B Albertino da Costa TCOR TODCI 049779 H DGPDN 18/10/2010 Orlando Mira Dias Henriques, verificada em 01SET2010» deve ler-se «[o]s três primeiros-oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA 024739-B, Albertino da Costa Henriques, verificada em 1 de Setembro de 2010».
+Por ter saído com inexactidão a portaria n.º 1000/2010, no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2010, rectifica-se que onde se lê «[o]s três primeiros-oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA [número] [nome] [número] H DGPDN 18/10/2010 [nome], verificada em 01SET2010» deve ler-se «[o]s três primeiros-oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quarto ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA [número], [nome], verificada em 1 de Setembro de 2010».
 
 13 de Dezembro de 2010. - O Chefe do Estado-Maior da Força Aérea, Luís Evangelista Esteves de Araújo, general.
 

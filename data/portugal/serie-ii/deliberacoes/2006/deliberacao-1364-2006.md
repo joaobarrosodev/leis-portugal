@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Por despacho de 17 de Julho de 2006 do director desta Faculdade, proferido por delegação, foi concedida equiparação a bolseiro fora do País:
 
-À Doutora Isaura Ferreira Tavares, professora associada, no período de 12 a 16 de Setembro de 2006.
+À Doutora [nome], professora associada, no período de 12 a 16 de Setembro de 2006.
 
-À Doutora Maria do Céu Fontes Herdeiro Figueiredo, professora auxiliar, no período de 6 a 10 de Setembro de 2006.
+À Doutora [nome], professora auxiliar, no período de 6 a 10 de Setembro de 2006.
 
 13 de Setembro de 2006. - Pelo Secretário, (Assinatura ilegível.)

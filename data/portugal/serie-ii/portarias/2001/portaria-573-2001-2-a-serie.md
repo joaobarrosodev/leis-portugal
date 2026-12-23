@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,12 +95,12 @@ validation:
 
 Portaria n.º 573/2001 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes, desde 27 de Janeiro de 2001, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e os efeitos administrativos desde a mesma data, os aspirantes a oficial em seguida mencionados:
 
-ASP E Sap. engenharia RC (00979994) Fernando António Pais Abrantes.
+ASP E Sap. engenharia RC ([número]) [nome].
 
-ASP E Sap. engenharia RC (10394697) José Luís Monteiro Furtado Santos.
+ASP E Sap. engenharia RC ([número]) [nome].
 
-ASP A Camp. info. obs. li RC (15773895) Pedro Manuel Chumbaça de Carvalho.
+ASP A Camp. info. obs. li RC ([número]) [nome].
 
-ASP A Camp. dir. tiro RC (03011298) Samantha Mateus.
+ASP A Camp. dir. tiro RC ([número]) [nome].
 
 19 de Fevereiro de 2001. - O Chefe da Repartição, por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, Joaquim Carneiro Ribeiro, COR INF.

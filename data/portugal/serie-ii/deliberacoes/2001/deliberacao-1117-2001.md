@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Oclusão I (sobreposição com o 3.º ano, onde fica colocada) ... S ... 3 ... 6
 
 406 - Endodontia I ... A ... 4 ... 120
 
-407 - Dentisteria Operatória I ... A ... 4 ... 120
+407 - [nome] I ... A ... 4 ... 120
 
 408 - Prostodontia Fixa I ... A ... 4 ... 90
 

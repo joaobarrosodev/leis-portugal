@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Renovar o mandato, pelo período de três anos, do licenciado António José Borrani Crisóstomo Teixeira para presidente do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P., e, para vogais do mesmo órgão, dos licenciados José Manuel Sousa do Nascimento, José António Aranha Antunes e António José do Amaral Ferreira Lemos.
+1 - Renovar o mandato, pelo período de três anos, do licenciado [nome] para presidente do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P., e, para vogais do mesmo órgão, dos licenciados [nome], [nome].
 
-2 - Exonerar, a seu pedido, por entretanto tomar posse de outro cargo, o engenheiro Carlos Alberto Clemente Frazão de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
+2 - Exonerar, a seu pedido, por entretanto tomar posse de outro cargo, o engenheiro [nome] de vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P.
 
-3 - Nomear, para um mandato de três anos, o engenheiro Joaquim José Garrido Zeferino para vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P., sendo requisitado para o efeito à TAP, S. A., nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+3 - Nomear, para um mandato de três anos, o engenheiro [nome] para vogal do conselho de gerência da CP - Caminhos de Ferro Portugueses, E. P., sendo requisitado para o efeito à TAP, S. A., nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 4 - A presente resolução produz efeitos a partir do próximo dia 1 de Setembro.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Nos termos e ao abrigo do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, conjugados com os n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, e com o n.º 2 do artigo 4.º do Decreto Regulamentar 47/2012, de 31 de julho, atento o disposto na alínea f) do n.º 1 do artigo 14.º e, igualmente, o artigo 109.º do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, que aprova o Código dos Contratos Públicos (CCP), todos os diplomas na sua redação atual, delego, com a faculdade de subdelegação e sem prejuízo do poder de avocação:
 
-1 - Na Subinspetora-Geral da Autoridade para as Condições do Trabalho (ACT), Cristina Maria Gonçalves Rodrigues, as seguintes competências:
+1 - Na Subinspetora-Geral da Autoridade para as Condições do Trabalho (ACT), [nome], as seguintes competências:
 
 1.1 - Despachar todos os assuntos do Serviço de Segurança e Saúde no Trabalho da ACT.
 
@@ -168,7 +170,7 @@ Nos termos e ao abrigo do disposto nos artigos 44.º a 50.º do Código do Proce
 
 1.4.14 - Exercer as demais competências em matéria de gestão de recursos humanos que sejam necessárias para o âmbito da delegação referida nos pontos anteriores.
 
-2 - No Subinspetor-Geral da ACT, Nelson da Silva Ferreira, as seguintes competências:
+2 - No Subinspetor-Geral da ACT, [nome], as seguintes competências:
 
 2.1 - Despachar todos os assuntos da Direção de Serviços para a Promoção da Segurança e Saúde no Trabalho;
 
@@ -218,9 +220,9 @@ Nos termos e ao abrigo do disposto nos artigos 44.º a 50.º do Código do Proce
 
 2.4 - Substituir-me nas ausências e impedimentos, nos termos e ao abrigo do disposto no n.º 2 do artigo 4.º do [Decreto Regulamentar n.º 47/2012](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/47-2012-179298), de 31 de julho, e artigo 42.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual.
 
-3 - O ponto 1 do presente despacho produz efeitos a 01 de dezembro de 2022, considerando-se ratificados todos os atos entretanto praticados pela Subinspetora-Geral, Cristina Maria Gonçalves Rodrigues, que se incluam no âmbito do referido ponto 1 da presente delegação de competências.
+3 - O ponto 1 do presente despacho produz efeitos a 01 de dezembro de 2022, considerando-se ratificados todos os atos entretanto praticados pela Subinspetora-Geral, [nome], que se incluam no âmbito do referido ponto 1 da presente delegação de competências.
 
-4 - O ponto 2 do presente despacho produz efeitos a 10 de outubro de 2022, considerando-se ratificados todos os atos entretanto praticados pelo Subinspetor-Geral, Nelson da Silva Ferreira, que se incluam no âmbito dos pontos 1 e 2 da presente delegação de competências.
+4 - O ponto 2 do presente despacho produz efeitos a 10 de outubro de 2022, considerando-se ratificados todos os atos entretanto praticados pelo Subinspetor-Geral, [nome], que se incluam no âmbito dos pontos 1 e 2 da presente delegação de competências.
 
 29 de março de 2023. - A Inspetora-Geral da ACT, Maria Fernanda Ferreira Campos.
 

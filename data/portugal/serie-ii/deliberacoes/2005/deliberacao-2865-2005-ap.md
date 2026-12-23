@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 2865/2005 - AP
 
-Deliberação n.º 2865/2005 - AP. - Por deliberação de 1 de Julho de 2005 do conselho de administração da Administração Regional de Saúde do Centro, foi homologada a acta de 27 de Maio de 2005 da comissão de avaliação curricular, constituída nos termos do n.º 3 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, que procedeu à avaliação da Dr.ª Lívia Nelma Delmar Martins Fernandes, assistente da carreira hospitalar de pediatria, que se candidatou à progressão, por transição, para a categoria de assistente graduada da carreira hospitalar de pediatria, sem o grau de consultor, a partir de 18 de Agosto de 2004. (Isento de fiscalização prévia.)
+Deliberação n.º 2865/2005 - AP. - Por deliberação de 1 de Julho de 2005 do conselho de administração da Administração Regional de Saúde do Centro, foi homologada a acta de 27 de Maio de 2005 da comissão de avaliação curricular, constituída nos termos do n.º 3 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, na redacção que lhe foi dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, que procedeu à avaliação da Dr.ª [nome], assistente da carreira hospitalar de pediatria, que se candidatou à progressão, por transição, para a categoria de assistente graduada da carreira hospitalar de pediatria, sem o grau de consultor, a partir de 18 de Agosto de 2004. (Isento de fiscalização prévia.)
 
 19 de Julho de 2005. - A Coordenadora, Isabel Maria Alves Ventura.

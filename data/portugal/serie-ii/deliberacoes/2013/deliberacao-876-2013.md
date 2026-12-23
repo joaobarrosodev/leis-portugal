@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Nos termos do Despacho do Secretário de Estado da Saúde n.º 3420/2013, public
 
 1 - Designar o Júri do procedimento, nos termos do artigo 67.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18 /2008, de 29 de janeiro, composto pelos seguintes elementos:
 
-Presidente - Lélio Simões Guerreiro Amado;
+Presidente - [nome];
 
-1.ª Vogal efetiva - Ana Luísa Brás Ventura;
+1.ª Vogal efetiva - [nome];
 
-2.ª Vogal efetiva - Carla Maria Ferreira Oliveira;
+2.ª Vogal efetiva - [nome];
 
-3.ª Vogal efetiva - Salomé Oliveira Machuco Estevens;
+3.ª Vogal efetiva - [nome];
 
-4.º Vogal efetivo - Filipe Miguel Marques dos Santos Silva;
+4.º Vogal efetivo - [nome];
 
-1.º Vogal Suplente - Rui Alberto Marques de Vasconcelos e Sá;
+1.º Vogal Suplente - [nome];
 
-2.ª Vogal Suplente - Maria Sofia dos Reis Pauleta Mendes Fernandes Cardoso.
+2.ª Vogal Suplente - [nome].
 
 2 - Subdelegar no Júri as competências para a retificação de erros ou omissões das peças de procedimento nos termos do n.º 3 do artigo 50 do Código dos Contratos Públicos bem como as competências para a prorrogação do prazo de entrega das candidaturas e das propostas de acordo com o disposto no n.º 4 do artigo 175.º e no n.º 4 do artigo 64.º, ambos do citado diploma.
 
-3 - Subdelegar no seu Presidente, Prof. João Carvalho das Neves, as competências necessárias para a prática de atos a realizar no âmbito do procedimento pré-contratual de concurso limitado por prévia qualificação, com publicação no Jornal Oficial da União Europeia, relativo à contratação de bens e serviços para a gestão do Centro de Conferência de Faturas do Serviço Nacional de Saúde, nomeadamente:
+3 - Subdelegar no seu Presidente, Prof. [nome], as competências necessárias para a prática de atos a realizar no âmbito do procedimento pré-contratual de concurso limitado por prévia qualificação, com publicação no Jornal Oficial da União Europeia, relativo à contratação de bens e serviços para a gestão do Centro de Conferência de Faturas do Serviço Nacional de Saúde, nomeadamente:
 
 a) a aprovação do programa do procedimento, do convite à apresentação de propostas e do caderno de encargos nos termos do n.º 2 do artigo 40.º do Código dos Contratos Públicos;
 

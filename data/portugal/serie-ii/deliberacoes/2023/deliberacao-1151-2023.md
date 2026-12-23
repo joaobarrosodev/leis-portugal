@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Cessação de funções e nomeação de membro para a Coordenação Regional de 
 
 Pela [Deliberação n.º 394/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/394-2022-181363999), publicada no Diário da República, 2.ª série, de 30 de março, retificada pela [Declaração de Retificação n.º 539/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/539-2022-184687808), publicada no Diário da República, 2.ª série, de 14 de junho, o Conselho Diretivo designou os membros da Coordenação Regional de Saúde Mental na Administração Regional de Saúde do Norte, I. P.
 
-Na sequência da referida deliberação e autorizando o Conselho Diretivo a cessação de funções da profissional Eunice Donzília Rocha da Silva, Psicóloga, do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., como membro da Coordenação Regional de Saúde Mental, com efeitos a 25 de agosto de 2023, delibera o Conselho Diretivo designar, sob proposta do Coordenador Regional de Saúde Mental, o profissional Hélder Miguel Pinto Silva Rebelo, Psicólogo do ACES Grande Porto VIII - Espinho/Gaia, como membro da Coordenação Regional de Saúde Mental.
+Na sequência da referida deliberação e autorizando o Conselho Diretivo a cessação de funções da profissional [nome], Psicóloga, do Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E., como membro da Coordenação Regional de Saúde Mental, com efeitos a 25 de agosto de 2023, delibera o Conselho Diretivo designar, sob proposta do Coordenador Regional de Saúde Mental, o profissional [nome], Psicólogo do ACES Grande Porto VIII - Espinho/Gaia, como membro da Coordenação Regional de Saúde Mental.
 
 O Conselho Diretivo reconhece que o profissional possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições da Coordenação Regional de Saúde Mental, estando igualmente dotado da necessária competência e aptidão para o exercício das funções.
 

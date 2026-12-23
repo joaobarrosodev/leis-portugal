@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ Opcionais
 | Unidade curricular<br>opcional n.º(0) | Unidade curricular(1) | Área<br>científica(2) | Ano<br>curricular(1.º, 2.º, …)(3) | Tipo (anual, semestral, … ou, se aplicável,<br>1.º semestre,<br>2.º semestre, …)(4) | Horas<br>de trabalho<br>totais(5) | Horas de contacto(6) | Créditos(7) | Observações(8) |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T | TP | PL | TC | S | E | OT | O | Horas totais de contacto |  |  |  |  |  |  |  |  |
-| Opção de Especialização em Audiovisuais | Opção 1 - Direção de Arte & Transmedia Storytelling | AUDPM | 2.º | 1.º Semestre | 150.0 | 21.0 | 23.0 |  |  |  |  |  |  | 44.0 | 6.0 |  |
+| Opção de Especialização em Audiovisuais | Opção 1 - Direção de Arte & [nome] | AUDPM | 2.º | 1.º Semestre | 150.0 | 21.0 | 23.0 |  |  |  |  |  |  | 44.0 | 6.0 |  |
 |  | Opção 2 - Direção de Arte para a Edição e pós-Produção Audiovisual | AUDPM | 2.º | 1.º Semestre | 150.0 | 21.0 | 23.0 |  |  |  |  |  |  | 44.0 | 6.0 |  |
 |  | Opção 3 - Direção de Arte para a Realização e Produção Audiovisual | AUDPM | 2.º | 1.º Semestre | 150.0 | 21.0 | 23.0 |  |  |  |  |  |  | 44.0 | 6.0 |  |
 | Opção de Especialização em Publicidade | Opção 1 - Direção de Arte para Branding e Criação de Marcas | AVPM | 2.º | 1.º Semestre | 150.0 | 21.0 | 23.0 |  |  |  |  |  |  | 44.0 | 6.0 |  |

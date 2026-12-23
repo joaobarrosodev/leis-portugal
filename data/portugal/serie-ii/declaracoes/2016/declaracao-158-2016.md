@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:105295261:por
 title: Declaração n.º 158/2016
 short_title: null
-summary: Eleição do Juiz Conselheiro Dr. Vítor Manuel Gonçalves Gomes como presidente do Supremo Tribunal Administrativo
+summary: Eleição do Juiz Conselheiro Dr. [nome] como presidente do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Por eleição realizada no dia 23 de novembro de 2016:
 
-Dr. Vítor Manuel Gonçalves Gomes, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - eleito Presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 1, 19.º, n.º 1, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - eleito Presidente do Supremo Tribunal Administrativo, nos termos dos artigos 13.º, n.º 1, 19.º, n.º 1, e 20.º do Estatuto dos Tribunais Administrativos e Fiscais (aprovado pela [Lei n.º 13/2002](https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029), de 19 de Fevereiro).
 
 23 de novembro de 2016. - O Secretário do Supremo Tribunal Administrativo, João Carlos Marques da Silva.
 

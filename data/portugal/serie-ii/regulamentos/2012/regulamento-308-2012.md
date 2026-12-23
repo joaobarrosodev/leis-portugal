@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,7 +284,7 @@ Número de créditos necessários à obtenção do grau: 180 créditos.
 
 Plano de estudos do Doutoramento em Arquitetura dos Territórios Metropolitanos Contemporâneos
 
-(Doctoral Studies in Architecture of Contemporary Metropolitan Territories)
+(Doctoral Studies in Architecture of [nome])
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/07/147000000/2695326955.pdf)
 

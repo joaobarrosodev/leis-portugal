@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 66, de 3 de Abril de 2009, na página 13028, o [Despacho n.º 9384/2009](https://diariodarepublica.pt/dr/detalhe/despacho/9384-2009-2254887), rectifica-se que:
 
-Nas linhas do mapa, referentes às trabalhadoras Ana Paula Abrantes Costa e Maria Dulce dos Reis Marreiros Correia Lourenço:
+Nas linhas do mapa, referentes às trabalhadoras [nome]:
 
 Onde se lê: «Técnica de Informática Grau 1 Nível -4 Escalão - 3 Índice - 500»
 
 Deve ler-se: «Técnica de Informática Grau 1 Nível - 3 Escalão - 4 Índice - 500»
 
-Na linha do mapa, referente ao trabalhador Paulo Jorge Selada de Andrade:
+Na linha do mapa, referente ao trabalhador [nome]:
 
 Onde se lê: «Técnico de Informática-adjunto Nível - 1 Escalão - 3 Índice - 285»
 

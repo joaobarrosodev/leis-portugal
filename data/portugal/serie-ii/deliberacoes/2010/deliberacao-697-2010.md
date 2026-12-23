@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ Carlos Manuel Ramos dos Santos, Vereador da Câmara Municipal de Sernancelhe, no
 
 Verifica-se assim, a existência de prioridade na adjudicação da aquisição do projecto para a construção da EB1 de Sernancelhe, sendo o preço base do procedimento de 81.000,00(euro) (Oitenta e Um Mil Euros), enquadrado no âmbito do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 06 de Fevereiro, que estabelece as medidas excepcionais de contratação pública no eixo prioritário da "Modernização do Parque Escolar", pelo que, determino que se adopte o procedimento de Ajuste Directo com consulta às seguintes três entidades, nos termos dos artigos 5.º e 6.º do citado diploma legal:
 
-Adalberto Dias 2 Arquitecto, Lda., Rua da Alegria, 796, 4000-038 Porto;
+[nome] 2 Arquitecto, [nome]., Rua [morada], [morada] Porto;
 
-Nuno Brandão Costa, Arqt.º, Unipessoal, Lda., Rua das Águas Férreas, 52, 4050-020 Porto;
+[nome], Arqt.º, Unipessoal, Lda., Rua [morada], [morada] Porto;
 
-Arq.º Carlos Nuno Lacerda, Lda., Rua 62, n.º 259/263, 4500-366 Espinho.
+Arq.º [nome], Lda., Rua 62, n.º 259/263, [morada] Espinho.
 
 Nos termos da alínea a) do n.º 1 e n.º 2 do artigo 40.º do Código dos Contratos Públicos aprovo o convite e o caderno de encargos para a aquisição do projecto da construção da EB1 de Sernancelhe;
 
@@ -105,13 +107,13 @@ Em conformidade com o previsto no artigo 67.º do Código dos Contratos Público
 
 Presidente: Carlos Silva Santiago, Vice-Presidente da Câmara Municipal;
 
-Vogal: Carlos Manuel Neves Paiva, responsável pela Divisão Administrativa e Financeira, que substituirá o Presidente nas suas faltas e impedimentos;
+Vogal: [nome], responsável pela Divisão Administrativa e Financeira, que substituirá o Presidente nas suas faltas e impedimentos;
 
-Vogal: Maria de Lurdes Ferreira Caiado, técnica superior da Divisão Técnica de Obras e Urbanismo;
+Vogal: [nome], técnica superior da Divisão Técnica de Obras e Urbanismo;
 
-Vogal suplente: Lídia de Lurdes Nobre Santiago Azevedo, Assistente Técnica da Divisão Técnica de Obras e Urbanismo;
+Vogal suplente: [nome], Assistente Técnica da Divisão Técnica de Obras e Urbanismo;
 
-Vogal suplente: Joaquim Carlos Saldanha, Técnico Superior da Divisão Técnica de Obras e Urbanismo."
+Vogal suplente: [nome], Técnico Superior da Divisão Técnica de Obras e Urbanismo."
 
 Sernancelhe, 9 de Abril de 2010. - O Vereador do Pelouro, Carlos Manuel Ramos dos Santos.
 

@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:906175688:por
 title: Deliberação n.º 179/2025
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Álvaro José Chicau Charrua Leal da Piedade, no cargo de chefe
-  da Divisão de Recursos Hídricos do Litoral da Administração da Região Hidrográfica do Alentejo da Agência Portuguesa do
-  Ambiente (APA).
+summary: Designação, em regime de substituição, do licenciado [nome], no cargo de chefe da Divisão de Recursos Hídricos do
+  Litoral da Administração da Região Hidrográfica do Alentejo da Agência Portuguesa do Ambiente (APA).
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +109,7 @@ validation:
 
 # Deliberação n.º 179/2025
 
-Designação, em regime de substituição, do Licenciado Álvaro José Chicau Charrua Leal da Piedade, no cargo de Chefe da Divisão de Recursos Hídricos do Litoral da Administração da Região Hidrográfica do Alentejo da Agência Portuguesa do Ambiente (APA)
+Designação, em regime de substituição, do Licenciado [nome], no cargo de Chefe da Divisão de Recursos Hídricos do Litoral da Administração da Região Hidrográfica do Alentejo da Agência Portuguesa do Ambiente (APA)
 
 Considerando o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelo [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26.08, pelo [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 03.12. pelo [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7.12 e pelo [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31.12 e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio e pelo [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31.12 que aprovaram, respetivamente a Lei Orgânica e os Estatutos da APA;
 
@@ -116,7 +117,7 @@ Considerando que o cargo de Chefe da Divisão de Recursos Hídricos do Litoral d
 
 O Conselho Diretivo da APA delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual;
 
-Proceder à designação, em regime de substituição, Licenciado Álvaro José Chicau Charrua Leal da Piedade, no cargo de Chefe da Divisão de Recursos Hídricos do Litoral da Administração da Região Hidrográfica do Alentejo;
+Proceder à designação, em regime de substituição, Licenciado [nome], no cargo de Chefe da Divisão de Recursos Hídricos do Litoral da Administração da Região Hidrográfica do Alentejo;
 
 O designado possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotado da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -126,52 +127,6 @@ A presente deliberação produz efeitos a 1 de fevereiro de 2025.
 
 Síntese curricular
 
-Dados Pessoais:
-
-Nome: Álvaro José Chicau Charrua Leal da Piedade
-
-Data de nascimento: [data]
-
-Habilitações Académicas:
-
-Curso de Licenciatura pré-Bolonha em Arquitetura Paisagista pela Universidade de Évora, em 7 de outubro de 1999.
-
-Experiência Profissional:
-
-Desde abril de 2017: Técnico Superior na Divisão dos Recursos Hídricos do Litoral da Administração da Região Hidrográfica do Alentejo, da Agência Portuguesa do Ambiente, IP.
-
-Entre maio de 2007 e abril de 2017: Técnico Superior no Município de Reguengos de Monsaraz, responsável pelos serviços da Subunidade Orgânica de Ordenamento e Planeamento do Território.
-
-Entre agosto de 2003 e junho de 2005: Técnico Superior na Comissão de Coordenação e Desenvolvimento Regional do Alentejo, no âmbito do Ordenamento do Território.
-
-Entre fevereiro de 2000 e julho de 2003: Técnico Superior na Direção Regional do Ambiente e do Ordenamento do Território - Alentejo.
-
-Em outubro de 1997: admissão na Direção Regional do Ambiente e Recursos Naturais do Alentejo, em estágio para realização do Trabalho de Fim de Curso no âmbito do Programa de Valorização das Praias Fluviais.
-
-Formação Complementar:
-
-Cursos de AutoCAD 12 e AutoCAD 14 - janeiro a março de 1996 e setembro a outubro de 1999.
-
-Ação de Formação sobre Código dos Contratos Públicos (CCP) na Administração Pública - 25, 26 e 27 de março e 2 e 3 de abril de 2009.
-
-Ação de Formação sobre Ordenamento do Território e Gestão Urbanística - 28, 29 e 30 de outubro de 2009.
-
-Workshop “Portugal 2020” - 9 de setembro de 2015.
-
-Workshop “Os Planos Municipais de Ordenamento do Território Face aos Desafios do Novo Quadro Legal” monitorado pela Doutora Fernanda Paula Oliveira - 10 de maio de 2016.
-
-“Curso RGPD - Regulamento Geral de Proteção de Dados” - 26 de junho de 2018.
-
-Seminário “Proteção Costeira - Contributos da Engenharia Geotécnica” - 9 de julho de 2018.
-
-Seminário “Os PDM 2020 e a Regulamentação do Espaço” - 20 de novembro de 2018.
-
-Summer School “Sustainable Governance of Mediterranean Wetlands - Wetland
-
-Contracts as voluntary agreements for stakeholder engagement and empowerment” -
-
-Caorle (Venice, Italy) - 3 a 7 de junho de 2019
-
-Os Sistemas de Informação Geográfica nas atribuições da APA/ARH Alentejo - 23, 24 e 30 de setembro e 01 de outubro de 2024.
+[…]
 
 318635277

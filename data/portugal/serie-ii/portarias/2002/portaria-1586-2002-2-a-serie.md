@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,54 +88,54 @@ Portaria n.º 1586/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada
 
 Classe de marinha:
 
-20396, GMAR Pedro Miguel Vitoriano Saldanha Junceiro.
+[número], GMAR [nome].
 
-20996, GMAR David Esteves Maroco de Freitas Moura.
+[número], GMAR [nome].
 
-21096, GMAR José Eduardo Sousa Luís.
+[número], GMAR [nome].
 
-23995, GMAR Gustavo Pedro Osório das Neves Cabrita.
+[número], GMAR [nome].
 
-23895, GMAR Luís Miguel Zorreta Padilha Rosado.
+[número], GMAR [nome].
 
-23795, GMAR André Bruno Cardoso de Morais.
+[número], GMAR [nome].
 
-20496, GMAR Pedro Luís Fernandes da Palma.
+[número], GMAR [nome].
 
 Classe de administração naval:
 
-21596, GMAR AN João Miguel Pereira Monteiro.
+[número], GMAR AN [nome].
 
-22596, GMAR AN Paula Sofia Ovelha da Costa Teles.
+[número], GMAR AN [nome].
 
-21496, GMAR AN Sónia Cristina Almeida Dias.
+[número], GMAR AN [nome].
 
-23295, GMAR AN Cláudio Filipe Bonjour Mendes.
+[número], GMAR AN [nome].
 
-22496, GMAR AN Luís Filipe Teixeira Alves Teixeira.
+[número], GMAR AN [nome].
 
 Classe de fuzileiros:
 
-6801692, GMAR FZ Ernesto António de Jesus Alves.
+[número], GMAR FZ [nome].
 
-23395, GMAR FZ Mário Jorge Simões Ferreira Vilaça.
+[número], GMAR FZ [nome].
 
-22196, GMAR FZ Filipe da Rocha Rei.
+[número], GMAR FZ [nome].
 
 Classe de engenheiros navais:
 
-20796, GMAR EN-AEL António Gonçalo do Vale Batista.
+[número], [nome].
 
-23196, GMAR EN-AEL Ricardo André Santana Gonçalves.
+[número], [nome].
 
-23916, GMAR EN-MEC Jorge Miguel Marcelino Ruivo.
+[número], GMAR EN-MEC [nome].
 
-24195, GMAR EN-MEC Vítor Luís Estevinho Maltez.
+[número], GMAR EN-MEC [nome].
 
-21595, GMAR EN-MEC Ricardo Filipe dos Santos Martins.
+[número], GMAR EN-MEC [nome].
 
 Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela seguinte ordem:
 
-Na classe de marinha, à esquerda do 23695, segundo-tenente João Pedro Nunes das Neves Simões, na classe de administração naval, à esquerda do 22095, segundo-tenente Bruno Alexandre Vilhena Lúcio, na classe de fuzileiros, à esquerda do 23994, segundo-tenente Bastian Gomes de Freitas, e na classe de engenheiros navais, à esquerda do 22994, segundo-tenente Humberto Miguel Machado Bento Duarte Afonso.
+Na classe de marinha, à esquerda do [número], segundo-tenente [nome], na classe de administração naval, à esquerda do [número], segundo-tenente [nome], na classe de fuzileiros, à esquerda do [número], segundo-tenente [nome], e na classe de engenheiros navais, à esquerda do [número], segundo-tenente [nome].
 
 22 de Outubro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

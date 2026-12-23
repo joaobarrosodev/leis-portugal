@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,8 +104,8 @@ validation:
 
 # Deliberação n.º 140/2001
 
-Deliberação n.º 140/2001. - Delegação de competências. - Nos termos das disposições conjugadas do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, artigo 2.º do [Decreto-Lei n.º 426/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/426-1999-667359), de 21 de Outubro, n.º 3 do artigo 14.º do [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255) e artigo 39.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480) e dos artigos 35.º a 40.º do Código do Procedimento Administrativo, a comissão instaladora, na sua reunião de 11 de Outubro de 2000, deliberou delegar e subdelegar no presidente da comissão instaladora Dr. João José Casteleiro Alves, as seguintes competências:
+Deliberação n.º 140/2001. - Delegação de competências. - Nos termos das disposições conjugadas do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, artigo 2.º do [Decreto-Lei n.º 426/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/426-1999-667359), de 21 de Outubro, n.º 3 do artigo 14.º do [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255) e artigo 39.º do [Decreto Regulamentar n.º 3/88](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480) e dos artigos 35.º a 40.º do Código do Procedimento Administrativo, a comissão instaladora, na sua reunião de 11 de Outubro de 2000, deliberou delegar e subdelegar no presidente da comissão instaladora Dr. [nome], as seguintes competências:
 
 Autorizar despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços até ao montante de 150 000 contos, nos termos dos n.os 1 e 2 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
-25 de Janeiro de 2001. - A Comissão Instaladora: João José Casteleiro Alves, presidente - António João Figueiredo Gomes, vogal - António Mendes Paulo (vogal).
+25 de Janeiro de 2001. - A Comissão Instaladora: João José Casteleiro Alves, presidente - António João Figueiredo Gomes, vogal - [nome] (vogal).

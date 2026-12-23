@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -952,7 +954,7 @@ Parques de Estacionamento Sob Gestão da Junta de Freguesia
 
 (Só permitido a veiculos ligeiros)
 
-1-Veiculos Automoveis Ligeiros de todos os tipos:
+1-[nome] de todos os tipos:
 
 1.1-Primeira hora- 0,50 (euro)
 
@@ -1058,7 +1060,7 @@ As deslocações dos equipamentos não autónomos não estão incluídos
 
 3.3-Custo de deslocação por Km- 0,75 (euro)
 
-4-Tractor de 4,810Kg com Cabeça de Corte e Balde Frontal de Carregamento (para desmatação e conservação de prados)
+4-Tractor de 4,810Kg com Cabeça de Corte e [nome] (para desmatação e conservação de prados)
 
 4.1-Taxa de saída- 16,00 (euro)
 
@@ -1078,7 +1080,7 @@ As deslocações dos equipamentos não autónomos não estão incluídos
 
 6.2-Custo por cada hora de equipamento com operador- 24,00 (euro)
 
-7-Rectro Escavadora
+7-[nome]
 
 7.1-Taxa de saída- 15,00 (euro)
 
@@ -1154,4 +1156,4 @@ A presente Tabela de Taxas e Licenças foi aprovado pela Junta de Freguesia de V
 
 20 de Dezembro de 2007. - O Presidente, José Fidalgo Gonçalves.
 
-A Presidente da Assembleia de Freguesia, Sandra Maria de Jesus Marcelino. - O 1.º Secretário da Assembleia de Freguesia, Fernanda Maria Freitas Dias. - O 2.º Secretário da Assembleia de Freguesia, Hermínio da Silva Marques da Costa.
+A Presidente da Assembleia de Freguesia, Sandra Maria de Jesus Marcelino. - O 1.º Secretário da Assembleia de Freguesia, [nome]. - O 2.º Secretário da Assembleia de Freguesia, [nome].

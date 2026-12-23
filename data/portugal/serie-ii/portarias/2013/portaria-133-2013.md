@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Quadro de Oficiais TINF
 
 Alferes, os:
 
-ALF TINF 135934 H Ana Filipa Barata Marques DCSI
+ALF TINF [número] H [nome]
 
-ALF TINF 135935 F Nelson José Vieira Afonso AFA
+ALF TINF [número] F [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2011.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-São colocados na respetiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TINF 131026-H Nuno Miguel Sampaio de Melo.
+São colocados na respetiva lista de antiguidade pela ordem indicada, imediatamente à esquerda do TEN/TINF [número] [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

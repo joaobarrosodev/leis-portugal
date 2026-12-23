@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 989/2000. - Por deliberação do conselho directivo do Centro Regional de Segurança Social do Alentejo de 13 de Junho de 2000:
 
-Elsa Sofia Ramos Silva Santos, Maria Inácia Nepomuceno Lucas, Maria Olga Encarnação Correia, Patrícia Alexandra Henriques Branco e Sara Bétina Dias Marques - contratadas a termo certo por seis meses, eventualmente renováveis por igual período, com início em 15 de Junho de 2000, para o exercício de funções técnicas superiores na área de economia e gestão de empresas. (Isenta do visto do Tribunal de Contas.)
+[nome], [nome], [nome], [nome] - contratadas a termo certo por seis meses, eventualmente renováveis por igual período, com início em 15 de Junho de 2000, para o exercício de funções técnicas superiores na área de economia e gestão de empresas. (Isenta do visto do Tribunal de Contas.)
 
 14 de Julho de 2000. - O Vogal do Conselho Directivo, Carlos da Silva Barbas.

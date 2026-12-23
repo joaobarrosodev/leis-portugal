@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1029810:por
 title: Deliberação n.º 2319/2010
 short_title: null
-summary: Celebração de acordo para estágio em comissão de serviço com Jorge Manuel Morais da Silva
+summary: Celebração de acordo para estágio em comissão de serviço com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2319/2010
 
-Por deliberação do Conselho Directivo de 24 de Junho de 2010, e na sequência de concurso interno de acesso geral, foi autorizada a celebração de acordo para estágio em comissão de serviço com Jorge Manuel Morais da Silva, para ingresso na carreira de Especialista de Informática, categoria de Especialista de Informática, grau 1, nível 2, ao abrigo da alínea b) do n.º 4 do artigo 9.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro por um período de seis meses com início a 19 de Julho de 2010.
+Por deliberação do Conselho Directivo de 24 de Junho de 2010, e na sequência de concurso interno de acesso geral, foi autorizada a celebração de acordo para estágio em comissão de serviço com [nome], para ingresso na carreira de Especialista de Informática, categoria de Especialista de Informática, grau 1, nível 2, ao abrigo da alínea b) do n.º 4 do artigo 9.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro por um período de seis meses com início a 19 de Julho de 2010.
 
 25/06/2010. - O Presidente do Conselho Directivo do IDT, I. P., João Castel-Branco Goulão.
 

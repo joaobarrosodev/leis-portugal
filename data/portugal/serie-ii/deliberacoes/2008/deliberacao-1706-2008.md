@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1750953:por
 title: Deliberação n.º 1706/2008
 short_title: null
-summary: Rescisão do contrato administrativo de provimento do assistente eventual de medicina interna José Maria Garcia Pinteno
+summary: Rescisão do contrato administrativo de provimento do assistente eventual de medicina interna [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E., de 28 de Abril de 2008:
 
-Foi autorizado o pedido de rescisão do contrato administrativo de provimento a José Maria Garcia Pinteno, assistente eventual de Medicina Interna no Hospital José Joaquim Fernandes, Beja, ao abrigo do artigo 30.º do Decreto-Lei n.º427/89, de 7 de Dezembro, tendo rescindindo a partir de 6 de Junho de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Foi autorizado o pedido de rescisão do contrato administrativo de provimento a [nome], assistente eventual de Medicina Interna no Hospital José [nome], Beja, ao abrigo do artigo 30.º do Decreto-Lei n.º427/89, de 7 de Dezembro, tendo rescindindo a partir de 6 de Junho de 2008. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Junho de 2008. - O Presidente do Conselho de Administração, Rui Sousa Santos.

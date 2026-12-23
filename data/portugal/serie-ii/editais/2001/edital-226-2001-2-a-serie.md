@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ validation:
 
 # Edital n.º 226/2001 (2.ª série)
 
-Edital n.º 226/2001 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos, homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de duas vagas de professor-adjunto do Instituto Superior de Engenharia, na área científica de Engenharia Electrotécnica, grupo de disciplinas de Sistemas de Energia, aberto pelo edital n.º 613/2000, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2000, e rectificado pelo edital n.º 2391/2000, de 20 de Setembro, é constituído por:
+Edital n.º 226/2001 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto, ao abrigo da alínea h) do artigo 16.º dos Estatutos, homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de duas vagas de professor-adjunto do Instituto Superior de Engenharia, na área científica de Engenharia Electrotécnica, grupo de disciplinas de Sistemas de Energia, aberto pelo edital n.º 613/2000, publicado no Diário da República, 2.ª série, n.º 195, de 24 de Agosto de 2000, e rectificado pelo edital n.º 2391/2000, de 20 de Setembro, é constituído por:
 
-Presidente - Maria de Fátima Lopes da Silva Ramos Morgado, professora-coordenadora e vice-presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professora-coordenadora e vice-presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Manuel da Ressurreição Cordeiro, professor associado com agregação da Secção de Engenharia da Universidade de Trás-os-Montes e Alto Douro.
+[nome], professor associado com agregação da Secção de Engenharia da Universidade de Trás-os-Montes e Alto Douro.
 
-José Américo Dias Pinto, professor-coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia de Coimbra.
+[nome], professor-coordenador do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia de Coimbra.
 
-Constantino Vital Sopa Soares, professor-adjunto do Departamento de Engenharia Electrotécnica e Automação do Instituto Superior de Engenharia de Lisboa.
+[nome], professor-adjunto do Departamento de Engenharia Electrotécnica e Automação do Instituto Superior de Engenharia de Lisboa.
 
-Zita Maria Almeida do Vale, professora-coordenadora do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professora-coordenadora do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Álvaro Amaral Castro Lira, professor-adjunto do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-adjunto do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
-Alfredo Campante Ferreira, professor-adjunto do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
+[nome], professor-adjunto do Departamento de Engenharia Electrotécnica do Instituto Superior de Engenharia do Instituto Politécnico do Porto.
 
 22 de Março de 2001. - O Presidente, Luís J. S. Soares.

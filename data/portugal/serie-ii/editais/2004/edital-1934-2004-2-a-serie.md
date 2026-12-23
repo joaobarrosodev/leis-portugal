@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,9 +168,9 @@ Outras habilitações académicas.
 
 15 ECTS/trinta horas lectivas presenciais;
 
-Coordenação: Doutora Maria Antónia Rebelo Botelho.
+Coordenação: Doutora [nome].
 
-O seminário tem como objectivo fundamentar opções relativamente ao projecto de tese, com base na análise de diversas posições teóricas e metodológicas que marcam a investigação em enfermagem. Serão analisadas questões ontológicas, epistemológicas, metodológicas e éticas. A coordenação do seminário será assegurada pela Doutora Maria Antónia Botelho, estando prevista a intervenção docente de diversos especialistas nacionais e estrangeiros.
+O seminário tem como objectivo fundamentar opções relativamente ao projecto de tese, com base na análise de diversas posições teóricas e metodológicas que marcam a investigação em enfermagem. Serão analisadas questões ontológicas, epistemológicas, metodológicas e éticas. A coordenação do seminário será assegurada pela Doutora [nome], estando prevista a intervenção docente de diversos especialistas nacionais e estrangeiros.
 
 1.2 - Seminário de projecto:
 
@@ -182,26 +184,26 @@ O seminário tem como objectivo ajudar os doutorandos a formularem o seu project
 
 15 ECTS/trinta horas lectivas presenciais;
 
-Coordenação: Doutora Marta Lima Basto.
+Coordenação: Doutora [nome].
 
-O seminário tem como objectivo analisar em profundidade questões emergentes, no âmbito da enfermagem e dos cuidados de saúde, seleccionadas pela sua actualidade, tais como a problemática da pessoa com doença crónica ou em fim de vida e os desafios da gestão da qualidade total. A coordenação do seminário será assegurada pela Doutora Marta Lima Basto, estando prevista a intervenção docente de diversos especialistas nacionais e estrangeiros.
+O seminário tem como objectivo analisar em profundidade questões emergentes, no âmbito da enfermagem e dos cuidados de saúde, seleccionadas pela sua actualidade, tais como a problemática da pessoa com doença crónica ou em fim de vida e os desafios da gestão da qualidade total. A coordenação do seminário será assegurada pela Doutora [nome], estando prevista a intervenção docente de diversos especialistas nacionais e estrangeiros.
 
 2 - Seminários temáticos de opção:
 
 15 ECTS/trinta horas lectivas presenciais;
 
-Coordenação: Doutores Manuel J. Carmo Ferreira, António Barbosa e Rui Canário.
+Coordenação: Doutores [nome], [nome].
 
 Anualmente, serão indicadas as possibilidades de oferta pós-graduada existentes na Universidade e Lisboa. No 1.º ano de funcionamento, serão apresentados três seminários temáticos de opção:
 
 2.1 - Ética e antropologia:
 
-Coordenação: Doutor Manuel José do Carmo Ferreira.
+Coordenação: Doutor [nome].
 
 2.2 - Cuidado paliativos:
 
-Coordenação: Doutor António Barbosa (este seminário decorre no âmbito dos estudos pós-graduado da Faculdade de Medicina).
+Coordenação: Doutor [nome] (este seminário decorre no âmbito dos estudos pós-graduado da Faculdade de Medicina).
 
 2.3 - Práticas profissionais e construção identitária dos enfermeiros:
 
-Coordenação: Doutor Rui Canário.
+Coordenação: Doutor [nome].

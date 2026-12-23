@@ -4,7 +4,7 @@ id: pt:dre:2798589:por
 title: Declaração de Rectificação n.º 1353/2011
 short_title: null
 summary: Rectifica o aviso n.º 16057/2011, publicado no Diário da República, 2.ª série, n.º 157, de 17 de Agosto de 2011 -
-  Escola Secundária com 3.º Ciclo do Ensino Básico Dr. Jorge Augusto Correia
+  Escola Secundária com 3.º Ciclo do Ensino Básico Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1353/2011
 
-No aviso n.º 16 057/2011, publicado no Diário da República, 2.ª série, n.º 157, de 17 de Agosto de 2011, onde se lê «Presidente do Júri - José Otílio Pires Baía» deve ler-se «Presidente do júri - Norberto José Mestre» e onde se lê «Vogais suplentes - Norberto José Mestre e Fernanda Maria Cruz» deve ler-se «Vogais suplentes - Fernanda Maria Cruz e Maria Fernanda da Silva Santos Ferreira Pires».
+No aviso n.º 16 057/2011, publicado no Diário da República, 2.ª série, n.º 157, de 17 de Agosto de 2011, onde se lê «Presidente do Júri - [nome]» deve ler-se «Presidente do júri - [nome]» e onde se lê «Vogais suplentes - [nome]» deve ler-se «Vogais suplentes - [nome]».
 
 17 de Agosto de 2011. - O Director, José Otílio Pires Baía.
 

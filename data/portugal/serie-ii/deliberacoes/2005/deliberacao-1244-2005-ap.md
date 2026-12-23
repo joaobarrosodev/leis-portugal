@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1244/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 24 de Janeiro de 2005:
 
-Maria Judite Mendes Silva, motorista de ligeiros - ratificado o contrato de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde de Amarante, com efeitos a 11 de Outubro de 2004.
+[nome], motorista de ligeiros - ratificado o contrato de trabalho a termo resolutivo certo, pelo período de três meses, em regime de trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, Centro de Saúde de Amarante, com efeitos a 11 de Outubro de 2004.
 
 21 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa F. Silva Nata.

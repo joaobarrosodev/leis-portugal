@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ Onde se lê:
 
 | Nome | Posição remuneratória | Data de início |
 | --- | --- | --- |
-| Sara Raquel Araújo Gomes | 1.ª | 01/07/2025 |
-| Ana Margarida Chacoto Piedade Moura | 1.ª | 01/07/2025 |
+| [nome] | 1.ª | 01/07/2025 |
+| [nome] | 1.ª | 01/07/2025 |
 
 deve ler-se:
 
 | Nome | Posição remuneratória | Data de início |
 | --- | --- | --- |
-| Sara Raquel Araújo Gomes | 1.ª | 01/07/2025 |
+| [nome] | 1.ª | 01/07/2025 |
 
 1 de agosto de 2025. - O Vice-Presidente do Conselho Diretivo, Telmo Antunes.
 

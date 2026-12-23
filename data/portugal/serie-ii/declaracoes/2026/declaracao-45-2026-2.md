@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,21 +85,21 @@ validation:
 
 # Declaração n.º 45/2026/2
 
-Considerando o pedido de escusa apresentado pela Doutora Marília Pascoal Curado, Professora Catedrática do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por meu despacho de 06 de março de 2026, do concurso documental, de âmbito internacional, de recrutamento para sete postos de trabalho de professor associado, na área disciplinar de Informática do Departamento de Informática da Escola de Engenharia, relativo ao Edital n.º 308/2026, publicado no Diário da República, 2.ª série, n.º 55, de 19 de março de 2026, o qual passa a ter a seguinte composição:
+Considerando o pedido de escusa apresentado pela Doutora [nome], Professora Catedrática do Departamento de Engenharia Informática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por meu despacho de 06 de março de 2026, do concurso documental, de âmbito internacional, de recrutamento para sete postos de trabalho de professor associado, na área disciplinar de Informática do Departamento de Informática da Escola de Engenharia, relativo ao Edital n.º 308/2026, publicado no Diário da República, 2.ª série, n.º 55, de 19 de março de 2026, o qual passa a ter a seguinte composição:
 
 Presidente: Reitor da Universidade do Minho
 
 Vogais:
 
-Doutor Nuno Fuentecilla Maia Ferreira Neves, Professor Catedrático do Departamento de Informática da Faculdade de Ciências da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Informática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Simão Patrício Melo de Sousa, Professor Catedrático, Departamento de Engenharia Eletrónica e Informática da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Eletrónica e Informática da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
 
-Doutora Maria Goreti Carvalho Marreiros, Professora Coordenadora Principal, Departamento de Engenharia Informática do Instituto Politécnico do Porto;
+Doutora [nome], Professora Coordenadora Principal, Departamento de Engenharia Informática do Instituto Politécnico do Porto;
 
-Doutor Luís Manuel Dias Coelho Soares Barbosa, Professor Catedrático, Departamento de Informática da Escola de Engenharia da Universidade do Minho;
+Doutor [nome], Professor Catedrático, Departamento de Informática da Escola de Engenharia da Universidade do Minho;
 
-Doutor José Manuel Ferreira Machado, Professor Catedrático, Departamento de Informática da Escola de Engenharia da Universidade do Minho.
+Doutor [nome], Professor Catedrático, Departamento de Informática da Escola de Engenharia da Universidade do Minho.
 
 29 de junho de 2026. - O Reitor da Universidade do Minho, Pedro Miguel Ferreira Martins Arezes.
 

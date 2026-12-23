@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 10493/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10493-2023-222693976), no Diário da República, 2.ª série, n.º 198, de 12 de outubro de 2023, referente à nomeação de júri para concurso documental interno de promoção para acesso à categoria de professor coordenador na área disciplinar de Enfermagem, procede-se à sua retificação, nos seguintes termos:
 
-Onde se lê «Eunice Emília Santos Lopes Martins Henriques, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa» deve ler-se «Doutora Eunice Emília Santos Lopes Martins Henriques, professora coordenadora da Escola Superior de Enfermagem de Lisboa».
+Onde se lê «[nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa» deve ler-se «Doutora [nome], professora coordenadora da Escola Superior de Enfermagem de Lisboa».
 
 6 de novembro de 2023. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2295181:por
 title: Deliberação n.º 1212/2008
 short_title: null
-summary: Renovação do contrato a termo certo com Edgar Filipe Bico Santa para assistente administrativo
+summary: Renovação do contrato a termo certo com [nome] para assistente administrativo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho da vogal executiva do conselho de administração deste hospital, ratificado pelo conselho de administração da ARS do Alentejo, por sua deliberação de 9 de Janeiro de 2007:
 
-Edgar Filipe Bico Santa, ratificada a sua renovação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 4 de Agosto de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de assistente administrativo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], ratificada a sua renovação no regime de contrato de trabalho a termo certo, pelo período de três meses, com início em 4 de Agosto de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de assistente administrativo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 19 de Fevereiro de 2007. - A Vogal Executiva do Conselho de Administração, Rosa Maria Paço Salgueira.
 

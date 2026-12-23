@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1028/2001
 
-Deliberação n.º 1028/2001. - Ao abrigo do disposto no n.º 2 do artigo 20.º do [Decreto-Lei n.º 549/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/549-1999-633296), de 14 de Dezembro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho administrativo da Inspecção-Geral do Ambiente delega no director dos Serviços Administrativos e Financeiros, licenciado José Manuel Carreto, as suas competências em matéria de realização da despesa, até ao limite de 2 000 000$00.
+Deliberação n.º 1028/2001. - Ao abrigo do disposto no n.º 2 do artigo 20.º do [Decreto-Lei n.º 549/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/549-1999-633296), de 14 de Dezembro, e nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho administrativo da Inspecção-Geral do Ambiente delega no director dos Serviços Administrativos e Financeiros, licenciado [nome], as suas competências em matéria de realização da despesa, até ao limite de 2 000 000$00.
 
 A presente deliberação produz efeitos a partir da data da publicação, considerando-se, porém, ratificados todos os actos que no âmbito dos poderes delegados tenham entretanto sido praticados.
 
-5 de Junho de 2001. - O Conselho de Administrativo, António Luís Alves, inspector-geral - José Manuel Matos Mota, subinspector-geral - José Manuel Carreto, director dos Serviços Administrativos e Financeiros.
+5 de Junho de 2001. - O Conselho de Administrativo, [nome], inspector-geral - [nome], subinspector-geral - [nome], director dos Serviços Administrativos e Financeiros.

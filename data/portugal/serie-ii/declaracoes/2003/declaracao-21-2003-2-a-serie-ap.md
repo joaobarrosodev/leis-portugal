@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 21/2003 (2.ª série) - AP
 
-Declaração n.º 21/2003 (2.ª série) - AP. - Por já terem sido publicados, no apêndice n.º 34, 2.ª série, n.º 46, de 24 de Fevereiro de 2003, os nomes dos professores contratados Cláudia Patrícia Santos Belmonte, Maria João Subtil Luz Grilo Velez, Mário Fernando Fão Paz e José Manuel Cunha Amorim, anulam-se a sua publicação, no apêndice n.º 90, 2.ª série, n.º 138, de 17 de Junho de 2003:
+Declaração n.º 21/2003 (2.ª série) - AP. - Por já terem sido publicados, no apêndice n.º 34, 2.ª série, n.º 46, de 24 de Fevereiro de 2003, os nomes dos professores contratados [nome], [nome], [nome], anulam-se a sua publicação, no apêndice n.º 90, 2.ª série, n.º 138, de 17 de Junho de 2003:
 
 Apêndice n.º 34, 2.ª série, n.º 46, de 24 de Fevereiro de 2003:
 
@@ -90,19 +92,19 @@ Nome ... Grupo
 
 A fl. 37:
 
-Cláudia Patrícia Santos Belmonte ... 3.º
+[nome] ... 3.º
 
 A fl. 39:
 
-Maria João Subtil Luz Grilo Velez ... TM
+[nome] ... TM
 
 A fl. 41:
 
-Mário Fernando Fão Paz ... 2.º
+[nome] ... 2.º
 
 A fl. 37:
 
-José Manuel Cunha Amorim ... EF
+[nome] ... EF
 
 Apêndice n.º 90, 2.ª série, n.º 138, de 17 de Junho de 2003:
 
@@ -110,18 +112,18 @@ Nome ... Grupo
 
 A fl. 53:
 
-Cláudia Patrícia Santos Belmonte ... 3.º
+[nome] ... 3.º
 
 A fl. 55:
 
-Maria João Subtil Luz Grilo Velez ... TM
+[nome] ... TM
 
 A fl. 56:
 
-Mário Fernando Fão Paz ... 2.º
+[nome] ... 2.º
 
 A fl. 56:
 
-José Manuel Cunha Amorim ... EF
+[nome] ... EF
 
 15 de Julho de 2003. - O Coordenador, Manuel Fontes Orvalho.

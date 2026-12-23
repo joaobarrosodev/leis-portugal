@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Mais foi deliberado, nos termos do n.º 7 do artigo acima citado, majorar em 30%
 
 Para constar se publica este e outros de igual teor, que irão ser afixados nos lugares de estilo e publicados no Diário da República, 2.ª série, e no Jornal O Ilhavense.
 
-E eu, Rui Manuel Pais Farinha, técnico superior de 1.ª classe da Divisão da Administração Geral, o subscrevo.
+E eu, [nome], técnico superior de 1.ª classe da Divisão da Administração Geral, o subscrevo.
 
 28 de Novembro de 2005. - O Presidente da Câmara, José Agostinho Ribau Esteves.

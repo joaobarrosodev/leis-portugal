@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 338/2003 (2.ª série)
 
-Portaria n.º 338/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, conceder a medalha de cruz naval de 3.ª classe ao aspirante (CA) da Marinha do Brasil Luiz Henrique Parreira Fontes.
+Portaria n.º 338/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, nos termos do disposto no artigo 4.º do [Decreto-Lei n.º 398/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/398-1985-178368), de 11 de Outubro, conceder a medalha de cruz naval de 3.ª classe ao aspirante (CA) da Marinha do [nome].
 
 1 de Dezembro de 2002. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

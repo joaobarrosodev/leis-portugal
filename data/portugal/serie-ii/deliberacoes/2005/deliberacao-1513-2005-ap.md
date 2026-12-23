@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1513/2005 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Amarante:
 
-Clara Augusta Ferraz Barbosa - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
-Marta Cristina Silva Pereira - início em 23 de Novembro de 2004.
+[nome] - início em 23 de Novembro de 2004.
 
 Centro de Saúde de Campanhã:
 
-Ana Rosa Alves Ferreira Fernandes - início em 17 de Novembro de 2004.
+[nome] - início em 17 de Novembro de 2004.
 
-Maria Fernanda Ferreira Santos Gonçalves - início em 17 de Novembro de 2004.
+[nome] - início em 17 de Novembro de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Emília Varusca Nóbrega Teixeira A. Conceição - início em 24 de Novembro de 2004.
+[nome] - início em 24 de Novembro de 2004.
 
-Maria Madalena Ferreira Barroso Carvalho - início em 24 de Novembro de 2004.
+[nome] - início em 24 de Novembro de 2004.
 
 21 de Março de 2005. - Pela Coordenadora, a Directora de Serviços, Maria Elisa e Silva Nata.

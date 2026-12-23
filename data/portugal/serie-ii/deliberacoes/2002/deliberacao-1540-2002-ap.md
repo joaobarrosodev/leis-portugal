@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1540/2002 - AP. - Por deliberação de 21 de Março de 2002 do conselho de administração deste Centro:
 
-Graça Cristina Simões Rigueiro - autorizada, mediante prévia aprovação em concurso, a celebração de contrato administrativo de provimento, por conveniência de serviço, com efeitos a partir de 1 de Abril de 2002, pelo prazo de um ano, tácita e sucessivamente renovável por períodos de idêntica duração, até à data da posse na categoria de ingresso, se não for oportunamente denunciado, com o Centro Regional de Coimbra do IPOFG, como estagiária da carreira técnica superior de regime geral, área funcional de planeamento.
+[nome] - autorizada, mediante prévia aprovação em concurso, a celebração de contrato administrativo de provimento, por conveniência de serviço, com efeitos a partir de 1 de Abril de 2002, pelo prazo de um ano, tácita e sucessivamente renovável por períodos de idêntica duração, até à data da posse na categoria de ingresso, se não for oportunamente denunciado, com o Centro Regional de Coimbra do IPOFG, como estagiária da carreira técnica superior de regime geral, área funcional de planeamento.
 
-Telma Andrea dos Santos Carvalheira Ribeiro Alves - autorizada, mediante prévia aprovação em concurso, a celebração de contrato administrativo de provimento, por conveniência de serviço, com efeitos a partir de 1 de Abril de 2002, pelo prazo de um ano, tácita e sucessivamente renovável por períodos de idêntica duração, se não for oportunamente denunciado, com o Centro Regional de Coimbra do IPOFG, como enfermeira, nível 1.
+[nome] - autorizada, mediante prévia aprovação em concurso, a celebração de contrato administrativo de provimento, por conveniência de serviço, com efeitos a partir de 1 de Abril de 2002, pelo prazo de um ano, tácita e sucessivamente renovável por períodos de idêntica duração, se não for oportunamente denunciado, com o Centro Regional de Coimbra do IPOFG, como enfermeira, nível 1.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

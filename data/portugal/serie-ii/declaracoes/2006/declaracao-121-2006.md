@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Declaração n.º 121/2006
 
-Por despacho do Ministro de Estado e da Administração Interna de 17 de Julho de 2006, foi punido com a pena disciplinar de reforma compulsiva o soldado n.º 1920635, Luís Fernando dos Anjos da Silveira, do Grupo Territorial de Portimão da Brigada n.º 3 desta Guarda, por violação do dever de obediência, de acordo com o disposto na alínea a) do n.º 2 do artigo 9.º do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, por inobservância dos artigos 2.º, n.º 2, 6.º, n.º 2, 8.º, n.º 1, e 14.º, alíneas a) e e), todos do EMGNR, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, e violação dos n.os 2 e 3 do artigo 5.º e do n.º 1 do artigo 6.º do Código Deontológico do Serviço Policial, aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, bem como por violação do dever de isenção, nos termos do artigo 13.º, n.os 1 e 2, alíneas a) e j), do dever de correcção, de acordo com o disposto no artigo 14.º, n.os 1 e 2, alíneas a), f), e m), e do dever de aprumo, de acordo com o disposto no artigo 17.º, n.os 1 e 2, alínea a, todos do RDGNR.
+Por despacho do Ministro de Estado e da Administração Interna de 17 de Julho de 2006, foi punido com a pena disciplinar de reforma compulsiva o soldado n.º [número], [nome], do Grupo Territorial de Portimão da Brigada n.º 3 desta Guarda, por violação do dever de obediência, de acordo com o disposto na alínea a) do n.º 2 do artigo 9.º do RDGNR, aprovado pela [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro, por inobservância dos artigos 2.º, n.º 2, 6.º, n.º 2, 8.º, n.º 1, e 14.º, alíneas a) e e), todos do EMGNR, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, e violação dos n.os 2 e 3 do artigo 5.º e do n.º 1 do artigo 6.º do Código Deontológico do Serviço Policial, aprovado pela [Resolução do Conselho de Ministros n.º 37/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2002-254790), de 28 de Fevereiro, bem como por violação do dever de isenção, nos termos do artigo 13.º, n.os 1 e 2, alíneas a) e j), do dever de correcção, de acordo com o disposto no artigo 14.º, n.os 1 e 2, alíneas a), f), e m), e do dever de aprumo, de acordo com o disposto no artigo 17.º, n.os 1 e 2, alínea a, todos do RDGNR.
 
 Esta declaração é feita nos termos do n.º 2 do artigo 36.º do Regulamento de Disciplina da Guarda Nacional Republicana.
 

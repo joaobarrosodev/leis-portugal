@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,6 +100,6 @@ Associação de Jovens Professores da Região Alentejo, com sede em Évora;
 
 Sociedade de Tiro do Porto, com sede em Santiago de Bougado, Trofa;
 
-União Académica António Aroso, com sede no Porto.
+União Académica [nome], com sede no Porto.
 
 17 de Setembro de 2001. - O Secretário-Geral, Alexandre Figueiredo.

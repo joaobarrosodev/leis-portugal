@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:75060918:por
 title: Regulamento n.º 763/2016
 short_title: null
-summary: Regulamento do Prémio Literário João Gaspar Simões/2016
+summary: Regulamento do Prémio Literário [nome]/2016
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,11 +84,11 @@ validation:
 
 # Regulamento n.º 763/2016
 
-Regulamento do Prémio Literário João Gaspar Simões/2016
+Regulamento do Prémio Literário [nome]/2016
 
 1 - Instituição e finalidades:
 
-1.1 - O Prémio Literário João Gaspar Simões, instituído bienalmente pela Câmara Municipal da Figueira da Foz (CMFF), tem como finalidade genérica promover a produção de originais em língua portuguesa e divulgar o nome do seu honorável patrono. Em cada edição, cabe à CMFF decidir qual o género literário a concurso, finalidades e especificidades do regulamento do Prémio a atribuir.
+1.1 - O Prémio Literário [nome], instituído bienalmente pela Câmara Municipal da Figueira da Foz (CMFF), tem como finalidade genérica promover a produção de originais em língua portuguesa e divulgar o nome do seu honorável patrono. Em cada edição, cabe à CMFF decidir qual o género literário a concurso, finalidades e especificidades do regulamento do Prémio a atribuir.
 
 1.2 - No presente ano, a CMFF lança o presente Prémio para prosas narrativas sob a forma de romance ou novela, com o objetivo de contribuir para a valorização e promoção da literatura de qualidade considerada elemento essencial para o desenvolvimento e enraizamento dos hábitos de leitura.
 
@@ -100,7 +102,7 @@ Regulamento do Prémio Literário João Gaspar Simões/2016
 
 3.2 - Em acréscimo ao valor do prémio a Câmara Municipal assume o compromisso de apoiar a 1.ª edição da obra premiada, a estabelecer à data.
 
-3.3 - As edições subsequentes da obra premiada deverão referenciar, em lugar destacado, a menção «Prémio Literário João Gaspar Simões» e a menção da respetiva edição bem como do seu patrocínio.
+3.3 - As edições subsequentes da obra premiada deverão referenciar, em lugar destacado, a menção «Prémio Literário [nome]» e a menção da respetiva edição bem como do seu patrocínio.
 
 3.4 - O Júri poderá, se assim o entender, atribuir diploma(s) de «Menção Especial» a trabalhos que, por unanimidade, sejam considerados merecedores dessa distinção, os quais não terão correspondência pecuniária.
 
@@ -134,11 +136,11 @@ Regulamento do Prémio Literário João Gaspar Simões/2016
 
 Só serão abertos os envelopes para a identificação dos autores premiados e agraciados. Os restantes sobrescritos só serão abertos por solicitação dos autores interessados na devolução dos trabalhos, devendo, na ocasião, fazer prova da sua identidade.
 
-5.4 - Os exemplares serão entregues na Biblioteca Pública Municipal Pedro Fernandes Tomás, da Figueira da Foz, ou enviados por correio registado para:
+5.4 - Os exemplares serão entregues na Biblioteca Pública Municipal [nome], da Figueira da Foz, ou enviados por correio registado para:
 
-«Prémio Literário João Gaspar Simões/2016»
+«Prémio Literário [nome]/2016»
 
-Biblioteca Pública Municipal Pedro Fernandes Tomás
+Biblioteca Pública Municipal [nome]
 
 Rua Calouste Gulbenkian
 

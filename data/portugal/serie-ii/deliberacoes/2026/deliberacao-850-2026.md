@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Neste enquadramento, considerando:
 
 1 - A publicação e entrada em vigor das alterações à Lei Orgânica das Comissões de Coordenação e Desenvolvimento Regional, I. P., constante do [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, introduzidas pelo [Decreto-Lei n.º 117/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2025-944410938), de 5 de novembro, e pelo [Decreto-Lei n.º 131/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2025-992627243), de 24 de dezembro;
 
-2 - A designação dos novos membros do Conselho Diretivo da CCDR Alentejo, I. P., através da [Resolução do Conselho de Ministros n.º 47-A/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-a-2026-1063831109), de 27 de fevereiro, da qual decorreu a cessação de funções da Dra. Ana Paula Amendoeira, presidente do júri do referido procedimento concursal;
+2 - A designação dos novos membros do Conselho Diretivo da CCDR Alentejo, I. P., através da [Resolução do Conselho de Ministros n.º 47-A/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-a-2026-1063831109), de 27 de fevereiro, da qual decorreu a cessação de funções da Dra. [nome], presidente do júri do referido procedimento concursal;
 
 3 - A publicação e entrada em vigor da [Portaria n.º 238/2026/1](https://diariodarepublica.pt/dr/detalhe/portaria/238-2026-1128002425), de 29 de maio, que aprovou os novos Estatutos da CCDR Alentejo, I. P., procedendo à revogação da Portaria n.º 406/2023, de 5 de dezembro;
 

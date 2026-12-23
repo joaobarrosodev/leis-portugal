@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,4 +86,4 @@ validation:
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 228, de 27 de Novembro de 2006, a p. 27 016, a portaria n.º 1812/2006, rectifica-se que onde se lê "Contam a antiguidade e os efeitos administrativos desde 24 de Julho de 2005" deve ler-se "Contam a antiguidade e os efeitos administrativos desde 24 de Julho de 2004".
 
-4 de Dezembro de 2006. - O Director, Luís Filipe Montes Palma de Figueiredo, MGEN/PILAV.
+4 de Dezembro de 2006. - O Director, [nome], MGEN/PILAV.

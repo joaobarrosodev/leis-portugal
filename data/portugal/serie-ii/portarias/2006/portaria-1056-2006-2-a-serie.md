@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,12 +91,12 @@ validation:
 
 Portaria n.º 1056/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 9 de Maio de 2006, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data os aspirantes a oficial em seguida mencionados:
 
-ASP A AA Missil RC (06855598) Ana Filipa Moreira Fonseca Fernandes Faria, RG 2.
+ASP A AA Missil RC ([número]) [nome], RG 2.
 
-ASP C PE RC (03821997) Cristina Maria Amaral Aurélio, RL 2.
+ASP C PE RC ([número]) [nome], RL 2.
 
-ASP I Atirador RC (00841199) Luís Manuel Marques Dias, RI 13.
+ASP I Atirador RC ([número]) [nome], RI 13.
 
-ASP SP LIC.Direito RC (11981497) Marta Isabel Simão Gomes José, DJD.
+ASP SP LIC.Direito RC ([número]) [nome], DJD.
 
-5 de Junho de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+5 de Junho de 2006. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

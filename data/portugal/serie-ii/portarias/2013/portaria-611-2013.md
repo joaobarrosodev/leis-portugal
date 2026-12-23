@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ validation:
 
 # Portaria n.º 611/2013
 
-A Estação Nova de Coimbra foi erguida entre 1925 e 1931, segundo projeto dos arquitetos Cotinelli Telmo e Luís Cunha, rematando o ramal ferroviário já então lançado entre esta gare e a Estação Velha da cidade.
+A Estação Nova de Coimbra foi erguida entre 1925 e 1931, segundo projeto dos arquitetos [nome], rematando o ramal ferroviário já então lançado entre esta gare e a Estação Velha da cidade.
 
 A construção destaca-se pela utilização da moderna Arquitetura do Ferro, que então já coexistia com as tradicionais tipologias revivalistas e ecléticas, e da qual não existem muitos exemplares na região coimbrã. Embora as fachadas ainda reflitam um certo gosto classicizante, que lhe confere de resto o seu caráter relativamente monumental, a amplitude do espaço interior resulta sobretudo da utilização das estruturas metálicas industriais, perfeitamente adequadas à função do edifício, destacando-se os pormenores dos pilares de sustentação e de todo o trabalho em ferro da gare.
 
 Das fachadas, ornadas de elementos clássicos, merece realce a principal, marcada pelo corpo central rasgado por três portas em arco redondo e rematado em frontão elaborado, flanqueado por dois corpos semicirculares em cuja continuação se desenvolvem as alas laterais que enquadram a gare, bem como a fachada lateral direita, voltada para a cidade, e onde é patente um curioso jogo de volumes.
 
-A obra da Estação Nova constitui também um interessante testemunho do percurso do arquiteto Cotinelli Telmo, que desempenhou importante papel na renovação da linguagem arquitetónica em Portugal nos anos 20 e 30 do século XX, tendo sido responsável pela modernização da arquitetura ferroviária no início da sua carreira.
+A obra da Estação Nova constitui também um interessante testemunho do percurso do arquiteto [nome], que desempenhou importante papel na renovação da linguagem arquitetónica em Portugal nos anos 20 e 30 do século XX, tendo sido responsável pela modernização da arquitetura ferroviária no início da sua carreira.
 
 A classificação do edifício da Estação Nova reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao génio do respetivo criador, ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 

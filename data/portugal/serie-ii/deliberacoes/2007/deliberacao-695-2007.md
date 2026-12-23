@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1940172:por
 title: Deliberação n.º 695/2007
 short_title: null
-summary: Nomeação definitiva do técnico superior de 1.ª classe, área de contencioso, António Rosa Simão Costa
+summary: Nomeação definitiva do técnico superior de 1.ª classe, área de contencioso, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 695/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 8 de Março de 2007, António Rosa Simão Costa foi nomeado definitivamente técnico superior de 1.ª classe, área de contencioso, da carreira técnica superior, do quadro de pessoal do Hospital de José Joaquim Fernandes, Beja, tendo precedido concurso interno de acesso limitado, ficando exonerado da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 8 de Março de 2007, [nome] foi nomeado definitivamente técnico superior de 1.ª classe, área de contencioso, da carreira técnica superior, do quadro de pessoal do Hospital de José Joaquim Fernandes, Beja, tendo precedido concurso interno de acesso limitado, ficando exonerado da anterior categoria à data da tomada de posse. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Março de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

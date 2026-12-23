@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Delegação de Competências do Conselho de Gestão para Autorização de Pagamento
 
-Considerando a homologação da eleição do Presidente do Instituto Politécnico de Leiria (Politécnico de Leiria), por [Despacho n.º 10581/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10581-2022-200477380), de 22 de agosto, de Sua Excelência, a Senhora Ministra da Ciência, Tecnologia e Ensino Superior, publicado na 2.ª série do Diário da República, n.º 168, de 31 de agosto de 2022, a tomada de posse do Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão e consequentemente:
+Considerando a homologação da eleição do Presidente do Instituto Politécnico de Leiria (Politécnico de Leiria), por [Despacho n.º 10581/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10581-2022-200477380), de 22 de agosto, de Sua Excelência, a Senhora Ministra da Ciência, Tecnologia e Ensino Superior, publicado na 2.ª série do Diário da República, n.º 168, de 31 de agosto de 2022, a tomada de posse do Presidente do Politécnico de Leiria, Professor [nome] e consequentemente:
 
 A aprovação da nova composição do Conselho de Gestão, efetuada pelo [Despacho n.º 224/2022](https://diariodarepublica.pt/dr/detalhe/despacho/224-2022-177203804), de 22 de setembro;
 
@@ -124,11 +126,11 @@ As normas constantes dos artigos 44.º a 50.º do CPA,
 
 O Conselho de Gestão do Politécnico de Leiria, reunido em 6 de outubro de 2022 e, no âmbito da gestão financeira, delibera:
 
-1 - Delegar no Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão, a competência para autorizar pagamentos até ao montante de (euro)99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
+1 - Delegar no Presidente do Politécnico de Leiria, Professor [nome], a competência para autorizar pagamentos até ao montante de (euro)99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
 
-2 - Delegar nos Vice-Presidentes do Politécnico de Leiria, Professor Pedro António Amado de Assunção, Professora Maria da Graça Lopes da Silva Mouga Poças Santos e Professor José Manuel Couceiro Barosa Correia Frade a competência para autorizar pagamentos, até ao limite de (euro)99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
+2 - Delegar nos Vice-Presidentes do Politécnico de Leiria, Professor [nome], Professora [nome] a competência para autorizar pagamentos, até ao limite de (euro)99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
 
-3 - Delegar na Administradora do Politécnico de Leiria, Paula Marisa Lopes Gomes, as competências para autorizar pagamentos a efetuar pelo Politécnico de Leiria, no âmbito de gestão corrente, até ao limite de (euro)99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
+3 - Delegar na Administradora do Politécnico de Leiria, [nome], as competências para autorizar pagamentos a efetuar pelo Politécnico de Leiria, no âmbito de gestão corrente, até ao limite de (euro)99.759,58, desde que o correspondente processo de despesa não tenha sido por si autorizado.
 
 4 - Nos termos do n.º 3 do artigo 42.º do CPA, a delegação constante do n.º 1 é extensiva aos Vice-Presidentes do Politécnico de Leiria, quando no exercício de funções em regime de suplência.
 

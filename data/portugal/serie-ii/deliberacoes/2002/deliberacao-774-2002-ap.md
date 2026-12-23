@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 774/2002 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda de 7 de Fevereiro de 2002:
 
-Carina Teixeira Moita, técnica de 2.ª classe de análises clínicas e de saúde pública - autorizada a sua contratação, por urgente conveniência de serviço, por um período de seis meses, com início a 1 de Fevereiro de 2002, ao abrigo da seguinte legislação: alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. Durante o período de seis meses, o referido contrato cessará se a funcionária substituída se apresentar ao serviço.
+[nome], técnica de 2.ª classe de análises clínicas e de saúde pública - autorizada a sua contratação, por urgente conveniência de serviço, por um período de seis meses, com início a 1 de Fevereiro de 2002, ao abrigo da seguinte legislação: alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho. Durante o período de seis meses, o referido contrato cessará se a funcionária substituída se apresentar ao serviço.
 
 22 de Fevereiro de 2002. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

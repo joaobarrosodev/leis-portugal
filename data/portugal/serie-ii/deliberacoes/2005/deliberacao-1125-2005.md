@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1125/2005. - Por deliberação de 26 de Julho de 2005 do conselho de administração deste Centro:
 
-Anabela Costa Fernandes, Cláudia Maria Geitoeira Santos Martins Faria e Isabel Maria Carvalho Pereira de Oliveira, técnicas profissionais de 2.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 3, índice 218, do quadro deste Centro, de nomeação definitiva - promovidas a técnicas profissionais de 1.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 2, índice 228, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], [nome], técnicas profissionais de 2.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 3, índice 218, do quadro deste Centro, de nomeação definitiva - promovidas a técnicas profissionais de 1.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 2, índice 228, do quadro deste Centro, mediante prévia aprovação em concurso.
 
-Ana Maria Esteves da Silva e Maria Alice Matias Simão, técnicas profissionais de 2.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 2, índice 209, do quadro deste Centro, de nomeação definitiva - promovidas a técnicas profissionais de 1.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 1, índice 222, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], técnicas profissionais de 2.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 2, índice 209, do quadro deste Centro, de nomeação definitiva - promovidas a técnicas profissionais de 1.ª classe, área de secretária de serviços de saúde, da carreira de técnica profissional, escalão 1, índice 222, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 29 de Julho de 2005. - O Administrador, Carlos Manuel Gregório dos Santos.

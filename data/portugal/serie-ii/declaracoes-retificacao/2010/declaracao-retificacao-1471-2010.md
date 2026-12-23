@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1471/2010
 
 Para os devidos efeitos se torna pública a rectificação ao aviso n.º 11178/2010, publicado no Diário da República, 2.ª série, n.º 108, de 4 de Junho de 2010, relativo à celebração de contrato de trabalho em funções públicas por tempo indeterminado.
 
-Assim, rectifica-se que onde se lê «Jorge Miguel Mestrinho Ribeiro» deve ler-se «Jorge Miguel Valverde Mestrinho».
+Assim, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 22 de Junho de 2010. - O Presidente da Câmara, Carlos Manuel Rodrigues Pinto de Sá.
 

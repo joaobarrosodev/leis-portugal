@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 2125/2002 - AP
 
-Deliberação n.º 2125/2002 - AP. - Por deliberações dos conselhos de administração dos Hospitais do Barlavento Algarvio e Distrital de Lagos de 1 de Junho e de 18 de Setembro de 2002, respectivamente:
+Deliberação n.º 2125/2002 - AP. - Por deliberações dos conselhos de administração dos Hospitais do [nome] de 1 de Junho e de 18 de Setembro de 2002, respectivamente:
 
-Paulo Daniel de Santa Rita Magalhães, assistente de medicina interna do quadro provisório do Hospital do Barlavento Algarvio - autorizada a transferência para idêntico lugar do quadro de pessoal do Hospital Distrital de Lagos. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de medicina interna do quadro provisório do Hospital do Barlavento [nome] - autorizada a transferência para idêntico lugar do quadro de pessoal do Hospital Distrital de Lagos. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 10 de Outubro de 2002. - A Administradora-Delegada, Anabela Chau.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Resolução n.º 5/2000 (2.ª série). - As instalações em que funcionam os serviços da Direcção Regional do Ambiente de Lisboa e Vale do Tejo não possuem os requisitos mínimos para o normal funcionamento e atendimento ao público, pelo que se torna necessário promover a sua reinstalação.
 
-Pretende-se, pois, adquirir para o Estado o imóvel, constituído em propriedade horizontal, sito em Lisboa, na Rua de Braamcamp, 7, 7-A, 7-B, 7-C, 7-D e 7-E, tornejando para a Rua de Mouzinho da Silveira, 29 e 29-A.
+Pretende-se, pois, adquirir para o Estado o imóvel, constituído em propriedade horizontal, sito em Lisboa, na Rua [morada], 7-A, 7-B, 7-C, 7-D e 7-E, tornejando para a Rua [morada] e 29-A.
 
 Tal aquisição possibilitará o bom funcionamento da Direcção Regional.
 
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Autorizar a Direcção-Geral do Património, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a adquirir o imóvel, constituído em regime de propriedade horizontal, sito em Lisboa, na Rua de Braamcamp, 7, 7-A, 7-B, 7-C, 7-D e 7-E, tornejando para a Rua de Mouzinho da Silveira, 29 e 29-A, inscrito na matriz predial urbana da freguesia do Coração de Jesus sob o artigo 554, descrito na 5.ª Conservatória do Registo Predial de Lisboa na ficha n.º 439/950531 da freguesia do Coração de Jesus e registado na mesma Conservatória a favor da vendedora pela inscrição G 19990326043-Ap. 43, de 26 de Março de 1999, pelo montante de 1 100 000 000$00, correspondente a 5 486 776,87 euros.
+Autorizar a Direcção-Geral do Património, ao abrigo do n.º 2 do artigo 1.º do [Decreto-Lei n.º 27/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-1979-393642), de 22 de Fevereiro, com a redacção dada pelo [Decreto-Lei n.º 227/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-1985-183014), de 4 de Julho, a adquirir o imóvel, constituído em regime de propriedade horizontal, sito em Lisboa, na Rua [morada], 7-A, 7-B, 7-C, 7-D e 7-E, tornejando para a Rua [morada] e 29-A, inscrito na matriz predial urbana da freguesia do Coração de Jesus sob o artigo [número], descrito na 5.ª Conservatória do Registo Predial de Lisboa na ficha n.º 439/950531 da freguesia do Coração de Jesus e registado na mesma Conservatória a favor da vendedora pela inscrição G 19990326043-Ap. 43, de 26 de Março de 1999, pelo montante de 1 100 000 000$00, correspondente a 5 486 776,87 euros.
 
 O pagamento será efectuado da seguinte forma:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Abertura de concurso interno de acesso condicionado para provimento de um lugar de assistente administrativo especialista
 
-Para os devidos efeitos se torna público que o [Aviso n.º 1552/2009](https://diariodarepublica.pt/dr/detalhe/aviso/1552-2009-2153690), publicado no Diário da República, 2.ª série, n.º 10 de 15 de Janeiro de 2009, onde se lê a data de "8 de Janeiro de 2009. - O Presidente, José Carlos Gonçalves." deve ler-se a data de "12 de Dezembro de 2008. - O Presidente, José Carlos Gonçalves".
+Para os devidos efeitos se torna público que o [Aviso n.º 1552/2009](https://diariodarepublica.pt/dr/detalhe/aviso/1552-2009-2153690), publicado no Diário da República, 2.ª série, n.º 10 de 15 de Janeiro de 2009, onde se lê a data de "8 de Janeiro de 2009. - O Presidente, José Carlos Gonçalves." deve ler-se a data de "12 de Dezembro de 2008. - O Presidente, [nome]".
 
 15 de Janeiro de 2009. - O Presidente, José Carlos Gonçalves.
 

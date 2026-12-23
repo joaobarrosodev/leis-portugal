@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1701/2009
 
-Por ter sido publicado no Diário da República, 2.ª série, n.º 128, de 6 de Julho, com uma incorrecção o aviso n.º 11 896/2009, rectifica-se que onde se lê «no passado dia 23 de Junho, pelas 18:30 horas, tomou posse como Directora do Agrupamento de Escolas de D. Afonso III, em Faro, a professora titular do grupo de recrutamento 400, Ester Murta Pereira Custódio Tangarrinha, professora do quadro de nomeação definitiva» deve ler-se «no passado dia 22 de Junho, pelas 18:30 horas, tomou posse como Directora do Agrupamento de Escolas de D. Afonso III, em Faro, a professora titular do grupo de recrutamento 400, Ester Murta Pereira Custódio Tangarrinha, professora do quadro de nomeação definitiva».
+Por ter sido publicado no Diário da República, 2.ª série, n.º 128, de 6 de Julho, com uma incorrecção o aviso n.º 11 896/2009, rectifica-se que onde se lê «no passado dia 23 de Junho, pelas 18:30 horas, tomou posse como [nome], em Faro, a professora titular do grupo de recrutamento 400, [nome], professora do quadro de nomeação definitiva» deve ler-se «no passado dia 22 de Junho, pelas 18:30 horas, tomou posse como [nome], em Faro, a professora titular do grupo de recrutamento 400, [nome], professora do quadro de nomeação definitiva».
 
 6 de Julho de 2009. - A Presidente do Conselho Geral Transitório, Maria do Céu Godinho Lopes.
 

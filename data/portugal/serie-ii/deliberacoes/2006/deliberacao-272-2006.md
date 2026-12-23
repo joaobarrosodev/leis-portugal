@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 272/2006. - A firma RATIOPHARM - Comércio e Indústria de Produtos Farmacêuticos, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Amlodipina Regenold 5 mg Comprimidos, concedida em 18 de Maio de 2004, consubstanciada na autorização com os registos n.os 5078282 e 5078381;
+[nome] 5 mg Comprimidos, concedida em 18 de Maio de 2004, consubstanciada na autorização com os registos n.os [número] e [número];
 
-Amlodipina Regenold 10 mg Comprimidos, concedida em 18 de Maio de 2004, consubstanciada na autorização com os registos n.os 5078084 e 5078183;
+[nome] 10 mg Comprimidos, concedida em 18 de Maio de 2004, consubstanciada na autorização com os registos n.os [número] e [número]83;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 13 de Janeiro de 2006.
 

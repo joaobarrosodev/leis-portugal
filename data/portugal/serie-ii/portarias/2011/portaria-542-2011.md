@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2056760:por
 title: Portaria n.º 542/2011
 short_title: null
-summary: Ingresso do TEN TINF 131026 H, Nuno Miguel Sampaio de Melo
+summary: Ingresso do TEN TINF [número] H, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Quadro de Oficiais TINF
 
 ALF GRAD TEN, o:
 
-TEN TINF, 131026, H, Nuno Miguel Sampaio de Melo, DCSI.
+TEN TINF, [número], H, [nome], DCSI.
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT2010.
 

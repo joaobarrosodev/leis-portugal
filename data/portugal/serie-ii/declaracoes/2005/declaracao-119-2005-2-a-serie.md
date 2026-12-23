@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 Declaração n.º 119/2005 (2.ª série). - Por eleição realizada no dia 27 de Abril de 2005:
 
-Juiz Conselheiro Dr. António da Costa Neves Ribeiro - eleito vice-presidente do Supremo Tribunal de Justiça, nos termos dos artigos 40.º e 44.º da [Lei n.º 3/99](https://diariodarepublica.pt/dr/detalhe/lei/3-1999-196220), de 13 de Janeiro.
+Juiz Conselheiro Dr. [nome] - eleito vice-presidente do Supremo Tribunal de Justiça, nos termos dos artigos 40.º e 44.º da [Lei n.º 3/99](https://diariodarepublica.pt/dr/detalhe/lei/3-1999-196220), de 13 de Janeiro.
 
 27 de Abril de 2005. - O Administrador, Ricardo Campos Cunha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -324,7 +326,7 @@ d) As áreas de protecção abrangem, regra geral, uma faixa de 50 metros de lar
 
 ###### Artigo 10.º — Rede rodoviária
 
-1 - A Rede Rodoviária Municipal existente no aglomerado do Barulho é constituída pela Estrada Municipal 517 e pelos Caminhos Municipais 1102 e 1106.
+1 - A Rede Rodoviária Municipal existente no aglomerado do Barulho é constituída pela Estrada [morada] e pelos Caminhos Municipais 1102 e 1106.
 
 2 - As proibições relativas às acções de construção e actividades de estabelecimento, implantação ou produção em terrenos limítrofes da plataforma das Estradas Municipais e Caminhos Municipais, são as constantes da legislação em vigor.
 
@@ -432,7 +434,7 @@ b) Índice bruto de construção máximo - 0.70;
 
 c) Índice de implantação máximo - 0.50;
 
-d) Número Máximo de Pisos - 2 pisos ou 6,5 m.
+d) Número [nome] - 2 pisos ou 6,5 m.
 
 #### Secção II — Equipamentos
 
@@ -516,7 +518,7 @@ b) Índice bruto de construção máximo - 0.70;
 
 c) Índice de implantação máximo - 0.50;
 
-d) Número Máximo de Pisos - 2 pisos ou 6,5 m;
+d) Número [nome] - 2 pisos ou 6,5 m;
 
 4 - As áreas de cedência nesta categoria de espaço devem respeitar o estabelecido na legislação em vigor.
 

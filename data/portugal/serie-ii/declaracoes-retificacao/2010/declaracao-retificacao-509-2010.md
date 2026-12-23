@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:988354:por
 title: Declaração de Rectificação n.º 509/2010
 short_title: null
-summary: Rectificação do nome da docente Celestina Jacinta Monteiro
+summary: Rectificação do nome da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 509/2010
 
-Por ter sido publicado com inexactidão o nome da docente Celestina Jacinta Monteiro, referente à classificação profissional, atribuída nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, publicada no Diário da República, 2.ª série, n.º 35, de 19 de Fevereiro de 2010, rectifica-se que onde se lê «Celeste Jacinta Monteiro» deve ler-se «Celestina Jacinta Monteiro».
+Por ter sido publicado com inexactidão o nome da docente [nome], referente à classificação profissional, atribuída nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, publicada no Diário da República, 2.ª série, n.º 35, de 19 de Fevereiro de 2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 3 de Março de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

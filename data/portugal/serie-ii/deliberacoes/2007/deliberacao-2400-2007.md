@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:907620:por
 title: Deliberação n.º 2400/2007
 short_title: null
-summary: Licença sem vencimento de longa duração da Enfermeira Graduada - Marta Carmo Sequeira Oliveira
+summary: Licença sem vencimento de longa duração da Enfermeira Graduada - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2400/2007
 
-Por deliberação do Conselho de administração de 08/11/2007, Marta Carmo Sequeira Oliveira, Enfermeira Graduada, da Carreira de Pessoal de Enfermagem, do quadro de pessoal deste Hospital - autorizado o pedido de Licença sem Vencimento de Longa Duração, ao abrigo do artigo 78º do Decreto-Lei nº 100/99, de 31/3, com efeitos a partir de 01/11/2007.
+Por deliberação do Conselho de administração de 08/11/2007, [nome], Enfermeira Graduada, da Carreira de Pessoal de Enfermagem, do quadro de pessoal deste Hospital - autorizado o pedido de Licença sem Vencimento de Longa Duração, ao abrigo do artigo 78º do Decreto-Lei nº 100/99, de 31/3, com efeitos a partir de 01/11/2007.
 
 15 de Novembro de 2007. - A Directora do Serviço de Gestão de Recursos Humanos, Leonilde Cavalheiro.

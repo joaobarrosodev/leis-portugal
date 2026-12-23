@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Assim, o Conselho Diretivo em reunião ordinária de 5 de junho de 2026, deliber
 
 1 - Proceder à distribuição da gestão das áreas de atuação do IGFSS, I. P., nos seguintes termos:
 
-1.1 - Presidente - Nuno Venes:
+1.1 - Presidente - [nome]:
 
 a) Departamento de Assuntos Orçamentais da Segurança Social;
 
@@ -99,7 +101,7 @@ c) Unidade de Gestão de Pessoas, integrada no Departamento de Administração G
 
 d) Unidade de Qualidade, Comunicação e Eficiência, integrada no Departamento de Administração Geral.
 
-1.2 - Vice-Presidente - Nelson Oliveira:
+1.2 - Vice-Presidente - [nome]:
 
 a) Departamento de Património Imobiliário;
 
@@ -109,7 +111,7 @@ c) Unidade de Contratação Pública e Gestão de Infraestruturas, integrada no 
 
 d) Fundo Especial de Segurança Social dos Profissionais da Banca dos Casinos, Fundo Especial de Segurança Social dos Profissionais da Área da Cultura, Fundo de Cobrança Executiva da Segurança Social e Fundo Especial de Segurança Social dos Profissionais de Seguros e outros Fundos sob gestão do Departamento de Gestão Financeira, que não estejam expressamente atribuídos a outro membro do Conselho Diretivo.
 
-1.3 - Vogal - Sara Ribeiro:
+1.3 - Vogal - [nome]:
 
 a) Departamento de Gestão de Contribuições e Dívida;
 

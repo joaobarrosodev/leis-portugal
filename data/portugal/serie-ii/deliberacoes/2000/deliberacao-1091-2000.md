@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,6 +104,6 @@ validation:
 
 # Deliberação n.º 1091/2000
 
-Deliberação n.º 1091/2000. - Por deliberação de 28 de Julho de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi nomeada definitivamente na categoria de educador de infância Margarida Isabel Esteves Coimbra, nos termos dos n.os 1 e 2 do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, dos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [35/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1988-282714), de 4 de Fevereiro, [312/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1999-426691), de 10 de Agosto, e [1/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-1998-224179), de 2 de Janeiro. (Isento de visto do Tribunal de Contas.)
+Deliberação n.º 1091/2000. - Por deliberação de 28 de Julho de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, foi nomeada definitivamente na categoria de educador de infância [nome], nos termos dos n.os 1 e 2 do artigo 41.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, dos n.os 1 e 2 do artigo 8.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e dos Decretos-Leis n.os [35/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1988-282714), de 4 de Fevereiro, [312/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1999-426691), de 10 de Agosto, e [1/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-1998-224179), de 2 de Janeiro. (Isento de visto do Tribunal de Contas.)
 
 11 de Agosto de 2000. - Por Substituição do Director, o Director de Serviços, Vasco Gervásio.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:184493986:por
 title: Deliberação n.º 671/2022
 short_title: null
-summary: Cessação da nomeação em regime de substituição do licenciado Filipe Ricardo Oliveira Magalhães
+summary: Cessação da nomeação em regime de substituição do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ O n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/de
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.), na sua reunião de 26 de maio de 2022, deliberou:
 
-1 - Determinar a cessação da nomeação em regime de substituição do licenciado Filipe Ricardo Oliveira Magalhães no cargo de Coordenador da Unidade de Planeamento e Monitorização de Recursos Humanos da Saúde da ACSS, I. P., para o qual foi designado com efeitos a 01 de fevereiro de 2020, nos termos da [Deliberação n.º 319/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/319-2020-129843551) publicada no Diário da República, 2.ª série, n.º 45/2020, de 06 de março.
+1 - Determinar a cessação da nomeação em regime de substituição do licenciado [nome] no cargo de Coordenador da Unidade de Planeamento e Monitorização de Recursos Humanos da Saúde da ACSS, I. P., para o qual foi designado com efeitos a 01 de fevereiro de 2020, nos termos da [Deliberação n.º 319/2020](https://diariodarepublica.pt/dr/detalhe/deliberacao/319-2020-129843551) publicada no Diário da República, 2.ª série, n.º 45/2020, de 06 de março.
 
 2 - A presente deliberação produz efeitos a partir de 31 de maio de 2022.
 

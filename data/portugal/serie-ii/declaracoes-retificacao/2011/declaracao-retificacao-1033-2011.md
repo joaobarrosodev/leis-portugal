@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3452249:por
 title: Declaração de Rectificação n.º 1033/2011
 short_title: null
-summary: Rectifica a posição remuneratória das trabalhadoras Arlinda dos Santos Vieira e Irene da Graça Benjamim
+summary: Rectifica a posição remuneratória das trabalhadoras [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1033/2011
 
-1 - Em virtude de o despacho publicado sob o n.º 23 831/2009 não ter tido em consideração o montante mínimo de acréscimo remuneratório estabelecido pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 Dezembro, para a primeira alteração das posições remuneratórias das assistentes administrativas Arlinda dos Santos Vieira e Irene Maria da Graça Benjamim e em resultado da procedência da reclamação pelas mesmas apresentada, foi por meu despacho, datado de 13 de Junho de 2011, determinada a correcção do lapso, rectificando-se que onde se lê «para a posição remuneratória imediatamente seguinte àquela em que se encontravam, ou seja para a posição 5.ª, nível 10» deve ler-se «para a 6.ª posição, nível 11, da tabela única».
+1 - Em virtude de o despacho publicado sob o n.º 23 831/2009 não ter tido em consideração o montante mínimo de acréscimo remuneratório estabelecido pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 Dezembro, para a primeira alteração das posições remuneratórias das assistentes administrativas [nome] e em resultado da procedência da reclamação pelas mesmas apresentada, foi por meu despacho, datado de 13 de Junho de 2011, determinada a correcção do lapso, rectificando-se que onde se lê «para a posição remuneratória imediatamente seguinte àquela em que se encontravam, ou seja para a posição 5.ª, nível 10» deve ler-se «para a 6.ª posição, nível 11, da tabela única».
 
 2 - A presente rectificação produz efeitos reportados a 1 de Janeiro de 2009.
 

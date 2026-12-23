@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,17 +102,17 @@ O [Despacho n.º 5988/2018](https://diariodarepublica.pt/dr/detalhe/despacho/598
 
 Por outro lado, o [Despacho n.º 12761/2021](https://diariodarepublica.pt/dr/detalhe/despacho/12761-2021-176724079), de 29 de dezembro, aprovou os Planos Regionais da Saúde para as Demências, elaborados por cada uma das cinco Administrações Regionais de Saúde, I. P.
 
-Neste sentido, o Conselho Diretivo, por deliberação de 20 de maio de 2022, decide designar, sob proposta da Senhora Responsável Regional Dr.ª Cristina Paz, como membros da Comissão Regional de Saúde para as Demências, os seguintes profissionais:
+Neste sentido, o Conselho Diretivo, por deliberação de 20 de maio de 2022, decide designar, sob proposta da Senhora Responsável Regional Dr.ª [nome], como membros da Comissão Regional de Saúde para as Demências, os seguintes profissionais:
 
-Cláudia Sofia Carvalho Moreira Sousa, Psicóloga Clínica, Coordenadora da Unidade de Neuropsicologia do Serviço de Psicologia do Centro Hospitalar e Universitário de S. João, E. P. E.;
+[nome], Psicóloga Clínica, Coordenadora da Unidade de Neuropsicologia do Serviço de Psicologia do Centro Hospitalar e Universitário de S. João, E. P. E.;
 
-Helena Susana Teixeira Magalhães Eiras, Enfermeira Especialista em Enfermagem de Saúde Mental e Psiquiatria na Unidade de Cuidados na Comunidade S. Mamede de Infesta da Unidade Local de Saúde de Matosinhos, E. P. E.;
+[nome], Enfermeira Especialista em Enfermagem de Saúde Mental e Psiquiatria na Unidade de Cuidados na Comunidade S. Mamede de Infesta da Unidade Local de Saúde de Matosinhos, E. P. E.;
 
-Luís Manuel Rebelo Ruano, Assistente Hospitalar de Neurologia no Centro Hospitalar de Entre o Douro e Vouga, E. P. E.;
+[nome], Assistente Hospitalar de Neurologia no Centro Hospitalar de Entre o Douro e Vouga, E. P. E.;
 
-Maria Helena Gonçalves Melo, Assistente Graduada de Medicina Geral e Familiar na Unidade de Saúde Familiar Sudoeste do Agrupamento de Centros de Saúde de Entre Douro e Vouga I - Feira/Arouca;
+[nome], Assistente Graduada de Medicina Geral e Familiar na Unidade de Saúde Familiar Sudoeste do Agrupamento de Centros de Saúde de Entre Douro e Vouga I - Feira/Arouca;
 
-Maria José Salgadinho Quintas, Assistente Social na área da Saúde Mental, Coordenadora da Unidade Funcional de Serviço Social do Hospital de Magalhães Lemos, E. P. E.
+[nome], Assistente Social na área da Saúde Mental, Coordenadora da Unidade Funcional de Serviço Social do Hospital de Magalhães Lemos, E. P. E.
 
 Por este meio, o Conselho Diretivo reconhece que os profissionais possuem o perfil, experiência e conhecimentos adequados à prossecução das atribuições da Comissão Regional de Saúde para as Demências, estando igualmente dotados da necessária competência e aptidão para o exercício das funções.
 

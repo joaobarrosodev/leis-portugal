@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Associação de Solidariedade Social de Dornelas do Zêzere. ... 480,00 ... 18-2
 
 Associação dos Bombeiros Voluntários de Pampilhosa da Serra. ... 20 000,00 ... 18-2-2004
 
-Grupo Musical Fraternidade Pampilhosense. ... 3 500,00 ... 18-2-2004
+Grupo Musical [nome]. ... 3 500,00 ... 18-2-2004
 
 Clube dos Arqueiros de Coimbra ... 100,00 ... 17-3-2004
 
@@ -128,7 +130,7 @@ Santa Casa da Misericórdia ... 6 123,38 ... 5-5-2004
 
 Associação Pinhais do Zêzere ... 7 437,50 ... 19-5-2004
 
-Grupo Desportivo Pampilhosense ... 12 000,00 ... 19-5-2004
+Grupo Desportivo [nome] ... 12 000,00 ... 19-5-2004
 
 Associação Desportiva e Cultural Dornelense. ... 1 700,00 ... 19-5-2004
 
@@ -148,11 +150,11 @@ Assoc. de Solidariedade, Convívio Social, Cultural e Recreativo de Pampilhosa d
 
 Junta de Freguesia de Fajão ... 637,29 ... 4-8-2004
 
-Grupo Musical Fraternidade Pampilhosense. ... 2 400,00 ... 18-8-2004
+Grupo Musical [nome]. ... 2 400,00 ... 18-8-2004
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local. ... 250,00 ... 1-9-2004
 
-Lousamel - Cooperativa Agrícola de Apicultores da Lousã e Concelhos Limítrofes, CTL. ... 3 500,00 ... 15-9-2004
+Lousamel - Cooperativa Agrícola de [nome], CTL. ... 3 500,00 ... 15-9-2004
 
 Assoc. dos Bombeiros Voluntários de Pampilhosa da Serra. ... 2 500,00 ... 15-9-2004
 
@@ -174,13 +176,13 @@ Junta de Freguesia de Portela do Fojo ... 550,00 ... 17-11-2004
 
 Liga de Melhoramentos de Pescanseco. ... 4 600,00 ... 2-12-2004
 
-Cristina Martins dos Santos ... 600,00 ... 2-12-2004
+[nome] ... 600,00 ... 2-12-2004
 
-Patrícia Isabel Duarte Quaresma ... 600,00 ... 2-12-2004
+[nome] ... 600,00 ... 2-12-2004
 
-Pedro Jorge Gonçalves Almeida ... 600,00 ... 2-12-2004
+[nome] ... 600,00 ... 2-12-2004
 
-Tânia Sofia Almeida Costa ... 600,00 ... 2-12-2004
+[nome] ... 600,00 ... 2-12-2004
 
 Associação Motor Clube das Beiras ... 55 000,00 ... 15-12-2004
 

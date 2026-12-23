@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Assim, ao abrigo do disposto no artigo 145.º do [Decreto-Lei n.º 275-A/2000](h
 
 Mandam os Ministros dos Negócios Estrangeiros e das Comunidades Portuguesas e da Justiça o seguinte:
 
-1.º Nos termos do n.º 1 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, é nomeado oficial de ligação da Polícia Judiciária na República Federativa do Brasil o licenciado José Joaquim da Cunha Monteiro, coordenador de investigação criminal.
+1.º Nos termos do n.º 1 do artigo 145.º do [Decreto-Lei n.º 275-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-a-2000-353541), de 9 de Novembro, é nomeado oficial de ligação da Polícia Judiciária na República Federativa do Brasil o licenciado [nome], coordenador de investigação criminal.
 
 2.º A nomeação produz efeitos a partir do dia 19 de Junho de 2002.
 

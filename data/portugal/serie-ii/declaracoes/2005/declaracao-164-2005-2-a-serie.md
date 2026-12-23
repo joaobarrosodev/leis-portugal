@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -313,55 +315,55 @@ Presenças
 
 Mesa:
 
-Presidente - Aníbal Coelho da Costa - PS.
+Presidente - [nome] - PS.
 
-Primeira-secretária - Romana Maria Martins Parreira Romão - PS.
+Primeira-secretária - [nome] - PS.
 
-Segundo-secretário - Rui Filipe Fezes Páscoa - PS.
+Segundo-secretário - [nome] - PS.
 
 PS:
 
-António Maria Coelho Guerreiro, José Mariano Borrego Atabão, Ana Rute Beringel de Sousa, Palmira de Jesus Dias Brissos Pereira e Manuel António Marques Cabanas.
+[nome], [nome], [nome], [nome].
 
 CDU:
 
-Hélder da Conceição Estavas Carraça, Maria Teresa da Silva Fernandes Guerreiro e Maria Rosa Maurício Carvoeiras Lopes.
+[nome], [nome].
 
 PSD:
 
-Francisco Barbosa Martins Branco, Mariana Rosa Rocha Casado.
+[nome], [nome].
 
 Presidentes de juntas de freguesia ou seus substitutos legais:
 
-Carlos Manuel Bonito Raposo - Secretário da Junta de Freguesia de Alfundão.
+[nome] - Secretário da Junta de Freguesia de Alfundão.
 
-António Manuel Cardador Lança - Presidente da Junta de Freguesia de Canhestros.
+[nome] - Presidente da Junta de Freguesia de Canhestros.
 
-Francisco José Palma Gonçalves Lopes - Presidente da Junta de Freguesia de Ferreira do Alentejo.
+[nome] - Presidente da Junta de Freguesia de Ferreira do Alentejo.
 
-Manuel Joaquim Santos Canilhas Presidente da Junta de Freguesia de Figueira dos Cavaleiros.
+[nome] Presidente da Junta de Freguesia de Figueira dos Cavaleiros.
 
-José Francisco Fortunato Borges - Presidente da Junta de Freguesia de Odivelas.
+[nome] - Presidente da Junta de Freguesia de Odivelas.
 
 Faltas
 
-Maria Antónia Pinto de Sousa Marinho do Rosário Matias - CDU.
+[nome] - CDU.
 
-João Luís Ferro do Rosário Fragoso - CDU.
+[nome] - CDU.
 
-José Coroa Gulipa Dias - Presidente da Junta de Freguesia de Peroguarda.
+[nome] - Presidente da Junta de Freguesia de Peroguarda.
 
 Câmara municipal
 
 Presenças:
 
-Luís António Pita Ameixa - presidente.
+[nome] - presidente.
 
-Josué Cândido Ferreira dos Santos - vice-presidente Manuel António Gomes Reis - vereador.
+[nome] - vice-presidente [nome] - vereador.
 
-Inácio Rosa Damas - vereador.
+[nome] - vereador.
 
-José Loução Guerreiro - vereador.
+[nome] - vereador.
 
 Hora de abertura - 21 horas e 30 minutos.
 
@@ -379,4 +381,4 @@ A acta foi aprovada em minuta.
 
 E eu (assinatura ilegível), assistente administrativo especialista, para o efeito designado, redigi e subscrevi a presente acta, que vai ser assinada pelo presidente da mesa.
 
-O Presidente da Mesa, Aníbal Coelho da Costa.
+O Presidente da Mesa, [nome].

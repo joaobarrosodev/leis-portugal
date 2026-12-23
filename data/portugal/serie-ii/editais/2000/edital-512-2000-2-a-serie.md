@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,12 +142,12 @@ g) Número e data do bilhete de identidade, serviço de identificação que o em
 
 9 - O júri do concurso terá a seguinte composição:
 
-Presidente - Professor-adjunto Eugénio Manuel Carvalho Pina de Almeida, director da Escola Superior de Tecnologia de Abrantes.
+Presidente - Professor-adjunto [nome], director da Escola Superior de Tecnologia de Abrantes.
 
 Vogais:
 
-Doutor Álvaro Manuel Machado, professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-Doutor Pedro Ferré da Ponte, professor associado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+Doutor [nome], professor associado da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
 10 de Julho de 2000. - O Vice-Presidente, José Manuel Borges Henriques Faria Paixão.

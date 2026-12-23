@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Portaria n.º 627/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea a) do n.º 2 do artigo 294.º do Estatuto dos Militares das Forças Armadas (EMFAR), conjugado com o n.º 3 do artigo 69.º e com a alínea c) do n.º 1 do artigo 68.º do mesmo Estatuto, graduar no posto de aspirante a oficial os cadetes da classe de fuzileiros em regime de contrato:
 
-9600204, CAD FZ RC Ricardo Jorge Ribeiro Tonet;
+[número], CAD FZ RC [nome];
 
-9815103, 2GR FZ CAD FZ RC Carlos Manuel Machado Costa;
+[número], 2GR FZ CAD FZ RC [nome];
 
-9600104, CAD FZ RC Nuno José Cândido Dias;
+[número], CAD FZ RC [nome];
 
-9600604, CAD FZ RC David José Borges Calisto;
+[número], CAD FZ RC [nome];
 
-9600504, CAD FZ RC Sérgio Manuel Fialho Burjaca;
+[número], CAD FZ RC [nome];
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, a contar de 16 de Abril de 2004, data a partir da qual lhes são devidos os vencimentos do posto de graduação, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 

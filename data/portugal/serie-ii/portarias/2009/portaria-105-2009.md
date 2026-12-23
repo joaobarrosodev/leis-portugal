@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 105/2009
 
-Passagem ao estado de armamento do NRP Bartolomeu Dias
+Passagem ao estado de armamento do NRP [nome]
 
-Tornando-se necessário armar o NRP Bartolomeu Dias na sequência do seu aumento ao efectivo dos navios de guerra, em 16 de Janeiro de 2009;
+Tornando-se necessário armar o NRP [nome] na sequência do seu aumento ao efectivo dos navios de guerra, em 16 de Janeiro de 2009;
 
 No uso da competência conferida pelo disposto na alínea a) do n.º 4, do artigo 8.º da [Lei n.º 111/91](https://diariodarepublica.pt/dr/detalhe/lei/111-1991-404104), de 29 de Agosto, e em conformidade com o Despacho de 23 de Maio de 1983 do Ministro da Defesa Nacional;
 
 Manda o Chefe do Estado-Maior da Armada:
 
-Passar o NRP Bartolomeu Dias ao estado de armamento, a partir do dia 16 de Janeiro de 2009.
+Passar o NRP [nome] ao estado de armamento, a partir do dia 16 de Janeiro de 2009.
 
 12 de Janeiro de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ Assim, onde se lê:
 
 «[...] foi concluído com sucesso o período experimental do trabalhador, que celebrou contrato de trabalho em funções públicas por tempo indeterminado com este Município, na carreira e categoria de Técnico Superior (direito), como a seguir se indica:
 
-Marcos António Mendes de Almeida Barreto, celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 05 de dezembro de 2022, cuja homologação da avaliação do período experimental ocorreu em 28 de maio de 2025;»
+[nome], celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 05 de dezembro de 2022, cuja homologação da avaliação do período experimental ocorreu em 28 de maio de 2025;»
 
 deve ler-se:
 
 «[...] foi concluído com sucesso o período experimental do trabalhador, que celebrou contrato de trabalho em funções públicas por tempo indeterminado com este município, na carreira e categoria de técnico superior (direito), como a seguir se indica:
 
-Marcos António Mendes de Almeida Barreto, celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 5 de dezembro de 2022, cuja homologação da avaliação do período experimental ocorreu em 28 de maio de 2025, e com efeitos retroativos à data do término do mesmo.»
+[nome], celebrou contrato de trabalho em funções públicas por tempo indeterminado, em 5 de dezembro de 2022, cuja homologação da avaliação do período experimental ocorreu em 28 de maio de 2025, e com efeitos retroativos à data do término do mesmo.»
 
 Em tudo o que não se referencia, vigora o que consta do aviso publicado.
 

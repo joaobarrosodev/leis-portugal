@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2107086:por
 title: Deliberação n.º 395/2012
 short_title: null
-summary: Autorização de acumulação de funções a Eurico Alexandre Correia Cardoso Pires
+summary: Autorização de acumulação de funções a [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 395/2012
 
-Por deliberação do Conselho de Administração, de 29 de dezembro de 2011, Eurico Alexandre Correia Cardoso Pires, Enfermeiro Graduado, em contrato em funções públicas, no regime de horário completo no Hospital Distrital da Figueira da Foz, EPE - autorizada a acumulação de funções privadas, na categoria de Enfermeiro, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro.
+Por deliberação do Conselho de Administração, de 29 de dezembro de 2011, [nome], Enfermeiro Graduado, em contrato em funções públicas, no regime de horário completo no Hospital Distrital da Figueira da Foz, EPE - autorizada a acumulação de funções privadas, na categoria de Enfermeiro, nos termos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro.
 
 (Isento de fiscalização do Tribunal de Contas)
 

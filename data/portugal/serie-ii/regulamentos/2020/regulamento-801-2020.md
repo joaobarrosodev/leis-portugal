@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:143426770:por
 title: Regulamento n.º 801/2020
 short_title: null
-summary: Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal
+summary: Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,15 +116,15 @@ validation:
 
 # Regulamento n.º 801/2020
 
-Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal
+Centro de Recolha Oficial Intermunicipal de Abrantes, [nome]
 
-Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e em cumprimento e para os efeitos do disposto no artigo 56.º do mesmo Anexo e do artigo 139.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, torna público que, após consulta pública, nos termos do artigo 101.º do Código do Procedimento Administrativo, a Assembleia Municipal de Abrantes, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do Artigo 25.º do Anexo I da citada [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), aprovou na sua sessão ordinária realizada em 22 de maio de 2020, sob proposta da Câmara Municipal aprovada na reunião realizada em 3 de março de 2020, o Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal, que entrará em vigor 15 dias após a sua publicação no Diário da República.
+Manuel Jorge Séneca da Luz Valamatos dos Reis, Presidente da Câmara Municipal de Abrantes, no uso das competências conferidas pelas alíneas b) e t) do n.º 1 do artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e em cumprimento e para os efeitos do disposto no artigo 56.º do mesmo Anexo e do artigo 139.º do Código de Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, torna público que, após consulta pública, nos termos do artigo 101.º do Código do Procedimento Administrativo, a Assembleia Municipal de Abrantes, no uso da competência que lhe é conferida pela alínea g) do n.º 1 do Artigo 25.º do Anexo I da citada [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), aprovou na sua sessão ordinária realizada em 22 de maio de 2020, sob proposta da Câmara Municipal aprovada na reunião realizada em 3 de março de 2020, o Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome], que entrará em vigor 15 dias após a sua publicação no Diário da República.
 
 26 de junho de 2020. - O Presidente da Câmara Municipal, Manuel Jorge Séneca da Luz Valamatos dos Reis.
 
 Regulamento
 
-Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal
+Centro de Recolha Oficial Intermunicipal de Abrantes, [nome]
 
 Preâmbulo
 
@@ -130,13 +132,13 @@ O quadro legal atualmente em vigor atribui várias competências às câmaras mu
 
 Neste âmbito, mostram-se relevantes também competências atribuídas às câmaras municipais dentro das suas atribuições nos domínios da defesa da saúde pública e do meio ambiente, nomeadamente para proceder à captura e alojamento de cães e gatos vadios ou errantes, encontrados na via pública ou em qualquer local público, nos termos da alínea ii) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na atual redação.
 
-Conscientes das competências que lhes incumbem neste domínio, os Municípios de Abrantes, Constância e Sardoal têm vindo, de há uns anos a esta parte, a desenvolver esforços conjuntos para a gestão e manutenção do Centro de Recolha Oficial Intermunicipal, localizado em Abrantes, cujas normas de funcionamento e organização constam do atual regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal.
+Conscientes das competências que lhes incumbem neste domínio, os Municípios de Abrantes, Constância e Sardoal têm vindo, de há uns anos a esta parte, a desenvolver esforços conjuntos para a gestão e manutenção do Centro de Recolha Oficial Intermunicipal, localizado em Abrantes, cujas normas de funcionamento e organização constam do atual regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome].
 
-Com a entrada em vigor da [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto, que aprovou medidas para a criação de uma rede de centros de recolha oficial de animais e para a modernização dos serviços municipais de veterinária, e que estabeleceu a proibição do abate de animais errantes como forma de controlo da população, privilegiando a esterilização, o regulamento atualmente em vigor, cuja aprovação remonta a 2007, apresenta-se manifestamente desajustado às novas exigências legais. Deste modo, surge a necessidade de se proceder à revisão do regulamento do Canil/Gatil Intermunicipal de Abrantes, Constância e Sardoal, de forma a compatibilizá-lo com as referidas medidas legais, aprovando normas que regulem o destino dos animais acolhidos no centro de recolha oficial assim como medidas para o controlo de animais errantes, em conformidade com o referido diploma legal e com a Portaria n.º 146/2017, de 26 de abril, que o regulamenta.
+Com a entrada em vigor da [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto, que aprovou medidas para a criação de uma rede de centros de recolha oficial de animais e para a modernização dos serviços municipais de veterinária, e que estabeleceu a proibição do abate de animais errantes como forma de controlo da população, privilegiando a esterilização, o regulamento atualmente em vigor, cuja aprovação remonta a 2007, apresenta-se manifestamente desajustado às novas exigências legais. Deste modo, surge a necessidade de se proceder à revisão do regulamento do Canil/Gatil Intermunicipal de Abrantes, [nome], de forma a compatibilizá-lo com as referidas medidas legais, aprovando normas que regulem o destino dos animais acolhidos no centro de recolha oficial assim como medidas para o controlo de animais errantes, em conformidade com o referido diploma legal e com a Portaria n.º 146/2017, de 26 de abril, que o regulamenta.
 
-Neste contexto, a Câmara Municipal deliberou no sentido de desencadear o procedimento de revisão do regulamento do Canil/Gatil Intermunicipal de Abrantes, Constância e Sardoal, tendo a proposta de revisão sido submetido a audiência dos interessados por um período de 30 dias úteis, após publicitação no sítio institucional do Município de Abrantes, tendo sido consultada a seguintes Direção Geral de Alimentação e Veterinária (DGAV).
+Neste contexto, a Câmara Municipal deliberou no sentido de desencadear o procedimento de revisão do regulamento do Canil/Gatil Intermunicipal de Abrantes, [nome], tendo a proposta de revisão sido submetido a audiência dos interessados por um período de 30 dias úteis, após publicitação no sítio institucional do Município de Abrantes, tendo sido consultada a seguintes Direção Geral de Alimentação e Veterinária (DGAV).
 
-Assim, foi elaborado o presente Regulamento do Canil/Gatil Intermunicipal de Abrantes, Constância e Sardoal, doravante designado de Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal, ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, nas alíneas k) e e) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e, em cumprimento do disposto na [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto, na Portaria n.º 146/2017, de 26 de abril, no [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241), de 17 de outubro, na atual redação, no [Decreto-Lei n.º 315/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), de 29 de outubro, na atual redação, no [Decreto-Lei n.º 314/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2003-432863), de 17 de dezembro, bem como na [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 13 de setembro, tendo sido aprovado pela Assembleia Municipal de Abrantes, ao abrigo da sua competência em matéria regulamentar, prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I à mesma [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua sessão de 22 de maio de 2020.
+Assim, foi elaborado o presente Regulamento do Canil/Gatil Intermunicipal de Abrantes, [nome], doravante designado de Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome], ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, nas alíneas k) e e) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º, todos do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e, em cumprimento do disposto na [Lei n.º 27/2016](https://diariodarepublica.pt/dr/detalhe/lei/27-2016-75170435), de 23 de agosto, na Portaria n.º 146/2017, de 26 de abril, no [Decreto-Lei n.º 276/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2001-626241), de 17 de outubro, na atual redação, no [Decreto-Lei n.º 315/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), de 29 de outubro, na atual redação, no [Decreto-Lei n.º 314/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2003-432863), de 17 de dezembro, bem como na [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 13 de setembro, tendo sido aprovado pela Assembleia Municipal de Abrantes, ao abrigo da sua competência em matéria regulamentar, prevista na alínea g) do n.º 1 do artigo 25.º do Anexo I à mesma [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua sessão de 22 de maio de 2020.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -144,7 +146,7 @@ Assim, foi elaborado o presente Regulamento do Canil/Gatil Intermunicipal de Abr
 
 Para efeitos do presente Regulamento entende-se por:
 
-a) Adoção - procedimento conducente ao acolhimento de um animal proveniente do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal, tornando-se o adotante, o seu detentor.
+a) Adoção - procedimento conducente ao acolhimento de um animal proveniente do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome], tornando-se o adotante, o seu detentor.
 
 b) Animal abandonado, vadio ou errante - qualquer animal encontrado na via ou lugar público fora do controlo e guarda dos respetivos detentores ou relativamente ao qual existam fortes indícios de que foi abandonado ou não tem detentor e não esteja identificado.
 
@@ -162,27 +164,27 @@ iv) Tenha sido considerado pela autoridade competente como um risco para a segur
 
 e) Autoridades Competentes - A Direcção-Geral de Alimentação e Veterinária (DGAV), enquanto Autoridade Veterinária Nacional, as Direções Regionais de Agricultura (DRA's), enquanto Autoridades Sanitárias Regionais, a Direcção-Geral das Autarquias Locais (DGAL), enquanto Autoridade Administrativa do Território, a Guarda Nacional Republicana (GNR) e a Polícia de Segurança Pública (PSP), enquanto Autoridades Policiais, os Veterinários Municipais, enquanto Autoridade Veterinária Local, Câmaras Municipais, enquanto autoridades administrativas territoriais, ficando salvaguardada a hipótese de alteração das denominações, a criação de novos organismos ou a atribuição de competências a outras entidades.
 
-f) Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal - local oficial onde um animal com raiva e/ou errante ou vadio ou abandonado é alojado por um período determinado pela Autoridade Competente. Tem como principal função a execução de ações de profilaxia da raiva, bem como a promoção da adoção e o controlo da população canina e felina dos Concelhos abrangidos, não sendo utilizado como local de reprodução, criação, venda, hospitalização ou tratamento clínico.
+f) Centro de Recolha Oficial Intermunicipal de Abrantes, [nome] - local oficial onde um animal com raiva e/ou errante ou vadio ou abandonado é alojado por um período determinado pela Autoridade Competente. Tem como principal função a execução de ações de profilaxia da raiva, bem como a promoção da adoção e o controlo da população canina e felina dos Concelhos abrangidos, não sendo utilizado como local de reprodução, criação, venda, hospitalização ou tratamento clínico.
 
 g) Dono ou Detentor - qualquer pessoa singular ou coletiva responsável por um animal ou que dele se ocupe, mesmo que a título provisório, para efeitos de reprodução, criação, manutenção, acomodação ou utilização, com ou sem fins comerciais.
 
 h) Serviço de profilaxia da raiva animal - serviço que cumpre as disposições determinadas pela autoridade competente no desempenho das ações de profilaxia médica e sanitária destinadas a manter o país indemne de raiva ou, em caso de eclosão da doença, fazer executar, rapidamente, as medidas de profilaxia e de polícia sanitária que lhe forem destinadas com vista à erradicação da doença.
 
-i) Médico Veterinário (MV) - Médico Veterinário designado pelas Câmaras Municipais envolvidas, com a responsabilidade oficial pela direção e coordenação do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal, bem como, pela execução das medidas de profilaxia médica e sanitária determinadas pelas Autoridades Competentes Nacionais e Regionais promovendo a preservação da saúde pública e proteção do bem-estar animal.
+i) Médico Veterinário (MV) - Médico Veterinário designado pelas Câmaras Municipais envolvidas, com a responsabilidade oficial pela direção e coordenação do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome], bem como, pela execução das medidas de profilaxia médica e sanitária determinadas pelas Autoridades Competentes Nacionais e Regionais promovendo a preservação da saúde pública e proteção do bem-estar animal.
 
 ###### Artigo 2.º — Designação e Objeto
 
-1 - O presente regulamento, até à data designado de Regulamento do Canil/Gatil Intermunicipal de Abrantes, Constância e Sardoal passará, com a presente revisão a designar-se de Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal.
+1 - O presente regulamento, até à data designado de Regulamento do Canil/Gatil Intermunicipal de Abrantes, [nome] passará, com a presente revisão a designar-se de Regulamento do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome].
 
-2 - O presente regulamento estabelece as normas a que obedece o funcionamento e a atividade do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal.
+2 - O presente regulamento estabelece as normas a que obedece o funcionamento e a atividade do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome].
 
 ###### Artigo 3.º — Direção do serviço
 
-A direção técnica e clínica do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal é da responsabilidade do Médico Veterinário ao serviço do Município de Abrantes, com a colaboração dos Médicos Veterinários ao serviço dos Municípios aderentes.
+A direção técnica e clínica do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome] é da responsabilidade do Médico Veterinário ao serviço do Município de Abrantes, com a colaboração dos Médicos Veterinários ao serviço dos Municípios aderentes.
 
 ###### Artigo 4.º — Competências
 
-1 - O Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal funciona no âmbito de atuação de um centro de recolha oficial de animais de companhia, compreendendo as seguintes atribuições:
+1 - O Centro de Recolha Oficial Intermunicipal de Abrantes, [nome] funciona no âmbito de atuação de um centro de recolha oficial de animais de companhia, compreendendo as seguintes atribuições:
 
 a) Profilaxia da raiva;
 
@@ -218,7 +220,7 @@ e) A occisão.
 
 ###### Artigo 5.º — Localização
 
-O Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal encontra-se localizado na zona industrial de Abrantes, em Alferrarede.
+O Centro de Recolha Oficial Intermunicipal de Abrantes, [nome] encontra-se localizado na zona industrial de Abrantes, em Alferrarede.
 
 ###### Artigo 6.º — Acesso
 
@@ -234,7 +236,7 @@ O Centro de Recolha Oficial Intermunicipal de Abrantes, Sardoal e Constância te
 
 ###### Artigo 8.º — Alimentação e cuidados de saúde animal
 
-1 - A alimentação dos animais alojados no Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal, decorre de instruções do Médico Veterinário ao serviço do Município de Abrantes, devendo as mesmas ser aplicadas e respeitadas por todos os tratadores de animais.
+1 - A alimentação dos animais alojados no Centro de Recolha Oficial Intermunicipal de Abrantes, [nome], decorre de instruções do Médico Veterinário ao serviço do Município de Abrantes, devendo as mesmas ser aplicadas e respeitadas por todos os tratadores de animais.
 
 2 - Todos os animais alojados são submetidos a controlo sanitário determinado pelo Médico Veterinário ao serviço do Município de Abrantes.
 
@@ -254,7 +256,7 @@ O Centro de Recolha Oficial Intermunicipal de Abrantes, Sardoal e Constância te
 
 ###### Artigo 10.º — Alojamento
 
-O Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal assegura o alojamento em bom estado de manutenção e higienização dos animais, desde a sua receção nas instalações até à sua reclamação ou levantamento, até ao término do prazo estipulado por determinação das entidades competentes, ou até que seja adotado.
+O Centro de Recolha Oficial Intermunicipal de Abrantes, [nome] assegura o alojamento em bom estado de manutenção e higienização dos animais, desde a sua receção nas instalações até à sua reclamação ou levantamento, até ao término do prazo estipulado por determinação das entidades competentes, ou até que seja adotado.
 
 #### SECÇÃO III — Âmbito de atuação
 
@@ -352,7 +354,7 @@ c) Adoção do animal por novos donos.
 
 4 - Sempre que legalmente previsto e determinado pelo Médico Veterinário ao serviço do Município de Abrantes, a indução da morte de um animal é feita de acordo com a legislação em vigor e de acordo com as boas práticas divulgadas pela DGAV e pela Ordem dos Médicos Veterinários, através de métodos que garantam a ausência de dor e sofrimento, devendo a morte ser imediata, indolor e respeitando a dignidade do animal.
 
-5 - À occisão não podem assistir pessoas estranhas ao serviço do Centro de Recolha Oficial Intermunicipal de Abrantes, Constância e Sardoal sem prévia autorização.
+5 - À occisão não podem assistir pessoas estranhas ao serviço do Centro de Recolha Oficial Intermunicipal de Abrantes, [nome] sem prévia autorização.
 
 6 - A occisão de animais registados e licenciados deve ser comunicada à Junta de Freguesia que procedeu aos respetivos registo e licenciamento.
 
@@ -446,7 +448,7 @@ A fiscalização das normas constantes no presente regulamento é da competênci
 
 ###### Artigo 28.º — Responsabilidade do Centro de Recolha Oficial Intermunicipal
 
-As Câmaras Municipais de Abrantes, Constância e Sardoal declinam quaisquer responsabilidades por doenças contraídas, mortes ou acidente ocorridos durante a estadia dos animais no Centro de Recolha Oficial Intermunicipal, nomeadamente, durante o período legal determinado à restituição dos animais aos legítimos donos ou detentores, bem como, durante os períodos de sequestro e recolha compulsiva de animais previstos na legislação em vigor. Não estão incluídos quaisquer traumas de maus tratos.
+As Câmaras Municipais de Abrantes, [nome] declinam quaisquer responsabilidades por doenças contraídas, mortes ou acidente ocorridos durante a estadia dos animais no Centro de Recolha Oficial Intermunicipal, nomeadamente, durante o período legal determinado à restituição dos animais aos legítimos donos ou detentores, bem como, durante os períodos de sequestro e recolha compulsiva de animais previstos na legislação em vigor. Não estão incluídos quaisquer traumas de maus tratos.
 
 ###### Artigo 29.º — Legislação Subsidiária
 
@@ -456,7 +458,7 @@ Em tudo quanto não estiver expressamente regulado no presente Regulamento são 
 
 As alterações decorrentes da revisão ao presente Regulamento entram em vigor 15 dias após a sua publicação.
 
-CRO Intermunicipal de Abrantes, Constância e Sardoal
+CRO Intermunicipal de Abrantes, [nome]
 
 Preçário
 

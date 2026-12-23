@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 468/2004. - Por deliberações do conselho de administração
 
 De 11 de Março de 2004:
 
-Maria Edite de Oliveira Neves, técnica de 2.ª classe de cardiopneumologia do quadro deste Centro, de nomeação definitiva - promovida a técnica de 1.ª classe de cardiopneumologia do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], técnica de 2.ª classe de cardiopneumologia do quadro deste Centro, de nomeação definitiva - promovida a técnica de 1.ª classe de cardiopneumologia do quadro deste Centro, mediante prévia aprovação em concurso.
 
 De 23 de Março de 2004:
 
-Maria Manuela Abrantes Valente, técnica superior de 2.ª classe da carreira técnica superior do regime geral, área de formação, do quadro deste Centro, de nomeação definitiva - promovida a técnica superior de 1.ª classe da carreira técnica superior do regime geral, área de formação, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome], técnica superior de 2.ª classe da carreira técnica superior do regime geral, área de formação, do quadro deste Centro, de nomeação definitiva - promovida a técnica superior de 1.ª classe da carreira técnica superior do regime geral, área de formação, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 25 de Março de 2004. - Pelo Conselho de Administração, o Administrador, Carlos Manuel Gregório dos Santos.

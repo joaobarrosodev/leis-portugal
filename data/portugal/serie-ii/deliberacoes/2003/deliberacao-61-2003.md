@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 61/2003. - Por deliberação do conselho de administração de 5 de Novembro de 2002:
 
-Mário João Domingues Antunes, Cristina Maria Oliveira Damas, Maria de Lurdes Figuinha Ramos Ribeiro e Maria de Fátima Pinto Barata Rodrigues - nomeados provisoriamente técnicos profissionais de 2.ª classe do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2002, precedendo concurso. (Não carecem de visto do Tribunal de Contas.)
+[nome], [nome], [nome] - nomeados provisoriamente técnicos profissionais de 2.ª classe do quadro de pessoal deste Hospital, por urgente conveniência de serviço, com efeitos a 1 de Novembro de 2002, precedendo concurso. (Não carecem de visto do Tribunal de Contas.)
 
 16 de Dezembro de 2002. - A Administradora-Delegada, Isabel Neves.

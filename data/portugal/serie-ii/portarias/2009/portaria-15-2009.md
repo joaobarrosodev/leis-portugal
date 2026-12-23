@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Manda o Chefe do Estado-Maior da Armada, promover no posto de Aspirante a Oficia
 
 Médicos navais
 
-27604 Maria Rita Sousa Dias Araújo
+[número] [nome]
 
-27704 Tiago Manuel Ribeiro de Oliveira
+[número] [nome]
 
-27804 Sílvia Guiomar Lúcio Vieira
+[número] [nome]
 
-27904 Mário António Ferreira Canastro
+[número] [nome]
 
 Os vencimentos do novo posto são devidos a partir de 08 de Setembro de 2008, nos termos do número 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

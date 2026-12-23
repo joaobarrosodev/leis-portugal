@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 247/2002 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 19 de Dezembro de 2001:
 
-António Manuel Baptista Pires, estagiário da carreira de técnico de informática do Hospital de D. Estefânia - nomeado, precedendo estágio, ao abrigo da alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, técnico de informática de grau 1, nível 1, escalão 1, índice 320, do quadro do mesmo Hospital. A presente nomeação produz efeitos reportados a 15 de Novembro de 2001.
+[nome], estagiário da carreira de técnico de informática do Hospital de D. Estefânia - nomeado, precedendo estágio, ao abrigo da alínea a) do n.º 1 do artigo 10.º do [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, técnico de informática de grau 1, nível 1, escalão 1, índice 320, do quadro do mesmo Hospital. A presente nomeação produz efeitos reportados a 15 de Novembro de 2001.
 
 3 de Janeiro de 2002. - Pelo Conselho de Administração, a Administradora-Delegada, Teresa Sustelo.

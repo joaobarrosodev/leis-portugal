@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,15 +109,15 @@ Considerando que a Junta de Freguesia de Paderne, empenhada na maior eficácia e
 
 Pela Junta de Freguesia de Paderne:
 
-Miguel Gonçalves Coelho, Presidente da Junta de Freguesia
+[nome], Presidente da Junta de Freguesia
 
-João Manuel Ruaça Cabrita Guerreiro, Secretário da Junta de Freguesia
+[nome], Secretário da Junta de Freguesia
 
-Patrícia Nunes Jorge Gonçalves, Tesoureira da Junta de Freguesia
+[nome], Tesoureira da Junta de Freguesia
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretário Nacional e mandatário do SINTAP
+[nome], na qualidade de Secretário Nacional e mandatário do SINTAP
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -605,17 +607,17 @@ Pelo empregador público:
 
 Pela Junta de Freguesia de Paderne:
 
-Miguel Gonçalves Coelho, Presidente da Junta de Freguesia.
+[nome], Presidente da Junta de Freguesia.
 
-João Manuel Ruaça Cabrita Guerreiro, Secretário da Junta de Freguesia.
+[nome], Secretário da Junta de Freguesia.
 
-Patrícia Nunes Jorge Gonçalves, Tesoureira da Junta de Freguesia.
+[nome], Tesoureira da Junta de Freguesia.
 
 Pela associação sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé, na qualidade de Secretario Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretario Nacional e mandatário do SINTAP.
 
 Depositado em 29 de setembro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 260/ 2016, a fls. 40, do Livro n.º 2.
 

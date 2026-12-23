@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,28 +91,28 @@ validation:
 
 Portaria n.º 808/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 9 de Julho de 2005, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, aprovado pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes a seguir mencionados:
 
-ALF A CAMP.INFO.OBS.LIGAC RC (02840598) Alexandra Maria Chambel Rato.
+ALF A CAMP.INFO.OBS.LIGAC RC ([número]) [nome].
 
-ALF A TRANSM.ART. RC (00885298) António Luís Gaspar de Mendonça Loução.
+ALF A TRANSM.ART. RC ([número]) [nome].
 
-ALF A ANTIAEREA RC (08346998) António Pedro Machado Silva.
+ALF A ANTIAEREA RC ([número]) [nome].
 
-ALF I ATIRADOR RC (14771399) Bruno Miguel Moreira Loureiro.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF A ANTIAEREA RC (09410899) Carlos Manuel Magalhães Teixeira.
+ALF A ANTIAEREA RC ([número]) [nome].
 
-ALF I ATIRADOR RC (09569998) Delfim José Pereira Malainho Fernandes.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF I ATIRADOR RC (15533900) Fábio Miguel Silva Pereira.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF SP SECRETARIADO RC (01225499) Filipe Alexandre de Deus Ramos.
+[nome] ([número]) [nome].
 
-ALF C TRANSM.CAV RC (02003598) Frederico Miguel dos Santos Sardinha.
+ALF C TRANSM.CAV RC ([número]) [nome].
 
-ALF I ATIRADOR RC (15078196) Pedro Nuno Ribeiro de Sousa.
+ALF I ATIRADOR RC ([número]) [nome].
 
-ALF E SAP.ENGENHARIA RC (09514296) Rui Manuel Carvalho Ribeiro.
+ALF E SAP.ENGENHARIA RC ([número]) [nome].
 
-ALF SP SECRETARIADO RC (10785300) Rute da Costa Rodrigues.
+[nome] ([número]) [nome].
 
-27 de Julho de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Rui Garcia Simões, COR INF.
+27 de Julho de 2005. - Por subsubdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

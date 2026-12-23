@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ Problemática da Gramática: Universais, Variação e Mudança Linguística (2 U
 
 2.º semestre:
 
-Linguística Descritiva do Português I (2 UC); Análise Linguística do Discurso (2 UC); Expressões Idiomáticas e Linguagem Figurativa (2 UC);
+Linguística Descritiva do Português I (2 UC); Análise Linguística do Discurso (2 UC); Expressões [nome] (2 UC);
 
 3.º semestre:
 

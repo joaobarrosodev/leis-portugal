@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,17 +140,17 @@ d) Entrevista, caso o júri considere necessário.
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Doutor José Augusto Alves, professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior, do Instituto Politécnico de Santarém.
+Presidente - Doutor [nome], professor-coordenador com agregação da Escola Superior de Desporto de Rio Maior, do Instituto Politécnico de Santarém.
 
 Vogais efectivos:
 
-Doutor João Nogueira Pimentel, professor-coordenador com agregação, da Escola Superior de Educação, do Instituto Politécnico de Viseu.
+Doutor [nome], professor-coordenador com agregação, da Escola Superior de Educação, do Instituto Politécnico de Viseu.
 
-Doutor José de Jesus Fernandes Rodrigues, professor-coordenador da Escola Superior de Desporto de Rio Maior, do Instituto Politécnico de Santarém.
+Doutor [nome], professor-coordenador da Escola Superior de Desporto de Rio Maior, do Instituto Politécnico de Santarém.
 
 Vogal suplente:
 
-Doutor Mário Cameira Serra, professor-coordenador da Escola Superior de Educação do Instituto Politécnico da Guarda.
+Doutor [nome], professor-coordenador da Escola Superior de Educação do Instituto Politécnico da Guarda.
 
 12 - O presidente do júri nas suas faltas e impedimentos será substituído pelo 1.º vogal efectivo.
 

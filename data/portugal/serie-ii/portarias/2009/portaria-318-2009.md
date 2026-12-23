@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,25 +91,25 @@ validation:
 
 Por portaria de 30 de Setembro de 2008 de S.Exa. o general Chefe do Estado-Maior do Exército, ingressaram no Quadro Permanente do Serviço de Saúde - medicina e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 11436200, Ágata Pimentel Areias - 14,28
+Tenente aluno [número], [nome] - 14,28
 
-Tenente aluno 07995101, Clemente Henrique Silva Sousa - 14,26
+Tenente aluno [número], [nome] - 14,26
 
-Tenente aluno 09302701, Henrique Miguel do Rosário Delgado - 14,25
+Tenente aluno [número], [nome] - 14,25
 
-Tenente aluno 15129399, Miguel Onofre da Maia Domingues - 14,06
+Tenente aluno [número], [nome] - 14,06
 
-Tenente aluno 03018101, Pedro Miguel Tomas Ananias - 13,99
+Tenente aluno [número], [nome] - 13,99
 
-Tenente aluno 14077099, Catarina Alexandra Valente Leitão - 13,98
+Tenente aluno [número], [nome] - 13,98
 
-Tenente aluno 06612401, Telmo Vitorino dos Santos Coelho - 13,86
+Tenente aluno [número], [nome] - 13,86
 
-Tenente aluno 06776101, Luís Marli Araújo Salgueiro Moreno - 13,86
+Tenente aluno [número], [nome] - 13,86
 
-Tenente aluno 01585200, Vítor Emanuel Varela de Freitas - 13,70
+Tenente aluno [número], [nome] - 13,70
 
-Tenente aluno 16549101, Tiago Manuel de Sousa Esteves Dias - 13,35
+Tenente aluno [número], [nome] - 13,35
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2006.
 

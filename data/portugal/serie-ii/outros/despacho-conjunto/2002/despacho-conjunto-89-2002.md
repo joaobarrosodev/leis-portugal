@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Despacho conjunto n.º 89/2002. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que José Eduardo Lopes Luís, assessor do quadro de pessoal do Instituto de Informática, exerceu ininterruptamente funções de chefia e de direcção na administração pública de Macau, no período compreendido entre 3 de Fevereiro de 1987 e 13 de Outubro de 1993;
+Considerando que [nome], assessor do quadro de pessoal do Instituto de Informática, exerceu ininterruptamente funções de chefia e de direcção na administração pública de Macau, no período compreendido entre 3 de Fevereiro de 1987 e 13 de Outubro de 1993;
 
 Considerando que reúne, nos termos do n.º 1 do artigo 2.º e dos n.os 1 e 3 do artigo 3.º do citado diploma legal, os requisitos exigidos para o provimento na categoria de assessor principal:
 

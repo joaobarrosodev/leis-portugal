@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,17 +178,17 @@ g) Outros aspectos do seu currículo pessoal relevantes para o exercício da fun
 
 8 - As candidaturas serão apreciadas por um júri, constituído da seguinte forma:
 
-Prof. Doutor José Alberto B. M. Feijó (DBV - FCUL).
+Prof. [nome] (DBV - FCUL).
 
-Prof. Doutor José Manuel G. Barroso (DBV - FCUL).
+Prof. [nome] (DBV - FCUL).
 
-Prof.ª Doutora Maria Amélia M. Loução (DBV - FCUL).
+Prof.ª [nome] (DBV - FCUL).
 
-Prof. Doutor Mário Santos (DBV - FCUL).
+Prof. [nome] (DBV - FCUL).
 
-Professor Manuel Carmo Gomes (DBV - FCUL).
+Professor [nome] (DBV - FCUL).
 
-Prof. Doutor José Augusto G. Melo Cristino (FMUL).
+Prof. [nome] (FMUL).
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

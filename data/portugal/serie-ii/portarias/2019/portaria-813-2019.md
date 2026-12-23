@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 813/2019
 
-Considerando que o OPART, E. P. E., é a entidade responsável pelos serviços de vigilância e segurança a efetuar no Teatro Nacional de São Carlos, no Teatro Camões e nos Estúdios Vítor Cordon;
+Considerando que o OPART, E. P. E., é a entidade responsável pelos serviços de vigilância e segurança a efetuar no Teatro Nacional de São Carlos, no [nome] e nos Estúdios [nome];
 
 Considerando que é assim necessário proceder assumir a assunção de um encargo plurianual em ano diferente do da execução da despesa;
 

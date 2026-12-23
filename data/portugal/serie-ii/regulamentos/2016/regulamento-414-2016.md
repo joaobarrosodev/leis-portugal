@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,9 +120,9 @@ validation:
 
 Regulamento de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior
 
-Ao abrigo do disposto no n.º 1 do artigo 25.º, aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, o Instituto Superior de Ciências da Saúde Egas Moniz torna público a alteração ao Regulamento, agora designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior, publicado anteriormente com a designação de Regulamento do Concurso dos Regimes de Mudança de Curso, Transferências e Reingresso no Diário da República n.º 73, 2.ª série, de 15 de abril, com o [Aviso n.º 4051/2015](https://diariodarepublica.pt/dr/detalhe/aviso/4051-2015-66991246).
+Ao abrigo do disposto no n.º 1 do artigo 25.º, aprovado pela [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, o Instituto Superior de Ciências da Saúde [nome] torna público a alteração ao Regulamento, agora designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior, publicado anteriormente com a designação de Regulamento do Concurso dos Regimes de Mudança de Curso, Transferências e Reingresso no Diário da República n.º 73, 2.ª série, de 15 de abril, com o [Aviso n.º 4051/2015](https://diariodarepublica.pt/dr/detalhe/aviso/4051-2015-66991246).
 
-Ouvidos os órgãos académicos e após aprovação pelo Diretor do Instituto Superior de Ciências da Saúde Egas Moniz, a Egas Moniz - Cooperativa de Ensino Superior, Crl., sua entidade instituidora, manda publicar o referido Regulamento.
+Ouvidos os órgãos académicos e após aprovação pelo Diretor do Instituto Superior de Ciências da Saúde [nome], a Egas Moniz - Cooperativa de Ensino Superior, Crl., sua entidade instituidora, manda publicar o referido Regulamento.
 
 20 de abril de 2016. - O Presidente da Direção, José António Mesquita Martins dos Santos.
 
@@ -128,7 +130,7 @@ Regulamento de Regimes de Reingresso e de Mudança de Par Instituição/Curso no
 
 Preâmbulo
 
-Conforme definido no n.º 1 do Artigo 25.º do Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior aprovado pela Portaria n.º 181D/2015, de 19 de junho, aprova-se o seguinte Regulamento a aplicar no Instituto Superior de Ciências da Saúde Egas Moniz (ISCSEM).
+Conforme definido no n.º 1 do Artigo 25.º do Regulamento Geral dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior aprovado pela Portaria n.º 181D/2015, de 19 de junho, aprova-se o seguinte Regulamento a aplicar no Instituto Superior de Ciências da Saúde [nome] (ISCSEM).
 
 ### CAPÍTULO I — Disposições gerais
 

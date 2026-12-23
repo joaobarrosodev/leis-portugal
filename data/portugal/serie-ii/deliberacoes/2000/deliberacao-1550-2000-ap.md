@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Deliberação n.º 1550/2000 - AP. - Por deliberação do conselho de administra
 
 De operador de lavandaria para auxiliar de acção médica:
 
-Ana Maria de Freitas Ferreira da Silva.
+[nome].
 
-Maria Filomena Domingues Monteiro Mota.
+[nome].
 
-Nélia Dulce Silva Costa.
+[nome].
 
 De operador de lavandaria para auxiliar de apoio e vigilância:
 
-Emília de Jesus Gomes da Silva Marqueiro.
+[nome].
 
-Margarida Ferreira Ribeiro Nogueira.
+[nome].
 
 23 de Agosto de 2000. - A Administradora-Delegada, Isabel Tavares Branco.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +184,7 @@ O Município de Sobral de Monte Agraço compromete-se a:
 
 1 - Avaliar a existência de condições que permitam o funcionamento dos serviços de Prolongamento de Horário ou Atividades de Animação, na educação pré-escolar, em cada estabelecimento de ensino e/ou da eventual integração dos/as candidatos/as nos serviços que estejam a funcionar em outros estabelecimentos de educação da rede pública do concelho.
 
-2 - Definir, anualmente, e em conjunto com o Órgão de Gestão do Agrupamento de Escolas e os Encarregados/as de Educação, o horário de funcionamento do serviço de Prolongamento de Horário, o conjunto de atividades de animação socioeducativa, o calendário e o horário a integrar no Projeto Educativo do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral.
+2 - Definir, anualmente, e em conjunto com o Órgão de Gestão do Agrupamento de Escolas e os Encarregados/as de Educação, o horário de funcionamento do serviço de Prolongamento de Horário, o conjunto de atividades de animação socioeducativa, o calendário e o horário a integrar no Projeto Educativo do Agrupamento de Escolas [nome].
 
 3 - Definir anualmente, até 31 de março, o período em que o programa de Atividades de Animação funcionará aquando das férias de verão.
 
@@ -216,9 +218,9 @@ d) A inexistência de alternativa, à qual a família possa recorrer, para ser a
 
 3 - Respeitar os horários definidos para a componente de Prolongamento de Horário ou Atividades de Animação, bem como proceder aos pagamentos de acordo com as regras determinadas.
 
-###### Artigo 6.º — Competências do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral
+###### Artigo 6.º — Competências do Agrupamento de Escolas [nome]
 
-É competência do Agrupamento de Escolas Joaquim Inácio da Cruz Sobral remeter ao Serviço de Educação, até 31 de julho, a constituição provisória de turmas/grupos, ou listagem de crianças e alunos/as admitidos/as, bem como, proposta de horário de funcionamento de cada estabelecimento de educação pré-escolar.
+É competência do Agrupamento de Escolas [nome] remeter ao Serviço de Educação, até 31 de julho, a constituição provisória de turmas/grupos, ou listagem de crianças e alunos/as admitidos/as, bem como, proposta de horário de funcionamento de cada estabelecimento de educação pré-escolar.
 
 ### CAPÍTULO III — Questões processuais
 

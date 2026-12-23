@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -302,7 +304,7 @@ l) Rua Victor Cordon;
 
 m) Travessa da Cameleira;
 
-n) Terreiro D. João V.
+n) Terreiro [nome]
 
 3 - A zona de estacionamento referida na alínea b) do n.º 1 situa-se no Largo dos Condes e na Rua Prudêncio Franco da Trindade, na Vila da Ericeira, conforme Anexo II, do presente regulamento.
 
@@ -320,7 +322,7 @@ b) Aos sábados: entre as 09h00 e as 13h00;
 
 c) Em dias de feriado nacional ou municipal o estacionamento é gratuito;
 
-d) O período máximo de estacionamento nesta zona é de duas horas, exceto no Largo General Humberto Delgado, na Alameda da EPI, na Avenida 25 de abril e no Terreiro D. João V, cuja limitação é de cinco horas.
+d) O período máximo de estacionamento nesta zona é de duas horas, exceto no Largo General Humberto Delgado, na Alameda da EPI, na Avenida 25 de abril e no Terreiro [nome] V, cuja limitação é de cinco horas.
 
 2 - A utilização do estacionamento de duração limitada na Vila da Ericeira - Zona 1 e Zona 2, fica sujeita às seguintes condições e horários:
 

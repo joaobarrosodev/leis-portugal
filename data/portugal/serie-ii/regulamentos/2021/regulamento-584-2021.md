@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ O concelho de Câmara de Lobos é o território da Região Autónoma da Madeira 
 
 O município tem assumido as áreas da educação e juventude como prioritárias, investindo muito, nos últimos anos, na organização de iniciativas e programas que contribuem para a participação cívica, social e política dos jovens.
 
-Nesta linha, destaca-se, desde logo, o reforço dos apoios aos estabelecimentos de ensino e à progressão de estudos, como é o caso das Bolsas de Estudo para jovens universitários, bem como, a aposta no reconhecimento do mérito escolar, através do Prémio de Mérito Escolar Joaquim Pestana e das parcerias com as universidades do Porto e de Coimbra, permitindo aos melhores alunos do 3.º ciclo e secundário um primeiro contacto com o mundo académico, por via da participação nos programas Universidade Júnior e Universidade de Verão.
+Nesta linha, destaca-se, desde logo, o reforço dos apoios aos estabelecimentos de ensino e à progressão de estudos, como é o caso das Bolsas de Estudo para jovens universitários, bem como, a aposta no reconhecimento do mérito escolar, através do Prémio de Mérito Escolar [nome] e das parcerias com as universidades do Porto e de Coimbra, permitindo aos melhores alunos do 3.º ciclo e secundário um primeiro contacto com o mundo académico, por via da participação nos programas Universidade Júnior e Universidade de Verão.
 
 Salienta-se, igualmente, a organização de eventos de referência regional, tais como, o Seminário de Educação, o Seminário Regional dos Municípios Amigos do Desporto e o I Encontro Regional do Projeto Nós Propomos e, por outro lado, a parceria com escolas, instituições e associações locais, no que diz respeito a programas específicos de apoio à educação e juventude, designadamente, no plano da educação, formação e juventude (programas Jovens em Formação e Juventude Ativa), no plano da pobreza e exclusão social (projeto Esc@Up-E7G), no plano da qualificação e emprego (programa Estágios Profissionais), no campo da ocupação de tempos livres, cultura e lazer (iniciativas Semana da Juventude e Jogos Inter freguesias) e, finalmente, no campo da participação juvenil, destacando-se aqui o projeto intitulado Banco de Ideias.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,80 +102,80 @@ Tenente:
 
 Oficiais PIL:
 
-ALF PIL-OFI 130572-H, Nuno Miguel Prata da Silva, BA 11.
+ALF PIL-OFI [número], [nome], BA 11.
 
-ALF PIL-OFI 130338-E, António Carlos Fernandes Ribeiro Gomes, BA 1.
+ALF PIL-OFI [número], [nome], BA 1.
 
-ALF PIL-OFI 130574-D, Nuno Gonçalo Nogueira da Silva Dias, BA 1.
+ALF PIL-OFI [número], [nome], BA 1.
 
-ALF PIL-OFI 130588-D, Bernardo José Pereira Veloso, BA 4.
+ALF PIL-OFI [número], [nome], BA 4.
 
-ALF PIL-OFI 130570-A, Rui Jorge Alves Fonseca, BA 6.
+ALF PIL-OFI [número], [nome], BA 6.
 
-ALF PIL-OFI 130575-B, Eduardo João de Serras Pires Moreira Lopes, BA 6.
+ALF PIL-OFI [número], [nome], BA 6.
 
-ALF PIL-OFI 130510-H, Carlos Alberto Tavares Carneiro, BA 4.
+ALF PIL-OFI [número], [nome], BA 4.
 
 Oficiais NAV:
 
-ALF NAV 130564-G, Ana Sofia Domingues Alves Mendes, AFA.
+ALF NAV [número], [nome], AFA.
 
-ALF NAV 130030-L, Sérgio Miguel Coutinho da Costa Gomes, BA 1.
+ALF NAV [número], [nome], BA 1.
 
-ALF NAV 130567-A, Lorindo Adélio Freitas dos Santos Garcia, AFA.
+ALF NAV [número], [nome], AFA.
 
-ALF NAV 130586-H, José Luís Monteiro Azeitona, BA 1.
+ALF NAV [número], [nome], BA 1.
 
 Oficiais TMMA:
 
-ALF TMMA 130484-E, João Paulo da Silva Pinto, AFA.
+ALF TMMA [número], [nome], AFA.
 
-ALF TMMA 130481-L, Paulo Jorge Faria Barros, AFA.
+ALF TMMA [número], [nome], AFA.
 
-ALF TMMA 130483-G, Bruno Miguel Viana Morais, BA 11.
+ALF TMMA [número], [nome], BA 11.
 
 Oficiais TPAA:
 
-ALF TPAA 130498-E, Hugo Emanuel da Cruz Ventura Pais, AFA.
+ALF TPAA [número], [nome], AFA.
 
-ALF TPAA 130499-C, Pedro José de Sousa Henriques, CFMTFA.
+ALF TPAA [número], [nome], CFMTFA.
 
-ALF TPAA 130501-J, João Miguel Marques Martins, GEAFA.
+ALF TPAA [número], [nome], GEAFA.
 
-ALF TPAA 130502-G, Maria Inês Pinto Santos de Carvalho, CPESFA.
+ALF TPAA [número], [nome], CPESFA.
 
-ALF TPAA 130587-F, Joana Gomes Braga de Bastos Guerreiro, BA 4.
+ALF TPAA [número], [nome], BA 4.
 
-ALF TPAA 130557-D, Andreia Cristina Pinto Monteiro, DP.
+ALF TPAA [número], [nome], DP.
 
-ALF TPAA 130490-K, Sérgio Godinho Brandão Nunes, BALUM.
+ALF TPAA [número], [nome], BALUM.
 
-ALF TPAA 130489-F, Gustavo Duarte Simões dos Reis, DGMFA.
+ALF TPAA [número], [nome], DGMFA.
 
-ALF TPAA 130485-C, Orieta Rosana Dias de Carvalho, CRM.
+ALF TPAA [número], [nome], CRM.
 
-ALF TPAA 130497-G, Paulo José Casimiro Duarte, CLAFA.
+ALF TPAA [número], [nome], CLAFA.
 
-ALF TPAA 130492-F, Pedro Henrique da Silva Horta, BA 11.
+ALF TPAA [número], [nome], BA 11.
 
-ALF TPAA 130491-H, Nuno Alexandre Cortes Marmota Marques, BALUM.
+ALF TPAA [número], [nome], BALUM.
 
-ALF TPAA 130503-E, Luís Filipe Gonçalves de Carvalho, DINST.
+ALF TPAA [número], [nome], DINST.
 
-ALF TPAA 130500-L, Rossana Salomé Gomes Amador, DF.
+ALF TPAA [número], [nome], DF.
 
-ALF TPAA 130487-K, Sandra Maria Dias Gonçalves, CPSIFA.
+ALF TPAA [número], [nome], CPSIFA.
 
-ALF TPAA 130474-H, Nuno Manuel Vitorino Miranda, CPSIFA.
+ALF TPAA [número], [nome], CPSIFA.
 
-ALF TPAA 130558-B, Anabela Morais de Matos, EMGFA.
+ALF TPAA [número], [nome], EMGFA.
 
-ALF TPAA 130494-B, Patrícia Raquel Botelho Sousa Bettencourt, CZAA.
+ALF TPAA [número], [nome], CZAA.
 
-ALF TPAA 130556-F, João Miguel Rodrigues de Sousa Coelho, CTA.
+ALF TPAA [número], [nome], CTA.
 
 Contam a antiguidade e os efeitos administrativos desde 9 de Junho de 2005.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-28 de Julho de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Gabriel Arcanjo Branco de Olim, MGEN/MED.
+28 de Julho de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/MED.

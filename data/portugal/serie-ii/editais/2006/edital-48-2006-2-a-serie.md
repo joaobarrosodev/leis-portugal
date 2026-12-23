@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor António Manuel de Sousa Pereira, professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
+Doutor [nome], professor catedrático do Instituto de Ciências Biomédicas de Abel Salazar, da Universidade do Porto.
 
-Doutor Miguel de Oliveira Correia, professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Doutor Alfredo Jorge Silva, professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutor Armando Carvalho Louzã, professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutora Maria Isabel Fazendeiro do Carmo, professora catedrática da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutor Fernando José da Silva Garcia e Costa, professor associado da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutora Graça Maria Leitão Ferreira Dias, professora associada da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada da Faculdade de Medicina Veterinária da Universidade Técnica de Lisboa.
 
-Doutor José António Mestre Prates, professor associado da Faculdade de Medicina Veterinária da Universidade de Lisboa.
+Doutor [nome], professor associado da Faculdade de Medicina Veterinária da Universidade de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2761/2009
 
 Rectifica-se o aviso n.º 16022/2009, publicado no Diário da República, 2.ª série, n.º 178, de 14 de Setembro de 2009.
 
-Assim, onde se lê «1 - Mercedes da Conceição Caeiro Caetano, 15,50 valores» deve ler-se «1 - Mercedes da Conceição Caeiro Caetano, 15,25 valores».
+Assim, onde se lê «1 - [nome], 15,50 valores» deve ler-se «1 - [nome], 15,25 valores».
 
 24 de Setembro de 2009. - A Directora, Maria Isabel Sanches Morgado Bule Louzeiro.
 

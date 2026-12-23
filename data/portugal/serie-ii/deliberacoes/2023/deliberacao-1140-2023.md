@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,9 +221,9 @@ validation:
 
 # Deliberação n.º 1140/2023
 
-Ao abrigo do disposto nos n.os 1 e 3 do artigo 27.º dos Estatutos da Autoridade Nacional de Comunicações (ANACOM), aprovados pelo [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), de 16 de março (doravante Estatutos da ANACOM), do disposto nos n.os 1, 3 e 5 do artigo 164.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 janeiro (doravante, CPA), na sequência da deliberação do Conselho de Administração de 10 de outubro de 2023, que nomeou José Pedro Mateiro Matias Borrego e Luís Alexandre da Costa Madeira Correia para exercerem funções, em regime de acumulação e de forma transitória, até à entrada em funções dos futuros dirigentes, de Diretores Adjuntos da Direção-Geral de Supervisão (DGS), e na sequência da deliberação de 17 de outubro de 2023 que procedeu à alteração da estrutura orgânica do Gabinete de Apoio ao Conselho de Administração (GAC) da ANACOM e das respetivas atribuições, o Conselho de Administração deliberou proceder à delegação de poderes, nos seguintes termos:
+Ao abrigo do disposto nos n.os 1 e 3 do artigo 27.º dos Estatutos da Autoridade Nacional de Comunicações (ANACOM), aprovados pelo [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), de 16 de março (doravante Estatutos da ANACOM), do disposto nos n.os 1, 3 e 5 do artigo 164.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 janeiro (doravante, CPA), na sequência da deliberação do Conselho de Administração de 10 de outubro de 2023, que nomeou [nome] para exercerem funções, em regime de acumulação e de forma transitória, até à entrada em funções dos futuros dirigentes, de Diretores Adjuntos da Direção-Geral de Supervisão (DGS), e na sequência da deliberação de 17 de outubro de 2023 que procedeu à alteração da estrutura orgânica do Gabinete de Apoio ao Conselho de Administração (GAC) da ANACOM e das respetivas atribuições, o Conselho de Administração deliberou proceder à delegação de poderes, nos seguintes termos:
 
-1 - Delegar no Diretor do Gabinete de Apoio ao Conselho de Administração (GAC), Pedro Fernando Loureiro Ferreira, que também usa o nome abreviado de Pedro Ferreira, os poderes necessários para:
+1 - Delegar no Diretor do Gabinete de Apoio ao Conselho de Administração (GAC), [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Decidir os assuntos relacionados com a análise e tratamento de processos de insolvência e de revitalização de empresas;
 
@@ -229,7 +231,7 @@ b) Prestar e solicitar informações e/ou esclarecimentos junto de tribunais, de
 
 c) Tratar, dar resposta e determinar o arquivamento das solicitações que sejam dirigidas à ANACOM no âmbito de processos judiciais em curso ou em fase de investigação, assinando a correspondência necessária para o efeito.
 
-2 - Delegar nos Diretores Adjuntos da Direção-Geral Supervisão, José Pedro Mateiro Marias Borrego e Luís Alexandre da Costa Madeira Correia que, respetivamente, utilizam os nomes abreviados de José Pedro Borrego e Luís Alexandre Correia, os poderes necessários para, individualmente:
+2 - Delegar nos Diretores Adjuntos da Direção-Geral Supervisão, [nome] que, respetivamente, utilizam os nomes abreviados de [nome], os poderes necessários para, individualmente:
 
 a) Solicitar informações, ao abrigo do disposto nos artigos 63.º, 170.º e 171.º da Lei das Comunicações Eletrónicas, aprovada em anexo à [Lei n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298), de 16 de agosto, com as alterações subsequentes (de ora em diante, LCE); no artigo 45.º da [Lei n.º 17/2012](https://diariodarepublica.pt/dr/detalhe/lei/17-2012-553038), de 26 de abril, com as alterações subsequentes; no artigo 87.º do [Decreto-Lei n.º 123/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2009-608758), de 21 de maio, com as alterações subsequentes; nas alíneas b) e d) do artigo 13.º do [Decreto-Lei n.º 7/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775), de 7 de janeiro, com as alterações subsequentes; na alínea d) do n.º 2 do artigo 6.º e no artigo 12.º, ambos do [Decreto-Lei n.º 177/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1999-321675), de 21 de maio, com as alterações subsequentes; e no artigo 13.º-E da [Lei n.º 41/2004](https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710), de 18 de agosto, com as alterações subsequentes, às entidades abrangidas por estes diplomas;
 
@@ -329,25 +331,25 @@ t) Determinar, nos termos previstos no CPA e no artigo 13.º do [Decreto-Lei n.�
 
 u) Tratar e dar resposta a solicitações que sejam dirigidas à ANACOM no âmbito de procedimentos de supervisão e fiscalização e de processos de contraordenação, bem como a solicitações respeitantes a serviços da sociedade da informação, incluindo comércio eletrónico, assinando a correspondência necessária para o efeito e subscrever notificações relativas a procedimentos administrativos nestas matérias.
 
-3 - Delegar individualmente nos Diretores Adjuntos da DGS, José Pedro Borrego e Luís Alexandre Correia, os poderes necessários para:
+3 - Delegar individualmente nos Diretores Adjuntos da DGS, [nome], os poderes necessários para:
 
 a) Assinar as notificações e comunicações relativas a processos e procedimentos que sejam tratados pela DGS;
 
 b) Praticar todos os atos de gestão dos colaboradores afetos à DGS, incluindo os relativos a deslocações em serviço no território nacional, aprovação de contas de deslocações ao estrangeiro superiormente autorizadas, ao gozo de férias, à justificação de faltas, à prestação de trabalho suplementar ou noturno e à participação em ações de formação, bem como ao pagamento dos correspondentes abonos e despesas.
 
-4 - Autorizar que os poderes delegados no Diretor do GAC, Pedro Ferreira, nos termos do n.º 1 da presente deliberação sejam subdelegados em Diretor Adjunto, Coordenadores, suplentes ou outros colaboradores do GAC.
+4 - Autorizar que os poderes delegados no Diretor do GAC, [nome], nos termos do n.º 1 da presente deliberação sejam subdelegados em Diretor Adjunto, Coordenadores, suplentes ou outros colaboradores do GAC.
 
-5 - Autorizar que os poderes delegados nos Diretores Adjuntos da DGS, José Pedro Borrego e Luís Alexandre Correia, nos termos dos n.os 2 e 3 da presente deliberação, sejam subdelegados em Coordenadores, suplentes ou outros colaboradores da DGS.
+5 - Autorizar que os poderes delegados nos Diretores Adjuntos da DGS, [nome], nos termos dos n.os 2 e 3 da presente deliberação, sejam subdelegados em Coordenadores, suplentes ou outros colaboradores da DGS.
 
-6 - Delegar nos Diretores Adjuntos da DGS, José Pedro Borrego e Luís Alexandre Correia, os poderes para, individualmente, autorizar a realização de despesas até ao montante de (euro) 7.500 (sete mil e quinhentos euros), não incluindo o imposto sobre o valor acrescentado, por cada ato, com exceção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa consubstanciados em serviços e ou tarefas de suporte e ou instrumentais relativamente às decisões da ANACOM, ou no âmbito da coadjuvação ao Governo, situações em que a decisão de realizar a despesa é do Conselho de Administração, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
+6 - Delegar nos Diretores Adjuntos da DGS, [nome], os poderes para, individualmente, autorizar a realização de despesas até ao montante de (euro) 7.500 (sete mil e quinhentos euros), não incluindo o imposto sobre o valor acrescentado, por cada ato, com exceção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa consubstanciados em serviços e ou tarefas de suporte e ou instrumentais relativamente às decisões da ANACOM, ou no âmbito da coadjuvação ao Governo, situações em que a decisão de realizar a despesa é do Conselho de Administração, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflitos de interesse, quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
-7 - Autorizar que os poderes delegados nos Diretores Adjuntos da DGS, José Pedro Borrego e Luís Alexandre Correia, sejam subdelegados nos Coordenadores, suplentes ou em outros colaboradores da DGS, até ao limite de (euro) 3.750 (três mil setecentos e cinquenta euros), não incluindo o imposto sobre o valor acrescentado, por cada ato, e sem possibilidade de nova subdelegação, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflito de interesses quanto estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
+7 - Autorizar que os poderes delegados nos Diretores Adjuntos da DGS, [nome], sejam subdelegados nos Coordenadores, suplentes ou em outros colaboradores da DGS, até ao limite de (euro) 3.750 (três mil setecentos e cinquenta euros), não incluindo o imposto sobre o valor acrescentado, por cada ato, e sem possibilidade de nova subdelegação, aferindo e acautelando, nos termos do n.º 2 do artigo 43.º dos Estatutos da ANACOM, a existência de conflito de interesses quanto estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira.
 
-8 - Ratificar, para os devidos efeitos, todos os atos que venham a ser praticados entre o dia 26 de outubro de 2023, inclusive, e a data de entrada em vigor da presente deliberação, e que se incluam no âmbito desta delegação de poderes, pelo Diretor do GAC, Pedro Ferreira, e pelos Diretores Adjuntos da DGS, José Pedro Borrego e Luís Alexandre Correia.
+8 - Ratificar, para os devidos efeitos, todos os atos que venham a ser praticados entre o dia 26 de outubro de 2023, inclusive, e a data de entrada em vigor da presente deliberação, e que se incluam no âmbito desta delegação de poderes, pelo Diretor do GAC, [nome], e pelos Diretores Adjuntos da DGS, [nome].
 
-9 - Delegar no Diretor do GAC, Pedro Ferreira, os poderes para ratificar todos os atos praticados, que se incluam no âmbito desta delegação de poderes e que tenham sido praticados pelos colaboradores pertencentes ao GAC entre o dia 26 de outubro de 2023, inclusive, e a data de entrada em vigor da presente deliberação.
+9 - Delegar no Diretor do GAC, [nome], os poderes para ratificar todos os atos praticados, que se incluam no âmbito desta delegação de poderes e que tenham sido praticados pelos colaboradores pertencentes ao GAC entre o dia 26 de outubro de 2023, inclusive, e a data de entrada em vigor da presente deliberação.
 
-10 - Delegar nos Diretores Adjuntos da DGS, José Pedro Borrego e Luís Alexandre Correia, os poderes para ratificar todos os atos praticados, que se incluam no âmbito desta delegação de poderes e que tenham sido praticados pelos colaboradores da ANACOM pertencentes à DGS, entre o dia 26 de outubro de 2023, inclusive, e a data de entrada em vigor da presente deliberação.
+10 - Delegar nos Diretores Adjuntos da DGS, [nome], os poderes para ratificar todos os atos praticados, que se incluam no âmbito desta delegação de poderes e que tenham sido praticados pelos colaboradores da ANACOM pertencentes à DGS, entre o dia 26 de outubro de 2023, inclusive, e a data de entrada em vigor da presente deliberação.
 
 11 - A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República.
 

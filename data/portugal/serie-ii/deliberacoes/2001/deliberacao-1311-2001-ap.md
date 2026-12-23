@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1311/2001 - AP. - Por deliberações do conselho de administração do Hospital de Santa Marta de 24 de Abril de 2001 e da presidente do conselho de administração da Região de Saúde de Lisboa e Vale do Tejo de 21 de Maio de 2001:
 
-Dr. Manuel Vicente Lopes Primo, assistente hospitalar graduado de pediatria do quadro do Hospital de Garcia de Orta, na situação de requisitado no Hospital de Santa Marta - autorizada a prorrogação da requisição, por um período de três meses, com início em 1 de Abril de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar graduado de pediatria do quadro do Hospital de Garcia de Orta, na situação de requisitado no Hospital de Santa Marta - autorizada a prorrogação da requisição, por um período de três meses, com início em 1 de Abril de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Junho de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

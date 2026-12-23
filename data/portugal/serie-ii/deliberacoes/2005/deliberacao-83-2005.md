@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Deliberação n.º 83/2005. - Por deliberação do conselho de administração d
 
 11 de Janeiro de 2005:
 
-Maria Manuela Rodrigues Mendes, enfermeira graduada.
+[nome], enfermeira graduada.
 
 12 de Janeiro de 2005:
 
-Mónica Alexandra Almeida Rodrigues, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Paulo Jorge Silva Freitas, enfermeiro graduado.
+[nome], enfermeiro graduado.
 
-Sílvia Alexandra Barbosa Teixeira, enfermeira.
+[nome], enfermeira.
 
 18 de Janeiro de 2005:
 
-Henriqueta Isabel Ribeiro Pinto Santos, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

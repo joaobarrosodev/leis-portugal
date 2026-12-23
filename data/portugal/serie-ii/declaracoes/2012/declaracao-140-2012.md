@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 140/2012
 
-Declara-se que fica sem efeito a inclusão de Marco Jorge Monteiro Ferreira, agente principal da Polícia de Segurança Pública, no Diário da República, n.º 216, 2.ª série, de 8 de novembro de 2010 (aviso n.º 22 623/2010) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], agente principal da Polícia de Segurança Pública, no Diário da República, n.º 216, 2.ª série, de 8 de novembro de 2010 (aviso n.º 22 623/2010) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 29 de junho de 2012. - O Presidente do Conselho Diretivo, Norberto Sequeira da Rosa.
 

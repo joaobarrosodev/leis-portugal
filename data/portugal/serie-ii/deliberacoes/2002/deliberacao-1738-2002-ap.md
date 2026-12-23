@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1738/2002 - AP. - Por deliberação do conselho de administração de 30 de Julho de 2002:
 
-Maria Esmeralda de Azevedo Rodrigues Neves, assistente de patologia clínica - autorizada a passagem a assistente graduado de patologia clínica, com efeitos a partir de 12 de Junho de 2002, após aprovação do concurso ao grau de consultor.
+[nome], assistente de patologia clínica - autorizada a passagem a assistente graduado de patologia clínica, com efeitos a partir de 12 de Junho de 2002, após aprovação do concurso ao grau de consultor.
 
-João Luís Ribeiro de Castro, assistente de cirurgia pediátrica - autorizada a passagem a assistente graduado de cirurgia pediátrica, com efeitos a partir de 12 de Junho de 2002, após aprovação do concurso de grau de consultor.
+[nome], assistente de cirurgia pediátrica - autorizada a passagem a assistente graduado de cirurgia pediátrica, com efeitos a partir de 12 de Junho de 2002, após aprovação do concurso de grau de consultor.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

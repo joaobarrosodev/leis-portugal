@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 Considerando que o OPART - Organismo de Produção Artística, E. P. E. (OPART, E. P. E.), que integra o Teatro Nacional de São Carlos e a Companhia Nacional de Bailado, tem por objeto a prestação de serviço público na área da cultura músico-teatral, compreendendo, designadamente, a música, a ópera e o bailado, nos termos estabelecidos nos respetivos estatutos, aprovados em anexo ao [Decreto-Lei n.º 160/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2007-521010), de 27 de abril;
 
-Considerando a necessidade de assegurar os serviços de limpeza a efetuar nos edifícios afetos à sua gestão - no Teatro Nacional de São Carlos, no Teatro Camões e nos Estúdios Vítor Cordon;
+Considerando a necessidade de assegurar os serviços de limpeza a efetuar nos edifícios afetos à sua gestão - no Teatro Nacional de São Carlos, no [nome] e nos Estúdios [nome];
 
 Considerando que, de acordo com o disposto n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, conjugado com o previsto na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, a abertura de procedimento relativo a despesas que deem lugar a encargo orçamental em mais de um ano económico ou em ano que não seja o da sua realização, não pode ser efetivada sem a prévia autorização conferida em portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da tutela;
 
@@ -115,7 +117,7 @@ Importa, assim, proceder à repartição plurianual do encargo financeiro result
 
 Assim, nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, manda o Governo, pelo Ministro da Cultura e pela Secretária de Estado do Orçamento, o seguinte:
 
-1 - Fica o OPART - Organismo de Produção Artística, E. P. E., autorizado a assumir os encargos plurianuais decorrentes da contratação de serviços de limpeza para o Teatro Nacional de São Carlos, o Teatro Camões e os Estúdios Victor Cordon, até ao montante máximo de (euro) 200 000 (duzentos mil euros), a que acresce IVA à taxa legal em vigor.
+1 - Fica o OPART - Organismo de Produção Artística, E. P. E., autorizado a assumir os encargos plurianuais decorrentes da contratação de serviços de limpeza para o Teatro Nacional de São Carlos, o [nome] e os Estúdios [nome], até ao montante máximo de (euro) 200 000 (duzentos mil euros), a que acresce IVA à taxa legal em vigor.
 
 2 - Os encargos financeiros decorrentes da execução do contrato referido no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
 

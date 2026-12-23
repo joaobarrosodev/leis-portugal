@@ -4,7 +4,7 @@ id: pt:dre:2208970:por
 title: Declaração de Rectificação n.º 1933/2009
 short_title: null
 summary: Rectifica o despacho de nomeação, em regime de substituição, no cargo de adjunto chefe do Serviço de Finanças de
-  Tábua, de António José Alves dos Santos Seabra
+  Tábua, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 Declaração de rectificação n.º 1933/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 1100/2009, Diário da República, 2.ª série, n.º 8, de 13.01.09, relativo à nomeação, em regime de substituição, de António José Alves dos Santos Seabra, no Serviço de Finanças de Tábua, rectifica-se:
+Por ter saído com inexactidão o aviso (extracto) n.º 1100/2009, Diário da República, 2.ª série, n.º 8, de 13.01.09, relativo à nomeação, em regime de substituição, de [nome], no Serviço de Finanças de Tábua, rectifica-se:
 
 Onde se lê:
 
-«António José Alves dos Santos Seabra, no cargo de adjunto de chefe do Serviço de Finanças de Tábua, por vacatura do lugar, com efeitos a 01.12.08»
+«[nome], no cargo de adjunto de chefe do Serviço de Finanças de Tábua, por vacatura do lugar, com efeitos a 01.12.08»
 
 deve ler-se:
 
-«António José Alves dos Santos Seabra, no cargo de chefe do Serviço de Finanças de Tábua, por vacatura do lugar, com efeitos a 01.12.08»
+«[nome], no cargo de chefe do Serviço de Finanças de Tábua, por vacatura do lugar, com efeitos a 01.12.08»
 
 28 de Julho de 2009. - A Chefe de Divisão, Ângela Santos.
 

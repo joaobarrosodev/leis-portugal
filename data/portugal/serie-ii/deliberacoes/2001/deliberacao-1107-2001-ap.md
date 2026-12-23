@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1107/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 11 de Maio de 2001:
 
-Dr.ª Maria de Fátima Martins, assistente graduada de fisiatria - nomeada adjunta da direcção clínica, como responsável pelos serviços de ambulatório.
+Dr.ª [nome], assistente graduada de fisiatria - nomeada adjunta da direcção clínica, como responsável pelos serviços de ambulatório.
 
-Dr. Joaquim Manuel Teixeira Carvalho, assistente de cirurgia geral - nomeado adjunto da direcção clínica, como director do serviço de urgência.
+Dr. [nome], assistente de cirurgia geral - nomeado adjunto da direcção clínica, como director do serviço de urgência.
 
 Estas nomeações produzem efeitos a partir de 5 de Fevereiro de 2001.
 

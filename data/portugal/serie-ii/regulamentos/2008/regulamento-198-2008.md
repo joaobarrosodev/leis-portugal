@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,7 +134,7 @@ Regulamento Municipal de Legalização das Edificações Existentes no Bairro Ma
 
 Preâmbulo
 
-Ainda que sobejamente conhecidos, importa relembrar os antecedentes do Bairro Marítimo que, tendo aparecido de forma irregular na primeira metade do século xx, representou uma tentativa de resolver o problema habitacional dos pescadores residentes em Sines.
+Ainda que sobejamente conhecidos, importa relembrar os antecedentes do Bairro Marítimo que, tendo aparecido de forma irregular na primeira metade do século xx, representou uma tentativa de resolver o problema habitacional dos pescadores residentes em [morada].
 
 As edificações que ali nasceram foram, na sua grande maioria, resultado de auto construção (prática permitida àquela data), sem projecto e com o apoio directo das autoridades administrativas, nomeadamente da Câmara Municipal, mediante a cedência de materiais de construção.
 

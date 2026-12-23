@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 750/2022
 
-Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 146, de 29 de julho de 2022, o [Aviso (extrato) n.º 15039/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15039-2022-186828405), referente à consolidação definitiva das mobilidades intercarreiras na carreira/categoria de assistente técnico de vários trabalhadores, retifica-se que onde se lê «Manuel António Sousa Barbosa, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46» deve ler-se «Manuel António Sousa Barbosa, consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico posicionado na 3.ª posição, nível 8, da Tabela Remuneratória Única, a que corresponde o valor de (euro) 847,67».
+Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 146, de 29 de julho de 2022, o [Aviso (extrato) n.º 15039/2022](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/15039-2022-186828405), referente à consolidação definitiva das mobilidades intercarreiras na carreira/categoria de assistente técnico de vários trabalhadores, retifica-se que onde se lê «[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico, posicionado na 1.ª posição, nível 5 da Tabela Remuneratória Única, a que corresponde o valor de (euro) 709,46» deve ler-se «[nome], consolidação definitiva da mobilidade intercarreiras na carreira/categoria de assistente técnico posicionado na 3.ª posição, nível 8, da Tabela Remuneratória Única, a que corresponde o valor de (euro) 847,67».
 
 10 de agosto de 2022. - A Vereadora, Dr.ª Célia Correia.
 

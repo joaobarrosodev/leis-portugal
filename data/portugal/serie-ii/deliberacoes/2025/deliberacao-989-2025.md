@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Considerando que:
 
 O [Decreto-Lei n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), de 06 de dezembro, procedeu à alteração da orgânica das Comissões de Coordenação e Desenvolvimento Regional, atribuindo ao Ministro da Agricultura e Pescas os poderes de superintendência e tutela sobre estas entidades nas áreas da sua competência e determinando que um dos seus vice-presidentes seja designado sob proposta deste membro do Governo, sendo responsável pelos departamentos dedicados à agricultura, desenvolvimento rural e pescas.
 
-Através da [Resolução do Conselho de Ministros n.º 1-B/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-b-2025-903628802), de 14-01-2025, foi designado, para o cargo de Vice-presidente da CCDR Alentejo, I. P., para a área da agricultura e pescas o Dr. Joaquim Roberto Pereira Grilo, por um mandato de quatro anos, com efeitos a 15/01/2025.
+Através da [Resolução do Conselho de Ministros n.º 1-B/2025](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/1-b-2025-903628802), de 14-01-2025, foi designado, para o cargo de Vice-presidente da CCDR Alentejo, I. P., para a área da agricultura e pescas o Dr. [nome], por um mandato de quatro anos, com efeitos a 15/01/2025.
 
 Pela Portaria n.º 406/2023, de 5 de dezembro, complementada com a [Deliberação n.º 155/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/155-2024-839655132), publicada no Diário da República, 2.ª série, de 30 de janeiro, foram aprovados os Estatutos da Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P., bem como a definição da organização interna dos seus serviços e das competências das suas unidades orgânicas.
 
@@ -129,7 +131,7 @@ O Conselho Diretivo da CCDR Alentejo, I. P., em reunião de 20/02/2025 deliberou
 
 1.3 - Divisão de Cooperação e Dinâmicas Regionais (DCDR)
 
-2 - No Vice-Presidente, Aníbal Sousa Reis Coelho da Costa, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+2 - No Vice-Presidente, [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 2.1 - Unidade de Serviços Jurídicos e Apoio à Administração Local (USJAAL);
 
@@ -139,7 +141,7 @@ O Conselho Diretivo da CCDR Alentejo, I. P., em reunião de 20/02/2025 deliberou
 
 2.4 - Serviços Sub-Regionais do Baixo Alentejo, do Alto Alentejo e do Alentejo Litoral.
 
-3 - Na Vice-Presidente, Carmen de Jesus Geraldo Carvalheira, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+3 - Na Vice-Presidente, [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 3.1 - Unidade de Planeamento e Desenvolvimento Regional (UPDR), com exceção das competências constantes do ponto 1.3 da presente deliberação;
 
@@ -151,15 +153,15 @@ O Conselho Diretivo da CCDR Alentejo, I. P., em reunião de 20/02/2025 deliberou
 
 3.5 - Divisão de Sistemas de Informação Geográfica (DSIG).
 
-4 - No Vice-Presidente, José Domingos Negreiros Velez, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à seguinte unidade orgânica:
+4 - No Vice-Presidente, [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à seguinte unidade orgânica:
 
 4.1 - Divisão de Informática e Recursos Tecnológicos (DIRT);
 
-5 - Na Vice-Presidente, Ana Paula Ramalho Amendoeira, são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à seguinte unidade orgânica:
+5 - Na Vice-Presidente, [nome], são delegados os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes à seguinte unidade orgânica:
 
 5.1 - Unidade de Cultura (UC).
 
-6 - O Vice-Presidente, Joaquim Roberto Pereira Grilo, assume as competências que lhe foram conferidas através do artigo 13.º do [Decreto-Lei n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), de 6 de dezembro, que incluem os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
+6 - O Vice-Presidente, [nome], assume as competências que lhe foram conferidas através do artigo 13.º do [Decreto-Lei n.º 103/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480), de 6 de dezembro, que incluem os poderes para a prática de todos os atos inerentes à prossecução das atribuições e competências respeitantes às seguintes unidades orgânicas:
 
 6.1 - Unidade de Agricultura e Pescas (UAP);
 
@@ -167,7 +169,7 @@ O Conselho Diretivo da CCDR Alentejo, I. P., em reunião de 20/02/2025 deliberou
 
 6.3 - Núcleo de Agricultura e Pescas do Baixo Alentejo, que deixa de estar na dependência dos Serviços Sub-regionais do Baixo Alentejo, e que passa também a integrar hierárquica e funcionalmente os serviços de agricultura e pescas sedeados em Moura, Aljustrel;
 
-7 - Conforme proposta do Vice-Presidente Dr. Roberto Pereira Grilo, o Conselho Diretivo deliberou ainda que a prossecução das competências em matéria de agricultura e pescas que se encontram atualmente atribuídas a outras unidades orgânicas da CCDR Alentejo, IP, nos termos da Deliberação n.º 1/2024, de 17 de janeiro, passarão a ser por si assumidas em termos de coordenação e despacho, nos seguintes termos:
+7 - Conforme proposta do Vice-Presidente Dr. [nome], o Conselho Diretivo deliberou ainda que a prossecução das competências em matéria de agricultura e pescas que se encontram atualmente atribuídas a outras unidades orgânicas da CCDR Alentejo, IP, nos termos da Deliberação n.º 1/2024, de 17 de janeiro, passarão a ser por si assumidas em termos de coordenação e despacho, nos seguintes termos:
 
 7.1 - Unidade de Gestão Administrativa, Financeira e de Recursos Humanos/ Divisão de Organização e Património, conforme ponto 9.2 daquela Deliberação.
 
@@ -195,7 +197,7 @@ e) Realizar avaliações no âmbito da formação dos cursos de COTS - Conduzir 
 
 7.5 - Unidade de Serviços Jurídicos e Apoio à Administração Local/Divisão de Assuntos Jurídicos de Agricultura e Desenvolvimento Rural, as competências previstas para esta divisão no ponto 7.3. da Deliberação n.º 1/2024, com exceção das matérias relativas ao cadastro predial e ao desenvolvimento empresarial;
 
-8 - No âmbito das atividades desenvolvidas pelas unidades orgânicas que se encontram sobre a coordenação do Vice-Presidente Joaquim Roberto Pereira Grilo, são-lhe ainda delegadas as seguintes competências:
+8 - No âmbito das atividades desenvolvidas pelas unidades orgânicas que se encontram sobre a coordenação do Vice-Presidente [nome], são-lhe ainda delegadas as seguintes competências:
 
 8.1 - Autorizar os preços de venda de bens e serviços que não se encontrem legalmente fixados e que consubstanciem a arrecadação de receita;
 

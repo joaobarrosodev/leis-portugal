@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,18 +140,18 @@ h) Menção expressa da disponibilidade para o exercício imediato de funções 
 
 7 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Doutor Rui Alexandre Carita Silvestre, professor associado.
+Presidente - Doutor [nome], professor associado.
 
 Vogais efectivos:
 
-Doutora Maria Idalina Ferreira Pereira Sardinha, primeira-assistente.
+Doutora [nome], primeira-assistente.
 
-Doutor Celso Emílio Silva Caires, primeiro-assistente.
+Doutor [nome], primeiro-assistente.
 
 Vogais suplentes:
 
-Dr.ª Maria Isabel Câmara Santa Clara Gomes Pestana, primeira-assistente.
+Dr.ª [nome], primeira-assistente.
 
-Dr.ª Guilhermina da Luz Camacho da Silva, primeira-assistente.
+Dr.ª [nome], primeira-assistente.
 
 27 de Abril de 2001. - O Reitor, Rúben A. Capela.

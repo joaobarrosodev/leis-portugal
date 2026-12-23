@@ -4,7 +4,7 @@ id: pt:dre:1239798:por
 title: Declaração de Rectificação n.º 1930/2009
 short_title: null
 summary: Rectificação da deliberação n.º 2266/2009, publicada no Diário da República, 2.ª série, n.º 147, de 31 de Julho de
-  2009 - colocação em situação de mobilidade especial, por opção voluntária, de Ana Luísa Vargues Dias
+  2009 - colocação em situação de mobilidade especial, por opção voluntária, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,14 +89,14 @@ Declaração de rectificação n.º 1930/2009
 
 Por ter sido mandado publicar com inexactidão a deliberação n.º 2266/2009, publicada no DR, 2.ª série, n.º 147 de 31.07.2009, rectifica-se que onde se lê:
 
-Ana Luísa Vargues Dias ... colocada em situação de mobilidade especial, por opção voluntária, nos termos do despacho n.º 6303-B/2009 do Ministério da Defesa e da Administração Pública.
+[nome] ... colocada em situação de mobilidade especial, por opção voluntária, nos termos do despacho n.º 6303-B/2009 do Ministério da Defesa e da Administração Pública.
 
 ...
 
 Deve ler-se:
 
-Ana Luísa Vargues Dias ... colocada em situação de mobilidade especial, por opção voluntária, nos termos do despacho n.º 6303-B/2009 do Ministério das Finanças e da Administração Pública.
+[nome] ... colocada em situação de mobilidade especial, por opção voluntária, nos termos do despacho n.º 6303-B/2009 do Ministério das Finanças e da Administração Pública.
 
-3 de Agosto de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+3 de Agosto de 2009. - A Técnica Superior de Recursos Humanos, [nome].
 
 202161941

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1230040:por
 title: Portaria n.º 401/2008
 short_title: null
-summary: Passagem à situação de reserva do MGEN ENGAER 001428-B, Saul António Dias Pascoal
+summary: Passagem à situação de reserva do MGEN ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais ENGAER
 
-MGEN ENGAER ADCN 001428-B, SAÚL ANTÓNIO DIAS PASCOAL OGMA-SA
+MGEN ENGAER ADCN [número], [nome]
 
 Conta esta situação desde 16MAR08
 

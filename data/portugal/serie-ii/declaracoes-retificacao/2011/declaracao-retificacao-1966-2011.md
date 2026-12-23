@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3357316:por
 title: Declaração de Rectificação n.º 1966/2011
 short_title: null
-summary: Rectificação do júri que acompanha e avalia o período experimental da trabalhadora Rute Mendes de Almeida Borges
+summary: Rectificação do júri que acompanha e avalia o período experimental da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,25 +86,25 @@ validation:
 
 Declaração de rectificação n.º 1966/2011
 
-Na sequência da publicação do aviso n.º 23375/2011, no Diário da República, 2.ª série, n.º 231, de 2 de Dezembro de 2011, sobre a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora licenciada Rute Mendes de Almeida Borges, e por ter sido detectado um lapso na parte relativa à constituição do júri para acompanhar e avaliar o período experimental, procede-se por este meio à sua rectificação, nos termos seguintes. Assim, onde se lê:
+Na sequência da publicação do aviso n.º 23375/2011, no Diário da República, 2.ª série, n.º 231, de 2 de Dezembro de 2011, sobre a celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora licenciada [nome], e por ter sido detectado um lapso na parte relativa à constituição do júri para acompanhar e avaliar o período experimental, procede-se por este meio à sua rectificação, nos termos seguintes. Assim, onde se lê:
 
-«Presidente: Tenente-Coronel de Inf, João Manuel da Luz Monteiro Nabais.
+«Presidente: Tenente-Coronel de Inf, [nome].
 
 Vogais:
 
-Major de AM, Carla Cristina Marques Chambel Tomé Domingos.
+Major de AM, [nome].
 
-Tenente de AM, David Trinta Morais.»
+Tenente de AM, [nome].»
 
 deve ler-se:
 
-«Presidente - major de AM, Carla Cristina Marques Chambel Tomé Domingos
+«Presidente - major de AM, [nome]
 
 Vogais:
 
-Capitão do QTPS, António Joaquim Pinto Cardoso.
+Capitão do QTPS, [nome].
 
-Tenente de AM, David Trinta Morais.»
+Tenente de AM, [nome].»
 
 7 de Dezembro de 2011. - O Vice-Presidente, João Carlos Santos Carvalho.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Faz-se público que, no âmbito do procedimento concursal nacional de habilitaç
 
 Onde se lê:
 
-«1.º Vogal - Dr. Carlos Manuel de Oliveira Amaral - Assistente Graduado - Centro Hospitalar Universitário de Lisboa Central, E. P. E.; (substitui a Presidente em caso de falta ou impedimento)»
+«1.º Vogal - Dr. [nome] - Assistente Graduado - Centro Hospitalar Universitário de Lisboa Central, E. P. E.; (substitui a Presidente em caso de falta ou impedimento)»
 
 deve ler-se:
 
-«1.º Vogal - Dr. Carlos Manuel de Oliveira Amaral - Assistente Graduado Sénior - Centro Hospitalar Universitário de Lisboa Central, E. P. E.; (substitui a Presidente em caso de falta ou impedimento)»
+«1.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Centro Hospitalar Universitário de Lisboa Central, E. P. E.; (substitui a Presidente em caso de falta ou impedimento)»
 
 4 de outubro de 2023. - O Vogal do Conselho Diretivo, Tiago Jorge Gonçalves.
 

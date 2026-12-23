@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221387079:por
 title: Despacho (extrato) n.º 9220/2023
 short_title: null
-summary: Renovação da comissão de serviço da licenciada Ana Maria Esteves Arriaga de Jesus Lopes
+summary: Renovação da comissão de serviço da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 9220/2023
 
-Por despacho da Vice-Presidente do Instituto Politécnico de Lisboa Professora Doutora Maria João Simões Escudeiro, (Presidente substituta; nos termos do n.º 1 do artigo 27.º dos Estatutos do IPL do artigo 42.º do CPA), em 14.08.2023, foi autorizada a renovação da Comissão de Serviço, pelo período de três anos com efeitos a partir de 15.09.2023, com a licenciada Ana Maria Esteves Arriaga de Jesus Lopes, Dirigente de nível intermédio de 4.º grau para os Serviços de Documentação e Publicações, da Escola Superior de Música de Lisboa, Unidade Orgânica deste Instituto.
+Por despacho da Vice-Presidente do Instituto Politécnico de Lisboa Professora [nome], (Presidente substituta; nos termos do n.º 1 do artigo 27.º dos Estatutos do IPL do artigo 42.º do CPA), em 14.08.2023, foi autorizada a renovação da Comissão de Serviço, pelo período de três anos com efeitos a partir de 15.09.2023, com a licenciada [nome], Dirigente de nível intermédio de 4.º grau para os Serviços de Documentação e Publicações, da Escola Superior de Música de Lisboa, Unidade Orgânica deste Instituto.
 
 17.08.2023. - O Presidente do IPL, Prof. Doutor Elmano da Fonseca Margato.
 

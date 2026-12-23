@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,20 +90,20 @@ validation:
 
 Portaria n.º 1860/2000 (2.ª série). - Por portaria de 8 de Novembro de 2000 e nos termos da alínea b) do n.º 1 do artigo 108.º, da alínea b) do artigo 198.º e da alínea b) do artigo 212.º, todos do EMGNR, aprovado pelo [Decreto-Lei n.º 265/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093), de 31 de Julho, foram promovidos ao posto de tenente os oficiais a seguir indicados, contando a antiguidade e vencimentos desde 1 de Outubro de 2000:
 
-Alferes de infantaria (930746) - Simão Pedro Costa e Silva.
+Alferes de infantaria ([número]) - [nome].
 
-Alferes de infantaria graduado em tenente (940747) - Carlos Alberto Moreira Marcos Pimentel.
+Alferes de infantaria graduado em tenente ([número]) - [nome].
 
-Alferes de infantaria graduado em tenente (930745) - António Rodrigues Gomes.
+Alferes de infantaria graduado em tenente ([número]) - [nome].
 
-Alferes de infantaria graduado em tenente (940731) - Paulo José Gravelho Martins.
+Alferes de infantaria graduado em tenente ([número]) - [nome].
 
-Alferes de infantaria (940736) - Carlos Alexandre de Matos Maia.
+Alferes de infantaria ([número]) - [nome].
 
-Alferes de cavalaria (940745) - Hugo Alexandre Soares Barjona Gomes.
+Alferes de cavalaria ([número]) - [nome].
 
-Alferes de cavalaria (940729) - Frederico Guilherme Soares Galvão da Silva.
+Alferes de cavalaria ([número]) - [nome].
 
-Alferes do QPS (850032) - Alfeu José Pires Baptista.
+Alferes do QPS ([número]) - [nome].
 
 13 de Novembro de 2000. - O Chefe do Estado-Maior, Carlos Manuel Mourato Nunes, major-general.

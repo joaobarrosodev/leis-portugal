@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1288/2005. - Nos termos e para os efeitos do disposto na alínea e) do artigo 14.º do [Decreto Regulamentar n.º 13/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1993-273821), de 5 de Maio, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) delibera o seguinte:
 
-1 - É nomeado representante do INFARMED na Comissão de Planeamento da Saúde de Emergência prevista no artigo 14.º do [Decreto Regulamentar n.º 13/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1993-273821), de 5 de Maio, o vice-presidente do conselho de administração, Prof. Doutor Hélder Mota Filipe.
+1 - É nomeado representante do INFARMED na Comissão de Planeamento da Saúde de Emergência prevista no artigo 14.º do [Decreto Regulamentar n.º 13/93](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-1993-273821), de 5 de Maio, o vice-presidente do conselho de administração, Prof. [nome].
 
-2 - Nas suas ausências ou impedimentos, o mencionado representante será substituído pelo Dr. Luís Meirinho Soares, director do Departamento de Microbiologia da Direcção de Comprovação de Qualidade deste Instituto.
+2 - Nas suas ausências ou impedimentos, o mencionado representante será substituído pelo Dr. [nome], director do Departamento de Microbiologia da Direcção de Comprovação de Qualidade deste Instituto.
 
 3 - Proceda-se às necessárias comunicações.
 

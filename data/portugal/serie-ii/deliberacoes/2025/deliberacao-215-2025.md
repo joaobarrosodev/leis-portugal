@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,15 +167,15 @@ b) Autorizar reembolsos de pagamentos à ULSCB, indevidos ou em duplicado e, os 
 
 c) Autorizar despesas de investimento até 30.000€ ou, até 75.000€ quando constantes de plano de investimento aprovado previamente pelo Conselho de Administração.
 
-2 - Substituições: Cabe à Vogal Executiva - Dra. Sandra Sofia Azinheira Morais Lourenço Manso, substituir o Presidente nas suas faltas, ausências e impedimentos.
+2 - Substituições: Cabe à Vogal Executiva - Dra. [nome], substituir o Presidente nas suas faltas, ausências e impedimentos.
 
-2.1 - Nas situações urgentes e ou emergentes, e quando não esteja presente o Presidente, ou a Vogal Executiva - Dra. Sandra Sofia Azinheira Morais Lourenço Manso, cabe ao Vogal Executivo - Dr. Rui Tiago Fonseca Rainho, substituir um ou outro, nas suas faltas, ausências e impedimentos.
+2.1 - Nas situações urgentes e ou emergentes, e quando não esteja presente o Presidente, ou a Vogal Executiva - Dra. [nome], cabe ao Vogal Executivo - Dr. [nome], substituir um ou outro, nas suas faltas, ausências e impedimentos.
 
 2.2 - Nas matérias de caráter exclusivamente clínicas, cabe a cada Vogal Executivo - Diretor Clínico, substituir o outro, nas suas faltas, ausências e impedimentos.
 
-2.3 - Nas situações urgentes e ou emergentes, cabe a cada Diretor Clínico, consoante a área tutelada, substituir o Vogal Executivo - Diretor de Enfermagem, Dr. João Carlos Lourenço Nunes, nas suas faltas, ausências e impedimentos.
+2.3 - Nas situações urgentes e ou emergentes, cabe a cada Diretor Clínico, consoante a área tutelada, substituir o Vogal Executivo - Diretor de Enfermagem, Dr. [nome], nas suas faltas, ausências e impedimentos.
 
-3 - Ao Vogal Executivo - Diretor Clínico da área hospitalar, Dr. Rui Tiago Fonseca Rainho, para além das competências próprias fixadas nos Estatutos, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes Serviços e Unidades:
+3 - Ao Vogal Executivo - Diretor Clínico da área hospitalar, Dr. [nome], para além das competências próprias fixadas nos Estatutos, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes Serviços e Unidades:
 
 a) Área Clínica dos Cuidados Hospitalares;
 
@@ -255,7 +257,7 @@ o) Propor a aprovação dos planos de ação dos serviços hospitalares.
 
 3.3 - Autorizar, nos termos legais, o acesso a dados clínicos, relativamente a utentes tratados na área hospitalar.
 
-4 - Ao Vogal Executivo - Diretor Clínico da área de cuidados de saúde primários (CSP) Dr. Júlio Almeida Ramos, para além das competências próprias fixadas nos Estatutos, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes serviços e unidades:
+4 - Ao Vogal Executivo - Diretor Clínico da área de cuidados de saúde primários (CSP) Dr. [nome], para além das competências próprias fixadas nos Estatutos, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes serviços e unidades:
 
 a) Área Clínica dos Cuidados de Saúde Primários (CSP);
 
@@ -305,7 +307,7 @@ n) Gerir e coordenar a aplicação do SIADAP.
 
 4.2 - Autorizar, nos termos legais, o acesso a dados clínicos, relativamente a utentes tratados na área dos CSP.
 
-5 - À Vogal Executiva - Dra. Sandra Sofia Azinheira Morais Lourenço Manso, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes serviços:
+5 - À Vogal Executiva - Dra. [nome], são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes serviços:
 
 a) Serviço de Gestão Financeira e Contabilidade;
 
@@ -343,7 +345,7 @@ g) Gerir e coordenar a aplicação do SIADAP.
 
 5.2 - Autorizar despesas com obras de manutenção, conservação e reparação, bem como, aquisição de bens e serviços, até ao montante de 20.000,00€ (sem IVA) por cada ato ou episódio de pagamento, cumprindo com as exigências legais aplicáveis;
 
-6 - Ao Vogal Executivo - Diretor de Enfermagem, Dr. João Carlos Lourenço Nunes, para além das competências próprias fixadas nos Estatutos, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes serviços e comissões de trabalho:
+6 - Ao Vogal Executivo - Diretor de Enfermagem, Dr. [nome], para além das competências próprias fixadas nos Estatutos, são delegadas as competências para exercer a gestão direta e o acompanhamento da atividade dos seguintes serviços e comissões de trabalho:
 
 a) Direção de Enfermagem Hospitalar e dos CSP;
 
@@ -403,7 +405,7 @@ II - Delegação de Competências em articulação com outros membros:
 
 A responsabilidade no âmbito da delegação de competências em articulação, é sempre conferida ao membro do Conselho de Administração identificado em primeiro lugar.
 
-7 - Ao Presidente do Conselho de Administração, Prof. Doutor Rui Manuel Amaro Alves, para além das competências próprias fixadas nos Estatutos e das competências agora delegadas, são-lhe ainda delegadas as seguintes competências, o qual as desenvolve em articulação com a Vogal Executiva - Dra. Sandra Sofia Azinheira Morais Lourenço Manso, no âmbito da responsabilidade de coordenação e gestão.
+7 - Ao Presidente do Conselho de Administração, Prof. Doutor Rui Manuel Amaro Alves, para além das competências próprias fixadas nos Estatutos e das competências agora delegadas, são-lhe ainda delegadas as seguintes competências, o qual as desenvolve em articulação com a Vogal Executiva - Dra. [nome], no âmbito da responsabilidade de coordenação e gestão.
 
 Para praticar todos os atos relacionados com a autorização de despesas, nos termos definidos no artigo 76.º dos Estatutos das ULS, EPE, quando as mesmas envolvam despesas superiores aos valores indicados na presente delegação de competências;
 
@@ -411,11 +413,11 @@ a) Despesas de gestão correntes quando as mesmas sejam superiores ao valor de 2
 
 b) Despesas de investimento quando as mesmas sejam superiores ao valor de 75.000,00€ e até ao limite máximo de 150.000,00€ (sem IVA) por cada ato ou episódio de pagamento;
 
-em que obrigatoriamente deverão constar sempre as assinaturas do Presidente, Prof. Doutor Rui Manuel Amaro Alves e da Vogal Executiva - Dra. Sandra Sofia Azinheira Morais Lourenço Manso.
+em que obrigatoriamente deverão constar sempre as assinaturas do Presidente, Prof. Doutor Rui Manuel Amaro Alves e da Vogal Executiva - Dra. [nome].
 
 7.1 - Nas situações de manifesta urgência e ou emergência em que se verifique a falta, ausência e ou impedimento de um dos membros referidos no ponto 7, a autorização poderá proceder com a assinatura do Vogal substituto, devendo, no entanto, conter sempre e obrigatoriamente pelo menos uma daquelas assinaturas.
 
-8 - Aos Vogais Executivos - Diretores Clínicos - Dr. Rui Tiago Fonseca Rainho e Dr. Júlio Almeida Ramos, para além das competências próprias fixadas nos Estatutos e das competências agora delegadas, são-lhe ainda delegadas as seguintes competências, os quais as desenvolvem em articulação, no âmbito da responsabilidade de coordenação e gestão do seguinte Serviço e Unidade:
+8 - Aos Vogais Executivos - Diretores Clínicos - Dr. [nome]. [nome], para além das competências próprias fixadas nos Estatutos e das competências agora delegadas, são-lhe ainda delegadas as seguintes competências, os quais as desenvolvem em articulação, no âmbito da responsabilidade de coordenação e gestão do seguinte Serviço e Unidade:
 
 a) Unidade Local de Gestão de Acessos;
 
@@ -439,7 +441,7 @@ f) Autorizar a inscrição e participação dos trabalhadores em estágios, cong
 
 g) Gerir e coordenar a aplicação do SIADAP.
 
-9 - Aos Vogais Executivos - Dr. Rui Tiago Fonseca Rainho e Dr. Julio Almeida Ramos, para além das competências agora delegadas, são-lhe ainda delegadas as seguintes competências, o qual as desenvolve em articulação com o Vogal Executivo - Diretor de Enfermagem, Dr. João Carlos Lourenço Nunes, no âmbito da responsabilidade de coordenação e gestão das seguintes Comissões e Grupos de Trabalho:
+9 - Aos Vogais Executivos - Dr. [nome]. [nome], para além das competências agora delegadas, são-lhe ainda delegadas as seguintes competências, o qual as desenvolve em articulação com o Vogal Executivo - Diretor de Enfermagem, Dr. [nome], no âmbito da responsabilidade de coordenação e gestão das seguintes Comissões e Grupos de Trabalho:
 
 a) Grupo de Coordenação Local do programa de prevenção e Controlo de Infeções e de resistência aos Antibióticos;
 
@@ -447,7 +449,7 @@ b) Comissão de Integração de Cuidados de Saúde;
 
 c) Outras comissões ou grupos de trabalho que venham a ser criados com idêntica filosofia.
 
-10 - Ao Vogal Executivo - Diretor Clínico da área hospitalar, Dr. Rui Tiago Fonseca Rainho, para além das competências próprias fixadas nos Estatutos e das competências agora delegadas e delegadas em articulação, são-lhe ainda delegadas as seguintes competências, a qual as desenvolve em articulação com o Diretor de Enfermagem, Dr. João Carlos Lourenço Nunes, no âmbito da responsabilidade de coordenação e gestão dos seguintes Serviços:
+10 - Ao Vogal Executivo - Diretor Clínico da área hospitalar, Dr. [nome], para além das competências próprias fixadas nos Estatutos e das competências agora delegadas e delegadas em articulação, são-lhe ainda delegadas as seguintes competências, a qual as desenvolve em articulação com o Diretor de Enfermagem, Dr. [nome], no âmbito da responsabilidade de coordenação e gestão dos seguintes Serviços:
 
 a) Serviço de Formação e Ensino.
 
@@ -517,6 +519,6 @@ Em todos os atos praticados no exercício das competências aqui delegadas e del
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 
-5 de fevereiro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. José António Basílio.
+5 de fevereiro de 2025. - O Responsável do Serviço de Recursos Humanos da ULSCB, E. P. E., Dr. [nome].
 
 318658921

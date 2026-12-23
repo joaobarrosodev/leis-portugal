@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ b) A identificação do prestador de serviços de pagamento do beneficiário fin
 
 3 - A identificação do beneficiário final dos fundos deve também ser disponibilizada ao ordenante na informação relativa à autorização de débito em conta.
 
-4 - A identificação do beneficiário final dos fundos deve constar do campo <Direct Debit Transaction Information><Ultimate Creditor><Name>, da mensagem “FI to FI Customer Direct Debit” (pacs.003) estabelecida nas “SEPA Direct Debit Inter-PSP Implementation Guidelines”, ou, caso não esteja preenchido, do campo <Direct Debit Transaction Information><Creditor><Name> da mesma mensagem.
+4 - A identificação do beneficiário final dos fundos deve constar do campo <[nome]><Ultimate Creditor><Name>, da mensagem “FI to FI Customer Direct [nome]” (pacs.003) estabelecida nas “[nome]”, ou, caso não esteja preenchido, do campo <[nome]><Creditor><Name> da mesma mensagem.
 
 ###### Artigo 5.º — Identificação
 

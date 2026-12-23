@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,14 +99,14 @@ Assim, onde se lê:
 
 | Nome | Carreira/categoria (origem) | Carreira/categoria (destino) | Posição/nível remuneratório | Data despacho (SEDN) | Data despacho (DGAEP) | Data despacho (DP) | Data efeitos consolidação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Maria José Barros Rolim Ramalho | Assistente Operacional | Assistente Técnico | 2/8 | 15-12-2023 | 04-03-2024 | 16-03-2024 | 01-04-2024 |
+| [nome] | Assistente Operacional | Assistente Técnico | 2/8 | 15-12-2023 | 04-03-2024 | 16-03-2024 | 01-04-2024 |
 
 deve ler-se:
 
 | Nome | Carreira/categoria (origem) | Carreira/categoria (destino) | Posição/nível remuneratório | Data despacho (SEDN) | Data despacho (DGAEP) | Data despacho (DP) | Data efeitos consolidação |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Maria José Barros Rolim Ramalho | Assistente Operacional | Assistente Técnico | 2/8 | 20-11-2024 | 22-11-2024 | 17-02-2024 | 01-01-2025 |
+| [nome] | Assistente Operacional | Assistente Técnico | 2/8 | 20-11-2024 | 22-11-2024 | 17-02-2024 | 01-01-2025 |
 
-24 de janeiro de 2025. - O Diretor do Pessoal, Luís Miguel Gomes Graça, Major-General Piloto Aviador.
+24 de janeiro de 2025. - O Diretor do Pessoal, [nome], Major-General Piloto Aviador.
 
 318612142

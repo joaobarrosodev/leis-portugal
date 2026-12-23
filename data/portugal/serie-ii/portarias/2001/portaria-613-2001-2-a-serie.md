@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 613/2001 (2.ª série)
 
-Portaria n.º 613/2001 (2.ª série). - Considerando que foi obtida dos respectivos serviços tutelares a anuência para a transferência do assessor de informática principal licenciado João Vasco da Fonseca Jorge Ribeiro para o quadro de pessoal da Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduaneiros (DGITA);
+Portaria n.º 613/2001 (2.ª série). - Considerando que foi obtida dos respectivos serviços tutelares a anuência para a transferência do assessor de informática principal licenciado [nome] para o quadro de pessoal da Direcção-Geral de Informática e Apoio aos Serviços Tributários e Aduaneiros (DGITA);
 
 Considerando que o referido funcionário foi provido na categoria actual em lugar criado a extinguir quando vagar;
 

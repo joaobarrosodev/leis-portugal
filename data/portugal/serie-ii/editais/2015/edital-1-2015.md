@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -231,15 +233,15 @@ Magnífico Reitor da Universidade da Madeira
 
 Vogais:
 
-Doutora Anabela Ferreira dos Santos, Professora Coordenadora da Escola Superior de Enfermagem de Lisboa;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem de Lisboa;
 
-Doutora Maria Margarida Santana Fialho Sim-Sim, Professora Coordenadora da Escola Superior de Enfermagem São João de Deus da Universidade de Évora;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem São João de Deus da Universidade de Évora;
 
-Doutora Maria Vitória Parreira, Professora Coordenadora da Escola Superior de Enfermagem do Porto;
+Doutora [nome], Professora Coordenadora da Escola Superior de Enfermagem do Porto;
 
-Doutora Maria João Barreira Rodrigues, Professora Coordenadora do Centro de Competência de Tecnologias da Saúde da Universidade da Madeira e,
+Doutora [nome], Professora Coordenadora do Centro de Competência de Tecnologias da Saúde da Universidade da Madeira e,
 
-Doutora Isabel Maria Abreu Rodrigues Fragoeiro, Professora Coordenadora do Centro de Competência de Tecnologias da Saúde da Universidade da Madeira.
+Doutora [nome], Professora Coordenadora do Centro de Competência de Tecnologias da Saúde da Universidade da Madeira.
 
 IX - Critérios de seleção e seriação dos candidatos:
 

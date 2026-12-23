@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1695/2001 - AP
 
-Deliberação n.º 1695/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta de 12 de Junho de 2001, foi autorizada licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a partir de 22 de Julho de 2001, à enfermeira desta instituição Teresa Margarida Rosado Quintas Franco.
+Deliberação n.º 1695/2001 - AP. - Por deliberação do conselho de administração do Hospital de Garcia de Orta de 12 de Junho de 2001, foi autorizada licença sem vencimento de longa duração, ao abrigo do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), a partir de 22 de Julho de 2001, à enfermeira desta instituição [nome].
 
 17 de Julho de 2001. - A Chefe da Secção de Administração de Pessoal, Maria do Carmo Martins.

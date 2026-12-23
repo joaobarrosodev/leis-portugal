@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 3/2004. - Por deliberações do conselho de administração d
 
 De 6 de Junho de 2003:
 
-Baltasar Castro Fernandes, enfermeiro supervisor - autorizada a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 6 de Junho de 2003.
+[nome], enfermeiro supervisor - autorizada a prática do regime de trabalho de horário acrescido (quarenta e duas horas semanais), com efeitos a partir de 6 de Junho de 2003.
 
 De 12 de Junho de 2003:
 
-Jorge Manuel da Rocha Freixo, enfermeiro especialista - autorizada a prática do regime de trabalho de horário acrescido (quarenta de duas horas semanais), com efeitos a partir de 23 de Março de 2003.
+[nome], enfermeiro especialista - autorizada a prática do regime de trabalho de horário acrescido (quarenta de duas horas semanais), com efeitos a partir de 23 de Março de 2003.
 
 31 de Julho de 2003. - O Vogal do Conselho de Administração, José Torcato M. Marques.

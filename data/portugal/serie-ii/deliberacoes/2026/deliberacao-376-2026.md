@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ i) Assegurar, em articulação com outros departamentos da APA, a gestão e arma
 
 j) Assegurar e reforçar a cooperação institucional com as administrações portuárias e Direção-Geral dos Recursos Naturais, Segurança e Serviços Marítimos, de modo a concretizar uma política de gestão sedimentar integrada.
 
-2 - Designar o Mestre Celso Pedro Palmeiro Aleixo Ferradeira Pinto no cargo de Chefe de Divisão de Monitorização Costeira e Risco (DMCR), do Departamento do Litoral e Proteção Costeira (DLPC).
+2 - Designar o Mestre [nome] no cargo de Chefe de Divisão de Monitorização Costeira e Risco (DMCR), do Departamento do Litoral e Proteção Costeira (DLPC).
 
 3 - O designado possui o perfil adequado à prossecução das atribuições e objetivos dos serviços e é dotado da necessária competência e aptidão para o exercício das respetivas funções, conforme resulta da respetiva nota curricular, anexa à presente deliberação.
 
@@ -157,86 +159,6 @@ A presente deliberação produz efeitos a 1 de março de 2026.
 
 Nota curricular
 
-Dados Pessoais:
-
-Nome: Celso Pedro Palmeiro Aleixo Ferradeira Pinto
-
-Data de Nascimento: [data]
-
-Naturalidade: Lisboa
-
-Habilitações Académicas:
-
-Licenciatura (2000) em Geologia Aplicada e do Ambiente pela Faculdade de Ciências da Universidade de Lisboa
-
-Mestrado (2007) em Geologia Económica e Aplicada pela Faculdade de Ciências da Universidade de Lisboa
-
-Doutoramento em Engenharia Civil (a frequentar). Universidade de Aveiro
-
-Formação Profissional:
-
-2025 - Inteligência Artificial (IA) na Sociedade e Serviços Públicos. Instituto Nacional de Administração (INA).
-
-2023-24 - Treino Individual de Comunicação e Liderança. Carla Rocha Comunicação.
-
-2021 - 3.º Curso Técnico de Dragagens - Dragagens e Ambiente. Universidade de Aveiro.
-
-2019 - Ciência e Decisão Política. Fundação Calouste Gulbenkian.
-
-2019 - Curso de “Obras Marítimas e Portuárias”. Laboratório Nacional de Engenharia Civil. Lisboa.
-
-2018/19 - Curso “PROGRAMA DE FORMAÇÃO EM GESTÃO PÚBLICA (FORGEP) - 2.ª Edição (SGMAMB).
-
-2015 - Sustainable sediment solutions for Ports and Waterways and Designing Coastal Protection (Curso Técnico - PIANC USA - Dredging 2015 Conference). Savannah, Geórgia, EUA.
-
-2015 - Beneficial use of Dredged Materials and Sediment Dewatering with Geotextile Tubes (Curso Técnico - PIANC USA - Dredging 2015 Conference). Savannah, Geórgia, EUA.
-
-2013 - 2.º Curso Técnico de Dragagens - Dragagens e Ambiente. Universidade de Aveiro.
-
-2011 - Sessão Técnica “Riscos Ambientais: Caso de Estudo de Erosão Costeira”.
-
-Laboratório Nacional de Engenharia Civil.
-
-2011 - 1.º Curso Intensivo em Análise de Risco de Sistemas Costeiros Associação Portuguesa de Recursos Hídricos (APRH). Ilha da Boavista. Cabo Verde.
-
-2009 - 1.º Curso Técnico em Dragagens - Condições físicas de Dragagem. Universidade de Aveiro.
-
-2007 - Curso de GEOMEDIA avançado (SIG) - Intergraph Portugal.
-
-2006 - Curso de Especialização e Aperfeiçoamento - Curso sobre “Dinâmica Litoral”.
-
-Laboratório Nacional de Engenharia Civil. Lisboa.
-
-2003 - Curso de Especialização - Estabilidade de taludes e vertentes. Universidade de Lisboa. Faculdade de Ciências. Departamento de Geologia.
-
-2000 - Curso de Formação “Gestão das Zonas Costeiras. Operacionalidade dos Instrumentos de Licenciamento”. Associação EUROCOAST - Portugal. Universidade de Aveiro.
-
-Atividade Profissional:
-
-De 2000 a 2004: Geólogo na Direção Regional do Ambiente e Ordenamento do Território/Comissão de Coordenação e Desenvolvimento Regional do Algarve;
-
-De 2005 a 2006: Bolseiro de Investigação na Universidade do Algarve;
-
-De 2006 a 2012: Técnico Superior (Geólogo) na Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo e Administração da Região Hidrográfica do Tejo;
-
-De 2012 a 28 de fevereiro de 2017: Técnico Superior (Geólogo) no Departamento do Litoral e Proteção Costeira na Agência Portuguesa do Ambiente;
-
-De 1 de março de 2017 à atualidade: Chefe de Equipa Multidisciplinar do Núcleo de Monitorização Costeira e Risco na Agência Portuguesa do Ambiente.
-
-Celso Pedro Palmeiro Aleixo Ferradeira Pinto é licenciado em Geologia Aplicada e do Ambiente (2000) e mestre em Geologia Económica e Aplicada (2007) pela Faculdade de Ciências da Universidade de Lisboa (FCUL). No âmbito da sua tese de mestrado, intitulada “Morfodinâmica e tendências evolutivas de micro e mesoescala temporal de praias em baía - o exemplo de Armação de Pera - Algarve - Portugal”, adquiriu e desenvolveu competências especializadas nas áreas da geologia e geomorfologia costeira, morfodinâmica de praias, modelação numérica, transporte sedimentar e processos costeiros.
-
-Iniciou a sua atividade profissional como geólogo costeiro em 2000, na então DRAOT-Algarve e posteriormente na CCDR-Algarve, tendo desde então desenvolvido a sua carreira no domínio da gestão costeira. A sua experiência inclui a análise de riscos costeiros, o estudo da dinâmica e do transporte sedimentar, o acompanhamento e a supervisão de estudos, projetos e obras de proteção e defesa costeira em praias e arribas, o planeamento e ordenamento do litoral, bem como a monitorização costeira.
-
-Atualmente exerce funções de Chefe de Equipa Multidisciplinar e Coordenador do Núcleo de Monitorização Costeira e Risco, no Departamento do Litoral e Proteção Costeira da Agência Portuguesa do Ambiente, cargo de dirigente intermédio de 2.º grau que ocupa desde 2017. Entre 2010 e 2013, coordenou o projeto “Criação e implementação de um sistema de monitorização do litoral abrangido pela área de jurisdição da ARH Tejo”, em estreita articulação com a equipa científica da FCUL responsável pelos estudos. Colaborou ainda em trabalhos específicos no âmbito do Grupo de Trabalho do Litoral (2014) e integrou a equipa do Grupo de Trabalho dos Sedimentos (2015).
-
-Foi coordenador, entre 2018 e 2019, do projeto CHIMERA - Caracterização de Manchas de Empréstimo na Plataforma Continental para Alimentação Artificial de Troços Costeiros, tendo igualmente supervisionado e coordenado diversos projetos e estudos no domínio da gestão de riscos costeiros e de obras de proteção e defesa costeira, incluindo intervenções de alimentação artificial de praias.
-
-É o coordenador e responsável pela conceção, desenvolvimento e implementação do Programa de Monitorização da Faixa Costeira de Portugal Continental (COSMO), desenvolvido entre 2018 e 2021, bem como da sua segunda edição, COSMO 2.0, atualmente em curso (2025-2027).
-
-Desde 2017 é membro do KRING of Coastal Engineers, uma rede europeia de especialistas em gestão e proteção costeira, e desde 2014 integra o Grupo de Trabalho “Aspetos Positivos das Dragagens”, que reúne técnicos e especialistas de Portugal e Espanha nas áreas portuária e ambiental, com particular enfoque na atividade de dragagem e na alimentação artificial de praias.
-
-No decurso da atividade profissional, tem desenvolvido, desde o início da sua carreira, investigação científica aplicada no domínio das zonas costeiras. É autor e coautor de mais de 70 publicações, incluindo artigos em revistas indexadas, atas e resumos de conferências e congressos e capítulos de livros. A sua investigação incide sobretudo na dinâmica e transporte sedimentar, riscos costeiros, gestão da erosão costeira e alimentação artificial de praias, dedicando especial atenção, neste último domínio, à avaliação do comportamento, desempenho e longevidade das intervenções executadas pela Agência Portuguesa do Ambiente.
-
-É frequentemente convidado como orador em conferências, seminários, debates e aulas de licenciatura e mestrado, em Portugal e no estrangeiro, abordando temas relacionados com gestão costeira, riscos e erosão costeira, alimentação artificial de praias e monitorização costeira.
+[…]
 
 319977311

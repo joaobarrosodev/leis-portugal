@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -193,7 +195,7 @@ O presente Regulamento estabelece o regime de cedência de utilização de espa�
 
 1 - O Complexo Multiusos da SOTAVE é constituído pelo seguinte imóvel:
 
-Prédio urbano composto por dezassete pavilhões, com a área coberta de 9850 m2 e área descoberta de 9882 m2, confrontando a Norte com Estrada Municipal, Sul e Nascente com Rio Zêzere, Poente com Estrada Municipal e propriedade de Lanifícios Império, inscrito sob as matrizes urbanas n.º 872 e 873, descrito sob o n.º 660/19940301, da freguesia de Manteigas (São Pedro), na Conservatória do Registo Predial de Manteigas.
+Prédio urbano composto por dezassete pavilhões, com a área coberta de 9850 m2 e área descoberta de 9882 m2, confrontando a Norte com Estrada Municipal, Sul e Nascente com Rio Zêzere, Poente com Estrada Municipal e propriedade de Lanifícios Império, inscrito sob as matrizes urbanas n.º 872 e 873, descrito sob o n.º 660/19940301, da freguesia de Manteigas (São Pedro), na Conservatória do Registo Predial [nome].
 
 2 - O arrendamento dos espaços do prédio descrito na alínea anterior será parcelar e de acordo com as segmentações assinaladas na planta que constitui o Anexo 1 do presente Regulamento.
 

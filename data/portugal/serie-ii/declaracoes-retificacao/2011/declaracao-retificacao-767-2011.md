@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2602199:por
 title: Declaração de Rectificação n.º 767/2011
 short_title: null
-summary: Rectificação relativa à licença sem remuneração de Manuel Guilherme Silva Carvalho
+summary: Rectificação relativa à licença sem remuneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 767/2011
 
-No Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011, a p. 6598, foi publicado com inexactidão o aviso n.º 3662/2011, relativo à licença sem remuneração por um ano do trabalhador Manuel Guilherme Silva Carvalho.
+No Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011, a p. 6598, foi publicado com inexactidão o aviso n.º 3662/2011, relativo à licença sem remuneração por um ano do trabalhador [nome].
 
 Assim, onde se lê «com início no dia 04 de Abril de 2011» deve ler-se «com início no dia 1 de Abril de 2011».
 

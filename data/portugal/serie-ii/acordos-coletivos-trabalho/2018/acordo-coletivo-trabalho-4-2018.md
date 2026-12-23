@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,11 +115,11 @@ Entre:
 
 O empregador público designado por Serviços Municipalizados de Água e Saneamento do Município de Vila Franca de Xira, também designado por SMASVFX, pessoa coletiva de direito público, com o n.º 680021892 e com sede na Avenida Pedro Vítor n.º 5, em Vila Franca de Xira, neste ato representado por José António da Silva de Oliveira, que intervém e outorga na qualidade de Presidente do Conselho de Administração dos respetivos Serviços Municipalizados, com poderes para o ato;
 
-A associação sindical designada por Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, também designado por STAL, pessoa coletiva n.º 500912742, com sede social na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, devidamente representada neste ato por João Carlos Quintino Samina Coelho, Vice - Tesoureiro e Ludgero Paulo Nascimento Pintão, que intervêm e outorgam na qualidade de membros da Direção Nacional e mandatários da associação sindical subscritora, com poderes para contratar;
+A associação sindical designada por Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, também designado por STAL, pessoa coletiva n.º 500912742, com sede social na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, devidamente representada neste ato por [nome], Vice - Tesoureiro e [nome], que intervêm e outorgam na qualidade de membros da Direção Nacional e mandatários da associação sindical subscritora, com poderes para contratar;
 
 E
 
-A Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, também designada por FESAP, pessoa coletiva n.º 510488595, com sede social na Rua Damasceno Monteiro, n.º 114, 1170-113 Lisboa, devidamente representada neste ato por José Joaquim Abraão que intervém e outorga na qualidade de Secretário-Geral e mandatário da associação sindical subscritora, com poderes para contratar;
+A Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos, também designada por FESAP, pessoa coletiva n.º [número], com sede social na [morada] por [nome] que intervém e outorga na qualidade de Secretário-Geral e mandatário da associação sindical subscritora, com poderes para contratar;
 
 É celebrado e outorgado o presente acordo coletivo de trabalho de empregador público para os Serviços Municipalizados de Água e Saneamento do Município de Vila Franca de Xira, o qual se rege pelas cláusulas seguintes:
 
@@ -505,13 +507,13 @@ Pelas Associações Sindicais:
 
 Pelo Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins (STAL), os membros da respetiva Direção Nacional e Mandatários:
 
-João Carlos Quintino Samina Coelho
+[nome]
 
-Ludgero Paulo Nascimento Pintão
+[nome]
 
 Pela Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos (FESAP), o Secretário-Geral e Mandatário:
 
-José Joaquim Abraão
+[nome]
 
 Depositado em 12 de outubro de 2017, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 136/2017, a fls. 65 do Livro n.º 2.
 

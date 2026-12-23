@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 279/2000 - AP. - Por deliberação de 20 de Dezembro de 1999 do conselho de administração deste Hospital:
 
-Pedro Miguel Ramos Figueiras, enfermeiro, contratado a termo certo - autorizada, a seu pedido, a rescisão do contrato, com efeitos a 13 de Dezembro, nos termos do n.º 5 do artigo 52.º do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro, contratado a termo certo - autorizada, a seu pedido, a rescisão do contrato, com efeitos a 13 de Dezembro, nos termos do n.º 5 do artigo 52.º do [Decreto-Lei n.º 64-A/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-1989-621302), de 27 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Janeiro de 2000. - A Administradora-Delegada, Ana Margarida Jorge Dias Balsemão Pires.

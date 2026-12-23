@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2439628:por
 title: Deliberação n.º 378/2007
 short_title: null
-summary: Delegação de competências no chefe do estado-maior do Comando Naval, capitão-de-mar-e-guerra João Luís Rodrigues
-  Dores Aresta
+summary: Delegação de competências no chefe do estado-maior do Comando Naval, capitão-de-mar-e-guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ validation:
 
 1 - Ao abrigo do disposto do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e nos termos do disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, na redacção que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da Flotilha, reunido em 10 de Janeiro de 2007, deliberou:
 
-a) Delegar no chefe do estado-maior do Comando Naval, capitão-de-mar-e-guerra João Luís Rodrigues Dores Aresta, a competência para autorizar despesas, no âmbito do Comando Naval:
+a) Delegar no chefe do estado-maior do Comando Naval, capitão-de-mar-e-guerra [nome], a competência para autorizar despesas, no âmbito do Comando Naval:
 
 1) Com locação e aquisição de bens e serviços até ao limite de Euro 4987,97, de acordo com o previsto na alínea a) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
@@ -107,4 +108,4 @@ b) Autorizar a subdelegação da competência referida no n.º 1, alínea a), su
 
 2 - Esta deliberação produz a partir de 1 de Janeiro de 2007.
 
-30 de Janeiro de 2007. - O Conselho Administrativo: Fernando Delfim Guimarães Tavares de Almeida, contra-almirante, presidente - César Martinho Gusmão Reis Madeira, 2.º comandante, vogal - João C. Dias Carvalho, capitão-de-fragata, vogal - António Pedro M. Bernardino, primeiro-tenente, secretário.
+30 de Janeiro de 2007. - O Conselho Administrativo: [nome], contra-almirante, presidente - [nome], 2.º comandante, vogal - [nome], capitão-de-fragata, vogal - [nome], primeiro-tenente, secretário.

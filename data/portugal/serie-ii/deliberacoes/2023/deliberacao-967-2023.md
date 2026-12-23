@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:222314016:por
 title: Deliberação n.º 967/2023
 short_title: null
-summary: Delegação de competências nos gestores de produção Dr.ª Alexandra Marques, Dr. Alexandre Marques, Dr.ª Ana Assunção,
-  Dr.ª Ana Morão, Dr. Nuno Arraiolos, Dr.ª Teresa Nunes, Dr.ª Teresa Portugal, Dr.ª Catarina Paulino e Dr. Vilagelim Ribeiro
+summary: Delegação de competências nos gestores de produção Dr.ª [nome], Dr. [nome], Dr.ª [nome], Dr.ª [nome], Dr. [nome],
+  Dr.ª [nome], Dr.ª [nome], Dr.ª [nome]. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 967/2023
 
-1 - Nos termos e ao abrigo do disposto nos n.os 1 e 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, bem como nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Administração do Hospital Professor Doutor Fernando Fonseca, EPE (HFF), delibera delegar nos gestores de produção, Dr.ª Alexandra Marques, Dr. Alexandre Marques, Dr.ª Ana Assunção, Dr.ª Ana Morão, Dr. Nuno Arraiolos, Dra. Teresa Nunes, Dr.ª Teresa Portugal, Dr.ª Catarina Paulino e Dr. Vilagelim Ribeiro, os poderes para a prática dos seguintes atos:
+1 - Nos termos e ao abrigo do disposto nos n.os 1 e 2 do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, bem como nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Administração do Hospital Professor Doutor Fernando Fonseca, EPE (HFF), delibera delegar nos gestores de produção, Dr.ª [nome], Dr. [nome], Dr.ª [nome], Dr.ª [nome], Dr. [nome], Dra. [nome], Dr.ª [nome], Dr.ª [nome]. [nome], os poderes para a prática dos seguintes atos:
 
 a) Autorizar e outorgar termos de responsabilidade que respeitem ao transporte de doentes do HFF para outras unidades de saúde, com vista à realização de meios complementares de diagnóstico e terapêutica (MCDT), no âmbito do estabelecido no contrato n.º 19F0028223 de aquisição de serviços de transporte não urgente de doentes, para o ano 2023;
 

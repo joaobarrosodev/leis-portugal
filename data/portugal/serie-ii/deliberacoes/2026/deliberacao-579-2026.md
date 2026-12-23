@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,7 +200,7 @@ Nos termos dos artigos 44.º a 49.º do Código do Procedimento Administrativo, 
 
 2.
 
-2.1 - Na Vogal executiva, Diretora Clínica para a área dos cuidados hospitalares, Dra. Ana Luísa da Silva Broa, para além das competências originárias constantes do artigo 73.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, os poderes e as competências delegadas/subdelegadas relativo à Governação Clínica de todas as áreas de Cuidados de Saúde Hospitalares e Comissão de Farmácia e Terapêutica.
+2.1 - Na Vogal executiva, Diretora Clínica para a área dos cuidados hospitalares, Dra. [nome], para além das competências originárias constantes do artigo 73.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, os poderes e as competências delegadas/subdelegadas relativo à Governação Clínica de todas as áreas de Cuidados de Saúde Hospitalares e Comissão de Farmácia e Terapêutica.
 
 E, ainda, para:
 
@@ -240,7 +242,7 @@ E, ainda, para:
 
 3.
 
-3.1 - Na Vogal executiva, Diretor Clínica para a área dos Cuidados de Saúde Primários, Dra. Sénia Marisa Sousa Guerreiro, para além das competências originárias constantes do artigo 73.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, os poderes e as competências delegadas/subdelegadas relativos à Governação Clínica de todas as áreas de Cuidados de Saúde Primários.
+3.1 - Na Vogal executiva, Diretor Clínica para a área dos Cuidados de Saúde Primários, Dra. [nome], para além das competências originárias constantes do artigo 73.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, os poderes e as competências delegadas/subdelegadas relativos à Governação Clínica de todas as áreas de Cuidados de Saúde Primários.
 
 E, ainda, para:
 
@@ -276,7 +278,7 @@ E, ainda, para:
 
 4.
 
-4.1 - Na Vogal executiva, Enfermeira Diretora, Enfermeira Diretora Susana Luísa Rafael Almeida Graúdo, para além das competências originárias constantes do artigo 74.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, os poderes e as competências delegadas/subdelegadas relativos: à coordenação técnica da atividade da enfermagem, e os poderes e as competências relativos: Serviço de Gestão da Qualidade, Formação e Gestão Global dos Enfermeiros, Técnicos Auxiliares Saúde e Assistentes Operacionais no que respeita aos Serviços Clínicos e Unidades Funcionais Autónomas, Unidade Funcional Autónoma de Dispositivos Médicos Reprocessáveis, Serviço Social, Comissão de Normalização de Produtos e Equipamentos, Comissão de Prevenção e Tratamento de Feridas, Comissão de Aleitamento Materno, Comissão da Qualidade e Segurança.
+4.1 - Na Vogal executiva, Enfermeira Diretora, Enfermeira [nome], para além das competências originárias constantes do artigo 74.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 04 de agosto, os poderes e as competências delegadas/subdelegadas relativos: à coordenação técnica da atividade da enfermagem, e os poderes e as competências relativos: Serviço de Gestão da Qualidade, Formação e Gestão Global dos Enfermeiros, Técnicos Auxiliares Saúde e Assistentes Operacionais no que respeita aos Serviços Clínicos e Unidades Funcionais Autónomas, Unidade Funcional Autónoma de Dispositivos Médicos Reprocessáveis, Serviço Social, Comissão de Normalização de Produtos e Equipamentos, Comissão de Prevenção e Tratamento de Feridas, Comissão de Aleitamento Materno, Comissão da Qualidade e Segurança.
 
 E, ainda, para:
 
@@ -304,7 +306,7 @@ E, ainda, para:
 
 5.
 
-5.1 - No Vogal executivo, Dr. Miguel Ângelo Madeira Rodrigues, os poderes e as competências delegadas/subdelegadas relativas ao Serviço de Apoio ao Utente, Serviço de Gestão Financeira, Serviço de Planeamento e Controlo de Gestão e Responsável pelo Acesso à Informação.
+5.1 - No Vogal executivo, Dr. [nome], os poderes e as competências delegadas/subdelegadas relativas ao Serviço de Apoio ao Utente, Serviço de Gestão Financeira, Serviço de Planeamento e Controlo de Gestão e Responsável pelo Acesso à Informação.
 
 E, ainda:
 
@@ -344,7 +346,7 @@ E, ainda:
 
 6.1 - Até à nomeação do vogal proposto pelos municípios abrangidos pela ULSAS, os poderes e as competências relativos aos Serviços de Gestão de Compras e Gestão de Sistemas de Informação serão assegurados pelo Presidente do Conselho de Administração, Dr. Pedro André Correia Azevedo.
 
-Nas mesmas circunstâncias os poderes e as competências relativos aos Serviços de Gestão Hoteleira, Gestão Logística e Património e Instalações Equipamentos serão assegurados pelo Vogal Executivo, Dr. Miguel Ângelo Madeira Rodrigues. Bem como os seguintes:
+Nas mesmas circunstâncias os poderes e as competências relativos aos Serviços de Gestão Hoteleira, Gestão Logística e Património e Instalações Equipamentos serão assegurados pelo Vogal Executivo, Dr. [nome]. Bem como os seguintes:
 
 6.1.1 - Escolher o tipo de procedimentos a adotar nos termos do artigo 38.º do CCP;
 
@@ -374,29 +376,29 @@ Nas mesmas circunstâncias os poderes e as competências relativos aos Serviços
 
 7 - Sem prejuízo do disposto nos números anteriores, os membros do Conselho de Administração, partilham, ainda, as competências e delegações/subdelegações, relativas, aos:
 
-a) Serviços Farmacêuticos, Direções de Internatos Médicos, Serviço de Saúde Pública, Gabinete de Codificação Clínica e Auditoria à Codificação, Conselho Técnico dos Técnicos de Diagnósticos e Terapêutica, Serviço de Nutrição, Comissão de Coordenação Oncológica, Comissão de Ética, Comissão de Proteção e Segurança Radiológica e Comissão Transfusional, a Diretora Clínica, Dra. Ana Luísa da Silva Broa e a Diretora Clínica, Dra. Sénia Marisa Sousa Guerreiro;
+a) Serviços Farmacêuticos, Direções de Internatos Médicos, Serviço de Saúde Pública, Gabinete de Codificação Clínica e Auditoria à Codificação, Conselho Técnico dos Técnicos de Diagnósticos e Terapêutica, Serviço de Nutrição, Comissão de Coordenação Oncológica, Comissão de Ética, Comissão de Proteção e Segurança Radiológica e Comissão Transfusional, a Diretora Clínica, Dra. [nome] e a Diretora Clínica, Dra. [nome];
 
-b) Serviço de Cirurgia de Ambulatório, Equipa de apoio à gestão de internamento, Comissão de Reanimação, Equipa de Gestão de Altas e Gabinete de Doação de Órgãos e Tecidos, a Diretora Clínica, Dra. Ana Luísa da Silva Broa e a Enfermeira Diretora Susana Luísa Rafael Almeida Graúdo;
+b) Serviço de Cirurgia de Ambulatório, Equipa de apoio à gestão de internamento, Comissão de Reanimação, Equipa de Gestão de Altas e Gabinete de Doação de Órgãos e Tecidos, a Diretora Clínica, Dra. [nome] e a Enfermeira [nome];
 
-c) Equipa Coordenadora Local (ECL) a Diretora Clínica, Dra. Sénia Marisa Sousa Guerreiro e a Enfermeira Diretora Susana Luísa Rafael Almeida Graúdo;
+c) Equipa Coordenadora Local (ECL) a Diretora Clínica, Dra. [nome] e a Enfermeira [nome];
 
-d) Comissão Local de Informatização Clínica, a Diretora Clínica, Dra. Sénia Marisa Sousa Guerreiro e o Vogal Executivo Financeiro, Dr. Miguel Ângelo Madeira Rodrigues;
+d) Comissão Local de Informatização Clínica, a Diretora Clínica, Dra. [nome] e o Vogal Executivo Financeiro, Dr. [nome];
 
-e) Serviço de Saúde Ocupacional, Gabinete do Cidadão, Comissão de Gestão de Risco Clínico, Comissão de Gestão de Risco Não Clínico, UL-PPCIRA, Serviço de Psicologia, Serviço de Saúde Oral, Comissão Técnica de Certificação de Interrupção da Gravidez, Equipa da RNCCI de Saúde Mental, Equipa Local da Resposta Sazonal em Saúde, Equipa para a Prevenção da Violência em Adultos, EIHSCP Pediátricos, Grupo Interno para a Implementação dado Modelo de Estratificação pelo Risco - Promoção da Codificação de Diagnósticos, Grupo Operativo Institucional, Núcleo de Apoio a Crianças e Jovens em Risco a Diretora Clínica, Dra. Ana Luísa da Silva Broa e a Diretora Clínica, Dra. Sénia Marisa Sousa Guerreiro e Enfermeira Diretora Susana Luísa Rafael Almeida Graúdo;
+e) Serviço de Saúde Ocupacional, Gabinete do Cidadão, Comissão de Gestão de Risco Clínico, Comissão de Gestão de Risco Não Clínico, UL-PPCIRA, Serviço de Psicologia, Serviço de Saúde Oral, Comissão Técnica de Certificação de Interrupção da Gravidez, Equipa da RNCCI de Saúde Mental, Equipa Local da Resposta Sazonal em Saúde, Equipa para a Prevenção da Violência em Adultos, EIHSCP Pediátricos, Grupo Interno para a Implementação dado Modelo de Estratificação pelo Risco - Promoção da Codificação de Diagnósticos, Grupo Operativo Institucional, Núcleo de Apoio a Crianças e Jovens em Risco a Diretora Clínica, Dra. [nome] e a Diretora Clínica, Dra. [nome];
 
-f) Unidade Local de Gestão do Acesso (ULGA), no Vogal Executivo Financeiro, Dr. Miguel Ângelo Madeira Rodrigues, Vogal Municipal, Diretora Clínica, Dra. Ana Luísa da Silva Broa e a Diretora Clínica, Dra. Sénia Marisa Sousa Guerreiro e Enfermeira Diretora Susana Luísa Rafael Almeida Graúdo.
+f) Unidade Local de Gestão do Acesso (ULGA), no Vogal Executivo Financeiro, Dr. [nome], Vogal Municipal, Diretora Clínica, Dra. [nome] e a Diretora Clínica, Dra. [nome].
 
 8 - Nas ausências e impedimentos dos membros do Conselho de Administração:
 
-a) O Presidente do Conselho de Administração, Dr. Pedro André Correia Azevedo será substituído pelo Vogal Executivo Financeiro, Dr. Miguel Ângelo Madeira Rodrigues (e na ausência pelo Vogal Municipal);
+a) O Presidente do Conselho de Administração, Dr. Pedro André Correia Azevedo será substituído pelo Vogal Executivo Financeiro, Dr. [nome] (e na ausência pelo Vogal Municipal);
 
-b) O Vogal Executivo Financeiro, Dr. Miguel Ângelo Madeira Rodrigues será substituído pelo Presidente do Conselho de Administração, Dr. Pedro André Correia Azevedo (e na ausência pelo Vogal Municipal);
+b) O Vogal Executivo Financeiro, Dr. [nome] será substituído pelo Presidente do Conselho de Administração, Dr. Pedro André Correia Azevedo (e na ausência pelo Vogal Municipal);
 
-c) O Vogal Municipal será substituído pelo Vogal Executivo Financeiro, Dr. Miguel Ângelo Madeira Rodrigues (e na ausência pelo Presidente do Conselho de Administração);
+c) O Vogal Municipal será substituído pelo Vogal Executivo Financeiro, Dr. [nome] (e na ausência pelo Presidente do Conselho de Administração);
 
-d) A Diretora Clínica de Cuidados Hospitalares, Dra. Ana Luísa da Silva Broa será substituída pela Diretora Clínica dos Cuidados de Saúde Primários, Dra. Sénia Marisa Sousa Guerreiro (e na ausência pela Enfermeira Diretora);
+d) A Diretora Clínica de Cuidados Hospitalares, Dra. [nome] será substituída pela Diretora Clínica dos Cuidados de Saúde Primários, Dra. [nome] (e na ausência pela Enfermeira Diretora);
 
-e) A Enfermeira Diretora, Susana Luísa Rafael Almeida Graúdo será substituída pela Diretora Clínica de Cuidados Hospitalares, Dra. Ana Luísa da Silva Broa (e na ausência pela Diretora Clínica dos Cuidados de Saúde Primários);
+e) A Enfermeira Diretora, [nome] será substituída pela Diretora Clínica de Cuidados Hospitalares, Dra. [nome] (e na ausência pela Diretora Clínica dos Cuidados de Saúde Primários);
 
 9 - As presentes delegações e eventuais subdelegações decorrentes são exercidas sem prejuízo da avocação pelo Conselho de Administração para perfilhar resoluções sobre as respetivas matérias.
 

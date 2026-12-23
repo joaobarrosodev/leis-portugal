@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de rectificação n.º 1862/2009
 
-Por ter saído com inexactidão o Anexo ao [Aviso n.º 13000-E/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-e-2009-1297140), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009, referente a Procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente técnico, rectifica-se: onde se lê «Escola Secundária de Camões 3 assistentes técnicos; Agrupamento de Escolas António Sérgio 2 assistentes técnicos; Escola Secundária Stuart de Carvalhais 1 assistente técnico; Agrupamento de Escolas Pedro Jacques de Magalhães 2 assistentes técnicos» deve ler-se «Escola Secundária de Camões 4 assistentes técnicos; Agrupamento de Escolas António Sérgio 3 assistentes técnicos; Escola Secundária Stuart de Carvalhais 2 assistentes técnicos; Agrupamento de Escolas Pedro Jacques de Magalhães 3 assistentes técnicos». Deverá ler-se também «171153, Agrupamento de Escolas Belém-Restelo, Rua Gonçalves Zarco, 1449-034 Lisboa, 1 assistente técnico; 171505, Agrupamento de Escolas de Mafra, Rua Santa Casa da Misericórdia, 7, 2640-528 Mafra, 1 assistente técnico; 171475, Agrupamento de Escolas São Bruno, Rua Dona Simoa Godinho, 2760-187 Caxias, 1 assistente técnico; 402734, Escola Secundária Santa Maria do Olival, Alameda dos Templários, 2300-303 Tomar, 1 assistente técnico». Procede-se à republicação integral do Anexo do [Aviso n.º 13000-E/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-e-2009-1297140), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009.
+Por ter saído com inexactidão o Anexo ao [Aviso n.º 13000-E/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-e-2009-1297140), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009, referente a Procedimento concursal comum de recrutamento para ocupação de postos de trabalho em regime de contrato de trabalho em funções públicas por tempo indeterminado para carreira e categoria de assistente técnico, rectifica-se: onde se lê «Escola Secundária de Camões 3 assistentes técnicos; Agrupamento de Escolas [nome] 2 assistentes técnicos; Escola Secundária Stuart de Carvalhais 1 assistente técnico; Agrupamento de Escolas [nome] 2 assistentes técnicos» deve ler-se «Escola Secundária de Camões 4 assistentes técnicos; Agrupamento de Escolas [nome] 3 assistentes técnicos; Escola Secundária Stuart de Carvalhais 2 assistentes técnicos; Agrupamento de Escolas [nome] 3 assistentes técnicos». Deverá ler-se também «[número], Agrupamento de Escolas Belém-Restelo, Rua [morada]-034 Lisboa, 1 assistente técnico; 171505, Agrupamento de Escolas de Mafra, Rua [morada], [morada] Mafra, 1 assistente técnico; 171475, Agrupamento de Escolas São Bruno, Rua [morada]-187 Caxias, 1 assistente técnico; 402734, Escola Secundária Santa Maria do Olival, Alameda dos Templários, 2300-303 Tomar, 1 assistente técnico». Procede-se à republicação integral do Anexo do [Aviso n.º 13000-E/2009](https://diariodarepublica.pt/dr/detalhe/aviso/13000-e-2009-1297140), publicado no Diário da República, 2.ª série, n.º 140 de 22 de Julho de 2009.
 
 29 de Julho de 2009. - O Director Regional Adjunto, Joaquim António da Silva Gomes Barbosa.
 

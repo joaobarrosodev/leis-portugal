@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1232486:por
 title: Declaração de Rectificação n.º 1020/2009
 short_title: null
-summary: Rectifica a classificação profissional da docente Ana Paula de Oliveira Teixeira, publicada com inexactidão no Diário
-  da República, 2.ª série, n.º 51, de 13 de Março de 2009
+summary: Rectifica a classificação profissional da docente [nome], publicada com inexactidão no Diário da República, 2.ª série,
+  n.º 51, de 13 de Março de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1020/2009
 
-Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída à docente Ana Paula de Oliveira Teixeira publicada no Diário da República n.º 51, 2.ª série, de 13 de Março de 2009 ([Despacho n.º 7524/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7524-2009-992618)), rectifica-se:
+Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída à docente [nome] publicada no Diário da República n.º 51, 2.ª série, de 13 de Março de 2009 ([Despacho n.º 7524/2009](https://diariodarepublica.pt/dr/detalhe/despacho/7524-2009-992618)), rectifica-se:
 
 Onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,50 +96,50 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 a) TMMA
 
-ASPOFG TMMA 137769 J Rui Manuel Ferreira Nogueira BA11
+ASPOFG TMMA [número] J [nome] BA11
 
 ASPOFG TMMA 137770 B Carlos alberto hipólito costa BA5
 
-ASPOFG TMMA 137771 L Rúben José Morais Queiroga Pedrosa Évora BA5
+ASPOFG TMMA [número] L [nome] BA5
 
-ASPOFG TMMA 137772 J Peter Gabriel Duarte do Amaral BA11
+ASPOFG TMMA [número] J [nome] BA11
 
 b) TMMT
 
-ASPOFG TMMT 137780 K Telmo Corceiro Cepeda Granjo CA
+ASPOFG TMMT [número] K [nome]
 
 ASPOFG TMMT 137783 D Fernando manuel pinto aires DMSA
 
-ASPOFG TMMT 138061 D Nuno Tiago de Sousa Francisco BA5
+ASPOFG TMMT [número] D [nome] BA5
 
-ASPOFG TMMT 137782 F Telmo Filipe da Silva Sousa DMSA
+ASPOFG TMMT [número] F [nome]
 
 c) TMMEL
 
-ASPOFG TMMEL 137773 G Jorge Augusto Rodrigues de Oliveira CFMTFA
+ASPOFG TMMEL [número] G [nome]
 
 ASPOFG TMMEL 137776 A Eliana antunes bugalho DMSA
 
-ASPOFG TMMEL 137775 C David Roberto Ramos Neves CFMTFA
+ASPOFG TMMEL [número] C [nome]
 
 ASPOFG TMMEL 137778 H Bruno miguel barradas robalo BA1
 
-ASPOFG TMMEL 137777 K Marco Allegro Barnstorf BA5
+ASPOFG TMMEL [número] K [nome] BA5
 
 d) TMAEQ
 
-ASPOFG TMAEQ 137765 F Ricardo Manuel das Neves Poças DMSA
+ASPOFG TMAEQ [número] F [nome]
 
-ASPOFG TMAEQ 137766 D Nuno Filipe Magalhães Veiga BA5
+ASPOFG TMAEQ [número] D [nome] BA5
 
-ASPOFG TMAEQ 137764 H Gilberto Tavares da Silva DMSA
+ASPOFG TMAEQ [número] H [nome]
 
-ASPOFG TMAEQ 137768 L André de Almeida Lopes CFMTFA
+ASPOFG TMAEQ [número] L [nome]
 
-ASPOFG TMAEQ 137767 B Lígia Marina Clemente Silva BA11
+ASPOFG TMAEQ [número] B [nome] BA11
 
 Contam a antiguidade e os efeitos administrativos desde 18 Dez 2010.
 
-8 de Agosto de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, Carlos José Tia, TGEN/PILAV.
+8 de Agosto de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o TGEN CPESFA, [nome], TGEN/PILAV.
 
 205022042

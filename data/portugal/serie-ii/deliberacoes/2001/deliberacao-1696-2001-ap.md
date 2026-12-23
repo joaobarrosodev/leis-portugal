@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 1696/2001 - AP. - Por deliberação de 31 de Julho de 2001 do conselho de administração do Hospital de Garcia de Orta, foi autorizado o regime de horário acrescido, quarenta e duas horas semanais, com efeitos a 1 de Agosto de 2001, aos enfermeiros abaixo mencionados:
 
-Amílcar Manuel Mendes Nunes.
+[nome].
 
-Ana Paula Soares Cunha Godinho.
+[nome].
 
-Benvinda Figueira Martins Lopes.
+[nome].
 
-Fernanda Maria Raminhos Silva.
+[nome].
 
-Madalena Neto Fernandes Ceita.
+[nome].
 
-Maria Cândida Cardoso Rocha Santos.
+[nome].
 
 E a partir de 15 de Agosto de 2001, à seguinte enfermeira:
 
-Nélida Ivone Cruz Lima.
+[nome].
 
-28 de Agosto de 2001. - A Técnica Superior, Elsa Mesquita.
+28 de Agosto de 2001. - A Técnica Superior, [nome].

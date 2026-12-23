@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Portaria n.º 1668/2002 (2.ª série). - Considerando o disposto no n.º 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na redacção que lhe foi conferida pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 
-Considerando que o licenciado Artur Manuel Galvão Teles Carrondo Tomé é assessor principal da carreira técnica superior do quadro de pessoal do ex-Instituto de Gestão da Base de Dados dos Recursos Humanos da Administração Pública, lugar criado a extinguir quando vagar;
+Considerando que o licenciado [nome] é assessor principal da carreira técnica superior do quadro de pessoal do ex-Instituto de Gestão da Base de Dados dos Recursos Humanos da Administração Pública, lugar criado a extinguir quando vagar;
 
 Considerando o interesse por parte do Instituto Português das Artes do Espectáculo na transferência do referido funcionário e que, obtidas as necessárias anuências, importa criar o correspondente lugar no respectivo quadro de pessoal:
 

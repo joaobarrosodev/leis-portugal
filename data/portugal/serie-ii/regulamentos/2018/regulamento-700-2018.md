@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ c) Da Direção, do Conselho Fiscal e da Mesa da Assembleia Geral da Associaçã
 
 d) Da Direção da AIESEC em Porto FEP;
 
-e) Da Direção-Geral da FEP Junior Consulting, Empresa Júnior da Faculdade de Economia do Porto;
+e) Da Direção-Geral da [nome], Empresa [nome] de Economia do Porto;
 
 f) Dos órgãos sociais de associações de jovens sediadas no território nacional e inscritas na Registo Nacional do Associativismo Jovem (adiante, RNAJ), cabendo às direções das associações comunicar quais os dirigentes que gozam do respetivo estatuto nos termos do disposto na legislação em vigor.
 
@@ -156,7 +158,7 @@ e) No caso de a avaliação da unidade curricular incluir avaliação distribuí
 
 a) Informação da qualidade de membro dos órgãos de gestão da FEP ou dos órgãos de governo da U.Porto;
 
-b) Certidão da ata de tomada de posse dos órgãos da AEFEP, AIESEC em Porto FEP e FEP Júnior Consulting;
+b) Certidão da ata de tomada de posse dos órgãos da AEFEP, AIESEC em Porto [nome];
 
 c) Certidão da ata de tomada de posse dos órgãos da associação juvenil, acompanhada por declaração do IPDJ com confirmação da atualização e validade dos dados de inscrição no RNAJ e comunicação de quais os dirigentes que gozam do respetivo estatuto de dirigente associativo.
 

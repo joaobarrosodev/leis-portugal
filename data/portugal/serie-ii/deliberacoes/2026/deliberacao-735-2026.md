@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1140260349:por
 title: Deliberação n.º 735/2026
 short_title: null
-summary: Designação do mestre Nuno Miguel Cunha dos Santos como diretor de serviços do Departamento de Operações, Infraestruturas
-  e Desenvolvimento Tecnológico.
+summary: Designação do mestre [nome] como diretor de serviços do Departamento de Operações, Infraestruturas e Desenvolvimento
+  Tecnológico.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Deliberação n.º 735/2026
 
-1 - Nos termos e para os efeitos do disposto no n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que, na sequência do procedimento concursal aberto através do [Aviso (extrato) n.º 11158/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11158-2026-1122041534), publicado no Diário da República, 2.ª série, n.º 93, de 14 de maio, e publicitado na BEP com o Código da Oferta OE202605/0740, foi designado o Mestre Nuno Miguel Cunha dos Santos, como Diretor de Serviços do Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico (DOIDT) do Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.).
+1 - Nos termos e para os efeitos do disposto no n.º 9 do artigo 21.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, torna-se público que, na sequência do procedimento concursal aberto através do [Aviso (extrato) n.º 11158/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11158-2026-1122041534), publicado no Diário da República, 2.ª série, n.º 93, de 14 de maio, e publicitado na BEP com o Código da Oferta OE202605/0740, foi designado o Mestre [nome], como Diretor de Serviços do Departamento de Operações, Infraestruturas e Desenvolvimento Tecnológico (DOIDT) do Instituto Português do Mar e da Atmosfera, I. P. (IPMA, I. P.).
 
 2 - O júri considerou que o ora designado possui o perfil e a experiência necessária e adequada ao desempenho das funções de Diretor do DOIDT, cargo de direção intermédia de 1.º grau.
 
@@ -99,7 +101,7 @@ validation:
 
 4 - Em cumprimento do disposto no n.º 11 do citado preceito legal, publicita-se a nota relativa ao currículo académico e profissional do designado:
 
-Nome: Nuno Miguel Cunha dos Santos
+Nome: [nome]
 
 Data de nascimento: [data]
 
@@ -129,7 +131,7 @@ Em 7 de abril de 2025, na sequência de procedimento concursal, foi designado, e
 
 Formação Profissional (relevante):
 
-Competitive Dialogue and Negotiated Procedures Master Class (EIPA/2024); Introductory and Practitioners’ Seminar: European Public Procurement Rules, Policy and Practice (EIPA/2024); Responsabilidade dos Titulares de Cargos e Funções Públicas (IPPS - ISCTE/2024); Strategic Public Procurement: Achieving Innovation, Green and Social Dimensions (EIPA/2023); Ética, Integridade e Mecanismos de Deteção de Incumprimento (IGAP/2022); Liderança em Contexto Público (INA/2020); e XI Curso de Pós-Graduação em Contratação Pública (CEDIPRE/2019).
+[nome] and Negotiated Procedures Master Class (EIPA/2024); Introductory and Practitioners’ Seminar: European Public Procurement Rules, Policy and Practice (EIPA/2024); Responsabilidade dos Titulares de Cargos e Funções Públicas (IPPS - ISCTE/2024); Strategic Public Procurement: Achieving Innovation, Green and Social Dimensions (EIPA/2023); Ética, Integridade e Mecanismos de Deteção de Incumprimento (IGAP/2022); Liderança em Contexto Público (INA/2020); e XI Curso de Pós-Graduação em Contratação Pública (CEDIPRE/2019).
 
 26 de junho de 2026. - O Vogal do Conselho Diretivo, Telmo Jorge Alves de Carvalho.
 

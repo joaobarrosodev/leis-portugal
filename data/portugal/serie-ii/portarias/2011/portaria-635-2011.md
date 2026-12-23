@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Nos termos da alínea c) do n.º 1 do Artigo 152.º do EMFAR, conjugado com o n.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/07/125000000/2762427624.pdf)
 
-14 de Junho de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Rui Fernando Baptista Moura, major-general.
+14 de Junho de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, [nome], major-general.
 
 204826518

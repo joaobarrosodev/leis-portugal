@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ O Conselho de Gestão do IPBeja deliberou delegar, e desde que se encontre asseg
 
 1 - Na Presidente do IPBeja, Professora Doutora Maria de Fátima Nunes de Carvalho, a competência para autorizar a despesa, a contratação, a escolha do procedimento, a adjudicação, incluindo as competências legalmente atribuídas ao órgão competente para a decisão de contratar, em procedimentos de contratação pública de valor até 75.000,00(euro), bem como efetuar pagamentos até esse montante em que o processo de despesa não tenha sido por si autorizado.
 
-2 - No Vice-Presidente do IPBeja, Professor José Jacinto Descalço Bilau, a competências para autorizar a despesa, a contratação, a escolha do procedimento, a adjudicação incluindo as competências legalmente atribuídas ao órgão competente para a decisão de contratar, em procedimentos de contratação pública de valor até 20.000,00(euro), bem como efetuar pagamentos até esse montante em que o processo de despesa não tenha sido por si autorizado.
+2 - No Vice-Presidente do IPBeja, Professor [nome], a competências para autorizar a despesa, a contratação, a escolha do procedimento, a adjudicação incluindo as competências legalmente atribuídas ao órgão competente para a decisão de contratar, em procedimentos de contratação pública de valor até 20.000,00(euro), bem como efetuar pagamentos até esse montante em que o processo de despesa não tenha sido por si autorizado.
 
-3 - No Administrador do IPBeja, Dr. Luís Miguel Martins Soares, a competência para autorizar despesa, a contratação, a escolha do procedimento e a adjudicação, em procedimentos de contratação pública de valor até 5.000,00(euro), bem como efetuar pagamentos até esse montante em que o processo de despesa não tenha sido por si autorizado.
+3 - No Administrador do IPBeja, Dr. [nome], a competência para autorizar despesa, a contratação, a escolha do procedimento e a adjudicação, em procedimentos de contratação pública de valor até 5.000,00(euro), bem como efetuar pagamentos até esse montante em que o processo de despesa não tenha sido por si autorizado.
 
 4 - As delegações constantes dos números anteriores não prejudicam os poderes de avocação e superintendência do órgão delegante, devendo nos atos praticados ao abrigo da desta deliberação fazer-se menção do uso da competência delegada, nos termos do artigo 48.º do Código do Procedimento Administrativo.
 

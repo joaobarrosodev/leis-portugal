@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Onde se lê:
 | Ordenação | Nome do candidato | Classificação final |  |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| 1 | António Xavier Nobre Serpins ... | 12,69 |  |
-| 2 | Marta Isabel Martins Quitério ... | 12,50 |  |
-| 3 | Ana Vitória Romero Milheiras ... | 12,30 | » |
+| 1 | [nome] | 12,69 |  |
+| 2 | [nome] | 12,50 |  |
+| 3 | [nome] | 12,30 | » |
 
 deve ler-se:
 
@@ -103,10 +105,10 @@ deve ler-se:
 | Ordenação | Nome do candidato | Classificação final |  |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| 1 | António Xavier Nobre Serpins ... | 12,69 |  |
-| 2 | Marta Isabel Martins Quitério ... | 12,50 |  |
-| 3 | Ana Vitória Romero Milheiras ... | 12,30 |  |
-| 4 | Ana Isabel Nunes Almeida ... | 11,70 | » |
+| 1 | [nome] | 12,69 |  |
+| 2 | [nome] | 12,50 |  |
+| 3 | [nome] | 12,30 |  |
+| 4 | [nome] | 11,70 | » |
 
 20 de novembro de 2023. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

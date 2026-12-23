@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2894/2005 - AP
 
-Deliberação n.º 2894/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 9 de Junho de 2005, foi autorizado o regresso ao serviço, após gozo de licença sem vencimento de longa duração, da enfermeira especialista Maria José Machado Borges Martins para a Sub-Região de Saúde de Vila Real, Centro de Saúde de Mondim de Basto.
+Deliberação n.º 2894/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 9 de Junho de 2005, foi autorizado o regresso ao serviço, após gozo de licença sem vencimento de longa duração, da enfermeira especialista [nome] para a Sub-Região de Saúde de Vila Real, Centro de Saúde de Mondim de Basto.
 
 12 de Julho de 2005. - O Coordenador, Álvaro Redondo Moreira de Sousa.

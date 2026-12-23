@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, torna-se público que o [Aviso n.º 19584/2024/2](https
 
 Onde se lê:
 
-"8 - Oleasea Iabanji - 29.07.2024 - 16,47 valores."
+"8 - [nome] - 29.07.2024 - 16,47 valores."
 
 deve ler-se:
 
-"8 - Olesea Iabanji - 29.07.2024 - 16,47 valores."
+"8 - [nome] - 29.07.2024 - 16,47 valores."
 
 11 de setembro de 2024. - A Diretora dos Recursos Humanos, Financeiros e Patrimoniais, Ana Rita Lopes Mendes Aleluia.
 

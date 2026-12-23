@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencionados sejam promovidos ao posto que lhes vai indicado, nos termos da alínea e) do artigo 216º do Estatuto dos Militares das Forças Armadas, aprovado pelo D.L. 236/99, de 25JUN, com as alterações introduzidas pelo D.L. n.º 197-A/2003, de 30AGO, por satisfazerem as condições gerais e especiais de promoção estabelecidas no artigo 56º e na alínea a) do n.º 1 do artigo 217º do mesmo Estatuto.
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
 Tenente, os:
 
-TENG MED 128157-H João Filipe Gomes da Silva Tavares DS
+TENG MED [número] [nome]
 
-ALF MED 130413-F Rodolfo de Sousa Ramos Coutinho DS
+ALF MED [número] [nome]
 
-ALF MED 130810-G Marcos Tiago Lopes Cabral DS
+ALF MED [número] [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT07.
 
 Mantêm o escalão remuneratório em que se encontram.
 
-6 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+6 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.

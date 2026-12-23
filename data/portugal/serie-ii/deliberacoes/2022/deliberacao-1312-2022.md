@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ validation:
 
 Para conhecimento dos interessados torna -se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 22 de novembro 2022, do procedimento concursal comum conducente para ocupação de um posto de trabalho, na categoria de Enfermeiro Gestor, da carreira Especial de Enfermagem e de Enfermagem, no Centro Hospitalar Tâmega e Sousa, E. P. E., aberto por [Aviso n.º 12754/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12754-2022-185229309), publicado no D.R. II. série n.º 122, pág. 254, de 27 de junho, com referência A1 - Serviço de Sala de Partos, Neonatologia e Pediatria:
 
-1.º Teresa de Jesus Alves Peixoto dos Santos Pereira - 16,50 valores;
+1.º [nome] - 16,50 valores;
 
-2.º Cláudia Fernanda Vieira da Costa Fagundes - 13,90 valores;
+2.º [nome] - 13,90 valores;
 
-3.º Susana Maria Almeida Queirós - 13,84 valores;
+3.º [nome] - 13,84 valores;
 
-4.º Maria Filomena Silva Pinto - 13,78 valores;
+4.º [nome] - 13,78 valores;
 
-5.º Sílvia Madalena Taipa Couto - 13,50 valores;
+5.º [nome] - 13,50 valores;
 
-6.º Cristina Manuela Ferreira Couto - 13,20 valores.
+6.º [nome] - 13,20 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 975/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 9 de Julho de 2003:
 
-Luís Manuel Facco Simões Ferreira, António Henrique da Silveira e Lorena Trigueiros, assistentes hospitalares graduados de pedopsiquiatria, do quadro do Hospital de D. Estefânia - nomeados precedendo concurso, chefes de serviço de pedopsiquiatria, escalão 1, índice 175, do quadro do mesmo Hospital. As presentes nomeações produzem efeitos à data da posse.
+[nome], [nome], assistentes hospitalares graduados de pedopsiquiatria, do quadro do Hospital de D. Estefânia - nomeados precedendo concurso, chefes de serviço de pedopsiquiatria, escalão 1, índice 175, do quadro do mesmo Hospital. As presentes nomeações produzem efeitos à data da posse.
 
 21 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

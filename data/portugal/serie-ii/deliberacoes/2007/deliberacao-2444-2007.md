@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Por deliberações do Conselho de administração do Centro Hospitalar de Vila N
 
 Nomeados os seguintes Enfermeiros Especialista em Enfermagem de Saúde Infantil e Pediátrica, com efeitos a 21/11/2007.
 
-Maria Cristina Rodrigues Ferreira Lázaro Coelho - 3º escalão/índice 175;
+[nome] - 3º escalão/índice 175;
 
-Maria De Fátima Rodrigues Peixoto Quelhas - 7º escalão/índice 250;
+[nome] - 7º escalão/índice 250;
 
-Sandra Sofia Lima Da Silva Faria - 1º escalão/índice 153;
+[nome] - 1º escalão/índice 153;
 
 23 de Novembro de 2007. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

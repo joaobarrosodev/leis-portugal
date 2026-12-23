@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2154255:por
 title: Portaria n.º 64/2008
 short_title: null
-summary: Promoção ao posto de COR do TCOR TOCART 033562-C Luís Manuel Pernadas Barata
+summary: Promoção ao posto de COR do TCOR TOCART [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ Quadro de Oficiais TOCART
 
 Coronel:
 
-TCOR TOCART Q 033562-C Luís Manuel Pernadas Barata - IGFA.
+TCOR TOCART Q [número] [nome] - IGFA.
 
-Preenche a vaga de COR TOCART que, nos termos do nº 5 do artigo 165º do EMFAR, se encontrava transitoriamente ocupada pelo TCOR TOCART 029636-J António Manuel da Conceição da Ponte, o qual passa a preencher a vaga de TCOR TOCART deixada em aberto por esta promoção.
+Preenche a vaga de COR TOCART que, nos termos do nº 5 do artigo 165º do EMFAR, se encontrava transitoriamente ocupada pelo TCOR TOCART [número] [nome], o qual passa a preencher a vaga de TCOR TOCART deixada em aberto por esta promoção.
 
 Conta a antiguidade e os efeitos administrativos desde 17 de Novembro de 2007.
 

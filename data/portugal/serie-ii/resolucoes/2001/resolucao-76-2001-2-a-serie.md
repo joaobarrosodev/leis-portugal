@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear vogais do conselho de administração do Instituto Nacional de Aviação Civil o comandante Osvaldo Orico Santos de Oliveira, o engenheiro Francisco Manuel da Naia Balacó, em comissão de serviço, nos termos do artigo 4.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e os licenciados José Tomás Gouveia Enes Baganha, que para o efeito é requisitado à ANA - Aeroportos de Portugal, S. A., e Mário José Santos de Matos, que para o efeito é requisitado à TAP - Air Portugal, S. A., ambos nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
+1 - Nomear vogais do conselho de administração do Instituto Nacional de Aviação Civil o comandante [nome], o engenheiro [nome], em comissão de serviço, nos termos do artigo 4.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, e os licenciados [nome], que para o efeito é requisitado à ANA - Aeroportos de Portugal, S. A., e [nome], que para o efeito é requisitado à TAP - Air Portugal, S. A., ambos nos termos do artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro.
 
 2 - A presente resolução produz efeitos a partir da data da sua aprovação.
 

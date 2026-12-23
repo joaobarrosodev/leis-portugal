@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 4/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 21 de Novembro de 2001:
 
-Patrícia Andreia Costa Lopes da Nave Rosa e Sónia Maria Alves Bastos, técnicas superiores estagiárias do regime geral - nomeadas técnicas superiores de 2.ª classe, escalão 1, índice 400, do quadro da Administração Regional de Saúde de Lisboa e Vale do Tejo, serviços de âmbito regional, nos termos e ao abrigo do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e da alínea d) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, com a nova redacção dada pelo [Decreto-Lei n.º 233/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1994-591106), de 15 de Setembro, produzindo efeitos à data da deliberação.
+[nome], técnicas superiores estagiárias do regime geral - nomeadas técnicas superiores de 2.ª classe, escalão 1, índice 400, do quadro da Administração Regional de Saúde de Lisboa e Vale do Tejo, serviços de âmbito regional, nos termos e ao abrigo do artigo 6.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e da alínea d) do n.º 1 do artigo 3.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, com a nova redacção dada pelo [Decreto-Lei n.º 233/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1994-591106), de 15 de Setembro, produzindo efeitos à data da deliberação.
 
 23 de Novembro de 2001. - A Vogal, Alice Miguens.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -298,7 +300,7 @@ b) «Parte de habitação», de acordo com o previsto na alínea b), do n.º 3 d
 
 3 - O Município de Cascais compromete-se a tratar os dados pessoais fornecidos pelo Profissional de Saúde preservando a total confidencialidade, sem prejuízo das obrigações de informação exigidas por Lei.
 
-4 - Aos titulares dos dados é garantido, nos termos da legislação de proteção de dados, o direito de acesso, retificação, atualização ou eliminação dos seus dados pessoais, bem como o direito de se opor à utilização nos termos da lei, devendo para o efeito contactar o Encarregado de Proteção de Dados do Município, através do email atendimento.municipal@cm-cascais.pt ou do telefone 800 203 186;
+4 - Aos titulares dos dados é garantido, nos termos da legislação de proteção de dados, o direito de acesso, retificação, atualização ou eliminação dos seus dados pessoais, bem como o direito de se opor à utilização nos termos da lei, devendo para o efeito contactar o Encarregado de Proteção de Dados do Município, através do email atendimento.municipal@cm-cascais.pt ou do telefone [número];
 
 5 - Os interessados poderão, ainda, apresentar reclamação a uma autoridade de controlo, nomeadamente à Comissão Nacional de Proteção de Dados (CNPD) (https://www.cnpd.pt).
 

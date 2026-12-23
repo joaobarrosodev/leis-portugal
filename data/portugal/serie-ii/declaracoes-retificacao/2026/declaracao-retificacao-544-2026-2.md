@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,61 +98,61 @@ Onde se lê:
 
 «Júri n.º 9 de Pediatria - Região Norte
 
-Amélia José Faria Moreira - Aprovado
+[nome] - Aprovado
 
-Ana Catarina Barbedo Mendes - Aprovado
+[nome] - Aprovado
 
-Carla Marisa de Oliveira Ferreira - Aprovado
+[nome] - Aprovado
 
-Catarina Teixeira Amaral Resende - Não compareceu
+[nome] - Não compareceu
 
-Cláudia Raquel Bastos Rodrigues Patraquim - Aprovado
+[nome] - Aprovado
 
-Dalila Maria Quesado da Rocha - Aprovado
+[nome] - Aprovado
 
-Filipa Andreia Quina Raposo e Sá - Aprovado
+[nome] - Aprovado
 
-Helena Isabel Sampaio de Oliveira Ferreira - Aprovado
+[nome] - Aprovado
 
-Janine Sousa Coelho Ramos - Aprovado
+[nome] - Aprovado
 
-Joana Isabel Ferreira Teixeira - Aprovado
+[nome] - Aprovado
 
-Jorge André Soares Abreu Ferreira - Aprovado
+[nome] - Aprovado
 
-Juliana Helena da Cunha Oliveira - Aprovado
+[nome] - Aprovado
 
-Liliana Rodrigues Quaresma - Aprovado»
+[nome] - Aprovado»
 
 deve ler-se:
 
 «Júri n.º 9 de Pediatria - Região Norte
 
-Amélia José Faria Moreira - Aprovado
+[nome] - Aprovado
 
-Ana Catarina Maia Areal Ferreira - Aprovado
+[nome] - Aprovado
 
-Carla Marisa de Oliveira Ferreira - Aprovado
+[nome] - Aprovado
 
-Catarina Teixeira Amaral Resende - Não compareceu
+[nome] - Não compareceu
 
-Cláudia Raquel Bastos Rodrigues Patraquim - Aprovado
+[nome] - Aprovado
 
-Dalila Maria Quesado da Rocha - Aprovado
+[nome] - Aprovado
 
-Filipa Andreia Quina Raposo e Sá - Aprovado
+[nome] - Aprovado
 
-Helena Isabel Sampaio de Oliveira Ferreira - Aprovado
+[nome] - Aprovado
 
-Janine Sousa Coelho Ramos - Aprovado
+[nome] - Aprovado
 
-Joana Isabel Ferreira Teixeira - Aprovado
+[nome] - Aprovado
 
-Jorge André Soares Abreu Ferreira - Aprovado
+[nome] - Aprovado
 
-Juliana Helena da Cunha Oliveira - Aprovado
+[nome] - Aprovado
 
-Liliana Rodrigues Quaresma - Aprovado»
+[nome] - Aprovado»
 
 17 de junho de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

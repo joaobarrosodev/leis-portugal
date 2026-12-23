@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,16 +91,16 @@ Por ter saído com inexactidão a publicação da deliberação (extracto) n.º 
 
 A p. 35543:
 
-Onde se lê «Dr. Sérgio Nuno Póvoas Corvacho, Juiz de Direito auxiliar no Tribunal da Relação de Lisboa, promovido a Juiz Desembargador e colocado no Tribunal da Relação de Évora.» deve ler-se «Dr. Sérgio Bruno Póvoas Corvacho, juiz de direito auxiliar no Tribunal da Relação de Lisboa, promovido a juiz desembargador e colocado no Tribunal da Relação de Évora.»
+Onde se lê «Dr. [nome], Juiz de Direito auxiliar no Tribunal da Relação de Lisboa, promovido a Juiz Desembargador e colocado no Tribunal da Relação de Évora.» deve ler-se «Dr. [nome], juiz de direito auxiliar no Tribunal da Relação de Lisboa, promovido a juiz desembargador e colocado no Tribunal da Relação de Évora.»
 
-Onde se lê «Dr.ª Maria Filomena Valido Viegas de Paula Soares, Juíza de Direito destacada como auxiliar no Tribunal da Relação de Évora, renovação destacamento como auxiliar no Tribunal da Relação de Coimbra.» deve ler-se «Dr.ª Maria Filomena Valido Viegas de Paula Soares, juíza de direito destacada como auxiliar no Tribunal da Relação de Évora, renovação destacamento como auxiliar no Tribunal da Relação de Évora.»
+Onde se lê «Dr.ª [nome], Juíza de Direito destacada como auxiliar no Tribunal da Relação de Évora, renovação destacamento como auxiliar no Tribunal da Relação de Coimbra.» deve ler-se «Dr.ª [nome], juíza de direito destacada como auxiliar no Tribunal da Relação de Évora, renovação destacamento como auxiliar no Tribunal da Relação de Évora.»
 
 A p. 35544:
 
-Onde se lê «Dr. Vítor Carlos Simões Morgado, Juiz de Direito destacado como auxiliar no Tribunal da Relação de Coimbra, destacado como auxiliar para o Tribunal da Relação de Lisboa.» deve ler-se «Dr. Vítor Carlos Simões Morgado, juiz de direito destacado como auxiliar na Bolsa de Juízes de Coimbra, destacado como auxiliar para o Tribunal da Relação de Lisboa.»
+Onde se lê «Dr. [nome], Juiz de Direito destacado como auxiliar no Tribunal da Relação de Coimbra, destacado como auxiliar para o Tribunal da Relação de Lisboa.» deve ler-se «Dr. [nome], juiz de direito destacado como auxiliar na Bolsa de Juízes de Coimbra, destacado como auxiliar para o Tribunal da Relação de Lisboa.»
 
-Onde se lê «Dr.ª Maria Amália Pereira dos Santos Rocha, Juíza de Direito destacada como auxiliar no Tribunal da Relação do Porto, renovação destacamento como auxiliar no Tribunal da Relação do Porto» deve ler-se «Dr.ª Maria Amália Pereira dos Santos, juíza de direito destacada como auxiliar no Tribunal da Relação do Porto, renovação destacamento como auxiliar no Tribunal da Relação do Porto».
+Onde se lê «Dr.ª [nome], Juíza de Direito destacada como auxiliar no Tribunal da Relação do Porto, renovação destacamento como auxiliar no Tribunal da Relação do Porto» deve ler-se «Dr.ª [nome], juíza de direito destacada como auxiliar no Tribunal da Relação do Porto, renovação destacamento como auxiliar no Tribunal da Relação do Porto».
 
-13 de Outubro de 2011. - O Juiz-Secretário, Luís Miguel Vaz da Fonseca Martins.
+13 de Outubro de 2011. - O Juiz-Secretário, [nome].
 
 205240954

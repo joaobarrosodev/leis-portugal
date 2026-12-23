@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 4183/2005 - AP. - Por deliberação do conselho de administração de 22 de Novembro de 2005:
 
-Ana Cristina Flecho Nunes, técnica de 1.ª classe (dietista) do quadro de pessoal deste Hospital - nomeada, precendendo concurso, na categoria de técnica principal, considerando-se exonerada da actual situação com efeitos à data da aceitação do novo lugar.
+[nome], técnica de 1.ª classe (dietista) do quadro de pessoal deste Hospital - nomeada, precendendo concurso, na categoria de técnica principal, considerando-se exonerada da actual situação com efeitos à data da aceitação do novo lugar.
 
 25 de Novembro de 2005. - O Presidente do Conselho de Administração, António Manuel Marques Luís.

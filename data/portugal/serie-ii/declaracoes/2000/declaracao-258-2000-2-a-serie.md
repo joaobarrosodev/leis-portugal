@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,12 +105,12 @@ validation:
 
 Declaração n.º 258/2000 (2.ª série). - Nos termos de artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro declarou de utilidade pública, por despacho de 20 de Julho de 2000:
 
-Associação dos Amigos dos Animais de Águeda, com sede em Águeda;
+Associação dos Amigos dos Animais [nome], com sede em Águeda;
 
 Associação Cultural e Desportiva da Cotovia, com sede em Cotovia, Sesimbra;
 
 Associação Portuguesa das Indústrias de Malha e de Confecção, com sede no Porto;
 
-NADO - Naútica Desportiva Ovarense, com sede em Porto do Carregal, Ovar.
+NADO - [nome], com sede em Porto do Carregal, Ovar.
 
 28 de Julho de 2000. - O Secretário-Geral, Alexandre Figueiredo.

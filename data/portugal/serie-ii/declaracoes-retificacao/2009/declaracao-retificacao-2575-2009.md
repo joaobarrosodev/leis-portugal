@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,15 +91,15 @@ Procedimento concursal para o preenchimento de dois postos de trabalho de assist
 
 Para os devidos efeitos, torna-se público que se rectifica o aviso n.º 16453/2009, publicado no Diário da República, 2.ª série, n.º 183, de 21 de Setembro de 2009, por erro de transcrição da lista de ordenação final da acta do júri do procedimento concursal acima designado, para a lista de ordenação final, onde se lê:
 
-«5.º Maria Edite de Jesus Amaral - 12,70 valores.
+«5.º [nome] - 12,70 valores.
 
-6.º Maria Pereira Martins - 12 valores.»
+6.º [nome] - 12 valores.»
 
 deve ler-se:
 
-«5.º Maria Pereira Martins - 12,70 valores.
+«5.º [nome] - 12,70 valores.
 
-6.º Maria Edite de Jesus Amaral - 12 valores.»
+6.º [nome] - 12 valores.»
 
 2 de Outubro de 2009. - O Presidente da Câmara, Manuel da Silva Soares.
 

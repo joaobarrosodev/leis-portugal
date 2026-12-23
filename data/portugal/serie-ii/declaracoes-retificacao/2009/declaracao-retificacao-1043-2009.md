@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1043/2009
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 204, de 21 de Outubro de 2008 (Contrato extracto n.º 720/2008) referente à licenciada Maria da Assunção Martinez Fernandez Macedo Santos, rectifica-se que onde se lê:
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 204, de 21 de Outubro de 2008 (Contrato extracto n.º 720/2008) referente à licenciada [nome], rectifica-se que onde se lê:
 
 "...autorizada a renovação do contrato como Equiparada a Professora Adjunta, em regime de acumulação, a 30 %,...pelo período de 2 anos, com início em 01-09-2008."
 

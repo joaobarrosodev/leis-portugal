@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Declaração n.º 34/2018
 
-Juíza de Paz, Dr.ª Maria de Ascensão Ribeiro Pires Arriaga nomeada para proceder a atos inspetivos de 1 de agosto de 2018 a 31 de julho de 2019, conforme [Deliberação n.º 38/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/38-2018-114501491), de 20 de julho de 2018, do Conselho dos Julgados de Paz, nos termos do artigo 65.º, n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07. Posse a combinar com a nomeada.
+Juíza de Paz, Dr.ª [nome] nomeada para proceder a atos inspetivos de 1 de agosto de 2018 a 31 de julho de 2019, conforme [Deliberação n.º 38/2018](https://diariodarepublica.pt/dr/detalhe/deliberacao/38-2018-114501491), de 20 de julho de 2018, do Conselho dos Julgados de Paz, nos termos do artigo 65.º, n.º 4 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07. Posse a combinar com a nomeada.
 
-7 de agosto de 2018. - O Presidente do Conselho dos Julgados de Paz, J. O. Cardona Ferreira, Juiz Conselheiro.
+7 de agosto de 2018. - O Presidente do Conselho dos Julgados de Paz, [nome], Juiz Conselheiro.
 
 311571841

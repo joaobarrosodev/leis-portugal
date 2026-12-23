@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 A Estação Fluvial Sul e Sueste encontra-se classificada como monumento de interesse público (MIP), conforme [Portaria n.º 640/2012](https://diariodarepublica.pt/dr/detalhe/portaria/640-2012-2594530), publicada no Diário da República, 2.ª série, n.º 212, de 2 de novembro.
 
-Construída em 1932, a Estação Fluvial Sul e Sueste, uma das obras inaugurais do Estado Novo, constitui um dos mais destacados traçados do arquiteto Cottinelli Telmo, e uma obra de importância fundamental no panorama da arquitetura portuguesa contemporânea, representando o primeiro passo de abertura ao movimento moderno em equipamentos públicos. A sua linguagem geometrizante e depurada, combinada com um pragmático sentido de monumentalidade e com a exploração das potencialidades construtivas do betão armado, permite um reconhecimento imediato do seu caráter utilitário e revela a visão progressista do autor em relação ao espaço emblemático do Terreiro do Paço, onde o edifício se afirma sobretudo por contraste com o conjunto pombalino envolvente.
+Construída em 1932, a Estação Fluvial Sul e Sueste, uma das obras inaugurais do Estado Novo, constitui um dos mais destacados traçados do arquiteto [nome], e uma obra de importância fundamental no panorama da arquitetura portuguesa contemporânea, representando o primeiro passo de abertura ao movimento moderno em equipamentos públicos. A sua linguagem geometrizante e depurada, combinada com um pragmático sentido de monumentalidade e com a exploração das potencialidades construtivas do betão armado, permite um reconhecimento imediato do seu caráter utilitário e revela a visão progressista do autor em relação ao espaço emblemático do Terreiro do Paço, onde o edifício se afirma sobretudo por contraste com o conjunto pombalino envolvente.
 
 Assim, o presente diploma define uma zona especial de proteção (ZEP) que tem em consideração a implantação destacada do imóvel na zona ribeirinha de Lisboa, numa área de reconstrução pombalina fortemente estruturada e caracterizada. Resulta do entendimento do lugar e dos nexos históricos e urbanísticos de inter-relação do imóvel com a sua envolvente, bem como das diversas condicionantes já existentes para o território em questão.
 

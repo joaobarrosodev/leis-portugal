@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,38 +88,38 @@ Deliberação n.º 1294/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas, pelo período de um mês, a partir de 1 de Julho de 2000, aos seguintes enfermeiros:
 
-Ana Isabel dos Anjos Filipe Fonseca.
+[nome].
 
-Anabela Madeira Lorvão Gomes.
+[nome].
 
-Elsa Maria de Jesus Almeida.
+[nome].
 
-Isabel da Conceição Vinhas Silva.
+[nome].
 
-Lígia Maria Teixeira de Sousa.
+[nome].
 
-Maria Clementina Rodrigues Gomes.
+[nome].
 
-Maria da Conceição Rodrigues Severino Ferreira.
+[nome].
 
-Maria da Graça Cerqueira Alves.
+[nome].
 
-Maria de Deus Amaral Pires de Carvalho.
+[nome].
 
-Maria de Fátima Garcia Maurício Coincas.
+[nome].
 
-Maria João Almeida Coelho Roque Magalhães Filipe.
+[nome].
 
-Maria Margarida Filipe Rodrigues Ferreira.
+[nome].
 
-Paulo do Espírito Santo Oliveira.
+[nome].
 
-Raquel da Costa Januário.
+[nome].
 
-Rosa Marques Silva Vicente.
+[nome].
 
-Sílvia Isabel Gomes Antunes Monteiro.
+[nome].
 
-Sónia Maria Ferreira Coelho.
+[nome].
 
 14 de Junho de 2000. - A Administradora-Delegada, Célia de Jesus Pina Pilão.

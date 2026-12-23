@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 514/2001 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 5 de Fevereiro de 2001, proferida por competência própria e tendo sido declarada a urgente conveniência de serviço:
 
-Maria Cecília Dias Lampreia Martins Coelho, chefe de secção, escalão 2, índice 350, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente chefe de repartição, área de contabilidade, escalão 1, índice 460, do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 6 de Fevereiro de 2001.
+[nome], chefe de secção, escalão 2, índice 350, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada definitivamente chefe de repartição, área de contabilidade, escalão 1, índice 460, do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 6 de Fevereiro de 2001.
 
 8 de Fevereiro de 2001. - O Administrador-Delegado, Leonel Rodrigues.

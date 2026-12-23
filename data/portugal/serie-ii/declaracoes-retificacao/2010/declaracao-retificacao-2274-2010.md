@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Rectifico o despacho n.º 16268/2010, de 21 de Outubro, publicado no Diário da República, 2.ª série, n.º 209, de 27 de Outubro de 2010.
 
-Assim, na alínea c) do n.º 4, relativamente à designação dos membros do júri do concurso, onde se lê «Dra. Rita Góis de Carvalho» deve ler-se Dr.ª Maria Fernanda Pitta Dias».
+Assim, na alínea c) do n.º 4, relativamente à designação dos membros do júri do concurso, onde se lê «Dra. [nome]» deve ler-se Dr.ª [nome]».
 
 2 de Novembro de 2010. - O Secretário de Estado da Energia e da Inovação, José Carlos das Dores Zorrinho.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1676477:por
 title: Portaria n.º 42/2012
 short_title: null
-summary: Nomeação do tenente-coronel INF Lino Loureiro Gonçalves, em substituição do tenente-coronel Rui Manuel da Silva Ferreira
+summary: Nomeação do tenente-coronel INF [nome], em substituição do tenente-coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 42/2012
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o tenente-coronel de infantaria (09156086) Lino Loureiro Gonçalves, para o cargo «CYB - 08 - ACTION OFFICER» no Estado-Maior da União Europeia (EMUE), em Bruxelas, Reino da Bélgica, em substituição do tenente-coronel (11898185) Rui Manuel da Silva Ferreira, que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto no [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, nomear o tenente-coronel de infantaria ([número]) [nome], para o cargo «CYB - 08 - ACTION OFFICER» no Estado-Maior da União Europeia (EMUE), em Bruxelas, Reino da Bélgica, em substituição do tenente-coronel ([número]) [nome], que fica exonerado do referido cargo pela presente portaria, na data em que o oficial agora nomeado assuma funções.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

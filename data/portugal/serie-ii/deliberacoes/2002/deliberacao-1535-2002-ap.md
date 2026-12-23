@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1535/2002 - AP. - Por deliberação do conselho de administra
 
 Deliberado prorrogar o regime de horário acrescido de quarenta e duas horas semanais, iniciado em 1 de Agosto de 2001, pelo período de mais um ano, com efeitos reportados a 1 de Agosto de 2002, aos seguintes profissionais desta instituição:
 
-Celeste Bravo Costa - técnica principal ACSP.
+[nome] - técnica principal ACSP.
 
-Cristina Isabel Agreira Gonçalves Freitas - técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
 
-Maria Celeste Santos Farinha - técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
 
-Maria Céu Simões Martins - técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
+[nome] - técnica de diagnóstico e terapêutica de 2.ª classe ACSP.
 
 7 de Junho de 2002. - O Administrador-Delegado, Leonel Rodrigues.

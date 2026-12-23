@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,19 +143,19 @@ Outras experiências consideradas relevantes.
 
 14 - Composição do júri:
 
-Presidente - Maria Isabel Gomes de Sousa Lage, professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Calouste Gulbenkian.
 
 Vogais efectivos:
 
-Olga Maria Freitas Simões de Oliveira Fernandes, professora-coordenadora da Escola Superior de Enfermagem de São João.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de São João.
 
-José Luís Nunes Ramos, professor-adjunto da Escola Superior de Enfermagem Cidade do Porto.
+[nome], professor-adjunto da Escola Superior de Enfermagem Cidade do Porto.
 
 Vogais suplentes:
 
-Isaura Maria Bata Henriques Peixoto, professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Viana do Castelo.
 
-Maria Zita Pires Castelo Branco, professora-adjunta da Escola Superior de Enfermagem de Vila Real.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Vila Real.
 
 15 - No caso de impedimento, o presidente do júri será substituído pelo 1.º vogal efectivo.
 

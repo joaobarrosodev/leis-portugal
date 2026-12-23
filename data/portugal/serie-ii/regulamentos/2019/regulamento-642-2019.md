@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -228,9 +230,9 @@ Intensidade luminosa (I): Representa a distribuição espacial da luz dentro de 
 
 A candela pode ser definida como sendo a intensidade luminosa, numa certa direção, de uma fonte de luz que emite ma radiação monocromática de frequência 540 x 10¹² Hz e cuja intensidade energética nessa direção é 1/683 Watts por estereorradiano.
 
-LED: LED (Light-Emitting Diode) é uma fonte de luz semicondutora. As lâmpadas LED caracterizam-se por uma longa duração e elevada eficiência energética. A luz criada é denominada de eletroluminescência.
+LED: LED ([nome]) é uma fonte de luz semicondutora. As lâmpadas LED caracterizam-se por uma longa duração e elevada eficiência energética. A luz criada é denominada de eletroluminescência.
 
-LM80: É uma especificação da Sociedade de Engenharia de Iluminação Norte-Americana (IESNA) desenvolvido para a determinação da manutenção do fluxo luminoso das fontes de luz LED. LM-80-08 aplica-se ao package LED (SMD, COB, CSP, etc.), à matriz ou ao módulo LED, e não a uma luminária. Este standard não proporciona orientação para a extrapolação dos resultados dos testes.
+LM80: É uma especificação da Sociedade de Engenharia de Iluminação Norte-Americana (IESNA) desenvolvido para a determinação da manutenção do fluxo luminoso das fontes de luz LED. [número] aplica-se ao package LED (SMD, COB, CSP, etc.), à matriz ou ao módulo LED, e não a uma luminária. Este standard não proporciona orientação para a extrapolação dos resultados dos testes.
 
 Luminância (L): A luminância refere-se ao brilho de uma superfície ou objeto que é percebido pelo olho humano, ou seja, a densidade da intensidade da luz emitida ou refletida por um objeto numa determinada direção, tendo como unidade SI a candela por metro quadrado (cd/m2), igualmente conhecida por nit (nt). Influenciar a adaptação na passagem de uma área para outra com diferentes intensidades de luz, sendo mais importante para a nossa visão que a iluminância, pois é diretamente relacionada à cor, à sensação de brilho e à quantidade de luz recebida pelos nossos olhos.
 
@@ -250,13 +252,13 @@ Ponto de Luz: Define-se como um elemento que permite a iluminação de uma área
 
 Proteção contra sobretensão: A sobretensão é um fenómeno natural de curta duração (na ordem dos microssegundos) que origina correntes muito elevadas e altamente destrutivas, provocando danos colaterais muitas vezes tão destrutivos como a própria descarga. É essencial que a luminária possua mecanismos para os efeitos indiretos, como um dispositivo de proteção SPD.
 
-Rácio de Saída do Fluxo Luminoso - Light Output Ratio (LOR):O rácio de saída do fluxo luminoso (LOR) pode ser entendido como o quociente entre o fluxo luminoso (Fi) total de uma luminária (medido em condições práticas especificas com a sua fonte de luz e equipamento auxiliar) e a soma dos fluxos luminosos individuais (somatório)(Fi) dessas mesmas fontes de luz, quando operadas fora da luminária com o mesmo equipamento auxiliar e condições práticas.
+Rácio de [nome] - Light Output Ratio (LOR):O rácio de saída do fluxo luminoso (LOR) pode ser entendido como o quociente entre o fluxo luminoso (Fi) total de uma luminária (medido em condições práticas especificas com a sua fonte de luz e equipamento auxiliar) e a soma dos fluxos luminosos individuais (somatório)(Fi) dessas mesmas fontes de luz, quando operadas fora da luminária com o mesmo equipamento auxiliar e condições práticas.
 
 Para a realização de um projeto de IP eficiente convém conhecerem-se dois conceitos derivados do LOR, ou seja:
 
-a) Rácio de Saída do Fluxo Luminoso Ascendente - Upward Light Output Ratio (ULOR);
+a) Rácio de [nome] - [nome] (ULOR);
 
-b) Rácio de Saída do Fluxo Luminoso Descendente - Downward Light Output Ratio (DLOR).
+b) Rácio de [nome] - [nome] (DLOR).
 
 O ULOR de uma luminária é o rácio entre o fluxo emitido para cima, pela luminária, com a soma dos fluxos luminosos individuais dessas mesmas fontes de luz quando operadas fora da luminária.
 
@@ -486,7 +488,7 @@ b) Modelo quadrangular com estrutura 4 braços, sem difusor e com «aranha» de 
 
 c) Deverá ser acompanhada por adaptador especialmente concebido para coluna ou consola «Sta Cruz» pintado no Ral6005;
 
-d) NEMA Socket incorporada 7 pins instalada no topo da luminária;
+d) [nome] incorporada 7 pins instalada no topo da luminária;
 
 e) Temperatura de cor 2700 K (mais ou menos) 100 IRC (igual ou maior que) 70;
 
@@ -546,7 +548,7 @@ IRC (igual ou maior que) 70;
 
 ULOR: 0 %;
 
-q) A luminária virá equipada com Nema Socket 7 pins;
+q) A luminária virá equipada com [nome] 7 pins;
 
 r) O acesso ao interior da luminária deverá ser realizado sem recurso a ferramenta através de 2 fechos;
 
@@ -748,7 +750,7 @@ Taxa de transmissão: 50 a 300 kbps;
 
 Frequência: 863-870 MHz;
 
-Espalhamento espectral: Chirp Spread Spectrum;
+Espalhamento espectral: [nome];
 
 Saída do transmissor: (menor que) 16 dBm@868MHz;
 
@@ -760,7 +762,7 @@ Criptografia: Padrão de Criptografia Avançada;
 
 (AES-128 ou AES-256);
 
-Segurança: Secure Hash Algorithm 256;
+Segurança: [nome] 256;
 
 bit (SHA-256) ou RSA-1024 or ecc-256.
 

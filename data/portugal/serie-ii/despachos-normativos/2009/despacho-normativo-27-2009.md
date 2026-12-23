@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -922,7 +924,7 @@ c) Visitas sem aviso prévio efectuadas pelo Programa Escolhas.
 
 12 - Anualmente os projectos receberão o parecer relativo à sua avaliação, que determinará a renovação ou não do projecto para o ano seguinte.
 
-13 - Todas as comunicações a efectuar entre o Programa Escolhas e os consórcios deverão ser efectuadas para o e-mail escolhas@programaescolhas.pt, ou para outro endereço a comunicar posteriormente bem como, em alternativa, por carta registada com aviso de recepção para as moradas do Programa Escolhas referidas na alínea b) do n.º 5 do artigo 11.º
+13 - Todas as comunicações a efectuar entre o Programa Escolhas e os consórcios deverão ser efectuadas para o e-mail [número], ou para outro endereço a comunicar posteriormente bem como, em alternativa, por carta registada com aviso de recepção para as moradas do Programa Escolhas referidas na alínea b) do n.º 5 do artigo 11.º
 
 ###### Artigo 31.º — Divulgação e imagem corporativa
 

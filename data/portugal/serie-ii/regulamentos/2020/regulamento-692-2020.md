@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 (Retificação ao Edital n.º 097, de 03/04/2020)
 
-Isaltino Afonso Morais, Licenciado em Direito, Presidente da Câmara Municipal de Oeiras
+[nome], Licenciado em Direito, Presidente da Câmara Municipal de Oeiras
 
 Faz público que, esta Câmara Municipal, em reunião ordinária realizada em 01 de abril de 2020, deliberou, no uso das competências fixadas na alínea k), do n.º 1 do artigo 33.º, do Regime Jurídico das Autarquias Locais, aprovado pela Lei n.º 75/13, de 12 de setembro, aprovar, para efeitos da sua submissão a consulta pública, o Projeto de Regulamento de Exploração de Modalidades Afins dos Jogos de Fortuna ou Azar do Município de Oeiras, que seguidamente se transcreve.
 

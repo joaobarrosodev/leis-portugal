@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1000/2025/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 71, de 10 de abril de 2025, retifica-se o [Aviso n.º 9716/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9716-2025-914557985), respeitante à nomeação de Ana Isabel da Silveira Rodrigues Lopes, em regime de substituição, para titular do cargo de direção intermédia de 4.º grau, de Coordenadora da Unidade de Apoio à Gestão de Projetos, nos termos seguintes:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 71, de 10 de abril de 2025, retifica-se o [Aviso n.º 9716/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/9716-2025-914557985), respeitante à nomeação de [nome], em regime de substituição, para titular do cargo de direção intermédia de 4.º grau, de Coordenadora da Unidade de Apoio à Gestão de Projetos, nos termos seguintes:
 
 Sempre que se lê:
 

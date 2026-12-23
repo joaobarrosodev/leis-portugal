@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Resolução n.º 4/2006 (2.ª série)
 
-Resolução n.º 4/2006 (2.ª série). - Delegação de competências. - Ao abrigo dos artigos 27.º e 40.º da [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, do n.º 1 do artigo 34.º e do artigo 54.º dos Estatutos do Instituto Politécnico de Santarém, homologados pelo [Despacho Normativo n.º 77/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/77-1995-633736), de 11 de Outubro, publicados no Diário da República, 2.ª série, de 5 de Dezembro de 1995, dos artigos 2.º, 45.º e 46.º dos Estatutos da Escola Superior Agrária de Santarém, publicados no Diário da República, 2.ª série, n.º 52, de 3 de Março de 1997, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º, 39.º e 41.º do Código do Procedimento Administrativo, com a nova redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da ESAS, na reunião de 2 de Janeiro de 2006, deliberou, por unanimidade, face à demissão da vogal Maria Adelaide Mota de Oliveira, efectuar as seguintes delegações de competências:
+Resolução n.º 4/2006 (2.ª série). - Delegação de competências. - Ao abrigo dos artigos 27.º e 40.º da [Lei n.º 54/90](https://diariodarepublica.pt/dr/detalhe/lei/54-1990-556606), de 5 de Setembro, do n.º 1 do artigo 34.º e do artigo 54.º dos Estatutos do Instituto Politécnico de Santarém, homologados pelo [Despacho Normativo n.º 77/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/77-1995-633736), de 11 de Outubro, publicados no Diário da República, 2.ª série, de 5 de Dezembro de 1995, dos artigos 2.º, 45.º e 46.º dos Estatutos da Escola Superior Agrária de Santarém, publicados no Diário da República, 2.ª série, n.º 52, de 3 de Março de 1997, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e dos artigos 35.º, 39.º e 41.º do Código do Procedimento Administrativo, com a nova redacção dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho administrativo da ESAS, na reunião de 2 de Janeiro de 2006, deliberou, por unanimidade, face à demissão da vogal [nome], efectuar as seguintes delegações de competências:
 
 1 - Na presidente do conselho administrativo, professora-adjunta Maria Fernanda Pires da Silva Fernandes Ribeiro - autorizar vendas, despesas, adjudicações e respectivo pagamento com a aquisição de bens de consumo corrente, serviços e despesas com obras até Euro 25 000.
 
-A presidente será substituída nas suas faltas ou impedimento temporário pela vogal do conselho administrativo, professora-adjunta Marília Oliveira Inácio Henriques.
+A presidente será substituída nas suas faltas ou impedimento temporário pela vogal do conselho administrativo, professora-adjunta [nome].
 
-2 - No secretário da Escola, mestre António Oliveira Louro Almeirão - autorizar a realização de despesas com aquisição de bens de consumo corrente e serviços, até Euro 1500.
+2 - No secretário da Escola, mestre [nome] - autorizar a realização de despesas com aquisição de bens de consumo corrente e serviços, até Euro 1500.
 
 3 - Entende-se que a presente delegação é efectuada sem prejuízo dos poderes de avocação, devendo mensalmente ser remetida para o conselho administrativo uma relação de todas as despesas autorizadas e pagamentos efectuados, ao abrigo das competências agora delegadas.
 

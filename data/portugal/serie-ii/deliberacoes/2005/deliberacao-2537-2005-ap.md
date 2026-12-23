@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 2537/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte de 30 de Março de 2005, foi autorizada a atribuição do regime de trabalho em dedicação exclusiva aos internos complementares de clínica geral a seguir mencionados a partir de 1 Janeiro de 2005:
 
-Paulo Alexandre Valente Moreira - Unidade da Póvoa de Varzim.
+[nome] - Unidade da Póvoa de Varzim.
 
-Raquel Maria Martins Marques - Unidade de Ermesinde.
+[nome] - Unidade de Ermesinde.
 
-Raquel Soares Amorim Freitas - Unidade de Aldoar.
+[nome] - Unidade de Aldoar.
 
 14 de Junho de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,21 +88,21 @@ Deliberação n.º 365/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Miranda do Douro:
 
-Sílvia Delmina Rodrigues Fernandes, a. administrativa - início em 4 de Agosto de 2004.
+[nome], a. administrativa - início em 4 de Agosto de 2004.
 
 Centro de Saúde de Freixo de Espada à Cinta:
 
-Edite Fernanda M. Gabriel Rodrigues, a. administrativa - início em 5 de Julho de 2004.
+[nome], a. administrativa - início em 5 de Julho de 2004.
 
-Cristina Brás Sampaio Tavares, a. administrativa - início em 1 de Junho de 2004.
+[nome], a. administrativa - início em 1 de Junho de 2004.
 
 Centro de Saúde de Bragança:
 
-Matilde da Assunção Parreira Pereira, a. administrativa - início em 19 de Julho de 2004.
+[nome], a. administrativa - início em 19 de Julho de 2004.
 
 Centro de Saúde de Vila Flor:
 
-Maria do Carmo Firmino Tiago, a. administrativa - início em 10 de Junho de 2004.
+[nome], a. administrativa - início em 10 de Junho de 2004.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

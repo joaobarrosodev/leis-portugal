@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1360,9 +1362,9 @@ Campus de Campolide
 
 1099-032 Lisboa
 
-Telefone: 213 847 484
+Telefone: [número]
 
-E-mail: cniacc@fd.unl.pt
+E-mail: [número]
 
 Web: http://www.arbitragemdeconsumo.org
 
@@ -1372,7 +1374,7 @@ Avenida Fernão de Magalhães, n.º 240, 1.º andar
 
 3000-172 Coimbra
 
-Telefone: 239 821 289
+Telefone: [número]
 
 E-mail: geral@centrodearbitragemdecoimbra.com
 

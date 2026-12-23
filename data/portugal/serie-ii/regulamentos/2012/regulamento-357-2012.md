@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -558,7 +560,7 @@ Tabela de taxas
 
 Fundamentação económica e financeira das taxas do Município de Soure
 
-O presente estudo foi elaborado por Pedro Mota e Costa em estreita colaboração com os serviços do Município de Soure e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
+O presente estudo foi elaborado por [nome] em estreita colaboração com os serviços do Município de Soure e visa dar cumprimento ao disposto na alínea c) do n.º 2 do artigo 8.º da [Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 de dezembro, designadamente proceder à fundamentação económica e financeira das Taxas Municipais.
 
 A. Enquadramento normativo
 

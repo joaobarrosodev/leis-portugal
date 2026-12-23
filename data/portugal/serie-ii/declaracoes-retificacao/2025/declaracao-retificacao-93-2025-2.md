@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 93/2025/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 14131/2024, publicado no Diário da República, 2.ª série, n.º 231, de 28 de novembro de 2024, referente à conclusão com sucesso do período experimental da trabalhadora Oceana da Silva Ferreira, retifica-se que onde se lê «em exercício de funções na Faculdade de Farmácia da Universidade de Lisboa, desde 01.04.2022,» deve ler-se «em exercício de funções na Faculdade de Farmácia da Universidade de Lisboa, desde 01.04.2024,».
+Por ter sido publicado com inexatidão o Despacho n.º 14131/2024, publicado no Diário da República, 2.ª série, n.º 231, de 28 de novembro de 2024, referente à conclusão com sucesso do período experimental da trabalhadora [nome], retifica-se que onde se lê «em exercício de funções na Faculdade de Farmácia da Universidade de Lisboa, desde 01.04.2022,» deve ler-se «em exercício de funções na Faculdade de Farmácia da Universidade de Lisboa, desde 01.04.2024,».
 
 28 de novembro de 2024. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

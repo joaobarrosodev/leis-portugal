@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ No n.º 25 onde se lê «Conselheiro de Embaixada» deve ler-se «Secretário de
 
 No n.º 26 onde se lê «Secretário de Embaixada» deve ler-se «Conselheiro de Embaixada».
 
-Aditar no n.º 41, com a redação «Secretária de Embaixada Marta Soares Alves, por nomeação do Embaixador de Portugal em Tóquio, Vítor Paulo da Costa Sereno».
+Aditar no n.º 41, com a redação «Secretária de Embaixada [nome], por nomeação do Embaixador de Portugal em Tóquio, [nome]».
 
 10 de janeiro de 2025. - O Diretor-Geral dos Assuntos Consulares e das Comunidades Portuguesas, Luís Manuel Fernandes de Menezes de Almeida Ferraz.
 

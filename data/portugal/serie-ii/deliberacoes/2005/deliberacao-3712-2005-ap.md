@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3712/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 30 de Setembro de 2005:
 
-Ana Margarida Costa Gonçalves, técnica superior de 2.ª classe de serviço social, em regime de contrato de trabalho a termo certo, no Centro de Saúde de Viseu n.º 1 - autorizada a renovação do respectivo contrato, por mais três meses, com efeitos a partir de 1 de Outubro de 2005.
+[nome], técnica superior de 2.ª classe de serviço social, em regime de contrato de trabalho a termo certo, no Centro de Saúde de Viseu n.º 1 - autorizada a renovação do respectivo contrato, por mais três meses, com efeitos a partir de 1 de Outubro de 2005.
 
 19 de Outubro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,7 +80,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2787556:por
-  label: "Exonerado Renato Duarte Homem pela RES.23/2008.15.07.2008.PCM, DR.IIS [135] de 15.07.2008\0\0"
+  label: "Exonerado [nome] pela RES.23/2008.15.07.2008.PCM, DR.IIS [135] de 15.07.2008\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/23-2008-2787556
   date: '2008-07-15'
 - type: cites
@@ -119,27 +121,27 @@ Ao abrigo do disposto no n.º 3 do artigo 16.º do [Decreto-Lei n.º 245/2007](h
 
 1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Economia e da Inovação, para integrarem o conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., as seguintes personalidades:
 
-a) Presidente - Dr. Basílio Adolfo de Mendonça Horta da Franca;
+a) Presidente - Dr. [nome];
 
 b) Vogais executivos:
 
-Dr. Renato Pedro Menino Duarte Homem;
+Dr. [nome];
 
-Engenheiro José Avelino Abreu Aguiar;
+Engenheiro [nome];
 
-Dr. Rui Manuel Boavista Vieira Marques;
+Dr. [nome];
 
-Dr. José Manuel Vital Morgado;
+Dr. [nome];
 
 c) Não executivos:
 
-Prof. Doutor Daniel Bessa Fernandes Coelho;
+Prof. [nome];
 
-Dr. Manuel Fernando de Macedo Alves Monteiro;
+Dr. [nome];
 
-Dr. António José Tomás Gomes de Pinho.
+Dr. [nome].
 
-2 - Nomear ainda, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, como vogal não executivo do conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., a embaixadora Maria Margarida de Araújo Figueiredo.
+2 - Nomear ainda, sob proposta do Ministro de Estado e dos Negócios Estrangeiros, como vogal não executivo do conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., a embaixadora [nome].
 
 3 - A presente resolução produz efeitos a partir de 1 de Julho de 2007.
 

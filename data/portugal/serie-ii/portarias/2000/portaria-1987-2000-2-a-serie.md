@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,16 +114,16 @@ Quadro de oficiais MED:
 
 Major:
 
-CAP MED Q (079116-E) Carlos Manuel Caroço Balhana - HFA.
+CAP MED Q ([número]) [nome] - HFA.
 
-CAP MED Q (079117-C) Manuel dos Santos Domingos - HFA.
+CAP MED Q ([número]) [nome] - HFA.
 
-CAP MED Q (079120-C) João Pedro Patrício Pires - HFA.
+CAP MED Q ([número]) [nome] - HFA.
 
-Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato dos MAJ MED (064566-E) Rui Abrantes Pimentel, (064554-A) Manuel Jacinto e (064567-C) Eduardo Manuel Nunes Torpes Santana, verificadas respectivamente em 17 de Agosto e 18 de Outubro de 1999 e 31 de Janeiro de 2000.
+Preenchem as vagas em aberto no respectivo quadro especial pela promoção ao posto imediato dos MAJ MED ([número]) [nome], ([número]) [nome] e ([número]) [nome], verificadas respectivamente em 17 de Agosto e 18 de Outubro de 1999 e 31 de Janeiro de 2000.
 
 Contam a antiguidade e os efeitos administrativos respectivamente desde 17 de Agosto e 18 de Outubro de 1999 e 31 de Janeiro de 2000.
 
 À data, o primeiro destes oficiais é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, aditado pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio, enquanto para os restantes a integração no escalão 1 da estrutura remuneratória do novo posto é efectuada nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-23 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+23 de Outubro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 2163/2000 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 13 de Novembro de 2000, proferida por competência própria e por urgente conveniência de serviço:
 
-Maria Gabriela Machado Bougard Tavares, assistente administrativa principal, escalão 6, índice 280, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada, definitivamente, assistente administrativa especialista, escalão 4, índice 305, do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 20 de Novembro de 2000.
+[nome], assistente administrativa principal, escalão 6, índice 280, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada, definitivamente, assistente administrativa especialista, escalão 4, índice 305, do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 20 de Novembro de 2000.
 
-Maria do Céu Matias de Moura Beirão, assistente administrativa principal, escalão 5, índice 260, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada, definitivamente, assistente administrativa especialista, escalão 3, índice 285, do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 20 de Novembro de 2000.
+[nome], assistente administrativa principal, escalão 5, índice 260, do NSR do quadro de pessoal da Maternidade do Dr. Alfredo da Costa - nomeada, definitivamente, assistente administrativa especialista, escalão 3, índice 285, do NSR do mesmo quadro de pessoal, precedendo concurso, com efeitos a partir de 20 de Novembro de 2000.
 
 16 de Novembro de 2000. - O Administrador-Delegado, Leonel Rodrigues.

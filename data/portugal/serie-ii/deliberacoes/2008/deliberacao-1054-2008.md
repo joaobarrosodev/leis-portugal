@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2070015:por
 title: Deliberação n.º 1054/2008
 short_title: null
-summary: Progressão a assistente graduado do Dr. António Cadillá
+summary: Progressão a assistente graduado do Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 26.03.2008 do Conselho de Administração deste Hospital:
 
-Dr. António Jesus Siles Cadillá, Assistente de Anatomia Patológica do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduado da carreira médica hospitalar, nos termos do nº. 4 do artigo. 23º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo. 1º do Decreto-Lei nº. 210/91 de 12/6 aplicado por força do arº 30º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 01.10.2007, data a partir da qual completou oito anos de antiguidade na categoria de Assistente. (Isento de fiscalização prévia do TC)
+Dr. [nome], Assistente de Anatomia Patológica do quadro de pessoal deste Hospital - homologada a acta da comissão de avaliação curricular que concede a progressão à categoria de Assistente Graduado da carreira médica hospitalar, nos termos do nº. 4 do artigo. 23º do Decreto-Lei 73/90 de 6/3 na redacção dada pelo artigo. 1º do Decreto-Lei nº. 210/91 de 12/6 aplicado por força do arº 30º do Decreto-Lei 73/90 de 6/3, com efeitos a partir de 01.10.2007, data a partir da qual completou oito anos de antiguidade na categoria de Assistente. (Isento de fiscalização prévia do TC)
 
-31 de Março de 2008. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+31 de Março de 2008. - A Técnica Superior de Recursos Humanos, [nome].

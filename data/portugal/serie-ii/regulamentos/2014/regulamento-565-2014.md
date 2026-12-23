@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,6 +150,6 @@ De modo a garantir a permanência da gestão, o Conselho de Gestão, no seu âmb
 
 3 - Todos os assuntos a submeter ao Conselho de Gestão devem ser apresentados ao seu Presidente, para serem agendados, até ao final do terceiro dia útil imediatamente anterior ao da realização da reunião onde serão apreciados.
 
-16 de julho de 2014. - Os Membros do Conselho de Gestão: José Alves Diniz - Maria Filomena Carnide, Maria de Fátima Baptista - Bruno Moreira.
+16 de julho de 2014. - Os Membros do Conselho de Gestão: [nome] - [nome], [nome] - [nome].
 
 208306586

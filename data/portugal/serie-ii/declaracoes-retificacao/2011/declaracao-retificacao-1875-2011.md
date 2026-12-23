@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,89 +89,89 @@ validation:
 
 # Declaração de rectificação n.º 1875/2011
 
-A deliberação (extracto) n.º 2145/2011 foi publicada com uma inexactidão, por errada inclusão da enfermeira Maria Helena Festas Maia, que não foi reposicionada, por não reunir os requisitos para o efeito, pelo que se rectifica e republica:
+A deliberação (extracto) n.º 2145/2011 foi publicada com uma inexactidão, por errada inclusão da enfermeira [nome], que não foi reposicionada, por não reunir os requisitos para o efeito, pelo que se rectifica e republica:
 
 «Por deliberação do conselho de administração de 29 de Março de 2011 e após obtido o respectivo esclarecimento e directriz através da circular n.º 14/2011/UORPRT ACSS, de 24 de Março de 2011, foram reposicionados, no mês de Abril de 2011, com efeitos reportados a 1 de Janeiro desse mesmo ano, na 1.ª posição remuneratória da tabela remuneratória constante do anexo ao [Decreto-Lei n.º 122/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2010-309024), os enfermeiros graduados em seguida indicados, que se encontravam nas condições previstas na alínea a) do n.º 2 do artigo 5.º do referido decreto-lei:
 
 PR 1.ª - NR 15
 
-Alcino Machado Costa Lopes Ferreira, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Ana Isabel Araújo Carvalho, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Ana Luísa Magalhães Guedes, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Ana Paula Morais Machado Silva, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Clara Filipa Pereira Faria Coutinho, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Delfim Urbano Machado Mendonça, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Fernanda Manuel Pedroso Silva Bessa Costa, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Henriqueta Isabel Ribeiro Pinto Santos, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Isabel Celeste Moreira Sousa Pinto, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Isabel Maria Freitas Alves Silva, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Isabel Maria Salgado Souto, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Joaquina Maria Moreira Nunes Garcês, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Laura Maria Conceição Pinto, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Leonor Gonçalves Neves, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Lúcia Cristina Raposo Martins, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Manuel António Morais Castro, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Márcia Inês Silva Ramos Freitas, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Assunção Henriques Duarte, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Assunção Rodrigues Monteiro, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Céu Soares Valega Pinto, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Helena Brito Borges Esteves Neves, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria João Pereira Marques Silva Correia Soares, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria José Alves Santos, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Lurdes Ferreira Silva Elvas, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Manuela Castro Costa Povoa, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Neli Pinho Duarte Miller, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Maria Teresa Ginja Cordeiro, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Mónica Isabel Guimarães Padrão Pacheco, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Nelson Clemente Lopes Pires, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Olga Marisa Oliveira Ribeiro, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Patrícia Fernandes Rocha, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Paula Alexandra Rodrigues Gonçalves, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Paula Isabel Carvalho Queirós, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Raquel Maria Bessa Rigueira, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Roberto Carlos Oliveira Marques Freitas, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Silvestre Pires Romeiro, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Sílvia Alexandra Barbosa Teixeira, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Vera Mónica Silva Cereja Pinho, enfermeiro(a).
+[nome], enfermeiro(a).
 
-Vítor Manuel Costa Pereira Gomes, enfermeiro(a).»
+[nome], enfermeiro(a).»
 
 7 de Novembro de 2011. - O Director do Departamento de Gestão de Recursos Humanos e Gestão Documental, Manuel Alexandre Costa.
 

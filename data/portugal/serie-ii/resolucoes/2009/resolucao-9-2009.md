@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Considerando o disposto conjugadamente no n.º 3 do artigo 29.º dos Estatutos do Instituto Politécnico do Porto, homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República I-B, n.º 276, de 29 de Novembro, alterado pelo Despacho Normativo n.º 10/2006, publicado no Diário da República, I-B, n.º 34, de 16/02, no artigo 17.º do Decreto Lei n.º 197/99, de 8 de Junho, nos artigos 106.º, n.º 5 e 109.º, n.º 1 do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, e nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o Conselho Administrativo do Instituto Politécnico do Porto delibera:
 
-Delegar no presidente do conselho directivo do Instituto Superior de Contabilidade e Administração, Fernando José Malheiro Magalhães; no presidente do conselho directivo da Escola Superior de Educação, Rui Manuel Pinto Oliveira Ferreira; no director da Escola Superior de Estudos Industriais e de Gestão, José Abel Ferreira de Andrade; na directora da Escola Superior de Tecnologias de Saúde, Maria João Moreira Gonçalves Falcão e Cunha; no director da Escola Superior de Tecnologia e Gestão de Felgueiras, Luís da Costa Lima; e no director da Escola Superior de Música e das Artes do Espectáculo, José Francisco da Silva Beja, as seguintes competências:
+Delegar no presidente do conselho directivo do Instituto Superior de Contabilidade e Administração, [nome]; no presidente do conselho directivo da Escola Superior de Educação, [nome]; no director da Escola Superior de Estudos Industriais e de Gestão, [nome]; na directora da Escola Superior de Tecnologias de Saúde, [nome]; no director da Escola Superior de Tecnologia e Gestão de Felgueiras, [nome]; e no director da Escola Superior de Música e das Artes do Espectáculo, [nome], as seguintes competências:
 
 Autorizar as despesas e pagamentos para aquisição de bens e serviços que tenham cabimento no orçamento de funcionamento da Unidade Orgânica, nos termos e até aos limites previstos no Código dos Contratos Públicos, incluindo a decisão de contratar e a escolha do respectivo procedimento de adjudicação, de valor inferior a (euro) 75000;
 

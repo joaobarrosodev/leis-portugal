@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ Assim, ao abrigo do disposto na alínea c) do n.º 1 do artigo 5.º e nos n.os1 
 
 1 - Autorizar a Força Aérea a assumir o encargo plurianual e a realizar, no ano 2026, a respetiva despesa, com a aquisição de quatro Helicópteros Médios de Evacuação e Emergência Médica, até ao montante máximo de 32 000 000,00 EUR (trinta e dois milhões de euros), ao qual acresce o imposto sobre o valor acrescentado à taxa legal em vigor, quando legalmente devido, a financiar por verbas do Plano de Recuperação e Resiliência, «Componente C01. Serviço Nacional de Saúde», Investimento «C01-i04.02 - Aquisição de helicópteros para assistência médica».
 
-2 - Delegar, com faculdade de subdelegação, no Chefe do Estado-Maior da Força Aérea, General João Guilherme Rosado Cartaxo Alves, os poderes para a prática de todos os atos a realizar no âmbito dos procedimentos pré-contratuais para a aquisição suprarreferida, até à sua conclusão com a outorga dos respetivos instrumentos contratuais, também incluída nesta delegação de poderes, bem como todos os atos a realizar no âmbito da execução contratual até à sua completa execução, incluindo o exercício dos poderes de conformação da relação contratual, autorização de pagamentos e cumprimento de obrigações fiscais.
+2 - Delegar, com faculdade de subdelegação, no Chefe do Estado-Maior da Força Aérea, General [nome], os poderes para a prática de todos os atos a realizar no âmbito dos procedimentos pré-contratuais para a aquisição suprarreferida, até à sua conclusão com a outorga dos respetivos instrumentos contratuais, também incluída nesta delegação de poderes, bem como todos os atos a realizar no âmbito da execução contratual até à sua completa execução, incluindo o exercício dos poderes de conformação da relação contratual, autorização de pagamentos e cumprimento de obrigações fiscais.
 
 3 - Reforçar que o exercício dos poderes conferidos pela presente delegação deve observar o cumprimento das regras da contratação pública aplicáveis, e as respetivas decisões, que devem ser devidamente fundamentadas, ser sujeitas, quando aplicável, a fiscalização do Tribunal de Contas.
 

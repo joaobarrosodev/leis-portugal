@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:828016:por
 title: Portaria n.º 371/2010
 short_title: null
-summary: Nomeação do Dr. José Emílio Pires na comissão de acompanhamento do Fundo de Acidentes de Trabalho
+summary: Nomeação do Dr. [nome] na comissão de acompanhamento do Fundo de Acidentes de Trabalho
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 # Portaria n.º 371/2010
 
-Pela portaria n.º 693/2003, publicada no Diário da República, 2.ª série, n.º 122, de 27 de Maio de 2003, foi nomeado representante das associações representativas dos trabalhadores o Dr. Luís Filipe Nascimento Lopes na comissão de acompanhamento do Fundo dos Acidentes de Trabalho.
+Pela portaria n.º 693/2003, publicada no Diário da República, 2.ª série, n.º 122, de 27 de Maio de 2003, foi nomeado representante das associações representativas dos trabalhadores o Dr. [nome] na comissão de acompanhamento do Fundo dos Acidentes de Trabalho.
 
 Revelando-se necessário proceder à sua substituição, haverá que alterar a referida portaria em conformidade.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado e das Finanças, nos termos do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo dos Acidentes de Trabalho passe a integrar o Dr. José Emílio Pires como representante das associações representativas dos trabalhadores.
+Manda o Governo, pelo Ministro de Estado e das Finanças, nos termos do disposto no n.º 2 do artigo 2.º do [Decreto-Lei n.º 142/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1999-332442), de 30 de Abril, que a comissão de acompanhamento do Fundo dos Acidentes de Trabalho passe a integrar o Dr. [nome] como representante das associações representativas dos trabalhadores.
 
 17 de Maio de 2010. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos.
 

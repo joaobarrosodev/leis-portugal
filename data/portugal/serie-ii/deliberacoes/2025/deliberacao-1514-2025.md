@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 Nos termos dos n.os1 e 2 do artigo 44.º e do 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo do disposto no Despacho n.º 14114/2025, de 26 de novembro da Secretária de Estado da Saúde o Conselho Diretivo do INFARMED, I. P., delibera:
 
-1 - Subdelegar, no seu presidente, Dr. Rui Santos Ivo, com a faculdade de subdelegar, os poderes necessários para a prática dos seguintes atos:
+1 - Subdelegar, no seu presidente, Dr. [nome], com a faculdade de subdelegar, os poderes necessários para a prática dos seguintes atos:
 
 a) Decidir sobre o preço, a comparticipação e a avaliação prévia de medicamentos genéricos e medicamentos biológicos similares;
 

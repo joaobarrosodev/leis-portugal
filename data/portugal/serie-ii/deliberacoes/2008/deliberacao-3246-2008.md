@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1021777:por
 title: Deliberação n.º 3246/2008
 short_title: null
-summary: Delegação de competências do conselho directivo no vogal, licenciado José Pedro Lopes
+summary: Delegação de competências do conselho directivo no vogal, licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ validation:
 
 # Deliberação n.º 3246/2008
 
-Nos termos do disposto nos artigos 35 e 36 do Código de Procedimento Administrativo e do n.º 3 do artigo 5.º da Lei Orgânica do Instituto Nacional de Emergência Médica, I. P. (INEM, IP), aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e, ao abrigo do despacho de delegação de competências do Secretário de Estado da Saúde n.º 18708/2008 de 19 de Junho, publicado no DR, 2.ª série, de 14 de Julho de 2008, o Conselho Directivo do Instituto delega e subdelega, no Vogal, licenciado José Pedro Lopes, os seguintes poderes, a exercer no âmbito dos pelouros que se lhe encontram atribuídos:
+Nos termos do disposto nos artigos 35 e 36 do Código de Procedimento Administrativo e do n.º 3 do artigo 5.º da Lei Orgânica do Instituto Nacional de Emergência Médica, I. P. (INEM, IP), aprovada pelo [Decreto-Lei n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2007-638543), de 29 de Maio, e, ao abrigo do despacho de delegação de competências do Secretário de Estado da Saúde n.º 18708/2008 de 19 de Junho, publicado no DR, 2.ª série, de 14 de Julho de 2008, o Conselho Directivo do Instituto delega e subdelega, no Vogal, licenciado [nome], os seguintes poderes, a exercer no âmbito dos pelouros que se lhe encontram atribuídos:
 
 1 - Ao abrigo da alínea b) do n.º 2 do artigo 21 da Lei n.º 03/2004, de 25 de Janeiro.
 

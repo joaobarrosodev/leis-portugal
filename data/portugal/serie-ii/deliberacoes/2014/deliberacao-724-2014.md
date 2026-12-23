@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Delegação de competências
 
-Por deliberação de 17.01.2014 o Conselho Diretivo atribuiu a condução dos processos de Manutenção e Controlo, Medição de Performance, Comunicação, Planeamento Estratégico, Desenvolvimento e Melhoria e Fundo de Compensação do Trabalho ao seu Presidente Professor Doutor Manuel Pedro da Cruz Baganha; dos processos Gestão de Carteira, Contabilidade de Fundos, Contabilidade do Instituto, Sistemas de Informação ao Vice-Presidente Professor Doutor Paulo Manuel de Morais Francisco; e dos processos Recursos Humanos, Compras, Gestão Documental, Apoio Jurídico e Regime Público de Capitalização à Vogal Licenciada Teresa Maria da Silva Fernandes.
+Por deliberação de 17.01.2014 o Conselho Diretivo atribuiu a condução dos processos de Manutenção e Controlo, Medição de Performance, Comunicação, Planeamento Estratégico, Desenvolvimento e Melhoria e Fundo de Compensação do Trabalho ao seu Presidente Professor Doutor Manuel Pedro da Cruz Baganha; dos processos Gestão de Carteira, Contabilidade de Fundos, Contabilidade do Instituto, Sistemas de Informação ao Vice-Presidente Professor Doutor Paulo Manuel de Morais Francisco; e dos processos Recursos Humanos, Compras, Gestão Documental, Apoio Jurídico e Regime Público de Capitalização à Vogal Licenciada [nome].
 
 No seguimento da referida deliberação e nos termos disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, republicada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e posteriormente alterada pelo [Decreto-Lei n.º 123/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2012-178817), de 20 de junho, cumpre agora proceder à delegação de competências próprias constantes dos artigos 21.º e 38.º da referida [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do Decreto-Lei n.º 2032012, de 28 de agosto, do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho e do [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, o Conselho Diretivo do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P. delibera o seguinte:
 
@@ -153,7 +155,7 @@ No seguimento da referida deliberação e nos termos disposto nos artigos 35.º 
 
 4.10 - Despachar os assuntos de gestão corrente no âmbito dos processos cuja responsabilidade de gestão lhe esteja cometida;
 
-5 - Atribuir à Vogal do Conselho Diretivo, Licenciada Teresa Maria da Silva Fernandes a responsabilidade pela gestão das atividades inseridas nos processos Recursos Humanos, Compras, Gestão Documental, Apoio Jurídico e Regime Complementar;
+5 - Atribuir à Vogal do Conselho Diretivo, Licenciada [nome] a responsabilidade pela gestão das atividades inseridas nos processos Recursos Humanos, Compras, Gestão Documental, Apoio Jurídico e Regime Complementar;
 
 6 - Delegar, com a faculdade de subdelegação, na Vogal do Conselho Diretivo a competência para:
 

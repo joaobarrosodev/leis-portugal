@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -308,7 +310,7 @@ f) Os tarifários específicos disponibilizados em cumprimento do artigo 12.º;
 
 3 - Sempre que procedam a qualquer alteração às medidas referidas nos números anteriores, as empresas devem comunicá-la à ANACOM no prazo de 10 dias úteis após a sua implementação.
 
-4 - As comunicações a que se referem os números anteriores devem ser realizadas por meios eletrónicos, para o endereço utilizadores-deficiencia@anacom.pt, salvo quando outra forma seja definida pela ANACOM.
+4 - As comunicações a que se referem os números anteriores devem ser realizadas por meios eletrónicos, para o endereço [número], salvo quando outra forma seja definida pela ANACOM.
 
 5 - As informações transmitidas à ANACOM nos termos dos n.os 1 e 2 poderão ser objeto de divulgação e publicação por esta Autoridade para efeitos de informação aos utilizadores finais com deficiência.
 

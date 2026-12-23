@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -605,13 +607,13 @@ António Miguel Cabedal Borges, Presidente da Câmara Municipal de Sardoal.
 
 Pelas Associações Sindicais:
 
-Sérgio Rui Martins Carvalho, Presidente da Direção do Sindicato Nacional dos Bombeiros Profissionais;
+[nome], Presidente da Direção do Sindicato Nacional dos Bombeiros Profissionais;
 
-Fernando Gabriel Dias Curto, Vice-Presidente da Direção do Sindicato Nacional dos Bombeiros Profissionais;
+[nome], Vice-Presidente da Direção do Sindicato Nacional dos Bombeiros Profissionais;
 
-Jorge Nobre dos Santos, Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+[nome], Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
 
-José Joaquim Abraão, Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
+[nome], Vice-Secretário-Geral da Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 09 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 95/2015, a fls. 47 do Livro n.º 1.
 

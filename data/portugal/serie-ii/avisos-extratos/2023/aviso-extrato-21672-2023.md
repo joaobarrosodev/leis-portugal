@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Procedimento concursal comum para constituição de vínculo de emprego público
 
 2 - Local de Trabalho:
 
-a) Direção de Serviços de Pessoal (DSP), sita no Quartel da Serra do Pilar, rua Rodrigues de Freitas, 4430-211, Vila Nova de Gaia;
+a) Direção de Serviços de Pessoal (DSP), sita no Quartel da Serra do Pilar, rua [nome], 4430-211, Vila Nova de Gaia;
 
 b) Academia Militar (AM), sita na Rua Gomes Freire, 1169-203 - Lisboa.
 

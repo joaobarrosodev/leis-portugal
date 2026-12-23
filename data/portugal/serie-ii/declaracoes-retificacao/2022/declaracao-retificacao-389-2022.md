@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 10450/2021](https
 
 «Torna-se pública a lista unitária de ordenação final dos candidatos relativamente ao procedimento conducente ao recrutamento de pessoal técnico superior das áreas de diagnóstico e terapêutica especialista principal - profissão de terapia ocupacional, [...]
 
-1 - Delfina Maria Trabucho Palhau - 20 Valores.»
+1 - [nome] - 20 Valores.»
 
 deve ler-se:
 
 «Torna-se pública a lista unitária de ordenação final dos candidatos relativamente ao procedimento conducente ao recrutamento de pessoal técnico superior das áreas de diagnóstico e terapêutica especialista principal - profissão de terapia ocupacional, [...]
 
-1 - Delfina Maria Trabulo Palhau - 20 valores.»
+1 - [nome] - 20 valores.»
 
 20 de abril de 2022. - O Presidente do Conselho de Administração, Joaquim Filomeno Duarte Araújo.
 

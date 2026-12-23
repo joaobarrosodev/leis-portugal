@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,13 +87,13 @@ validation:
 
 Portaria n.º 1783/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram nos QP da arma de engenharia e foram promovidos ao posto de alferes e tenente, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-TEN AL (15500994) Emanuel António Correia Plácido, EPE - 15,39.
+TEN AL ([número]) [nome], EPE - 15,39.
 
-TEN AL (11013094) Mário Manuel da Fonseca Martinho, EPE - 15,03.
+TEN AL ([número]) [nome], EPE - 15,03.
 
-TEN AL (12644094) Pedro José da Silva Gonçalves Matias, EPE - 14,78.
+TEN AL ([número]) [nome], EPE - 14,78.
 
-TEN AL (28026393) Luís Emanuel Pedroso Ribeiro, EPE - 13,52.
+TEN AL ([número]) [nome], EPE - 13,52.
 
 Contam a antiguidade no posto de alferes desde 1 de Outubro de 1999.
 

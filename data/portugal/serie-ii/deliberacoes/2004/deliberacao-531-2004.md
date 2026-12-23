@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,37 +88,37 @@ Deliberação n.º 531/2004. - Concurso interno geral de ingresso para o provime
 
 ... Valores
 
-1.º Liliana Alves Vieira ... 18,86
+1.º [nome] ... 18,86
 
-2.º Ana Cristina Dias França Alves ... 18,46
+2.º [nome] ... 18,46
 
-3.º Lucinda Maria de Carvalho Pimenta ... 17,33
+3.º [nome] ... 17,33
 
-4.º Sílvia Daniela Teixeira Palavra ... 17,17
+4.º [nome] ... 17,17
 
-5.º Sara Cristina da Silva Ruivo ... 17,16
+5.º [nome] ... 17,16
 
-6.º Maria Inês de Sousa Ramos ... 15,70
+6.º [nome] ... 15,70
 
-7.º Sandra Cristina Gomes Marques dos Santos ... 15,39
+7.º [nome] ... 15,39
 
-8.º Rute Isabel Magalhães Mendonça de Sousa ... 15,36
+8.º [nome] ... 15,36
 
-9.º Ana Claúdia da Costa Oliveira ... 15,15
+9.º [nome] ... 15,15
 
-10.º Laura Luísa Lúcio Ferreira da Silva ... 15,12
+10.º [nome] ... 15,12
 
-11.º Fabiana Fernandes Pinto ... 14,92
+11.º [nome] ... 14,92
 
-12.º Bruno Miguel da Silva Costa ... 14,51
+12.º [nome] ... 14,51
 
-13.º Ana Maria Castro Monteiro ... 14,21
+13.º [nome] ... 14,21
 
-14.º Eurídice Augusta Ferreira Pinheiro de Aguiar ... 13,86
+14.º [nome] ... 13,86
 
-15.º Rosane da Fonte Ferreira ... 13,24
+15.º [nome] ... 13,24
 
-16.º Serafim de Almeida Andrade ... 11,82
+16.º [nome] ... 11,82
 
 Da homologação cabe recurso, com efeito suspensivo, a interpor no prazo de 10 dias úteis a contar desta publicação.
 

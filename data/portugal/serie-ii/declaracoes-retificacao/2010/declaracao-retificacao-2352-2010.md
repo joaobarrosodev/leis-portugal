@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Declaração de rectificação n.º 2352/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2010, o sumário do despacho n.º 16925/2010, de 9 de Novembro, rectifica-se que, no sumário do mesmo despacho, onde se lê «É revogada a comissão de serviço da licenciada Ana Maria de Matos Gonçalves Flor no cargo de delegada regional do Alentejo da Inspecção-geral da Educação» deve ler-se «É renovada a comissão de serviço da licenciada Ana Maria de Matos Gonçalves Flor no cargo de delegada regional do Alentejo da Inspecção-Geral da Educação».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2010, o sumário do despacho n.º 16925/2010, de 9 de Novembro, rectifica-se que, no sumário do mesmo despacho, onde se lê «É revogada a comissão de serviço da licenciada [nome] no cargo de delegada regional do Alentejo da Inspecção-geral da Educação» deve ler-se «É renovada a comissão de serviço da licenciada [nome] no cargo de delegada regional do Alentejo da Inspecção-Geral da Educação».
 
 9 de Novembro de 2010. - A Chefe do Gabinete, Helena Caniço.
 

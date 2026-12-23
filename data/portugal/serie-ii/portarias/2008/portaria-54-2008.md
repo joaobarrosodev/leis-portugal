@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3415439:por
 title: Portaria n.º 54/2008
 short_title: null
-summary: Promoção ao posto de ASPOF de 14 ASPOFG PIL
+summary: Promoção ao posto de ASPOF de 14 [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,36 +96,36 @@ Manda o Chefe do Estado-Maior da Força Aérea que os oficiais em seguida mencio
 
 Oficiais PIL RC:
 
-ASPOFG PIL-OFI 134006 K, Pedro David dos Santos Carvalheiro, CFMTFA.
+[nome] [número] K, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133993 B, Domingos de Oliveira Rocha Villa de Freitas, CFMTFA.
+[nome] [número] B, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133998 C, João Alexandre Patrício Meirinhos, CFMTFA.
+[nome] [número] C, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133992 D, César Filipe Monteiro Pereira, CFMTFA.
+[nome] [número] D, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 134004 C, João Pedro de Jesus Correia Antunes, CFMTFA.
+[nome] [número] C, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133996 G, Jorge Miguel Azevedo de Almeida, CFMTFA.
+[nome] [número] G, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133997 E, Ricardo Ferreira Amaral, CFMTFA.
+[nome] [número] E, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 134008 F, Ângelo Miguel Nunes Alves, CFMTFA.
+[nome] [número] F, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 134007 H, Victor Gonçalo Fernandes Mendes, CFMTFA.
+[nome] [número] H, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 134000 L, António Pedro Monge Acabado, CFMTFA.
+[nome] [número] L, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 134001 J, Mauro António Rendas Peliquito, CFMTFA.
+[nome] [número] J, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 132124 C, Francisco Manuel Simões Botelho, CFMTFA.
+[nome] [número] C, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133580 E, Tiago Henrique Almeida Ribeiro, CFMTFA.
+[nome] [número] E, [nome], CFMTFA.
 
-ASPOFG PIL-OFI 133995 J, Luís Filipe Martins Pereira Baião, CFMTFA.
+[nome] [número] J, [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 17DEZ05.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-21 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, O Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+21 de Dezembro de 2007. - Por delegação do Chefe do Estado-Maior da Força Aérea, O Comandante, [nome], TGEN/PILAV.

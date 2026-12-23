@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,9 +89,9 @@ validation:
 
 # Declaração de rectificação n.º 2358/2009
 
-Para os devidos efeitos, declara-se que o despacho n.º 20656/2009, publicado no Diário da República, 2.ª série, n.º 178, de 14 de Setembro de 2009, saiu com uma inexactidão relativa às competências delegadas pelo director no adjunto Manuel do Vale Fernandes Meira, que agora se rectifica, republicando a delegação de competências ao adjunto em causa como segue.
+Para os devidos efeitos, declara-se que o despacho n.º 20656/2009, publicado no Diário da República, 2.ª série, n.º 178, de 14 de Setembro de 2009, saiu com uma inexactidão relativa às competências delegadas pelo director no adjunto [nome], que agora se rectifica, republicando a delegação de competências ao adjunto em causa como segue.
 
-«No adjunto Manuel do Vale Fernandes Meira delego as competências consignadas nas alíneas c), e) e f) do n.º 5 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, respectivamente para:
+«No adjunto [nome] delego as competências consignadas nas alíneas c), e) e f) do n.º 5 do artigo 20.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866), de 22 de Abril, respectivamente para:
 
 Exercer o poder hierárquico em relação ao pessoal docente e não docente;
 

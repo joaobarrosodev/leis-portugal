@@ -41,7 +41,9 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:853819377:por#art-24'
     detail: É revogado o [Regulamento n.º 466/2019], publicado Diário da República, 2.ª série, n.º 102, de 28 de maio de 2019.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1078,6 +1080,6 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 É revogado o [Regulamento n.º 886/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/886-2016-75405191), publicado Diário da República, 2.ª série, n.º 185, de 26 de setembro.
 
-14 de maio de 2019. - O Presidente, Prof. Cat. Manuel Meirinho.
+14 de maio de 2019. - O Presidente, Prof. Cat. [nome].
 
 312299692

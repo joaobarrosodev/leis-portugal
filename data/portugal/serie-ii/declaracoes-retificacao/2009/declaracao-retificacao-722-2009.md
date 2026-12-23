@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Assim onde se lê:
 
 Com efeitos a 5 de Dezembro:
 
-[...]Angelina[...]Mónica Maria Fonseca Azevedo, Técnica-Profissional de Museografia Principal, escalão 1, índice 238, para a categoria de Técnica Superior de História de 2.ª Classe, escalão 1, índice 400[...].
+[...]Angelina[...][nome], Técnica-Profissional de Museografia Principal, escalão 1, índice 238, para a categoria de Técnica Superior de História de 2.ª Classe, escalão 1, índice 400[...].
 
 Deverá ler-se:
 
 Com efeitos a 5 de Dezembro e em regime de comissão de serviço pelo período de 1 ano:
 
-[...]Agostinho[...]Mónica Maria Fonseca Azevedo, Técnica-Profissional de Museografia Principal, escalão 1, índice 238, para a categoria de Técnica Superior de História (Estagiária), escalão 1, índice 321[...].
+[...]Agostinho[...][nome], Técnica-Profissional de Museografia Principal, escalão 1, índice 238, para a categoria de Técnica Superior de História (Estagiária), escalão 1, índice 321[...].
 
 Determina ainda que o presente aviso seja publicitado no Diário da República, nos termos da lei.
 

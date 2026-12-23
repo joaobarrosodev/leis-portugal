@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Por ter saído com inexatidão, procede-se à seguinte alteração da [Delibera�
 
 Onde se lê:
 
-«1 - Cessar nas suas funções como Diretora da Direção de Serviços de Contencioso e Apoio Jurídico Geral (SCAJ), a licenciada Rute Susana Guerreiro Gomes de Carvalho;»
+«1 - Cessar nas suas funções como Diretora da Direção de Serviços de Contencioso e Apoio Jurídico Geral (SCAJ), a licenciada [nome];»
 
 deve ler-se:
 
-«1 - Cessar nas suas funções como Diretora da Direção de Serviços de Afastamento, Readmissão e Retorno (SARR), a licenciada Rute Susana Guerreiro Gomes de Carvalho;»
+«1 - Cessar nas suas funções como Diretora da Direção de Serviços de Afastamento, Readmissão e Retorno (SARR), a licenciada [nome];»
 
 7 de agosto de 2025. - Pelo Presidente do Conselho Diretivo, o Vogal, em substituição do Presidente do Conselho Diretivo, Mário Pedro.
 

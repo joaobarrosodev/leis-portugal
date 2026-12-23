@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O Plano de Pormenor da Zona Sul das Penhas da Saúde, adiante designado por Plan
 
 ###### Artigo 3.º
 
-1 - O Plano é composto por Elementos Fundamentais, nomeadamente Planta de Implantação, Planta de Condicionantes e Regulamento; Elementos Complementares nomeadamente Planta de Enquadramento, Relatório, Programa de Execução e Plano de Financiamento; e Elementos Anexos nomeadamente Planta de Situação Existente, Plantas de Trabalho, Extractos de Cartas Topográficas, RAN, REN, Extracto de Regulamento, Planta de Síntese e de Condicionantes do P.D.M., Extracto de P.G.U. das Penhas da Saúde e Extracto de Dec. 95/78, de 12 de Setembro.
+1 - O Plano é composto por Elementos Fundamentais, nomeadamente Planta de Implantação, Planta de Condicionantes e Regulamento; Elementos Complementares nomeadamente Planta de Enquadramento, Relatório, Programa de Execução e Plano de Financiamento; e Elementos Anexos nomeadamente Planta de Situação Existente, Plantas de Trabalho, Extractos de Cartas Topográficas, RAN, REN, Extracto de Regulamento, Planta de Síntese e de Condicionantes do P.D.M., Extracto de P.G.[nome]. 95/78, de 12 de Setembro.
 
 2 - O Plano vigorará pelo período de dez anos.
 

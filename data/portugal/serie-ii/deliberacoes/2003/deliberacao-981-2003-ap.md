@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 981/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 9 de Julho de 2003:
 
-Ana Cristina Leal Neves Ferreira, interna do internato complementar de pediatria médica, colocada no Hospital de D. Estefânia - autorizada a licença sem vencimento por um período de 30 dias, ao abrigo do disposto no n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início a 1 de Setembro e terminus a 30 de Setembro de 2003.
+[nome], interna do internato complementar de pediatria médica, colocada no Hospital de D. Estefânia - autorizada a licença sem vencimento por um período de 30 dias, ao abrigo do disposto no n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com as alterações introduzidas pelo [Decreto-Lei n.º 117/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1999-544615), de 11 de Agosto, com início a 1 de Setembro e terminus a 30 de Setembro de 2003.
 
 23 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

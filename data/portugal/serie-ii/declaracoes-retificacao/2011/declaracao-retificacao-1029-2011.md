@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1029/2011
 
-Para os devidos efeitos se rectifica que no edital n.º 94/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, relativo à abertura de concurso documental para um professor catedrático da área disciplinar de psicologia da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, a p. 5494, no que diz respeito à constituição do júri, onde se lê «Doutor Jorge Manuel Vala Salvador, professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa» deve ler-se «Doutor Jorge Manuel Vala Salvador, investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa».
+Para os devidos efeitos se rectifica que no edital n.º 94/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, relativo à abertura de concurso documental para um professor catedrático da área disciplinar de psicologia da Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto, a p. 5494, no que diz respeito à constituição do júri, onde se lê «Doutor [nome], professor catedrático do Instituto Superior de Ciências do Trabalho e da Empresa» deve ler-se «Doutor [nome], investigador-coordenador do Instituto de Ciências Sociais da Universidade de Lisboa».
 
 14 de Junho de 2011. - O Reitor, José C. D. Marques dos Santos.
 

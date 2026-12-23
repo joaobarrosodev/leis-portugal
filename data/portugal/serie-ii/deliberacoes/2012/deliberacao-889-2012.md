@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,11 +135,11 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 1 - Delegar nos dirigentes do IFAP a seguir discriminados:
 
-a) Bernardo Nuno Oliveira Roque da Fonseca, Diretor do Departamento de Controlo;
+a) [nome], Diretor do Departamento de Controlo;
 
-b) João Luis da Costa Rito Dias Martins, Diretor do Departamento Financeiro;
+b) [nome], Diretor do Departamento Financeiro;
 
-c) Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha, Diretor do Departamento de Administração Geral e Recursos Humanos; para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
+c) [nome], Diretor do Departamento de Administração Geral e Recursos Humanos; para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
 
 1.1 - Competências gerais de gestão, para:
 
@@ -167,19 +169,19 @@ j) Representar o IFAP, no âmbito das atividades dos respetivos Departamentos.
 
 1.2.2 - Delegar no Diretor do Departamento Financeiro e para aplicação no âmbito estrito do respetivo Departamento, as competências para:
 
-a) Autorizar, conjuntamente com Filipe Tiago Pereira Morais, ou Sandra Maria França Canhoto, o cancelamento de hipoteca e a liberação de outras garantias constituídas a favor do IFAP, bem como a emissão de declarações de liquidação de dívida;
+a) Autorizar, conjuntamente com [nome], ou [nome], o cancelamento de hipoteca e a liberação de outras garantias constituídas a favor do IFAP, bem como a emissão de declarações de liquidação de dívida;
 
-b) Assinar, conjuntamente com Filipe Tiago Pereira Morais ou Sandra Maria França Canhoto, credenciais ao abrigo do protocolo do acordo relativo ao Crédito PAR;
+b) Assinar, conjuntamente com [nome] ou [nome], credenciais ao abrigo do protocolo do acordo relativo ao Crédito PAR;
 
-c) Autorizar, conjuntamente com Filipe Tiago Pereira Morais ou Sandra Maria França Canhoto, pedidos de mutuários do Crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministros n.º 245/80, de 03 de julho, publicada no Diário da República, 1.ª série, n.º 159, de 12 de julho de 1980;
+c) Autorizar, conjuntamente com [nome] ou [nome], pedidos de mutuários do Crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministros n.º 245/80, de 03 de julho, publicada no Diário da República, 1.ª série, n.º 159, de 12 de julho de 1980;
 
-d) Movimentar as contas de depósitos à ordem abertas em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com Fernando José Ribeiro Correia, Filipe Tiago Pereira Morais e Virgílio Neves da Silva, de acordo com as seguintes regras:
+d) Movimentar as contas de depósitos à ordem abertas em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com [nome], [nome], de acordo com as seguintes regras:
 
 d.1) Assinatura, por dois elementos referidos em d), para valor igual ou inferior a (euro) 15.000,00, inclusive;
 
-d.2) Assinatura, por dois elementos, sendo um obrigatoriamente João Luis da Costa Rito Dias Martins e o outro um dos referidos em d), para valor igual ou inferior a (euro) 50.000,00, inclusive, e superior a (euro) 15.000,00;
+d.2) Assinatura, por dois elementos, sendo um obrigatoriamente [nome] e o outro um dos referidos em d), para valor igual ou inferior a (euro) 50.000,00, inclusive, e superior a (euro) 15.000,00;
 
-d.3) Assinatura, por João Luis da Costa Rito Dias Martins e por um membro do Conselho Diretivo, de cheques ou ordens de transferência de valor superior a (euro) 50.000,00;
+d.3) Assinatura, por [nome] e por um membro do Conselho Diretivo, de cheques ou ordens de transferência de valor superior a (euro) 50.000,00;
 
 e) Autorizar as despesas, os pagamentos, mediante prévia declaração de cabimento orçamental, prestada pelo competente serviço do IFAP, e outorgar ou denunciar os contratos de aquisição de bens e de serviços necessários ao funcionamento do IFAP, de valor igual ou inferior a (euro) 5.000,00;
 
@@ -215,17 +217,17 @@ h) Promover e praticar todos os atos necessários à publicação, obrigatória,
 
 2 - Designar os seguintes substitutos dos dirigentes do IFAP identificados no n.º 1 da presente Deliberação:
 
-a) O Diretor do Departamento de Controlo, Bernardo Nuno Oliveira Roque da Fonseca é substituído nas suas ausências e impedimentos por Manuel Gonçalves Cortes Simões;
+a) O Diretor do Departamento de Controlo, [nome] é substituído nas suas ausências e impedimentos por [nome];
 
-b) O Diretor do Departamento Financeiro, João Luís da Costa Rito Dias Martins é substituído nas suas ausências e impedimentos por Fernando José Ribeiro Correia;
+b) O Diretor do Departamento Financeiro, [nome] é substituído nas suas ausências e impedimentos por [nome];
 
-c) O Diretor do Departamento de Administração Geral e Recursos Humanos, Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha é substituído nas suas ausências e impedimentos por Carlos Américo dos Santos Pestana Trindade;
+c) O Diretor do Departamento de Administração Geral e Recursos Humanos, [nome] é substituído nas suas ausências e impedimentos por [nome];
 
 3 - Determinar que as competências ora delegadas podem ser subdelegadas, mediante proposta dos dirigentes mencionados no n.º 1 da presente Deliberação dirigida ao Conselho Diretivo.
 
 4 - Cessar a vigência das alíneas f), h) e j) do n.º 1, dos n.os 1.2.3., 1.2.4. e 1.2.6 e das alíneas f), h) e j) do n.º 2, todos da [Deliberação n.º 727/2012](https://diariodarepublica.pt/dr/detalhe/deliberacao/727-2012-1706586), publicada no Diário da República, 2.ª série, n.º 103, de 28 de maio de 2012, com efeitos a partir da data da cessação do exercício de funções dos dirigentes neles identificados.
 
-5 - Ratificar todos os atos praticados no âmbito das competências delegadas pela presente Deliberação, pelo Diretor do Departamento de Controlo, Bernardo Nuno Oliveira Roque da Fonseca, a partir de 14/05/2012 pelo Diretor do Departamento Financeiro, João Luís da Costa Rito Dias Martins, a partir de 01/06/2012 e pelo Diretor do Departamento de Administração Geral e Recursos Humanos, Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha, a partir de 21/05/2012 até à data da sua entrada em vigor.
+5 - Ratificar todos os atos praticados no âmbito das competências delegadas pela presente Deliberação, pelo Diretor do Departamento de Controlo, [nome], a partir de 14/05/2012 pelo Diretor do Departamento Financeiro, [nome], a partir de 01/06/2012 e pelo Diretor do Departamento de Administração Geral e Recursos Humanos, [nome], a partir de 21/05/2012 até à data da sua entrada em vigor.
 
 6 - Determinar que a presente deliberação entra em vigor no dia seguinte ao da sua publicação.
 

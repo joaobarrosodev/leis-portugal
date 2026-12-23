@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,9 +111,9 @@ validation:
 
 A zona especial de protecção engloba um conjunto de imóveis de valor patrimonial indiscutível, todos localizados na freguesia de Buarcos, concelho da Figueira da Foz, nomeadamente a fortaleza de Buarcos, ou de S. Pedro, classificada como imóvel de interesse público, sita entre a Rua de 5 de Outubro e a Avenida do Infante Dom Pedro, a Capela de Nossa Senhora da Conceição, classificada como imóvel de interesse público, sita na Rua de 5 de Outubro, e o pelourinho de Buarcos, classificado como imóvel de interesse público, sito no Largo do Pelourinho de Baixo, junto à Rua de Goltz de Carvalho.
 
-A fortaleza de Buarcos, construção abaluartada edificada entre os séculos xvi e xvii, como que delimita a antiga vila a sul. Foi alvo de obras de reedificação posteriores, vindo a ser constituída por quatro baluartes, da Nazaré, de S. Pedro, da Conceição e do Rosário, erguidos em fases distintas e ainda existentes em 1831. O perímetro total das muralhas ascendia então a 700 m com uma espessura superior a 3 m, mas veio a ficar muito reduzido pela deterioração sofrida ao longo dos tempos.
+A fortaleza de Buarcos, construção abaluartada edificada entre os séculos xvi e xvii, como que delimita a antiga vila a sul. Foi alvo de obras de reedificação posteriores, vindo a ser constituída por quatro baluartes, da Nazaré, de S. Pedro, da [nome], erguidos em fases distintas e ainda existentes em 1831. O perímetro total das muralhas ascendia então a 700 m com uma espessura superior a 3 m, mas veio a ficar muito reduzido pela deterioração sofrida ao longo dos tempos.
 
-A Capela de Nossa Senhora da Conceição foi edificada no século xvi, inicialmente em honra de Nossa Senhora das Ribas, visto que fora construída sobre uma ribanceira junto à costa. Depois da Restauração, tomou o novo orago, Imaculada Conceição, em louvor da Rainha de Portugal, proclamada por D. João IV. Já nos séculos xviii e xix sofreu alterações, mas mantém, exteriormente, as três portas quinhentistas. No interior destaca-se o revestimento azulejar do século xvii, o retábulo-mor, em talha dourada, e, no da Epístola, uma imagem em pedra de Nossa Senhora do Rosário, do século xvi.
+A Capela de Nossa Senhora da Conceição foi edificada no século xvi, inicialmente em honra de Nossa Senhora das Ribas, visto que fora construída sobre uma ribanceira junto à costa. Depois da Restauração, tomou o novo orago, [nome], em louvor da Rainha de Portugal, proclamada por [nome]. Já nos séculos xviii e xix sofreu alterações, mas mantém, exteriormente, as três portas quinhentistas. No interior destaca-se o revestimento azulejar do século xvii, o retábulo-mor, em talha dourada, e, no da Epístola, uma imagem em pedra de Nossa Senhora do Rosário, do século xvi.
 
 O pelourinho de Buarcos data de 1561 e integra-se no período manuelino. Trata-se de um pelourinho de «bloco prismático», com coluna dórica e remate paralelepipédico encimado por pilaretes embolados em cada canto, com escudo e esfera. Constitui um dos vestígios da independência do concelho, extinto cerca de 1836, visto que surge já em 1842 como freguesia do concelho da Figueira da Foz.
 

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -436,7 +438,7 @@ Nos termos e para os efeitos do previsto no artigo 5.º e no artigo 10.º do Reg
 
 Nome: ___
 
-Assinatura do titular dos dados pessoais fornecidos: ___
+[nome]: ___
 
 B - Pessoas coletivas e outras entidades(1)
 
@@ -538,7 +540,7 @@ Nos termos e para os efeitos do previsto no artigo 5.º e no artigo 10.º do Reg
 
 Nome: ___
 
-Assinatura do titular dos dados pessoais fornecidos: ___
+[nome]: ___
 
 5 - Informação financeira
 
@@ -708,7 +710,7 @@ Nos termos e para os efeitos do previsto no Regulamento (UE) 2016/679, do Parlam
 
 Nome: ___
 
-Assinatura do titular dos dados pessoais fornecidos: ___
+[nome]: ___
 
 (1) Incluindo entidades sem personalidade jurídica, tais como os Trusts.
 
@@ -918,7 +920,7 @@ d) Dados relacionados com a avaliação da solidez financeira e conflitos de int
 
 (v) Dados pessoais obtidos internamente no Banco de Portugal (como os dados constantes da Central de Responsabilidades de Crédito sobre eventuais incumprimentos).
 
-Para uma identificação mais detalhada, por favor, consultar o presente Aviso. Para informações adicionais, por favor, contacte-nos através de encarregado.protecao.dados@bportugal.pt.
+Para uma identificação mais detalhada, por favor, consultar o presente Aviso. Para informações adicionais, por favor, contacte-nos através de [número].
 
 4 - Obrigatoriedade
 
@@ -958,7 +960,7 @@ Pode contactar a Encarregada da Proteção de Dados do Banco de Portugal, median
 
 Correio eletrónico:
 
-encarregado.protecao.dados@bportugal.pt; ou,
+[número]; ou,
 
 Correio postal:
 

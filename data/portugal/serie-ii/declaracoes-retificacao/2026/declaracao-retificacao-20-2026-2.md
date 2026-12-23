@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,11 +103,11 @@ Ref.ª I - Radioncologia:
 
 [...]
 
-2.º Vogal efetivo - Joana Beatriz Godinho Martins Pisco, Assistente de Radioncologia da Unidade Local de Saúde Santa Maria, E. P. E.;
+2.º Vogal efetivo - [nome], Assistente de Radioncologia da Unidade Local de Saúde Santa Maria, E. P. E.;
 
-1.º Vogal suplente - Jorge Manuel Pereira Leitão Martins Santos, Assistente de Radioncologia da Unidade Local de Saúde de Santa Maria, E. P. E.;
+1.º Vogal suplente - [nome], Assistente de Radioncologia da Unidade Local de Saúde de Santa Maria, E. P. E.;
 
-2.º Vogal suplente - Diogo de Carvalho Miranda Silva Delgado, Assistente Graduado de Radioncologia da Unidade Local de Saúde de Santa Maria, E. P. E.
+2.º Vogal suplente - [nome], Assistente Graduado de Radioncologia da Unidade Local de Saúde de Santa Maria, E. P. E.
 
 [...]»
 
@@ -117,11 +119,11 @@ Ref.ª I - Radioncologia:
 
 [...]
 
-2.º Vogal efetivo - Cláudia dos Santos Viveiros, assistente de radioncologia da Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
+2.º Vogal efetivo - [nome], assistente de radioncologia da Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
 
-1.º Vogal suplente - Isabel Catarina Gomes Fernandes, assistente de oncologia médica da Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
+1.º Vogal suplente - [nome], assistente de oncologia médica da Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
 
-2.º Vogal suplente - Ana Carolina de Freitas Pinto Trabulo, assistente de oncologia médica da Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
+2.º Vogal suplente - [nome], assistente de oncologia médica da Unidade Local de Saúde do Arco Ribeirinho, E. P. E.;
 
 [...]»
 

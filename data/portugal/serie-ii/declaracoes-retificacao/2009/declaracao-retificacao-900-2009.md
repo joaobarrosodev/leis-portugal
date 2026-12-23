@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 900/2009
 
-Por ter saído com inexactidão o [Despacho (extracto) n.º 7786/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/7786-2009-2124791), publicado no Diário da República, n.º 53, de 17.03.2009, referente ao Mestre Manuel Teixeira Faim Pessoa rectifica-se que onde se lê "Escola Superior de Educação de Coimbra deste Instituto" deve ler-se Instituto Superior de Engenharia de Coimbra deste Instituto.
+Por ter saído com inexactidão o [Despacho (extracto) n.º 7786/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/7786-2009-2124791), publicado no Diário da República, n.º 53, de 17.03.2009, referente ao Mestre [nome] rectifica-se que onde se lê "Escola Superior de Educação de Coimbra deste Instituto" deve ler-se Instituto Superior de Engenharia de Coimbra deste Instituto.
 
 17 de Março de 2009. - O Presidente, José Manuel Torres Farinha.

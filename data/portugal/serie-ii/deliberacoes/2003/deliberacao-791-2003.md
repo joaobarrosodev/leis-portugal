@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 791/2003. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 12 de Maio de 2003:
 
-Lucília Maria Ribeiro Rocha Bizarro - nomeada, precedendo concurso interno geral de provimento, assistente de anestesiologia do quadro de pessoal do Hospital de São Gonçalo, S. A., em regime de tempo completo, trinta e cinco horas semanais, e por urgente conveniência de serviço, a partir de 12 de Maio de 2003. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso interno geral de provimento, assistente de anestesiologia do quadro de pessoal do Hospital de São Gonçalo, S. A., em regime de tempo completo, trinta e cinco horas semanais, e por urgente conveniência de serviço, a partir de 12 de Maio de 2003. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 12 de Maio de 2003. - O Presidente do Conselho de Administração, Carlos Alberto Vaz.

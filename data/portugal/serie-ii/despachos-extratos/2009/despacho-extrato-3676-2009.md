@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3681653:por
 title: Despacho (extracto) n.º 3676/2009
 short_title: null
-summary: Reclassificações na categoria de assistente técnico de Maria Isabel Pedrosa Correia Correia e Susana Maria Estriga
-  dos Santos Branco
+summary: Reclassificações na categoria de assistente técnico de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +90,6 @@ validation:
 
 Por meu despacho de 2009.01.12:
 
-Maria Isabel Pedrosa Correia Simões e Susana Maria Estriga dos Santos Branco, auxiliares de acção médica da carreira de acção médica, na sequência da obtenção de parecer prévio favorável da Secretaria Geral do Ministério da Saúde - reclassificadas, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na carreira e categoria de assistente técnico, do mapa de pessoal deste Instituto, ficando posicionadas no nível 5 da tabela remuneratória única.
+[nome], auxiliares de acção médica da carreira de acção médica, na sequência da obtenção de parecer prévio favorável da Secretaria Geral do Ministério da Saúde - reclassificadas, nos termos da alínea e) do artigo 4.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, na carreira e categoria de assistente técnico, do mapa de pessoal deste Instituto, ficando posicionadas no nível 5 da tabela remuneratória única.
 
 19 de Janeiro de 2009. - O Vogal do Conselho Directivo, José Mendes Ribeiro.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,16 +88,16 @@ Deliberação n.º 375/2005 - AP. - Por deliberação de 10 de Novembro de 2004 
 
 Centro de Saúde de Paranhos:
 
-Diana Margarida Barroso Fonseca - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Gabriela Alexandra Sousa Lima - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Maria Cristina Pinto Mendes - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Maria de Jesus Fonseca Carvalho - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Patrícia Rodrigues Malhão - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
-Sandra Cristina Silva Barbosa - início em 23 de Agosto de 2004.
+[nome] - início em 23 de Agosto de 2004.
 
 11 de Janeiro de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ Estatutos da Universidade de Coimbra
 
 ###### Artigo 1.º — Natureza e sede
 
-1 - A Universidade de Coimbra, fundada por D. Dinis e confirmada por Bula do Papa Nicolau IV em 9 de Agosto de 1290, é uma pessoa colectiva de direito público, com sede em Coimbra, no Paço das Escolas.
+1 - A Universidade de Coimbra, fundada por [nome] e confirmada por [nome] em 9 de Agosto de 1290, é uma pessoa colectiva de direito público, com sede em Coimbra, no [nome].
 
 2 - Nos termos da lei, a Universidade pode criar unidades orgânicas fora da sua sede.
 
@@ -501,7 +503,7 @@ d) Museu da Ciência da Universidade de Coimbra;
 
 e) Centro de Documentação 25 de Abril;
 
-f) Teatro Académico de Gil Vicente;
+f) Teatro Académico de [nome];
 
 g) Estádio Universitário.
 
@@ -551,7 +553,7 @@ Sem prejuízo do disposto no artigo anterior, as Faculdades e demais unidades or
 
 1 - São símbolos da Universidade de Coimbra o selo, a bandeira e o hino, incluídos em anexo.
 
-2 - O selo representa a Sapientia coroada, em pé, com um livro aberto na mão esquerda e um ceptro terminado em esfera armilar na direita. No chão, encontram-se alguns livros e um crivo, do lado direito, e um mocho, do esquerdo. Este conjunto está enquadrado por um pórtico gótico e tem à volta, na metade inferior, a legenda Insignia Vniversitatis Conimbrigensis.
+2 - O selo representa a Sapientia coroada, em pé, com um livro aberto na mão esquerda e um ceptro terminado em esfera armilar na direita. No chão, encontram-se alguns livros e um crivo, do lado direito, e um mocho, do esquerdo. Este conjunto está enquadrado por um pórtico gótico e tem à volta, na metade inferior, a legenda [nome].
 
 3 - As cores do selo são: verde para a Reitoria e suas dependências imediatas; azul-escuro para a Faculdade de Letras; vermelho para a de Direito; amarelo para a de Medicina; azul-claro e azul-claro e branco para a de Ciências e Tecnologia; roxo para a de Farmácia; vermelho e branco para a de Economia; cor de laranja para a de Psicologia e Ciências da Educação; castanho e pérola para a Faculdade de Ciências do Desporto e Educação Física.
 

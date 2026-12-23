@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Portaria n.º 936/2005 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação a seguir indicada:
 
-SMOR TM (14178777) José Luís Vicente - passa à situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 6 de Junho de 2005. Fica com a remuneração mensal de Euro 2146,82. Conta 35 anos e 4 meses de serviço, nos termos do n.º 1 do artigo 44.º do EMFAR.
+SMOR TM ([número]) [nome] - passa à situação de reserva, nos termos da alínea b) do n.º 1 do artigo 152.º do EMFAR, devendo ser considerado nesta situação desde 6 de Junho de 2005. Fica com a remuneração mensal de Euro 2146,82. Conta 35 anos e 4 meses de serviço, nos termos do n.º 1 do artigo 44.º do EMFAR.
 
-2 de Agosto de 2005. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, Jorge Manuel Silvério, tenente-general.
+2 de Agosto de 2005. - Por delegação do Chefe do Estado-Maior do Exército, o Ajudante-General, [nome], tenente-general.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ validation:
 
 # Portaria n.º 17/2007
 
-Manda o Chefe do Estado-Maior da Armada promover no posto de segundo-tenente aluno da classe de médicos navais, pela ordem que vão indicados, a contar de 1 de Outubro de 2006, os guardas-marinhas do curso VALM Teixeira da Mota, que concluíram com aproveitamento o 6.º ano, de acordo com o despacho n.º 77/2004, de 29 de Novembro, do almirante CEMA, e nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
+Manda o Chefe do Estado-Maior da Armada promover no posto de segundo-tenente aluno da classe de médicos navais, pela ordem que vão indicados, a contar de 1 de Outubro de 2006, os guardas-marinhas do curso VALM [nome], que concluíram com aproveitamento o 6.º ano, de acordo com o despacho n.º 77/2004, de 29 de Novembro, do almirante CEMA, e nos termos da alínea c) do n.º 1 do artigo 68.º do EMFAR, por se encontrarem abrangidos pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela [Portaria n.º 471/86](https://diariodarepublica.pt/dr/detalhe/portaria/471-1986-219141), de 28 de Agosto:
 
 Médicos navais
 
-20100, Sónia Lopes Pereira.
+[número], [nome].
 
-20500, Cátia Eliana Lopes Magro.
+[número], [nome].
 
-20200, Diana Catarina Pinheiro Fernandes.
+[número], [nome].
 
-26800, Isabel Maria de Mendonça Rosa.
+[número], [nome].
 
-20600, Jorge Carlos da Costa Lourenço.
+[número], [nome].
 
-20700, Sérgio Miguel Fernandes Teresinho de Sá.
+[número], [nome].
 
-20699, Francisco Miguel Trindade Simas.
+[número], [nome].
 
 Os vencimentos do novo posto são devidos a partir de 1 de Outubro de 2006, nos termos do n.º 2 do artigo 68.º do Estatuto dos Militares das Forças Armadas.
 

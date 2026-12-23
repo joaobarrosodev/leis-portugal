@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1844/2001
 
-Deliberação n.º 1844/2001. - A firma Farmácia Vieira Borges, é titular da autorização de introdução no mercado (AIM) do medicamento Calicida Herculano, pomada, 332,5 mg/g+167,5 mg/g, consubstanciada na autorização com o registo n.º 2005395.
+Deliberação n.º 1844/2001. - A firma Farmácia [nome], é titular da autorização de introdução no mercado (AIM) do medicamento [nome], pomada, 332,5 mg/g+167,5 mg/g, consubstanciada na autorização com o registo n.º 2005395.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Calicida Herculano, pomada, 332,5 mg/g+167,5 mg/g, na apresentação de bisnaga de 5 g.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], pomada, 332,5 mg/g+167,5 mg/g, na apresentação de bisnaga de 5 g.
 
-Assim, a pedido da sociedade Farmácia Vieira Borges, e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Calicida Herculano, pomada, 332,5 mg/g+167,5 mg/g, consubstanciada no registo n.º 2005395, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade Farmácia [nome], e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], pomada, 332,5 mg/g+167,5 mg/g, consubstanciada no registo n.º 2005395, e anular o respectivo registo no INFARMED.
 
 8 de Outubro de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - Emília Alves, vogal.

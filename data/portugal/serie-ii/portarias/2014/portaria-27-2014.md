@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3405259:por
 title: Portaria n.º 27/2014
 short_title: null
-summary: Promoção ao posto de MAJ do CAP TMMEL 111880-D Miguel Jorge Morgado Simões
+summary: Promoção ao posto de MAJ do CAP TMMEL [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,9 +116,9 @@ Quadro de Oficiais TMMEL
 
 Major:
 
-CAP TMMEL Q 111880-D Miguel Jorge Morgado Simões - CA
+CAP TMMEL Q [número] [nome] - CA
 
-2 - Ocupa a vaga em aberto pela passagem à situação de reserva do MAJ TMMEL 045163-A António Luís Alves dos Santos, verificada em 31 de dezembro de 2013.
+2 - Ocupa a vaga em aberto pela passagem à situação de reserva do MAJ TMMEL [número] [nome], verificada em 31 de dezembro de 2013.
 
 3 - A presente promoção é realizada ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
@@ -126,6 +128,6 @@ CAP TMMEL Q 111880-D Miguel Jorge Morgado Simões - CA
 
 6 - É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-2 de janeiro de 2014. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+2 de janeiro de 2014. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207507618

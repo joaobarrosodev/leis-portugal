@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ g) As embarcações que necessitem de atravessar os canais de navegação dever�
 
 h) Nas manobras de aproximação ao porto e navegação interior, têm prioridade de manobra as embarcações que estejam sob controlo dos serviços de pilotagem ou a seguir as suas instruções;
 
-i) Nos canais de acesso à Barra, ao Terminal Norte, ao Terminal de Granéis Líquidos, ao antigo Estaleiro de S. Jacinto, ao Porto de Pesca do Lago, ao Terminal Sul e ao Porto de Pesca Costeira, é proibido fundear, pairar ou permanecer de outra forma que possa dificultar a navegação que, pelo seu porte ou calado, seja obrigada a utilizar esses canais. Excetuam-se os casos em que, por motivo de força maior, seja impossível evitar essa situação, devendo essas embarcações ou navios manterem bem visível a sinalização regulamentar e darem disso conhecimento imediato à Autoridade Portuária e à Autoridade Marítima;
+i) Nos canais de acesso à Barra, ao Terminal Norte, ao Terminal de Granéis Líquidos, ao antigo Estaleiro de [nome], ao Porto de Pesca do Lago, ao Terminal Sul e ao Porto de Pesca Costeira, é proibido fundear, pairar ou permanecer de outra forma que possa dificultar a navegação que, pelo seu porte ou calado, seja obrigada a utilizar esses canais. Excetuam-se os casos em que, por motivo de força maior, seja impossível evitar essa situação, devendo essas embarcações ou navios manterem bem visível a sinalização regulamentar e darem disso conhecimento imediato à Autoridade Portuária e à Autoridade Marítima;
 
 j) Os navios que sejam considerados desgovernados ou com capacidade de manobra reduzida devem mostrar os sinais previstos na Regra 27 do RIEAM-72;
 
@@ -212,7 +214,7 @@ Embarcações de comprimento igual ou superior a 20 (vinte) metros, navegando no
 
 1 - No intuito de evitar que sejam prejudicadas ou dificultadas as manobras de entrada ou de saída dos navios que utilizem as instalações dos Terminais Norte e Sul, de Granéis Líquidos e de Pesca do Largo e Costeira, são definidas as áreas de manobra seguintes:
 
-a) Terminal Norte - Toda a bacia adjacente até ao alinhamento dos farolins de entrada, bem como a área do canal principal de navegação em frente à bacia referida, desde o alinhamento para norte do canalete de acesso ao Cais de Serviços da APA, S. A. até ao alinhamento para o través de Leste e Oeste do farolim do triângulo de regularização de correntes dos Canais de S. Jacinto e Principal de Navegação;
+a) Terminal Norte - Toda a bacia adjacente até ao alinhamento dos farolins de entrada, bem como a área do canal principal de navegação em frente à bacia referida, desde o alinhamento para norte do canalete de acesso ao Cais de Serviços da APA, S. A. até ao alinhamento para o través de Leste e Oeste do farolim do triângulo de regularização de correntes dos Canais de [nome];
 
 b) Terminal de Granéis Líquidos (pontes-cais n.os 20 a 23) - Toda a área entre margens, no troço reto do canal principal de navegação adjacente às pontes-cais n.os 20 a 23 deste Terminal, delimitado ainda pela embocadura do Canal do Espinheiro (conforme assinalado no Anexo 2);
 
@@ -220,7 +222,7 @@ c) Porto de Pesca do Largo - Toda a área do Canal Principal de Navegação comp
 
 d) Terminal Sul/ Estaleiro da Navalria - Toda a área compreendida entre o alinhamento para norte do farolim do cais da Navalria e o alinhamento para norte do topo leste do cais do Terminal Sul;
 
-e) Estaleiro de S. Jacinto - A área do Canal de Ovar compreendida entre os limites norte e sul da zona do antigo Estaleiro, a margem poente e um meridiano 200 m a leste;
+e) Estaleiro de [nome] - A área do Canal de Ovar compreendida entre os limites norte e sul da zona do antigo Estaleiro, a margem poente e um meridiano 200 m a leste;
 
 f) Porto de Pesca Costeira - Toda a área adjacente a este Porto, compreendida entre a ponte da Barra e o alinhamento definido pelas boias n.os 7M e 9M.
 
@@ -368,7 +370,7 @@ O Centro de Controlo de Tráfego Marítimo (CCTM) do Porto de Aveiro identifica 
 
 ###### Artigo 14.º — Área de monitorização
 
-A área de monitorização do CCTM do Porto de Aveiro é delimitada a jusante por um círculo com um raio de 6 milhas, centrado no Farol de Aveiro. A montante, tem como limites a zona dos pequenos estaleiros (boia n.º 26), no canal principal de navegação, a Ponte da Barra, no canal de Mira e 100 metros a montante do Cais da Pedra, no Canal de S. Jacinto.
+A área de monitorização do CCTM do Porto de Aveiro é delimitada a jusante por um círculo com um raio de 6 milhas, centrado no Farol de Aveiro. A montante, tem como limites a zona dos pequenos estaleiros (boia n.º 26), no canal principal de navegação, a Ponte da Barra, no canal de Mira e 100 metros a montante do Cais da Pedra, no Canal de [nome].
 
 ###### Artigo 15.º — Localização do Centro de Controlo de Tráfego Marítimo
 
@@ -456,7 +458,7 @@ O CCTM do Porto de Aveiro divulga informação meteorológica, de navegação e 
 
 ###### Artigo 21.º — Comunicação de operações e acontecimentos náuticos
 
-Deverá ser comunicado ao CCTM do Porto de Aveiro, pelas entidades promotoras das iniciativas ou responsáveis pelo respetivo licenciamento, via telefax (234 393 179) ou por correio eletrónico (vts@portodeaveiro.pt), sempre que possível com uma antecedência mínima de setenta e duas (72) horas, a realização das seguintes operações ou acontecimentos náuticos na área de monitorização do VTS de Aveiro:
+Deverá ser comunicado ao CCTM do Porto de Aveiro, pelas entidades promotoras das iniciativas ou responsáveis pelo respetivo licenciamento, via telefax (234 393 179) ou por correio eletrónico ([número]), sempre que possível com uma antecedência mínima de setenta e duas (72) horas, a realização das seguintes operações ou acontecimentos náuticos na área de monitorização do VTS de Aveiro:
 
 a) Dragagens;
 
@@ -822,7 +824,7 @@ b) No canal definido pela face leste do Triângulo Regulador de Correntes e pela
 
 c) No interior do Terminal Norte, com o limite definido pelo alinhamento dos seus farolins de entrada;
 
-d) No canal balizado no interior da Baía de S. Jacinto.
+d) No canal balizado no interior da [nome].
 
 e) No canal definido pela face sul do Triângulo Regulador de Correntes e o Molhe Central, prosseguindo pelo Canal de Mira balizado e tendo como limite sul a Ponte da Barra (A25).
 
@@ -862,11 +864,11 @@ b) Na zona da Praia do Farol, no interior da área delimitada entre a linha que 
 
 c) No canal definido pela face leste do Triângulo Regulador de Correntes e pela Doca de Serviços.
 
-d) No canal principal de navegação, a partir da linha definida pelo alinhamento do farolim vermelho de entrada da baía de S. Jacinto e farolim verde de entrada do Terminal Norte até à linha definida pelo alinhamento do farolim verde de entrada da baía de S. Jacinto e farolim vermelho de entrada do Terminal Norte;
+d) No canal principal de navegação, a partir da linha definida pelo alinhamento do farolim vermelho de entrada da baía de [nome] e farolim verde de entrada do Terminal Norte até à linha definida pelo alinhamento do farolim verde de entrada da baía de [nome] e farolim vermelho de entrada do Terminal Norte;
 
 e) No interior do Terminal Norte com o limite definido pelo alinhamento dos seus farolins de entrada;
 
-f) No canal balizado no interior da baía de S. Jacinto;
+f) No canal balizado no interior da baía de [nome];
 
 g) No Canal Principal de Navegação, junto ao terminal de Graneis Líquidos, numa área limitada a oeste pelo meridiano que passa pelo encolamento da margem norte da Ilha da Mó do Meio (marcada a tinta sobre o pavimento com coordenadas aproximadas WGS84 40º 39,48 N - 008º 43,18 W), a leste por uma linha imaginária definida pelo prolongamento da rede que delimita a face sul do perímetro vedado do Terminal de Graneis Líquido até à margem do lado oposto, numa direção ENE/WSW e pela linha com a direção NNW/SSE passando pelo farolim Duas Águas;
 
@@ -890,7 +892,7 @@ e) Na margem da Doca de serviços, entre o miradouro Pérgula do Forte da Barra 
 
 f) Na margem do Terminal Norte, entre o farolim Praia do Porto e o farolim verde de entrada no Terminal Norte;
 
-g) No dique de S. Jacinto topo sul;
+g) No dique de [nome] topo sul;
 
 h) Em toda a orla do Terminal Norte, com limites definidos pelos farolins verde e vermelho do referido terminal;
 
@@ -932,9 +934,9 @@ e) No canal definido pela face Leste do Triângulo Regulador de Correntes e pela
 
 f) No interior do Terminal Norte;
 
-g) No interior da Baía de S. Jacinto;
+g) No interior da [nome];
 
-h) No Canal de S. Jacinto desde o canal Principal de Navegação até ao Cais da Pedra;
+h) No Canal de [nome] desde o canal Principal de Navegação até ao Cais da Pedra;
 
 i) No Canal do Espinheiro.
 

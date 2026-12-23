@@ -4,7 +4,7 @@ id: pt:dre:933648921:por
 title: Declaração de Retificação n.º 824/2025/2
 short_title: null
 summary: Retifica o Aviso n.º 21213/2025/2, de 26 de agosto Delegação de competências na subdiretora e adjuntos da direção
-  do Agrupamento de Escolas Júlio Dinis, Vila Nova de Gaia.
+  do Agrupamento de Escolas [nome], Vila Nova de Gaia.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,17 +90,17 @@ validation:
 
 # Declaração de Retificação n.º 824/2025/2
 
-Delegação de competências na Subdiretora e Adjuntos da Direção do Agrupamento de Escolas Júlio Dinis, Grijó VNG
+Delegação de competências na Subdiretora e Adjuntos da Direção do Agrupamento de Escolas [nome], Grijó VNG
 
 No seguimento da publicação do [Aviso n.º 21213/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/21213-2025-933234091), de 26 de agosto, publicado no Diário da República, 2.ª série, n.º 163, de 26 de agosto de 2025, saiu com a seguinte inexatidão, que assim se retifica:
 
 No ponto 1), onde se lê:
 
-«Na Subdiretora, Maria Sofia Alves da Rocha, delego:»
+«Na Subdiretora, [nome], delego:»
 
 deve ler-se:
 
-«Na Subdiretora, Marisa Sofia Alves da Rocha, delego:»
+«Na Subdiretora, [nome], delego:»
 
 No ponto 3), alínea r), onde se lê:
 

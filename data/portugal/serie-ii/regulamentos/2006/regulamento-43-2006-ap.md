@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ validation:
 
 # Regulamento n.º 43/2006 - AP
 
-Projecto de Regulamento do Funcionamento das Piscinas Municipais de Manteigas
+Projecto de Regulamento do Funcionamento das Piscinas Municipais [nome]
 
 Preâmbulo
 
@@ -130,7 +132,7 @@ A prática de actividades físicas e desportivas é fundamental para o funcionam
 
 Consciente da importância e do contributo que as Piscinas Municipais assumem no tempo de lazer dos cidadãos em geral e na ocupação dos tempos livres da juventude em particular, a Câmara Municipal de Manteigas pretende regulamentar o bom aproveitamento e utilização destes espaços e equipamentos.
 
-Assim, em conformidade com o disposto no artigo 241.º da Constituição da República, nos artigos 53.º, n.º 1, alínea q), e n.º 2, alínea a), e ainda 64.º, n.º 6, alínea a), ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção introduzida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, no [Decreto-Lei n.º 385/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/385-1999-667973), de 28 de Setembro, e ainda nos artigos 4.º, 16.º e 19.º da [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, na redacção actual, a Câmara Municipal de Manteigas, em conformidade com o artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, submete a apreciação pública pelo período de 30 dias e a posterior aprovação pela Assembleia Municipal, o projecto do Regulamento Municipal das Piscinas Municipais de Manteigas.
+Assim, em conformidade com o disposto no artigo 241.º da Constituição da República, nos artigos 53.º, n.º 1, alínea q), e n.º 2, alínea a), e ainda 64.º, n.º 6, alínea a), ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a redacção introduzida pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, no [Decreto-Lei n.º 385/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/385-1999-667973), de 28 de Setembro, e ainda nos artigos 4.º, 16.º e 19.º da [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, na redacção actual, a Câmara Municipal de Manteigas, em conformidade com o artigo 118.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, submete a apreciação pública pelo período de 30 dias e a posterior aprovação pela Assembleia Municipal, o projecto do Regulamento Municipal das Piscinas Municipais [nome].
 
 ###### Artigo 1.º — Objecto
 

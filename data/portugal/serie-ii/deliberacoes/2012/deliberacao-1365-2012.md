@@ -4,9 +4,8 @@ id: pt:dre:1520830:por
 title: Deliberação n.º 1365/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de 34 postos de trabalho para a categoria de enfermeiro, da carreira
-  especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Inês Maria Tavares
-  Proença Andrade Nascimento na categoria de enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento
-  de Centros de Saúde Baixo Mondego I
+  especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria
+  de enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Baixo Mondego I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, I. P., de 21 de julho de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 34 postos de trabalho para a categoria de Enfermeiro, da carreira especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Inês Maria Tavares Proença Andrade Nascimento na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Baixo Mondego I da Administração Regional do Centro, I. P., posição remuneratória 1.ª/2.ª, nível 15/19 da tabela remuneratória única a que corresponde a remuneração de 1.252,71 (euro), com efeitos a 1 de setembro de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 34 postos de trabalho para a categoria de Enfermeiro, da carreira especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde Baixo Mondego I da Administração Regional do Centro, I. P., posição remuneratória 1.ª/2.ª, nível 15/19 da tabela remuneratória única a que corresponde a remuneração de 1.252,71 (euro), com efeitos a 1 de setembro de 2012.
 
 27 de setembro de 2012. - O Presidente do Conselho Diretivo, Dr. José Manuel Azenha Tereso.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -132,6 +134,6 @@ Deliberação n.º 2087/2001. - Deliberação sobre o pedido de autorização pa
 
 17 - Conclusão - apreciado um pedido de autorização para o acesso ao exercício, pela TVI - Televisão Independente, S. A., da actividade televisiva via cabo e satélite, através do canal temático de cobertura nacional e de acesso condicionado denominado "TVI Eventos", a Alta Autoridade para a Comunicação Social, nos termos das faculdades que lhe são conferidas pela Constituição da República (n.º 4 do artigo 39.º) e pela lei (máxime os artigos 7.º, n.º 7, e 13.º da [Lei n.º 31-A/98](https://diariodarepublica.pt/dr/detalhe/lei/31-a-1998-601991), de 14 de Junho, bem como a [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto), delibera conceder o que lhe foi solicitado.
 
-Esta deliberação foi aprovada por unanimidade, com votos de José Manuel Mendes (relator), juiz-conselheiro Armando Torres Paulo (presidente), Sebastião Lima Rego, José Garibaldi (vice-presidente), Amândio de Oliveira, Fátima Resende, Maria de Lurdes Monteiro e Carlos Veiga Pereira.
+Esta deliberação foi aprovada por unanimidade, com votos de [nome] (relator), juiz-conselheiro [nome] (presidente), [nome], [nome] (vice-presidente), [nome], [nome], [nome].
 
 17 de Outubro de 2001. - O Presidente, Armando Torres Paulo.

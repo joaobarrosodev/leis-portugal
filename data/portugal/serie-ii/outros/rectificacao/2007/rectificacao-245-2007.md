@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3607992:por
 title: Rectificação n.º 245/2007
 short_title: null
-summary: Rectifica o nome da docente Maria Cristina Nunes Telo de Morais
+summary: Rectifica o nome da docente [nome]
 jurisdiction: portugal
 territory: null
 document_type: rectificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Ensino preparatório
 
 5.º grupo:
 
-Maria Cristina Metelo Morais ... 12,8
+[nome] ... 12,8
 
 deve ler-se:
 
@@ -112,6 +114,6 @@ Ensino preparatório
 
 5.º grupo:
 
-Maria Cristina Nunes Telo de Morais ... 12,8
+[nome] ... 12,8
 
 23 de Janeiro de 2007. - O Director-Geral, Luís Manuel Antunes Capucha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1344/2000 - AP. - Por deliberação do conselho de administração deste Centro de 19 de Junho de 2000:
 
-Maria Emília Fernandes Pereira - técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 19 de Junho de 2000 e pelo período máximo de um ano.
+[nome] - técnica de 2.ª classe de anatomia patológica, citológica e tanatológica, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 19 de Junho de 2000 e pelo período máximo de um ano.
 
-Maria Manuela Teixeira de Loureiro Nelas Pinto - técnica principal de anatomia patológica, citológica e tanatológica, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 19 de Junho de 2000 e pelo período máximo de um ano.
+[nome] - técnica principal de anatomia patológica, citológica e tanatológica, do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais), a partir de 19 de Junho de 2000 e pelo período máximo de um ano.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

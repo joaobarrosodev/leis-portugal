@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2863/2005 - AP. - Por deliberação de 17 de Junho de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Ana Catarina Pato da Silva Henriques - autorizada e ratificada a renovação do contrato de trabalho a termo certo, celebrado em 14 de Fevereiro de 2005, na categoria de enfermeiro, nível 1, pelo período de três meses, com efeitos a partir de 14 de Maio de 2005, nos termos dos n.os 3 e 4 do artigo 18.º-A, aditado ao Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o Centro de Saúde de Miranda do Corvo. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada e ratificada a renovação do contrato de trabalho a termo certo, celebrado em 14 de Fevereiro de 2005, na categoria de enfermeiro, nível 1, pelo período de três meses, com efeitos a partir de 14 de Maio de 2005, nos termos dos n.os 3 e 4 do artigo 18.º-A, aditado ao Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o Centro de Saúde de Miranda do Corvo. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2005. - A Coordenadora, Isabel Maria Alves Ventura.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 554/2002 - AP. - Por deliberação do conselho de administração de 19 de Dezembro de 2001:
 
-Adelson Manuel Pacheco Estrela, Ana Maria Perdigão Santa Rosa, Andreia Patrícia Pinto Correia, Carla Maria Sousa Aguiar, Carminda Correia Barroso Azevedo Bastos Magalhães, Catarina Neves Barbosa Neto Ferreira, Eulália Queirós Basto, Filomena Lopes Ferreira, Francisco Alves Moreira, Francisco Amadeu Cabral Dias, Francisco Telo Morais, José Carlos Costa Varandas, José Mário Moreira Sousa, Luzia Jesus Paradela Patrício, Manuel Firmino Leite Carvalho, Márcia Cristina Rodrigues Sousa Tavares, Maria Adelaide Gonçalves Horta, Maria Eugénia Chaves, Maria João Moreira Borges Barreto, Maria de Lurdes Silva Moreira, Maria do Rosário Costa Martins, Marília de Fátima Gonçalves Lopes, Rui César Silva Neto, Rui Paulo Asseiro Alferes e Teresa Lurdes Machado Pita, enfermeiros - autorizada a prorrogação do regime de horário acrescido pelo período de mais um mês, de 1 a 31 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros - autorizada a prorrogação do regime de horário acrescido pelo período de mais um mês, de 1 a 31 de Janeiro de 2002. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2002. - O Director, António Leuschner.

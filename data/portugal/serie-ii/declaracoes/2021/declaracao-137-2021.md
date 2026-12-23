@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Esta 1.ª alteração ao Plano Diretor Municipal em vigor consubstancia-se nas a
 
 1) Alteração da redação dos artigos: 4.º; 10.º; 17.º; 18.º; 19.º; 23.º; 24.º; 27.º; 28.º; 30.º; renumeração dos artigos 25.º a 73.º por eliminação do artigo 25.º; inclusão de um novo artigo a nomear como artigo 74.º, recuperado a ordem de numeração original; estruturação do capítulo VIII em secção I; secção II e secção III.
 
-2) Alteração por adaptação à peça desenhada "Planta de Ordenamento - Classificação e Qualificação do Solo", na qual é feita a consequente modificação à legenda da mesma, passando a aludir à Reserva Natural da Serra da Malcata e Albufeira do Sabugal; já não como "Planos de Ordenamento", mas unicamente como "perímetros de reserva natural" e de "zona terrestre de proteção de albufeira".
+2) Alteração por adaptação à peça desenhada "Planta de Ordenamento - Classificação e Qualificação do Solo", na qual é feita a consequente modificação à legenda da mesma, passando a aludir à Reserva Natural da Serra da [nome]; já não como "Planos de Ordenamento", mas unicamente como "perímetros de reserva natural" e de "zona terrestre de proteção de albufeira".
 
 ###### Artigo 3.º — Republicação
 
@@ -341,11 +343,11 @@ i) Reserva Ecológica Nacional;
 
 ii) Área Protegida - Reserva Natural da Serra da Malcata;
 
-iii) Rede Natura 2000 - lista nacional de sítios e zonas de proteção especial: Sítio de interesse comunitário (SIC) Malcata PTCON 0004 e Zona de proteção especial (ZPE) Serra da Malcata PTZPE 0007;
+iii) Rede Natura 2000 - lista nacional de sítios e zonas de proteção especial: Sítio de interesse comunitário (SIC) [nome] 0004 e Zona de proteção especial (ZPE) Serra da [nome] 0007;
 
 e) Património edificado: Património Classificado e em Vias de Classificação;
 
-f) Equipamentos: Defesa Nacional - Carreira de Tiro de Souto de Arouca;
+f) Equipamentos: Defesa Nacional - Carreira de Tiro de [nome];
 
 g) Infraestruturas:
 
@@ -1069,7 +1071,7 @@ Regime de edificabilidade nas Áreas de Edificação Dispersa
 
 ###### Artigo 36.º — Identificação
 
-Os Espaços afetos à Defesa Nacional são compostos pelas áreas do Campo de Tiro de Penamacor, também designada como Carreira de Tiro de Souto de Arouca, e do Centro de Treino e Sobrevivência (Emboque), concentrando as estruturas militares de apoio ao funcionamento destas áreas.
+Os Espaços afetos à Defesa Nacional são compostos pelas áreas do Campo de Tiro de Penamacor, também designada como Carreira de Tiro de [nome], e do Centro de Treino e Sobrevivência (Emboque), concentrando as estruturas militares de apoio ao funcionamento destas áreas.
 
 ###### Artigo 37.º — Ocupações, utilizações e regime de edificabilidade
 
@@ -2065,7 +2067,7 @@ Património em vias de classificação
 
 Património Arqueológico
 
-I. Cancela da Mata 2 (CNS: 196) - Vestígios Diversos - Idade do Ferro (Pedrógão de S. Pedro) (*)
+[nome] 2 (CNS: 196) - Vestígios Diversos - Idade do Ferro (Pedrógão de S. Pedro) (*)
 
 II. Ribeira da Meimoa (CNS: 277) - Ponte - Medieval Cristão (Meimoa) (*)
 
@@ -2097,7 +2099,7 @@ XV. Senhora da Quebrada I (CNS: 4275) - Mancha de Ocupação - Romano (Benqueren
 
 XVI. Veigas (CNS: 4432) - Achado(s) Isolado(s) - Romano (Benquerença) (*)
 
-XVII. Lameira Larga (CNS: 4482; CAP: 5) - Villa - Romano (Aldeia do Bispo)
+XVII. [nome] (CNS: 4482; CAP: 5) - Villa - Romano (Aldeia do Bispo)
 
 XVIII. Vale dos Frades (CNS: 4540) - Estela - Romano (Meimoa)
 
@@ -2119,7 +2121,7 @@ XXVI. Coito das Portelas (CNS: 7314) - Povoado - Romano (Penamacor) (*)
 
 XXVII. Fornos da Telha (CNS: 7367) - Achado(s) Isolado(s) - Indeterminado (Salvador) (*)
 
-XXVIII. Necrópole do Cabeço do Lameirão (CNS: 7489) - Necrópole - Romano (Meimoa) (*)
+XXVIII. [nome] (CNS: 7489) - Necrópole - Romano (Meimoa) (*)
 
 XXIX. Cabeço da Malhoeira (CNS: 7513; CAP: 15) - Povoado - Calcolítico (Benquerença)
 
@@ -2157,9 +2159,9 @@ XLV. Seixais V/Toco Negro (CNS: 15946) - Casal Rústico - Romano (Benquerença)
 
 XLVI. Senhora da Quebrada II/Rodeio (CNS: 15950) - Mancha de Ocupação - Romano (Benquerença)
 
-XLVII. Convento do José Francisco do Anascer I (CNS: 15951) - Villa - Romano (Benquerença)
+XLVII. Convento do [nome] I (CNS: [número]) - Villa - Romano (Benquerença)
 
-XLVIII. Convento do José Francisco do Anascer II (CNS: 15964) - Mancha de Ocupação - Romano (Benquerença)
+XLVIII. Convento do [nome] (CNS: [número]) - Mancha de Ocupação - Romano (Benquerença)
 
 XLIX. Fonte Drágua/ Rodeio/ Palão (CNS: 16427; CAP: 34) - Vestígios Diversos - Romano (Penamacor)
 
@@ -2201,15 +2203,15 @@ LXVII. Bica II (CNS: 26255) - Abrigo - Romano (Vale da Senhora da Póvoa)
 
 LXVIII. Fonte Santa (CNS: 26256) - Casal Rústico - Romano (Vale da Senhora da Póvoa)
 
-LXIX. Frade Boi (CNS: 26258) - Casal Rústico - Romano (Vale da Senhora da Póvoa)
+LXIX. [nome] (CNS: [número]) - Casal Rústico - Romano (Vale da Senhora da Póvoa)
 
 LXX. Lameira da Mourisca (CNS: 26259) - Casal Rústico - Romano (Vale da Senhora da Póvoa)
 
 LXXI. Mascotos (CNS: 26260) - Abrigo - Romano (Vale da Senhora da Póvoa)
 
-LXXII. Olival do Conde (CNS: 26262) - Abrigo - Romano (Vale da Senhora da Póvoa)
+LXXII. [nome] (CNS: [número]) - Abrigo - Romano (Vale da Senhora da Póvoa)
 
-LXXIII. Paio Mendes (CNS: 26263) - Abrigo - Romano (Vale da Senhora da Póvoa)
+LXXIII. [nome] (CNS: [número]) - Abrigo - Romano (Vale da Senhora da Póvoa)
 
 LXXIV. Sítio da Póvoa/Pião (CNS: 26264) - Casal Rústico - Romano (Vale da Senhora da Póvoa)
 
@@ -2227,7 +2229,7 @@ LXXX. Carapuça (CNS: 26273) - Abrigo - Romano (Benquerença)
 
 LXXXI. Cerro das Vinhas (CNS: 26275) - Abrigo - Romano (Benquerença)
 
-LXXXII. Figueiras Bravas (CNS: 26276) - Abrigo - Romano (Benquerença)
+LXXXII. [nome] (CNS: [número]) - Abrigo - Romano (Benquerença)
 
 LXXXIII. Fonte Caldeira 1 (CNS: 26277; CAP: 16) - Casal Rústico - Romano (Benquerença)
 
@@ -2241,7 +2243,7 @@ LXXXVII. Galegas (CNS: 26282) - Villa - Romano (Benquerença)
 
 LXXXVIII. Galeota (CNS: 26283) - Abrigo - Romano (Benquerença)
 
-LXXXIX. Lameira Molhada (CNS: 26285) - Abrigo - Romano (Benquerença)
+LXXXIX. [nome] (CNS: [número]) - Abrigo - Romano (Benquerença)
 
 XC. Limites (CNS: 26287) - Abrigo - Romano (Vale da Senhora da Póvoa)
 
@@ -2253,7 +2255,7 @@ XCIII. Moinho/ Cabeço do Moinho (CNS: 26291; CAP: 22) - Abrigo - Romano (Benque
 
 XCIV. Pradinho (CNS: 26292) - Abrigo - Romano (Benquerença)
 
-XCV. Rasa dos Cantos (CNS: 26294) - Abrigo - Romano (Benquerença)
+XCV. [nome] (CNS: [número]) - Abrigo - Romano (Benquerença)
 
 XCVI. Roxina (CNS: 26295) - Abrigo - Romano (Benquerença)
 
@@ -2317,13 +2319,13 @@ CXXV. Carregal (CNS: 26385) - Tesouro - Romano (Águas) (*)
 
 CXXVI. Tapada do Robalo (CNS: 26389; CAP: 71) - Vestígios de Superfície - Romano (Aldeia do Bispo)
 
-CXXVII. Chão do Pires (CNS: 26413; CAP: 30) - Vestígios de Superfície - Romano (Penamacor)
+CXXVII. [nome] (CNS: [número]; CAP: 30) - Vestígios de Superfície - Romano (Penamacor)
 
 CXXVIII. Ponte Velha (CNS: 26414; CAP: 45) - Vestígios Diversos - Romano (Penamacor)
 
 CXXIX. Quinta do Frazão (CNS: 26416; CAP: 50) - Vestígios de Superfície - Indeterminado (Penamacor)
 
-CXXX. Olival Queimado (CNS: 26418; CAP: 41) - Vestígios de Superfície - Romano (Penamacor)
+CXXX. [nome] (CNS: [número]; CAP: 41) - Vestígios de Superfície - Romano (Penamacor)
 
 CXXXI. Fonte Salgueira 2 (CNS: 26419; CAP: 5) - Villa - Romano (Aldeia do Bispo)
 
@@ -2349,7 +2351,7 @@ CXLI. Pedrógão (CNS: 26577) - Achado(s) Isolado(s) - Idade do Bronze - Final (
 
 CXLII. Salvador (CNS: 26583) - Achado(s) Isolado(s) - Idade do Bronze - Final (Penamacor) (*)
 
-CXLIII. Atalaia de Aldeia do Bispo (CNS: 26725; CAP: 26) - Povoado - Indeterminado (Penamacor)
+CXLIII. [nome] (CNS: [número]; CAP: 26) - Povoado - Indeterminado (Penamacor)
 
 CXLIV. Povoado de Bemposta (CNS: 26727) - Povoado - Indeterminado (Bemposta)
 
@@ -2359,9 +2361,9 @@ CXLVI. Escaravelho (CNS: 29586) - Peso de lagar - Romano (Vale da Senhora da Pó
 
 CXLVII. Relvas (CNS: 32796) - Achado(s) Isolado(s) - Idade do Bronze - Final (Penamacor) (*)
 
-CXLVIII. Carvalheira do Rei (CNS:33545) - Estela - Neo Calcolítico (Meimão)
+CXLVIII. Carvalheira do Rei (CNS:[número]) - Estela - [nome] (Meimão)
 
-CXLIX. Villa Romana da Saibreira (CNS: 34784) - Villa - Romano (Penamacor)
+CXLIX. [nome] (CNS: [número]) - Villa - Romano (Penamacor)
 
 CL. Sobreiral (CAP - 1) - Achado Isolado/Povoado (?) - Calcolítico/Id. Bronze Final (?) (Aldeia de João Pires)
 
@@ -2455,7 +2457,7 @@ CXCIV. Tapada (CAP - 67) - Vestígios Diversos - Romano (Penamacor)
 
 CXCV. Tapada 1 (CAP - 68) - Sepultura - Alta Idade Média (Penamacor)
 
-CXCVI. Tapada da Rita Peneda (CAP - 69) - Mancha de Ocupação - Romano (Penamacor)
+CXCVI. [nome] (CAP - 69) - Mancha de Ocupação - Romano (Penamacor)
 
 CXCVII. Tapada do Bragão 1 (CAP - 70) - Lagar - Indeterminado (Penamacor)
 
@@ -2481,7 +2483,7 @@ Outro Património Arquitetónico
 
 8 - Capela Mortuária (Águas)
 
-9 - Igreja Matriz (João Pires)
+9 - Igreja Matriz ([nome])
 
 10 - Capela Espírito Santo (Aldeia de João Pires)
 
@@ -2493,7 +2495,7 @@ Outro Património Arquitetónico
 
 14 - Capela do Espírito Santo (Bemposta)
 
-15 - Capela de S. Sebastião (Bemposta)
+15 - [nome] (Bemposta)
 
 16 - Capela da Nossa Senhora da Quebrada (Benquerença)
 
@@ -2517,7 +2519,7 @@ Outro Património Arquitetónico
 
 26 - Capela de Santa Sofia (Salvador)
 
-27 - Torre de Menagem do Castelo (Bemposta)
+27 - [nome] (Bemposta)
 
 28 - Casa da Família Megre (Águas)
 
@@ -2527,9 +2529,9 @@ Outro Património Arquitetónico
 
 31 - Casa Taborda (Aldeia de João Pires)
 
-32 - Casa do Sr. José Pereira de Matos (Aldeia de João Pires)
+32 - Casa do Sr. [nome] (Aldeia de João Pires)
 
-33 - Casa Franco Frazão (Aldeia de João Pires)
+33 - Casa Franco [nome] (Aldeia de João Pires)
 
 34 - Casa Oliveira Monteiro (Aldeia de João Pires)
 
@@ -2537,15 +2539,15 @@ Outro Património Arquitetónico
 
 36 - Casa Roque Pinho (Aldeia de João Pires)
 
-37 - Lagar de Azeite da Família Franco Frazão (Aldeia de João Pires)
+37 - Lagar de Azeite da Família [nome] (Aldeia de João Pires)
 
-38 - Casa da Família Lopes Dias (1) (Benquerença)
+38 - Casa da Família [nome] (1) (Benquerença)
 
-39 - Casa da Família Lopes Dias (2) (Benquerença)
+39 - Casa da Família [nome] (2) (Benquerença)
 
 40 - Solar da Família Marrocos (Pedrógão de S. Pedro)
 
-41 - Solar da família Franco Falcão (Pedrógão de S. Pedro)
+41 - Solar da família [nome] (Pedrógão de S. Pedro)
 
 42 - Casa Elvas Leitão (Penamacor)
 
@@ -2567,7 +2569,7 @@ Outro Património Arquitetónico
 
 51 - Casa do Comendador/ Casa do Governador (Meimoa)
 
-52 - Escola Primária Dr. Augusto Falcão (Pedrógão de S. Pedro)
+52 - Escola Primária Dr. [nome] (Pedrógão de S. Pedro)
 
 53 - Casa do Teatro (Penamacor)
 
@@ -2619,19 +2621,19 @@ S6 - Capela de Santa Sofia (Salvador)
 
 Geossítios com Interesse
 
-Gs1 - Complexo Mineiro Romano
+Gs1 - Complexo [nome]
 
 Gs2 - Minas do Palão
 
-Gs3 - Minas da Mata da Rainha
+Gs3 - [nome]
 
 Gs4 - Viveiros de Salvador
 
-Gs5 - Minas de Volfrâmio de Benquerença
+Gs5 - [nome]
 
-Gs6 - Crista Quartzítica de Salvador
+Gs6 - [nome]
 
-Gs7 - Vale da Fratura Velededra de Meimão
+Gs7 - Vale da [nome]
 
 Gs8 - Geoformas graníticas da Serra
 

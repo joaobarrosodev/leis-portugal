@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1307/2004. - Por deliberação de 29 de Setembro de 2004 do conselho de administração:
 
-António Luís Rocha Pacheco, enfermeiro graduado do quadro de pessoal do Hospital de Nossa Senhora da Conceição de Valongo - autorizado a acumular funções nesta Unidade Local de Saúde, S. A., com efeitos reportados a 20 de Agosto de 2004.
+[nome], enfermeiro graduado do quadro de pessoal do Hospital de Nossa Senhora da Conceição de Valongo - autorizado a acumular funções nesta Unidade Local de Saúde, S. A., com efeitos reportados a 20 de Agosto de 2004.
 
-Alda Rosa Alves Rodrigues Santos, Ana Paula Marques, Lúcia Marques Afonso Monteiro, Maria Margarida Neves Torres e Rosa Maria Pereira Vilarinho Assunção Reis, enfermeiras especialistas em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizadas a acumular funções com efeitos reportados a 20 de Agosto de 2004.
+[nome], [nome], [nome], [nome], enfermeiras especialistas em saúde materna e obstétrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizadas a acumular funções com efeitos reportados a 20 de Agosto de 2004.
 
-Lúcia Graça Fernandes Pinto, enfermeira especialista em saúde infantil e pediátrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções com efeitos reportados a 20 de Agosto de 2004.
+[nome], enfermeira especialista em saúde infantil e pediátrica da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções com efeitos reportados a 20 de Agosto de 2004.
 
-Maria Glória Moreira Andrade Pinto Silva, enfermeira graduada da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções com efeitos reportados a 20 de Agosto de 2004.
+[nome], enfermeira graduada da Unidade Local de Saúde de Matosinhos, S. A. - autorizada a acumular funções com efeitos reportados a 20 de Agosto de 2004.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

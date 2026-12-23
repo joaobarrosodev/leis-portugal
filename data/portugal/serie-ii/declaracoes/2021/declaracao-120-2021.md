@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,15 +152,15 @@ Deliberação
 
 Alteração por Adaptação do Plano Diretor Municipal de Santa Maria da Feira
 
-Maria da Graça Coelho do Santos, Chefe da Divisão da Administração Geral, do Município de Santa Maria da Feira:
+[nome], Chefe da Divisão da Administração Geral, do Município de Santa Maria da Feira:
 
-Certifico que, a Câmara Municipal de Santa Maria da Feira, na sua reunião ordinária de catorze de junho de dois mil e vinte e um, deliberou, por unanimidade, estando presentes o Sr. Presidente da Câmara, Emídio Ferreira dos Santos Sousa, e os Srs. Vereadores Cristina Manuela Cardoso Tenreiro, Vítor Carlos Latourrette Marques, Helena Maria de Sá Portela, António Gil Alves Ferreira, António Milton Topa Gomes, Teresa Alexandra Alves Rodrigues Vieira, António Ferreira de Bastos, Lia Andreia Cristóvão Ferreira, Délio Manuel Ferreira Carquejo e Bruno Miguel de Sousa Mota, aprovar, por declaração, nos termos do disposto no n.º 3 do artigo 121.º do RJIGT, a proposta de alteração por adaptação do PDM de Santa Maria da Feira, dar conhecimento à Assembleia Municipal e, posteriormente, à CCDRN.
+Certifico que, a Câmara Municipal de Santa Maria da Feira, na sua reunião ordinária de catorze de junho de dois mil e vinte e um, deliberou, por unanimidade, estando presentes o Sr. Presidente da Câmara, Emídio Ferreira dos Santos Sousa, e os Srs. Vereadores [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], aprovar, por declaração, nos termos do disposto no n.º 3 do artigo 121.º do RJIGT, a proposta de alteração por adaptação do PDM de Santa Maria da Feira, dar conhecimento à Assembleia Municipal e, posteriormente, à CCDRN.
 
 E, por ser verdade, passo a presente certidão, que verifiquei estar conforme e vai ser por mim devidamente assinada e autenticada com o selo branco do Município.
 
 Município de Santa Maria da Feira e Gabinete de Apoio aos Órgãos Autárquicos, dezoito de junho de dois mil e vinte e um.
 
-A Chefe da Divisão da Administração Geral, Maria da Graça Coelho dos Santos.
+A Chefe da Divisão da Administração Geral, [nome].
 
 Alteração por Adaptação do Plano Diretor Municipal de Santa Maria da Feira
 
@@ -462,7 +464,7 @@ b) Programa Nacional da Política do Ordenamento do Território (PNPOT);
 
 c) Plano de Gestão das Bacias Hidrográficas que integram a Região Hidrográfica 3 (Rh3) - PGBH do Douro - ratificado pela [Resolução do Conselho de Ministros n.º 16-C/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/16-c-2013-291645), publicado no Diário da República 1.ª série n.º 58, de 22 de março de 2013;
 
-d) Plano de Gestão das Bacias Hidrográficas que integram a Região Hidrográfica 4 (Rh4) - PGBH do Vouga, Mondego e Lis e das Ribeiras do Oeste ratificado pela [Resolução do Conselho de Ministros n.º 16-B/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/16-b-2013-291644), publicado no Diário da República 1.ª série n.º 58, de 22 de março de 2013;
+d) Plano de Gestão das Bacias Hidrográficas que integram a Região Hidrográfica 4 (Rh4) - PGBH do Vouga, [nome] do Oeste ratificado pela [Resolução do Conselho de Ministros n.º 16-B/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/16-b-2013-291644), publicado no Diário da República 1.ª série n.º 58, de 22 de março de 2013;
 
 e) Plano Regional de Ordenamento Florestal da Área Metropolitana do Porto e Entre Douro e Vouga - [Decreto Regulamentar n.º 42/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/42-2007-519992), publicado no Diário da República 1.ª série n.º 70, de 10 de abril de 2007.
 
@@ -748,7 +750,7 @@ e) A destruição de exemplares arbóreos autóctones isolados e/ou em núcleos.
 
 1 - Nos Espaços Agrícolas é admitida, ainda que a título excecional e sem embargo da legislação aplicável, a edificação de instalações de apoio à atividade agrícola, nomeadamente atividades agroflorestais, pecuárias, indústrias agroflorestais, exploração de recursos geológicos ou comercialização de plantas, desde que:
 
-a) Seja cumprido um Índice Máximo de Ocupação do Solo de 30 %, exceto no caso de instalação de estufas, casos em que esse índice poderá ser de 80 %;
+a) Seja cumprido um Índice [nome] de 30 %, exceto no caso de instalação de estufas, casos em que esse índice poderá ser de 80 %;
 
 b) Os edifícios se desenvolvam num só piso;
 
@@ -760,11 +762,11 @@ a) As edificações respeitem uma área máxima de implantação de 250 m2;
 
 b) As edificações possuam um número máximo de 2 pisos acima da cota de soleira, podendo haver o acréscimo de mais um piso, desde que abaixo da cota de soleira;
 
-c) Seja cumprido um Índice Máximo de Ocupação do Solo de 30 %.
+c) Seja cumprido um Índice [nome] de 30 %.
 
 3 - São ainda admissíveis outras edificações, nomeadamente para fins de indústria, armazenagem, equipamentos, infraestruturas, designadamente de suporte de estações de radiocomunicações e respetivos acessórios, ou empreendimentos de interesse social, económico ou cultural, entre outros, desde que:
 
-a) Seja cumprido um Índice Máximo de Ocupação do Solo de 30 %;
+a) Seja cumprido um Índice [nome] de 30 %;
 
 b) A Câmara Municipal reconheça o relevante interesse das edificações em causa.
 
@@ -814,7 +816,7 @@ e) As atividades relacionadas com cultura, desporto, turismo, recreio e lazer.
 
 2 - Nos Espaços Florestais de Produção admite-se ainda a construção de edificações de apoio às explorações, nomeadamente atividades agroflorestais, agropecuárias, indústrias agroflorestais, exploração de recursos geológicos ou comercialização de plantas, desde que:
 
-a) Seja cumprido um Índice Máximo de Ocupação do Solo de 30 %, exceto no caso de instalação de estufas, casos em que esse índice poderá ser de 80 %;
+a) Seja cumprido um Índice [nome] de 30 %, exceto no caso de instalação de estufas, casos em que esse índice poderá ser de 80 %;
 
 b) Os edifícios se desenvolvam num só piso;
 
@@ -824,13 +826,13 @@ c) Se mostrem garantidas soluções de permeabilização do solo e seja evitada 
 
 a) Seja respeitado o número máximo de 2 pisos acima da cota de soleira, podendo ser acrescido de 1 piso abaixo da cota de soleira;
 
-b) Seja cumprido um Índice Máximo de Ocupação do Solo de 30 %, numa implantação máxima de 350 m2;
+b) Seja cumprido um Índice [nome] de 30 %, numa implantação máxima de 350 m2;
 
 c) A nova edificação não diste mais de 20 metros em relação à habitação existente que lhe for mais próxima, distância essa medida em relação à estrema do terreno da habitação existente e ao longo do arruamento.
 
 4 - São ainda admissíveis outras edificações, nomeadamente para fins de indústria, armazenagem, equipamentos, infraestruturas, designadamente de suporte de estações de radiocomunicações e respetivos acessórios, ou empreendimentos de interesse social, económico ou cultural, ou outros, desde que:
 
-a) Seja cumprido um Índice Máximo de Ocupação do Solo de 30 %;
+a) Seja cumprido um Índice [nome] de 30 %;
 
 b) A Câmara Municipal reconheça o relevante interesse das edificações em causa.
 
@@ -864,7 +866,7 @@ A categoria de espaço "Aglomerados Rurais" corresponde a áreas do município c
 
 a) Sejam destinados a habitação unifamiliar, embora se possam admitir outros usos, desde que não resultem razões de incompatibilidade com a atividade agrícola e espaço rural;
 
-b) Seja respeitado um Índice Máximo de Ocupação do Solo de 60 % e um Índice Máximo de Utilização do Solo de 0.70;
+b) Seja respeitado um Índice [nome] de 60 % e um Índice [nome] de 0.70;
 
 c) Número máximo de pisos (igual ou menor que) 2 acima da cota de soleira.
 
@@ -952,7 +954,7 @@ c) Espaços centrais do Tipo III.
 
 a) São destinados preferencialmente a atividades terciárias e habitação, admitindo-se outros usos, desde que não resultem razões de incompatibilidade com o uso dominante;
 
-b) O Índice Máximo de Utilização do Solo é de 1.20;
+b) O Índice [nome] é de 1.20;
 
 c) A área mínima dos lotes é de 200m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 ou 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -962,7 +964,7 @@ d) Número máximo de pisos acima da cota de soleira (igual ou menor que) a 5, a
 
 a) São destinados preferencialmente a atividades terciárias e habitação, admitindo-se outros usos, desde que não resultem razões de incompatibilidade com o uso dominante;
 
-b) O Índice Máximo de Utilização do Solo é de 1.00;
+b) O Índice [nome] é de 1.00;
 
 c) A área mínima dos lotes é de 200m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 ou 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -972,7 +974,7 @@ d) Número máximo de pisos acima da cota de soleira (igual ou menor que) a 4, a
 
 a) São destinados preferencialmente a atividades terciárias e habitação, admitindo-se outros usos, desde que não resultem razões de incompatibilidade com o uso dominante;
 
-b) O Índice Máximo de Utilização do Solo é de 0.80;
+b) O Índice [nome] é de 0.80;
 
 c) A área mínima dos lotes é de 200m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 ou 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -1002,7 +1004,7 @@ c) Espaços Residenciais de Nível III.
 
 a) São destinados para habitação, embora se possam admitir outros usos, desde que não resultem razões de incompatibilidade com o uso dominante;
 
-b) O Índice Máximo de Utilização do Solo é de 1.10;
+b) O Índice [nome] é de 1.10;
 
 c) A área mínima dos lotes é de 200 m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 e 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -1012,7 +1014,7 @@ d) Número máximo de pisos acima da cota de soleira (igual ou menor que) a 4, a
 
 a) São destinados para habitação, embora se possam admitir outros usos, desde que não resultem razões de incompatibilidade com o uso dominante;
 
-b) O Índice Máximo de Utilização do Solo é de 0.90;
+b) O Índice [nome] é de 0.90;
 
 c) A área mínima dos lotes é de 200 m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 e 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -1022,7 +1024,7 @@ d) Número máximo de pisos acima da cota de soleira (igual ou menor que) a 3, a
 
 a) São destinados para habitação, embora se possam admitir outros usos, desde que não resultem razões de incompatibilidade com o uso dominante;
 
-b) O Índice Máximo de Utilização do Solo é de 0.70;
+b) O Índice [nome] é de 0.70;
 
 c) A área mínima dos lotes é de 200 m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 e 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -1042,7 +1044,7 @@ Os Espaços Urbanos de Baixa Densidade encontram-se delimitados na Planta de Ord
 
 a) Sejam destinados a habitação unifamiliar, isolada, geminada ou em banda, embora se possam admitir outros usos desde que não resultem razões de incompatibilidade com o uso residencial dominante;
 
-b) Seja respeitado um Índice Máximo de Ocupação do Solo de 60 % e um Índice Máximo de Utilização do Solo de 0,70;
+b) Seja respeitado um Índice [nome] de 60 % e um Índice [nome] de 0,70;
 
 c) A área mínima dos lotes é de 300 m2, devendo apresentar frentes mínimas de, respetivamente, 8,11 e 18 metros, consoante se trate de edificações em banda, geminadas ou isoladas;
 
@@ -1062,7 +1064,7 @@ d) Número máximo de pisos acima da cota de soleira (igual ou menor que) a 2, a
 
 1 - Às novas construções ou ampliações de edifícios existentes são aplicáveis as seguintes disposições.
 
-a) Seja cumprido um Índice Máximo de Ocupação do Solo de 80 %, podendo ser superior em casos devidamente justificados;
+a) Seja cumprido um Índice [nome] de 80 %, podendo ser superior em casos devidamente justificados;
 
 b) Seja cumprido um recuo mínimo de 10 metros ao limite frontal do lote ou parcela ou, no caso de se situar junto a vias com jurisdição que não a municipal, à distância que esteja determinada na respetiva legislação. Excecionalmente, em casos de colmatação de espaços, poderá ser adotado o recuo dominante existente;
 
@@ -1080,9 +1082,9 @@ As superfícies territoriais afetas a esta categoria de espaço destinam-se à i
 
 1 - Sem prejuízo do cumprimento da legislação específica em vigor, as edificações previstas para estes espaços regem-se pelos seguintes parâmetros urbanísticos:
 
-a) Índice Máximo de Ocupação do Solo de 60 %;
+a) Índice [nome] de 60 %;
 
-b) Índice Máximo de Utilização de 1.20.
+b) Índice [nome] de 1.20.
 
 #### Secção VI — Espaços de uso especial - turismo
 
@@ -1578,7 +1580,7 @@ a) A UOPG 6 localiza-se na freguesia de Romariz e ocupa uma área de 14,71 ha;
 
 b) A prossecução desta UOPG, através da criação de uma área edificável de baixa densidade, torna-se fundamental para o desenvolvimento/ordenamento desta freguesia, dado permitir o desenvolvimento de projeto de valorização e requalificação da centralidade da freguesia, através da fixação de alguns equipamentos públicos;
 
-c) A materialização desta UOPG deve respeitar as qualidades ecológicas e agrícolas de uma faixa de terreno existente ao longo da rua de Romariz, sendo que para este espaço se sugere a sua manutenção em RAN e REN, devendo igualmente ser acauteladas as condições de segurança rodoviária.
+c) A materialização desta UOPG deve respeitar as qualidades ecológicas e agrícolas de uma faixa de terreno existente ao longo da rua de Romariz, sendo que para este espaço se sugere a sua manutenção em [nome], devendo igualmente ser acauteladas as condições de segurança rodoviária.
 
 ###### Artigo 79.º — UOPG 7 - Valorização da Quinta do Seixal
 
@@ -1816,7 +1818,7 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 5A - Mamoela do Vinhó - Pigeiros
 
-6A - Mamoa da Quinta da Lage - Pigeiros
+6A - [nome] - Pigeiros
 
 7A - Castro de Romariz - Romariz
 
@@ -1834,11 +1836,11 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 15A - Outeiro do Murado - Mozelos
 
-16A - Fábrica de Papel de Custódio Pais - Paços de Brandão
+16A - Fábrica de Papel de [nome] - Paços de Brandão
 
 17A - Fábrica de Papel Azevedos - Paços de Brandão
 
-18A - Fábrica de Papel da Azenha - Paços de Brandão
+18A - Fábrica de Papel [nome] - Paços de Brandão
 
 19A - Pegadinhas da Laje - Pigeiros
 
@@ -1876,7 +1878,7 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 12SA - Igreja Paroquial São Tiago-o-maior - Espargo
 
-13SA - Capela de Nossa Senhora de Lurdes e das Almas - Fiães
+13SA - Capela de Nossa Senhora de [nome] - Fiães
 
 14SA - Capela de Nossa Senhora da Conceição - Fiães
 
@@ -1906,7 +1908,7 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 27SA - Capela Senhora das Dores - Milheirós de Poiares
 
-28SA - Capela da Quinta das Meladas - Mozelos
+28SA - [nome] - Mozelos
 
 29SA - Igreja Paroquial de Mozelos - Mozelos
 
@@ -1976,7 +1978,7 @@ O presente Regulamento entra em vigor no dia seguinte à sua publicação no Di�
 
 Salvaguarda Integral
 
-SI 1 - Igreja Matriz de S. João Batista (nova) - S. João de Ver
+SI 1 - Igreja Matriz de [nome] (nova) - S. João de Ver
 
 SI 2 - Igreja Paroquial de S. Jorge - Caldas de S. Jorge
 
@@ -1996,7 +1998,7 @@ SI 9 - Capela da Azenha - Argoncilhe
 
 SI 10 - Capela de Nossa Senhora das Neves - Argoncilhe
 
-SI 11 - Capela de S. Pedro - Argoncilhe
+SI 11 - [nome] - Argoncilhe
 
 SI 12 - Capela de Santo Estêvão (Nova) - Arrifana
 
@@ -2006,9 +2008,9 @@ SI 14 - Capela de Nossa Senhora do Ó - Arrifana
 
 SI 15 - Casa Senhorial das Caldas de S. Jorge - Caldas de S. Jorge
 
-SI 16 - Capela de S. Miguel o "justo" - Santa Maria da Feira
+SI 16 - [nome] o "justo" - Santa Maria da Feira
 
-SI 17 - Capela de S. Pedro das Fontainhas - Arrifana
+SI 17 - [nome] - Arrifana
 
 SI 18 - Capela de Nossa Senhora das Necessidades - Escapães
 
@@ -2024,7 +2026,7 @@ SI 23 - Igreja Paroquial S. Tiago - Espargo
 
 SI 24 - Capela da Rua da Estrada Nacional - Espargo
 
-SI 25 - Capela de S. Miguel e Academia de Música de SM Feira - Santa Maria da Feira
+SI 25 - [nome] - Santa Maria da Feira
 
 SI 26 - Capela de Santo André - Santa Maria da Feira
 
@@ -2052,13 +2054,13 @@ SI 37 - Capela Senhor do Bonfim - Guisande
 
 SI 38 - Igreja Paroquial de S.Tiago - Lobão
 
-SI 39 - Capela de S. Judas Tadeu - Lobão
+SI 39 - [nome] - Lobão
 
-SI 40 - Capela do Senhor do Aflitos - Nogueira da Regedoura
+SI 40 - Capela do Senhor do Aflitos - [nome]
 
 SI 41 - Capela de Nossa Senhora da Livração - Lobão
 
-SI 42 - Capela de S. Sebastião - Lobão
+SI 42 - [nome] - Lobão
 
 SI 43 - Capela de Santo Ovídio - Lobão
 
@@ -2084,9 +2086,9 @@ SI 53 - Capela de Nossa Senhora da Boa Morte - Mosteirô
 
 SI 54 - Igreja Paroquial de Mozelos - Mozelos
 
-SI 55 - Capela de S. Brás - Mozelos
+SI 55 - [nome] - Mozelos
 
-SI 56 - Capela da Quinta das Meladas - Mozelos
+SI 56 - [nome] - Mozelos
 
 SI 57 - Capela de Nossa Senhora da Livração - Paços de Brandão
 
@@ -2102,13 +2104,13 @@ SI 62 - Igreja Matriz de Rio Meão - Rio Meão
 
 SI 63 - Capela de Nossa Senhora da Boa Viagem - Rio Meão
 
-SI 64 - Capela de Casais de Baixo - Rio Meão
+SI 64 - [nome] - Rio Meão
 
 SI 65 - Igreja Matriz de S. Paio de Oleiros - S. Paio de Oleiros
 
 SI 66 - Capela do Antigo Hospital de S. Paio de Oleiros/Capela de Nossa Senhora da Saúde - S. Paio de Oleiros
 
-SI 67 - Capela de S. João Batista - S. Paio de Oleiros
+SI 67 - [nome] - S. Paio de Oleiros
 
 SI 68 - Capela do Sameiro - S. Paio de Oleiros
 
@@ -2116,7 +2118,7 @@ SI 69 - Capela de Nossa Senhora da Portela - Romariz
 
 SI 70 - Igreja Paroquial de Santo Isidoro - Romariz
 
-SI 71 - Capela de S. Silvestre - Romariz
+SI 71 - [nome] - Romariz
 
 SI 72 - Capela de Nossa Senhora dos Remédios - Romariz
 
@@ -2124,7 +2126,7 @@ SI 73 - Capela de Nossa Senhora dos Milagres - Romariz
 
 SI 74 - Capela da Rua de Gil Vicente - Romariz
 
-SI 75 - Capela de S. Tiago - Romariz
+SI 75 - [nome] - Romariz
 
 SI 76 - Capela de Santo António - Romariz
 
@@ -2132,13 +2134,13 @@ SI 77 - Igreja Matriz de S. Pedro Apóstolo - Sanfins
 
 SI 78 - Igreja Paroquial de Santa Eulália - Sanguedo
 
-SI 79 - Igreja Paroquial de S. João Batista (velha) - S. João de Ver
+SI 79 - Igreja Paroquial de S. João [nome] (velha) - S. João de Ver
 
 SI 80 - Capela de Nossa Senhora da Natividade - Louredo
 
 SI 81 - Igreja Paroquial de S. Tiago - Lourosa
 
-SI 82 - Igreja Paroquial de S. Cristóvão - Nogueira da Regedoura
+SI 82 - Igreja Paroquial de S. Cristóvão - [nome]
 
 SI 83 - Igreja Paroquial de Santa Maria - Pigeiros
 
@@ -2166,21 +2168,21 @@ SI 94 - Capela de Santa Bárbara - Canedo
 
 SI 95 - Capela da Rua da Igreja - Louredo
 
-SI 96 - Capela de S. Cipriano - Louredo
+SI 96 - [nome] - Louredo
 
-SI 97 - Capela de S. Miguel - Lourosa
+SI 97 - [nome] - Lourosa
 
 SI 98 - Capela do Sagrado Coração de Jesus - Lourosa
 
 SI 99 - Capela das Almas - Lourosa
 
-SI 100 - Capela de Nossa Senhora dos Remédios - Nogueira da Regedoura
+SI 100 - Capela de Nossa Senhora dos Remédios - [nome]
 
-SI 101 - Capela de Nossa Senhora da Saúde - Nogueira da Regedoura
+SI 101 - Capela de Nossa Senhora da Saúde - [nome]
 
 SI 102 - Capela da Rua da Várzea - Pigeiros
 
-SI 103 - Capela de S. Bartolomeu - Sanguedo
+SI 103 - [nome] - Sanguedo
 
 SI 104 - Capela de Moure - Santa Maria de Lamas
 
@@ -2188,19 +2190,19 @@ SI 105 - Capela de Nossa Senhora da Hora - S. João de Ver
 
 SI 106 - Capela de Santo André - S. João de Ver
 
-SI 107 - Capela de S. Bento - S. João de Ver
+SI 107 - [nome] - S. João de Ver
 
-SI 108 - Capela das Almas - Joaquim José Brandão - S. Miguel de Souto
+SI 108 - Capela das Almas - [nome] - S. Miguel de Souto
 
 SI 109 - Igreja Matriz de S. Miguel - S. Miguel de Souto
 
 SI 110 - Capela de Nossa Senhora da Guia - S. Miguel de Souto
 
-SI 111 - Capela de S. João - Travanca
+SI 111 - [nome] - Travanca
 
 SI 114 - Capela de Santo António (Cedofeita) - Vale
 
-SI 113 - Capela de S. Tomé - Vale
+SI 113 - [nome] - Vale
 
 Salvaguarda Estrutural
 
@@ -2212,7 +2214,7 @@ SE 3 - Casa Paroquial de S. João de Ver - S. João de Ver
 
 SE 4 - Quinta do Chora - Lourosa
 
-SE 5 - Fábrica de Papel de Nogueira da Regedoura - Nogueira da Regedoura
+SE 5 - Fábrica de Papel de [nome] - [nome]
 
 SE 6 - Quinta de Passais - Sanfins
 
@@ -2262,7 +2264,7 @@ SE 28 - Casa Senhorial da Rua Burgo de Ryfana - Arrifana
 
 SE 29 - Casa Solarenga da Rua de S. Pedro - Canedo
 
-SE 30 - Casa de Alcina Bastos/Quinta do Inspetor - Fiães
+SE 30 - Casa de Alcina [nome]/Quinta do Inspetor - Fiães
 
 SE 31 - Quinta da Cavacada/Casa de Coelho e Castro - Fiães
 
@@ -2270,7 +2272,7 @@ SE 32 - Quinta do Lousado - Canedo
 
 SE 33 - Quinta da MAF - Fornos
 
-SE 34 - Quinta do Quintão - Custódio A. Pinho - Guisande
+SE 34 - Quinta do Quintão - [nome] - Guisande
 
 SE 35 - Casa da Rua da Igreja - Guisande
 
@@ -2286,7 +2288,7 @@ SE 40 - Quinta da Rua da Botica - Canedo
 
 SE 41 - Quinta da Rua dos Castanheiros - Canedo
 
-SE 42 - Fábrica de Papel do Cascão - Louredo
+SE 42 - Fábrica de Papel [nome] - Louredo
 
 SE 43 - EB1 da Igreja - Milheirós de Poiares
 
@@ -2304,7 +2306,7 @@ SE 49 - Casa da Rua da Aldeia - Paços de Brandão
 
 SE 50 - Quinta de Joaquim Carvalho - Paços de Brandão
 
-SE 51 - Casa Nobre de Francisco José - 1834 - Paços de Brandão
+SE 51 - Casa Nobre de [nome] - 1834 - Paços de Brandão
 
 SE 52 - Quinta de Baixo - Paços de Brandão
 
@@ -2316,7 +2318,7 @@ SE 55 - Casa da Rua de Entre Carreiras - Paços de Brandão
 
 SE 56 - Núcleo Museológico de Paços de Brandão - Paços de Brandão
 
-SE 57 - Fábrica de Papel da Azenha - Paços de Brandão
+SE 57 - Fábrica de Papel [nome] - Paços de Brandão
 
 SE 58 - Ponte de Arco - S. Miguel do Souto
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 1992/2011
 
 Por ter sido publicada com inexactidão a deliberação (extracto) n.º 2330/2011, no Diário da República, 2.ª série, n.º 244, de 22 de Dezembro de 2011, rectifica-se que onde se lê:
 
-«Maria Inês Coutinho Sequeira Simões»
+«[nome]»
 
 deve ler-se:
 
-«Marta Inês Coutinho Sequeira Simões»
+«[nome]»
 
 22 de Dezembro de 2011. - A Presidente do Conselho de Administração, Isabel Paixão.
 

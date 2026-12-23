@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1416/2001 (2.ª série)
 
-Portaria n.º 1416/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior da Força Aérea exonerar, a contar de 25 de Junho de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 043599-G, capitão TOCART Paulo Jorge Machado Dias Gonçalves, do cargo SC-005 Public Information Officer, sendo na mesma data substituído pelo 032139-H, major PA Fernando Marques do Nascimento Rijo, no Quartel-General Regional Sul do Atlântico (RHQ-Southlant).
+Portaria n.º 1416/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior da Força Aérea exonerar, a contar de 25 de Junho de 2001, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], capitão TOCART [nome], do cargo SC-005 Public Information Officer, sendo na mesma data substituído pelo [número], major PA [nome], no Quartel-General Regional Sul do Atlântico (RHQ-Southlant).
 
 6 de Agosto de 2001. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, tenente-general.

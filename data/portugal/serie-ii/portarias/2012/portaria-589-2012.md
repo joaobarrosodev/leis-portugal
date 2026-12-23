@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3038942:por
 title: Portaria n.º 589/2012
 short_title: null
-summary: Promoção a tenente do alferes 19519505, João Pereira
+summary: Promoção a tenente do alferes [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2012, promover ao posto de Tenente, nos termos do n.º 1 do artigo 183.º e da alínea e) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º e 238.º do referido Estatuto, o seguinte militar:
 
-Alferes infantaria19519505 João André Moio Pereira
+Alferes infantaria19519505 [nome]
 
 Este oficial conta a antiguidade do novo posto desde 03 de outubro de 2012, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrado na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

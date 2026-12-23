@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ O presente regulamento visa disciplinar a actividade de exploração de carruage
 
 ###### Artigo 3.º — Licença de exploração
 
-1 - Os Trens de Loulé estão sujeitos a licenciamento municipal, mediante requerimento dirigido ao Presidente da Câmara Municipal.
+1 - [nome] estão sujeitos a licenciamento municipal, mediante requerimento dirigido ao Presidente da Câmara Municipal.
 
 2 - O requerimento a que se refere o número anterior será instruído com os seguintes elementos:
 
@@ -314,7 +316,7 @@ a) Parque de estacionamento do Hotel de Alte, na aldeia de Alte, num máximo de 
 
 b) Parque de estacionamento do cemitério, na aldeia de Alte, num máximo de 3 (três) trens;
 
-c) Parque de jogos tradicionais (junto ao monumento a José Cavaco Vieira), no máximo de 1 (um) trem;
+c) Parque de jogos tradicionais (junto ao monumento a [nome]), no máximo de 1 (um) trem;
 
 d) Rua da Fonte, junto à fonte; no máximo de 2 (dois) trens.
 

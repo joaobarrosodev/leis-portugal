@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Declaração n.º 50/2008
 
-Torna-se público que SS. Ex.ª o Secretário de Estado Adjunto e da Administração Local, por despacho de 28 de Dezembro de 2007, a pedido da Câmara Municipal da Covilhã, declarou a utilidade pública da expropriação, com carácter de urgência, do direito de arrendamento comercial da sociedade "Varandas & Matos, Lda.", relativo ao prédio urbano sito na Calçada Alta - Rua José Ramalho, inscrito na matriz da freguesia de São Pedro sob o artigo 482 e descrito na Conservatória do Registo Predial da Covilhã sob o n.º 36993, a fls. 188 do livro B-97, e identificado na planta anexa.
+Torna-se público que SS. Ex.ª o Secretário de Estado Adjunto e da Administração Local, por despacho de 28 de Dezembro de 2007, a pedido da Câmara Municipal da Covilhã, declarou a utilidade pública da expropriação, com carácter de urgência, do direito de arrendamento comercial da sociedade "Varandas & Matos, Lda.", relativo ao prédio urbano sito na Calçada Alta - Rua José Ramalho, inscrito na matriz da freguesia de São Pedro sob o artigo [número] e descrito na Conservatória do Registo Predial da Covilhã sob o n.º [número], a fls. 188 do livro B-97, e identificado na planta anexa.
 
 A expropriação destina-se à "Implementação do Programa Polis" - "Construção do Parque da Goldra e Avenida do Biribau".
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de primeiro-tenente em conformidade com o previsto na alínea d) do artigo 216º do mesmo Estatuto, os seguintes segundos-tenentes da classe de Marinha:
 
-21796, Artur Jorge Martins Dias Marques
+[número], [nome]
 
-20597, Pedro Miguel Godinho de Almeida e Silva
+[número], [nome]
 
-21097, João Frederico Vasconcelos Beleza Vaz
+[número], [nome]
 
-20297, Vânia Filipa Guerreiro de Carvalho
+[número], [nome]
 
-21696, Paulo Alexandre Claro Lourenço
+[número], [nome]
 
-22797, Rogério Mendes Valente
+[número], [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56º e 227º do mencionado Estatuto, a contar de 01 de Outubro de 2007, data a partir da qual conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do número 1 do artigo 175º e para efeitos do número 2 do artigo 68º, ambos do mesmo Estatuto, ficando colocados no 1º escalão do novo posto.
 
-Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do 20496, primeiro-tenente da classe de Marinha Pedro Luís Fernandes da Palma.
+Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe pela ordem como vão indicados, à esquerda do [número], primeiro-tenente da classe de Marinha [nome].
 
 12 de Dezembro de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 64/2003. - Por deliberação de 6 de Dezembro de 2002 do conselho de administração do Hospital de Garcia de Orta, foi autorizado o regime de horário acrescido, quarenta e duas horas semanais, aos enfermeiros abaixo mencionados, com efeitos a 1 de Dezembro de 2002:
 
-Ana Cristina Belo Neves Godinho.
+[nome].
 
-Ana Margarida Pinto Esteves Serafim.
+[nome].
 
-Ana Sofia Nunes Tavares.
+[nome].
 
-Célia Maria Marques Gaspar Silva.
+[nome].
 
-Maria José Cardoso de Oliveira.
+[nome].
 
-Vânia de Fátima Ferreira Bação.
+[nome].
 
 23 de Dezembro de 2002. - Pelo Conselho de Administração, o Director, Álvaro Carvalho.

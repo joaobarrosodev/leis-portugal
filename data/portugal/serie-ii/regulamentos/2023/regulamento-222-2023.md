@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207540599:por
 title: Regulamento n.º 222/2023
 short_title: null
-summary: Alteração do Regulamento do Prémio Literário Natália Correia da Câmara Municipal de Ponta Delgada
+summary: Alteração do Regulamento do Prémio Literário [nome] Municipal de Ponta Delgada
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,19 +98,19 @@ validation:
 
 # Regulamento n.º 222/2023
 
-Novo do Regulamento do Prémio Literário Natália Correia da Câmara Municipal de Ponta Delgada
+Novo do Regulamento do Prémio Literário [nome] Municipal de Ponta Delgada
 
 Nota Justificativa
 
 Exposição de Motivos
 
-A Câmara Municipal de Ponta Delgada no âmbito das suas competências promove, desde o ano de 2021, o concurso literário designado Prémio Literário "Natália Correia".
+A Câmara Municipal de Ponta Delgada no âmbito das suas competências promove, desde o ano de 2021, o concurso literário designado Prémio Literário "[nome]".
 
-Natália Correia foi escritora, poetisa, política, mulher e, sobretudo, resistente e irreverente. Natália Correia marcou a história de uma geração.
+[nome] foi escritora, poetisa, política, mulher e, sobretudo, resistente e irreverente. [nome] marcou a história de uma geração.
 
 Neste contexto, surgiu o prémio literário que tem por objetivo, por um lado, homenagear um dos grandes vultos femininos do século xx, natural de Ponta Delgada e, por outro lado, incentivar e apoiar o desenvolvimento das artes literárias, fomentando a criatividade, o gosto pela leitura e pela escrita. Materializando assim a diversidade cultural, artística e de pensamento.
 
-Volvidos quase dois anos desde a elaboração do Regulamento do Prémio Literário Natália Correia, a experiência permite reconhecer a necessidade de aperfeiçoar o seu conteúdo.
+Volvidos quase dois anos desde a elaboração do Regulamento do Prémio Literário [nome], a experiência permite reconhecer a necessidade de aperfeiçoar o seu conteúdo.
 
 Nesta senda, a presente atualização das disposições regulamentares propõe-se a simplificar o processo de candidatura e a responder às necessidades evidenciadas pelo tempo.
 
@@ -146,7 +148,7 @@ O presente regulamento é aprovado ao abrigo do disposto no artigo 241.º da Con
 
 ###### Artigo 2.º — Objeto e Periodicidade
 
-1 - O Prémio Literário "Natália Correia" é instituído, organizado e patrocinado pela Câmara Municipal de Ponta Delgada.
+1 - O Prémio Literário "[nome]" é instituído, organizado e patrocinado pela Câmara Municipal de Ponta Delgada.
 
 2 - O prémio tem periodicidade anual.
 
@@ -162,7 +164,7 @@ O presente regulamento é aprovado ao abrigo do disposto no artigo 241.º da Con
 
 ###### Artigo 4.º — Abertura e Divulgação do Concurso
 
-1 - A abertura do concurso Prémio Literário Natália Correia é objeto de aviso a publicitar através de Edital, no sítio institucional do Município na Internet, bem como noutros meios de comunicação entendidos por relevantes.
+1 - A abertura do concurso Prémio Literário [nome] é objeto de aviso a publicitar através de Edital, no sítio institucional do Município na Internet, bem como noutros meios de comunicação entendidos por relevantes.
 
 2 - Com a apresentação de obras ao concurso, considera-se que o autor conhece e aceita todas as normas definidas no presente Regulamento.
 
@@ -190,7 +192,7 @@ c) Declaração de que prescinde dos direitos de autor, para efeitos editoriais 
 
 4 - Toda a documentação deverá ser entregue em formato pdf e em ficheiro único.
 
-5 - Os documentos constantes nos números 2 e 3 do presente artigo devem ser remetidos para o correio eletrónico disponível no Edital a que se refere o n.º 1 do artigo 3.º, até às 23h59 (hora local) do dia 31 de março do ano a que se refere a edição do Prémio Literário "Natália Correia".
+5 - Os documentos constantes nos números 2 e 3 do presente artigo devem ser remetidos para o correio eletrónico disponível no Edital a que se refere o n.º 1 do artigo 3.º, até às 23h59 (hora local) do dia 31 de março do ano a que se refere a edição do Prémio Literário "[nome]".
 
 ###### Artigo 6.º — Critérios de Apresentação da Obra
 
@@ -238,7 +240,7 @@ g) Mínimo de 80 páginas.
 
 9 - Após a receção das obras, não é aceite qualquer tipo de solicitação para alteração da documentação já remetida.
 
-10 - A confidencialidade dos concorrentes é garantida, através do serviço municipal competente, encarregue de fazer a gestão e validação das obras do Prémio Literário "Natália Correia".
+10 - A confidencialidade dos concorrentes é garantida, através do serviço municipal competente, encarregue de fazer a gestão e validação das obras do Prémio Literário "[nome]".
 
 11 - A publicação da obra vencedora, na sua primeira edição, será da responsabilidade de uma editora local, que se compromete a comercializar a referida obra a nível local, regional e nacional, através de uma tiragem mínima de 500 exemplares, com o patrocínio do Município de Ponta Delgada.
 
@@ -304,7 +306,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação, no
 
 ###### Artigo 14.º — Norma Revogatória
 
-São revogados todos os regulamentos que disponham sobre o Prémio Literário Natália Correia do Município de Ponta Delgada.
+São revogados todos os regulamentos que disponham sobre o Prémio Literário [nome] de Ponta Delgada.
 
 26 de janeiro de 2023. - O Presidente da Câmara, Pedro do Nascimento Cabral.
 

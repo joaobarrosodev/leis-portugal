@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -445,7 +447,7 @@ c) Mais de 12 meses - 100 % provisão.
 
 1 - O IVA e entregue mensalmente até ao dia 10 do segundo mês seguinte àquele a que respeitam as operações.
 
-2 - O IVA Liquidado/Regularizado deriva da emissão de Guias de Recebimento, Faturas e Certidões de Divida.
+2 - O [nome]/Regularizado deriva da emissão de Guias de Recebimento, Faturas e Certidões de Divida.
 
 3 - A conferencia as diferentes Taxas de IVA aplicadas passa por verificar, se o referido no ponto 2, esta em concordância com o contabilizado.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Edificada cerca de 1750, a Casa do Terreiro é um imponente edifício senhorial 
 
 O edifício oitocentista, de desenvolvimento horizontal e planta regular, é protegido por muro com grande portal de pedra que dá acesso, lateralmente, ao terreiro que precede a habitação. A fachada principal apresenta linhas depuradas, sendo antecedida por pequena escadaria e ritmada pela disposição regular de portas, no piso térreo, e de janelas de sacada com guarda de ferro no andar nobre. No interior destacam-se alguns salões com tetos de masseira e altos lambris de madeira.
 
-Adossada à casa encontra-se a capela, dedicada a Nossa Senhora do Pé da Cruz e reconstruída em 1741 em substituição do templo primitivo, fundado em 1661. Na fachada destacam-se um curioso janelão de gosto barroco e o brasão de armas da família, com alvará dado por D. José em 1751. O interior, a cujo coro alto se acede a partir da casa, guarda um importante espólio de arte sacra e um retábulo de talha dourada e policromada de gosto ainda maneirista, com representação sobre tábua de São Pedro e São João.
+Adossada à casa encontra-se a capela, dedicada a Nossa Senhora do Pé da Cruz e reconstruída em 1741 em substituição do templo primitivo, fundado em 1661. Na fachada destacam-se um curioso janelão de gosto barroco e o brasão de armas da família, com alvará dado por [nome] em 1751. O interior, a cujo coro alto se acede a partir da casa, guarda um importante espólio de arte sacra e um retábulo de talha dourada e policromada de gosto ainda maneirista, com representação sobre tábua de São Pedro e São João.
 
 Os jardins que rodeiam o conjunto arquitetónico revelam uma conceção de influência barroca, desenvolvendo-se em plataformas e integrando denso arvoredo, a constante presença da água e diversos elementos de cantaria, como fontes, lagos e nichos. Para além dos imponentes edifícios da tulha e da adega, destaca-se a presença de uma coluna dos homiziados, elemento que atestava o direito de concessão de asilo a foragidos da lei.
 

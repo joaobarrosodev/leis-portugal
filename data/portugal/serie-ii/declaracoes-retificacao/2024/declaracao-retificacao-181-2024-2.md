@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído por inexatidão o [Despacho n.º 12939/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12939-2023-351301771), publicado no Diário da República, 2.ª série, n.º 242, de 18 de dezembro de 2023, retifica-se que onde lê:
 
-"21010, Capitão-de-Fragata da Classe de Marinha, João Luís de Jesus Marques Antunes Pires. Estado-Maior-General das Forças Armadas de 09 de outubro de 2023."
+"[número], Capitão-de-Fragata da Classe de Marinha, [nome]. Estado-Maior-General das Forças Armadas de 09 de outubro de 2023."
 
 deve ler-se:
 
-"21010, Primeiro-Tenente da Classe de Marinha João Luís de Jesus Marques Antunes Pires. Estado-Maior-General das Forças Armadas de 9 de outubro de 2023."
+"[número], Primeiro-Tenente da Classe de Marinha [nome]. Estado-Maior-General das Forças Armadas de 9 de outubro de 2023."
 
 29 de fevereiro de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

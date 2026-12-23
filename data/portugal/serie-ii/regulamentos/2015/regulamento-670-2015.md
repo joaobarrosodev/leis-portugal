@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -250,7 +252,7 @@ Montante devido= (n.º Créditos ECTS da UC que pretende frequentar) x (propina 
 
 ###### Artigo 14.º — Entrada em vigor
 
-O presente regulamento entra em vigor no ano letivo de 2015/2016 à exceção do artigo 3.º n.º 3 que, face aos acordos já existentes com a Southern Medical University e a Fundação Getúlio Vargas, para estes casos, apenas entra em vigor a partir de 2017/2018.
+O presente regulamento entra em vigor no ano letivo de 2015/2016 à exceção do artigo 3.º n.º 3 que, face aos acordos já existentes com a Southern Medical University e a Fundação [nome], para estes casos, apenas entra em vigor a partir de 2017/2018.
 
 ## ANEXO — Valor da 1.ª prestação da Propina
 

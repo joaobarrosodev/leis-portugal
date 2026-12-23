@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3433083:por
 title: Portaria n.º 674/2007
 short_title: null
-summary: Promoção ao posto de COR do TCOR TOCC 045186-L, Jorge Manuel Berardo Candeias
+summary: Promoção ao posto de COR do TCOR TOCC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TOCC:
 
 Coronel:
 
-TCOR TOCC Q 045186-L, Jorge Manuel Berardo Candeias, CZAA.
+TCOR TOCC Q [número], [nome], CZAA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TOCC 017982-F, Álvaro Filipe Fernandes Jesus, verificada em 11 de Junho de 2007.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR TOCC [número], [nome], verificada em 11 de Junho de 2007.
 
 Conta a antiguidade e os efeitos administrativos desde 11 de Junho de 2007.
 

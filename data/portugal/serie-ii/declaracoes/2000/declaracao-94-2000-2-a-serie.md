@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 94/2000 (2.ª série)
 
-Declaração n.º 94/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal da Maia, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno identificada na planta anexa, com a área de 3769 m2, inscrita na Conservatória do Registo Predial da Maia com o n.º 00142/150288, freguesia de Santa Maria de Avioso, pertencente a Maria de Lurdes Azenha Quelhas Lima.
+Declaração n.º 94/2000 (2.ª série). - Torna-se público que o Secretário de Estado do Ordenamento do Território e da Conservação da Natureza, por despacho de 17 de Novembro de 1999, a pedido da Câmara Municipal da Maia, declarou a utilidade pública e atribuiu carácter urgente à expropriação de uma parcela de terreno identificada na planta anexa, com a área de 3769 m2, inscrita na Conservatória do Registo Predial da Maia com o n.º 00142/[número], freguesia de Santa Maria de Avioso, pertencente a [nome].
 
 A expropriação destina-se à execução da variante Avioso-Cidadelha, no concelho da Maia.
 

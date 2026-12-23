@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1134399057:por
 title: Deliberação n.º 694/2026
 short_title: null
-summary: Renovação da comissão de serviço do licenciado Paulo Jorge Martins Vaz, no cargo de chefe do Departamento de Formação
-  e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação.
+summary: Renovação da comissão de serviço do licenciado [nome], no cargo de chefe do Departamento de Formação e Certificação
+  de Profissões e Atividades, da Direção de Serviços de Formação e Certificação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 Pelo [Aviso n.º 16922/2022](https://diariodarepublica.pt/dr/detalhe/aviso/16922-2022-200433705), de 30 de agosto, publicado na 2.ª série do Diário da República e divulgado na Bolsa de Emprego Público com o código de oferta OE202208/0887, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 2.º grau - para provimento do cargo de Chefe do Departamento de Formação e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.).
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou designar em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Formação e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação, o licenciado Paulo Jorge Martins Vaz, detentor da categoria de técnico superior da carreira de técnico superior, do mapa de pessoal deste instituto, com a produção de efeitos a partir de 15 de maio de 2023 e respetiva publicação no Diário da República n.º 130, 2.ª série, de 6 de julho de 2023, como [Deliberação n.º 704/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/704-2023-215269529).
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do júri do mesmo, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou designar em comissão de serviço pelo período de três anos, renovável, no cargo de Chefe do Departamento de Formação e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação, o licenciado [nome], detentor da categoria de técnico superior da carreira de técnico superior, do mapa de pessoal deste instituto, com a produção de efeitos a partir de 15 de maio de 2023 e respetiva publicação no Diário da República n.º 130, 2.ª série, de 6 de julho de 2023, como [Deliberação n.º 704/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/704-2023-215269529).
 
 Considerando que, nos termos do EPD, a renovação da comissão de serviço dos titulares de cargos de direção intermédia depende da análise circunstanciada do respetivo desempenho e dos resultados obtidos, tendo como referência o processo de avaliação da dirigente cessante, assim como de relatório de demonstração das atividades prosseguidas e dos resultados obtidos.
 
 Considerando que o dirigente em apreço cumpriu o estipulado e apresentou o relatório de demonstração das atividades prosseguidas e resultados obtidos, o qual foi objeto de análise circunstanciada.
 
-Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto nos artigos 23.º e 24.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMT-CD/2026/806 de 27 de maio de 2026 renovou a comissão de serviço do Chefe do Departamento de Formação e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação, o licenciado Paulo Jorge Martins Vaz, com efeitos a 15 de maio de 2026.
+Assim, face aos elementos que constam do processo, nos termos e para os efeitos do disposto nos artigos 23.º e 24.º do EPD, o Conselho Diretivo do IMT, I. P. por Deliberação IMT-CD/2026/806 de 27 de maio de 2026 renovou a comissão de serviço do Chefe do Departamento de Formação e Certificação de Profissões e Atividades, da Direção de Serviços de Formação e Certificação, o licenciado [nome], com efeitos a 15 de maio de 2026.
 
 1 de junho de 2026. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 31 de maio de 2026. - O Vogal do Conselho Diretivo, Pedro Miguel Silva.
 

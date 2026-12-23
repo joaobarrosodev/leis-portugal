@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 995/2002 - AP. - Por deliberação do conselho de administração deste Centro de 5 de Março de 2002:
 
-Ana Maria Martins Lopes, técnica de 2.ª classe de radiologia, escalão 6, índice 145, do quadro de pessoal do CROC - nomeada, mediante prévia aprovação em concurso, na categoria de técnica de 1.ª classe de radiologia, escalão 1, índice 155, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro.
+[nome], técnica de 2.ª classe de radiologia, escalão 6, índice 145, do quadro de pessoal do CROC - nomeada, mediante prévia aprovação em concurso, na categoria de técnica de 1.ª classe de radiologia, escalão 1, índice 155, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro.
 
 Por deliberação do conselho de administração deste Centro de 5 de Março de 2002:
 
-Paula Manuela Gonçalves Santos Reimão, técnica de 2.ª classe de radiologia, escalão 3, índice 120, do quadro de pessoal do CROC - nomeada, mediante prévia aprovação em concurso, na categoria de técnica de 1.ª classe de radiologia, escalão 1, índice 125, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro.
+[nome], técnica de 2.ª classe de radiologia, escalão 3, índice 120, do quadro de pessoal do CROC - nomeada, mediante prévia aprovação em concurso, na categoria de técnica de 1.ª classe de radiologia, escalão 1, índice 125, da carreira de técnico de diagnóstico e terapêutica do quadro deste Centro.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

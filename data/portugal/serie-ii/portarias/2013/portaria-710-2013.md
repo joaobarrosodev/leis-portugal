@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,109 +105,109 @@ Manda o General Chefe do Estado-Maior do Exército, por portaria de 18 de outubr
 
 Infantaria
 
-Alferes 09635205, Francisco Miguel Sousa da Silva
+Alferes [número], [nome]
 
-Alferes 09845209, Luís Carlos Martins da Silva
+Alferes [número], [nome]
 
-Alferes 08138803, Pedro Gonçalo Esteves Simões
+Alferes [número], [nome]
 
-Alferes 19829803, Sérgio Aurélio Cerqueira da Encarnação
+Alferes [número], [nome]
 
-Alferes 13094306, Pedro Miguel Pires da Silva
+Alferes [número], [nome]
 
-Alferes 19252906, Nuno Filipe Gonçalves Carvalho
+Alferes [número], [nome]
 
-Alferes 03881803, Rodrigo José de Oliveira Ferreira
+Alferes [número], [nome]
 
-Alferes 11122506, João Francisco Godinho Baptista
+Alferes [número], [nome]
 
-Alferes 13937505, Luís Carlos Orvalho Conde da Luz
+Alferes [número], [nome]
 
-Alferes 03623906, Filipe Coutinho Valente Simão Freire
+Alferes [número], [nome]
 
-Alferes 17944706, Rui Jorge Portela dos Anjos
+Alferes [número], [nome]
 
-Alferes 14572103, Hugo Miguel de Almeida Pereira
+Alferes [número], [nome]
 
-Alferes 13909306, Bruno Ricardo Pereira Reis
+Alferes [número], [nome]
 
-Alferes 05666309, Miguel Cândido Pereira e. Domingos de Almeida
+Alferes [número], [nome] e. [nome]
 
-Alferes 16168009, João Pedro Silva Sousa
+Alferes [número], [nome]
 
-Alferes 16283806, Carlos Manuel Ramos da Silva Rainho
+Alferes [número], [nome]
 
-Alferes 09761509, Rui Emanuel Martins Pina
+Alferes [número], [nome]
 
-Alferes 03599004, João Miguel Teixeira Magalhães
+Alferes [número], [nome]
 
-Alferes 10724504, Gonçalo Luís Pita de Carvalho
+Alferes [número], [nome]
 
-Alferes 05411204, André Filipe Pinto da Fonseca
+Alferes [número], [nome]
 
-Alferes 16719403, Bruno Miguel dos Santos Folhas
+Alferes [número], [nome]
 
-Alferes 01416906, Paulo Henrique Moniz Franco de Torres Soares
+Alferes [número], [nome]
 
 Artilharia
 
-Tenente GRAD 02627899, Cristóvão José Teixeira Fernandes
+Tenente GRAD [número], [nome]
 
-Alferes 18165805, Daniela Braga Salvador Pestana Santos
+Alferes [número], [nome]
 
-Alferes 02614006, João António Soares Saraiva
+Alferes [número], [nome]
 
-Alferes 05779102, Ricardo Jorge Lourenço Pinto Loureiro
+Alferes [número], [nome]
 
-Alferes 06224409, Marisa Figueiredo Cardoso
+Alferes [número], [nome]
 
-Alferes 11012705, João Paulo Martins Silva
+Alferes [número], [nome]
 
-Alferes 11094105, João Manuel Marques Arnaut
+Alferes [número], [nome]
 
-Alferes 00905009, Pedro Herculano Gonçalves de Sousa
+Alferes [número], [nome]
 
-Alferes 04062306, João Pedro Martins Pereira
+Alferes [número], [nome]
 
-Alferes 03020909, Afonso Manuel da Silva Peralta
+Alferes [número], [nome]
 
-Alferes 04588305, Bruno Filipe Porto Preto
+Alferes [número], [nome]
 
 Cavalaria
 
-Alferes 03866809, Mauro Daniel Pires Covas
+Alferes [número], [nome]
 
-Alferes 11791604, Frederico Ferreira Santos
+Alferes [número], [nome]
 
-Alferes 14336306, Pedro Miguel da Costa Júlio
+Alferes [número], [nome]
 
-Alferes 08155301, Daniel José Oliveira Fernandes
+Alferes [número], [nome]
 
-Alferes 11998305, Cristina Isabel Abelho Borralho
+Alferes [número], [nome]
 
-Alferes 05282406, João Miguel Martins Ferreira dos Santos
+Alferes [número], [nome]
 
-Alferes 16685106, Sandra Sofia Nunes Amaro
+Alferes [número], [nome]
 
-Alferes 05616905, Vasco Rafael Caridade Monteiro
+Alferes [número], [nome]
 
-Alferes 17464904, Bruno Manuel Sousa Ferreira
+Alferes [número], [nome]
 
-Alferes 13663305, Diogo José Silva Carrilho
+Alferes [número], [nome]
 
 Administração militar
 
-Alferes 06258106, Vasco Lobato de Faria Rijo
+Alferes [número], [nome]
 
-Alferes 15301109, Jorge Nuno Pessoa Silva
+Alferes [número], [nome]
 
-Alferes 15983204, Diana Paula Martins Gonçalves
+Alferes [número], [nome]
 
-Alferes 00250104, Vânia Sofia Silva Santos
+Alferes [número], [nome]
 
-Alferes 04029106, Nuno Alexandre Simão da Costa
+Alferes [número], [nome]
 
-Alferes 08979604, Rui Alexandre Cerqueira Carneiro
+Alferes [número], [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de outubro de 2013, nos termos do disposto na alínea a) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

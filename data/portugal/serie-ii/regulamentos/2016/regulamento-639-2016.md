@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -4132,7 +4134,7 @@ Nos mercados municipais podem ser criadas galerias comerciais, a definir em sede
 
 3 - É ainda fixado o período em que podem ser efetuadas as cargas e descargas, o qual pode coincidir com o período de abertura ao público, em casos de absoluta necessidade.
 
-4 - Para além do encerramento para descanso semanal e para limpeza, respetivamente, aos Domingos e Segundas-feiras, os mercados municipais encerram nos dias feriados nacionais e no dia feriado municipal.
+4 - Para além do encerramento para descanso semanal e para limpeza, respetivamente, aos [nome], os mercados municipais encerram nos dias feriados nacionais e no dia feriado municipal.
 
 5 - As lojas com abertura para o exterior, na parte do seu horário coincidente com o horário estabelecido para o funcionamento do respetivo mercado, utilizarão também, durante esse período de tempo, a abertura para o interior do mesmo.
 

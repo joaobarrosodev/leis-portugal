@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Deliberação n.º 367/2005. - Por deliberação de 24 de Fevereiro de 2005 do conselho directivo:
 
-Fernando José Gonçalves Cunha, a exercer funções de assistente administrativo, em regime de contrato administrativo de provimento, nos serviços da Loja do Cidadão do Porto, da Direcção-Geral dos Registos e do Notariado - nomeado, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], a exercer funções de assistente administrativo, em regime de contrato administrativo de provimento, nos serviços da Loja do Cidadão do Porto, da Direcção-Geral dos Registos e do Notariado - nomeado, precedendo concurso, provisoriamente, pelo período de um ano, findo o qual a nomeação se converterá automaticamente em definitiva, na categoria de assistente administrativo, da carreira de assistente administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Março de 2005. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

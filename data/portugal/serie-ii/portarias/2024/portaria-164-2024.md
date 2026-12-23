@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:839796292:por
 title: Portaria n.º 164/2024
 short_title: null
-summary: Nomeação da Sargento Sandra Cristina Azevedo Gonçalves para o cargo «OCG GXCS 0070 - Staff Assistant - Registry/IKM»,
-  no NATO Communications and Information Systems Group (NCISG), em Mons, Bélgica
+summary: Nomeação da Sargento [nome] para o cargo «OCG GXCS 0070 - Staff Assistant - Registry/IKM», no NATO Communications
+  and Information Systems Group (NCISG), em Mons, Bélgica
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos da alínea a) do n.º 3 do artigo 1.º, dos artigos 2.º, 5.º, 6.º e 7.º, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear a 02748400 SAJ ADMIL Sandra Cristina Azevedo Gonçalves para o cargo «OCG GXCS 0070 - Staff Assistant - Registry/IKM», no NATO Communications and Information Systems Group (NCISG), em Mons, Bélgica, em substituição do 03823692 SAJ CAV Hugo Alexandre Gil Tomé, que é exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
+1 - Nomear a [número] SAJ ADMIL [nome] para o cargo «OCG GXCS 0070 - Staff Assistant - Registry/IKM», no NATO Communications and Information Systems Group (NCISG), em Mons, Bélgica, em substituição do [número] SAJ CAV [nome], que é exonerado do cargo a partir da data em que a militar ora nomeada assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

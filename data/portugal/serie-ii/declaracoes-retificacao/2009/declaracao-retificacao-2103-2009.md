@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos, declara-se que o [Despacho n.º 18840/2009](https://dia
 
 No seu ponto 4.º onde se lê:
 
-"[...] Isabel Maria Boalma Palma, Directora de Serviços Jurídicos, [...]"
+"[...] [nome], Directora de Serviços Jurídicos, [...]"
 
 deve ler-se:
 
-"[...] Maria Amélia Sarmento Gouveia Osório de Aragão Gomes Ferreira, Directora de Serviços Jurídicos, [...]"
+"[...] [nome], Directora de Serviços Jurídicos, [...]"
 
 14 de Agosto de 2009. - A Directora, Gabriela Ventura.
 

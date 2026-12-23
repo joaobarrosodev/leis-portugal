@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 1136/2002 (2.ª série)
 
-Portaria n.º 1136/2002 (2.ª série). - Considerando que a licenciada Sofia Fidalgo Ramos, a exercer funções dirigentes como chefe da Divisão de Informática do quadro de pessoal do ex-Conselho de Mercados de Obras Públicas e Particulares, reunia, em 27 de Julho de 1997, os requisitos necessários para acesso à categoria de assessor informático principal da carreira técnica superior de informática;
+Portaria n.º 1136/2002 (2.ª série). - Considerando que a licenciada [nome], a exercer funções dirigentes como chefe da Divisão de Informática do quadro de pessoal do ex-Conselho de Mercados de Obras Públicas e Particulares, reunia, em 27 de Julho de 1997, os requisitos necessários para acesso à categoria de assessor informático principal da carreira técnica superior de informática;
 
 Considerando que, por força da reestruturação das carreiras de informática, operada pelo [Decreto-Lei n.º 97/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2001-345277), de 26 de Março, os titulares da categoria de assessor informático principal transitaram para a categoria de especialista de informática do grau 3 da carreira de especialista de informática;
 

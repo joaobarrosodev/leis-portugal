@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,13 +116,13 @@ Deliberação n.º 1578/2005. - Coordenação das áreas de gestão e delegaçã
 
 1 - Distribuir pelo presidente do conselho de administração e seus vogais a coordenação das áreas de gestão do Hospital de Curry Cabral, de acordo com o abaixo indicado:
 
-Ao presidente do conselho de administração, Dr. Joaquim Pedro Canas Mendes, a gestão corrente, a coordenação genérica de todas as áreas e dos serviços de acção médica, meios complementares de diagnóstico e terapêutica e, em especial, auditoria interna, qualidade e GDH, serviços farmacêuticos, gestão financeira, planeamento, organização e gestão dos sistemas de informação;
+Ao presidente do conselho de administração, Dr. [nome], a gestão corrente, a coordenação genérica de todas as áreas e dos serviços de acção médica, meios complementares de diagnóstico e terapêutica e, em especial, auditoria interna, qualidade e GDH, serviços farmacêuticos, gestão financeira, planeamento, organização e gestão dos sistemas de informação;
 
-Ao vogal executivo Dr. José Alberto Ferraria Neto a gestão corrente, os serviços de aprovisionamento e gestão de stocks, gestão de doentes, gestão das instalações e equipamentos, gestão de recursos humanos, formação e os serviços de expediente e arquivo;
+Ao vogal executivo Dr. [nome] a gestão corrente, os serviços de aprovisionamento e gestão de stocks, gestão de doentes, gestão das instalações e equipamentos, gestão de recursos humanos, formação e os serviços de expediente e arquivo;
 
-Ao vogal executivo Dr. Paulo Guedes da Silva a gestão corrente, os serviços de gestão hoteleira, alimentação e dietética, serviços jurídicos e de contencioso, central de esterilização, serviço social e gabinete do utente, e ainda a prática dos actos necessários ao exercício de poderes pertencentes ao conselho de administração, em situações que não excedam o valor ou responsabilidade de Euro 100 000.
+Ao vogal executivo Dr. [nome] a gestão corrente, os serviços de gestão hoteleira, alimentação e dietética, serviços jurídicos e de contencioso, central de esterilização, serviço social e gabinete do utente, e ainda a prática dos actos necessários ao exercício de poderes pertencentes ao conselho de administração, em situações que não excedam o valor ou responsabilidade de Euro 100 000.
 
-2 - Delegar, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, no presidente do conselho de administração, Dr. Joaquim Pedro Canas Mendes:
+2 - Delegar, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, no presidente do conselho de administração, Dr. [nome]:
 
 2.1 - Na área da gestão assistencial, orçamental e realização de despesa:
 
@@ -178,7 +180,7 @@ Ao vogal executivo Dr. Paulo Guedes da Silva a gestão corrente, os serviços de
 
 2.3 - São autorizadas as subdelegações destas competências no pessoal dirigente ou equiparado.
 
-3 - Delegar, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, no vogal do conselho de administração Dr. José Alberto Ferraria Neto:
+3 - Delegar, nos termos do n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, no vogal do conselho de administração Dr. [nome]:
 
 3.1 - Na área da gestão orçamental e realização de despesa:
 

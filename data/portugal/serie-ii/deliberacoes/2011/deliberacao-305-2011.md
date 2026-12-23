@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2014875:por
 title: Deliberação n.º 305/2011
 short_title: null
-summary: Nomeação, em regime de substituição, no cargo de coordenador do Núcleo de Veículos da DRMTC, do licenciado David
-  Manuel Lopes Coimbra
+summary: Nomeação, em regime de substituição, no cargo de coordenador do Núcleo de Veículos da DRMTC, do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,42 +118,16 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerando a iminente vacatura do lugar de Coordenador do Núcleo de Veículos, unidade orgânica de nível III, da Direcção Regional de Mobilidade e Transportes do Centro, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear o licenciado David Manuel Lopes Coimbra para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
+Considerando a iminente vacatura do lugar de Coordenador do Núcleo de Veículos, unidade orgânica de nível III, da Direcção Regional de Mobilidade e Transportes do Centro, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear o licenciado [nome] para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
 
 Mais deliberou o Conselho Directivo abrir concurso de recrutamento e selecção com vista ao provimento do referido cargo.
 
 A presente deliberação produz efeitos a partir de 01 de Fevereiro de 2011.
 
-13 de Janeiro de 2011. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do CPA.
+13 de Janeiro de 2011. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do CPA.
 
 Nota Curricular
 
-I - Dados pessoais
-
-Nome: David Manuel Lopes Coimbra
-
-Data de nascimento: [data]
-
-II - Habilitações Literárias:
-
-Licenciatura em Engenharia Electrotécnica pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra (1997); Pós-Graduação em «Redes de Gás Natural» pelo Instituto Pedro Nunes em Coimbra (2000); Pós-Graduação em «Energia» pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra (2005); Curso FORGEP - Programa de Formação em Gestão Pública pelo Instituto Nacional de Administração, IP (2009)
-
-III - Experiência Profissional
-
-Contratado, em 1 de Fevereiro de 2008, em regime de comissão de serviço, para o cargo de Coordenador do Núcleo de Veículos da Direcção Regional de Mobilidade e Transportes do Centro do Instituto da Mobilidade e Transportes Terrestres, IP, através da [Deliberação (extracto) n.º 1858/2008](https://diariodarepublica.pt/dr/detalhe/deliberacao-extracto/1858-2008-2511090) publicada no Diário da República (2.ª série), n.º 132, de 10 de Julho de 2008
-
-Nomeado, em 1 de Novembro de 2007, Coordenador Informal do Núcleo de Veículos da Direcção Regional de Mobilidade e Transportes do Centro do Instituto da Mobilidade e Transportes Terrestres, IP
-
-Nomeado, em 3 de Junho de 2005, em regime de comissão de serviço, para o cargo de chefe da Divisão de Trânsito e Veículos da Direcção Regional de Viação Centro da Direcção-Geral de Viação através do Despacho n.º 14503/2005 publicado no Diário da República (2.ª série), n.º 125, de 1 de Julho de 2005
-
-Nomeado, em 31 de Dezembro de 2008, técnico superior principal da carreira de engenharia do quadro de pessoal da ex-Direcção-Geral de Viação, através do Despacho (extracto) n.º 5504/200, publicado no Diário da República (2.ª série), n.º 34, de 18 de Fevereiro,
-
-Nomeado, em 13 de Janeiro de 2004, técnico superior de 1.ª classe da carreira de engenharia do quadro de pessoal da Direcção-Geral de Viação pelo Despacho n.º 3008/2004 publicado no Diário da República (2.ª série), n.º 35, de 11 de Fevereiro de 2004, rectificado pela [Rectificação n.º 524/2004](https://diariodarepublica.pt/dr/detalhe/rectificacao/524-2004-3370835) publicado no Diário da República (2.ª série), n.º 59, de 10 de Março de 2004
-
-Nomeado em 20 de Junho de 2001 técnico superior de 2.ª classe da carreira de engenharia do quadro de pessoal da Direcção-Geral de Viação, através do Despacho n.º 13755/2001 publicado no Diário da República (2.ª série), n.º 152, de 3 de Julho de 2001
-
-Contratado, em regime de contrato administrativo de provimento, como técnico superior de 2.ª classe estagiário da carreira de engenharia do quadro de pessoal da Direcção-Geral de Viação, em 3 de Maio de 1999, através do Despacho 8366/99, publicado no Diário da República (2.ª série), n.º 98, de 27-04-1999;
-
-Docente da disciplina de Matemática na Escola EB 2,3 S de Canas de Senhorim (1998-1999).
+[…]
 
 204266516

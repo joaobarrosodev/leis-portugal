@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1646/2003 - AP. - Por deliberação de 1 de Outubro de 2003 do conselho de administração da Administração Regional de Saúde do Centro, ratificado pela mesma deliberação:
 
-Ana Paula Costa Pita, enfermeira de nível 1 - autorizada a celebração do contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Soure.
+[nome], enfermeira de nível 1 - autorizada a celebração do contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Soure.
 
-Joana Andreia Pereira Almeida Magalhães, enfermeira de nível 1 - autorizada a celebração do contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Mira.
+[nome], enfermeira de nível 1 - autorizada a celebração do contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Outubro de 2003, para o Centro de Saúde de Mira.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

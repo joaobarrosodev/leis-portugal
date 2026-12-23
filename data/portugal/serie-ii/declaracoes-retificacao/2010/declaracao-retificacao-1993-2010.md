@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1993/2010
 
 Para os devidos efeitos, torna-se público que se procede à rectificação do aviso n.º 17 509/2010, publicado no Diário da República, 2.ª série, n.º 172, de 3 de Setembro de 2010, referente à abertura de procedimentos concursais na modalidade de contrato de trabalho a termo resolutivo certo para o preenchimento de cinco postos de trabalho na categoria de técnico superior, carreira de técnico superior.
 
-Assim, no n.º 22, composição dos júris, procedimento C, rectifica-se que onde se lê «Vogais efectivos: Dr. Manuel Fernando Ribeiro Valente Bernardo, Técnico Superior, que substituirá o presidente do júri nas suas faltas e impedimentos, e Dr. João Filipe Resende Silva, Técnico Superior» deve ler-se «Vogais efectivos: Dr. Manuel Fernando Ribeiro Valente Bernardo, técnico superior, que substituirá o presidente do júri nas suas faltas e impedimentos, e Dr.ª Maria Isabel Moura Ferreira, técnica superior.».
+Assim, no n.º 22, composição dos júris, procedimento C, rectifica-se que onde se lê «Vogais efectivos: Dr. [nome], Técnico Superior, que substituirá o presidente do júri nas suas faltas e impedimentos, e Dr. [nome], Técnico Superior» deve ler-se «Vogais efectivos: Dr. [nome], técnico superior, que substituirá o presidente do júri nas suas faltas e impedimentos, e Dr.ª [nome], técnica superior.».
 
 15 de Setembro de 2010. - O Vice-Presidente da Câmara, Vítor Manuel Gouveia Ferreira.
 

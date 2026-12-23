@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 705/2004 - AP
 
-Deliberação n.º 705/2004 - AP. - Por deliberação de 13 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por subdelegação, foi autorizada a concessão de regime de horário acrescido para o Centro de Saúde de Alcácer do Sal, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, tendo sido atribuída a Francine Simone Andrée Delaunay Gomes, enfermeira graduada, a prorrogação do referido regime de trabalho, com efeitos a 1 de Março de 2004, nos termos do despacho do coordenador sub-regional de 11 de Março de 2004. (Não carece de fiscalização prévia.)
+Deliberação n.º 705/2004 - AP. - Por deliberação de 13 de Agosto de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, por subdelegação, foi autorizada a concessão de regime de horário acrescido para o Centro de Saúde de Alcácer do Sal, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, tendo sido atribuída a [nome], enfermeira graduada, a prorrogação do referido regime de trabalho, com efeitos a 1 de Março de 2004, nos termos do despacho do coordenador sub-regional de 11 de Março de 2004. (Não carece de fiscalização prévia.)
 
 18 de Março de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro Silva.

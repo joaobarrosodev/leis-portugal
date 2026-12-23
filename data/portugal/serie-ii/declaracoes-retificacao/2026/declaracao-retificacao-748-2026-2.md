@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ Onde se lê:
 
 «8 - Composição do Júri:
 
-Presidente - Professora Doutora Paula Pinto Costa, Professora Catedrática e Diretora da Faculdade de Letras da Universidade do Porto, no uso de competência delegada por Despacho n.º 12534/2025, publicado no Diário da República, 2.ª série, n.º 206 de 24 de outubro»
+Presidente - Professora [nome], Professora Catedrática e Diretora da Faculdade de Letras da Universidade do Porto, no uso de competência delegada por Despacho n.º 12534/2025, publicado no Diário da República, 2.ª série, n.º 206 de 24 de outubro»
 
 deve ler-se:
 
 «8 - Composição do Júri:
 
-Presidente - Professora Doutora Paula Pinto Costa, Professora Catedrática e Diretora da Faculdade de Letras da Universidade do Porto, no uso de competência delegada por Despacho n.º 6016/2026, publicado no Diário da República, 2.ª série, n.º 90, de 11 de maio»
+Presidente - Professora [nome], Professora Catedrática e Diretora da Faculdade de Letras da Universidade do Porto, no uso de competência delegada por Despacho n.º 6016/2026, publicado no Diário da República, 2.ª série, n.º 90, de 11 de maio»
 
 20 de agosto de 2026. - O Vice-Reitor, Prof. Doutor Fernando Manuel Gomes Remião.
 

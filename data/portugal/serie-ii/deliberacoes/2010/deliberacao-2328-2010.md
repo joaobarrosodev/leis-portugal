@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ f) (Mantém-se.)
 
 2 - O Segundo Outorgante, obriga-se ainda a, no âmbito das competências que lhe são delegadas pelo presente contrato:
 
-a) Divulgar o instrumento de política três da Política de Cidades POLIS XXI, designado "Acções Inovadoras para o Desenvolvimento Urbano" e estimular os seus potenciais beneficiários, para a promoção de boas práticas neste âmbito;
+a) Divulgar o instrumento de política três da Política de Cidades [nome], designado "Acções Inovadoras para o Desenvolvimento Urbano" e estimular os seus potenciais beneficiários, para a promoção de boas práticas neste âmbito;
 
 b) Assegurar a comunicação e fluxo de informação com os beneficiários, no âmbito das competências delegadas;
 
@@ -293,6 +295,6 @@ Revisão do contrato
 
 O presente aditamento entra em vigor na data da sua assinatura.
 
-Lisboa, 9 de Novembro de 2010. - O Primeiro Outorgante, Helena Pinheiro Azevedo, Gestora do Programa Operacional Temático Valorização do Território. - O Segundo Outorgante, Vítor Campos, Director-Geral de Ordenamento do Território e Desenvolvimento Urbano.
+Lisboa, 9 de Novembro de 2010. - O Primeiro Outorgante, [nome], Gestora do Programa Operacional Temático Valorização do Território. - O Segundo Outorgante, Vítor Campos, Director-Geral de Ordenamento do Território e Desenvolvimento Urbano.
 
 204045029

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,17 +127,17 @@ Assim, e no âmbito do poder regulamentar conferido às câmaras municipais para
 
 ###### Artigo 1.º — Definição
 
-1 - O Posto de Informação e Turismo da Batalha, doravante designado por (PIT Batalha) é um espaço destinado a fornecer informações de caráter turístico, divulgando, nomeadamente, atividades sazonais ou ocasionais, locais a visitar e infraestruturas turísticas do Concelho da Batalha, assim como do artesanato e gastronomia regionais.
+1 - O Posto de Informação e Turismo da Batalha, doravante designado por ([nome]) é um espaço destinado a fornecer informações de caráter turístico, divulgando, nomeadamente, atividades sazonais ou ocasionais, locais a visitar e infraestruturas turísticas do Concelho da Batalha, assim como do artesanato e gastronomia regionais.
 
-2 - Poderá ainda o PIT Batalha prestar apoio à organização de eventos ou iniciativas de interesse turístico.
+2 - Poderá ainda o [nome] prestar apoio à organização de eventos ou iniciativas de interesse turístico.
 
 ###### Artigo 2.º — Objetivos
 
-O PIT Batalha visa facilitar à população residente e aos turistas que visitam o Município da Batalha, o acesso à informação, por forma a responder às diversas necessidades informativas, formativas e de lazer, bem como à divulgação e promoção do artesanato, dos produtos regionais, dos agentes económicos, das atrações e demais serviços e recursos turísticos, contribuindo, por esta via, para alavancar o desenvolvimento económico local.
+O [nome] visa facilitar à população residente e aos turistas que visitam o Município da Batalha, o acesso à informação, por forma a responder às diversas necessidades informativas, formativas e de lazer, bem como à divulgação e promoção do artesanato, dos produtos regionais, dos agentes económicos, das atrações e demais serviços e recursos turísticos, contribuindo, por esta via, para alavancar o desenvolvimento económico local.
 
 ###### Artigo 3.º — Serviços e produtos
 
-1 - Na prossecução dos seus objetivos, o PIT Batalha fornece serviços e produtos, nos termos definidos nos números seguintes.
+1 - Na prossecução dos seus objetivos, o [nome] fornece serviços e produtos, nos termos definidos nos números seguintes.
 
 2 - Dos serviços a fornecer:
 
@@ -149,11 +151,11 @@ d) Apoiar a organização de eventos de iniciativa camarária.
 
 3 - Dos produtos a fornecer:
 
-a) Entende-se por “produtos” as publicações municipais, os roteiros turísticos, os mapas, e qualquer outro material promocional desenvolvido pelas entidades parceiras, entre as quais, o Turismo Centro de Portugal (TCP), Comunidade Intermunicipal da Região de Leiria (CIMRL) e o Agrupamento de Escolas da Batalha.
+a) Entende-se por “produtos” as publicações municipais, os roteiros turísticos, os mapas, e qualquer outro material promocional desenvolvido pelas entidades parceiras, entre as quais, o Turismo Centro de Portugal (TCP), Comunidade Intermunicipal da Região de Leiria (CIMRL) e o Agrupamento de Escolas [nome].
 
 ###### Artigo 4.º — Áreas Funcionais
 
-O PIT Batalha é constituído pelas seguintes áreas funcionais:
+O [nome] é constituído pelas seguintes áreas funcionais:
 
 a) Receção/informação;
 
@@ -163,7 +165,7 @@ c) Serviços de controlo de stocks e estatística.
 
 ###### Artigo 5.º — Coordenação
 
-A coordenação do PIT Batalha depende, organicamente, da Divisão da Cultura e Turismo do Município, na dependência direta da Presidência da Câmara Municipal ou do Vereador/a com competências delegadas.
+A coordenação do [nome] depende, organicamente, da Divisão da Cultura e Turismo do Município, na dependência direta da Presidência da Câmara Municipal ou do Vereador/a com competências delegadas.
 
 ###### Artigo 6.º — Custos dos serviços e produtos
 
@@ -171,7 +173,7 @@ A coordenação do PIT Batalha depende, organicamente, da Divisão da Cultura e 
 
 a) Os serviços de informação são inteiramente gratuitos;
 
-b) As entradas para as iniciativas que decorrem no PIT Batalha são, igualmente, gratuitas.
+b) As entradas para as iniciativas que decorrem no [nome] são, igualmente, gratuitas.
 
 c) Nos casos de exposições de obras para venda, a intermediação e a venda das obras é da exclusiva responsabilidade do autor da exposição.
 
@@ -183,9 +185,9 @@ e) O Município não beneficiará de quaisquer compensações monetárias proven
 
 As publicações municipais, roteiros turísticos, mapas e outro material promocional, são fornecidos gratuitamente no âmbito e para os efeitos definidos no artigo 2.º
 
-###### Artigo 7.º — Horário de abertura ao público do PIT Batalha
+###### Artigo 7.º — Horário de abertura ao público do [nome]
 
-O PIT Batalha funciona todos os dias da semana, no seguinte horário:
+O [nome] funciona todos os dias da semana, no seguinte horário:
 
 1) Horário de Verão, compreendido entre os dias 1 de abril a 30 de setembro:
 
@@ -195,7 +197,7 @@ a) das 10:00h às 13:00h e das 14:00h às 18:00h.
 
 a) das 9:00h às 13:00h e das 14:00h às 17:00h.
 
-3) O PIT Batalha encerra nos dias 1 de janeiro, domingo de Páscoa, 1 de maio, 24 e 25 dezembro.
+3) O [nome] encerra nos dias 1 de janeiro, domingo de Páscoa, 1 de maio, 24 e 25 dezembro.
 
 4) Em casos excecionais e devidamente fundamentados, poderá o horário mencionado nos números um e dois ser alterado por despacho a emitir pelo Presidente da Câmara ou Vereador/a com competências delegadas.
 
@@ -205,7 +207,7 @@ a) das 9:00h às 13:00h e das 14:00h às 17:00h.
 
 2 - O espaço para a realização de exposições é cedido gratuitamente.
 
-3 - Os trabalhos de montagem e desmontagem das exposições devem ser previamente acordados entre o autor e o Município, e realizados durante o horário de abertura ao público do PIT Batalha, desde que tal não prejudique o normal funcionamento do serviço.
+3 - Os trabalhos de montagem e desmontagem das exposições devem ser previamente acordados entre o autor e o Município, e realizados durante o horário de abertura ao público do [nome], desde que tal não prejudique o normal funcionamento do serviço.
 
 4 - É da inteira responsabilidade do autor, a realização de apólice de seguro das peças colocadas em exposição.
 
@@ -215,17 +217,17 @@ a) das 9:00h às 13:00h e das 14:00h às 17:00h.
 
 7 - As peças não podem ser substituídas no decorrer da exposição, até ao seu término, salvo em casos de força maior, entendendo-se como tal, as circunstâncias que impossibilitem a manutenção das mesmas, alheias à vontade da parte afetada, que ela não pudesse conhecer ou prever à data da exposição e cujos efeitos não lhe fosse razoavelmente exigível contornar ou evitar.
 
-8 - A realização, por parte dos interessados, de qualquer exposição no PIT Batalha pressupõe o conhecimento e aceitação de todas as normas deste regulamento.
+8 - A realização, por parte dos interessados, de qualquer exposição no [nome] pressupõe o conhecimento e aceitação de todas as normas deste regulamento.
 
 9 - No final de cada exposição/atividade é solicitado aos participantes a colaboração no preenchimento de um Inquérito de Satisfação, com o intuito de permitir a melhoria contínua das atividades a desenvolver (Anexo II).
 
 ###### Artigo 9.º — Divulgação
 
-A elaboração e divulgação das peças gráficas alusivas às atividades a decorrer no PIT Batalha são realizadas pelos serviços competentes do Município.
+A elaboração e divulgação das peças gráficas alusivas às atividades a decorrer no [nome] são realizadas pelos serviços competentes do Município.
 
 ###### Artigo 10.º — Indeferimento
 
-O Município reserva-se ao direito de indeferir propostas para a realização de exposições que não se enquadrem nos objetivos gerais do PIT Batalha e/ou que violem as regras constantes do presente regulamento.
+O Município reserva-se ao direito de indeferir propostas para a realização de exposições que não se enquadrem nos objetivos gerais do [nome] e/ou que violem as regras constantes do presente regulamento.
 
 ###### Artigo 11.º — Dúvidas e omissões
 

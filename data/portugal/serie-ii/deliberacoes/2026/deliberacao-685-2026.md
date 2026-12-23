@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 685/2026
 
-O Conselho Diretivo do Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.), na sua reunião de 9 de junho de 2026, deliberou, nos termos e para efeitos do disposto no artigo 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, na sua redação atual, que aprova o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos (LADA), designar como responsável pelo acesso à informação (RAI) do INPI, I. P., a mestre Marta Andrea dos Santos Marques da Silva, Técnica Superior do mapa de pessoal do INPI, I. P., a exercer funções no Departamento de Assuntos Jurídicos do Instituto.
+O Conselho Diretivo do Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.), na sua reunião de 9 de junho de 2026, deliberou, nos termos e para efeitos do disposto no artigo 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, na sua redação atual, que aprova o regime de acesso à informação administrativa e ambiental e de reutilização dos documentos administrativos (LADA), designar como responsável pelo acesso à informação (RAI) do INPI, I. P., a mestre [nome], Técnica Superior do mapa de pessoal do INPI, I. P., a exercer funções no Departamento de Assuntos Jurídicos do Instituto.
 
 11 de junho de 2026. - A Presidente do Conselho Diretivo, Ana Margarida Rebelo de Andrade Moura Soares Bandeira.
 

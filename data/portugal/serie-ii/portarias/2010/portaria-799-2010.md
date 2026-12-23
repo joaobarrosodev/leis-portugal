@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,39 +87,39 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de Primeiro-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes Segundos-tenentes da classe do Serviço Técnico:
 
-850290 António Joaquim Courela Alexandre
+[número] [nome]
 
-918390 Pedro Miguel dos Santos Dias
+[número] [nome]
 
-6302991 Mário José de Oliveira Nunes Barra
+[número] [nome]
 
-6200391 Alexandre Jorge Martins Sequeira
+[número] [nome]
 
-6200291 Fernando Manuel Pratas Quaresma
+[número] [nome]
 
-237691 António Pedro de Loureiro Ramos
+[número] [nome]
 
-908890 Augusto João Bilro Rebola
+[número] [nome]
 
-772090 Luís Miguel de Carvalho Fulgêncio
+[número] [nome]
 
-6200991 José Manuel Martinho Sequeira
+[número] [nome]
 
-6202391 Autílio Veiga Andrade
+[número] [nome]
 
-907689 Fernando Paulo Carvalho Fortaleza
+[número] [nome]
 
-707989 José Alberto Carmelino de Albuquerque
+[número] [nome]
 
-410593 Vítor Manuel e Sá Venda
+[número] [nome]
 
-907790 Helder António Galamba Fortunato
+[número] [nome]
 
-173387 Vítor Manuel Santos Mendes
+[número] [nome]
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, ficando colocados na 1.ª posição remuneratória do novo posto.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 501083 Primeiro-tenente da classe do Serviço Técnico Paulo Jorge Maria Guerreiro.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] Primeiro-tenente da classe do Serviço Técnico [nome].
 
 Ministério da Defesa Nacional - Marinha, 26-10-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

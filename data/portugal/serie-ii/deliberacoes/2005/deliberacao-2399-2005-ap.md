@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 2399/2005 - AP. - Por deliberação de 28 de Abril de 2005 do
 
 Centro de Saúde de Penafiel e Termas de São Vicente, Unidade de Penafiel:
 
-Susana Fernanda Magalhães Pereira - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
 Centro de Saúde de Penafiel e Termas de São Vicente, Unidade de Termas de São Vicente:
 
-Maria Adelaide Geraldes Afonso - início em 3 de Janeiro de 2005.
+[nome] - início em 3 de Janeiro de 2005.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Adriana Filipa Ramos Azevedo Neves Silva - início em 24 de Janeiro de 2005.
+[nome] - início em 24 de Janeiro de 2005.
 
-Nisa Mónica Sousa Santos Oliveira - início em 13 de Janeiro de 2005.
+[nome] - início em 13 de Janeiro de 2005.
 
-Nuno Ricardo Fernandes Madeira - início em 13 de Janeiro de 2005.
+[nome] - início em 13 de Janeiro de 2005.
 
-Vera Lúcia Sá Lopes - início em 19 de Novembro de 2004.
+[nome] - início em 19 de Novembro de 2004.
 
 25 de Maio de 2005. - Pela Coordenadora, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

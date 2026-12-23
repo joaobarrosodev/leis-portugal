@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2327979:por
 title: Despacho (extracto) n.º 11148/2009
 short_title: null
-summary: Colocação em situação de mobilidade especial de Álvaro Manuel Pereira Mendonça e outros
+summary: Colocação em situação de mobilidade especial de [nome] e outros
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

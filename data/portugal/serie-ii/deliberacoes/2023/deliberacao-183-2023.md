@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207600259:por
 title: Deliberação n.º 183/2023
 short_title: null
-summary: Designação do licenciado Vítor Lázaro Gomes Palhôco, em comissão de serviço pelo período de três anos, renovável,
-  no cargo de diretor regional da Mobilidade e Transportes do Alentejo
+summary: Designação do licenciado [nome], em comissão de serviço pelo período de três anos, renovável, no cargo de diretor
+  regional da Mobilidade e Transportes do Alentejo
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Pelo aviso n.º [Aviso n.º 15668/2022](https://diariodarepublica.pt/dr/detalhe/aviso/15668-2022-187137301), publicitado no Diário da República n.º 152, de 8 de agosto e divulgado na Bolsa de Emprego Público com a ref.ª OE202208/0259, foi aberto procedimento concursal para preenchimento do cargo de direção intermédia do 1.º grau - Diretor Regional da Mobilidade e Transportes do Alentejo do IMT, I. P.
 
-Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, designar, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor Regional da Mobilidade e Transportes do Alentejo, Vítor Lázaro Gomes Palhôco, com os seguintes fundamentos:
+Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro na sua versão atual, o Conselho Diretivo do IMT, I. P. deliberou, no exercício dos poderes que lhe são conferidos pela alínea f) do n.º 1 do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, designar, em comissão de serviço pelo período de três anos, renovável, no cargo de Diretor Regional da Mobilidade e Transportes do Alentejo, [nome], com os seguintes fundamentos:
 
 Detém os requisitos legais para o exercício de cargos dirigentes;
 
@@ -109,36 +111,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Vítor Lázaro Gomes Palhôco
-
-Data de nascimento: [data]
-
-II - Formação académica e Profissional:
-
-Curso FORGEP - Programa de Formação em Gestão Pública (2017)
-
-Curso de Estudos Avançados em Gestão Pública (CEAGP, 14.ª edição - 2013/2014)
-
-Pós-Graduado em Prospecção e Análise de Dados, pelo Instituto Universitário de Lisboa -ISCTE (2009)
-
-Licenciado em Sociologia, pela Faculdade de Economia da Universidade de Coimbra (2005)
-
-III - Experiência Profissional
-
-Desde 2022 - Diretor Regional de Mobilidade e Transportes do Alentejo do Instituto da Mobilidade e dos Transportes, IP.
-
-2020 a 2022 - Chefe de Departamento de Formação e Certificação de Profissões e Atividades da Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes, I. P.
-
-2016 a 2020 - Delegado Distrital de Santarém da Direção Regional da Mobilidade e dos Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P.
-
-2015 a 2016 - Coordenador do Núcleo de Condutores da Direção Regional da Mobilidade e dos Transportes de Lisboa e Vale do Tejo do Instituto da Mobilidade e dos Transportes, I. P.
-
-2014 a 2015 - Técnico Superior - Direção de Serviços de Formação e Certificação do Instituto da Mobilidade e dos Transportes do Instituto da Mobilidade e dos Transportes, I P.
-
-2010 a 2013 - Oficial do Exército - Técnico Superior da Direção-Geral do Pessoal e Recrutamento Militar/Ministério da Defesa Nacional.
-
-2006 a 2010 - Oficial do Exército - Superior de Apoio, área de Sociologia - Centro de Psicologia Aplicada do Exército (CPAE).
+[…]
 
 316154213

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,14 +94,14 @@ validation:
 
 Deliberação n.º 1551/2002 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 10 de Outubro de 2001:
 
-Cláudia Margarida Ferreira Santos e Natália Viana Bento, Centro de Saúde da Batalha, enfermeiras, nível 1 - contratadas, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
+[nome], Centro de Saúde da Batalha, enfermeiras, nível 1 - contratadas, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
 
-Dina Maria Faria Neves e Glória Margarita Gomez Perez, Centro de Saúde de Nazaré, enfermeiras, nível 1 - contratadas, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
+[nome], Centro de Saúde de Nazaré, enfermeiras, nível 1 - contratadas, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
 
 Lourdes Muñoz Hidalgo, Centro de Saúde de Castanheira de Pêra, enfermeira, nível 1 - contratada, em regime de contrato administrativo de provimento, pelo prazo de tês anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
 
-Maria Teresa Patrício da Silva, Centro de Saúde de Pedrógão Grande, enfermeira, nível 1 - contratada, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
+[nome], Centro de Saúde de Pedrógão Grande, enfermeira, nível 1 - contratada, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
 
-Susana Nascimento Silva, Centro de Saúde de Bombarral, enfermeira, nível 1 - contratada, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
+[nome], Centro de Saúde de Bombarral, enfermeira, nível 1 - contratada, em regime de contrato administrativo de provimento, pelo prazo de três anos renováveis, ao abrigo do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção que lhe foi dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, com efeitos a 1 de Maio de 2002.
 
 1 de Julho de 2002. - O Coordenador, Hélder José Ferreira.

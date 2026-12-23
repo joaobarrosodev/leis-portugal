@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,9 +183,9 @@ Os prestadores de serviços de tráfego aéreo podem obter orientações sobre m
 
 a) Documento n.º 9426 da OACI ("Air Traffic Services Planning Manual");
 
-b) Documento n.º 9689 da OACI ("Manual on Airspace Planning Methodology for the Determination of Separation Mínima");
+b) Documento n.º 9689 da OACI ("Manual on [nome] for the Determination of Separation Mínima");
 
-c) Documento n.º 9574 da OACI ["Manual on Implementation of a 300 m (1 000 ft) Vertical Separation Minimum Between FL 290 and FL 410 Inclusive"];
+c) Documento n.º 9574 da OACI ["Manual on Implementation of a 300 m (1 000 ft) Vertical [nome] 290 and FL 410 Inclusive"];
 
 d) Documento n.º 9613 da OACI ["Performance based navigation (PBN) Manual"];
 

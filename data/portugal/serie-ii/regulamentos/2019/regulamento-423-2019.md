@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ a) Órgãos de Soberania;
 
 b) Órgãos do Governo Próprio da Região;
 
-c) Altos Dignatários da Igreja;
+c) Altos [nome];
 
 d) Artistas, Escritores e outros de reconhecido valor que possuam ligações fortes com o Concelho;
 

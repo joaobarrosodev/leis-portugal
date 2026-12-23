@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 1293/2001 - AP. - Por deliberação de 24 de Maio de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Joana Maria Saraiva Diamond e Susana Isabel Sá Guerra Prazeres - nomeadas definitivamente, em resultado de concurso, investigadoras auxiliares do quadro deste Centro, com efeitos reportados a 1 de Junho de 2001, ficando exoneradas das categorias que possuem a partir dessa data.
+[nome] - nomeadas definitivamente, em resultado de concurso, investigadoras auxiliares do quadro deste Centro, com efeitos reportados a 1 de Junho de 2001, ficando exoneradas das categorias que possuem a partir dessa data.
 
-Carla Isabel Batista Chagas - nomeada definitivamente, em resultado de concurso, técnica dietista de 1.ª classe da carreira de pessoal técnico de diagnóstico e terapêutica do quadro deste Centro.
+[nome] - nomeada definitivamente, em resultado de concurso, técnica dietista de 1.ª classe da carreira de pessoal técnico de diagnóstico e terapêutica do quadro deste Centro.
 
-Maria Filomena Fonseca Almeida Gonçalves - nomeada definitivamente, em resultado de concurso, terapeuta da fala de 1.ª classe da carreira de pessoal técnico de dignóstico e terapêutica do quadro deste Centro.
+[nome] - nomeada definitivamente, em resultado de concurso, terapeuta da fala de 1.ª classe da carreira de pessoal técnico de dignóstico e terapêutica do quadro deste Centro.
 
-Maria da Graça Fragoso Coelho - nomeada definitivamente, em resultado de concurso, técnica de radioterapia de 1.ª classe da carreira de pessoal técnico de diagnóstico e terapêutica do quadro deste Centro.
+[nome] - nomeada definitivamente, em resultado de concurso, técnica de radioterapia de 1.ª classe da carreira de pessoal técnico de diagnóstico e terapêutica do quadro deste Centro.
 
 25 de Maio de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

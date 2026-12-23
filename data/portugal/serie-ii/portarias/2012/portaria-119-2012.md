@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ Quadro de oficiais TOCART
 
 Alferes graduado em Tenente, os:
 
-TEN TOCART 134433-B, Carlos Alberto Coelho Marinho - BA 6.
+TEN TOCART [número], [nome] - BA 6.
 
-TEN TOCART 134434-L, Marco António Guerreiro da Silva - CA.
+TEN TOCART [número], [nome] - CA.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2010.
 
 Preenchem vagas em aberto no respetivo Quadro.
 
-O primeiro militar é colocado na respetiva lista de antiguidade imediatamente à esquerda do TEN/TOCART 130508-F, Edgar Luís Resende de Oliveira Lopes, e o segundo imediatamente à esquerda do TENG/TOCART 131346-A, Rogério Filipe Rodrigues Furtado.
+O primeiro militar é colocado na respetiva lista de antiguidade imediatamente à esquerda do TEN/TOCART [número], [nome], e o segundo imediatamente à esquerda do TENG/TOCART [número], [nome].
 
 Mantêm a posição remuneratória em que se encontram.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 823/2010
 
-Para os devidos efeitos, declara-se que a declaração de rectificação n.º 757/2010, publicada no Diário da República, 2.ª série, n.º 75, de 19 de Abril de 2010, saiu com a seguinte inexactidão, que agora se rectifica: onde se lê «Pedro da Silva Marques» deve ler-se «Pedro de Almeida Marques».
+Para os devidos efeitos, declara-se que a declaração de rectificação n.º 757/2010, publicada no Diário da República, 2.ª série, n.º 75, de 19 de Abril de 2010, saiu com a seguinte inexactidão, que agora se rectifica: onde se lê «[nome]» deve ler-se «[nome]».
 
 19 de Abril de 2010. - A Directora de Serviços, Cláudia Matos Silva.
 

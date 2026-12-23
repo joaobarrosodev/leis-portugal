@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2134839:por
 title: Portaria n.º 224/2009
 short_title: null
-summary: Passagem à situação de reserva do MGEN MED 018589-C, António José Ribeiro da Silva
+summary: Passagem à situação de reserva do MGEN MED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,10 +90,10 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida mencionado passe à situação de reserva, por declaração expressa, ao abrigo da alínea c) do n.º 1 do artigo 152.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25JUN, com as alterações introduzidas pelo Decreto-Lei n.º 197-A/03, de 30AGO, e pelo Decreto-Lei n.º 166/05, de 23SET, considerando o n.º 2 e 6 do artigo 3.º do último diploma:
 
-Quadro de Oficiais MED
+Quadro de [nome]
 
-MGEN MED SUPRA 018589-C António José Ribeiro da Silva CPESFA
+MGEN MED SUPRA [número] [nome]
 
 Conta esta situação desde 09SET08.
 
-10 de Setembro de 2008. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, Carlos Manuel Freitas de Castro Leal, TGEN/PILAV.
+10 de Setembro de 2008. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

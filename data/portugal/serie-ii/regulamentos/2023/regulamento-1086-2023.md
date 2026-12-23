@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ O(s) participante(s) deve(m) inscrever-se com uma letra original, de sua autoria
 
 A Entrega dos documentos deverá ser feita rigorosamente nestes modos:
 
-Através de carta registada com aviso de receção, dirigida à Exma. Senhora Presidente de Junta de Freguesia de Gaula, Liliana Valente; com a morada desta autarquia: Estrada Padre Alfredo Vieira de Freitas n.º 254, 9100-079, Gaula;
+Através de carta registada com aviso de receção, dirigida à Exma. Senhora Presidente de Junta de Freguesia de Gaula, [nome]; com a morada desta autarquia: Estrada [morada], [morada], Gaula;
 
 O autor deverá entregar seis cópias do seu original para apreciação;
 
@@ -164,15 +166,15 @@ Não serão aceites trabalhos cuja data do carimbo dos correios seja posterior �
 
 A mesa de jurados será composta por elementos de notório conhecimento nas áreas de música, literatura, história/tradições e pela Senhora Presidente de Junta de Freguesia:
 
-Senhor Élvio Duarte Martins Sousa;
+Senhor [nome];
 
-Senhor João Armando dos Santos;
+Senhor [nome];
 
-Senhor Roberto Alexandre Moritz Rodrigues;
+Senhor [nome];
 
-Senhora Maria de Fátima Vieira Quintal;
+Senhora [nome];
 
-Senhor Slobodan Sarcevic;
+Senhor [nome];
 
 Senhora Presidente de Junta, Liliana Sónia Fenes Valente.
 
@@ -180,11 +182,11 @@ Em caso de indecisão na escolha do hino a responsabilidade caberá à Senhora P
 
 O júri estabelecerá entre si métodos de trabalho a seguir, os critérios de avaliação a seguir serão a criatividade/inovação; qualidade literária; organização; coerência e coesão do texto;
 
-Caso algum elemento da mesa de jurados por motivos de força maior, não conseguir comparecer ao Concurso, cabe à Senhora Presidente Liliana Valente reservar-se ao direito de escolher o(a) substituto(a);
+Caso algum elemento da mesa de jurados por motivos de força maior, não conseguir comparecer ao Concurso, cabe à Senhora Presidente [nome] reservar-se ao direito de escolher o(a) substituto(a);
 
 Após decisão final os jurados não terão mais permissão de recurso;
 
-Cabe à Senhora Presidente Liliana Valente decidir quem irá redigir a ata.
+Cabe à Senhora Presidente [nome] decidir quem irá redigir a ata.
 
 ###### Artigo 8.º — Elementos de caráter obrigatório
 
@@ -214,7 +216,7 @@ Todos os participantes devem autorizar serem notificados através de e-mail e/ou
 
 ###### Artigo 13.º — Duvidas e Omissões
 
-As dúvidas que possam surgir referente a este regulamento deverão ser enviadas para o nosso e-mail: freguesiagaula@gmail.com;
+As dúvidas que possam surgir referente a este regulamento deverão ser enviadas para o nosso e-mail: [número];
 
 As situações não previstas no regulamento deverão ser única e exclusivamente avaliadas pelo Executivo da Junta de Freguesia de Gaula;
 

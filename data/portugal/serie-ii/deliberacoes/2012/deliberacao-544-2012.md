@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,19 +103,19 @@ Por deliberação de 27 de março de 2012 do Conselho Diretivo desta Administra�
 
 ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso
 
-Carla Sofia Martins Paradela
+[nome]
 
 ACES Douro I - Marão e Douro Norte
 
-Rogério Aguiar Teixeira
+[nome]
 
 ACES Tâmega II - Vale do Sousa Sul
 
-Filipe Miguel Nunes Marques
+[nome]
 
 ACES Douro II - Douro Sul
 
-Olga Filipa Fonseca Lucas
+[nome]
 
 2 de abril de 2012. - O Vogal do Conselho Diretivo, Dr. Ponciano Manuel Castanheira de Oliveira.
 

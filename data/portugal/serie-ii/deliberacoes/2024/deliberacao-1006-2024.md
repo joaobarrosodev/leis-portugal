@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:874300620:por
 title: Deliberação n.º 1006/2024
 short_title: null
-summary: Designa, em regime de comissão de serviço, a licenciada Susana Isabel Garcia Galego Pimentel no cargo de chefe de
-  divisão de Planeamento e Recursos Humanos.
+summary: Designa, em regime de comissão de serviço, a licenciada [nome] no cargo de chefe de divisão de Planeamento e Recursos
+  Humanos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,72 +103,14 @@ validation:
 
 Ao abrigo do disposto no n.º 1 do artigo 20.º e nos n.os1 e 2 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Camões - Instituto da Cooperação e da Língua, I. P., procedeu à abertura de procedimento concursal para recrutamento e seleção do titular do cargo de Chefe de Divisão de Planeamento e Recursos Humanos, publicitado no Diário da República através do [Aviso (extrato) n.º 5262/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/5262-2024-855277159), 2.ª série, n.º 52, de 13 de março.
 
-Cumpridos os formalismos legais e de seleção, a escolha do júri recaiu na licenciada Susana Isabel Garcia Galego Pimentel por se considerar ser a candidata que melhor reúne o perfil adequado para desempenhar o referido cargo, designadamente, ser detentora de um currículo profissional adequado às exigências e responsabilidades, com experiência em cargo de direção e conhecimentos relevantes para a função a concurso, conforme resulta da nota curricular, que se anexa.
+Cumpridos os formalismos legais e de seleção, a escolha do júri recaiu na licenciada [nome] por se considerar ser a candidata que melhor reúne o perfil adequado para desempenhar o referido cargo, designadamente, ser detentora de um currículo profissional adequado às exigências e responsabilidades, com experiência em cargo de direção e conhecimentos relevantes para a função a concurso, conforme resulta da nota curricular, que se anexa.
 
-Assim, torna-se público que, por deliberação do Conselho Diretivo de 12 de julho de 2024, foi designada, em comissão de serviço, pelo período de três anos, a licenciada Susana Isabel Garcia Galego Pimentel, técnica superior do Mapa de Pessoal do Instituto para os Comportamentos Aditivos e as Dependências, I. P., para exercer o cargo de Chefe de Divisão de Planeamento e Recursos Humanos, com efeitos a 22 de julho de 2024.
+Assim, torna-se público que, por deliberação do Conselho Diretivo de 12 de julho de 2024, foi designada, em comissão de serviço, pelo período de três anos, a licenciada [nome], técnica superior do Mapa de Pessoal do Instituto para os Comportamentos Aditivos e as Dependências, I. P., para exercer o cargo de Chefe de Divisão de Planeamento e Recursos Humanos, com efeitos a 22 de julho de 2024.
 
 16 de julho de 2024. - A Vogal do Conselho Diretivo, Paula Pedro Loureiro.
 
 Nota curricular
 
-Susana Isabel Garcia Galego Pimentel, natural de Lisboa nascida a [data].
-
-Habilitações Académicas:
-
-Licenciatura em Gestão de Recursos Humanos pelo Instituto Superior de Línguas e Administração.
-
-Experiência Profissional:
-
-Ministério do Trabalho, Solidariedade e Segurança Social:
-
-2015-2020:
-
-Chefe de Divisão do Núcleo de Recrutamento e Gestão Técnica, cargo de Direção Intermédia de 2.ª Grau, na Direção de Recursos Humanos do Departamento de Gestão e Administração no Instituto de Gestão Financeira da Segurança Social, I. P. (IGFSS, I. P.).
-
-Ministério da Saúde:
-
-2020-2024:
-
-Técnica Superior na Unidade de Recursos Humanos integrado no Departamento de Administração Geral do Instituto para os Comportamentos Aditivos e as Dependências, I. P.
-
-(ICAD, I. P.).
-
-2012-2015:
-
-Técnica Superior na Divisão de Gestão de Recursos Humanos no Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências, (SICAD).
-
-2002-2012:
-
-Técnica Superior no Núcleo de Gestão de Recursos Humanos integrado no Departamento de Planeamento e Administração Geral, no Instituto da Droga e da Toxicodependência, I. P. (IDT, I. P.).
-
-2001-2002:
-
-Técnica Superior, na área de recursos humanos no Serviço de Prevenção e Tratamento da Toxicodependência (SPTT).
-
-1998-2001:
-
-Responsável pela área de recursos humanos na Direção Regional do Algarve do Serviço de Prevenção e Tratamento da Toxicodependência (SPTT).
-
-Outras Atividades:
-
-Participou como Interlocutora da Divisão de Gestão de Recursos no âmbito da monitorização dos instrumentos de gestão e planeamento - Plano de Atividades; Plano Estratégico e QUAR.
-
-Participou como Interlocutora da Divisão da Gestão de Recursos no âmbito das questões para a área da comunicação externa, (sites, conteúdos de redes sociais, informação e publicações).
-
-Participou na elaboração, acompanhamento de diversos instrumentos de gestão - "Análise dos recursos humanos e financeiros baseados no Relatório de Atividades".
-
-Integrou o Grupo de Trabalho para a elaboração e apoio ao processo de extinção do IDT, I. P., no âmbito do PREMAC, na elaboração dos documentos na área dos recursos humanos com vista à extinção do IDT I. P., e à criação do SICAD e afetação dos trabalhadores aos serviços integradores, todo no âmbito do [Decreto-Lei n.º 200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779).
-
-Participou na elaboração dos mapas de apoio à reestruturação do IDT no âmbito do PRACE em consequência da integração dos ex-Centros Regionais de Alcoologia no Instituto da Droga e da Toxicodependência, I. P.
-
-Participou na elaboração das listas nominativas de transição e manutenção dos trabalhadores do IDT, I. P. na sequência da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663).
-
-Participou como membro de júris de procedimentos concursais e de períodos experimentais de integração na Administração Pública.
-
-Coordenadora de Grupo na “Campanha de Prevenção da Toxicodependência”, projeto com o apoio Comunitário INTERREG II.
-
-Participou em diversos cursos, seminários, congressos e outras ações de formação, com estreita ligação às atividades desenvolvidas.
-
-FORGEP - Programa de Formação em Gestão Pública, para o exercício de cargos de direção da Administração Pública.
+[…]
 
 317917203

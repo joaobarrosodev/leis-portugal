@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,13 +105,13 @@ validation:
 
 # Portaria n.º 591/2021
 
-A fim de dar cumprimento ao compromisso de contribuir financeiramente para o Fundo Global para Combater a Sida, Tuberculose e Malária, assumido por Portugal para o triénio 2020-2022 no âmbito da Global Fund's Sixth Replenishment Conference, importa proceder à autorização para a assunção de compromisso plurianual pela Direção-Geral da Saúde.
+A fim de dar cumprimento ao compromisso de contribuir financeiramente para o Fundo Global para Combater a Sida, Tuberculose e Malária, assumido por Portugal para o triénio 2020-2022 no âmbito da Global [nome], importa proceder à autorização para a assunção de compromisso plurianual pela Direção-Geral da Saúde.
 
 Assim:
 
 Manda o Governo, pela Secretária de Estado do Orçamento e pelo Secretário de Estado da Saúde, ao abrigo do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, e no n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, alterado e republicado pelo [Decreto-Lei n.º 99/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2015-67356343), de 2 de junho, o seguinte:
 
-1 - Fica a Direção-Geral da Saúde autorizada a assumir um encargo plurianual até ao montante de 300 000,00 EUR (trezentos mil euros), isento de IVA, referente ao contributo financeiro para o Fundo Global para Combater a Sida, Tuberculose e Malária, no âmbito da Global Fund's Sixth Replenishment Conference.
+1 - Fica a Direção-Geral da Saúde autorizada a assumir um encargo plurianual até ao montante de 300 000,00 EUR (trezentos mil euros), isento de IVA, referente ao contributo financeiro para o Fundo Global para Combater a Sida, Tuberculose e Malária, no âmbito da Global [nome].
 
 2 - Os encargos resultantes do contrato não podem exceder, em cada ano económico, as seguintes importâncias, isentas de IVA:
 

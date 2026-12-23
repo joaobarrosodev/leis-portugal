@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,11 +97,11 @@ Nos termos das disposições da alínea f) do n.º 1 do artigo 5.º do [Decreto-
 
 No n.º 2 do artigo 1.º, onde se lê:
 
-«2 - É redenominada a classificação para 'Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo a antiga Vivenda Rosalina, jardim e horta, e o antigo Royal Cine', situado na Rua Senhora do Monte, 14, e Rua da Graça, 22, Lisboa, freguesia de São Vicente, concelho e distrito de Lisboa.»
+«2 - É redenominada a classificação para 'Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo a antiga [nome], jardim e horta, e o antigo Royal Cine', situado na Rua [morada], e Rua [morada], Lisboa, freguesia de São Vicente, concelho e distrito de Lisboa.»
 
 deve ler-se:
 
-«2 - É redenominada a classificação para 'Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo a antiga Vivenda Rosalina, jardim e horta, e o antigo Royal Cine', com entrada pela Rua Senhora do Monte, 14, e Rua da Graça, 22, Lisboa, freguesia de São Vicente, concelho e distrito de Lisboa.»
+«2 - É redenominada a classificação para 'Conjunto constituído pelo Bairro Estrela d'Ouro, incluindo a antiga [nome], jardim e horta, e o antigo Royal Cine', com entrada pela Rua [morada], e Rua [morada], Lisboa, freguesia de São Vicente, concelho e distrito de Lisboa.»
 
 6 de junho de 2023. - O Secretário-Geral, David Xavier.
 

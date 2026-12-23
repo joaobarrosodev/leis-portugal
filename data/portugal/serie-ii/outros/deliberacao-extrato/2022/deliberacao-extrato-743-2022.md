@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:185156408:por
 title: Deliberação (extrato) n.º 743/2022
 short_title: null
-summary: Designação da licenciada Dione Margarida Padre Santo Coelho Pinto para responsável das Equipas Técnicas Especializadas
-  de Tratamento e Centros de Respostas Integradas da Península de Setúbal
+summary: Designação da licenciada [nome] para responsável das Equipas Técnicas Especializadas de Tratamento e Centros de Respostas
+  Integradas da Península de Setúbal
 jurisdiction: portugal
 territory: null
 document_type: deliberacao-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ e) A coordenação técnica dos CRI é realizada por um/a coordenador/a técnico
 
 f) A gestão destes Serviços deve manter-se assegurada, tendo em vista o cumprimento dos objetivos que lhes estão cometidos, mostra-se necessário designar novo profissional;
 
-g) Para o efeito, o Coordenador da DICAD, vem propor a este Conselho Diretivo, a licenciada Dione Margarida Padre Santo Coelho Pereira, como Responsável Técnica da ETET de Setúbal.
+g) Para o efeito, o Coordenador da DICAD, vem propor a este Conselho Diretivo, a licenciada [nome], como Responsável Técnica da ETET de Setúbal.
 
 Assim, o Conselho Diretivo desta Administração Regional de Saúde delibera nos seguintes termos:
 
-1 - Designar a licenciada Dione Margarida Padre Santo Coelho Pinto, médica da carreira especial médica, para Responsável Técnica da ETET de Setúbal e CRI da Península de Setúbal, atento o perfil, experiência e conhecimentos técnicos diferenciados para a prossecução das atribuições que lhe forem cometidas, conforme nota curricular em anexo.
+1 - Designar a licenciada [nome], médica da carreira especial médica, para Responsável Técnica da ETET de Setúbal e CRI da Península de Setúbal, atento o perfil, experiência e conhecimentos técnicos diferenciados para a prossecução das atribuições que lhe forem cometidas, conforme nota curricular em anexo.
 
 A presente deliberação produz efeitos a partir da data da sua assinatura.
 
@@ -117,30 +119,6 @@ A presente deliberação produz efeitos a partir da data da sua assinatura.
 
 Nota Curricular
 
-Nome: Dione Margarida Padre Santo Coelho Pinto
-
-Licenciatura em Medicina pela Faculdade de Medicina de Lisboa da UCL em 1987 com a classificação de 15 valores.
-
-Prova de Avaliação Final e Titulação Única em Psiquiatria em abril de 1995, com a classificação de 18,5 valores.
-
-De maio de 1991 a novembro de 1994 colabora com o Núcleo de Toxicodependência do Serviço de Psiquiatria do Hospital de Santa Maria.
-
-Iniciou funções no CAT de Setúbal em abril de 1996. A 10/10/1996, integrou o quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência (SPTT).
-
-Responsável clínica do CAT/ET de Setúbal desde dezembro de 1999.
-
-De maio de 2001 a janeiro de 2002 realizou consultas semanais de Psiquiatria e Toxicodependência no Estabelecimento Prisional de Pinheiro da Cruz (EPPC).
-
-De agosto de 2002 a setembro de 2008 colaborou em regime de avença com o Departamento de Psiquiatria do Hospital Distrital de Setúbal, prestando Serviço de Urgência semanal, inserida em equipas multidisciplinares.
-
-Assistente Graduada da Carreira Médica Hospitalar na área de Psiquiatria desde outubro de 2007.
-
-Exerceu o cargo de Direção do CAT de Setúbal de julho de 2003 a 2007 e de coordenação da ETET de Setúbal de 2007 a maio de 2010.
-
-Entre 2010 e 2015 exerceu funções como Psiquiatra na ETET de Almada a tempo inteiro, prestando cuidados assistenciais na sua área de competência à população residente dos concelhos de Almada e Seixal.
-
-Desde 2015, reparte o horário entre a ETET de Setúbal e a Consulta Descentralizada da Cruz de Pau de que é responsável clínica.
-
-Obteve a Competência em Adictologia Clínica em 2021.
+[…]
 
 315415315

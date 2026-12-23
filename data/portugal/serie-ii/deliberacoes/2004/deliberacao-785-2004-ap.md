@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 785/2004 - AP. - Por deliberação de 29 de Março de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Isabel Maria Paiva Vaz Ferreira, auxiliar de acção médica do quadro de pessoal do Instituto da Droga e Toxicodependência, Delegação Regional do Centro, Centro de Atendimento a Toxicodependentes da Figueira da Foz - autorizada a transferência para os serviços de âmbito sub-regional desta Sub-Região de Saúde, com efeitos a 1 de Março de 2004, na mesma categoria, em lugar deixado vago por movimentação da titular Maria Irene Figueiredo Brito Santos, do quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Isento de fiscalização do Tribunal de Contas.)
+[nome], auxiliar de acção médica do quadro de pessoal do Instituto da Droga e Toxicodependência, Delegação Regional do Centro, Centro de Atendimento a Toxicodependentes da Figueira da Foz - autorizada a transferência para os serviços de âmbito sub-regional desta Sub-Região de Saúde, com efeitos a 1 de Março de 2004, na mesma categoria, em lugar deixado vago por movimentação da titular [nome], do quadro de pessoal da Administração Regional de Saúde do Centro, aprovado pela [Portaria n.º 772-B/96](https://diariodarepublica.pt/dr/detalhe/portaria/772-b-1996-622997), de 31 de Dezembro. (Isento de fiscalização do Tribunal de Contas.)
 
 7 de Abril de 2004. - O Coordenador, Luiz Miguel Santiago.

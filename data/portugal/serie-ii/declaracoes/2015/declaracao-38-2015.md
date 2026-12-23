@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração n.º 38/2015
 
-Por despacho de S. Ex.ª a Ministra da Administração Interna, de 31 de dezembro de 2014, o Cabo de Infantaria n.º 2010382 Décio dos Santos das Dores, do Comando Territorial de Faro, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobrada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
+Por despacho de S. Ex.ª a Ministra da Administração Interna, de 31 de dezembro de 2014, o Cabo de Infantaria n.º [número] [nome], do Comando Territorial de Faro, da Guarda Nacional Republicana, foi autorizado a aceitar e usar a Medalha Cobrada de dador benévolo de sangue com que foi agraciado pelo Ministério da Saúde.
 
 26 de janeiro de 2015. - O Diretor de Justiça e Disciplina, José Fernando Magalhães Gaspar, Coronel.
 

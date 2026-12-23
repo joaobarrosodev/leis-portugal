@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1937355:por
 title: Deliberação n.º 540/2013
 short_title: null
-summary: Delegação de competências, com a faculdade de subdelegar, no seu presidente, Dr. Eurico Castro Alves, no seu vice-presidente,
-  Prof. Doutor Hélder Dias Mota Filipe, e na sua vogal, Dr.ª Maria Paula de Carvalho Dias de Almeida
+summary: Delegação de competências, com a faculdade de subdelegar, no seu presidente, Dr. [nome], no seu vice-presidente,
+  Prof. [nome], e na sua vogal, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do n.º 5 do artigo 5.º do [Decreto-Lei n.º 46/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2012-542588), de 24 de fevereiro, que aprovou a orgânica do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED, I. P.), e dos estatutos do INFARMED, I. P., aprovados pela Portaria n.º 267/2012, de 31 de agosto, o Conselho Diretivo do INFARMED, I. P., delibera:
 
-1 - Delegar, com a faculdade de subdelegar, no seu presidente, Senhor Dr. Eurico Castro Alves e, nos casos de ausência, falta ou impedimento deste, no seu vice-presidente ou Senhor Professor Hélder Mota Filipe todas as competências relativas à esfera de intervenção das Direções de Gestão da Informação e Comunicação, de Recursos Humanos, Financeiros e Patrimoniais, de Sistemas e Tecnologias de Informação, bem como do Gabinete de Planeamento e Qualidade e do Gabinete Jurídico e de Contencioso, designadamente, a competência para a prática dos seguintes atos:
+1 - Delegar, com a faculdade de subdelegar, no seu presidente, Senhor Dr. [nome] e, nos casos de ausência, falta ou impedimento deste, no seu vice-presidente ou Senhor Professor [nome] todas as competências relativas à esfera de intervenção das Direções de Gestão da Informação e Comunicação, de Recursos Humanos, Financeiros e Patrimoniais, de Sistemas e Tecnologias de Informação, bem como do Gabinete de Planeamento e Qualidade e do Gabinete Jurídico e de Contencioso, designadamente, a competência para a prática dos seguintes atos:
 
 a) Autorizar a abertura de Procedimentos concursais para as carreiras gerais ou especiais, nos termos previstos na lei;
 
@@ -179,7 +181,7 @@ w) Autorizar a realização e pagamento de horas extraordinárias;
 
 x) Autorizar a prática de todos os atos previstos no Regulamento de Horário de Trabalho do INFARMED, I. P..
 
-2 - Delegar, com a faculdade de subdelegar, no seu vice-presidente, Senhor Prof. Doutor Hélder Dias Mota Filipe, e, nos casos de ausência, falta ou impedimento deste, na sua vogal, Senhora Dra. Maria Paula de Carvalho Dias de Almeida todas as competências relativas à esfera de intervenção das Direções de Avaliação de Medicamentos, de Comprovação da Qualidade, de Produtos de Saúde, bem como do Organismo Notificado e da Equipa da Publicidade e, designadamente, a competência para a prática dos seguintes atos:
+2 - Delegar, com a faculdade de subdelegar, no seu vice-presidente, Senhor Prof. Doutor [nome], e, nos casos de ausência, falta ou impedimento deste, na sua vogal, Senhora Dra. [nome] todas as competências relativas à esfera de intervenção das Direções de Avaliação de Medicamentos, de Comprovação da Qualidade, de Produtos de Saúde, bem como do Organismo Notificado e da Equipa da Publicidade e, designadamente, a competência para a prática dos seguintes atos:
 
 a) Autorizar a introdução no mercado de medicamentos de uso humano, incluindo autorizações de utilização especial e autorizações excecionais por razões de saúde pública, registo simplificado de medicamentos homeopáticos e registo de utilização tradicional de medicamentos à base de plantas, e a renovação destas autorizações, bem como suspendê-las ou revogá-las nos termos do regime aprovado pelo Decreto -Lei n.º 176/2006, de 30 de agosto;
 
@@ -191,7 +193,7 @@ d) Praticar os atos relativos ao exercício das competências concedidas por lei
 
 e) Autorizar a transmissão de dados para as bases de dados europeias de registo de ensaios clínicos de uso humano.
 
-3 - Delegar, com a faculdade de subdelegar, na sua vogal Senhora Dra. Maria Paula de Carvalho Dias de Almeida, e, nos casos de ausência, falta ou impedimento desta, no seu presidente Senhor Dr. Eurico Castro Alves, todas as competências relativas à esfera de intervenção das Direções de Avaliação Económica e Observação do Mercado, de Gestão do Risco de Medicamentos e de Inspeção e Licenciamento e, em especial, quanto à Direção de Inspeção e Licenciamento, os poderes para a prática dos seguintes atos:
+3 - Delegar, com a faculdade de subdelegar, na sua vogal Senhora Dra. [nome], e, nos casos de ausência, falta ou impedimento desta, no seu presidente Senhor Dr. [nome], todas as competências relativas à esfera de intervenção das Direções de Avaliação Económica e Observação do Mercado, de Gestão do Risco de Medicamentos e de Inspeção e Licenciamento e, em especial, quanto à Direção de Inspeção e Licenciamento, os poderes para a prática dos seguintes atos:
 
 a) Autorizar o fabrico e a importação de medicamentos de uso humano e experimentais;
 
@@ -211,7 +213,7 @@ h) No âmbito do regime relativo aos estupefacientes e substâncias psicotrópic
 
 4 - Ao abrigo do artigo 38.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, e alterada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, pelos Decretos-Leis n.os [200/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), de 25 de outubro, e [105/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), de 3 de abril, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, pelo [Decreto-Lei n.º 40/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2011-278762), de 22 de março, pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril, e pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, delegar, com a faculdade de subdelegar, em cada membro do conselho diretivo, a competência para autorizar despesas até ao limite de vinte e cinco mil euros (25.000,00).
 
-5 - Delegar no seu presidente, Senhor Dr. Eurico Castro Alves, a competência para a prática de qualquer dos atos delegados no vice-presidente e na vogal do conselho diretivo.
+5 - Delegar no seu presidente, Senhor Dr. [nome], a competência para a prática de qualquer dos atos delegados no vice-presidente e na vogal do conselho diretivo.
 
 6 - São ratificados todos os atos que tenham sido praticados desde 3 de setembro de 2012 pelos membros do conselho diretivo no âmbito dos poderes ora delegados.
 

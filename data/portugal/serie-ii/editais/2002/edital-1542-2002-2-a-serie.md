@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Joaquim Belo Bairrão Ruivo, professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade do Porto.
 
-Doutor Nicolau de Almeida Vasconcelos Raposo, professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 
-Doutor Vítor Manuel Ferreira da Fonseca, professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria Leonor Frazão Moniz Pereira da Silva, professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor José Augusto da Silva Rebelo, professor associado da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
+Doutor [nome], professor associado da Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 
-Doutor David António Rodrigues, professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutora Maria Margarida Nunes Gaspar de Matos, professora associada da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutora [nome], professora associada da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
-Doutor Pedro Jorge Moreira de Parrot Morato, professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
+Doutor [nome], professor associado da Faculdade de Motricidade Humana da Universidade Técnica de Lisboa.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Regulamento n.º 362/2018
 
-Ao abrigo do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, a Escola Superior de Saúde Egas Moniz (ESSEM), torna público a seguinte alteração ao seu regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência dos seus cursos dos maiores 23 anos, publicado no Diário da República,
+Ao abrigo do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, a Escola Superior de Saúde [nome] (ESSEM), torna público a seguinte alteração ao seu regulamento das provas especialmente adequadas destinadas a avaliar a capacidade para a frequência dos seus cursos dos maiores 23 anos, publicado no Diário da República,
 
 2.ª série [Regulamento n.º 129/2006](https://diariodarepublica.pt/dr/detalhe/regulamento/129-2006-2514159) e alterado nos avisos n.os 8993/2009, 793/2010 e 8487/2013.
 
@@ -112,7 +114,7 @@ Regulamento do Concurso Especial de Acesso e Ingresso no Ensino Superior dos Mai
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento estabelece as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência de um curso técnico superior profissional ou de um ciclo de estudos de licenciatura da Escola Superior de Saúde Egas Moniz (ESSEM), dos maiores de 23 anos, adiante designadas por "provas", conforme estabelecido no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, alterado pelo [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, e pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro.
+1 - O presente Regulamento estabelece as normas para a realização das provas especialmente adequadas à avaliação da capacidade para a frequência de um curso técnico superior profissional ou de um ciclo de estudos de licenciatura da Escola Superior de Saúde [nome] (ESSEM), dos maiores de 23 anos, adiante designadas por "provas", conforme estabelecido no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de março, alterado pelo [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), de 16 de julho, e pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro.
 
 2 - Este Regulamento contempla um edital, a publicar anualmente pela Direção da ESSEM, que estipulará o número de vagas disponíveis, prazos de candidatura, datas de realização das provas, reclamação, propinas, matrícula e inscrição.
 

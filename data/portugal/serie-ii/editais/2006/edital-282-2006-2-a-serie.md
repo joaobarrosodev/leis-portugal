@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,15 +170,15 @@ c) Experiência em modelação hidrogeoquímica, nomeadamente nas aplicações d
 
 8 - O júri do presente recrutamento é constituído por:
 
-Prof. Doutor César Augusto Canêlhas Freire de Andrade (DG-FCUL);
+Prof. [nome] (DG-FCUL);
 
-Prof. Doutor José Manuel Urbano Munhá (DG-FCUL);
+Prof. Doutor [nome] (DG-FCUL);
 
-Prof. Doutor José António Crispim Aleixo Alves (DG-FCUL);
+Prof. [nome] (DG-FCUL);
 
-Prof.ª Doutora Maria Catarina Rosalino da Silva (DG-FCUL);
+Prof.ª [nome] (DG-FCUL);
 
-Prof. Doutor António Manuel Nunes Mateus (DG-FCUL).
+Prof. [nome] (DG-FCUL).
 
 9 - O resultado da apreciação do júri será comunicado a todas as propostas por ofício.
 

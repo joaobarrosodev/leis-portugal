@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 1156/2004 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria ... Serviço
 
-Dr. João Manuel P. Carvalho ... Assistente graduado de ortopedia ... Bloco operatório.
+Dr. [nome] ... Assistente graduado de ortopedia ... Bloco operatório.
 
-Dr. Ernâni Manuel B. Gouveia ... Assistente graduado de cirurgia ... Cirurgia geral.
+Dr. [nome] ... Assistente graduado de cirurgia ... Cirurgia geral.
 
-Dr. Jorge Augusto T. Ferreira ... Chefe de serviço ... Ortopedia.
+Dr. [nome] ... Chefe de serviço ... Ortopedia.
 
-Dr. José Alberto Dias Santos ... Chefe de serviço ... Medicina interna.
+Dr. [nome] ... Chefe de serviço ... Medicina interna.
 
-Dr. Gentil Dias Coelho ... Assistente graduado de medicina interna ... Urgência.
+Dr. [nome] ... Assistente graduado de medicina interna ... Urgência.
 
-Dr. António Luís O. Cunha ... Assistente graduado de medicina interna ... Consulta externa.
+Dr. [nome] ... Assistente graduado de medicina interna ... Consulta externa.
 
-Dr.ª Maria Silvina P. Freitas ... Assistente de patologia clínica ... Patologia clínica.
+Dr.ª [nome] ... Assistente de patologia clínica ... Patologia clínica.
 
-Dr. António Branco T. Koch ... Assistente de medicina física e reabilitação ... Madicina física e reabilitação.
+Dr. [nome] ... Assistente de medicina física e reabilitação ... Madicina física e reabilitação.
 
 17 de Maio de 2004. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

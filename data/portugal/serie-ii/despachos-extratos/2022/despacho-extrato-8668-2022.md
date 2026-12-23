@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por despacho de 01-07-2022 do Diretor Nacional do Serviço de Estrangeiros e Fronteiras, foi autorizada a consolidação definitiva da mobilidade na categoria de técnico superior, das seguintes trabalhadoras:
 
-Isabel Cristina Respício Valente de Almeida Lopes,
+[nome],
 
-Paula Cristina Pereira da Silva Basílio Rebelo e
+[nome]
 
-Sílvia Alexandra Fragoso Fernandes Mota Costa Lopes
+[nome]
 
 nos termos do n.º 3 do artigo 99.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, passando assim a integrar o mapa de pessoal deste Serviço com efeitos à mesma data.
 

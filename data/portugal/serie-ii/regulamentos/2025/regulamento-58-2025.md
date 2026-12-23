@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ O presente regulamento é elaborado ao abrigo do artigo 241.º da Constituição
 
 1 - O Depósito integra as reservas museológicas do município e encontra-se instalado no edifício da antiga Central Elétrica, que, após recuperação e reabilitação, juntamente com a antiga Igreja de São Pedro, deu origem ao Núcleo Museológico de São Pedro, sito no Largo de São Pedro, 7570-184 Grândola, equipamento museológico complementado com áreas técnicas destinadas à investigação, conservação e restauro.
 
-2 - O Depósito do MMPG integra ainda um espaço situado na Casa Frayões Metellos - Núcleo Museológico de Etnografia, sito na rua Vaz Pontes, n.º 12, 7570-314 Grândola, destinado a bens arqueológicos de maior dimensão.
+2 - O Depósito do MMPG integra ainda um espaço situado na Casa Frayões Metellos - Núcleo Museológico de Etnografia, sito na rua [nome], n.º 12, 7570-314 Grândola, destinado a bens arqueológicos de maior dimensão.
 
 ###### Artigo 4.º — Caracterização
 

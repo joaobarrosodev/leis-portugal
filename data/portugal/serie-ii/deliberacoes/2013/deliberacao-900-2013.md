@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,17 +216,17 @@ g) Zelar pela existência de condições de segurança, higiene e saúde no trab
 
 h) Definir orientações com vista a promover uma gestão racional e eficiente dos bens móveis e equipamentos do Turismo de Portugal, I. P., nomeadamente autorizando o respetivo abate e destruição ou cedência, nos termos da legislação aplicável.
 
-11 - Atribuir ao Vogal do Conselho Diretivo, Dr. Luís José Raminhos Matoso, em execução do plano anual de atividades aprovado, com a faculdade de subdelegar:
+11 - Atribuir ao Vogal do Conselho Diretivo, Dr. [nome], em execução do plano anual de atividades aprovado, com a faculdade de subdelegar:
 
 a) A direção, orientação e coordenação da área operacional de apoio à venda e da unidade orgânica que prossiga tais competências, os poderes para a prática dos atos necessários ao cumprimento da estratégia definida, compreendendo a competência para acompanhar a execução dos planos de promoção e animação aprovados;
 
 b) A coordenação e estruturação da atividade das equipas de turismo no estrangeiro.
 
-12 - Atribuir à Vogal do Conselho Diretivo, Dra. Maria de Lurdes Correia Vale, em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área operacional da qualificação formativa e certificação e da unidade orgânica que prossiga tais competências, e que compreende, com a faculdade de subdelegar, os poderes para homologar a certificação profissional e o reconhecimento de planos de formação, nomeadamente no que respeita à concessão de carteiras profissionais, bem como homologar as classificações obtidas pelos alunos e assinar os respetivos certificados e diplomas.
+12 - Atribuir à Vogal do Conselho Diretivo, Dra. [nome], em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área operacional da qualificação formativa e certificação e da unidade orgânica que prossiga tais competências, e que compreende, com a faculdade de subdelegar, os poderes para homologar a certificação profissional e o reconhecimento de planos de formação, nomeadamente no que respeita à concessão de carteiras profissionais, bem como homologar as classificações obtidas pelos alunos e assinar os respetivos certificados e diplomas.
 
-13 - Atribuir, também, à Vogal do Conselho Diretivo, Dra. Maria de Lurdes Correia Vale, com a faculdade de subdelegar e sem prejuízo dos limites que venham a ser fixados para a autorização de despesas, a competência para a prática de todos os atos de gestão a nível pedagógico, administrativo e financeiro e de gestão de recursos, que se mostrem necessários para a aplicação e desenvolvimento nas Escolas de Hotelaria e Turismo (EHT) dos respetivos projetos técnico-pedagógicos e planos anuais de atividades aprovados, com exclusão da competência para o exercício da ação disciplinar e hierárquica relativamente ao pessoal que exerça funções de direção ou coordenação.
+13 - Atribuir, também, à Vogal do Conselho Diretivo, Dra. [nome], com a faculdade de subdelegar e sem prejuízo dos limites que venham a ser fixados para a autorização de despesas, a competência para a prática de todos os atos de gestão a nível pedagógico, administrativo e financeiro e de gestão de recursos, que se mostrem necessários para a aplicação e desenvolvimento nas Escolas de Hotelaria e Turismo (EHT) dos respetivos projetos técnico-pedagógicos e planos anuais de atividades aprovados, com exclusão da competência para o exercício da ação disciplinar e hierárquica relativamente ao pessoal que exerça funções de direção ou coordenação.
 
-14 - Atribuir, ainda, à Vogal do Conselho Diretivo, Dra. Maria de Lurdes Correia Vale, em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área operacional da informação e de gestão do cliente e da unidade orgânica que prossiga tais competências, com a faculdade de subdelegar os poderes para a prática dos atos necessários ao cumprimento das estratégias definidas para essa área.
+14 - Atribuir, ainda, à Vogal do Conselho Diretivo, Dra. [nome], em execução do plano anual de atividades aprovado, a direção, orientação e coordenação da área operacional da informação e de gestão do cliente e da unidade orgânica que prossiga tais competências, com a faculdade de subdelegar os poderes para a prática dos atos necessários ao cumprimento das estratégias definidas para essa área.
 
 15 - Delegar ainda em cada um dos delegados nos números anteriores os poderes para a prática dos seguintes atos, no âmbito das Direções e Departamentos que coordenam, com a faculdade de subdelegar, sem prejuízo das competências legalmente cometidas nestas matérias ao Governo, no âmbito do regime geral da administração pública:
 

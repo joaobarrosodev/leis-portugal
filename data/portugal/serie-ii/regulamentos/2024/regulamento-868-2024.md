@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,9 +162,9 @@ O presente regulamento estabelece as normas relativas à utilização de espaço
 
 a) Agrupamento de Escolas de Palmela;
 
-b) Agrupamento de Escolas José Maria dos Santos;
+b) Agrupamento de Escolas [nome];
 
-c) Agrupamento de Escolas José Saramago;
+c) Agrupamento de Escolas [nome];
 
 d) Escola Secundária de Palmela.
 
@@ -186,7 +188,7 @@ vii) Campo de Jogos Exterior;
 
 viii) Logradouro;
 
-B) Agrupamentos de Escolas José Maria dos Santos:
+B) Agrupamentos de Escolas [nome]:
 
 i) Salas de Aula;
 
@@ -198,7 +200,7 @@ iv) Campo de Jogos Exterior;
 
 v) Logradouro;
 
-C) Agrupamento de Escolas José Saramago:
+C) Agrupamento de Escolas [nome]:
 
 i) Salas de Aula;
 

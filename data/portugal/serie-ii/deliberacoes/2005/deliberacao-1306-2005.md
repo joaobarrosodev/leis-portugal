@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1306/2005
 
-Deliberação n.º 1306/2005. - Considerando que a sociedade COSFAR - Indústria de Produtos Cosméticos e Farmacêuticos, Lda., com sede social em Marcos de Pedrulha, 3021-901 Coimbra, é detentora do alvará de armazém de medicamentos de uso veterinário concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 1336, de 12 de Fevereiro de 1997, para as instalações sitas em Marcos de Pedrulha, 3021-901 Coimbra;
+Deliberação n.º 1306/2005. - Considerando que a sociedade COSFAR - Indústria de Produtos Cosméticos e Farmacêuticos, Lda., com sede social em [nome], 3021-901 Coimbra, é detentora do alvará de armazém de medicamentos de uso veterinário concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo n.º 1336, de 12 de Fevereiro de 1997, para as instalações sitas em [nome], 3021-901 Coimbra;
 
 Considerando que, com a entrada em vigor do [Decreto-Lei n.º 184/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1997-144639), de 26 de Julho, e conforme determinado no seu artigo 49.º, as entidades que se dedicavam à actividade de distribuição por grosso de medicamentos veterinários deviam, no prazo de 180 dias, iniciar o processo conducente à obtenção da autorização que lhes permitisse continuar a exercer a actividade de distribuição por grosso de medicamentos veterinários;
 
@@ -106,6 +108,6 @@ Considerando que a sociedade COSFAR - Indústria de Produtos Cosméticos e Farma
 
 Considerando que a sociedade remeteu a este Instituto o original do alvará com o registo n.º 1336, de 12 de Fevereiro de 1997, para se proceder ao seu cancelamento:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar o alvará de armazém de medicamentos para uso veterinário, com o registo n.º 1336, de 12 de Fevereiro de 1997, concedido à sociedade COSFAR - Indústria de Produtos Cosméticos e Farmacêuticos, Lda., para as instalações sitas em Marcos de Pedrulha, Eiras, 3021-901 Coimbra, freguesia de Eiras, concelho de Coimbra, distrito de Coimbra, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, e do artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, delibera revogar o alvará de armazém de medicamentos para uso veterinário, com o registo n.º 1336, de 12 de Fevereiro de 1997, concedido à sociedade COSFAR - Indústria de Produtos Cosméticos e Farmacêuticos, Lda., para as instalações sitas em [nome], Eiras, 3021-901 Coimbra, freguesia de Eiras, concelho de Coimbra, distrito de Coimbra, e ordenar a publicação no Diário da República da presente deliberação, bem como a notificação a todos os interessados da mesma.
 
 8 de Setembro de 2005. - O Conselho de Administração: (Assinaturas ilegíveis.)

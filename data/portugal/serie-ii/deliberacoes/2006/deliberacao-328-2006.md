@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 328/2006. - Por deliberação de 15 de Fevereiro de 2006 do conselho directivo:
 
-Carlos Manuel Cordeiro Pedro, primeiro-sargento em regime de contrato - nomeado definitivamente, precedendo concurso, na categoria de assistente administrativo principal, da carreira de assistente administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], primeiro-sargento em regime de contrato - nomeado definitivamente, precedendo concurso, na categoria de assistente administrativo principal, da carreira de assistente administrativo, do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais, I. P., aprovado pela [Portaria n.º 1022/99](https://diariodarepublica.pt/dr/detalhe/portaria/1022-1999-684848), de 18 de Novembro. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 1 de Março de 2006. - A Chefe de Divisão do Gabinete de Gestão de Pessoal, Maria Vitória Costa.

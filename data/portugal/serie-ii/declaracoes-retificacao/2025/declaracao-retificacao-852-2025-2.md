@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 172, de 8 de setembro de 2025, a Deliberação (extrato) n.º 10570/2025, retifica-se a mesma, e, assim, onde se lê:
 
-«Procurador-Geral-Adjunto Guilherme Gustavo Leal de Antas e Castro, em funções no Juízo do Trabalho, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.»
+«Procurador-Geral-Adjunto [nome], em funções no Juízo do Trabalho, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.»
 
 deve ler-se:
 
-«Procurador da República Guilherme Gustavo Leal de Antas e Castro, em funções no Juízo do Trabalho, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.»
+«Procurador da República [nome], em funções no Juízo do Trabalho, Comarca do Porto, cessa funções por efeito de aposentação/jubilação.»
 
 8 de setembro de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

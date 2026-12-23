@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:207752823:por
 title: Regulamento n.º 242/2023
 short_title: null
-summary: Aprova o Regulamento e Tabela de Taxas e Licenças da União das Freguesias de Glória e Vera Cruz
+summary: Aprova o Regulamento e Tabela de Taxas e Licenças da União das Freguesias de Glória e [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,21 +121,21 @@ validation:
 
 # Regulamento n.º 242/2023
 
-Regulamento e Tabela Geral de Taxas e Licenças da Freguesia da Glória e Vera Cruz
+Regulamento e Tabela Geral de Taxas e Licenças da Freguesia da Glória e [nome]
 
 Nota Justificativa
 
-Em conformidade com o disposto nas alíneas d) e f) do n.º 1 do artigo 9.º, conjugado com a alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais ([Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro), e tendo em vista o estabelecido no Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais ([Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro) e no Regime Geral das Taxas das Autarquias Locais ([Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 dezembro), é aprovado o presente Regulamento e Tabela de Taxas e Licenças em vigor na Freguesia de Glória e Vera Cruz.
+Em conformidade com o disposto nas alíneas d) e f) do n.º 1 do artigo 9.º, conjugado com a alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais ([Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro), e tendo em vista o estabelecido no Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais ([Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro) e no Regime Geral das Taxas das Autarquias Locais ([Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 dezembro), é aprovado o presente Regulamento e Tabela de Taxas e Licenças em vigor na Freguesia de Glória e [nome].
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento e tabela anexa têm por finalidade fixar os quantitativos a cobrar por todas as atividades da União de Freguesias de Glória e Vera Cruz no que se refere à prestação concreta de um serviço público local e na utilização privada de bens do domínio público e privado da Freguesia.
+O presente regulamento e tabela anexa têm por finalidade fixar os quantitativos a cobrar por todas as atividades da União de Freguesias de Glória e [nome] no que se refere à prestação concreta de um serviço público local e na utilização privada de bens do domínio público e privado da Freguesia.
 
 ###### Artigo 2.º — Sujeitos
 
-1 - O sujeito ativo da relação jurídico tributária, titular do direito de exigir aquela prestação é a União de Freguesias de Glória e Vera Cruz.
+1 - O sujeito ativo da relação jurídico tributária, titular do direito de exigir aquela prestação é a União de Freguesias de Glória e [nome].
 
 2 - O sujeito passivo é a pessoa singular ou coletiva e outras entidades legalmente equiparadas que estejam vinculadas ao cumprimento da prestação tributária.
 

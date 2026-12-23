@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:935996507:por
 title: Deliberação n.º 1204/2025
 short_title: null
-summary: Designação em regime de substituição do mestre Pedro Miguel Nunes Barras para o exercício do cargo de chefe de divisão
-  de Gestão Financeira e Controlo Orçamental.
+summary: Designação em regime de substituição do mestre [nome] para o exercício do cargo de chefe de divisão de Gestão Financeira
+  e Controlo Orçamental.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Considerando a criação da Divisão de Gestão Financeira e Controlo Orçamental pela [Deliberação n.º 1157/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1157-2025-935441960), de 16 de setembro, e a natureza das competências atribuídas a esta unidade orgânica flexível, importa proceder à designação em regime de substituição da respetiva chefia.
 
-Assim, delibera o Conselho Diretivo, na sua reunião ordinária de 3 de setembro de 2025, nos termos previstos pelo artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atualizada, designar o Mestre Pedro Miguel Nunes Barras para exercer o cargo dirigente intermédio de 2.º grau, de Chefe de Divisão de Gestão Financeira e Controlo Orçamental, em regime de substituição, tendo em conta que o mesmo detém o perfil adequado para o exercício das referidas funções, conforme nota curricular em anexo.
+Assim, delibera o Conselho Diretivo, na sua reunião ordinária de 3 de setembro de 2025, nos termos previstos pelo artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atualizada, designar o Mestre [nome] para exercer o cargo dirigente intermédio de 2.º grau, de Chefe de Divisão de Gestão Financeira e Controlo Orçamental, em regime de substituição, tendo em conta que o mesmo detém o perfil adequado para o exercício das referidas funções, conforme nota curricular em anexo.
 
 Mais delibera que a designação em causa produza efeitos a 15 de setembro de 2025.
 
@@ -101,76 +103,6 @@ Mais delibera que a designação em causa produza efeitos a 15 de setembro de 20
 
 Nota curricular
 
-Nome:
-
-Pedro Miguel Nunes Barras.
-
-Data de nascimento:
-
-9 de novembro de 1975.
-
-Habilitações académicas:
-
-Programa de Doutoramento em Gestão, Universidade de Évora, (2020);
-
-Mestrado em Gestão, especialidade Setor Público Administrativo, Universidade de Évora, 2016;
-
-Licenciatura em Gestão, Universidade de Évora.
-
-Outras habilitações:
-
-Economista, inscrito na Ordem dos Economistas com o n.º 14941.
-
-Formação Profissional:
-
-Pós-Graduação em Contabilidade e Gestão Financeira na Administração Pública, INA (2025);
-
-SINGAP - FIN Controlo Financeiro de Projetos, Quidgest (2024);
-
-SINGAP - PAT Gestão de Aprovisionamento, Quidgest (2024);
-
-A Conta de Gerência - Exercício Prático, CEACP (2024);
-
-Compras Públicas de Inovação, INA (2023);
-
-Portal Base - Contratos Públicos Online, INA (2023);
-
-Empreitadas (utilizar o Portal Base), INA (2023);
-
-As modificações objetivas, as revisões de preços e a reposição do reequilíbrio financeiro do contrato, CEACP (2022);
-
-Curso Avançado de Elaboração de Caderno de Encargos, CEACP (2022);
-
-Curso de Especialização em Compras e Contratação Pública, CEACP (2021);
-
-Contratação de Empreitadas e a Execução do Contrato, CEACP (2021);
-
-CAGEP - Curso Avançado de Gestão Pública, INA (2021);
-
-Gestão de Projetos, Ordem dos Economistas (2021);
-
-Auditoria Interna na Saúde, IPAI (2018);
-
-Marketing na Saúde, ISPA/DFP (2012);
-
-Formação Pedagógica Inicial de Formadores, IEFP (2002);
-
-Contabilidade Geral, Microcamp (2000).
-
-Experiência Profissional
-
-Desde janeiro de 2024, Chefe da Divisão de Gestão Financeira e Contratação Pública (Dirigente intermédio de 2.º grau) na Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P.;
-
-Desde novembro de 2023 a dezembro de 2023, Chefe da Divisão de Gestão Financeira e Controlo Orçamental (Dirigente intermédio de 2.º grau) na Comissão de Coordenação e Desenvolvimento Regional do Alentejo, I. P.;
-
-Entre maio de 2021 e novembro de 2023, Coordenador do Gabinete de Compras e Património (Dirigente intermédio de 3.º grau) na Universidade de Évora;
-
-Entre junho de 2019 e maio de 2021, Diretor do Departamento de Cuidados de Saúde Primários (Dirigente superior de 2.º grau), como acumulação de Diretor do Serviço de Gestão de Doentes e Responsável do Acesso à Informação (RAI) na Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
-
-Entre setembro de 2018 e junho de 2019, Auditor Interno na Unidade Local de Saúde do Litoral Alentejano, E. P. E.;
-
-Entre maio de 2015 e agosto de 2018, Técnico Superior do Mapa de Pessoal da Administração Central do Sistema de Saúde, I. P.;
-
-Entre abril de 1996 e outubro de 2014, Chefe de Secção do Departamento Administrativo/Financeiro no Instituto São João de Deus - Hospital São João de Deus.
+[…]
 
 319549135

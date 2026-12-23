@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ Por isso, houve a preocupação da elaboração do presente regulamento, de form
 
 Pelo presente Regulamento, são feitas as necessárias adaptações ao regime resultante do [Decreto-Lei n.º 48/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581), de 1 de abril e sua alteração em virtude da recente publicação do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856) de 16 de janeiro, tendo como objetivo a simplificação do regime de exercício de diversas atividades económicas, reunindo-se, num único diploma, a regulamentação municipal sobre as matérias conexas com a publicidade e ocupação do espaço público, propaganda política e eleitoral, bem como estabelecendo regras no âmbito da restrição dos horários de funcionamento de estabelecimentos.
 
-Assim, conforme o previsto no artigo 3.º do Decreto-Lei n.º 48/1996, de 15 de maio na sua atual redação, em casos devidamente justificados e que se prendem com razões de segurança ou de proteção da qualidade de vida dos cidadãos, pretende a Câmara Municipal de Óbidos, restringir os horários de funcionamento dos estabelecimentos, nomeadamente de comércio, serviços e restauração e bebidas no Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948 bem como no Monumento de interesse público (MIP) - Santuário do Senhor Jesus da Pedra e Adro e ZEP (Zona especial de proteção) do Santuário do Senhor Jesus da Pedra e Adro - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013.
+Assim, conforme o previsto no artigo 3.º do Decreto-Lei n.º 48/1996, de 15 de maio na sua atual redação, em casos devidamente justificados e que se prendem com razões de segurança ou de proteção da qualidade de vida dos cidadãos, pretende a Câmara Municipal de Óbidos, restringir os horários de funcionamento dos estabelecimentos, nomeadamente de comércio, serviços e restauração e bebidas no Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948 bem como no Monumento de interesse público (MIP) - Santuário do Senhor [nome] (Zona especial de proteção) do Santuário do Senhor [nome] - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013.
 
 Com vista à concretização dos objetivos da iniciativa «licenciamento zero» simplificaram-se ou eliminaram-se licenciamentos, tendo sido introduzidos com a alteração publicada através do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856) de 16 de janeiro, dois tipos de procedimentos: a "mera comunicação prévia" e a "autorização", mantendo-se no entanto o procedimento de licenciamento para as demais situações não previstas no licenciamento zero.
 
@@ -299,7 +301,7 @@ s) [Decreto-Lei n.º 48/2011](https://diariodarepublica.pt/dr/detalhe/decreto-le
 
 1 - O presente Regulamento estabelece o regime a que fica sujeita a ocupação do espaço público ou do espaço afeto ao domínio público municipal e à afixação, inscrição e difusão de mensagens publicitárias e da propaganda política e eleitoral, em toda a área do Município de Óbidos;
 
-2 - O presente Regulamento consagra as disposições regulamentares com eficácia externa no âmbito da restrição dos horários de funcionamento dos estabelecimentos comerciais, de serviços e de restauração e bebidas e da prevenção e controlo da poluição sonora, para os estabelecimentos e atividades desenvolvidas na ZEP(Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948) e ZEP (Zona especial de proteção do Santuário do Sr. Jesus da Pedra) no concelho de Óbidos.
+2 - O presente Regulamento consagra as disposições regulamentares com eficácia externa no âmbito da restrição dos horários de funcionamento dos estabelecimentos comerciais, de serviços e de restauração e bebidas e da prevenção e controlo da poluição sonora, para os estabelecimentos e atividades desenvolvidas na ZEP(Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948) e ZEP (Zona especial de proteção do Santuário do Sr. [nome]) no concelho de Óbidos.
 
 ###### Artigo 3.º — Definições
 
@@ -395,7 +397,7 @@ pp) «Vitrina», o mostrador envidraçado ou transparente, embutido ou saliente,
 
 qq) ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948) delimitada em planta que constitui o anexo I do presente regulamento;
 
-rr) ZEP (Zona especial de proteção) do Santuário do Sr. Jesus da Pedra e Adro - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013, delimitada em planta que constitui o anexo II do presente regulamento.
+rr) ZEP (Zona especial de proteção) do Santuário do Sr. [nome] - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013, delimitada em planta que constitui o anexo II do presente regulamento.
 
 ###### Artigo 4.º — Âmbito e Aplicação
 
@@ -503,7 +505,7 @@ f) O original ou fotocópia do alvará de licença emitido pela Câmara Municipa
 
 g) Cumprir as demais prescrições estabelecidas.
 
-5 - São proibições do comunicante ou requerente da autorização/licença a ocupação do espaço público e publicidade no Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948 e no Monumento de interesse público (MIP) - Santuário do Senhor Jesus da Pedra e Adro e ZEP (Zona especial de proteção) do Santuário do Senhor Jesus da Pedra e Adro - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013. na ZEP (zona especial de proteção) conforme anexos I e II do presente regulamento:
+5 - São proibições do comunicante ou requerente da autorização/licença a ocupação do espaço público e publicidade no Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948 e no Monumento de interesse público (MIP) - Santuário do Senhor [nome] (Zona especial de proteção) do Santuário do Senhor [nome] - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013. na ZEP (zona especial de proteção) conforme anexos I e II do presente regulamento:
 
 a) A instalação de esplanadas fechadas;
 
@@ -647,7 +649,7 @@ j) Instalação de contentor para resíduos, quando for efetuada junto à fachad
 
 6 - Sem prejuízo da observância dos critérios constantes do Capítulo V, a mera comunicação prévia, efetuada nos termos dos números anteriores, dispensa a prática de quaisquer outros atos permissivos relativamente à ocupação do espaço público, designadamente a necessidade de proceder a licenciamento ou à celebração de contrato de concessão;
 
-7 - No Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948. Monumento de interesse público (MIP) - Santuário do Senhor Jesus da Pedra e Adro e ZEP (Zona especial de proteção) do Santuário do Senhor Jesus da Pedra e Adro - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013, delimitados em plantas que constituem os anexos I e II do presente regulamento.
+7 - No Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948. Monumento de interesse público (MIP) - Santuário do Senhor [nome] (Zona especial de proteção) do Santuário do Senhor [nome] - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013, delimitados em plantas que constituem os anexos I e II do presente regulamento.
 
 8 - O disposto no número anterior não impede o Município de ordenar a remoção do mobiliário urbano que ocupar o espaço público quando, por razões de interesse público devidamente fundamentadas, tal se afigure necessário
 
@@ -667,7 +669,7 @@ b) Nos dirigentes dos serviços municipais.
 
 5 - Sem prejuízo da observância dos critérios constantes do Capítulo V, o deferimento da autorização, efetuada nos termos dos números anteriores, dispensa a prática de quaisquer outros atos permissivos relativamente à ocupação do espaço público, designadamente a necessidade de proceder a licenciamento;
 
-6 - No Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948. Monumento de interesse público (MIP) - Santuário do Senhor Jesus da Pedra e Adro e ZEP (Zona especial de proteção) do Santuário do Senhor Jesus da Pedra e Adro - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013, delimitados em plantas que constituem os anexos I e II do presente regulamento, sem prejuízo da observância dos critérios constantes do Capítulo V, a autorização, efetuada nos termos dos números anteriores, relativamente à ocupação do espaço público e publicidade, deverá ser acompanhada de parecer favorável da DGPC (Direção Geral do Património Cultural) no ato da sua apresentação.
+6 - No Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteção) do Castelo e Vila de Óbidos - DG n.º 219, 2.ª série de 18 de setembro de 1948. Monumento de interesse público (MIP) - Santuário do Senhor [nome] (Zona especial de proteção) do Santuário do Senhor [nome] - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013, delimitados em plantas que constituem os anexos I e II do presente regulamento, sem prejuízo da observância dos critérios constantes do Capítulo V, a autorização, efetuada nos termos dos números anteriores, relativamente à ocupação do espaço público e publicidade, deverá ser acompanhada de parecer favorável da DGPC (Direção Geral do Património Cultural) no ato da sua apresentação.
 
 7 - O disposto no número anterior não impede o Município de ordenar a remoção do mobiliário urbano que ocupar o espaço público quando, por razões de interesse público devidamente fundamentadas, tal se afigure necessário.
 
@@ -1977,7 +1979,7 @@ Monumento Nacional - Castelo e Vila de Óbidos e ZEP (Zona especial de proteçã
 
 ## ANEXO II
 
-Monumento de interesse público (MIP) - Santuário do Senhor Jesus da Pedra e Adro e ZEP (Zona especial de proteção) do Santuário do Senhor Jesus da Pedra e Adro - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013.
+Monumento de interesse público (MIP) - Santuário do Senhor [nome] (Zona especial de proteção) do Santuário do Senhor [nome] - [Portaria n.º 513/2013](https://diariodarepublica.pt/dr/detalhe/portaria/513-2013-1740221), DR n.º 145, 2.ª série de 30 de julho de 2013.
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/10/204000000/2855728575.pdf)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1620/2011
 
 Por ter saído com inexactidão o aviso (extracto) n.º 20036/2011, respeitante ao processo de recrutamento de médicos, com a especialidade de saúde pública, com vista ao preenchimento de dois postos de trabalho na carreira especial médica, categoria de assistente, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 194, de 10 de Outubro de 2011, onde se lê:
 
-«2.ª Vogal: José Joaquim Monteiro Júnior, Assistente Graduado de SP, do Agrupamento de Centros de Saúde de Lisboa III - Lisboa Central.»
+«2.ª Vogal: [nome], Assistente Graduado de SP, do Agrupamento de Centros de Saúde de Lisboa III - Lisboa Central.»
 
 deve ler-se:
 
-«2.º vogal - José Joaquim Monteiro Júnior, assistente graduado sénior de SP, do Agrupamento de Centros de Saúde de Lisboa III - Lisboa Central.»
+«2.º vogal - [nome], assistente graduado sénior de SP, do Agrupamento de Centros de Saúde de Lisboa III - Lisboa Central.»
 
 19 de Outubro de 2011. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

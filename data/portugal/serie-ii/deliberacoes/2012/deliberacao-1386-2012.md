@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,6 +111,6 @@ Assim sendo, a CADA delibera, ao abrigo do n.º 1 do artigo 31.º da LADA e do a
 
 18 de setembro de 2012. - António José Pimpão, presidente - David
 
-Duarte, membro - Maria Eduarda Azevedo, membro - Paulo Moura Pinheiro, membro - Renato Gonçalves, membro - João Perry da Câmara, membro - Artur Trindade, membro - Antero Rôlo, membro.
+Duarte, membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro - [nome], membro.
 
 206428188

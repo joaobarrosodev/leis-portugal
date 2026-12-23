@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -148,6 +150,6 @@ Tópicos Avançados de Metalogenia. ... Geo ... Semestral ... 12
 
 Prospecção Geoquímica ... Geo ... Semestral ... 9$ Prospecção Geofísica ... Fis ... Semestral ... 9
 
-Prática de Prospecção Mineral e de Geologia de Minas. ... Geo ... Semestral ... 24
+Prática de [nome]. ... Geo ... Semestral ... 24
 
 Planeamento e Gestão em Prospecção e Pesquisa. ... Geo ... Semestral ... 6

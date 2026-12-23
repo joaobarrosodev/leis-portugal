@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,25 +88,25 @@ validation:
 
 # Deliberação n.º 1555/2005
 
-Deliberação n.º 1555/2005. - Deliberação social unânime. - Aos 19 dias do mês de Setembro de 2005, de acordo com a vontade expressa pelo Estado Português, devidamente representado pela licenciada Ana Beatriz de Azevedo Dias Antunes Freitas, nos termos do despacho conjunto do Secretário de Estado do Tesouro e Finanças e do Secretário de Estado da Saúde de 12 de Setembro de 2005, na qualidade de accionista único do Hospital de São Bernardo, S. A., sociedade com sede em Setúbal, na Rua de Camilo Castelo Branco, número de identificação de pessoa colectiva 506361446, matriculada na Conservatória do Registo Comercial de Setúbal sob o n.º 07137, com o capital social de Euro 29 930 000.
+Deliberação n.º 1555/2005. - Deliberação social unânime. - Aos 19 dias do mês de Setembro de 2005, de acordo com a vontade expressa pelo Estado Português, devidamente representado pela licenciada [nome], nos termos do despacho conjunto do Secretário de Estado do Tesouro e Finanças e do Secretário de Estado da Saúde de 12 de Setembro de 2005, na qualidade de accionista único do Hospital de São Bernardo, S. A., sociedade com sede em Setúbal, na Rua de Camilo Castelo Branco, número de identificação de pessoa colectiva 506361446, matriculada na Conservatória do Registo Comercial de Setúbal sob o n.º 07137, com o capital social de Euro 29 930 000.
 
-Considerando que, no âmbito da reforma do sector da saúde, o Hospital de São Bernardo, S. A., e o Hospital Ortopédico de Sant'Iago do Outão irão a breve trecho constituir um centro hospitalar;
+Considerando que, no âmbito da reforma do sector da saúde, o Hospital de São Bernardo, S. A., e o Hospital Ortopédico de Sant'[nome] irão a breve trecho constituir um centro hospitalar;
 
 Considerando que, nesse contexto, e numa situação transitória, é benéfico que os dois hospitais tenham uma gestão unificadora:
 
 Nos termos do disposto na primeira parte do n.º 1 do artigo 54.º do Código das Sociedades Comerciais, é tomada a seguinte deliberação social unânime por escrito:
 
-1 - Destituir os actuais membros do conselho de administração do Hospital de São Bernardo, S. A., engenheiro Alexandre Mário Duarte Reis de Oliveira, Dr. Joaquim António Oliveira Bajanca e Dr. Joaquim Maria Dias Gonçalves, respectivamente presidente, vogal executivo e vogal não executivo daquele órgão social.
+1 - Destituir os actuais membros do conselho de administração do Hospital de São Bernardo, S. A., engenheiro [nome], Dr. [nome]. [nome], respectivamente presidente, vogal executivo e vogal não executivo daquele órgão social.
 
 2 - Eleger os seguintes membros para o conselho de administração do Hospital de São Bernardo, S. A., até ao final do mandato em curso (2003-2005):
 
-Presidente - Dr. Alfredo Afonso de Lacerda Cabral.
+Presidente - Dr. [nome].
 
-Vogal executivo - Dr. José Carlos Freixinho.
+Vogal executivo - Dr. [nome].
 
-Vogal não executivo - Dr. Rui António Correia Monteiro.
+Vogal não executivo - Dr. [nome].
 
-3 - Autorizar o Dr. Alfredo Afonso de Lacerda Cabral, presidente desta sociedade, a acumular estas funções com as de presidente do conselho de administração do Hospital Ortopédico de Sant'Iago do Outão, para os efeitos previstos no n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407). Tal autorização fundamenta-se na necessidade e interesse do accionista em racionalizar os recursos dos hospitais em causa, uma vez que os mesmos irão constituir um centro hospitalar.
+3 - Autorizar o Dr. [nome], presidente desta sociedade, a acumular estas funções com as de presidente do conselho de administração do Hospital Ortopédico de Sant'[nome], para os efeitos previstos no n.º 4 do artigo 7.º da [Lei n.º 64/93](https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407). Tal autorização fundamenta-se na necessidade e interesse do accionista em racionalizar os recursos dos hospitais em causa, uma vez que os mesmos irão constituir um centro hospitalar.
 
 Esta deliberação produz efeitos desde 19 de Setembro de 2005.
 

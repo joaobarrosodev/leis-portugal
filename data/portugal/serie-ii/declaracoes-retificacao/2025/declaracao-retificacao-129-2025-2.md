@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ Por ter sido publicado com inexatidão o Aviso n.º 2351/2025/2, no Diário da R
 
 Onde se lê:
 
-«Ana Cláudia Moreira Teodoro, Professora Associada da Faculdade de Ciências da Universidade do Porto»
+«[nome], Professora Associada da Faculdade de Ciências da Universidade do Porto»
 
 deve ler-se:
 
-«Ana Cláudia Moreira Teodoro, Professora Catedrática da Faculdade de Ciências da Universidade do Porto»
+«[nome], Professora Catedrática da Faculdade de Ciências da Universidade do Porto»
 
 E, no parágrafo respeitante à substituição do presidente do júri, onde se lê:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por Pedro José Miranda Costa, Professor Associado do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por [nome], Professor Associado do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por Pedro Miguel Berardo Duarte Pina, Professor Associado com Agregação do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o Presidente do Júri será substituído por Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático da Universidade de Coimbra, que, em igual caso de impedimento, será substituído por [nome], Professor Associado com Agregação do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 29 de janeiro de 2025. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

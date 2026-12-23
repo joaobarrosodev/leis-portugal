@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ O Regulamento em vigor para regulamentar a venda de lotes no loteamento da Tapad
 
 Este desfasamento deve-se a, posteriormente à entrada em vigor do Regulamento, ter surgido a necessidade de se alterar o loteamento por forma a viabilizar-se o seu registo junto da Conservatória do Registo Predial de Alter do Chão, facto que implicou uma renumeração dos lotes que constituem o loteamento em causa;
 
-As normas constantes dos regulamentos são "normas jurídicas de carácter geral e execução permanente dimanadas de autoridade administrativa sobre matéria da sua competência" (Marcello Caetano);
+As normas constantes dos regulamentos são "normas jurídicas de carácter geral e execução permanente dimanadas de autoridade administrativa sobre matéria da sua competência" ([nome]);
 
 Para além do desfasamento referido, o artigo 1.º do Regulamento põe em causa o carácter geral que as normas regulamentares devem possuir, pois identifica, de forma taxativa, os lotes aos quais se aplica, colocando em crise a sua eventual aplicação, por exemplo, aos lotes que revertam a favor do município;
 

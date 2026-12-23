@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter sido publicado com inexatidão o Aviso n.º 8617/2025, publicado no Diá
 
 No parágrafo onde se lê:
 
-«Ana Paula Rego, Investigadora Coordenadora, Instituto de Investigação e Inovação em Saúde (I3S), Porto»
+«[nome], Investigadora Coordenadora, Instituto de Investigação e Inovação em Saúde (I3S), Porto»
 
 deve ler-se:
 
-«Ana Paula Gomes Moreira Pêgo, investigadora coordenadora, Instituto de Investigação e Inovação em Saúde (I3S), Porto»
+«[nome], investigadora coordenadora, Instituto de Investigação e Inovação em Saúde (I3S), Porto»
 
 8 de abril de 2025. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 653/2002 - AP. - Por deliberação de 18 de Outubro de 2001 do Secretário de Estado da Saúde:
 
-Dulce Maria Ferreira Alves, auxiliar de apoio e vigilância - ratificada a celebração de trabalho a termo certo pelo período de três meses, em trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa, com início em 19 de Junho de 2001.
+[nome], auxiliar de apoio e vigilância - ratificada a celebração de trabalho a termo certo pelo período de três meses, em trinta e cinco horas semanais, para a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, Centro de Saúde da Trofa, com início em 19 de Junho de 2001.
 
 15 de Fevereiro de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

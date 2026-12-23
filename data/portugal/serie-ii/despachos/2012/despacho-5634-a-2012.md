@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3375531:por
 title: Despacho n.º 5634-A/2012
 short_title: null
-summary: Exonera Maria Helena Terra de Oliveira Brandão de Sousa das funções de Vogal não executivo do Conselho de Administração
-  da Fundação para os Estudos e Formação Autárquica
+summary: Exonera [nome] das funções de Vogal não executivo do Conselho de Administração da Fundação para os Estudos e Formação
+  Autárquica
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Considerando a reestruturação da Fundação para os Estudos e Formação Autárquica - Fundação CEFA concretizada pela alteração estatutária aprovada pelo [Decreto-Lei n.º 92/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2012-552779), de 16 de abril de 2012, e o disposto no n.º 3 do artigo 15.º dos Estatutos da Fundação CEFA:
 
-1 - Exonero das funções de Vogal não executivo do Conselho de Administração Maria Helena Terra de Oliveira Brandão de Sousa, nomeada em representação do membro do Governo responsável pela área da administração local, pela [Resolução do Conselho de Ministros n.º 28/2010](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-2010-612392), de 8 de novembro.
+1 - Exonero das funções de Vogal não executivo do Conselho de Administração [nome], nomeada em representação do membro do Governo responsável pela área da administração local, pela [Resolução do Conselho de Ministros n.º 28/2010](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/28-2010-612392), de 8 de novembro.
 
 2 - O presente despacho produz efeitos desde a data da sua assinatura.
 

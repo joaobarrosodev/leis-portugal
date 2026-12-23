@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ O Reitor do ISCTE - Instituto Universitário de Lisboa, Professor Doutor Luís A
 
 O Vice-Reitor, Prof. Doutor António Caetano;
 
-A administradora, Licenciada Teresa de Jesus Iria Salvador Laureano.
+A administradora, Licenciada [nome].
 
 De acordo com o ponto 2 do artigo 33.º dos Estatutos do ISCTE-IUL foram também designados membros do Conselho de Gestão, sem funções executivas:
 
-Mestre Ana Maria Saudade e Silva Lopes Ortigão Sampaio (funcionário não docente);
+Mestre [nome] (funcionário não docente);
 
-Artur Morna (estudante).
+[nome] (estudante).
 
 03 de Maio de 2010. - O Presidente do Conselho de Curadores, General António Ramalho Eanes.
 

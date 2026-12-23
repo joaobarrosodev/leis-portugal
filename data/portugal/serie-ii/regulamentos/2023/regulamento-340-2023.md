@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ O Voluntariado pode ser desenvolvido em todos os domínios da atividade humana c
 
 ###### Artigo 7.º — Inscrição dos voluntários e das entidades promotoras de voluntariado
 
-1 - Compete ao Banco Local de Voluntariado de Alcácer do Sal proceder à inscrição dos voluntários e das organizações promotoras de voluntariado, de acordo com as normas de colaboração com a CASES - Cooperativa António Sérgio para a Economia Social, sem prejuízo de outras formas de contacto entre os voluntários e as organizações promotoras do voluntariado.
+1 - Compete ao Banco Local de Voluntariado de Alcácer do Sal proceder à inscrição dos voluntários e das organizações promotoras de voluntariado, de acordo com as normas de colaboração com a CASES - Cooperativa [nome] para a Economia Social, sem prejuízo de outras formas de contacto entre os voluntários e as organizações promotoras do voluntariado.
 
 2 - O Banco Local de Voluntariado com os elementos recolhidos deverá elaborar uma base de dados e cruzar as informações, constantes das fichas, de forma a fazer o encontro de perfis e competências da atividade voluntária.
 
@@ -172,13 +174,13 @@ a) Satisfação do voluntário pelo trabalho efetuado;
 
 b) Satisfação da organização promotora pela atividade do voluntário.
 
-3 - Esta avaliação deverá ser remetida à Cooperativa António Sérgio para a Economia Social - CASES, anualmente, com o objetivo de dispor de informação que permita desenvolver as ações que facilitem o regular acompanhamento da atividade dos Bancos Locais de Voluntariado, no âmbito de um acompanhamento global dos mesmos.
+3 - Esta avaliação deverá ser remetida à Cooperativa [nome] para a Economia Social - CASES, anualmente, com o objetivo de dispor de informação que permita desenvolver as ações que facilitem o regular acompanhamento da atividade dos Bancos Locais de Voluntariado, no âmbito de um acompanhamento global dos mesmos.
 
-### Capítulo IV — Relação entre a Entidade Enquadradora e a Cooperativa António Sérgio para a Economia Social
+### Capítulo IV — Relação entre a Entidade Enquadradora e a Cooperativa [nome] para a Economia Social
 
 ###### Artigo 10.º — Protocolo de Colaboração
 
-Como formalização dos compromissos das partes para o desenvolvimento e melhor organização do Voluntariado num quadro das respetivas obrigações, a entidade enquadradora do Banco Local de Voluntariado de Alcácer do Sal, a Câmara Municipal de Alcácer do Sal, celebra com a CASES - Cooperativa António Sérgio para a Economia Social, um Protocolo de Colaboração, tendo como objeto a continuidade do funcionamento do Banco Local de Voluntariado de Alcácer do Sal, ao qual cabe, a promoção e o desenvolvimento do Voluntariado na sua área de intervenção, em cooperação com as organizações promotoras.
+Como formalização dos compromissos das partes para o desenvolvimento e melhor organização do Voluntariado num quadro das respetivas obrigações, a entidade enquadradora do Banco Local de Voluntariado de Alcácer do Sal, a Câmara Municipal de Alcácer do Sal, celebra com a CASES - Cooperativa [nome] para a Economia Social, um Protocolo de Colaboração, tendo como objeto a continuidade do funcionamento do Banco Local de Voluntariado de Alcácer do Sal, ao qual cabe, a promoção e o desenvolvimento do Voluntariado na sua área de intervenção, em cooperação com as organizações promotoras.
 
 ### Capítulo V — Relação entre o Banco Local de Voluntariado, Entidade Promotora de Voluntariado e Voluntário
 

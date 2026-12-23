@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,29 +86,29 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) don.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, os subtenentes da classe de Técnicos Superiores Navais em Regime de Contrato
 
-9103205 João Henrique Estácio Marques Correia
+[número] [nome]
 
-9103005 Daniel Fernando Gomes Neto
+[número] [nome]
 
-9102705 Carlos Miguel Baleco Rebelo
+[número] [nome]
 
-9102805 Eduardo José Romão Neves
+[número] [nome]
 
-9101305 Sandra Patrícia Veigas Campaniço
+[número] [nome]
 
-9102305 Ana Isabel Corguinho Rocha
+[número] [nome]
 
-9102105 Catarina Lopes Martins
+[número] [nome]
 
-9101405 Ana Cristina Martins Queiroz
+[número] [nome]
 
-9102205 Olívia Maria César de Sousa Cafum Boieiro
+[número] [nome]
 
-9101805 Carla Filipa Costa Moura
+[número] [nome]
 
 Que satisfazem as condições gerais de promoção fixadas e previstas no artigo 299.º e as condições especiais de promoção fixadas no artigo 305.º do mencionado Estatuto, a contar de 11 de Maio de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do referido Estatuto.
 
-Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocadas na lista de antiguidade do seu posto e classe, à esquerda da 9100805 segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato Cátia Sofia Campeão Rosado.
+Estes militares, uma vez promovidos e tal como vão ordenados, deverão ser colocadas na lista de antiguidade do seu posto e classe, à esquerda da [número] segundo-tenente da classe de Técnicos Superiores Navais em Regime de Contrato [nome].
 
 22 de Julho de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

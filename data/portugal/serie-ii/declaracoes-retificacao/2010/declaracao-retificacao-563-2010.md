@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 O despacho n.º 7 027/2009, inserto no Diário da República, 2.ª série, n.º 46, de 6 de Março de 2009, que publicitou a autorização da celebração de contratos de trabalho por tempo indeterminado na categoria de assistente da carreira médica de clínica geral, nos termos da alínea b) do n.º 2 e do n.º 6 do artigo 117.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e da [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Junho, não incluiu uma das candidatas aprovadas no concurso interno geral de âmbito sub-regional para provimento de 34 lugares na categoria de assistente de clínica geral da carreira médica de clínica geral, publicitado através do aviso n.º 13 811/2006, inserido no Diário da República, 2.ª série, n.º 249, de 29 de Dezembro.
 
-Assim, deve considerar-se incluída no referido despacho a candidata Mónica Cecília Fortuna Correia, colocada no Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas.
+Assim, deve considerar-se incluída no referido despacho a candidata [nome], colocada no Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas.
 
 16 de Março de 2010. - A Directora, Maria Judite Castro Oliveira.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ Nos dias de hoje, o Orçamento Participativo é apontado como uma das mais inova
 
 O Orçamento Participativo da Junta de Freguesia de Arroios visa contribuir para uma participação informada e responsável dos fregueses no processo governativo local e garantir a sua participação nas decisões sobre os investimentos efetuados pela freguesia, que represente uma correspondência real entre as verdadeiras necessidades e as naturais aspirações da população.
 
-Em 2015, a Junta de Freguesia convidou todos os cidadãos recenseados em Arroios, moradores, comerciantes e alunos a frequentar o Parque Escolar (com mais de 16 anos), a participar na definição das prioridades de investimento dos recursos da freguesia e a hierarquizar as mesmas através de um processo de votação que obriga à execução, por parte da Junta de Freguesia, dos projetos vencedores, onde foram disponibilizados 45.000,00 (euro) para os projetos do Orçamento Participativo, sendo 5.000,00 (euro) o valor máximo atribuído por cada iniciativa. Os projetos vencedores foram: Parque Infantil no Mercado de Arroios, Cinzeirão - Cada lixo no seu lugar (teve por objetivo instalar cinzeiros na área geográfica da freguesia) e Senta-te Comigo (que consistiu na instalação de bancos na freguesia), entre outros.
+Em 2015, a Junta de Freguesia convidou todos os cidadãos recenseados em Arroios, moradores, comerciantes e alunos a frequentar o Parque Escolar (com mais de 16 anos), a participar na definição das prioridades de investimento dos recursos da freguesia e a hierarquizar as mesmas através de um processo de votação que obriga à execução, por parte da Junta de Freguesia, dos projetos vencedores, onde foram disponibilizados 45.000,00 (euro) para os projetos do Orçamento Participativo, sendo 5.000,00 (euro) o valor máximo atribuído por cada iniciativa. Os projetos vencedores foram: Parque Infantil no Mercado de Arroios, Cinzeirão - Cada lixo no seu lugar (teve por objetivo instalar cinzeiros na área geográfica da freguesia) e [nome] (que consistiu na instalação de bancos na freguesia), entre outros.
 
-No ano de 2016, foram disponibilizados 70.000,00 (euro) para os projetos vencedores do Orçamento Participativo, fixando o valor máximo de 5.000,00 (euro) a atribuir por cada iniciativa. Os projetos vencedores foram: Devolução à Sociedade da Antiga Zona de Estacionamento existente no início da Rua Gomes Freire, Zer0solidão (projeto que visa suprimir as necessidades de alojamento dos estudantes com carências económicas e combater o isolamento da população sénior da freguesia), Senta-te Comigo (projeto nos mesmo moldes do OP de 2015), Vamos Dançar (consistiu em promover o bem-estar físico da população sénior através da dança, Novo Espaço Verde no Gaveto da Rua Antero de Quental/Rua Capitão Renato Baptista, Ping Pong no Largo (visou promover o ténis de mesa como promotor de interação entre pessoas de diferentes origens e idades), ATL Férias no Teatro Bocage (teve por objetivo transmitir instrumentos básicos de representação aos adolescentes residentes na freguesia) e Aprendiz De Quem te Sabe Fazer Feliz (visou promover o desenvolvimento pessoal dos adolescentes, através do método Dragon Dreaming), entre outros.
+No ano de 2016, foram disponibilizados 70.000,00 (euro) para os projetos vencedores do Orçamento Participativo, fixando o valor máximo de 5.000,00 (euro) a atribuir por cada iniciativa. Os projetos vencedores foram: Devolução à Sociedade da Antiga Zona de Estacionamento existente no início da Rua Gomes Freire, Zer0solidão (projeto que visa suprimir as necessidades de alojamento dos estudantes com carências económicas e combater o isolamento da população sénior da freguesia), [nome] (projeto nos mesmo moldes do OP de 2015), Vamos Dançar (consistiu em promover o bem-estar físico da população sénior através da dança, Novo Espaço Verde no Gaveto da Rua Antero de Quental/Rua Capitão Renato Baptista, [nome] no Largo (visou promover o ténis de mesa como promotor de interação entre pessoas de diferentes origens e idades), ATL Férias no Teatro Bocage (teve por objetivo transmitir instrumentos básicos de representação aos adolescentes residentes na freguesia) e Aprendiz De Quem te Sabe [nome] (visou promover o desenvolvimento pessoal dos adolescentes, através do método [nome]), entre outros.
 
-Já no que diz respeito a 2017, foram disponibilizados 100.000,00 (euro) para projetos de Orçamento Participativo, sendo o valor máximo a atribuir por cada iniciativa de 5.000,00 (euro). Dos projetos vencedores constam: Um Leão com Horta, Era Uma Vez...no Leão, Workshop de comida saudável para crianças, Línguas para todos: cursos de línguas gratuitos, Cinema às Escadinhas, Crossbooking Point, Livro de Receitas nos Mercados de Arroios, Livro infantil de combate a estereótipos, entre outros projetos vencedores.
+Já no que diz respeito a 2017, foram disponibilizados 100.000,00 (euro) para projetos de Orçamento Participativo, sendo o valor máximo a atribuir por cada iniciativa de 5.000,00 (euro). Dos projetos vencedores constam: [nome] com Horta, Era Uma Vez...no Leão, Workshop de comida saudável para crianças, Línguas para todos: cursos de línguas gratuitos, Cinema às Escadinhas, Crossbooking Point, Livro de Receitas nos Mercados de Arroios, Livro infantil de combate a estereótipos, entre outros projetos vencedores.
 
 A experiência destas últimas três edições do Orçamento Participativo da Junta de Freguesia de Arroios revelou a necessidade de adequação do seu Regulamento, por forma a garantir uma participação maior, mais informada e consciente. Nesse sentido, as propostas de alteração visam esclarecer os conteúdos regulamentares, tornando-os mais acessíveis a todos (as) os (as) participantes.
 
@@ -250,7 +252,7 @@ a) Entrega na sede da Junta de Freguesia e restantes polos de atendimento, no ho
 
 b) Via correio eletrónico para o endereço definido anualmente;
 
-c) Através de correio postal, dirigido à Junta de Freguesia de Arroios, Largo do Intendente Pina Manique 27, 1100-285 Lisboa, sendo a data considerada para o cumprimento do prazo de entrega a data do carimbo de correio.
+c) Através de correio postal, dirigido à Junta de Freguesia de Arroios, Largo [morada], [morada] Lisboa, sendo a data considerada para o cumprimento do prazo de entrega a data do carimbo de correio.
 
 ###### Artigo 12.º — Votação dos Projetos
 

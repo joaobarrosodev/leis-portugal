@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,109 +104,109 @@ Após audição do Conselho Científico do INIAV, I. P., nos termos do artigo 20
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático José António Couto Teixeira, UMinho;
+Professor Catedrático [nome], UMinho;
 
-Professora Catedrática Maria Beatriz Prior Pinto Oliveira, UPorto;
+Professora Catedrática [nome], UPorto;
 
-Prof. Catedrática Jubilada Elisabeth da Costa Neves Fernandes de Almeida Duarte, ISA/ULisboa;
+Prof. [nome], ISA/ULisboa;
 
-Prof. Catedrática Maria Margarida Girão de Oliveira, ITQB/UNL;
+Prof. [nome], ITQB/UNL;
 
-Prof. Catedrático Fernando José Cebola Lidon, FCT/UN.
+Prof. [nome], FCT/UN.
 
 2.2 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Rui Tainha do Rosário, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Fernando José Cebola Lidon, FCT/UNL;
+Professor Catedrático [nome], FCT/UNL;
 
-Professor Catedrático Aposentado Manuel Galvão de Melo e Mota, UÉvora;
+Professor Catedrático [nome], UÉvora;
 
-Professora Catedrática Aposentada Maria Amélia Martins-Loução, Faculdade de Ciências, U/Lisboa;
+Professora Catedrática [nome], Faculdade de Ciências, U/Lisboa;
 
-Professor Coordenador Principal Patrícia Alexandra Dias Brito Palma, ESABeja/IPB;
+Professor Coordenador Principal [nome], ESABeja/IPB;
 
-Professora Catedrática Emérita Helena Margarida Nunes Pereira, ISA/ULisboa.
+Professora Catedrática [nome], ISA/ULisboa.
 
 2.3 - Na área científica de Recursos Naturais e Ambiente (três vagas):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Rui Tainha do Rosário, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professora Catedrática Jubilada Maria Manuela Abreu, ISA/ULisboa;
+Professora Catedrática [nome], ISA/ULisboa;
 
-Professor Catedrático Jubilado Manuel Madeira, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Investigadora Coordenadora Jubilada Dalila Espírito Santo, ISA/ULisboa;
+Investigadora Coordenadora [nome], ISA/ULisboa;
 
-Professor Catedrático João Filipe Coutinho Mendes, UTAD;
+Professor Catedrático [nome], UTAD;
 
-Professora Coordenadora Principal Patrícia Palma, ESABeja/IPB.
+Professora Coordenadora Principal [nome], ESABeja/IPB.
 
 2.4 - Na área científica de Reprodução, Genética e Melhoramento Animal (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Alfredo Pereira, UÉvora;
+Professor Catedrático [nome], UÉvora;
 
-Professora Catedrática Graça Alexandre Pires, FMV/ULisboa;
+Professora Catedrática [nome], FMV/ULisboa;
 
-Professora Catedrática Graça Ferreira Dias, FMV/ULisboa;
+Professora Catedrática [nome], FMV/ULisboa;
 
-Professora Catedrática Rita Payan Carreira, UÉvora;
+Professora Catedrática [nome], UÉvora;
 
-Professor Catedrático José António Mestre Prates, FMV/ULisboa.
+Professor Catedrático [nome], FMV/ULisboa.
 
 2.5 - Na área científica de Sistemas de Produção Animal: nutrição, alimentação e produto (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado João Ramalho Ribeiro, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professora Catedrática Patrícia Alexandra Curado Quintas Dinis Poeta, UTAD;
+Professora Catedrática [nome], UTAD;
 
-Professora Catedrática Olívia Maria de Castro Pinho, UPorto;
+Professora Catedrática [nome], UPorto;
 
-Professora Catedrática Maria da Conceição Costa Pinho Calhau, Medical School/UNL;
+Professora Catedrática [nome], Medical School/UNL;
 
-Professor Catedrático Rui Manuel Vasconcelos Horta Caldeira, FMV/ULisboa;
+Professor Catedrático [nome], FMV/ULisboa;
 
-Professor Catedrático Alfredo Manuel Franco Pereira, UÉvora.
+Professor Catedrático [nome], UÉvora.
 
 2.6 - Na área científica de Viticultura e Enologia (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado António Curvelo Garcia, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professora Catedrática Ana Maria Costa Freitas, UÉvora;
+Professora Catedrática [nome], UÉvora;
 
-Professora Catedrática Aposentada Maria Arlete Mendes Faia, UTAD;
+Professora Catedrática [nome], UTAD;
 
-Professora Catedrática Aposentada Maria Manuela Ferreira Chaves, ISA/ULisboa;
+Professora Catedrática [nome], ISA/ULisboa;
 
-Professor Catedrático Jorge Manuel Rodrigues Ricardo da Silva, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Professor Catedrático Victor Armando Pereira Freitas, Faculdade de Ciências/UPorto.
+Professor Catedrático [nome], Faculdade de Ciências/UPorto.
 
 3 - Nomear os júris dos procedimentos concursais para investigadores principais:
 
@@ -212,217 +214,217 @@ Professor Catedrático Victor Armando Pereira Freitas, Faculdade de Ciências/UP
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático José António Couto Teixeira, UMinho;
+Professor Catedrático [nome], UMinho;
 
-Professora Catedrática Maria Beatriz Prior Pinto Oliveira, UPorto;
+Professora Catedrática [nome], UPorto;
 
-Professora Catedrática Jubilada Elisabeth da Costa Neves Fernandes de Almeida Duarte, ISA/ULisboa;
+Professora Catedrática [nome], ISA/ULisboa;
 
-Prof. Catedrática Maria Margarida Girão de Oliveira, ITQB/UNL;
+Prof. [nome], ITQB/UNL;
 
-Prof. Catedrático Fernando José Cebola Lidon, FCT/UNL.
+Prof. [nome], FCT/UNL.
 
 3.2 - Na área científica de Ecofisiologia, Recursos Genéticos e Melhoramento de Plantas (três vagas):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Rui Tainha do Rosário, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Fernando José Cebola Lidon, FCT/UNL;
+Professor Catedrático [nome], FCT/UNL;
 
-Professor Catedrático Aposentado Manuel Galvão de Melo e Mota, U/Évora;
+Professor Catedrático [nome], U/Évora;
 
-Professora Catedrática Aposentada Maria Amélia Martins-Loução, Faculdade de Ciências/ULisboa;
+Professora Catedrática [nome], Faculdade de Ciências/ULisboa;
 
-Professor Coordenador Principal Patrícia Alexandra Dias Brito Palma, ESABeja/IPB;
+Professor Coordenador Principal [nome], ESABeja/IPB;
 
-Professora Catedrática Emérita Helena Margarida Nunes Pereira, ISA/ULisboa.
+Professora Catedrática [nome], ISA/ULisboa.
 
 3.3 - Na área científica de Economia e Sociologia Agrárias - Desenvolvimento (uma vaga):
 
 Composição do Júri:
 
-Presidente: Professor Catedrático Emérito Fernando Oliveira Batista, ISA/ULIsboa.
+Presidente: Professor Catedrático Emérito [nome], ISA/ULIsboa.
 
 Vogais:
 
-Professora Catedrática Maria José Roxo, FCSH/UNL;
+Professora Catedrática [nome], FCSH/UNL;
 
-Professor Catedrático José Manuel Lima Santos, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Professor Catedrático Artur Fernando Arêde Correira Cristóvão, UTAD;
+Professor Catedrático [nome], UTAD;
 
-Professor Catedrático João Fernandes Rebelo, UTAD;
+Professor Catedrático [nome], UTAD;
 
-Professora Catedrática Maria Manuela Neves Figueiredo, ISA/ULisboa.
+Professora Catedrática [nome], ISA/ULisboa.
 
 3.4 - Na área científica de Horticultura, Fruticultura e Olivicultura (duas vagas):
 
 Composição do Júri:
 
-Presidente: Professor Catedrático Emérito Fernando Oliveira Batista ISA/ULIsboa.
+Presidente: Professor Catedrático Emérito [nome]/ULIsboa.
 
 Vogais:
 
-Professor Catedrático António Mexia, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Professor Catedrático Aposentado José Manuel Peixoto Teixeira Leitão, UAlgarve;
+Professor Catedrático [nome], UAlgarve;
 
-Professor Coordenador Principal Albino Bento, ESABragança/IPB;
+Professor Coordenador Principal [nome], ESABragança/IPB;
 
-Professora Catedrática Aposentada Laura Monteiro Torres, UTAD;
+Professora Catedrática [nome], UTAD;
 
-Professora Catedrática Jubilada Maria Elizabeth Duarte, ISA/ULisboa.
+Professora Catedrática [nome], ISA/ULisboa.
 
 3.5 - Na área científica de Proteção de Plantas (três vagas):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Rui Tainha do Rosário, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático, Aposentado Manuel Galvão de Melo e Mota, UÉvora;
+Professor Catedrático, [nome], UÉvora;
 
-Professor Catedrático Diogo Figueiredo, UÉvora;
+Professor Catedrático [nome], UÉvora;
 
-Investigadora Coordenadora Jubilada Dalila Espírito Santo, ISA/ULisboa;
+Investigadora Coordenadora [nome], ISA/ULisboa;
 
-Professora Catedrática Ana Maria Nazaré Pereira, UTAD;
+Professora Catedrática [nome], UTAD;
 
-Professora. Catedrática aposentada Maria Ivone Esteves da Clara, UÉvora.
+Professora. Catedrática aposentada [nome], UÉvora.
 
 3.6 - Na área científica de Recursos Naturais e Ambiente (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Rui Tainha do Rosário, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professora Catedrática Jubilada Maria Manuela Abreu, ISA/ULisboa;
+Professora Catedrática [nome], ISA/ULisboa;
 
-Professor Catedrático Jubilado Manuel Madeira, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Investigadora Coordenadora Jubilada Dalila Espírito Santo, ISA/ULisboa;
+Investigadora Coordenadora [nome], ISA/ULisboa;
 
-Professor Catedrático João Filipe Coutinho Mendes, UTAD;
+Professor Catedrático [nome], UTAD;
 
-Professora Coordenadora Principal Patrícia Palma, ESABeja/IPB.
+Professora Coordenadora Principal [nome], ESABeja/IPB.
 
 3.7 - Na área científica de Reprodução, Genética e Melhoramento Animal (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Alfredo Pereira, UÉvora;
+Professor Catedrático [nome], UÉvora;
 
-Professora Catedrática Graça Alexandre Pires, FMV/ULisboa;
+Professora Catedrática [nome], FMV/ULisboa;
 
-Professora Catedrática Graça Ferreira Dias, FMV/ULisboa;
+Professora Catedrática [nome], FMV/ULisboa;
 
-Professora Catedrática Rita Payan Carreira, UÉvora;
+Professora Catedrática [nome], UÉvora;
 
-Professor Catedrático José António Mestre Prates, FMV/ULisboa.
+Professor Catedrático [nome], FMV/ULisboa.
 
 3.8 - Na área científica de Saúde Animal (3 vagas):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado Carlos Carmona Belo, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Luís Manuel Madeira de Carvalho, FMV/ULisboa;
+Professor Catedrático [nome], FMV/ULisboa;
 
-Professora Catedrática Aposentada Maria da Conceição Peleteiro, FMV/ULisboa;
+Professora Catedrática [nome], FMV/ULisboa;
 
-Professor Catedrático Luís Tavares, FMV/ULisboa;
+Professor Catedrático [nome], FMV/ULisboa;
 
-Professora Catedrática Jubilada Fátima Gartner, ICBAS/UPorto;
+Professora Catedrática [nome], ICBAS/UPorto;
 
-Professora Catedrática Maria Margarida Teles Vasconcelos Correia Neves, UMinho.
+Professora Catedrática [nome], UMinho.
 
 3.9 - Na área científica de Segurança dos Alimentos (duas vagas):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado João Ramalho Ribeiro, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático José António Couto Teixeira, UMinho;
+Professor Catedrático [nome], UMinho;
 
-Professora Coordenadora Principal Cristina Maria Fernandes Delerue Alvim de Matos, ISEP/IPP;
+Professora Coordenadora Principal [nome], ISEP/IPP;
 
-Professor Catedrático António Augusto Martins de Oliveira Soares Vicente, UMinho;
+Professor Catedrático [nome], UMinho;
 
-Professor Catedrático Victor Armando Pereira de Freitas, Faculdade de Ciências/UPorto;
+Professor Catedrático [nome], Faculdade de Ciências/UPorto;
 
-Professora Catedrática Margarida Paula Pedro Amorim Casal, UMinho.
+Professora Catedrática [nome], UMinho.
 
 3.10 - Na área científica de Silvicultura, Ordenamento e Produtos Florestais (duas vagas):
 
 Composição do Júri.
 
-Presidente: Investigador Coordenador Aposentado Rui Tainha do Rosário, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professor Catedrático Aposentado Raul Sardinha, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Professor Catedrático Rui Manuel Vítor Cortes UTAD;
+Professor Catedrático [nome];
 
-Professor Catedrático José Miguel Cardoso Pereira, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Professora Catedrática Aposentada Ana Maria Costa Freitas, UÉvora;
+Professora Catedrática [nome], UÉvora;
 
-Professora Catedrática Jubilada Maria Manuela Abreu ISA/ULisboa.
+Professora Catedrática [nome]/ULisboa.
 
 3.11 - Na área científica Sistemas de Produção Animal: nutrição, alimentação e produto (uma vaga):
 
 Composição do Júri.
 
-Presidente: Investigador Coordenador Aposentado João Ramalho Ribeiro, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professora Catedrática Patrícia Alexandra Curado Quintas Dinis Poeta, UTAD;
+Professora Catedrática [nome], UTAD;
 
-Professora Catedrática Olívia Maria de Castro Pinho, UPorto;
+Professora Catedrática [nome], UPorto;
 
-Professora Catedrática Maria da Conceição Costa Pinho Calhau, Medical School/UNL;
+Professora Catedrática [nome], Medical School/UNL;
 
-Professor Catedrático Rui Manuel Vasconcelos Horta Caldeira, FMV/ULisboa;
+Professor Catedrático [nome], FMV/ULisboa;
 
-Professor Catedrático Alfredo Manuel Franco Pereira, UÉvora.
+Professor Catedrático [nome], UÉvora.
 
 3.12 - Na área científica de Viticultura e Enologia (uma vaga):
 
 Composição do Júri:
 
-Presidente: Investigador Coordenador Aposentado António Curvelo Garcia, INIAV.
+Presidente: Investigador Coordenador Aposentado [nome], INIAV.
 
 Vogais:
 
-Professora Catedrática Ana Maria Costa Freitas, UÉvora;
+Professora Catedrática [nome], UÉvora;
 
-Professora Catedrática Aposentada Maria Arlete Mendes Faia, UTAD;
+Professora Catedrática [nome], UTAD;
 
-Professora Catedrática Aposentada Maria Manuela Ferreira Chaves, ISA/ULisboa;
+Professora Catedrática [nome], ISA/ULisboa;
 
-Professor Catedrático Jorge Manuel Rodrigues Ricardo da Silva, ISA/ULisboa;
+Professor Catedrático [nome], ISA/ULisboa;
 
-Professor Catedrático Victor Armando Pereira Freitas, Faculdade de Ciências/UPorto.
+Professor Catedrático [nome], Faculdade de Ciências/UPorto.
 
 31 de maio de 2023. - Pelo Conselho Diretivo, o Presidente, Nuno Canada.
 

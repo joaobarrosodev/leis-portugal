@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1309,7 +1311,7 @@ Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 44
 
 [Decreto-Lei n.º 84/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1990-333157), de 16 de Março (Regulamento de Explorações das Águas de Nascente);
 
-[Decreto-Lei n.º 85/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1990-333158), de 16 de Março (Regulamento das Águas Mineroindustriais);
+[Decreto-Lei n.º 85/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-1990-333158), de 16 de Março (Regulamento das [nome]);
 
 [Decreto-Lei n.º 86/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-1990-333159), de 16 de Março (Regulamento de Exploração de Águas Minerais);
 
@@ -1385,287 +1387,287 @@ EPS = entrevista profissional de selecção.
 
 Referência A
 
-Presidente do júri - Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Maria Isabel Rodrigues Veiga, chefe da Divisão de Acção Social e Saúde.
+Dr.ª [nome], chefe da Divisão de Acção Social e Saúde.
 
-Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação.
+Dr.ª [nome], chefe da Divisão de Educação.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações), e Dr.ª Silvia Catarina de Oliveira Reis, técnica superior (área de Serviço Social).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações), e Dr.ª [nome], técnica superior (área de Serviço Social).
 
 Referência B
 
-Presidente do júri - Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Gilda Santos Correia Pinto, chefe da Divisão de Cultura e Turismo; Dr.ª Paula Clarita Lopes de Oliveira, técnica superior (área de Comunicação Social).
+Dr.ª [nome], chefe da Divisão de Cultura e Turismo; Dr.ª [nome], técnica superior (área de Comunicação Social).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr. João Manuel Barros da Silva Rosas, técnico superior (área de Gestão do Património).
+Dr. [nome], técnico superior (área de Gestão do Património).
 
 Referência C
 
-Presidente do júri - Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Arqt.º António Luís Mirra dos Santos Charro, chefe da Divisão de Planeamento e Urbanismo.
+Arqt.º [nome], chefe da Divisão de Planeamento e Urbanismo.
 
-Eng.ª Sílvia Regina Ferreira Gião, chefe da Divisão de Ambiente e Espaços Urbanos.
+Eng.ª [nome], chefe da Divisão de Ambiente e Espaços Urbanos.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Alice Monteiro dos Santos, técnica superior (área de Geografia e Planeamento Regional Social).
+Dr.ª [nome], técnica superior (área de Geografia e Planeamento Regional Social).
 
 Referência D
 
-Presidente do júri - Arqt.º António Luís Mirra dos Santos Charro, chefe da Divisão de Planeamento e Urbanismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Arqt.º [nome], chefe da Divisão de Planeamento e Urbanismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Eng.ª Francisco Ferreira Souto, chefe da Divisão de Obras Municipais.
+Eng.ª [nome], chefe da Divisão de Obras Municipais.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Arqt.ª Felicidade Perpetua Pinheiro Oliveira, técnica superior (área de Arquitectura).
+Arqt.ª [nome], técnica superior (área de Arquitectura).
 
 Referência E
 
-Presidente do júri - Dr.ª Filipa Miguela Meira Guimarães da Costa, chefe da Divisão Jurídica, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão Jurídica, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr.ª Olga de Almeida Gonçalves, técnica superior (área de Direito).
+Dr.ª [nome], técnica superior (área de Direito).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Juliana Andreia Moreira Azevedo, técnica superior (área de Administração Pública).
+Dr.ª [nome], técnica superior (área de Administração Pública).
 
 Referência F
 
-Presidente do júri - Dr.ª Maria Isabel Rodrigues Veiga, chefe da Divisão de Acção Social e Saúde, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Acção Social e Saúde, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação.
+Dr.ª [nome], chefe da Divisão de Educação.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Silvia Catarina de Oliveira Reis, técnica superior (área de Serviço Social).
+Dr.ª [nome], técnica superior (área de Serviço Social).
 
 Referência G
 
-Presidente do júri - Dr.ª Maria Isabel Rodrigues Veiga, chefe da Divisão de Acção Social e Saúde, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Acção Social e Saúde, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação.
+Dr.ª [nome], chefe da Divisão de Educação.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Silvia Catarina de Oliveira Reis, técnica superior (área de Serviço Social).
+Dr.ª [nome], técnica superior (área de Serviço Social).
 
 Referência H
 
-Presidente do júri - Dr.ª Maria Isabel Rodrigues Veiga, chefe da Divisão de Acção Social e Saúde, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Acção Social e Saúde, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação.
+Dr.ª [nome], chefe da Divisão de Educação.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Silvia Catarina de Oliveira Reis, técnica superior (área de Serviço Social).
+Dr.ª [nome], técnica superior (área de Serviço Social).
 
 Referência I
 
-Presidente do júri - Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Educação, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr.ª Maria Isabel Rodrigues Veiga, chefe da Divisão de Acção Social e Saúde.
+Dr.ª [nome], chefe da Divisão de Acção Social e Saúde.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Lisete Carina Ferreira Neves, técnica superior (área de Educação Social).
+Dr.ª [nome], técnica superior (área de Educação Social).
 
 Referência J
 
-Presidente do júri - Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação.
+Dr.ª [nome], chefe da Divisão de Educação.
 
-Dr.ª Juliana Andreia Moreira Azevedo, técnica superior (área de Administração Pública).
+Dr.ª [nome], técnica superior (área de Administração Pública).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Lisete Carina Ferreira Neves, técnica superior (área de Educação Social).
+Dr.ª [nome], técnica superior (área de Educação Social).
 
 Referência K
 
-Presidente do júri - Dr.ª Maria Tereza do Menino Jesus Lencastre da Silva Torres Vieira Pouzada, chefe da Divisão de Educação, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Educação, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, Chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], Chefe da Divisão Administrativa e de Pessoal.
 
-Dr.ª Maria Isabel Rodrigues Veiga, chefe da Divisão de Acção Social e Saúde.
+Dr.ª [nome], chefe da Divisão de Acção Social e Saúde.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Lisete Carina Ferreira Neves, técnica superior (área de Educação Social).
+Dr.ª [nome], técnica superior (área de Educação Social).
 
 Referência L
 
-Presidente do júri - Dr.ª Gilda Santos Correia Pinto, chefe da Divisão de Cultura e Turismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Cultura e Turismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr. João Manuel Barros da Silva Rosas, técnico superior (área de Gestão do Património).
+Dr. [nome], técnico superior (área de Gestão do Património).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Ângela Maria Serra Torres Barbosa, técnica superior (área de Línguas e Literaturas Modernas).
+Dr.ª [nome], técnica superior (área de Línguas e Literaturas Modernas).
 
 Referência M
 
-Presidente do júri - Dr.ª Gilda Santos Correia Pinto, chefe da Divisão de Cultura e Turismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Cultura e Turismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr. João Manuel Barros da Silva Rosas, técnico superior (área de Gestão do Património).
+Dr. [nome], técnico superior (área de Gestão do Património).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Ângela Maria Serra Torres Barbosa, técnica superior (área de Línguas e Literaturas Modernas).
+Dr.ª [nome], técnica superior (área de Línguas e Literaturas Modernas).
 
 Referência N
 
-Presidente do júri - Eng.ª Sílvia Regina Ferreira Gião, chefe da Divisão de Ambiente e Espaços Urbanos, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Eng.ª [nome], chefe da Divisão de Ambiente e Espaços Urbanos, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Eng.ª Inês Maria Rodrigues de Sousa Azevedo Gomes, técnica superior (área de Saúde Ambiental);
+Eng.ª [nome], técnica superior (área de Saúde Ambiental);
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Arqt.º António Luís Mirra dos Santos Charro, chefe da Divisão de Planeamento e Urbanismo.
+Arqt.º [nome], chefe da Divisão de Planeamento e Urbanismo.
 
 Referência O
 
-Presidente do júri - Eng.ª Sílvia Regina Ferreira Gião, chefe da Divisão de Ambiente e Espaços Urbanos, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Eng.ª [nome], chefe da Divisão de Ambiente e Espaços Urbanos, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Eng.ª Inês Maria Rodrigues de Sousa Azevedo Gomes, técnica superior (área de Saúde Ambiental).
+Eng.ª [nome], técnica superior (área de Saúde Ambiental).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Arqt.º António Luís Mirra dos Santos Charro, chefe da Divisão de Planeamento e Urbanismo.
+Arqt.º [nome], chefe da Divisão de Planeamento e Urbanismo.
 
 Referência P
 
-Presidente do júri - Dr. Luís Filipe de Oliveira Moura Serra, chefe de Gabinete de Apoio à Presidência, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr. [nome], chefe de Gabinete de Apoio à Presidência, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Gilda Santos Correia Pinto, chefe da Divisão de Cultura e Turismo.
+[nome], chefe da Divisão de Cultura e Turismo.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr. João Manuel Barros da Silva Rosas, técnico superior (área de Gestão do Património).
+Dr. [nome], técnico superior (área de Gestão do Património).
 
 Referência Q
 
-Presidente do júri - Dr.ª Gilda Santos Correia Pinto, chefe da Divisão de Cultura e Turismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Dr.ª [nome], chefe da Divisão de Cultura e Turismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Dr. João Manuel Barros da Silva Rosas, técnico superior (área de Gestão do Património).
+Dr. [nome], técnico superior (área de Gestão do Património).
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Ângela Maria Serra Torres Barbosa, técnica superior (área de Línguas e Literaturas Modernas).
+Dr.ª [nome], técnica superior (área de Línguas e Literaturas Modernas).
 
 Referência R
 
-Presidente do júri - Arqt.º António Luís Mirra dos Santos Charro, chefe da Divisão de Planeamento e Urbanismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
+Presidente do júri - Arqt.º [nome], chefe da Divisão de Planeamento e Urbanismo, sendo substituído nas faltas e impedimentos pelo 1.º vogal efectivo.
 
 Vogais efectivos:
 
-Dr.ª Manuela Amaral da Silva Espojeira, chefe da Divisão Administrativa e de Pessoal.
+Dr.ª [nome], chefe da Divisão Administrativa e de Pessoal.
 
-Eng.ª Sílvia Regina Ferreira Gião, chefe da Divisão de Ambiente e Espaços Urbanos.
+Eng.ª [nome], chefe da Divisão de Ambiente e Espaços Urbanos.
 
 Vogais suplentes:
 
-Dr.ª Patrícia Alexandra da Costa Serra, técnica superior (área de Psicologia das Organizações).
+Dr.ª [nome], técnica superior (área de Psicologia das Organizações).
 
-Dr.ª Alice Monteiro dos Santos, técnica superior (área de Geografia e Planeamento Regional Social).
+Dr.ª [nome], técnica superior (área de Geografia e Planeamento Regional Social).
 
 24 - Posicionamento remuneratório: nos termos do artigo 55.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e ainda conforme a [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro, e o [Decreto Regulamentar n.º 14/2008](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2008-454506), de 31 de Julho, o posicionamento dos trabalhadores recrutados numa das posições remuneratórias da categoria é objecto de negociação com a entidade empregadora pública e terá lugar imediatamente após o termo do procedimento concursal.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -283,4 +285,4 @@ Realização de provas escritas - dia 23 de Maio de 2007, às 15 horas.
 
 Entrevistas - de 1 a 16 de Junho 2007.
 
-Local de inscrição e de prestação de provas - Avenida de Miguel Fernandes, 22/23, 7800-396 Beja, telefone: 284311400, fax: 284311401.
+Local de inscrição e de prestação de provas - Avenida [morada]/23, [morada] Beja, telefone: [número], fax: [número].

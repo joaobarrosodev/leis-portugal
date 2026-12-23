@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 529/2015
 
-Considerando que a Rede Ferroviária Nacional - REFER, E.P.E. pretende lançar um procedimento para a contratação da "Linha do Douro - Troço Ferrão/Ferradosa - Prestação de serviços de Gestão, Coordenação, Fiscalização e Coordenação de Segurança em Obra, da empreitada de Estabilização de taludes entre os Km 119+540 e 145+800 (Ferrão/Ferradosa - Lote 4)";
+Considerando que a Rede Ferroviária Nacional - REFER, E.P.E. pretende lançar um procedimento para a contratação da "Linha do Douro - [nome]/Ferradosa - Prestação de serviços de Gestão, Coordenação, Fiscalização e Coordenação de Segurança em Obra, da empreitada de Estabilização de taludes entre os Km 119+540 e 145+800 ([nome]/Ferradosa - Lote 4)";
 
 Considerando que o artigo 2.º da Lei de Enquadramento Orçamental (LEO), na sua redação atual, determina que o Orçamento do Estado abrange os orçamentos do subsector da administração central, incluindo os serviços e organismos que não dispõem de autonomia administrativa e financeira, os serviços e fundos autónomos e a segurança social;
 
@@ -108,7 +110,7 @@ Considerando que nos termos do n.º 5 do artigo 2º da LEO, na redação que lhe
 
 Considerando que as Entidades Públicas Reclassificadas (EPR) a que se refere o nº 5 do artigo 2º da LEO, que integram o Orçamento do Estado de 2012 foram, desde logo, listadas no Anexo I da Circular, série A, nº 1367, de 1 de agosto de 2011, da Direção-Geral do Orçamento, encontrando-se integradas no Orçamento do Estado para 2012 como serviços e fundos autónomos nos respetivos ministérios de tutela e considerando que a Rede Ferroviária Nacional - REFER, E.P.E. (REFER, E.P.E.) é uma das EPR que consta dessa lista;
 
-Considerando que o procedimento para a "Linha do Douro - Troço Ferrão/Ferradosa - Prestação de serviços de Gestão, Coordenação, Fiscalização e Coordenação de Segurança em Obra, da empreitada de Estabilização de taludes entre os Km 119+540 e 145+800 (Ferrão/Ferradosa - Lote 4)", tem execução financeira plurianual, torna-se necessária a publicação no Diário da República de uma portaria de extensão de encargos da Ministra de Estado e das Finanças e do Ministro da Economia, nos termos do n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, aplicável ex vi do citado n.º 5 do artigo 2.º da LEO;
+Considerando que o procedimento para a "Linha do Douro - [nome]/Ferradosa - Prestação de serviços de Gestão, Coordenação, Fiscalização e Coordenação de Segurança em Obra, da empreitada de Estabilização de taludes entre os Km 119+540 e 145+800 ([nome]/Ferradosa - Lote 4)", tem execução financeira plurianual, torna-se necessária a publicação no Diário da República de uma portaria de extensão de encargos da Ministra de Estado e das Finanças e do Ministro da Economia, nos termos do n.os 1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, aplicável ex vi do citado n.º 5 do artigo 2.º da LEO;
 
 Considerando que o procedimento em causa tem um preço base de (euro) 400.000,00.
 
@@ -118,7 +120,7 @@ Considerando que através do Decreto-Lei nº 91/2015, de 29 de maio, a Rede Ferr
 
 Nestes termos, e em conformidade com o disposto nos termos conjugados da alínea a) do artigo 6.º da lei nº 8/2012, de 21 de fevereiro de 2012, e do n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, manda o Governo, pela Ministra de Estado e das Finanças e pelo Ministro da Economia, o seguinte:
 
-1. Fica a Infraestruturas de Portugal, S. A. autorizada a proceder à repartição de Encargos relativos ao contrato de "Linha do Douro - Estabilização de Taludes entre os km 119+540 e 145+800 (Ferrão / Ferradosa - Lote 4) - Prestação de Serviços de Gestão, Coordenação, Fiscalização e Coordenação de Segurança em Obra" até ao montante global de (euro) 400.000,00.
+1. Fica a Infraestruturas de Portugal, S. A. autorizada a proceder à repartição de Encargos relativos ao contrato de "Linha do Douro - Estabilização de Taludes entre os km 119+540 e 145+800 ([nome] / Ferradosa - Lote 4) - Prestação de Serviços de Gestão, Coordenação, Fiscalização e Coordenação de Segurança em Obra" até ao montante global de (euro) 400.000,00.
 
 2. Os encargos orçamentais decorrentes da execução do contrato acima referido são repartidos da seguinte forma, não podendo exceder estes valores em cada ano económico:
 

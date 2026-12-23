@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182033237:por
 title: Portaria n.º 449/2022
 short_title: null
-summary: Concessão da Medalha da Defesa Nacional, 3.ª classe, ao Primeiro-Tenente Tiago Manuel Ribeiro de Oliveira
+summary: Concessão da Medalha da Defesa Nacional, 3.ª classe, ao Primeiro-Tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 449/2022
 
-Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o 27704, Primeiro-Tenente médico naval Tiago Manuel Ribeiro de Oliveira, pelo constante empenhamento, dedicação e zelo e pelo excecional espírito de missão e de dedicação à causa pública demonstrados no desempenho das funções de medical adviser para a Cooperação no Domínio da Defesa (CDD), desde 17 de maio de 2019.
+Louvo, por proposta do diretor-geral de Política de Defesa Nacional, o [número], Primeiro-Tenente médico naval [nome], pelo constante empenhamento, dedicação e zelo e pelo excecional espírito de missão e de dedicação à causa pública demonstrados no desempenho das funções de medical adviser para a Cooperação no Domínio da Defesa (CDD), desde 17 de maio de 2019.
 
-Responsável por apoiar e aconselhar, diretamente, a direção de serviços de CDD (DCD) da Direção-Geral de Política de Defesa Nacional (DGPDN) nos aspetos ligados à segurança sanitária dos militares nomeados para missões nos Países Africanos de Língua Oficial Portuguesa e de Timor-Leste, o 1TEN Tiago Oliveira apoiou, também, em estreita ligação com a DCD, os próprios assessores no terreno, em matérias relacionadas com a sua saúde durante a respetiva comissão.
+Responsável por apoiar e aconselhar, diretamente, a direção de serviços de CDD (DCD) da Direção-Geral de Política de Defesa Nacional (DGPDN) nos aspetos ligados à segurança sanitária dos militares nomeados para missões nos Países Africanos de Língua Oficial Portuguesa e de Timor-Leste, o 1TEN [nome] apoiou, também, em estreita ligação com a DCD, os próprios assessores no terreno, em matérias relacionadas com a sua saúde durante a respetiva comissão.
 
-Ao longo deste período, o 1TEN Tiago Oliveira denotou elevada competência, sabendo colocar como primeira preocupação a saúde do doente e a segurança sanitária da comunidade onde aquele se insere, pautando-se por valores de retidão, coerência e igualdade, mesmo se e quando confrontado com prioridades diferentes.
+Ao longo deste período, o 1TEN [nome] denotou elevada competência, sabendo colocar como primeira preocupação a saúde do doente e a segurança sanitária da comunidade onde aquele se insere, pautando-se por valores de retidão, coerência e igualdade, mesmo se e quando confrontado com prioridades diferentes.
 
-Impõe-se dar especial relevo ao facto de, nos anos de 2020 e 2021, o apoio do 1TEN Tiago Oliveira ter decorrido num contexto particularmente sensível e crítico, resultante da pandemia da COVID-19, o que multiplicou solicitações de conselho por parte da DCD em relação às medidas de resposta a adotar nos seis países da CDD, mas também necessidades do terreno, quer provenientes de militares infetados, quer decorrentes de surtos ocorridos no efetivo de assessores nalguns daqueles países.
+Impõe-se dar especial relevo ao facto de, nos anos de 2020 e 2021, o apoio do 1TEN [nome] ter decorrido num contexto particularmente sensível e crítico, resultante da pandemia da COVID-19, o que multiplicou solicitações de conselho por parte da DCD em relação às medidas de resposta a adotar nos seis países da CDD, mas também necessidades do terreno, quer provenientes de militares infetados, quer decorrentes de surtos ocorridos no efetivo de assessores nalguns daqueles países.
 
-Naquele contexto particular, o 1TEN Tiago Oliveira emprestou a sua experiência e os seus sólidos conhecimentos profissionais, a sua capacidade de adaptação e de resposta às dificuldades surgidas e o seu permanente sentido das responsabilidades, colocando-se permanentemente ao serviço dos assessores militares, mantendo-se sempre presente e com uma constante e incansável disponibilidade e atenção, procurando encontrar e propor soluções sustentadas e equilibradas, que favorecessem a segurança sanitária e comprometessem o menos possível as funções da assessoria no terreno.
+Naquele contexto particular, o 1TEN [nome] emprestou a sua experiência e os seus sólidos conhecimentos profissionais, a sua capacidade de adaptação e de resposta às dificuldades surgidas e o seu permanente sentido das responsabilidades, colocando-se permanentemente ao serviço dos assessores militares, mantendo-se sempre presente e com uma constante e incansável disponibilidade e atenção, procurando encontrar e propor soluções sustentadas e equilibradas, que favorecessem a segurança sanitária e comprometessem o menos possível as funções da assessoria no terreno.
 
-Atento quanto precede, pelas suas relevantes qualidades pessoais e pelo seu extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o 1TEN Tiago Oliveira tem vindo a desempenhar as funções de medical adviser da CDD, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento quanto precede, pelas suas relevantes qualidades pessoais e pelo seu extraordinário desempenho, considero de toda a justiça dar público testemunho da forma como o 1TEN [nome] tem vindo a desempenhar as funções de medical adviser da CDD, pautando a sua ação por um vincado sentido de serviço público, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 3.ª classe, ao Primeiro-Tenente Tiago Manuel Ribeiro de Oliveira.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 1 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 3.ª classe, ao Primeiro-Tenente [nome].
 
 25 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,11 +107,11 @@ Comporto, S. A.
 
 Novopca, S. A.
 
-Construções Pragosa, S. A.
+[nome], S. A.
 
-ACF - Arlindo Correia & Filhos, S. A.
+ACF - [nome] & Filhos, S. A.
 
-Ramos Catarino, S. A.
+[nome], S. A.
 
 CUOP, C. R. L.
 
@@ -119,15 +121,15 @@ Membros efectivos:
 
 Presidente - António Adriano Pinetra, Vereador;
 
-Vogal - Vítor Manuel Boieiro Cotovio, Técnico Superior, Engenheiro Civil, Chefe da Divisão de Obras, Águas e Saneamento;
+Vogal - [nome], Técnico Superior, Engenheiro Civil, Chefe da Divisão de Obras, Águas e Saneamento;
 
-Vogal - Acácio José de Jesus Peres, Técnico Superior, Engenheiro Civil;
+Vogal - [nome], Técnico Superior, Engenheiro Civil;
 
-Vogal - Guida Maria Cordeiro Loureiro, Técnica Superior, Engenheira Civil;
+Vogal - [nome], Técnica Superior, Engenheira Civil;
 
-Vogal - Mário João Lopes Gonçalves, Técnico Superior, Engenheiro Técnico Electromecânico;
+Vogal - [nome], Técnico Superior, Engenheiro Técnico Electromecânico;
 
-Secretário - Matilde da Conceição Nunes Ramos Melgueira, assistente técnico.
+Secretário - [nome], assistente técnico.
 
 Membros suplentes:
 
@@ -135,11 +137,11 @@ Hortênsia dos Anjos Chegado Menino, Vereadora, que substituirá o presidente na
 
 João Miguel Amaro Marques, Vereador;
 
-Maria João Cardoso Prates, Técnica Superior, Engenheira Civil;
+[nome], Técnica Superior, Engenheira Civil;
 
-Secretário - Fernanda Maria Fretes Freixo, assistente técnico"
+Secretário - [nome], assistente técnico"
 
-Após análise a Câmara Municipal deliberou por maioria, com 2 votos contra dos Srs. Vereadores do PS e 1 abstenção da Sr.ª Vereadora Maria de Lurdes.
+Após análise a Câmara Municipal deliberou por maioria, com 2 votos contra dos Srs. Vereadores do PS e 1 abstenção da Sr.ª [nome].
 
 Mais torna pública a deliberação tomada na Reunião de 2010/06/23, com o respectivo teor:
 

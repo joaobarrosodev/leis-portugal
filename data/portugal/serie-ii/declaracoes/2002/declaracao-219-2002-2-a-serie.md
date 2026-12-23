@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração n.º 219/2002 (2.ª série)
 
-Declaração n.º 219/2002 (2.ª série). - Nos termos do diposto no artigo 70.º, n.º 2, do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, torna-se público que ficou vago o lugar do quadro da Direcção-Geral do Ordenamento do Territóio e Desenvolvimento Urbano ocupado pelo consultor jurídico principal António Joaquim dos Anjos Lopes, em consequência da aplicação da pena de aposentação compulsiva ao referido funcionário, a qual produz efeitos desde o dia 20 de Abril de 2002.
+Declaração n.º 219/2002 (2.ª série). - Nos termos do diposto no artigo 70.º, n.º 2, do Estatuto Disciplinar dos Funcionários e Agentes da Administração Central, Regional e Local, aprovado pelo [Decreto-Lei n.º 24/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-1984-660172), de 16 de Janeiro, torna-se público que ficou vago o lugar do quadro da Direcção-Geral do Ordenamento do Territóio e Desenvolvimento Urbano ocupado pelo consultor jurídico principal [nome], em consequência da aplicação da pena de aposentação compulsiva ao referido funcionário, a qual produz efeitos desde o dia 20 de Abril de 2002.
 
 3 de Julho de 2002. - Pelo Director-Geral, o Subdirector-Geral, José Diniz Freire.

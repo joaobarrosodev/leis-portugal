@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 563/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 4518/2009 Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2009, rectifica-se que onde se lê «Autorizado, por urgente conveniência de serviço, o aditamento ao contrato administrativo de provimento, de Pedro Alexandre Pacheco Nunes com a categoria de equiparado a assistente (1.º Triénio), para a Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria, passando de regime de tempo parcial (50%) para regime de tempo integral, pelo período compreendido entre 01 de Agosto de 2008 e 15 de Fevereiro de 2009» deve ler-se «Autorizado, por urgente conveniência de serviço, a renovação de contrato administrativo de provimento de Pedro Alexandre Pacheco Nunes com a categoria de equiparado a assistente (1.º Triénio), em regime de tempo integral, para a Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria, pelo período compreendido entre 01 de Agosto de 2008 e 15 de Fevereiro de 2009».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 4518/2009 Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2009, rectifica-se que onde se lê «Autorizado, por urgente conveniência de serviço, o aditamento ao contrato administrativo de provimento, de [nome] com a categoria de equiparado a assistente (1.º Triénio), para a Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria, passando de regime de tempo parcial (50%) para regime de tempo integral, pelo período compreendido entre 01 de Agosto de 2008 e 15 de Fevereiro de 2009» deve ler-se «Autorizado, por urgente conveniência de serviço, a renovação de contrato administrativo de provimento de [nome] com a categoria de equiparado a assistente (1.º Triénio), em regime de tempo integral, para a Escola Superior de Tecnologia e Gestão do Instituto Politécnico de Leiria, pelo período compreendido entre 01 de Agosto de 2008 e 15 de Fevereiro de 2009».
 
 17 de Fevereiro de 2009. - O Vice-Presidente, João Paulo dos Santos Marques.

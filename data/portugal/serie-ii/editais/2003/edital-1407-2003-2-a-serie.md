@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,13 +176,13 @@ Presidente - Prof. Doutor José Bayolo Pacheco de Amorim, presidente do Institut
 
 Vogais:
 
-Doutor Luiz Miguel Oosterbeek, professor-coordenador da Escola Superior de Tecnologia de Tomar.
+Doutor [nome], professor-coordenador da Escola Superior de Tecnologia de Tomar.
 
-Doutor Rui Paulo Bento Pena dos Reis, professor associado da Universidade de Coimbra.
+Doutor [nome], professor associado da Universidade de Coimbra.
 
-Doutora Eugénia Maria Guedes Pinto Antunes da Cunha, professora associada da Universidade de Coimbra.
+Doutora [nome], professora associada da Universidade de Coimbra.
 
-Doutor Luís Manuel Mota dos Santos Figueira, professor-coordenador da Escola Superior de Gestão de Tomar.
+Doutor [nome], professor-coordenador da Escola Superior de Gestão de Tomar.
 
 10 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 

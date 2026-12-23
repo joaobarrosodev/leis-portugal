@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -153,7 +155,7 @@ b) As normas técnicas JAR-FSTD H;
 
 c) O Joint Aviation Authorities Administrative and Guidance Material, Section Six: Synthetic Training Devices (STD/FSTD), Part Two: Procedures (JAR-STD Joint Implementation Procedures);
 
-d) O Joint Aviation Authorities Administrative and Guidance Material, Section Six: Synthetic Training Devices (STD/FSTD), Part Three: Temporary Guidance Leaflets;
+d) O Joint Aviation Authorities Administrative and Guidance Material, Section Six: Synthetic Training Devices (STD/FSTD), Part Three: [nome];
 
 e) O Joint Aviation Authorities Administrative and Guidance Material, Section Six: Synthetic Training Devices (STD/FSTD), Part Four: Register of qualified FSTDs.
 
@@ -175,7 +177,7 @@ d) «Dispositivo de treino de procedimentos de voo e navegação (Flight and Nav
 
 e) «Dispositivo de treino de voo (Flight Training Device) (FTD)», réplica em tamanho real dos instrumentos, equipamentos, painéis e comandos de uma aeronave, inserida ou não numa área de cabina de pilotagem, incluindo o conjunto de todo o equipamento, computadores e respectivos programas necessários para representar a aeronave no solo e em voo em função dos sistemas instalados no dispositivo, em conformidade com os requisitos mínimos para um nível específico de qualificação de FTD, não necessitando de um sistema de simulação de movimentos ou de um sistema de visualização exterior;
 
-f) «Fabricante de dispositivos de treino básico de instrumentos (BITD Manufacturer)», organização ou empresa directamente responsável perante o INAC, I. P. pelo pedido de qualificação inicial do modelo BITD;
+f) «Fabricante de dispositivos de treino básico de instrumentos ([nome])», organização ou empresa directamente responsável perante o INAC, I. P. pelo pedido de qualificação inicial do modelo BITD;
 
 g) «Gestor da qualidade», gestor aceite pelo INAC, I. P., responsável pela gestão do sistema de qualidade, pela função de monitorização e pela determinação de acções correctivas;
 
@@ -189,13 +191,13 @@ m) «Manual de Qualidade», o manual que contém a informação pertinente relat
 
 n) «Modelo de dispositivo de treino básico de instrumentos (BITD Model)», combinação definida de equipamentos e programas informáticos que obteve uma qualificação;
 
-o) «Nível de qualificação do dispositivo de treino artificial (Flight Simulation Training Device Qualification) (FSTD Qualification)», grau de aptidão ou capacidade técnica de um dispositivo de treino artificial, nos termos do documento de conformidade respectivo;
+o) «Nível de qualificação do dispositivo de treino artificial (Flight Simulation Training [nome]) (FSTD [nome])», grau de aptidão ou capacidade técnica de um dispositivo de treino artificial, nos termos do documento de conformidade respectivo;
 
-p) «Operador de dispositivo de treino artificial (Flight Simulation Training Device Operator) (FSTD Operator)», pessoa colectiva, responsável perante o INAC, I. P., pelo pedido e manutenção de um certificado de qualificação de um dispositivo de treino artificial específico;
+p) «Operador de dispositivo de treino artificial (Flight Simulation Training [nome]) (FSTD [nome])», pessoa colectiva, responsável perante o INAC, I. P., pelo pedido e manutenção de um certificado de qualificação de um dispositivo de treino artificial específico;
 
 q) «Outros dispositivos de treino (Other Training Device) (OTD)», dispositivo de treino que não FFS, FTD, FNPT ou BITD que permite treino quando não é necessário uma cabine de pilotagem completa;
 
-r) «Qualificação de dispositivo de treino artificial (Flight Simulation Training Device Qualification) (FSTD Qualification)», demonstração da conformidade do dispositivo de treino artificial e do operador de FSTD com os requisitos do presente regulamento;
+r) «Qualificação de dispositivo de treino artificial (Flight Simulation Training [nome]) (FSTD [nome])», demonstração da conformidade do dispositivo de treino artificial e do operador de FSTD com os requisitos do presente regulamento;
 
 s) «Simulador de voo (Full Flight Simulator) (FFS)», réplica em tamanho real da cabina de pilotagem de um dado tipo de aeronave (marca, modelo e séries), incluindo o conjunto de todo o equipamento e respectivos programas necessários para representar a aeronave, quer no solo quer em voo, um sistema visual que proporcione a visualização exterior à cabina de pilotagem e um sistema de simulação de movimentos em conformidade com os requisitos mínimos para a qualificação de simulador de voo;
 

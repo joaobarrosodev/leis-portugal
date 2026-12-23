@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos se informam os interessados da rectificação do aviso n
 
 Assim, e considerando o disposto no artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401), de 22 de Janeiro, procede-se à alteração do júri deste procedimento concursal, passando o mesmo a ser constituído pelos seguintes elementos:
 
-Presidente - Fernando Manuel Lourenço Jorge, director logístico e administrador de empresa transitária.
+Presidente - [nome], director logístico e administrador de empresa transitária.
 
-Vogais efectivos - Rogério Nascimento Paço Ferreira, agente de planeamento em contabilidade e auditoria, que substitui o presidente do júri nas suas faltas e impedimentos, e Maria Eugénia Nunes Marques Baptista, assistente técnica do mapa de pessoal desta Junta de Freguesia
+Vogais efectivos - [nome], agente de planeamento em contabilidade e auditoria, que substitui o presidente do júri nas suas faltas e impedimentos, e [nome], assistente técnica do mapa de pessoal desta Junta de Freguesia
 
-Vogais suplentes - José Brás Felisberto, assistente operacional do mapa de pessoal desta Junta de Freguesia, e João Manuel de Matos Cadete, assistente técnico do mapa de pessoal desta Junta de Freguesia.
+Vogais suplentes - [nome], assistente operacional do mapa de pessoal desta Junta de Freguesia, e [nome], assistente técnico do mapa de pessoal desta Junta de Freguesia.
 
 17 de Setembro de 2009. - O Presidente, António José Rodrigues de Oliveira.
 

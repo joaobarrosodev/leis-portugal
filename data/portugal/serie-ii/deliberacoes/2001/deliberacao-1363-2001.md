@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Deliberação n.º 1363/2001. - 1 - Por despacho da directora da Delegação Distrital do Porto de 18 de Julho de 2001, no uso de competências delegadas pelo conselho directivo:
 
-Licenciado José Elísio Moreira Nunes - nomeado coordenador do Gabinete de Ilícitos.
+Licenciado [nome] - nomeado coordenador do Gabinete de Ilícitos.
 
-Licenciada Maria Anabela Ferreira de Aragão Brito Matos - nomeada coordenadora do Gabinete de Enquadramento de Contribuintes Devedores.
+Licenciada [nome] - nomeada coordenadora do Gabinete de Enquadramento de Contribuintes Devedores.
 
-Licenciada Maria da Glória Oliveira Almeida - nomeada coordenadora do Gabinete de Contra-Ordenações.
+Licenciada [nome] - nomeada coordenadora do Gabinete de Contra-Ordenações.
 
-Licenciado Paulo Augusto Amaral Gomes - nomeado coordenador do Serviço de Avaliações e Conservações.
+Licenciado [nome] - nomeado coordenador do Serviço de Avaliações e Conservações.
 
-Licenciado Júlio Augusto Pires Quintela Coelho - nomeado coordenador do Gabinete de Contencioso de Contribuintes.
+Licenciado [nome] - nomeado coordenador do Gabinete de Contencioso de Contribuintes.
 
 2 - As presentes nomeações são efectuadas em comissão de serviço nos termos e ao abrigo do [Decreto-Lei n.º 404/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1991-289071), de 16 de Outubro.
 
-3 - As nomeações ora efectuadas produzem efeitos a partir da data da entrada em vigor do aditamento ao quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, à excepção do licenciado Paulo Augusto Amaral Gomes, nomeado coordenador do Serviço de Avaliações e Conservações, que produz efeitos a contar da data da anuência da requisição ao serviço de origem.
+3 - As nomeações ora efectuadas produzem efeitos a partir da data da entrada em vigor do aditamento ao quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, à excepção do licenciado [nome], nomeado coordenador do Serviço de Avaliações e Conservações, que produz efeitos a contar da data da anuência da requisição ao serviço de origem.
 
 31 de Julho de 2001. - O Director de Recursos Humanos, Rui Corrêa de Mello.

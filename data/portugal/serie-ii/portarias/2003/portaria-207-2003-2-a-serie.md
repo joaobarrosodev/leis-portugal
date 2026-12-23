@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 207/2003 (2.ª série)
 
-Portaria n.º 207/2003 (2.ª série). - Considerando que o engenheiro José Manuel dos Santos Oliveira foi nomeado, em regime de comissão de serviço, no cargo de director do Gabinete de Apoio Técnico da Comissão de Coordenação da Região do Centro, nomeação que produziu efeitos a partir de 19 de Maio de 1988, e se mantém, ininterruptamente, desde aquela data, no exercício de cargos dirigentes;
+Portaria n.º 207/2003 (2.ª série). - Considerando que o engenheiro [nome] foi nomeado, em regime de comissão de serviço, no cargo de director do Gabinete de Apoio Técnico da Comissão de Coordenação da Região do Centro, nomeação que produziu efeitos a partir de 19 de Maio de 1988, e se mantém, ininterruptamente, desde aquela data, no exercício de cargos dirigentes;
 
 Considerando que o referido dirigente teria direito à criação do lugar de técnico superior principal, com efeitos reportados a 21 de Junho de 1993, por aplicação da alínea a) do n.º 2 da redacção primitiva do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com fundamento na cessação, naquela data, da comissão de serviço em que se encontrava nomeado à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, nos termos do seu artigo 3.º, mantido em vigor por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

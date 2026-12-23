@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -410,11 +412,11 @@ As orientações e procedimentos necessários à execução dos presentes regime
 
 Lista das raças bovinas
 
-Angler Rotvieh (Angeln)
+[nome] (Angeln)
 
 Rød dansk mælkerace (RMD)
 
-German Red
+[nome]
 
 Lithuanian Red,
 
@@ -424,9 +426,9 @@ Armoricaine,
 
 Bretonne pie noire,
 
-Fries-Hollands (FH), Française frisonne pie noire (FFPN), Friesian-Holstein, Holstein, Black and White Friesian, Red and White Friesian, Frisona española, Frisona Italiana, Zwartbonten van België/pie noire de Belgique, Sortbroget dansk mælkerace (SDM), Deutsche Schwarzbunte, Schwarzbunte Milchrasse (SMR), [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/10/209000003/0002000022.pdf), Magyar Holstein-Friz, Dutch Black and White, Estonian Holstein, Estonian Native, Estonian Red, British Friesian, [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/10/209000003/0002000022.pdf), German Red and White, Holstein Black and White, Red Holstein,
+Fries-Hollands (FH), Française frisonne pie noire (FFPN), Friesian-Holstein, Holstein, Black and [nome], Red and [nome], Frisona española, Frisona Italiana, Zwartbonten van België/pie noire de Belgique, Sortbroget dansk mælkerace (SDM), [nome], [nome] (SMR), [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/10/209000003/0002000022.pdf), [nome], Dutch Black and White, [nome], [nome], Estonian Red, British [nome], [(ver documento original)](https://files.diariodarepublica.pt/2s/2016/10/209000003/0002000022.pdf), [nome] and White, Holstein Black and White, Red [nome],
 
-Groninger Blaarkop,
+[nome],
 
 Guernsey,
 

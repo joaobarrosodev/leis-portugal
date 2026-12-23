@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2202592:por
 title: Deliberação n.º 716/2008
 short_title: null
-summary: Licença sem vencimento de Maria Helena Amorim Ribeiro Almeida
+summary: Licença sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação de 18 de Fevereiro de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro I.P:
 
-Autorizada a licença sem vencimento de longa duração à enfermeira graduada Maria Helena Amorim Ribeiro Almeida, colocada no Centro de Saúde de Condeixa-a-Nova, com efeitos a partir de 13 de Março de 2008.
+Autorizada a licença sem vencimento de longa duração à enfermeira graduada [nome], colocada no Centro de Saúde de Condeixa-a-Nova, com efeitos a partir de 13 de Março de 2008.
 
 (Não carece de fiscalização prévia do T.C.)
 

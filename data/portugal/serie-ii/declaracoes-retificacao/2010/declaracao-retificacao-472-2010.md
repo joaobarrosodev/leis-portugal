@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3054896:por
 title: Declaração de Rectificação n.º 472/2010
 short_title: null
-summary: Rectifica a constituição de júri para apreciação do pedido de equivalência ao grau de Doutor apresentado por José
-  Alberto Loureiro dos Santos
+summary: Rectifica a constituição de júri para apreciação do pedido de equivalência ao grau de Doutor apresentado por [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +86,9 @@ validation:
 
 Declaração de rectificação n.º 472/2010
 
-Por ter saído com inexactidão o despacho (extracto) n.º 3653/2010 no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, a p. 8759, que aprova a constituição de júri para apreciação do pedido de equivalência ao grau de doutor apresentado por José Alberto Loureiro dos Santos, procede-se à sua rectificação nos termos que a seguir se referem.
+Por ter saído com inexactidão o despacho (extracto) n.º 3653/2010 no Diário da República, 2.ª série, n.º 40, de 26 de Fevereiro de 2010, a p. 8759, que aprova a constituição de júri para apreciação do pedido de equivalência ao grau de doutor apresentado por [nome], procede-se à sua rectificação nos termos que a seguir se referem.
 
-Assim, onde se lê «António Manuel Horta Fernandes, professor auxiliar da Faculdade de Letras da Universidade de Lisboa.» deve ler-se «António Manuel Horta Fernandes, professor auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.».
+Assim, onde se lê «[nome], professor auxiliar da Faculdade de Letras da Universidade de Lisboa.» deve ler-se «[nome], professor auxiliar da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.».
 
 3 de Março de 2010. - O Director, João Sàágua.
 

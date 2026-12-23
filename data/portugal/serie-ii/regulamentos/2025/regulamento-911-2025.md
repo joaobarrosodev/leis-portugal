@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -280,7 +282,7 @@ b) Ser enviado, pelos serviços da ESSATLA um exemplar, em papel, para Depósito
 
 O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-Barcarena, 20 de junho de 2025, aprovado pela Prof.ª Doutora Helena Maria Guerreiro José, Presidente da Escola Superior de Saúde Atlântica.
+Barcarena, 20 de junho de 2025, aprovado pela Prof.ª [nome], Presidente da Escola Superior de Saúde Atlântica.
 
 15 de julho de 2025. - O Administrador-Delegado do Conselho de Administração da EIA, SA, Dr. José Maria Lozano Martin.
 

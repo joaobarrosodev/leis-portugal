@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,19 +168,19 @@ f) Fotocópia do bilhete de identidade.
 
 15 - Constituição do júri:
 
-Presidente - Dr. António Soares de Sousa, vice-presidente do IPV.
+Presidente - Dr. [nome], vice-presidente do IPV.
 
 Vogais efectivos:
 
-Dr. Jorge Manuel da Silva Borges Antas de Barros, técnico superior de 1.ª classe.
+Dr. [nome], técnico superior de 1.ª classe.
 
-José da Silva Tomé, chefe de repartição.
+[nome], chefe de repartição.
 
 Vogais suplentes:
 
-Maria Luísa Marques Pereira Martins, chefe de repartição.
+[nome], chefe de repartição.
 
-Adelino Luís Rodrigues de Almeida, chefe de secção.
+[nome], chefe de secção.
 
 16 - O presidente do júri será substituído, nas suas faltas ou impedimentos, pelo 1.º vogal efectivo.
 

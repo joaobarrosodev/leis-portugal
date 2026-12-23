@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1252813:por
 title: Declaração n.º 197/2010
 short_title: null
-summary: Declaração de renúncia ao mandato como membro da CADA da Prof.ª Doutora Ana Cristina Ramos Gonçalves Roque dos Santos
+summary: Declaração de renúncia ao mandato como membro da CADA da Prof.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração n.º 197/2010
 
-Por ter renunciado ao mandato, cessou, em 1 de Outubro de 2010, funções como membro da Comissão de Acesso aos Documentos Administrativos (CADA) a Prof.ª Doutora Ana Cristina Ramos Gonçalves Roque dos Santos [cf. alínea c) do n.º 4 do artigo 29.º da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto].
+Por ter renunciado ao mandato, cessou, em 1 de Outubro de 2010, funções como membro da Comissão de Acesso aos Documentos Administrativos (CADA) a Prof.ª [nome] [cf. alínea c) do n.º 4 do artigo 29.º da [Lei n.º 46/2007](https://diariodarepublica.pt/dr/detalhe/lei/46-2007-640919), de 24 de Agosto].
 
 1 de Outubro de 2010. - O Presidente, António José Pimpão.
 

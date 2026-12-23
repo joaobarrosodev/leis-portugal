@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -494,9 +496,9 @@ Francisco José Malveiro Martins, Presidente da Câmara Municipal de Lagoa.
 
 Pela Associação Sindical:
 
-Rosa Maria dos Santos Batista Franco, Membro da Direção e mandatária do STFPSSRA.
+[nome], Membro da Direção e mandatária do STFPSSRA.
 
-Maria Brites Quintino da Silva Nunes Dias Alcobia, Membro da Direção e mandatária do STFPSSRA.
+[nome], Membro da Direção e mandatária do STFPSSRA.
 
 Depositado em 4 de abril de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 178/2016, a fl. 29 do livro n.º 2.
 

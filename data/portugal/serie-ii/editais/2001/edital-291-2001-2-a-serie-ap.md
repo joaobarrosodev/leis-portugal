@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Edital n.º 291/2001 (2.ª série) - AP. - Publicação de empreitadas de obras públicas adjudicadas durante o ano 2000, nos termos do artigo 275.º do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março:
 
-Empreitada: arranjo da envolvente zona de acesso ao lar de idosos da Fundação Francisco Meireles.
+Empreitada: arranjo da envolvente zona de acesso ao lar de idosos da Fundação [nome].
 
 Forma de atribuição: ajuste directo.
 
-Adjudicatário: Jeremias de Macedo & C.ª, Lda.
+Adjudicatário: [nome] & C.ª, Lda.
 
 Valor da adjudicação: 2 926 000$ - 14 594,83 euros.
 
@@ -100,7 +102,7 @@ Empreitada: qualificação do Bairro dos Barreiros, na freguesia do Felgar.
 
 Forma de atribuição: ajuste directo.
 
-Adjudicatário: Jeremias de Macedo & C.ª, Lda.
+Adjudicatário: [nome] & C.ª, Lda.
 
 Valor da adjudicação: 4 689 200$ - 23 389,93 euros.
 
@@ -108,7 +110,7 @@ Empreitada: pavimentação de arruamentos, freguesia do Felgar, lugar do Carvalh
 
 Forma de atribuição: ajuste directo.
 
-Adjudicatário: Jeremias de Macedo & C.ª, Lda.
+Adjudicatário: [nome] & C.ª, Lda.
 
 Valor da adjudicação: 4 589 130$ - 2290,13 euros.
 
@@ -140,7 +142,7 @@ Empreitada: valorização do Miradouro de São Gregório.
 
 Forma de adjudicação: ajuste directo.
 
-Adjudicatário: Joaquim Rosas Dias Portela.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 2 094 000$ - 10 4444,83 euros.
 
@@ -148,7 +150,7 @@ Empreitada: pavimentação de um arruamento na freguesia da Cardanha.
 
 Forma da adjudicação: ajuste directo.
 
-Adjudicatário: António José Baraças.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 611 625$ - 3050,78 euros.
 
@@ -156,7 +158,7 @@ Empreitada: caminho agrícola Açoreira/Pontão do Peredo dos Castelhanos - trab
 
 Forma de adjudicação: ajuste directo.
 
-Adjudicatário: António José Baraças.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 2 918 000$ - 14 554,93 euros.
 
@@ -164,7 +166,7 @@ Empreitada: pavimentação da rua principal do lugar de Vide, freguesia de Horta
 
 Forma da adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: António José Baraças.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 19 360 000$ - 96 567,28 euros.
 
@@ -172,7 +174,7 @@ Empreitada: obras de remodelação da cantina municipal.
 
 Forma de adjudicação: ajuste directo.
 
-Adjudicatário: Joaquim Rosa Dias Portela.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 6 149 740$ - 30 674,78 euros.
 
@@ -180,7 +182,7 @@ Empreitada: caminho agrícola Açoreira/Pontão do Peredo dos Castelhanos - alar
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: António José Baraças.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 6 650 000$ - 33 170,06 euros.
 
@@ -188,7 +190,7 @@ Empreitada: qualificação urbana das freguesias rurais - pavimentação da Rua 
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: Carlos Augusto Pinto dos Santos & Filhos, Lda.
+Adjudicatário: [nome] & Filhos, Lda.
 
 Valor da adjudicação: 20 613 144$ - 102 817,93 euros.
 
@@ -196,7 +198,7 @@ Empreitada: movimento de terras e muros de suporte na Quinta da Judithe.
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: Construções Gabriel AS Couto, S. A.
+Adjudicatário: Construções [nome], S. A.
 
 Valor da adjudicação: 24 987 723$ - 124 638,24 euros.
 
@@ -204,7 +206,7 @@ Empreitada: pavimentação a betuminosa de arruamentos na Quinta da Judithe.
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: Construções Gabriel AS Couto, S. A.
+Adjudicatário: Construções [nome], S. A.
 
 Valor da adjudicação: 5 760 625$ - 28 733,88 euros.
 
@@ -212,7 +214,7 @@ Empreitada: drenagem da linha de água no loteamento da Quinta da Judithe.
 
 Forma de adjudicação: ajuste directo.
 
-Adjudicatário: Elias Santos Pinto & Filhos, Lda.
+Adjudicatário: [nome] & Filhos, Lda.
 
 Valor da adjudicação: 3 845 000$ - 19 178,78 euros.
 
@@ -228,7 +230,7 @@ Empreitada: arranjo urbanístico do complexo de animação e lazer - muros em be
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: Joaquim Rosa Dias Portela.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 9 020 900$ - 44 996,06 euros.
 
@@ -236,7 +238,7 @@ Empreitada: readaptação da antiga escola primária de Cabanas de Cima a centro
 
 Forma de adjudicação: ajuste directo.
 
-Adjudicatário: Joaquim Rosa Dias Portela.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 1 834 790$ - 9151,89 euros.
 
@@ -244,7 +246,7 @@ Empreitada: conclusão da adaptação da antiga escola primária de Cabanas de C
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: Joaquim Rosa Dias Portela.
+Adjudicatário: [nome].
 
 Valor da adjudicação: 1 169 910$ - 5835,49 euros.
 
@@ -252,7 +254,7 @@ Empreitada: cais fluvial da foz do Sabor - dragagem do cais e rampa flutuante.
 
 Forma de adjudicação: limitado sem publicação de anúncio.
 
-Adjudicatário: Irmãos Cavaco, S. A.
+Adjudicatário: [nome], S. A.
 
 Valor da adjudicação: 8 525 525$ - 42 525,14 euros.
 
@@ -260,7 +262,7 @@ Empreitada: fornecimento e montagem de pedras de granito da Fonte da Corredoura.
 
 Forma de adjudicação: consulta prévia.
 
-Adjudicatário: Carlos Augusto Pinto dos Santos & Filhos, Lda.
+Adjudicatário: [nome] & Filhos, Lda.
 
 Valor da adjudicação: 1 825 000$ - 9103,06 euros.
 

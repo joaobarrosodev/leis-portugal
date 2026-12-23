@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1272/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 25 de Junho de 2002:
 
-Dr. Joaquim Marques Borges, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - desligado do serviço para fins de aposentação/jubilação, com efeitos a partir do dia 18 de Julho de 2002.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - desligado do serviço para fins de aposentação/jubilação, com efeitos a partir do dia 18 de Julho de 2002.
 
 24 de Julho de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

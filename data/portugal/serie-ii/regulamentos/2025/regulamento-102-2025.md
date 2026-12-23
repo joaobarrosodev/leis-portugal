@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 102/2025
 
-Helena Maria Pereira Leal, Vereadora da Câmara Municipal do Funchal, no uso da competência prevista no artigo 35.º n.º 1, alínea t) do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprovou o Regime Jurídico das Autarquias Locais (RJAL), que lhe advém do Despacho de Delegação e Subdelegação de Competências, exarado pela Senhora Presidente da Câmara Municipal do Funchal, em 1 de fevereiro de 2024, publicitado pelo Edital n.º 91/2024, da mesma data, e em cumprimento do disposto no artigo 139.º do Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que aprovou o Código do Procedimento Administrativo, torna público que, sob proposta da Câmara Municipal do Funchal, tomada em reunião ordinária de 21 de novembro de 2024, a Assembleia Municipal do Funchal, na sua sessão ordinária de 11 de dezembro de 2024, deliberou por maioria, nos termos do artigo 25.º n.º 1, alínea g) do RJAL, aprovar o projeto de alteração do Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha, cujo teor se publica em anexo.
+Helena Maria Pereira Leal, Vereadora da Câmara Municipal do Funchal, no uso da competência prevista no artigo 35.º n.º 1, alínea t) do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprovou o Regime Jurídico das Autarquias Locais (RJAL), que lhe advém do Despacho de Delegação e Subdelegação de Competências, exarado pela Senhora Presidente da Câmara Municipal do Funchal, em 1 de fevereiro de 2024, publicitado pelo Edital n.º 91/2024, da mesma data, e em cumprimento do disposto no artigo 139.º do Anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que aprovou o Código do Procedimento Administrativo, torna público que, sob proposta da Câmara Municipal do Funchal, tomada em reunião ordinária de 21 de novembro de 2024, a Assembleia Municipal do Funchal, na sua sessão ordinária de 11 de dezembro de 2024, deliberou por maioria, nos termos do artigo 25.º n.º 1, alínea g) do RJAL, aprovar o projeto de alteração do Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela [nome], cujo teor se publica em anexo.
 
 13 de janeiro de 2025. - A Vereadora da Câmara Municipal do Funchal, Helena Maria Pereira Leal.
 
@@ -103,11 +105,11 @@ Alteração do Regulamento do Concurso Artístico para a Igualdade de Género e 
 
 Nota Justificativa
 
-O Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha ([Regulamento n.º 552/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/552-2024-865033457)), foi publicado no Diário da República, 2.ª série, n.º 95, de 16 de maio de 2024, doravante Regulamento.
+O Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela [nome] ([Regulamento n.º 552/2024](https://diariodarepublica.pt/dr/detalhe/regulamento/552-2024-865033457)), foi publicado no Diário da República, 2.ª série, n.º 95, de 16 de maio de 2024, doravante Regulamento.
 
 Através da presente alteração regulamentar, pretende a Câmara Municipal do Funchal, dotar o procedimento concursal de maior flexibilidade, no que diz respeito à abertura do concurso e à definição do prazo limite de apresentação dos projetos/trabalhos submetidos a concurso.
 
-Assim, a Câmara Municipal do Funchal deliberou submeter à aprovação da Assembleia Municipal do Funchal, a presente alteração do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha.
+Assim, a Câmara Municipal do Funchal deliberou submeter à aprovação da Assembleia Municipal do Funchal, a presente alteração do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela [nome].
 
 ###### Artigo 1.º — Normas Habilitantes
 
@@ -121,7 +123,7 @@ A presente alteração do Regulamento é elaborada e aprovada ao abrigo do dispo
 
 Atribuição
 
-A ata do júri é remetida, no prazo máximo de 10 dias úteis, à Câmara Municipal do Funchal, para os devidos efeitos de atribuição do “Prémio Municipal Manuela Aranha”, e das menções honrosas propostas pelo júri.»
+A ata do júri é remetida, no prazo máximo de 10 dias úteis, à Câmara Municipal do Funchal, para os devidos efeitos de atribuição do “Prémio Municipal Manuela [nome]”, e das menções honrosas propostas pelo júri.»
 
 ###### Artigo 3.º — Alteração
 
@@ -149,7 +151,7 @@ c) [...]
 
 2 - [...]
 
-3 - Compete ao júri analisar os trabalhos apresentados pelos candidatos e, aplicando os critérios de avaliação, propor à Câmara Municipal do Funchal, a atribuição do «Prémio Municipal Manuela Aranha» ao trabalho vencedor.
+3 - Compete ao júri analisar os trabalhos apresentados pelos candidatos e, aplicando os critérios de avaliação, propor à Câmara Municipal do Funchal, a atribuição do «Prémio Municipal Manuela [nome]» ao trabalho vencedor.
 
 4 - As deliberações do júri são tomadas por maioria simples de votos dos seus membros e lavradas em ata.
 
@@ -173,7 +175,7 @@ A presente alteração ao Regulamento, entra em vigor no dia seguinte ao da sua 
 
 ###### Artigo 5.º — Republicação
 
-É republicado em anexo, o Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha.
+É republicado em anexo, o Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela [nome].
 
 ## ANEXO — Alteração do Regulamento do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha
 
@@ -185,15 +187,15 @@ Cumprindo este princípio, e tendo como desafio a integração da perspetiva de 
 
 É através destes instrumentos de planeamento de políticas públicas para a igualdade ao nível local que é assegurada a integração da perspetiva de género em todos os domínios de ação do município.
 
-O Concurso Artístico Municipal Para a Igualdade de Género e a Não Discriminação Manuela Aranha destina-se a incentivar e a promover a igualdade de género e a não discriminação na nossa sociedade, privilegiando uma abordagem interseccional, humanística e integrada, pela transformação das assimetrias de género reveladas, valorizando assim a expressão artística, premiar e divulgar os projetos e estudos, que se foquem na temática, da autoria dos munícipes do Funchal.
+O Concurso Artístico Municipal Para a Igualdade de Género e a Não Discriminação [nome] destina-se a incentivar e a promover a igualdade de género e a não discriminação na nossa sociedade, privilegiando uma abordagem interseccional, humanística e integrada, pela transformação das assimetrias de género reveladas, valorizando assim a expressão artística, premiar e divulgar os projetos e estudos, que se foquem na temática, da autoria dos munícipes do Funchal.
 
-Neste âmbito, a Câmara Municipal do Funchal promove o Concurso Artístico Municipal Para a Igualdade de Género e a Não Discriminação - Prémio Municipal Manuela Aranha, que se destina a homenagear a escultora Manuela Aranha. Maria Manuela Aranha da Conceição, nasceu no Funchal a 2 de junho de 1931, cidade na qual frequentou o Curso de Habilitação às Belas Artes. Em 1951, ingressa na Escola Superior de Belas Artes do Porto, onde conclui o Curso Superior de Escultura. Foi Diretora Regional dos Assuntos Culturais e ao longo de décadas, no plano da sua atividade artística, é autora de várias obras de escultura e medalhística. Em 2014, foi agraciada com o grau de Comendador da Ordem do Mérito, pelo Presidente da República, e em 2018, com a Insígnia Autonómica de Valor, pelo Presidente do Governo Regional da Madeira.
+Neste âmbito, a Câmara Municipal do Funchal promove o Concurso Artístico Municipal Para a Igualdade de Género e a Não Discriminação - Prémio Municipal Manuela [nome], que se destina a homenagear a escultora [nome]. [nome], nasceu no Funchal a [data], cidade na qual frequentou o Curso de Habilitação às Belas Artes. Em 1951, ingressa na Escola Superior de Belas Artes do Porto, onde conclui o Curso Superior de Escultura. Foi Diretora Regional dos Assuntos Culturais e ao longo de décadas, no plano da sua atividade artística, é autora de várias obras de escultura e medalhística. Em 2014, foi agraciada com o grau de Comendador da Ordem do Mérito, pelo Presidente da República, e em 2018, com a Insígnia Autonómica de Valor, pelo Presidente do Governo Regional da Madeira.
 
 O presente regulamento é elaborado ao abrigo do disposto no n.º 7 do artigo 112.º e no artigo 241.º, ambos da Constituição da República Portuguesa, conjugado com a alínea e) do n.º 2 do artigo 23.º, a alínea g) do n.º 1 e alínea k) do n.º 2 do artigo 25.º e as alíneas k) e u) do n.º 1 do artigo 33.º, todos do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação.
 
 ###### Artigo 1.º — Objetivos
 
-1 - Os objetivos do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha, promovido pela Câmara Municipal do Funchal são:
+1 - Os objetivos do Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela [nome], promovido pela Câmara Municipal do Funchal são:
 
 a) Fomentar a participação cívica ativa para a igualdade na nossa sociedade, numa abordagem interseccional, humanística e integrada junto da população do Município;
 
@@ -259,7 +261,7 @@ i) No caso de imagens, a legenda deve apresentar a ficha técnica completa.
 
 1 - Os projetos/trabalhos deverão ser acompanhados do respetivo Boletim de Candidatura, devidamente preenchido e assinado.
 
-2 - Os projetos/trabalhos de texto deverão ser entregues em formato digital, pdf não editável, enviado por e-mail para premiomunicipalmanuelaaranha@funchal.pt, com o assunto «Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela Aranha».
+2 - Os projetos/trabalhos de texto deverão ser entregues em formato digital, pdf não editável, enviado por e-mail para [número], com o assunto «Concurso Artístico para a Igualdade de Género e a Não Discriminação do Município do Funchal - Prémio Municipal Manuela [nome]».
 
 3 - Os projetos/trabalhos de outra natureza artística deverão ser entregues pessoalmente, no local a designar pela publicitação do referido prémio.
 
@@ -295,13 +297,13 @@ c) Um(a) elemento da Equipa para a Igualdade na Vida Local, indicado(a) pelo Mun
 
 2 - Os membros do júri são nomeados por deliberação da Câmara Municipal, mediante proposta do(a) Presidente da Câmara Municipal ou do(a) Vereador(a) com competências delegadas.
 
-3 - Compete ao júri analisar os trabalhos apresentados pelos candidatos e, aplicando os critérios de avaliação, propor à Câmara Municipal do Funchal, a atribuição do «Prémio Municipal Manuela Aranha» ao trabalho vencedor.
+3 - Compete ao júri analisar os trabalhos apresentados pelos candidatos e, aplicando os critérios de avaliação, propor à Câmara Municipal do Funchal, a atribuição do «Prémio Municipal Manuela [nome]» ao trabalho vencedor.
 
 4 - As deliberações do júri são tomadas por maioria simples de votos dos seus membros e lavradas em ata.
 
 ###### Artigo 7.º-A — Atribuição
 
-A ata do júri é remetida, no prazo máximo de 10 dias úteis, à Câmara Municipal do Funchal, para os devidos efeitos de atribuição do «Prémio Municipal Manuela Aranha», e das menções honrosas propostas pelo júri.
+A ata do júri é remetida, no prazo máximo de 10 dias úteis, à Câmara Municipal do Funchal, para os devidos efeitos de atribuição do «Prémio Municipal Manuela [nome]», e das menções honrosas propostas pelo júri.
 
 ###### Artigo 8.º — Prémio
 

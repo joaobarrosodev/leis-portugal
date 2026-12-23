@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,77 +90,77 @@ Autorizada a prorrogação do regime de horário acrescido, pelo período de 1 d
 
 Centro de Saúde da Figueira da Foz:
 
-Cristina Maria dos Reis Medina Pais Alves.
+[nome].
 
-João Duarte Pedrosa Mendes.
+[nome].
 
-Maria Adelaide da Silva de Oliveira Gil Salgado.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, pelo período de 1 de Julho a 30 de Setembro de 2001, aos enfermeiros a seguir designados:
 
 Centro de Saúde de Oliveira do Hospital:
 
-Domingos Sá Rodrigues.
+[nome].
 
-José Carlos Martins Ferreira.
+[nome].
 
-José Carlos Vitorino Ferreira.
+[nome].
 
-Lídia Maria Pinto Costa Marques.
+[nome].
 
-Maria Alice Marques Correia.
+[nome].
 
-Maria Josina Nunes Ferrão dos Reis.
+[nome].
 
-Maria de Lurdes Costa Onofre Guilherme.
+[nome].
 
-Maria de Lurdes dos Santos Marques da Silva.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, pelo período de 1 de Março a 30 de Setembro de 2001, ao enfermeiro a seguir designado:
 
 Centro de Saúde de Oliveira do Hospital:
 
-José Artur Fernandes Pereira.
+[nome].
 
 Autorizada a prorrogação do regime de horário acrescido, pelo período de 1 de Agosto a 31 de Dezembro de 2001, aos enfermeiros a seguir designados:
 
 Centro de Saúde de Tábua:
 
-Angelina Maria Silva Simões.
+[nome].
 
-Eduarda Maria Berenguel dos Santos Soares Albergaria.
+[nome].
 
-Ernesto Manuel Julião Gomes.
+[nome].
 
-Fernando Ernesto Rodrigues Branco Brito.
+[nome].
 
-Luísa Maria Branco Rodrigues Brito Coimbra.
+[nome].
 
-Maria de Lurdes Vale Martins Borges.
+[nome].
 
-Maria Odete Borges Gonçalves e Gonçalves.
+[nome].
 
 Autorizado o regime de horário acrescido, pelo período de 1 de Setembro a 31 de Dezembro de 2001, aos enfermeiros a seguir designados:
 
 Centro de Saúde da Figueira da Foz:
 
-Denisa Vitorino Carvalho Alves Ferreira.
+[nome].
 
-José Morais de Freitas.
+[nome].
 
-Maria Fernanda Silva Dias Alves.
+[nome].
 
-Maria Natália Custódio Caiano.
+[nome].
 
 Centro de Saúde de Montemor-o-Velho:
 
-Antero dos Santos Cruz Lopes.
+[nome].
 
-Catarina Isabel Clemente Gomes.
+[nome].
 
-José Hermínio Gonçalves Gomes.
+[nome].
 
-Maria da Graça Malva Travassos.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

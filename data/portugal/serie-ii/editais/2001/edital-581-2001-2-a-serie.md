@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 581/2001 (2.ª série)
 
-Edital n.º 581/2001 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho, que está aberto, pelo prazo de 30 dias úteis, concurso documental para a admissão de um professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra para disciplinas no âmbito da Investigação Aplicada em Tecnologias da Saúde.
+Edital n.º 581/2001 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho, que está aberto, pelo prazo de 30 dias úteis, concurso documental para a admissão de um professor-adjunto da Escola Superior de Tecnologia da Saúde de Coimbra para disciplinas no âmbito da Investigação Aplicada em Tecnologias da Saúde.
 
 2 - Ao presente concurso podem candidatar-se indivíduos habilitados com mestrado na área de Saúde e experiência profissional de docência em escolas superiores de tecnologia da saúde.
 
@@ -168,12 +170,12 @@ i) Lista completa da documentação apresentada.
 
 11 - O júri terá a seguinte constituição:
 
-Presidente - Águeda de Assunção Gonçalves, professora-coordenadora da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem Dr. [nome].
 
 Vogais:
 
-Marília da Conceição Silva Loureiro Simões, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Maria Luísa Lemos P. Coelho, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
 27 de Julho de 2001. - A Directora, Maria de Fátima C. Rosado.

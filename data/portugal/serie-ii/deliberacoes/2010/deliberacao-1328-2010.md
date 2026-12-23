@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,9 +112,9 @@ Aprovar a abertura de procedimento por ajuste directo, para adjudicação da pre
 
 Aprovar o convite às seguintes empresas:
 
-Pedra Angular, Arquitectura Urbanismo e Engenharia Lda.;
+[nome], Arquitectura Urbanismo e Engenharia Lda.;
 
-Água Mestra - Gabinete de Arquitectura, Recuperação e Reabilitação, Estudos e Projectos Lda.;
+Água Mestra - Gabinete de Arquitectura, Recuperação e Reabilitação, Estudos e [nome].;
 
 IMODIAG, Lda. - Diagnósticos Imobiliários;
 
@@ -120,15 +122,15 @@ Aprovar o Convite e Caderno de Encargos do procedimento por ajuste directo.
 
 Constituição do júri:
 
-Arq.º Rodolfo Francisco de Assis Machado - Presidente.
+Arq.º [nome] - Presidente.
 
-Engenheiro Luis Filipe Palma Borralho Pinheiro da Silva - 1.º Vogal Efectivo.
+Engenheiro [nome] - 1.º Vogal Efectivo.
 
-Dr.ª Maria Luísa Silva Lança - 2.º Vogal Efectivo.
+Dr.ª [nome] - 2.º Vogal Efectivo.
 
-Dr. António Manuel Coelho Guerreiro - Vogal Suplente.
+Dr. [nome] - Vogal Suplente.
 
-Maria do Rosário Gonçalves Dias e Gonçalves - Vogal Suplente.
+[nome] - Vogal Suplente.
 
 15 de Julho de 2010. - O Presidente da Câmara, Pedro Nuno Raposo Prazeres do Carmo.
 

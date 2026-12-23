@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ De acordo com o n.º 6 do artigo 36.º da [Portaria n.º 83-A/2009](https://diar
 
 «Lista unitária de ordenação final (1 lugar Actividades Aquáticas):
 
-Filipa Alexandra Cavaleiras Marques - 17 valores.
+[nome] - 17 valores.
 
-Roberta Alcântara Barata Domingos - 15,1 valores.
+[nome] - 15,1 valores.
 
-Natália Maria Porfírio Soares - excluída por ter obtido nota inferior a 9,5 valores no método entrevista de avaliação de competências.»
+[nome] - excluída por ter obtido nota inferior a 9,5 valores no método entrevista de avaliação de competências.»
 
 21 de Dezembro de 2010. - O Vereador em Regime de Permanência, Ricardo Cardoso.
 

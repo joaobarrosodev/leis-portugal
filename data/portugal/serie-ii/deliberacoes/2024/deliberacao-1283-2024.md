@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:889494681:por
 title: Deliberação n.º 1283/2024
 short_title: null
-summary: Designação, em comissão de serviço, da licenciada Paula Cristina Neto Guedes no cargo de coordenadora do Núcleo de
-  Veículos, Condutores e Fiscalização e Contraordenações de Portalegre.
+summary: Designação, em comissão de serviço, da licenciada [nome] no cargo de coordenadora do Núcleo de Veículos, Condutores
+  e Fiscalização e Contraordenações de Portalegre.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ validation:
 
 # Deliberação n.º 1283/2024
 
-A licenciada Paula Cristina Neto Guedes foi designada em regime de substituição para Coordenadora do Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Portalegre, cargo de direção intermédia de 3.º grau, por Deliberação do Conselho Diretivo do IMT, I. P., de 31.07.2015, publicada no Diário da República n.º 219, 2.ª série, de 09.11. 2015, como [Deliberação n.º 2049/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/2049-2015-70947884).
+A licenciada [nome] foi designada em regime de substituição para Coordenadora do Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Portalegre, cargo de direção intermédia de 3.º grau, por Deliberação do Conselho Diretivo do IMT, I. P., de 31.07.2015, publicada no Diário da República n.º 219, 2.ª série, de 09.11. 2015, como [Deliberação n.º 2049/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/2049-2015-70947884).
 
 Pelo [Aviso n.º 1832/2024](https://diariodarepublica.pt/dr/detalhe/aviso/1832-2024-838972853), publicado no Diário da República n.º 18, 2.ª série, Parte C, de 25.01.2024, e divulgado na Bolsa de Emprego Público com o Código da Oferta: OE202401/0911, foi aberto procedimento concursal para seleção de um dirigente intermédio de 3.º grau, com as competências constantes do n.º 3 do artigo 2, e artigo 15.º da Portaria n.º 209/2015, de 16 de julho, para o preenchimento do cargo de Coordenador do Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Portalegre.
 
 Concluído o respetivo procedimento concursal e mediante proposta fundamentada do correspondente júri, nos termos dos números 9 a 11 do artigo 21.º do Estatuto do Pessoal Dirigente (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, o Conselho Diretivo do IMT, I. P., por Deliberação IMT-CD/2024/514 de 17.04.2024, designou, em comissão de serviço pelo período de três anos, renovável, a licenciada
 
-Paula Cristina Neto Guedes no cargo de Coordenadora do Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Portalegre.
+[nome] no cargo de Coordenadora do Núcleo de Veículos, Condutores e Fiscalização e Contraordenações de Portalegre.
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta do respetivo resumo curricular, anexo à presente deliberação, podendo exercer a opção prevista no n.º 3 do artigo 31.º do Estatuto do Pessoal Dirigente.
 
@@ -111,28 +113,6 @@ A presente designação, que tem cabimento no orçamento de funcionamento do IMT
 
 Nota curricular
 
-I - Dados pessoais
-
-Nome: Paula Cristina Neto Guedes
-
-Data de nascimento: [data]
-
-II - Formação académica e Profissional:
-
-FORGEP - Programa de Formação em Gestão Pública (2017);
-
-Seminário de Alta Direção - [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) (2005);
-
-Licenciatura em Engenharia da Produção e Gestão Industrial - Universidade da Beira Interior (1997).
-
-III - Experiência Profissional
-
-Desde 01/08/2015 - Coordenadora do Núcleo de Veículos, Condutores, Fiscalização e Contraordenações de Portalegre (em regime de substituição) - IMT, I. P.;
-
-2007-2015 - Técnica Superior do Núcleo de Veículos, Condutores, Fiscalização e Contraordenações de Portalegre - IMT, I. P.;
-
-2003-2007 - Chefe de Divisão da Delegação de Viação de Portalegre - DGV; 1999-2003 - Técnica Superior, na Delegação de Viação de Portalegre - DGV;
-
-1997-1999 - Técnica Superior de Engenharia - Delphi-Packard.
+[…]
 
 318159872

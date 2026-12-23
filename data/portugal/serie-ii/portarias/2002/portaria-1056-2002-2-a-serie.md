@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,16 +92,16 @@ Portaria n.º 1056/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 Oficiais RHL:
 
-ASPOFG RHL-OFI (131045-D) Olga Isabel Costa da Graça, CRM.
+[nome] ([número]) [nome], CRM.
 
-ASPOFG RHL-OFI (131043-H) Vera Mónica Caetano de Matos, CRM.
+[nome] ([número]) [nome], CRM.
 
-ASPOFG RHL-OFI (131044-F) Cátia Vanessa Silveira Pinto, CRM.
+[nome] ([número]) [nome], CRM.
 
-ASPOFG RHL-OFI (131042-K) Sara Alexandra Duarte Ramos Lima da Silva, CRM.
+[nome] ([número]) [nome], CRM.
 
-ASPOFG RHL-OFI (131046-B) Rita Dias Rodrigues, CFMTFA.
+[nome] ([número]) [nome], CFMTFA.
 
 Contam a antiguidade e os efeitos administrativos desde 19 de Março de 2002.
 
-22 de Maio de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+22 de Maio de 2002. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

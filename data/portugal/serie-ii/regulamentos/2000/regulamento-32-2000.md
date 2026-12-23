@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ a) Artigo 5.º das condições gerais uniformes do seguro obrigatório de incên
 
 b) Artigo 6.º das condições gerais uniformes dos seguros obrigatórios de responsabilidade civil por danos causados por instalações de gás, das empresas transitárias, das entidades conservadoras de elevadores, dos auditores independentes, dos caçadores e das entidades instaladoras e ou montadoras de redes de gás, aprovadas pela norma n.º 23/95-R, de 20 de Outubro;
 
-c) Artigo 6.º das condições gerais uniformes dos seguros obrigatórios de responsabilidade civil das empresas de estiva, das entidades mediadoras imobiliárias e do revisor oficial de contas, aprovadas pela norma n.º 4/96-R, de 1 de Fevereiro;
+c) Artigo 6.º das condições gerais uniformes dos seguros obrigatórios de responsabilidade civil das empresas de estiva, das entidades mediadoras imobiliárias e do revisor oficial de contas, aprovadas pela norma n.º [número], de 1 de Fevereiro;
 
 d) Artigo 6.º das condições gerais uniformes do seguro obrigatório de responsabilidade civil das entidades montadoras e ou reparadoras de componentes inerentes à adaptação de veículos à utilização de GPL, aprovadas pela norma n.º 12/98-R, de 4 de Setembro;
 
@@ -162,7 +164,7 @@ c) Artigo 15.º das condições gerais uniformes do seguro obrigatório de incê
 
 d) Artigo 16.º das condições gerais uniformes dos seguros obrigatórios de responsabilidade civil por danos causados por instalações de gás, das empresas transitárias, das entidades conservadoras de elevadores, dos auditores independentes, dos caçadores e das entidades instaladoras e ou montadoras de redes de gás, aprovadas pela norma n.º 23/95-R, de 20 de Outubro;
 
-e) Artigo 16.º das condições gerais uniformes dos seguros obrigatórios de responsabilidade civil das empresas de estiva, das entidades mediadoras imobiliárias e do revisor oficial de contas, aprovadas pela norma n.º 4/96-R, de 1 de Fevereiro;
+e) Artigo 16.º das condições gerais uniformes dos seguros obrigatórios de responsabilidade civil das empresas de estiva, das entidades mediadoras imobiliárias e do revisor oficial de contas, aprovadas pela norma n.º [número], de 1 de Fevereiro;
 
 f) Artigo 16.º das condições gerais uniformes do seguro obrigatório de responsabilidade civil das entidades montadoras e ou reparadoras de componentes inerentes à adaptação de veículos à utilização de GPL, aprovadas pela norma n.º 12/98-R, de 4 de Setembro;
 

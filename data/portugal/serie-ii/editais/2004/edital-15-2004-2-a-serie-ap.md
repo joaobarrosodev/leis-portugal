@@ -36,6 +36,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 103.º» entre os artigos 112.º e 114.º; usado o 113.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1972,7 +1974,7 @@ b) Grupos de professores e alunos, de qualquer grau de ensino, em visitas de est
 
 c) Aos funcionários da Câmara Municipal de Lagos, quando devidamente identificados;
 
-d) Residentes em Lagos, devidamente comprovado.
+d) Residentes em [morada], devidamente comprovado.
 
 2 - Os jovens até aos 18 anos, bem como os portadores do "Cartão Jovem" pagarão metade das taxas referidas no artigo 108.º
 

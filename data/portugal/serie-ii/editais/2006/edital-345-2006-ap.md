@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -572,7 +574,7 @@ Casais dos Britos.
 
 Freguesia de Manique do Intendente:
 
-Rua de António Cânova Ribeiro, excepto Jardim de Pina Manique, Arrifana, junto ao mercado diário.
+Rua de António Cânova Ribeiro, excepto Jardim de [nome], Arrifana, junto ao mercado diário.
 
 Freguesia de Vale do Paraíso: em frente ao mercado diário.
 

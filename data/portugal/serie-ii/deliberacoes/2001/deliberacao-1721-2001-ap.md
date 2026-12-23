@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1721/2001 - AP. - Por deliberação do conselho de administração deste Centro de 6 de Julho de 2001:
 
-Estefânia Emanuela Marques Rodrigues - nomeada provisoriamente, por conveniência de serviço e com efeitos a partir de 1 de Agosto de 2001, técnica de 2.ª classe de radioterapia, da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, por conveniência de serviço e com efeitos a partir de 1 de Agosto de 2001, técnica de 2.ª classe de radioterapia, da carreira técnica de diagnóstico e terapêutica, escalão 1, índice 110, do quadro de pessoal deste Centro, mediante prévia aprovação em concurso. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 24 de Agosto de 2001. - O Director, Manuel António L. Silva.

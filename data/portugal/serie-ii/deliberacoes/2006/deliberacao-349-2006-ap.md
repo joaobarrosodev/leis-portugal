@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 349/2006 - AP. - Por deliberação do conselho de administração de 18 de Janeiro de 2006:
 
-Maria Feliciana Gomes Martins, Guilherme Manuel Ribeiro Castro Noval, Emília Piedade Monteiro Carvalho, Ana Paula Mendes Oliveira, Carlos Filipe Guerra Soares, Cidália Alves Carvalho, Ana Sofia Rodrigues Alves, Nuno Cristóvão Alves Ferreira, Elsa Maria Castro Jordão, Anabela Granjo Rodrigues e Liliana Georgete Sousa Oliveira - autorizado o horário acrescido com início em 1 de Janeiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome] - autorizado o horário acrescido com início em 1 de Janeiro de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Fevereiro de 2006. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

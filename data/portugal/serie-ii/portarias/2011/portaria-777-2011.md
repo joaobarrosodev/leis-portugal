@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,21 +91,21 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Exa o Chefe do Estado-Maior do Exército, após Despacho de 03 de Outubro de 2011 de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente do Serviço de Saúde - MEDICINA e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 19183901 Gil Dinis Lopes de Matos Alexandre - 15,80
+Tenente aluno [número] [nome] - 15,80
 
-Tenente aluno 10129404 Nelson José da Graça Gilberto - 15,61
+Tenente aluno [número] [nome] - 15,61
 
-Tenente aluno 06099204 Luis Carlos Saboeiro Cardoso - 15,32
+Tenente aluno [número] [nome] - 15,32
 
-Tenente aluno 18231002 Pedro Miguel da Silva Pereira - 15,32
+Tenente aluno [número] [nome] - 15,32
 
-Tenente aluno 11821303 Sara Margarida de Jesus de Almeida dos Santos - 15,11
+Tenente aluno [número] [nome] - 15,11
 
-Tenente aluno 16214404 Tiago Leonídio Mourão Silva Vieira Dias - 15,05
+Tenente aluno [número] [nome] - 15,05
 
-Tenente aluno 03238403 João Teixeira Correia de Sousa - 14,76
+Tenente aluno [número] [nome] - 14,76
 
-Tenente aluno 09473304 João Pedro Tomé Aniceto - 14,46
+Tenente aluno [número] [nome] - 14,46
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2009.
 

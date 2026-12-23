@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107962133:por
 title: Regulamento n.º 421/2017
 short_title: null
-summary: Consulta pública do projeto de alteração ao Regulamento Municipal do Programa Macedo Cuidar
+summary: Consulta pública do projeto de alteração ao Regulamento Municipal do Programa [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,15 +92,15 @@ validation:
 
 # Regulamento n.º 421/2017
 
-Consulta pública do projeto de alteração ao Regulamento Municipal do Programa Macedo Cuidar
+Consulta pública do projeto de alteração ao Regulamento Municipal do Programa [nome]
 
-Manuel Duarte Fernandes Moreno, Presidente da Câmara Municipal de Macedo de Cavaleiros, torna público, ao abrigo da competência que lhe confere a alínea t), n.º 1, artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que a Câmara Municipal, na sua reunião de 26 de junho de 2017, deliberou aprovar o projeto de alteração ao Regulamento Municipal do Programa Macedo Cuidar. Para cumprimento do disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o projeto de alteração é submetido a consulta pública para recolha de sugestões, pelo período de 30 dias úteis, a contar da data da publicação do presente aviso no Diário da República, 2.ª série.
+Manuel Duarte Fernandes Moreno, Presidente da Câmara Municipal de Macedo de Cavaleiros, torna público, ao abrigo da competência que lhe confere a alínea t), n.º 1, artigo 35.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual, que a Câmara Municipal, na sua reunião de 26 de junho de 2017, deliberou aprovar o projeto de alteração ao Regulamento Municipal do Programa [nome]. Para cumprimento do disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o projeto de alteração é submetido a consulta pública para recolha de sugestões, pelo período de 30 dias úteis, a contar da data da publicação do presente aviso no Diário da República, 2.ª série.
 
 O projeto do Regulamento referido pode ser consultado no sítio do Município na internet, em www.cm-macedodecavaleiros.pt. Os interessados devem dirigir as suas sugestões, por escrito, ao Presidente da Câmara Municipal, dentro do prazo referido, para a morada Jardim 1.º de Maio, 5340-218 Macedo de Cavaleiros.
 
 30 de junho de 2017. - O Presidente da Câmara Municipal, Manuel Duarte Fernandes Moreno.
 
-Projeto de alteração ao Regulamento Municipal do Programa «Macedo Cuidar»
+Projeto de alteração ao Regulamento Municipal do Programa «[nome]»
 
 Preâmbulo
 
@@ -106,7 +108,7 @@ Preâmbulo
 
 [...]
 
-Pretendemos, através deste programa, apoiar os mais de 4000 mil munícipes com idade igual ou superior a 65 anos, através do acesso ao Cartão Municipal Sénior, denominado «Macedo Cuidar» e, deliberadamente, apoiaremos ainda mais aqueles que reúnam as condições de elegibilidade para poderem beneficiar do cartão «Macedo Cuidar +», os mais vulneráveis e necessitados, dentro deste grupo etário.
+Pretendemos, através deste programa, apoiar os mais de 4000 mil munícipes com idade igual ou superior a 65 anos, através do acesso ao Cartão Municipal Sénior, denominado «[nome]» e, deliberadamente, apoiaremos ainda mais aqueles que reúnam as condições de elegibilidade para poderem beneficiar do cartão «[nome] +», os mais vulneráveis e necessitados, dentro deste grupo etário.
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -120,7 +122,7 @@ O presente Regulamento Municipal aplica-se em toda a área do município de Mace
 
 ###### Artigo 3.º — (Objeto)
 
-O presente Regulamento Municipal regula o Programa Municipal denominado «Macedo Cuidar», o qual visa apoiar pessoas em situação de vulnerabilidade, regulando as condições de adesão, atribuição e utilização do Cartão Municipal Sénior, assim como as normas gerais de funcionamento da Oficina Móvel de Reparações Municipal e de acesso à mesma.
+O presente Regulamento Municipal regula o Programa Municipal denominado «[nome]», o qual visa apoiar pessoas em situação de vulnerabilidade, regulando as condições de adesão, atribuição e utilização do Cartão Municipal Sénior, assim como as normas gerais de funcionamento da Oficina Móvel de Reparações Municipal e de acesso à mesma.
 
 ###### Artigo 4.º — (Serviço municipal responsável)
 
@@ -138,17 +140,17 @@ O Cartão Municipal Sénior tem por objetivo facultar à população mais desfav
 
 ###### Artigo 7.º — (Modalidades do Cartão Municipal Sénior)
 
-O Cartão Municipal Sénior será emitido em duas modalidades, em função dos rendimentos dos seus titulares, designando-se por cartão «Macedo Cuidar» e por cartão «Macedo Cuidar +».
+O Cartão Municipal Sénior será emitido em duas modalidades, em função dos rendimentos dos seus titulares, designando-se por cartão «[nome]» e por cartão «[nome] +».
 
 ###### Artigo 8.º — (Condições de elegibilidade)
 
-1 - Podem ser beneficiários do Cartão Municipal Sénior, na modalidade «Macedo Cuidar», os cidadãos que satisfaçam os seguintes requisitos:
+1 - Podem ser beneficiários do Cartão Municipal Sénior, na modalidade «[nome]», os cidadãos que satisfaçam os seguintes requisitos:
 
 a) [...]
 
 b) [...]
 
-2 - Podem ser beneficiários do Cartão Municipal Sénior, na modalidade «Macedo Cuidar +», os cidadãos que, para além dos requisitos anteriores, preencham, cumulativamente, os seguintes requisitos:
+2 - Podem ser beneficiários do Cartão Municipal Sénior, na modalidade «[nome] +», os cidadãos que, para além dos requisitos anteriores, preencham, cumulativamente, os seguintes requisitos:
 
 a) O rendimento médio do agregado familiar, proveniente de remunerações, pensões, subsídios, subvenções que, na sua totalidade, não seja superior a 75 % do valor do Indexante dos Apoios Sociais (IAS) em vigor para o ano a que respeita o Cartão Municipal Sénior.
 
@@ -176,7 +178,7 @@ f) [...]
 
 g) Outros documentos que venham a ser considerados necessários à correta instrução do processo de atribuição do Cartão Municipal Sénior.
 
-2 - O pedido/requerimento do Cartão Municipal Sénior, na modalidade de «Macedo Cuidar», apenas, é instruído com os documentos referidos nas alíneas a) a d) do número anterior.
+2 - O pedido/requerimento do Cartão Municipal Sénior, na modalidade de «[nome]», apenas, é instruído com os documentos referidos nas alíneas a) a d) do número anterior.
 
 ###### Artigo 10.º — (Competência para atribuição)
 
@@ -188,7 +190,7 @@ O Cartão Municipal Sénior é propriedade da Câmara Municipal de Macedo de Cav
 
 ###### Artigo 12.º — (Benefícios dos utilizadores)
 
-1 - O Cartão Municipal Sénior, na modalidade «Macedo Cuidar», concede os seguintes benefícios:
+1 - O Cartão Municipal Sénior, na modalidade «[nome]», concede os seguintes benefícios:
 
 a) [...]
 
@@ -198,7 +200,7 @@ c) [...]
 
 d) [...]
 
-2 - O Cartão Municipal Sénior, na modalidade «Macedo Cuidar+», concede os seguintes benefícios:
+2 - O Cartão Municipal Sénior, na modalidade «[nome]+», concede os seguintes benefícios:
 
 a) [...]
 
@@ -280,7 +282,7 @@ Ao subscrever o Cartão Municipal Sénior, o titular adere às condições consi
 
 ###### Artigo 22.º — (Beneficiários)
 
-São beneficiários da Oficina Móvel de Reparações Municipal, apenas, os titulares do Cartão Municipal Sénior, na modalidade de «Macedo Cuidar +».
+São beneficiários da Oficina Móvel de Reparações Municipal, apenas, os titulares do Cartão Municipal Sénior, na modalidade de «[nome] +».
 
 ###### Artigo 23.º — (Serviços prestados no âmbito da Oficina Móvel de Reparações Municipal)
 

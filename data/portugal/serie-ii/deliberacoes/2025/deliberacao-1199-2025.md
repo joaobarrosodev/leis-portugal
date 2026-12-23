@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1199/2025
 
-Nos termos do disposto n.º 1 do artigo 7.º do Regimento do Conselho Geral, publicado no Diário da República, 2.ª série, n.º 59, de 24 de março de 2020, faz-se público que o Conselho Geral, em reunião realizada em 12 de setembro, designou como Secretária do Conselho Geral, a Licenciada Célia Cristina Leandro Carreteiro, técnica superior do mapa de pessoal do Iscte-Instituto Universitário de Lisboa.
+Nos termos do disposto n.º 1 do artigo 7.º do Regimento do Conselho Geral, publicado no Diário da República, 2.ª série, n.º 59, de 24 de março de 2020, faz-se público que o Conselho Geral, em reunião realizada em 12 de setembro, designou como Secretária do Conselho Geral, a Licenciada [nome], técnica superior do mapa de pessoal do Iscte-Instituto Universitário de Lisboa.
 
 12 de setembro de 2025. - A Presidente do Conselho Geral, Suzana Toscano.
 

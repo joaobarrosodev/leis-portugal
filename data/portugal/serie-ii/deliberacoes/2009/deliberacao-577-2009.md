@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 05.02.2009:
 
-Carla Sofia Rocha Albino, Enfermeira deste Hospital - autorizada a equiparação a bolseiro a tempo parcial, 22 horas semanais, para o período de 02.03.2009 a 28.02.2011, no âmbito do curso de Pós Licenciatura de Especialização em Enfermagem de Saúde Materna e Obstetrícia.
+[nome], Enfermeira deste Hospital - autorizada a equiparação a bolseiro a tempo parcial, 22 horas semanais, para o período de 02.03.2009 a 28.02.2011, no âmbito do curso de Pós Licenciatura de Especialização em Enfermagem de Saúde Materna e Obstetrícia.
 
-17 de Fevereiro de 2009.- A Técnica Superior, Maria Noémia R. Sequeira Santos.
+17 de Fevereiro de 2009.- A Técnica Superior, [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1122/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 5, de 8 de Janeiro de 2009, o despacho n.º 631/2009, rectificado pela declaração de rectificação n.º 289/2009, publicada no Diário da República, 2.ª série n.º 22, de 2 de Fevereiro de 2009, referente à trabalhadora Jesuína José Mestrinho, rectifica-se que onde se lê: «nomeada em comissão de serviço extraordinária, pelo período de 6 meses, com vista à reclassificação» deve ler-se «nomeada definitivamente, na sequência de reclassificação».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 5, de 8 de Janeiro de 2009, o despacho n.º 631/2009, rectificado pela declaração de rectificação n.º 289/2009, publicada no Diário da República, 2.ª série n.º 22, de 2 de Fevereiro de 2009, referente à trabalhadora [nome], rectifica-se que onde se lê: «nomeada em comissão de serviço extraordinária, pelo período de 6 meses, com vista à reclassificação» deve ler-se «nomeada definitivamente, na sequência de reclassificação».
 
 28 de Dezembro de 2009. - A Administradora, Ângela Noiva Gonçalves.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1039/2004 - AP. - Por deliberação do conselho de administração de 29 de Abril de 2004:
 
-Ermelindo Jorge Gomes Pereira Vaz e Susana Maria Mimoso Duarte Botelho, enfermeiros do quadro do Hospital de São Bernardo, S. A. - nomeados respectivamente enfermeiro graduado e enfermeira, nível 1, do quadro deste Hospital, ficando exonerados do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiros do quadro do Hospital de São Bernardo, S. A. - nomeados respectivamente enfermeiro graduado e enfermeira, nível 1, do quadro deste Hospital, ficando exonerados do lugar anterior a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 4 de Maio de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

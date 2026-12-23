@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retifica o [Aviso (extrato) n.º 29511/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/29511-2025-957612159), publicado no Diário da República, 2.ª série, n.º 231, de 28 de novembro de 2025
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 29511/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/29511-2025-957612159), publicado no Diário da República, 2.ª série, n.º 231, de 28 de novembro de 2025, relativamente ao nome do trabalhador, retifica-se que onde se lê «Zélia Maria Relvaixo Pires» deve ler-se «Maria Zélia Relvaixo Pires Carneiro».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 29511/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/29511-2025-957612159), publicado no Diário da República, 2.ª série, n.º 231, de 28 de novembro de 2025, relativamente ao nome do trabalhador, retifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 3 de dezembro de 2025. - O Presidente, Dr. Miguel Almeida.
 

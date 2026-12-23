@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Homologação da lista de classificação final dos candidatos ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 09/10/2024, foi homologada a lista de classificação final dos candidatos ao procedimento concursal comum para provimento de um lugar de assistente graduado sénior de medicina interna da carreira médica e especial médica, aberto pelo [Aviso n.º 13468/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/13468-2024-870572622), publicado no Diário da República, 2.ª série, n.º 126, de 02 de julho de 2024, tendo os candidatos ficado assim ordenados:
 
-1.º Alexandra Buchel Marques dos Reis Matos - 15,58 valores (quinze valores e cinquenta e oito centésimas).
+1.º [nome] - 15,58 valores (quinze valores e cinquenta e oito centésimas).
 
-2.º Mário Carlos Jesus Amaro - 12,43 (doze valores e quarenta e três centésimas).
+2.º [nome] - 12,43 (doze valores e quarenta e três centésimas).
 
-3.º Vanda Lúcia Andrade Spencer - 12,33 (doze valores e trinta e três centésimas).
+3.º [nome] - 12,33 (doze valores e trinta e três centésimas).
 
 22 de outubro de 2024. - A Presidente do Conselho de Administração, Teresa Machado Luciano.
 

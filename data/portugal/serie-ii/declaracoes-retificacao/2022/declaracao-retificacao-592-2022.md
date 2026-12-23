@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,6 +114,6 @@ deve ler-se:
 
 «2 - Ao abrigo da disposição legal referida no número anterior, subdelego nas entidades a seguir designadas, a competência para autorizar a realização de despesas com empreitadas de obras públicas, locação e aquisição de bens e serviços, e relativas à execução de planos ou programas plurianuais legalmente aprovados, que me foi subdelegada pelo n.º 3 do [Despacho n.º 6497/2022](https://diariodarepublica.pt/dr/detalhe/despacho/6497-2022-183796753), de 30 de março, do Comandante Aéreo, publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio de 2022:»
 
-24 de junho de 2022. - O Comandante da Base Aérea n.º 5, João Paulo Nunes Vicente, COR/PILAV.
+24 de junho de 2022. - O Comandante da Base Aérea n.º 5, [nome], COR/PILAV.
 
 315455249

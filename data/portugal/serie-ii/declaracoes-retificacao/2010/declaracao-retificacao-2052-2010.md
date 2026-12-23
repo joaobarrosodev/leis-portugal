@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2052/2010
 
-Por ter saído com inexactidão o despacho n.º 760/2010, publicado no Diário da República, 2.ª série, n.º 7, de 12 de Janeiro de 2010, rectifica-se que onde se lê «Carla Emanuela Fernandes Ribas, competências para efectuar a avaliação da Chefe de Serviços de Administração Escolar, desta Escola.» deve ler-se «Carla Emanuela Fernandes Ribas Ferreira, competências para efectuar a avaliação da chefe de serviços de Administração Escolar, deste Agrupamento».
+Por ter saído com inexactidão o despacho n.º 760/2010, publicado no Diário da República, 2.ª série, n.º 7, de 12 de Janeiro de 2010, rectifica-se que onde se lê «[nome], competências para efectuar a avaliação da Chefe de Serviços de Administração Escolar, desta Escola.» deve ler-se «[nome], competências para efectuar a avaliação da chefe de serviços de Administração Escolar, deste Agrupamento».
 
 29 de Setembro de 2010. - O Director, Rui Miguel Lourenço Filipe.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 887/2005 (2.ª série)
 
-Edital n.º 887/2005 (2.ª série). - Nos termos do artigo 48.º, n.os 1 e 2, e da alínea g) do n.º 1 do artigo 51.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, convoco a assembleia distrital ordinária dos advogados inscritos pelo Conselho Distrital de Lisboa para reunir na Rua dos Anjos, 79-A, em Lisboa, no próximo dia 29 de Novembro, pelas 18 horas e 30 minutos, com a seguinte ordem de trabalhos:
+Edital n.º 887/2005 (2.ª série). - Nos termos do artigo 48.º, n.os 1 e 2, e da alínea g) do n.º 1 do artigo 51.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, convoco a assembleia distrital ordinária dos advogados inscritos pelo Conselho Distrital de Lisboa para reunir na Rua [morada], em Lisboa, no próximo dia 29 de Novembro, pelas 18 horas e 30 minutos, com a seguinte ordem de trabalhos:
 
 Discussão e apreciação do orçamento do Conselho Distrital de Lisboa para o ano de 2006.
 

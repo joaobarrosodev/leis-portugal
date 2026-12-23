@@ -4,7 +4,7 @@ id: pt:dre:2014029:por
 title: Deliberação n.º 271/2010
 short_title: null
 summary: Nomeia, em regime de substituição, directora executiva do Centro de Educação e Desenvolvimento de Santa Clara a licenciada
-  Maria Alice Monteiro Bastos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,55 +93,11 @@ validation:
 
 # Deliberação n.º 271/2010
 
-Por deliberação do conselho directivo da Casa Pia de Lisboa de 15 de Novembro de 2009, é nomeada, em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com redacção actualizada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, directora executiva do Centro de Educação e Desenvolvimento de Santa Clara a licenciada Maria Alice Monteiro Bastos, com efeitos a 19 de Outubro de 2009.
+Por deliberação do conselho directivo da Casa Pia de Lisboa de 15 de Novembro de 2009, é nomeada, em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com redacção actualizada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, directora executiva do Centro de Educação e Desenvolvimento de Santa Clara a licenciada [nome], com efeitos a 19 de Outubro de 2009.
 
 Nota curricular
 
-Mestrado em Relações Interculturais pela Universidade Aberta de Lisboa, concluído em Janeiro de 2003; especialização em Relações Interculturais.
-
-Licenciatura em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa, concluído em Julho de 1986.
-
-Curso intensivo no âmbito do Programa Comunitário Sócrates, promovido pela Universidade de Florença - Itália «Pluralismo Cultural e Educação; Curriculum e Educação Intercultural», em Cecina/Itália.
-
-2009 (Maio) - nomeada assessora de direcção do CED de Santa Clara da Casa Pia de Lisboa.
-
-2009 (Janeiro) - Promovida a Assessora da Carreira técnica superior de Serviço Social do quadro da CPL.
-
-2004 (Novembro) - passagem através de concurso público para o quadro de pessoal da CPL, como técnica superior principal da carreira técnica de serviço social.
-
-2003 (Novembro) - requisitada para a CPL para o exercício de funções de técnica superior de serviço social.
-
-1997 (Janeiro) - promovida a técnica superior de 1.ª classe da carreira técnica superior de reeducação da Direcção-Geral dos Serviços Prisionais.
-
-1992 (Abril) - nomeação definitiva como técnica superior de 2.ª classe, da carreira técnica superior de reeducação, da Direcção-Geral dos Serviços Prisionais, após apresentação de trabalho final de estágio intitulado «A Importância das visitas na vida do recluso», tendo obtido a classificação final de Muito bom.
-
-1990 (Setembro) - ingresso em regime de contrato administrativo de provimento, como estagiária a técnica de 2.ª classe da carreira técnica de educação da Direcção-Geral dos Serviços Prisionais.
-
-1987 (Abril) - ingresso na instituição privada de solidariedade social Fundação Obra do Ardina para desempenhar funções de técnica de serviço social e directora técnica.
-
-Substituta da directora do CED de Santa Clara da CPL de Lisboa.
-
-Substituta da assessora de direcção do CED de São Nuno Álvares Pereira (NAP) da CPL de Lisboa e da adjunta de direcção do Estabelecimento Prisional de Caxias.
-
-Representante da CPL no Grupo Técnico-Consultor QREN7POAT «Novas Metodologias de Trabalho na Área da Divulgação, Promoção e Protecção dos Direitos dos Menores». Adaptação participada do 1.º Manual «El Papel del Âmbito Social en el Abordage de Situaciones de Desproteccion Infantil», protocolo tripartido com a Comissão Nacional de Crianças e Jovens em Risco; Instituto de Segurança Social e a Generalitat Valenciana/Conselheria de Bienestar Social.
-
-Coordenação do projecto de investigação «Prevenção à Institucionalização e Apoio a Famílias» (PIAF), desenvolvido no CED NAP em parceria com o Centro de Investigação e Intervenção Social do ISCTE e o Centro de Investigação Internacional Dartington, desde Março de 2004 até Março de 2008, e da equipa de educação e ensino do Estabelecimento Prisional de Caxias.
-
-Gestora de Unidade de Missão da Educação Pré-Escolar e 1.º Ciclo no CED de São Nuno Álvares Pereira.
-
-Representante dos Serviços Técnicos de Apoio Socioeducativo (STASE) na Comissão Pedagógica Permanente e no Conselho Socioeducativo do CED; representante nos grupos de trabalho para elaboração de manuais de procedimentos para o processo de admissão das respostas educativas e formativas; elaboração e uniformização dos regulamentos dos CED.
-
-Relatora e dinamizadora de seminários e workgroups; formadora.
-
-Responsável pela elaboração do artigo «A Perspectiva Holística na Intervenção», publicado no livro Olhares que se Cruzam e co-responsável pela elaboração do artigo sobre o projecto PIAF (Prevenção da Institucionalização e Apoio à Família), publicado no livro Concretizar Um Projecto de Esperança, editados pela CPL.
-
-Orientadora de estágios de alunos de Serviço Social do ISSSL, do ISCSP e da Universidade Lusíada.
-
-Coordenação e desenvolvimento de vários projectos na área da dinamização sócio-recreativa e cultural, ensino e formação profissional e voluntariado com reclusos.
-
-Colaboradora na associação sem fins lucrativos Intercâmbio Europeu de Jovens, no desenvolvimento de projectos na área da educação, cultura, tempo livres e ambiente, destinados a jovens.
-
-Frequência de várias acções de formação no âmbito da delinquência, marginalidade e reinserção social; legislação penal; legislação de promoção e protecção tutelar de menores; intervenção precoce; comportamentos de risco; acolhimento de crianças com perturbações emocionais e do comportamento; promoção e avaliação de competências parentais; intervenção familiar em diferentes contextos; diversidade e multiculturalidade; gestão de recursos humanos, da qualidade ambiente e segurança no trabalho, stress e comportamento organizacional, conflitos, processos em liderança organizacional; comunicação e trabalho em equipa; relações interpessoais; desenvolvimento de recursos humanos; planeamento estratégico; SIADAP, entre outras.
+[…]
 
 23 de Outubro de 2009. - O Director de Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 

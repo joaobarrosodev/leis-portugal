@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3400310:por
 title: Declaração n.º 305/2011
 short_title: null
-summary: Declaração de conclusão do período experimental de Mónica Lopes Rocha
+summary: Declaração de conclusão do período experimental de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Declaração de conclusão do período experimental
 
-Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, torna-se público que a trabalhadora Mónica Margarida dos Santos da Luz Lopes Rocha, concluiu, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado. A presente declaração de conclusão do período experimental foi homologada por despacho de 28/10/2011 da Senhora Presidente deste Instituto.
+Para efeitos do disposto no n.º 6 do artigo 12.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, por força do disposto no artigo 73.º do Regime, aprovado pela [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, torna-se público que a trabalhadora [nome], concluiu, com sucesso, o período experimental na carreira e categoria de técnico superior, com a avaliação final de 16 valores, na sequência da celebração com este Instituto, de contrato de trabalho em funções públicas por tempo indeterminado. A presente declaração de conclusão do período experimental foi homologada por despacho de 28/10/2011 da Senhora Presidente deste Instituto.
 
 7 de Novembro de 2011. - A Presidente do Conselho Directivo, Ana Paulino.
 

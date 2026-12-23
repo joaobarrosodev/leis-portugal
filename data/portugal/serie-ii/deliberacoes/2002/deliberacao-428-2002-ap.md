@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 428/2002 - AP. - Por deliberação de 18 de Dezembro de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Célia Marisa dos Santos Rodrigues - autorizada a renovação do contrato de trabalho a termo certo como enfermeira para o Centro de Saúde de Sátão, pelo período de três meses, com início em 21 de Novembro de 2001.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo como enfermeira para o Centro de Saúde de Sátão, pelo período de três meses, com início em 21 de Novembro de 2001.
 
 21 de Janeiro de 2002. - O Coordenador, Fernando Alberto Tomás Nascimento Girão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1492/2002
 
-Deliberação n.º 1492/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., de harmonização de datas de autorização de introdução no mercado (AIM) dos medicamentos Bisolvond, comprimido, 8 mg, AIM de 17 de Novembro de 1997 (data de revisão na CREF), Bisolvond, comprimido dispersível, 8 mg, AIM de 14 de Junho de 2000, Bisolvond, solução oral, 2 mg/ml, AIM de 17 de Novembro de 1997 (data de revisão na CREF), e Bisolvon Linctusd, xarope, 0,8 mg/ml, AIM de 17 de Novembro de 1997 (data de revisão na CREF), que consiste na renúncia a parte do prazo de validade daquelas autorizações. Em conformidade, submeterá a próxima renovação de AIM dos medicamentos Bisolvond, comprimido, 8 mg, Bisolvond, solução oral, 2 mg/ml, e Bisolvon Linctusd, xarope, 0,8 mg/ml, até 17 de Agosto de 2002, a qual será válida apenas até 1 de Dezembro de 2003. A empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., deverá requerer outra renovação para todas as apresentações, nos termos do artigo 13.º citado, até 1 de Setembro de 2003, sob pena de caducidade.
+Deliberação n.º 1492/2002. - O conselho de administração do Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., de harmonização de datas de autorização de introdução no mercado (AIM) dos medicamentos Bisolvond, comprimido, 8 mg, AIM de 17 de Novembro de 1997 (data de revisão na CREF), Bisolvond, comprimido dispersível, 8 mg, AIM de 14 de Junho de 2000, Bisolvond, solução oral, 2 mg/ml, AIM de 17 de Novembro de 1997 (data de revisão na CREF), e [nome], xarope, 0,8 mg/ml, AIM de 17 de Novembro de 1997 (data de revisão na CREF), que consiste na renúncia a parte do prazo de validade daquelas autorizações. Em conformidade, submeterá a próxima renovação de AIM dos medicamentos Bisolvond, comprimido, 8 mg, Bisolvond, solução oral, 2 mg/ml, e [nome], xarope, 0,8 mg/ml, até 17 de Agosto de 2002, a qual será válida apenas até 1 de Dezembro de 2003. A empresa UNILFARMA - União Internacional de Laboratórios Farmacêuticos, Lda., deverá requerer outra renovação para todas as apresentações, nos termos do artigo 13.º citado, até 1 de Setembro de 2003, sob pena de caducidade.
 
 27 de Setembro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - António Marques da Costa, vice-presidente - Manuel Neves Dias, vogal - Alexandra Bordalo, vogal.

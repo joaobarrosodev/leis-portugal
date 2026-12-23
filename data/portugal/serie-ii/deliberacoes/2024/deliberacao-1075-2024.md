@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ a) A aquisição tem associada uma dotação de 462.491,02 Euros, ao qual acresc
 
 b) A concretização do processo de contratação dará origem a encargos orçamentais em mais de um ano económico, prevendo-se a celebração de um contrato pelo período de três anos, após adjudicação, deverá cumprir-se o disposto na [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, e no [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, nas atuais redações;
 
-c) Os encargos para cumprimento das obrigações contratuais serão suportados por verbas inscritas e a inscrever nas rubricas orçamentais adequadas, em fontes de financiamento de receitas provenientes de transferências de receitas de impostos entre organismos, de transferências de receitas de impostos afetas a projetos cofinanciados entre organismos, de receitas próprias afetas a projetos cofinanciados, de receitas próprias não afetas a projetos cofinanciados e de financiamento da União Europeia, no qual se incluem verbas afetas aos projetos GreenAuto - Green innovation for the Automotive Industry, Aero.Next Portugal, NGS - New Generation Storage, M-ECO2 - Industrial cluster for advanced bifuel production, Produzir Material Circulante Ferroviário em Portugal, H2DRIVEN Green Agenda, Aliança para a Transição Energética e H2Enable - The Hydrogen Way for Our Chemical Future, financiados pelos fundos do programa "Next Generation EU" do Plano de Recuperação e Resiliência (PRR) para 2021-2026, e que esta entidade não tem quaisquer pagamentos em atraso;
+c) Os encargos para cumprimento das obrigações contratuais serão suportados por verbas inscritas e a inscrever nas rubricas orçamentais adequadas, em fontes de financiamento de receitas provenientes de transferências de receitas de impostos entre organismos, de transferências de receitas de impostos afetas a projetos cofinanciados entre organismos, de receitas próprias afetas a projetos cofinanciados, de receitas próprias não afetas a projetos cofinanciados e de financiamento da União Europeia, no qual se incluem verbas afetas aos projetos GreenAuto - Green innovation for the [nome], Aero.Next Portugal, NGS - New Generation Storage, M-ECO2 - Industrial cluster for advanced bifuel production, Produzir Material Circulante Ferroviário em Portugal, H2DRIVEN Green Agenda, Aliança para a Transição Energética e H2Enable - The Hydrogen Way for Our Chemical Future, financiados pelos fundos do programa "Next Generation EU" do Plano de Recuperação e Resiliência (PRR) para 2021-2026, e que esta entidade não tem quaisquer pagamentos em atraso;
 
 d) À luz do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, repristinado pela Resolução n.º 86/2011, de 11 de abril, a abertura de procedimento relativo a despesas que deem lugar a encargo orçamental em mais de um ano económico ou em ano que não seja o da sua realização, designadamente com a aquisição de serviços e bens através de locação com a opção de compra, locação financeira, locação-venda ou compra a prestações com encargos, e não se encontre excecionado, como é o caso em apreço, à luz do mesmo preceito legal, não pode ser efetivada sem prévia autorização conferida em portaria conjunta de extensão de encargos dos membros do Governo responsáveis pelas áreas das finanças e da tutela da entidade adjudicante;
 

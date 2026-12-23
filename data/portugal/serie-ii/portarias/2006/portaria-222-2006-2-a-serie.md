@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ O prazo de dois anos concedido ao município de Setúbal para conferir ao imóve
 
 Nestes termos, a fim de não inviabilizar o projecto municipal de instalar no imóvel o mencionado equipamento, manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º É concedido à Câmara Municipal de Setúbal o prazo de dois anos contado a partir da data de publicação da presente portaria, para dar cumprimento aos fins que justificaram a cessão definitiva do antigo prédio militar denominado "Bateria de Milregos", sito no lugar de Albarquel, inscrito na matriz predial urbana da freguesia de Nossa Senhora da Anunciada sob o artigo 3392 e na matriz cadastral da mesma freguesia sob o artigo 3.º da Secção H-1, descrito na 1.ª Conservatória do Registo Predial de Setúbal na ficha n.º 00633 daquela freguesia.
+1.º É concedido à Câmara Municipal de Setúbal o prazo de dois anos contado a partir da data de publicação da presente portaria, para dar cumprimento aos fins que justificaram a cessão definitiva do antigo prédio militar denominado "Bateria de Milregos", sito no lugar de Albarquel, inscrito na matriz predial urbana da freguesia de Nossa Senhora da Anunciada sob o artigo [número] e na matriz cadastral da mesma freguesia sob o artigo 3.º da Secção H-1, descrito na 1.ª Conservatória do Registo Predial de Setúbal na ficha n.º 00633 daquela freguesia.
 
 2.º Caso ao imóvel, durante o prazo fixado no número anterior, não seja dado o destino que justificou a cessão, o prédio regressa ao domínio privado do Estado, de acordo com o disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março.
 

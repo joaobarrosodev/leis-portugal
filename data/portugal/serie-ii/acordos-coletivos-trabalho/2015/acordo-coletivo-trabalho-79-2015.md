@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O Município de Penafiel, representado pelo senhor Presidente da Câmara Municip
 
 2) Pela Associação Sindical:
 
-O SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo Vice-Secretário-Geral, senhor Fernando Gonçalves Fraga, na qualidade de mandatário.
+O SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado pelo Vice-Secretário-Geral, senhor [nome], na qualidade de mandatário.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -637,7 +639,7 @@ Pela Associação Sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-Fernando Gonçalves Fraga, Vice-Secretário-Geral do SINTAP, na qualidade de mandatário.
+[nome], Vice-Secretário-Geral do SINTAP, na qualidade de mandatário.
 
 Depositado em 5 de outubro de 2015, ao abrigo do artigo 368.º, da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 80 /2015, a fls. 45 do livro n.º 1.
 

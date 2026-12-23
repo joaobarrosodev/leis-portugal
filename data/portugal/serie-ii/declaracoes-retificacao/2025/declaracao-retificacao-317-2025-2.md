@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Considerando que o [Aviso n.º 2921/2025/2](https://diariodarepublica.pt/dr/deta
 
 Assim, no n.º 12 do [Aviso n.º 2921/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/2921-2025-905659923), na composição do júri, onde se lê:
 
-«Doutor António Brandão Moniz, Professor Associado com Agregação Aposentado na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;»
+«Doutor [nome], Professor Associado com Agregação Aposentado na Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa;»
 
 deve ler-se:
 
-«Doutor António Brandão Moniz, Professor Associado com Agregação Aposentado na Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
+«Doutor [nome], Professor Associado com Agregação Aposentado na Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;»
 
 13 de março de 2025. - O Diretor, Prof. Doutor Luís Baptista.
 

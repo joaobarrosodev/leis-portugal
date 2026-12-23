@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 316/2000 - AP. - Por deliberação do conselho de administração de 21 de Janeiro de 2000:
 
-Maria de Fátima Martins Ramos - nomeada, definitivamente, após concurso, assistente de nefrologia, em regime de trabalho de 42 horas, dedicação exclusiva. (Isento de fiscalização prévia do Tribunal de Contas, nos termos da alínea b), n.º 1, artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
+[nome] - nomeada, definitivamente, após concurso, assistente de nefrologia, em regime de trabalho de 42 horas, dedicação exclusiva. (Isento de fiscalização prévia do Tribunal de Contas, nos termos da alínea b), n.º 1, artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.)
 
 26 de Janeiro de 2000. - O Director, Carlos Alberto Vaz.

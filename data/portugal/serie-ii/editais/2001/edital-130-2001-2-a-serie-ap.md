@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Edital n.º 130/2001 (2.ª série) - AP
 
-Edital n.º 130/2001 (2.ª série) - AP. - Isaltino Afonso Morais, licenciado em Direito, presidente da Câmara Municipal de Oeiras: Faz público que esta Câmara Municipal, em reunião ordinária realizada no dia 24 de Fevereiro de 2000, deliberou, no uso das competências fixadas na alínea a) do n.º 6 do artigo 64.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, aprovar o projecto de Regulamento dos Espaços Verdes, que seguidamente se transcreve:
+Edital n.º 130/2001 (2.ª série) - AP. - [nome], licenciado em Direito, presidente da Câmara Municipal de Oeiras: Faz público que esta Câmara Municipal, em reunião ordinária realizada no dia 24 de Fevereiro de 2000, deliberou, no uso das competências fixadas na alínea a) do n.º 6 do artigo 64.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, aprovar o projecto de Regulamento dos Espaços Verdes, que seguidamente se transcreve:
 
 Regulamento dos Espaços Verdes Municipais Preâmbulo Os parques, jardins e espaços verdes municipais são espaços públicos que se encontram sob a responsabilidade da Câmara Municipal de Oeiras, à qual compete zelar pela sua preservação e conservação de modo a permitir que os munícipes e utentes possam usufruir e beneficiar dos mesmos.
 

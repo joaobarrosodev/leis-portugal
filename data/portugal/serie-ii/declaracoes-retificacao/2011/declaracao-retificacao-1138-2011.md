@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1138/2011
 
-Por ter sido publicado com inexactidão o aviso n.º 9660/2011, no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2011, a p. 18 457, rectifica-se que onde se lê «José Manuel Segura Fernandes, Chefe de Divisão da Educação em regime de substituição» deve ler-se «José Manuel Segura Fernandes, chefe de divisão da Educação em regime de substituição, que, conforme previsto pelo n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, opta pelo vencimento da sua situação jurídico-funcional de origem».
+Por ter sido publicado com inexactidão o aviso n.º 9660/2011, no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2011, a p. 18 457, rectifica-se que onde se lê «[nome], Chefe de Divisão da Educação em regime de substituição» deve ler-se «[nome], chefe de divisão da Educação em regime de substituição, que, conforme previsto pelo n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, opta pelo vencimento da sua situação jurídico-funcional de origem».
 
 15 de Junho de 2011. - O Presidente da Câmara, Joaquim Carlos Dias Valente.
 

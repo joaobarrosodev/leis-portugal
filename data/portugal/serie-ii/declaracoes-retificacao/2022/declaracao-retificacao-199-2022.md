@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 2092/2022](https://diariodarepublica.pt/dr/detalhe/despacho/2092-2022-179264194), no Diário da República, 2.ª série, n.º 34, de 17 de fevereiro de 2022, a p. 83, que publicita licença sem remuneração por um período de 11 (onze) meses com efeitos a partir de 23 de janeiro de 2021, retifica-se que onde se lê «a partir de 23 de janeiro de 2021» deve ler-se «a partir de 23 de janeiro de 2022».
 
-24 de fevereiro de 2022. - O Chefe do Departamento de Recursos Humanos, José Jorge de Sousa Marinho, Coronel de Infantaria.
+24 de fevereiro de 2022. - O Chefe do Departamento de Recursos Humanos, [nome], Coronel de Infantaria.
 
 315075707

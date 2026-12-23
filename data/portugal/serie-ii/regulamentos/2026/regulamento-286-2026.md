@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -338,7 +340,7 @@ Seleção automática da habitação adequada à composição do agregado famili
 
 2 - As candidaturas são submetidas apenas através de formulário eletrónico.
 
-3 - Na impossibilidade do candidato aceder através de meios próprios, o preenchimento e a submissão da candidatura poderão ser efetuados mediante marcação junto do Serviço de Habitação através do telefone 210891000, ou mediante e-mail enviado para geral@cm-moita.pt.
+3 - Na impossibilidade do candidato aceder através de meios próprios, o preenchimento e a submissão da candidatura poderão ser efetuados mediante marcação junto do Serviço de Habitação através do telefone [número], ou mediante e-mail enviado para geral@cm-moita.pt.
 
 ###### Artigo 14.º — Preenchimento
 
@@ -450,7 +452,7 @@ Será atribuído um número de registo único e sequencial a cada candidatura, s
 
 ###### Artigo 20.º — Esclarecimento de dúvidas
 
-O candidato poderá esclarecer qualquer dúvida do programa ou da submissão da sua candidatura, através de email para o endereço geral@cm-moita.pt, ou excecionalmente, pelo telefone 210891000.
+O candidato poderá esclarecer qualquer dúvida do programa ou da submissão da sua candidatura, através de email para o endereço geral@cm-moita.pt, ou excecionalmente, pelo telefone [número].
 
 ###### Artigo 21.º — Obrigatoriedade de comunicação
 
@@ -566,7 +568,7 @@ O Município da Moita, na qualidade de responsável pelo tratamento de dados pes
 
 ###### Artigo 35.º — Esclarecimentos e consulta de documentos
 
-Quaisquer esclarecimentos adicionais ou consulta de documentos deverão ser solicitados mediante e-mail enviado para geral@cm-moita.pt, ou pelo telefone 210891000.
+Quaisquer esclarecimentos adicionais ou consulta de documentos deverão ser solicitados mediante e-mail enviado para geral@cm-moita.pt, ou pelo telefone [número].
 
 ###### Artigo 36.º — Disposições Finais
 
@@ -624,7 +626,7 @@ O período para a apresentação das candidaturas decorre entre ___ e ___.
 
 5 - Esclarecimento de dúvidas:
 
-Durante o período de candidaturas, as dúvidas poderão ser esclarecidas por e-mail para geral@cm-moita.pt, ou pelo telefone 210891000.
+Durante o período de candidaturas, as dúvidas poderão ser esclarecidas por e-mail para geral@cm-moita.pt, ou pelo telefone [número].
 
 6 - Marcação de visitas às habitações:
 

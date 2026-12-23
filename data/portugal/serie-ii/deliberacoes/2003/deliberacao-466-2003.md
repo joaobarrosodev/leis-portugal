@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 466/2003. - Por deliberação do conselho de administração deste Hospital de 30 de Abril de 2002:
 
-Lucinda Maria Varandas Ferreira Vasconcelos, pertencente ao quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência - autorizada a renovação do contrato de exercício de funções em regime de acumulação, pelo período de um ano, eventualmente renovável, com início em 1 de Abril de 2002 e horário semanal de doze horas, ao abrigo das normas conjugadas do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 10.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, e ainda das circulares normativas n.os 16/94 e 4/02 do DMRS, para exercer funções de assistente de psiquiatria. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], pertencente ao quadro de pessoal do Serviço de Prevenção e Tratamento da Toxicodependência - autorizada a renovação do contrato de exercício de funções em regime de acumulação, pelo período de um ano, eventualmente renovável, com início em 1 de Abril de 2002 e horário semanal de doze horas, ao abrigo das normas conjugadas do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, e do artigo 10.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, com observância do disposto no artigo 8.º do [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, e ainda das circulares normativas n.os 16/94 e 4/02 do DMRS, para exercer funções de assistente de psiquiatria. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 25 de Fevereiro de 2003. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

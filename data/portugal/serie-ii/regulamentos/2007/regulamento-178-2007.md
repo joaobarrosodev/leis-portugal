@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -564,7 +566,7 @@ d) Privação do direito de participar nas hastas públicas que tenham por objec
 
 ###### Artigo 32.º — Revogação
 
-São revogados os Regulamentos Municipais de Venda Ambulante, da Feira da Cidade de Águeda Comércio a Retalho, da Feira da Cidade de Águeda Comércio por Grosso e do Mercado Municipal.
+São revogados os Regulamentos Municipais de Venda Ambulante, da Feira da Cidade de [nome] a Retalho, da Feira da Cidade de [nome] por Grosso e do Mercado Municipal.
 
 ###### Artigo 33.º — Dúvidas e omissões
 

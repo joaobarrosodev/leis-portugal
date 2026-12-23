@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,22 +88,22 @@ Deliberação n.º 1111/2001 - AP. - Por deliberação do conselho de administra
 
 Nome ................................. Categoria
 
-Rosa Maria Monteiro .................. Enfermeira especialista.
+[nome] .................. Enfermeira especialista.
 
-Regina Maria Mendes Costa ............ Enfermeira especialista.
+[nome] ............ Enfermeira especialista.
 
-Maria Helena Santos Correia .......... Enfermeira especialista.
+[nome] .......... Enfermeira especialista.
 
-Maria Manuela dos Santos Boto ........ Enfermeira especialista.
+[nome] ........ Enfermeira especialista.
 
-Maria Celeste Martins dos Santos ..... Enfermeira especialista.
+[nome] ..... Enfermeira especialista.
 
-Maria Helena Sapateirinho Malhadas . . Enfermeira especialista.
+[nome] . . Enfermeira especialista.
 
-Maria Leonor Nunes Almeida ........... Enfermeira especialista.
+[nome] ........... Enfermeira especialista.
 
-Isabel Marta Marques ................. Enfermeira especialista.
+[nome] ................. Enfermeira especialista.
 
-Olga de Jesus Rito Mocho ............. Enfermeira especialista.
+[nome] ............. Enfermeira especialista.
 
 16 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

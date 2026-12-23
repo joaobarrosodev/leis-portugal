@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Conclusão do período experimental de trabalhadora da carreira e categoria de assistente técnico
 
-1 - Na sequência do procedimento concursal comum para ocupação de dois postos de trabalho da carreira e categoria de Assistente Técnico, para a constituição de vínculo de emprego público por tempo indeterminado, aberto pelo [Aviso (extrato) n.º 11947/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11947-2020-140333545), 2.ª série, n.º 158, de 14 de agosto, e na Bolsa de Emprego Público com o código de oferta OE202008/0405, e em conformidade com o artigo 46.º do anexo da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho na sua atual redação, para os devidos efeitos, torna-se público que, após celebração de contrato de trabalho com Mónica Santos da Silva, com data de início a 16 de agosto de 2021, foi cumprido o período experimental com a duração de 180 dias.
+1 - Na sequência do procedimento concursal comum para ocupação de dois postos de trabalho da carreira e categoria de Assistente Técnico, para a constituição de vínculo de emprego público por tempo indeterminado, aberto pelo [Aviso (extrato) n.º 11947/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11947-2020-140333545), 2.ª série, n.º 158, de 14 de agosto, e na Bolsa de Emprego Público com o código de oferta OE202008/0405, e em conformidade com o artigo 46.º do anexo da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho na sua atual redação, para os devidos efeitos, torna-se público que, após celebração de contrato de trabalho com [nome], com data de início a 16 de agosto de 2021, foi cumprido o período experimental com a duração de 180 dias.
 
 1.1 - Após a avaliação do período experimental, o Órgão Executivo homologou em reunião de 21 de fevereiro de 2022, a sua conclusão com sucesso, com a classificação de 15,12 valores.
 

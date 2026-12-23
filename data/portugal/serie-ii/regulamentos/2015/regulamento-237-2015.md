@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Assim, torna-se público que, após a publicação do Regulamento supra referido
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos lugares públicos de estilo e publicitados na página eletrónica do Município.
 
-E eu, Maria Manuela Paula de Castro, Chefe de Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa e Financeira, o subscrevi.
 
 21 de abril de 2015. - O Presidente da Câmara Municipal, José Alberto Quintino, Eng.º
 

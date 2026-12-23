@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 402/2000 (2.ª série)
 
-Declaração n.º 402/2000 (2.ª série). - Declaro que Orlando José Loreto Valada, classificado no concurso interno de ingresso para preenchimento de quatro lugares vagos de assistente administrativo da carreira de assistente administrativo do quadro de pessoal da Direcção-Geral de Transportes Terrestres, aberto pelo aviso n.º 6476/2000, publicado no Diário da República, 2.ª série, n.º 84, de 8 de Abril de 2000, foi retirado da lista de classificação final, em conformidade com a alínea a) do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, em virtude de ter recusado ser provido no lugar a que tinha direito de acordo com a sua ordenação.
+Declaração n.º 402/2000 (2.ª série). - Declaro que [nome], classificado no concurso interno de ingresso para preenchimento de quatro lugares vagos de assistente administrativo da carreira de assistente administrativo do quadro de pessoal da Direcção-Geral de Transportes Terrestres, aberto pelo aviso n.º 6476/2000, publicado no Diário da República, 2.ª série, n.º 84, de 8 de Abril de 2000, foi retirado da lista de classificação final, em conformidade com a alínea a) do artigo 42.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, em virtude de ter recusado ser provido no lugar a que tinha direito de acordo com a sua ordenação.
 
 7 de Dezembro de 2000. - A Directora de Serviços de Administração e Organização, Maria Gilda Macedo Costa.

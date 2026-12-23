@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -349,7 +351,7 @@ d) O espaço publicitário angariado pelas entidades utilizadoras será ocupado 
 
 4 - Em caso algum o Município da Batalha poderá ser responsabilizado pela assunção de responsabilidades quanto à condição física e aptidão desportiva dos utilizadores do equipamento.
 
-5 - O Pavilhão Gimnodesportivo da Batalha, o Pavilhão Municipal da Golpilheira, o Campo de Futebol Sintético da Batalha e as Piscinas Municipais da Batalha estão equipados com Desfibrilhador Automático Externo (DAE), devidamente identificado, que apenas poderá ser utilizado por pessoal com formação específica, reconhecida pelo INEM.
+5 - O Pavilhão Gimnodesportivo [nome], o Pavilhão Municipal da Golpilheira, o Campo de Futebol Sintético [nome] e as Piscinas Municipais [nome] estão equipados com Desfibrilhador Automático Externo (DAE), devidamente identificado, que apenas poderá ser utilizado por pessoal com formação específica, reconhecida pelo INEM.
 
 ###### Artigo 21.º — Seguro
 
@@ -441,7 +443,7 @@ b) Interdição de utilização das instalações desportivas por um período m�
 
 ### CAPÍTULO VI — Disposições finais
 
-###### Artigo 28.º — Assunção de Responsabilidades e casos omissos
+###### Artigo 28.º — [nome] e casos omissos
 
 1 - A Câmara Municipal da Batalha declina toda a responsabilidade resultante do roubo ou dano dos objetos pessoais dos utentes, ocorrido nos balneários ou outro qualquer espaço do Pavilhão.
 

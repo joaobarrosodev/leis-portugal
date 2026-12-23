@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -234,9 +236,9 @@ Cultura Comparada I ... Semestral ... 3 ... 5 ... Literatura.
 
 Cultura Comparada II ... Semestral ... 3 ... 5 ... Literatura.
 
-Iniciação ao Grego Antigo I ... Semestral ... 3 ... 5 ... Linguística.
+Iniciação ao [nome] I ... Semestral ... 3 ... 5 ... Linguística.
 
-Iniciação ao Grego Antigo II ... Semestral ... 3 ... 5 ... Linguística.
+Iniciação ao [nome] ... Semestral ... 3 ... 5 ... Linguística.
 
 Língua e Cultura Catalãs I ... Semestral ... 3 ... 5 ... Linguística.
 
@@ -310,7 +312,7 @@ Literaturas Marginais II ... Semestral ... 3 ... 5 ... Literatura.
 
 Poéticas e Preceptivas I ... Semestral ... 3 ... 5 ... Literatura.
 
-Poéticas e Preceptivas II ... Semestral ... 3 ... 5 ... Literatura.
+[nome] ... Semestral ... 3 ... 5 ... Literatura.
 
 Grupo E:
 

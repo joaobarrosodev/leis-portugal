@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 19688/2025/2](htt
 
 Onde se lê:
 
-«Torna-se público que, por despacho do Diretor do Instituto de Tecnologia Química e Biológica António Xavier da Universidade NOVA de Lisboa (ITQB NOVA), datado de 31 de julho de 2025, foi autorizada a abertura de um procedimento concursal de seleção internacional, ao abrigo do regime de contratação de doutorados ([Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho, na atual redação), para preenchimento de um lugar de Doutorado, no âmbito do projeto EvaMobs: Evolvable and rapidly adaptable monobodies: a broad-spectrum antiviral platform, financiado pelo Programa Horizon Europe, através da call HORIZON-HLTH-2023-DISEASE-03-04, ID 101137419.
+«Torna-se público que, por despacho do Diretor do Instituto de Tecnologia Química e Biológica [nome] NOVA de Lisboa (ITQB NOVA), datado de 31 de julho de 2025, foi autorizada a abertura de um procedimento concursal de seleção internacional, ao abrigo do regime de contratação de doutorados ([Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho, na atual redação), para preenchimento de um lugar de Doutorado, no âmbito do projeto EvaMobs: Evolvable and rapidly adaptable monobodies: a broad-spectrum antiviral platform, financiado pelo Programa Horizon Europe, através da call HORIZON-HLTH-2023-DISEASE-03-04, ID 101137419.
 
 O Doutorado a contratar irá desenvolver funções de gestão de ciência - Gestor de Projeto/Project Manager - enquadradas na atual fase de desenvolvimento do projeto, a qual tem duração expectável de um ano.
 
@@ -123,7 +125,7 @@ Doutorado, Nível 38 da Tabela Retributiva Única (TRU), de acordo com o Decreto
 
 deve ler-se:
 
-«Torna-se público que, por despacho do Diretor do Instituto de Tecnologia Química e Biológica António Xavier da Universidade NOVA de Lisboa (ITQB NOVA), datado de 31 de julho de 2025, foi autorizada a abertura de um procedimento concursal de seleção internacional, ao abrigo do regime de contratação de doutorados ([Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho, na atual redação), para preenchimento de um lugar de Doutorado.
+«Torna-se público que, por despacho do Diretor do Instituto de Tecnologia Química e Biológica [nome] NOVA de Lisboa (ITQB NOVA), datado de 31 de julho de 2025, foi autorizada a abertura de um procedimento concursal de seleção internacional, ao abrigo do regime de contratação de doutorados ([Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503), de 19 de julho, na atual redação), para preenchimento de um lugar de Doutorado.
 
 O Doutorado a contratar irá desempenhar funções de investigação, nomeadamente no desenho computacional de proteínas antiviriais e na implementação de métodos de triagem baseados em yeast display, no âmbito do projeto intitulado “EvaMobs: Evolvable and rapidly adaptable monobodies: a broad-spectrum antiviral platform”, financiado pelo Programa Horizonte Europa, através da call HORIZON-HLTH-2023-DISEASE-03-04, ID 101137419.
 

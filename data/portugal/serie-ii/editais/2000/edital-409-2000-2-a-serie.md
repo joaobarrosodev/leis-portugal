@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ validation:
 
 # Edital n.º 409/2000 (2.ª série)
 
-Edital n.º 409/2000 (2.ª série). - Por despacho de 26 de Maio de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor F. Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 5009/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, para provimento de um lugar de professor associado do Departamento de Engenharia Civil e Arquitectura na área científica Ambiente e Recursos Hídricos (grupo de disciplinas de Saneamento) do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 409/2000 (2.ª série). - Por despacho de 26 de Maio de 2000 do vice-reitor da Universidade Técnica de Lisboa Prof. Doutor [nome], proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 5009/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 65, de 17 de Março de 2000, para provimento de um lugar de professor associado do Departamento de Engenharia Civil e Arquitectura na área científica Ambiente e Recursos Hídricos (grupo de disciplinas de Saneamento) do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Manuel Pereira Vieira, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Diamantino Freitas Gomes Durão, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Júlio Maggiolly Novais, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutora Maria de Lurdes Gonçalves, professora catedrática do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor José Joaquim Delgado Domingos, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Francisco de Carvalho Quintela, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Ildeberto Bernardo da Mota Oliveira, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor António Patrício de Sousa Betâmio de Almeida, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Francisco Carlos da Graça Nunes Correia, professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico da Universidade Técnica de Lisboa.
 
-Doutor Fernando José Pires Santana, professor associado da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor associado da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

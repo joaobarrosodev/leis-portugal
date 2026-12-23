@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Na página 4, nas «Bolsas de Mérito», onde se lê:
 
 deve ler-se:
 
-«Em colaboração com a adjunta, professora Sofia Delgadinho e os serviços administrativos, para identificação dos alunos elegíveis para a atribuição das Bolsas Mérito.»
+«Em colaboração com a adjunta, professora [nome] e os serviços administrativos, para identificação dos alunos elegíveis para a atribuição das Bolsas Mérito.»
 
 Na página 4, onde se lê:
 
-«Acompanhamento a aplicação dos questionários do projeto OTES, em colaboração do adjunto da diretora, Norberto Fernandes.»
+«Acompanhamento a aplicação dos questionários do projeto OTES, em colaboração do adjunto da diretora, [nome].»
 
 deve ler-se:
 

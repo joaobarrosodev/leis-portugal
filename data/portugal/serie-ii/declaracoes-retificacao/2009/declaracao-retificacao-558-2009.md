@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 558/2009
 
-Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 3640/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3640-2009-3681605) (2.ª Série), publicado no Diário da República, 2.ª Série, n.º 20, de 29 de Janeiro de 2009, a p. 4335, rectifica-se que onde se lê «Por meu despacho de 19 de Janeiro de 2009» deve ler-se «Por meu despacho de 29 de Dezembro de 2008» e onde se lê «Prof. Doutor Jorge Filipe de Oliveira Gonçalves Cobra» deve ler-se «Doutor Jorge Filipe de Oliveira Gonçalves Cobra».
+Por ter sido publicado com inexactidão o [Despacho (extracto) n.º 3640/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/3640-2009-3681605) (2.ª Série), publicado no Diário da República, 2.ª Série, n.º 20, de 29 de Janeiro de 2009, a p. 4335, rectifica-se que onde se lê «Por meu despacho de 19 de Janeiro de 2009» deve ler-se «Por meu despacho de 29 de Dezembro de 2008» e onde se lê «Prof. [nome]» deve ler-se «Doutor [nome]».
 
 30 de Janeiro de 2009. - O Director-Geral, Alberto Rodrigues Coelho.

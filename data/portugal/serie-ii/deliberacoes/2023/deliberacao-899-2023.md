@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ d) Promover situações geradoras de um clima de bem-estar, minimizando a ocorr�
 
 6 - O sítio da Internet do INFARMED, I. P., deve estar sempre atualizado, divulgando de forma clara e compreensível ao cidadão, nomeadamente a missão, a atividade e as competências da instituição, o CEC, os planos e relatórios de atividades e os planos de prevenção de riscos de corrupção e infrações conexas, bem como ter acesso aos documentos disponibilizados.
 
-7 - Os cidadãos podem exercer o seu direito cívico de participação, apresentando sugestões, comentários ou pedidos de esclarecimentos através do formulário de contacto, disponível no sítio da Internet do INFARMED, I. P., ou do endereço eletrónico infarmed@infarmed.pt.
+7 - Os cidadãos podem exercer o seu direito cívico de participação, apresentando sugestões, comentários ou pedidos de esclarecimentos através do formulário de contacto, disponível no sítio da Internet do INFARMED, I. P., ou do endereço eletrónico [número].
 
 ###### Artigo 11.º — Utilização de Recursos e Sustentabilidade
 
@@ -524,7 +526,7 @@ O INFARMED, I. P., promove ações de sensibilização para as normas constantes
 
 ###### Artigo 30.º — Dúvidas e Sugestões
 
-1 - As dúvidas relacionadas com a interpretação e aplicação do CEC, ou eventuais casos omissos, assim como dúvidas ou sugestões em matéria de ética profissional, devem ser encaminhadas para o endereço eletrónico eticaeconduta@infarmed.pt, sendo prestada toda a colaboração por parte dos serviços responsáveis pelas matérias em causa com vista à melhor resposta aos pedidos efetuados.
+1 - As dúvidas relacionadas com a interpretação e aplicação do CEC, ou eventuais casos omissos, assim como dúvidas ou sugestões em matéria de ética profissional, devem ser encaminhadas para o endereço eletrónico [número], sendo prestada toda a colaboração por parte dos serviços responsáveis pelas matérias em causa com vista à melhor resposta aos pedidos efetuados.
 
 2 - As dúvidas e sugestões são geridas e resolvidas através de um procedimento transparente e objetivo, sendo assegurada a confidencialidade e reserva de identidade do respetivo autor ou o anonimato, quando solicitado.
 

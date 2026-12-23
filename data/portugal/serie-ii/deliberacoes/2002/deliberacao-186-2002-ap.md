@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Deliberação n.º 186/2002 - AP. - Por deliberação de 4 de Outubro de 2001 do
 
 Ratificada a renovação dos contratos de trabalho a termo certo celebrados entre este Hospital e os profissionais abaixo indicados, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954) de 11 de Março, por um período de três meses, com início em 22 de Agosto de 2001, para exercer funções correspondentes à categoria de auxiliar de acção médica:
 
-Ana Maria Fernandes Pereira.
+[nome].
 
-Humberto Carlos Leite Teixeira.
+[nome].
 
-Maria La Salete Silva Salgado Vieira Lopes.
+[nome].
 
 (Isenta de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 550/2003 (2.ª série)
 
-Edital n.º 550/2003 (2.ª série). - A Doutora Maria José Ferro Pimenta Tavares, reitora da Universidade Aberta, torna público que está aberto, pelo prazo de 15 dias úteis a contar da publicação do presente edital no Diário da República, 2.ª série, e em conformidade com o artigo 16.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação em vigor, concurso documental para recrutamento de um docente com a categoria de assistente convidado, em regime de substituição da assistente mestre Maria do Rosário Olaia Duarte Ramos, durante a sua dispensa do serviço docente, para as áreas científicas de Estatística e Investigação Operacional do Departamento de Ciências Exactas e Tecnológicas. O presente concurso é válido para a vaga indicada, caducando com o regresso ao serviço da mestre Maria do Rosário Olaia Duarte Ramos.
+Edital n.º 550/2003 (2.ª série). - A Doutora Maria José Ferro Pimenta Tavares, reitora da Universidade Aberta, torna público que está aberto, pelo prazo de 15 dias úteis a contar da publicação do presente edital no Diário da República, 2.ª série, e em conformidade com o artigo 16.º do Estatuto da Carreira Docente Universitária, publicado em anexo à [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e demais legislação em vigor, concurso documental para recrutamento de um docente com a categoria de assistente convidado, em regime de substituição da assistente mestre [nome], durante a sua dispensa do serviço docente, para as áreas científicas de Estatística e Investigação Operacional do Departamento de Ciências Exactas e Tecnológicas. O presente concurso é válido para a vaga indicada, caducando com o regresso ao serviço da mestre [nome].
 
 1 - A selecção e ordenação terá por base o juízo sobre a documentação apresentada e entrevista realizada ao candidato, tendo em linha de conta, nomeadamente:
 
@@ -150,18 +152,18 @@ g) Curriculum vitae detalhado, datado e assinado, donde constem graus académico
 
 6 - As candidaturas serão apreciadas pelo júri constituído por:
 
-Presidente - Prof. Doutor Alexandre Gomes Cerveira, professor catedrático do Departamento de Ciências Exactas e Tecnológicas.
+Presidente - Prof. [nome], professor catedrático do Departamento de Ciências Exactas e Tecnológicas.
 
 Vogais efectivos:
 
-Prof.ª Doutora Teresa Paula Costa Azinheira Oliveira, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
-Mestre Rafael Silva Sasportes, assistente do Departamento de Ciências Exactas e Tecnológicas.
+Mestre [nome], assistente do Departamento de Ciências Exactas e Tecnológicas.
 
 Vogais suplentes:
 
-Prof. Doutor João Jorge Ribeiro Soares Gonçalves de Araújo, professor auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof. [nome], professor auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
-Prof.ª Doutora Maria João Chaves Marques Cunha Oliveira, professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
+Prof.ª [nome], professora auxiliar do Departamento de Ciências Exactas e Tecnológicas.
 
 24 de Março de 2003. - A Reitora, Maria José Ferro Tavares.

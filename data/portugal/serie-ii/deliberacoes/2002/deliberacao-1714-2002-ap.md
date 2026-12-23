@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1714/2002 - AP. - Por deliberação de 23 de Julho de 2002 do conselho de administração da Administração Regional de Saúde do Norte:
 
-Alfredo Eduardo Argulho Alves, enfermeiro especialista, 6.º escalão - autorizada a acumulação de funções, com efeitos a partir de 1 de Agosto de 2002, nesta ARS, em regime de dezoito horas semanais.
+[nome], enfermeiro especialista, 6.º escalão - autorizada a acumulação de funções, com efeitos a partir de 1 de Agosto de 2002, nesta ARS, em regime de dezoito horas semanais.
 
 29 de Julho de 2002. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

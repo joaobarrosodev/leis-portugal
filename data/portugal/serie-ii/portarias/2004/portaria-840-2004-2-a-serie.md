@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 840/2004 (2.ª série)
 
-Portaria n.º 840/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar o primeiro-sargento MQ (407087) Rui Jorge Rodrigues Leal Ribeiro do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Jacarta, República da Indonésia, cargo para o qual foi nomeado pela portaria n.º 558/2001 (2.ª série), de 22 de Fevereiro, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 58, de 9 de Março de 2001.
+Portaria n.º 840/2004 (2.ª série). - Manda o Governo, pelos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, exonerar o primeiro-sargento MQ ([número]) [nome] do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Jacarta, República da Indonésia, cargo para o qual foi nomeado pela portaria n.º 558/2001 (2.ª série), de 22 de Fevereiro, dos Ministros dos Negócios Estrangeiros e da Defesa Nacional, publicada no Diário da República, 2.ª série, n.º 58, de 9 de Março de 2001.
 
 A presente portaria produz efeitos desde 9 de Janeiro de 2004. (Isenta de visto do Tribunal de Contas.)
 

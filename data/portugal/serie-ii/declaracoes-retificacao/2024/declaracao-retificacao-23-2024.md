@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Nos termos alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](htt
 
 Onde se lê:
 
-«[...] foi designado em comissão de serviço, com efeitos a partir de 1 de março de 2023, como consultor do Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública - PlanAPP, Henrique Fernandes Pereira [...]»
+«[...] foi designado em comissão de serviço, com efeitos a partir de 1 de março de 2023, como consultor do Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública - PlanAPP, [nome] [...]»
 
 deve ler-se:
 
-«[...] foi designado em comissão de serviço, com efeitos a partir de 1 de março de 2023, como consultor associado do Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública - PlanAPP, Henrique Fernandes Pereira [...]»
+«[...] foi designado em comissão de serviço, com efeitos a partir de 1 de março de 2023, como consultor associado do Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública - PlanAPP, [nome] [...]»
 
 28 de dezembro de 2023. - O Secretário-Geral, David Xavier.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1520/2010
 
-Por ter saído com inexactidão o aviso (extracto) n.º 1075/2010, publicado no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, relativo à renovação/alteração das equipas de trabalho da Justiça e Inspecção Tributária da Direcção de Finanças de Lisboa, rectifica-se que onde se lê «Equipa n.º 5 - DJC - 13 - Domingos Estêvão M. Albardeiro Fanha - TAT 2 - 01.01.2009/31.12.2009» deve ler-se «Equipa n.º 5 - DJC - 13 - Domingos Estêvão M. Albardeiro Fanha - TAT 2 - 1 de Janeiro-14 de Setembro de 2009».
+Por ter saído com inexactidão o aviso (extracto) n.º 1075/2010, publicado no Diário da República, 2.ª série, n.º 11, de 18 de Janeiro de 2010, relativo à renovação/alteração das equipas de trabalho da Justiça e Inspecção Tributária da Direcção de Finanças de Lisboa, rectifica-se que onde se lê «Equipa n.º 5 - DJC - 13 - [nome] - TAT 2 - 01.01.2009/31.12.2009» deve ler-se «Equipa n.º 5 - DJC - 13 - [nome] - TAT 2 - 1 de Janeiro-14 de Setembro de 2009».
 
 21 de Julho de 2010. - A Chefe de Divisão, Ângela Santos.
 

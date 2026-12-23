@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1345/2000 - AP. - Por deliberação de 17 de Novembro de 1998 do conselho de administração:
 
-João Manuel Amélia Cordeiro, técnico de radiologia de 1.ª classe do quadro de pessoal deste Centro - autorizada, nos termos do artigo 78.º do [Decreto-Lei n.º 497/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1988-401756), de 30 Dezembro, a concessão de licença sem vencimento de longa duração, a partir de 2 de Dezembro de 1998.
+[nome], técnico de radiologia de 1.ª classe do quadro de pessoal deste Centro - autorizada, nos termos do artigo 78.º do [Decreto-Lei n.º 497/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1988-401756), de 30 Dezembro, a concessão de licença sem vencimento de longa duração, a partir de 2 de Dezembro de 1998.
 
 7 de Julho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

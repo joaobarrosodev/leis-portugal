@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +101,9 @@ Ao abrigo do disposto nos n.os1 e 2 do artigo 17.º dos Estatutos da Autoridade 
 
 1) Revogar os pontos 23 e 24 da [Deliberação n.º 931/2021](https://diariodarepublica.pt/dr/detalhe/deliberacao/931-2021-170794331), publicada no DR 2.ª série n.º 173, em 6 de setembro de 2021, passando a ter a seguinte redação:
 
-23 - Na Presidente do CA, Eng.ª Ana Paula Vitorino, no Vice-Presidente do CA, Professor Doutor Eduardo Lopes Rodrigues, na Vogal do CA, Dr.ª Cristina Maria dos Santos Pinto Dias, a autorização dos pagamentos relativos a despesas cuja contratação ou realização foram aprovadas, após validação pelas unidades orgânicas competentes em razão da matéria, a qual deverá ser assegurada por dois membros em conjunto ou um membro do CA e o Diretor da Direção Administrativa e Financeira (DAF), Dr. Paulo Alexandre Frade Jara Ribeiro.
+23 - Na Presidente do CA, Eng.ª Ana Paula Vitorino, no Vice-Presidente do CA, Professor Doutor [nome], na Vogal do CA, Dr.ª [nome], a autorização dos pagamentos relativos a despesas cuja contratação ou realização foram aprovadas, após validação pelas unidades orgânicas competentes em razão da matéria, a qual deverá ser assegurada por dois membros em conjunto ou um membro do CA e o Diretor da Direção Administrativa e Financeira (DAF), Dr. [nome].
 
-24 - Ao abrigo dos poderes que lhe estão delegados, a Presidente do CA, Eng.ª Ana Paula Vitorino, subdelega no Diretor da Direção Administrativa e Financeira (DAF), Dr. Paulo Alexandre Frade Jara Ribeiro, as seguintes competências:
+24 - Ao abrigo dos poderes que lhe estão delegados, a Presidente do CA, Eng.ª Ana Paula Vitorino, subdelega no Diretor da Direção Administrativa e Financeira (DAF), Dr. [nome], as seguintes competências:
 
 a) No que concerne à gestão de recursos humanos:
 
@@ -139,7 +141,7 @@ b5) Autorizar as publicações na imprensa, no Diário da República e no Jornal
 
 b6) Autorizar o pagamento de taxas de justiça até ao limite de 5.000,00€ por ato.
 
-24.1 - O Conselho de Administração, delega no Diretor da Direção Administrativa e Financeira (DAF), Dr. Paulo Alexandre Frade Jara Ribeiro, os poderes necessários para:
+24.1 - O Conselho de Administração, delega no Diretor da Direção Administrativa e Financeira (DAF), Dr. [nome], os poderes necessários para:
 
 a1) Autorizar todas as despesas correntes, designadamente as referentes aos consumos de energia elétrica, água, gás, combustível, renda, taxas, bem como todas as despesas que decorram do plano de atividades aprovado pelo Conselho de Administração, até ao limite de 250.000,00 € (duzentos e cinquenta mil euros), devendo as despesas correntes de caráter extraordinário e não previstas em orçamento obter a prévia anuência do Conselho de Administração.
 
@@ -169,7 +171,7 @@ c) Deve ser dado conhecimento ao Conselho de Administração, das aquisições e
 
 d) Decidir os assuntos referentes à análise e tratamento de reclamações apresentadas pelos utilizadores, nos termos dos artigos 5.º e 38.º dos Estatutos, bem como demais legislação aplicável.
 
-24.2 - O Conselho de Administração, delega na Diretora do Gabinete de Contratação Pública, Dr.ª Sónia Alexandra Mendes Ramalhinho, os poderes necessários para:
+24.2 - O Conselho de Administração, delega na Diretora do Gabinete de Contratação Pública, Dr.ª [nome], os poderes necessários para:
 
 a) Praticar todos os atos que se revelem necessários à tramitação dos procedimentos pré-contratuais na plataforma eletrónica de contratação pública em uso na AMT, na qualidade de representante da entidade adjudicante.
 

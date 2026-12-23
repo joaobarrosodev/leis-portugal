@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -126,21 +128,21 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-António Augusto Baptista da Silva.
+[nome].
 
-Luís Manuel Martins Cardoso.
+[nome].
 
 Representantes dos agricultores:
 
-Flávio Costa de Sousa.
+[nome].
 
-Leonardo Paredes Baptista.
+[nome].
 
-Luís Freitas de Sousa.
+[nome].
 
-Autarca de freguesia - Rui Octávio Lino.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - Maria João Martins Gonçalves Pinheiro.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1148/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1148-2009-2598673), publicado em 2009-11-02.
 

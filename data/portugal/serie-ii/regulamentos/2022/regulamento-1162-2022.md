@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -468,7 +470,7 @@ b) Terem a situação fiscal regularizada, bem como os registos devidos, nomeada
 
 c) Terem as condições de habitabilidade necessárias ao cumprimento do fim a que se destinam;
 
-d) Terem autorização de utilização, para habitação, salvo se legalmente dispensado por ter sido inscrito na matriz antes de 1951 e não tiver, entretanto, sido objeto de intervenção de reabilitação urbana que obrigue à obtenção de autorização de utilização;
+d) Terem autorização de utilização, para habitação, salvo se legalmente dispensado por ter sido inscrito na matriz antes de [número] e não tiver, entretanto, sido objeto de intervenção de reabilitação urbana que obrigue à obtenção de autorização de utilização;
 
 e) Disporem de certificado energético;
 
@@ -522,7 +524,7 @@ a) Identificação dos proprietários, usufrutuários ou superficiários do imó
 
 b) Morada do imóvel, com indicação do número de descrição de registo predial e de matriz predial;
 
-c) Indicação do número de autorização de utilização e data de emissão, ou indicação de que o imóvel se encontra dispensado de autorização de utilização por ter sido inscrito na matriz antes de 1951, juntando-se documento comprovativo;
+c) Indicação do número de autorização de utilização e data de emissão, ou indicação de que o imóvel se encontra dispensado de autorização de utilização por ter sido inscrito na matriz antes de [número], juntando-se documento comprovativo;
 
 d) Indicação da classificação energética atribuída ao imóvel e o seu estado de conservação;
 
@@ -778,7 +780,7 @@ O presente regulamento entra em vigor no dia seguinte à data da sua publicaçã
 
 Por último, torna público que o presente projeto de Regulamento do Programa Municipal de Arrendamento Acessível do Município de Valença para além de ser publicado na 2.ª série do Diário da República e na página do Município, também será afixado nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 29 de novembro de 2022. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

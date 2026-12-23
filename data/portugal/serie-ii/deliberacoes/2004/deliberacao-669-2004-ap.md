@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 669/2004 - AP. - Por deliberação do conselho de administração do Hospital de Nossa Senhora da Assunção - Seia de 30 de Dezembro de 2003:
 
-Maria Manuela Araújo Abreu Ramos Viana, assessora superior de saúde do quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia - autorizada a prorrogação do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por mais um ano, ao abrigo do artigo 30.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, com as alterações introduzidas pelo [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, com efeitos a partir de 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora superior de saúde do quadro de pessoal do Hospital de Nossa Senhora da Assunção - Seia - autorizada a prorrogação do regime de trabalho de horário acrescido (quarenta e duas horas semanais), por mais um ano, ao abrigo do artigo 30.º do [Decreto-Lei n.º 414/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1991-344424), de 22 de Outubro, com as alterações introduzidas pelo [Decreto-Lei n.º 501/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/501-1999-634934), de 19 de Novembro, com efeitos a partir de 1 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 1 de Março de 2004. - O Vogal Executivo do Conselho de Administração, Nuno Jorge Martinho Alves.

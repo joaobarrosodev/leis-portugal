@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,57 +98,13 @@ validation:
 
 # Deliberação n.º 1194/2022
 
-Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. Hugo de Sousa Lopes do ACES Tâmega III - Vale do Sousa Norte, por deliberação de 13 de outubro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data da deliberação, em função de reconhecida competência e experiência profissional para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
+Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, na última redação que lhe foi dada pelo [Decreto-Lei n.º 239/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), de 14 de outubro e tendo em consideração a proposta do Diretor Executivo, Dr. [nome] - Vale do Sousa Norte, por deliberação de 13 de outubro de 2022 do Conselho Diretivo da ARS do Norte, IP, foi designado, a título excecional, o profissional abaixo identificado como Presidente do Conselho Clínico e de Saúde, pelo período de 3 anos, a produzir efeitos à data da deliberação, em função de reconhecida competência e experiência profissional para o exercício das funções inerentes ao cargo, conforme nota curricular em anexo:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/11/212000000/0011100112.pdf)
 
 Nota Curricular
 
-António Sérgio Martins Miranda
-
-Formação Académica
-
-Mestrado integrado em medicina (2004-2010) - FCS-UBI.
-
-Especialista em medicina geral e familiar (2012-2016) - USF Freamunde - ACES Tâmega III - ARS Norte.
-
-Experiência profissional
-
-USF S.Tiago |ARS Norte | Fevereiro 2022 - Presente data
-
-Médico assistente de medicina geral e familiar
-
-UCSP Vieira do Minho | ARS Norte | Maio 2021 - Fevereiro 2022
-
-Médico assistente de medicina geral e familiar
-
-USF Vila Presépio| ARS LVT | Janeiro 2021 - Abril 2021
-
-Médico assistente de medicina geral e familiar
-
-Médico conselho técnico
-
-UCSP Alenquer | ARS LVT | Setembro 2018 - Dezembro 2020
-
-Médico assistente de medicina geral e familiar
-
-USF Barrosas Saúde | ARS Norte | Julho 2016 - Agosto 2018
-
-Médico assistente de medicina geral e familiar
-
-Médico conselho técnico
-
-USF Citânia | ARS Norte | Maio 2016 - Julho 2016
-
-Médico assistente de medicina geral e familiar
-
-Hospital de Braga | SU | Outubro 2014 - Setembro 2015
-
-Médico no serviço de urgência
-
-Artigos científicos publicados
-
-C. Martins, F. Grade, J. Couto, A.S. Machado, A. Antunes, A.S. Miranda. "Medição Ambulatória da Pressão Arterial (MAPA) nos Cuidados de Saúde Primários - Análise de 3 Anos de Utilização numa Unidade de Saúde Familiar" - Revista Portuguesa de Hipertensão e Risco Cardiovascular, 2019.
+[…]
 
 24/10/2022. - A Vice-Presidente do Conselho Diretivo, Dr.ª Maria Clara Vieira Castro Cabanas.
 

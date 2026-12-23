@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ Nomeadas as direcções dos seguintes Centros de Saúde:
 
 Centro de Saúde de Esposende:
 
-Director - Dr. Francisco Miguel de Abreu e Silva de Melo.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria de Lurdes Martins Lopes.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - assistente administrativo especialista, Manuel Fernando Lima de Meira Torres.
+Vogal administrativo - assistente administrativo especialista, [nome].
 
 Centro de Saúde de Guimarães:
 
-Director - Dr. José Carlos Proença Garcia.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria José Albuquerque Freitas Tavares.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - chefe de repartição, Maria Guilhermina Faria Abreu Fernandes Vinhas.
+Vogal administrativo - chefe de repartição, [nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

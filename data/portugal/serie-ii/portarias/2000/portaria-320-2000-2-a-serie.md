@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 320/2000 (2.ª série)
 
-Portaria n.º 320/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 10 de Janeiro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 274370 CFR, Octávio dos Santos Costa Correia, do cargo SJ-313 - SO Maritime Operations (EX-C322 Naval OPS & Exercise Coordinator) no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 320/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Armada exonerar a contar de 10 de Janeiro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número] CFR, [nome], do cargo SJ-313 - SO Maritime Operations (EX-C322 Naval OPS & Exercise Coordinator) no Quartel-General Regional Sul do Atlântico.
 
 17 de Fevereiro de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Gabriel Augusto do Espírito Santo, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

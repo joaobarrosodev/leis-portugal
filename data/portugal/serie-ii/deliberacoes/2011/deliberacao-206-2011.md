@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,13 +118,13 @@ COMPROJECTO, Projectos e Construções, Lda.;
 
 TEMUNDO, Sociedade de Administração de Propriedades, Lda.;
 
-COBENG, Construtora Lda.;
+COBENG, [nome].;
 
 Contacto, Sociedade de Construções, S. A.; Construções Branco, Lda.
 
 Aprovação das peças de procedimento nomeadamente o Convite o Caderno de Encargos e o Projecto de Execução;
 
-A designação do Júri de procedimento composto por: Eng.ª Ana Correia, como Presidente, Arqt. Nuno Reis, Vogal, Dr.ª Élia Mouro Vogal; Suplentes: Eng.ª Nélia Graça, Arqt.ª Sofia Curto;
+A designação do Júri de procedimento composto por: Eng.ª [nome], como Presidente, Arqt. [nome], Vogal, Dr.ª [nome]; Suplentes: Eng.ª [nome], Arqt.ª [nome];
 
 Publicação em Diário da República para efeitos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 Fevereiro.
 

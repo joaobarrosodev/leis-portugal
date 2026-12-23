@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação (extrato) n.º 360/2025
 
-Por deliberação do Conselho Superior do Ministério Público, de 19 de fevereiro de 2025, é designado, para exercer funções, como Vogal do Conselho Consultivo da Procuradoria-Geral da República, o Procurador-Geral-Adjunto António, Lic. Carlos Tomás Ribeiro, mantendo as funções que vem exercendo, em comissão de serviço, junto do Supremo Tribunal Administrativo.
+Por deliberação do Conselho Superior do Ministério Público, de 19 de fevereiro de 2025, é designado, para exercer funções, como Vogal do Conselho Consultivo da Procuradoria-Geral da República, o [nome], Lic. [nome], mantendo as funções que vem exercendo, em comissão de serviço, junto do Supremo Tribunal Administrativo.
 
 6 de março de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

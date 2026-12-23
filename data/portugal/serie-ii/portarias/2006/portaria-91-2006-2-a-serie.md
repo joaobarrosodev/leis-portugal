@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 91/2006 (2.ª série)
 
-Portaria n.º 91/2006 (2.ª série). - Pela Portaria n.º 2084/2001 (2.ª série), de 26 de Novembro, publicada no Diário da República, 2.ª série, n.º 286, de 12 de Dezembro de 2001, foi autorizada a cessão, a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Vila Franca do Campo do antigo posto fiscal de Vila Franca do Campo, sito na Rua de Vasco da Silveira, da freguesia de São Miguel, concelho de Vila Franca do Campo, Ponta Delgada, o qual se encontra inscrito na matriz predial urbana da freguesia de São Miguel sob o artigo 2536, descrito na Conservatória do Registo Predial de Vila Franca do Campo sob o n.º 01406/300997, com a inscrição G-1, a favor do Estado, destinado a fins turísticos, mediante a compensação de 10 160 000$ (Euro 50 677,87).
+Portaria n.º 91/2006 (2.ª série). - Pela Portaria n.º 2084/2001 (2.ª série), de 26 de Novembro, publicada no Diário da República, 2.ª série, n.º 286, de 12 de Dezembro de 2001, foi autorizada a cessão, a título definitivo, nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, ao município de Vila Franca do Campo do antigo posto fiscal de Vila Franca do Campo, sito na Rua de Vasco da Silveira, da freguesia de São Miguel, concelho de Vila Franca do Campo, Ponta Delgada, o qual se encontra inscrito na matriz predial urbana da freguesia de São Miguel sob o artigo [número], descrito na Conservatória do Registo Predial de Vila Franca do Campo sob o n.º [número], com a inscrição G-1, a favor do Estado, destinado a fins turísticos, mediante a compensação de 10 160 000$ (Euro 50 677,87).
 
 Pelo n.º 4.º da referida portaria, a cessão ficou sujeita ao estipulado no artigo 2.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, revertendo o prédio à posse do Estado se no prazo de dois anos não fosse afecto ao fim que justificou a cessão.
 

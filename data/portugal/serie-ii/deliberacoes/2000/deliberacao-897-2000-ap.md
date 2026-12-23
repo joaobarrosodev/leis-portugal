@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 897/2000 - AP. - Por deliberação do conselho de administração de 9 de Março de 2000:
 
-Dr.ª Maria João Figueiroa Góis Paiva Lopes Branco, assistente eventual de dermatologia, escalão 1, índice 118, no Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo - nomeada, precedendo concurso, assistente de dermatologia, escalão 1, índice 118, do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, com efeitos desde 9 de Março de 2000, por ter sido declarada a urgente conveniência de serviço.
+Dr.ª [nome], assistente eventual de dermatologia, escalão 1, índice 118, no Subgrupo Hospitalar dos Capuchos e Desterro, em regime de tempo completo - nomeada, precedendo concurso, assistente de dermatologia, escalão 1, índice 118, do quadro do mesmo Subgrupo Hospitalar, mantendo o mesmo regime, com efeitos desde 9 de Março de 2000, por ter sido declarada a urgente conveniência de serviço.
 
 9 de Maio de 2000. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

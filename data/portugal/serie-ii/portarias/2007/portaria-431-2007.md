@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1467652:por
 title: Portaria n.º 431/2007
 short_title: null
-summary: Concede a medalha de cobre de coragem, abnegação e humanidade a Alberto de Castro Machado e a Abel Teófilo Viana
-  de Sousa
+summary: Concede a medalha de cobre de coragem, abnegação e humanidade a [nome] e a [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Portaria n.º 431/2007
 
-Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a Alberto de Castro Machado e a Abel Teófilo Viana de Sousa pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na Senhora das Areias, na margem esquerda do rio Lima, em Darque, em 7 de Agosto de 2006, onde Alberto de Castro Machado, ao verificar que um menor acompanhado pelo pai, que tinha acorrido em seu auxílio, devido à forte corrente, se encontravam com dificuldades em nadar e pediam ajuda, se lançou às águas do rio Lima para os auxiliar, não conseguindo, contudo, concretizar a sua intenção, uma vez que foi acometido por dores muito fortes, acabando por desmaiar, tendo Abel Teófilo Viana de Sousa, ao aperceber-se da situação, nadado até aos náufragos fazendo-se acompanhar de uma bóia, conseguindo transportar ambos os sinistrados até uma parte menos profunda do rio onde várias pessoas o auxiliaram a chegar ao areal, constituindo estas acções um importante serviço na salvação de náufragos.
+Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de coragem, abnegação e humanidade a [nome] e a [nome] pela pronta decisão, coragem, altruísmo e sentido de humanidade demonstrados na acção de salvamento realizada na Senhora das Areias, na margem esquerda do rio Lima, em Darque, em 7 de Agosto de 2006, onde [nome], ao verificar que um menor acompanhado pelo pai, que tinha acorrido em seu auxílio, devido à forte corrente, se encontravam com dificuldades em nadar e pediam ajuda, se lançou às águas do rio Lima para os auxiliar, não conseguindo, contudo, concretizar a sua intenção, uma vez que foi acometido por dores muito fortes, acabando por desmaiar, tendo [nome], ao aperceber-se da situação, nadado até aos náufragos fazendo-se acompanhar de uma bóia, conseguindo transportar ambos os sinistrados até uma parte menos profunda do rio onde várias pessoas o auxiliaram a chegar ao areal, constituindo estas acções um importante serviço na salvação de náufragos.
 
 19 de Abril de 2007. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

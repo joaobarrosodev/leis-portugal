@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Declaração de rectificação n.º 268/2009
 
-Informa-se que, por ter saído com inexactidão o [Anúncio n.º 563/2009](https://diariodarepublica.pt/dr/detalhe/anuncio/563-2009-1637136), publicado no DR de 15 de Janeiro de 2009, onde se lê "Brama -Ferramentas Diamantadas Sa, NIF 504172158", deve ler-se "Brama -Ferramentas Diamantadas Unipessoal Ld.ª, NIF 504172158, endereço, Rua dos Carregais, 275-1.º Gondomar- 4 420-061 Gondomar, do Tribunal de Comércio de Vila Nova de Gaia, Proc. 395/08.8TYVNG-3.º Juízo.
+Informa-se que, por ter saído com inexactidão o [Anúncio n.º 563/2009](https://diariodarepublica.pt/dr/detalhe/anuncio/563-2009-1637136), publicado no DR de 15 de Janeiro de 2009, onde se lê "Brama -Ferramentas Diamantadas Sa, NIF 504172158", deve ler-se "Brama -Ferramentas Diamantadas Unipessoal Ld.ª, NIF 504172158, endereço, Rua [morada]-1.º Gondomar- 4 420-061 Gondomar, do Tribunal de Comércio de Vila Nova de Gaia, Proc. 395/08.8TYVNG-3.º Juízo.
 
-22 de Janeiro de 2009. - O Juiz de Direito, Sá Couto. - O Oficial de Justiça, Fábia Jesus Moreno.
+22 de Janeiro de 2009. - O Juiz de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 301280159

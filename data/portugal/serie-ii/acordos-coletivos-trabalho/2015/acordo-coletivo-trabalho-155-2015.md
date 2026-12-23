@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -343,9 +345,9 @@ Pela Associação Sindical:
 
 STFPSSRA - Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas:
 
-Paulo Jorge Agostinho Trindade, na qualidade de mandatário.
+[nome], na qualidade de mandatário.
 
-Maria Francelina Guerra Pereira, na qualidade de mandatária.
+[nome], na qualidade de mandatária.
 
 Depositado em 22 de outubro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 105/2015, a fl. 48 do livro n.º 1.
 

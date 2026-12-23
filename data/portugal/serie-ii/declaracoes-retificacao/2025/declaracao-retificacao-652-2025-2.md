@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão, retifica-se que o Despacho n.º 7851/2025, publicado no Diário da República, 2.ª série, n.º 131, de 10 de julho de 2025, deve ser republicado nos seguintes termos:
 
-«1 - Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de secretária pessoal no meu Gabinete, Maria João Espinheira Tomás, assistente técnica da Direção-Geral de Recursos da Defesa Nacional.
+«1 - Ao abrigo do disposto na alínea d) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo, para exercer as funções de secretária pessoal no meu Gabinete, [nome], assistente técnica da Direção-Geral de Recursos da Defesa Nacional.
 
 2 - Para efeitos do disposto no artigo 12.º do referido decreto-lei, a nota curricular da ora designada é publicada em anexo ao presente despacho, o qual produz efeitos a 6 de junho de 2025.
 
@@ -98,43 +100,7 @@ Por ter saído com inexatidão, retifica-se que o Despacho n.º 7851/2025, publi
 
 Nota curricular
 
-Nome: Maria João Espinheira Tomás.
-
-Formação académica e profissional:
-
-12.º ano de escolaridade (Curso 2);
-
-Curso de Computadores e Programação - Instituto Nacional de Estudos Sociais e Profissionais;
-
-Curso de Informática Especializada - Instituto Nacional de Estudos Sociais e Profissionais;
-
-Curso de Arquivo - Centro de Estudos para o Desenvolvimento Regional e Local;
-
-Curso de Regime de Férias, Faltas e Licenças - Instituto Nacional de Administração;
-
-Curso «O Concurso de Pessoal na Administração Pública» - Instituto Nacional de Administração.
-
-Experiência profissional:
-
-Desde 2 de abril de 2024 até à data - secretária pessoal no Gabinete do Ministro da Educação, Ciência e Inovação do XXIV Governo Constitucional;
-
-De março de 2022 a abril de 2024 - secretária pessoal no Gabinete da Ministra da Ciência, Tecnologia e Ensino Superior do XXIII Governo Constitucional;
-
-De 26 de outubro de 2019 a 29 de março de 2022 - secretária pessoal no Gabinete do Ministro da Educação do XXII Governo Constitucional;
-
-De 26 de novembro de 2015 a 25 de outubro de 2019 - secretária pessoal do Ministro da Educação no XXI Governo Constitucional;
-
-De 30 de outubro de 2015 a 25 de novembro de 2015 - secretária pessoal da Ministra da Educação e Ciência no XX Governo Constitucional;
-
-De 21 de junho de 2011 a 29 de outubro de 2015 - secretária pessoal do Ministro da Educação e Ciência no XIX Governo Constitucional;
-
-De 26 de outubro de 2009 a 20 de junho de 2011 - secretária pessoal da Ministra da Educação no XVIII Governo Constitucional;
-
-De 15 de março de 2005 a 25 de outubro de 2009 - secretária pessoal do Secretário de Estado da Educação no XVII Governo Constitucional;
-
-De julho de 2004 a março de 2005 - secretária pessoal da Ministra da Ciência, Inovação e Ensino Superior no XVI Governo Constitucional;
-
-De 1 de maio a 17 de julho de 2004 - secretária pessoal da Ministra da Ciência e do Ensino Superior no XV Governo Constitucional.»
+[…]
 
 10 de julho de 2025. - O Secretário-Geral da Educação e Ciência, Raúl Capaz Coelho.
 

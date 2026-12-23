@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1035/2001
 
-Deliberação n.º 1035/2001. - A firma Jaba Farmacêutica, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Laurilmicina, cápsula dura, 250 mg, concedida em 13 de Maio de 1986, consubstanciada na autorização com o registo n.º 9649509.
+Deliberação n.º 1035/2001. - A firma [nome], S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Laurilmicina, cápsula dura, 250 mg, concedida em 13 de Maio de 1986, consubstanciada na autorização com o registo n.º 9649509.
 
 A titular das AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Laurilmicina, cápsula dura, 250 mg, na apresentação caixa - 16 unidades.
 
-Assim, a pedido da sociedade Jaba Farmacêutica, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Processo Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Laurilmicina, cápsula dura, 250 mg, consubstanciada no registo n.º 9649509, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome], S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Processo Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Laurilmicina, cápsula dura, 250 mg, consubstanciada no registo n.º 9649509, e anular os respectivos registos no INFARMED.
 
 17 de Maio de 2001. - Pelo Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

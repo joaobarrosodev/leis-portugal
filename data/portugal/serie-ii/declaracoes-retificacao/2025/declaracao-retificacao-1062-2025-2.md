@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicada com inexatidão, no Diário da República, 2.ª série, n
 
 No 32), onde se lê:
 
-«Ana Sofia Ferreira Cruz, Juíza de Direito (em vaga de Auxiliar) no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista, colocada no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista;»
+«[nome], Juíza de Direito (em vaga de Auxiliar) no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista, colocada no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista;»
 
 deve ler-se:
 
-«Ana Sofia Ferreira Cruz, Juíza de Direito (em vaga de Auxiliar) no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista, colocada em vaga de Auxiliar, no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista;»
+«[nome], Juíza de Direito (em vaga de Auxiliar) no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista, colocada em vaga de Auxiliar, no Tribunal Administrativo e Fiscal do Porto, Área Tributária, Vaga Mista;»
 
 14 de novembro de 2025. - O Presidente do Conselho Superior dos Tribunais Administrativos e Fiscais, Jorge Miguel Barroso de Aragão Seia.
 

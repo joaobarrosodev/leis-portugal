@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 57/2001 (2.ª série)
 
-Edital n.º 57/2001 (2.ª série). - 1 - Maria de Fátima Carvalho Rosado, directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho, que está aberto, pelo prazo de 30 dias consecutivos, a contar da data de publicação do presente edital no Diário da República, concurso documental para admissão de um professor-adjunto da carreira docente do ensino superior politécnico, para disciplinas no âmbito da Psicologia da Escola Superior de Tecnologia da Saúde de Coimbra.
+Edital n.º 57/2001 (2.ª série). - 1 - [nome], directora da Escola Superior de Tecnologia da Saúde de Coimbra, faz saber, nos termos dos artigos 6.º do [Decreto-Lei n.º 415/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/415-1993-541444), de 23 de Dezembro, 5.º, 7.º, n.º 1, 15.º, 16.º, n.º 1, 17.º, 20.º e 24.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, e 5.º do [Decreto-Lei n.º 192/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-1985-182227), de 24 de Julho, que está aberto, pelo prazo de 30 dias consecutivos, a contar da data de publicação do presente edital no Diário da República, concurso documental para admissão de um professor-adjunto da carreira docente do ensino superior politécnico, para disciplinas no âmbito da Psicologia da Escola Superior de Tecnologia da Saúde de Coimbra.
 
 2 - Ao presente concurso podem candidatar-se indivíduos habilitados com licenciatura em Psicologia, com mestrado em Psicologia (vertente Cognitivo-Comportamental e Sistémica) e experiência profissional no âmbito das tecnologias da saúde.
 
@@ -170,12 +172,12 @@ b) O júri poderá, caso entenda necessário, ouvir os candidatos em entrevista.
 
 11 - Composição do júri:
 
-Presidente - António de Jesus Couto, professor-coordenador da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+Presidente - [nome], professor-coordenador da Escola Superior de Enfermagem Dr. [nome].
 
 Vogais efectivos:
 
-Carlos Fernandes da Silva, professor associado da Universidade do Minho.
+[nome], professor associado da Universidade do Minho.
 
-Manuel Alves Rodrigues, professor-coordenador da Escola Superior de Enfermagem Dr. Ângelo da Fonseca.
+[nome], professor-coordenador da Escola Superior de Enfermagem Dr. [nome].
 
 17 de Janeiro de 2001. - A Directora, Maria de Fátima Carvalho Rosado.

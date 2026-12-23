@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,7 +318,7 @@ Profundidade: 1,00 metros.
 
 4 - As áreas destinadas a jazigos e ossários estão fixadas e justificadas, tendo em conta as condições locais.
 
-5 - Na "Zona Nova" do Cemitério Paroquial da Silva, as sepulturas são uniformizadas de acordo com a memória descritiva (Anexo III) e disponibilizadas pela Junta de Freguesia.
+5 - Na "Zona Nova" do Cemitério Paroquial [nome], as sepulturas são uniformizadas de acordo com a memória descritiva (Anexo III) e disponibilizadas pela Junta de Freguesia.
 
 ###### Artigo 17.º — Sepultura comum não identificada
 
@@ -792,13 +794,13 @@ Em tudo o que não estiver expressamente regulado no presente projeto de Regulam
 
 ## ANEXO III — Memória descritiva e peças desenhadas
 
-O presente projeto refere-se ao modelo de Sepultura, em implantação no Cemitério Paroquial da Silva, nas secções de enterramento da denominada "Zona Nova".
+O presente projeto refere-se ao modelo de Sepultura, em implantação no Cemitério Paroquial [nome], nas secções de enterramento da denominada "Zona Nova".
 
 O chão dos talhões, onde estão implantadas as sepulturas, é constituído por um piso em cimento, pavimentado com tijoleira cerâmica de cor cinzento-escuro, com as dimensões de 450 x 450 mm,
 
 preenchendo assim os espaços entre sepulturas.
 
-Os elementos de construção da sepultura serão constituídos por uma cabeceira executada em pedra de granito do tipo Cinza Alpalhão e Granito Cinza Negro Zimbabwe polido. Um aro em tubo de aço inoxidável, 30x30mm, com caixa para cirios, será fixado ao piso em tijoleira cerâmica, delimitando as sepulturas. O revestimento e as dimensões das sepulturas obedecem estritamente ao definido nas peças desenhadas, em anexo, respeitando todas as normas, regulamentos e condicionantes construtivas constantes do Regulamento Geral do Cemitério da Freguesia da Silva.
+Os elementos de construção da sepultura serão constituídos por uma cabeceira executada em pedra de granito do tipo Cinza [nome] polido. Um aro em tubo de aço inoxidável, 30x30mm, com caixa para cirios, será fixado ao piso em tijoleira cerâmica, delimitando as sepulturas. O revestimento e as dimensões das sepulturas obedecem estritamente ao definido nas peças desenhadas, em anexo, respeitando todas as normas, regulamentos e condicionantes construtivas constantes do Regulamento Geral do Cemitério da Freguesia da Silva.
 
 A cabeceira, em mármore, da sepultura, terá a seguinte medida pré-estabelecida - Cabeceira 1.100 m de altura 1.025 m de largura e 0,35 mm de altura de rodapé.
 

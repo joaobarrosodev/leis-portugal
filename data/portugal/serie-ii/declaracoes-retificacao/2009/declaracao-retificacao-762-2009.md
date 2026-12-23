@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 762/2009
 
-Foi publicado no Diário da República, 2.ª Série, n.º 30, de 12 de Fevereiro de 2009 as nomeações de Ângela da Assunção Arrais de Jesus e Maria do Rosário da Silva, na categoria de assistente administrativo principal da carreira de assistente administrativo do grupo de pessoal administrativo.
+Foi publicado no Diário da República, 2.ª Série, n.º 30, de 12 de Fevereiro de 2009 as nomeações de [nome], na categoria de assistente administrativo principal da carreira de assistente administrativo do grupo de pessoal administrativo.
 
 No mesmo aviso deverá constar o seguinte parágrafo:
 

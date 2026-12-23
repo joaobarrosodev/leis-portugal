@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -271,7 +273,7 @@ e) Despesas resultantes de situações excecionais e extemporâneas que sejam pr
 
 Os apoios concedidos ao abrigo do presente regulamento têm caráter pontual, e encontram-se sujeitos ao disposto no artigo seguinte cessando a 31 de dezembro de cada ano civil.
 
-###### Artigo 11.º — Valor Máximo de Apoio
+###### Artigo 11.º — Valor [nome]
 
 1 - O valor anual a conceder a cada indivíduo, salvo exceções devidamente fundamentadas, pode ir até ao máximo de 2 vezes 197,55 (euro) (valor da pensão social), conforme percentagem definida para o 1.º elemento no quadro n.º 1.
 

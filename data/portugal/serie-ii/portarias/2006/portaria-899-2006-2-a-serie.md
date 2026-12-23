@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Assim, nos termos do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Educação, o seguinte:
 
-1 - A Direcção Regional de Educação do Alentejo é autorizada a abrir concurso público para fornecimento de refeições em refeitórios escolares em escolas da sua área geográfica para o ano lectivo de 2006-2007 (Setembro a Junho), o que implicará o montante máximo estimado de Euro 1 309 056 sem IVA, e acrescido de IVA de Euro 1 466 142,72, de acordo com o seguinte escalonamento:
+1 - A Direcção Regional de Educação do Alentejo é autorizada a abrir concurso público para fornecimento de refeições em refeitórios escolares em escolas da sua área geográfica para o ano lectivo de 2006-2007 (Setembro a Junho), o que implicará o montante máximo estimado de Euro [número] sem IVA, e acrescido de [nome] 1 466 142,72, de acordo com o seguinte escalonamento:
 
-a) Ano económico de 2006 - Euro 284 252,16 sem IVA e de Euro 318 362,42 acrescido de IVA;
+a) Ano económico de 2006 - Euro 284 252,16 sem [nome] 318 362,42 acrescido de IVA;
 
-b) Ano económico de 2007 - Euro 1 024 803,84 sem IVA e de Euro 1 147 780,30 acrescido de IVA.
+b) Ano económico de 2007 - Euro 1 024 803,84 sem [nome] 1 147 780,30 acrescido de IVA.
 
 2 - A importância fixada para cada ano económico poderá ser acrescida do saldo apurado no ano anterior.
 

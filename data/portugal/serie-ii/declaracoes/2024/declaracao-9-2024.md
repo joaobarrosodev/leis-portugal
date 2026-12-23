@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Regulamento com correção aos artigos 1.º, 3.º, 19.º, 26.º, 32.º, 36.º, 3
 
 4 - Planta de Condicionantes - Perigosidade de Incêndio Rural (folha n.º 2.15);
 
-5 - Planta de Condicionantes - Delimitação REN (folha n.º 2.16);
+5 - Planta de Condicionantes - [nome] (folha n.º 2.16);
 
 6 - Carta da Estrutura Ecológica (folha n.º 12).
 
@@ -182,7 +184,7 @@ q) Relatório de ponderação das participações recebidas em sede de Discussã
 
 SUBSECÇÃO II
 
-Reserva Natural das Dunas de S. Jacinto
+Reserva Natural das Dunas de [nome]
 
 Artigo 19.º
 

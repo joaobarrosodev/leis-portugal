@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 1696/2009
 
-Por ter saído com inexactidão no Diário da República 2.ª série n.º 124, de 30 de Junho de 2009, a p. 25450 o [Aviso n.º 11527/2009](https://diariodarepublica.pt/dr/detalhe/aviso/11527-2009-3232611), rectifica-se: Que, no segundo parágrafo, onde se lê "determinado" deve ler-se "indeterminado"; Que no ponto 6., onde se lê "11.º ano de escolaridade" deve ler-se "12.º ano de escolaridade"; Que no ponto 10., onde se lê "Do requerimento deverão constar, obrigatoriamente, os seguintes elementos:" deve ler-se "O requerimento deve ser elaborado de acordo com o formulário aprovado por Despacho n.º 11321/2009, de 17 de Março, do Ministro de Estado e das Finanças, publicado no Diário da República 2.ª série n.º 89, de 08 de Maio de 2009", devendo ainda ser eliminadas todas as alíneas do referido número; Que no ponto 16., alínea c), onde se lê "CF = (0,30 * PC) + (0,25 * AP) + (0,45 * EPS)" deve ler-se "CF = (0,45 * PC) + (0,25 * AP) + (0,30 * EPS)"; Que no ponto 18., onde se lê "n.º 2 do artigo 53.º" deve ler-se "n.º 1 do artigo 53.º"; Que no ponto 22., alínea e), onde se lê "e 290/2000, de 14 de Novembro" deve ler-se "290/2000, de 14 de Novembro e 171/2002, de 25 de Julho" E que, no ponto 23., onde se lê "Maria Helena Grilo, Técnica Superiora" deve ler-se "Maria Helena Alves Grilo da Rocha, Técnica Superior".
+Por ter saído com inexactidão no Diário da República 2.ª série n.º 124, de 30 de Junho de 2009, a p. 25450 o [Aviso n.º 11527/2009](https://diariodarepublica.pt/dr/detalhe/aviso/11527-2009-3232611), rectifica-se: Que, no segundo parágrafo, onde se lê "determinado" deve ler-se "indeterminado"; Que no ponto 6., onde se lê "11.º ano de escolaridade" deve ler-se "12.º ano de escolaridade"; Que no ponto 10., onde se lê "Do requerimento deverão constar, obrigatoriamente, os seguintes elementos:" deve ler-se "O requerimento deve ser elaborado de acordo com o formulário aprovado por Despacho n.º 11321/2009, de 17 de Março, do Ministro de Estado e das Finanças, publicado no Diário da República 2.ª série n.º 89, de 08 de Maio de 2009", devendo ainda ser eliminadas todas as alíneas do referido número; Que no ponto 16., alínea c), onde se lê "CF = (0,30 * PC) + (0,25 * AP) + (0,45 * EPS)" deve ler-se "CF = (0,45 * PC) + (0,25 * AP) + (0,30 * EPS)"; Que no ponto 18., onde se lê "n.º 2 do artigo 53.º" deve ler-se "n.º 1 do artigo 53.º"; Que no ponto 22., alínea e), onde se lê "e 290/2000, de 14 de Novembro" deve ler-se "290/2000, de 14 de Novembro e 171/2002, de 25 de Julho" E que, no ponto 23., onde se lê "[nome], Técnica Superiora" deve ler-se "[nome], Técnica Superior".
 
 3 de Julho de 2009. - O Director-Geral, Alberto Rodrigues Coelho.
 

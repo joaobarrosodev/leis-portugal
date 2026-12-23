@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -480,7 +482,7 @@ C.3. Documentos relativos aos requisitos habilitacionais
 
 C.3.1. Estudantes com ensino secundário português
 
-Ficha ENES comprovativa da realização dos exames nacionais do ensino secundário.
+[nome] comprovativa da realização dos exames nacionais do ensino secundário.
 
 C.3.2. Estudantes com ensino secundário estrangeiro (sem exames nacionais)
 
@@ -520,11 +522,11 @@ i) Declaração do estabelecimento de ensino onde concluiu o curso, certificando
 
 ii) Certificado de aproveitamento do curso, com indicação das unidades curriculares do domínio das disciplinas que integram a prova de ingresso específica;
 
-iii) Ficha ENES, se aplicável;
+iii) [nome], se aplicável;
 
 d) Estudantes que ingressaram no ensino superior com a titularidade de cursos de dupla certificação de nível secundário ou cursos artísticos especializados: declaração do estabelecimento de ensino onde esteve matriculado/a atestando que ingressou no ensino superior através deste concurso e certificando o resultado obtido nas provas;
 
-Ficha ENES, se aplicável.
+[nome], se aplicável.
 
 E. Documentos para candidatura com avaliação de creditação de formação
 

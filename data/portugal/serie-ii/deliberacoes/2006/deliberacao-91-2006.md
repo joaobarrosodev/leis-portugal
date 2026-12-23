@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ Paracetamol, Supositório a 125 mg, concedida em 13 de Novembro de 1995, consubs
 
 Paracetamol, Supositório a 250 mg, concedida em 13 de Novembro de 1995, consubstanciada na autorização com o registo n.º 2319283;
 
-Paracetamol, Supositório a 500 mg, concedida em 13 de Novembro de 1995, consubstanciada na autorização com o registo n.º 2319382;
+Paracetamol, Supositório a 500 mg, concedida em 13 de Novembro de 1995, consubstanciada na autorização com o registo n.º [número];
 
-Cefixima Ratiopharm 100 mg/5 ml, granulado para suspensão oral, concedida em 13 de Outubro de 2005, consubstanciada na autorização com o registo n.º 5615786;
+[nome] 100 mg/5 ml, granulado para suspensão oral, concedida em 13 de Outubro de 2005, consubstanciada na autorização com o registo n.º 5615786;
 
-Diclofenac 50 Ratiopharm, comprimido gastrorresistente a 50 mg, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com os registos n.os 2354389 e 2354280;
+Diclofenac 50 [nome], comprimido gastrorresistente a 50 mg, concedida em 29 de Dezembro de 1995, consubstanciada na autorização com os registos n.os 2354389 e 2354280;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofício de 18 de Novembro de 2005.
 

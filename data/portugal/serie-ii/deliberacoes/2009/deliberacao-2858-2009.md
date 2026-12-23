@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2176554:por
 title: Deliberação n.º 2858/2009
 short_title: null
-summary: Denúncia do contrato de trabalho em funções públicas por tempo indeterminado do enfermeiro graduado Luís Miguel Jacinto
-  Jorge
+summary: Denúncia do contrato de trabalho em funções públicas por tempo indeterminado do enfermeiro graduado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +86,8 @@ validation:
 
 Por deliberação de 01.10.2009 do Conselho de Administração deste Hospital:
 
-Deferida a denúncia do contrato de trabalho em funções públicas por tempo indeterminado do enfermeiro graduado do Mapa de Pessoal deste Hospital - Luís Miguel Jacinto Jorge - , com efeitos a partir de 13.11.2009.
+Deferida a denúncia do contrato de trabalho em funções públicas por tempo indeterminado do enfermeiro graduado do Mapa de Pessoal deste Hospital - [nome] - , com efeitos a partir de 13.11.2009.
 
-6 de Outubro de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+6 de Outubro de 2009. - A Técnica Superior de Recursos Humanos, [nome].
 
 202404593

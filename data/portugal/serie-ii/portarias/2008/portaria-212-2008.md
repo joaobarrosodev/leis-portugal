@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais PA
 
 Tenente, os:
 
-TENG PA 126164 K Cristiano Henrique Mariano Almeida AFA
+TENG PA [número] K [nome]
 
-TENG PA 131382 H Sílvia Cristina Vítor Rodrigues da Silva CFMTFA
+TENG PA [número] H [nome]
 
-TENG PA 125848 G António Joaquim Cardoso Martins GAEMFA
+TENG PA [número] G [nome]
 
-ALF PA 127894 A Henrique Duarte Alves Fernandes AT1 (*)
+ALF PA [número] A [nome] AT1 (*)
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT06.
 

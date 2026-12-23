@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141946:por
 title: Deliberação n.º 938/2008
 short_title: null
-summary: Estatuto de Equiparação a Bolseiro - Enfermeiros Graduados, Manuel António Valente Morgado e Maria de Deus Caetano
-  Santos Palma
+summary: Estatuto de Equiparação a Bolseiro - Enfermeiros Graduados, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar do Baixo Alentejo, E.P.E., de 5 de Março de 2008.
 
-Manuel António Valente Morgado e Maria de Deus Caetano Santos Palma, enfermeiros graduados do quadro residual do Hospital José Joaquim Fernandes, Beja, - autorizado a atribuição de equiparação a bolseiro, durante o período de estágio de Especialização em Enfermagem Médico-Cirurgica, ao abrigo do artigo 1º. do Decreto-Lei nº.272/88, de 3 de Agosto. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiros graduados do quadro residual do Hospital José [nome], Beja, - autorizado a atribuição de equiparação a bolseiro, durante o período de estágio de Especialização em Enfermagem Médico-Cirurgica, ao abrigo do artigo 1º. do Decreto-Lei nº.272/88, de 3 de Agosto. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Março de 2008. - O Presidente do Conselho de Administração, Rui Sousa Santos.

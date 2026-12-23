@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Edital n.º 64/2000 (2.ª série). - Por despacho de 12 de Janeiro de 2000 do reitor da Universidade da Madeira:
 
-Constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento, cujo tema é "Da Compreensão da Arte ao Ensino da História da Arte, Hoje", requerido pela Dr.ª Maria Idalina Ferreira Pereira Sardinha:
+Constituído, nos termos do artigo 26.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809), de 13 de Outubro, pela forma seguinte, o júri das provas de doutoramento, cujo tema é "Da Compreensão da Arte ao Ensino da História da Arte, Hoje", requerido pela Dr.ª [nome]:
 
 Presidente - Prof. Doutor José Manuel Castanheira da Costa, reitor da Universidade da Madeira.
 
 Vogais:
 
-Prof. Doutor Manuel Ferreira Patrício, professor catedrático do DPE da Universidade de Évora.
+Prof. [nome], professor catedrático do DPE da Universidade de Évora.
 
-Prof. Doutor Ivo de Sousa Neves, professor associado do DPCE da Universidade da Madeira.
+Prof. [nome], professor associado do DPCE da Universidade da Madeira.
 
-Prof.ª Doutora Sílvia Lamy Tavares Chicó, professora auxiliar com agregação da FBA da Universidade de Lisboa.
+Prof.ª [nome], professora auxiliar com agregação da FBA da Universidade de Lisboa.
 
-Prof. Doutor António Alexandre Lopes Gonçalves de Melo, professor auxiliar do ISCTE.
+Prof. [nome], professor auxiliar do ISCTE.
 
 12 de Janeiro de 2000. - A Administradora, Maria da Graça Moniz.

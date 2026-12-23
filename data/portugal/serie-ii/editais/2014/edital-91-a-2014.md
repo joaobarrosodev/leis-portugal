@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,19 +109,19 @@ Eleitos:
 
 Conselho de Deontologia da Madeira:
 
-Presidente - Dr. Artur Jorge Baptista
+Presidente - Dr. [nome]
 
 Vice-Presidente:
 
-Dr.ª Doroteia Leça
+Dr.ª [nome]
 
 Vogais:
 
-Dr.ª Clara Conde
+Dr.ª [nome]
 
-Dr. António Franco Fernandes
+Dr. [nome]
 
-Dr. João Viveiros
+Dr. [nome]
 
 3 de fevereiro de 2014. - A Bastonária, Elina Fraga.
 

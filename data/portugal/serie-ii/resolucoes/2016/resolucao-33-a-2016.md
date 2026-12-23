@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,7 +78,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:123091981:por
-  label: Exonerada Filomena Rocha Oliveira pelo Despacho n.º 6353/2019 - Diário da República n.º 132/2019, Série II de 2019-07-12
+  label: Exonerada [nome] pelo Despacho n.º 6353/2019 - Diário da República n.º 132/2019, Série II de 2019-07-12
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/6353-2019-123091981
   date: '2019-07-12'
 - type: cites
@@ -125,13 +127,13 @@ Assim:
 
 Nos termos dos artigos 10.º e 11.º e do n.º 8 do artigo 16.º dos Estatutos da Comissão do Mercado de Valores Mobiliários, aprovados pelo [Decreto-Lei n.º 5/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2015-66108236), de 8 de janeiro, e dos n.os 3 a 8 do artigo 17.º da Lei-Quadro das Entidades Reguladoras, aprovada pela [Lei n.º 67/2013](https://diariodarepublica.pt/dr/detalhe/lei/67-2013-499499), de 28 de agosto, e da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, por indicação do Ministro das Finanças, Maria Gabriela de Oliveira Figueiredo Dias de Castro Fernandes, Filomena Raquel da Rocha Rodrigues Pereira de Oliveira e Rui Miguel Correia Pinto, respetivamente, para os cargos de presidente, vice-presidente e vogal do conselho de administração da Comissão do Mercado de Valores Mobiliários, cuja idoneidade, competência técnica, aptidão, experiência profissional e formação adequadas ao exercício das respetivas funções são evidenciadas nas notas curriculares que constam em anexo à presente resolução e da qual fazem parte integrante.
+1 - Designar, por indicação do Ministro das Finanças, Maria Gabriela de Oliveira Figueiredo Dias de Castro Fernandes, [nome], respetivamente, para os cargos de presidente, vice-presidente e vogal do conselho de administração da Comissão do Mercado de Valores Mobiliários, cuja idoneidade, competência técnica, aptidão, experiência profissional e formação adequadas ao exercício das respetivas funções são evidenciadas nas notas curriculares que constam em anexo à presente resolução e da qual fazem parte integrante.
 
 2 - Determinar que Maria Gabriela de Oliveira Figueiredo Dias de Castro Fernandes exerce o cargo de presidente até ao termo do mandato para o qual foi designada pela [Resolução n.º 36-A/2015](https://diariodarepublica.pt/dr/detalhe/resolucao/36-a-2015-67647952), publicada no Diário da República, 2.ª série, n.º 125, de 30 de junho.
 
-3 - Determinar que Filomena Raquel da Rocha Rodrigues Pereira de Oliveira exerce o cargo de vice-presidente, por um mandato de cinco anos e meio.
+3 - Determinar que [nome] exerce o cargo de vice-presidente, por um mandato de cinco anos e meio.
 
-4 - Determinar que Rui Miguel Correia Pinto exerce o cargo de vogal, por um mandato de seis anos, em comissão de serviço.
+4 - Determinar que [nome] exerce o cargo de vogal, por um mandato de seis anos, em comissão de serviço.
 
 5 - Determinar que a presente resolução produz efeitos a 1 de dezembro de 2016.
 
@@ -139,50 +141,6 @@ Nos termos dos artigos 10.º e 11.º e do n.º 8 do artigo 16.º dos Estatutos d
 
 Notas curriculares
 
-Maria Gabriela de Oliveira Figueiredo Dias de Castro Fernandes
-
-Licenciada, Mestre em Direito e Doutoranda pela Faculdade de Direito da Universidade de Coimbra.
-
-Vice-presidente do conselho de administração da Comissão do Mercado de Valores Mobiliários (CMVM) desde 2015.
-
-Ingressou na CMVM em 2007, desempenhando cargos de direção desde 2008 e de assessora do conselho de administração desde 2013.
-
-Foi responsável pelos assuntos e relações internacionais, política regulatória e emitentes, mercados e informação financeira. Tem atualmente a responsabilidade direta da área internacional, política regulatória, supervisão de auditoria e apoio ao investidor. Representa a CMVM em diversos fora internacionais (ESMA, IOSCO e OECD), é Vice-Presidente do OECD Corporate Governance Committee e alternate do presidente do conselho de administração no Board of Supervisors da ESMA.
-
-Advogada desde 1992 (com a inscrição atualmente suspensa) e jurisconsulta durante vários anos em empresas e escritórios de advogados.
-
-Membro do European Corporate Governance Network. Membro da Comissão Jurídica do Instituto Português de Corporate Governance. Membro do Conselho Diretivo da AIDA Portugal - Secção portuguesa da Association Internationale de Droit des Assurances. Membro da Direção do Instituto de Direito Bancário, da Bolsa e dos Seguros.
-
-Frequência de programas de investigação (Saarbrucken Universität, London School of Economics, Columbia University, Brown University). Docente universitária do quadro da FDUC desde 2000. Leciona desde 1990 em diversas Universidades. Docente em diversos cursos de Pós-Graduação.
-
-Autora de diversas publicações na área do Direito Civil, Direito Comercial, Direito das Sociedades, Corporate Governance e Direito dos Valores Mobiliários. Oradora em diversos colóquios e seminários em instituições académicas, organizações profissionais e empresas.
-
-Filomena Raquel da Rocha Rodrigues Pereira de Oliveira
-
-Licenciada em Economia pela Universidade Nova de Lisboa (UNL).
-
-Presidente dos Conselhos de Administração da Caixagest - Caixa Gestão de Ativos, da FUNDGER - Sociedade Gestora de Fundos de Investimento Imobiliário, S. A., da CGD Pensões e da Comissão Executiva da Caixa Gestão de Activos, desde abril de 2015.
-
-Ingressou no Grupo Caixa Geral de Depósitos (CGD) em 1998, desempenhando cargos dirigentes na Direção de Mercados Financeiros, na Direção de Negócio Internacional e no Gabinete de Investor Relations.
-
-Foi Diretora-Geral Adjunta da Sucursal de França e Administradora não Executiva do Banco Caixa Geral Espanha e da CGD Finance, coordenadora da área de dívida do IGCP entre 1996 e 1998, subdiretora-geral e assessora da Direção-Geral do Tesouro (DGT) entre 1992 e 1996, e quadro do Banco de Portugal desde 1985.
-
-Participou nos trabalhos de obtenção de notação financeira da República Portuguesa em 1993. Participou na montagem de operações da República Portuguesa em mercados de capitais e nas emissões de dívida em moeda estrangeira realizadas entre 1993 e 1998. Coordenou o processo de redenominação para Euros da dívida portuguesa emitida em escudos. Participou na implementação e divulgação de novos instrumentos financeiros em Portugal, nomeadamente as Covered Bonds Portuguesas - Obrigações Hipotecárias e Obrigações do Setor Público. Participou nos trabalhos de implementação da plataforma de mercado secundário de dívida pública - MTS Portugal - onde assumiu funções de administradora em representação do Grupo CGD.
-
-Completou o programa escolar do Mestrado em Economia da Faculdade de Economia da UNL. Lecionou como assistente na Faculdade de Economia da UNL, no Instituto de Comunicação Empresarial e no Instituto Superior de Gestão.
-
-Participou como oradora em numerosas conferências na Europa, Ásia, Estados Unidos e Canadá.
-
-Rui Miguel Correia Pinto
-
-Licenciado em Administração e Gestão de Empresas pela Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa e detentor da certificação CFA (Chartered Financial Analyst).
-
-Diretor Adjunto do Departamento de Supervisão Prudencial do Banco de Portugal desde 2014.
-
-Ingressou no Banco de Portugal em 2008, no Departamento de Supervisão Prudencial, tendo desempenhado cargos de chefia do Núcleo de Estudos e Análise e da Área de Supervisão Especializada. Participou em diversos grupos de trabalho internacionais na Comissão Europeia, na Autoridade Bancária Europeia e no Mecanismo Único de Supervisão. Foi membro do Steering Committee on Oversight and Practices da Autoridade Bancária Europeia e participou no High Level Group on Options and National Discretions do Mecanismo Único de Supervisão.
-
-Entre 2007 e 2008 desempenhou funções de analista de mercado acionista na equipa de Research do Grupo Santander. Anteriormente, e desde 2000, desempenhou funções de analista e gestor de fundos na Caixagest - Caixa Gestão de Ativos.
-
-Professor Auxiliar Convidado na Nova School of Business and Economics - Faculdade de Economia da Universidade Nova de Lisboa.
+[…]
 
 210059458

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1037799:por
 title: Declaração n.º 60/2007
 short_title: null
-summary: Registo do Plano de Pormenor do Outeiro da Maceda
+summary: Registo do Plano de Pormenor do [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração n.º 60/2007
 
-Torna-se público que, por despacho do director-geral do Ordenamento do Território e Desenvolvimento Urbano de 14 de Dezembro de 2006, foi determinado o registo do Plano de Pormenor do Outeiro da Maceda, no município de Murtosa, cujo Regulamento, planta de implantação e planta de condicionantes com planta de zonamento do ruído se publicam em anexo.
+Torna-se público que, por despacho do director-geral do Ordenamento do Território e Desenvolvimento Urbano de 14 de Dezembro de 2006, foi determinado o registo do Plano de Pormenor do [nome], no município de Murtosa, cujo Regulamento, planta de implantação e planta de condicionantes com planta de zonamento do ruído se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo a esta declaração a deliberação da Assembleia Municipal de Murtosa de 30 de Abril de 2005, que aprovou o referido Plano.
 
@@ -99,7 +101,7 @@ Este Plano foi registado em 19 de Dezembro de 2006, com o n.º 02.01.12.00/01-06
 
 22 de Janeiro de 2007. - Pelo Director-Geral, o Subdirector-Geral, Manuel Pinheiro.
 
-Regulamento do Plano de Pormenor do Outeiro da Maceda
+Regulamento do Plano de Pormenor do [nome]
 
 ### CAPÍTULO I — Disposições gerais
 
@@ -277,12 +279,12 @@ O presente Plano será eficaz desde o dia seguinte à data da sua publicação n
 
 Certidão
 
-Manuel Alves Duarte, primeiro-secretário da Assembleia Municipal da Murtosa:
+[nome], primeiro-secretário da Assembleia Municipal da Murtosa:
 
-Certifico que na sessão ordinária de 30 de Abril de 2005 foi aprovado o ponto 9 da respectiva ordem de trabalhos, titulado "Apreciação, discussão e votação do 'Plano de Pormenor do Outeiro da Maceda' - deliberação camarária de 8 de Março de 2005", por unanimidade.
+Certifico que na sessão ordinária de 30 de Abril de 2005 foi aprovado o ponto 9 da respectiva ordem de trabalhos, titulado "Apreciação, discussão e votação do 'Plano de Pormenor do [nome]' - deliberação camarária de 8 de Março de 2005", por unanimidade.
 
 Por ser verdade o certifico.
 
 Murtosa, aos 2 dias do mês de Maio de 2005.
 
-O Primeiro-Secretário, Manuel Alves Duarte.
+O Primeiro-Secretário, [nome].

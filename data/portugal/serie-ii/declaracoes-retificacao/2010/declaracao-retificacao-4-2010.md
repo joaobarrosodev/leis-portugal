@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1948991:por
 title: Declaração de Rectificação n.º 4/2010
 short_title: null
-summary: Nomeação definitiva do Doutor Nuno José Cardoso da Silva Piçarra como professor auxiliar desta Faculdade
+summary: Nomeação definitiva do Doutor [nome] como professor auxiliar desta Faculdade
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração de rectificação n.º 4/2010
 
-Por ter saído com inexactidão o despacho n.º 31 675/2008, publicado no Diário da República, 2.ª série, n.º 239, de 11 de Dezembro de 2008, referente à nomeação definitiva do Prof. Doutor Nuno José Cardoso da Silva Piçarra, rectifica-se que onde se lê:
+Por ter saído com inexactidão o despacho n.º 31 675/2008, publicado no Diário da República, 2.ª série, n.º 239, de 11 de Dezembro de 2008, referente à nomeação definitiva do Prof. [nome], rectifica-se que onde se lê:
 
-«[O]s signatários propõem ao conselho científico da FDUNL a nomeação definitiva do Doutor Nuno José Cardoso da Silva Piçarra como professor auxiliar desta Faculdade.»
+«[O]s signatários propõem ao conselho científico da FDUNL a nomeação definitiva do Doutor [nome] como professor auxiliar desta Faculdade.»
 
 deve ler-se:
 
-«[O]s signatários propõem ao conselho científico da FDUNL a nomeação definitiva do Doutor Nuno José Cardoso da Silva Piçarra como professor auxiliar desta Faculdade.
+«[O]s signatários propõem ao conselho científico da FDUNL a nomeação definitiva do Doutor [nome] como professor auxiliar desta Faculdade.
 
-24 de Setembro de 2008. - João Caupers - António Manuel Hespanha - Jorge Bacelar Gouveia.»
+24 de Setembro de 2008. - [nome] - [nome] - [nome].»
 
 18 de Dezembro de 2009. - A Administradora, Teresa Margarida Pires.
 

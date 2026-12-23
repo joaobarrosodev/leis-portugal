@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1242/2002 - AP. - Por deliberação do conselho de administração de 4 de Abril de 2002:
 
-Maria Isabel Anjos Pereira Rodrigues Mateus, assistente de pneumologia, com o regime de trabalho de tempo completo - autorizada a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Maio de 2002.
+[nome], assistente de pneumologia, com o regime de trabalho de tempo completo - autorizada a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Maio de 2002.
 
-Maria Helena Batista de Almeida Campos Coroa, assistente de oftalmologia, com o regime de trabalho de tempo completo - autorizada a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Maio de 2002.
+[nome], assistente de oftalmologia, com o regime de trabalho de tempo completo - autorizada a praticar o regime de trabalho de dedicação exclusiva de quarenta e duas horas, com efeitos a 1 de Maio de 2002.
 
 7 de Maio de 2002. - A Administradora-Delegada, Isabel Neves.

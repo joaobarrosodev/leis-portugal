@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3096166:por
 title: Declaração de Rectificação n.º 1426/2010
 short_title: null
-summary: Rectifica os dados da docente Teresa Pedroso da Cunha Leão, publicados no Diário da República, 2.ª série, n.º 84,
-  de 30 de Abril de 2010
+summary: Rectifica os dados da docente [nome], publicados no Diário da República, 2.ª série, n.º 84, de 30 de Abril de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Declaração de rectificação n.º 1426/2010
 
-Por terem sido publicados incorrectamente no Diário da República, 2.ª série, n.º 84, de 30 de Abril de 2010, dados referentes à docente Teresa Pedroso da Cunha Leão, que realizou a profissionalização em serviço ao abrigo do disposto no n.º 1 do artigo 43.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 345/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/345-1989-548825), de 11 de Outubro, rectifica-se que onde se lê «Teresa Pedrroso da Cunha Leão» deve ler-se «Teresa Pedroso da Cunha Leão».
+Por terem sido publicados incorrectamente no Diário da República, 2.ª série, n.º 84, de 30 de Abril de 2010, dados referentes à docente [nome], que realizou a profissionalização em serviço ao abrigo do disposto no n.º 1 do artigo 43.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 345/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/345-1989-548825), de 11 de Outubro, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 7 de Julho de 2010. - O Director-Geral, Mário Agostinho Alves Pereira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Nos termos do disposto do artigo 46.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, na sua atual redação, torna-se público, por meus despachos de 30/08/2022; 14/10/2022; 17/10/2022; e 18/10/2022, respetivamente, a homologação das atas do júri de avaliação do período experimental, que os trabalhadores abaixo designados concluíram com sucesso o período experimental, com classificação de 14 valores, na sequência da celebração do contrato de trabalho em funções públicas por tempo indeterminado, com este Município, para ocupação de postos de trabalho na carreira/categoria de:
 
-Assistente Operacional/Assistente Operacional (Cantoneiro de Limpeza): João Marcos Teixeira Vieira; Salvador Ferreira da Rocha; Ana Sofia Ferreira Bessa; Paula da Conceição Moreira De Sousa; Ricardo Abílio Mendes Vieira, Fernando António da Rocha Teixeira; e António da Silva Coelho.
+Assistente Operacional/Assistente Operacional (Cantoneiro de Limpeza): [nome]; [nome]; [nome]; [nome]; [nome], [nome]; e [nome].
 
-Assistente Operacional/Assistente Operacional (Cantoneiro de Limpeza): Inês Manuela Moreira Lisboa.
+Assistente Operacional/Assistente Operacional (Cantoneiro de Limpeza): [nome].
 
-Assistente Operacional/Assistente Operacional (Auxiliar Administrativo): César Filipe Santos de Sousa; Rosária da Conceição de Sousa Pinto Teixeira; Helena Raquel da Silva Rocha; Maria João Ferreira Almeida; António da Rocha Teixeira; Cláudia Marisa dos Reis Pereira; e Maria Virgínia Gomes Ferreira.
+Assistente Operacional/Assistente Operacional (Auxiliar Administrativo): [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; e [nome].
 
-Assistente Operacional/Assistente Operacional (Auxiliar de Serviços Gerais): Maria José da Silva Coelho; Manuela Alcina Pereira Ribeiro; Sandra Maria dos Santos Sousa; Teresa Paula Vieira Monteiro; Fernanda Maria Pinto Monteiro de Almeida; com Belmira Manuela Teixeira Coelho; Sónia Marisa Ventura Ferrás; Helena Marisa Oliveira Mateus; Alzira de Fátima Ferreira Dos Reis; Vítor Carlos Ferreira Barbosa; Cristina Aurora Das Neves Leal Mendes Ferreira; Diana Arminda Moreira da Silva; Margarida Cristina Bessa Ferreira; Marta Alexandra Silva Moreira; Fátima Gracinda da Silva Cunha; Ângela Maria Silva Sousa Ferreira; Tiago Daniel Da Rocha Lopes; Gonçalo Soares Barbosa; Bruno Rafael Pinto Rodrigues; Cátia Vanessa Vieira Pereira; Florbela Maria da Silva Vieira; Margarida Da Conceição Ferreira Reis; José Paulo Pereira Soares; Mónica da Cunha Coelho; Sandra Marques Silva; Carla Marisa Gomes Botelho; Maria Emília da Silva Monteiro Mendes; Andreia Rosa Rodrigues da Cruz; Patrícia Maria Barbosa Soares; Anabela de Sousa Pereira; e Sara Raquel Vieira dos Santos.
+Assistente Operacional/Assistente Operacional (Auxiliar de Serviços Gerais): [nome]; [nome]; [nome]; [nome]; [nome]; com [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; [nome]; e [nome].
 
 28 de outubro de 2022. - A Vereadora dos Recursos Humanos, Dr.ª Susana Paula Barbosa Oliveira.
 

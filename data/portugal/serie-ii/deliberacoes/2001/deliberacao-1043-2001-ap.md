@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 1043/2001 - AP. - Por despacho de 16 de Abril de 2001 do Secr
 
 Nome ... Início de funções
 
-Tânia Marisa dos Santos Leão ...... 12-2-2001
+[nome] ...... 12-2-2001
 
-Pedro Filipe Nabais Neves Renca ... 19-2-2001
+[nome] ... 19-2-2001
 
 8 de Maio de 2001. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

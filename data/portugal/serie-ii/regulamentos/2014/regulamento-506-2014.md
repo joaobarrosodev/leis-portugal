@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ Mais recentemente, o [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr
 
 ###### Artigo 1.º — Objetivo e âmbito
 
-1 - Dando cumprimento ao enquadramento legal inerente à creditação de Formação e Experiência Profissional, o presente regulamento estabelece as normas relativas à creditação da Formação e Experiência Profissional da Escola Superior de Enfermagem S José de Cluny.
+1 - Dando cumprimento ao enquadramento legal inerente à creditação de Formação e Experiência Profissional, o presente regulamento estabelece as normas relativas à creditação da Formação e Experiência Profissional da Escola Superior de Enfermagem S [nome].
 
-2 - O disposto neste regulamento aplica-se a todas as formações conferidas pela Escola Superior de Enfermagem S José de Cluny, nomeadamente, os ciclos de estudos conducentes aos graus de Licenciado, os cursos de Pós-licenciatura de Especialização em Enfermagem e os ciclos de estudos conducentes ao grau de mestre.
+2 - O disposto neste regulamento aplica-se a todas as formações conferidas pela Escola Superior de Enfermagem S [nome], nomeadamente, os ciclos de estudos conducentes aos graus de Licenciado, os cursos de Pós-licenciatura de Especialização em Enfermagem e os ciclos de estudos conducentes ao grau de mestre.
 
 ###### Artigo 2.º — Creditação
 
-1 - Tendo em vista o prosseguimento de estudos para a obtenção de grau ou diploma, nomeadamente, os ciclos de estudos conducentes aos graus de Licenciado, os cursos de Pós-licenciatura de Especialização em Enfermagem e os ciclos de estudos conducentes ao grau de mestre, a Escola Superior de Enfermagem S José de Cluny, nos termos do Artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), republicado através do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), credita:
+1 - Tendo em vista o prosseguimento de estudos para a obtenção de grau ou diploma, nomeadamente, os ciclos de estudos conducentes aos graus de Licenciado, os cursos de Pós-licenciatura de Especialização em Enfermagem e os ciclos de estudos conducentes ao grau de mestre, a Escola Superior de Enfermagem S [nome], nos termos do Artigo 45.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), republicado através do [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), credita:
 
 a) A formação realizada no âmbito de outros ciclos de estudos superiores conferentes de grau em estabelecimentos de ensino superior nacionais ou estrangeiros, quer a obtida no quadro da organização decorrente do Processo de Bolonha, quer a obtida anteriormente;
 
@@ -161,17 +163,17 @@ h) Não é creditada a formação obtida em ciclos de estudos acreditados e regi
 
 ###### Artigo 4.º — Pedido de Creditação
 
-1 - O pedido de creditação deve ser efetuado pelo interessado, através de requerimento próprio, facultado pela secretaria académica da Escola Superior de Enfermagem S José de Cluny;
+1 - O pedido de creditação deve ser efetuado pelo interessado, através de requerimento próprio, facultado pela secretaria académica da Escola Superior de Enfermagem S [nome];
 
 2 - O pedido deve ser efetuado nos 30 dias subsequentes ao dia da matrícula no respetivo curso;
 
-3 - O pedido de creditação está sujeito ao pagamento de emolumentos previsto na respetiva tabela da Escola Superior de Enfermagem S José de Cluny;
+3 - O pedido de creditação está sujeito ao pagamento de emolumentos previsto na respetiva tabela da Escola Superior de Enfermagem S [nome];
 
 4 - Excecionalmente por decisão do Conselho Técnico-Científico poderá ser autorizado o pedido de creditação numa segunda fase.
 
 ###### Artigo 5.º — Documentos necessários ao pedido de Creditação
 
-1 - O pedido de creditação de formação deve ser acompanhado de documentos autenticados, que comprovem a formação, classificação e créditos obtidos, com exceção da formação efetuada na Escola Superior de Enfermagem S José de Cluny;
+1 - O pedido de creditação de formação deve ser acompanhado de documentos autenticados, que comprovem a formação, classificação e créditos obtidos, com exceção da formação efetuada na Escola Superior de Enfermagem S [nome];
 
 2 - O pedido de creditação de experiência profissional deve ser acompanhado:
 
@@ -203,7 +205,7 @@ e) No decurso da análise do processo, se necessário poderá ser solicitada inf
 
 8 - Da decisão da creditação não cabe recurso, exceto na eventual situação de vício de forma;
 
-9 - A decisão da creditação será transmitida pessoalmente ao requerente e publicada no Portal Corporativo da Escola Superior de Enfermagem S José de Cluny.
+9 - A decisão da creditação será transmitida pessoalmente ao requerente e publicada no Portal Corporativo da Escola Superior de Enfermagem S [nome].
 
 ###### Artigo 7.º — Classificação da Creditação da Formação e da Experiência Profissional
 

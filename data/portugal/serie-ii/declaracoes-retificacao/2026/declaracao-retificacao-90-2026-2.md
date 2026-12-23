@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Nos termos do disposto no n.º 2 do artigo 11.º do Regulamento de Publicação 
 
 Onde se lê:
 
-«Professora Doutora Catarina de Looney, da Faculdade de Ciências Sociais e Humanas;»
+«Professora [nome], da Faculdade de Ciências Sociais e Humanas;»
 
 deve ler-se:
 
-«Professora Doutora Catarina Delaunay, da Faculdade de Ciências Sociais e Humanas;»
+«Professora [nome], da Faculdade de Ciências Sociais e Humanas;»
 
 29 de janeiro de 2026. - O Reitor, Paulo Pereira.
 

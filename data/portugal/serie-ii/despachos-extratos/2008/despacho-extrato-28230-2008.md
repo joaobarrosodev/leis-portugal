@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3639474:por
 title: Despacho (extracto) n.º 28230/2008
 short_title: null
-summary: Autorização da integração para o quadro do MNE do assistente administrativo especialista Luís Batista
+summary: Autorização da integração para o quadro do MNE do assistente administrativo especialista [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 28230/2008
 
-Luís Filipe Ferreira Batista - assistente administrativo especialista da Secretaria-Geral do Ministério da Agricultura e Desenvolvimento Rural e Pescas, em mobilidade especial - despacho do Secretário-Geral de 15 de Setembro de 2008, autorizando a integração para o Quadro I do Pessoal do Ministério dos Negócios Estrangeiros, após ter sido dado cumprimento às formalidades nos artigos 34.º e 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com efeitos a partir de 1 de Setembro de 2008.
+[nome] - assistente administrativo especialista da Secretaria-Geral do Ministério da Agricultura e Desenvolvimento Rural e Pescas, em mobilidade especial - despacho do Secretário-Geral de 15 de Setembro de 2008, autorizando a integração para o Quadro I do Pessoal do Ministério dos Negócios Estrangeiros, após ter sido dado cumprimento às formalidades nos artigos 34.º e 41.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, com efeitos a partir de 1 de Setembro de 2008.
 
 24 de Outubro de 2008. - O Director, Francisco Guerra Tavares.

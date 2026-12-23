@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,7 +234,7 @@ c) Áreas para infra-estruturas à superfície.
 
 1 - Para a implantação de equipamentos de utilização colectiva foram constituídos espaços de reserva assim identificados:
 
-a) Ampliação do Centro Infantil Augusto Piteira (EQ1) - o espaço destinado à expansão do Centro Infantil ocorre na continuidade da construção do logradouro existente com aquele fim;
+a) Ampliação do Centro Infantil [nome] (EQ1) - o espaço destinado à expansão do Centro Infantil ocorre na continuidade da construção do logradouro existente com aquele fim;
 
 b) Sede da sociedade recreativa (EQ2) - o espaço destinado a sede da sociedade recreativa, situa-se a sueste da área de intervenção, na continuidade do edifício da cooperativa de consumo.
 
@@ -504,4 +506,4 @@ Após análise da proposta, foi a mesma aprovada por unanimidade.
 
 A presente cópia está conforme o original.
 
-A Técnica Profissional, Maria Manuel M Pereira Boieiro.
+A Técnica Profissional, [nome] M [nome].

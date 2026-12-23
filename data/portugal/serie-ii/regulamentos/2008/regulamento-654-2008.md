@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3635149:por
 title: Regulamento n.º 654/2008
 short_title: null
-summary: Projecto de Regulamento de Incentivo à Criação de Emprego em Manteigas - Manteigas Pró-Emprego
+summary: Projecto de Regulamento de Incentivo à Criação de Emprego em Manteigas - [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Regulamento n.º 654/2008
 
-Projecto de Regulamento de Incentivo à Criação de Emprego em Manteigas - Manteigas Pró-Emprego
+Projecto de Regulamento de Incentivo à Criação de Emprego em Manteigas - [nome]
 
 Preâmbulo
 
@@ -109,7 +111,7 @@ O Município dispõe de atribuições legalmente consagradas em matéria de prom
 
 No mesmo sentido dispõe o artigo 64.º, n.º 2, alínea l), n.º 4, alínea b) e n.º 7, alínea d) da Lei 169/99, de 18 de Setembro, com as alterações introduzidas pela Lei 5-A/2002, de 11 de Janeiro, ao preceituar que as Câmaras Municipais dispõem de competência para "promover e apoiar o desenvolvimento de actividades artesanais, de manifestações etnográficas e a realização de eventos relacionados com a actividade económica de interesse municipal", para "apoiar ou comparticipar, pelos meios adequados, no apoio a actividades de interesse municipal, de natureza social, cultural, desportiva, recreativa ou outra" e para "exercer as demais competências legalmente conferidas, tendo em vista o prosseguimento normal das atribuições do município".
 
-Neste quadro legal, a Câmara Municipal vem desenvolvendo esforços no sentido de criar um conjunto de instrumentos e medidas de apoio ao investimento, entre os quais se destacam o Regulamento Municipal de Apoio à Fixação de Empresas, ao Emprego e ao Investimento, o Manteigas Finicia e ainda as isenções e benefícios fiscais aprovados em matéria de Imposto Municipal sobre as Transmissões de Imóveis, de Imposto sobre o Rendimento das Pessoas Singulares e de Imposto sobre o Rendimento Colectivo.
+Neste quadro legal, a Câmara Municipal vem desenvolvendo esforços no sentido de criar um conjunto de instrumentos e medidas de apoio ao investimento, entre os quais se destacam o Regulamento Municipal de Apoio à Fixação de Empresas, ao Emprego e ao Investimento, o [nome] e ainda as isenções e benefícios fiscais aprovados em matéria de Imposto Municipal sobre as Transmissões de Imóveis, de Imposto sobre o Rendimento das Pessoas Singulares e de Imposto sobre o Rendimento Colectivo.
 
 No mesmo sentido, subjazem ao presente texto regulamentar, a necessidade de incentivar o investimento empresarial do concelho de Manteigas e o objectivo de atrair para ele investimentos e novas iniciativas que complementem estruturalmente o seu desenvolvimento endógeno e estimulem a fixação de população.
 
@@ -117,9 +119,9 @@ Neste contexto, em conformidade com o disposto no artigo 241.º da Constituiçã
 
 ###### Artigo 1.º — Âmbito Objectivo
 
-1 - O Regulamento de Incentivo à Criação de Emprego em Manteigas, - doravante designado por Manteigas Pró - Emprego - estabelece as condições materiais e formais para a atribuição de incentivo à criação de emprego no concelho de Manteigas.
+1 - O Regulamento de Incentivo à Criação de Emprego em Manteigas, - doravante designado por [nome] - Emprego - estabelece as condições materiais e formais para a atribuição de incentivo à criação de emprego no concelho de Manteigas.
 
-2 - O Manteigas Pró-Emprego tem por objectivo estimular, através de um incentivo monetário, o desenvolvimento da economia local e a criação de novas oportunidades de trabalho no Concelho.
+2 - O [nome] tem por objectivo estimular, através de um incentivo monetário, o desenvolvimento da economia local e a criação de novas oportunidades de trabalho no Concelho.
 
 ###### Artigo 2.º — Âmbito Subjectivo
 

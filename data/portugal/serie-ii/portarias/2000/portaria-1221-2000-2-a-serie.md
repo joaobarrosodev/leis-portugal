@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1221/2000 (2.ª série)
 
-Portaria n.º 1221/2000 (2.ª série). - Louvo o (22185) primeiro-tenente Álvaro António Milho Semedo pela forma extraordinariamente eficiente, dedicada e leal como desempenhou as funções de meu ajudante-de-campo.
+Portaria n.º 1221/2000 (2.ª série). - Louvo o ([número]) primeiro-tenente [nome] pela forma extraordinariamente eficiente, dedicada e leal como desempenhou as funções de meu ajudante-de-campo.
 
 Excelente profissional, com elevado sentido do dever, de lealdade e disciplina, excepcional dedicação ao serviço e espírito de sacrifício, sempre demonstrou grande eficiência no desempenho das funções que lhe estavam atribuídas.
 
@@ -100,8 +102,8 @@ Militar dotado de notável capacidade intelectual, desenvolveu, em paralelo com 
 
 Oficial dotado de sólida formação moral e militar, soube manter um relacionamento assente numa atitude franca e leal, e sempre muito correcta, o que lhe permitiu alcançar excelentes resultados nos mais variados contactos e acções de coordenação e ligação que desenvolveu no âmbito das suas funções.
 
-A sua permanente disponibilidade, competência profissional, elevado sentido do dever e da disciplina, a grande dedicação ao serviço e o superior espírito de sacrifício, aliadas às suas qualidades pessoais e militares, fazem o primeiro-tenente Álvaro António Milho Semedo um oficial de muito mérito, digno de ocupar cargos da maior responsabilidade e merecedor do respeito e consideração pública.
+A sua permanente disponibilidade, competência profissional, elevado sentido do dever e da disciplina, a grande dedicação ao serviço e o superior espírito de sacrifício, aliadas às suas qualidades pessoais e militares, fazem o primeiro-tenente [nome] um oficial de muito mérito, digno de ocupar cargos da maior responsabilidade e merecedor do respeito e consideração pública.
 
-Assim, manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea c) do n.º 2 do artigo 35.º, do n.º 1, do artigo 39.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o primeiro-tenente (22185) Álvaro António Milho Semedo.
+Assim, manda o Ministro da Defesa Nacional, nos termos do artigo 33.º, da alínea c) do n.º 2 do artigo 35.º, do n.º 1, do artigo 39.º e do n.º 3 do artigo 67.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de mérito militar de 3.ª classe o primeiro-tenente ([número]) [nome].
 
 2 de Agosto de 2000. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

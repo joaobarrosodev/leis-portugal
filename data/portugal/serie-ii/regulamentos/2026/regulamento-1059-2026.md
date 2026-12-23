@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -237,7 +239,7 @@ O presente Regulamento entra em vigor após a sua aprovação pelos órgãos mun
 
 Por último, torna público que o presente edital vai ser publicado na 2.ª série do Diário da República e na página do Município, bem como afixado nos lugares públicos do estilo.
 
-E eu, Carlos Alberto Puga Carvalhido, Chefia Intermédia de 3.º grau na Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefia Intermédia de 3.º grau na Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 13 de julho de 2026. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

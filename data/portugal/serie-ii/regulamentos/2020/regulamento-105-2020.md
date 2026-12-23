@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:797150549:por#art-10'
     detail: É revogado o [Regulamento n.º 105/2020], publicado na 2.ª série do Diário da República, de 10 de fevereiro, que
       aprovou o regulamento do Serviço Médico ao Domicílio do Município de Oeiras.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Regulamento n.º 105/2020
 
-Isaltino Afonso Morais, licenciado em Direito, Presidente da Câmara Municipal de Oeiras
+[nome], licenciado em Direito, Presidente da Câmara Municipal de Oeiras
 
 Faz público que a Assembleia Municipal de Oeiras aprovou na sessão extraordinária n.º 22, realizada em 03 de dezembro de 2019, nos termos do preceituado na alínea g) do n.º 1 do artigo 25.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, mediante proposta da Câmara Municipal, tomada em reunião ordinária de 22 de outubro de 2019, o Regulamento do Serviço Médico ao Domicílio do Município de Oeiras e que seguidamente se transcreve:
 

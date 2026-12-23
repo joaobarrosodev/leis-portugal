@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 577/2000 (2.ª série)
 
-Edital n.º 577/2000 (2.ª série). - Faz-se saber que, por despacho de 3 de Agosto de 2000 do director da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, sob proposta do Conselho Científico:
+Edital n.º 577/2000 (2.ª série). - Faz-se saber que, por despacho de 3 de Agosto de 2000 do director da Escola Superior de Enfermagem do Dr. [nome], sob proposta do Conselho Científico:
 
 1 - Está aberto concurso documental pelo prazo de 30 dias úteis a contar da data da publicação do presente edital, nos termos do n.º 1 do artigo 4.º do [Decreto-Lei n.º 166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, conjugado com os artigos 5.º, 7.º, 15.º, 16.º, 17.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, para provimento de uma vaga para a categoria de professor-adjunto da carreira do pessoal docente do ensino superior politécnico do quadro de pessoal desta Escola.
 
@@ -110,7 +112,7 @@ Edital n.º 577/2000 (2.ª série). - Faz-se saber que, por despacho de 3 de Ago
 
 5 - O conteúdo funcional é o descrito no n.º 4 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-6 - Dos requerimentos de admissão ao concurso, dirigidos ao director da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca, Avenida de Bissaya Barreto, 3000-075 Coimbra, deverão constar os seguintes elementos:
+6 - Dos requerimentos de admissão ao concurso, dirigidos ao director da Escola Superior de Enfermagem do Dr. [nome], Avenida de Bissaya Barreto, 3000-075 Coimbra, deverão constar os seguintes elementos:
 
 a) Nome completo;
 
@@ -174,17 +176,17 @@ b) Entrevista individual.
 
 11 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Aníbal Custódio dos Santos, professor-coordenador e director da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+Presidente - [nome], professor-coordenador e director da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogais efectivos:
 
-Maria Ascensão Calvário Antunes, professora-coordenadora da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-coordenadora da Escola Superior de Enfermagem do Dr. [nome].
 
-Maria Fernanda Pessoa Bonito de Oliveira, professora-adjunta da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Dr. [nome].
 
 Vogal suplente:
 
-João Manuel Lucas da Costa, professor-adjunto da Escola Superior de Enfermagem do Dr. Ângelo da Fonseca.
+[nome], professor-adjunto da Escola Superior de Enfermagem do Dr. [nome].
 
 12 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal considerar necessário.
 

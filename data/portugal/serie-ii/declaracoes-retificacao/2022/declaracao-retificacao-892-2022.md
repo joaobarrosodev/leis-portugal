@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos, torna-se público, que por ter sido publicado com inexatidão o [Despacho n.º 12035/2022](https://diariodarepublica.pt/dr/detalhe/despacho/12035-2022-202198393), no Diário da República, 2.ª série, n.º 198, de 13 de outubro de 2022, retifica-se o seguinte:
 
-Onde se lê «do dirigente intermédio de 2.º grau Jorge Manuel Jordão Afonso» deve ler-se «do dirigente intermédio de 2.º grau Jorge Manuel Jordão Afecto».
+Onde se lê «do dirigente intermédio de 2.º grau [nome]» deve ler-se «do dirigente intermédio de 2.º grau [nome]».
 
 13 de outubro de 2022. - O Presidente da Câmara Municipal, Dr. Nuno Jorge Rodrigues Gonçalves.
 

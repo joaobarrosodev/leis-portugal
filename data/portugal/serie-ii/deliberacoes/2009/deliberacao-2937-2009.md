@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -75,14 +77,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2101005:por
-  label: Tornada pública a renovação da nomeação de Maria da Conceição Nunes Seixas como Juíza de Paz pelo(a) Declaração n.º
-    193/2012 - Diário da República n.º 190/2012, Série II de 2012-10-01
+  label: Tornada pública a renovação da nomeação de [nome] como Juíza de Paz pelo(a) Declaração n.º 193/2012 - Diário da República
+    n.º 190/2012, Série II de 2012-10-01
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/193-2012-2101005
   date: '2012-10-01'
 - type: amended_by
   target: pt:dre:56919645:por
-  label: Tornada pública a renovação da nomeação como Juiz de Paz de Martinha Ribeiro Pinheiro pelo(a) Declaração n.º 163/2014
-    - Diário da República n.º 180/2014, Série II de 2014-09-18
+  label: Tornada pública a renovação da nomeação como Juiz de Paz de [nome] pelo(a) Declaração n.º 163/2014 - Diário da República
+    n.º 180/2014, Série II de 2014-09-18
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/163-2014-56919645
   date: '2014-09-18'
 - type: cites
@@ -109,7 +111,7 @@ O Conselho de Acompanhamento dos Julgados de Paz aprovou, em 24 de Setembro de 2
 
 Os Juízes de Paz são "transferíveis", a seu pedido, ao fim de um ano de serviço no Julgado de Paz onde se encontrem: n.º 6 do Regulamento de Nomeações de Juízes de Paz, no Diário da República, 2.ª série, de 14.07.2006.
 
-Vários Juízes de Paz requereram transferência para o Julgado de Paz da Trofa, o mais "antigo" dos quais é a Dr.ª Iria de Fátima Teixeira Pinto de Oliveira, do Julgado de Paz sediado em Oliveira do Bairro.
+Vários Juízes de Paz requereram transferência para o Julgado de Paz da Trofa, o mais "antigo" dos quais é a Dr.ª [nome], do Julgado de Paz sediado em Oliveira do Bairro.
 
 O que a normatividade regulamentar pressupõe, como facto real relevante, é o começo do exercício de funções como termo "a quo" do ano de serviço que, normalmente, é reportado à publicação da nomeação. Mas, no caso concreto da referida Juíza de Paz, a posse e o imediato começo de exercício de funções aconteceram antes mesmo da publicação, exactamente em 10 de Setembro de 2008, por necessidade da instituição e decisão deste Conselho (Despacho de 5 de Setembro 2008). Seria agir contra o sentido da lógica regulamentar que privilegia a realidade se se quisesse ignorar a data de 10 de Setembro de 2008 que à a relevante para contagem do ano de serviço, conforme o alcance lógico das disposições conjugadas nos n.os 12, 2.ª parte, repetido, embora desnecessariamente, n.º 13, e n.º 6 do Regulamento de Nomeações de Juízes de Paz. Note-se que a hipótese de antecipação de posses, relativamente à publicação, não está literalmente prevista no n.º 6; o que lá está previsto, na 2.ª parte, é a hipótese inversa, a de protelamento. A hipótese em causa é, efectivamente, de antecipação de data de posses, o que não pode deixar de relevar atendendo à "ratio" do próprio n.º 6 e ao alcance conjugado dos citados n.os 12, 2.ª parte, e 13 do mesmo Regulamento.
 
@@ -123,11 +125,11 @@ Naturalmente, a nomeação para o Julgado de Paz sediado em Santa Marta de Penag
 
 Consequentemente, delibera-se nomear, conforme requereram:
 
-1 - Juíza de Paz do Julgado de Paz da Trofa, a Juíza de Paz Dr.ª Iria de Fátima Teixeira Pinto de Oliveira, transferida do Julgado de Paz sediado em Oliveira do Bairro.
+1 - Juíza de Paz do Julgado de Paz da Trofa, a Juíza de Paz Dr.ª [nome], transferida do Julgado de Paz sediado em Oliveira do Bairro.
 
-2 - Juíza de Paz do Julgado de Paz sediado em Oliveira do Bairro, a Dr.ª Martinha Ribeiro Pinheiro, transferida do Julgado de Paz sediado em Santa Marta de Penaguião.
+2 - Juíza de Paz do Julgado de Paz sediado em Oliveira do Bairro, a Dr.ª [nome], transferida do Julgado de Paz sediado em Santa Marta de Penaguião.
 
-3 - Juíza de Paz do Julgado de Paz sediado em Santa Marta de Penaguião, a Dr.ª Maria da Conceição Nunes Seixas.
+3 - Juíza de Paz do Julgado de Paz sediado em Santa Marta de Penaguião, a Dr.ª [nome].
 
 As posses serão conferidas, pelo Conselho de Acompanhamento dos Julgados de Paz, independentemente da data de publicação no Diário da República, por razões de serviço, em data e local a decidir pelo Conselho, ouvidos os empossandos: n.º s 11 e 12 do Regulamento das Nomeações de Juízes de Paz.
 
@@ -135,6 +137,6 @@ A publicar no Diário da República (2.ª série).
 
 Aprovada em 24.09.2009
 
-25 de Setembro de 2009. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+25 de Setembro de 2009. - O Presidente, [nome], juiz conselheiro.
 
 202456522

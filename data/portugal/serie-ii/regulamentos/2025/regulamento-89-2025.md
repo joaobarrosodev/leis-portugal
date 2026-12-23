@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 187.º» entre os artigos 86.º e 88.º; usado o 87.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -272,7 +274,7 @@ Cuidador Informal
 | Morada: |
 | Contacto telefónico: |
 | NIF: |
-| Dispõe de Viatura Própria: Sim/Não |
+| [nome] |
 | Área onde pretende prestar o apoio: |
 
 | Disponibilidade horária: |  |  |  |  |
@@ -297,7 +299,7 @@ Cuidador:
 
 Nome:
 
-Nif:
+[nome]:
 
 | Data | Hora de Entrada | Hora de Saída | N.º de Horas |
 | --- | --- | --- | --- |

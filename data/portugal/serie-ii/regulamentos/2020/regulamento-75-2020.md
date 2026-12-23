@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -878,7 +880,7 @@ As dúvidas e omissões decorrentes da interpretação e aplicação do presente
 
 O presente Regulamento entra em vigor a 1 de janeiro de 2020.
 
-10 de janeiro de 2020. - O Tesoureiro, Dr. André Gomes.
+10 de janeiro de 2020. - O Tesoureiro, Dr. [nome].
 
 Organigrama Junta de Freguesia de Arroios
 

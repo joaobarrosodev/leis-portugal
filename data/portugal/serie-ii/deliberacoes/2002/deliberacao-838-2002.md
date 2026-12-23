@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 838/2002
 
-Deliberação n.º 838/2002. - Ao abrigo dos artigos 35.º e seguintes do Código do Procedimento Administrativo, delega-se no Dr. João Alberto Martins Sobral, coordenador da Sub-Região de Saúde de Viseu, a competência constante da deliberação n.º 666/2001, publicada no Diário da República, 2.ª série, de 27 de Abril de 2001, com efeitos reportados a 8 de Abril de 2002, considerando-se ratificados todos os actos praticados desde essa data.
+Deliberação n.º 838/2002. - Ao abrigo dos artigos 35.º e seguintes do Código do Procedimento Administrativo, delega-se no Dr. [nome], coordenador da Sub-Região de Saúde de Viseu, a competência constante da deliberação n.º 666/2001, publicada no Diário da República, 2.ª série, de 27 de Abril de 2001, com efeitos reportados a 8 de Abril de 2002, considerando-se ratificados todos os actos praticados desde essa data.
 
-22 de Abril de 2002. - O Presidente, José Domingos de Ascenção Cabeças. - Os Vogais: Luís Filipe Afonso Marques - Fernando J. Regateiro.
+22 de Abril de 2002. - O Presidente, José Domingos de Ascenção Cabeças. - Os Vogais: [nome] - [nome].

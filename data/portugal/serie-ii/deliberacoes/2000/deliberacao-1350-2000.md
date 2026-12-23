@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1350/2000
 
-Deliberação n.º 1350/2000. - Por despacho do presidente do conselho directivo desta instituição, no uso da competência que lhe foi delegada pelo despacho n.º 3799/2000 (2.ª série) do Ministro do Trabalho e da Solidariedade, foi autorizada a prorrogação, por novo período de um ano, com início em 8 de Outubro de 2000, do contrato de avença com o bacharel Vasco Manuel Moreira Paes Mousinho.
+Deliberação n.º 1350/2000. - Por despacho do presidente do conselho directivo desta instituição, no uso da competência que lhe foi delegada pelo despacho n.º 3799/2000 (2.ª série) do Ministro do Trabalho e da Solidariedade, foi autorizada a prorrogação, por novo período de um ano, com início em 8 de Outubro de 2000, do contrato de avença com o bacharel [nome].
 
 23 de Outubro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

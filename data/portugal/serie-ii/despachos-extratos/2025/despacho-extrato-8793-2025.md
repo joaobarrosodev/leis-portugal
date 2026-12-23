@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:926622931:por
 title: Despacho (extrato) n.º 8793/2025
 short_title: null
-summary: Consolidação definitiva da mobilidade na categoria de técnico superior da licenciada Sandra Ferreira de Almeida,
-  no mapa de pessoal da Inspeção-Geral de Finanças ― Autoridade de Auditoria.
+summary: Consolidação definitiva da mobilidade na categoria de técnico superior da licenciada [nome], no mapa de pessoal da
+  Inspeção-Geral de Finanças ― Autoridade de Auditoria.
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Despacho (extrato) n.º 8793/2025
 
-Nos termos da alínea b) do n.º 1 e do n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP) e do artigo 99.º da LTFP, torna-se público que, por despacho do Senhor Inspetor-Geral de Finanças, António Manuel Pinto Ferreira dos Santos, de 14 de julho de 2025, foi consolidada definitivamente a mobilidade na categoria de Técnico Superior da licenciada Sandra Ferreira de Almeida, no mapa de pessoal da Inspeção-Geral de Finanças - Autoridade de Auditoria, mantendo o posicionamento remuneratório detido na situação jurídico-funcional de origem, ficando colocada na 5.ª posição remuneratória da carreira/categoria de Técnico Superior, correspondente ao 34.º nível remuneratório da Tabela Remuneratória Única, com efeitos a 4 de julho de 2025.
+Nos termos da alínea b) do n.º 1 e do n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP) e do artigo 99.º da LTFP, torna-se público que, por despacho do Senhor Inspetor-Geral de Finanças, [nome], de 14 de julho de 2025, foi consolidada definitivamente a mobilidade na categoria de Técnico Superior da licenciada [nome], no mapa de pessoal da Inspeção-Geral de Finanças - Autoridade de Auditoria, mantendo o posicionamento remuneratório detido na situação jurídico-funcional de origem, ficando colocada na 5.ª posição remuneratória da carreira/categoria de Técnico Superior, correspondente ao 34.º nível remuneratório da Tabela Remuneratória Única, com efeitos a 4 de julho de 2025.
 
 23 de julho de 2025. - O Inspetor-Geral, António Manuel Pinto Ferreira dos Santos.
 

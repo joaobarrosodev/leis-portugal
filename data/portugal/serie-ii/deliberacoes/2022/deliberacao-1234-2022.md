@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,35 +91,35 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração do Centro Hospitalar do Tâmega e Sousa, E. P. E. (CHTS), de 26 de outubro 2022, do procedimento concursal de recrutamento conducente ao preenchimento de 4 postos de trabalho na categoria de enfermeiro especialista em Enfermagem de Saúde Infantil e Pediátrica, da carreira especial de enfermagem e de enfermagem do mapa de pessoal do CHTS, aberto por [Aviso n.º 12753/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12753-2022-185229308), publicado no Diário da República, 2.ª série, n.º 122 de 27 de junho de 2022 e Declaração de retificação n.º 623-A/2022, publicada no Diário da República, 2.ª série, n.º 133 de 12 de julho de 2022:
 
-1.º Maria Irene de Sousa Gonçalves - 16,85 valores;
+1.º [nome] - 16,85 valores;
 
-2.º Alexandra Patrícia Magalhães Ferreira - 16,10 valores;
+2.º [nome] - 16,10 valores;
 
-3.º Daniela de Conceição Duarte Moreira - 15,95 valores;
+3.º [nome] - 15,95 valores;
 
-4.º Cristiana Raquel Monteiro Marques - 14,85 valores;
+4.º [nome] - 14,85 valores;
 
-5.º Helena Alberta Fernandes Pereira - 14,50 valores;
+5.º [nome] - 14,50 valores;
 
-6.º Raquel da Conceição Cerqueira Beça - 14,20 valores;
+6.º [nome] - 14,20 valores;
 
-7.º Patrícia Vânia de Freitas Mendes Carvalho - 14,15 valores;
+7.º [nome] - 14,15 valores;
 
-8.º Isabel Fernanda Soares de Oliveira - 14,10 valores;
+8.º [nome] - 14,10 valores;
 
-9.º Ana Catarina Gomes Fernandes - 11,90 valores;
+9.º [nome] - 11,90 valores;
 
-10.º Ana Rita Mendes Silva - 11,45 valores;
+10.º [nome] - 11,45 valores;
 
-11.º Liliana Marisa Marques Teixeira - 11,00 valores;
+11.º [nome] - 11,00 valores;
 
-12.º Lúcia Manuela Marques Dias - 10,90 valores;
+12.º [nome] - 10,90 valores;
 
-13.º Mária Cristina Barbosa Moreira - 10,75 valores;
+13.º [nome] - 10,75 valores;
 
-14.º Hortense da Conceição Gomes Tenda - 10,35 valores;
+14.º [nome] - 10,35 valores;
 
-15.º Susana Salomé Moreira de Sousa de Sousa - 9,60 valores.
+15.º [nome] - 9,60 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas)
 

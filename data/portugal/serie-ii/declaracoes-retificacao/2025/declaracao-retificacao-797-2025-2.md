@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter saído com inexatidão o Despacho n.º 1339/2025, de 29 de janeiro, publ
 
 1 - Onde se lê:
 
-«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio Susana Rita de Sousa Santana, Coordenadora do Núcleo de Serviços do Departamento de Engenharia Eletrotécnica e de Computadores do Instituto Superior Técnico, em regime de substituição, com efeitos imediatos.»
+«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio [nome], Coordenadora do Núcleo de Serviços do Departamento de Engenharia Eletrotécnica e de Computadores do Instituto Superior Técnico, em regime de substituição, com efeitos imediatos.»
 
 deve ler-se:
 
-«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio Susana Rita de Sousa Santana coordenadora do Núcleo de Serviços do Departamento de Engenharia Eletrotécnica e de Computadores do Instituto Superior Técnico, em regime de substituição, com efeitos a 2 de dezembro.»
+«Ao abrigo das disposições conjugadas dos artigos 20.º e 27.º do Estatuto do Pessoal Dirigente, nomeio [nome] coordenadora do Núcleo de Serviços do Departamento de Engenharia Eletrotécnica e de Computadores do Instituto Superior Técnico, em regime de substituição, com efeitos a 2 de dezembro.»
 
 2 - Onde se lê:
 

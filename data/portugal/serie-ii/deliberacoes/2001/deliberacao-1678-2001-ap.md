@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1678/2001 - AP. - Por deliberação de 17 de Julho de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Joaquim da Fonseca Domingos, técnico especialista da carreira técnica de diagnóstico e terapêutica, área de radiologia - nomeado coordenador dos técnicos de radiologia do Centro de Diagnóstico Pneumológico de Coimbra, ao abrigo dos artigos 11.º e 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, pelo período de dois anos, prorrogáveis por iguais períodos. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico especialista da carreira técnica de diagnóstico e terapêutica, área de radiologia - nomeado coordenador dos técnicos de radiologia do Centro de Diagnóstico Pneumológico de Coimbra, ao abrigo dos artigos 11.º e 82.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro, pelo período de dois anos, prorrogáveis por iguais períodos. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Agosto de 2001. - Pela Coordenadora Sub-Regional, a Directora de Serviços de Saúde, Elsa Machado.

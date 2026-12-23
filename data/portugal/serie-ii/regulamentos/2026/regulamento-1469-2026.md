@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -368,7 +370,7 @@ Os Terrados de São Pedro são concessionados pela Junta de Freguesia da Póvoa 
 | Bar até 20 m | 900,00 € |
 | Esplanadas (Preço em metro linear) | 24,00 € |
 
-Isenção de Taxa: Estão isentos de pagamento os espaços para venda de merchandising, nos Terrados de São Pedro, para as Associações dos Bairros Tradicionais do S. Pedro (ACR Matriz, JuveNorte, Leões da Lapa, ACDM Mariadeira, GR Regufe, ADRA Belém).
+Isenção de Taxa: Estão isentos de pagamento os espaços para venda de merchandising, nos Terrados de São Pedro, para as Associações dos Bairros Tradicionais do S. Pedro (ACR Matriz, JuveNorte, Leões da Lapa, ACDM Mariadeira, [nome], ADRA [nome]).
 
 Feira Semanal das Moninhas
 

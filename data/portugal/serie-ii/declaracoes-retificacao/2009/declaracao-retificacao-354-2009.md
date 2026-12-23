@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 354/2009
 
 Para os devidos efeitos se torna público que o aviso n.º 2381/2009, publicado na 2.ª série do Diário da República, n.º 17, de 26 de Janeiro de 2008, respeitante ao concurso externo de ingresso para admissão de um estagiário com vista ao provimento de um lugar de técnico superior de 2.ª classe da carreira de técnico superior generalista, saiu com inexactidão.
 
-Assim, onde se lê «Cândida Maria da Silva Cabanas» deve ler-se «Cândida Maria Cabanas Silva».
+Assim, onde se lê «[nome]» deve ler-se «[nome]».
 
 27 de Janeiro de 2009. - O Presidente da Câmara, Beraldino José Vilarinho Pinto.
 

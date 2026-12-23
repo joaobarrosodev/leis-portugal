@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1126,7 +1128,7 @@ Especificações:
 
 A - Zonas Rurais (Redes Aéreas e Subterrâneas)
 
-A 1. Iluminância e Uniformidades Globais Recomendadas
+A 1. [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/01/017000000/0295702969.pdf)
 
@@ -1166,7 +1168,7 @@ De jardim - Metálica octogonal - 4 m
 
 B - Zonas Urbanas e Sedes de Freguesia (Redes Aéreas e Subterrâneas)
 
-B 1. Iluminância e Uniformidades Globais Recomendadas
+B 1. [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/01/017000000/0295702969.pdf)
 
@@ -1192,7 +1194,7 @@ Tipo ou equivalente a "DIREZIA" AEC/Vertical
 
 Tipo ou equivalente a "FULGORA" Schereder
 
-Tipo ou equivalente a "VICTORIAN LINFORD" Schereder
+Tipo ou equivalente a "[nome]" Schereder
 
 B.3. Lâmpadas
 
@@ -1216,7 +1218,7 @@ Metálica tipo ou equivalente a "CHATSWORTH A" - 4 m
 
 C - Núcleos Antigos Delimitados
 
-C.1. Iluminância e Uniformidades Globais Recomendadas
+C.1. [nome]
 
 Centro - 20 lux
 
@@ -1236,7 +1238,7 @@ Consolas - Metálica tipo ou equivalente a "CD 1" Schereder - Metálica tipo ou 
 
 D - Vias Longitudinais
 
-D.1. Iluminância e Uniformidades Globais Recomendadas
+D.1. [nome]
 
 Arruamento - 25 lux
 
@@ -1256,7 +1258,7 @@ De rotunda - Metálica troncocónica braço curvo 1,25 m - 10 m
 
 E - Vias Circulares
 
-E 1. Iluminância e Uniformidades Globais Recomendadas
+E 1. [nome]
 
 Arruamento 25 - lux
 

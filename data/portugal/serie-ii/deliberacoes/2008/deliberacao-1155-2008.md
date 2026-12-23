@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração de 07.03.2008:
 
-Manuel António Ribeiro Côrrea Branco Ferreira, assistente hospitalar de Imunoalergologia, autorizado o regime de trabalho a meio tempo nos termos do n.º 1 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18.08, com efeitos a 24 de Março de 2008.
+[nome], assistente hospitalar de Imunoalergologia, autorizado o regime de trabalho a meio tempo nos termos do n.º 1 do artigo 11.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18.08, com efeitos a 24 de Março de 2008.
 
 10 de Abril de 2008. - O Director do Serviço de Recursos Humanos, Jorge Alves.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:898004:por
 title: Portaria n.º 808/2013
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ ENGAER 091816-E, Carlos Nuno da Cruz Branco Lourenço
+summary: Promoção ao posto de TCOR do MAJ ENGAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,11 +116,11 @@ Quadro de Oficiais ENGAER
 
 Tenente-coronel:
 
-MAJ ENGAER 091816-E Carlos Nuno da Cruz Branco Lourenço DEP.
+MAJ ENGAER [número] [nome].
 
 2 - A presente promoção é realizada ao abrigo do n.º 2 do artigo 6.º da [Lei n.º 68/2013](https://diariodarepublica.pt/dr/detalhe/lei/68-2013-499502), de 29 de agosto, para satisfazer necessidades de cariz operacional da Força Aérea, nomeadamente de desempenho de funções de comando e chefia em unidades operacionais e para a formação, treino, aprontamento e sustentação operacional, e que são indispensáveis para o cumprimento da missão.
 
-3 - Preenche a vaga em aberto no respetivo quadro especial pelo abate aos Quadros Permanentes do TCOR ENGAER 099813-D José Afonso Garcia Gustavo ocorrido em 1 de abril de 2013.
+3 - Preenche a vaga em aberto no respetivo quadro especial pelo abate aos Quadros Permanentes do TCOR ENGAER [número] [nome] ocorrido em 1 de abril de 2013.
 
 4 - Conta a antiguidade desde 1 de outubro de 2013.
 
@@ -126,6 +128,6 @@ MAJ ENGAER 091816-E Carlos Nuno da Cruz Branco Lourenço DEP.
 
 6 - É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+15 de novembro de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207403557

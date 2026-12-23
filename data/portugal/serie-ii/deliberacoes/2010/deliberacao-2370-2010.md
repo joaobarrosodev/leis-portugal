@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Documentos referidos na alínea b) do mesmo artigo.
 
 5 - Enviar para publicação no Diário da República o conteúdo da presente deliberação.
 
-27 de Outubro de 2010. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C.P.A.
+27 de Outubro de 2010. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C.P.A.
 
 ## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/12/244000000/6151161512.pdf)
 

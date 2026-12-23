@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -173,7 +175,7 @@ Considerando que a Câmara Municipal da Batalha tem adotado medidas para criaç�
 
 Considerando que o Prolongamento de Horário (AAAF-PH e CAF-PH), destinadas às Crianças que necessitam de usufruir deste serviço, promovem uma oferta de atividades diversificadas e diferenciadas que visam dar uma resposta lúdica e educativa às necessidades das famílias;
 
-Considerando que o presente documento tem por objeto a regulamentação da Componente de Apoio à Família, denominada CAF, para o 1.º ciclo do ensino de educação básica, assim como das Atividades de Animação e de Apoio à Família, adiante designadas por AAAF, para o ensino de educação pré-escolar básico do Agrupamento de Escolas da Batalha;
+Considerando que o presente documento tem por objeto a regulamentação da Componente de Apoio à Família, denominada CAF, para o 1.º ciclo do ensino de educação básica, assim como das Atividades de Animação e de Apoio à Família, adiante designadas por AAAF, para o ensino de educação pré-escolar básico do Agrupamento de Escolas [nome];
 
 Considerando que o presente documento prevê ainda as regras para um eficiente funcionamento da componente de apoio à família e a aplicabilidade de instrumentos reguladores das comparticipações familiares face à estrita necessidade de salvaguardar os princípios da subsidiariedade e da solidariedade entre agregados economicamente mais desfavorecidos e aqueles que dispõem de maiores recursos;
 
@@ -411,7 +413,7 @@ l) Promover, sempre que necessário, reuniões de avaliação e acompanhamento d
 
 m) Implementar as AAAF-PH nos Estabelecimentos de Educação Escolar, da rede pública do Município da Batalha.
 
-n) Colaborar na planificação das AAAF/CAF-PH, em parceria com o Agrupamento de Escolas da Batalha.
+n) Colaborar na planificação das AAAF/CAF-PH, em parceria com o Agrupamento de Escolas [nome].
 
 o) Definir os horários e a organização das atividades em parceria com o Agrupamento de Escola.
 

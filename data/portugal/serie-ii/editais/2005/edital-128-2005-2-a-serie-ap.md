@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Para consulta, o documento encontra-se afixado no átrio do edifício dos Paços
 
 Para constar e devidos efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Maria Isabel Silvestre Mariano, chefe da Divisão Administrativa e Jurídica, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Jurídica, o subscrevi.
 
 18 de Janeiro de 2005. - O Presidente da Câmara, José António Bastos da Silva.

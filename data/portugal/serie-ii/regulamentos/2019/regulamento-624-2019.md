@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -524,7 +526,7 @@ h) As assinaturas de todos os elementos da Mesa Eleitoral na hora do seu encerra
 
 1 - A Mesa de Voto decide as reclamações apresentadas no decurso do ato eleitoral em conformidade com o disposto no Estatuto da Ordem dos Advogados e no presente Regulamento.
 
-2 - Destas decisões cabe recurso para a Comissão Eleitoral, a interpor no prazo de três dias, por correio eletrónico, para o endereço de e-mail: comissao.eleitoral@cg.oa.pt.
+2 - Destas decisões cabe recurso para a Comissão Eleitoral, a interpor no prazo de três dias, por correio eletrónico, para o endereço de e-mail: [número].
 
 ### CAPÍTULO VIII — Disposições finais e transitórias
 

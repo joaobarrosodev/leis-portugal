@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -516,11 +518,11 @@ Estão isentos do pagamento de taxas:
 
 9.1 Espaço internet de Sintra;
 
-9.2 Espaço Jovem e Internet de Fitares e de Pero-Pinheiro;
+9.2 Espaço Jovem e Internet de [nome];
 
 9.3 Casa da Juventude;
 
-9.4 Casa da Cultura de Mira Sintra e seus Pólos;
+9.4 Casa da Cultura de [nome] e seus Pólos;
 
 9.5 Espaços Públicos de Acesso à Internet nas Juntas de Freguesia, designadamente de Almargem do Bispo, Colares, Montelavar, S. João das Lampas, S. Marcos, Terrugem e Belas;
 
@@ -2972,17 +2974,17 @@ Do aluguer de plantas - (Tarifas estabelecidas nos termos da alínea j) do nº1 
 
 1 - Espécie específica (por dia e elemento)
 
-1.1 - Camelia Japonica (Cameleira)
+1.1 - [nome] (Cameleira)
 
-1.1 - 1 - Camelia Japonica - em vaso até 7,5 litros e com altura até 60/80 cm 3,35 (a)
+1.1 - 1 - [nome] - em vaso até 7,5 litros e com altura até 60/80 cm 3,35 (a)
 
-1.1 - 2 - Camelia Japonica - em vaso de 15 litros e com altura até 100/125 cm 6,74 (a)
+1.1 - 2 - [nome] - em vaso de 15 litros e com altura até 100/125 cm 6,74 (a)
 
-1.1 - 3 - Camelia Japonica - em vaso de 15 litros e com altura até 150/225 cm 8,25 (a)
+1.1 - 3 - [nome] - em vaso de 15 litros e com altura até 150/225 cm 8,25 (a)
 
-1.1 - 4 - Camelia Japonica - em vaso com capacidade superior a 15 litros ou com altura superior a 150/225 cm 13,39 (a)
+1.1 - 4 - [nome] - em vaso com capacidade superior a 15 litros ou com altura superior a 150/225 cm 13,39 (a)
 
-1.2 - Aucuba Japonica (Aucuba) 1,83 (a)
+1.2 - [nome] (Aucuba) 1,83 (a)
 
 1.3 - Thuja plicada (Tuia gigante) 5,83 (a)
 
@@ -3060,7 +3062,7 @@ As taxas a cobrar são liquidadas de acordo com o estipulado no [Decreto-Lei n.�
 
 ###### Artigo 86.º — Cartão de leitor
 
-Artigo 13º do Regulamento de leitura da Biblioteca Municipal de Sintra, aprovado em Sessão da Assembleia Municipal de Sintra em 22 de Maio de 1992; Regulamento de leitura da Biblioteca da Tapada das Mercês; Regulamento de leitura da Biblioteca de Agualva Cacém, aprovado pela Assembleia Municipal de Sintra em 14 de Abril de 1992
+Artigo 13º do Regulamento de leitura da Biblioteca Municipal de Sintra, aprovado em Sessão da Assembleia Municipal de Sintra em 22 de Maio de 1992; Regulamento de leitura da Biblioteca da [nome]; Regulamento de leitura da Biblioteca de Agualva Cacém, aprovado pela Assembleia Municipal de Sintra em 14 de Abril de 1992
 
 Pela emissão de segunda via 2,80 (d)
 
@@ -3230,7 +3232,7 @@ Valores de mão de obra - Artigo12º e seguintes do Decreto-Lei 157/2006 de 8 de
 
 2 - Canalizador Principal 6,78
 
-3 - Carpinteiro Operário 4,99
+3 - [nome] 4,99
 
 4 - Carpinteiro Principal 6,78
 
@@ -3254,11 +3256,11 @@ Valores de mão de obra - Artigo12º e seguintes do Decreto-Lei 157/2006 de 8 de
 
 14 - Pedreiro Principal 6,78
 
-15 - Pintor Operário 4,99
+15 - [nome] 4,99
 
 16 - Pintor Principal 6,78
 
-17 - Serralheiro Operário 4,63
+17 - [nome] 4,63
 
 18 - Serralheiro Principal 6,41
 
@@ -3284,7 +3286,7 @@ Valores de mão de obra - Artigo12º e seguintes do Decreto-Lei 157/2006 de 8 de
 
 6 - Condutor de Cilindros 6,20
 
-7 - Electricista Automóveis 9,17
+7 - [nome] 9,17
 
 8 - Encarregado Geral 11,29
 
@@ -3300,9 +3302,9 @@ Valores de mão de obra - Artigo12º e seguintes do Decreto-Lei 157/2006 de 8 de
 
 14 - Pedreiro Principal 6,78
 
-15 - Pintor Automóveis Principal 8,06
+15 - [nome] Principal 8,06
 
-16 - Serralheiro Operário 4,63
+16 - [nome] 4,63
 
 17 - Soldador Principal 7,25
 

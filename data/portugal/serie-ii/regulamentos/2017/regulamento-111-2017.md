@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,13 +111,13 @@ Concurso de apoio à criação de textos para teatro
 
 Preâmbulo
 
-O Município de Oliveira de Azeméis, numa homenagem ao dramaturgo Alfredo Cortez, institui o Prémio "Alfredo Cortez" de periodicidade bienal, visando estimular e promover a criação de textos para teatro.
+O Município de Oliveira de Azeméis, numa homenagem ao dramaturgo [nome], institui o Prémio "Alfredo Cortez" de periodicidade bienal, visando estimular e promover a criação de textos para teatro.
 
-Alfredo Cortez nasceu em Estremoz em 1880 e licenciou-se em Direito na Universidade de Coimbra em 1905. Ingressou nos quadros do Ministério da Justiça, foi Juiz de Investigação Criminal em Angola, onde escreveu uma pequena peça sobre os costumes locais, a retratar os problemas sociais daquela parcela do ex-Ultramar. Esta estadia em Angola estaria na origem da sua última peça publicada em vida - "MOEMA" (1940).
+[nome] nasceu em Estremoz em 1880 e licenciou-se em Direito na Universidade de Coimbra em 1905. Ingressou nos quadros do Ministério da Justiça, foi Juiz de Investigação Criminal em Angola, onde escreveu uma pequena peça sobre os costumes locais, a retratar os problemas sociais daquela parcela do ex-Ultramar. Esta estadia em Angola estaria na origem da sua última peça publicada em vida - "MOEMA" (1940).
 
-Autor de inúmeras peças para teatro e sátiras, Alfredo Cortez foi um dos dramaturgos portugueses com maior projeção no período entre as duas grandes guerras mundiais. De destacar, pela qualidade cénica e literária, obras como Tá-Mar (1936), Saias (1938), Bâton (1939) e Lá-Lás (1940).
+Autor de inúmeras peças para teatro e sátiras, [nome] foi um dos dramaturgos portugueses com maior projeção no período entre as duas grandes guerras mundiais. De destacar, pela qualidade cénica e literária, obras como Tá-Mar (1936), Saias (1938), Bâton (1939) e Lá-Lás (1940).
 
-Grande dramaturgo dos inícios do séc. XX, viveu na Rua António Alegria da nossa cidade ao casar com D. Dulce Maria Lopes Godinho de Carvalho, filha de José Lopes Godinho, que havia sido presidente da autarquia e diretor do "Jornal do Povo", órgão local do Partido Progressista. Aqui viveu durante vários anos e foi em Oliveira de Azeméis que escreveu parte da sua obra.
+Grande dramaturgo dos inícios do séc. XX, viveu na Rua António Alegria da nossa cidade ao casar com [nome], filha de [nome], que havia sido presidente da autarquia e diretor do "Jornal do Povo", órgão local do Partido Progressista. Aqui viveu durante vários anos e foi em Oliveira de Azeméis que escreveu parte da sua obra.
 
 Faleceu nesta cidade, na Rua António Alegria, no dia 7 de abril de 1946, encontrando-se sepultado no cemitério local.
 
@@ -131,7 +133,7 @@ Constituem atribuições do município a promoção e salvaguarda dos interesses
 
 Os municípios dispõem de atribuições, designadamente, no domínio do património, cultura e promoção do desenvolvimento alínea e) e m) do n.º 2 do artigo 23 do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro).
 
-Mobilizar a sociedade, democratizar o acesso aos bens culturais e o direito à sua fruição, fortalecer as identidades locais, valorizar o património imaterial, colaborar com as organizações para que as pessoas se unam em torno de projetos/ações culturais, em particular na área do teatro e tornem Oliveira de Azeméis cada vez mais um território onde se traduzem os princípios da diversidade e multiplicidade culturais, estimulando uma visão local que equilibre o tradicional e o moderno numa perceção dinâmica da Cultura e homenagear o nome e obra do escritor Alfredo Cortez.
+Mobilizar a sociedade, democratizar o acesso aos bens culturais e o direito à sua fruição, fortalecer as identidades locais, valorizar o património imaterial, colaborar com as organizações para que as pessoas se unam em torno de projetos/ações culturais, em particular na área do teatro e tornem Oliveira de Azeméis cada vez mais um território onde se traduzem os princípios da diversidade e multiplicidade culturais, estimulando uma visão local que equilibre o tradicional e o moderno numa perceção dinâmica da Cultura e homenagear o nome e obra do escritor [nome].
 
 Assim, ao abrigo do disposto no artigo 42.º, 73.º, 112.º e 241.º da Constituição da República Portuguesa, conjugados com o preceituado na alínea e) e m) do n.º 2 do artigo 23.º do Anexo I, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, são submetidas à aprovação do órgão executivo o presente Regulamento.
 
@@ -211,11 +213,11 @@ As candidaturas serão apreciadas com base na qualidade literária e artistica d
 
 ###### Artigo 12.º — Entrega do Prémio
 
-A cerimónia de entrega do prémio "Alfredo Cortez" terá lugar no mês de julho, no âmbito da comemoração do nascimento de Alfredo Cortez, em data e local a estabelecer pela entidade organizadora.
+A cerimónia de entrega do prémio "[nome]" terá lugar no mês de julho, no âmbito da comemoração do nascimento de [nome], em data e local a estabelecer pela entidade organizadora.
 
 ###### Artigo 13.º — Obrigatoriedade do Premiado
 
-A entidade que vier a ser contemplada com o prémio "Alfredo Cortez", fica obrigada a apresentar um espetáculo (transpondo a obra apresentada para o palco), por altura da Comemoração do Dia Mundial do Teatro (27 de março).
+A entidade que vier a ser contemplada com o prémio "[nome]", fica obrigada a apresentar um espetáculo (transpondo a obra apresentada para o palco), por altura da Comemoração do Dia Mundial do Teatro (27 de março).
 
 ###### Artigo 14.º — Publicitação do Concurso
 

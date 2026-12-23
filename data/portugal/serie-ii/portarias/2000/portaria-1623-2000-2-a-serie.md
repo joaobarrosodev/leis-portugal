@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 1623/2000 (2.ª série). - Por portaria de 25 de Setembro de 2000 do GEN CEME, ingressa no quadro especial de medicina dentária em 25 de Setembro de 2000, nos termos da [Portaria n.º 420/87](https://diariodarepublica.pt/dr/detalhe/portaria/420-1987-421586), de 20 de Maio, conjugada com o artigo 214.º e a alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas e é promovido ao posto de alferes e tenente, o seguinte militar:
 
-1 SAR SGE 01723384, Manuel Nogueira da Mota.
+1 SAR SGE [número], [nome].
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 1998.
 

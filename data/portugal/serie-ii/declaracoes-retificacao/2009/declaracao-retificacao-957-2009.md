@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 957/2009
 
-Por ter saído com inexactidão o [Aviso n.º 5618/2009](https://diariodarepublica.pt/dr/detalhe/aviso/5618-2009-2124183), publicado no Diário da República n.º 53, 2.ª série, de 17/03/2009, páginas 10136, relativo à nomeação de Maria da Graça Galvão Amado, rectifica -se que onde se lê «... Maria da Graça Amado ...» deve ler -se «... Maria da Graça Galvão Amado...».
+Por ter saído com inexactidão o [Aviso n.º 5618/2009](https://diariodarepublica.pt/dr/detalhe/aviso/5618-2009-2124183), publicado no Diário da República n.º 53, 2.ª série, de 17/03/2009, páginas [número], relativo à nomeação de [nome], rectifica -se que onde se lê «... [nome] ...» deve ler -se «... [nome]...».
 
 17 de Março de 2009. - O Subdirector-Geral, Carlos Caxaria.
 

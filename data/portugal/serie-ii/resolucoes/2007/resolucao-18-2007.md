@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3506203:por
 title: Resolução n.º 18/2007
 short_title: null
-summary: Renova a nomeação do licenciado José Agostinho Martins de Matos para o cargo de vice-governador do Banco de Portugal
+summary: Renova a nomeação do licenciado [nome] para o cargo de vice-governador do Banco de Portugal
 jurisdiction: portugal
 territory: null
 document_type: resolucao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 # Resolução n.º 18/2007
 
-Pela [Resolução do Conselho de Ministros n.º 39/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/39-2002-254185), publicada no Diário da República, 2.ª série, de 16 de Maio de 2002, foi nomeado, sob proposta do Ministro da Finanças, o licenciado José Agostinho Martins de Matos para o cargo de vice-governador do Banco de Portugal.
+Pela [Resolução do Conselho de Ministros n.º 39/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/39-2002-254185), publicada no Diário da República, 2.ª série, de 16 de Maio de 2002, foi nomeado, sob proposta do Ministro da Finanças, o licenciado [nome] para o cargo de vice-governador do Banco de Portugal.
 
 Nos termos do n.º 2 do artigo 33.º da Lei Orgânica do Banco de Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, com as alterações introduzidas pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, [50/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2003-231115), 10 de Março, e [39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2007-517844), de 20 de Fevereiro, o cargo de vice-governador é exercido pelo prazo de cinco anos, renovável por uma vez e por igual período mediante resolução do Conselho de Ministros.
 
@@ -117,6 +119,6 @@ Assim:
 
 Nos termos do n.º 2 do artigo 33.º da Lei Orgânica do Banco e Portugal, aprovada pela [Lei n.º 5/98](https://diariodarepublica.pt/dr/detalhe/lei/5-1998-225375), de 31 de Janeiro, com as alterações introduzidas pelos Decretos-Leis n.os [118/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2001-164212), de 17 de Abril, [50/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2004-553879), de 10 de Março, e [39/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2007-517844), de 20 de Fevereiro, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-Renovar a nomeação do licenciado José Agostinho Martins de Matos para o cargo de vice-governador do Banco de Portugal.
+Renovar a nomeação do licenciado [nome] para o cargo de vice-governador do Banco de Portugal.
 
 3 de Maio de 2007. - O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.

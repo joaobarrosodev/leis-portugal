@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,18 +137,18 @@ g) Cinco exemplares do estudo a que se refere a alínea b) do n.º 1 do artigo 2
 
 10 - O júri do concurso terá a constituição que a seguir se refere:
 
-Presidente - Armando Lopes Ramalho, Professor-Adjunto, Director da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco
+Presidente - [nome], Professor-Adjunto, Director da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Branco
 
 Vogais efectivos:
 
-Luís Manuel da Costa Assunção, Professor-Adjunto do Departamento de Engenharia Electrónica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
+[nome], Professor-Adjunto do Departamento de Engenharia Electrónica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa;
 
-Alexandre José Pereira Duro da Fonte, Professor-Adjunto do Departamento de Engenharia Informática da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Banco.
+[nome], Professor-Adjunto do Departamento de Engenharia Informática da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Banco.
 
-Paulo Alexandre Correia da Silva Neves, Professor-Adjunto do Departamento de Engenharia Informática da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Banco.
+[nome], Professor-Adjunto do Departamento de Engenharia Informática da Escola Superior de Tecnologia do Instituto Politécnico de Castelo Banco.
 
 Vogais suplentes:
 
-Vítor Jesus Sousa de Almeida, Professor-Adjunto do Departamento de Engenharia Electrónica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
+[nome], Professor-Adjunto do Departamento de Engenharia Electrónica e Telecomunicações e de Computadores do Instituto Superior de Engenharia de Lisboa, Instituto Politécnico de Lisboa.
 
 16 de Dezembro de 2008. - A Presidente, Ana Maria Baptista Oliveira Dias Malva Vaz.

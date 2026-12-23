@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 A Fortaleza de Peniche, importante exemplar da arquitetura militar, localizado no Campo da República, zona da Ribeira, em Peniche, distrito de Leiria, é um imóvel classificado como Monumento Nacional, nos termos do [Decreto n.º 28536](https://diariodarepublica.pt/dr/detalhe/decreto/28536-1938-229287), publicado no Diário do Governo, 1.ª série, n.º 66, de 22 de março de 1938, com uma zona especial de proteção e uma zona non aedificandi definidas por Portaria de 30 de dezembro de 1966, publicada no Diário do Governo, 2.ª série, n.º 71, de 24 de março de 1967.
 
-Em 1438, por ordem de D. Duarte, foi constituído o porto de Peniche. Com a evolução urbanística, populacional e económica deste novo porto ao longo do século xv, a Coroa verificou que era necessário fortificar a povoação. Na realidade, foi somente com D. João III no poder que se iniciou o projeto de fazer um castelo, ou um baluarte, na península de Peniche. Embora a Coroa tivesse manifestado interesse em edificar uma fortificação em Peniche ainda na primeira metade do século xvi, a fortaleza só viria a ser concluída em meados do século xvii, em pleno período de Restauração, quando a Coroa portuguesa levou a cabo uma profunda remodelação do sistema defensivo da costa.
+Em 1438, por ordem de [nome], foi constituído o porto de Peniche. Com a evolução urbanística, populacional e económica deste novo porto ao longo do século xv, a Coroa verificou que era necessário fortificar a povoação. Na realidade, foi somente com [nome] no poder que se iniciou o projeto de fazer um castelo, ou um baluarte, na península de Peniche. Embora a Coroa tivesse manifestado interesse em edificar uma fortificação em Peniche ainda na primeira metade do século xvi, a fortaleza só viria a ser concluída em meados do século xvii, em pleno período de Restauração, quando a Coroa portuguesa levou a cabo uma profunda remodelação do sistema defensivo da costa.
 
 A fortaleza continuaria a desempenhar um papel fundamental na defesa da costa atlântica ao longo das centúrias, destacando-se a sua importância durante as Invasões Francesas e as Guerras Liberais. Entre 1934 e 1974 o Forte de Peniche foi transformado em prisão de presos políticos do Estado Novo. No ano de 1984 a Câmara Municipal de Peniche transformou o espaço da fortaleza em Museu Municipal.
 
@@ -112,7 +114,7 @@ Assim, ao abrigo do disposto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 115/2
 
 ###### Artigo 1.º
 
-O imóvel do Estado constituído por um conjunto de edifícios designado por Fortaleza de Peniche, classificada como Monumento Nacional, nos termos do [Decreto n.º 28536](https://diariodarepublica.pt/dr/detalhe/decreto/28536-1938-229287), publicado no Diário do Governo, 1.ª série, n.º 66, de 22 de março de 1938, com a inscrição matricial única sob o artigo n.º 533, da freguesia de Peniche, criada através da fusão das antigas freguesias de São Pedro, Conceição e Ajuda, é afeto à Direção-Geral do Património Cultural.
+O imóvel do Estado constituído por um conjunto de edifícios designado por Fortaleza de Peniche, classificada como Monumento Nacional, nos termos do [Decreto n.º 28536](https://diariodarepublica.pt/dr/detalhe/decreto/28536-1938-229287), publicado no Diário do Governo, 1.ª série, n.º 66, de 22 de março de 1938, com a inscrição matricial única sob o artigo n.º 533, da freguesia de Peniche, criada através da fusão das antigas freguesias de São Pedro, [nome], é afeto à Direção-Geral do Património Cultural.
 
 ###### Artigo 2.º
 

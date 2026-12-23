@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 380/2002 (2.ª série):
 
-Gabriela Maria Sousa Santana Santos, secretária de justiça - cessada, com efeitos a partir de 2 de Dezembro de 2002, inclusive, a comissão de serviço que vinha exercendo como chefe do Gabinete de Informações, Relações Públicas e Documentação da Direcção-Geral da Administração da Justiça, nos termos do que dispõe a alínea a) do n.º 1 do artigo 20.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
+[nome], secretária de justiça - cessada, com efeitos a partir de 2 de Dezembro de 2002, inclusive, a comissão de serviço que vinha exercendo como chefe do Gabinete de Informações, Relações Públicas e Documentação da Direcção-Geral da Administração da Justiça, nos termos do que dispõe a alínea a) do n.º 1 do artigo 20.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho.
 
 3 de Dezembro de 2002. - O Director-Geral, Pedro Gonsalves Mourão.

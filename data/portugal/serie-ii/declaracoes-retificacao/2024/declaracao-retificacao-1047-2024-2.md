@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Para os devidos efeitos, observado o disposto nos n.os2, 4, 6 e 7 do artigo 11.�
 
 Onde se lê:
 
-«Onde se lê ‘Adelaide do Fernandes Laje’ deve ler-se ‘Adelaide do Souto Gonçalves Fernandes Laje’.»
+«Onde se lê ‘[nome]’ deve ler-se ‘[nome]’.»
 
 deve ler-se:
 
-«Onde se lê ‘Adelaide do Fernandes Lage’ deve ler-se ‘Adelaide do Souto Gonçalves Fernandes Lage’.»
+«Onde se lê ‘[nome]’ deve ler-se ‘[nome]’.»
 
 29 de novembro de 2024. - O Diretor-Adjunto da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, S. A., Vítor Hugo Faria.
 

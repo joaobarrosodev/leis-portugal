@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Por deliberação do presidente do conselho de administração da Administraçã
 
 Telefonista:
 
-Fernanda Emília Vieira - em 20 de Novembro de 2006.
+[nome] - em 20 de Novembro de 2006.
 
 Motorista:
 
-Joaquim Luís Anéis Parrado - em 20 de Novembro de 2006.
+[nome] - em 20 de Novembro de 2006.
 
 Técnico de diagnóstico e terapêutica de análises clínicas e saúde pública:
 
-Benedita Maria Caeiro Coelho Afonso - em 22 de Novembro de 2006.
+[nome] - em 22 de Novembro de 2006.
 
 27 de Dezembro de 2006. - O Vogal Executivo, Serafim Machado e Sousa.
 

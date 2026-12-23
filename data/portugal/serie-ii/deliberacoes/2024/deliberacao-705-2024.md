@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:865776741:por
 title: Deliberação n.º 705/2024
 short_title: null
-summary: Cessa funções, a seu pedido, a Doutora Ana Maria Valente da Cunha no cargo de chefe da Divisão de Gestão Financeira
-  e Patrimonial.
+summary: Cessa funções, a seu pedido, a Doutora [nome] no cargo de chefe da Divisão de Gestão Financeira e Patrimonial.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 705/2024
 
-1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, na sua atual redação, cessou funções, a seu pedido, no cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, a Doutora Ana Maria Valente da Cunha, conforme deliberação do Conselho Diretivo deste Instituto, tomada em sua reunião de 25 de fevereiro de 2024.
+1 - Ao abrigo do disposto no n.º 6 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, que aprova o estatuto do pessoal dirigente dos serviços e órgãos da administração central, local e regional do Estado, na sua atual redação, cessou funções, a seu pedido, no cargo de Chefe de Divisão de Gestão Financeira e Patrimonial, a Doutora [nome], conforme deliberação do Conselho Diretivo deste Instituto, tomada em sua reunião de 25 de fevereiro de 2024.
 
 2 - A referida cessação de funções produz efeitos a 16 de março de 2024.
 

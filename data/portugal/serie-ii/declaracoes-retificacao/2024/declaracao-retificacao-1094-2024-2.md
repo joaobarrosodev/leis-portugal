@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter saído inexata a publicação no Diário da República, 2.ª série, n.�
 
 Onde se lê:
 
-«Elisa da Palma Alves e
+«[nome] e
 
-Vera Lúcia Picamilho Fernandes, ficando posicionadas na 1.ª posição remuneratória, nível 16.»
+[nome], ficando posicionadas na 1.ª posição remuneratória, nível 16.»
 
 deve ler-se:
 
-«Elisa da Palma Alves, ficando posicionada na 4.ª posição remuneratória, nível 24, e
+«[nome], ficando posicionada na 4.ª posição remuneratória, nível 24, e
 
-Vera Lúcia Picamilho Fernandes, ficando posicionada no nível 20 da Tabela Remuneratória Única.»
+[nome], ficando posicionada no nível 20 da Tabela Remuneratória Única.»
 
 28 de novembro de 2024. - O Diretor do Departamento Financeiro e de Recursos Humanos, Pedro Marques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Por ter saído com inexatidão o [Aviso n.º 20309/2025/2](https://diariodarepub
 
 Onde se lê:
 
-«Dra. Ana Cristina Rodriguez Rios, Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde de Lisboa Norte, E. P. E.
+«Dra. [nome], Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde de Lisboa Norte, E. P. E.
 
 Vogais Suplentes:
 
-Dra. Carla Maria Ribeiro da Conceição da Silva Lico, Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde de Amadora/Sintra, E. P. E.»
+Dra. [nome], Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde de Amadora/Sintra, E. P. E.»
 
 deve ler-se:
 
-«Dra. Ana Cristina Rodriguez Rios, Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde Almada - Seixal, E. P. E.
+«Dra. [nome], Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde Almada - Seixal, E. P. E.
 
 Vogais Suplentes:
 
-Dra. Carla Maria Ribeiro da Conceição da Silva Lico, Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde de São José, E. P. E.»
+Dra. [nome], Assistente Graduado Sénior de Neurorradiologia da Unidade Local de Saúde de São José, E. P. E.»
 
 20 de agosto de 2025. - A Vogal do Conselho de Administração, Ana Marreiros.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Tendo-se tornado necessário adaptar a regulamentação então vigente à realid
 
 Porém, há que reconhecer, por um lado, que a dinâmica da realidade e o elevado número de protocolos não se compadecem com os compassos de espera ditados pelas regras próprias do funcionamento dos órgãos colegiais e, por outro, que critérios de boa administração e de unidade aconselham a que seja o membro do conselho directivo responsável pela área de actuação em causa a ajuizar sobre a bondade de tais autorizações. Nestes termos:
 
-1 - Ao abrigo do disposto conjugadamente nos artigos 35.º, n.º 1, do CPA e 7.º, n.º 2, dos Estatutos do ISS, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na sua redacção actual, o conselho directivo delibera delegar no seu presidente, licenciado Edmundo Emílio Mão de Ferro Martinho, os poderes necessários para autorizar a celebração e a revisão de protocolos entre as entidades distritais da segurança social e as instituições particulares de solidariedade social ou outras entidades, com ou sem fins lucrativas, que prossigam fins de solidariedade social que visem o desenvolvimento de acções de acompanhamento dos beneficiários do rendimento social de inserção (RSI).
+1 - Ao abrigo do disposto conjugadamente nos artigos 35.º, n.º 1, do CPA e 7.º, n.º 2, dos Estatutos do ISS, I. P., aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, na sua redacção actual, o conselho directivo delibera delegar no seu presidente, licenciado [nome], os poderes necessários para autorizar a celebração e a revisão de protocolos entre as entidades distritais da segurança social e as instituições particulares de solidariedade social ou outras entidades, com ou sem fins lucrativas, que prossigam fins de solidariedade social que visem o desenvolvimento de acções de acompanhamento dos beneficiários do rendimento social de inserção (RSI).
 
 2 - Por força do disposto no artigo 137.º do citado Código, mais delibera ratificar todos os actos praticados pelo referido dirigente que se inscrevam no âmbito dos poderes ora delegados.
 

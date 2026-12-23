@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,12 +100,12 @@ validation:
 
 # Portaria n.º 935/2000 (2.ª série)
 
-Portaria n.º 935/2000 (2.ª série). - No âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, a Francisco Manuel Pina o prédio rústico denominado "Couto das Areias", com 222,4000 ha, sito na freguesia e município de Alter do Chão e inscrito na respectiva matriz cadastral sob o artigo 2 da secção C.
+Portaria n.º 935/2000 (2.ª série). - No âmbito da aplicação do [Decreto-Lei n.º 406-A/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-a-1975-346075), de 29 de Julho, expropriou a [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, a [nome] o prédio rústico denominado "[nome]", com 222,4000 ha, sito na freguesia e município de Alter do Chão e inscrito na respectiva matriz cadastral sob o artigo 2 da secção C.
 
-Na sequência do pedido de reversão formulado por Helena da Graça Pina, herdeira do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que a peticionária regressou à posse do lote n.º 4 daquele prédio, lote esse com 84,4150 ha, após o desinteresse da rendeira do mesmo em manter o arrendamento.
+Na sequência do pedido de reversão formulado por [nome], herdeira do sujeito passivo da expropriação, ao abrigo do n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, foi organizado e instruído o respectivo processo administrativo, no decurso do qual ficou provado que a peticionária regressou à posse do lote n.º 4 daquele prédio, lote esse com 84,4150 ha, após o desinteresse da rendeira do mesmo em manter o arrendamento.
 
 Por tal razão, encontram-se reunidos os pressupostos e requisitos exigidos pelo retromencionado n.º 1 do artigo 44.º da [Lei n.º 86/95](https://diariodarepublica.pt/dr/detalhe/lei/86-1995-546975), de 1 de Setembro, para a reversão da sobredita área.
 
-Nestes termos, manda o Governo pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, reverter a expropriação da supra-referida área de 84,4150 ha, do prédio denominado "Couto das Areias", determinando, em consequência, a derrogação da [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, na parte em que a expropria.
+Nestes termos, manda o Governo pelo Primeiro-Ministro e pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, reverter a expropriação da supra-referida área de 84,4150 ha, do prédio denominado "[nome]", determinando, em consequência, a derrogação da [Portaria n.º 363/76](https://diariodarepublica.pt/dr/detalhe/portaria/363-1976-427099), de 12 de Junho, na parte em que a expropria.
 
 6 de Junho de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres. - O Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Luís Manuel Capoulas Santos.

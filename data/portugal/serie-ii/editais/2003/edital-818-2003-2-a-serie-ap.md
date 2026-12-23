@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Torna público que, por deliberação de 19 de Setembro de 2003, nos termos da a
 
 Para constar, se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do estilo.
 
-E eu, Eduardo Luís Varela Rodrigues, director do Departamento Administrativo e Financeiro da Câmara Municipal, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro da Câmara Municipal, o subscrevi.
 
 30 de Setembro de 2003. - O Presidente da Câmara, Manuel do Nascimento Martins.
 

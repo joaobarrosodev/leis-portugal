@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,26 +102,26 @@ Quadro de oficiais ADMAER:
 
 Coronel:
 
-TCOR ADMAER ADCN 070944-B, Vítor Manuel Miranda Silva - NAPMA.
+TCOR ADMAER ADCN [número], [nome] - NAPMA.
 
-TCOR ADMAER ADCN 071777-A, Manuel da Silva Raimundo - DGIE.
+TCOR ADMAER ADCN [número], [nome] - DGIE.
 
-TCOR ADMAER ADCN 076434-F, Jorge Manuel dos Santos Lima - IASFA.
+TCOR ADMAER ADCN [número], [nome] - IASFA.
 
-TCOR ADMAER ADCN 074455-H, João Carlos Valverde Rosado - EMGFA.
+TCOR ADMAER ADCN [número], [nome] - EMGFA.
 
-TCOR ADMAER ADCN 074453-A, Armindo Manuel Elias Barroso de Sampaio - IASFA.
+TCOR ADMAER ADCN [número], [nome] - IASFA.
 
-TCOR ADMAER ADCN 074452-C, Fernando Manuel Silva e Sousa Barbosa - JFCSOUTH.
+TCOR ADMAER ADCN [número], [nome] - JFCSOUTH.
 
-TCOR ADMAER ADCN 074454-K, José Manuel Mendes Gordo Ferreira Sousa - IASFA.
+TCOR ADMAER ADCN [número], [nome] - IASFA.
 
-TCOR ADMAER Q 041907-K, Guilherme dos Santos Lobão - EMFA.
+TCOR ADMAER Q [número], [nome] - EMFA.
 
-Os primeiros sete oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o oitavo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ADMAER 031491-B, Nuno José Alves dos Ramos, verificada em 02SET08.
+Os primeiros sete oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o oitavo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ADMAER [número], [nome], verificada em 02SET08.
 
 Contam a antiguidade e os efeitos administrativos desde 02SET08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-2 de Setembro de 2008. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, Carlos Manuel Freitas de Castro Leal, TGEN/PILAV.
+2 de Setembro de 2008. - O Chefe do Estado-Maior da Força Aérea, em exercício de funções, [nome], TGEN/PILAV.

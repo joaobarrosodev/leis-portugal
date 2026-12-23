@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,15 +103,15 @@ Presidente: Reitor da Universidade de Lisboa
 
 Vogais:
 
-Doutora Margarida Maria Acciaiuoli Homem Campos Tavares Brito, Professora Catedrática Jubilada, da Faculdade de Ciências Sociais e Humanas/NOVA - School of Social Sciences and Humanities da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática Jubilada, da Faculdade de Ciências Sociais e Humanas/NOVA - School of Social Sciences and Humanities da Universidade Nova de Lisboa;
 
-Doutor Bernardo Alberto Frey Pinto de Almeida, Professor Catedrático, da Faculdade de Belas Artes da Universidade do Porto;
+Doutor [nome], Professor Catedrático, da Faculdade de Belas Artes da Universidade do Porto;
 
-Doutor Filipe Manuel Miranda Themudo Barata, Professor Catedrático Jubilado, da Escola de Ciências Sociais da Universidade de Évora;
+Doutor [nome], Professor Catedrático Jubilado, da Escola de Ciências Sociais da Universidade de Évora;
 
-Doutora Lúcia Maria Cardoso Rosas, Professora Catedrática, da Faculdade de Letras da Universidade Porto;
+Doutora [nome], Professora Catedrática, da Faculdade de Letras da Universidade Porto;
 
-Doutor Vítor Manuel Guimarães Veríssimo Serrão, Professor Catedrático, da Faculdade de Letras da Universidade de Lisboa.»
+Doutor [nome], Professor Catedrático, da Faculdade de Letras da Universidade de Lisboa.»
 
 deve ler-se:
 
@@ -121,15 +123,15 @@ Presidente: Reitor da Universidade de Lisboa.
 
 Vogais:
 
-Doutora Margarida Maria Acciaiuoli Homem Campos Tavares Brito, professora catedrática jubilada, da Faculdade de Ciências Sociais e Humanas/NOVA - School of Social Sciences and Humanities da Universidade NOVA de Lisboa;
+Doutora [nome], professora catedrática jubilada, da Faculdade de Ciências Sociais e Humanas/NOVA - School of Social Sciences and Humanities da Universidade NOVA de Lisboa;
 
-Doutor Fernando António Baptista Pereira, professor catedrático, da Faculdade de Belas-Artes da Universidade de Lisboa;
+Doutor [nome], professor catedrático, da Faculdade de Belas-Artes da Universidade de Lisboa;
 
-Doutor Filipe Manuel Miranda Themudo Barata, professor catedrático jubilado, da Escola de Ciências Sociais da Universidade de Évora;
+Doutor [nome], professor catedrático jubilado, da Escola de Ciências Sociais da Universidade de Évora;
 
-Doutora Lúcia Maria Cardoso Rosas, professora catedrática, da Faculdade de Letras da Universidade Porto;
+Doutora [nome], professora catedrática, da Faculdade de Letras da Universidade Porto;
 
-Doutor Vítor Manuel Guimarães Veríssimo Serrão, professor catedrático, da Faculdade de Letras da Universidade de Lisboa.»
+Doutor [nome], professor catedrático, da Faculdade de Letras da Universidade de Lisboa.»
 
 28 de julho de 2023. - O Presidente da Faculdade, Prof. Doutor António de Sousa Dias.
 

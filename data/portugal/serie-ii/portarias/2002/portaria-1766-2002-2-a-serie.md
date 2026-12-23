@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -131,25 +133,25 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Jacinto Amaro Nunes Pinto.
+[nome].
 
-José Augusto Marques.
+[nome].
 
 Representantes dos agricultores:
 
-António Miguel Nunes Mexia Castelo Branco.
+[nome].
 
-Francisco Manuel Roque.
+[nome].
 
-Autarca de freguesia - Custódio Jacinto Gingão.
+Autarca de freguesia - [nome].
 
-Representante da Autoridade Florestal Nacional - José Caimoto e Sousa.
+Representante da Autoridade Florestal Nacional - [nome].
 
 > Alterado pelo/a [Portaria n.º 1152/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1152-2009-2598877), publicado em 2009-11-02.
 
-Representante das associações de defesa do ambiente - António Joaquim Lobo da Silveira Romeiras.
+Representante das associações de defesa do ambiente - [nome].
 
-Representante do Instituto da Conservação da Natureza e da Biodiversidade - Luís Carloto Marques.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - [nome].
 
 > Alterado pelo/a [Portaria n.º 1152/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1152-2009-2598877), publicado em 2009-11-02.
 

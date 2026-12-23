@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:921941994:por
 title: Declaração de Retificação n.º 571/2025/2
 short_title: null
-summary: Retificação ao Despacho n.º 6035/2025, de 28 de maio, referente à subdelegação de competências na vereadora Dora
-  Maria Coelho de Castro e Câmara Freitas Valadão, publicado no Diário da República, 2.ª série, n.º 102, de 28 de maio de
-  2025.
+summary: Retificação ao Despacho n.º 6035/2025, de 28 de maio, referente à subdelegação de competências na vereadora [nome],
+  publicado no Diário da República, 2.ª série, n.º 102, de 28 de maio de 2025.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 571/2025/2
 
-Considerando que o Despacho n.º 6035/2025, de 28 de maio, referente à subdelegação de competências na vereadora Dora Maria Coelho de Castro e Câmara Freitas Valadão, publicado no Diário da República, 2.ª série, n.º 102, de 28 de maio de 2025, continha uma gralha de redação pelo que carece de correção;
+Considerando que o Despacho n.º 6035/2025, de 28 de maio, referente à subdelegação de competências na vereadora [nome], publicado no Diário da República, 2.ª série, n.º 102, de 28 de maio de 2025, continha uma gralha de redação pelo que carece de correção;
 
 Considerando que nos termos no artigo 174.º do CPA os erros materiais na expressão da vontade do órgão administrativo, quando manifestos, podem ser retificados a todo tempo pelo órgão competente;
 

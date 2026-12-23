@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:871289995:por
 title: Deliberação n.º 875/2024
 short_title: null
-summary: Reconhecimento institucional ao técnico superior engenheiro Germano Farias Martins.
+summary: Reconhecimento institucional ao técnico superior engenheiro [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Deliberação n.º 875/2024
 
-Tendo cessado funções no Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), por aposentação, o Conselho Diretivo do IMT, I. P. vem expressar público louvor ao Engenheiro Germano Farias Martins, pela invulgar dedicação, elevada competência e notável zelo patenteados no exercício de funções e ao longo de uma carreira de mais de 40 anos ao serviço da Administração Pública.
+Tendo cessado funções no Instituto da Mobilidade e dos Transportes, I. P. (IMT, I. P.), por aposentação, o Conselho Diretivo do IMT, I. P. vem expressar público louvor ao Engenheiro [nome], pela invulgar dedicação, elevada competência e notável zelo patenteados no exercício de funções e ao longo de uma carreira de mais de 40 anos ao serviço da Administração Pública.
 
 Mestre na área dos transportes, iniciou a sua carreira como docente e desde 1988 como técnico superior na área dos transportes.
 
-Dotado de vasta experiência e de elevados conhecimentos técnicos nesta área a que dedicou a sua vida, o Eng.º Germano Farias Martins esteve, de forma íntegra e dedicada, ao serviço da causa pública mais de quatro décadas, tendo exercido funções docentes, técnicas e dirigentes, como diretor de transportes de Lisboa na antiga Direção-Geral de Transportes Terrestres; coordenador regional da Intervenção Desconcentrada de Acessibilidades e Transportes da Região de Lisboa e Vale do Tejo (QCA III); vogal da comissão diretiva do Programa Operacional Temático Valorização do Território (QREN) e, desde 2011, Presidente do Conselho Executivo da Autoridade Metropolitana de Transportes de Lisboa, cargo que exerceu até 2015.
+Dotado de vasta experiência e de elevados conhecimentos técnicos nesta área a que dedicou a sua vida, o Eng.º [nome] esteve, de forma íntegra e dedicada, ao serviço da causa pública mais de quatro décadas, tendo exercido funções docentes, técnicas e dirigentes, como diretor de transportes de Lisboa na antiga Direção-Geral de Transportes Terrestres; coordenador regional da Intervenção Desconcentrada de Acessibilidades e Transportes da Região de Lisboa e Vale do Tejo (QCA III); vogal da comissão diretiva do Programa Operacional Temático Valorização do Território (QREN) e, desde 2011, Presidente do Conselho Executivo da Autoridade Metropolitana de Transportes de Lisboa, cargo que exerceu até 2015.
 
 Com a criação do Fundo para o Serviço Público de Transportes pela [Portaria n.º 359-A/2017](https://diariodarepublica.pt/dr/detalhe/portaria/359-a-2017-114223842), de 20 de novembro, assumiu as funções de Coordenador do mesmo, tendo sido responsável pela implementação daquele serviço desde o seu início e pelo desenvolvimento de inúmeros instrumentos essenciais à respetiva atividade.
 
@@ -104,7 +106,7 @@ No GTAT (Grupo de Trabalho para a Capacitação das Autoridades de Transportes) 
 
 Os seus extraordinários conhecimentos nesta área e esforços no sentido da melhoria contínua dos serviços, evidenciando um espírito crítico, de iniciativa, liderança e prospetiva, levou-o a participar e coordenar diversos estudos e grupos de trabalho, designadamente o da revisão do Regulamento de Passagens de Nível ([Decreto-Lei n.º 568/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/568-1999-661084)), inquérito à mobilidade na Área Metropolitana de Lisboa, ligação Campo Grande a Odivelas - avaliação de alternativas, estudo de acessibilidades à Expo 98, caracterização da ligação multimodal Portugal-Espanha/Europa, do Plano Nacional de Desenvolvimento Económico e Social (PNDES), do Plano de Desenvolvimento Regional (III QCA), Programa Operacional de Acessibilidades e Transportes e Quadro de Referência para o Fundo de Coesão dos Transportes.
 
-O Conselho Diretivo do IMT, I. P. vem, assim, manifestar publicamente o seu reconhecimento institucional ao Eng.º Germano Farias Martins, que sempre pautou a sua conduta pelos mais rigorosos princípios de integridade, lealdade e disponibilidade para o serviço público e pelas suas aptidões profissionais, sentido de responsabilidade e permanente defesa do rigor e do interesse público, em todas as funções e cargos exercidos, qualidades unanimemente reconhecidas.
+O Conselho Diretivo do IMT, I. P. vem, assim, manifestar publicamente o seu reconhecimento institucional ao Eng.º [nome], que sempre pautou a sua conduta pelos mais rigorosos princípios de integridade, lealdade e disponibilidade para o serviço público e pelas suas aptidões profissionais, sentido de responsabilidade e permanente defesa do rigor e do interesse público, em todas as funções e cargos exercidos, qualidades unanimemente reconhecidas.
 
 29 de maio de 2024. - O Presidente do Conselho Diretivo, João Jesus Caetano. - 29 de maio de 2024. - A Vogal do Conselho Diretivo, Maria da Luz Rodrigues António. - 27 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Miguel Silva.
 

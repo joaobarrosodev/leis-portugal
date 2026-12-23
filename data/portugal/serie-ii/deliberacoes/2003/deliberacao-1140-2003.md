@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1140/2003. - Por deliberação do conselho de administração do Hospital de Santa Marta, S. A., de 11 de Julho de 2003:
 
-José Manuel Calado da Silva Cardoso, assistente eventual de medicina interna do Hospital de Santa Marta, S. A. - nomeado assistente hospitalar de medicina interna do quadro do mesmo Hospital, em regime de dedicação exclusiva (quarenta e duas horas semanais). (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente eventual de medicina interna do Hospital de Santa Marta, S. A. - nomeado assistente hospitalar de medicina interna do quadro do mesmo Hospital, em regime de dedicação exclusiva (quarenta e duas horas semanais). (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Julho de 2003. - Pela Presidente do Conselho de Administração, o Administrador, A. Santos Silva.

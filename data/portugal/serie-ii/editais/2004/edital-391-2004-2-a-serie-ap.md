@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ C) Monta-cargas, seis anos.
 
 ###### Artigo 5.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à Câmara Municipal todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes a EI procede à imediata imobilização e selagem das instalações, por solicitação da CMSMP, enquanto realiza uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -248,6 +250,6 @@ C) Monta-cargas, seis anos.
 
 2 - Os instaladores devem entregar na CMSMP, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço no município de Santa Marta de Penaguião nos seis meses anteriores.
 
-3 - As EMA devem informar a CMSMP, até 60 dias após a publicação do presente Regulamento, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis no município de Santa Marta de Penaguião.
+3 - [nome] devem informar a CMSMP, até 60 dias após a publicação do presente Regulamento, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis no município de Santa Marta de Penaguião.
 
-4 - As EMA devem entregar na CMSMP, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município de Santa Marta de Penaguião.
+4 - [nome] devem entregar na CMSMP, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município de Santa Marta de Penaguião.

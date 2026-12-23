@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ O Comité das Especialidades Farmacêuticas formulou pareceres favoráveis em 23
 
 A Comissão Europeia proferiu em 21 de Maio de 2003 a decisão C (2003) n.º 1769, que determina a alteração da autorização de introdução no mercado do medicamento de uso humano, constante do anexo I, com base nas conclusões científicas e nos motivos que constam do seu anexo II e no resumo das características do medicamento que consta do seu anexo III:
 
-delibera alterar as autorizações de introdução no mercado do medicamento Veraspir Diskus 50/100 mg, 50/250 mg e 50/500 mg/dose, pó para inalação, em conformidade com a Decisão C (2003) n.º 1769, de 21 de Maio de 2003.
+delibera alterar as autorizações de introdução no mercado do medicamento [nome] 50/100 mg, 50/250 mg e 50/500 mg/dose, pó para inalação, em conformidade com a Decisão C (2003) n.º 1769, de 21 de Maio de 2003.
 
 20 de Junho de 2003. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - A. Marques da Costa, vice-presidente - Alexandra Bordalo, vogal.

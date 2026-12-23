@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ Para constar se publica o presente e outros de igual teor, que vão ser afixados
 
 27 de Fevereiro de 2006. - O Vereador, Francisco José Silvério Casimiro.
 
-Regulamento Municipal da Urbanização e da Edificação do Cartaxo
+Regulamento Municipal da Urbanização e da Edificação [nome]
 
 (primeira alteração - projecto)
 
@@ -132,7 +134,7 @@ Passado cerca de dois anos sobre a publicação do presente Regulamento sentiu-s
 
 Por outro lado, a entrada em vigor de diversos diplomas que transferiram novas competências para os municípios veio impor a respectiva inclusão na tabela anexa a este regulamento.
 
-Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado nos Decretos-Leis n.os 555/99, de 16 de Dezembro, com as alterações que foram introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e 68/2004, de 25 de Março, 267/2002 de 26 de Novembro, do consignado na [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, e do estabelecido nos artigos 53.º e 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal do Cartaxo aprova e submete a apreciação pública, nos termos do artigo 118.º do Código do Procedimento Administrativo, as seguintes alterações ao Regulamento Municipal da Urbanização e da Edificação do Cartaxo (RMUE).
+Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado nos Decretos-Leis n.os 555/99, de 16 de Dezembro, com as alterações que foram introduzidas pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, e 68/2004, de 25 de Março, 267/2002 de 26 de Novembro, do consignado na [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, e do estabelecido nos artigos 53.º e 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações que foram introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal do Cartaxo aprova e submete a apreciação pública, nos termos do artigo 118.º do Código do Procedimento Administrativo, as seguintes alterações ao Regulamento Municipal da Urbanização e da Edificação [nome] (RMUE).
 
 ###### Artigo 1.º
 

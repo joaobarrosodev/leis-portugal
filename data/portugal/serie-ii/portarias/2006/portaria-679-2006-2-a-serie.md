@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Portaria n.º 679/2006 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 3 de Janeiro de 2006 nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e os efeitos administrativos desde a mesma data, o alferes em seguida mencionado:
 
-ALF SP SOCIOLOGIA RC (23825192) Ana Sofia Carneiro Fernandes Mota, QG/GML.
+[nome] ([número]) [nome], QG/GML.
 
-21 de Fevereiro de 2006. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, José Manuel P. Esperança da Silva, COR INF.
+21 de Fevereiro de 2006. - Por subdelegação do Major-General DAMP, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

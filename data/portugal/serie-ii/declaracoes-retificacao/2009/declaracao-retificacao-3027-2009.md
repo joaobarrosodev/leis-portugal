@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 3027/2009
 
-No despacho n.º 22566/2008, publicado no Diário da República, 2.ª série, n.º 169, de 2 de Setembro de 2008, por lapso constava o nome de Maria Bárbara Monteiro Cardoso, auxiliar agrícola, escalão 7, índice 194. Por ter saído com inexactidão rectifica-se a lista nominativa de pessoal afecto à ex-Direcção-Geral dos Recursos Florestais em situação de mobilidade especial, por opção voluntária.
+No despacho n.º 22566/2008, publicado no Diário da República, 2.ª série, n.º 169, de 2 de Setembro de 2008, por lapso constava o nome de [nome], auxiliar agrícola, escalão 7, índice 194. Por ter saído com inexactidão rectifica-se a lista nominativa de pessoal afecto à ex-Direcção-Geral dos Recursos Florestais em situação de mobilidade especial, por opção voluntária.
 
 19 de Novembro de 2009. - O Vice-Presidente, Luís Duarte.
 

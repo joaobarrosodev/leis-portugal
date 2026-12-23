@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ Referência G - um posto de trabalho de técnico superior na área de nutrição
 
 Presidente - Mónica Batista, vereadora.
 
-Vogais efectivos - Alzira Cristina da Silva Pereira António, técnica superior que substituirá o presidente nas suas faltas e impedimentos, e Ana Maria Tavares Saraiva B. Oliveira, chefe do Gabinete de Educação, Acção Social e Juventude.
+Vogais efectivos - [nome], técnica superior que substituirá o presidente nas suas faltas e impedimentos, e [nome], chefe do Gabinete de Educação, Acção Social e Juventude.
 
-Vogais suplentes - Elsa Maria Paulo Simões, técnica superior, e Maria Manuela Monteiro das Neves, técnica superior.
+Vogais suplentes - [nome], técnica superior, e [nome], técnica superior.
 
 Referência H - um posto de trabalho de técnico superior na área de sociologia:
 
 Presidente - Paulo Jorge Marques Inácio, presidente da Câmara.
 
-Vogais efectivos - António Miguel Ferreira Ribeirinho, chefe do Gabinete de Desenvolvimento e Avaliação de Recursos Humanos, que substituirá o presidente nas suas faltas e impedimentos, e Elsa Maria Paulo Simões, técnica superior.
+Vogais efectivos - [nome], chefe do Gabinete de Desenvolvimento e Avaliação de Recursos Humanos, que substituirá o presidente nas suas faltas e impedimentos, e [nome], técnica superior.
 
-Vogais suplentes - Carla Isabel dos Santos Fonseca, técnica superior, e Milton Sampaio Barbedo Dias.
+Vogais suplentes - [nome], técnica superior, e [nome].
 
 14 de Julho de 2010. - O Presidente da Câmara, Paulo Jorge Marques Inácio.
 

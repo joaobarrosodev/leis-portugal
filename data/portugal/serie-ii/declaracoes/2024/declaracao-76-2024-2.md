@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:888216484:por
 title: Declaração n.º 76/2024/2
 short_title: null
-summary: Cessação da comissão de serviço da Dr.ª Daniela Santos Costa Braga de Oliveira como juíza de paz.
+summary: Cessação da comissão de serviço da Dr.ª [nome] como juíza de paz.
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Declaração n.º 76/2024/2
 
-A seu pedido, nos termos da alínea a) do n.º 3 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação que lhe foi atribuída pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), a Dr.ª Daniela Santos Costa Braga de Oliveira cessa funções como juíza de paz, com efeitos à data da sua nomeação como juíza de direito.
+A seu pedido, nos termos da alínea a) do n.º 3 do artigo 65.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de julho, na redação que lhe foi atribuída pela [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), a Dr.ª [nome] cessa funções como juíza de paz, com efeitos à data da sua nomeação como juíza de direito.
 
 Publique-se no Diário da República, 2.ª série.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:25693011:por
 title: Regulamento n.º 299/2014
 short_title: null
-summary: Regulamento da Escola Superior de Educação de Paula Frassinetti para Creditação de Formação Realizada e Competências
-  Adquiridas
+summary: Regulamento da Escola Superior de Educação de [nome] para Creditação de Formação Realizada e Competências Adquiridas
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -37,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,19 +111,19 @@ validation:
 
 # Regulamento n.º 299/2014
 
-Regulamento da Escola Superior de Educação de Paula Frassinetti para Creditação de Formação Realizada e Competências Adquiridas
+Regulamento da Escola Superior de Educação de [nome] para Creditação de Formação Realizada e Competências Adquiridas
 
-Sob proposta da ESEPF - Escola Superior de Educação de Paula Frassinetti -, e considerando que, nos termos do artigo 45.º-A, n.º 1, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março, com as alterações introduzidas pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487) de 7 de agosto, os estabelecimentos de ensino superior, através dos seus órgãos legal e estatutariamente competentes, devem aprovar Regulamento relativo a situações de creditação de formação anterior e ou de experiência profissional com vista ao prosseguimento de estudos para obtenção de grau académico ou diploma;
+Sob proposta da ESEPF - Escola Superior de Educação de [nome] -, e considerando que, nos termos do artigo 45.º-A, n.º 1, do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março, com as alterações introduzidas pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487) de 7 de agosto, os estabelecimentos de ensino superior, através dos seus órgãos legal e estatutariamente competentes, devem aprovar Regulamento relativo a situações de creditação de formação anterior e ou de experiência profissional com vista ao prosseguimento de estudos para obtenção de grau académico ou diploma;
 
 Considerando que o Regulamento de Creditações de Formação Realizada e Competências Adquiridas da ESEPF foi previamente aprovado pelos órgãos competentes;
 
 A Província Portuguesa do Instituto das Irmãs de Santa Doroteia considera que estão, assim, preenchidas as condições legais para a publicação do referido Regulamento, pelo que se determina a sua publicação na 2.ª série do Diário da República.
 
-11 de junho de 2014. - A Provincial da Província Portuguesa do Instituto das Irmãs de Santa Doroteia, Maria Lúcia Ferreira Soares.
+11 de junho de 2014. - A Provincial da Província Portuguesa do Instituto das Irmãs de Santa Doroteia, [nome].
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente regulamento estabelece as normas de creditação da formação realizada e das competências adquiridas para prosseguimento de estudos na Escola Superior de Educação de Paula Frassinetti (ESEPF), dando cumprimento ao estabelecido no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março, alterado pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487) de 7 de agosto.
+O presente regulamento estabelece as normas de creditação da formação realizada e das competências adquiridas para prosseguimento de estudos na Escola Superior de Educação de [nome] (ESEPF), dando cumprimento ao estabelecido no [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387) de 24 de março, alterado pelo [Decreto-Lei n.º 115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487) de 7 de agosto.
 
 ###### Artigo 2.º — Enquadramento da aplicação
 

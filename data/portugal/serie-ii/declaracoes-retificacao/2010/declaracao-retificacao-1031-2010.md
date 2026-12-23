@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ deve ler-se:
 
 «5 - Experiência:
 
-Ref.ª 1/ACI: experiência profissional na área de levantamento de requisitos e concepção de redes, devidamente comprovada, nomeadamente pela realização de trabalhos técnico-científicos efectuados neste domínio, estágios na área de comunicações, conhecimentos informáticos, nomeadamente nas áreas de administração de sistemas Unix e Linux, e, ainda, de softwares de detecção de vulnerabilidades, nas áreas de redes LAN e WAN; VOIP; VPNs; firewall, nomeadamente Checkpoint e Cisco; serviços de rede (Proxy, DNS, DHCP, Relay de Mail) sobre máquinas UNIX-Solaris e Servidores Microsoft; protocolos de comunicações TCP-IP e IPMPLS; equipamentos activos de rede Cisco (routers; switchs); protocolos de routeamento (RIP, EIGRP, OSPF); ferramentas de gestão/monitorização de rede, por exemplo, Solarwinds, Cisco Works; Cisco LMS, PacketShaper; concepção e desenho de redes; ferramentas de IDS/IPS; ferramentas Microsoft, nomeadamente ISA Server e Antigen; conhecimento das boas práticas a aplicar no âmbito da Norma ISO 27002/2005; conhecimento dos dispositivos legais em vigor respeitantes às aquisições na Administração Pública.»
+Ref.ª 1/ACI: experiência profissional na área de levantamento de requisitos e concepção de redes, devidamente comprovada, nomeadamente pela realização de trabalhos técnico-científicos efectuados neste domínio, estágios na área de comunicações, conhecimentos informáticos, nomeadamente nas áreas de administração de sistemas Unix e Linux, e, ainda, de softwares de detecção de vulnerabilidades, nas áreas de redes [nome]; VOIP; VPNs; firewall, nomeadamente Checkpoint e Cisco; serviços de rede (Proxy, DNS, DHCP, Relay de Mail) sobre máquinas UNIX-Solaris e Servidores Microsoft; protocolos de comunicações TCP-IP e IPMPLS; equipamentos activos de rede Cisco (routers; switchs); protocolos de routeamento (RIP, EIGRP, OSPF); ferramentas de gestão/monitorização de rede, por exemplo, Solarwinds, Cisco Works; Cisco LMS, PacketShaper; concepção e desenho de redes; ferramentas de IDS/IPS; ferramentas Microsoft, nomeadamente [nome]; conhecimento das boas práticas a aplicar no âmbito da Norma ISO 27002/2005; conhecimento dos dispositivos legais em vigor respeitantes às aquisições na Administração Pública.»
 
 e onde se lê:
 

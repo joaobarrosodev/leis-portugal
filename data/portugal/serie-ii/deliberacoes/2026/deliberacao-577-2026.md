@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ Renovável: por períodos de 1 ano, mediante avaliação dos resultados e contin
 
 5 - Recursos Humanos:
 
-Chefe de Projeto: Paula Cristina Linhares;
+Chefe de Projeto: [nome];
 
 Equipa base:
 
@@ -150,7 +152,7 @@ Mais se delibera que:
 
 a) a decisão de criação da Equipa de Projeto “Impulso Digital” produz efeitos a um de setembro de 2025, devendo ser comunicada às áreas envolvidas para os devidos efeitos;
 
-b) a designação da Chefe de Projeto, Paula Cristina Linhares, produz efeitos a um de outubro de 2025, devendo ser comunicada ao Departamento de Recursos Humanos, para os devidos efeitos;
+b) a designação da Chefe de Projeto, [nome], produz efeitos a um de outubro de 2025, devendo ser comunicada ao Departamento de Recursos Humanos, para os devidos efeitos;
 
 c) a entrada em vigor da deliberação que cria esta Equipa de Projeto fica sujeita nos termos legais em vigor à audição obrigatória e vinculativa do Conselho de Administração, sendo pressuposto de validade do presente ato administrativo;
 
@@ -158,35 +160,7 @@ d) a Equipa de Projeto fica na dependência do Conselho Diretivo.
 
 Nota curricular da Chefe de Projeto
 
-Dados pessoais:
-
-Paula Cristina Linhares da Costa.
-
-Nascida a [data].
-
-Habilitações académicas e formação complementar:
-
-2012, Mestrado Integrado em Engenharia Industrial e Gestão, pela Faculdade de Engenharia da Universidade do Porto.
-
-1998, Licenciatura em Gestão e Engenharia Industrial, pela Faculdade de Engenharia da Universidade do Porto.
-
-2023, 2024 e 2025, UXLx:User Experience Lisbon, pela Xperienz 2019, Design Thinking, pela Tangível
-
-2019, User Experience, pela Xperienz
-
-2010, Certified Scrum Product Owner, pela Fullsix 1997, Formação Pedagógica de Formadores, pela APGEI Experiência profissional:
-
-2023 a 2025, chefe de equipa multidisciplinar para a transformação digital. Responsável pela gestão de iniciativas relacionadas com a transformação digital das plataformas da Segurança Social, destacando-se o projeto de conceção e implementação do novo portal da Segurança Social (portal informativo e transacional unificados), no Instituto de Informática.
-
-2009 a 2023, responsável pelos sistemas de informação nacionais de Desemprego e Layoff, integrados no Sistema de Informação da Segurança Social, no Instituto de Informática.
-
-2005 a 2009, gestora de projeto para o desenvolvimento do sistema nacional de gestão do Fundo de Garantia Salarial, integrado no Sistema de Informação da Segurança Social, no Instituto de Informática.
-
-1999 a 2005, 2.ª linha da Área de Organização, para reengenharia de processos e gestão da mudança, no âmbito da implementação do novo Sistema de Informação da Segurança Social, no Instituto de Informática.
-
-1997 a 1999, consultora em projetos de reengenharia e implementação de sistemas de qualidade e formação, na MBA Consultores.
-
-1996 a 1997, participação como estagiária no Estudo e Reestruturação das Remunerações de Cargos Superiores, no Grupo SONAE, em colaboração com a Equipa de Consultores da Hay Group.
+[…]
 
 2026-04-30. - A Diretora do Departamento de Recursos Humanos, Paula Susana Aparício Gonçalves Matos Ferreira.
 

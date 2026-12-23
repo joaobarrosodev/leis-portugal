@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204201541:por
 title: Deliberação n.º 1319/2022
 short_title: null
-summary: Delegação de competências nos vogais executivos Dr.ª Lucília Maria Salgado, Dr. Pedro Reis, enfermeiro Sérgio Gomes
-  e Dr.ª Sofia Mariz para a prática de atos
+summary: Delegação de competências nos vogais executivos Dr.ª [nome], Dr. [nome], enfermeiro [nome].ª [nome] para a prática
+  de atos
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Delegação de Poderes
 
-O Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE, nomeado pelo [Despacho n.º 8905/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8905-2022-186409342) proferido pelos Gabinetes da Ministra da Saúde e do Secretário de Estado do Tesouro, publicado no Diário da República, n.º 140, de 21 de julho, nos termos dos artigos 44.º e seguintes do Código de Procedimento Administrativo e dos Estatutos dos hospitais, centros hospitalares, institutos portugueses de oncologia e unidades locais de saúde, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delibera delegar nos vogais executivos Lucília Maria Salgado, Pedro Reis, Sérgio Gomes e Sofia Mariz a competência para a prática dos seguintes atos:
+O Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE, nomeado pelo [Despacho n.º 8905/2022](https://diariodarepublica.pt/dr/detalhe/despacho/8905-2022-186409342) proferido pelos Gabinetes da Ministra da Saúde e do Secretário de Estado do Tesouro, publicado no Diário da República, n.º 140, de 21 de julho, nos termos dos artigos 44.º e seguintes do Código de Procedimento Administrativo e dos Estatutos dos hospitais, centros hospitalares, institutos portugueses de oncologia e unidades locais de saúde, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, delibera delegar nos vogais executivos [nome], [nome], [nome] a competência para a prática dos seguintes atos:
 
 1 - Autorizar a inscrição e participação do pessoal afeto às áreas sob a sua responsabilidade em estágios, reuniões, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, desde que dos mesmos não resultem encargos superiores a 2.000 (euro) (dois mil euros), excluindo IVA;
 

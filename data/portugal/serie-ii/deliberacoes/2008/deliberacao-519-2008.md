@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1805914:por
 title: Deliberação n.º 519/2008
 short_title: null
-summary: Autorização de licença sem vencimento à enfermeira graduada Catarina Oliveira
+summary: Autorização de licença sem vencimento à enfermeira graduada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por de deliberação do Conselho Directivo da A.R.S. Centro, IP, de 10 de Janeiro de 2008:
 
-Catarina Sofia Gonçalves Simões de Oliveira, Enfermeira Graduada do quadro de pessoal deste Hospital, autorizado o gozo de licença sem vencimento ao abrigo dos artigos 21º e 22º do Estatuto do Serviço Nacional da Saúde, com efeitos a 01 de Fevereiro de 2008.
+[nome], Enfermeira Graduada do quadro de pessoal deste Hospital, autorizado o gozo de licença sem vencimento ao abrigo dos artigos 21º e 22º do Estatuto do Serviço Nacional da Saúde, com efeitos a 01 de Fevereiro de 2008.
 
 (Não carece de visto do Tribunal de Contas)
 

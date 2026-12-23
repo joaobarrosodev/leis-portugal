@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,43 +96,43 @@ Deliberação n.º 430/2004 - AP. - Por deliberação de sessão de 4 de Agosto 
 
 Técnica de diagnóstico e terapêutica de 2.ª classe - área de análises clínicas e saúde pública:
 
-Márcia Coimbra Dias - 12 de Agosto de 2003.
+[nome] - 12 de Agosto de 2003.
 
 Técnicas de diagnóstico e terapêutica de 2.ª classe - área de radiologia:
 
-Inês Isabel Mendes dos Santos - 11 de Agosto de 2003.
+[nome] - 11 de Agosto de 2003.
 
-Lucélia Maria da Silva Rafael - 18 de Agosto de 2003.
+[nome] - 18 de Agosto de 2003.
 
 Técnico superior de 2.ª classe - regime geral:
 
-João Paulo Cordeiro Leão Ferreira Alves - 4 de Agosto de 2003.
+[nome] - 4 de Agosto de 2003.
 
 Auxiliar de apoio e vigilância:
 
-António Roberto Simões Mota - 11 de Agosto de 2003.
+[nome] - 11 de Agosto de 2003.
 
 Auxiliares de acção médica:
 
-Anabela de Jesus Manique Marcelino - 28 de Agosto de 2003.
+[nome] - 28 de Agosto de 2003.
 
-António Sérgio Santos Carvalho - 18 de Agosto de 2003.
+[nome] - 18 de Agosto de 2003.
 
-Elsa Maria Marcelino Curva - 22 de Agosto de 2003.
+[nome] - 22 de Agosto de 2003.
 
-Ester Duarte Teixeira Santos - 27 de Agosto de 2003.
+[nome] - 27 de Agosto de 2003.
 
-Olímpia da Conceição Tabosa e Sousa - 28 de Agosto de 2003.
+[nome] - 28 de Agosto de 2003.
 
-Olímpia Maria Lopes Soares Rodrigues - 18 de Agosto de 2003.
+[nome] - 18 de Agosto de 2003.
 
-Sandra Maria Amélia Moreno - 11 de Agosto de 2003.
+[nome] - 11 de Agosto de 2003.
 
-Sofia Alexandra Barbosa de Almeida - 27 de Agosto de 2003.
+[nome] - 27 de Agosto de 2003.
 
-Tânia Filipa da Graça Correia - 28 de Agosto de 2003.
+[nome] - 28 de Agosto de 2003.
 
-Vítor Manuel Alves Morgado da Silva - 18 de Agosto de 2003.
+[nome] - 18 de Agosto de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

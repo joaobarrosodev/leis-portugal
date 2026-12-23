@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -245,7 +247,7 @@ Despesas anteriores à data de candidatura, salvo nos casos em que o FM admita r
 
 Apoio a investimentos prioritários, ou, caso não prioritários, demonstração de uma redução clara das emissões de GEE.
 
-2 - Princípio Do No Significant Harm (DNSH) o Confirmação de que o investimento não causa danos significativos a nenhum dos objetivos ambientais estabelecidos no Regulamento (UE) 2020/852 do Parlamento e do Conselho de 18 de junho de 2020 incluindo mitigação das alterações climáticas, adaptação às alterações climáticas, gestão sustentável da água e recursos marinhos, economia circular, prevenção da poluição e proteção da biodiversidade;
+2 - Princípio Do No [nome] (DNSH) o Confirmação de que o investimento não causa danos significativos a nenhum dos objetivos ambientais estabelecidos no Regulamento (UE) 2020/852 do Parlamento e do Conselho de 18 de junho de 2020 incluindo mitigação das alterações climáticas, adaptação às alterações climáticas, gestão sustentável da água e recursos marinhos, economia circular, prevenção da poluição e proteção da biodiversidade;
 
 Cumprimento dos critérios técnicos definidos pela Comissão Europeia através do Regulamento Delegado (UE) 2021/2139 da Comissão, de 4 de junho de 2021
 
@@ -451,7 +453,7 @@ a) Contribuição para a modernização dos sistemas energéticos e melhoria da 
 
 b) Apoio a investimentos prioritários, ou, caso não prioritários, demonstração de uma redução clara das emissões de GEE.
 
-7.2 - Princípio Do No Significant Harm (DNSH):
+7.2 - Princípio Do No [nome] (DNSH):
 
 a) Confirmação de que o investimento não causa danos significativos a nenhum dos objetivos ambientais estabelecidos no Regulamento (UE) 2020/852 do Parlamento e do Conselho de 18 de junho de 2020 incluindo mitigação das alterações climáticas, adaptação às alterações climáticas, gestão sustentável da água e recursos marinhos, economia circular, prevenção da poluição e proteção da biodiversidade;
 

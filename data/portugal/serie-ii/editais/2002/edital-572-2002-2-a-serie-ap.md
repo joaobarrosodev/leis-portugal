@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1170,7 +1172,7 @@ As montras não são consideradas como ornamentos e não podem formar saliência
 
 ###### Artigo 100.º — Património arquitectónico
 
-1 - Os materiais a usar e as formas de preservar os núcleos de interesse histórico e arquitectónico, nomeadamente na vila de Almodôvar e nas áreas antigas de Santa Clara-a-Nova, Santa Cruz, Gomes Aires, São Barnabé, Graça de Padrões e Rosário, demarcadas nas plantas em anexo ao presente Regulamento, são os seguintes:
+1 - Os materiais a usar e as formas de preservar os núcleos de interesse histórico e arquitectónico, nomeadamente na vila de Almodôvar e nas áreas antigas de Santa Clara-a-Nova, Santa Cruz, [nome], São Barnabé, [nome], demarcadas nas plantas em anexo ao presente Regulamento, são os seguintes:
 
 a) Todos os edifícios que se pretenda demolir, deverão ser objecto de análise cuidada, tendo em vista a preservação do património construído, tais como abóbadas, paredes e tectos decorativos, chaminés, muros com remate de grelha cerâmica, fornos, bancos integrados nos edifícios, beirados, gradeamentos/guardas de ferro, cantarias e outros;
 

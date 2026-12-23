@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 929/2026, publicado no Di
 
 Onde se lê:
 
-«1 - Nos termos do disposto na alínea b) do n.º 3 do artigo 4.º, no n.º 1 do artigo 6.º, nos n.os1 e 5 do artigo 8.º e no n.º 1 do artigo 9.º do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, na sua redação atual, designo, em comissão de serviço, pelo período máximo de três anos, em regime de substituição, por força do disposto no n.º 3 do artigo 12.º do mesmo diploma legal e na sequência do Despacho 4801/2024, publicado no Diário da República eletrónico, 2.ª série, a 3 de maio, Sara Maria de Almeida Duarte Lopes Riscado, do Departamento de Estudos Económicos do Banco de Portugal, no cargo de conselheira técnica na Delegação Permanente de Portugal junto da Organização de Cooperação e de Desenvolvimento Económico (OCDE), em Paris, com efeitos a 8 de fevereiro de 2026.»
+«1 - Nos termos do disposto na alínea b) do n.º 3 do artigo 4.º, no n.º 1 do artigo 6.º, nos n.os1 e 5 do artigo 8.º e no n.º 1 do artigo 9.º do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, na sua redação atual, designo, em comissão de serviço, pelo período máximo de três anos, em regime de substituição, por força do disposto no n.º 3 do artigo 12.º do mesmo diploma legal e na sequência do Despacho 4801/2024, publicado no Diário da República eletrónico, 2.ª série, a 3 de maio, [nome], do Departamento de Estudos Económicos do Banco de Portugal, no cargo de conselheira técnica na Delegação Permanente de Portugal junto da Organização de Cooperação e de Desenvolvimento Económico (OCDE), em Paris, com efeitos a 8 de fevereiro de 2026.»
 
 deve ler-se:
 
-«1 - Nos termos do disposto na alínea b) do n.º 3 do artigo 4.º, no n.º 1 do artigo 6.º, nos n.os1 e 5 do artigo 8.º e no n.º 1 do artigo 9.º do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, na sua redação atual, designo, em comissão de serviço, pelo período máximo de três anos, em regime de substituição, por força do disposto no n.º 3 do artigo 12.º do mesmo diploma legal e na sequência do Despacho n.º 4801/2024, publicado no Diário da República eletrónico, 2.ª série, n.º 86, de 3 de maio de 2024, Sara Maria de Almeida Duarte Lopes Riscado, do Departamento de Estudos Económicos do Banco de Portugal, no cargo de conselheira técnica na Delegação Permanente de Portugal junto da Organização de Cooperação e de Desenvolvimento Económico (OCDE), em Paris, com efeitos a 18 de fevereiro de 2026.»
+«1 - Nos termos do disposto na alínea b) do n.º 3 do artigo 4.º, no n.º 1 do artigo 6.º, nos n.os1 e 5 do artigo 8.º e no n.º 1 do artigo 9.º do [Decreto-Lei n.º 127/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2010-306877), de 30 de novembro, na sua redação atual, designo, em comissão de serviço, pelo período máximo de três anos, em regime de substituição, por força do disposto no n.º 3 do artigo 12.º do mesmo diploma legal e na sequência do Despacho n.º 4801/2024, publicado no Diário da República eletrónico, 2.ª série, n.º 86, de 3 de maio de 2024, [nome], do Departamento de Estudos Económicos do Banco de Portugal, no cargo de conselheira técnica na Delegação Permanente de Portugal junto da Organização de Cooperação e de Desenvolvimento Económico (OCDE), em Paris, com efeitos a 18 de fevereiro de 2026.»
 
 19 de fevereiro de 2026. - O Ministro de Estado e dos Negócios Estrangeiros, Paulo Artur dos Santos de Castro de Campos Rangel.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -192,7 +194,7 @@ b) O Regulamento da Secção Regional da Madeira do Tribunal de Contas, aprovado
 
 Publique-se na 2.ª série do Diário da República e na 2.ª série dos Jornais Oficiais das Regiões Autónomas dos Açores e da Madeira.
 
-14 de Dezembro de 2011. - O Conselheiro Presidente, Guilherme d' Oliveira Martins.
+14 de Dezembro de 2011. - O Conselheiro Presidente, Guilherme d' [nome].
 
 ## ANEXO — Regulamento Interno das Secções Regionais dos Açores e da Madeira do Tribunal de Contas
 

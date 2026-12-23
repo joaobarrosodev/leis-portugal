@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1239/2002. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 11 de Julho de 2002:
 
-Dr. Eugénio Alves Barata, juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - desligado do serviço para fins de aposentação/jubilação, com efeitos a partir do dia 16 de Agosto de 2002.
+Dr. [nome], juiz conselheiro da Secção de Contencioso Administrativo do Supremo Tribunal Administrativo - desligado do serviço para fins de aposentação/jubilação, com efeitos a partir do dia 16 de Agosto de 2002.
 
 17 de Julho de 2002. - O Presidente, Manuel Fernando dos Santos Serra.

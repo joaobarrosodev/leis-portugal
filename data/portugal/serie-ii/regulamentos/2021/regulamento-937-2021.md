@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:173343032:por
 title: Regulamento n.º 937/2021
 short_title: null
-summary: Regulamento de Creditação de Formação Realizada e Competências Adquiridas da Escola Superior de Educação de Paula
-  Frassinetti
+summary: Regulamento de Creditação de Formação Realizada e Competências Adquiridas da Escola Superior de Educação de [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +101,13 @@ validation:
 
 # Regulamento n.º 937/2021
 
-Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de Paula Frassinetti
+Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de [nome]
 
-A Província Portuguesa do Instituto das Irmãs de Santa Doroteia, entidade instituidora da Escola Superior de Educação de Paula Frassinetti, vem, ao abrigo do disposto no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, proceder à publicação do Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de Paula Frassinetti.
+A Província Portuguesa do Instituto das Irmãs de Santa Doroteia, entidade instituidora da Escola Superior de Educação de [nome], vem, ao abrigo do disposto no [Decreto-Lei n.º 65/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), de 16 de agosto, proceder à publicação do Regulamento de Creditação de Formação Académica e de Experiência Profissional da Escola Superior de Educação de [nome].
 
 O presente regulamento foi aprovado em reunião do Conselho Técnico-científico, em 10 de setembro de 2019. Com a sua entrada em vigor é revogado o regulamento anterior.
 
-12 de setembro de 2019. - A Provincial, Maria da Conceição da Costa Oliveira.
+12 de setembro de 2019. - A Provincial, [nome].
 
 ###### Artigo 1.º — Objeto
 
@@ -114,7 +115,7 @@ O presente regulamento visa concretizar o regime jurídico instituído pelo [Dec
 
 ###### Artigo 2.º — Âmbito de aplicação
 
-Os processos de creditação aplicam-se no âmbito da formação, conferente de grau académico ou diploma, ministrada na Escola Superior de Educação de Paula Frassinetti (ESEPF) e para prosseguimento de estudos na ESEPF.
+Os processos de creditação aplicam-se no âmbito da formação, conferente de grau académico ou diploma, ministrada na Escola Superior de Educação de [nome] (ESEPF) e para prosseguimento de estudos na ESEPF.
 
 ###### Artigo 3.º — Conceitos
 

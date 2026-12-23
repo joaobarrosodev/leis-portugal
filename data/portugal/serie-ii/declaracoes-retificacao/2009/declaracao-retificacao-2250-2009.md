@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 2250/2009
 
-Por ter saído com inexactidão o [Despacho n.º 19754/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19754-2009-1072497) publicado no D.R. n.º 167, 2.ª série, de 28.08.2009, relativo à nomeação do Director do Agrupamento rectifica-se onde se lê "Conselho Geral Transitório" deve ler-se "Conselho Geral" e onde se lê "Albertino José Castro Lousa" deve ler-se "Maria do Céu Fernandes Almeida Calvão".
+Por ter saído com inexactidão o [Despacho n.º 19754/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19754-2009-1072497) publicado no D.R. n.º 167, 2.ª série, de 28.08.2009, relativo à nomeação do Director do Agrupamento rectifica-se onde se lê "Conselho Geral Transitório" deve ler-se "Conselho Geral" e onde se lê "[nome]" deve ler-se "[nome]".
 
 2 de Setembro de 2009. - O Director, José Alexandre de Sá Pacheco.
 

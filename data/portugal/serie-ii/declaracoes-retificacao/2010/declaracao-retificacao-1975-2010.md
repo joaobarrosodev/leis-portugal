@@ -4,7 +4,7 @@ id: pt:dre:1598124:por
 title: Declaração de Rectificação n.º 1975/2010
 short_title: null
 summary: Rectifica o despacho n.º 2487/2010, publicado no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2010,
-  referente à técnica superior Ana Gomes Faria
+  referente à técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1975/2010
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2010, a p. 5719, o despacho n.º 2487/2010, rectifica-se que onde se lê «Ana Gomes Faria, na 1.ª posição remuneratória, a que corresponde a nível remuneratório 11 da tabela única» deve ler-se «Ana Gomes Faria, na 2.ª posição remuneratória, a que corresponde a nível remuneratório 15 da tabela única».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 25, de 5 de Fevereiro de 2010, a p. 5719, o despacho n.º 2487/2010, rectifica-se que onde se lê «[nome], na 1.ª posição remuneratória, a que corresponde a nível remuneratório 11 da tabela única» deve ler-se «[nome], na 2.ª posição remuneratória, a que corresponde a nível remuneratório 15 da tabela única».
 
 17 de Setembro de 2010. - O Secretário da Faculdade, João Mendes Jacinto.
 

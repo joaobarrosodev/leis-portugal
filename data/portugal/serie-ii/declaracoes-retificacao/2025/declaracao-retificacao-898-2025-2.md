@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 898/2025/2
 
-Retifica-se o [Aviso n.º 23195/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/23195-2025-935881593), publicado no Diário da República, 2.ª série, n.º 181, de 19 de setembro de 2025, referente à conclusão com sucesso do período experimental da trabalhadora Filipa Isabel Silveira Sousa, no Instituto Português do Mar e da Atmosfera, I. P.
+Retifica-se o [Aviso n.º 23195/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/23195-2025-935881593), publicado no Diário da República, 2.ª série, n.º 181, de 19 de setembro de 2025, referente à conclusão com sucesso do período experimental da trabalhadora [nome], no Instituto Português do Mar e da Atmosfera, I. P.
 
 No [Aviso n.º 23195/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/23195-2025-935881593), onde se lê «na carreira/categoria de Assistente Operacional» deve ler-se «na carreira/categoria de assistente técnico».
 

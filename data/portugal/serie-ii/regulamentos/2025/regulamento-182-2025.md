@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2419,7 +2421,7 @@ A repartição dos custos totais de funcionamento anual comuns pelas várias inf
 | 5.13.3 | Obras em jazigos para execução das obras determinadas pela Câmara Municipal aplicam-se as taxas previstas na Tabela de Taxas Urbanísticas |  |  |  |  |  |  |  |  |  |  |  |
 | 5.13.4 | Reabertura do cemitério fora das horas regulamentares (em dia útil, ou sábados, domingos e feriados) | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 40,35 € | 0,00 € | 40,35 € | 40,00 € | 1 | 1 % | 0 % |
 
-Artigo 21.º n.º 6 - Utilização do Terminal Rodoviário de Faro - Passeio Abu S. Ibn Harude - Faro
+Artigo 21.º n.º 6 - Utilização do Terminal Rodoviário de Faro - Passeio [nome] - Faro
 
 Neste artigo, as taxas enquadram-se no Tipo A - as que decorrem de um ato administrativo e Tipo C - as que decorrem da gestão de bens de utilização coletiva. O custo da atividade pública local é igual ao valor da taxa aplicada.
 
@@ -2427,7 +2429,7 @@ Neste artigo, as taxas enquadram-se no Tipo A - as que decorrem de um ato admini
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capítulo V | Equipamentos Municipais |  |  |  |  |  |  |  |  |  |  |
 | Artigo 21.º | Outros Equipamentos Municipais |  |  |  |  |  |  |  |  |  |  |
-| 6 | Utilização do Terminal Rodoviário de Faro - Passeio Abu S. Ibn Harune - Faro |  |  |  |  |  |  |  |  |  |  |
+| 6 | Utilização do Terminal Rodoviário de Faro - Passeio [nome] - Faro |  |  |  |  |  |  |  |  |  |  |
 | 6.1 | Utilização dos Cais pelas Empresas de Transporte |  |  |  |  |  |  |  |  |  |  |
 | 6.1.1 | Mensalidade por utilização/paragem por mês (transporte regular) | 0,00 € | 0,00 € | 0,00 € | 200,00 € | 0,00 € | 200,00 € | 200,00 € | 1 | 0 % | 0 % |
 | 6.1.2 | Toque ocasional/ paragem (por unidade/cada 20 minutos) | 0,00 € | 0,00 € | 0,00 € | 2,00 € | 0,00 € | 2,00 € | 2,00 € | 1 | 0 % | 0 % |
@@ -3718,7 +3720,7 @@ Tabela de taxas do Município de Faro
 | 5.13.2 | Calafetagem ou emparedamento | 15,00 € |
 | 5.13.3 | Obras em jazigos para execução das obras determinadas pela Câmara Municipal aplicam-se as taxas previstas na Tabela de Taxas Urbanísticas |  |
 | 5.13.4 | Reabertura do cemitério fora das horas regulamentares (em dia útil, ou sábados, domingos e feriados) | 40,00 € |
-| 6 | Utilização do Terminal Rodoviário de Faro - Passeio Abu S. Ibn Harune - Faro |  |
+| 6 | Utilização do Terminal Rodoviário de Faro - Passeio [nome] - Faro |  |
 | 6.1 | Utilização dos Cais pelas Empresas de Transporte |  |
 | 6.1.1 | Mensalidade por utilização/paragem por mês (transporte regular) | 200,00 € |
 | 6.1.2 | Toque ocasional/paragem (por unidade/cada 20 minutos) | 2,00 € |

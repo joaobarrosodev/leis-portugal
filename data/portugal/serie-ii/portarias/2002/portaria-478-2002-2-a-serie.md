@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 478/2002 (2.ª série)
 
-Portaria n.º 478/2002 (2.ª série). - Considerando que a funcionária Alexandrina da Silva Lucas Pires, assistente administrativa do extinto quadro único do pessoal administrativo e auxiliar do ex-Ministério da Indústria e Energia, se encontra nomeada em lugar a extinguir quando vagar;
+Portaria n.º 478/2002 (2.ª série). - Considerando que a funcionária [nome], assistente administrativa do extinto quadro único do pessoal administrativo e auxiliar do ex-Ministério da Indústria e Energia, se encontra nomeada em lugar a extinguir quando vagar;
 
 Considerando o interesse por parte do Instituto Geológico e Mineiro na transferência da referida funcionária, e obtidas as necessárias anuências, importa criar o correspondente lugar no respectivo quadro de pessoal;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Portaria n.º 567/2004 (2.ª série)
 
-Portaria n.º 567/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do disposto nos artigos 246.º, n.º 1, e 247.º, n.º 1, do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, após autorização do Conselho Superior da Magistratura, prorrogar a comissão de serviço ordinária de natureza judicial, até 14 de Setembro de 2004, ao juiz de direito Dr. Leonardo Pereira de Queirós, como juiz auditor do 2.º Tribunal Militar Territorial do Porto.
+Portaria n.º 567/2004 (2.ª série). - Manda o Chefe do Estado-Maior do Exército, ao abrigo do disposto nos artigos 246.º, n.º 1, e 247.º, n.º 1, do Código de Justiça Militar, aprovado pelo [Decreto-Lei n.º 141/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-1977-139922), de 9 de Abril, após autorização do Conselho Superior da Magistratura, prorrogar a comissão de serviço ordinária de natureza judicial, até 14 de Setembro de 2004, ao juiz de direito Dr. [nome], como juiz auditor do 2.º Tribunal Militar Territorial do Porto.
 
 25 de Março de 2004. - O Chefe do Estado-Maior do Exército, Luís Vasco Valença Pinto, general.

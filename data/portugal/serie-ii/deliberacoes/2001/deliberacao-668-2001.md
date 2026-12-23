@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,9 +87,9 @@ validation:
 
 Deliberação n.º 668/2001. - Por despacho do conselho directivo do ex-Centro Regional de Segurança Social do Alentejo de 29 de Dezembro de 2000:
 
-Pedro Miguel Gomes Sanches, contratado a termo certo desde 16 de Agosto de 2000 para o exercício das funções de técnico superior de 2.ª classe - renovado o contrato pelo período de seis meses, com efeitos a partir de 16 de Fevereiro de 2001.
+[nome], contratado a termo certo desde 16 de Agosto de 2000 para o exercício das funções de técnico superior de 2.ª classe - renovado o contrato pelo período de seis meses, com efeitos a partir de 16 de Fevereiro de 2001.
 
-Sílvia Isabel Rodrigues Lopes, contratada a termo certo desde 16 de Agosto de 2000 para o exercício das funções de operador de reprografia - renovado o contrato pelo período de seis meses, com efeitos a partir de 16 de Fevereiro de 2001.
+[nome], contratada a termo certo desde 16 de Agosto de 2000 para o exercício das funções de operador de reprografia - renovado o contrato pelo período de seis meses, com efeitos a partir de 16 de Fevereiro de 2001.
 
 (Isenta de visto do Tribunal de Contas.)
 

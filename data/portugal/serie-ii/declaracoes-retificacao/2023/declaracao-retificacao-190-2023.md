@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Nos termos da alínea f) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 20/2021](
 
 Na alínea c) do n.º 2, onde se lê:
 
-«c) Maria da Silva e Sousa Reis Figueira Drago, chefe da Equipa Multidisciplinar de Políticas de Gestão Interna da Direção-Geral do Orçamento;»
+«c) [nome], chefe da Equipa Multidisciplinar de Políticas de Gestão Interna da Direção-Geral do Orçamento;»
 
 deve ler-se:
 
-«c) Isabel Maria da Silva e Sousa Reis Figueira Drago, chefe da Equipa Multidisciplinar de Políticas de Gestão Interna da Direção-Geral do Orçamento;»
+«c) [nome], chefe da Equipa Multidisciplinar de Políticas de Gestão Interna da Direção-Geral do Orçamento;»
 
 28 de fevereiro de 2023. - O Secretário-Geral, David Xavier.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,4 +112,4 @@ Rectificação n.º 1718/2005. - No Diário da República, 2.ª série, n.º 177
 
 9 - O artigo 3.º do regulamento da CMVM n.º 7/2005, onde se lê "São revogados os artigos 13.º, 14.º, 15.º, 16.º, 17.º, 18.º, 33.º, n.º 3, 55.º, 60.º, 61.º, 62.º, 63.º, 64.º, 65.º, 66.º e 79.º do regulamento da CMVM n.º 12/2000." deve ler-se "São revogados os artigos 13.º, 14.º, 15.º, 16.º, 17.º, 18.º, 19.º-A, n.º 2, 33.º, n.º 3, 55.º, 60.º, 61.º, 62.º, 63.º, 64.º, 65.º, 66.º e 79.º do regulamento da CMVM n.º 12/2000.".
 
-29 de Setembro de 2005. - Os Vogais do Conselho Directivo: Amadeu Ferreira - Rui Ambrósio Tribolet.
+29 de Setembro de 2005. - Os Vogais do Conselho Directivo: [nome] - [nome].

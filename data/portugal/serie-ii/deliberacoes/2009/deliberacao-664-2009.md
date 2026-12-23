@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1975947:por
 title: Deliberação n.º 664/2009
 short_title: null
-summary: Equiparação a bolseiro à enfermeira Paula Cristina Figueiredo Nunes dos Santos
+summary: Equiparação a bolseiro à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 664/2009
 
-Por deliberação de 18 de Fevereiro de 2009 do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., foi autorizado o pedido de equiparação a bolseiro à enfermeira graduada Paula Cristina Figueiredo Nunes dos Santos, ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 03/08, com efeitos a partir de 1 de Março de 2009.
+Por deliberação de 18 de Fevereiro de 2009 do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., foi autorizado o pedido de equiparação a bolseiro à enfermeira graduada [nome], ao abrigo do [Decreto-Lei n.º 272/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1988-378095), de 03/08, com efeitos a partir de 1 de Março de 2009.
 
 (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Medidas Preventivas
 
 ###### Artigo 1.º — Âmbito territorial e objectivos
 
-São estabelecidas medidas preventivas na área de 545045,318 m2, correspondente aos prédios descritos na Conservatória do Registo Predial sob as fichas n.º 1233/20071102 e 802/19971010, ambos inscritos na matriz sob os artigos 1, secção H (parte) denominado «Monte Novo dos Modernos», conforme planta de localização anexa, com vista ao desenvolvimento do centro de gestão de resíduos, da empresa intermunicipal AMBILITAL, Investimentos Ambientais no Alentejo, EIM.
+São estabelecidas medidas preventivas na área de 545045,318 m2, correspondente aos prédios descritos na Conservatória do Registo Predial sob as fichas n.º [número] e 802/19971010, ambos inscritos na matriz sob os artigos [número], secção H (parte) denominado «Monte Novo dos Modernos», conforme planta de localização anexa, com vista ao desenvolvimento do centro de gestão de resíduos, da empresa intermunicipal AMBILITAL, Investimentos Ambientais no Alentejo, EIM.
 
 ###### Artigo 2.º — Âmbito temporal
 

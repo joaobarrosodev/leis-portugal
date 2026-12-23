@@ -4,11 +4,8 @@ id: pt:dre:2478771:por
 title: Deliberação n.º 2685/2008
 short_title: null
 summary: 'Celebração de contratos individuais de trabalho, por tempo indeterminado com os seguintes profissionais para exercício
-  de funções de enfermeiros de nível 1: Lénea Isabel Correia Carvalho, Leonilde Chinossole Domingos Samutelela, Patrícia Alexandra
-  Figueiredo Ramos, Zélia Maria dos Reis Pereira, Sayde Michel Hanna, Aida Maria Craveiro Duarte, Edite Susana Trindade Santos,
-  Mónica Alexandra Silva Santos Pinheiro, José Manuel Monteiro Coutinho, Vera Mónica da Cunha Lima, Cátia Denisa dos Santos
-  Alves Vicente, Cornélia Hesselbacher Borges, Tânia Sofia da Conceição Gomes Silva, Tânia de Fátima Simões Rodrigues e Ana
-  Isabel Rosário Violante'
+  de funções de enfermeiros de nível 1: [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome],
+  [nome], [nome], [nome]'
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -30,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,35 +92,35 @@ validation:
 
 Na sequência do concurso interno geral de ingresso para provimento de 23 lugares de Enfermeiro/Enfermeiro Graduado da Carreira de Enfermagem, conforme [Aviso n.º 10778/2006](https://diariodarepublica.pt/dr/detalhe/aviso/10778-2006-2808270) (2.ª série), publicado no Diário da República n.º 191 - 2.ª série de 3-10-2006 e por deliberação de 22SET08, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Lénea Isabel Correia Carvalho, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Arganil;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Arganil;
 
-Leonilde Chinossole Domingos Samutelela, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Celas;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Celas;
 
-Patrícia Alexandra Figueiredo Ramos, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Celas;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Celas;
 
-Zélia Maria dos Reis Pereira, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Celas;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Celas;
 
-Sayde Michel Hanna, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Fernão de Magalhães;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Fernão de Magalhães;
 
-Aida Maria Craveiro Duarte, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde da Figueira da Foz;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde da Figueira da Foz;
 
-Edite Susana Trindade Santos, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde da Figueira da Foz;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde da Figueira da Foz;
 
-Mónica Alexandra Silva Santos Pinheiro, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Góis;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Góis;
 
-José Manuel Monteiro Coutinho, Enfermeiro Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Góis;
+[nome], Enfermeiro Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Góis;
 
-Vera Mónica da Cunha Lima, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
 
-Cátia Denisa dos Santos Alves Vicente, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
 
-Cornélia Hesselbacher Borges, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
 
-Tânia Sofia da Conceição Gomes Silva, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua;
 
-Tânia de Fátima Simões Rodrigues, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua;
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua;
 
-Ana Isabel Rosário Violante, Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Vila Nova de Poiares.
+[nome], Enfermeira Nível 1, em regime de Contrato Administrativo de Provimento, celebrado Contrato Individual de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Vila Nova de Poiares.
 
 (Não carece de fiscalização prévia do T.C)
 

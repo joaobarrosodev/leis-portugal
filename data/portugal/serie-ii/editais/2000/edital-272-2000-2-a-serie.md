@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,17 +170,17 @@ Experiência profissional na área da saúde.
 
 11 - O júri terá a seguinte constituição:
 
-Presidente - Deolinda Augusta de Castro, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+Presidente - [nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
 Vogais efectivos:
 
-Maria Irene da Paz Valente, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
-Maria de Fátima Pontinha Esteves, professora-adjunta da Escola Superior de Enfermagem da Guarda.
+[nome], professora-adjunta da Escola Superior de Enfermagem da Guarda.
 
 Vogal suplente:
 
-Abílio Madeira Figueiredo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+[nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
 12 - O 1.º vogal efectivo substitui a presidente nas suas faltas e impedimentos.
 

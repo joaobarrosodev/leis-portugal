@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1246980:por
 title: Deliberação n.º 1307/2013
 short_title: null
-summary: Rescisão de contrato do interno Pedro Filipe Teixeira Oliveira Alves
+summary: Rescisão de contrato do interno [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1307/2013
 
-Por deliberação do Conselho Diretivo da ARS do Centro, I. P. de 09 de maio de 2013, foi deferido ao Interno do Ano Comum, Dr. Pedro Filipe Teixeira Oliveira Alves o pedido de rescisão de contrato com efeitos a 01 de junho de 2013.
+Por deliberação do Conselho Diretivo da ARS do Centro, I. P. de 09 de maio de 2013, foi deferido ao Interno do Ano Comum, Dr. [nome] o pedido de rescisão de contrato com efeitos a 01 de junho de 2013.
 
 6 de junho de 2013. - O Presidente do Conselho de Administração, Prof. Doutor Miguel Castelo Branco Craveiro Sousa.
 

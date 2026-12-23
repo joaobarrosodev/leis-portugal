@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ Número de Postos de Trabalho a Manter - PTM = ponderação de até 60 %
 
 sendo que:
 
-AF (Apoio Financeiro) = MMA (Montante Máximo de Apoio) * (% VN + % PTM).
+AF (Apoio Financeiro) = MMA (Montante [nome]) * (% VN + % PTM).
 
 ###### Artigo 5.º — Candidaturas
 
@@ -194,7 +196,7 @@ e) Não tenham beneficiado de qualquer auxílio estatal não reembolsável para 
 
 ###### Artigo 7.º — Instrução do Pedido
 
-1 - O pedido deve ser instruído com base em formulário próprio do Fundo Municipal de Emergência Empresarial de Marvão, no qual conste a identificação do candidato, morada, contacto telefónico, devendo o mesmo anexar a seguinte documentação:
+1 - O pedido deve ser instruído com base em formulário próprio do Fundo Municipal de Emergência Empresarial [nome], no qual conste a identificação do candidato, morada, contacto telefónico, devendo o mesmo anexar a seguinte documentação:
 
 a) Cópia traçada do cartão de cidadão do empresário em nome individual ou do representante legal da sociedade, com menção expressa "Autorizo a reprodução exclusivamente para efeitos de candidatura ao Fundo Municipal de Emergência Empresarial;
 

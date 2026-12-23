@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 312/2009
 
-Considerando que o montante dos encargos relativos à aquisição de serviços de recepção, vigilância e segurança, por parte do Instituto de Financiamento da Agricultura e Pescas, I. P, a serem prestados nos edifícios da Rua de Castilho, 45/51, 36 e 201, da Rua de Fernando Curado Ribeiro, 4A-4G, da Rua de Vasco da Gama, 7, Prior Velho, da Rua de Cipriano Dourado, 14-B, e da Avenida de 5 de Outubro, 85, se repartem por mais de um ano económico, torna-se necessário proceder à publicação da competente portaria conjunta do Ministro de Estado e das Finanças e do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, para efeitos de extensão do respectivo encargo, de acordo com o artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, e artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+Considerando que o montante dos encargos relativos à aquisição de serviços de recepção, vigilância e segurança, por parte do Instituto de Financiamento da Agricultura e Pescas, I. P, a serem prestados nos edifícios da Rua de Castilho, 45/51, 36 e 201, da Rua de Fernando Curado Ribeiro, 4A-4G, da Rua de Vasco da Gama, 7, Prior Velho, da Rua [morada], e da Avenida de 5 de Outubro, 85, se repartem por mais de um ano económico, torna-se necessário proceder à publicação da competente portaria conjunta do Ministro de Estado e das Finanças e do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, para efeitos de extensão do respectivo encargo, de acordo com o artigo 25.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, e artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
 
 Assim, manda o Governo, pelos Ministros de Estado e das Finanças e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2069697:por
 title: Portaria n.º 409/2008
 short_title: null
-summary: Promoção ao posto de TEN do TENG TOCART 111547-C, Paulo Alexandre Monteiro de Carvalho
+summary: Promoção ao posto de TEN do TENG TOCART [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ Quadro de Oficiais TOCART
 
 Tenente, o:
 
-TENG TOCART 111547 C, Paulo Alexandre Monteiro de Carvalho, AM1.
+TENG TOCART [número] C, [nome], AM1.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 

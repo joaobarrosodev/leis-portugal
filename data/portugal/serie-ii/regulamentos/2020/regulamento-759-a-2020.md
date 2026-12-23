@@ -42,7 +42,9 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:187212674:por#art-17'
     detail: É revogado o [Regulamento n.º 759-A/2020], de 10 de setembro, Regulamento de Comunicado de Vindima na Região Demarcada
       do Douro, publicado no Diário da República, 2.ª série, n.º 177, de 10 de setembro de 2020.
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ a) Açúcares redutores no vinho: açúcares provenientes da uva obtidos pelo so
 
 b) Aguardente vitícola: aguardente de origem vitícola tal como estabelecido no [Decreto-Lei n.º 77/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2013-513621), de 5 de junho, e que tem de obedecer às características organoléticas, físicas e químicas fixadas no anexo I ao [Regulamento n.º 84/2010](https://diariodarepublica.pt/dr/detalhe/regulamento/84-2010-2652861), de 25 de janeiro de 2010, publicado no Diário da República, 2.ª série, n.º 26, de 8 de fevereiro de 2010;
 
-c) Autorização de Produção (AP): documento emitido pelo IVDP, I. P., por viticultor, contendo informação relativa à(s) parcela(s) de vinha, ao mosto apto à denominação de origem Porto e à percentagem da casta Moscatel Galego Branco;
+c) Autorização de Produção (AP): documento emitido pelo IVDP, I. P., por viticultor, contendo informação relativa à(s) parcela(s) de vinha, ao mosto apto à denominação de origem Porto e à percentagem da casta [nome];
 
 d) Capacidade de vendas: a capacidade de vendas inicial e a capacidade de vendas adquirida é uma reserva de qualidade no vinho do Porto, antes da primeira comercialização, que obedece ao disposto nos artigos 35.º e 36.º do Estatuto das Denominações de Origem e Indicação Geográfica da Região Demarcada do Douro (RDD), aprovado pelo [Decreto-Lei n.º 173/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2009-493025), de 3 de agosto, alterado pelo [Decreto-Lei n.º 77/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2013-513621), de 5 de junho, e pelo [Decreto-Lei n.º 7/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2019-117821809), de 15 de janeiro;
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ O presente Regulamento visa definir e clarificar regras relativamente à rede de
 
 ###### Artigo 4.º — Prazos
 
-1 - Os processos referentes à solicitação de transporte escolar dão entrada nos Serviços Municipais responsáveis pela área da educação até ao dia 20 de julho de cada ano, devidamente instruídos e validados pelos Serviços Administrativos do Agrupamento de Escolas da Batalha.
+1 - Os processos referentes à solicitação de transporte escolar dão entrada nos Serviços Municipais responsáveis pela área da educação até ao dia 20 de julho de cada ano, devidamente instruídos e validados pelos Serviços Administrativos do Agrupamento de Escolas [nome].
 
 2 - Serão aceites pedidos fora do prazo referido no número anterior, quando se tratar de pedidos de segunda via, mudança de residência ou estabelecimento de ensino.
 

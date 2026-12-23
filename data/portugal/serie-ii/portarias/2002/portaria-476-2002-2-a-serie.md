@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -127,29 +129,29 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-José Álvaro Silveira Alves Ribeiro;
+[nome];
 
-Vicente de Paulo Pinto da Cruz.
+[nome].
 
 Representantes dos agricultores:
 
-António Joaquim Ribeiro Cerqueira;
+[nome];
 
-António Augusto Gonçalves Santos.
+[nome].
 
 Representante das associações de defesa do ambiente:
 
 > Alterado pelo/a [Portaria n.º 1278/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1278-2009-2581694), publicado em 2009-12-03.
 
-José António Peixoto Lima.
+[nome].
 
 Autarca de freguesia:
 
-Avelino da Silva Campos.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-Álvaro Manuel Vieira Gonçalves.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 1278/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1278-2009-2581694), publicado em 2009-12-03.
 

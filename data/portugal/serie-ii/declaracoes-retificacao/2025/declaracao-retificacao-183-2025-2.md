@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos se declara que o [Aviso n.º 2525/2025/2](https://diario
 
 Onde se lê:
 
-«renovada a comissão de serviço da licenciada Maria da Conceição Faria Ferreira Gallis e Garcia»
+«renovada a comissão de serviço da licenciada [nome]»
 
 deve ler-se:
 
-«renovada a comissão de serviço da mestre Maria da Conceição Faria Ferreira Gallis e Garcia»
+«renovada a comissão de serviço da mestre [nome]»
 
 E onde se lê:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,24 +87,24 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do número 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de Técnicos Superiores Navais em Regime de Contrato:
 
-9100609 André de Oliveira Conde Morais
+[número] [nome]
 
-9100809 Nuno Fernando Paulista Simões
+[número] [nome]
 
-9100409 Renato Filipe Dinis Dias
+[número] [nome]
 
-9100709 Gonçalo Manuel Mendes Henriques Duarte
+[número] [nome]
 
-9100509 Edgar Filipe da Silva Simões
+[número] [nome]
 
-9100109 Erica Espada Cruz
+[número] [nome]
 
-9100209 Tânia Sofia da Fonseca Alexandre
+[número] [nome]
 
-9100309 Ilda Cristina dos Santos Nunes
+[número] [nome]
 
 que concluíram com aproveitamento o curso de Formação Básica de Oficiais, em 18 de Fevereiro de 2009, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no número 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da 9102708 aspirante da classe de Técnicos Superiores Navais em Regime de Contrato Ana Isabel do Rego Ferreira Moreira
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda da [número] aspirante da classe de Técnicos Superiores Navais em Regime de Contrato [nome]
 
 16 de Março de 2009. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

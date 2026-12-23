@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1664/2001 - AP. - Por deliberação do conselho de administração de 1 de Agosto de 2001:
 
-Isabel Maria Mendes Pereira Coelho Pimentel, chefe de serviço de neurologia do quadro de pessoal deste Hospital - autorizado o exercício do regime de exclusividade em horário de quarenta e duas horas semanais, por um período de quatro meses, com início em 1 de Setembro de 2001.
+[nome], chefe de serviço de neurologia do quadro de pessoal deste Hospital - autorizado o exercício do regime de exclusividade em horário de quarenta e duas horas semanais, por um período de quatro meses, com início em 1 de Setembro de 2001.
 
 8 de Agosto de 2001. - Pelo Conselho de Administração, o Director, Estêvão M. C. Lafuente.

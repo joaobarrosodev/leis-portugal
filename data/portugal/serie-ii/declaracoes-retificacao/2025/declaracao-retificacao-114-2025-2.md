@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ O Chefe do Estado-Maior-General das Forças Armadas, por seu despacho na data ab
 
 Onde se lê:
 
-«21903, Capitão-Tenente da Classe de Marinha, Daniel Filipe da Conceição João Roxo. Estado-Maior-General das Forças Armadas, 08 de novembro de 2024.»
+«[número], Capitão-Tenente da Classe de Marinha, [nome]. Estado-Maior-General das Forças Armadas, 08 de novembro de 2024.»
 
 deve ler-se:
 
-«20307, Capitão-Tenente da Classe de Marinha, Daniel Filipe da Conceição João Roxo. Estado-Maior-General das Forças Armadas, 08 de novembro de 2024.»
+«[número], Capitão-Tenente da Classe de Marinha, [nome]. Estado-Maior-General das Forças Armadas, 08 de novembro de 2024.»
 
 29 de janeiro de 2025. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

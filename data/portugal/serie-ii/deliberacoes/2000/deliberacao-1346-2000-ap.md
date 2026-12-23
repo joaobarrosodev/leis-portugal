@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1346/2000 - AP:
 
 Por deliberação do conselho de administração de 15 de Junho de 2000:
 
-Francisco Javier Sanchez Sanchez, enfermeiro do quadro de pessoal deste Centro - autorizado a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 16 de Junho de 2000, pelo período de um ano.
+[nome], enfermeiro do quadro de pessoal deste Centro - autorizado a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 16 de Junho de 2000, pelo período de um ano.
 
 Por deliberação do conselho de administração de 23 de Março de 2000:
 
-Filipa Eduarda Rodrigues Vasconcelos Branquinho de Almeida, enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 27 de Março de 2000, pelo período de um ano.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a iniciar o regime de horário acrescido de quarenta e duas horas semanais, a partir de 27 de Março de 2000, pelo período de um ano.
 
 10 de Julho de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

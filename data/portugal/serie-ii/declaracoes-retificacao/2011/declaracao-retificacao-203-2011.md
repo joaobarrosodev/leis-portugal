@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 203/2011
 
-Por ter saído com inexactidão o aviso n.º 20845/2010, publicado no Diário da República, 2.ª série, n.º 203, de 19 de Outubro de 2010 - processo n.º 40/02-09 (2010), nas referências K), L), M) e N), respeitantes ao Parque de Campismo Municipal, rectifica-se que onde constava como vogal efectivo Humberto João Prioste Bruno Machado passa a constar como vogal efectivo o Dr. Ricardo Manuel Antunes Graça.
+Por ter saído com inexactidão o aviso n.º 20845/2010, publicado no Diário da República, 2.ª série, n.º 203, de 19 de Outubro de 2010 - processo n.º 40/02-09 (2010), nas referências K), L), M) e N), respeitantes ao Parque de Campismo Municipal, rectifica-se que onde constava como vogal efectivo [nome] passa a constar como vogal efectivo o Dr. [nome].
 
 12 de Janeiro de 2011. - O Presidente da Câmara, António José Ferreira Sousa Correia Santos.
 

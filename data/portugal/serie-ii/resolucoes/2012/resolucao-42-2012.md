@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Resolução n.º 42/2012
 
-Tendo o [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto, operado a transformação do Instituto de Gestão da Tesouraria e do Crédito Público, I. P., na atual Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E. (IGCP, E. P. E.), importa proceder à nomeação dos titulares do conselho de administração do IGCP, E. P. E., recaindo a escolha daqueles sobre os titulares que se encontravam em exercício de funções no conselho diretivo do referido instituto público até à data da entrada em vigor do [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto, a saber, do presidente João de Almada Moreira Rato e da vogal Cristina Maria Nunes da Veiga Casalinho, que haviam sido nomeados pela resolução do Conselho de Ministros n.º 25/2012, de 14 de junho, publicada no Diário da República, 2.ª série, n.º 125, de 29 de junho, bem como proceder à nomeação do vogal António Abel Sancho Pontes Correia, cujo mandato, para o qual havia sido nomeado nos termos da resolução do Conselho de Ministros n.º 3/2011, de 3 de fevereiro, publicada no Diário da República, 2.ª série, n.º 35, de 18 de fevereiro, cessara igualmente com a aprovação dos Estatutos do IGCP, E. P. E., pelo citado [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto.
+Tendo o [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto, operado a transformação do Instituto de Gestão da Tesouraria e do Crédito Público, I. P., na atual Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E. (IGCP, E. P. E.), importa proceder à nomeação dos titulares do conselho de administração do IGCP, E. P. E., recaindo a escolha daqueles sobre os titulares que se encontravam em exercício de funções no conselho diretivo do referido instituto público até à data da entrada em vigor do [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto, a saber, do presidente [nome] e da vogal [nome], que haviam sido nomeados pela resolução do Conselho de Ministros n.º 25/2012, de 14 de junho, publicada no Diário da República, 2.ª série, n.º 125, de 29 de junho, bem como proceder à nomeação do vogal [nome], cujo mandato, para o qual havia sido nomeado nos termos da resolução do Conselho de Ministros n.º 3/2011, de 3 de fevereiro, publicada no Diário da República, 2.ª série, n.º 35, de 18 de fevereiro, cessara igualmente com a aprovação dos Estatutos do IGCP, E. P. E., pelo citado [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto.
 
 Foi ouvida a Comissão de Recrutamento e Seleção para a Administração Pública (CReSAP), que se pronunciou favoravelmente sobre as nomeações constantes da presente resolução.
 
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 8.º dos Estatutos da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E., aprovados pelo [Decreto-Lei n.º 200/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556), de 27 de agosto, dos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o conselho de administração da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E. (IGCP, E. P. E.), para o triénio 2012-2015, João de Almada Moreira Rato, António Abel Sancho Pontes Correia e Cristina Maria Nunes da Veiga Casalinho, respetivamente para os cargos de presidente e vogais do conselho de administração do IGCP, E. P. E., cujas idoneidade, experiência e competência profissionais são patentes nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, para o conselho de administração da Agência de Gestão da Tesouraria e da Dívida Pública - IGCP, E. P. E. (IGCP, E. P. E.), para o triénio 2012-2015, [nome], [nome], respetivamente para os cargos de presidente e vogais do conselho de administração do IGCP, E. P. E., cujas idoneidade, experiência e competência profissionais são patentes nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
 2 - Estabelecer que a presente resolução produz efeitos reportados a 1 de setembro de 2012, data considerada para o início do triénio em apreço.
 
@@ -116,7 +118,7 @@ I - Presidente
 
 1 - Dados pessoais:
 
-Nome - João de Almada Moreira Rato.
+Nome - [nome].
 
 Ano de nascimento - 29 de setembro de 1971.
 
@@ -130,17 +132,17 @@ b) Doutoramento em Economia com especialização em Finanças pela University of
 
 4 - Funções anteriores:
 
-a) Diretor Executivo da Morgan Stanley;
+a) Diretor Executivo da [nome];
 
-b) CEO, sócio gerente da Nau Capital LLP;
+b) CEO, sócio gerente da [nome];
 
-c) Diretor Executivo da Lehman Brothers.
+c) Diretor Executivo da [nome].
 
 II - Vogal
 
 1 - Dados pessoais:
 
-Nome - António Abel Sancho Pontes Correia.
+Nome - [nome].
 
 Ano de nascimento - 26 de fevereiro de 1952.
 
@@ -162,7 +164,7 @@ III - Vogal
 
 1 - Dados pessoais:
 
-Nome - Cristina Maria Nunes da Veiga Casalinho.
+Nome - [nome].
 
 Ano de nascimento - 3 de agosto de 1968.
 

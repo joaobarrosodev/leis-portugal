@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ O Parque de Estacionamento Municipal de Loulé (Tribunais), é composto por dois
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/05/091000000/2045520458.pdf)
 
-2 - Mediante deliberação da Loulé Concelho Global, EM o horário do parque de estacionamento bem como os seus dias de funcionamento, incluindo feriados, poderão sofrer alterações.
+2 - Mediante deliberação da [nome], EM o horário do parque de estacionamento bem como os seus dias de funcionamento, incluindo feriados, poderão sofrer alterações.
 
 3 - O horário de funcionamento estará afixado nas entradas do parque, em local visível, para consulta dos interessados.
 
@@ -242,9 +244,9 @@ i) O condutor deve limitar o funcionamento do motor do veículo em ponto morto a
 
 ###### Artigo 14.º — Remoção de veículos
 
-1 - No caso do estacionamento abusivo, se o utilizador no prazo de quarenta e oito horas após notificação dirigida à residência ou domicílio do proprietário do veículo enviada pela entidade gestora do parque, voluntariamente, não retirar o veiculo e proceder ao pagamento dos montantes em dívida, a Loulé Concelho Global EM providenciará junto das entidades competentes, a remoção do veículo em causa para o local definido conforme o disposto no número seguinte.
+1 - No caso do estacionamento abusivo, se o utilizador no prazo de quarenta e oito horas após notificação dirigida à residência ou domicílio do proprietário do veículo enviada pela entidade gestora do parque, voluntariamente, não retirar o veiculo e proceder ao pagamento dos montantes em dívida, a [nome] EM providenciará junto das entidades competentes, a remoção do veículo em causa para o local definido conforme o disposto no número seguinte.
 
-2 - A Loulé Concelho Global EM ou outra Autoridade competente procederá à remoção do veículo para local do parque de estacionamento que entenda conveniente ou para depósito exterior ao existente para esse efeito, sendo certo que os custos que essa remoção acarrete serão exclusivamente a cargo do utilizador.
+2 - A [nome] EM ou outra Autoridade competente procederá à remoção do veículo para local do parque de estacionamento que entenda conveniente ou para depósito exterior ao existente para esse efeito, sendo certo que os custos que essa remoção acarrete serão exclusivamente a cargo do utilizador.
 
 #### SECÇÃO II — Taxas e assinaturas
 
@@ -336,7 +338,7 @@ d) Fazer uso das saídas de água do parque de estacionamento.
 
 #### SECÇÃO II
 
-Responsabilidade dos utilizadores e da Loulé Concelho Global, EM.
+Responsabilidade dos utilizadores e da [nome], EM.
 
 ###### Artigo 20.º — Estacionamento e circulação
 
@@ -352,7 +354,7 @@ Os utilizadores que provoquem danos materiais noutras viaturas ou nas instalaç�
 
 Em caso de imobilização acidental de um veículo numa das vias de circulação do parque, o utilizador deve levar a cabo todas as diligências necessárias para evitar qualquer risco de acidente com os outros veículos estacionados ou que circulem no parque.
 
-###### Artigo 23.º — Exclusões de responsabilidade da Loulé Concelho Global, EM
+###### Artigo 23.º — Exclusões de responsabilidade da [nome], EM
 
 1 - O parque de estacionamento funciona, para efeitos de responsabilidade civil, como extensão da via pública, destinando-se o sistema de controlo de acessos apenas à medição, cobrança e facturação do tempo de permanência de cada veículo, pelo que o direito concedido aos utentes é apenas o de estacionamento e não os de guarda ou depósito.
 
@@ -376,11 +378,11 @@ Em caso de imobilização acidental de um veículo numa das vias de circulação
 
 ###### Artigo 25.º — Competências e omissões
 
-1 - São exercidas pela Loulé Concelho Global, EM enquanto entidade gestora do parque de estacionamento as competências relativas à execução do presente Regulamento.
+1 - São exercidas pela [nome], EM enquanto entidade gestora do parque de estacionamento as competências relativas à execução do presente Regulamento.
 
 2 - Compete à Câmara Municipal de Loulé fiscalizar o cumprimento do presente Regulamento.
 
-3 - Sempre que necessário a Câmara Municipal de Loulé poderá delegar, na Loulé Concelho Global, EM, competências de fiscalização nos arruamentos contíguos aos limites do parque de estacionamento.
+3 - Sempre que necessário a Câmara Municipal de Loulé poderá delegar, na [nome], EM, competências de fiscalização nos arruamentos contíguos aos limites do parque de estacionamento.
 
 4 - As dúvidas de interpretação, bem como as lacunas do presente Regulamento, são resolvidas mediante deliberação da Câmara Municipal de Loulé, que pode delegar esta competência no seu Presidente, autorizando-o a subdelegar num Vereador.
 

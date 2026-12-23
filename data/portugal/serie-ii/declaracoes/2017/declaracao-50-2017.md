@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,11 +111,11 @@ Correção material do Plano Diretor Municipal de Lisboa
 
 Nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, declara-se que o [Aviso n.º 11622/2012](https://diariodarepublica.pt/dr/detalhe/aviso/11622-2012-1787349), publicado no Diário da República, 2.ª série, n.º 168, de 30 de agosto de 2012, relativo à aprovação da Revisão do Plano Diretor Municipal de Lisboa, apresenta incorreções materiais na representação cartográfica, bem como no seu regulamento, que, ao abrigo da alínea b) do n.º 1 do mencionado artigo 122.º, se corrigem nos seguintes termos:
 
-I - Na Planta de Ordenamento-Qualificação do Espaço Urbano, onde se representa a qualificação dos dois edifícios sitos, um na Rua das Janelas Verdes, n.os 106-112, tornejando com o Largo Dr. José de Figueiredo, n.os 7-9, e o outro, na Rua do Olival, n.º 13, tornejando para o Largo Doutor José de Figueiredo n.os 5, 5A e 5B, como Espaço Consolidado de Uso Especial de Equipamentos, deve representar-se como Espaço Consolidado Central e Residencial-Traçado Urbano A.
+I - Na Planta de Ordenamento-Qualificação do Espaço Urbano, onde se representa a qualificação dos dois edifícios sitos, um na Rua das Janelas Verdes, n.os 106-112, tornejando com o Largo Dr. José de Figueiredo, n.os 7-9, e o outro, na Rua [morada], tornejando para o Largo Doutor José de Figueiredo n.os 5, 5A e 5B, como Espaço Consolidado de Uso Especial de Equipamentos, deve representar-se como Espaço Consolidado Central e Residencial-Traçado Urbano A.
 
 II - No Anexo III ao Regulamento - Lista de Bens da Carta Municipal do Património Edificado e Paisagístico, onde se lê:
 
-«26.69 - Palacete/Rua das Janelas Verdes, 106 -112; Largo Dr. José de Figueiredo, 7-9
+«26.69 - Palacete/Rua [morada] -112; Largo [morada]-9
 
 Escola Básica do 1.º Ciclo n.º 18: ver 26.69»
 

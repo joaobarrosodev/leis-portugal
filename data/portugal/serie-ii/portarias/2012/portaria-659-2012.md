@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,23 +105,23 @@ validation:
 
 # Portaria n.º 659/2012
 
-As barragens romanas de Tinhela de Baixo - Norte e de Tinhela de Baixo - Sul, localizadas no rio Tinhela, a norte do Douro, articulando-se com um vasto e complexo sistema hidráulico que inclui o Túnel do Pedroso, são testemunhos de uma rara exemplaridade deste tipo de construções de engenharia, existindo poucos paralelos em território nacional.
+As barragens romanas de Tinhela de Baixo - Norte e de Tinhela de Baixo - Sul, localizadas no rio [nome], a norte do Douro, articulando-se com um vasto e complexo sistema hidráulico que inclui o Túnel do Pedroso, são testemunhos de uma rara exemplaridade deste tipo de construções de engenharia, existindo poucos paralelos em território nacional.
 
 Da barragem de Tinhela de Baixo - Norte resta o talude, construído em terra e pedras miúdas, criando uma albufeira que se estima tivesse, no Período Romano, cerca de 1 km de comprimento.
 
 Da barragem de Tinhela de Baixo - Sul resta um talude idêntico, com planta semicircular e em muito bom estado de conservação.
 
-As albufeiras permitiam conduzir a água para um complexo sistema de canais e aquedutos em articulação com o Couto Mineiro de Tresminas e de Campo de Jales, o maior complexo mineiro em território nacional a par do de Vipasca em Aljustrel.
+As albufeiras permitiam conduzir a água para um complexo sistema de canais e aquedutos em articulação com o [nome], o maior complexo mineiro em território nacional a par do de Vipasca em Aljustrel.
 
-Por sua vez, o Túnel do Pedroso, igualmente localizado no rio Tinhela, a norte do Douro, pertenceu ao vasto sistema hidráulico associado à exploração mineira romana de Tresminas, que inclui as barragens acima referidas, é um raro e exemplar testemunho da grande capacidade de concretização e do alto nível tecnológico atingido pela engenharia romana.
+Por sua vez, o Túnel do Pedroso, igualmente localizado no rio [nome], a norte do Douro, pertenceu ao vasto sistema hidráulico associado à exploração mineira romana de Tresminas, que inclui as barragens acima referidas, é um raro e exemplar testemunho da grande capacidade de concretização e do alto nível tecnológico atingido pela engenharia romana.
 
-O túnel, com cerca de 250 m e cinco poços de ventilação, estabelece ligação entre o vale do Tinhela e as cortas onde se procedia à lavagem do minério, permitindo poupar cerca de quatro quilómetros de percurso hídrico. Faz parte de uma extensa rede de canais e aquedutos igualmente em articulação com o Couto Mineiro de Tresminas e de Campo de Jales, e uma das mais impressionantes realizações do género na Península Ibérica.
+O túnel, com cerca de 250 m e cinco poços de ventilação, estabelece ligação entre o vale do Tinhela e as cortas onde se procedia à lavagem do minério, permitindo poupar cerca de quatro quilómetros de percurso hídrico. Faz parte de uma extensa rede de canais e aquedutos igualmente em articulação com o [nome], e uma das mais impressionantes realizações do género na Península Ibérica.
 
 A preservação deste túnel deve ser vista em estreita associação com os restantes vestígios do antigo couto mineiro e com a paisagem cultural e ambiental na qual se insere, formando um conjunto de elevada importância científica e potencial museológico e constituindo um objeto patrimonial único no panorama nacional.
 
 A classificação das barragens romanas de Tinhela de Baixo - Norte, de Tinhela de Baixo - Sul e do Túnel do Pedroso tem por base os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, como o seu interesse como testemunho simbólico e como testemunho notável de vivências e factos históricos, o valor técnico e material intrínseco do bem, a sua extensão e o que nela se reflete de uma memória coletiva, a sua importância do ponto de vista da investigação histórica e científica, as circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 
-As zonas especiais de proteção das barragens romanas de Tinhela de Baixo - Norte e Sul têm em consideração os elementos do terreno - caminhos e linhas de água - de forma a minimizar ambiguidades e a sua fixação visa salvaguardar as envolventes paisagísticas dos monumentos e das áreas limítrofes onde poderão existir vestígios arqueológicos, incluindo a margem esquerda do rio Tinhela, para onde se prolongavam as estruturas.
+As zonas especiais de proteção das barragens romanas de Tinhela de Baixo - Norte e Sul têm em consideração os elementos do terreno - caminhos e linhas de água - de forma a minimizar ambiguidades e a sua fixação visa salvaguardar as envolventes paisagísticas dos monumentos e das áreas limítrofes onde poderão existir vestígios arqueológicos, incluindo a margem esquerda do rio [nome], para onde se prolongavam as estruturas.
 
 A zona especial de proteção do Túnel do Pedroso tem em consideração os limites físicos naturais do terreno, obedecendo a critérios de proporcionalidade e razoabilidade e a sua fixação visa salvaguardar a integridade do túnel e da área florestal envolvente, bem como garantir a proteção das áreas limítrofes, onde poderão existir vestígios arqueológicos.
 
@@ -133,17 +135,17 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 São classificados como monumentos de interesse público:
 
-a) A Barragem Romana de Tinhela de Baixo - Norte, entre Tinhela de Baixo e Tinhela de Cima, a cerca de 250 m a leste de Tinhela de Baixo, na freguesia de Bornes de Aguiar, concelho de Vila Pouca de Aguiar, distrito de Vila Real, conforme planta de delimitação constante do anexo i da presente portaria e que desta faz parte integrante;
+a) A Barragem [nome] - Norte, entre [nome], a cerca de 250 m a leste de Tinhela de Baixo, na freguesia de Bornes de Aguiar, concelho de Vila Pouca de Aguiar, distrito de Vila Real, conforme planta de delimitação constante do anexo i da presente portaria e que desta faz parte integrante;
 
-b) A Barragem Romana de Tinhela de Baixo - Sul, entre Tinhela de Baixo e Filhagosa, a cerca de 500 m a sul de Tinhela de Baixo, na freguesia de Bornes de Aguiar, concelho de Vila Pouca de Aguiar, distrito de Vila Real, conforme planta de delimitação constante do anexo ii da presente portaria e que desta faz parte integrante;
+b) A Barragem [nome] - Sul, entre [nome], a cerca de 500 m a sul de Tinhela de Baixo, na freguesia de Bornes de Aguiar, concelho de Vila Pouca de Aguiar, distrito de Vila Real, conforme planta de delimitação constante do anexo ii da presente portaria e que desta faz parte integrante;
 
 c) O Túnel do Pedroso, em Filhagosa, freguesia de Bornes de Aguiar, concelho de Vila Pouca de Aguiar, distrito de Vila Real, conforme planta de delimitação constante do anexo iii à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zonas especiais de proteção
 
-1 - É fixada a zona especial de proteção da Barragem Romana de Tinhela de Baixo - Norte, identificada na alínea a) do artigo anterior, conforme planta de delimitação constante do anexo i da presente portaria, da qual faz parte integrante.
+1 - É fixada a zona especial de proteção da Barragem [nome] - Norte, identificada na alínea a) do artigo anterior, conforme planta de delimitação constante do anexo i da presente portaria, da qual faz parte integrante.
 
-2 - É fixada a zona especial de proteção da Barragem Romana de Tinhela de Baixo - Sul, identificada na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo ii da presente portaria, da qual faz parte integrante.
+2 - É fixada a zona especial de proteção da Barragem [nome] - Sul, identificada na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo ii da presente portaria, da qual faz parte integrante.
 
 3 - É fixada a zona especial de proteção do Túnel do Pedroso, identificado na alínea c) do artigo anterior, conforme planta de delimitação constante do anexo iii da presente portaria, da qual faz parte integrante.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ validation:
 
 # Portaria n.º 1083/2001 (2.ª série)
 
-Portaria n.º 1083/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea b), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de Julho, nomear o primeiro-cabo RC (10121396) Bruno Miguel Lopes de Jesus para o cargo de condutor auto da Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do cabo (TFD) (156787) Domingos António Teixeira Pedro, que fica exonerado do referido cargo pela presente portaria na data em que a praça agora nomeada assuma funções, a qual produz efeitos a partir de 29 de Junho de 2001. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1083/2001 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministros dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 1, alínea b), 3.º, 7.º, 8.º, n.º 1, e 10.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 524/89](https://diariodarepublica.pt/dr/detalhe/portaria/524-1989-619683), de 10 de Julho, nomear o primeiro-cabo RC ([número]) [nome] para o cargo de condutor auto da Representação Militar Nacional junto do Quartel-General do Comando Supremo das Forças Aliadas na Europa (SHAPE), em Mons, Reino da Bélgica, em substituição do cabo (TFD) ([número]) [nome], que fica exonerado do referido cargo pela presente portaria na data em que a praça agora nomeada assuma funções, a qual produz efeitos a partir de 29 de Junho de 2001. (Isenta de visto do Tribunal de Contas.)
 
 4 de Junho de 2001. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

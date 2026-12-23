@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Portaria n.º 339/2003 (2.ª série)
 
-Portaria n.º 339/2003 (2.ª série). - Na prossecução do despacho do almirante chefe do Estado-Maior da Armada de 25 de Março de 2002, que deferiu expressamente o pedido do 2TEN RN DFA João Manuel Sarmento Coelho de ingresso no serviço activo em regime que dispense plena validez, com as inerentes consequências definidas na lei, a fim de dar cumprimento ao douto Acórdão de 6 de Abril de 2000 do Tribunal Central Administrativo, que concede provimento ao recurso contencioso interposto sobre indeferimento tácito daquele pedido de ingresso no serviço activo, determino, desde 24 de Junho de 1996, o ingresso nos quadros permanentes da Armada, na classe de fuzileiros, nos termos das disposições legais conjugadas, atinentes à matéria, constantes dos Decretos-Leis n.os [210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, e [43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de Janeiro, das Portarias n.os [848/73](https://diariodarepublica.pt/dr/detalhe/portaria/848-1973-411112), de 5 de Dezembro, [162/76](https://diariodarepublica.pt/dr/detalhe/portaria/162-1976-500908), de 24 de Março, e [24/76](https://diariodarepublica.pt/dr/detalhe/portaria/24-1976-505998), de 24 de Fevereiro, e em especial do artigo 3.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, bem como dos artigos 54.º e 155.º do actual EMFAR. Assim, com a aplicação dos citados diplomas, deferido que está o ingresso nos quadro permanentes nos termos da legislação invocada, determino a reconstituição da carreira militar do 2867, 2TEN RN Sarmento Coelho, ao posto de capitão-de-mar-e-guerra na situação de reforma extraordinária.
+Portaria n.º 339/2003 (2.ª série). - Na prossecução do despacho do almirante chefe do Estado-Maior da Armada de 25 de Março de 2002, que deferiu expressamente o pedido do 2TEN RN DFA [nome] de ingresso no serviço activo em regime que dispense plena validez, com as inerentes consequências definidas na lei, a fim de dar cumprimento ao douto Acórdão de 6 de Abril de 2000 do Tribunal Central Administrativo, que concede provimento ao recurso contencioso interposto sobre indeferimento tácito daquele pedido de ingresso no serviço activo, determino, desde 24 de Junho de 1996, o ingresso nos quadros permanentes da Armada, na classe de fuzileiros, nos termos das disposições legais conjugadas, atinentes à matéria, constantes dos Decretos-Leis n.os [210/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1973-421985), de 9 de Maio, e [43/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1976-506028), de 20 de Janeiro, das Portarias n.os [848/73](https://diariodarepublica.pt/dr/detalhe/portaria/848-1973-411112), de 5 de Dezembro, [162/76](https://diariodarepublica.pt/dr/detalhe/portaria/162-1976-500908), de 24 de Março, e [24/76](https://diariodarepublica.pt/dr/detalhe/portaria/24-1976-505998), de 24 de Fevereiro, e em especial do artigo 3.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, bem como dos artigos 54.º e 155.º do actual EMFAR. Assim, com a aplicação dos citados diplomas, deferido que está o ingresso nos quadro permanentes nos termos da legislação invocada, determino a reconstituição da carreira militar do 2867, 2TEN [nome], ao posto de capitão-de-mar-e-guerra na situação de reforma extraordinária.
 
 Com a aplicação dos citados diplomas, compete-lhe a reconstituição da carreira militar com as seguintes correspondentes antiguidades:
 
@@ -122,7 +124,7 @@ Capitão-de-fragata, com antiguidade de 21 de Novembro de 1981;
 
 Capitão-de-mar-e-guerra, desde 1 de Outubro de 1986.
 
-Fica posicionado, à data de promoção, na classe de fuzileiros, na situação de adido ao quadro, à esquerda de 103468, capitão-de-mar-e-guerra Jorge Manuel Rodrigues Casals Braga, e à direita do 127267, capitão-de-mar-e-guerra Vasco Manuel Teixeira da Cunha Brazão.
+Fica posicionado, à data de promoção, na classe de fuzileiros, na situação de adido ao quadro, à esquerda de [número], capitão-de-mar-e-guerra [nome], e à direita do [número], capitão-de-mar-e-guerra [nome].
 
 Considerando a data de antiguidade no posto de capitão-de-mar-e-guerra de 1 de Outubro de 1986, com passagem à situação de reforma extraordinária em 31 de Dezembro de 2001, tem direito à remuneração pelo posto de capitão-de-mar-e-guerra, na situação de reforma, no 3.º escalão, índice 530, nos termos do n.º 2 do artigo 13.º do [Decreto-Lei n.º 238/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1999-393005), de 18 de Agosto.
 

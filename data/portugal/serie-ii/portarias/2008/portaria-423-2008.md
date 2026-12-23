@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2069732:por
 title: Portaria n.º 423/2008
 short_title: null
-summary: Passagem à situação de reforma do CAP NAV 049839-E, Zeferino Augusto Lourenço Boal
+summary: Passagem à situação de reforma do CAP NAV [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais NAV
 
-CAP NAV RES-QPfe 049839-E Zeferino Augusto Lourenço Boal - MOB
+CAP NAV RES-QPfe [número] [nome] - MOB
 
 Conta esta situação desde 1 de Janeiro de 2008
 
 Transita para o ARQC desde a mesma data
 
-7 de Janeiro de 2008. - Por delegação do Comandante, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+7 de Janeiro de 2008. - Por delegação do Comandante, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

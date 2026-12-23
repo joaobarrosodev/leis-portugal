@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1218153:por
 title: Deliberação n.º 2918/2009
 short_title: null
-summary: Autoriza a acumulação de funções públicas ao chefe de serviço de medicina interna, Bernardo Mendes Loff Barreto
+summary: Autoriza a acumulação de funções públicas ao chefe de serviço de medicina interna, [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 06 de Outubro de 2009:
 
-Bernardo Mendes Loff Barreto, Chefe de Serviço de Medicina Interna do mapa de pessoal residual do Hospital José Joaquim Fernandes - Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Chefe de Serviço de Medicina Interna do mapa de pessoal residual do Hospital José [nome] - Beja, da Unidade Local de Saúde do Baixo Alentejo, E. P. E., foi autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Outubro de 2009. - O Presidente do Conselho de Administração, Rui Sousa Santos.
 

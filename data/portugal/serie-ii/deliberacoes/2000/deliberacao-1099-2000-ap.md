@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Deliberação n.º 1099/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a prorrogação, por mais um ano, do regime de trabalho de horário acrescido, aos seguinte técnicos de diagnóstico e terapêutica, área de cardiopneumologia, com efeitos a 1 de Março de 2000:
 
-Andreza Bento Moreira de Mello - técnica de 1.ª classe.
+[nome] - técnica de 1.ª classe.
 
-Albino Jorge Oliveira Machado - técnico de 2.ª classe.
+[nome] - técnico de 2.ª classe.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

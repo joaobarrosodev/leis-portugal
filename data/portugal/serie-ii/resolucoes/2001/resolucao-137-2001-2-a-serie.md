@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Desafectar do domínio público militar o prédio militar n.º 7/Ponta Delgada, designado "Prédio na Rua do Frias", situado na Rua de José Maria Raposo do Amaral (antiga Rua do Frias), freguesia de São Sebastião (Matriz), município de Ponta Delgada, com a área de 2110 m2, inscrito na matriz predial urbana da referida freguesia sob o artigo 598, descrito na Conservatória do Registo Predial de Ponta Delgada sob o n.º 17 126, a fl. 141, v.º do livro B-53, e inscrito a favor sob o n.º 71 319, a fl. 79 do livro G-81, confrontando a norte com António Joaquim Madeira, a sul com António Pacheco de Teves, a nascente com a Rua da Boa Vista e a poente com a Rua de José Maria Raposo do Amaral.
+1 - Desafectar do domínio público militar o prédio militar n.º 7/Ponta Delgada, designado "Prédio na Rua do Frias", situado na Rua de José Maria Raposo do Amaral (antiga Rua do Frias), freguesia de São Sebastião (Matriz), município de Ponta Delgada, com a área de 2110 m2, inscrito na matriz predial urbana da referida freguesia sob o artigo [número], descrito na Conservatória do Registo Predial de Ponta Delgada sob o n.º [número] 126, a fl. 141, v.º do livro B-53, e inscrito a favor sob o n.º 71 319, a fl. 79 do livro G-81, confrontando a norte com [nome], a sul com [nome], a nascente com a Rua da Boa Vista e a poente com a Rua de José Maria Raposo do Amaral.
 
 2 - Esta declaração do domínio público militar tem em vista a futura reafectação do imóvel, considerado excedentário, mantendo-se afecto ao Ministério da Defesa Nacional enquanto não for reafectado.
 

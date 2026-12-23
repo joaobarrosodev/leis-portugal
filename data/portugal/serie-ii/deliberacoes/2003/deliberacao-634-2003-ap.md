@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 634/2003 - AP. - Por despacho de 2 de Maio de 2003 do presidente da Administração Regional de Saúde do Porto:
 
-António José Teixeira Dias - foi autorizada a nomeação definitiva como assistente administrativo especialista, para o quadro de pessoal do Centro de Saúde de Amarante da Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, na sequência do concurso interno de acesso misto para provimento de um lugar de assistente administrativo da carreira administrativa, a que se reporta o aviso n.º 12154/2002, publicitada através do Diário da República, 2.ª série, n.º 264, de 15 de Novembro de 2002 (Quota B).
+[nome] - foi autorizada a nomeação definitiva como assistente administrativo especialista, para o quadro de pessoal do Centro de Saúde de Amarante da Administração Regional de Saúde do Norte/Sub-Região de Saúde do Porto, na sequência do concurso interno de acesso misto para provimento de um lugar de assistente administrativo da carreira administrativa, a que se reporta o aviso n.º 12154/2002, publicitada através do Diário da República, 2.ª série, n.º 264, de 15 de Novembro de 2002 (Quota B).
 
 5 de Maio de 2003. - Pelo Coordenador da Sub-Região, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

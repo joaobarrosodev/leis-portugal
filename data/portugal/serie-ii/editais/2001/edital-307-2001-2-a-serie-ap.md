@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Torna público que a Câmara Municipal, em sua reunião de 18 de Junho de 2001, 
 
 Para constar e devidos efeitos se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Amélia de Matos Tavares Gomes, chefe da Repartição Financeira, em regime de substituição, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Repartição Financeira, em regime de substituição, chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 19 de Junho de 2001. - O Presidente da Câmara, António José de Oliveira Fonseca.

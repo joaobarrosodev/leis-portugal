@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -695,7 +697,7 @@ O presente Regulamento e Tabela de Taxas, Licenças e Outras Receitas Municipais
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/10/210000000/5386653882.pdf)
 
-###### Artigo 9.º — Instalação de infra-estruturas Radiotelecomunicações e Comunicações Electrónicas
+###### Artigo 9.º — Instalação de infra-estruturas [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/10/210000000/5386653882.pdf)
 

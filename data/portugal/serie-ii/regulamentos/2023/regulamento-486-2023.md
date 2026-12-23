@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -135,7 +137,7 @@ Considerando que:
 
 Assim, o Conselho Diretivo Nacional, em cumprimento do n.º 2, do artigo 17.º da [Lei n.º 2/2013](https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802), de 10 de janeiro e do n.º 1 do artigo 101.º do Código do Procedimento Administrativo, faz publicar o projeto de Regulamento do Colégio da Sustentabilidade do Ambiente Construído para consulta pública dos interessados, nos próximos 30 dias, que se propõe submeter à aprovação da Assembleia de Delegados.
 
-No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico para consulta.publica@ordemdosarquitectos.org.
+No âmbito do processo de Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico para [número].
 
 Regulamento do Colégio da Sustentabilidade do Ambiente Construído
 

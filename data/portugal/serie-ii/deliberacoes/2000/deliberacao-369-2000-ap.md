@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 369/2000 - AP. - Por deliberação de 17 de Dezembro de 1999 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Hélia Maria Pereira Rodrigues Alfaro Silva Tavares - nomeada, definitivamente e por urgente conveniência de serviço, em resultado da aprovação no estágio, programadora-adjunta de 2.ª classe, do quadro deste Centro, com efeitos ao dia seguinte da deliberação do conselho de administração, ficando exonerada da categoria anterior a partir dessa data.
+[nome] - nomeada, definitivamente e por urgente conveniência de serviço, em resultado da aprovação no estágio, programadora-adjunta de 2.ª classe, do quadro deste Centro, com efeitos ao dia seguinte da deliberação do conselho de administração, ficando exonerada da categoria anterior a partir dessa data.
 
 12 de Janeiro de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

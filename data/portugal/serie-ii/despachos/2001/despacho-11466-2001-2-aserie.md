@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Despacho n.º 11466/2001 (2.ª série)
 
-Despacho n.º 11 466/2001 (2.ª série). - A seu pedido, e por ter sido nomeado para diferente cargo, dou por findo o exercício de funções, como presidente do conselho directivo do Instituto Regulador de Águas e Resíduos, do engenheiro Pedro Eduardo Passos da Cunha Serra, devendo o cargo ser assumido interinamente, nos termos e para os efeitos do disposto no artigo 15.º do Código do Procedimento Administrativo e nos estatutos daquele Instituto, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, pelo engenheiro António Abel Teixeira Cardoso.
+Despacho n.º 11 466/2001 (2.ª série). - A seu pedido, e por ter sido nomeado para diferente cargo, dou por findo o exercício de funções, como presidente do conselho directivo do Instituto Regulador de Águas e Resíduos, do engenheiro [nome], devendo o cargo ser assumido interinamente, nos termos e para os efeitos do disposto no artigo 15.º do Código do Procedimento Administrativo e nos estatutos daquele Instituto, aprovados pelo [Decreto-Lei n.º 362/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/362-1998-229307), de 18 de Novembro, pelo engenheiro [nome].
 
 O presente despacho produz efeitos a partir da data da sua assinatura.
 

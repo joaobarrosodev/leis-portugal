@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ validation:
 
 # Declaração de Retificação n.º 688/2023
 
-Nos termos do artigo 174.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo do disposto no artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, publicado no Diário da República, 2.ª série, n.º 251, de 30 de dezembro de 2022, declara-se que a [Declaração (extrato) n.º 69/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/69-2023-216770773), publicada no Diário da República, 2.ª série, n.º 153, de 8 de agosto de 2023, saiu com inexatidões, que agora se retificam, quanto à indicação da inscrição matricial das parcelas. No quadro de parcelas, onde se lê «Matriz (Freguesia de S. Clemente) Urbana 7446, 7447 e 1487» deve ler-se «Matriz [Freguesia de Loulé (S. Clemente)] Rústica 7446, 7447 e 1487»), conforme consta no quadro integral que se publica:
+Nos termos do artigo 174.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e ao abrigo do disposto no artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, publicado no Diário da República, 2.ª série, n.º 251, de 30 de dezembro de 2022, declara-se que a [Declaração (extrato) n.º 69/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/69-2023-216770773), publicada no Diário da República, 2.ª série, n.º 153, de 8 de agosto de 2023, saiu com inexatidões, que agora se retificam, quanto à indicação da inscrição matricial das parcelas. No quadro de parcelas, onde se lê «Matriz (Freguesia de [nome]) Urbana 7446, 7447 e 1487» deve ler-se «Matriz [Freguesia de Loulé ([nome])] Rústica 7446, 7447 e 1487»), conforme consta no quadro integral que se publica:
 
 | N.º parcela | Proprietário(s) | Outros<br>interessados | Área<br>(m2) | Matriz<br>[Freguesia de Loulé<br>(S. Clemente)] | Número<br>da descrição<br>do registo<br>predial |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rústica | Urbana |  |  |  |  |  |
 |  |  |  |  |  |  |  |
-| 18 | Manuel Rodrigues Martins c.c. Maria de Fátima Martins Costa |  | 2060 m2 | 7446 |  | 256 |
-| 19 | Manuel Rodrigues Martins c.c. Maria deFátima Martins Costa |  | 13392 m2 | 7447 |  | 9307 |
-| 20 | Yaqin Chen c.c. Xiaoping Song<br>Yazhuo Chen<br>YuanChen Song |  | 2888 m2 | 1487 |  | 6518 |
+| 18 | [nome] c.c. [nome] |  | 2060 m2 | 7446 |  | 256 |
+| 19 | [nome] c.c. Maria deFátima [nome] |  | [número] m2 | 7447 |  | 9307 |
+| 20 | [nome] c.c. [nome] |  | 2888 m2 | 1487 |  | 6518 |
 
 A presente declaração de retificação tem efeitos retroativos à data da publicação da referida [Declaração (extrato) n.º 69/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-extrato/69-2023-216770773), não prejudicando os efeitos jurídicos da mesma.
 

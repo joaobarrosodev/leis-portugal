@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 Deliberação n.º 1784/2004 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia datada de 2 de Junho de 2004:
 
-Maria de Lurdes Reis Oliveira Neves, técnica terapêutica do quadro do Hospital de D. Estefânia - autorizado o regime de acumulação de funções na base das catorze horas anuais com a Escola Superior de Saúde de Alcoitão, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, distribuída da seguinte forma: 21 de Abril; 5, 12, 19 e 26 de Maio e 2 e 9 de Junho, das 14 às 16 horas.
+[nome], técnica terapêutica do quadro do Hospital de D. Estefânia - autorizado o regime de acumulação de funções na base das catorze horas anuais com a Escola Superior de Saúde de Alcoitão, nos termos do artigo 32.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com as alterações introduzidas pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, e [Decreto-Lei n.º 413/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1993-541447), de 23 de Dezembro, distribuída da seguinte forma: 21 de Abril; 5, 12, 19 e 26 de Maio e 2 e 9 de Junho, das 14 às 16 horas.
 
 4 de Agosto de 2004. - Pelo Conselho de Administração, a Vogal Executiva, Fernanda Gíria.

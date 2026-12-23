@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,21 +146,21 @@ Assim, no exercício das competências delegadas na alínea cc) do n.º 3 do Des
 
 a) Como membros efetivos:
 
-i) Inês Rodrigues Esteves Teixeira da Silva Marques, membro da Unidade Técnica de Acompanhamento de Projetos e que assumirá as funções de presidente do júri;
+i) [nome], membro da Unidade Técnica de Acompanhamento de Projetos e que assumirá as funções de presidente do júri;
 
-ii) Tiago Botelho, presidente do conselho de administração da Unidade Local de Saúde do Algarve, E. P. E.
+ii) [nome], presidente do conselho de administração da Unidade Local de Saúde do Algarve, E. P. E.
 
-iii) Francisco Leonardo Ramos, membro da Unidade Técnica de Acompanhamento de Projetos;
+iii) [nome], membro da Unidade Técnica de Acompanhamento de Projetos;
 
-iv) Hong Cheng Leong, membro da Unidade Técnica de Acompanhamento de Projetos;
+iv) [nome], membro da Unidade Técnica de Acompanhamento de Projetos;
 
-v) Sofia Coutinho, membro da Direção Executiva do Serviço Nacional de Saúde, I. P.
+v) [nome], membro da Direção Executiva do Serviço Nacional de Saúde, I. P.
 
 b) Como membros suplentes:
 
-i) Luís Miguel da Silva Brandão, membro da Unidade Técnica de Acompanhamento de Projetos;
+i) [nome], membro da Unidade Técnica de Acompanhamento de Projetos;
 
-ii) Nuno Caldeira, membro da Administração Central do Sistema de Saúde, I. P.
+ii) [nome], membro da Administração Central do Sistema de Saúde, I. P.
 
 4 - Constituir a Administração Central do Sistema de Saúde, I. P., como representante do Estado Português e delegar no conselho diretivo da referida entidade, todas as competências que, no âmbito do procedimento referido no n.º 3, sejam atribuídas pelo Código dos Contratos Públicos e pelo presente Programa de Procedimento ao órgão competente para a decisão de contratar, com exceção das competências que, nos termos da lei, não são suscetíveis de serem delegadas, bem assim como todas as competências para a prática de todos os demais atos e formalidades necessários ao lançamento e à conclusão do procedimento a que se refere o n.º 3.
 

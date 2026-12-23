@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Portaria n.º 885/2003 (2.ª série). - Por portaria de 2 de Junho de 2003 do GEN CEME, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, ingressou no quadro especial de veterinária, desde 22 de Maio de 2003, nas vagas autorizadas por despacho de 1 de Outubro de 2002 do GEN CEME e foi promovido ao posto de alferes o seguinte militar:
 
-ALF RC VET 15287294, José Pedro Dias Pereira Marques de Freitas.
+ALF RC VET [número], [nome].
 
 Conta a antiguidade no posto de alferes desde 1 de Outubro de 2003.
 

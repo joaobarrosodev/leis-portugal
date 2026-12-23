@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2796417:por
 title: Regulamento n.º 437/2013
 short_title: null
-summary: Regulamento do curso de Mestrado em Engenharia de Membranas - Erasmus Mundus
+summary: Regulamento do curso de Mestrado em Engenharia de Membranas - [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,11 +94,11 @@ validation:
 
 A Universidade Nova de Lisboa (UNL), através da Faculdade de Ciências e Tecnologia (FCT-UNL), ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL, e dos artigos 3.º e 9.º dos Estatutos da FCT-UNL, em cumprimento do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, com a redação alterada pelo [Decreto-Lei n.º 107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, confere o grau de mestre.
 
-Nos termos da lei e dos estatutos da FCT-UNL, e ainda ao abrigo do Despacho n.º 855/2010 de 17 de dezembro do Senhor Reitor da UNL, publica-se em anexo as normas regulamentares do curso de Mestrado em Engenharia de Membranas - Erasmus Mundus.
+Nos termos da lei e dos estatutos da FCT-UNL, e ainda ao abrigo do Despacho n.º 855/2010 de 17 de dezembro do Senhor Reitor da UNL, publica-se em anexo as normas regulamentares do curso de Mestrado em Engenharia de Membranas - [nome].
 
 1 de novembro de 2013. - O Diretor, Prof. Doutor Fernando Santana.
 
-Regulamento do Curso de Mestrado em Engenharia de Membranas - Erasmus Mundus
+Regulamento do Curso de Mestrado em Engenharia de Membranas - [nome]
 
 (2.º Ciclo de Estudos Superiores)
 
@@ -104,7 +106,7 @@ Regulamento do Curso de Mestrado em Engenharia de Membranas - Erasmus Mundus
 
 Preâmbulo
 
-A Universidade de Montpellier 2, a Universidade de Paul Sabatier, o Instituto de Tecnologia Química de Praga, a Universidade de Zaragoza, a Universidade de Twente e a Universidade Nova de Lisboa, através da Faculdade de Ciências e Tecnologia (FCT-UNL), ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL, e dos artigos 3.º e 9.º dos Estatutos da FCT-UNL, conferem o grau de mestre em Engenharia de Membranas aos estudantes que terminem com sucesso o curso de Mestrado Erasmus Mundus em Engenharia de Membranas (EM3E).
+A Universidade de Montpellier 2, a Universidade de Paul Sabatier, o Instituto de Tecnologia Química de Praga, a Universidade de Zaragoza, a Universidade de Twente e a Universidade Nova de Lisboa, através da Faculdade de Ciências e Tecnologia (FCT-UNL), ao abrigo dos artigos 2.º e 10.º dos Estatutos da UNL, e dos artigos 3.º e 9.º dos Estatutos da FCT-UNL, conferem o grau de mestre em Engenharia de Membranas aos estudantes que terminem com sucesso o curso de Mestrado [nome] em Engenharia de Membranas (EM3E).
 
 ###### Artigo 1.º — Normas regulamentares aplicáveis
 
@@ -140,7 +142,7 @@ A Comissão de Admissão é composta por um membro de cada universidade parceira
 
 ###### Artigo 7.º — Comissão de curso e coordenação
 
-1) O Curso de Mestrado Erasmus Mundus em Engenharia de Membranas é coordenado por uma Comissão de Curso, composta por seis professores nomeados por cada uma das Universidades participantes no programa.
+1) O Curso de Mestrado [nome] em Engenharia de Membranas é coordenado por uma Comissão de Curso, composta por seis professores nomeados por cada uma das Universidades participantes no programa.
 
 2) Compete à Comissão de Curso:
 
@@ -154,7 +156,7 @@ Exercer as competências previstas no presente Regulamento e outras que os Conse
 
 ###### Artigo 8.º — Condições de funcionamento e calendário escolar
 
-1) O Mestrado Erasmus Mundus em Engenharia de Membranas compreende uma parte escolar com a duração de três semestres e a dissertação no 4.º semestre.
+1) O Mestrado [nome] em Engenharia de Membranas compreende uma parte escolar com a duração de três semestres e a dissertação no 4.º semestre.
 
 2) O percurso dos estudantes é o seguinte:
 
@@ -200,7 +202,7 @@ Os casos omissos no presente regulamento serão resolvidos pela legislação apl
 
 Estrutura Curricular e Plano de Estudos
 
-Mestrado em Engenharia de Membranas - Erasmus Mundus
+Mestrado em Engenharia de Membranas - [nome]
 
 A - Estrutura curricular
 
@@ -208,7 +210,7 @@ A - Estrutura curricular
 
 2 - Unidade orgânica: Faculdade de Ciências e Tecnologia
 
-3 - Denominação do curso: Mestrado em Engenharia de Membranas - Erasmus Mundus
+3 - Denominação do curso: Mestrado em Engenharia de Membranas - [nome]
 
 4 - Grau ou diploma: Mestre
 
@@ -260,7 +262,7 @@ B - Plano de estudos
 
 Universidade Nova de Lisboa - Faculdade de Ciências e Tecnologia
 
-Mestrado em Engenharia de Membranas - Erasmus Mundus
+Mestrado em Engenharia de Membranas - [nome]
 
 Grau - Mestre
 

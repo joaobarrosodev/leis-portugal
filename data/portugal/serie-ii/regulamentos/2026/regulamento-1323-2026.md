@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ A frequência do Apoio ao Estudo está sujeita ao regime de comparticipação fi
 
 ###### Artigo 8.º — Forma e prazo de pagamento
 
-1 - O pagamento da comparticipação mensal deve ser efetuado até ao dia 10 (dez) de cada mês, na tesouraria da Junta de Freguesia, por transferência bancária para a conta bancária da Junta de Freguesia, através do IBAN PT50 0035 0810 0000 2458 8307 3.
+1 - O pagamento da comparticipação mensal deve ser efetuado até ao dia 10 (dez) de cada mês, na tesouraria da Junta de Freguesia, por transferência bancária para a conta bancária da Junta de Freguesia, através do IBAN [número].
 
 2 - O não pagamento da comparticipação por dois meses consecutivos, sem justificação aceite pela Junta de Freguesia, determina a suspensão da frequência do Programa, nos termos do artigo 13.º
 

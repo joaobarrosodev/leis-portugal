@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 # Regulamento n.º 257/2012
 
-Dr. Carlos Alexandre Henriques Saldanha, Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 6 de junho de 2011.
+Dr. [nome], Diretor de Departamento de Administração Geral e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 6 de junho de 2011.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 28 de junho 2012, aprovou o Regulamento de Apoio às Associações no Município de Elvas oportunamente aprovado na reunião de Câmara Municipal do dia 13 de junho de 2012, após terem sido cumpridas as formalidades legais o artigo 118.º do Código do Procedimento Administrativo.
 

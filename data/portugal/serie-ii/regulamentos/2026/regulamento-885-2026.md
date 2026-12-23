@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2252,7 +2254,7 @@ b) O volume de água perdida e não recolhida pelo sistema público de drenagem 
 
 1 - Os litígios de consumo entre as entidades gestoras e os utilizadores finais estão sujeitos a arbitragem necessária quando, por opção expressa dos utilizadores que sejam pessoas singulares, sejam submetidos à apreciação do tribunal arbitral dos centros de arbitragem de conflitos de consumo legalmente autorizados.
 
-2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, com os seguintes contatos: telefone 253619077, mail geral@cniacc.pt e morada CNIACC Rua D. Afonso Henriques, 1 - 4700-030 Braga.
+2 - Para efeitos do disposto no número anterior, os utilizadores podem submeter a questão objeto de litígio ao Centro Nacional de Informação e Arbitragem de Conflitos de Consumo, com os seguintes contatos: telefone [número], mail geral@cniacc.pt e morada [morada].
 
 3 - Os utilizadores podem ainda recorrer aos serviços de conciliação e mediação das entidades de resolução alternativa de litígios.
 

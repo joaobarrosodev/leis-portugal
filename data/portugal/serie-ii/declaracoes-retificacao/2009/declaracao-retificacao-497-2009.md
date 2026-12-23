@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 497/2009
 
-Por ter sido publicado com inexactidão o despacho n.º 870/2009 (2.ª série) inserto no Diário da República, n.º 8, 2.ª série, de 13 de Janeiro de 2009, rectifica-se que onde se lê "Rui Miguel Henriques dos Santos Brás", deve ler-se "Rui Manuel Henriques dos Santos Brás".
+Por ter sido publicado com inexactidão o despacho n.º 870/2009 (2.ª série) inserto no Diário da República, n.º 8, 2.ª série, de 13 de Janeiro de 2009, rectifica-se que onde se lê "[nome]", deve ler-se "[nome]".
 
 10 de Fevereiro de 2009. - A Secretária-Geral, Nelza Vargas Florêncio.

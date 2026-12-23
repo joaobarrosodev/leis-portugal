@@ -4,7 +4,7 @@ id: pt:dre:2298648:por
 title: Portaria n.º 221/2010
 short_title: null
 summary: Classifica como monumento de interesse público (MIP) e fixa a zona especial de protecção do Cavalete de São Vicente
-  e instalação do Couto Mineiro, freguesia de São Pedro da Cova, concelho de Gondomar, distrito do Porto
+  e instalação do [nome], freguesia de São Pedro da Cova, concelho de Gondomar, distrito do Porto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Ao abrigo do disposto no n.º 5 do artigo 15.º, do artigo 18.º, do n.º 2 do a
 
 ###### Artigo único
 
-É classificado como monumento de interesse público (MIP) o Cavalete de São Vicente e instalação do Couto Mineiro, freguesia de São Pedro da Cova, concelho de Gondomar, distrito do Porto, e fixada a respectiva zona especial de protecção, conforme planta de delimitação constante do anexo à presente portaria e da qual faz parte integrante.
+É classificado como monumento de interesse público (MIP) o Cavalete de São Vicente e instalação do [nome], freguesia de São Pedro da Cova, concelho de Gondomar, distrito do Porto, e fixada a respectiva zona especial de protecção, conforme planta de delimitação constante do anexo à presente portaria e da qual faz parte integrante.
 
 12 de Março de 2010. - Pela Ministra da Cultura, Elísio Costa Santos Summavielle. Secretário de Estado da Cultura.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1520786:por
 title: Portaria n.º 512/2012
 short_title: null
-summary: Ingresso no QP e graduação em tenente do Ten RC 02627899, Cristóvão Fernandes
+summary: Ingresso no QP e graduação em tenente do Ten RC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 20012, ingressar no Quadro Permanente da Arma de ARTILHARIA no posto de ALFERES, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Tenente RC aluno 02627899 Cristóvão José Teixeira Fernandes, 14,61
+Tenente RC aluno [número] [nome], 14,61
 
 Este oficial conta a antiguidade no posto de Alferes desde 01 de outubro de 2012.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Delegação de Competências
 
-1 - Ao abrigo das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 1 do artigo 52.º, n.º 1 do artigo 57 e do artigo 58.º do Estatuto da Ordem dos Médicos (EOM), aprovado pela [Lei n.º 117/2015](https://diariodarepublica.pt/dr/detalhe/lei/117-2015-70139953), de 31 de agosto, o Conselho Nacional da Ordem dos Médicos, delega nos seus membros Dr.ª Patrícia Pacheco, Dr. Marques Neves, Dr. Augusto Magalhães, Dr. Henrique Cabral e Dr.ª Sandra Pereira, a funcionar em Conselho de Secretários como órgão adjunto do Conselho Nacional, as competências constantes da aliena s) do n.º 1 do artigo 58.º e do artigo dos n.os2 e 5 do artigo 125.º do Estatuto da Ordem dos Médicos, para a prática dos seguintes atos:
+1 - Ao abrigo das disposições conjugadas dos n.º 1 e n.º 3 do artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro de 2015, e do n.º 1 do artigo 52.º, n.º 1 do artigo 57 e do artigo 58.º do Estatuto da Ordem dos Médicos (EOM), aprovado pela [Lei n.º 117/2015](https://diariodarepublica.pt/dr/detalhe/lei/117-2015-70139953), de 31 de agosto, o Conselho Nacional da Ordem dos Médicos, delega nos seus membros Dr.ª [nome], Dr. [nome], Dr. [nome], Dr. [nome].ª [nome], a funcionar em Conselho de Secretários como órgão adjunto do Conselho Nacional, as competências constantes da aliena s) do n.º 1 do artigo 58.º e do artigo dos n.os2 e 5 do artigo 125.º do Estatuto da Ordem dos Médicos, para a prática dos seguintes atos:
 
 a) Designar os júris nacionais, sob proposta dos respetivos Colégios de Especialidades;
 

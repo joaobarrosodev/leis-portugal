@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Aviso n.º 21959/2023](https://diariodarepublica.pt/dr/detalhe/aviso/21959-2023-224292679), no Diário da República, 2.ª série, n.º 221, de 15 de novembro de 2023, retifica-se que onde se lê:
 
-«Para os devidos efeitos se faz público que, por meu [Despacho n.º 6465/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6465-2023-214315135) de 12 de outubro de 2023, e de acordo com o artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, foi consolidada definitivamente a mobilidade da trabalhadora Maria da Nazaré Guilhoto Mendo Pereira, na carreira/categoria de Coordenador Técnico, com a remuneração mensal de 1163,82 (euro), correspondente à 1.ª posição remuneratória da referida categoria, com efeitos a 01 de outubro de 2023.»
+«Para os devidos efeitos se faz público que, por meu [Despacho n.º 6465/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6465-2023-214315135) de 12 de outubro de 2023, e de acordo com o artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, foi consolidada definitivamente a mobilidade da trabalhadora [nome], na carreira/categoria de Coordenador Técnico, com a remuneração mensal de 1163,82 (euro), correspondente à 1.ª posição remuneratória da referida categoria, com efeitos a 01 de outubro de 2023.»
 
 deve ler-se:
 
-«Para os devidos efeitos se faz público que, por meu [Despacho n.º 6465/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6465-2023-214315135) de 12 de outubro de 2023, e de acordo com o artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, foi consolidada definitivamente a mobilidade da trabalhadora Maria da Nazaré Guilhoto Mendo Pereira, na carreira/categoria de Coordenador Técnico, com a remuneração mensal de 1280,72 (euro), correspondente à 1.ª posição remuneratória da referida categoria, com efeitos a 01 de outubro de 2023.»
+«Para os devidos efeitos se faz público que, por meu [Despacho n.º 6465/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6465-2023-214315135) de 12 de outubro de 2023, e de acordo com o artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, foi consolidada definitivamente a mobilidade da trabalhadora [nome], na carreira/categoria de Coordenador Técnico, com a remuneração mensal de 1280,72 (euro), correspondente à 1.ª posição remuneratória da referida categoria, com efeitos a 01 de outubro de 2023.»
 
 20 de novembro de 2023. - O Presidente da Câmara, Rui Manuel Saraiva Ventura.
 

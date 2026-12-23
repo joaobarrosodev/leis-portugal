@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,17 +240,17 @@ a) Junta de Freguesia de Águas Livres: Estrada Militar, n.º 82, Damaia, 2720-7
 
 b) Junta de Freguesia de Alfragide: Rua Miguel Torga, n.º 2, 2610-086 Amadora;
 
-c) Junta de Freguesia Encosta do Sol: Rua Luís Vaz de Camões, 2650-197 Amadora;
+c) Junta de Freguesia Encosta do Sol: Rua [morada]-197 Amadora;
 
-d) Junta de Freguesia da Falagueira Venda Nova: Estrada da Falagueira, n.º 10-C, 2700-362 Amadora;
+d) Junta de Freguesia da Falagueira Venda Nova: Estrada [morada], [morada] Amadora;
 
-e) Junta de Freguesia da Mina de Água: Praceta Moinho da Boba, n.º 10-C e D, São Brás, 2700-590 Amadora;
+e) Junta de Freguesia da Mina de Água: Praceta [morada] e D, São Brás, [morada] Amadora;
 
 f) Junta de Freguesia da Venteira: Rua 1.º de Maio, n.º 39-A, 2700-677 Amadora;
 
 g) Campus Social da SCMA: Av. Marquês de Pombal, n.º 42 traseiras, Mina de Água, 2700-571 Amadora;
 
-h) Cruz Vermelha Portuguesa: Av. República n.º 10, 2.º, Venteira, 2700-710 Amadora e Av. Dr. Jorge Sampaio, n.º 26, Espaço 13, Fórum Luis de Camões, Encosta do Sol, 2650-363 Amadora;
+h) Cruz Vermelha Portuguesa: Av. República n.º 10, 2.º, Venteira, 2700-710 Amadora e Av. [morada], Espaço 13, Fórum Luis de Camões, Encosta do Sol, [morada] Amadora;
 
 i) Cooperativa: Rua das Minas, lote 11, Loja A, Alfragide, 2610-111 Amadora.
 

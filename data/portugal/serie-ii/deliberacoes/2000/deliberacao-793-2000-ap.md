@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 793/2000 - AP. - Por deliberação de 16 de Março de 2000 do conselho de administração:
 
-Autorizado o regime de horário acrescido à enfermeira, Isabel Cristina Santos Jesus Pinheiro, do quadro de pessoal deste Hospital, com efeitos a partir de 1 de Abril de 2000 até 31 de Maio de 2000, renovável.
+Autorizado o regime de horário acrescido à enfermeira, [nome], do quadro de pessoal deste Hospital, com efeitos a partir de 1 de Abril de 2000 até 31 de Maio de 2000, renovável.
 
 4 de Abril de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

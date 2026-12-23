@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Onde se lê "a Assembleia Municipal de Vila Viçosa, na 2.ª sessão ordinária 
 
 Para constar e legais efeitos se faz pública a presente declaração de rectificação ao edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Rosália Moura, chefe da Divisão Administrativa e Financeira, o subscrevi.
+E eu, [nome], chefe da Divisão Administrativa e Financeira, o subscrevi.
 
 26 de Julho de 2004. - O Presidente da Câmara, Manuel João Fontainhas Condenado.

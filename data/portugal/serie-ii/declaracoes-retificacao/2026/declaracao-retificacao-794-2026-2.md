@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Onde se lê:
 
 «Júri Único de Cirurgia Torácica - Região Norte
 
-1.º Vogal - Dr. José Gonçalo Teixeira do Vale de Sousa Paupério - Assistente Graduado Sénior - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.; (substitui o Presidente em caso de falta ou impedimento);»
+1.º Vogal - Dr. [nome] - Assistente Graduado Sénior - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.; (substitui o Presidente em caso de falta ou impedimento);»
 
 deve ler-se:
 
 «Júri Único de Cirurgia Torácica - Região Norte
 
-1.º Vogal - Dr. José Gonçalo Teixeira do Vale de Sousa Paupério - Assistente Graduado - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.; (substitui o Presidente em caso de falta ou impedimento);»
+1.º Vogal - Dr. [nome] - Assistente Graduado - Instituto Português de Oncologia do Porto Francisco Gentil, E. P. E.; (substitui o Presidente em caso de falta ou impedimento);»
 
 9 de setembro de 2026. - A Vogal do Conselho Diretivo, Paula Cabral Oliveira.
 

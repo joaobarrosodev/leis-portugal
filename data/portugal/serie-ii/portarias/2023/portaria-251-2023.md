@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:213868812:por
 title: Portaria n.º 251/2023
 short_title: null
-summary: Classifica como monumento de interesse público o Chalet Barros, incluindo toda a área de jardim, sobre as ruínas
-  do antigo Forte da Cruz, no Estoril
+summary: Classifica como monumento de interesse público o [nome], incluindo toda a área de jardim, sobre as ruínas do antigo
+  Forte da Cruz, no Estoril
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,15 +105,15 @@ validation:
 
 # Portaria n.º 251/2023
 
-O Chalet Barros foi construído nos finais de Oitocentos, segundo projeto do arquiteto italiano Cesare Janz, cuja nacionalidade e referências se refletem claramente no programa do imóvel.
+O [nome] foi construído nos finais de Oitocentos, segundo projeto do arquiteto italiano [nome], cuja nacionalidade e referências se refletem claramente no programa do imóvel.
 
 Situado sobre a praia do Estoril, no local do antigo Forte da Cruz (de Santo António da Assubida), esta residência de veraneio conjuga elementos de arquitetura tardo-romântica e de arquitetura militar italianas com o gosto cenográfico herdado do período do Risorgimento.
 
 Apresentando-se como uma robusta mole acastelada, cuja tipologia honra tanto a solidez da fortuna do seu encomendante, como a memória das ruínas do antigo forte que lhe servem de embasamento, este raro imóvel denuncia, igualmente, elevado sentido estético, particularmente visível na subtileza das arquiteturas dos andares superiores e no extenso e complexo programa interior.
 
-O valor patrimonial do Chalet Barros ultrapassa o reconhecimento da sua elevada qualidade arquitetónica e construtiva, do gosto apurado das suas originais opções estéticas e da sua notável implantação, estendendo-se, também, à sua capacidade enquanto testemunho de residência de vilegiatura da Costa do Sol, em cujo contexto se constitui como autêntico ex libris local.
+O valor patrimonial do [nome] ultrapassa o reconhecimento da sua elevada qualidade arquitetónica e construtiva, do gosto apurado das suas originais opções estéticas e da sua notável implantação, estendendo-se, também, à sua capacidade enquanto testemunho de residência de vilegiatura da Costa do Sol, em cujo contexto se constitui como autêntico ex libris local.
 
-A classificação do Chalet Barros, incluindo toda a área de jardim, sobre as ruínas do antigo Forte da Cruz, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação do [nome], incluindo toda a área de jardim, sobre as ruínas do antigo Forte da Cruz, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, na sua redação atual, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida lei, no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, na sua redação atual e de acordo com o disposto no Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual.
 
@@ -121,7 +123,7 @@ Nos termos do n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepu
 
 ###### Artigo único — Classificação
 
-É classificado como monumento de interesse público o Chalet Barros, incluindo toda a área de jardim, sobre as ruínas do antigo Forte da Cruz, na Rua de Olivença, 13, Estoril, União das Freguesias de Cascais e Estoril, concelho de Cascais, distrito de Lisboa, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
+É classificado como monumento de interesse público o [nome], incluindo toda a área de jardim, sobre as ruínas do antigo Forte da Cruz, na Rua de Olivença, 13, Estoril, União das Freguesias de Cascais e Estoril, concelho de Cascais, distrito de Lisboa, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
 
 19 de maio de 2023. - A Secretária de Estado da Cultura, Isabel Alexandra Rodrigues Cordeiro.
 

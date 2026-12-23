@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1181/2000 - AP. - Por deliberação do conselho de administração de 13 de Junho de 2000:
 
-Fernanda Maria Carvalho de Castro da Silva Castro - nomeada assistente de otorrinolaringologia, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 13 de Junho de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada assistente de otorrinolaringologia, em regime de trabalho de tempo completo, por urgente conveniência de serviço, com efeitos a 13 de Junho de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Junho de 2000. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

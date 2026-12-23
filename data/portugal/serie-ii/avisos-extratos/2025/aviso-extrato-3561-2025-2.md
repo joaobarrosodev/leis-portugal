@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Em cumprimento do disposto no artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que cessaram funções os seguintes trabalhadores do Mapa de Pessoal destes Serviços de Ação Social da Universidade de Évora, com contrato de trabalho em funções públicas por tempo indeterminado:
 
-Assistente Técnica Rosalina Antónia Santos Cota Cassino, com efeitos em 1 de dezembro de 2024, por aposentação;
+Assistente Técnica [nome], com efeitos em 1 de dezembro de 2024, por aposentação;
 
-Assistente Operacional Filipe Mariano Monte Nico, com efeitos em 12 de maio de 2024, por rescisão do contrato;
+Assistente Operacional [nome], com efeitos em 12 de maio de 2024, por rescisão do contrato;
 
-Assistente Operacional Maria José Coelho Silva Cebola, com efeitos em 1 de dezembro de 2024, por aposentação.
+Assistente Operacional [nome], com efeitos em 1 de dezembro de 2024, por aposentação.
 
 28 de janeiro de 2024. - A Diretora de Serviços, Maria José Graça.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar o Instituto da Conservação da Natureza a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o imóvel sito em Lisboa, na Rua de Santa Marta, 55 a 59, freguesia do Coração de Jesus, concelho de Lisboa, descrito na 5.ª Conservatória do Registo Predial de Lisboa, sob o n.º 445/19950822 - Coração de Jesus, com inscrição a seu favor G-19681106009, averbamento - apresentação 8, de 22 de Agosto de 1995, e inscrito na matriz sob o artigo U00667, pela importância de 990 000 000$00.
+1 - Autorizar o Instituto da Conservação da Natureza a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o imóvel sito em Lisboa, na Rua de Santa Marta, 55 a 59, freguesia do Coração de Jesus, concelho de Lisboa, descrito na 5.ª Conservatória do Registo Predial de Lisboa, sob o n.º 445/19950822 - Coração de Jesus, com inscrição a seu favor G-19681106009, averbamento - apresentação 8, de 22 de Agosto de 1995, e inscrito na matriz sob o artigo U[número], pela importância de [número] [número] 000$00.
 
 2 - O montante da aquisição será suportado por verbas inscritas no orçamento do Instituto da Conservação da Natureza para o ano 2000 e seguintes no capítulo 50.º do Orçamento de Estado - Programa Instalações Centrais - Projecto Instalações Centrais n.º 057820, classificação económica 070103, e autofinanciamento por venda de património próprio do Instituto da Conservação da Natureza.
 

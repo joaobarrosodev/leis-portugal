@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Onde se lê:
 
 Vogais efetivos:
 
-Sérgio Abraão Pinto Conceição, Encarregado Operacional da Divisão de Bem-Estar Animal, que substitui a Presidente nas suas faltas e impedimentos;
+[nome], Encarregado Operacional da Divisão de Bem-Estar Animal, que substitui a Presidente nas suas faltas e impedimentos;
 
-Maria Cristina da Silva Alves da Costa, Técnica Superior do Departamento de Recursos Humanos;
+[nome], Técnica Superior do Departamento de Recursos Humanos;
 
-Zélia Maria Nunes Lourenço, Técnica Superior da Divisão de Bem-estar Animal;
+[nome], Técnica Superior da Divisão de Bem-estar Animal;
 
-Teresa Alexandra Nunes Braz Figueiredo, Técnica Superior da Divisão de Valorização Profissional.
+[nome], Técnica Superior da Divisão de Valorização Profissional.
 
 […]»
 
@@ -110,9 +112,9 @@ deve ler-se:
 
 Vogais efetivos:
 
-Sérgio Abraão Pinto Conceição, Encarregado Operacional da Divisão de Bem-Estar Animal, que substitui a Presidente nas suas faltas e impedimentos;
+[nome], Encarregado Operacional da Divisão de Bem-Estar Animal, que substitui a Presidente nas suas faltas e impedimentos;
 
-Maria Cristina da Silva Alves da Costa, Técnica Superior do Departamento de Recursos Humanos.
+[nome], Técnica Superior do Departamento de Recursos Humanos.
 
 […]»
 

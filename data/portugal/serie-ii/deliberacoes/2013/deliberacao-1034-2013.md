@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Por deliberação do Conselho de Administração de 24 de abril de 2013 deste Ce
 
 Candidatas excluídas por faltarem à entrevista:
 
-Dr.ª Fernanda Cristina Ordens Miguel
+Dr.ª [nome]
 
-Dr.ª Vanessa Garrido Pais
+Dr.ª [nome]
 
 26 de abril de 2013. - O Presidente do Conselho de Administração, Dr. António Henrique Machado Capelas.
 

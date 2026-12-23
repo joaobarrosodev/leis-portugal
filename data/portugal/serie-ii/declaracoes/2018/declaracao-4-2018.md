@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:114586490:por
 title: Declaração n.º 4/2018
 short_title: null
-summary: Correção material das normas provisórias do Plano de Pormenor do Aterro da Boavista Nascente
+summary: Correção material das normas provisórias do Plano de Pormenor do Aterro da [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,9 +97,9 @@ validation:
 
 # Declaração n.º 4/2018
 
-Correção material das normas provisórias do Plano de Pormenor do Aterro da Boavista Nascente
+Correção material das normas provisórias do Plano de Pormenor do Aterro da [nome]
 
-Nos termos da delegação e subdelegação de competências conferida através do Despacho n.º 99/P/2017, publicado no 1.º Suplemento ao Boletim Municipal n.º 1240, de 23 de novembro de 2017, torna-se público que, nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial, cuja revisão foi aprovada pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, a Câmara Municipal de Lisboa deliberou, na sua reunião de 29 de novembro de 2017, através da Deliberação n.º 651/CM/2017, aprovar a correção material das normas provisórias estabelecidas por motivo de alteração do Plano de Pormenor do Aterro da Boavista Nascente, que se publica em anexo.
+Nos termos da delegação e subdelegação de competências conferida através do Despacho n.º 99/P/2017, publicado no 1.º Suplemento ao Boletim Municipal n.º 1240, de 23 de novembro de 2017, torna-se público que, nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial, cuja revisão foi aprovada pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, a Câmara Municipal de Lisboa deliberou, na sua reunião de 29 de novembro de 2017, através da Deliberação n.º 651/CM/2017, aprovar a correção material das normas provisórias estabelecidas por motivo de alteração do Plano de Pormenor do Aterro da [nome], que se publica em anexo.
 
 A referida Deliberação n.º 651/CM/2017 foi aprovada por maioria, com votos a favor (6 PS, 2 Independentes e 1 PPD/PSD), votos contra (2 PCP) e abstenções (4 CDS/PP e 1 BE).
 
@@ -105,9 +107,9 @@ A referida Deliberação n.º 651/CM/2017 foi aprovada por maioria, com votos a 
 
 Declaração
 
-Correção material das normas provisórias do Plano de Pormenor do Aterro da Boavista Nascente
+Correção material das normas provisórias do Plano de Pormenor do Aterro da [nome]
 
-Nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, declara-se que o [Aviso n.º 9116/2017](https://diariodarepublica.pt/dr/detalhe/aviso/9116-2017-107989024), publicado no Diário da República, 2.ª série, n.º 154, de 10 de agosto de 2017, relativo à aprovação das Normas Provisórias do Plano de Pormenor do Aterro da Boavista Nascente, apresenta um erro nos Quadros da Planta que constituem o Anexo I ao Regulamento e que, ao abrigo da alínea b) do n.º 1 do mencionado artigo 122.º, se corrige nos seguintes termos:
+Nos termos do n.º 2 do artigo 122.º do Regime Jurídico dos Instrumentos de Gestão Territorial, aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, declara-se que o [Aviso n.º 9116/2017](https://diariodarepublica.pt/dr/detalhe/aviso/9116-2017-107989024), publicado no Diário da República, 2.ª série, n.º 154, de 10 de agosto de 2017, relativo à aprovação das Normas Provisórias do Plano de Pormenor do Aterro da [nome], apresenta um erro nos Quadros da Planta que constituem o Anexo I ao Regulamento e que, ao abrigo da alínea b) do n.º 1 do mencionado artigo 122.º, se corrige nos seguintes termos:
 
 I - Nos valores apresentados para a Parcela 2.11 no Quadro Síntese 1, na coluna «Área bruta de construção», onde se lê «15.819,00», deve ler-se «18.740,80»; na coluna «Número máximo de pisos abaixo da cota de soleira», onde se lê «2» deve ler-se «3»;
 

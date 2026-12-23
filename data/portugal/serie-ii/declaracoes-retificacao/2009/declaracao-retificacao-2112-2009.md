@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Por ter saído com inexactidão o despacho n.º 17 400/2009, publicado no Diári
 
 Assim, onde se lê «A presente nomeação produz efeitos a partir do dia 30 de Julho de 2009» deve ler-se «A presente exoneração produz efeitos a partir do dia 30 de Julho de 2009».
 
-24 de Agosto de 2009. - A Alta-Comissária, Rosário Farmhouse.
+24 de Agosto de 2009. - A Alta-Comissária, [nome].
 
 202230848

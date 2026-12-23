@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -231,7 +233,7 @@ As isenções totais ou parciais relativamente a taxas municipais de licenciamen
 
 3 - O apoio técnico especializado, referido no presente artigo, sempre que justificável, incide designadamente sobre: a colaboração na elaboração do projeto de investimento; o apoio à preparação do processo de licenciamento; e a submissão através de plataformas digitais de processos de candidatura e/ou licenciamento.
 
-###### Artigo 10.º — Valor Máximo dos Benefícios
+###### Artigo 10.º — Valor [nome]
 
 O conjunto dos benefícios a conceder, no âmbito do presente regulamento, incluindo os apoios financeiros, os incentivos fiscais, as isenções e/ou reduções de preços e taxas, não pode ultrapassar, em nenhuma circunstância, 50.000,00(euro) por projeto alvo de candidatura.
 

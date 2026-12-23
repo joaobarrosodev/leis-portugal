@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ a) Seja proprietário, comproprietário, usufrutuário, arrendatário, ou detent
 
 b) Esteja a usufruir de apoios financeiros públicos para fins habitacionais;
 
-c) Apresente dívidas à Câmara Municipal da Amadora e, apenas para os elementos maiores de idade, apresente dívidas à Autoridade Tributária e Aduaneira, à Segurança Social e aos SIMAS de Oeiras e Amadora.
+c) Apresente dívidas à Câmara Municipal da Amadora e, apenas para os elementos maiores de idade, apresente dívidas à Autoridade Tributária e Aduaneira, à Segurança Social e aos [nome] e Amadora.
 
 2 - As candidaturas apresentadas que não reúnam as condições de acesso definidas no artigo anterior, ou que preencham algum dos critérios de exclusão previstos no presente artigo, serão liminarmente recusadas.
 

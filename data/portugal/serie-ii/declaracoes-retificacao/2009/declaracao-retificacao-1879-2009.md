@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1879/2009
 
-Torna-se público que no aviso 9868/2009, concurso E, publicado na 2.ª série do Diário da República n.º 97 de 20 de Maio de 2009, por lapso foi publicado com inexactidão a seguinte composição do júri, assim onde se lê "Vogais efectivos: Sérgio dos Santos Tomé Paredes, vereador a tempo inteiro e Eng.º Mário Fernandes Pereira, técnico superior. Vogais suplentes: Dr. Bruno José Navarro Marçal, adjunto do GAP e Eng. Nuno Alexandre Branquinho Pinto, técnico superior. O Presidente do júri será substituído nas suas faltas e impedimentos legais por Sérgio dos Santos Tomé Paredes, vereador a tempo inteiro", deverá ler-se ... "Vogais efectivos: Eng.º Mário Fernandes Pereira, técnico superior e Eng. Nuno Alexandre Branquinho Pinto, técnico superior. Vogais suplentes: Arqt.ª Helena Fernanda Carvalho Luna Sérgio Feijão, técnico superior e António de Jesus Nogueira Nevado, encarregado geral operacional. O Presidente do júri será substituído nas suas faltas e impedimentos legais por Eng. Mário Fernandes Pereira, técnico superior".
+Torna-se público que no aviso 9868/2009, concurso E, publicado na 2.ª série do Diário da República n.º 97 de 20 de Maio de 2009, por lapso foi publicado com inexactidão a seguinte composição do júri, assim onde se lê "Vogais efectivos: Sérgio dos Santos Tomé Paredes, vereador a tempo inteiro e Eng.º [nome], técnico superior. Vogais suplentes: Dr. [nome], adjunto do GAP e Eng. [nome], técnico superior. O Presidente do júri será substituído nas suas faltas e impedimentos legais por Sérgio dos Santos Tomé Paredes, vereador a tempo inteiro", deverá ler-se ... "Vogais efectivos: Eng.º [nome], técnico superior e Eng. [nome], técnico superior. Vogais suplentes: Arqt.ª [nome], técnico superior e [nome], encarregado geral operacional. O Presidente do júri será substituído nas suas faltas e impedimentos legais por Eng. [nome], técnico superior".
 
 30 de Julho de 2009. - O Presidente da Câmara, Emílio António Pessoa Mesquita.
 

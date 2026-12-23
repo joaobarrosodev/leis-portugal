@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Edital n.º 460-A/2001 (2.ª série). - Através da [Portaria n.º 505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, foram criados na Escola Superior de Tecnologia da Saúde do Porto (ESTSP) os seguintes cursos bietápicos de licenciatura: Análises Clínicas e Saúde Pública, Anatomia Patológica, Tanatológica e Citológica, Cardiopneumologia, Farmácia, Fisioterapia, Medicina Nuclear, Neurofisiologia, Radiologia, Radioterapia, Saúde Ambiental, Terapêutica da Fala e Terapêutica Ocupacional.
 
-Maria Carolina Costa e Silva, professora associada e directora da ESTSP, tendo em consideração as deliberações do conselho científico da ESTSP e a aprovação de vagas por parte dos Ministérios da Educação e da Saúde, faz saber que se encontra aberto concurso de acesso para a frequência, no ano lectivo de 2001-2002, do 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde da ESTSP, criados pelas Portarias n.os [505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, e [957/2000](https://diariodarepublica.pt/dr/detalhe/portaria/957-2000-544820), de 4 de Outubro, nos termos das Portarias n.os 413-A/98, de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e 3/2000, de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde.
+[nome], professora associada e directora da ESTSP, tendo em consideração as deliberações do conselho científico da ESTSP e a aprovação de vagas por parte dos Ministérios da Educação e da Saúde, faz saber que se encontra aberto concurso de acesso para a frequência, no ano lectivo de 2001-2002, do 2.º ciclo dos cursos bietápicos de licenciatura em Tecnologias da Saúde da ESTSP, criados pelas Portarias n.os [505-D/99](https://diariodarepublica.pt/dr/detalhe/portaria/505-d-1999-449743), de 15 de Julho, e [957/2000](https://diariodarepublica.pt/dr/detalhe/portaria/957-2000-544820), de 4 de Outubro, nos termos das Portarias n.os 413-A/98, de 17 de Julho, alterada pela [Portaria n.º 533-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/533-a-1999-147873), de 22 de Julho, e 3/2000, de 4 de Janeiro, que aprovou o Regulamento Geral dos Cursos Bietápicos de Licenciatura em Tecnologias da Saúde.
 
 1 - Candidatos - poderão concorrer:
 

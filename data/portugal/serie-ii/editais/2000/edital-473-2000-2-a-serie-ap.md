@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -324,7 +326,7 @@ f) Outras não especificadas, por metro quadrado de área mais elevada ou fracç
 
 1 - Licenças de caça e de uso e porte de arma - taxas fixadas em legislação especial.
 
-2 - Cartão para licença de uso e porte de arma, cada - 100$;
+2 - Cartão para licença de uso e porte de arma, cada - [número]$;
 
 3 - (anterior n.º 2).
 

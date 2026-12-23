@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,14 +158,14 @@ b) Adequação do candidato ao projecto educativo da Escola Superior de Enfermag
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Maria Isabel Guimarães Martins Brito da Silva, vice-presidente do conselho directivo da Escola Superior de Enfermagem de São João.
+Presidente - [nome], vice-presidente do conselho directivo da Escola Superior de Enfermagem de São João.
 
 Vogais:
 
-Ana Paula Prata Amaro de Sousa, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Maria Antónia Taveira da Cruz Paiva e Silva, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
-Maria José da Silva Peixoto Oliveira Cardoso, professora-adjunta da Escola Superior de Enfermagem de São João.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João.
 
 16 de Novembro de 2001. - A Presidente do Conselho Directivo, Maria Celeste da Silva Gomes Marques.

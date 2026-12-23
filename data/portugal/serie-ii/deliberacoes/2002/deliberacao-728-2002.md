@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ DCI/nome genérico+dosagem+forma farmacêutica+MG+logótipo do titular de AIM.
 
 O tamanho de letra a constar da embalagem para identificar o medicamento genérico deverá observar os seguintes requisitos cumulativos:
 
-Estar de acordo com a Guideline on the Readability of the Label and Package Leaflet of Medicinal Products for Human Use, de 29 de Setembro de 1998 (in The Notice to Applicants) e a Guideline on the Packaging Information of Medicinal Products for Human Use Authorised by the Community, de Maio de 2000 (in The Notice to Applicants);
+Estar de acordo com a Guideline on the Readability of the Label and [nome] of Medicinal Products for Human Use, de 29 de Setembro de 1998 (in The Notice to Applicants) e a Guideline on the Packaging Information of Medicinal Products for Human Use Authorised by the Community, de Maio de 2000 (in The Notice to Applicants);
 
 O tamanho adoptado para DCI+dosagem+forma farmacêutica+MG não pode ser inferior ao utilizado para o nome não abreviado do titular de AIM ou logótipo do titular de AIM.
 

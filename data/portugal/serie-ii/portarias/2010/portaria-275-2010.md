@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,21 +87,21 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes da classe de Técnicos Navais em Regime de Contrato:
 
-9101110 Pedro Miguel Marques Catarino
+[número] [nome]
 
-9101310 Julien Alexandre Lobão Henriques
+[número] [nome]
 
-9100510 Carla Marisa Avelelas Mairos
+[número] [nome]
 
-9101610 Pedro Tiago Amorim de Brito
+[número] [nome]
 
-9101510 João Carlos da Luz Cândido
+[número] [nome]
 
-9100910 Marco António Coelho Brandão
+[número] [nome]
 
 que concluíram com aproveitamento o Curso de Formação Básica de Oficiais, em 05 de Março de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9101308 subtenente da classe de Técnicos Navais em Regime de Contrato Hugo Tiago Pereira Rodrigues Costa.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe de Técnicos Navais em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 13-04-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

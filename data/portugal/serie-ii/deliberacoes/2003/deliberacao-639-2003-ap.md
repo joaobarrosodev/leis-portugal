@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,12 +86,12 @@ validation:
 
 Deliberação n.º 639/2003 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 24 de Abril de 2003, foi autorizada a prorrogação do exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, de 1 de Maio de 2003 até 30 de Abril de 2004, aos seguintes enfermeiros:
 
-Anabela Madeira Lorvão Gomes.
+[nome].
 
-Maria Conceição Severino Ferreira.
+[nome].
 
-Maria Olinda Freitas Gouveia.
+[nome].
 
-Rosa Marques Silva Vicente.
+[nome].
 
 30 de Abril de 2003. - A Administradora-Delegada, Maria do Rosário Sabino.

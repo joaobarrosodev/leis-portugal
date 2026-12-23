@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -730,7 +732,7 @@ c) Para as entidades com sede fora dos limites territoriais da Freguesia, ao val
 
 1 - A Junta de Freguesia pode cobrar rendas mensais em contrapartidas da utilização dos seguintes espaços:
 
-a) Loja Edifício Parque dos Pastores - área ocupada à data pela APAJE Fátima;
+a) Loja Edifício Parque dos Pastores - área ocupada à data pela APAJE [nome];
 
 b) Loja Edifício da Casa Mortuária;
 
@@ -738,7 +740,7 @@ c) Edifício do Barreiro da Moita - área ocupado à data pelos Bombeiros;
 
 d) Edifício da escola velha da Maxieira - área ocupada à data pela Associdaire;
 
-e) Edifício na Fonte Nova - área ocupada à data pelo Fátima Trail Team.
+e) Edifício na Fonte Nova - área ocupada à data pelo [nome].
 
 2 - Para a fixação das rendas será tido em conta o valor de mercado nas respetivas localizações.
 
@@ -752,7 +754,7 @@ c) Aluguer do espaço onde assentem estruturas metálicas;
 
 d) Colocação de contentores de recolha de roupa.
 
-4 - Em situações de carácter excecional, a Junta de Freguesia pode conceder isenções totais ou parciais a particulares ou entidades coletivas, devendo a deliberação de isenção constar em ata de reunião com a respetiva fundamentação. À data os Bombeiros, a Associdaire, a APAJE Fátima e o Fátima Trail Team encontram-se isentos.
+4 - Em situações de carácter excecional, a Junta de Freguesia pode conceder isenções totais ou parciais a particulares ou entidades coletivas, devendo a deliberação de isenção constar em ata de reunião com a respetiva fundamentação. À data os Bombeiros, a Associdaire, a APAJE [nome] e o [nome] encontram-se isentos.
 
 ## ANEXO II — Tabela de taxas e preços
 
@@ -954,7 +956,7 @@ Entidades indicadas no n.º 3 do art. 3.º do Regulamento - 150,00 €
 
 ###### Artigo 8.º — Outros espaços
 
-1 - Loja Edifício Parque dos Pastores - área ocupada à data pela APAJE Fátima - Mínimo 350,00 €
+1 - Loja Edifício Parque dos Pastores - área ocupada à data pela APAJE [nome] - Mínimo 350,00 €
 
 2 - Loja Edifício da Casa Mortuária - Mínimo 250,00 €
 
@@ -962,7 +964,7 @@ Entidades indicadas no n.º 3 do art. 3.º do Regulamento - 150,00 €
 
 4 - Edifício da Velha Escola da Maxieira - área ocupada à data pela Associdaire - Mínimo 300,00 €
 
-5 - Edifício da Fonte Nova - área ocupada à data pelo Fátima Trail Team - Mínimo 300,00 €
+5 - Edifício da Fonte Nova - área ocupada à data pelo [nome] - Mínimo 300,00 €
 
 6 - Aluguer de outros espaços para:
 

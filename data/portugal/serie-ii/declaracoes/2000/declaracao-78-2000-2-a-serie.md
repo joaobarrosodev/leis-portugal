@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 78/2000 (2.ª série)
 
-Declaração n.º 78/2000 (2.ª série). - Para os devidos efeitos se declara que Carla Maria Morais Ferraz, concorrente classificada em 2.º lugar no concurso n.º 25/99 - concurso interno geral de acesso para provimento de um lugar de enfermeiro especialista de saúde materna e obstétrica -, aberto por aviso publicado no Diário da República, 2.ª série, n.º 213, de 11 de Agosto de 1999, desistiu de ser provida no lugar a que tinha direito de acordo com a classificação obtida, pelo que será retirada da lista de classificação final.
+Declaração n.º 78/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], concorrente classificada em 2.º lugar no concurso n.º 25/99 - concurso interno geral de acesso para provimento de um lugar de enfermeiro especialista de saúde materna e obstétrica -, aberto por aviso publicado no Diário da República, 2.ª série, n.º 213, de 11 de Agosto de 1999, desistiu de ser provida no lugar a que tinha direito de acordo com a classificação obtida, pelo que será retirada da lista de classificação final.
 
 21 de Fevereiro de 2000. - O Director, Victor Manuel Ramalho Saraiva.

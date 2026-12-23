@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a Universidade da Beira Interior a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o lote de terreno com a área de 13 250 m2, a destacar do prédio rústico denominado "Olivosa", ou "Quinta da Olivosa", sito na freguesia da Covilhã (Santa Maria), no concelho da Covilhã, inscrito na matriz predial rústica da referida freguesia sob o artigo 43 e descrito na Conservatória do Registo Predial da Covilhã na ficha n.º 00131/020191, a confrontar do norte com a Universidade da Beira Interior, do sul com estrada, do nascente com o Centro Hospitalar da Cova da Beira e do poente com Agostinho Miguel Corte, pela importância de 110 000 000$00, correspondente a E 548 677,69, com dispensa da realização de oferta pública prevista no n.º 3 da Resolução do Conselho de Ministros, n.º 20/83, de 31 de Janeiro.
+1 - Autorizar a Universidade da Beira Interior a adquirir, nos termos do artigo 1.º do [Decreto-Lei n.º 74/80](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1980-681999), de 15 de Abril, o lote de terreno com a área de 13 250 m2, a destacar do prédio rústico denominado "Olivosa", ou "Quinta da Olivosa", sito na freguesia da Covilhã (Santa Maria), no concelho da Covilhã, inscrito na matriz predial rústica da referida freguesia sob o artigo [número] e descrito na Conservatória do Registo Predial da Covilhã na ficha n.º [número], a confrontar do norte com a Universidade da Beira Interior, do sul com estrada, do nascente com o Centro Hospitalar da Cova da Beira e do poente com [nome], pela importância de 110 000 000$00, correspondente a E 548 677,69, com dispensa da realização de oferta pública prevista no n.º 3 da Resolução do Conselho de Ministros, n.º 20/83, de 31 de Janeiro.
 
 2 - O pagamento do preço da aquisição será efectuado na sua totalidade no acto da escritura pública de compra e venda.
 

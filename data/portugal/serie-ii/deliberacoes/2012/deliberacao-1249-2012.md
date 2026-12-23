@@ -4,9 +4,9 @@ id: pt:dre:2569161:por
 title: Deliberação n.º 1249/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de 18 postos de trabalho para a categoria de Enfermeiro, da carreira
-  especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Filipa Alexandra
-  Sousa Russo na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros
-  de Saúde do Pinhal Litoral II
+  especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria
+  de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde do Pinhal Litoral
+  II
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, IP de 6 de junho de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 18 postos de trabalho para a categoria de Enfermeiro, da carreira especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com Filipa Alexandra Sousa Russo na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde do Pinhal Litoral II da Administração Regional do Centro, IP, posicionada entre o nível 11 e 12 da tabela remuneratória única a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 25 de julho de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 18 postos de trabalho para a categoria de Enfermeiro, da carreira especial de enfermagem, celebrado contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Enfermeiro, da carreira especial de enfermagem, do mapa de pessoal do Agrupamento de Centros de Saúde do Pinhal Litoral II da Administração Regional do Centro, IP, posicionada entre o nível 11 e 12 da tabela remuneratória única a que corresponde a remuneração de 1.020,06 (euro), com efeitos a 25 de julho de 2012.
 
 7 de setembro de 2012. - O Presidente do Conselho Diretivo, Dr. José Manuel Azenha Tereso.
 

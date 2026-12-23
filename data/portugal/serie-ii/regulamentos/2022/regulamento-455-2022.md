@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -189,11 +191,11 @@ k) Em tudo quanto for omisso neste Regulamento, são aplicáveis as disposiçõe
 
 1 - O presente Regulamento estabelece as normas de utilização dos Espaços Culturais da JFM, afetos ao Pelouro da Cultura:
 
-a) Espaço Cultural das Mercês, sito na Rua Cecílio de Sousa, n.º 94, Lisboa;
+a) Espaço Cultural [nome], sito na Rua [morada], Lisboa;
 
-b) Espaço Santa Catarina, sito no Lardo Dr. António de Sousa Macedo, n.º 7, Lisboa;
+b) Espaço Santa Catarina, sito no Lardo Dr. [nome], n.º 7, Lisboa;
 
-c) Sala Fernando Farinha, sita na Rua dos Cordoeiros, n.º 50, Lisboa.
+c) Sala [nome], sita na Rua [morada], Lisboa.
 
 2 - São também definidos os requisitos a observar pelos artistas ou entidades expositoras que realizam exposições, espetáculos ou eventos temporários nos Espaços Culturais referidos no n.º 1 do presente artigo.
 
@@ -213,7 +215,7 @@ e) Apoiar e promover iniciativas de inequívoco interesse cultural, propostas e 
 
 f) Promover e apoiar artistas residentes na Freguesia da Misericórdia ou que com ela exista uma relação.
 
-5 - A Sala Fernando Farinha, tendo em conta a sua dimensão e características, será vocacionada para:
+5 - A Sala [nome], tendo em conta a sua dimensão e características, será vocacionada para:
 
 a) Realização de oficinas e workshops temáticos;
 

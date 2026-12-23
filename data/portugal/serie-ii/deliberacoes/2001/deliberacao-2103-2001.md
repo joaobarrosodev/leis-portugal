@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 2103/2001
 
-Deliberação n.º 2103/2001. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, conjugado com o n.º 2 do artigo 5.º do Decreto [Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/lei/19-1988-282894), de 21 de Janeiro, e por força do despacho do Secretário de Estado da Saúde n.º 20 711/2001, o conselho de administração da Maternidade do Dr. Alfredo da Costa delega e subdelega no administrador-delegado da mesma Maternidade, engenheiro Leonel Inocêncio Sequeira Rodrigues, as seguintes competências:
+Deliberação n.º 2103/2001. - Ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, conjugado com o n.º 2 do artigo 5.º do Decreto [Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/lei/19-1988-282894), de 21 de Janeiro, e por força do despacho do Secretário de Estado da Saúde n.º 20 711/2001, o conselho de administração da Maternidade do Dr. Alfredo da Costa delega e subdelega no administrador-delegado da mesma Maternidade, engenheiro [nome], as seguintes competências:
 
 1 - Por delegação:
 

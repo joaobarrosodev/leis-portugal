@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 1162/2002 - AP. - Por deliberação do conselho de administra
 
 De 1 de Abril a 30 de Setembro de 2002:
 
-Paula Cristina Alexandre Brito - enfermeira especialista.
+[nome] - enfermeira especialista.
 
-Aldina Manuela Gonçalves Figueiredo - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 De 1 de Maio a 31 de Outubro de 2002:
 
-Felismina Maria Pereira Rodrigues - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Sandra Cristina Moreira Dias - enfermeira.
+[nome] - enfermeira.
 
 24 de Abril de 2002. - O Director, Jorge Manuel Simões Guerra e Paz.

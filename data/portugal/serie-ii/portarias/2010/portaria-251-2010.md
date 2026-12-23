@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1224369:por
 title: Portaria n.º 251/2010
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau prata, ao major de transmissões Luís António Salomão Carvalho
+summary: Concessão da medalha de serviços distintos, grau prata, ao major de transmissões [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 251/2010
 
-Louvo o major de transmissões NIM 05491586, Luís António Salomão de Carvalho, pela exemplar dedicação, extrema lealdade e permanente prontidão, evidenciadas no período em que exerceu as exigentes funções de ajudante-de-campo do Ministro da Defesa Nacional.
+Louvo o major de transmissões NIM [número], [nome], pela exemplar dedicação, extrema lealdade e permanente prontidão, evidenciadas no período em que exerceu as exigentes funções de ajudante-de-campo do Ministro da Defesa Nacional.
 
-O major Salomão de Carvalho executou as suas funções de forma manifestamente metódica, rigorosa e diligente, concretizando a preparação e condução das inúmeras deslocações, visitas, cerimónias e demais actividades, por forma a traduzir uma imagem de excelência do Ministério da Defesa Nacional.
+O major [nome] executou as suas funções de forma manifestamente metódica, rigorosa e diligente, concretizando a preparação e condução das inúmeras deslocações, visitas, cerimónias e demais actividades, por forma a traduzir uma imagem de excelência do Ministério da Defesa Nacional.
 
 Merecem realce o muito cuidadoso acompanhamento do Ministro da Defesa Nacional nas deslocações às forças nacionais destacadas ao Kosovo e ao Líbano, nas visitas à Argélia e a Moçambique e nas reuniões no âmbito do Conselho de Assuntos Gerais e Relações Externas, em Bruxelas.
 
-Pautando a sua postura por uma inteira disponibilidade, determinação e espírito de bem servir, a acção do major Salomão de Carvalho fez-se ainda sentir no modo muito ponderado e sensato como coordenou as equipas de segurança pessoal e os motoristas, conquistando assim a estima e consideração de todos.
+Pautando a sua postura por uma inteira disponibilidade, determinação e espírito de bem servir, a acção do major [nome] fez-se ainda sentir no modo muito ponderado e sensato como coordenou as equipas de segurança pessoal e os motoristas, conquistando assim a estima e consideração de todos.
 
 A sua elevada preparação militar, notável lealdade, salutar entusiasmo e rigor de procedimentos contribuíram de forma essencial para o aumento da motivação e espírito de corpo dos elementos do Gabinete.
 
-Atento ao que precede, o major Luís António Salomão de Carvalho evidenciou relevantes qualidades pessoais e virtudes militares, elevada competência e extraordinário desempenho na forma como exerceu as funções de ajudante-de-campo do Ministro da Defesa Nacional, devendo os serviços por si prestados serem considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para o Exército e para a Defesa Nacional.
+Atento ao que precede, o major [nome] evidenciou relevantes qualidades pessoais e virtudes militares, elevada competência e extraordinário desempenho na forma como exerceu as funções de ajudante-de-campo do Ministro da Defesa Nacional, devendo os serviços por si prestados serem considerados como extraordinários, relevantes e distintos, dos quais resultou honra e lustre para o Exército e para a Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao major de transmissões NIM 05491586, Luís António Salomão de Carvalho.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea b) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao major de transmissões NIM [número], [nome].
 
 25 de Março de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

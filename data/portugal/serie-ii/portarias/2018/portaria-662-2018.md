@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 662/2018
 
-A antiga Albergaria do Espírito Santo de Alenquer terá sido criada nas primeiras décadas do século xiii pela infanta D. Sancha, embora tenha sido D. Isabel de Aragão, fundadora das célebres festas espiritanas, a conceder, em 1321, o compromisso original da Irmandade e a determinar a construção da igreja anexa. A coroa continuaria durante largos séculos a sustentar esta confraria, que contava com confrades tão célebres como Damião de Góis, e que conservou as tradições festivas originais pelo menos até ao século xviii. As festas do Império, com fama em todo o Reino, atraíam a Alenquer inúmeros romeiros, funcionando o conjunto arquitetónico também como santuário ligado à memória da Rainha Santa.
+A antiga Albergaria do Espírito Santo de Alenquer terá sido criada nas primeiras décadas do século xiii pela infanta [nome], embora tenha sido [nome], fundadora das célebres festas espiritanas, a conceder, em 1321, o compromisso original da Irmandade e a determinar a construção da igreja anexa. A coroa continuaria durante largos séculos a sustentar esta confraria, que contava com confrades tão célebres como [nome], e que conservou as tradições festivas originais pelo menos até ao século xviii. As festas do Império, com fama em todo o Reino, atraíam a Alenquer inúmeros romeiros, funcionando o conjunto arquitetónico também como santuário ligado à memória da Rainha Santa.
 
 Conservam-se atualmente o longo corpo da albergaria medieval, muito danificado, bem como a igreja, totalmente reedificada em 1730 (com talha dourada, teto de madeira pintada e azulejos azuis e brancos setecentistas representando o Espírito Santo), que se articula com o volume transversal de um edifício quinhentista. Este último é aquele que apresenta maior valor estético, plasmado na arcaria de volta perfeita no piso térreo e nas colunas renascentistas do piso superior que suportariam a cobertura de uma loggia dupla.
 

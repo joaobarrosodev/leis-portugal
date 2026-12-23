@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 184/2000. - Por deliberação do Conselho Superior do Ministério Público de 17 de Dezembro de 1999:
 
-Licenciado José Manuel de Carvalho Neves Leitão, procurador-geral-adjunto na Secção de Contencioso Tributário do Tribunal Central Administrativo, nomeado, em comissão de serviço e em regime de destacamento, como auxiliar-coordenador da Secção de Contencioso Tributário do Tribunal Central Administrativo (sem abrir vaga no lugar de origem) - nomeado, em comissão de serviço, coordenador da Secção de Contencioso Tributário do Tribunal Central Administrativo. (Prazo para aceitação da nomeação: cinco dias. Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto na Secção de Contencioso Tributário do Tribunal Central Administrativo, nomeado, em comissão de serviço e em regime de destacamento, como auxiliar-coordenador da Secção de Contencioso Tributário do Tribunal Central Administrativo (sem abrir vaga no lugar de origem) - nomeado, em comissão de serviço, coordenador da Secção de Contencioso Tributário do Tribunal Central Administrativo. (Prazo para aceitação da nomeação: cinco dias. Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Fevereiro de 2000. - O Secretário, José Luís Lopes da Mota.

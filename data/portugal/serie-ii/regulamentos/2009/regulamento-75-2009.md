@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -290,4 +292,4 @@ A observância do cumprimento do presente Regulamento está sujeita a fiscaliza�
 
 Sem prejuízo do estabelecido em legislação específica, a infracção ao disposto no presente Regulamento é punível como contra-ordenação, nos termos previstos no [Decreto-Lei n.º 49/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2002-251975), de 2 de Março.
 
-O Conselho de Administração: José Luís de Azevedo Cacho, presidente - Rui António Monteiro Gomes de Paiva, vogal - Luís Manuel Dionísio Marques, vogal.
+O Conselho de Administração: José Luís de Azevedo Cacho, presidente - [nome], vogal - [nome], vogal.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Não obstante, urgia elaborar o Regulamento de Isenção de Quotas previsto no a
 
 Assim, o Conselho Diretivo Nacional elaborou a presente proposta de Regulamento de Isenção de Quotas, a submeter à aprovação da Assembleia de Representantes, a qual é publicada para consulta pública dos interessados nos termos do disposto no n.º 1 do artigo 101.º, do Código do Procedimento Administrativo.
 
-No âmbito da Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico para: consulta.publica@oep.pt.
+No âmbito da Consulta Pública, as sugestões devem ser comunicadas por correio eletrónico para: [número].
 
 ###### Artigo 1.º — Quotas
 

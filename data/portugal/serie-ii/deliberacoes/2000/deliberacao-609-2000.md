@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,116 +86,116 @@ validation:
 
 Deliberação n.º 609/2000. - Por deliberação de 9 de Maio de 2000 do conselho directivo, foram nomeados, após concurso externo geral de ingresso, provisoriamente, durante o período de um ano, findo o qual se converterá em definitiva na categoria de assistente administrativo do quadro de pessoal deste Centro Regional:
 
-Pedro Miguel Pinto Monteiro.
+[nome].
 
-Maria João Vieira Bronze.
+[nome].
 
-Gustavo Adolfo Monteiro Almeida.
+[nome].
 
-Isabel Maria Afonso Ribeiro Luís.
+[nome].
 
-Maria João Costa Simplício.
+[nome].
 
-Ana Cecília Pinto Marques de Matos Castelo Branco.
+[nome].
 
-Anabela Maria Gomes Sereno.
+[nome].
 
-Susana Cristina Nunes Veloso Martins.
+[nome].
 
-Ricardo Miguel Antunes Rodrigues da Silva.
+[nome].
 
-Graça Maria de Faria Figueiredo.
+[nome].
 
-Maria Manuela Baptista Miranda dos Santos.
+[nome].
 
-Maria Gracinda da Silva Gregório Nascimento.
+[nome].
 
-Maria Madalena Rodrigues Ribeiro.
+[nome].
 
-Patrícia Maria Caria dos Santos Figueiredo da Silva.
+[nome].
 
-Ricardo Manuel Gonçalves da Silva de Deus.
+[nome].
 
-Maria Isabel Pereira de Sousa.
+[nome].
 
-Jaime Fernando de Ferreira Bacelar e Melo.
+[nome].
 
-Ana Margarida de Barros Gonçalves da Cruz.
+[nome].
 
-Lília Maria Ramalho do Carmo Guia.
+[nome].
 
-Natanael José Carvalho da Vinha.
+[nome].
 
-Hugo José Cabral Teixeira.
+[nome].
 
-Íris Maria Serrano Badalo.
+[nome].
 
-Sandra Isabel Fernandes do Carmo Francisco.
+[nome].
 
-Clara Maria Ferreira Bertrand Cabral.
+[nome].
 
-Tiago Timóteo Martins.
+[nome].
 
-Sharmila Regina Monteiro.
+[nome].
 
-Carla Judite Alves Aleixo Bernardo.
+[nome].
 
-Ana Isabel Candeias Amaro.
+[nome].
 
-Ana Cristina Pimenta da Silva Maia Lemos.
+[nome].
 
-Ana Mafalda Saraiva de Cabedo Machado.
+[nome].
 
-Susana Alberto Raposo.
+[nome].
 
-Isabel Maria Quintas Franco Pedro Castelo Pombas.
+[nome].
 
-Maria José da Costa Rolo Domingos Mascarenhas.
+[nome].
 
-Raquel Pinheiro Grou.
+[nome].
 
-Ana Isabel de Jesus Gonçalves Pereira.
+[nome].
 
-Tânia Sofia Farinha Flor.
+[nome].
 
-Luísa Maria Quitério da Glória.
+[nome].
 
-Ana Cristina Ferreira Ramos.
+[nome].
 
-Emília de Fátima Pereira Fiúza da Cunha.
+[nome].
 
-Miguel Filipe Neves Sá.
+[nome].
 
-Estrela de Fátima Real Onofre.
+[nome].
 
-João Paulo Ferreira Fernandes Cardoso dos Reis.
+[nome].
 
-Ana Paula Machado Rodrigues da Silva.
+[nome].
 
-Manuel João Correia Neves.
+[nome].
 
-Sílvia Patrícia Moura Pina.
+[nome].
 
-Paula Cristina Rosa Ferreira.
+[nome].
 
-Patrícia Amaral Sacoto Peixoto.
+[nome].
 
-Cláudia Lopes de Almeida Girão.
+[nome].
 
-Maria Clotilde Mónica Chorão.
+[nome].
 
-Ana Margarida Roque Pereira Abegão.
+[nome].
 
-Maria José Alves Ricardo.
+[nome].
 
-Palmira Maria Conchinha Cardoso Rei.
+[nome].
 
 Pela mesma deliberação e concurso foram nomeados em regime de comissão de serviço os funcionários deste Centro Regional a seguir indicados:
 
-Rui Miguel dos Santos Ramalhete - com a categoria de motorista de ligeiros.
+[nome] - com a categoria de motorista de ligeiros.
 
-Filipe Manuel Pereira Malaia - com a categoria de motorista de ligeiros.
+[nome] - com a categoria de motorista de ligeiros.
 
-Bruno Miguel Lourenço Branco Ramos Cardoso - com a categoria de ajudante de microfilmagem.
+[nome] - com a categoria de ajudante de microfilmagem.
 
 10 de Maio de 2000. - Pelo Conselho Directivo, Zélia Brito.

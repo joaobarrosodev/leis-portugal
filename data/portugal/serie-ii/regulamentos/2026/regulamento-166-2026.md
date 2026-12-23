@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1111,7 +1113,7 @@ b) A pessoa arrendatária ou elemento do agregado familiar desta que ceda a habi
 
 ###### Artigo 60.º — Equipa de Gestão de Bairros Municipais de Arrendamento Apoiado do Município da Nazaré
 
-1 - Esta equipa deverá fazer-se constituir por elementos que lhe confiram o caráter multidisciplinar, de entre o Gabinete de Ação Social e o Gabinete de Habitação deste Município, equipa que deverá prestar, sempre que possível, uma intervenção de proximidade, junto das pessoas/famílias, residentes nos Bairros Municipais de Arrendamento Apoiado, que estejam sujeitas/expostas a situações de exclusão, marginalidade, dependências e pobreza persistente.
+1 - Esta equipa deverá fazer-se constituir por elementos que lhe confiram o caráter multidisciplinar, de entre o Gabinete de Ação Social e o Gabinete de Habitação deste Município, equipa que deverá prestar, sempre que possível, uma intervenção de proximidade, junto das pessoas/famílias, residentes nos [morada], que estejam sujeitas/expostas a situações de exclusão, marginalidade, dependências e pobreza persistente.
 
 2 - Consideram-se competências desta Equipa:
 

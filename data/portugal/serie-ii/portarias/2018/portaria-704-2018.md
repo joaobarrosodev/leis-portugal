@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ validation:
 
 Considerando que os municípios constituem parceiros privilegiados do Governo na manutenção de um Estado seguro, a área governativa da Administração Interna através da Guarda Nacional Republicana (GNR) celebrou, em setembro de 2015, um Protocolo com o Município de Penafiel visando a construção de um edifício para instalação do Posto Territorial da GNR de Paço de Sousa;
 
-Considerando que pela [Portaria n.º 653/2015](https://diariodarepublica.pt/dr/detalhe/portaria/653-2015-70133486), de 28 de agosto, foi autorizada a GNR a assumir os encargos relativos à construção do Posto Territorial da GNR de Paço de Sousa, no prédio urbano, sito no lugar de Franco, na freguesia de Paço de Sousa, descrito na Conservatória do Registo Predial de Penafiel sob o n.º 2023, inscrito na respetiva matriz predial urbana sob os artigos n.º 1850 e n.º 1632, até ao montante máximo de (euro) 846.000,00, acrescido de IVA à taxa legal em vigor;
+Considerando que pela [Portaria n.º 653/2015](https://diariodarepublica.pt/dr/detalhe/portaria/653-2015-70133486), de 28 de agosto, foi autorizada a GNR a assumir os encargos relativos à construção do Posto Territorial da GNR de Paço de Sousa, no prédio urbano, sito no lugar de Franco, na freguesia de Paço de Sousa, descrito na Conservatória do Registo Predial de Penafiel sob o n.º [número], inscrito na respetiva matriz predial urbana sob os artigos n.º [número] e n.º [número], até ao montante máximo de (euro) 846.000,00, acrescido de IVA à taxa legal em vigor;
 
 Considerando que, por vicissitudes várias e fatores imprevisíveis, não foi possível concluir as obras de construção do Posto Territorial de Paço de Sousa no ano de 2017, conforme fora escalonado, importando por isso proceder ao reescalonamento plurianual da respetiva despesa para os anos 2018 e 2019, sem que tal origine um aumento do encargo total, previsto na portaria suprarreferida;
 

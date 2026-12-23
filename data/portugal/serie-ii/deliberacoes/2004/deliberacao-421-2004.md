@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,20 +88,20 @@ Deliberação n.º 421/2004. - Por deliberações do conselho de administração
 
 De 19 de Fevereiro de 2004:
 
-Maria Conceição Cruz Santos, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Março de 2004, pelo período de um ano.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Março de 2004, pelo período de um ano.
 
 De 25 de Fevereiro de 2004:
 
-Maria Helena Alves Pereira, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Março de 2004, pelo período de um ano.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 2 de Março de 2004, pelo período de um ano.
 
 De 2 de Março de 2004:
 
-Claúdia Conceição Lopes Saraiva Cardoso, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrecido (quarenta e duas horas semanais) a partir de 18 de Março de 2004, pelo período de três meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrecido (quarenta e duas horas semanais) a partir de 18 de Março de 2004, pelo período de três meses.
 
 De 11 de Março de 2004:
 
-Odete Susana Sousa Lourenço Conde, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 15 de Março de 2004, pelo período de um mês.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 15 de Março de 2004, pelo período de um mês.
 
-Clementina Maria Atanásio Varelas, assessora da carreira técnica superior de saúde, ramo de farmácia, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2004, pelo período de um ano.
+[nome], assessora da carreira técnica superior de saúde, ramo de farmácia, do quadro deste Centro - autorizada a renovação do regime de horário acrescido (quarenta e duas horas semanais) a partir de 21 de Março de 2004, pelo período de um ano.
 
 17 de Março de 2004. - O Administrador Hospitalar, Carlos Gante.

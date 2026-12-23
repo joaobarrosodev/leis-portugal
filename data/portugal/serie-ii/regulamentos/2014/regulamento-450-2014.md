@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Regulamento n.º 450/2014
 
-Dr. Carlos Alexandre Henriques Saldanha, Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
+Dr. [nome], Chefe de Divisão de Administração Urbanismo e Recursos Humanos do Município de Elvas, com subdelegação de competências conferidas por despacho de 21 de novembro de 2013.
 
 Torna público que, a Assembleia Municipal de Elvas, em sessão ordinária de 29 de setembro de 2014, aprovou as Alterações ao Regulamento Municipal do Cartão de Idade de Ouro, oportunamente aprovadas nas reuniões de Câmara Municipal realizadas nos dias 25 de junho de 2014 e 10 de setembro de 2014 e para os efeitos legais é feita a presente publicação do referido regulamento.
 
@@ -112,7 +114,7 @@ d) Não ser titular de valores mobiliários, prestações periódicas, regalias 
 
 e) Ser residente no Município de Elvas pelo menos há um ano e estar recenseado.
 
-2 - Independentemente de se verificarem ou não as condições referidas nas alíneas b), c) ou d), do número anterior, o requerente, desde que residente em Elvas há um ano e recenseado, que tenha mais de 50 anos, desde que seja portador de deficiência, temporária ou definitiva, com grau superior a 60 %, poderá usufruir do Cartão da Idade de Ouro.
+2 - Independentemente de se verificarem ou não as condições referidas nas alíneas b), c) ou d), do número anterior, o requerente, desde que residente em [morada] há um ano e recenseado, que tenha mais de 50 anos, desde que seja portador de deficiência, temporária ou definitiva, com grau superior a 60 %, poderá usufruir do Cartão da Idade de Ouro.
 
 3 - No caso da deficiência ser temporário este benefício durará enquanto durar a mesma, sem prejuízo de se virem a verificar as condições de atribuição referidas no n.º 1 do presente artigo.
 

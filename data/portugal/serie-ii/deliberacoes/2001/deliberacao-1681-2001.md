@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Deliberação n.º 1681/2001. - Por deliberação do conselho de administração
 
 Carpinteiro:
 
-Alfredo de Jesus Franco, GP - 5A; GD - 2; BR - 15. (Não carece de visto do Tribunal de Contas.)
+[nome], GP - 5A; GD - 2; BR - 15. (Não carece de visto do Tribunal de Contas.)
 
 26 de Setembro de 2001. - O Vogal do Conselho de Administração, João Américo Sales Pereira.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1675831:por
 title: Deliberação n.º 436/2013
 short_title: null
-summary: Designação em regime de substituição da licenciada Maria Alexandra Bento Pires Videira como diretora da Unidade de
-  Contratação Pública
+summary: Designação em regime de substituição da licenciada [nome] como diretora da Unidade de Contratação Pública
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,37 +94,11 @@ validation:
 
 Os estatutos da Casa Pia de Lisboa, I. P., aprovados pela Portaria n.º 24/2013, de 24 de janeiro, incluem na organização interna deste Instituto, os Centros de Educação e Desenvolvimento, os Serviços centrais e o Centro Cultural Casapiano. Os Serviços centrais, para além das unidades que vierem a ser criadas por deliberação do conselho diretivo, compreendem o Departamento de Apoio à Coordenação e o Departamento de Serviços Partilhados, bem como as unidades de recursos humanos, de auditoria e qualidade e de assuntos jurídicos e contencioso.
 
-Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro p.p., proceder à designação, em regime de substituição, da licenciada Maria Alexandra Bento Pires Videira, como diretora da unidade de contratação pública, cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
+Assim, o conselho diretivo, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, deliberou em 7 de fevereiro p.p., proceder à designação, em regime de substituição, da licenciada [nome], como diretora da unidade de contratação pública, cargo de direção intermédia de 2.º grau, com efeitos a 1 de fevereiro de 2013.
 
 Nota curricular
 
-Maria Alexandra Bento Pires Videira
-
-Formação académica:
-
-Licenciatura em Gestão pela Universidade Internacional
-
-Percurso profissional:
-
-Desde 2005 - diretora de unidade de aprovisionamento e logística na CPL, I. P.;
-
-Desde 2004 - formadora do módulo de material management do sistema de informação financeira, na Segurança Social;
-
-Desde 2001 - técnica superior no grupo de trabalho do sistema de informação financeira do IGFSS, I. P.
-
-Desde 1999 - responsável do aprovisionamento pela gestão de stocks do IGFSS, I. P.;
-
-Desde 1997 - integrada no grupo de trabalho de reorganização e informatização do serviço de gestão de recursos humanos do hospital de Santa Maria (HSM);
-
-Desde 1994 - responsável pelo atendimento público nas áreas de enfermagem, administrativa e auxiliar do HSM;
-
-Desde 1992 - secretariado da gestão de recursos humanos do HSM;
-
-Desde 1990 - integrada na gestão de recursos humanos (área médica) do HSM.
-
-Formação profissional:
-
-Frequentou diversas ações de formação contínua, tendo realizado, com aproveitamento, o programa de formação em gestão pública (FORGEP).
+[…]
 
 11 de fevereiro de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

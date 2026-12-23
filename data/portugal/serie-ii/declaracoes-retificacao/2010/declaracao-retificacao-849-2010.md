@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ Por ter saído com inexactidão, republica-se a declaração de rectificação n
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/04/084000000/2269422695.pdf)
 
-23 de Abril de 2010. - A Alta-Comissária para a Imigração e Diálogo Intercultural, Rosário Farmhouse.
+23 de Abril de 2010. - A Alta-Comissária para a Imigração e Diálogo Intercultural, [nome].
 
 203184786

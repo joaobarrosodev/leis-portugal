@@ -4,7 +4,7 @@ id: pt:dre:1143256938:por
 title: Deliberação n.º 750/2026
 short_title: null
 summary: Delegação de competências no diretor da Direção de Serviços Partilhados de Infraestrutura de Tecnologia de Informação
-  e Comunicação (DITIC) da ESPAP, I. P. ― Ruben Oldemiro Bettencourt Silveira.
+  e Comunicação (DITIC) da ESPAP, I. P. ― [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 750/2026
 
-O Presidente do Conselho Diretivo da ESPAP, I. P., ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo e do disposto no n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, bem como no disposto no n.º 4 do artigo 4.º-A do [Decreto-Lei n.º 33/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484), de 11 de fevereiro, delibera delegar no Diretor da Direção de Serviços Partilhados de Infraestrutura de Tecnologia de Informação e Comunicação (DITIC) da ESPAP, I. P. - Ruben Oldemiro Bettencourt Silveira, a seguinte competência:
+O Presidente do Conselho Diretivo da ESPAP, I. P., ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo e do disposto no n.º 3 do artigo 5.º do [Decreto-Lei n.º 117-A/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-a-2012-411608), de 14 de junho, na sua redação atual, no âmbito das competências próprias previstas no artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, bem como no disposto no n.º 4 do artigo 4.º-A do [Decreto-Lei n.º 33/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484), de 11 de fevereiro, delibera delegar no Diretor da Direção de Serviços Partilhados de Infraestrutura de Tecnologia de Informação e Comunicação (DITIC) da ESPAP, I. P. - [nome], a seguinte competência:
 
 1 - No âmbito de aquisições cujo valor do contrato seja igual ou inferior ao limite máximo estabelecido para a adoção do ajuste direto, a confirmação prevista na alínea e) do n.º 2 do artigo 4.º do [Decreto-Lei n.º 33/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484), de 11 de fevereiro, quanto à inexistência de soluções alternativas em «software livre ou de código aberto» ou de soluções em «software livre ou de código aberto» cujo custo total de utilização da solução seja inferior à solução em software proprietário ou sujeito a licenciamento específico, sempre que a decisão de contratar seja relativa à aquisição de licenças de software previstas nas rubricas «Software informático».
 

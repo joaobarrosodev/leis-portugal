@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2133163:por
 title: Deliberação n.º 252/2007
 short_title: null
-summary: Equiparação a bolseiro à enfermeira-supervisora Idalina Conceição Santos Peres Bessa Vilela
+summary: Equiparação a bolseiro à enfermeira-supervisora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 252/2007
 
-Por deliberação de 18 de Janeiro 2007 do conselho de administração deste Centro Hospitalar, foi autorizada a equiparação a bolseiro para frequência de doutoramento em Ciências de Enfermagem, por um ano, a iniciar em 31 de Janeiro de 2007, à enfermeira-supervisora Idalina Conceição Santos Peres Bessa Vilela. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação de 18 de Janeiro 2007 do conselho de administração deste Centro Hospitalar, foi autorizada a equiparação a bolseiro para frequência de doutoramento em Ciências de Enfermagem, por um ano, a iniciar em 31 de Janeiro de 2007, à enfermeira-supervisora [nome]. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 30 de Janeiro de 2007. - O Chefe de Repartição, por competência subdelegada, Domingos Moreira Lopes.

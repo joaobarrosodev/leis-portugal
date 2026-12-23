@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 502/2004
 
-Deliberação n.º 502/2004. - Considerando que a Comissão Europeia proferiu a Decisão C(2004) 622, de 23 de Fevereiro de 2004, na qual determina a alteração das autorizações nacionais de introdução no mercado do medicamento para uso humano Lisinopril Stada, constantes do seu anexo I, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) delibera o seguinte:
+Deliberação n.º 502/2004. - Considerando que a Comissão Europeia proferiu a Decisão C(2004) 622, de 23 de Fevereiro de 2004, na qual determina a alteração das autorizações nacionais de introdução no mercado do medicamento para uso humano [nome], constantes do seu anexo I, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento (INFARMED) delibera o seguinte:
 
 1 - Nos termos da Decisão da Comissão Europeia C(2004) 622, de 23 de Fevereiro de 2004, o titular das autorizações de introdução no mercado do medicamento constante do anexo I da referida decisão deve dar-lhe cumprimento, com base nas conclusões científicas e nos motivos que constam do seu anexo II, e apresentar ao INFARMED, no prazo de 10 dias a contar da respectiva notificação, resumo das características do medicamento (que deverá obedecer ao disposto no seu anexo III), folheto informativo e cartonagens em conformidade.
 

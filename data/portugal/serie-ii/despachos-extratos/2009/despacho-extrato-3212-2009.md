@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1852055:por
 title: Despacho (extracto) n.º 3212/2009
 short_title: null
-summary: Nomeação de Cecília Maria Antunes Luís Sanches, na sequência de dispensa de estágio, na categoria de técnica superior
-  de 2.ª classe
+summary: Nomeação de [nome], na sequência de dispensa de estágio, na categoria de técnica superior de 2.ª classe
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,6 +94,6 @@ validation:
 
 Por despacho de 13 de Dezembro de 2008:
 
-Cecília Maria Antunes Luís Sanches, técnica superior estagiária, da carreira de técnica superior, de dotação global, do mapa de pessoal do Ex-Instituto da Cooperação Portuguesa, nomeada, na sequência de dispensa de estágio, técnica superior de 2.ª classe, da mesma carreira e mapa de pessoal, com efeitos a 17 de Dezembro de 2008, ficando posicionada no escalão 1 índice 400, da respectiva categoria, ao abrigo do artigo 5.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, conjugado com o artigo 4.º, n.º 1, alínea d) do [Decreto-Lei n.º 404/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1998-191111), de 18 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior estagiária, da carreira de técnica superior, de dotação global, do mapa de pessoal do Ex-Instituto da Cooperação Portuguesa, nomeada, na sequência de dispensa de estágio, técnica superior de 2.ª classe, da mesma carreira e mapa de pessoal, com efeitos a 17 de Dezembro de 2008, ficando posicionada no escalão 1 índice 400, da respectiva categoria, ao abrigo do artigo 5.º do [Decreto-Lei n.º 265/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1988-378358), de 28 de Julho, conjugado com o artigo 4.º, n.º 1, alínea d) do [Decreto-Lei n.º 404/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1998-191111), de 18 de Dezembro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 14 de Janeiro de 2009. - O Vice-Presidente, Artur Lami.

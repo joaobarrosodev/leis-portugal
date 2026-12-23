@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 655/2005. - Por deliberação do conselho de administração de 20 de Abril de 2005:
 
-Maria do Rosário Soares Franco Beirão, administradora hospitalar de 3.ª classe - autorizado o gozo de licença sem vencimento de 90 dias, com os primeiros 60 dias a iniciar em 2 de Maio de 2005 e os restantes 30 em data a marcar oportunamente, até ao final do ano, de acordo com o estipulado no n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
+[nome], administradora hospitalar de 3.ª classe - autorizado o gozo de licença sem vencimento de 90 dias, com os primeiros 60 dias a iniciar em 2 de Maio de 2005 e os restantes 30 em data a marcar oportunamente, até ao final do ano, de acordo com o estipulado no n.º 1 do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março.
 
 22 de Abril de 2005. - O Vogal Executivo, Pedro Roldão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 490/2010
 
-1 - Ao abrigo do disposto no n.º 5 do artigo 34.º, dos Estatutos do ISCTE - Instituto Universitário de Lisboa, ([Despacho Normativo n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2009-2639684), de 30 de Abril, publicados no Diário da República, 2.ª série, n.º 89, de 8 de Maio), e nos termos do n.º 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, o Conselho de Gestão delibera delegar com a faculdade de subdelegação, na Licenciada Teresa de Jesus Iria Salvador Laureano, Directora da Direcção de Serviços Financeiros e Patrimonial do ISCTE - Instituto Universitário de Lisboa (ISCTE - IUL), e no âmbito destes serviços, a competência para:
+1 - Ao abrigo do disposto no n.º 5 do artigo 34.º, dos Estatutos do ISCTE - Instituto Universitário de Lisboa, ([Despacho Normativo n.º 18/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2009-2639684), de 30 de Abril, publicados no Diário da República, 2.ª série, n.º 89, de 8 de Maio), e nos termos do n.º 3 do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, o Conselho de Gestão delibera delegar com a faculdade de subdelegação, na Licenciada [nome], Directora da Direcção de Serviços Financeiros e Patrimonial do ISCTE - Instituto Universitário de Lisboa (ISCTE - IUL), e no âmbito destes serviços, a competência para:
 
 1.1 - Praticar todos os actos que não envolvendo juízos de oportunidade e conveniência não possam deixar de ser praticados uma vez verificados os pressupostos de facto que condicionam a respectiva legalidade;
 

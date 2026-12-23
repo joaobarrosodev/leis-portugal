@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Deliberação n.º 578/2006. - A firma Generis Farmacêutica, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Carvedilol Satie, 3,125 mg, Comprimidos Revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4878781, 4878880 e 4878989;
+[nome], 3,125 mg, Comprimidos Revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4878781, 4878880 e [número];
 
-Carvedilol Satie, 6,25 mg, Comprimidos Revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879086 e 4879185;
+[nome], 6,25 mg, Comprimidos Revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879086 e [número];
 
-Carvedilol Satie, 12,5 mg, Comprimidos Revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879284 e 4879383;
+[nome], 12,5 mg, Comprimidos Revestidos, concedida em 23 de Novembro de 2003, consubstanciada na autorização com os registos n.os 4879284 e 4879383;
 
 requereu ao INFARMED a revogação do mesmo conforme ofícios de 14 de Fevereiro de 2006.
 

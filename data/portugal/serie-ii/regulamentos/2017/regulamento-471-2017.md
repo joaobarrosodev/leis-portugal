@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ b) O respeito pelos direitos de autor.
 
 O material disponível na Testoteca pode ser acedido no local referido no Artigo 3.º deste Regulamento, durante um período máximo de duas horas, sob supervisão de um funcionário, implicando:
 
-1 - O agendamento prévio para consulta do material junto do funcionário da Testoteca ou através de contacto eletrónico (endereço eletrónico para o efeito: testoteca@mail.uma.pt).
+1 - O agendamento prévio para consulta do material junto do funcionário da Testoteca ou através de contacto eletrónico (endereço eletrónico para o efeito: [número]).
 
 2 - A verificação dos materiais pelo requisitante e pelo funcionário antes e após o período da consulta.
 

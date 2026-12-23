@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,16 +86,16 @@ validation:
 
 Deliberação n.º 958/2001 - AP. - Por deliberação de 4 de Abril de 2001 do conselho de administração, cessam o regime de horário acrescido em 31 de Março de 2001 os seguintes enfermeiros do quadro de pessoal deste Hospital:
 
-Carlos Manuel Silva Ramos - enfermeiro graduado.
+[nome] - enfermeiro graduado.
 
-Daniela Arminda Pereira Carneiro - enfermeira nível I.
+[nome] - enfermeira nível I.
 
-Maria Clara Maia Silva - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Maria Conceição Barros Salazar Coimbra - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Paula Carmo Afonso Fernandes Miguel - enfermeira graduada.
+[nome] - enfermeira graduada.
 
-Ana Maria Costa Mota - enfermeira especialista.
+[nome] - enfermeira especialista.
 
 16 de Abril de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

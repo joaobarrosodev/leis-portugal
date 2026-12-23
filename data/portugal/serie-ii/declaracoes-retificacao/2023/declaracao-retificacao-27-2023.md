@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ deve ler-se:
 
 No ponto xii - Constituição do júri, onde se lê:
 
-«Doutora Ana Paula Coelho Duarte, Professora Catedrática da Universidade da Beira Interior.»
+«Doutora [nome], Professora Catedrática da Universidade da Beira Interior.»
 
 deve ler-se:
 
-«Doutora Ana Paula Coelho Duarte, Professora Catedrática da Faculdade de Ciências da Saúde da Universidade da Beira Interior.»
+«Doutora [nome], Professora Catedrática da Faculdade de Ciências da Saúde da Universidade da Beira Interior.»
 
 21 de dezembro de 2022. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -316,17 +318,17 @@ ii) Bairro das Marinhas (frações privadas e do IHRU).
 
 d) Bairros desenvolvidos por Cooperativas de Habitação Económica cuja construção tenha sido objetivo de financiamento público:
 
-i) CHE Lagoense Lagoa;
+i) [nome];
 
-ii) CHE Lagoense Parchal;
+ii) [nome];
 
-iii) CHE Lagoense Pateiro;
+iii) [nome];
 
-iv) CHE Lagoense Ramalheiro, Porches;
+iv) [nome], Porches;
 
-v) CHE Lagoense Bela Vista;
+v) [nome] Bela Vista;
 
-vi) CHE Lagoense Cercas de São José, Lagoa;
+vi) [nome] de São José, Lagoa;
 
 vii) Bairro Arade, Ferragudo;
 
@@ -562,7 +564,7 @@ Figura 7 Bairro das Casas dos Pescadores, Ferragudo [artigo 7.º n.º 1 alínea 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1182870909/1182871025.png) |
 | --- |
 
-Figura 8 Bairro CHE Lagoense Lagoa e Cercas de São José, Lagoa [artigo 7.º n.º 1 alíneas d) i. e vii.]
+Figura 8 Bairro [nome] de São José, Lagoa [artigo 7.º n.º 1 alíneas d) i. e vii.]
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1182870909/1182871026.png) |
 | --- |
@@ -621,7 +623,7 @@ Figura 18 Área de Reabilitação Urbana de Ferragudo
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1182870909/1182871036.png) |
 | --- |
 
-Figura 19 Área de Reabilitação Urbana da Mexilhoeira da Carregação e Calvário
+Figura 19 Área de Reabilitação Urbana da [nome]
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1182870909/1182871037.png) |
 | --- |

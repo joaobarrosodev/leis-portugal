@@ -4,8 +4,7 @@ id: pt:dre:127698920:por
 title: Despacho n.º 35/2020
 short_title: null
 summary: Delega com a faculdade de subdelegação na Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho
-  Ferreira, e no Secretário de Estado do Cinema, Audiovisual e Media, Nuno Artur Silva, competências para a prática de vários
-  atos
+  Ferreira, e no Secretário de Estado do Cinema, Audiovisual e Media, [nome], competências para a prática de vários atos
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,7 +183,7 @@ ii) Autorizar, nos termos do n.º 1 do artigo 19.º do [Decreto-Lei n.º 197/99]
 
 iii) Autorizar, nos termos do n.º 1 do artigo 20.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, alterado pelo [Decreto-Lei n.º 245/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2003-482628), de 7 de outubro, pelo [Decreto-Lei n.º 1/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2005-457213), de 4 de janeiro, e pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, cumpridos os procedimentos legais, as despesas com contratos de arrendamento de bens imóveis para instalação de serviços e organismos.
 
-II - No Secretário de Estado do Cinema, Audiovisual e Media, Nuno Artur Silva:
+II - No Secretário de Estado do Cinema, Audiovisual e Media, [nome]:
 
 A) Os poderes que me foram conferidos relativos aos seguintes serviços, organismos e entidades:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ validation:
 
 # Portaria n.º 318/2002 (2.ª série)
 
-Portaria n.º 318/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c), do n.º 1 do artigo 68.º e de acordo com o artigo 130.º e o n.º 1 do artigo 214.º do Estatuto dos Militares das Forças Armadas (EMFAR) posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ingressar na categoria de oficial na classe de técncios de saúde o SAJ H (203977) João Manuel Fernandes Esteves, o 1 SAR HP (738980) Vítor Manuel Martins Escalda, o SAJ H (286077) Ricardo Peralta dos Santos e o SAJ H (203677) José Guilherme Pontes Leitão no posto de subtenente, a contar de 21 de Dezembro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Portaria n.º 318/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c), do n.º 1 do artigo 68.º e de acordo com o artigo 130.º e o n.º 1 do artigo 214.º do Estatuto dos Militares das Forças Armadas (EMFAR) posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, ingressar na categoria de oficial na classe de técncios de saúde o SAJ H ([número]) [nome], o 1 SAR HP ([número]) [nome], o SAJ H ([número]) [nome] e o SAJ H ([número]) [nome] no posto de subtenente, a contar de 21 de Dezembro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, de acordo com a alínea c) do n.º 1 e o n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto, tendo direito, nos casos aplicáveis, ao diferencial remuneratório nos termos dos n.os 2 e 4 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do segundo-tenente da classe de técnicos de saúde (319475) Carlos Manuel Antunes de Sousa.
+Estes militares, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade e classe à esquerda do segundo-tenente da classe de técnicos de saúde ([número]) [nome].
 
 4 de Fevereiro de 2002. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante.

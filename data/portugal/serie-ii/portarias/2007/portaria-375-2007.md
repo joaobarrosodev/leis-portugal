@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ Considerando que a 31 de Março de 2007 atingem o seu termo os diversos contrato
 
 Os edifícios em Lisboa que serão abrangidos pela prestação de serviços são os que constam dos contratos actualmente em vigor, havendo ainda a possibilidade contratual de excluir qualquer deles em qualquer momento, por necessidade de desocupação, a saber:
 
-Rua de Fernando Curado Ribeiro, 4, 4-A e G;
+Rua [morada], 4-A e G;
 
-Avenida de António Augusto Aguiar, 25, 3.º;
+Avenida [morada];
 
-Rua de Castilho, 201, 4.º, esquerdo;
+Rua [morada];
 
-Rua de Cipriano Dourado, 14-B;
+Rua [morada];
 
 Rua de Vasco da Gama, 7;
 
-Rua de Castilho, 36, cave, rés-do-chão, 1.º e 2.º;
+Rua [morada], rés-do-chão, 1.º e 2.º;
 
-Rua de Castilho, 45-51;
+Rua [morada]-51;
 
 Avenida de 5 de Outubro, 85, 2.º, 3.º, 4.º, 8.º e 9.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1210/2003 - AP
 
-Deliberação n.º 1210/2003 - AP. - Por deliberação de 4 de Julho de 2003 do conselho de administração do Hospital Dr. Francisco Zagalo, foi aceite o pedido de rescisão do contrato administrativo de provimento, com efeitos a partir de 22 de Julho de 2003, da enfermeira Susana Isabel Almeida Sá Rodrigues. (Isento de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 1210/2003 - AP. - Por deliberação de 4 de Julho de 2003 do conselho de administração do Hospital Dr. Francisco Zagalo, foi aceite o pedido de rescisão do contrato administrativo de provimento, com efeitos a partir de 22 de Julho de 2003, da enfermeira [nome]. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Agosto de 2003. - O Administrador-Delegado, Jorge Nobre Mourão.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2342/2013
 
-Por despacho de S. Ex.ª o Secretário de Estado da Saúde, datado de 12 de setembro p.p., foi autorizado o pedido de transição para o regime de trabalho a que correspondem 40 horas semanais, nos termos e ao abrigo do artigo 5.º, n.º 4, do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro, à assistente graduada sénior de Medicina Geral e Familiar, da carreira especial médica Maria Cecília Gil Lopes, vinculada ao mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P.E.
+Por despacho de S. Ex.ª o Secretário de Estado da Saúde, datado de 12 de setembro p.p., foi autorizado o pedido de transição para o regime de trabalho a que correspondem 40 horas semanais, nos termos e ao abrigo do artigo 5.º, n.º 4, do [Decreto-Lei n.º 266-D/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430), de 31 de dezembro, à assistente graduada sénior de Medicina Geral e Familiar, da carreira especial médica [nome], vinculada ao mapa de pessoal da Unidade Local de Saúde do Litoral Alentejano, E. P.E.
 
 O mesmo produzirá efeitos a 01/12/2013 conforme deliberação do Conselho de Administração da Unidade Local de Saúde de 26/11/2013. (Isento de fiscalização prévia do Tribunal de Contas)
 

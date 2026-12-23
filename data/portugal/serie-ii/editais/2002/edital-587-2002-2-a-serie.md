@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,19 +164,19 @@ CF=((AC)+(E))/2
 
 12 - O júri do concurso terá a seguinte composição:
 
-Presidente - Alfredo Cruz Lourenço, professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
+Presidente - [nome], professor-coordenador da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais efectivos:
 
-Ana Maria Correia Albuquerque Queirós, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Rosa Maria Correia Jerónimo Pedroso, professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
 
 Vogais suplentes:
 
-Luís Manuel da Cunha Batalha, professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professor-adjunto da Escola Superior de Enfermagem de Bissaya Barreto.
 
-Regina Maria Fernandes de Jesus Ponte Correia Amado, professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Bissaya Barreto.
 
 13 - Ao júri reserva-se a possibilidade de solicitar informações complementares, se tal se considerar necessário.
 

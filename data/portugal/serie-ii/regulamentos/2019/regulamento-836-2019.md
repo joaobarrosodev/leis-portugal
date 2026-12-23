@@ -4,7 +4,7 @@ id: pt:dre:125699433:por
 title: Regulamento n.º 836/2019
 short_title: null
 summary: Alteração ao Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior na Escola
-  Superior de Saúde Egas Moniz
+  Superior de Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ validation:
 
 # Regulamento n.º 836/2019
 
-Nos termos do artigo 25.º da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, a Escola Superior de Saúde Egas Moniz (ESSEM), torna público a alteração ao [Regulamento n.º 609/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/609-2016-74774828), designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior. Ouvidos os órgãos académicos e após aprovação pelo Diretor da Escola Superior de Saúde Egas Moniz, a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
+Nos termos do artigo 25.º da [Portaria n.º 181-D/2015](https://diariodarepublica.pt/dr/detalhe/portaria/181-d-2015-67552512), de 19 de junho, a Escola Superior de Saúde [nome] (ESSEM), torna público a alteração ao [Regulamento n.º 609/2016](https://diariodarepublica.pt/dr/detalhe/regulamento/609-2016-74774828), designado de Regimes de Reingresso e de Mudança de Par Instituição/Curso no Ensino Superior. Ouvidos os órgãos académicos e após aprovação pelo Diretor da Escola Superior de Saúde [nome], a Egas Moniz - Cooperativa de Ensino Superior, CRL., sua entidade instituidora, manda publicar o referido Regulamento.
 
 9 de outubro de 2019. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -134,7 +136,7 @@ Regulamento dos Regimes de Reingresso e de Mudança de Par Instituição/Curso n
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Saúde Egas Moniz, adiante designada por ESSEM.
+1 - O presente Regulamento disciplina os regimes de reingresso e de mudança de par instituição/curso na Escola Superior de Saúde [nome], adiante designada por ESSEM.
 
 2 - O disposto no presente Regulamento aplica-se aos ciclos de estudos, ministrados na ESSEM, conducentes ao grau de licenciado e ao diploma de técnico superior profissional, adiante todos genericamente designados por cursos.
 

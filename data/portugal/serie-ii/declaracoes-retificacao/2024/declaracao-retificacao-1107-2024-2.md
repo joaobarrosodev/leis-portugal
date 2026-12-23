@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Onde se lê:
 
 | Nome | Carreira/categoria | Posição | Nível |
 | --- | --- | --- | --- |
-| Afonso Henrique Rocha Vieira | Assistente Técnico | 10 | 10 |
-| Dinis António Barros | Técnico Superior | 6 | 6 |
+| [nome] | Assistente Técnico | 10 | 10 |
+| [nome] | Técnico Superior | 6 | 6 |
 
 deve ler-se:
 
 | Nome | Carreira/categoria | Posição | Nível |
 | --- | --- | --- | --- |
-| Afonso Henrique Rocha Vieira | Assistente Operacional | 10 | 10 |
-| Dinis António Barros | Assistente Operacional | 6 | 6 |
+| [nome] | Assistente Operacional | 10 | 10 |
+| [nome] | Assistente Operacional | 6 | 6 |
 
 4 de dezembro de 2024. - O Vereador dos Recursos Humanos, Dr. Rodrigo dos Santos Lopes.
 

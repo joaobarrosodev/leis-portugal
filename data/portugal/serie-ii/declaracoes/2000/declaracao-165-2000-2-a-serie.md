@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Declaração n.º 165/2000 (2.ª série). - Nos termos do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro declarou de utilidade pública, por despacho de 10 de Maio de 2000:
 
-Associação Recreativa, Desportiva, Cultural e Social do Casal Pardo, com sede em Alfeizerão, Alcobaça;
+Associação Recreativa, Desportiva, Cultural e Social do [nome], com sede em Alfeizerão, Alcobaça;
 
 Grupo Desportivo de São Roque, com sede em Vila Chã, Oliveira de Azeméis;
 

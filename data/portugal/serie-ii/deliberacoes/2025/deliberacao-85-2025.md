@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 85/2025
 
-Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º, artigo 92.º, n.os1 e 2 alínea b) e artigo 93.º n.º 2 da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, e considerando a não comprovação das competências necessárias para o exercício da função, torna-se público que a deliberação do Executivo de 26 de setembro de 2024 que determinou a mobilidade interna do Assistente Operacional José Afonso Andrade Lima para a categoria de Encarregado Operacional, na posição remuneratória 1, nível 1, com efeitos a 01 de outubro de 2024, fica Revogada.
+Em cumprimento do disposto na alínea b) do n.º 1 do artigo 4.º, artigo 92.º, n.os1 e 2 alínea b) e artigo 93.º n.º 2 da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 de junho, e considerando a não comprovação das competências necessárias para o exercício da função, torna-se público que a deliberação do Executivo de 26 de setembro de 2024 que determinou a mobilidade interna do Assistente Operacional [nome] para a categoria de Encarregado Operacional, na posição remuneratória 1, nível 1, com efeitos a 01 de outubro de 2024, fica Revogada.
 
-Assim, o funcionário José Afonso Andrade Lima reverterá à sua categoria anterior de Assistente Operacional a partir de 01 de janeiro de 2025.
+Assim, o funcionário [nome] reverterá à sua categoria anterior de Assistente Operacional a partir de 01 de janeiro de 2025.
 
 10 de janeiro de 2025. - A Presidente da Junta, Isabel Maria da Costa Ferreira.
 

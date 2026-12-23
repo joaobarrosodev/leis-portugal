@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 157/2006
 
-Deliberação n.º 157/2006. - De acordo com o artigo 6.º do [Decreto-Lei n.º 408/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1998-186752), de 21 de Dezembro, e ao abrigo do artigo 35.º do Código do Procedimento Administrativo, conjugado com as disposições constantes no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, a direcção do Instituto do Cinema, Audiovisual e Multimédia (ICAM), na sua reunião ordinária de 12 de Janeiro de 2006, deliberou delegar na directora do Departamento Administrativo e Financeiro, Ana Catarina Barbosa Costa Correia Botelho de Sousa, as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
+Deliberação n.º 157/2006. - De acordo com o artigo 6.º do [Decreto-Lei n.º 408/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1998-186752), de 21 de Dezembro, e ao abrigo do artigo 35.º do Código do Procedimento Administrativo, conjugado com as disposições constantes no artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, a direcção do Instituto do Cinema, Audiovisual e Multimédia (ICAM), na sua reunião ordinária de 12 de Janeiro de 2006, deliberou delegar na directora do Departamento Administrativo e Financeiro, [nome], as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
 
 1 - Autorização de deslocações no território do continente dos funcionários do ICAM e o correspondente abono de ajudas de custo.
 

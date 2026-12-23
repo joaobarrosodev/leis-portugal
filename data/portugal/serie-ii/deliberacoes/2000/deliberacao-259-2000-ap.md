@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 259/2000 - AP. - Por deliberação de 14 de Dezembro de 1999 do conselho de administração deste Centro:
 
-Teresa de Jesus da Silva Teixeira Antunes da Silva, técnica superior principal, da carreira de técnico superior de serviço social, do quadro de pessoal deste Centro, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assessora, escalão 1, índice 610, da carreira de técnico superior de serviço social, do quadro do mesmo Centro, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior principal, da carreira de técnico superior de serviço social, do quadro de pessoal deste Centro, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a assessora, escalão 1, índice 610, da carreira de técnico superior de serviço social, do quadro do mesmo Centro, considerando-se exonerada da anterior categoria a partir da data de aceitação da nomeação. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Dezembro de 1999. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

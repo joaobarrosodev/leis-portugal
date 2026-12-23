@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Delegação de Poderes
 
-O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 31 de agosto de 2023, delegar no senhor Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA), Dr. Manuel da Luz, nos termos do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, o poder de representar e assinar os Contratos a que faz alusão o n.º 2 do artigo 6.º do [Regulamento da CMVM n.º 6/2023](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2023-220340963).
+O Conselho de Administração da Comissão do Mercado de Valores Mobiliários (CMVM) deliberou, em reunião de 31 de agosto de 2023, delegar no senhor Diretor do Departamento Financeiro, Patrimonial e Administrativo (DFPA), Dr. [nome], nos termos do n.º 1 do artigo 44.º do Código do Procedimento Administrativo, o poder de representar e assinar os Contratos a que faz alusão o n.º 2 do artigo 6.º do [Regulamento da CMVM n.º [número]](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2023-220340963).
 
 A presente deliberação produz efeitos a partir da data de publicação.
 

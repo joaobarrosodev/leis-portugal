@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ Considerando que o STFPRAM - Sindicato dos Trabalhadores da Função Pública da
 
 O Município do Funchal, representado por Paulo Alexandre Nascimento Cafofo, na qualidade de Presidente da Câmara Municipal do Funchal, com sede na Praça do Município, 9004-512 Funchal, Pessoa Coletiva n.º 511 217 315;
 
-E, o STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira, representado por Ricardo Miguel Frade de Gouveia, na qualidade de Presidente da Direção e Duarte Miguel de Gouveia Moniz na qualidade de Secretário da Direção, com sede na Rua dos Ferreiros, n.º 175, 2.º, 9000-082 Funchal.
+E, o STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira, representado por [nome], na qualidade de Presidente da Direção e [nome] na qualidade de Secretário da Direção, com sede na Rua dos Ferreiros, n.º 175, 2.º, 9000-082 Funchal.
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -717,9 +719,9 @@ Pela Associação Sindical:
 
 Pelo STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira:
 
-Ricardo Miguel Frade de Gouveia, na qualidade de Presidente da Direção do STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
+[nome], na qualidade de Presidente da Direção do STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
 
-Duarte Miguel de Gouveia Moniz, na qualidade de Secretário da Direção do STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
+[nome], na qualidade de Secretário da Direção do STFPRAM - Sindicato dos Trabalhadores da Função Pública da Região Autónoma da Madeira.
 
 Depositado em 20 de fevereiro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 27/2018, a fl. 76 do Livro n.º 2.
 

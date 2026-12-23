@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ validation:
 
 # Portaria n.º 179/2013
 
-O Edifício-Sede do Instituto Nacional de Estatística foi projetado pelo arquiteto Porfírio Pardal Monteiro em 1931, e erguido entre 1932 e 1935, num lote triangular que resultou do arranjo urbanístico então levado a efeito a propósito da construção do Instituto Superior Técnico.
+O Edifício-Sede do Instituto Nacional de Estatística foi projetado pelo arquiteto [nome] em 1931, e erguido entre 1932 e 1935, num lote triangular que resultou do arranjo urbanístico então levado a efeito a propósito da construção do Instituto Superior Técnico.
 
-O imóvel, em forma de V, concilia com maestria os valores institucionais de edifício público, unindo o classicismo depurado do corpo principal (simetria do conjunto a eixo da avenida, pátio de entrada, plataforma elevada antecedida por escadaria, corpo tripartido com ritmo A B A de leitura vertical e pormenores decorativos e de composição com inspiração Art Deco e Secessão Vienense) com a pretensa modernidade dos corpos secundários (leitura horizontal dos alçados, cobertura plana, ausência de decoração e galeria em betão armado apoiado em pilares de secção circular). A organização interna faz jus aos pressupostos já referidos, com o átrio solene, escadaria central de lanços desdobrados e salão nobre no corpo principal e as áreas de serviço localizadas nos corpos secundários a um e outro lado.
+O imóvel, em forma de V, concilia com maestria os valores institucionais de edifício público, unindo o classicismo depurado do corpo principal (simetria do conjunto a eixo da avenida, pátio de entrada, plataforma elevada antecedida por escadaria, corpo tripartido com ritmo A B A de leitura vertical e pormenores decorativos e de composição com inspiração Art [nome]) com a pretensa modernidade dos corpos secundários (leitura horizontal dos alçados, cobertura plana, ausência de decoração e galeria em betão armado apoiado em pilares de secção circular). A organização interna faz jus aos pressupostos já referidos, com o átrio solene, escadaria central de lanços desdobrados e salão nobre no corpo principal e as áreas de serviço localizadas nos corpos secundários a um e outro lado.
 
 Interessa ainda relevar o facto de se tratar de um dos primeiros edifícios públicos a ser instalado num edifício expressamente concebido para o efeito, tendo-se reunido as diferentes "Estatísticas" respeitantes aos setores da Demografia, Agricultura, Comércio e Indústria.
 
-Ao nível das artes integradas, ressalve-se o janelão da escadaria principal, com vitral do pintor Abel Manta (1933), executado pelo vitalista Ricardo Leone, cujo tema é a Pátria rodeada pelas diversas atividades nacionais. O Salão Nobre foi ornado posteriormente (1947) com um friso de dez frescos do pintor Henrique Franco que representam temas alusivos à agricultura, pesca, indústria têxtil e cerâmica.
+Ao nível das artes integradas, ressalve-se o janelão da escadaria principal, com vitral do pintor [nome] (1933), executado pelo vitalista [nome], cujo tema é a Pátria rodeada pelas diversas atividades nacionais. O Salão Nobre foi ornado posteriormente (1947) com um friso de dez frescos do pintor [nome] que representam temas alusivos à agricultura, pesca, indústria têxtil e cerâmica.
 
 A classificação do Edifício-Sede do Instituto Nacional de Estatística, muros e logradouros, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

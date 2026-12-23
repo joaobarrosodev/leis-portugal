@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 52-A/2024/2
 
-Nos termos do artigo 6.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro, declara-se que, em sessão plenária realizada em 08 de agosto de 2024, foi eleita Vogal da Entidade das Contas e Financiamentos Políticos pelo Plenário do Tribunal Constitucional a Licenciada Mafalda Falcão de Bettencourt.
+Nos termos do artigo 6.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2005-457047), de 10 de janeiro, declara-se que, em sessão plenária realizada em 08 de agosto de 2024, foi eleita Vogal da Entidade das Contas e Financiamentos Políticos pelo Plenário do Tribunal Constitucional a Licenciada [nome].
 
 8 de agosto de 2024. - O Presidente do Tribunal Constitucional, José João Abrantes.
 

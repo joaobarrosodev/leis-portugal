@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,17 +98,17 @@ validation:
 
 # Resolução n.º 55/2004 (2.ª série)
 
-Resolução n.º 55/2004 (2.ª série). - A [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760), de 30 de Julho, que criou a Missão para o Acompanhamento da Reforma da Administração Pública, nomeou encarregado dessa Missão o Prof. Doutor João de Deus Pinheiro.
+Resolução n.º 55/2004 (2.ª série). - A [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760), de 30 de Julho, que criou a Missão para o Acompanhamento da Reforma da Administração Pública, nomeou encarregado dessa Missão o Prof. [nome].
 
-Aprovadas as linhas gerais da operacionalização da reforma e manifestada pelo Prof. Doutor João de Deus Pinheiro a indisponibilidade para continuar a exercer as suas funções, justifica-se a nomeação de um novo encarregado de missão para o acompanhamento do progressivo desenvolvimento da reforma da Administração Pública, em conformidade com o disposto na referida [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760).
+Aprovadas as linhas gerais da operacionalização da reforma e manifestada pelo Prof. [nome] a indisponibilidade para continuar a exercer as suas funções, justifica-se a nomeação de um novo encarregado de missão para o acompanhamento do progressivo desenvolvimento da reforma da Administração Pública, em conformidade com o disposto na referida [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760).
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, ao abrigo do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, e sob proposta da Ministra de Estado e das Finanças, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor João de Deus Pinheiro do cargo de encarregado de missão para que havia sido nomeado pelo n.º 1 da [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760), de 30 de Julho.
+1 - Exonerar, a seu pedido, o Prof. [nome] do cargo de encarregado de missão para que havia sido nomeado pelo n.º 1 da [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760), de 30 de Julho.
 
-2 - Nomear, sob proposta da Ministra de Estado e das Finanças, o licenciado Manuel Corrêa de Barros de Lancastre responsável pela Missão de Acompanhamento da Reforma da Administração Pública, nos termos do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, e do disposto no n.º 2 da [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760).
+2 - Nomear, sob proposta da Ministra de Estado e das Finanças, o licenciado [nome] responsável pela Missão de Acompanhamento da Reforma da Administração Pública, nos termos do artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, e do disposto no n.º 2 da [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760).
 
 3 - Sujeitar o mandato do encarregado de missão ao termo previsto no n.º 5 da [Resolução do Conselho de Ministros n.º 96/2003](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2003-651760), de 30 de Julho.
 
@@ -116,7 +118,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, ao abrigo do artigo
 
 ## ANEXO
 
-Manuel Corrêa de Barros de Lancastre, nascido em Lisboa em [data], casado, pai de três filhos.
+[nome], nascido em Lisboa em [data], casado, pai de três filhos.
 
 Habilitações académicas:
 
@@ -158,7 +160,7 @@ Director de mercado da América do Sul da PT Internacional em 1998 e responsáve
 
 Na McKinsey & Company foi consultor de gestão e chefe de projectos entre 1992 e 1998;
 
-Voluntário na ONG Leigos para o Desenvolvimento, em São Tomé e Príncipe, entre 1990 e 1992, tendo participado no lançamento de cooperativas de pequenos agricultores no contexto do movimento de (re)privatização da terra nesse país. Foi ainda consultor do PNUD - Programa das Nações Unidas para o Desenvolvimento;
+Voluntário na [nome] para o Desenvolvimento, em São Tomé e Príncipe, entre 1990 e 1992, tendo participado no lançamento de cooperativas de pequenos agricultores no contexto do movimento de (re)privatização da terra nesse país. Foi ainda consultor do PNUD - Programa das Nações Unidas para o Desenvolvimento;
 
 Entre 1989 e 1990 cumpriu o serviço militar obrigatório, como aspirante a oficial miliciano, no Instituto de Altos Estudos Militares;
 

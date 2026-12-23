@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ deve ler-se:
 
 "ficando exonerados do anterior lugar com efeitos a partir da data do despacho, a reclassificação profissional dos funcionários constantes do mapa anexo. (Não carece de fiscalização prévia do T. C.)".
 
-Considerada a desistência do trabalhador João José Alves Casanova Fernandes da respectiva reclassificação profissional, a sua menção no anexo do despacho ora rectificado deve ser eliminada, não produzindo este, quaisquer efeitos jurídicos ao referido trabalhador.
+Considerada a desistência do trabalhador [nome] da respectiva reclassificação profissional, a sua menção no anexo do despacho ora rectificado deve ser eliminada, não produzindo este, quaisquer efeitos jurídicos ao referido trabalhador.
 
 9 de Fevereiro de 2009. - Pelo Presidente do Conselho Directivo, Jorge Morgado.

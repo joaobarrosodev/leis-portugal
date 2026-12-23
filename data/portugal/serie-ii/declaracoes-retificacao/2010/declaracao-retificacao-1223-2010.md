@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1223/2010
 
-Por ter sido publicado com inexactidão o aviso (extracto) n.º 9954/2010, no Diário da República, 2.ª série, n.º 98, de 20 de Maio de 2010, a p. 27 765, rectifica-se que onde se lê «(Armando João Soares Pinto)» deve ler-se «(Armando João Soares Pires)».
+Por ter sido publicado com inexactidão o aviso (extracto) n.º 9954/2010, no Diário da República, 2.ª série, n.º 98, de 20 de Maio de 2010, a p. 27 765, rectifica-se que onde se lê «([nome])» deve ler-se «([nome])».
 
 16 de Junho de 2010. - O Chefe da Repartição, Carlos Manuel Mira Martins, COR TM.
 

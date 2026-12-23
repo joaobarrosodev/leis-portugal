@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Opção pelo critério de adjudicação do mais baixo preço.
 
 Nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, as entidades a convidar são as seguintes:
 
-José França, Construções, S. A.;
+[nome], Construções, S. A.;
 
 Alvape, Construção e Obras Públicas, Lda.;
 
@@ -120,21 +122,21 @@ Para a condução do procedimento, nos termos do artigo 67.º do CCP, foi design
 
 Efectivos:
 
-Presidente: Prof. Fernando Inácio P. Medeiros - Vice-Presidente;
+Presidente: Prof. [nome] - Vice-Presidente;
 
-Vogal: Dr.ª Célia Cristina Martins dos Santos Freire - Vereadora;
+Vogal: Dr.ª [nome] - Vereadora;
 
-Vogal: Dr. António Miguel Batista Perienes Peres - Vereador;
+Vogal: Dr. [nome] - Vereador;
 
-Vogal: Eng. Paulo Luís Ferreira da Silva Cardoso - Chefe da DOPSM;
+Vogal: Eng. [nome] - Chefe da DOPSM;
 
-Vogal: Fernando Jorge Batista Rodrigues - Responsável pelo Aprov.;
+Vogal: [nome] - Responsável pelo Aprov.;
 
 Suplentes:
 
-Vogal: Dr. Rui Filipe Faria de Oliveira - Vereador;
+Vogal: Dr. [nome] - Vereador;
 
-Vogal: Eng. Maria Teresa Ferreira Reis Freire - Técnica Superior.
+Vogal: Eng. [nome] - Técnica Superior.
 
 17 de Novembro de 2009. - O Presidente da Câmara, Rui Alexandre Novo e Rocha.
 

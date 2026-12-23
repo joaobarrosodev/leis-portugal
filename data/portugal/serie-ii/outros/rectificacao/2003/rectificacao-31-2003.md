@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Rectificação n.º 31/2003
 
-Rectificação n.º 31/2003. - Nos termos do disposto no artigo 148.º do Código do Procedimento Administrativo, é rectificada a portaria n.º 1410/2002 (2.ª série), de 17 de Setembro, pelo que o lugar criado, nos termos e com os fundamentos constantes desta portaria, se destina à licenciada Maria Luísa Cabeçadas Arsénio Nunes, a exercer funções dirigentes como coordenadora do Núcleo de Organização Curricular e Formação do Departamento da Educação Básica e não à licenciada Maria Isabel Cabeçadas Arsénio Nunes.
+Rectificação n.º 31/2003. - Nos termos do disposto no artigo 148.º do Código do Procedimento Administrativo, é rectificada a portaria n.º 1410/2002 (2.ª série), de 17 de Setembro, pelo que o lugar criado, nos termos e com os fundamentos constantes desta portaria, se destina à licenciada [nome], a exercer funções dirigentes como coordenadora do Núcleo de Organização Curricular e Formação do Departamento da Educação Básica e não à licenciada [nome].
 
 18 de Novembro de 2002. - A Secretária de Estado da Administração Pública, Suzana Maria de Moura Alves da Silva Toscano. - O Ministro da Educação, José David Gomes Justino.

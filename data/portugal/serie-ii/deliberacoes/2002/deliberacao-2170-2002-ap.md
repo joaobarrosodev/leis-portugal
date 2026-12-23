@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 2170/2002 - AP. - Por deliberação de 3 de Julho de 2002 do conselho de administração deste Centro:
 
-Maria José de Tavares Lobato Guimarães Cabral, assistente graduada de radiologia do quadro deste Centro, de nomeação definitiva - autorizado o gozo de licença parental, no período de 1 de Agosto a 15 de Setembro de 2002, nos termos do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio.
+[nome], assistente graduada de radiologia do quadro deste Centro, de nomeação definitiva - autorizado o gozo de licença parental, no período de 1 de Agosto a 15 de Setembro de 2002, nos termos do artigo 17.º do [Decreto-Lei n.º 70/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2000-281661), de 4 de Maio.
 
 23 de Setembro de 2002. - O Administrador Hospitalar, Carlos Gante.

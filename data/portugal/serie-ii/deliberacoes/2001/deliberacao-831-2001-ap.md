@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 831/2001 - AP. - Por deliberação do conselho de administração deste Centro de 6 de Março de 2001:
 
-Heloísa José Paulos Carranca, técnica de 1.ª classe de análises clínicas e de saúde pública, da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 145, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a técnica principal de análises clínicas e de saúde pública, da carreira de técnica de diagnóstico e terapêutica, escalão 1, índice 155, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
+[nome], técnica de 1.ª classe de análises clínicas e de saúde pública, da carreira técnica de diagnóstico e terapêutica, escalão 4, índice 145, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a técnica principal de análises clínicas e de saúde pública, da carreira de técnica de diagnóstico e terapêutica, escalão 1, índice 155, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação de nomeação da nova categoria.
 
-Maria Odete Gomes da Silva Alves, técnica de 1.ª classe de análises clínicas e de saúde pública, da carreira pública de diagnóstico e terapêutica, escalão 6, índice 165, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a técnica principal de análises clínicas e de saúde pública, da carreira de técnica de diagnóstico e terapêutica, escalão 3, índice 170, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação da nova categoria.
+[nome], técnica de 1.ª classe de análises clínicas e de saúde pública, da carreira pública de diagnóstico e terapêutica, escalão 6, índice 165, de nomeação definitiva - promovida, mediante prévia aprovação em concurso, a técnica principal de análises clínicas e de saúde pública, da carreira de técnica de diagnóstico e terapêutica, escalão 3, índice 170, do mesmo quadro, considerando-se exonerada do anterior lugar a partir da data de aceitação da nova categoria.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

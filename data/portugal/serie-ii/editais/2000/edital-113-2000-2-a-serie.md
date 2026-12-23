@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ validation:
 
 # Edital n.º 113/2000 (2.ª série)
 
-Edital n.º 113/2000 (2.ª série). - Por despacho de 25 de Janeiro de 2000 do vice-reitor da Universidade Técnica de Lisboa, Prof. Doutor Fernando Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 16 617/99, publicado no Diário da República, 2.ª série, n.º 266, de 15 de Novembro de 1999, para provimento de um lugar de professor associado do Departamento de Engenharia Electrotécnica e de Computadores, na área científica de Electrotecnia Teórica e Medidas Eléctricas, do Instituto Superior Técnico, nos seguintes termos:
+Edital n.º 113/2000 (2.ª série). - Por despacho de 25 de Janeiro de 2000 do vice-reitor da Universidade Técnica de Lisboa, Prof. Doutor Fernando Ramôa Ribeiro, proferido por delegação, é constituído, de acordo com o estabelecido no artigo 46.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental, aberto pelo aviso n.º 16 617/99, publicado no Diário da República, 2.ª série, n.º 266, de 15 de Novembro de 1999, para provimento de um lugar de professor associado do Departamento de Engenharia Electrotécnica e de Computadores, na área científica de [nome], do Instituto Superior Técnico, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Manuel António Ribeiro Pereira de Barros, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-Doutor Carlos Artur Trindade Sá Furtado, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Doutor Dinis Magalhães dos Santos, professor catedrático da Universidade de Aveiro.
+Doutor [nome], professor catedrático da Universidade de Aveiro.
 
-Doutor João Francisco Borges da Silva, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Humberto José Silva Abreu Santos, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José António Marinho Brandão Faria, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Moisés Simões Piedade, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor João José dos Santos Sentieiro, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Nunes Leitão, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

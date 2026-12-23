@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:789380:por
 title: Portaria n.º 33/2009
 short_title: null
-summary: Promoção ao posto de tenente do alferes de veterinária n.º 2011003, Hugo Manuel Espadilha Rosa, da GNR
+summary: Promoção ao posto de tenente do alferes de veterinária n.º [número], [nome], da GNR
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Manda o Governo, pelo Ministro da Administração Interna, ao abrigo do disposto
 
 Veterinária:
 
-Alferes 2011003, Hugo Manuel Espadilha Rosa.
+Alferes [número], [nome].
 
 Este oficial conta a antiguidade relativa ao posto de tenente desde 1 de Outubro de 2007, data em que reuniu as condições de promoção previstas na alínea a) do n.º 1 do artigo 125.º, sendo-lhe devido o vencimento do novo posto desde a mesma data, nos termos do n.º 2 do artigo 133.º do referido Estatuto dos Militares da Guarda Nacional Republicana.
 

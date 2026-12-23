@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Declaração de rectificação n.º 1868/2010
 
 Para os devidos efeitos se declara que o despacho n.º 13 302/2010, publicado no Diário da República, 2.ª série, n.º 160, de 18 de Agosto de 2010, cujo original se encontra arquivado neste Comando, saiu com as seguintes inexactidões, que assim se rectificam:
 
-No ponto 1, onde se lê «subdelego, no Coronel TMAEQ 032126-F Vítor Manuel Rebelo Caria, a competência para:» deve ler-se «subdelego no comandante do Campo de Tiro de Alcochete, coronel TMAEQ (032126-F) Vítor Manuel Rebelo Caria, a competência para:».
+No ponto 1, onde se lê «subdelego, no Coronel TMAEQ [número] [nome], a competência para:» deve ler-se «subdelego no comandante do Campo de Tiro de Alcochete, coronel TMAEQ ([número]) [nome], a competência para:».
 
 Na alínea a) do ponto 1, onde se lê «Comando da Zona Aérea dos Açores.» deve ler-se «Campo de Tiro de Alcochete.».
 
-31 de Agosto de 2010. - O Comandante, José Joaquim Ramos Tareco, TGEN/PILAV.
+31 de Agosto de 2010. - O Comandante, [nome], TGEN/PILAV.
 
 203664605

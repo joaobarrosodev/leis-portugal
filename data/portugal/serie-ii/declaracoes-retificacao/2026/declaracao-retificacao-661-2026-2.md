@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,47 +97,47 @@ Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 1
 
 Onde se lê:
 
-«Maria João Paiva Ruas Baessa Pinto
+«[nome]
 
-Ana Alexandra Laranjo Ferreira Ramos de Jesus Susana de Almeida Santos Dias
+[nome]
 
-Victor Manuel Gonçalves da Silva
+[nome]
 
-Maria do Rosário Santos de Sá Couto Costa Catarina Alexandra Soares Potes
+[nome]
 
-Vanja Karadzic
+[nome]
 
 [...]
 
-Vanessa de Jesus Sergeira Jorge Filipe Figueiredo Fontes Tânia Raquel Vieira Ribeiro
+[nome]
 
-Sónia Piedade Apolinário Ribeiro Gomes»
+[nome]»
 
 deve ler-se:
 
-«Maria João Paiva Ruas Baessa Pinto
+«[nome]
 
-Ana Alexandra Laranjo Ferreira Ramos de Jesus
+[nome]
 
-Susana de Almeida Santos Dias
+[nome]
 
-Victor Manuel Gonçalves da Silva
+[nome]
 
-Maria do Rosário Santos de Sá Couto Costa
+[nome]
 
-Catarina Alexandra Soares Potes
+[nome]
 
-Vanja Karadzic
+[nome]
 
 [...]
 
-Vanessa de Jesus Sergeira
+[nome]
 
-Jorge Filipe Figueiredo Fontes
+[nome]
 
-Tânia Raquel Vieira Ribeiro
+[nome]
 
-Sónia Piedade Apolinário Ribeiro Gomes»
+[nome]»
 
 21 de julho de 2026. - O Diretor-Adjunto da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Vítor Hugo Faria.
 

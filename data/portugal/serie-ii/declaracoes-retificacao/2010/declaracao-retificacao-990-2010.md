@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 990/2010
 
-Por ter saído com inexactidão a deliberação (extracto) n.º 774/2010, publicada no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2010, rectifica-se que onde se lê «Cesário Ilídio Andrade Silva, assistente de clínica geral» deve ler-se «Cesário Ilídio Andrade Silva, assistente graduado de clínica geral».
+Por ter saído com inexactidão a deliberação (extracto) n.º 774/2010, publicada no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2010, rectifica-se que onde se lê «[nome], assistente de clínica geral» deve ler-se «[nome], assistente graduado de clínica geral».
 
 12 de Maio de 2010. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

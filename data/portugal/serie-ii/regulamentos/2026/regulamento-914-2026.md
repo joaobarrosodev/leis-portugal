@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -371,7 +373,7 @@ j) Demais informação considerada relevante.
 
 4 - No caso previsto na alínea f) do n.º 1 do artigo 5.º do presente regulamento, se o veículo apresentar sinais evidentes de acidente, a notificação deve fazer-se pessoalmente, salvo se o titular do respetivo documento de identificação não estiver em condições de a receber, sendo então feita em qualquer pessoa da sua residência, preferindo os parentes.
 
-5 - Não sendo possível proceder às notificações previstas nos números anteriores por qualquer causa, nomeadamente por se ignorar a residência ou a identidade do titular do documento de identificação do veículo, deve proceder-se à notificação por edital, que deve ser afixada junto da sua última residência conhecida e na Câmara Municipal de Maro de Canaveses por um prazo de 15 dias.
+5 - Não sendo possível proceder às notificações previstas nos números anteriores por qualquer causa, nomeadamente por se ignorar a residência ou a identidade do titular do documento de identificação do veículo, deve proceder-se à notificação por edital, que deve ser afixada junto da sua última residência conhecida e na Câmara Municipal de [nome] por um prazo de 15 dias.
 
 6 - Os prazos referidos no n.º 1 e 2 do presente artigo contam-se a partir da receção a notificação ou da data da sua afixação por edital.
 

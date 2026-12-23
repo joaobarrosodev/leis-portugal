@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,13 +119,13 @@ validation:
 
 Regulamento do Curso Técnico Superior Profissional
 
-Nos termos do Artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de julho de 2009, do artigo n.º 140 n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do disposto no [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452) de 13 de setembro, ouvido o Conselho Técnico-Científico que deu parecer favorável, vem o Diretor da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República do Regulamento do Curso Técnico Superior Profissional.
+Nos termos do Artigo 8.º n.º 14 dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior, datado de 27 de julho de 2009, do artigo n.º 140 n.º 3 do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do disposto no [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452) de 13 de setembro, ouvido o Conselho Técnico-Científico que deu parecer favorável, vem o Diretor da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República do Regulamento do Curso Técnico Superior Profissional.
 
-11 de dezembro de 2017. - O Diretor da Escola Superior de Educação João de Deus, António de Deus Ramos Ponces de Carvalho.
+11 de dezembro de 2017. - O Diretor da Escola Superior de Educação [nome], António de Deus Ramos Ponces de Carvalho.
 
 Preâmbulo
 
-A criação de oportunidades de formação para públicos diversos, com necessidades específicas, tem sido, desde sempre, uma prioridade para a Escola Superior de Educação João de Deus (ESEJD). Por essa razão, a oferta formativa desta Instituição procura responder aos desafios com os quais os indivíduos se deparam em termos profissionais, oferecendo alternativas válidas e reconhecidas internacionalmente.
+A criação de oportunidades de formação para públicos diversos, com necessidades específicas, tem sido, desde sempre, uma prioridade para a Escola Superior de Educação [nome] (ESEJD). Por essa razão, a oferta formativa desta Instituição procura responder aos desafios com os quais os indivíduos se deparam em termos profissionais, oferecendo alternativas válidas e reconhecidas internacionalmente.
 
 O curso Técnico Superior Profissional, regulamentado inicialmente, pelo [Decreto-Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2014-571937), de 18 de março, e alterado pelo [Decreto-Lei n.º 63/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), de 13 de setembro, proporciona um ciclo de estudos conducente ao Diploma de Técnico Superior Profissional.
 
@@ -131,7 +133,7 @@ Em aplicação e concretização do regime jurídico constante do [Decreto-Lei n
 
 ###### Artigo 1.º — Âmbito
 
-O presente Regulamento disciplina o regime de formação aplicável aos cursos Técnicos Superiores Profissionais, lecionados pela Escola Superior de Educação João de Deus.
+O presente Regulamento disciplina o regime de formação aplicável aos cursos Técnicos Superiores Profissionais, lecionados pela Escola Superior de Educação [nome].
 
 ###### Artigo 2.º — Curso Técnico Superior Profissional
 

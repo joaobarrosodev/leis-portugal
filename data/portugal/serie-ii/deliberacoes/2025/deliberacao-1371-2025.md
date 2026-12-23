@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ A presente delegação de competências produz efeitos a partir da data da sua p
 
 Tabela 1 - Projetos Aviso AAC n.º 01/C05-i13/2025
 
-| Ref.ª Projeto | Reforço Iva |
+| Ref.ª Projeto | [nome] |
 | --- | --- |
 | UID/PRR/0758/2025 | 14 557,17 |
 | UID/PRR/3182/2025 | 152 372,70 |

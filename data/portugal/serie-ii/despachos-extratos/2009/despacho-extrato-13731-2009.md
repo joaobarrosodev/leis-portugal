@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1190893:por
 title: Despacho (extracto) n.º 13731/2009
 short_title: null
-summary: Autorizado o contrato administrativo de provimento por um quinquénio em regime de (50%) do Doutor Paulo Manuel Espadinha
-  Pinheiro Rocha, como professor auxiliar convidado além do quadro desta Faculdade
+summary: Autorizado o contrato administrativo de provimento por um quinquénio em regime de (50%) do Doutor [nome], como professor
+  auxiliar convidado além do quadro desta Faculdade
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por despacho do Presidente do Conselho Directivo, de 1 de Outubro de 2008 proferido por delegação de competências, publicado no D. R. 2.ª série n.º 101 de 25/05/07.
 
-Doutor Paulo Manuel Espadinha Pinheiro Rocha - autorizado o contrato administrativo de provimento por um quinquénio em regime de (50 %), por conveniência urgente de serviço como professor auxiliar convidado além do quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008. (Isento de fiscalização prévia do T. C.)
+Doutor [nome] - autorizado o contrato administrativo de provimento por um quinquénio em regime de (50 %), por conveniência urgente de serviço como professor auxiliar convidado além do quadro desta Faculdade, com efeitos a partir de 1 de Outubro de 2008. (Isento de fiscalização prévia do T. C.)
 
 16 de Janeiro de 2009. - O Secretário, João Mendes Jacinto.
 

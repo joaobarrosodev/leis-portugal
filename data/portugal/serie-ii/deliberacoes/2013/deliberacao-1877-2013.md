@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Delegação de competências
 
 Tendo em conta que é necessário conferir celeridade à prática de atos administrativos relacionados com pessoal e despesas correntes, ao abrigo do disposto nos artigos 35.º e 37.º do Código do Procedimento Administrativo, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de janeiro e do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, o Conselho Diretivo do Instituto da Mobilidade e dos Transportes, I. P. delibera:
 
-1 - Delegar, sem poderes de subdelegação, no licenciado Sérgio Cunha Silva, em exercício de funções na Direção de Serviços de Administração de Recursos, a competência para decidir e autorizar nas seguintes matérias:
+1 - Delegar, sem poderes de subdelegação, no licenciado [nome], em exercício de funções na Direção de Serviços de Administração de Recursos, a competência para decidir e autorizar nas seguintes matérias:
 
 a) Cumulação e gozo de férias relativas ao ano anterior, em data posterior a 30 de abril do ano em curso;
 

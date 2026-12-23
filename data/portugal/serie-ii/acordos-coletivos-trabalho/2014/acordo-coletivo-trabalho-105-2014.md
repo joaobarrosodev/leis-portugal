@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -429,9 +431,9 @@ Sofia Machado do Couto Gonçalves, Presidente do Instituto da Segurança Social 
 
 Pela Associação Sindical:
 
-Maria Helena Correia Silva Rodrigues, na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de Presidente da Direção do Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
-Rui Jorge Ferreira e Helena da Conceição Costa Brito, na qualidade de dirigentes e mandatários pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
+[nome], na qualidade de dirigentes e mandatários pelo Sindicato dos Quadros Técnicos do Estado e Entidades com Fins Públicos.
 
 Depositado em 1 de agosto de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 106/2014, a fls. 23 do livro n.º 1.
 

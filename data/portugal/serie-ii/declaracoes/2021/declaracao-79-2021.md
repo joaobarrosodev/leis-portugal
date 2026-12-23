@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -314,7 +316,7 @@ Artigo 41.º
 
 3 - ...
 
-4 - A edificação nas áreas de agricultura condicionada II integradas na área de intervenção do Plano de Ordenamento da Orla Costeira de Vilamoura-Vila Real de Santo António, quando permitida pelo regime jurídico da RAN e da REN, obedece, nos termos do n.º 3 do artigo 2.º, às normas do Capítulo II do Título VII.
+4 - A edificação nas áreas de agricultura condicionada II integradas na área de intervenção do Plano de Ordenamento da Orla Costeira de Vilamoura-Vila Real de Santo António, quando permitida pelo regime jurídico da [nome], obedece, nos termos do n.º 3 do artigo 2.º, às normas do Capítulo II do Título VII.
 
 Artigo 44.º
 

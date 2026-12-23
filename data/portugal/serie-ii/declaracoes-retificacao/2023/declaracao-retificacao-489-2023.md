@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 489/2023
 
-Na sequência da publicação do [Aviso n.º 10827/2023](https://diariodarepublica.pt/dr/detalhe/aviso/10827-2023-213814977) no Diário da República, n.º 106, de 1 de junho de 2023, com a conclusão com sucesso do período experimental da trabalhadora Maria Sílvia Lopes Araújo Proença, no âmbito do procedimento concursal com a referência PCC 02/2021, publica-se o seguinte aviso retificativo.
+Na sequência da publicação do [Aviso n.º 10827/2023](https://diariodarepublica.pt/dr/detalhe/aviso/10827-2023-213814977) no Diário da República, n.º 106, de 1 de junho de 2023, com a conclusão com sucesso do período experimental da trabalhadora [nome], no âmbito do procedimento concursal com a referência PCC 02/2021, publica-se o seguinte aviso retificativo.
 
 Assim, onde se lê «foi homologada por despacho do signatário, datado de 3 de janeiro de 2023» deve ler-se «foi homologada por despacho do signatário, datado de 5 de maio de 2023».
 

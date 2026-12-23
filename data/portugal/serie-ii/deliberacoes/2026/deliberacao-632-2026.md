@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1128499578:por
 title: Deliberação n.º 632/2026
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Sara Regina Fernandes Costa, no cargo de chefe da Divisão de
-  Recursos Humanos e Formação da Agência Portuguesa do Ambiente, I. P.
+summary: Designação, em regime de substituição, da licenciada [nome], no cargo de chefe da Divisão de Recursos Humanos e Formação
+  da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ validation:
 
 # Deliberação n.º 632/2026
 
-Designação, em regime de substituição, da Licenciada Sara Regina Fernandes Costa, no cargo de Chefe de Divisão de Recursos Humanos e Formação da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição, da Licenciada [nome], no cargo de Chefe de Divisão de Recursos Humanos e Formação da Agência Portuguesa do Ambiente, I. P.
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelos [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro, [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -115,7 +117,7 @@ Considerando a vacatura do lugar de Chefe de Divisão de Recursos Humanos e Form
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, da Licenciada Sara Regina Fernandes Costa, no cargo de Chefe de Divisão de Recursos Humanos e Formação do Departamento Financeiro e de Recursos Gerais.
+Proceder à designação, em regime de substituição, da Licenciada [nome], no cargo de Chefe de Divisão de Recursos Humanos e Formação do Departamento Financeiro e de Recursos Gerais.
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -125,32 +127,6 @@ A presente deliberação produz efeitos a 15 de maio de 2026.
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Sara Regina Fernandes Costa.
-
-Data de nascimento: [data].
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Direito, pela Faculdade de Direito da Universidade Católica Portuguesa (2001-2006);
-
-Pós-Graduação em Direito do Ambiente, pelo Instituto de Ciências Jurídico-Políticas - Faculdade de Direito da Universidade de Lisboa (2018-2019) Advogada (inscrição suspensa na Ordem dos Advogados).
-
-Experiência profissional:
-
-Desde março de 2023 - Técnica superior na Direção-Geral da Autoridade Marítima;
-
-De abril de 2016 a março de 2023 - Técnica superior na Agência Portuguesa do Ambiente, I. P.;
-
-De dezembro de 2012 a março 2016 - Técnica superior no Município de Setúbal;
-
-De maio 2012 a dezembro 2012 - prestação de serviços jurídicos Deco Proteste;
-
-De julho de 2009 a dezembro de 2012 - Exercício de advocacia;
-
-De setembro de 2006 a fevereiro de 2012 - prestação de serviços jurídicos Direção-Geral de Viação, sucedida pela Autoridade Nacional de Segurança Rodoviária;
-
-De setembro de 2006 a junho de 2009 - Estágio em advocacia.
+[…]
 
 320005440

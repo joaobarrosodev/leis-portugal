@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,43 +112,43 @@ b) Ficam integrados nos respetivos escalões e índices da categoria de inspetor
 
 | Nome do nomeado | Escalão | Índice |
 | --- | --- | --- |
-| Abel da Costa Ferreira | 1 | 780 |
-| Adelaide Maria do Carmo Azevedo | 1 | 780 |
-| Ana Maria Duarte Silva | 1 | 780 |
-| Ângela Maria Correia Machado da Silva | 1 | 780 |
-| Carlos Jorge Afonso Pereira | 1 | 780 |
-| Carlos José de Jesus Duarte Mineiro | 1 | 780 |
-| Cristina Maria Gonçalves Rodrigues | 2 | 830 |
-| Domingos Luís Sanches Pereira | 1 | 780 |
-| Guilhermina Maria Fernandes Coelho | 1 | 780 |
-| Helena Maria Leal Rolim dos Santos Barbosa | 1 | 780 |
-| Isabel Clara de Brito Pacheco | 1 | 780 |
-| Isabel Cristina da Silva Gonçalves | 1 | 780 |
-| Joaquim Carlos Magalhães Albuquerque | 1 | 780 |
-| José António Macedo Magalhães | 2 | 830 |
-| José António Vieira Fernandes Gonçalves e Banaco | 1 | 780 |
-| Lília do Céu Pereira Condado | 1 | 780 |
-| Luís Manuel Rebelo Rodrigues | 2 | 830 |
-| Luísa Maria Alves Guerreiro | 2 | 830 |
-| Luísa Maria Assureira Lopo Ferreira Sebastião | 1 | 780 |
-| Maria Alexandra Carvalho de Almeida Matias | 2 | 830 |
-| Maria Armanda Nunes de Carvalho | 2 | 830 |
-| Maria de Fátima Morais Moreira | 1 | 780 |
-| Maria de Lurdes Rebelo Costa Padrão | 2 | 830 |
-| Maria Emília Barbas de Albuquerque Paixão | 1 | 780 |
-| Maria Fernanda Ferreira Campos | 2 | 830 |
-| Maria Isabel Amorim Gaspar Jorge Vieira | 2 | 830 |
-| Maria Laura Quadrado Saraiva | 1 | 780 |
-| Maria Luísa Alves Lopes de Sousa | 2 | 830 |
-| Maria Manuela Correia Moreira | 2 | 830 |
-| Marta Maria Ribas Augusto | 1 | 780 |
-| Miguel Alexandre de Aguiar Berbereia Costa | 1 | 780 |
-| Paula Cristina Farinha Cartaxo | 1 | 780 |
-| Paulo Jorge Guerreiro Carrasco Louro Fail | 1 | 780 |
-| Pedro Joel Gago Fonseca Ferrinho | 1 | 780 |
-| Rui Manuel Arrifana Rodrigues Pereira | 1 | 780 |
-| Victor José Guimarães Cardoso da Silva | 1 | 780 |
-| Vítor Manuel Fernandes Rodrigues Teixeira | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
+| [nome] | 2 | 830 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 1 | 780 |
+| [nome] | 2 | 830 |
 
 c) São titulares do direito a receber um suplemento de função inspetiva, fixado no montante de 22,5 % da respetiva remuneração base, abonado em 12 (doze) mensalidades, conforme resulta do artigo 12.º do referido diploma.
 

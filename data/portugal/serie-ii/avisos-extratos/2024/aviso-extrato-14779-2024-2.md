@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,13 +97,13 @@ Para conhecimento dos interessados torna-se pública, após homologação do Con
 
 Lista de ordenação final:
 
-1.º Prof. Doutor Pedro Manuel Sarmento Rodrigues Póvoa - 15,72 Valores;
+1.º Prof. [nome] - 15,72 Valores;
 
-2.º Dr. António José Vieira de Carvalho - 13,33 Valores;
+2.º Dr. [nome] - 13,33 Valores;
 
-3.º Prof. Doutor João Fernando Araújo Sequeira - 12,86 Valores;
+3.º Prof. [nome] - 12,86 Valores;
 
-4.º Dr. José Navarro Y Rosa Ferreira Guia - 10,87 Valores;
+4.º Dr. [nome] - 10,87 Valores;
 
 Do despacho de homologação cabe recurso administrativo, nos termos da legislação em vigor. (Isento de fiscalização do Tribunal de Contas)
 

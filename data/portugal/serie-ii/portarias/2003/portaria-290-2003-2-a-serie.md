@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Portaria n.º 290/2003 (2.ª série). - Considerando o disposto no artigo 3.º do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que o licenciado José Afonso de Mouralak Ribeiro de Castro exerceu, de forma continuada, cargos dirigentes, tendo cessado em 7 de Junho de 1996 a comissão de serviço no cargo de presidente do conselho directivo do Centro Regional de Segurança Social de Lisboa, e reúne os requisitos legais para provimento na categoria de assessor principal:
+Considerando que o licenciado [nome] exerceu, de forma continuada, cargos dirigentes, tendo cessado em 7 de Junho de 1996 a comissão de serviço no cargo de presidente do conselho directivo do Centro Regional de Segurança Social de Lisboa, e reúne os requisitos legais para provimento na categoria de assessor principal:
 
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Segurança Social e do Trabalho, o seguinte:
 

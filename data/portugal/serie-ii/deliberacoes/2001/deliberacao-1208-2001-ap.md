@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,34 +88,34 @@ Deliberação n.º 1208/2001 - AP. - Por deliberação de 21 de Maio de 2001 do 
 
 Autorizada a concessão do horário acrescido de quarenta e duas horas semanais, com início em 1 de Junho até 30 de Setembro de 2001, aos seguintes enfermeiros do serviço de medicina deste Hospital:
 
-Ana Maria Trinta Penso.
+[nome].
 
-Carolina Maria Pereira Martinho.
+[nome].
 
-Circe Cristiana Pereira Falcão.
+[nome].
 
-Elvira Maria Freitas Ferreira Miranda.
+[nome].
 
-Eugénia Maria Magalhães Marinho Pinto.
+[nome].
 
-Francisco Manuel Pires Pedro.
+[nome].
 
-Glória Assunção Salazar Pimenta.
+[nome].
 
-Isabel Cristina Barreira Gomes.
+[nome].
 
-Isabel Maria Araújo Cunha.
+[nome].
 
-Maria Elisabete Meira Lima.
+[nome].
 
-Maria Graciosa Costa Ribeiro.
+[nome].
 
-Maria Rosário Gonçalves Ferreira Santos.
+[nome].
 
-Marta Alexandra Ribeiro Lima.
+[nome].
 
-Sérgio David Bessa Vilaça.
+[nome].
 
-Sílvia Maria Ferreira Conde.
+[nome].
 
 28 de Maio de 2001. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

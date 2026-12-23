@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,31 +90,31 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 3566/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3566-2023-207540899), no Diário da República, 2.ª série, n.º 34, de 16 de fevereiro de 2023, aviso de cessação de relação jurídica de emprego público por tempo indeterminado de vários trabalhadores, retifica-se que onde se lê:
 
-«Tiago Miguel Correia Marques - Assistente Técnico, com a posição remuneratória 3.ª e o nível remuneratório 9, por motivo de mudança definitiva de órgão, em 19 de janeiro de 2022;
+«[nome] - Assistente Técnico, com a posição remuneratória 3.ª e o nível remuneratório 9, por motivo de mudança definitiva de órgão, em 19 de janeiro de 2022;
 
-Henrique Jorge de Jesus Antunes Freire - Encarregado Operacional, com posição remuneratória 1.ª e o nível remuneratório 8, por motivo de mudança definitiva de órgão, em 01 de junho de 2022;
+[nome] - Encarregado Operacional, com posição remuneratória 1.ª e o nível remuneratório 8, por motivo de mudança definitiva de órgão, em 01 de junho de 2022;
 
-Baba Darame - Assistente Operacional, com a posição remuneratória 1.ª e o nível remuneratório 5, por motivo de falecimento em 30 de setembro de 2022;
+[nome] - Assistente Operacional, com a posição remuneratória 1.ª e o nível remuneratório 5, por motivo de falecimento em 30 de setembro de 2022;
 
-Jaime Manuel Basílio Martins - Assistente Operacional, com a posição remuneratória 1.ª e o nível remuneratório 5, por motivo de falecimento em 08 de outubro de 2022;
+[nome] - Assistente Operacional, com a posição remuneratória 1.ª e o nível remuneratório 5, por motivo de falecimento em 08 de outubro de 2022;
 
-Susana Filipa dos Santos Mariano - Assistente Técnica, com a posição remuneratória 1.ª e o nível remuneratório 7, por motivo de mudança definitiva de órgão, em 11 de novembro de 2022;
+[nome] - Assistente Técnica, com a posição remuneratória 1.ª e o nível remuneratório 7, por motivo de mudança definitiva de órgão, em 11 de novembro de 2022;
 
-Raquel Alexandra Medina Santos Marques Araújo - Assistente Operacional, com a posição remuneratória 1.ª e o nível remuneratório 5, por rescisão do contrato de trabalho por tempo indeterminado por parte da funcionária em 01 de novembro de 2022.»
+[nome] - Assistente Operacional, com a posição remuneratória 1.ª e o nível remuneratório 5, por rescisão do contrato de trabalho por tempo indeterminado por parte da funcionária em 01 de novembro de 2022.»
 
 deve ler-se:
 
-«Tiago Miguel Correia Marques - assistente técnico, com a posição remuneratória 3.ª e o nível remuneratório 8, por motivo de mudança definitiva de órgão, em 19 de janeiro de 2022;
+«[nome] - assistente técnico, com a posição remuneratória 3.ª e o nível remuneratório 8, por motivo de mudança definitiva de órgão, em 19 de janeiro de 2022;
 
-Henrique Jorge de Jesus Antunes Freire - encarregado operacional, com posição remuneratória 1.ª e o nível remuneratório 8, por motivo de mudança definitiva de órgão, em 1 de junho de 2022;
+[nome] - encarregado operacional, com posição remuneratória 1.ª e o nível remuneratório 8, por motivo de mudança definitiva de órgão, em 1 de junho de 2022;
 
-Baba Darame - assistente operacional, com a posição remuneratória 4.ª e o nível remuneratório 4, por motivo de falecimento em 30 de setembro de 2022;
+[nome] - assistente operacional, com a posição remuneratória 4.ª e o nível remuneratório 4, por motivo de falecimento em 30 de setembro de 2022;
 
-Jaime Manuel Basílio Martins - assistente operacional, com a posição remuneratória 4.ª e o nível remuneratório 4, por motivo de falecimento em 8 de outubro de 2022;
+[nome] - assistente operacional, com a posição remuneratória 4.ª e o nível remuneratório 4, por motivo de falecimento em 8 de outubro de 2022;
 
-Susana Filipa dos Santos Mariano - assistente técnica, com a posição remuneratória 1.ª e o nível remuneratório 5, por motivo de mudança definitiva de órgão, em 11 de novembro de 2022;
+[nome] - assistente técnica, com a posição remuneratória 1.ª e o nível remuneratório 5, por motivo de mudança definitiva de órgão, em 11 de novembro de 2022;
 
-Raquel Alexandra Medina Santos Marques Araújo - assistente operacional, com a posição remuneratória 4.ª e o nível remuneratório 4, por rescisão do contrato de trabalho por tempo indeterminado por parte da funcionária em 1 de novembro de 2022.»
+[nome] - assistente operacional, com a posição remuneratória 4.ª e o nível remuneratório 4, por rescisão do contrato de trabalho por tempo indeterminado por parte da funcionária em 1 de novembro de 2022.»
 
 16 de fevereiro de 2023. - O Presidente da Junta de Freguesia da União das Freguesias de Sacavém e Prior Velho, Carlos Manuel Alves Gonçalves.
 

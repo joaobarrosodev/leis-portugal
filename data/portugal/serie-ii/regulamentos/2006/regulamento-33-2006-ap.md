@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1162,7 +1164,7 @@ Tabela que estabelece os requisitos mínimos das instalações e do funcionament
 
 Placa em acrílico cristal, fundo azul, com 10 mm de espessura, com a dimensão de 400 mm x 400 mm para hospedarias e casas de hóspedes e 200 mm x 200 mm para quartos particulares.
 
-Os símbolos são em vinil autocolante, de cor branca, e o tipo de letra em Casablanca Antique, de cor preta.
+Os símbolos são em vinil autocolante, de cor branca, e o tipo de letra em [nome], de cor preta.
 
 As placas são aplicadas com a distância da parede de 50 mm, através de parafusos de aço inox em cada canto, com 8 mm de diâmetro.
 

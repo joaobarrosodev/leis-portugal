@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 A Casa de Tardinhade encontra-se integrada numa quinta junto ao rio Tâmega. O núcleo primitivo da casa terá sido edificado nos finais do século XVI, correspondendo à cozinha, duas salas e uma varanda coberta. O corpo perpendicular foi acrescentado no final do século XVII, apresentando a fachada principal com escada de acesso ao andar nobre e disposição simétrica de janelas. No século XIX reconstruiu-se a torre.
 
-A casa integra ainda um alpendre, adega e lagares, núcleos de utilização agrícola e a "casa do artista", onde frequentemente se reuniram artistas plásticos e escritores como Amadeo de Souza Cardoso e Agustina Bessa-Luís.
+A casa integra ainda um alpendre, adega e lagares, núcleos de utilização agrícola e a "casa do artista", onde frequentemente se reuniram artistas plásticos e escritores como [nome].
 
 A classificação da Casa de Tardinhade reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao seu interesse como testemunho de vivências, ao valor estético que lhe é intrínseco, à sua conceção arquitetónica e paisagística e ao que nela se reflete do ponto de vista da memória coletiva.
 

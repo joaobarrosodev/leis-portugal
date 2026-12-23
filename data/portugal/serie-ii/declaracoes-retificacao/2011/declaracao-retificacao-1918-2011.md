@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de rectificação n.º 1918/2011
 
-Para os devidos efeitos, torna-se público que o despacho (extracto) n.º 15540/2011, referente à celebração do contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de Janeiro de 2010, com a trabalhadora Regina Célia Oliveira dos Reis Esteves Santos, publicado in DR, 2.ª série, n.º 220, de 16 de Novembro de 2011, sob a designação Comissão de Coordenação e Desenvolvimento Regional do Centro, deve ser considerado como sendo da Direcção Regional de Agricultura e Pescas do Centro.
+Para os devidos efeitos, torna-se público que o despacho (extracto) n.º 15540/2011, referente à celebração do contrato de trabalho em funções públicas por tempo indeterminado, com efeitos a 1 de Janeiro de 2010, com a trabalhadora [nome], publicado in DR, 2.ª série, n.º 220, de 16 de Novembro de 2011, sob a designação Comissão de Coordenação e Desenvolvimento Regional do Centro, deve ser considerado como sendo da Direcção Regional de Agricultura e Pescas do Centro.
 
 28 de Novembro de 2011. - O Director Regional, Rui Salgueiro Ramos Moreira.
 

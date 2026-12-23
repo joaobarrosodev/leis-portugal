@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -358,13 +360,13 @@ João Cunha e Silva, Vice-Presidente do Governo Regional da Madeira, responsáve
 
 José Manuel Ventura Garcês, Secretário Regional do Plano e Finanças, responsável pela área das finanças.
 
-Pedro José Jardim Gomes, na qualidade de presidente da Junta de Freguesia de São Roque.
+[nome], na qualidade de presidente da Junta de Freguesia de São Roque.
 
 Pela Associação Sindical:
 
-António João Mendonça Monteiro, na qualidade de membro da direção nacional e mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL.
+[nome], na qualidade de membro da direção nacional e mandatário, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL.
 
-Maritza Moreira Abreu Pereira, na qualidade de membro da direção nacional e mandatária, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL.
+[nome], na qualidade de membro da direção nacional e mandatária, nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos estatutos do STAL.
 
 Depositado em 18 de novembro de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 143/2014, a fl. 29 do livro n.º 1.
 

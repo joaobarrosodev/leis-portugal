@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -786,11 +788,11 @@ b) Um Conselho Técnico.
 
 2 - Se não houver candidaturas a Director, o mesmo será nomeado pelo Presidente do IPB, de entre Professores de carreira do IPB.
 
-3 - O Director é coadjuvado por dois Subdirectores por si livremente escolhidos, de entre os Professores de carreira da Escola.
+3 - O Director é coadjuvado por dois [nome] por si livremente escolhidos, de entre os Professores de carreira da Escola.
 
 4 - Os cargos de Director e de Subdirector são exercidos em regime de dedicação exclusiva.
 
-5 - Quando sejam docentes ou investigadores do Instituto, o Director fica dispensado da prestação de serviço docente ou de investigação sem prejuízo de, por sua iniciativa, o poder prestar e, mediante despacho, pode dispensar, total ou parcialmente, um ou os dois Subdirectores da prestação de serviço docente ou de investigação, se considerar que tal é necessário para assegurar o bom funcionamento da Escola.
+5 - Quando sejam docentes ou investigadores do Instituto, o Director fica dispensado da prestação de serviço docente ou de investigação sem prejuízo de, por sua iniciativa, o poder prestar e, mediante despacho, pode dispensar, total ou parcialmente, um ou os dois [nome] da prestação de serviço docente ou de investigação, se considerar que tal é necessário para assegurar o bom funcionamento da Escola.
 
 ###### Artigo 39.º — Eleição
 
@@ -822,7 +824,7 @@ a) Representar a Escola perante os demais órgãos do Instituto e perante o exte
 
 b) Presidir aos Conselhos Técnico-Científico e Pedagógico, sem possibilidade de subdelegação nos Subdirectores;
 
-c) Nomear e exonerar os Subdirectores que o coadjuvarão no exercício das suas funções;
+c) Nomear e exonerar os [nome] que o coadjuvarão no exercício das suas funções;
 
 d) Nomear e exonerar o Secretário da Escola, quando existir;
 
@@ -1142,7 +1144,7 @@ O Conselho Permanente tem a seguinte composição:
 
 a) Director da Escola, que preside;
 
-b) Subdirectores da Escola;
+b) [nome] da Escola;
 
 c) Coordenadores de Departamento.
 
@@ -1264,7 +1266,7 @@ e) Exercer as demais competências previstas na lei e as que lhe forem delegadas
 
 1 - Os titulares e membros dos órgãos de governo e gestão do IPB estão exclusivamente ao serviço do interesse público e são independentes no exercício das suas funções.
 
-2 - O Presidente, os Vice-presidentes, os Pró-Presidentes, os Directores e Subdirectores das Unidades Orgânicas e os Administradores do IPB e dos SAS não podem pertencer a quaisquer órgãos de governo ou gestão de outras instituições de ensino superior, público ou privado.
+2 - O Presidente, os Vice-presidentes, os Pró-Presidentes, os [nome] e os Administradores do IPB e dos SAS não podem pertencer a quaisquer órgãos de governo ou gestão de outras instituições de ensino superior, público ou privado.
 
 3 - A verificação de qualquer incompatibilidade ou impedimento acarreta a perda do mandato e a inelegibilidade para qualquer dos cargos previstos no n.º 2 do presente artigo durante o período de quatro anos.
 

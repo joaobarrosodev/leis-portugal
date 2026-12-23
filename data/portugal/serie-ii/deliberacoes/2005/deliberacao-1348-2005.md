@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1348/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Setembro de 2005:
 
-Daniel Teixeira de Lima Rodrigues, Ana da Piedade Martins da Fonseca Castro Agra e Luísa Maria Sequeira Ribeiro Rosário Domingues - nomeados na categoria de técnico especialista de 1.ª classe de cardiopneumologia da carreira de técnico de diagnóstico e terapêutica, precedendo concurso, ficando exonerados da anterior categoria na data de aceitação da presente nomeação.
+[nome], [nome] - nomeados na categoria de técnico especialista de 1.ª classe de cardiopneumologia da carreira de técnico de diagnóstico e terapêutica, precedendo concurso, ficando exonerados da anterior categoria na data de aceitação da presente nomeação.
 
 28 de Setembro de 2005. - O Director de Gestão de Recursos Humanos, Amadeu Martins M. Antas.

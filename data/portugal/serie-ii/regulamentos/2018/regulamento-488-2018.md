@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1000,7 +1002,7 @@ Nos contratos celebrados com base em títulos sujeitos a termo, a caducidade ope
 
 2 - A tarifa fixa para os/as utilizadores/as domésticos/as é única e para utilizadores/as não domésticos/as pode ser expressa em diferentes escalões sendo os mesmos fixados em tarifário próprio.
 
-3 - Pode ser faturada uma tarifa variável de gestão de resíduos, quando aplicados os sistemas de pesagem ou volumétricos devida em função da quantidade de resíduos recolhidos durante o período objeto de faturação e expressa em euros por kg (quilos) de resíduos ou em euros por L (litro) de resíduos indiferenciados com recurso a metodologias denominadas de PAYT (Pay As You Throw), devendo ser diferenciada de forma progressiva.
+3 - Pode ser faturada uma tarifa variável de gestão de resíduos, quando aplicados os sistemas de pesagem ou volumétricos devida em função da quantidade de resíduos recolhidos durante o período objeto de faturação e expressa em euros por kg (quilos) de resíduos ou em euros por L (litro) de resíduos indiferenciados com recurso a metodologias denominadas de PAYT ([nome]), devendo ser diferenciada de forma progressiva.
 
 4 - Para os efeitos do número anterior, a tarifa variável de gestão de resíduos deve considerar os seguintes escalões, que podem ser expressos em euros por kg de resíduos:
 

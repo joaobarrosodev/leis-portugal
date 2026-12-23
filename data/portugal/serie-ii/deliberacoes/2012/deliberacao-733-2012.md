@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1707263:por
 title: Deliberação n.º 733/2012
 short_title: null
-summary: Designação do Prof. Doutor Luís de Jesus Santos Soares como provedor do estudante do Instituto Politécnico do Porto
+summary: Designação do Prof. [nome] como provedor do estudante do Instituto Politécnico do Porto
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 733/2012
 
-Nos termos do disposto no artigo 1.º do Regulamento do Provedor do Estudante, aprovado em reunião do Conselho Geral de 16 de dezembro de 2011 (Deliberação IPP/CG-15/2011), o conselho geral através da sua Deliberação IPP/CG-11/2012, na reunião de 11 de maio de 2012, sob proposta das Associações de Estudantes do Instituto, designou Provedor do Estudante o Professor Doutor Luís de Jesus Santos Soares.
+Nos termos do disposto no artigo 1.º do Regulamento do Provedor do Estudante, aprovado em reunião do Conselho Geral de 16 de dezembro de 2011 (Deliberação IPP/CG-15/2011), o conselho geral através da sua Deliberação IPP/CG-11/2012, na reunião de 11 de maio de 2012, sob proposta das Associações de Estudantes do Instituto, designou Provedor do Estudante o Professor Doutor [nome].
 
 11 de maio de 2012. - A Presidente do Conselho Geral, Dr.ª Manuela Melo.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:925769526:por
 title: Deliberação n.º 915/2025
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental de Gabriel
-  António Gomes Buga na carreira/categoria de técnico de sistemas e tecnologias da informação.
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado em período experimental de [nome]
+  na carreira/categoria de técnico de sistemas e tecnologias da informação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 915/2025
 
-Por deliberação de 2025-06-27, do Conselho Diretivo do LNEC, I. P., foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, em período experimental com o técnico de sistemas e tecnologias de informação, Gabriel António Gomes Buga, posicionado na 2.ª posição nível 14, da tabela remuneratória única (TRU), com efeitos a 2025-07-14, data da assinatura do contrato.
+Por deliberação de 2025-06-27, do Conselho Diretivo do LNEC, I. P., foi autorizada a celebração do contrato de trabalho em funções públicas por tempo indeterminado, em período experimental com o técnico de sistemas e tecnologias de informação, [nome], posicionado na 2.ª posição nível 14, da tabela remuneratória única (TRU), com efeitos a 2025-07-14, data da assinatura do contrato.
 
-15 julho de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, Ana Paula Seixas Morais.
+15 julho de 2025. - A Diretora de Serviços de Recursos Humanos e Logística, [nome].
 
 319312299

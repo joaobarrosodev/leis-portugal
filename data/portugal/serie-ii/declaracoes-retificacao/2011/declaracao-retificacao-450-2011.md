@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,19 +90,19 @@ Rectificação do aviso n.º 3949/2011, publicado no Diário da República, 2.ª
 
 Faz-se público que no aviso onde se lê:
 
-«- Ana Margarida Messias de Oliveira Miranda
+«- [nome]
 
-- Maria Margarida Messias de Oliveira Miranda
+- [nome]
 
-- Romeu Maciel Paiva Oliveira»
+- [nome]»
 
 deve ler-se:
 
-«Ana Mafalda Jorge de Campos.
+«[nome].
 
-Maria Margarida Messias de Oliveira Miranda.
+[nome].
 
-Romeu Maciel Paiva Oliveira.»
+[nome].»
 
 8 de Fevereiro de 2011. - O Presidente da Câmara, Isaltino Morais.
 

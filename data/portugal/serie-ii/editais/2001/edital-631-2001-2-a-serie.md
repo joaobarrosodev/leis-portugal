@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 631/2001 (2.ª série)
 
-Edital n.º 631/2001 (2.ª série). - 1 - Torna-se público que, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto concurso documental, para recrutamento de um assistente para a escola Superior de Saúde Dr. Lopes Dias deste Instituto, para a área científica de Enfermagem de Reabilitação.
+Edital n.º 631/2001 (2.ª série). - 1 - Torna-se público que, pelo prazo de 30 dias seguidos a contar da data da publicação do presente edital no Diário da República, nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, se encontra aberto concurso documental, para recrutamento de um assistente para a escola Superior de Saúde Dr. [nome] deste Instituto, para a área científica de Enfermagem de Reabilitação.
 
 2 - O concurso é válido apenas para o lugar mencionado caducando com o seu preenchimento.
 
@@ -136,20 +138,20 @@ f) Quatro exemplares do curriculum profissional detalhado e actualizado.
 
 13 - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administração Pública, enquanto entidade empregadora, promove activamente uma política de igualdade de oportunidades entre homens e mulheres no acesso ao emprego e na progressão profissional, providenciando escrupulosamente no sentido de evitar toda e qualquer forma de discriminação.
 
-14 - O júri do concurso tem a seguinte composição, pertencendo todos os seus elementos ao quadro de pessoal da Escola Superior de Saúde Dr. Lopes Dias do Instituto Politécnico de Castelo Branco:
+14 - O júri do concurso tem a seguinte composição, pertencendo todos os seus elementos ao quadro de pessoal da Escola Superior de Saúde Dr. [nome] do Instituto Politécnico de Castelo Branco:
 
-Presidente - Professor-adjunto Carlos Manuel Leitão Maia.
+Presidente - Professor-adjunto [nome].
 
 Vogais efectivos:
 
-Professor-adjunto Carlos Alberto Figueira de Chaves.
+Professor-adjunto [nome].
 
-Professora-adjunta Maria Elcínia Diniz da Silva Esteves.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professora-adjunta Idalina Gaspar de Chaves.
+Professora-adjunta [nome].
 
-Professor-adjunto António Luís Gil Luzio.
+Professor-adjunto [nome].
 
 30 de Agosto de 2001. - O Presidente, Valter Victorino Lemos.

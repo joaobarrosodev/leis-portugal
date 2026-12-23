@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2933/2009
 
 Por ter sido publicado com inexactidão o despacho n.º 1191/2009, publicado no Diário da República, 2.ª série, n.º 213, de 3 de Novembro de 2009, a p. 44 662, procede-se à seguinte rectificação:
 
-Onde se lê «o agente n.º 134895, do Corpo de Segurança da Polícia de Segurança Pública, José António Roda Gaspar Dias» deve ler-se «o agente principal n.º 141507, do Corpo de Segurança da Polícia de Segurança Pública, José António Rosa Gaspar Dias».
+Onde se lê «o agente n.º [número], do Corpo de Segurança da Polícia de Segurança Pública, [nome]» deve ler-se «o agente principal n.º [número], do Corpo de Segurança da Polícia de Segurança Pública, [nome]».
 
 17 de Novembro de 2009. - O Ministro da Administração Interna, Rui Carlos Pereira.
 

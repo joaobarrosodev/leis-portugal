@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim, onde se lê:
 
 [...]
 
-Tatiana Patrícia Nave do Nascimento Saraiva - 14.97 valores»
+[nome] - 14.97 valores»
 
 deve ler-se:
 
@@ -105,7 +107,7 @@ deve ler-se:
 
 [...]
 
-Tatiana Patrícia Nave do Nascimento Saraiva - 13.10 valores»
+[nome] - 13.10 valores»
 
 1 de outubro de 2026. - O Presidente da Câmara Municipal, António Luís Beites Soares.
 

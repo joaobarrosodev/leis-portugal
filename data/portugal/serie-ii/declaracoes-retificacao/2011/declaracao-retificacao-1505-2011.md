@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1505/2011
 
 Por ter sido publicado em duplicado, declara-se sem efeito o aviso (extracto) n.º 17 892/2011, inserto no Diário da República, 2.ª série, n.º 175, de 12 de Setembro de 2011, a p. 36 745.
 
-30 de Setembro de 2011. - A Delegada Regional, Paula Marujo.
+30 de Setembro de 2011. - A Delegada Regional, [nome].
 
 205186644

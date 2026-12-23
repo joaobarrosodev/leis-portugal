@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,15 +114,15 @@ Quadro de oficiais NAV:
 
 Major:
 
-CAP NAV ADCN 035205-F, Mário José Pola Santos - EMGFA.
+CAP NAV ADCN [número], [nome] - EMGFA.
 
-CAP NAV Q 037797-L, Jorge Manuel Ferreira Pimenta - BA1.
+CAP NAV Q [número], [nome] - BA1.
 
-CAP NAV Q 041909-F, José Manuel da Silva Coelho - BA6.
+CAP NAV Q [número], [nome] - BA6.
 
-CAP NAV Q 038731-C, Francisco José Pereira Gonçalves - BA6.
+CAP NAV Q [número], [nome] - BA6.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 192.º do EMFAR, e os restantes preenchem as vagas em aberto no respectivo quadro especial pelas promoções ao posto imediato dos MAJ NAV 017833-A, Benjamim dos Santos Alves, MAJ NAV 017838-B, José Azinheiro Figueira e MAJ NAV 013962-K, Fernando Alves Martins, verificadas em 1 de Agosto de 2001.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 192.º do EMFAR, e os restantes preenchem as vagas em aberto no respectivo quadro especial pelas promoções ao posto imediato dos MAJ NAV [número], [nome], MAJ NAV [número], [nome] [número], [nome], verificadas em 1 de Agosto de 2001.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Agosto de 2001.
 

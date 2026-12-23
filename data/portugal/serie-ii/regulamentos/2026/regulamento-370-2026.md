@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1083044887:por
 title: Regulamento n.º 370/2026
 short_title: null
-summary: Publica o Regulamento do Programa Estrela Jovem (PEJ).
+summary: Publica o Regulamento do Programa [nome] (PEJ).
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Nota justificativa
 
 I - Introdução:
 
-A presente nota justificativa acompanha o projeto de Regulamento do Programa Estrela Jovem (PEJ) e tem como propósito dispor à freguesia de um ordenamento regulamentar coerente e harmonioso, funcional e atual, com normas de funcionamento claras, que reflitam uma gestão criteriosa do erário público e respondam às reais necessidades dos fregueses da Freguesia de Estrela.
+A presente nota justificativa acompanha o projeto de Regulamento do Programa [nome] (PEJ) e tem como propósito dispor à freguesia de um ordenamento regulamentar coerente e harmonioso, funcional e atual, com normas de funcionamento claras, que reflitam uma gestão criteriosa do erário público e respondam às reais necessidades dos fregueses da Freguesia de Estrela.
 
 O atual contexto social e económico, marcado pela volatilidade, incerteza e complexidade, exige a definição de políticas sociais locais de proximidade, que permitam respostas estruturais, integradas e complementares, adaptadas às necessidades concretas da população. Neste sentido, a Junta de Freguesia de Estrela reconhece a importância de apoiar as famílias no período pós-letivo, permitindo-lhes a conciliação da vida profissional com a tranquilidade de saber que os seus educandos se encontram envolvidos em atividades seguras, educativas e promotoras do seu desenvolvimento global.
 
-O Programa Estrela Jovem (PEJ) surge, assim, como resposta a duas grandes preocupações dos encarregados de educação: por um lado, o local onde deixar os filhos quando o horário escolar termina, e por outro, a necessidade de apoio estruturado ao estudo, através de orientação para a aquisição de métodos de trabalho, realização dos trabalhos de casa, revisão de conteúdos e preparação para testes. A par disso, o programa promove atividades lúdico-pedagógicas e de lazer, essenciais para o equilíbrio e crescimento dos participantes.
+O Programa [nome] (PEJ) surge, assim, como resposta a duas grandes preocupações dos encarregados de educação: por um lado, o local onde deixar os filhos quando o horário escolar termina, e por outro, a necessidade de apoio estruturado ao estudo, através de orientação para a aquisição de métodos de trabalho, realização dos trabalhos de casa, revisão de conteúdos e preparação para testes. A par disso, o programa promove atividades lúdico-pedagógicas e de lazer, essenciais para o equilíbrio e crescimento dos participantes.
 
 Por fim, e em cumprimento do disposto no artigo 99.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, que impõe a introdução de uma nota justificativa com ponderação dos custos e benefícios das medidas projetadas, essa avaliação consta da fundamentação económico-financeira que se encontra agregada à tabela publicada em anexo, parte integrante do presente quadro regulamentar.
 
@@ -132,19 +134,19 @@ Os direitos e deveres dos encarregados de educação, assegurando o envolvimento
 
 As condições aplicáveis em situações de saúde, acidente ou emergência, com vista à proteção integral dos participantes.
 
-Esta abordagem regulatória visa garantir a legalidade, previsibilidade e eficácia do Programa Estrela Jovem, promovendo um ambiente educativo seguro, estruturado e em conformidade com os princípios da boa administração pública.
+Esta abordagem regulatória visa garantir a legalidade, previsibilidade e eficácia do Programa [nome], promovendo um ambiente educativo seguro, estruturado e em conformidade com os princípios da boa administração pública.
 
 III - Enquadramento Jurídico:
 
-O Programa Estrela Jovem foi criado tendo em conta, as alíneas c), d) e f) do n.º 2 do artigo 7.º da RJAL as freguesias dispõem de atribuições no domínio da cultura, tempos livres, ação social e educação. Também acresce que em matérias especificamente relacionadas com a persecução de objetivos específicos de apoio a atividades de natureza social, cultural, educativa, desportiva, recreativa ou outra de interesse para a freguesia estabelecem as alíneas t) e v) do n.º 1 do artigo 16.º do RJAL, competências próprias das Juntas de Freguesia.
+O Programa [nome] foi criado tendo em conta, as alíneas c), d) e f) do n.º 2 do artigo 7.º da RJAL as freguesias dispõem de atribuições no domínio da cultura, tempos livres, ação social e educação. Também acresce que em matérias especificamente relacionadas com a persecução de objetivos específicos de apoio a atividades de natureza social, cultural, educativa, desportiva, recreativa ou outra de interesse para a freguesia estabelecem as alíneas t) e v) do n.º 1 do artigo 16.º do RJAL, competências próprias das Juntas de Freguesia.
 
 Posto isto, o PEJ foi criado para apoiar as famílias nos tempos livres e pós-letivos dos seus educandos e apoiar os mesmos no apoio e metodologia ao estudo.
 
-No seguimento do processo de abertura do procedimento tendente à aprovação do Regulamento do Programa Estrela Jovem, instaurado nos termos do n.º 1 do artigo 98.º do Código do Procedimento Administrativo e iniciado pela Junta de Freguesia de Estrela a 28/01/2025, no âmbito do qual foi promovida a constituição de interessados e recolha de contribuições, com publicação do formulário respetivo nos locais de estilo da Junta de Freguesia de Estrela no dia 12/02/2025, tendo sido fixado um prazo de 30 (trinta) dias para constituição de interessados e apresentação de contribuições, não foi recebida qualquer manifestação de interesse na constituição de interessados ou contribuição, até à presente data.
+No seguimento do processo de abertura do procedimento tendente à aprovação do Regulamento do Programa [nome], instaurado nos termos do n.º 1 do artigo 98.º do Código do Procedimento Administrativo e iniciado pela Junta de Freguesia de Estrela a 28/01/2025, no âmbito do qual foi promovida a constituição de interessados e recolha de contribuições, com publicação do formulário respetivo nos locais de estilo da Junta de Freguesia de Estrela no dia 12/02/2025, tendo sido fixado um prazo de 30 (trinta) dias para constituição de interessados e apresentação de contribuições, não foi recebida qualquer manifestação de interesse na constituição de interessados ou contribuição, até à presente data.
 
 IV - Análise do Impacto:
 
-O Regulamento do Programa Estrela Jovem (PEJ) terá um impacto positivo na organização, gestão e operacionalização do programa, promovendo maior clareza e transparência para todos os intervenientes.
+O Regulamento do Programa [nome] (PEJ) terá um impacto positivo na organização, gestão e operacionalização do programa, promovendo maior clareza e transparência para todos os intervenientes.
 
 Impacto nos destinatários: o regulamento promove uma previsão aos encarregados de educação e aos participantes, relativamente às regras de funcionamento e informações sobre o programa, potenciando uma relação transparente entre a equipa e as famílias.
 
@@ -158,13 +160,13 @@ Em suma, o Regulamento do PEJ garante uma execução eficaz e segura do programa
 
 V - Conclusão:
 
-O projeto de Regulamento do Programa Estrela Jovem surge como uma resposta ajustada às necessidades das famílias com alunos no 2.º ciclo, garantindo normas claras e acessíveis que asseguram a eficácia e equidade do programa.
+O projeto de Regulamento do Programa [nome] surge como uma resposta ajustada às necessidades das famílias com alunos no 2.º ciclo, garantindo normas claras e acessíveis que asseguram a eficácia e equidade do programa.
 
 Este regulamento representa uma medida de apoio social e promoção da igualdade de oportunidades, reforçando a proximidade da Junta de Freguesia às famílias e crianças da comunidade.
 
 A sua aprovação justifica-se plenamente, enquanto instrumento equilibrado, eficaz e orientado para o desenvolvimento local e o bem-estar dos fregueses.
 
-Face ao exposto, importa estabelecer as normas pelas quais se regerá o funcionamento do Programa Estrela Jovem.
+Face ao exposto, importa estabelecer as normas pelas quais se regerá o funcionamento do Programa [nome].
 
 ###### Artigo 1.º — Lei Habilitante
 
@@ -172,11 +174,11 @@ O presente regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento estabelece o conjunto de regras aplicáveis ao funcionamento do Programa Estrela Jovem, promovido pela Freguesia de Estrela.
+O presente regulamento estabelece o conjunto de regras aplicáveis ao funcionamento do Programa [nome], promovido pela Freguesia de Estrela.
 
 ###### Artigo 3.º — Objetivos do Programa
 
-O programa Estrela Jovem (PEJ) tem como objetivos:
+O programa [nome] (PEJ) tem como objetivos:
 
 a) assegurar às famílias um apoio, relativamente aos tempos não letivos dos seus educandos;
 
@@ -186,7 +188,7 @@ c) assegurar atividades lúdico-pedagógicas.
 
 ###### Artigo 4.º — Destinatários
 
-O Programa Estrela Jovem destina-se com primazia a alunos recenseados que frequentam o 2.º ciclo do Ensino Básico e a alunos que frequentem as escolas no território da freguesia, com idades compreendidas entre os 10 e os 13 (treze) anos, inclusive.
+O Programa [nome] destina-se com primazia a alunos recenseados que frequentam o 2.º ciclo do Ensino Básico e a alunos que frequentem as escolas no território da freguesia, com idades compreendidas entre os 10 e os 13 (treze) anos, inclusive.
 
 ###### Artigo 5.º — Vigência
 
@@ -194,15 +196,15 @@ O presente Regulamento vigora por tempo indeterminado, podendo, a qualquer momen
 
 ###### Artigo 6.º — Funcionamento e Horários
 
-O Programa Estrela Jovem funciona das 14h30 às 18h00, durante os períodos letivos, conforme o calendário escolar de cada ano letivo.
+O Programa [nome] funciona das 14h30 às 18h00, durante os períodos letivos, conforme o calendário escolar de cada ano letivo.
 
 ###### Artigo 7.º — Local das atividades
 
-O Programa Estrela Jovem (PEJ) funciona nas instalações da Junta de Freguesia de Estrela ou em local a designar.
+O Programa [nome] (PEJ) funciona nas instalações da Junta de Freguesia de Estrela ou em local a designar.
 
 ###### Artigo 8.º — Inscrição
 
-1 - A frequência nas atividades do Programa Estrela Jovem (PEJ) pressupõe a inscrição prévia, mediante o preenchimento de um formulário próprio e após aceitação da mesma, a realização do pagamento da primeira mensalidade.
+1 - A frequência nas atividades do Programa [nome] (PEJ) pressupõe a inscrição prévia, mediante o preenchimento de um formulário próprio e após aceitação da mesma, a realização do pagamento da primeira mensalidade.
 
 2 - Se algum dos seguintes documentos não for entregue no ato da inscrição, a mesma só ficará formalizada após a entrega de todos os documentos, com um prazo de 24h para a entrega dos mesmos.
 
@@ -242,7 +244,7 @@ h) Documento com a indicação expressa sobre a autorização ou não da cedênc
 
 ###### Artigo 10.º — Cálculo do valor da mensalidade
 
-1 - O valor base da mensalidade é calculado mediante a análise económico-financeira relativa ao custo inerente ao Programa Estrela Jovem, presente no Anexo I deste regulamento, podendo ser atualizado através de publicação no sítio de Internet da Junta de Freguesia de Estrela.
+1 - O valor base da mensalidade é calculado mediante a análise económico-financeira relativa ao custo inerente ao Programa [nome], presente no Anexo I deste regulamento, podendo ser atualizado através de publicação no sítio de Internet da Junta de Freguesia de Estrela.
 
 2 - O custo inerente ao programa terá o seu valor calculado tendo em conta as seguintes variáveis:
 
@@ -272,21 +274,21 @@ d) Custo tendo em conta o Plano Anual de Atividades.
 
 ###### Artigo 12.º — Atualização de dados
 
-A alteração dos contactos do encarregado de educação deve ser previamente comunicada, via e-mail para estrela.jovem@jf-estrela.pt, de forma a garantir um contacto de segurança válido durante o programa.
+A alteração dos contactos do encarregado de educação deve ser previamente comunicada, via e-mail para [número], de forma a garantir um contacto de segurança válido durante o programa.
 
 ###### Artigo 13.º — Autorização de recolha e divulgação de imagens
 
 1 - A autorização para recolha de imagens, no âmbito da participação PEJ, e respetiva divulgação nos locais de estilo da Junta de Freguesia de Estrela, será solicitada aos encarregados de educação no ato de inscrição no programa.
 
-2 - A decisão de alterar as condições da autorização fornecidas para este efeito aquando do ato de inscrição devem ser comunicadas, por correio eletrónico, à coordenação do Programa Estrela Jovem (PEJ).
+2 - A decisão de alterar as condições da autorização fornecidas para este efeito aquando do ato de inscrição devem ser comunicadas, por correio eletrónico, à coordenação do Programa [nome] (PEJ).
 
 ###### Artigo 14.º — Autorização de saídas das crianças
 
-1 - No Programa Estrela Jovem, haverá visitas de estudo, o que fará com que os alunos saiam do PEJ acompanhados pelos monitores.
+1 - No Programa [nome], haverá visitas de estudo, o que fará com que os alunos saiam do PEJ acompanhados pelos monitores.
 
 2 - A autorização para saídas, no âmbito da participação PEJ, é autorizada ou não pelos encarregados de educação no ato da inscrição das atividades.
 
-3 - A decisão de alterar as condições da autorização fornecidas para este efeito aquando do ato de inscrição devem ser comunicadas, por correio eletrónico, à coordenação do Programa Estrela Jovem (PEJ).
+3 - A decisão de alterar as condições da autorização fornecidas para este efeito aquando do ato de inscrição devem ser comunicadas, por correio eletrónico, à coordenação do Programa [nome] (PEJ).
 
 ###### Artigo 15.º — Recolha e saída das crianças
 
@@ -298,7 +300,7 @@ A alteração dos contactos do encarregado de educação deve ser previamente co
 
 ###### Artigo 16.º — Transporte coletivo de passageiros
 
-1 - A Junta de Freguesia de Estrela disponibiliza aos participantes o transporte coletivo entre a Escola Básica e Secundária Josefa D’Óbidos e as instalações do Programa Estrela Jovem (PEJ).
+1 - A Junta de Freguesia de Estrela disponibiliza aos participantes o transporte coletivo entre a Escola Básica e Secundária Josefa D’Óbidos e as instalações do Programa [nome] (PEJ).
 
 2 - O local do ponto de encontro entre a equipa técnica e os participantes é comunicado formalmente aos encarregados de educação no início de cada ano letivo.
 
@@ -316,7 +318,7 @@ A alteração dos contactos do encarregado de educação deve ser previamente co
 
 2 - As desistências só serão consideradas válidas após a receção por escrito para o e-mail da coordenação do PEJ, caso contrário as mensalidades continuarão a ser cobradas até ao momento da receção dessa comunicação formal.
 
-3 - Todas as alterações ou desistência devem ser informadas a coordenação do Programa Estrela Jovem (PEJ), por via e-mail para estrela.jovem@jf-estrela.pt.
+3 - Todas as alterações ou desistência devem ser informadas a coordenação do Programa [nome] (PEJ), por via e-mail para [número].
 
 ###### Artigo 18.º — Incumprimento
 
@@ -442,7 +444,7 @@ Anexos:
 
 ## Anexo I.
 
-Análise económica ou financeira, relativa ao custo inerente do Programa Estrela Jovem.
+Análise económica ou financeira, relativa ao custo inerente do Programa [nome].
 
 Aprovado em Assembleia de Freguesia a 29 de dezembro de 2025
 

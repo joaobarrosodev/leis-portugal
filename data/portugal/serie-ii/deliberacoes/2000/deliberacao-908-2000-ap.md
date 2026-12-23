@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 908/2000 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Torres Novas de 26 de Abril de 2000:
 
-Ana Isabel Mendes Correia, técnica superior de serviço social do Instituto de Reinserção Social - nomeada, definitivamente e por urgente conveniência de serviço, a partir de 1 de Maio de 2000, precedendo concurso, técnica superior de 2.ª classe de serviço social do quadro de pessoal deste Hospital.
+[nome], técnica superior de serviço social do Instituto de Reinserção Social - nomeada, definitivamente e por urgente conveniência de serviço, a partir de 1 de Maio de 2000, precedendo concurso, técnica superior de 2.ª classe de serviço social do quadro de pessoal deste Hospital.
 
-Helena Maria Gomes de Abreu Rato, cozinheira - nomeada, definitivamente e por urgente conveniência de serviço, a partir de 1 de Maio de 2000, precedendo concurso, encarregada de sector de alimentação do quadro de pessoal deste Hospital.
+[nome], cozinheira - nomeada, definitivamente e por urgente conveniência de serviço, a partir de 1 de Maio de 2000, precedendo concurso, encarregada de sector de alimentação do quadro de pessoal deste Hospital.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

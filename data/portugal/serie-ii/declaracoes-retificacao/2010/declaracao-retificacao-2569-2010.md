@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,811 +89,811 @@ Declaração de rectificação n.º 2569/2010
 
 Por ter saído com inexactidão no aviso n.º 7618/2006, no Diário da República, 2.ª série, n.º 130, de 7 de Julho de 2006, rectifica-se a listagem referente à nomeação de professores do 1.º ciclo do quadro de zona pedagógica de Lisboa Ocidental, QZP 23:
 
-Adelaide da Conceição Ribeiro Lopes.
+[nome].
 
-Alda Cristina da Costa Marcelo.
+[nome].
 
-Alda Manuela de Sampaio Freitas.
+[nome].
 
-Alexandra Almendra Mateus.
+[nome].
 
-Alexandra Cristina da Graça Ferreira de Sousa.
+[nome].
 
-Alexandra Sofia Ferreira Relva.
+[nome].
 
-Alexandre Manuel da Cruz Bandeira Rodrigues.
+[nome].
 
-Álvaro Carvalho Aguiar.
+[nome].
 
-Amália Rosalina da Saúde Dias.
+[nome].
 
-Amândio Américo Marques Amaral Almeida.
+[nome].
 
-Ana Alexandra Gabirro Luís.
+[nome].
 
-Ana Augusta Martins Gouveia Monteiro.
+[nome].
 
-Ana Carla Pêra Vaz Pinto.
+[nome].
 
-Ana Catarina Pinto Garrido Branco.
+[nome].
 
-Ana Celeste de Matos Bento dos Santos Silva.
+[nome].
 
-Ana Cristina de Jesus Figueiredo da Silva.
+[nome].
 
-Ana Cristina Teixeira Esteves.
+[nome].
 
-Ana Cristina Vasconcelos Fernandes.
+[nome].
 
-Ana Eduarda Pereira Lavos.
+[nome].
 
-Ana Filipa Oliveira Costa Gonçalves.
+[nome].
 
-Ana Filipa Simões dos Reis Pereira da Costa.
+[nome].
 
-Ana Gomes Pereira.
+[nome].
 
-Ana Isabel de Sá Couto Costa Valente Barraca.
+[nome].
 
-Ana Isabel Pereira Matias.
+[nome].
 
-Ana Isabel Ribeiro Teixeira.
+[nome].
 
-Ana Lúcia Jesus Santos Silva.
+[nome].
 
-Ana Mafalda Azevedo Faleiro.
+[nome].
 
-Ana Margarida de Sousa Rodrigues.
+[nome].
 
-Ana Margarida Pires Neves Martins.
+[nome].
 
-Ana Patrícia Gonçalves Gomes Anacleto.
+[nome].
 
-Ana Patrícia Vieira de Miranda.
+[nome].
 
-Ana Paula Monteiro Cardoso.
+[nome].
 
-Ana Sofia Duarte dos Santos.
+[nome].
 
-Ana Sofia Lourenço Marques Pereira.
+[nome].
 
-Ana Sofia Pessoa de Almeida Silva.
+[nome].
 
-Ana Teresa Osório da Fonseca Pereira.
+[nome].
 
-Anabela Campos Nabais Brito.
+[nome].
 
-Anabela de Jesus Paiva Ganhão.
+[nome].
 
-Anabela Ferreira Domingues.
+[nome].
 
-Anabela Maria Monteiro Norte.
+[nome].
 
-Anabela Marques Simões Castelo.
+[nome].
 
-Anabela Piloto Costa Camilo.
+[nome].
 
-Anabela Ribeiro de Melo.
+[nome].
 
-Anabela Santinho Fanado.
+[nome].
 
-Andrea Patrícia de Matos Almeida.
+[nome].
 
-Andrea Soares Martins.
+[nome].
 
-Andreia Maria Loureiro Sampaio.
+[nome].
 
-Ângela Lopes Gonçalves.
+[nome].
 
-Angelina Paula Freire Brás Tomé.
+[nome].
 
-Antonina Germana Camacho Paiva Almeida.
+[nome].
 
-António Alberto Carvalho Patrício.
+[nome].
 
-António Alexandre Figueiredo da Silva Ribeiro.
+[nome].
 
-António Guedes Queiroz.
+[nome].
 
-António José dos Santos Borges Cândido.
+[nome].
 
-António José Pinto da Mota.
+[nome].
 
-António Manuel Janeiro Aldeias.
+[nome].
 
-Arlete Isabel Pires Martins Fernandes.
+[nome].
 
-Armanda Maria Lopes Ferreira Salgado Castro.
+[nome].
 
-Armando Agostinho Rodrigues Taipa.
+[nome].
 
-Bela Luz Quintans Ribeiro de Almeida.
+[nome].
 
-Berta Maria dos Santos Ribeiro.
+[nome].
 
-Bruno Artur Louro Dias.
+[nome].
 
-Carla Alexandra dos Santos Poças.
+[nome].
 
-Carla Alexandra Ferreira Melo Tavares.
+[nome].
 
-Carla Alexandra Pinto Fernandes Branco.
+[nome].
 
-Carla Alexandra Sousa Silva Manita.
+[nome].
 
-Carla Fernanda Soares Martins.
+[nome].
 
-Carla Isabel da Silva Fachadas.
+[nome].
 
-Carla Joaquina Neto da Rocha.
+[nome].
 
-Carla Maria Bernardo Rabaço.
+[nome].
 
-Carla Maria da Fonseca Monteiro.
+[nome].
 
-Carla Maria Gomes da Costa.
+[nome].
 
-Carla Maria Lampreia Soeiro dos Reis.
+[nome].
 
-Carla Marisa dos Santos Calado.
+[nome].
 
-Carla Marisa Pires Pais Pereira.
+[nome].
 
-Carla Patrícia da Costa Machado.
+[nome].
 
-Carla Sofia Correia Simões.
+[nome].
 
-Carla Sofia da Silva de Almeida Carvalho.
+[nome].
 
-Carla Sofia Faustino Conde.
+[nome].
 
-Carla Sofia Silva Oliveira Marques Carvalho.
+[nome].
 
-Carla Sofia Simão e Silva Ceirão.
+[nome].
 
-Carla Susana Tavares da Fonseca.
+[nome].
 
-Carlos Manuel Bragança Matos.
+[nome].
 
-Catarina Alexandra Moreira Azevedo.
+[nome].
 
-Catarina Azevedo Picão Telo Vasconcelos Salter Cid.
+[nome].
 
-Catarina Castro Campos Brito Subtil.
+[nome].
 
-Catarina do Rosário Valente Drogas.
+[nome].
 
-Catarina Esmeralda da Silva Barreiros.
+[nome].
 
-Catarina Isabel Carvalho Rosado Silva Duarte.
+[nome].
 
-Catarina Isabel Martins Alves de Sá.
+[nome].
 
-Catarina Mónica Gomes Rodrigues.
+[nome].
 
-Cecília Costa Reis Pereira.
+[nome].
 
-Celeste Cristina Ferreira Rosa Garcia.
+[nome].
 
-Celeste do Carmo Julião Trincheto.
+[nome].
 
-Celestino Miguel Martins Espírito Santo.
+[nome].
 
-Célia Alice Timm Fernandes.
+[nome].
 
-Célia de Jesus Tomeno Fernandes.
+[nome].
 
-Célia do Rosário Lopes Português.
+[nome].
 
-Célia Maria Matias Lapão.
+[nome].
 
-Célia Pires Gonçalves Teixeira Rodrigues.
+[nome].
 
-Clara da Conceição Santos Pires Barroso.
+[nome].
 
-Cláudia da Costa Sousa.
+[nome].
 
-Cláudia de Jesus Cordeiro Serra.
+[nome].
 
-Cláudia Liliana Romano Morais.
+[nome].
 
-Cláudia Maria Gomes Maricato.
+[nome].
 
-Cláudia Marina Barros de Moura.
+[nome].
 
-Cláudia Rebelo Correia.
+[nome].
 
-Cláudia Sofia Araújo dos Santos Vaz.
+[nome].
 
-Cláudia Sofia Matos Ribeiro Serra.
+[nome].
 
-Cláudia Sofia Oliveira Macedo Meirinhos.
+[nome].
 
-Cristina da Glória Espinho dos Santos Borges.
+[nome].
 
-Cristina Isabel Oliveira da Silva.
+[nome].
 
-Cristina Maria da Silva Pinheiro da Mota.
+[nome].
 
-Cristina Maria Loureiro Henriques.
+[nome].
 
-Daniela da Conceição Macedo Da Silva.
+[nome].
 
-Daniela Seabra Brites Lebre.
+[nome].
 
-Delfina do Carmo Venâncio Pereira.
+[nome].
 
-Dilma Maria Martins Gonçalves Santos.
+[nome].
 
-Dina Natividade Sá Ferreira.
+[nome].
 
-Dionísia Maria Natálio Pedro.
+[nome].
 
-Dora Cristina David Pires da Silva.
+[nome].
 
-Dulce Alexandra Nunes Oliveira.
+[nome].
 
-Dulce Belisa Ferreira Antunes Pereira Gomes.
+[nome].
 
-Dulce Reis Fernandes Pinto.
+[nome].
 
-Eduarda Manuela Fernandes Ribeiro.
+[nome].
 
-Eliane Anjos da Silva Joaquim.
+[nome].
 
-Elisa Cristina De Jesus Francisco Coelho.
+[nome].
 
-Elisabete de Sousa Fidalgo Dias dos Santos.
+[nome].
 
-Elisabete dos Santos Gaspar.
+[nome].
 
-Elisabete Ferreira de Sousa Santiago.
+[nome].
 
-Elisabete Gonçalves Miranda.
+[nome].
 
-Elisabete Henriques Simões.
+[nome].
 
-Elisabete Maria de Barros Gonçalves Rodrigues.
+[nome].
 
-Elisabete Maria Salgado Batista Coelho Cortez.
+[nome].
 
-Érica Manuela de Oliveira Coimbra.
+[nome].
 
-Eulália Manuela Ribeiro Fernandes.
+[nome].
 
-Eunice Maria Santos Alcobia.
+[nome].
 
-Fátima Cristina Sousa e Cunha.
+[nome].
 
-Fátima Susana Araújo Machado.
+[nome].
 
-Fernanda Cristina dos Santos Gomes Cruz.
+[nome].
 
-Fernanda Maria Geraldes Ascenção Silva.
+[nome].
 
-Fernanda Rodrigues Barreira.
+[nome].
 
-Fernando Manuel Apolinário de Araújo.
+[nome].
 
-Filomena Paula Ribeiro da Costa Bernardo Antunes.
+[nome].
 
-Florinda João Trigueiro Escarameia T. Ribeiro Canário.
+[nome].
 
-Gabriela Marques Pires.
+[nome].
 
-Georgina Maria da Silva Pereira.
+[nome].
 
-Gilberto Armindo Ala.
+[nome].
 
-Guida Maria Costa Dias.
+[nome].
 
-Helena Cristina Gonçalves Mendes.
+[nome].
 
-Helena Maria Rodrigues Bento Mendes Arjona.
+[nome].
 
-Helena Maria Teixeira Miranda.
+[nome].
 
-Helga Cândida Gralha Bento.
+[nome].
 
-Henrique José do Nascimento Garcia.
+[nome].
 
-Hugo Miguel de Bessa Barroso.
+[nome].
 
-Ilda Fernanda Oliveira Pereira.
+[nome].
 
-Ilda Maria Costa Martins.
+[nome].
 
-Ilda Maria da Silva Cruz Costa.
+[nome].
 
-Ilda Maria Fernandes Santos Fartura Calado.
+[nome].
 
-Inês Maria Bernardino Dias.
+[nome].
 
-Inês Sofia Vitorino Rafael Silva.
+[nome].
 
-Iris Margareth Perdigão Vann Braga.
+[nome].
 
-Isabel Cristina Ferreira Viegas Oliveira.
+[nome].
 
-Isabel Cristina Gomes Medeiros.
+[nome].
 
-Isabel de Lurdes Moreira de Sousa.
+[nome].
 
-Isabel Macedo Pires.
+[nome].
 
-Isabel Manuela de Sá Pereira Faria.
+[nome].
 
-Isabel Maria Cardoso Rocha Videira.
+[nome].
 
-Isabel Maria Gonçalves Pereira Bastos.
+[nome].
 
-Isabel Maria Graça Rego.
+[nome].
 
-Isabel Maria Mendes Almeida.
+[nome].
 
-Isabel Maria Neves de Carvalho.
+[nome].
 
-Isabel Sónia de Sousa Maia.
+[nome].
 
-Jacinta de Fátima Fernandes Rente.
+[nome].
 
-Jacinta Maria Lima Vidal Ferreira de Castro.
+[nome].
 
-Joana Cristina Lima Soares de Resende.
+[nome].
 
-Joana Henriques de Oliveira.
+[nome].
 
-Joana Van Grichen Montalvão Machado.
+[nome].
 
-João Alexandre Ponte Ribeiro.
+[nome].
 
-João Guilherme Madureira Martins.
+[nome].
 
-João Manuel Barros Teixeira.
+[nome].
 
-João Paulo de Barros Francisco.
+[nome].
 
-João Pedro Durão Fernandes Castelo.
+[nome].
 
-Joaquim Costa Pinto.
+[nome].
 
-Joaquina Alice Anes Miranda.
+[nome].
 
-Jorge Manuel Freire Moço.
+[nome].
 
-Jorge Paulo Tomás Pina.
+[nome].
 
-José António Lemos Teixeira.
+[nome].
 
-José Carlos da Encarnação Fernando.
+[nome].
 
-José Carlos Machado Semedo.
+[nome].
 
-José Carlos Pires Lavado.
+[nome].
 
-José Luís Pinto Branco.
+[nome].
 
-José Manuel Cardoso Almeida.
+[nome].
 
-José Miguel Mendes Gonçalves Trigueiros Parente.
+[nome].
 
-José Pedro Barreira Dias.
+[nome].
 
-José Pedro Oliveira Calix Ferreira.
+[nome].
 
-Kátia Pires Pereira.
+[nome].
 
-Laura Maria Pinto De Almeida.
+[nome].
 
-Leonel José dos Santos Pires.
+[nome].
 
-Leonídia Augusta Silva Ramos Lopes Sousa.
+[nome].
 
-Lídia Maria Dias Ribeiro.
+[nome].
 
-Lilia Marisa da Silva Ribeiro.
+[nome].
 
-Liliana de Jesus Cordeiro Costa.
+[nome].
 
-Lisete Liliana Martins da Silva.
+[nome].
 
-Lívia Patrícia Rodrigues Lourenço.
+[nome].
 
-Luís Emanuel Castelo Marques.
+[nome].
 
-Luís Miguel de Matos Gomes.
+[nome].
 
-Luís Simão Araújo D'Amaral.
+[nome].
 
-Luísa Alexandra Magalhães Ferraz.
+[nome].
 
-Luísa Fernanda de Sousa Pinto.
+[nome].
 
-Luísa Maria Nunes do Couto Gouveia.
+[nome].
 
-Luísa Maria Peixoto Morais Teixeira Balsemão.
+[nome].
 
-Lurdes Judite Dionísio Pratas Nico.
+[nome].
 
-Madalena Conceição dos Santos Rodrigues.
+[nome].
 
-Madalena Maria Araújo Pereira de Magalhães Almeida.
+[nome].
 
-Mafalda Cristina Ribeiro Marques de Almeida.
+[nome].
 
-Mafalda Maria Ferraz de Moura Cardoso.
+[nome].
 
-Mansur Floriano Sema Santos.
+[nome].
 
-Manuela Susana Ribeiro Pinto.
+[nome].
 
-Marco Daniel Carreirinha Félix.
+[nome].
 
-Marco José Ferreira Franco.
+[nome].
 
-Marco Paulo Teixeira Batista.
+[nome].
 
-Maria Amélia Polónio Cabral Trinta.
+[nome].
 
-Maria Antónia da Costa Roçado.
+[nome].
 
-Maria Berta Amaral Teixeira.
+[nome].
 
-Maria Clara Lamez Correia Lobo.
+[nome].
 
-Maria da Luz da Costa Baptista.
+[nome].
 
-Maria das Dores Vinagre Padeirinha.
+[nome].
 
-Maria de Fátima Abreu.
+[nome].
 
-Maria de Fátima Alves Ferreira.
+[nome].
 
-Maria de Fátima de Oliveira Coimbra.
+[nome].
 
-Maria de Lourdes Marques Beleza.
+[nome].
 
-Maria de Lurdes Coelho Pinto.
+[nome].
 
-Maria de Lurdes Matos Branco Esteves.
+[nome].
 
-Maria de Lurdes Pinho Almeida.
+[nome].
 
-Maria Dirce Lopes Lobo Godinho.
+[nome].
 
-Maria do Céu Rodrigues Albuquerque.
+[nome].
 
-Maria Elisabete da Silva Pereira.
+[nome].
 
-Maria Elisabete Melão Silveira Resende.
+[nome].
 
-Maria Eugénia Ferreira Guerreiro Galhoz Florentino.
+[nome].
 
-Maria Eunice de Sousa Almeida.
+[nome].
 
-Maria Filomena Machado Gonçalves.
+[nome].
 
-Maria Helena dos Santos Teixeira.
+[nome].
 
-Maria Helena Preto Fernandes.
+[nome].
 
-Maria Inês Pais Amaral Louro.
+[nome].
 
-Maria Irene da Silva Ferreira.
+[nome].
 
-Maria Joana Teixeira Pinto.
+[nome].
 
-Maria João Alberto Leitão da Silva Sales Félix Ramos.
+[nome].
 
-Maria João Dias Teixeira da Silva Inglês.
+[nome].
 
-Maria José Coito Marciano Santos.
+[nome].
 
-Maria José Leite Ribeiro Galo.
+[nome].
 
-Maria Justina da Silva Lopes Dias.
+[nome].
 
-Maria La Salette Carvalho Moreira Ferreira Miranda.
+[nome].
 
-Maria Luísa Pereira Maurício Silva.
+[nome].
 
-Maria Manuel Monteiro Veiga.
+[nome].
 
-Maria Salomé Gomes Ribeiro Salgueiro Pereira.
+[nome].
 
-Maria Teresa dos Santos Almeida.
+[nome].
 
-Maria Teresa Vieira Lopes.
+[nome].
 
-Marina da Silva Teixeira.
+[nome].
 
-Mário Jorge Silvestre Grandão.
+[nome].
 
-Marisa Lourenço Fernandes.
+[nome].
 
-Marisa Sofia Alves da Rocha.
+[nome].
 
-Marlene Natal Costa Pinheiro.
+[nome].
 
-Marta Adelaide Todo Bom Pimentel Martins.
+[nome].
 
-Marta Cristina Carvalho Gomes.
+[nome].
 
-Marta Isabel Nunes Afonso.
+[nome].
 
-Marta Sofia Pinho Brilhante Silva.
+[nome].
 
-Marta Verónica Pinto Teixeira da Mota.
+[nome].
 
-Melanie Maria Raymonde Joly Rodrigues Lucas.
+[nome].
 
-Miguel Alexandre Pereira Mendes Costa.
+[nome].
 
-Mónica Alexandra Fernandes Marques.
+[nome].
 
-Mónica Alexandra Ribeiro Gomes.
+[nome].
 
-Mónica Juliana Basílio Penelas.
+[nome].
 
-Mónica Maria da Costa Pinheiro e Silva.
+[nome].
 
-Mónica Ribeiro Dias Boto Silva.
+[nome].
 
-Natália de Jesus Alves Pereira.
+[nome].
 
-Natália dos Anjos Maltez da Silva Águia.
+[nome].
 
-Natália Maria Garrido Torres.
+[nome].
 
-Natália Oliveira.
+[nome].
 
-Natália Pedro da Costa Umbelina Neto.
+[nome].
 
-Nuno André Figueiredo de Oliveira.
+[nome].
 
-Nuno da Costa Fernandes.
+[nome].
 
-Nuno Emanuel Dias Maia.
+[nome].
 
-Nuno Filipe Pimentel Aires.
+[nome].
 
-Nuno Miguel Campos Guardado.
+[nome].
 
-Nuno Miguel Ferreira de Sousa.
+[nome].
 
-Nuno Miguel Sobral Pereira.
+[nome].
 
-Olga Lolita Remédios do Rosário.
+[nome].
 
-Olívia Conceição Melo Silva Lopes.
+[nome].
 
-Orinda Mourão Alves Pires.
+[nome].
 
-Orlando Marcos Alves Miranda.
+[nome].
 
-Otília Cristina Costa.
+[nome].
 
-Patrícia Manuela Oliveira Gomes.
+[nome].
 
-Paula Alexandra Albuquerque Lopes.
+[nome].
 
-Paula Alexandra de Barros Gomes.
+[nome].
 
-Paula Alexandra Moreira de Freitas Coimbra.
+[nome].
 
-Paula Alexandra Rodrigues Izeda Nascimento.
+[nome].
 
-Paula Carla de Almeida Carvalho Loureiro.
+[nome].
 
-Paula Cristina Almendra Pissarra.
+[nome].
 
-Paula Cristina Brandão Da Costa.
+[nome].
 
-Paula Cristina Figueiredo Paiva.
+[nome].
 
-Paula Cristina Gonçalves.
+[nome].
 
-Paula Cristina Rodrigues Pereira Maia.
+[nome].
 
-Paula Cristina Silva Duarte.
+[nome].
 
-Paula Saraiva de Carvalho Sena.
+[nome].
 
-Paulo Alexandre Correia Pimenta.
+[nome].
 
-Paulo Alexandre Gaspar Figueiredo.
+[nome].
 
-Paulo Alexandre Madureira Cardoso Teixeira.
+[nome].
 
-Paulo Alexandre Pinto Isidro.
+[nome].
 
-Paulo Jorge Reis Correia.
+[nome].
 
-Paulo Saul Barreiros Carvalho Pereira.
+[nome].
 
-Pedro Emanuel Gomes Cruz.
+[nome].
 
-Pedro José Fernandes.
+[nome].
 
-Pedro Manuel Laranjeira Loureiro.
+[nome].
 
-Raquel Alves Pires Nunes Dinis.
+[nome].
 
-Rogério Paulo Xavier Rodrigues.
+[nome].
 
-Rosa Maria Fialho Rocha Fernandes.
+[nome].
 
-Rosa Maria Gomes Lima de Brito Pires.
+[nome].
 
-Rosa Maria Martins Cerqueira.
+[nome].
 
-Rui Daniel Ribeiro Nobre.
+[nome].
 
-Rui Filipe Moura Pinheiro.
+[nome].
 
-Rui Pedro Gomes dos Santos Dias Alves.
+[nome].
 
-Sandra Cristina Cardoso Nogueira Nunes.
+[nome].
 
-Sandra Cristina de Jesus Pereira Bastos.
+[nome].
 
-Sandra Cristina Ramos de Lima.
+[nome].
 
-Sandra Cristina Rosa Sequeira De Jesus.
+[nome].
 
-Sandra Gabriela Fernandes Correia de Freitas.
+[nome].
 
-Sandra Isabel Martins da Conceição Costa.
+[nome].
 
-Sandra Isabel Mateus de Jesus Alves.
+[nome].
 
-Sandra Isabel Nunes Moreira.
+[nome].
 
-Sandra Isabel Poço dos Santos.
+[nome].
 
-Sandra Isabel Rosa Monteiro.
+[nome].
 
-Sandra Maria da Costa Silva.
+[nome].
 
-Sandra Maria Marques Ribeiro.
+[nome].
 
-Sandra Maria Rodrigues Freixinho Borges.
+[nome].
 
-Sandra Marques de Sá.
+[nome].
 
-Sandra Paula Costa Alves Barroso.
+[nome].
 
-Sandra Paula Tavares dos Santos Cardoso.
+[nome].
 
-Sandra Rosa dos Santos Ribeiro.
+[nome].
 
-Sandra Rute Gomes Moita Olheiro.
+[nome].
 
-Sandra Sofia Antunes Pinto.
+[nome].
 
-Sandra Sofia Passos Gomes Faria.
+[nome].
 
-Sandra Sofia Roma Alves.
+[nome].
 
-Sandrina Ferreira Amaral.
+[nome].
 
-Sandrina Sónia Nunes de Abreu.
+[nome].
 
-Sara Alexandra Nunes Oliveira.
+[nome].
 
-Sara Sofia Pereira de Almeida.
+[nome].
 
-Sérgio Domingos da Cunha Gama Ribeiro.
+[nome].
 
-Silene da Luz Branco Marcos Rodrigues.
+[nome].
 
-Sílvia Alexandra Costa Ferreira.
+[nome].
 
-Sílvia Maria Paulo Cabrita.
+[nome].
 
-Sílvia Ramalho Páscoa Almeida.
+[nome].
 
-Sílvia Sandra Bilhó Mesquita Gonçalves.
+[nome].
 
-Sofia Dinora de Sá Santos.
+[nome].
 
-Sofia Manuela Moreira da Silva.
+[nome].
 
-Sónia Alexandra Gregório Pinto.
+[nome].
 
-Sónia Augusta Barbosa Pereira Botelho.
+[nome].
 
-Sónia Cláudia Gonçalves Monteiro.
+[nome].
 
-Sónia Cristina Duarte Ferreira.
+[nome].
 
-Sónia Cristina Florêncio da Silva.
+[nome].
 
-Sónia Cristina Gonçalves Dias Lisboa.
+[nome].
 
-Sónia Cristina Morais Pinheiro.
+[nome].
 
-Sónia Cristina Moreira Miranda.
+[nome].
 
-Sónia Cristina Valeiro Pereira.
+[nome].
 
-Sónia Filipa Gonçalves Inácio.
+[nome].
 
-Sónia Margarida Baptista Gomes.
+[nome].
 
-Sónia Maria Fernandes Capela.
+[nome].
 
-Sónia Maria Pereira Soares.
+[nome].
 
-Sónia Maria Teixeira.
+[nome].
 
-Sónia Marisa Martins Leite.
+[nome].
 
-Stela Raquel Dias Alves Morais.
+[nome].
 
-Susana Cardoso Marques.
+[nome].
 
-Susana Cristina da Silva Tavares.
+[nome].
 
-Susana Fátima Gomes Costa Pereira.
+[nome].
 
-Susana Filipa Silva Castro Matos Machado.
+[nome].
 
-Susana Isabel Almeida Condeço.
+[nome].
 
-Susana Isabel Henriques Oliveira Lacerda.
+[nome].
 
-Susana Maria da Silva Ferreira.
+[nome].
 
-Susana Maria Pinto Ferreira.
+[nome].
 
-Susana Maria Reis Fernandes.
+[nome].
 
-Susana Ruivo Afonso Milheiro Santos.
+[nome].
 
-Susana Silva Oliveira.
+[nome].
 
-Suzel Daina Saragga Alegre Viegas Casimiro.
+[nome].
 
-Tânia Marisa Lima Ventinhas Nunes.
+[nome].
 
-Teresa Isabel Porfírio Pereira.
+[nome].
 
-Teresa Manuela Tavares Moreira.
+[nome].
 
-Teresa Margarida Benvindo Moço.
+[nome].
 
-Tito Joel Regueira Gomes.
+[nome].
 
-Valéria Gonçalves Teixeira.
+[nome].
 
-Vanda Maria Ribeiro dos Santos Maia.
+[nome].
 
-Vanda Rute Caetano Tavares.
+[nome].
 
-Vanessa Alves Dos Santos.
+[nome].
 
-Vânia Luísa Feliciano Ferreira.
+[nome].
 
-Vânia Resende Portela.
+[nome].
 
-Vera Lúcia André dos Reis Carreiro.
+[nome].
 
-Vera Lúcia Cordeiro Machado.
+[nome].
 
-Vera Lúcia de Lemos Santiago Moutela.
+[nome].
 
-Vera Lúcia Meneses dos Santos.
+[nome].
 
-Vera Lúcia Rodrigues Ferreira.
+[nome].
 
-Verónica Isabel Mesquita Cunha.
+[nome].
 
-Vítor Daniel Anjos Marques.
+[nome].
 
-Vítor Emanuel de Araújo Sousa.
+[nome].
 
-Vítor Manuel Rosa Gonçalves.
+[nome].
 
 23 de Novembro de 2009. - O Director Regional, José Joaquim Machado Courinha Leitão.
 

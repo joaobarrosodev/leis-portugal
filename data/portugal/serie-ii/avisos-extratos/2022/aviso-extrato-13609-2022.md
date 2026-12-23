@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Para os devidos efeitos se faz público que, na sequência da publicação no Di
 
 Cargos de Direção Intermédia de 2.º Grau:
 
-Alfredo José de Carvalho Madeira, no cargo de Chefe da Divisão de Educação, Intervenção Social e Juventude, com efeitos a 19 de maio de 2022;
+[nome], no cargo de Chefe da Divisão de Educação, Intervenção Social e Juventude, com efeitos a 19 de maio de 2022;
 
-Sérgio Manuel Reis Abrantes Cruz, no cargo de Chefe da Divisão Administrativa e de Recursos Humanos, com efeitos a 19 de maio de 2022;
+[nome], no cargo de Chefe da Divisão Administrativa e de Recursos Humanos, com efeitos a 19 de maio de 2022;
 
-Leonel Fernandes Grilo, no cargo de Chefe da Divisão de Planeamento e Gestão Urbanística, com efeitos a 20 de maio de 2022;
+[nome], no cargo de Chefe da Divisão de Planeamento e Gestão Urbanística, com efeitos a 20 de maio de 2022;
 
-Horácio Luís Marques Brás, no cargo de Chefe da Divisão de Obras Públicas, Equipamentos e Infraestruturas, com efeitos a 20 de maio de 2022;
+[nome], no cargo de Chefe da Divisão de Obras Públicas, Equipamentos e Infraestruturas, com efeitos a 20 de maio de 2022;
 
-Rui Manuel da Costa Melo, no cargo de Chefe da Divisão de Ambiente, com efeitos a 30 de maio de 2022;
+[nome], no cargo de Chefe da Divisão de Ambiente, com efeitos a 30 de maio de 2022;
 
-Lina Maria Canada Abreu Nunes, no cargo de Chefe da Divisão de Economia e Turismo, com efeitos a 23 de maio de 2022;
+[nome], no cargo de Chefe da Divisão de Economia e Turismo, com efeitos a 23 de maio de 2022;
 
-Pedro Miguel Lopes da Silva, no cargo de Chefe da Divisão de Desporto e Saúde, com efeitos a 6 de junho de 2022;
+[nome], no cargo de Chefe da Divisão de Desporto e Saúde, com efeitos a 6 de junho de 2022;
 
 Cargos de Direção Intermédia de 3.º Grau:
 
-Susana Maria Lourenço Adaixo, no cargo de Chefe de Serviço do Gabinete de Comunicação, Relações Públicas e Protocolo, com efeitos a 20 de maio de 2022;
+[nome], no cargo de Chefe de Serviço do Gabinete de Comunicação, Relações Públicas e Protocolo, com efeitos a 20 de maio de 2022;
 
-Ricardo Jorge Amaral Fernandes, no cargo de Chefe de Serviço da Secção de Equipamentos e Infraestruturas, com efeitos a 2 de junho de 2022.
+[nome], no cargo de Chefe de Serviço da Secção de Equipamentos e Infraestruturas, com efeitos a 2 de junho de 2022.
 
 24 de junho de 2022. - O Presidente da Câmara Municipal, Sérgio Fernando da Silva Costa.
 

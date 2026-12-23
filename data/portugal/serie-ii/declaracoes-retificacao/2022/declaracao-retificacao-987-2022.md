@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter saído com inexatidão a [Declaração de Retificação n.º 952/2022](h
 
 Onde se lê:
 
-«a) Presidente: Eduardo Miguel Teixeira Mendonça Gouveia - Presidente da Escola Superior de Tecnologia e Gestão de Viseu»
+«a) Presidente: [nome] - Presidente da Escola Superior de Tecnologia e Gestão de Viseu»
 
 deve ler-se:
 
-«a) Presidente: Eduardo Miguel Teixeira Mendonça Gouveia - presidente do conselho técnico científico da Escola Superior de Tecnologia e Gestão de Viseu»
+«a) Presidente: [nome] - presidente do conselho técnico científico da Escola Superior de Tecnologia e Gestão de Viseu»
 
 16 de novembro de 2022. - A Administradora do Instituto Politécnico de Viseu, Carla Arminda Resende Coimbra.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído por inexatidão o [Despacho n.º 12971/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12971-2023-442682961), publicado no Diário da República, 2.ª série, n.º 243, de 19 de dezembro de 2023, retifica-se que onde se lê:
 
-"09490388, Sargento-Chefe de Infantaria, Luís António Alves Ribeiro. Estado-Maior-General das Forças Armadas de 08 de novembro de 2023."
+"[número], Sargento-Chefe de Infantaria, [nome]. Estado-Maior-General das Forças Armadas de 08 de novembro de 2023."
 
 deve ler-se:
 
-"09490388, Sargento-Chefe de Infantaria Luís António Alves Ribeiro. Estado-Maior-General das Forças Armadas de 8 de outubro de 2023."
+"[número], Sargento-Chefe de [nome]. Estado-Maior-General das Forças Armadas de 8 de outubro de 2023."
 
 29 de fevereiro de 2024. - O Chefe do Estado-Maior-General das Forças Armadas, José Nunes da Fonseca, General.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 O Conselho de Administração da Unidade Local de Saúde (ULS) de Coimbra, E. P. E., em reunião de 5 de março de 2026, ao abrigo das disposições conjugadas do artigo 71.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, que aprova o Estatuto do Serviço Nacional de Saúde, dos artigos. 44.º a 50.º do Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, todos na sua redação atual, deliberou:
 
-Delegar no presidente, Prof. Doutor Francisco José Palma Maio de Matos e nos vogais do Conselho de Administração, Prof.ª Doutora Natália Sofia Cláudio António - Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof. Doutora Inês Rosendo Carvalho e Silva, Diretora Clínica para a área dos cuidados de saúde primários, Dr. Carlos Manuel Gregório dos Santos - Vogal executivo para a área financeira, Dra. Célia Maria Ferreira Tavares Cravo - Vogal executiva e Enf. António Manuel Marques - Enfermeiro Diretor, os poderes para:
+Delegar no presidente, Prof. Doutor [nome] Maio de Matos e nos vogais do Conselho de Administração, Prof.ª [nome] - Diretora Clínica para a área dos cuidados de saúde hospitalares, Prof. [nome], Diretora Clínica para a área dos cuidados de saúde primários, Dr. [nome] - Vogal executivo para a área financeira, Dra. [nome] - Vogal executiva e Enf. [nome] - Enfermeiro Diretor, os poderes para:
 
 1 - Aprovar os horários de trabalho.
 

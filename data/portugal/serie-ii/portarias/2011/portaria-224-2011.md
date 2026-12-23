@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 224/2011
 
-A presente portaria procede à classificação, como monumento de interesse público, do edifício do Hotel Astória em Coimbra, a Antiga Cadeia Penitenciária de Coimbra e da Capela de S. Gonçalo em Aveiro.
+A presente portaria procede à classificação, como monumento de interesse público, do edifício do Hotel Astória em Coimbra, a Antiga Cadeia Penitenciária de Coimbra e da [nome] em Aveiro.
 
 De acordo com os critérios e os pressupostos de classificação previstos na [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, que estabelece as bases da política e do regime de protecção e valorização cultural, os bens imóveis possuidores de um relevante interesse cultural, nomeadamente, histórico e arquitectónico, que agora se pretendem classificar, revestem-se de interesse público exigindo a respectiva protecção e valorização, atendendo ao valor patrimonial e cultural de significado para o País, reflectindo valores de memória.
 
@@ -113,7 +115,7 @@ O Hotel Astória situado numa área «nobre» de Coimbra, instalado num edifíci
 
 O corpo principal da antiga Cadeia Penitenciária de Coimbra integra-se no edifício central deste conjunto, constituído pelo actual Estabelecimento Prisional Central. O conjunto está localizado na zona que em grande parte coincidia com a Quinta de Santa Cruz do Mosteiro de Santa Cruz de Coimbra, urbanizada nos finais do século xix e inícios do xx e insere-se tipologicamente na arquitectura judicial e prisional característica do século xix, delineada segundo o modelo panóptico radial de planta em cruz latina.
 
-A Capela de S. Gonçalo, em Aveiro, insere-se no período barroco, tendo sido construída provavelmente à volta de 1712, certamente a partir de uma estrutura anterior, que remontava ao século xvi. Relacionada com esta Capela, regista-se a existência de uma longa tradição religiosa e popular, inerente ao culto de S. Gonçalo, de forte significado local, que se mantém viva e materializada na festa anual ao patrono.
+A [nome], em Aveiro, insere-se no período barroco, tendo sido construída provavelmente à volta de 1712, certamente a partir de uma estrutura anterior, que remontava ao século xvi. Relacionada com esta Capela, regista-se a existência de uma longa tradição religiosa e popular, inerente ao culto de S. Gonçalo, de forte significado local, que se mantém viva e materializada na festa anual ao patrono.
 
 Foram cumpridos os procedimentos de audição de todos os interessados previstos no artigo 27.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de Setembro, bem como nos artigos 100.º e seguintes do Código do Procedimento Administrativo e efectuadas as consultas públicas previstas no [Decreto-Lei n.º 181/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-1970-225986), de 28 de Abril.
 
@@ -129,7 +131,7 @@ a) O edifício do Hotel Astória, sito na Avenida de Emídio Navarro, 21, e na R
 
 b) O corpo principal da antiga Cadeia Penitenciária de Coimbra, freguesia da Sé Nova, concelho e distrito de Coimbra, cuja fundamentação para a classificação consta do anexo ii à presente portaria, da qual faz parte integrante;
 
-c) A Capela de S. Gonçalo, também conhecida como Capela de S. Gonçalinho, freguesia de Vera Cruz, concelho e distrito de Aveiro, cuja fundamentação para a classificação consta do anexo iii à presente portaria, da qual faz parte integrante.
+c) A [nome], também conhecida como Capela de S. Gonçalinho, freguesia de Vera Cruz, concelho e distrito de Aveiro, cuja fundamentação para a classificação consta do anexo iii à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de protecção
 
@@ -137,7 +139,7 @@ a) É fixada a zona especial de protecção (ZEP) do edifício do Hotel Astória
 
 b) É fixada a zona especial de protecção (ZEP) do corpo principal da antiga Cadeia Penitenciária de Coimbra, identificado na alínea b) do artigo anterior, conforme planta de delimitação constante do anexo v à presente portaria, da qual faz parte integrante.
 
-c) É fixada a zona especial de protecção (ZEP) da Capela de S. Gonçalo, identificada na alínea c) do artigo anterior, conforme planta de delimitação constante do anexo vi à presente portaria, da qual faz parte integrante.
+c) É fixada a zona especial de protecção (ZEP) da [nome], identificada na alínea c) do artigo anterior, conforme planta de delimitação constante do anexo vi à presente portaria, da qual faz parte integrante.
 
 7 de Janeiro de 2011. - O Secretário de Estado da Cultura, Elísio Costa Santos Summavielle.
 
@@ -147,11 +149,11 @@ O Hotel Astória fica situado numa área «nobre» de Coimbra, na Avenida de Em�
 
 O edifício adaptou-se à reestruturação urbana que então se delineava nesta zona, resultando assim um imóvel de gaveto, interessante planta de que se encontram outros exemplares ao longo do País.
 
-O projecto, atribuído ao arquitecto Francisco de Oliveira Ferreira, data de 1925, sendo a obra de 1929, e resolve de forma brilhante e rigorosa o remate sul do quarteirão em que se insere. Integra-se num conjunto de edifícios deste tipo, de que se destaca, em Lisboa, o prédio no gaveto do Largo do Intendente e da Avenida do Almirante Reis, do arquitecto Adães Bermudes, de 1908, e, um outro edifício, no Porto, a Casa Inglesa, na Rua de Passos Manuel, este também obra de Francisco de Oliveira Ferreira, de 1922.
+O projecto, atribuído ao arquitecto [nome], data de 1925, sendo a obra de 1929, e resolve de forma brilhante e rigorosa o remate sul do quarteirão em que se insere. Integra-se num conjunto de edifícios deste tipo, de que se destaca, em Lisboa, o prédio no gaveto do Largo do Intendente e da Avenida do Almirante Reis, do arquitecto Adães Bermudes, de 1908, e, um outro edifício, no Porto, a Casa Inglesa, na Rua de Passos Manuel, este também obra de [nome], de 1922.
 
 Contextualizando, o edifício insere-se na década de 20 do século xx, em que, relacionados com uma transformação dos costumes e com as novas necessidades do conforto moderno, surgem equipamentos hoteleiros de luxo, associados aos principais centros turísticos, adequados ao ideário da burguesia, vinculados ao meio de transporte de eleição da época, o comboio, e fruto da visão e iniciativa de algumas figuras.
 
-Foi fundado por Alexandre Almeida, criador da cadeia de equipamentos hoteleiros, Hotéis Alexandre Almeida, Lda. Inicialmente gestor da então Hospedaria Monumental, que deu lugar ao Palace Hotel do Buçaco, comprou depois o Palace da Curia e o Hotel Europa em Lisboa, e finalmente, em 1926, fundou o Hotel Astória.
+Foi fundado por [nome], criador da cadeia de equipamentos hoteleiros, Hotéis [nome], Lda. Inicialmente gestor da então Hospedaria Monumental, que deu lugar ao Palace Hotel do Buçaco, comprou depois o Palace da Curia e o Hotel Europa em Lisboa, e finalmente, em 1926, fundou o Hotel Astória.
 
 Este edifício, a nível artístico e arquitectónico, apresenta amplas ligações ao ideário parisiense das Beaux-Arts, numa certa linha de continuidade formal nestas obras de cariz moderno, a par com um compromisso entre a arquitectura ecléctica, de tradição académica, e a «Arte Nova», utilizada essencialmente a nível decorativo, com pormenores modernizantes de gosto geométrico que apontam para uma incursão nas Arts Déco.
 
@@ -169,11 +171,11 @@ O corpo principal da antiga Cadeia Penitenciária de Coimbra integra-se no edif�
 
 O conjunto insere-se numa área «nobre» da cidade de Coimbra, na zona que em grande parte coincidia com a Quinta de Santa Cruz do Mosteiro de Santa Cruz de Coimbra, urbanizada nos finais do século xix e inícios do xx. A par da abertura de novas artérias, surgiram construções assinaláveis, nomeadamente as casas de estilo revivalista que pontuam toda esta zona. Ocupa uma plataforma que abrange sensivelmente a área do antigo Bairro de Sant'Ana, assim chamado pelas proximidades do antigo convento do mesmo nome, hoje ocupado pelo Quartel-General da Região Militar do Centro, e que faz a ligação urbana entre o local onde se situa o Convento de Santa Teresa das Carmelitas Descalças, o Parque de Santa Cruz e a zona do Jardim Botânico da Universidade de Coimbra e do Aqueduto de São Sebastião.
 
-Este Estabelecimento Prisional foi instalado no antigo Colégio de Tomar, nome pelo qual era vulgarmente designado o Real Colégio de Nossa Senhora da Conceição da Ordem de Cristo, fundado por D. João III em 1560, e cujas obras terminaram em 1713, aquando da inauguração da igreja. Sobre este vastíssimo templo e colégio foi construída então a antiga Cadeia Penitenciária de Coimbra, sendo que as primitivas instalações foram iniciadas em 1876, com o arranque do edifício da Penitenciária Distrital e Comarcã de Coimbra.
+Este Estabelecimento Prisional foi instalado no antigo Colégio de Tomar, nome pelo qual era vulgarmente designado o Real Colégio de Nossa Senhora da Conceição da Ordem de Cristo, fundado por [nome] em 1560, e cujas obras terminaram em 1713, aquando da inauguração da igreja. Sobre este vastíssimo templo e colégio foi construída então a antiga Cadeia Penitenciária de Coimbra, sendo que as primitivas instalações foram iniciadas em 1876, com o arranque do edifício da [nome].
 
 O edifício é vendido ao Estado em 1889, mas manteve-se inacabado durante vários anos. Apenas em 1901 dão entrada no Estabelecimento os primeiros reclusos, e as instalações só estão concluídas em 1902. Em 1912 determinou-se a construção das oficinas na então designada por Cadeia Nacional de Coimbra, mais tarde designada por Prisão-Oficina de Coimbra, e, em 1932, Cadeia Penitenciária de Coimbra.
 
-O edifício principal foi delineado segundo o «projecto-tipo» de características genéricas de penitenciárias distritais, da autoria do engenheiro Ricardo Júlio Ferraz, de 1875, que servirá então de base à elaboração do projecto definitivo, em Coimbra. O edifício da Cadeia Penitenciária de Coimbra insere-se tipologicamente na arquitectura judicial e prisional característica do século xix, delineada segundo o modelo panóptico radial de planta em cruz latina. Juntamente com os estabelecimentos prisionais de Santarém e de Lisboa, são os três únicos exemplos de aplicação deste modelo na arquitectura prisional portuguesa, com integração plena nas correntes europeias da época da construção.
+O edifício principal foi delineado segundo o «projecto-tipo» de características genéricas de penitenciárias distritais, da autoria do engenheiro [nome], de 1875, que servirá então de base à elaboração do projecto definitivo, em Coimbra. O edifício da Cadeia Penitenciária de Coimbra insere-se tipologicamente na arquitectura judicial e prisional característica do século xix, delineada segundo o modelo panóptico radial de planta em cruz latina. Juntamente com os estabelecimentos prisionais de Santarém e de Lisboa, são os três únicos exemplos de aplicação deste modelo na arquitectura prisional portuguesa, com integração plena nas correntes europeias da época da construção.
 
 Construída com larga utilização do ferro em estruturas, tanto ocultas como visíveis, apresenta elementos de inspiração eclética nas platibandas e muros ameiados, nos vãos com verga em arco quebrado e mainelados, e pormenores decorativos neogóticos, na linha das correntes revivalistas europeias oitocentistas.
 
@@ -185,7 +187,7 @@ A relação do imóvel com a envolvente encontra-se devidamente preservada pela 
 
 ## ANEXO III
 
-A Capela de S. Gonçalo, conhecida localmente por Capela de S. Gonçalinho, fica localizada no Largo de S. Gonçalinho, em Aveiro.
+A [nome], conhecida localmente por Capela de S. Gonçalinho, fica localizada no Largo de S. Gonçalinho, em Aveiro.
 
 Esta zona faz parte integrante do núcleo histórico de origem medieval da cidade, onde se articulam o característico bairro piscatório da Beira-Mar, onde se localiza o mercado do peixe, o Canal de S. Roque com o braço para o Cais dos Botirões, e o Rossio de Aveiro.
 

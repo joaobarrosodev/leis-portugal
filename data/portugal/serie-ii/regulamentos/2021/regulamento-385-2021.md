@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -711,7 +713,7 @@ Sub 23/juniores/juvenis
 
 Atleta com mínimos para a participação nos campeonatos nacionais - 110(euro)
 
-Clubes com Atletas que Batem Recordes Nacionais
+Clubes com Atletas que [nome]
 
 Seniores - 440(euro)
 
@@ -745,7 +747,7 @@ Campeonato Nacional da II Divisão Sénior - 2.925(euro)
 
 Campeonato Nacional da III Divisão Sénior - 1.575(euro)
 
-Taça Mário Sucena Sénior - 900(euro)
+[nome] - 900(euro)
 
 Taça de Portugal - 500(euro)
 
@@ -757,7 +759,7 @@ Campeonato Nacional 2.ª Fase - 1.950(euro)
 
 Campeonato Nacional 1.ª Fase - 1.050(euro)
 
-Taça Mário Sucena - 600(euro)
+[nome] - 600(euro)
 
 Minis
 
@@ -773,7 +775,7 @@ Campeonato Nacional da II Divisão Sénior - Subida de Divisão - 2.700(euro)
 
 Campeonato Nacional da III Divisão Sénior - Subida de Divisão - 1.350(euro)
 
-Taça Mário Sucena Sénior - Campeão - 675(euro)
+[nome] - Campeão - 675(euro)
 
 Taça de Portugal - Passagem Eliminatória - 375(euro)
 
@@ -785,7 +787,7 @@ Passagem a Fase Final Juniores - 1.800(euro)
 
 Passagem a 2.ª Fase Final Juniores - 900(euro)
 
-Taça Mário Sucena - Campeão - 450(euro)
+[nome] - Campeão - 450(euro)
 
 Clubes com atletas nas seleções nacionais portuguesas
 
@@ -961,7 +963,7 @@ Campeonato Nacional de Feder Sénior - 1.750(euro)
 
 Campeonato Regional de Clubes - 1.000(euro)
 
-Taça Associação Dr. Artur Coimbra - 500(euro)
+Taça Associação Dr. [nome] - 500(euro)
 
 Participação individual
 
@@ -1005,11 +1007,11 @@ Campeonato Nacional de Feder 3.º - 850(euro)
 
 Campeonato Regional de Clubes Subida de Divisão - 750(euro)
 
-Taça Associação Dr. Artur Coimbra Campeão - 375(euro)
+Taça Associação Dr. [nome] - 375(euro)
 
-Taça Associação Dr. Artur Coimbra 2.º - 280(euro)
+Taça Associação Dr. [nome] 2.º - 280(euro)
 
-Taça Associação Dr. Artur Coimbra 3.º - 210(euro)
+Taça Associação Dr. [nome] 3.º - 210(euro)
 
 Objetivos individuais
 

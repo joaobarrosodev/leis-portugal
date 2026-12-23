@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ Abertura de concurso externo de ingresso para provimento de um lugar de fiscal m
 
 Tendo-se verificado inexactidão no aviso (extracto) n.º 17 695/2011, publicado na 2.ª série do Diário da República, n.º 173, de 8 de Setembro de 2011, rectifica-se que onde se lê «1 - [...] um posto de trabalho, de Fiscal Municipal» deve ler-se «1 - [...] um posto de trabalho, de fiscal municipal de 2.ª classe [...]», onde se lê «10.3 - Habilitações literárias exigidas: 12.º ano de escolaridade e um curso específico a ministrar pelo Centro de Estudos e Formação Autárquica (CEFA) [...]» deve ler-se «10.3 - Habilitações literárias exigidas: 12.º ano de escolaridade e o curso de fiscal municipal ministrado pelo Centro de Estudos e Formação Autárquica (CEFA) [...]» e onde se lê «12 - Documentos exigidos [...] Fotocópia legível do curso do CEFA[...]» deve ler-se «12 - Documentos exigidos [...] fotocópia legível do curso de fiscal municipal do CEFA[...]».
 
-13 de Setembro de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, a Directora do Departamento de Administração Geral, Dr.ª Maria Paula Cordeiro Ascensão.
+13 de Setembro de 2011. - Por subdelegação de competências da Vereadora dos Recursos Humanos, a Directora do Departamento de Administração Geral, Dr.ª [nome].
 
 305122564

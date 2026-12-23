@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Agrocorgas - Cooperativa Agrícola e Florestal, CRL ... 12 470,00 ... 16-12-2003
 
 Agrupamento de Escolas Públicas do Concelho de Proença-a-Nova ... 5 500,00 ... 7-10-2003
 
-Ângela Lourenço ... 750,00 ... 4-11-2003
+[nome] ... 750,00 ... 4-11-2003
 
-António Manuel Cardoso Catarino Marques ... 166,00 ... 20-5-2003
+[nome] ... 166,00 ... 20-5-2003
 
-Associação Cultural, Desportiva e Recreativa de Cerejeira ... 2 493,99 ... 16-9-2003
+Associação Cultural, Desportiva e Recreativa [nome] ... 2 493,99 ... 16-9-2003
 
 Associação de Produtores Florestais do Rio Ocreza ... 14 964,00 ... 4-11-2003
 
@@ -116,13 +118,13 @@ Centro Social, Cultural, Desportivo e Recreativo de Malhadal ... 4 950,00 ... 30
 
 Confraria do Maranho ... 1 300,00 ... 18-11-2003
 
-Fabrica da Igreja Paroquial de Proença-a-Nova (Centro Pastoral Vergão) ... 600,00 ... 4-11-2003
+[nome] de Proença-a-Nova (Centro Pastoral Vergão) ... 600,00 ... 4-11-2003
 
 Fábrica da Igreja Paroquial de Proença-a-Nova (rep. Igreja de Moitas) ... 12 470,00 ... 18-11-2003
 
 Fábrica da Igreja Paroquial de Sobreira Formosa (reconst. Capela Santo António) ... 37 000,00 ... 19-8-2003
 
-Fundação Joaquim Lourenço ... 25 000,00 ... 4-11-2003
+Fundação [nome] ... 25 000,00 ... 4-11-2003
 
 Grupo Coral de Proença-a-Nova ... 2 494,00 ... 16-12-2003
 
@@ -140,9 +142,9 @@ Junta de Freguesia de São Pedro do Esteval (limpeza de caminhos florestais) ...
 
 Junta Freguesia de Sobreira Formosa (benef. salão multiusos e limp. caminhos) ... 5 000,00 ... 15-12-2003*
 
-Justa Ribeiro Alves Fernandes Galvão ... 267,50 ... 7-10-2003
+Justa [nome] ... 267,50 ... 7-10-2003
 
-Maria do Rosário Alves Cardoso Matos ... 47,00 ... 2-12-2003
+[nome] ... 47,00 ... 2-12-2003
 
 Núcleo de Juventude do Concelho de Proença-a-Nova ... 4 950,00 ... 16-12-2003
 

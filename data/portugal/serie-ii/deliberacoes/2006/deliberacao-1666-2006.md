@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1666/2006
 
-Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Novembro de 2006, foi a técnica superior de 1.ª classe Maria Teresa Pinheiro Rodrigues Caetano Mascarenhas Lemos do Hospital de D. Estefânia nomeada, por deter os anos necessários à promoção, assessor principal da carreira técnica superior, regime geral, escalão 1, índice 710, do quadro de pessoal do mesmo Hospital.
+Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Novembro de 2006, foi a técnica superior de 1.ª classe [nome] nomeada, por deter os anos necessários à promoção, assessor principal da carreira técnica superior, regime geral, escalão 1, índice 710, do quadro de pessoal do mesmo Hospital.
 
 15 de Novembro de 2006. - A Vogal Executiva, Ana Cristina Andrade.

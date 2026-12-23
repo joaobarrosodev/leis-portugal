@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 190/2006 - AP. - Por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 28 de Outubro de 2005, proferida por competência própria:
 
-Carla Sofia Ferreira de Almeida Pereira - nomeada provisoriamente auxiliar de acção médica, escalão 1, índice 142, do NRS do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo de ingresso, com produção de efeitos à data de aceitação da presente nomeação.
+[nome] - nomeada provisoriamente auxiliar de acção médica, escalão 1, índice 142, do NRS do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo de ingresso, com produção de efeitos à data de aceitação da presente nomeação.
 
-Francisco José Almas Lanzinha - nomeado provisoriamente auxiliar de acção médica, escalão 1, índice 142, do NRS do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo de ingresso, com produção de efeitos à data de aceitação da presente nomeação.
+[nome] - nomeado provisoriamente auxiliar de acção médica, escalão 1, índice 142, do NRS do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo de ingresso, com produção de efeitos à data de aceitação da presente nomeação.
 
-Ana Patrícia Bernardo da Cunha - nomeada provisoriamente auxiliar de acção médica, escalão 1, índice 142, do NRS do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo de ingresso, com produção de efeitos à data de aceitação da presente nomeação.
+[nome] - nomeada provisoriamente auxiliar de acção médica, escalão 1, índice 142, do NRS do quadro de pessoal da Maternidade do Dr. Alfredo da Costa, precedendo concurso externo de ingresso, com produção de efeitos à data de aceitação da presente nomeação.
 
 13 de Dezembro de 2005. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias.

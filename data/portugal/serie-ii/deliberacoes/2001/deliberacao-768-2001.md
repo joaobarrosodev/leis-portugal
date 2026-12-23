@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 768/2001
 
-Deliberação n.º 768/2001. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) foi alertado para o facto de estar a ser comercializado pela sociedade José Esteves Alves, Lda., com a firma Laboratórios BASI, o medicamento Aminofilina, supositórios, seis unidades, sem a respectiva autorização de introdução no mercado, de acordo com o disposto no artigo 4.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual;
+Deliberação n.º 768/2001. - Considerando que o Instituto Nacional da Farmácia e do Medicamento (INFARMED) foi alertado para o facto de estar a ser comercializado pela sociedade [nome], Lda., com a firma Laboratórios BASI, o medicamento Aminofilina, supositórios, seis unidades, sem a respectiva autorização de introdução no mercado, de acordo com o disposto no artigo 4.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual;
 
 Considerando que o INFARMED fez deslocar às instalações da firma Laboratórios BASI uma equipa de inspectores, que procedeu ao registo da ocorrência e à recolha da embalagem do referido medicamento;
 
@@ -100,6 +102,6 @@ Considerando que, em face do exposto, se conclui que o produto apresenta risco p
 
 O conselho de administração do INFARMED, ao abrigo do artigo 10.º, n.º 1, alínea i), do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, delibera ordenar a retirada imediata do mercado de todos os lotes em todas as apresentações do medicamento Aminofilina, supositórios.
 
-A presente deliberação deve ser notificada à sociedade José Esteves Alves, Lda., com a firma Laboratórios BASI.
+A presente deliberação deve ser notificada à sociedade [nome], Lda., com a firma Laboratórios BASI.
 
 26 de Março de 2001. - O Conselho de Administração: Miguel Andrade, presidente - Rogério Gaspar, vice-presidente - Vasco Maria, vice-presidente - C. Laranjeira Henriques, vogal - Emília Alves, vogal.

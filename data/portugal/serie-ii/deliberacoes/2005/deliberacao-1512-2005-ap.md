@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1512/2005 - AP. - Por deliberação de 11 de Março de 2005 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, exarada por competência subdelegada:
 
-Maria Fernanda Garret Gonçalves - autorizada a celebração de contrato de trabalho a termo certo, por três meses, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenhar funções inerentes à categoria de assistente administrativo nos serviços de âmbito sub-regional, com a remuneração mensal de Euro 631,15, com efeitos a partir de 5 de Abril de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, por três meses, ao abrigo do n.º 4 do artigo 18.º do Estatuto do Serviço Nacional de Saúde, aprovado pelos Decretos-Leis n.os [53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, e [68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril, para desempenhar funções inerentes à categoria de assistente administrativo nos serviços de âmbito sub-regional, com a remuneração mensal de Euro 631,15, com efeitos a partir de 5 de Abril de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 6 de Abril de 2005. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

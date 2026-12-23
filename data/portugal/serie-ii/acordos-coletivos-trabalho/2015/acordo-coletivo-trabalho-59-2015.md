@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:70064469:por
 title: Acordo Coletivo de Trabalho n.º 59/2015
 short_title: null
-summary: Acordo coletivo de empregador público celebrado entre a Unidade de Saúde de S. Miguel, da Região Autónoma dos Açores,
+summary: Acordo coletivo de empregador público celebrado entre a Unidade de Saúde de [nome], da Região Autónoma dos Açores,
   e o STFPSSRA
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -433,7 +435,7 @@ Maria João Rego Costa Carreiro, Presidente do Conselho de Administração da Un
 
 Pela Associação Sindical:
 
-João Alberto Bicudo Decq Motta e António Pedro Inocêncio, na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas
+[nome], na qualidade de mandatários do Sindicato dos Trabalhadores em Funções Públicas e Sociais do Sul e Regiões Autónomas
 
 Depositado em 03 de agosto de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 56 /2015, a fls. 41 do Livro n.º 1.
 

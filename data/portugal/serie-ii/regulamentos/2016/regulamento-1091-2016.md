@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -363,7 +365,7 @@ Também há lugar à concessão de creditações para os estudantes do IUCS:
 
 a) Cujos planos de estudos sofram alterações nos termos do regime de transição aprovado pelo Conselho Científico. São realizadas diretamente pela Secretaria mediante instruções dos órgãos competentes, não sendo necessário o estudante requerer ou pagar emolumentos. Nestes casos pode ser autorizada a realização de exame para melhoria de nota; no IUCS estas creditações designam-se por «Creditação Interna» (CI);
 
-b) Que concluam com aproveitamento UCs em universidades estrangeiras ao abrigo de programa de mobilidade de estudos, como por exemplo ao abrigo do programa Erasmus; no IUCS estas creditações designam-se por «Creditação Erasmus» (ER).
+b) Que concluam com aproveitamento UCs em universidades estrangeiras ao abrigo de programa de mobilidade de estudos, como por exemplo ao abrigo do programa [nome]; no IUCS estas creditações designam-se por «[nome]» (ER).
 
 VI - Disposições finais e transitórias
 

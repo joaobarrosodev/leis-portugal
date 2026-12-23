@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ c) Não se encontram sujeitos a penalizações os alunos que requeiram bolsa da 
 
 a) Através da rede de caixas automáticas - Multibanco. A Divisão Académica disponibilizará aos alunos as referências necessárias ao pagamento via Multibanco e o valor da propina;
 
-b) Através de depósito bancário, em qualquer balcão da Caixa Geral de Depósitos, conta n.º 0027069853130, devendo constar no talão de depósito o nome completo do aluno e n.º de aluno. A cópia deste talão de depósito deverá ser obrigatoriamente entregue na Divisão Académica - Núcleo de Graduação no prazo de sete dias a contar da data do depósito;
+b) Através de depósito bancário, em qualquer balcão da Caixa Geral de Depósitos, conta n.º [número], devendo constar no talão de depósito o nome completo do aluno e n.º de aluno. A cópia deste talão de depósito deverá ser obrigatoriamente entregue na Divisão Académica - Núcleo de Graduação no prazo de sete dias a contar da data do depósito;
 
 c) Através de terminal de pagamento automático, disponível na Divisão Académica e ou Divisão Financeira.
 

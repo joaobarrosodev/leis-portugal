@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 279/2002 (2.ª série)
 
-Declaração n.º 279/2002 (2.ª série). - Declara-se cessada, a seu pedido, a comissão de serviço que Bernardino Ferreira Piedade vinha exercendo como técnico profissional de 2.ª classe, área de arquivo, no quadro de pessoal da secretaria-geral do Tribunal da Comarca de Vila Nova de Gaia, com efeitos a partir de 2 de Setembro de 2002.
+Declaração n.º 279/2002 (2.ª série). - Declara-se cessada, a seu pedido, a comissão de serviço que [nome] vinha exercendo como técnico profissional de 2.ª classe, área de arquivo, no quadro de pessoal da secretaria-geral do Tribunal da Comarca de Vila Nova de Gaia, com efeitos a partir de 2 de Setembro de 2002.
 
 29 de Agosto de 2002. - A Directora de Serviços, Helena Almeida.

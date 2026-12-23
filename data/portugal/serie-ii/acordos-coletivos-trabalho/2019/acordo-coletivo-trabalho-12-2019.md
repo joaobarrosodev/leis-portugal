@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -481,11 +483,11 @@ Lajes do Pico, 07 de setembro de 2018.
 
 Pelo Empregador Público:
 
-Pela Junta de Freguesia de Lajes do Pico, representado por Manuel Francisco Dutra, na qualidade de Presidente.
+Pela Junta de Freguesia de Lajes do Pico, representado por [nome], na qualidade de Presidente.
 
 Pela Associação Sindical:
 
-Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por Luís Carlos Sousa Armas Amaral, Secretário Nacional, na qualidade de mandatário do SINTAP, e cuja credencial se anexa.
+Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], Secretário Nacional, na qualidade de mandatário do SINTAP, e cuja credencial se anexa.
 
 Depositado em 24 de setembro de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 139/2018, a fls. 93 do Livro n.º 2.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 383/2026/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 84, de 30 de abril de 2026, o Despacho n.º 5646/2026, de 27 de abril, retifica-se que onde se lê «a ministra plenipotenciária de 2.ª classe Manuela Paula Teixeira Pinto» deve ler-se «a ministra plenipotenciária de 1.ª classe Manuela Paula Teixeira Pinto».
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 84, de 30 de abril de 2026, o Despacho n.º 5646/2026, de 27 de abril, retifica-se que onde se lê «a ministra plenipotenciária de 2.ª classe [nome]» deve ler-se «a ministra plenipotenciária de 1.ª classe [nome]».
 
 4 de maio de 2026. - A Secretária-Geral Adjunta, Joana Ramos.
 

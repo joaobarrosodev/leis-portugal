@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -196,7 +198,7 @@ i) Autorizar a liberação de cauções;
 
 ii) Autorizar o processamento de despesas cujas faturas, por motivo justificado, deem entrada nos serviços para além do prazo regulamentar.
 
-3 - Na Vogal do Conselho Diretivo, Sandra Isabel Baptista Brás, são delegadas, com a faculdade de subdelegar, as competências:
+3 - Na Vogal do Conselho Diretivo, [nome], são delegadas, com a faculdade de subdelegar, as competências:
 
 a) Conferidas por lei, pelos Estatutos da ACSS, I. P., e pelos respetivos instrumentos de criação, relativamente à esfera de intervenção dos seguintes departamentos, unidades, áreas funcionais e projetos transversais e comissões:
 
@@ -208,7 +210,7 @@ iii) núcleo de Planeamento e Inovação;
 
 b) Para autorizar o fornecimento de dados anonimizados provenientes da Base de Dados Nacional de Grupos de Diagnósticos Homogéneos (BD GDH).
 
-4 - Na Vogal do Conselho Diretivo, Paula Pinto Leite Cabral Oliveira, são delegadas, com a faculdade de subdelegar, as competências:
+4 - Na Vogal do Conselho Diretivo, [nome], são delegadas, com a faculdade de subdelegar, as competências:
 
 a) Conferidas por lei, pela Lei Orgânica e pelos Estatutos da ACSS, I. P., e pelos respetivos instrumentos de criação, relativamente à esfera de intervenção dos seguintes departamentos, comissões, conselhos consultivos e áreas de atividade:
 
@@ -250,13 +252,13 @@ e) Autorizar o gozo e a acumulação de férias.
 
 7 - Em matéria de suplência dos membros do Conselho Diretivo, para os efeitos previstos no artigo 42.º do Código do Procedimento Administrativo, observar-se-á o seguinte:
 
-a) O Presidente André Filipe de Sousa da Trindade Ferreira é substituído nas suas faltas, ausências e impedimentos, pelo Vice-Presidente Carlos Manuel Mangas Catarino Galamba de Oliveira e, na ausência deste, pela Vogal Sandra Isabel Baptista Brás;
+a) O Presidente André Filipe de Sousa da Trindade Ferreira é substituído nas suas faltas, ausências e impedimentos, pelo Vice-Presidente Carlos Manuel Mangas Catarino Galamba de Oliveira e, na ausência deste, pela Vogal [nome];
 
-b) O Vice-Presidente Carlos Manuel Mangas Catarino Galamba de Oliveira é substituído nas suas faltas, ausências e impedimentos, pelo Presidente André Filipe de Sousa da Trindade Ferreira e, na ausência deste, pela Vogal Sandra Isabel Baptista Brás;
+b) O Vice-Presidente Carlos Manuel Mangas Catarino Galamba de Oliveira é substituído nas suas faltas, ausências e impedimentos, pelo Presidente André Filipe de Sousa da Trindade Ferreira e, na ausência deste, pela Vogal [nome];
 
-c) A Vogal Sandra Isabel Baptista Brás é substituída nas suas faltas, ausências e impedimentos, pelo Presidente André Filipe de Sousa da Trindade Ferreira e, na ausência deste, pela Vogal Paula Pinto Leite Cabral Oliveira;
+c) A Vogal [nome] é substituída nas suas faltas, ausências e impedimentos, pelo Presidente André Filipe de Sousa da Trindade Ferreira e, na ausência deste, pela Vogal [nome];
 
-d) A Vogal Paula Pinto Leite Cabral Oliveira é substituída nas suas faltas, ausências e impedimentos, pelo Presidente André Filipe de Sousa da Trindade Ferreira e, na ausência deste, pela Vogal Sandra Isabel Baptista Brás.
+d) A Vogal [nome] é substituída nas suas faltas, ausências e impedimentos, pelo Presidente André Filipe de Sousa da Trindade Ferreira e, na ausência deste, pela Vogal [nome].
 
 8 - A presente delegação não prejudica os poderes de avocação e superintendência do Conselho Diretivo, do Presidente do Conselho Diretivo ou dos delegantes e subdelegantes, no âmbito dos poderes delegados e subdelegados, bem como das suas competências próprias.
 

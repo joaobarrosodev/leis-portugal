@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,31 +92,31 @@ Por ter saído com inexatidão o [Edital n.º 1349/2024](https://diariodarepubli
 
 "[...] Vogais:
 
-Doutora Maria Teresa Pinto Correia, Professora Catedrática da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutora [nome], Professora Catedrática da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutora Alexandra Ribeiro, Professora Catedrática da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática da Universidade Nova de Lisboa;
 
-Doutora Fátima de Jesus Folgôa Baptista, Prof.ª Associada com Agregação da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutora [nome], Prof.ª Associada com Agregação da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutora Cristina Branquinho, Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor José Alberto Pereira, Professor Catedrático, Instituto Politécnico de Bragança;
+Doutor [nome], Professor Catedrático, Instituto Politécnico de Bragança;
 
-Doutor Paulo Borges, Professor Associado da Universidade dos Açores."
+Doutor [nome], Professor Associado da Universidade dos Açores."
 
 deve ler-se:
 
 "[...] Vogais:
 
-Doutora Maria Teresa Pinto Correia, Professora Catedrática da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutora [nome], Professora Catedrática da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutora Alexandra Ribeiro, Professora Catedrática da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática da Universidade Nova de Lisboa;
 
-Doutora Fátima de Jesus Folgôa Baptista, Professora Catedrática da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutora [nome], Professora Catedrática da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutora Cristina Branquinho, Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor José Alberto Pereira, Professor Coordenador Principal, Instituto Politécnico de Bragança."
+Doutor [nome], Professor Coordenador Principal, Instituto Politécnico de Bragança."
 
 3 de setembro de 2024. - A Administradora da Universidade de Évora, Ana Cristina Centeno.
 

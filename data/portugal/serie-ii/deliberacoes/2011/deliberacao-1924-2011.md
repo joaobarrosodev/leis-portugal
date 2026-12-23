@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1924/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar Psiquiátrico de Lisboa, de 05 de Setembro de 2011 e precedendo procedimento concursal aberto pelo [Aviso n.º 21086/2010](https://diariodarepublica.pt/dr/detalhe/aviso/21086-2010-2333469), publicado no Diário da República n.º 56, 2.ª série, de 21 de Outubro de 2010, cuja lista unitária de ordenação final foi homologada em 26 de Maio de 2011 e publicada no Diário da República n.º 118, 2.ª série, de 21 de Junho de 2011, foi autorizada a celebração de contrato de trabalho em funções publicas por tempo indeterminado, com Maria Natália Marques Ribeiro Guerra, técnica superior pertencente ao mapa de pessoal do Centro Hospitalar de Lisboa Central, E. P. E., a exercer funções neste Centro Hospitalar na situação de cedência de interesse publico, para a categoria de técnica superior da carreira geral de Técnico Superior, posicionada entre as posições remuneratórias 3.ª e 4.ª, com a remuneração base de (euro) 1579,09 (Mil, quinhentos e setenta e nove euros e nove cêntimos), correspondente ao nível remuneratório situado entre o 22.º e 23.º, da tabela remuneratória única aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro,
+Por deliberação do Conselho de Administração do Centro Hospitalar Psiquiátrico de Lisboa, de 05 de Setembro de 2011 e precedendo procedimento concursal aberto pelo [Aviso n.º 21086/2010](https://diariodarepublica.pt/dr/detalhe/aviso/21086-2010-2333469), publicado no Diário da República n.º 56, 2.ª série, de 21 de Outubro de 2010, cuja lista unitária de ordenação final foi homologada em 26 de Maio de 2011 e publicada no Diário da República n.º 118, 2.ª série, de 21 de Junho de 2011, foi autorizada a celebração de contrato de trabalho em funções publicas por tempo indeterminado, com [nome], técnica superior pertencente ao mapa de pessoal do Centro Hospitalar de Lisboa Central, E. P. E., a exercer funções neste Centro Hospitalar na situação de cedência de interesse publico, para a categoria de técnica superior da carreira geral de Técnico Superior, posicionada entre as posições remuneratórias 3.ª e 4.ª, com a remuneração base de (euro) 1579,09 (Mil, quinhentos e setenta e nove euros e nove cêntimos), correspondente ao nível remuneratório situado entre o 22.º e 23.º, da tabela remuneratória única aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de Dezembro,
 
 (Isento do visto do Tribunal de Contas)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,18 +158,18 @@ g) Documento comprovativo de terem satisfeito a Lei do Serviço Militar, se for 
 
 9 - O júri é constituído por:
 
-Presidente - José António Simões Vidal de Oliveira, professor-coordenador na Escola Superior de Comunicação Social.
+Presidente - [nome], professor-coordenador na Escola Superior de Comunicação Social.
 
 Vogais efectivos:
 
-José António Mendes Viegas Soares, professor-coordenador na Escola Superior de Comunicação Social.
+[nome], professor-coordenador na Escola Superior de Comunicação Social.
 
-João Carlos de Vidal Coelho Nunes, professor-adjunto na Escola Superior de Comunicação Social.
+[nome], professor-adjunto na Escola Superior de Comunicação Social.
 
 Vogais suplentes:
 
-Fernando Leopoldo Severino Otero, professor-adjunto na Escola Superior de Comunicação Social.
+[nome], professor-adjunto na Escola Superior de Comunicação Social.
 
-António José da Cruz Belo, professor-adjunto na Escola Superior de Comunicação Social.
+[nome], professor-adjunto na Escola Superior de Comunicação Social.
 
 14 de Dezembro de 1999. - Pelo Presidente do Conselho Directivo, (Assinatura ilegível.)

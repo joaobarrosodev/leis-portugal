@@ -1,7 +1,7 @@
 ---
 schema_version: '1.0'
 id: pt:dre:1964627:por
-title: Deliberação n.º 1452-M/2007
+title: Deliberação n.º 1452-M/[número]
 short_title: null
 summary: Regulamento do ciclo de estudos conducente ao grau de mestre em Construção da Faculdade de Engenharia da Universidade
   do Porto
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
   errors: []
 ---
 
-# Deliberação n.º 1452-M/2007
+# Deliberação n.º 1452-M/[número]
 
 Por deliberação da secção permanente do senado, em reunião de 25 de Outubro de 2006, sob proposta do conselho científico da Faculdade de Engenharia da Universidade do Porto, foi aprovada, nos termos do [Decreto-Lei n.º 155/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1989-611537), de 11 de Maio, por aplicação do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de Março, a criação do ciclo de estudos conducente ao grau de mestre em Construção, pela Faculdade de Engenharia desta Universidade, registado pela Direcção-Geral do Ensino Superior sob o n.º R/B-Cr 403/2007, sujeito ao seguinte Regulamento:
 
@@ -137,13 +139,13 @@ Universidad Politécnica de Valencia ... Valência ... Espanha.
 
 Politecnico di Bari ... Bari ... Italia.
 
-Vitus Bering Danmark ... Horsens ... Dinamarca.
+[nome] ... Horsens ... Dinamarca.
 
-Fachochschule Giessen Friedberg ... Giessen ... Alemanha.
+[nome] ... [nome] ... Alemanha.
 
-Hochschule für Angewandte Wissenschaften und Kunst/HAWK. - ... Buxtehude ... Alemanha.
+Hochschule für [nome] und Kunst/HAWK. - ... Buxtehude ... Alemanha.
 
-University of Lüneburg Lüneburg Alemanha. Coventry University ... Coventry ... Reino Unido.
+University of [nome]. Coventry University ... Coventry ... Reino Unido.
 
 3 - Órgãos de gestão:
 

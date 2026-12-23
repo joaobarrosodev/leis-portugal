@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -356,7 +358,7 @@ c) Assegurar a manutenção das unidades experimentais do setor da vinha;
 
 d) Proceder à emissão de declarações com interesse vitivinícola, frutícola e olivícola em zonas inseridas em região delimitada, no âmbito da REN;
 
-e) Coordenar as ações de experimentação aplicada, demonstração e divulgação dos Centros de Experimentação/Polos de Inovação de Moura e Serpa, assegurando a gestão dos mesmos e a execução dos projetos;
+e) Coordenar as ações de experimentação aplicada, demonstração e divulgação dos Centros de Experimentação/Polos de Inovação de [nome], assegurando a gestão dos mesmos e a execução dos projetos;
 
 f) Promover, apoiar e prestar apoio técnico aos setores produtivos regionais;
 
@@ -480,7 +482,7 @@ c) Gerir as ações administrativas, providências cautelares ou ações judicia
 
 a) Prestar apoio jurídico à administração local, através da elaboração de pareceres e informações, solicitados pelos presidentes dos órgãos da administração local direta, e indireta, bem como pela participação em reuniões e ações que visem o esclarecimento de matérias relacionadas com a interpretação do quadro legal aplicável à administração local;
 
-b) Colaborar na avaliação da evolução do quadro legal e colaborar na elaboração de propostas de medidas e projetos legislativos relativos às temáticas da administração local autárquica, em articulação com a Direção-Geral das Autarquias Locas;
+b) Colaborar na avaliação da evolução do quadro legal e colaborar na elaboração de propostas de medidas e projetos legislativos relativos às temáticas da administração local autárquica, em articulação com a Direção-Geral das [nome];
 
 c) Promover a elaboração de estudos relativos à temática da administração local que contribuam, designadamente, para a transferência de novas competências para as autarquias locais e para o reforço da descentralização e prestar apoio na definição, criação e desenvolvimento das estruturas orgânicas das autarquias locais;
 
@@ -590,7 +592,7 @@ f) A conservação da natureza e da biodiversidade, nomeadamente nas áreas da R
 
 a) Apoiar as atividades sob competência do ICNF, I. P., que envolvam a proteção do arvoredo, controlo dos agentes bióticos nocivos e a monitorização, proteção e vigilância do território e dos valores naturais;
 
-b) Fiscalizar as medidas de defesa da RAN e da REN, assegurando o cumprimento das normas estabelecidas e a realização das ações com elas relacionadas;
+b) Fiscalizar as medidas de defesa da [nome], assegurando o cumprimento das normas estabelecidas e a realização das ações com elas relacionadas;
 
 c) Assegurar a fiscalização da aplicação do Regime de Exercício da Atividade Pecuária;
 

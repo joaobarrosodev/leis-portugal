@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Procedimento Concursal de Seleção Internacional de 1 Doutorado/a equiparado a Investigador/a Principal
 
-Por despacho de 22 de setembro de 2022 da vogal do Conselho Executivo da Faculdade de Medicina da Universidade do Porto (FMUP), Professora Doutora Guilhermina Maria da Silva Rêgo, com competência delegada para o efeito, e nos termos do disposto no [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503) de 19 de julho e no Regulamento do pessoal de investigação, de ciência e tecnologia da Universidade do Porto - [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), torna-se público que se encontra aberto, pelo prazo de dez dias úteis a contar da data de publicação do presente Aviso, um procedimento concursal de seleção internacional para a contratação de 1 Doutorado/a equiparado a Investigador/a Principal, no âmbito do contrato-programa celebrado com a Fundação para a Ciência e Tecnologia, I. P. com a refª. CEECINST/00056/2021.
+Por despacho de 22 de setembro de 2022 da vogal do Conselho Executivo da Faculdade de Medicina da Universidade do Porto (FMUP), Professora [nome], com competência delegada para o efeito, e nos termos do disposto no [Decreto-Lei n.º 57/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371), de 29 de agosto, alterado pela [Lei n.º 57/2017](https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503) de 19 de julho e no Regulamento do pessoal de investigação, de ciência e tecnologia da Universidade do Porto - [Regulamento n.º 487/2020](https://diariodarepublica.pt/dr/detalhe/regulamento/487-2020-134210147), torna-se público que se encontra aberto, pelo prazo de dez dias úteis a contar da data de publicação do presente Aviso, um procedimento concursal de seleção internacional para a contratação de 1 Doutorado/a equiparado a Investigador/a Principal, no âmbito do contrato-programa celebrado com a Fundação para a Ciência e Tecnologia, I. P. com a refª. CEECINST/00056/2021.
 
 O Aviso integral deste procedimento encontra-se disponível na Bolsa de Emprego Público (BEP), no portal Euraxess, na página de Recrutamentos da Universidade (https://sigarra.up.pt/spup/pt/noticias_geral.lista_noticias) e no sítio da FMUP.
 

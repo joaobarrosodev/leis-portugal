@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Reunião de 15 de julho de 2024
 
-Em decorrência do Despacho n.º 24 - REIT/2024, de 12 de abril, do Reitor desta Universidade, em que o Professor Doutor João José Lourenço Marques foi nomeado Diretor do Departamento de Ciências Sociais, Políticas e do Território da Universidade de Aveiro, delega-se a este docente, na qualidade de Diretor, e na esteira do estabelecido para os restantes Diretores na [Deliberação n.º 92/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/92-2023-206306893), publicada no Diário da República n.º 14, Série II, de 19 de janeiro, a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
+Em decorrência do Despacho n.º 24 - REIT/2024, de 12 de abril, do Reitor desta Universidade, em que o Professor Doutor [nome] foi nomeado Diretor do Departamento de Ciências Sociais, Políticas e do Território da Universidade de Aveiro, delega-se a este docente, na qualidade de Diretor, e na esteira do estabelecido para os restantes Diretores na [Deliberação n.º 92/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/92-2023-206306893), publicada no Diário da República n.º 14, Série II, de 19 de janeiro, a competência e os poderes necessários, no âmbito da realização de despesas, para a prática dos atos enumerados nas alíneas subsequentes, desde que, em todos os casos, estejam asseguradas a cabimentação e o compromisso orçamentais:
 
 a) Autorizar, cumpridos os pressupostos e regras legais, a contratação, o procedimento, a adjudicação e as despesas inerentes a locação e aquisição de bens móveis e serviços, com exceção para a prática dos atos relativos a celebração do contrato, cujo valor global dos mesmos seja inferior a 75 000,00 € (setenta e cinco mil euros);
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1735/2002
 
-Deliberação n.º 1735/2002. - Por deliberação de 28 de Novembro de 2002 da Comissão de Gestores e Liquidatários Judiciais do Distrito do Porto, os gestores e liquidatários judiciais António Emídio de Abreu Ribeiro, Rua da Caldeiroa, 42, 4800 Guimarães, Adelino Paiva António, Rua da Ramada, 387, 4800 Guimarães, Luís Miguel Aroso Gomes Assunção, Rua de Adário Gonçalves Moreira, 1236, Vilar do Pinheiro, 4485-826 Vila do Conde, Manuel Alberto Gonçalves Barbosa Fontão, Rua do Vale Formoso, 446, rés-do-chão, direito, 4200 Porto, Eduardo de Jesus Pereira, Rua de Santos Pousada, 1210, 3.º, direito, 4000 Porto, e Miguel Ângelo da Cunha Teixeira e Melo, casa da Granja, Carreira, 4760 Vila Nova de Famalicão, foram suspensos preventivamente, enquanto decorrer o processo de averiguações.
+Deliberação n.º 1735/2002. - Por deliberação de 28 de Novembro de 2002 da Comissão de Gestores e Liquidatários Judiciais do Distrito do Porto, os gestores e liquidatários judiciais [nome], Rua [morada], 4800 Guimarães, [nome], Rua [morada], 4800 Guimarães, [nome], Rua [morada], Vilar do Pinheiro, [morada] Vila do Conde, [nome], Rua do Vale Formoso, 446, rés-do-chão, direito, 4200 Porto, [nome], Rua [morada], 4000 Porto, e [nome], casa da Granja, Carreira, 4760 Vila Nova de Famalicão, foram suspensos preventivamente, enquanto decorrer o processo de averiguações.
 
 5 de Dezembro de 2002. - O Secretário, Diamantino Ramos Calejo.

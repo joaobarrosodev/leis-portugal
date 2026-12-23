@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ validation:
 
 # Deliberação n.º 659/2022
 
-O Conselho de Gestão do Instituto de Educação da Universidade de Lisboa, reunido, no dia 10 de maio de 2022, com a presença do Diretor, Prof. Doutor Luís Miguel de Figueiredo Silva de Carvalho, que presidiu, e dos vogais, Prof.ª Doutora Estela Mafalda Inês Elias Fernandes da Costa e Lic. Nuno Joel Lopes Fernandes Cavalheiro, Diretor Executivo do IE, ao abrigo do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e de acordo com os artigos 39.º a 41.º dos Estatutos do Instituto de Educação da Universidade de Lisboa, publicados no Diário da República, 2.ª série, n.º 243, de 16 de dezembro de 2013, em anexo ao [Despacho n.º 16290/2013](https://diariodarepublica.pt/dr/detalhe/despacho/16290-2013-3648498) do Reitor da Universidade de Lisboa, alterados pelo [Despacho n.º 7440/2019](https://diariodarepublica.pt/dr/detalhe/despacho/7440-2019-124097484), publicado no Diário da República, 2.º Série, n.º 159, de 21 de agosto de 2019 e ainda nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e dos artigos 44.º e 49.º do Código do Procedimento Administrativo, deliberou o seguinte:
+O Conselho de Gestão do Instituto de Educação da Universidade de Lisboa, reunido, no dia 10 de maio de 2022, com a presença do Diretor, Prof. [nome], que presidiu, e dos vogais, Prof.ª [nome]. [nome], Diretor Executivo do IE, ao abrigo do artigo 95.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, e de acordo com os artigos 39.º a 41.º dos Estatutos do Instituto de Educação da Universidade de Lisboa, publicados no Diário da República, 2.ª série, n.º 243, de 16 de dezembro de 2013, em anexo ao [Despacho n.º 16290/2013](https://diariodarepublica.pt/dr/detalhe/despacho/16290-2013-3648498) do Reitor da Universidade de Lisboa, alterados pelo [Despacho n.º 7440/2019](https://diariodarepublica.pt/dr/detalhe/despacho/7440-2019-124097484), publicado no Diário da República, 2.º Série, n.º 159, de 21 de agosto de 2019 e ainda nos termos do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e dos artigos 44.º e 49.º do Código do Procedimento Administrativo, deliberou o seguinte:
 
 1 - Delegar:
 
-a) No Diretor, Professor Doutor Luís Miguel de Figueiredo Silva de Carvalho, a competência para autorizar despesas e pagamentos de bens ou serviços, até ao montante de (euro) 125 000;
+a) No Diretor, Professor Doutor [nome], a competência para autorizar despesas e pagamentos de bens ou serviços, até ao montante de (euro) 125 000;
 
-b) No Diretor Executivo, Licenciado Nuno Joel Lopes Fernandes Cavalheiro, a competência para autorizar despesas e pagamentos com a aquisição de bens ou serviços, até ao montante de (euro) 12 500.
+b) No Diretor Executivo, Licenciado [nome], a competência para autorizar despesas e pagamentos com a aquisição de bens ou serviços, até ao montante de (euro) 12 500.
 
 Os montantes referidos não incluem o imposto sobre o valor acrescentado (IVA).
 

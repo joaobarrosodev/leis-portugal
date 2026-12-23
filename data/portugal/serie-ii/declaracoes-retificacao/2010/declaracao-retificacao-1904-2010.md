@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1904/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8707/2010 (Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010), relativo à designação da professora bibliotecária, Sandra Isabel de Faria Esteves, pelo período de um ano a partir do ano lectivo de 2009-2010, com efeitos a 1 de Setembro de 2009, rectifica-se que onde se lê «artigos 5.º e 12.º» deve ler-se «artigos 8.º e 12.º».
+Por ter sido publicado com inexactidão o aviso n.º 8707/2010 (Diário da República, 2.ª série, n.º 85, de 3 de Maio de 2010), relativo à designação da professora bibliotecária, [nome], pelo período de um ano a partir do ano lectivo de 2009-2010, com efeitos a 1 de Setembro de 2009, rectifica-se que onde se lê «artigos 5.º e 12.º» deve ler-se «artigos 8.º e 12.º».
 
 10 de Setembro de 2010. - O Director, Carlos Alberto da Silva Frutuosa.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 372-A/2005 (2.ª série) - AP. - Aditamento ao edital n.º 320/2005, publicado no apêndice n.º 69, ao Diário da República, 2.ª série, n.º 96, de 18 de Maio de 2005. - Atendendo a que o período de discussão pública publicitado mediante o edital n.º 320/2005 se iniciou no dia 28 de Maio de 2005 sem que estivesse ainda disponível todo o processo, faz-se público, nos termos e para efeitos do n.º 4 do artigo 77.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, na sua actual redacção, que se encontra novamente aberto o período de discussão pública, pelo prazo de 22 dias seguidos a contar da presente publicação, do Plano de Urbanização da Cidade de Aveiro.
 
-Durante este período a proposta, acompanhada do parecer da Comissão de Coordenação e Desenvolvimento Regional e dos demais pareceres emitidos, encontra-se disponível, para consulta, no Departamento de Desenvolvimento e Planeamento Territorial (DDPT), no edifício do Centro Cultural e de Congressos, sito no Cais da Fonte Nova, e nos edifícios das juntas de freguesia do município de Aveiro a seguir indicadas: Aradas, Eixo, Esgueira, Glória, Oliveirinha, Santa Joana, São Bernardo e Vera Cruz e ainda no site da Câmara Municipal de Aveiro (www.cm-aveiro.pt).
+Durante este período a proposta, acompanhada do parecer da Comissão de Coordenação e Desenvolvimento Regional e dos demais pareceres emitidos, encontra-se disponível, para consulta, no Departamento de Desenvolvimento e Planeamento Territorial (DDPT), no edifício do Centro Cultural e de Congressos, sito no Cais da Fonte Nova, e nos edifícios das juntas de freguesia do município de Aveiro a seguir indicadas: Aradas, Eixo, Esgueira, Glória, Oliveirinha, Santa Joana, São Bernardo e [nome] e ainda no site da Câmara Municipal de Aveiro (www.cm-aveiro.pt).
 
 Os interessados, devidamente identificados, devem apresentar as suas reclamações, observações, sugestões e pedidos de esclarecimentos mediante requerimento dirigido ao presidente da Câmara, com entrada no Atendimento Geral da Câmara Municipal de Aveiro, ou através de formulário disponível no DDPT e no site da Câmara Municipal de Aveiro.
 

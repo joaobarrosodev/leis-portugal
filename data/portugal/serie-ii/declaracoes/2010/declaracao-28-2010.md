@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Torna-se publico que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 2009. Novembro. 28, sob proposta da Câmara Municipal, deliberou declarar a Utilidade Publica e atribuir o Carácter de Urgência com a consequente autorização de posse administrativa imediata, à expropriação de duas parcelas de terreno delimitadas e identificadas na planta anexa, as quais se destinam à implementação da obra designada por "Centro Escolar e Complexo Desportivo de Baltar", PU.".
 
-As parcelas a expropriar são propriedade de: Parcela A - Adão Almirique Moreira Pereira Garcez, situa-se na freguesia de Baltar, com a área a expropriar de 2265 m2 - dois mi duzentos e sessenta e cinco metros quadrados (expropriação parcial), inscrita na Matriz Rústica sob o artigo 229 e descrita mediante registo na Conservatória do Registo Predial de Paredes sob o n.º 01123/ 18089; Parcela B - José Fernando Meireles de Sousa, situa-se na freguesia de Baltar, com a área a expropriar de 8.242 m2 - oito mil duzentos e quarenta e dois metros quadrados (expropriação parcial), não tendo havido oportunidade de confirmar a respectiva inscrição na Matriz nem a concernente descrição mediante registo (ou omissão dele) na Conservatória do Registo Predial de Paredes (confirmação em curso), remetendo assim a sua localização para os referentes elementos do processo em especial para a planta de síntese publicada juntamente com a presente declaração.
+As parcelas a expropriar são propriedade de: Parcela A - [nome], situa-se na freguesia de Baltar, com a área a expropriar de 2265 m2 - dois mi duzentos e sessenta e cinco metros quadrados (expropriação parcial), inscrita na Matriz Rústica sob o artigo [número] e descrita mediante registo na Conservatória do Registo Predial de Paredes sob o n.º 01123/ [número]; Parcela B - [nome], situa-se na freguesia de Baltar, com a área a expropriar de 8.242 m2 - oito mil duzentos e quarenta e dois metros quadrados (expropriação parcial), não tendo havido oportunidade de confirmar a respectiva inscrição na Matriz nem a concernente descrição mediante registo (ou omissão dele) na Conservatória do Registo Predial de Paredes (confirmação em curso), remetendo assim a sua localização para os referentes elementos do processo em especial para a planta de síntese publicada juntamente com a presente declaração.
 
 A deliberação de expropriação foi proferida ao abrigo do teor conjugado da alínea c) do n.º 7 do artigo 64.º e alínea r) do n.º 1 do artigo 53.º, ambos da Lei n.º 169/ 99 de 18 de Setembro, como também da alínea d) do artigo 13.º, alínea a) e b) do n.º 1 do artigo 19.º e alínea b) do n.º 1 do artigo 21.º da [Lei n.º 159/99](https://diariodarepublica.pt/dr/detalhe/lei/159-1999-570562) de 14 de Setembro, e ainda do teor dos n.os 2 e 3 do artigo 14.º, do n.º 1 do artigo 15.º e do n.º 1 do artigo 19.º do Código das Expropriações em vigor ([Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885) de 18 de Setembro), fundamentando-se finalmente nos restantes justificativos, de facto e de direito, integrantes do concernente processo administrativo - processo expropriativo n.º 4/ 09.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,15 +107,15 @@ O conselho de administração é constituído, nos termos dos n.os 1 e 3 do arti
 
 Os vogais do actual conselho de administração foram nomeados pela resolução n.º 61/2002 (2.ª série), de 4 de Julho, publicada no Diário da República, 2.ª série, n.º 169, de 24 de Julho de 2002.
 
-Sucede, porém, que a vogal, Prof.ª Doutora Maria do Carmo Félix da Costa Seabra, foi nomeada para exercer funções no XVI Governo Constitucional como Ministra da Educação, pelo que se torna necessário proceder à sua substituição.
+Sucede, porém, que a vogal, Prof.ª [nome], foi nomeada para exercer funções no XVI Governo Constitucional como Ministra da Educação, pelo que se torna necessário proceder à sua substituição.
 
 Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, para um mandato de cinco anos, não renovável, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o Prof. Doutor Pedro Duarte Neves vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM).
+1 - Nomear, para um mandato de cinco anos, não renovável, sob proposta do Ministro das Obras Públicas, Transportes e Comunicações, o Prof. [nome] vogal do conselho de administração do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM).
 
-2 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o Prof. Doutor Pedro Duarte Neves é requisitado ao Banco de Portugal.
+2 - Determinar que, ao abrigo do disposto no artigo 5.º do Decreto-Lei n.º 464/82, de 9 de Dezembro, o Prof. [nome] é requisitado ao Banco de Portugal.
 
 3 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 

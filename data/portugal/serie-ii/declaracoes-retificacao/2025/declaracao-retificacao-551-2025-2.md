@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,25 +93,25 @@ Por ter sido publicado com inexatidão o [Aviso n.º 11581-AW/2025/2](https://di
 
 «12.8 - Medicina Intensiva (Ref.ª H):
 
-Presidente: Dr. Nuno José Teodoro Amaro dos Santos Catorze, Assistente Graduado Sénior de Medicina Intensiva - Unidade Local de Saúde da Lezíria, E. P. E.;
+Presidente: Dr. [nome], Assistente Graduado Sénior de Medicina Intensiva - Unidade Local de Saúde da Lezíria, E. P. E.;
 
 […]
 
 12.9 - Medicina Interna (Ref.ª I):
 
-Presidente: Dr.ª Isabel Maria Filipe Martins, Assistente Graduado de Medicina Interna - Unidade Local de Saúde do Médio Tejo, E. P. E.;»
+Presidente: Dr.ª [nome], Assistente Graduado de Medicina Interna - Unidade Local de Saúde do Médio Tejo, E. P. E.;»
 
 deve ler-se:
 
 «12.8 - Medicina Intensiva (Ref.ª H):
 
-Presidente: Dr. Nuno José Teodoro Amaro dos Santos Catorze, assistente graduado sénior de medicina intensiva - Unidade Local de Saúde do Médio Tejo, E. P. E.;
+Presidente: Dr. [nome], assistente graduado sénior de medicina intensiva - Unidade Local de Saúde do Médio Tejo, E. P. E.;
 
 […]
 
 12.9 - Medicina Interna (Ref.ª I):
 
-Presidente: Dr.ª Isabel Maria Filipe Martins, assistente graduado sénior de medicina interna - Unidade Local de Saúde do Médio Tejo, E. P. E.;»
+Presidente: Dr.ª [nome], assistente graduado sénior de medicina interna - Unidade Local de Saúde do Médio Tejo, E. P. E.;»
 
 26 de maio de 2025. - O Vogal do Conselho de Administração, Dr. Carlos Alberto Coelho Gil.
 

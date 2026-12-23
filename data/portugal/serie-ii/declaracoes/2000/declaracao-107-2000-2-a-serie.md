@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 107/2000 (2.ª série)
 
-Declaração n.º 107/2000 (2.ª série). - Para os devidos efeitos se declara que Maria Helena de Campos Correia, assistente administrativa principal do quadro de pessoal da Universidade de Lisboa, desistiu da transferência para o quadro de pessoal da Escola de Pesca e da Marinha de Comércio, considerando-se o despacho (extracto) n.º 3975/2000, publicado no Diário da República, 2.ª série, n.º 41, de 18 de Fevereiro de 2000, sem efeito.
+Declaração n.º 107/2000 (2.ª série). - Para os devidos efeitos se declara que [nome], assistente administrativa principal do quadro de pessoal da Universidade de Lisboa, desistiu da transferência para o quadro de pessoal da Escola de Pesca e da Marinha de Comércio, considerando-se o despacho (extracto) n.º 3975/2000, publicado no Diário da República, 2.ª série, n.º 41, de 18 de Fevereiro de 2000, sem efeito.
 
 15 de Março de 2000. - O Director, Fernando Rui Rebordão.

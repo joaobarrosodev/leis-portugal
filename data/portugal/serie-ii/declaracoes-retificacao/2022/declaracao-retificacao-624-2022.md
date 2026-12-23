@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ VIII - Júri do concurso:
 
 [...]
 
-Prof. Doutor José Manuel de Oliveira Mendes, Professor Associado com Agregação da Faculdade de Economia da Universidade de Lisboa;»
+Prof. [nome], Professor Associado com Agregação da Faculdade de Economia da Universidade de Lisboa;»
 
 deve ler-se, respetivamente:
 
@@ -111,7 +113,7 @@ VIII - Júri do concurso:
 
 [...]
 
-Prof. Doutor José Manuel de Oliveira Mendes, professor catedrático da Faculdade de Economia da Universidade de Coimbra;»
+Prof. [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra;»
 
 29 de junho de 2022. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

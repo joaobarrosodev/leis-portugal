@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 951/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 10 de Maio de 2000:
 
-Licenciado Nuno Filipe dos Reis Torgal, técnico superior de informática de 2.ª classe (estagiário), em regime de comissão de serviço, pelo período probatório de um ano - nomeado, definitivamente, técnico superior de informática de 2.ª classe do quadro deste Hospital, por ter sido concedida a dispensa de estágio, com efeitos a partir de 10 de Maio de 2000, em virtude de ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], técnico superior de informática de 2.ª classe (estagiário), em regime de comissão de serviço, pelo período probatório de um ano - nomeado, definitivamente, técnico superior de informática de 2.ª classe do quadro deste Hospital, por ter sido concedida a dispensa de estágio, com efeitos a partir de 10 de Maio de 2000, em virtude de ter sido declarada a urgente conveniência de serviço. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 16 de Maio de 2000. - A Administradora-Delegada, Isabel Pinto Monteiro.

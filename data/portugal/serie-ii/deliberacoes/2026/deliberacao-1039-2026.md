@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que, a [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/l
 
 Atendendo que, o artigo 9.º da referida [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), estabelece que cada órgão ou entidade deve designar um responsável pelo cumprimento das disposições do diploma em questão, a quem compete nomeadamente organizar e promover as obrigações de divulgação ativa de informação a que está vinculado o órgão ou a entidade, acompanhar a tramitação dos pedidos de acesso e reutilização e estabelecer a articulação necessária ao exercício das competências da Comissão de Acesso aos Documentos Administrativos (CADA).
 
-O Conselho Diretivo da Agência Portuguesa do Ambiente, I. P. (APA, I. P.), no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e da Lei Orgânica da APA, I. P. e dando cumprimento ao citado no artigo 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), delibera designar como Responsável pelo Acesso à Informação (RAI) da APA, I. P., a técnica superior, Sónia Carnoto Pacheco, integrada no mapa de pessoal da APA, I. P., a exercer funções de assessoria ao Conselho Diretivo, por deter o perfil profissional necessário ao desempenho das correspondentes funções.
+O Conselho Diretivo da Agência Portuguesa do Ambiente, I. P. (APA, I. P.), no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e da Lei Orgânica da APA, I. P. e dando cumprimento ao citado no artigo 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), delibera designar como Responsável pelo Acesso à Informação (RAI) da APA, I. P., a técnica superior, [nome], integrada no mapa de pessoal da APA, I. P., a exercer funções de assessoria ao Conselho Diretivo, por deter o perfil profissional necessário ao desempenho das correspondentes funções.
 
 A presente deliberação produz efeitos a partir de 1 de maio de 2026.
 

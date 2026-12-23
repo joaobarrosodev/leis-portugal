@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Onde se lê:
 
 «Por despacho de 24/09/2025 da presidente do Instituto Politécnico de Setúbal:
 
-Maria de Lurdes da Silva Coelho Nora - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, pelo período de 16/09/2025 a 31/08/2026.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, pelo período de 16/09/2025 a 31/08/2026.»
 
 deve ler-se:
 
 «Por despacho de 24 de setembro de 2025 da presidente do Instituto Politécnico de Setúbal:
 
-Maria de Lurdes da Silva Coelho Nora - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, no período de 1 de outubro de 2025 a 31 de agosto de 2026.»
+[nome] - autorizado o contrato de trabalho em funções públicas a termo resolutivo certo, como assistente convidado, em regime de tempo parcial a 25 %, para exercer funções na Escola Superior de Ciências Empresariais, com a remuneração mensal de 305,82 €, correspondente ao escalão 1, índice 100, no período de 1 de outubro de 2025 a 31 de agosto de 2026.»
 
 20 de novembro de 2025. - A Administradora, Dr.ª Célia Costa.
 

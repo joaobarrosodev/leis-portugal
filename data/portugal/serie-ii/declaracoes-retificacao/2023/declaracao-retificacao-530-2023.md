@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,21 +89,21 @@ validation:
 
 # Declaração de Retificação n.º 530/2023
 
-Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 6671/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6671-2023-214607952), no Diário da República, 2.ª série, n.º 119, de 21 de junho de 2023, retifica-se o mesmo, relativo à consolidação definitiva da mobilidade na carreira/categoria de técnico superior dos trabalhadores Sofia Margarida de Castro Barros Correia dos Santos e de João Pedro da Silva Pereira Taborda, pelo que onde se lê:
+Por ter sido publicado com inexatidão o [Despacho (extrato) n.º 6671/2023](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/6671-2023-214607952), no Diário da República, 2.ª série, n.º 119, de 21 de junho de 2023, retifica-se o mesmo, relativo à consolidação definitiva da mobilidade na carreira/categoria de técnico superior dos trabalhadores [nome], pelo que onde se lê:
 
-«[...] Lic. Sofia Margarida de Castro Barros Correia dos Santos,»
+«[...] Lic. [nome],»
 
 deve ler-se:
 
-«[...] Doutora Sofia Margarida de Castro Barros Correia dos Santos [...]»
+«[...] Doutora [nome] [...]»
 
 e onde se lê:
 
-«[...] Lic. João Pedro da Silva Pereira Taborda [...], com efeitos reportados a 15.04.2022;»
+«[...] Lic. [nome] [...], com efeitos reportados a 15.04.2022;»
 
 deve ler-se:
 
-«[...] Lic. João Pedro da Silva Pereira Taborda [...], com efeitos reportados a 15.04.2023.»
+«[...] Lic. [nome] [...], com efeitos reportados a 15.04.2023.»
 
 23 de junho de 2023. - A Coordenadora do Setor de Administração de Recursos Humanos, Helena Cristina Almeida Andrade Delca.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 601/2010
 
-Por ter saído saído com inexactidão o aviso n.º 5597/2010, no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, rectifica-se que onde se lê «Rui Carlos da Rocha Álvares Quintela, para exercer em comissão de serviço, o cargo de Chefe de Divisão Municipal de Compras», deve ler-se «Rui Carlos da Rocha Álvares Quintela, para exercer em comissão de serviço o cargo de chefe de divisão Municipal de Trânsito».
+Por ter saído saído com inexactidão o aviso n.º 5597/2010, no Diário da República, 2.ª série, n.º 53, de 17 de Março de 2010, rectifica-se que onde se lê «[nome], para exercer em comissão de serviço, o cargo de Chefe de Divisão Municipal de Compras», deve ler-se «[nome], para exercer em comissão de serviço o cargo de chefe de divisão Municipal de Trânsito».
 
 17 de Março de 2010. - A Directora de Departamento Municipal de Gestão de Recursos Humanos, Cristina Douteiro.
 

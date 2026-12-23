@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1088735186:por
 title: Deliberação n.º 489/2026
 short_title: null
-summary: Delegação de competências do conselho de gestão na administradora, Dr.ª Cláudia Isabel de Viveiros Sá e Santos.
+summary: Delegação de competências do conselho de gestão na administradora, Dr.ª [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 # Deliberação n.º 489/2026
 
-1 - Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 6 do artigo 34.º e no n.º 4 do artigo 69.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa, alterados e republicados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado no Diário da República, 2.ª série, n.º 174, de 11 de setembro de 2019, conjugado com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação em vigor, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão, reunido em 10 de abril de 2026, deliberou delegar, sem prejuízo do poder de avocação, na Administradora do ISCTE - Instituto Universitário de Lisboa, a licenciada Dr.ª Cláudia Isabel de Viveiros Sá e Santos, as competências e poderes para a prática dos seguintes atos:
+1 - Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Instituições de Ensino Superior, aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de setembro, no n.º 6 do artigo 34.º e no n.º 4 do artigo 69.º dos Estatutos do ISCTE - Instituto Universitário de Lisboa, alterados e republicados pelo [Despacho Normativo n.º 20/2019](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/20-2019-124609184), publicado no Diário da República, 2.ª série, n.º 174, de 11 de setembro de 2019, conjugado com o disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na redação em vigor, e nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o Conselho de Gestão, reunido em 10 de abril de 2026, deliberou delegar, sem prejuízo do poder de avocação, na Administradora do ISCTE - Instituto Universitário de Lisboa, a licenciada Dr.ª [nome], as competências e poderes para a prática dos seguintes atos:
 
 1.1 - No âmbito da gestão financeira:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Delegação de competências nos Diretores da Área de Apoio à Gestão
 
 Nos termos dos artigos 44.º e seguintes do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, do artigo 71.º, n.º 2, do Estatuto do Serviço Nacional de Saúde, aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, e do artigo 407.º do Código das Sociedades Comerciais (CSC), aplicável por força do artigo 14.º, n.º 1, do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro, que aprova o regime jurídico do setor público empresarial, o Conselho de Administração, em reunião de 28 de janeiro de 2026, delibera:
 
-1) Delegar as seguintes competências na Diretora do Departamento de Produção e Serviço ao Utente (DPSU) Dra. Tânia Gonçalves Portugal Henriques, com a faculdade de subdelegação:
+1) Delegar as seguintes competências na Diretora do Departamento de Produção e Serviço ao Utente (DPSU) Dra. [nome], com a faculdade de subdelegação:
 
 a) Autorizar as despesas com meios complementares de diagnóstico e terapêutica realizados em outros estabelecimentos de saúde, até ao limite de € 5.000,00 (cinco mil euros) por termo.
 
@@ -124,7 +126,7 @@ i) Monitorizar e implementar as medidas necessárias para a consolidação dos P
 
 j) Assegurar o cumprimento da contratualização interna das Unidades Funcionais, monitorizar a sua atividade e desempenho e a respetiva aplicação de incentivos.
 
-2) Delegação das seguintes competências no Diretor do Departamento de Infraestruturas e Recursos (DIR) Rui Manuel de Almeida Figueiredo, com a faculdade de subdelegação:
+2) Delegação das seguintes competências no Diretor do Departamento de Infraestruturas e Recursos (DIR) [nome], com a faculdade de subdelegação:
 
 a) Autorizar aquisições de software, hardware e serviços até ao limite de € 5.000,00 (cinco mil euros), e desde que observados os normativos previstos no [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, que aprova Código dos Contratos Públicos, que estabelece a disciplina aplicável à contratação pública e o regime substantivo dos contratos públicos que revistam a natureza de contrato administrativo;
 
@@ -132,17 +134,17 @@ b) Aprovar intervenções técnicas até ao montante de € 20.000,00 (vinte mil
 
 c) Autorizar despesas correntes dentro do limite de € 5.000,00 (cinco mil euros) mensais.
 
-3) Delegação da seguinte competência na Diretora do Serviço de Farmácia Carla Alexandra Duarte Ferrer Ribeiro, com a faculdade de subdelegação:
+3) Delegação da seguinte competência na Diretora do Serviço de Farmácia [nome], com a faculdade de subdelegação:
 
 a) Processar os inventários dos armazéns da Farmácia e Armazém de Dispositivos Médicos e respetivos armazéns avançados, para posterior elaboração de auto para regularização de existências para aprovação pelo Conselho de Administração.
 
-4) Delegação das seguintes competências no Diretor do Departamento de Formação e Investigação (DFI) Dr. Luís Miguel Rodrigues dos Ramos, com a faculdade de subdelegação:
+4) Delegação das seguintes competências no Diretor do Departamento de Formação e Investigação (DFI) Dr. [nome], com a faculdade de subdelegação:
 
 a) Autorizar a realização de estudos observacionais ou de investigação, com exceção dos ensaios clínicos que carecem de expressa autorização do Conselho de Administração e desde que aprovados pela Comissão de Ética para a Saúde;
 
 b) Autorizar a realização de formação ao abrigo dos regulamentos internos específicos para a formação de profissionais da ULS do Estuário do Tejo.
 
-5) Delegação das seguintes competências na Diretora do Serviço de Gestão de Recursos Humanos (SGRH) Elisabete da Conceição Rebelo Mendes, com a faculdade de subdelegação:
+5) Delegação das seguintes competências na Diretora do Serviço de Gestão de Recursos Humanos (SGRH) [nome], com a faculdade de subdelegação:
 
 a) Praticar todos os atos subsequentes à abertura de concursos, com exceção da homologação de listas de classificação final;
 
@@ -158,7 +160,7 @@ f) Decidir sobre os pedidos de acumulação de férias, exceto os referentes a m
 
 g) Confirmar as legais da progressão dos trabalhadores.
 
-6) Delegação das seguintes competências no Diretor do Serviço de Assuntos Jurídicos e Gestão de Contatos Carlos Manuel Pinto Chefe, com a faculdade de subdelegação:
+6) Delegação das seguintes competências no Diretor do Serviço de Assuntos Jurídicos e Gestão de Contatos [nome], com a faculdade de subdelegação:
 
 a) Autorizar a realização de despesa inerente a taxas de justiça e outros emolumentos decorrentes de ações judiciais até ao montante máximo de € 306,00 (trezentos e seis euros).
 

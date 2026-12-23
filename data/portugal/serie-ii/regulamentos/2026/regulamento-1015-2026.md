@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1152764223:por
 title: Regulamento n.º 1015/2026
 short_title: null
-summary: Aprova o Regulamento de Taxas e Licenças da União das Freguesias de Glória e Vera Cruz.
+summary: Aprova o Regulamento de Taxas e Licenças da União das Freguesias de Glória e [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,21 +117,21 @@ validation:
 
 # Regulamento n.º 1015/2026
 
-Regulamento e Tabela Geral de Taxas e Licenças da União das Freguesias de Glória e Vera Cruz
+Regulamento e Tabela Geral de Taxas e Licenças da União das Freguesias de Glória e [nome]
 
 Nota justificativa
 
-Em conformidade com o disposto nas alíneas d) e f) do n.º 1 do artigo 9.º, conjugado com a alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais ([Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro), e tendo em vista o estabelecido no Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais ([Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro) e no Regime Geral das Taxas das Autarquias Locais ([Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 dezembro), é aprovado o presente Regulamento e Tabela de Taxas e Licenças em vigor na União das Freguesias de Glória e Vera Cruz.
+Em conformidade com o disposto nas alíneas d) e f) do n.º 1 do artigo 9.º, conjugado com a alínea h) do n.º 1 do artigo 16.º do Regime Jurídico das Autarquias Locais ([Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro), e tendo em vista o estabelecido no Regime Financeiro das Autarquias Locais e das Entidades Intermunicipais ([Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro) e no Regime Geral das Taxas das Autarquias Locais ([Lei n.º 53-E/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-e-2006-197492), de 29 dezembro), é aprovado o presente Regulamento e Tabela de Taxas e Licenças em vigor na União das Freguesias de Glória e [nome].
 
 ### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento e tabela anexa têm por finalidade fixar os quantitativos a cobrar por todas as atividades da União das Freguesias de Glória e Vera Cruz no que se refere à prestação concreta de um serviço público local e na utilização privada de bens do domínio público e privado da Freguesia.
+O presente regulamento e tabela anexa têm por finalidade fixar os quantitativos a cobrar por todas as atividades da União das Freguesias de Glória e [nome] no que se refere à prestação concreta de um serviço público local e na utilização privada de bens do domínio público e privado da Freguesia.
 
 ###### Artigo 2.º — Sujeitos
 
-1 - O sujeito ativo da relação jurídico-tributária, titular do direito de exigir aquela prestação é a União das Freguesias de Glória e Vera Cruz.
+1 - O sujeito ativo da relação jurídico-tributária, titular do direito de exigir aquela prestação é a União das Freguesias de Glória e [nome].
 
 2 - O sujeito passivo é a pessoa singular ou coletiva e outras entidades legalmente equiparadas que estejam vinculadas ao cumprimento da prestação tributária.
 
@@ -582,7 +584,7 @@ O presente Regulamento e Tabela Geral de Taxas e Licenças entram em vigor após
 | 3.8.2 | Licença de 60 dias para construção de Sepulturas 2 m × 0,95 m e 2 m × 2 m (Sarcófagos) | 100,00 € |
 | 3.8.3 | Licença de 90 dias para construção de Jazigos | 260,00 € |
 | 3.8.4 | Licença isenta durante 90 dias para construção após concessão de terreno | 0,00€ |
-| 3.9 | Licenças intervenções Diversas (serviços executados pela União das Freguesias Glória e Vera Cruz): |  |
+| 3.9 | Licenças intervenções Diversas (serviços executados pela União das Freguesias [nome]): |  |
 | 3.9.1 | Nivelamento, assentamento sem aplicação aro de cimento e travessões | 200,00 € |
 | 3.9.2 | Nivelamento, assentamento com aplicação aro de cimento e travessões | 300,00 € |
 | 3.10 | Licenças intervenções Diversas (serviços executados pelo concessionário) - Exterior: |  |
@@ -771,6 +773,6 @@ Concessão de Terrenos
 | Gavetão perpétuo | (Ccg+a*Cm2)*(1+td/i) Ti = 0 % a = 0.80 |  |  |  |
 | Cco = 1269,88 | Cm² = 712,50 | Valor = 1839,88 | Taxa = 1900,00 € |  |
 
-1 de julho de 2026. - O Presidente da União das Freguesias de Glória e Vera Cruz, Bruno José das Neves Ferreira.
+1 de julho de 2026. - O Presidente da União das Freguesias de Glória e [nome], Bruno José das Neves Ferreira.
 
 320025995

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:180903321:por
 title: Deliberação n.º 361/2022
 short_title: null
-summary: Homologação da classificação do período experimental da trabalhadora Alexandrina dos Santos Carvalho da Graça na
-  carreira e categoria de assistente técnico do mapa de pessoal do Alto Comissariado para as Migrações, I. P.
+summary: Homologação da classificação do período experimental da trabalhadora [nome] na carreira e categoria de assistente
+  técnico do mapa de pessoal do Alto Comissariado para as Migrações, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Conclusão com sucesso do período experimental
 
 Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932) de 20 junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP), torna-se público que concluiu com sucesso o período experimental, conforme descrição abaixo e cuja classificação final homologuei em 01 de fevereiro, no âmbito do procedimento concursal comum para preenchimento de um posto de trabalho, na carreira e categoria de assistente técnico do mapa de pessoal do Alto Comissariado para as Migrações, I. P., aberto pelo Aviso (extrato) n.º 8843/2020, publicado no Diário da República n.º 112/2020, Série II de 2020-06-09.
 
-Alexandrina dos Santos Carvalho da Graça - 18 valores.
+[nome] - 18 valores.
 
 10-02-2022. - O Vogal do Conselho Diretivo, José Reis.
 

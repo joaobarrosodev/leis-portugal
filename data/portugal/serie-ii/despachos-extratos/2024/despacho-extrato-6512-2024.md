@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,13 +90,13 @@ validation:
 
 Por despacho do presidente do Instituto Politécnico de Lisboa, de 26 de abril de 2024, foram celebrados contratos de trabalho em funções públicas por tempo indeterminado, com os seguintes docentes do Instituto Superior de Engenharia de Lisboa:
 
-Nuno Miguel Soares Datia - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Engenharia Informática, [Edital n.º 298/2023](https://diariodarepublica.pt/dr/detalhe/edital/298-2023-207690894), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.05.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Engenharia Informática, [Edital n.º 298/2023](https://diariodarepublica.pt/dr/detalhe/edital/298-2023-207690894), de 22.02, com a remuneração mensal, correspondente ao escalão 1, índice 220, com início a 01.05.2024.
 
-Nuno Miguel Machado Cruz - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Engenharia Informática, [Edital n.º 298/2023](https://diariodarepublica.pt/dr/detalhe/edital/298-2023-207690894), de 22.02, com a remuneração mensal correspondente ao escalão 1, índice 220, com início a 01.05.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Engenharia Informática, [Edital n.º 298/2023](https://diariodarepublica.pt/dr/detalhe/edital/298-2023-207690894), de 22.02, com a remuneração mensal correspondente ao escalão 1, índice 220, com início a 01.05.2024.
 
-Artur Jorge Ferreira - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Engenharia Informática, [Edital n.º 298/2023](https://diariodarepublica.pt/dr/detalhe/edital/298-2023-207690894), de 22.02, com a remuneração mensal correspondente ao escalão 1, índice 220, com início a 01.05.2024.
+[nome] - celebrado contrato de trabalho, em regime de tenure, como professor coordenador, na sequência da homologação do resultado final do concurso interno de promoção à categoria de professor coordenador para o Departamento de Engenharia Eletrónica e Telecomunicações e de Computadores, área disciplinar de Engenharia Informática, [Edital n.º 298/2023](https://diariodarepublica.pt/dr/detalhe/edital/298-2023-207690894), de 22.02, com a remuneração mensal correspondente ao escalão 1, índice 220, com início a 01.05.2024.
 
-Pedro Manuel de Almeida Carvalho Vieira - celebrado contrato de trabalho, como professor coordenador com agregação, decorrente da obtenção do título de agregado, com a remuneração mensal correspondente ao escalão 1, índice 245, com início a 20.04.2024.
+[nome] - celebrado contrato de trabalho, como professor coordenador com agregação, decorrente da obtenção do título de agregado, com a remuneração mensal correspondente ao escalão 1, índice 245, com início a 20.04.2024.
 
 14 de maio de 2024. - O Presidente do Instituto Superior de Engenharia de Lisboa, Prof. Doutor José Manuel Peixoto do Nascimento.
 

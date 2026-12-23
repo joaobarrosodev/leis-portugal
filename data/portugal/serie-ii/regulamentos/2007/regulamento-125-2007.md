@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -209,13 +211,13 @@ Pedido de reapreciação das provas - até 9 de Julho de 2007.
 
 Constituição do júri:
 
-Manuel Mira Godinho (Economia) - presidente.
+[nome] (Economia) - presidente.
 
-Pedro Picaluga Nevado (Gestão).
+[nome] (Gestão).
 
-Maria do Rosário Grossinho (Matemática).
+[nome] (Matemática).
 
-Maria João Santos (Ciências Sociais).
+[nome] (Ciências Sociais).
 
 Vagas propostas (5% do numerus clausus):
 

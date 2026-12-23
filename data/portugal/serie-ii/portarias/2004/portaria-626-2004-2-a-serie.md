@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 626/2004 (2.ª série)
 
-Portaria n.º 626/2004 (2.ª série). - Considerando que o licenciado Filipe Nuno Borges Mascarenhas Serra, técnico superior de 1.ª classe, da carreira técnica superior, do quadro de pessoal dos Serviços Centrais do Instituto Português do Património Arquitectónico, cessou em 5 de Dezembro de 2003 o exercício de funções dirigentes como director de serviços do Departamento Financeiro e de Administração do Instituto Português do Património Arquitectónico;
+Portaria n.º 626/2004 (2.ª série). - Considerando que o licenciado [nome], técnico superior de 1.ª classe, da carreira técnica superior, do quadro de pessoal dos Serviços Centrais do Instituto Português do Património Arquitectónico, cessou em 5 de Dezembro de 2003 o exercício de funções dirigentes como director de serviços do Departamento Financeiro e de Administração do Instituto Português do Património Arquitectónico;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

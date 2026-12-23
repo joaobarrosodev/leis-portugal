@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 931/2003 (2.ª série)
 
-Edital n.º 931/2003 (2.ª série). - 1 - O Doutor Augusto Manuel Carvalho Albuquerque Barroso, professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar desde o dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para o recrutamento de um professor auxiliar para o Departamento de Informática, na área científica de Organização de Sistemas Computacionais, nos termos e ao abrigo do artigo 11.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e aí republicado em anexo, e demais legislação vigente.
+Edital n.º 931/2003 (2.ª série). - 1 - O Doutor [nome], professor catedrático e presidente do conselho científico da Faculdade de Ciências da Universidade de Lisboa, faz saber que, perante esta Faculdade, pelo prazo de 15 dias úteis a contar desde o dia imediato ao da publicação deste edital no Diário da República, está aberto concurso documental para o recrutamento de um professor auxiliar para o Departamento de Informática, na área científica de Organização de Sistemas Computacionais, nos termos e ao abrigo do artigo 11.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, e aí republicado em anexo, e demais legislação vigente.
 
 2 - O concurso é válido para a vaga indicada, caducando com o seu preenchimento.
 
@@ -150,11 +152,11 @@ c) A experiência profissional relevante e a actividade de investigação.
 
 8 - As candidaturas serão apreciadas pelo júri, constituído pelos seguintes docentes:
 
-Prof. Doutor Nuno Manuel de Carvalho Ferreira Guimarães, professor catedrático do Departamento de Informática.
+Prof. [nome], professor catedrático do Departamento de Informática.
 
-Prof. Doutor Paulo Jorge Esteves Veríssimo, professor catedrático do Departamento de Informática.
+Prof. [nome], professor catedrático do Departamento de Informática.
 
-Prof. Doutor Luís Eduardo Teixeira Rodrigues, professor associado com agregação do Departamento de Informática.
+Prof. [nome], professor associado com agregação do Departamento de Informática.
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

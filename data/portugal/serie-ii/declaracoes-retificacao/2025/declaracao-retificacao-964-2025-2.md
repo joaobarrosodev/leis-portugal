@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Por ter saído com inexatidão o Despacho n.º 8011/2025, publicado no Diário da República, 2.ª série, n.º 133, de 14 de julho de 2025, retifica-se que onde se lê:
 
-«463590 Paulo Sérgio Trindade Mendes (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, conjugado com o n.º 1 do artigo 14.º do Decreto-Lei n.º 236/1999, de 25 de junho, a contar de 4 de julho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do 401386 Sargento-chefe ETC Manuel José Bia Espada. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 912888 Sargento-chefe ETI Nuno Miguel de Carvalho Soares.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, conjugado com o n.º 1 do artigo 14.º do Decreto-Lei n.º 236/1999, de 25 de junho, a contar de 4 de julho de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da passagem à situação de reserva do [número] Sargento-chefe ETC [nome]. Este sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-chefe [nome].»
 
 deve ler-se:
 
-«463590 Paulo Sérgio Trindade Mendes (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 1 de janeiro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da atualização dos quadros especiais, conforme despacho do Almirante Chefe do Estado-Maior da Armada, 44/2025, de 27 de maio. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 912888 Sargento-Chefe ETI Nuno Miguel de Carvalho Soares.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 237.º do mencionado Estatuto, a contar de 1 de janeiro de 2025, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida nessa data, resultante da atualização dos quadros especiais, conforme despacho do Almirante Chefe do Estado-Maior da Armada, 44/2025, de 27 de maio. Este Sargento, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] Sargento-Chefe [nome].»
 
 Com a delegação de competência conferida no ponto xliv) da alínea c) do n.º 2 do Despacho do Almirante CEMA n.º 4801/2025, de 14 de abril, publicado no Diário da República, 2.ª série, n.º 79, de 23 de abril de 2025.
 

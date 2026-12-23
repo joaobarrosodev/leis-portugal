@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 140/2003 (2.ª série)
 
-Declaração n.º 140/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de Maria Vicência Dias Solda, segunda-subchefe da Direcção-Geral dos Serviços Prisionais, no Diário da República, 2.ª série, n.º 48, de 26 de Fevereiro de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
+Declaração n.º 140/2003 (2.ª série). - Declara-se que fica sem efeito a inclusão de [nome], segunda-subchefe da Direcção-Geral dos Serviços Prisionais, no Diário da República, 2.ª série, n.º 48, de 26 de Fevereiro de 1999, em virtude de ter sido revogado o acto que lhe concedeu a aposentação.
 
 19 de Março de 2003. - O Presidente do Conselho de Administração, Alexandre Manuel de Pinho Sobral Torres.

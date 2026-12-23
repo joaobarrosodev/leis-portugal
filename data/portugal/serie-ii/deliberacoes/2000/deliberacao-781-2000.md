@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Deliberação n.º 781/2000. - Por deliberação do conselho de administração 
 
 Valores
 
-1.º António Carlos Lopes Vilela ... 15,08
+1.º [nome] ... 15,08
 
-2.º Maria José Leal Nunes ... 14,69
+2.º [nome] ... 14,69
 
-3.º Mónica Daniela Pereira Oliveira ... 12,85
+3.º [nome] ... 12,85
 
-4.º Ana Cristina Dias França Alves ... 12,44
+4.º [nome] ... 12,44
 
-5.º Nanci de Fátima Vale Castelão ... 11,25
+5.º [nome] ... 11,25
 
-6.º Lucinda Maria Carvalho Pimenta ... 11,13
+6.º [nome] ... 11,13
 
 Da presente lista nos termos legais há direito a recurso.
 

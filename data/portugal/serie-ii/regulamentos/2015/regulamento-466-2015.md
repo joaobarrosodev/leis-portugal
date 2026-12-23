@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -195,11 +197,11 @@ O presente regulamento resulta da agregação num único regulamento da matéria
 
 Não obstante o presente regulamento ter sido aprovado há menos de um ano, torna-se imperiosa a sua alteração em virtude da recente publicação do [Decreto-Lei n.º 10/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856) de 16 de janeiro, que, entre outras matérias, procedeu à alteração do [Decreto-Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1996-469018), de 15 de maio, estabelecendo novas regas no âmbito do horário de funcionamento de estabelecimentos. Assim, de acordo com o previsto no artigo 3.º do referido [Decreto-Lei n.º 48/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1996-469018), de 15 de maio, a Câmara Municipal de Aveiro pretende, em casos devidamente justificados e que se prendem com razões de segurança ou de proteção da qualidade de vida dos cidadãos, restringir os horários de funcionamento dos estabelecimentos de comércio, serviços e de restauração e bebidas.
 
-O Concelho de Aveiro apresenta, em termos de densidade populacional, realidades bastante díspares, registando-se no seu núcleo mais central densidades de 3863 hab/km2 e 1784 hab/km2 na Vera Cruz e na Glória respetivamente, sendo que S. Bernardo, Santa Joana e Aradas apresentam valores relevantes, superiores a 1000 hab/Km2. Nas freguesias mais periféricas e rurais registam-se densidades abaixo de 200 hab/km2, chegando mesmo S. Jacinto a valores de 85 hab/Km2.
+O Concelho de Aveiro apresenta, em termos de densidade populacional, realidades bastante díspares, registando-se no seu núcleo mais central densidades de 3863 hab/km2 e 1784 hab/km2 na Vera Cruz e na Glória respetivamente, sendo que [nome], Santa Joana e Aradas apresentam valores relevantes, superiores a 1000 hab/Km2. Nas freguesias mais periféricas e rurais registam-se densidades abaixo de 200 hab/km2, chegando mesmo [nome] a valores de 85 hab/Km2.
 
 A par da elevada densidade populacional nas freguesias mais urbanas do Concelho, foram registados em 2011 um total de 40475 edifícios, em que a freguesia que apresenta maior número de edifícios é Esgueira e, por oposição, Eirol é a zona com menor número de edifícios.
 
-A menor prevalência de edifícios unifamiliares dá-se na União de Freguesias da Gloria e Vera Cruz, que é também a que apresenta maior número de edifícios com mais de 5 alojamentos. Verifica-se que as zonas onde predominam as habitações unifamiliares são Aradas, Cacia, Eirol, Eixo, Nariz, Oliveirinha, Requeixo, São Jacinto, Santa Joana e Nossa Senhora de Fátima.
+A menor prevalência de edifícios unifamiliares dá-se na União de Freguesias da Gloria e [nome], que é também a que apresenta maior número de edifícios com mais de 5 alojamentos. Verifica-se que as zonas onde predominam as habitações unifamiliares são Aradas, Cacia, Eirol, Eixo, Nariz, Oliveirinha, Requeixo, São Jacinto, Santa Joana e Nossa Senhora de Fátima.
 
 A par das considerações anteriores atenda-se a uma dinâmica do parque habitacional com uma forte presença de prédios mistos em que setores de comércio, serviços e estabelecimentos de restauração e bebidas coexistem em regime de propriedade horizontal.
 

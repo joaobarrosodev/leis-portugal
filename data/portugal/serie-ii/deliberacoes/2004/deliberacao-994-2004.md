@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 994/2004. - Por deliberação do administrador da área de recursos humanos do Centro Hospitalar da Cova da Beira, S. A., de 14 de Julho de 2004:
 
-Maria Isabel Fernandes Pereira Lourenço, assistente graduada de imagiologia do quadro de pessoal deste Centro Hospitalar - autorizada a regressar ao serviço após licença sem vencimento, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, artigo 74.º, cujo início foi a 15 de Abril e término a 11 de Julho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada de imagiologia do quadro de pessoal deste Centro Hospitalar - autorizada a regressar ao serviço após licença sem vencimento, ao abrigo do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, artigo 74.º, cujo início foi a 15 de Abril e término a 11 de Julho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Julho de 2004. - A Chefe de Divisão de Recursos Humanos, Orminda Sucena.

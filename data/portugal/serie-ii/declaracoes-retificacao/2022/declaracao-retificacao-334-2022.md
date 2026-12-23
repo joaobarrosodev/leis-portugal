@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos, retifica-se o [Aviso n.º 4563/2022](https://diariodarepublica.pt/dr/detalhe/aviso/4563-2022-179929722), publicado no Diário da República, 2.ª série, n.º 44, de 3 de março de 2022, referente à celebração de contratos por tempo indeterminado na categoria de assistente técnico e início do período experimental.
 
-Assim, onde se lê «[...] foi celebrado contrato de trabalho a termo resolutivo, com início a 26 de fevereiro de 2022, pelo prazo de seis meses, renovando-se por períodos iguais e sucessivos, até ao limite máximo de cinco anos, com o trabalhador Cosme Moura dos Santos Pereira. [...]» deve ler-se «[...] foi celebrado contrato de trabalho a termo resolutivo, com início a 25 de fevereiro de 2022, pelo prazo de seis meses, renovando-se por períodos iguais e sucessivos, até ao limite máximo de cinco anos, com o trabalhador Cosme Moura dos Santos Pereira. [...]».
+Assim, onde se lê «[...] foi celebrado contrato de trabalho a termo resolutivo, com início a 26 de fevereiro de 2022, pelo prazo de seis meses, renovando-se por períodos iguais e sucessivos, até ao limite máximo de cinco anos, com o trabalhador [nome]. [...]» deve ler-se «[...] foi celebrado contrato de trabalho a termo resolutivo, com início a 25 de fevereiro de 2022, pelo prazo de seis meses, renovando-se por períodos iguais e sucessivos, até ao limite máximo de cinco anos, com o trabalhador [nome]. [...]».
 
 14 de março de 2022. - A Vereadora dos Recursos Humanos, Dr.ª Ana Luísa Machado Gomes.
 

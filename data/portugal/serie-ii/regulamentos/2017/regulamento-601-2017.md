@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -240,7 +242,7 @@ Certificado de habilitações do curso que frequentou e do qual pretende mudar, 
 
 Documento comprovativo do cumprimento das condições habilitacionais para ingresso no curso para que requer mudança de par instituição/curso, nos termos do definido no artigo 5.º deste Regulamento, nomeadamente:
 
-Ficha ENES (quando aplicável);
+[nome] (quando aplicável);
 
 Documento comprovativo da aprovação e classificação obtida nos exames finais de âmbito nacional, das disciplinas terminais do ensino secundário estrangeiro homólogas das provas de ingresso exigidas para o acesso ao curso em causa (quando aplicável);
 

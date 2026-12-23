@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,14 +106,14 @@ Deliberação n.º 1294/2003. - Nos termos e ao abrigo da alínea e) do n.º 1 e
 
 2 - Para o exercício, pelos membros do conselho directivo, dos poderes inerentes aos respectivos pelouros, de acordo a seguinte distribuição:
 
-2.1 - Presidente, em regime de substituição, engenheiro José Teixeira Monteiro, que será substituído nas suas faltas e impedimentos pelo vogal Dr. José Alfredo Manita Vaz - Direcção de Crédito do Sul, Direcção de Gestão de Solos e Departamento de Relações Públicas e Imagem;
+2.1 - Presidente, em regime de substituição, engenheiro [nome], que será substituído nas suas faltas e impedimentos pelo vogal Dr. [nome] - Direcção de Crédito do Sul, Direcção de Gestão de Solos e Departamento de Relações Públicas e Imagem;
 
-2.2 - Vogal Dr. José Alfredo Manita Vaz, que será substituído nas suas faltas e impedimentos pelo vogal Dr. Pedro do Ó Barradas de Oliveira Ramos - Delegação do Norte, Direcção Financeira e Direcção de Recuperação de Crédito;
+2.2 - Vogal Dr. [nome], que será substituído nas suas faltas e impedimentos pelo vogal Dr. [nome] do Ó [nome] - Delegação do Norte, Direcção Financeira e Direcção de Recuperação de Crédito;
 
-2.3 - Vogal Dr. Pedro do Ó Barradas de Oliveira Ramos, que será substituído nas suas faltas e impedimentos pelo vogal Dr. José Alfredo Manita Vaz - Direcção Jurídica, Direcção Administrativa, Direcção de Apoio Técnico e Departamento de Sistemas de Informação;
+2.3 - Vogal Dr. [nome] do Ó [nome], que será substituído nas suas faltas e impedimentos pelo vogal Dr. [nome] - Direcção Jurídica, Direcção Administrativa, Direcção de Apoio Técnico e Departamento de Sistemas de Informação;
 
 2.4 - Nas faltas e impedimentos dos dois vogais executivos, os poderes inerentes aos referidos pelouros são delegados no presidente.
 
 3 - Consideram-se ratificados todos os actos que, no âmbito definido nos números anteriores, tenham sido praticados pelas entidades delegadas desde 29 de Julho de 2003.
 
-7 de Agosto de 2003. - O Presidente, José Teixeira Monteiro. - O Vogal, José Raposo Ferreira. - O Vogal, Pedro do Ó Barradas de Oliveira Rama.
+7 de Agosto de 2003. - O Presidente, José Teixeira Monteiro. - O Vogal, José Raposo Ferreira. - O Vogal, Pedro do Ó [nome].

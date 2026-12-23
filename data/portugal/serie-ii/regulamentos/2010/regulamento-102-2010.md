@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -129,7 +131,7 @@ validation:
 
 # Regulamento n.º 102/2010
 
-Steven Sousa Piedade, Presidente da Junta de Freguesia de Montenegro - Concelho de Faro:
+[nome], Presidente da Junta de Freguesia de Montenegro - Concelho de Faro:
 
 Faz público que ao abrigo da competência constante da alínea i) do artigo 34.º e para os efeitos do estatuído no n.º 1 do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504) de 11 de Janeiro, após o período de apreciação pública, a Assembleia de Freguesia de Montenegro, na sessão ordinária de 17 de Dezembro de 2009, aprovou, sob proposta da Junta de Freguesia de Montenegro aprovada na sua reunião ordinária de 21 de Novembro de 2009, o Regulamento e Tabela Geral de Taxas e Licenças, que se publica em anexo.
 
@@ -403,11 +405,11 @@ O presente regulamento entra em vigor em 1 de Janeiro de 2010, após a sua publi
 
 Aprovado na reunião da Freguesia de Montenegro de 21 de Novembro de 2009.
 
-(Presidente) Dr. Steven Sousa Piedade
+(Presidente) Dr. [nome]
 
 Aprovado na sessão do órgão deliberativo em reunião ordinária da Assembleia de Freguesia em 17 de Dezembro de 2009.
 
-(Presidente) Dr. João Luís Lopes Rio Seco Amaro
+(Presidente) Dr. [nome]
 
 ## ANEXO I — Tabela de Taxas
 

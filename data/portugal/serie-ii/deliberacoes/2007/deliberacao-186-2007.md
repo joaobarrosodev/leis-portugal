@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,15 +97,15 @@ Por deliberação do presidente do conselho de administração da Administraçã
 
 Auxiliar de acção médica:
 
-Elsa Jesus Anastácio Palmeiro - em 24 de Outubro de 2006.
+[nome] - em 24 de Outubro de 2006.
 
 Auxiliar de apoio e vigilância:
 
-Helena Maria Mendes Dias - 1 de Novembro de 2006.
+[nome] - 1 de Novembro de 2006.
 
 Técnica de diagnóstico e terapêutica de análises clínicas e saúde pública:
 
-Susana Margarida Catarino Moita - em 1 de Novembro de 2006.
+[nome] - em 1 de Novembro de 2006.
 
 27 de Dezembro de 2006. - O Vogal Executivo, Serafim Machado e Sousa.
 

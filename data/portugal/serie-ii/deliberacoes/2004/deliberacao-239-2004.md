@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Disciplina ... Número total de horas ... Créditos ECTS
 
 Biogeoquímica Litoral ... 21 ... 3
 
-Biologia de Peixes Estuarinos e Marinhos ... 42 ... 6
+Biologia de Peixes [nome] e Marinhos ... 42 ... 6
 
 Botânica Marinha ... 28 ... 4
 
@@ -132,7 +134,7 @@ Processos Físicos em Zonas Costeiras ... 21 ... 3
 
 2.º semestre
 
-Biologia do Bentos Estuarinos ... 42 ... 6
+Biologia do [nome] ... 42 ... 6
 
 Biologia do Litoral Rochoso ... 42 ... 6
 

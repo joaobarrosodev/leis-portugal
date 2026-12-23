@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:909442731:por
 title: Deliberação n.º 297/2025
 short_title: null
-summary: Designa para o cargo de diretor do Departamento de Administração e Gestão de Recursos o licenciado Ricardo Filipe
-  Moreira Antunes Tamagnini Bandeirinha, em regime de comissão de serviço, pelo período de três anos.
+summary: Designa para o cargo de diretor do Departamento de Administração e Gestão de Recursos o licenciado [nome], em regime
+  de comissão de serviço, pelo período de três anos.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,36 +95,16 @@ validation:
 
 1 - De acordo com o disposto nos artigos 20.º e 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, na sua redação atual, foi aberto procedimento concursal para seleção do titular do cargo de direção intermédia de 1.º grau, de Diretor do Departamento de Administração e Gestão de Recursos, previsto no n.º 1 do artigo 2.º dos Estatutos do Instituto de Financiamento da Agricultura e Pescas, I. P., aprovados pela Portaria n.º 393/2012, de 29 de novembro.
 
-2 - O referido procedimento foi publicitado e concluído de acordo com os respetivos condicionalismos e formalismos legais, tendo o Júri do concurso apresentado proposta de designação do licenciado Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha, para o desempenho daquele cargo, com base nos factos, razões e fundamentos constantes da referida proposta, que integra o respetivo procedimento concursal.
+2 - O referido procedimento foi publicitado e concluído de acordo com os respetivos condicionalismos e formalismos legais, tendo o Júri do concurso apresentado proposta de designação do licenciado [nome], para o desempenho daquele cargo, com base nos factos, razões e fundamentos constantes da referida proposta, que integra o respetivo procedimento concursal.
 
 3 - Tendo em conta a citada proposta de designação considera-se que o candidato possui a competência técnica, a experiência profissional e a aptidão necessárias para o exercício do cargo, bem como o perfil adequado para o exercício das funções em causa.
 
-4 - Pelo exposto, o Conselho Diretivo deliberou, em 06 de fevereiro de 2025, aprovar a proposta e designar para o cargo de Diretor do Departamento de Administração e Gestão de Recursos, o licenciado Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha, em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 07 de fevereiro de 2025, nos termos dos n.os9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, na sua redação atual, cuja nota curricular se encontra em anexo à presente deliberação.
+4 - Pelo exposto, o Conselho Diretivo deliberou, em 06 de fevereiro de 2025, aprovar a proposta e designar para o cargo de Diretor do Departamento de Administração e Gestão de Recursos, o licenciado [nome], em regime de comissão de serviço, pelo período de três anos, com efeitos a partir de 07 de fevereiro de 2025, nos termos dos n.os9 e 10 do artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, na sua redação atual, cuja nota curricular se encontra em anexo à presente deliberação.
 
 19 de fevereiro de 2025. - O Presidente do Conselho Diretivo, Rui Manuel Costa Martinho.
 
 Nota curricular
 
-Dados Pessoais: Ricardo Filipe Moreira Antunes Tamagnini Bandeirinha nasceu em Lisboa, em 30 de outubro de 1972.
-
-Formação Académica:
-
-Licenciatura em Estatística e Investigação Operacional, área científica de Matemática Aplicada, pela Faculdade de Ciências da Universidade de Lisboa, 1990-1995.
-
-Pós-Graduação em Investigação Operacional pela Faculdade de Ciências da Universidade de Lisboa, 1996.
-
-Programa Avançado de Gestão para Executivos pela Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa, 2004.
-
-Experiência Profissional:
-
-Diretor do Departamento de Administração e Gestão de Recursos do Instituto de Financiamento da Agricultura e Pescas desde 30 de novembro de 2012 até à data atual.
-
-Diretor do Departamento de Administração Geral e Recursos Humanos do Instituto de Financiamento da Agricultura e Pescas de 21 de maio de 2012 a 29 de novembro de 2012.
-
-Chefe da Divisão de Gestão de Frota do Departamento de Reparação e Manutenção Mecânica da Câmara Municipal de Lisboa de 26 de novembro de 2002 até 20 de maio de 2012.
-
-Técnico Superior de Matemáticas Aplicadas, na Divisão de Estudos e Projetos Especiais do Departamento de Higiene Urbana e Resíduos Sólidos da Câmara Municipal de Lisboa de 1 de maio de 1996 até 25 de novembro de 2002.
-
-Outros elementos: Vogal do Conselho de Coordenação da Avaliação do SIADAP no IFAP, I. P.; vogal da Comissão Paritária do SIADAP no IFAP, I. P.; Representante do IFAP na Comissão de Avaliação Bipartida (CAB) MAFDR-MM no âmbito do PREVPAP; Membro da Equipa Interministerial do ex-MAM para a implementação do Plano da Igualdade de Género; Representante da Câmara Municipal de Lisboa na Comissão de Segurança, Higiene e Saúde; Representante da Câmara Municipal de Lisboa na Comissão Paritária do Grupo de Pessoal Operário; presidente de júri e vogal de vários concursos de pessoal, internos, externos e ofertas públicas de emprego; presidente de júri e vogal de vários concursos públicos para o fornecimento de bens e serviços; coordenador de diversos estágios curriculares de alunos universitários; participação em diversos congressos, seminários e conferências, nacionais e estrangeiros.
+[…]
 
 318717735

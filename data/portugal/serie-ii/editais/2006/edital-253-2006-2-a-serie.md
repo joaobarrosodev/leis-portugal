@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,14 +84,14 @@ validation:
 
 # Edital n.º 253/2006 (2.ª série)
 
-Edital n.º 253/2006 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 18 de Maio de 2006, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Desenvolvimento e Cooperação Internacional, apresentado pela licenciada Maria Luísa Rodrigues Costa Medeiros:
+Edital n.º 253/2006 (2.ª série). - O conselho científico, na reunião da sua comissão coordenadora de 18 de Maio de 2006, aprovou o seguinte júri para apreciar o pedido de equivalência ao grau de mestre em Desenvolvimento e Cooperação Internacional, apresentado pela licenciada [nome]:
 
-Presidente - Doutor João António Ramos Estêvão, professor auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Presidente - Doutor [nome], professor auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutora Joana Helena Maria Fajardo Pacheco Pereira Leite, professora auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutora [nome], professora auxiliar do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Eduardo Maria Costa Dias Martins, professor auxiliar do Instituto Superior de Ciências do Trabalho e da Empresa.
+Doutor [nome], professor auxiliar do Instituto Superior de Ciências do Trabalho e da Empresa.
 
 18 de Maio de 2006. - O Presidente do Conselho Científico, José Luís Cardoso.

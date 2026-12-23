@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,19 +104,19 @@ Assim:
 
 Nos termos das alíneas d) e e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar do cargo de presidente do conselho de administração do IEP o engenheiro Pedro Eduardo Passos da Cunha Serra.
+1 - Exonerar do cargo de presidente do conselho de administração do IEP o engenheiro [nome].
 
-2 - Exonerar dos cargos de vogal do conselho de administração do IEP e de vogal executivo do ICERR o licenciado Álvaro Jaime Neves da Silva.
+2 - Exonerar dos cargos de vogal do conselho de administração do IEP e de vogal executivo do ICERR o licenciado [nome].
 
-3 - Exonerar dos cargos de vogal do conselho de administração do IEP e de administrador-delegado do ICOR o engenheiro Artur Pato Mendes de Magalhães.
+3 - Exonerar dos cargos de vogal do conselho de administração do IEP e de administrador-delegado do ICOR o engenheiro [nome].
 
-4 - Exonerar do cargo de vice-presidente do ICERR o engenheiro José Alberto Alves Nunes do Valle.
+4 - Exonerar do cargo de vice-presidente do ICERR o engenheiro [nome].
 
-5 - Exonerar do cargo de vogal do conselho de administração do IEP o engenheiro Jorge Zúniga de Almeida Santo e o licenciado Rui Jorge Barreto Neves Soares.
+5 - Exonerar do cargo de vogal do conselho de administração do IEP o engenheiro [nome] e o licenciado [nome].
 
-6 - Exonerar do cargo de vogal do conselho de administração do ICOR o licenciado Jorge Manuel Bicó da Costa e o licenciado José Alberto Pinheiro Rifes.
+6 - Exonerar do cargo de vogal do conselho de administração do ICOR o licenciado [nome] e o licenciado [nome].
 
-7 - Exonerar do cargo de vogal não executivo do conselho de administração do ICERR o engenheiro Artur José Pontvianne Homem de Trindade.
+7 - Exonerar do cargo de vogal não executivo do conselho de administração do ICERR o engenheiro [nome].
 
 8 - A presente resolução produz efeitos à data de 8 de Novembro de 2002.
 

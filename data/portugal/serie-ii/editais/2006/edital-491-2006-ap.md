@@ -38,6 +38,8 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Numeração corrigida: o DRE escreve «Artigo 2.º» entre os artigos 19.º e 21.º; usado o 20.º.'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Sendo o município de Vila Real de Santo António proprietário do Parque Munici
 
 Localização
 
-O Parque Municipal de Campismo de Monte Gordo, adiante designado por Parque de Campismo, localiza-se na freguesia de Monte Gordo, junto à Estrada Municipal 511, e destina-se à prática exclusiva do campismo e caravanismo.
+O Parque Municipal de Campismo de Monte Gordo, adiante designado por Parque de Campismo, localiza-se na freguesia de Monte Gordo, junto à Estrada [morada], e destina-se à prática exclusiva do campismo e caravanismo.
 
 ###### Artigo 2.º — Normas
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., de 19/03/2008:
 
-Passa a Assistente Administrativa Principal, Maria Leonor Simões Silva, à situação de licença sem vencimento de longa duração nos termos do n.º 5 artigo n.º 47 do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 31/01/2008
+Passa a Assistente Administrativa Principal, [nome], à situação de licença sem vencimento de longa duração nos termos do n.º 5 artigo n.º 47 do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a 31/01/2008
 
 27 de Março de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

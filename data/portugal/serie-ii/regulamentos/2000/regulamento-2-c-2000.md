@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,7 +138,7 @@ O Instituto de Seguros de Portugal, nos termos do artigo 5.º do seu estatuto, a
 
 5 - Os quantitativos processados para o FAT, bem como os correspondentes salários considerados, devem ser objecto de um registo próprio, adstrito ao FAT, ou discriminados em qualquer outro registo desde que devidamente identificados em relação a cada recibo e totalizados autonomamente.
 
-6 - Sem prejuízo do disposto no n.º 22, as empresas de seguros devem, até ao final de cada mês, depositar, na Caixa Geral de Depósitos, o quantitativo global referente à percentagem incluída nos recibos cobrados ou processados no mês anterior, líquido de estornos e anulações referentes ao mesmo mês, na conta n.º 0697801572926, denominada Instituto de Seguros de Portugal - FAT.
+6 - Sem prejuízo do disposto no n.º 22, as empresas de seguros devem, até ao final de cada mês, depositar, na Caixa Geral de Depósitos, o quantitativo global referente à percentagem incluída nos recibos cobrados ou processados no mês anterior, líquido de estornos e anulações referentes ao mesmo mês, na conta n.º [número], denominada Instituto de Seguros de Portugal - FAT.
 
 7 - O quantitativo global processado para o FAT será contabilizado em "46 - Estado e outros entes públicos" - "463 - Outros impostos e taxas" - "4633 - Taxa para o FAT".
 
@@ -210,6 +212,6 @@ Capital de remição decorrente das actualizações a ser reembolsado pelo FAT.
 
 26 - A presente norma entra em vigor em 1 de Janeiro de 2000.
 
-29 de Dezembro de 1999. - Pelo Conselho Directivo: Manuel Sebastião - J. Santos Batista.
+29 de Dezembro de 1999. - Pelo Conselho Directivo: [nome] - [nome].
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2000/01/023000001/0006000065.pdf)

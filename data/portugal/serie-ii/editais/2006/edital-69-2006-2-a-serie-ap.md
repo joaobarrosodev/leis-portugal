@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 69/2006 (2.ª série) - AP
 
-Edital n.º 69/2006 (2.ª série) - AP. - Paulo José Castro Rogão, director do Departamento de Administração Geral, no uso de competência delegada, torna público o seguinte:
+Edital n.º 69/2006 (2.ª série) - AP. - [nome], director do Departamento de Administração Geral, no uso de competência delegada, torna público o seguinte:
 
 Na sessão ordinária da Assembleia Municipal realizada no dia 30 de Dezembro de 2005 foi aprovada a versão definitiva do Regulamento do Processo de Fiscalização de Obras Particulares, proposta pela Câmara Municipal em reunião ordinária realizada a 27 de Dezembro do mesmo ano, publicado no apêndice n.º 9 ao Diário da República, 2.ª série, n.º 16, de 24 de Janeiro de 2005.
 

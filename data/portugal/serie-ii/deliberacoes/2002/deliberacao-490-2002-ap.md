@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 490/2002 - AP. - Por deliberação de 2 de Janeiro de 2002 do conselho de administração:
 
-Pedro Miguel Salgueiro Lopes, enfermeiro do serviço da unidade de cuidados intensivos polivalentes (UCIP) - autorizada a concessão do horário acrescido de quarenta e duas horas semanais, por um período de três meses, com início em 1 de Janeiro de 2002.
+[nome], enfermeiro do serviço da unidade de cuidados intensivos polivalentes (UCIP) - autorizada a concessão do horário acrescido de quarenta e duas horas semanais, por um período de três meses, com início em 1 de Janeiro de 2002.
 
 24 de Janeiro de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

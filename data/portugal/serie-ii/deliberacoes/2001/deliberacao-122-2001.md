@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 122/2001. - Por deliberação de 20 de Dezembro de 2000 do conselho directivo do Centro Regional de Segurança Social do Centro, após anuência do Serviço de Prevenção e Tratamento da Toxicodependência, conforme o ofício n.º 3295, de 27 de Outubro de 2000:
 
-Maria Manuela da Costa Alves Oliveira Ramos, técnica superior de 2.ª classe da área de serviço social do quadro da Direcção Regional do Centro, Serviço de Prevenção e Tratamento da Toxicodependência - transferida com igual categoria para o quadro do Centro Regional de Segurança Social do Centro, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de visto do Tribunal de Contas.)
+[nome], técnica superior de 2.ª classe da área de serviço social do quadro da Direcção Regional do Centro, Serviço de Prevenção e Tratamento da Toxicodependência - transferida com igual categoria para o quadro do Centro Regional de Segurança Social do Centro, nos termos do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro. (Isento de visto do Tribunal de Contas.)
 
 8 de Janeiro de 2001. - O Director, José António de Sousa Alves.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2663,7 +2665,7 @@ Preenchimento de impresso de plano de voo operacional e registo de navegação;
 
 Determinação do consumo e combustível necessário;
 
-Órgãos ATS a contactar e frequências a utilizar;
+[nome] a contactar e frequências a utilizar;
 
 Utilização em voo das referências visuais. Identificação dos pontos de referência;
 

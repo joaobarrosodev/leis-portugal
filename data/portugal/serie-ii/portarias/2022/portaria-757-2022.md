@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,9 +118,9 @@ Assim, ao abrigo do disposto no artigo 2.º do [Decreto-Lei n.º 97/70](https://
 
 1 - Autorizar a reversão para o domínio privado do Estado, não tendo o cessionário direito à restituição de importâncias pagas ou à indemnização por benfeitorias, dos seguintes imóveis:
 
-a) Prédio urbano sito na Avenida da Boavista, 1278, Porto, inscrito na matriz predial urbana sob o artigo 2798, da União das Freguesias de Lordelo do Ouro e Massarelos, concelho do Porto, descrito na Conservatória do Registo Predial do Porto, sob o n.º 275/Freguesia de Massarelos, registado a favor do Centro Regional de Segurança Social do Norte pela inscrição AP. 1 de 12 de dezembro de 2001;
+a) Prédio urbano sito na Avenida [morada], Porto, inscrito na matriz predial urbana sob o artigo [número], da União das Freguesias de Lordelo do Ouro e Massarelos, concelho do Porto, descrito na Conservatória do Registo Predial do Porto, sob o n.º [número]/Freguesia de Massarelos, registado a favor do Centro Regional de Segurança Social do Norte pela inscrição AP. 1 de 12 de dezembro de 2001;
 
-b) Prédio urbano sito na Avenida da Boavista, 1294, Porto, inscrito na matriz predial urbana sob o artigo 1706, da União das Freguesias de Lordelo do Ouro e Massarelos, concelho do Porto, descrito na Conservatória do Registo Predial do Porto, sob o n.º 1573/Freguesia de Massarelos, registado a favor do Centro Regional de Segurança Social do Norte pela inscrição AP. 1 de 12 de dezembro de 2001.
+b) Prédio urbano sito na Avenida da Boavista, 1294, Porto, inscrito na matriz predial urbana sob o artigo [número], da União das Freguesias de Lordelo do Ouro e Massarelos, concelho do Porto, descrito na Conservatória do Registo Predial do Porto, sob o n.º [número]/Freguesia de Massarelos, registado a favor do Centro Regional de Segurança Social do Norte pela inscrição AP. 1 de 12 de dezembro de 2001.
 
 2 - A presente portaria constitui título bastante para todos os efeitos registais e entra em vigor no dia seguinte ao da sua publicação.
 

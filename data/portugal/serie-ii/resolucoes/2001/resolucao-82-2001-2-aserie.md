@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear encarregado de missão junto do Ministro dos Negócios Estrangeiros o ministro plenipotenciário de 1.ª classe Dr. Manuel Marcelo Monteiro Curto, para acompanhar as questões multilaterais de natureza ambiental, no âmbito das competências atribuídas à Direcção-Geral dos Assuntos Multilaterais, do Ministério dos Negócios Estrangeiros.
+1 - Nomear encarregado de missão junto do Ministro dos Negócios Estrangeiros o ministro plenipotenciário de 1.ª classe Dr. [nome], para acompanhar as questões multilaterais de natureza ambiental, no âmbito das competências atribuídas à Direcção-Geral dos Assuntos Multilaterais, do Ministério dos Negócios Estrangeiros.
 
 2 - O encarregado de missão é equiparado a director-geral para efeitos remuneratórios e de representação.
 

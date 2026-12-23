@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221064645:por
 title: Portaria n.º 470/2023
 short_title: null
-summary: Nomeação do Tenente-Coronel Rui Miguel Paulo Cordeiro para o cargo DI12 - Section Chief, no Counter-Improvised Explosive
-  Device Centre of Excellence (C-IED COE), em Madrid, Espanha
+summary: Nomeação do Tenente-Coronel [nome] para o cargo DI12 - Section Chief, no [nome] of Excellence (C-IED COE), em Madrid,
+  Espanha
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos do disposto na alínea a) do n.º 3 do artigo 1.º e nos artigos 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Nomear o 33131893, TCOR ENG Rui Miguel Paulo Cordeiro, para o cargo DI12 - Section Chief, no Counter-Improvised Explosive Device Centre of Excellence (C-IED COE), em Madrid, Espanha, em substituição do 125845-B, MAJ PA Marco Duarte Bonifácio Ferreira, que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], TCOR ENG [nome], para o cargo DI12 - Section Chief, no [nome] of Excellence (C-IED COE), em Madrid, Espanha, em substituição do [número], [nome], que é exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

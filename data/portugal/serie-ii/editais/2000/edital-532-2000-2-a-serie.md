@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 532/2000 (2.ª série)
 
-Edital n.º 532/2000 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 532/2000 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Autorizado, por seu despacho de 10 de Julho, encontra-se aberto, pelo prazo de 30 dias seguidos a contar da publicação deste edital no Diário da República, concurso documental para a admissão de dois assistentes do 1.º triénio, para o Departamento de Construções Civis e Planeamento, para integrar o corpo docente da Escola Superior de Tecnologia e Gestão de Bragança deste Instituto Politécnico.
 
@@ -156,12 +158,12 @@ Os critérios de ordenação para os candidatos seriados serão:
 
 9 - O júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor Paulo Jorge de Melo Matias Faria de Vila Real, professor associado da Universidade de Aveiro.
+Presidente - Prof. Doutor [nome], professor associado da Universidade de Aveiro.
 
 Vogais:
 
-Mestre Maria da Conceição Baixinho Figueiredo Dias, professora-adjunta da Escola Superior de Tecnologia e Gestão de Bragança.
+Mestre [nome], professora-adjunta da Escola Superior de Tecnologia e Gestão de Bragança.
 
-Mestre Manuel Joaquim da Costa Minhoto, professor-adjunto da Escola Superior de Tecnologia e Gestão de Bragança.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão de Bragança.
 
 11 de Julho de 2000. - O Presidente, Dionísio Afonso Gonçalves.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1390/2001 (2.ª série)
 
-Portaria n.º 1390/2001 (2.ª série). - Considerando que, de 8 de Abril de 1993 a 8 de Abril de 1996, o licenciado José Luís Gravito Henriques exerceu, em comissão de serviço, o cargo de chefe de divisão da Direcção-Regional de Agricultura da Beira Interior do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas;
+Portaria n.º 1390/2001 (2.ª série). - Considerando que, de 8 de Abril de 1993 a 8 de Abril de 1996, o licenciado [nome] exerceu, em comissão de serviço, o cargo de chefe de divisão da Direcção-Regional de Agricultura da Beira Interior do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas;
 
 Considerando que, no termo da comissão de serviço, foi criado para o interessado o lugar de assessor, nos termos da portaria n.º 47/99, publicada no Diário da República, 2.ª série, n.º 17, de 21 de Janeiro de 1999;
 
@@ -102,7 +104,7 @@ Considerando que, após a cessação da comissão de serviço em 8 de Abril de 1
 
 Considerando que a gestão corrente, posterior à comissão de serviço, seguida de nomeação em comissão de serviço não pode ser autonomamente considerada para efeitos de cômputo do módulo de tempo de funções dirigentes tendo em vista o acesso a categoria superior, nos termos do direito à carreira dos dirigentes;
 
-Considerando, ainda, que o licenciado José Luís Gravito Henriques se manteve no desempenho ininterrupto de funções dirigentes de 8 de Abril de 1993 até 12 de Agosto de 1999 e que, à data do início de funções dirigentes, era titular da categoria de técnico superior principal, lugar a que ascendeu por força do desempenho anterior de funções dirigentes;
+Considerando, ainda, que o licenciado [nome] se manteve no desempenho ininterrupto de funções dirigentes de 8 de Abril de 1993 até 12 de Agosto de 1999 e que, à data do início de funções dirigentes, era titular da categoria de técnico superior principal, lugar a que ascendeu por força do desempenho anterior de funções dirigentes;
 
 Considerando que em 12 de Agosto de 1999 o referido licenciado cessou, a seu pedido, a comissão de serviço que iniciara em 15 de Maio de 1997;
 

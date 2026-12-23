@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,29 +92,29 @@ Torna-se então público que, a composição do Júri referente aos procedimento
 
 Referência A:
 
-Presidente - Dr. Amílcar José Fortes Vinagre, Chefe da Divisão de Informação Municipal;
+Presidente - Dr. [nome], Chefe da Divisão de Informação Municipal;
 
-Vogais efectivos - Dr.ª Fernanda Maria Ferreira Pinto Amorim, Técnica Superior e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes - Eng.º Nuno Alexandre Ribeiro Lança Coelho, Técnico superior e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
+Vogais efectivos - Dr.ª [nome], Técnica Superior e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes - Eng.º [nome], Técnico superior e Dr. [nome], Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
 
 Referência B:
 
-Presidente - Dr.ª Maria João Duarte Rodrigues, Directora do Departamento de Gestão de Recursos; Vogais efectivos - Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos e Eng.º Joaquim Alexandre G. Cardoso Moreira de Sá, Chefe da Divisão de Higiene Pública; Vogais suplentes - Eng.º Álvaro António das Neves Duarte, Chefe da Divisão de Obras Municipais e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
+Presidente - Dr.ª [nome], Directora do Departamento de Gestão de Recursos; Vogais efectivos - Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos e Eng.º [nome], Chefe da Divisão de Higiene Pública; Vogais suplentes - Eng.º [nome], Chefe da Divisão de Obras Municipais e Dr. [nome], Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
 
 Referência C:
 
-Presidente - Dr.ª Maria João Duarte Rodrigues, Directora do Departamento de Gestão de Recursos; Vogais efectivos - Eng.ª Maria de Fátima Gonçalves Milheiro Azevedo, Directora do Departamento de Ordenamento e Ambiente e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes - Arq. João Paulo Teixeira Pinto Júnior, Chefe da Divisão de Habitação e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
+Presidente - Dr.ª [nome], Directora do Departamento de Gestão de Recursos; Vogais efectivos - Eng.ª [nome], Directora do Departamento de Ordenamento e Ambiente e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos; Vogais suplentes - Arq. [nome], Chefe da Divisão de Habitação e Dr. [nome], Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
 
 Referência D e E:
 
-Presidente - Dr.ª Maria João Duarte Rodrigues, Directora do Departamento de Gestão de Recursos; Vogais efectivos - Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos e Dr.ª Maria Cristina Ramos Ferreira, Técnica Superior; Vogais suplentes - Dr.ª Susana Maria Correia Silva Lopes, Técnica Superior e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
+Presidente - Dr.ª [nome], Directora do Departamento de Gestão de Recursos; Vogais efectivos - Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos e Dr.ª [nome], Técnica Superior; Vogais suplentes - Dr.ª [nome], Técnica Superior e Dr. [nome], Técnico Superior; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
 
 Referência F:
 
-Presidente - Dr.ª Maria João Duarte Rodrigues, Directora do Departamento de Gestão de Recursos; Vogais efectivos - Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos e D. Maria Amélia Pinto Lucas de Almeida, Chefe da Divisão de Gestão de Pessoal; Vogais suplentes - Dr. João Eduardo Silva Cavacas, Técnico Superior e D. Fernanda Maria Maia Silva Teixeira, Chefe da Divisão de Contabilidade e Património; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
+Presidente - Dr.ª [nome], Directora do Departamento de Gestão de Recursos; Vogais efectivos - Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos e [nome], Chefe da Divisão de Gestão de Pessoal; Vogais suplentes - Dr. [nome], Técnico Superior e [nome], Chefe da Divisão de Contabilidade e Património; Vogal substituto do Presidente - O Primeiro Vogal efectivo.
 
 Referência G:
 
-Presidente - Eng.ª Maria de Fátima Gonçalves Milheiro Azevedo, Directora do Departamento de Ordenamento e Ambiente; Vogais efectivos - Arq. Isabel Maria Meneses Fonseca Zenha, Chefe da Divisão de Estudos e Planeamento e Dr. João Eduardo Silva Cavacas, Técnico Superior; Vogais suplentes - Arq. João Paulo Teixeira Pinto Júnior, Chefe da Divisão de Habitação e Dr. Alexandre Tomás Silva Carneiro Nunes de Sousa, Chefe da Divisão de Qualificação de Recursos Humanos;
+Presidente - Eng.ª [nome], Directora do Departamento de Ordenamento e Ambiente; Vogais efectivos - Arq. [nome], Chefe da Divisão de Estudos e Planeamento e Dr. [nome], Técnico Superior; Vogais suplentes - Arq. [nome], Chefe da Divisão de Habitação e Dr. [nome], Chefe da Divisão de Qualificação de Recursos Humanos;
 
 24 de Julho de 2009. - O Vice-Presidente da Câmara, Rolando Nunes de Sousa.
 

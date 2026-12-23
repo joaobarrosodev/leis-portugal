@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 A Igreja de Santo António dos Olivais, com seu adro, escadório e capelas, encontra-se classificada como imóvel de interesse público, conforme o [Decreto n.º 45327](https://diariodarepublica.pt/dr/detalhe/decreto/45327-1963-687977), publicado no Diário do Governo, 1.ª série, n.º 251, de 25 de outubro de 1963.
 
-O atual templo de Santo António dos Olivais é resultante da reformulação setecentista da primitiva capela de um convento franciscano, de fundação tardo-medieval, que já fora objeto de profundas intervenções nos séculos xv e xvi. O conjunto, completado pela escadaria e pelas capelas da Paixão, constitui hoje uma típica igreja de peregrinação de cenografia barroca, embora conservando ainda vestígios arquitetónicos das centúrias anteriores, bem reveladores da sua filiação franciscana. Além destes, que incluem o pórtico quatrocentista e o cruzeiro atribuído ao escultor renascentista João de Ruão, merecem também destaque os retábulos barrocos do interior, nomeadamente o retábulo-mor, bem como o acervo azulejar, entre diversos outros elementos decorativos.
+O atual templo de Santo António dos Olivais é resultante da reformulação setecentista da primitiva capela de um convento franciscano, de fundação tardo-medieval, que já fora objeto de profundas intervenções nos séculos xv e xvi. O conjunto, completado pela escadaria e pelas capelas da Paixão, constitui hoje uma típica igreja de peregrinação de cenografia barroca, embora conservando ainda vestígios arquitetónicos das centúrias anteriores, bem reveladores da sua filiação franciscana. Além destes, que incluem o pórtico quatrocentista e o cruzeiro atribuído ao escultor renascentista [nome], merecem também destaque os retábulos barrocos do interior, nomeadamente o retábulo-mor, bem como o acervo azulejar, entre diversos outros elementos decorativos.
 
 O presente diploma define uma zona especial de proteção que tem como fundamento refrear a continuação da descaracterização da envolvente do imóvel classificado. Foram, assim, considerados o enquadramento urbano e paisagístico e a morfologia do local, bem como as vias circundantes e os espaços passíveis de intervenções futuras.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Deliberação n.º 1098/2006
 
-Nos termos do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho de direcção do Instituto Geográfico Português (IGP) delega no seu presidente, coronel Arménio dos Santos Castanheira, com faculdade de subdelegação:
+Nos termos do disposto nos artigos 35.º a 37.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, o conselho de direcção do Instituto Geográfico Português (IGP) delega no seu presidente, coronel [nome], com faculdade de subdelegação:
 
 1 - As competências previstas no artigo 13.º dos Estatutos do IGP, aprovados pelo [Decreto-Lei n.º 59/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2002-264572), de 15 de Março;
 
@@ -108,4 +110,4 @@ Com a presente deliberação ficam revogadas todas as delegações de competênc
 
 A presente deliberação é de aplicação imediata, ficando desde já ratificados todos os actos praticados no âmbito das matérias por ela abrangidas, nos termos do disposto no artigo 137.º do Código do Procedimento Administrativo.
 
-26 de Julho de 2006. - O Presidente, Arménio dos Santos Castanheira. - Os Vice-Presidentes, Rui Pedro Julião - Carla Reis Santos.
+26 de Julho de 2006. - O Presidente, Arménio dos Santos Castanheira. - Os Vice-Presidentes, [nome] - [nome].

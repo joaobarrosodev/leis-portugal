@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -478,7 +480,7 @@ k) CRI de Leiria - concelhos de Alvaiázere, Ansião, Batalha, Castanheira de P�
 
 l) CRI da Guarda - concelhos de Aguiar da Beira, Almeida, Celorico da Beira, Figueira de Castelo Rodrigo, Fornos de Algodres, Gouveia, Guarda, Manteigas, Mêda, Pinhel, Sabugal, Seia, Trancoso.
 
-m) CRI de Viseu - concelhos de Carregal do Sal, Castro d'Aire, Mangualde, Mortágua, Nelas, Oliveira de Frades, Penalva do Castelo, São Pedro do Sul, Santa Comba Dão, Sátão, Tondela, Vila Nova de Paiva, Viseu, Vouzela.
+m) CRI de Viseu - concelhos de Carregal do Sal, [nome], Mangualde, Mortágua, Nelas, Oliveira de Frades, Penalva do Castelo, São Pedro do Sul, Santa Comba Dão, Sátão, Tondela, Vila Nova de Paiva, Viseu, Vouzela.
 
 n) CRI de Lisboa Ocidental - concelhos de Amadora, Cascais, Oeiras e Sintra, e freguesias de Santa Maria de Belém, São Francisco Xavier e Ajuda, do concelho de Lisboa.
 
@@ -520,6 +522,6 @@ c) Comunidade Terapêutica do Restelo: o correspondente ao da Delegação Region
 
 a) Unidade de Alcoologia do Porto: o correspondente à Delegação Regional do Norte;
 
-b) Unidade de Alcoologia de Coimbra Maria Lucília Mercês de Mello: o correspondente à Delegação Regional do Centro;
+b) Unidade de Alcoologia de Coimbra [nome]: o correspondente à Delegação Regional do Centro;
 
 c) Unidade de Alcoologia de Lisboa: o correspondente à Delegação de Lisboa e Vale do Tejo, apoiando ainda as Delegações Regionais do Alentejo e Algarve.

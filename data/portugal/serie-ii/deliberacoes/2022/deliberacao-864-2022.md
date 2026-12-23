@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,7 +240,7 @@ Acompanhamento semestral das atividades das AE: pontualidade e acessibilidade à
 
 Prosseguiu o acompanhamento do grau de implementação das recomendações:
 
-Do extinto GT de Estatísticas da Saúde, através de informação conjunta prestada pelo INE e Ministério da Saúde, com vista à criação de um sistema de informação consistente nesta área;
+Do extinto GT de Estatísticas da Saúde, através de informação conjunta prestada pelo [nome], com vista à criação de um sistema de informação consistente nesta área;
 
 Do extinto Grupo de Trabalho para a criação do sistema de indicadores de contexto/resultado do Portugal 2020 - ponto de situação apresentado pelo INE e pela Agência para o Desenvolvimento e Coesão.
 
@@ -268,7 +270,7 @@ Otimização da utilização dos dados administrativos em vários domínios para
 
 No âmbito da produção e divulgação estatística:
 
-Disponibilização de 98,4 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 98,6 % do total das ocorrências previstas; e as EDC 97,8 %), com 96,9 % no calendário previsto ou com antecipação, para o conjunto do INE e EDC.
+Disponibilização de 98,4 % da informação estatística prevista no Plano de Atividades (o INE disponibilizou no total 98,6 % do total das ocorrências previstas; e as EDC 97,8 %), com 96,9 % no calendário previsto ou com antecipação, para o conjunto do [nome].
 
 Divulgação dos Resultados Preliminares dos Censos 2021 a 28 de julho e antecipação da divulgação dos Resultados Provisórios a 16 de dezembro, 8 meses após o momento censitário.
 
@@ -396,7 +398,7 @@ Com o propósito de dar a conhecer a informação estatística que divulga, o Ba
 
 O Banco disponibiliza à sociedade um conjunto de serviços como a Central de Responsabilidades de Crédito, a Base de Dados de Contas e os quadros do setor. Em 2021, a procura por estes serviços continuou a assumir valores expressivos.
 
-Continuou a apoiar as ações de cooperação de âmbito nacional e internacional, seja através da dinamização e participação em seminários, workshops e conferências, seja através da troca de experiências e assistência técnica a outros bancos centrais, destacando-se a participação do Banco num programa de cooperação com os países dos Balcãs Ocidentais.
+Continuou a apoiar as ações de cooperação de âmbito nacional e internacional, seja através da dinamização e participação em seminários, workshops e conferências, seja através da troca de experiências e assistência técnica a outros bancos centrais, destacando-se a participação do Banco num programa de cooperação com os países dos [nome].
 
 Serviço Regional de Estatística dos Açores
 

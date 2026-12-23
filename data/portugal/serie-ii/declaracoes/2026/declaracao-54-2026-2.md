@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Declara-se que fica sem efeito a inclusão do subscritor abaixo referido, na res
 
 [Aviso n.º 16869/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/16869-2026-1144687329) (DR n.º 129, 2.ª série, de 7 de julho de 2026)
 
-João Rodrigues Vieira, Encarregado Operacional do Município de Aveiro
+[nome], Encarregado Operacional do Município de Aveiro
 
 2026-07-29. - O Diretor Central, Vasco Sérgio Costa.
 

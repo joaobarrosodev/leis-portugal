@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,12 +100,12 @@ validation:
 
 # Edital n.º 408/2005 (2.ª série) - AP
 
-Edital n.º 408/2005 (2.ª série) - AP. - Suspensão do Plano de Urbanização do Casal das Areias - Alverca do Ribatejo. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira:
+Edital n.º 408/2005 (2.ª série) - AP. - Suspensão do Plano de Urbanização do [nome] - Alverca do Ribatejo. - Maria da Luz Gameiro Beja Ferreira Rosinha, presidente da Câmara Municipal de Vila Franca de Xira:
 
-Faz saber que, em cumprimento do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pelo artigo 1.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e em conformidade com o disposto na alínea c) do n.º 3 do artigo 100.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Fevereiro, a Assembleia Municipal de Vila Franca de Xira, na sua sessão ordinária de 1 de Junho de 2005, sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 11 de Maio de 2005, aprovou a suspensão do Plano de Urbanização do Casal das Areias - Alverca do Ribatejo.
+Faz saber que, em cumprimento do artigo 91.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pelo artigo 1.º da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e em conformidade com o disposto na alínea c) do n.º 3 do artigo 100.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Fevereiro, a Assembleia Municipal de Vila Franca de Xira, na sua sessão ordinária de 1 de Junho de 2005, sob proposta da Câmara Municipal aprovada na sua reunião ordinária de 11 de Maio de 2005, aprovou a suspensão do Plano de Urbanização do [nome] - Alverca do Ribatejo.
 
 Para constar se publica o presente edital e outros de igual teor que vão ser afixados nos locais do costume e publicado na 2.ª série do Diário da República.
 
-E eu, Maria Paula Cordeiro Ascensão, directora do Departamento de Administração Geral, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral, o subscrevi.
 
 13 de Junho de 2005. - A Presidente da Câmara, Maria da Luz Rosinha.

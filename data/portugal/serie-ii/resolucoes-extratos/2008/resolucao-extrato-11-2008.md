@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Delegação de competências
 
 a) A competência para a elaboração dos planos financeiros anuais e plurianuais e dos projectos de orçamento bem como a sua afectação às unidades orgânicas e serviços, seja exercida pelo próprio conselho, sob proposta do presidente;
 
-b) A requisição de verbas das dotações orçamentais, bem como, em geral, a prática dos actos necessários à arrecadação de receitas, seja efectuada pelo vice-presidente José de Freitas Santos, conjuntamente com o administrador ou outro membro do conselho;
+b) A requisição de verbas das dotações orçamentais, bem como, em geral, a prática dos actos necessários à arrecadação de receitas, seja efectuada pelo vice-presidente [nome], conjuntamente com o administrador ou outro membro do conselho;
 
 c) A autorização de despesas com a aquisição de bens ou serviços seja efectuada pelo presidente, até aos seguintes limites:
 
@@ -112,19 +114,19 @@ d) Outras despesas não enquadráveis na alínea anterior, mas dentro das atribu
 
 e) A competência referida na alínea c) anterior poderá ainda ser exercida por qualquer dos vice-presidentes, nas ausências ou impedimentos do presidente;
 
-f) A autorização do pagamento de despesas seja efectuada pelo vice-presidente José de Freitas Santos, conjuntamente com o administrador, podendo ainda ser feita, na sua ausência ou impedimento, pelo presidente ou qualquer outro membro do conselho, observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa;
+f) A autorização do pagamento de despesas seja efectuada pelo vice-presidente [nome], conjuntamente com o administrador, podendo ainda ser feita, na sua ausência ou impedimento, pelo presidente ou qualquer outro membro do conselho, observadas as formalidades legais, nomeadamente no que se refere à prévia autorização da respectiva despesa;
 
 g) A autorização de actos de administração relativos ao património do Instituto, seja exercida pelo próprio conselho, sob proposta do presidente ou de qualquer outro membro;
 
-h) A supervisão sobre a organização e actualização do inventário e cadastro dos bens móveis e imóveis seja da responsabilidade do vice-presidente José de Freitas Santos, conjuntamente com o administrador;
+h) A supervisão sobre a organização e actualização do inventário e cadastro dos bens móveis e imóveis seja da responsabilidade do vice-presidente [nome], conjuntamente com o administrador;
 
-i) A verificação regular dos fundos disponíveis seja efectuada com base em auditoria externa de base trimestral, sob a coordenação do vice-presidente José de Freitas.
+i) A verificação regular dos fundos disponíveis seja efectuada com base em auditoria externa de base trimestral, sob a coordenação do vice-presidente [nome].
 
 2 - O conselho deliberou ainda, relativamente à emissão de meios de pagamento, que para além das condições que constam da abertura e movimentação de contas bancárias, nomeadamente quanto à emissão de cheques, os pagamentos por transferência bancária no sistema homebanking, sejam efectuados, após autorização da respectiva ordem de pagamento:
 
 a) Pela tesouraria, no que se refere ao carregamento de dados no sistema;
 
-b) Pela técnica superior Paula Teixeira, responsável pela Divisão de Serviços Financeiros, ou, na sua ausência, pelo vice-presidente José de Freitas Santos ou pelo administrador, no que se refere à validação dos pagamentos previamente inseridos no sistema pela tesouraria.
+b) Pela técnica superior [nome], responsável pela Divisão de Serviços Financeiros, ou, na sua ausência, pelo vice-presidente [nome] ou pelo administrador, no que se refere à validação dos pagamentos previamente inseridos no sistema pela tesouraria.
 
 3 - A presente delegação, que se entende feita sem prejuízo dos poderes de avocação e de superintendência, produz efeitos a partir da data da publicação deste despacho no Diário da República, considerando-se ratificados os actos entretanto praticados pelos delegados, desde a data na posse nos respectivos cargos e nas matérias agora delegadas.
 

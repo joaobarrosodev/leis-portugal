@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Rectificação ao [Aviso n.º 15083/2009](https://diariodarepublica.pt/dr/detalhe/aviso/15083-2009-2806901), publicado no Diário da República, 2.ª série, n.º 165 de 26.08, onde consta:
 
-José Emílio David Mourato ...término em 30.06.2009, deverá ler-se ...término em 30.06.2010
+[nome] ...término em 30.06.2009, deverá ler-se ...término em 30.06.2010
 
-Maria Catarina Gouveia Rodrigues de Matos ... término em 30 de Junho de 2009, deverá ler-se ...término em 30 de Junho de 2010.
+[nome] ... término em 30 de Junho de 2009, deverá ler-se ...término em 30 de Junho de 2010.
 
-Sérgio Simão Antunes de Carvalho ...término em 30 de Abril de 2009, deverá ler-se término em 30 de Abril de 2010.
+[nome] ...término em 30 de Abril de 2009, deverá ler-se término em 30 de Abril de 2010.
 
 26 de Agosto de 2009. - O Administrador, José Manuel Gomes.
 

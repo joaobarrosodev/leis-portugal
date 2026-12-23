@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 238, de 13 de dezembro de 2022, o [Edital n.º 1878/2022](https://diariodarepublica.pt/dr/detalhe/edital/1878-2022-204654286), abertura de concurso internacional para ocupação de um posto de trabalho da carreira docente universitária, na categoria de professor auxiliar, referência: IT136-22-12128, no ponto viii - Júri do concurso, onde se lê:
 
-«Daniel Jorge Viegas Gonçalves, Professor Associado do Departamento de Engenharia Informática do Instituto Superior Técnico da Universidade de Lisboa;»
+«[nome], Professor Associado do Departamento de Engenharia Informática do Instituto Superior Técnico da Universidade de Lisboa;»
 
 deve ler-se:
 
-«Daniel Jorge Viegas Gonçalves, professor associado com agregação do Departamento de Engenharia Informática do Instituto Superior Técnico da Universidade de Lisboa;»
+«[nome], professor associado com agregação do Departamento de Engenharia Informática do Instituto Superior Técnico da Universidade de Lisboa;»
 
 25 de fevereiro de 2023. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

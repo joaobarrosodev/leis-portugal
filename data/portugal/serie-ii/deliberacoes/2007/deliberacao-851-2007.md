@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1178828:por
 title: Deliberação n.º 851/2007
 short_title: null
-summary: Renovação de contrato de trabalho a termo certo ao abrigo do Estatuto do Serviço Nacional de Saúde com Susana Rute
-  Guerra Dias
+summary: Renovação de contrato de trabalho a termo certo ao abrigo do Estatuto do Serviço Nacional de Saúde com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +84,6 @@ validation:
 
 # Deliberação n.º 851/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 27 de Fevereiro de 2007, foi autorizada a Susana Rute Guerra Dias a renovação de contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de técnico superior no Centro Regional de Saúde Pública do Alentejo, Laboratório de Saúde Pública de Évora, com efeitos a 5 de Março de 2007.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Alentejo de 27 de Fevereiro de 2007, foi autorizada a [nome] a renovação de contrato de trabalho a termo certo, pelo período de três meses, ao abrigo do Estatuto do Serviço Nacional de Saúde, para exercer funções equiparadas às de técnico superior no Centro Regional de Saúde Pública do Alentejo, Laboratório de Saúde Pública de Évora, com efeitos a 5 de Março de 2007.
 
 24 de Abril de 2007. - A Vogal do Conselho Directivo, Maria Conceição Margalha.

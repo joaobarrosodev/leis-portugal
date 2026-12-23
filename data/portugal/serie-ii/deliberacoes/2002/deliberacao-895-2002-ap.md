@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 895/2002 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 7 de Março de 2002:
 
-José Simão Alves Barbosa - nomeado técnico especialista, radiologia, 1.º escalão, com efeitos a 7 de Março de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado técnico especialista, radiologia, 1.º escalão, com efeitos a 7 de Março de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de Março de 2002. - O Presidente do Conselho de Administração, António J. Sousa e Silva.

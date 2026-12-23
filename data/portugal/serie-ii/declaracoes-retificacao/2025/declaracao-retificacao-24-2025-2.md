@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Por ter sido publicado com inexatidão o Despacho n.º 223/2025, publicado no Diário da República, 2.ª série, n.º 3, de 6 de janeiro de 2025, retifica-se que onde se lê:
 
-«Autorizada a contratação, precedendo concurso documental, do Doutor Francisco Javier Enguita Lombardo, mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Professor Associado, escalão 1, índice 220, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 27 de dezembro de 2024.»
+«Autorizada a contratação, precedendo concurso documental, do Doutor [nome], mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Professor Associado, escalão 1, índice 220, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 27 de dezembro de 2024.»
 
 deve ler-se:
 
-«Autorizada a contratação, precedendo concurso documental, do Doutor Francisco Javier Enguita Lombardo, mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Professor Associado, escalão 3, índice 250, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 27 de dezembro de 2024.»
+«Autorizada a contratação, precedendo concurso documental, do Doutor [nome], mediante a celebração de contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, para o mapa de pessoal docente da Faculdade de Medicina da Universidade de Lisboa, na Categoria de Professor Associado, escalão 3, índice 250, da tabela aplicável aos docentes universitários, em regime de exclusividade, com efeitos a partir de 27 de dezembro de 2024.»
 
 6 de janeiro de 2025. - O Diretor, Prof. Doutor João Eurico Cabral da Fonseca.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223151816:por
 title: Portaria n.º 555/2023
 short_title: null
-summary: Nomeação do Capitão-de-Mar-e-Guerra Paulo Alexandre Rodrigues Vicente para os cargos de chefe do Departamento Marítimo
-  do Centro e de Capitão do Porto de Lisboa
+summary: Nomeação do Capitão-de-Mar-e-Guerra [nome] para os cargos de chefe do Departamento Marítimo do Centro e de Capitão
+  do Porto de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto nos n.os 3 e 4 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o 26688 Capitão-de-mar-e-guerra Paulo Alexandre Rodrigues Vicente para o cargo de Chefe do Departamento Marítimo do Centro e de Capitão do Porto de Lisboa, em substituição do 21486 Capitão-de-mar-e-guerra Fernando Carlos da Rocha Pacheco que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Ao abrigo do disposto nos n.os 3 e 4 do artigo 18.º do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o [número] Capitão-de-mar-e-guerra [nome] para o cargo de Chefe do Departamento Marítimo do Centro e de Capitão do Porto de Lisboa, em substituição do [número] Capitão-de-mar-e-guerra [nome] que fica exonerado dos referidos cargos pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 02-10-2023. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante.
 

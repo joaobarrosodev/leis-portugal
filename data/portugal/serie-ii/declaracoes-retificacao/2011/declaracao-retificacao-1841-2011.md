@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1841/2011
 
 Por ter saído com inexactidão o aviso n.º 22088/2011, respeitante ao concurso interno de ingresso para preenchimento de um posto de trabalho na categoria de técnico de informática de grau 1, nível 1, da carreira de técnico de informática do mapa de pessoal do Instituto de Estudos Superiores Militares, publicado no Diário da República, 2.ª série, n.º 215, de 9 de Novembro de 2011, rectifica-se que onde se lê:
 
-«"Fundamentos dos sistemas Operativos" Alves, José e Guedes, Editorial Presença 1990;
+«"Fundamentos dos sistemas Operativos" [nome], [nome], Editorial Presença 1990;
 
-"Engenharia de Redes Informáticas" Monteiro, Edmundo, Boavida, Fernando, Editora FCA - Editora de Informática;
+"Engenharia de Redes Informáticas" [nome], Edmundo, Boavida, Fernando, Editora FCA - Editora de Informática;
 
 "Introdução à Segurança dos Sistemas de Informação", FCA - Editora de Informática.»
 
 deve ler-se:
 
-«Sistemas Operativos, José Alves Marques, Paulo Ferreira, Carlos Ribeiro, Luís Veiga, Rodrigo Rodrigues. FCA - Editora de Informática, Lda., Lisboa, Março de 2009;
+«Sistemas Operativos, [nome], [nome], [nome], [nome], [nome]. FCA - Editora de Informática, Lda., Lisboa, Março de 2009;
 
-Segurança em Redes - Fundamentos, Alexandre Fernandes de Moraes. Editora Érica Lda., São Paulo, 2010;
+Segurança em Redes - Fundamentos, [nome]. Editora [nome]., São Paulo, 2010;
 
-Engenharia de Redes Informáticas - 10.ª Edição Actualizada e Aumentada, Edmundo Monteiro, Fernando Boavida. FCA - Editora de Informática, Lda., Lisboa, Fevereiro de 2011.»
+Engenharia de Redes Informáticas - 10.ª Edição Actualizada e Aumentada, [nome], [nome]. FCA - Editora de Informática, Lda., Lisboa, Fevereiro de 2011.»
 
 Face ao que antecede, o prazo de abertura do concurso interno a que respeita a presente declaração rectificativa começa a contar no dia seguinte ao da sua publicação.
 

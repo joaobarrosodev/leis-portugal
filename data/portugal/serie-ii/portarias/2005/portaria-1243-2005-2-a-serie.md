@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Junta de Freguesia de Alcongosta, da casa florestal designada por moradia C-56, inscrita na matriz predial urbana da freguesia de Alcongosta sob o artigo 417, omissa na Conservatória do Registo Predial do Fundão.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Junta de Freguesia de Alcongosta, da casa florestal designada por moradia C-56, inscrita na matriz predial urbana da freguesia de Alcongosta sob o artigo [número], omissa na Conservatória do Registo Predial do Fundão.
 
 2.º Reconhecer o interesse público da cessão, uma vez que se pretende a sua utilização para a dinamização da serra da Gardunha e todas as suas envolventes, exposição de produtos locais, artesanato, fauna e flora e de apoio a todas as iniciativas na área do ambiente e desenvolvimento rural.
 

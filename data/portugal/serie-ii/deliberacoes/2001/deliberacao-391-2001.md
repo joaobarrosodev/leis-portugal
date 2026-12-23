@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Deliberação n.º 391/2001. - Deliberação sobre a renovação do alvará para
 
 4 - Nestes termos, analisado o processo relativo ao pedido de renovação do alvará em causa e encontrando-se satisfeitas as normas legais atinentes, a AACS, de acordo com a alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, delibera renovar o alvará para o exercício de radiodifusão sonora, com a denominação de Rádio Santa Marta, de que é titular Rádio Santa Marta, Lda.
 
-Esta deliberação foi aprovada por unanimidade, com votos a favor de Fátima Resende (relatora), José Maria Gonçalves Pereira, Artur Portela (com declaração de voto), Sebastião Lima Rego, José Garibaldi, Maria de Lurdes Monteiro, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade, com votos a favor de [nome] (relatora), [nome], [nome] (com declaração de voto), [nome], [nome], [nome], [nome], [nome].
 
 7 de Fevereiro de 2001. - O Presidente, José Maria Gonçalves Pereira.
 
@@ -148,4 +150,4 @@ Renovação de alvarás da Rádio Horizonte, Rádio Graciosa, Rádio Pico, Rádi
 
 Discordo da ponderação na vertente económico-financeira.
 
-Em termos de alcance e de variação de perspectiva. - Artur Portela.
+Em termos de alcance e de variação de perspectiva. - [nome].

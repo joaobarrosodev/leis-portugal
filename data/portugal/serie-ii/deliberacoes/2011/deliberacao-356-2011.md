@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:917701:por
 title: Deliberação n.º 356/2011
 short_title: null
-summary: Licença sem remuneração por 10 anos à enfermeira Paula Cavalheiro
+summary: Licença sem remuneração por 10 anos à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 356/2011
 
-Por deliberação do Conselho de Administração do Centro Hospitalar Vila Nova de Gaia /Espinho E. P. E. de 11/11/2010, concedida licença sem retribuição, ao abrigo do disposto do n.º 1 do artigo 234º da Lei n.º59/2008 de 11 de Setembro, por 10 anos com efeitos a 1/01/2011, à Enfermeira Paula Alexandra Santos Cavalheiro.
+Por deliberação do Conselho de Administração do Centro Hospitalar Vila Nova de Gaia /Espinho E. P. E. de 11/11/2010, concedida licença sem retribuição, ao abrigo do disposto do n.º 1 do artigo 234º da Lei n.º59/2008 de 11 de Setembro, por 10 anos com efeitos a 1/01/2011, à Enfermeira [nome].
 
 31 de Janeiro de 2011. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

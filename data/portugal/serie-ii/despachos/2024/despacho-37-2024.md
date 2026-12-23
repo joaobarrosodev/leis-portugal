@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:836105781:por
 title: Despacho n.º 37/2024
 short_title: null
-summary: Subdelegação de competências na licenciada Sofia Borges Lopes de Oliveira Pereira, na qualidade de presidente da
-  comissão diretiva da Autoridade de Gestão do Programa do Fundo para o Asilo, a Migração e a Integração
+summary: Subdelegação de competências na licenciada [nome], na qualidade de presidente da comissão diretiva da Autoridade
+  de Gestão do Programa do Fundo para o Asilo, a Migração e a Integração
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -161,7 +163,7 @@ validation:
 
 # Despacho n.º 37/2024
 
-1 - Ao abrigo do disposto no n.º 1 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, conjugado com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, no artigo 34.º do [Decreto-Lei n.º 32/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2022-183159328), de 9 de maio, na sua redação atual, nos artigos 47.º e 49.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, no artigo 4.º da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, e no uso das competências que me foram delegadas pela Ministra Adjunta e dos Assuntos Parlamentares, através do [Despacho n.º 12097/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12097-2023-224966787), publicado no Diário da República, 2.ª série, n.º 231, de 29 de novembro de 2023, subdelego, com faculdade de subdelegação, quando legalmente admissível, na licenciada Sofia Borges Lopes de Oliveira Pereira, na qualidade de presidente da comissão diretiva da Autoridade de Gestão do Programa FAMI 2030, as competências para a prática dos seguintes atos:
+1 - Ao abrigo do disposto no n.º 1 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua atual redação, conjugado com o disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo (CPA), aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua atual redação, no artigo 34.º do [Decreto-Lei n.º 32/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2022-183159328), de 9 de maio, na sua redação atual, nos artigos 47.º e 49.º do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, no artigo 4.º da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, e no uso das competências que me foram delegadas pela Ministra Adjunta e dos Assuntos Parlamentares, através do [Despacho n.º 12097/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12097-2023-224966787), publicado no Diário da República, 2.ª série, n.º 231, de 29 de novembro de 2023, subdelego, com faculdade de subdelegação, quando legalmente admissível, na licenciada [nome], na qualidade de presidente da comissão diretiva da Autoridade de Gestão do Programa FAMI 2030, as competências para a prática dos seguintes atos:
 
 a) Praticar os atos decisórios relativos à realização e autorização de despesas com locação e aquisição de bens e serviços até ao limite de 250 000,00 (euro), nos termos da alínea c) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, na sua redação atual, repristinado pela [Resolução da Assembleia da República n.º 86/2011](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/86-2011-276851), de 11 de abril, aplicável nos termos do disposto no artigo 109.º do Código dos Contratos Públicos (CCP), aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de janeiro, na sua redação atual, bem como a correspondente decisão de contratar, a escolha do tipo de procedimento, de aprovação das peças do procedimento, de designação do júri do procedimento, de adjudicação, de aprovação da minuta do contrato e de outorga do mesmo, e validar as faturas e documentos retificativos, inerentes aos processos de despesa;
 

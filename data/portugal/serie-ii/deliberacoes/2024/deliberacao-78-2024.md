@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 78/2024
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., de 3 de maio de 2023 e nos termos do disposto no artigo 46.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, atual Estatuto do Serviço Nacional de Saúde, foi designada a Vogal do Conselho Clínico e de Saúde do Agrupamento de Centros de Saúde Algarve I - Central, Lília Isabel Agostinho Nunes Reis, Enfermeira Especialista, com efeitos a 9 de maio de 2023, pelo período de três anos, cuja nota curricular se anexa.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., de 3 de maio de 2023 e nos termos do disposto no artigo 46.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) de 4 de agosto, atual Estatuto do Serviço Nacional de Saúde, foi designada a Vogal do Conselho Clínico e de Saúde do Agrupamento de Centros de Saúde Algarve I - Central, [nome], Enfermeira Especialista, com efeitos a 9 de maio de 2023, pelo período de três anos, cuja nota curricular se anexa.
 
-Lília Isabel Agostinho Nunes Reis
+[nome]
 
 Experiência internacional de integração à vida profissional em Cuidados de Saúde Primários - Erasmus na Finlândia - 2001;
 
@@ -102,7 +104,7 @@ Mestrado em Gerontologia Social - componente curricular, pela Escola Superior de
 
 Pós-Licenciatura de Especialização em Enfermagem Comunitária pela Escola Superior de Saúde - UALG 2019;
 
-Pós-Graduação em Supervisão Clínica na Formação e Desenvolvimento Profissional de Enfermeiros pela Escola Superior de Saúde Jean Piaget V. N. Gaia - 2022;
+Pós-Graduação em Supervisão Clínica na Formação e Desenvolvimento Profissional de Enfermeiros pela Escola Superior de Saúde [nome] - 2022;
 
 Iniciou o seu percurso profissional no Hospital de Faro - serviço de Medicina e de Neurologia - 2001;
 
@@ -112,11 +114,11 @@ Colaborou em vários cursos profissionais na Escola Profissional Francisco Gomes
 
 Desempenhou funções na área da gestão, com a assessoria à Direção Executiva do ACES Central onde, para além do acompanhamento e monitorização da contratualização com as diferentes UF, colaborou na realização de vários documentos para a consecução dos objetivos do Plano Nacional de Saúde - entre setembro de 2018 a janeiro de 2020;
 
-Enfermeira responsável pela Formação do ACES Central em articulação com Direção Executiva - desde 2018; Enfermeira convidada pela Universidade de Huelva, como elemento integrante da equipa de investigadores Borderless Compassion Community - desde 2019;
+Enfermeira responsável pela Formação do ACES Central em articulação com Direção Executiva - desde 2018; Enfermeira convidada pela Universidade de Huelva, como elemento integrante da equipa de investigadores [nome] - desde 2019;
 
 Desempenhou funções como Enfermeira do Conselho Técnico em duas Unidades Funcionais (USF Ria Formosa - Faro e USF Serra Mar - Loulé);
 
-Docente na área da Supervisão Clínica - Escola Superior de Saúde Jean Piaget em Silves desde o ano letivo 2020/2021;
+Docente na área da Supervisão Clínica - Escola Superior de Saúde [nome] em Silves desde o ano letivo 2020/2021;
 
 Enfermeira do Grupo Técnico de Feridas da ARS Algarve - núcleo executivo desde 2010;
 

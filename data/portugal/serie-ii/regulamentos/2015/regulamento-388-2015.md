@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,7 +128,7 @@ Regulamento de utilização de espaços culturais
 
 Preâmbulo
 
-O Cineteatro António Lamoso, a Biblioteca Municipal, o Museu Convento dos Loios e o Museu do Papel são equipamentos culturais municipais, que integram diversas valências, com a principal missão de promover a cultura e o património.
+O [nome], a Biblioteca Municipal, o Museu Convento dos Loios e o Museu do Papel são equipamentos culturais municipais, que integram diversas valências, com a principal missão de promover a cultura e o património.
 
 A prossecução destas missões determinam o envolvimento da comunidade local e de redes/agentes de programação, com os diferentes espaços, de acordo com as suas especificidades, pelo que importa definir um conjunto de regras que garantam que a sua utilização seja eficiente, equitativa, normalizada e responsável.
 
@@ -142,11 +144,11 @@ As leis que definem a competência para a emissão deste regulamento são a Cons
 
 ###### Artigo 2.º — Objeto
 
-O presente regulamento tem por objeto estabelecer as regras gerais de utilização do Cineteatro António Lamoso, do auditório/sala polivalente da Biblioteca Municipal, da sala polivalente do Museu Convento dos Lóios e da sala polivalente do Museu do Papel, adiante designados, abreviadamente, espaços culturais.
+O presente regulamento tem por objeto estabelecer as regras gerais de utilização do [nome], do auditório/sala polivalente da Biblioteca Municipal, da sala polivalente do Museu Convento dos Lóios e da sala polivalente do Museu do Papel, adiante designados, abreviadamente, espaços culturais.
 
 ###### Artigo 3.º — Espaços culturais e suas características
 
-1 - O Cineteatro António Lamoso, equipamento situado na Rua Professor Egas Moniz, em Santa Maria da Feira, propriedade do Município, é constituído por:
+1 - O [nome], equipamento situado na Rua Professor Egas Moniz, em Santa Maria da Feira, propriedade do Município, é constituído por:
 
 a) Auditório com 518 lugares sentados (4 P.M.R.);
 
@@ -196,7 +198,7 @@ c) Cafetaria
 
 ###### Artigo 4.º — Missão das instalações
 
-Os espaços culturais estão vocacionados para utilização diversificada, como colóquios, seminários, conferências, congressos, reuniões, formação profissional, bem como, particularmente, o Cineteatro António Lamoso e a Biblioteca Municipal, para a apresentação regular de espetáculos nos vários domínios da arte do espetáculo (dança, teatro, música).
+Os espaços culturais estão vocacionados para utilização diversificada, como colóquios, seminários, conferências, congressos, reuniões, formação profissional, bem como, particularmente, o [nome] e a Biblioteca Municipal, para a apresentação regular de espetáculos nos vários domínios da arte do espetáculo (dança, teatro, música).
 
 ###### Artigo 5.º — Gestão das Instalações
 
@@ -208,7 +210,7 @@ b) A coordenação geral dos espaços culturais, incluindo a programação de at
 
 c) Gerir a utilização dos espaços culturais.
 
-2 - Havendo contrato programa que o preveja, será da competência da Feira Viva Cultura e Desporto, E. M. proceder à gestão do Cineteatro António Lamoso, zelando pela sua manutenção, conservação e segurança.
+2 - Havendo contrato programa que o preveja, será da competência da Feira Viva Cultura e Desporto, E. M. proceder à gestão do [nome], zelando pela sua manutenção, conservação e segurança.
 
 3 - A Câmara Municipal de Santa Maria da Feira e Feira Viva Cultura e Desporto, E. M., adiante designadas por entidades gestoras, têm competência para fazer cumprir o presente regulamento.
 
@@ -236,7 +238,7 @@ c) Utilização por terceiros, que o requeiram, nos termos deste regulamento.
 
 ###### Artigo 8.º — Utilização por terceiros que o requeiram
 
-1 - Os terceiros que pretendam utilizar os espaços culturais para atividades ou eventos por si próprios promovidos e organizados, deverão solicitá-lo, em formulário próprio, à entidade gestora com uma antecedência mínima de noventa dias, no caso do Cineteatro António Lamoso, e de trinta dias, no caso dos restantes espaços, em relação à data da atividade ou evento que ali pretendam realizar, especificando os dias e horas de ocupação em que pretendem utilizar os espaços culturais (incluindo os dias/períodos que pretendam para ensaios, preparações, etc.) bem como a caraterização da atividade que pretendem promover.
+1 - Os terceiros que pretendam utilizar os espaços culturais para atividades ou eventos por si próprios promovidos e organizados, deverão solicitá-lo, em formulário próprio, à entidade gestora com uma antecedência mínima de noventa dias, no caso do [nome], e de trinta dias, no caso dos restantes espaços, em relação à data da atividade ou evento que ali pretendam realizar, especificando os dias e horas de ocupação em que pretendem utilizar os espaços culturais (incluindo os dias/períodos que pretendam para ensaios, preparações, etc.) bem como a caraterização da atividade que pretendem promover.
 
 2 - Compete à entidade gestora competente e depois de ouvida a direção dos equipamentos culturais dos espaços em causa, decidir sobre o pedido, devendo sempre comunicar, por escrito, a decisão tomada e as condições a aplicar.
 
@@ -250,7 +252,7 @@ c) Utilização por terceiros, que o requeiram, nos termos deste regulamento.
 
 7 - Pontualmente e de acordo com decisão tomada pelas entidades gestoras,os pagamentos poderão ter de ser efetuados até três dias antes da atividade ou evento a realizar, por meio de cheque entregue nos respetivos serviços administrativos ou mediante depósito na conta bancária da entidade gestora em causa, sob pena de a atividade ou evento não poder ser realizada.
 
-8 - Se, nas atividades ou eventos promovidos e organizados por terceiros, houver lugar a cobrança de bilheteira, a utilização poderá ficar sujeita, no caso do Cineteatro António Lamoso e da biblioteca municipal, não só ao pagamento do valor definido em tabela de preços, como ao pagamento, à entidade gestora, de um valor variável, a definir por esta caso a caso.
+8 - Se, nas atividades ou eventos promovidos e organizados por terceiros, houver lugar a cobrança de bilheteira, a utilização poderá ficar sujeita, no caso do [nome] e da biblioteca municipal, não só ao pagamento do valor definido em tabela de preços, como ao pagamento, à entidade gestora, de um valor variável, a definir por esta caso a caso.
 
 9 - Podem beneficiar de isenções parciais, até 50 % do valor dos custos, as entidades cujas iniciativas, pelo seu interesse cultural, recreativo, científico, cívico ou outro, sejam alvo de apoios municipais, constituindo essa isenção uma das formas de apoio possíveis. Tal isenção depende de requerimento dos interessados, sendo que, a ser concedida, estes deverão incluir nos seus materiais promocionais o apoio expresso do Município de Santa Maria da Feira.
 
@@ -258,9 +260,9 @@ III - Disposições aplicáveis a qualquer tipo de utilização dos espaços cul
 
 ###### Artigo 9.º — Bilheteira
 
-1 - Na realização de atividades ou eventos com entrada paga, compete, no Cineteatro António Lamoso, à entidade gestora a emissão e venda dos respetivos bilhetes, salvo acordo em contrário com as entidades utilizadoras.
+1 - Na realização de atividades ou eventos com entrada paga, compete, no [nome], à entidade gestora a emissão e venda dos respetivos bilhetes, salvo acordo em contrário com as entidades utilizadoras.
 
-2 - O pagamento dos bilhetes pode ser feito em dinheiro e, no caso do Cineteatro António Lamoso, por multibanco.
+2 - O pagamento dos bilhetes pode ser feito em dinheiro e, no caso do [nome], por multibanco.
 
 3 - As reservas de bilhetes podem ser efetuadas via telefone, email e fax.
 
@@ -306,7 +308,7 @@ b) exista alteração ao programa.
 
 4 - Aspetos de ordem legal (designadamente licenças, autorizações, registos, seguros) relacionados com a produção e difusão das atividades promovidas pelas entidades utilizadoras são da sua inteira responsabilidade, não se imputando, por isso, às entidades gestoras dos espaços eventuais sanções que daí advenham.
 
-5 - As entidades gestoras podem exercer o direito de reserva até 15 lugares, na biblioteca e museus, e até 30 lugares, no Cineteatro António Lamoso, para uso exclusivo daquelas.
+5 - As entidades gestoras podem exercer o direito de reserva até 15 lugares, na biblioteca e museus, e até 30 lugares, no [nome], para uso exclusivo daquelas.
 
 ###### Artigo 12.º — Taxas, licenças e seguros
 
@@ -356,7 +358,7 @@ Os horários de funcionamento dos espaços culturais são definidos, caso a caso
 
 ###### Artigo 16.º — Cancelamento de atividades
 
-1 - Sempre que a entidade utilizadora, por motivos não imputáveis às entidades gestoras, pretenda cancelar uma atividade, deve informar estas entidades por escrito, com a antecedência mínima de 30 dias úteis, no caso do Cineteatro António Lamoso e de 15 dias úteis no caso dos demais espaços, a contar da data de realização da atividade.
+1 - Sempre que a entidade utilizadora, por motivos não imputáveis às entidades gestoras, pretenda cancelar uma atividade, deve informar estas entidades por escrito, com a antecedência mínima de 30 dias úteis, no caso do [nome] e de 15 dias úteis no caso dos demais espaços, a contar da data de realização da atividade.
 
 2 - Tratando-se do cancelamento de atividade promovida pelas entidades gestoras, com a prestação de uma entidade utilizadora com quem tenha sido celebrado contrato de aquisição de serviços, procurar-se-á, de comum acordo, marcar nova data para a atividade ou evento em data próxima daquela originariamente designada.
 
@@ -384,6 +386,6 @@ IV - Disposições finais
 
 ###### Artigo 19.º — Norma revogatória
 
-O presente regulamento revoga as normas anteriores sobre o funcionamento dos espaços culturais que dele são objeto, nomeadamente o "Regulamento Geral do Cine Teatro António Lamoso" e as demais regras de funcionamento dos restantes espaços.
+O presente regulamento revoga as normas anteriores sobre o funcionamento dos espaços culturais que dele são objeto, nomeadamente o "Regulamento Geral do [nome]" e as demais regras de funcionamento dos restantes espaços.
 
 308754402

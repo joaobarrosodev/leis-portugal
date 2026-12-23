@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,7 +162,7 @@ c) Duas fotografias do tipo passe;
 
 d) Boletim de vacinas com a vacina antitetânica atualizada;
 
-e) Ficha ENES, no caso de serem alunos colocados no ISCSP ao abrigo de concurso nacional ou especial de ingresso no ensino superior.
+e) [nome], no caso de serem alunos colocados no ISCSP ao abrigo de concurso nacional ou especial de ingresso no ensino superior.
 
 2) O aluno já inscrito no ISCSP no ano anterior, no ato de inscrição deve entregar os documentos referidos no n.º 1 que tenham entretanto sido alterados ou renovados.
 
@@ -284,7 +286,7 @@ g) Para a emissão de certidões e diplomas.
 
 1) A matrícula é feita diretamente pelo interessado na Divisão Académica, em período a estabelecer anualmente pelo Presidente do ISCSP.
 
-2) No ato de matrícula e de inscrição nas unidades curriculares do 1.º ano do ciclo de estudos o aluno deve apresentar os documentos referidos no n.º 1 do artigo 7.º, com exceção da Ficha ENES.
+2) No ato de matrícula e de inscrição nas unidades curriculares do 1.º ano do ciclo de estudos o aluno deve apresentar os documentos referidos no n.º 1 do artigo 7.º, com exceção da [nome].
 
 3) O aluno já inscrito no ISCSP no ano anterior, no ato de inscrição deve entregar os documentos referidos no n.º 1 do artigo 7 que tenham entretanto sido alterados ou renovados.
 

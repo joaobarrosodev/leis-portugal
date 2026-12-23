@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -355,7 +357,7 @@ o) Pronunciar-se sobre os restantes assuntos que lhe sejam submetidos pelo presi
 
 4 - A comissão executiva reúne ordinariamente uma vez por mês e, extraordinariamente, sempre que convocada pelo seu presidente.
 
-5 - Quando na ordem e trabalhos inclua as competências referidas nas alíneas c) e j) do n.º 2, podem ser convidados individualidades e entidades externas, nomeadamente o CEDRAC, a CCDR-N; a CIM Cávado e a CIM Ave, sem direito a voto.
+5 - Quando na ordem e trabalhos inclua as competências referidas nas alíneas c) e j) do n.º 2, podem ser convidados individualidades e entidades externas, nomeadamente o CEDRAC, a CCDR-N; a CIM Cávado e a CIM [nome], sem direito a voto.
 
 6 - O presidente da comissão executiva pode convidar os diretores das escolas a participar nas reuniões, sem direito a voto.
 

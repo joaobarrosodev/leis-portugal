@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3109017:por
 title: Portaria n.º 680/2008
 short_title: null
-summary: Promoção a major do capitão NIM 18142879, Fausto Gualter Ramos Duque Adão
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por portaria de 6 de Março de 2008 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas no artigo 6.º, na alínea c) do n.º 1 do artigo 217.º e no artigo 240.º do referido Estatuto, o:
 
-CAP SGE 18142879 - Fausto Gualter Ramos Duque Adão.
+CAP SGE [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 4 de Dezembro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o quadro.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ SGE 08915282 - Adélio Torres Pinheiro Moreira.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ SGE [número] - [nome].
 
 5 de Maio de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

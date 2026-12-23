@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1617/2002. - Por deliberação do conselho de administração, em sessão realizada no dia 26 de Setembro de 2002, foi autorizado, nos termos do n.º 4 do n.º 14.º e do n.º 21.º da [Portaria n.º 1098/99](https://diariodarepublica.pt/dr/detalhe/portaria/1098-1999-661753), de 21 de Dezembro, reconverter profissionalmente o seguinte trabalhador:
 
-Hélder José Delgado Pereira, agente de exploração, GP-5A, GD-6, BR-9 - com efeitos a partir de 1 de Outubro de 2002. (Não carece de visto do Tribunal de Contas.)
+[nome], agente de exploração, GP-5A, GD-6, BR-9 - com efeitos a partir de 1 de Outubro de 2002. (Não carece de visto do Tribunal de Contas.)
 
 4 de Novembro de 2002. - O Vogal do Conselho de Administração, Alberto Madail da Silva Belo.

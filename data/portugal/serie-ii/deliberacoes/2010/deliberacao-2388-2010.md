@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,27 +91,27 @@ validation:
 
 Dr. Jorge Augusto Mangas Abreu Dantas, Presidente da Câmara Municipal de Vieira do Minho, torna pública, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal de Vieira do Minho em reunião de 23 de Dezembro de 2009, do teor seguinte: "Presente para aprovação e abertura de procedimento de ajuste directo, ao abrigo do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 02 de Fevereiro, para construção do projecto de construção do Centro Escolar de Vieira do Minho, no âmbito da modernização do parque escolar, cujo valor base para efeitos de concurso é de (euro) 3.327.720,00 (euro) (três milhões, trezentos e vinte e sete mil, setecentos e vinte euros), com IVA. Para o efeito, serão convidadas a apresentar propostas as seguintes empresas:
 
-1 - Alberto Couto Alves, S. A., Av. dos Descobrimentos, Ed. Las Vegas 3, n.º 63, 4760-011 Vila Nova de Famalicão;
+1 - [nome], S. A., Av. dos Descobrimentos, Ed. Las Vegas 3, n.º 63, 4760-011 Vila Nova de Famalicão;
 
-2 - OBRECOL, S. A., Rua Rei Ramiro, 870, 2.º A e B, Edifício Via Gaia - Gandal, 4400-281 Vila Nova de Gaia;
+2 - OBRECOL, S. A., Rua [morada] A e B, Edifício Via Gaia - Gandal, [morada] Vila Nova de Gaia;
 
-3 - J. Gomes - Sociedade de Construções do Cávado, S. A., Quinta - Esporões, 4705-476 Esporões - Braga;
+3 - [nome] - Sociedade de Construções do Cávado, S. A., Quinta - Esporões, 4705-476 Esporões - Braga;
 
-4 - Casais - Engenharia e Construção, S. A., Rua do Anjo, 27, apartado 2702, Mire de Tibães, 4700-565 Braga;
+4 - Casais - Engenharia e Construção, S. A., Rua [morada], apartado 2702, Mire de Tibães, [morada] Braga;
 
-5 - AS Couto, Sociedade de Construções, S. A., Rua Artur Cupertino Miranda, r/c direito, n.º 150 4760-124 Vila Nova de Famalicão. (Anexo VI).
+5 - [nome], Sociedade de Construções, S. A., Rua Artur Cupertino Miranda, r/c direito, n.º 150 4760-124 Vila Nova de Famalicão. (Anexo VI).
 
 Propõe-se que o júri, a constituir nos termos do n.º 1 do artigo 67.º do Código dos Contratos Públicos, seja o seguinte:
 
-Presidente: Alfredo José Rodrigues Lopes;
+Presidente: [nome];
 
-1.º Vogal: Dra. Cláudia Sofia Costa Ferreira;
+1.º Vogal: Dra. [nome];
 
-2.º Vogal: Eng.ª Elisabete Maria da Silva Ferreira;
+2.º Vogal: Eng.ª [nome];
 
-1.º Vogal suplente: Dr. Pedro Agostinho Rocha Pereira Álvares;
+1.º Vogal suplente: Dr. [nome];
 
-2.º Vogal suplente: Eng.º Manuel Joaquim da Silva Fernandes.
+2.º Vogal suplente: Eng.º [nome].
 
 O elemento que substitui o Presidente do Júri, nas suas faltas e impedimentos, é o primeiro vogal suplente."
 

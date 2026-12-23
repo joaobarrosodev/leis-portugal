@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ validation:
 
 # Portaria n.º 389/2005 (2.ª série)
 
-Portaria n.º 389/2005 (2.ª série). - O tenente-coronel de cavalaria NIM 02078479, Carlos Alberto Baía Afonso, vem desempenhando há cerca de três anos e tem revelado excepcional dedicação, elevada competência e empenhado zelo no exercício de todas as suas funções como adjunto no Departamento de Cooperação Técnico-Militar da Direcção-Geral de Política de Defesa Nacional.
+Portaria n.º 389/2005 (2.ª série). - O tenente-coronel de cavalaria NIM [número], [nome], vem desempenhando há cerca de três anos e tem revelado excepcional dedicação, elevada competência e empenhado zelo no exercício de todas as suas funções como adjunto no Departamento de Cooperação Técnico-Militar da Direcção-Geral de Política de Defesa Nacional.
 
 As excelentes qualidades profissionais e intelectuais, aliadas a um apurado sentido de análise, espírito de iniciativa e correcto sentido das responsabilidades, permitiram-lhe desenvoler um trabalho inteligente, intenso e profícuo, que muito contribuiu para a prossecução dos objectivos da execução da política de cooperação técnico-militar com os países de língua oficial portuguesa, o qual foi, recentemente, reconhecido através de público louvor do director-geral de Política de Defesa Nacional.
 
-Pelo conjunto do trabalho desenvolvido, que de modo relevante muito contribuiu para a visibilidade da cooperação técnico-militar e prestígio de Portugal, é o tenente-coronel Carlos Baía Afonso justamente merecedor que os serviços por si prestados, de que resultou lustre e honra para o Exército, para as Forças Armadas e para a Defesa Nacional, sejam qualificados de extraordinários, relevantes e distintos.
+Pelo conjunto do trabalho desenvolvido, que de modo relevante muito contribuiu para a visibilidade da cooperação técnico-militar e prestígio de Portugal, é o tenente-coronel [nome] justamente merecedor que os serviços por si prestados, de que resultou lustre e honra para o Exército, para as Forças Armadas e para a Defesa Nacional, sejam qualificados de extraordinários, relevantes e distintos.
 
 Assim:
 
-Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de prata o tenente-coronel de cavalaria NIM 02078479, Carlos Alberto Baía Afonso.
+Manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, nos termos do n.º 1 do artigo 34.º, do artigo 13.º e da alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de serviços distintos de prata o tenente-coronel de cavalaria NIM [número], [nome].
 
 11 de Março de 2005. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

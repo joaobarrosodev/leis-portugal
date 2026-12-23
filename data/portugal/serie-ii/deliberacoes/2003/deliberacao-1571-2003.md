@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,4 +106,4 @@ Considerando que está em causa a saúde pública, o conselho de administração
 
 A presente deliberação deve ser notificada à sociedade IREX - Promoção e Comercialização de Produtos Farmacêuticos, Lda., bem como ser objecto de publicação na 2.ª série do Diário da República.
 
-11 de Junho de 2003. - O Conselho de Administração: Rui Santos Ivo, Presidente. - A. Marques da Costa, Vice-Presidente. - António Faria Vaz, Vice-Presidente.
+11 de Junho de 2003. - O Conselho de Administração: [nome], Presidente. - [nome], Vice-Presidente. - [nome], Vice-Presidente.

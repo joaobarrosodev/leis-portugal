@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -155,7 +157,7 @@ d) Caso o requerente ou requerentes não tenham idade para o recenseamento, deve
 
 ###### Artigo 6.º — Valor do Incentivo
 
-1 - A medida de apoio monetário de incentivo à natalidade concretiza-se através da atribuição de um voucher único, para utilização na farmácia Oliveira Monteiro, situada na freguesia de Esmeriz com a qual será celebrado um protocolo de colaboração, no valor de 150 € (cento e cinquenta euros) por nascimento, desde que reunidas as condições previstas neste regulamento;
+1 - A medida de apoio monetário de incentivo à natalidade concretiza-se através da atribuição de um voucher único, para utilização na farmácia [nome], situada na freguesia de Esmeriz com a qual será celebrado um protocolo de colaboração, no valor de 150 € (cento e cinquenta euros) por nascimento, desde que reunidas as condições previstas neste regulamento;
 
 2 - No caso de nascimentos múltiplos, será atribuído o subsídio equivalente ao número de nascimentos.
 

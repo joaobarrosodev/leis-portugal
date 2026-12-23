@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 583/2022
 
-No [Aviso n.º 10450/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10450-2022-183800868), publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio de 2022, onde se lê «Bruno Alexandre Mercês Tavares [...] por despacho da Sr.ª Vice-Presidente da Câmara de 17 de fevereiro de 2021;» deve ler-se «Bruno Alexandre Mercês Tavares [...] por despacho da vice-presidente da Câmara de 17 de fevereiro de 2022;».
+No [Aviso n.º 10450/2022](https://diariodarepublica.pt/dr/detalhe/aviso/10450-2022-183800868), publicado no Diário da República, 2.ª série, n.º 99, de 23 de maio de 2022, onde se lê «[nome] [...] por despacho da Sr.ª [nome] de 17 de fevereiro de 2021;» deve ler-se «[nome] [...] por despacho da vice-presidente da Câmara de 17 de fevereiro de 2022;».
 
 27 de maio de 2022. - O Diretor do Departamento de Gestão Administrativa e Jurídica, Fernando Paulo Serra Barreiros.
 

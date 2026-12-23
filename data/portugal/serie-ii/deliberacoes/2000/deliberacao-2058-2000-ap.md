@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,18 +86,18 @@ validation:
 
 Deliberação n.º 2058/2000 - AP. - Por deliberação de 12 de Outubro de 2000, do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Carla Maria Jesus Costa Cambotas, Alice Maria Guedes Ventura Ferreira e Paula Manuela Jorge Diogo - nomeadas, definitivamente, precedendo concurso, enfermeiras especialistas na área de saúde mental do quadro deste Centro, com efeitos a 16 de Outubro de 2000, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome], [nome] - nomeadas, definitivamente, precedendo concurso, enfermeiras especialistas na área de saúde mental do quadro deste Centro, com efeitos a 16 de Outubro de 2000, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Anabela Lourenço Ferreira Lobo, Maria Manuel Coelho Tomé e Maria Cristina Pires Gouveia Correia Lacerda - nomeadas, definitivamente, precedendo concurso, enfermeiras especialistas na área médico-cirúrgica do quadro deste Centro, com efeitos a 16 de Outubro de 2000, ficando exoneradas da categoria anterior a partir desta data.
+[nome], [nome] - nomeadas, definitivamente, precedendo concurso, enfermeiras especialistas na área médico-cirúrgica do quadro deste Centro, com efeitos a 16 de Outubro de 2000, ficando exoneradas da categoria anterior a partir desta data.
 
-Ana Maria Lanita Pires - nomeada, definitivamente, precedendo concurso, enfermeira especialista na área médico-cirúrgica do quadro deste Centro, com efeitos a 30 de Outubro de 2000, ficando exonerada da categoria anterior a partir desta data.
+[nome] - nomeada, definitivamente, precedendo concurso, enfermeira especialista na área médico-cirúrgica do quadro deste Centro, com efeitos a 30 de Outubro de 2000, ficando exonerada da categoria anterior a partir desta data.
 
 Por deliberação de 2 de Novembro de 2000 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-João Manuel Brás Veiga - nomeado, definitivamente, precedendo concurso, enfermeiro especialista na área de reabilitação do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeado, definitivamente, precedendo concurso, enfermeiro especialista na área de reabilitação do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Ilda Maria Henriques Baptista, Isaura Maria Ferreira Loureiro e Maria Gabriela Pereira Batista - nomeadas, definitivamente, enfermeiras especialistas na área médico-cirúrgica do quadro deste Centro, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome], [nome] - nomeadas, definitivamente, enfermeiras especialistas na área médico-cirúrgica do quadro deste Centro, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
-Dilma Maria Barranho Franco Aleixo, Maria Conceição Maçorano Pimpão e Olga Maria Martins Sousa - nomeadas, definitivamente, enfermeiras especialistas na área de saúde mental do quadro deste Centro, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome], [nome] - nomeadas, definitivamente, enfermeiras especialistas na área de saúde mental do quadro deste Centro, ficando exoneradas da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
 6 de Novembro de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

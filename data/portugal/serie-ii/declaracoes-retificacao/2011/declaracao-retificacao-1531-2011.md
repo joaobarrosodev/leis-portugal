@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Declaração de rectificação n.º 1531/2011
 
 Para os devidos efeitos se declara que o despacho n.º 13090/2011, publicado no Diário da República, 2.ª série, n.º 189, de 30 de Setembro de 2011, cujo original se encontra arquivado neste Comando, saiu com a seguinte inexactidão, que assim se rectifica. No n.º 3, onde se lê «dia 21 de Setembro de 2011.» deve ler-se «dia 21 de Junho de 2011.».
 
-4 de Outubro de 2011. - O Comandante Aéreo, José Joaquim Ramos Tareco, TGEN/PILAV.
+4 de Outubro de 2011. - O Comandante Aéreo, [nome], TGEN/PILAV.
 
 205205881

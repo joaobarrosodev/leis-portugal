@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,15 +95,15 @@ validation:
 
 No cumprimento do disposto do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que os trabalhadores abaixo identificados concluíram, com sucesso, o período experimental de função na categoria de técnico superior da carreira de técnico superior, após procedimento concursal com vista à constituição de reservas de recrutamento, aberto pelo [Aviso (extrato) n.º 11187/2021](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/11187-2021-165271981), publicado na 2.ª série do Diário da República, de 17 de junho - referência DRH/TS/1/2021:
 
-Ana Raquel da Cruz Macedo Henriques;
+[nome];
 
-Débora Alexandre Gomes Ramos;
+[nome];
 
-Pascal Barriga Reis;
+[nome];
 
-Sandra Cristina Martins Cabrita;
+[nome];
 
-Teresa Maria da Silva Barradas.
+[nome].
 
 1 de fevereiro de 2024. - A Vice-Presidente do Conselho Diretivo, Catarina Marcelino.
 

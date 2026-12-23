@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 312/2011
 
-Para os devidos efeitos se rectifica o despacho n.º 1359/2011, publicado no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011. Na Unidade Orgânica de Águas/Saneamento Básico/Construção/Conservação e Fiscalização, deve acrescentar-se «Silvino Baptista»; na Unidade Orgânica de Educação/Juventude e Desporto, deve acrescentar-se «Ilda Couto»"; na Unidade Orgânica de Educação/Juventude e Desporto, onde se lê «Ana Paula Costa» deve ler-se «Ana Paula Cabral»; onde se lê «Num total de 324 postos de trabalho» deve ler-se «Num total de 326 postos de trabalho».
+Para os devidos efeitos se rectifica o despacho n.º 1359/2011, publicado no Diário da República, 2.ª série, n.º 10, de 14 de Janeiro de 2011. Na Unidade Orgânica de Águas/Saneamento Básico/Construção/Conservação e Fiscalização, deve acrescentar-se «[nome]»; na Unidade Orgânica de Educação/Juventude e Desporto, deve acrescentar-se «[nome]»"; na Unidade Orgânica de Educação/Juventude e Desporto, onde se lê «[nome]» deve ler-se «[nome]»; onde se lê «Num total de 324 postos de trabalho» deve ler-se «Num total de 326 postos de trabalho».
 
 31 de Janeiro de 2011. - O Presidente da Câmara, João Nuno Ferreira Gonçalves de Azevedo.
 

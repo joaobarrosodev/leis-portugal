@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1535/2003 - AP. - Por deliberação do conselho de administração do Hospital Distrital de São João da Madeira de 30 de Setembro de 2003:
 
-Iracema de Lurdes Teixeira Moreira Correia Gomes, assistente administrativa especialista, da carreira administrativa do quadro de pessoal do Hospital Distrital de São João da Madeira - nomeada, após concurso interno de ingresso, no lugar de tesoureiro do mesmo quadro de pessoal, sendo exonerada da categoria anterior a partir da data da aceitação do referido lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente administrativa especialista, da carreira administrativa do quadro de pessoal do Hospital Distrital de São João da Madeira - nomeada, após concurso interno de ingresso, no lugar de tesoureiro do mesmo quadro de pessoal, sendo exonerada da categoria anterior a partir da data da aceitação do referido lugar. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Outubro de 2003. - O Administrador-Delegado, José Duarte da Costa.

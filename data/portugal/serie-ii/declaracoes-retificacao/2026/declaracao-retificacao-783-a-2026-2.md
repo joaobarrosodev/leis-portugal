@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,43 +90,43 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 169, suplemento, de 1 de setembro de 2026, retifica-se a [Deliberação (extrato) n.º 1022-A/2026](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/1022-a-2026-1165236039), e, assim, onde se lê:
 
-«Procuradora da República Maria Isabel Freitas dos Santos - DIAP Regional de Lisboa - Dirigente;
+«Procuradora da República [nome] - DIAP Regional de Lisboa - Dirigente;
 
-Procuradora da República Paula Cristina Silva Nunes de Moura - DIAP Regional de Lisboa;
+Procuradora da República [nome] - DIAP Regional de Lisboa;
 
-Procuradora da República Lusa Tatiana Pinto César Correia de Paiva - DIAP Regional de Évora;
+Procuradora da República [nome] - DIAP Regional de Évora;
 
-Procurador da República Bruno Miguel Monteiro Alcarva - DIAP Regional de Évora;
+Procurador da República [nome] - DIAP Regional de Évora;
 
-Procurador da República Luís Carlos Pereira Pais Silva Lopes - SEIVD de Sintra - NAP e NFC;
+Procurador da República [nome] - SEIVD de Sintra - NAP e NFC;
 
-Procuradora da República Ana Catarina Ferreira de Carvalho - SEIVD de Lisboa - NAP e NFC;
+Procuradora da República [nome] - SEIVD de Lisboa - NAP e NFC;
 
-Procuradora da República Sofia de Campos Corujeira Mesquita Mendes - SEIVD de Matosinhos - NAP e NFC.»
+Procuradora da República [nome] - SEIVD de Matosinhos - NAP e NFC.»
 
 deve ler-se:
 
-«Procurador da República Bruno Miguel Monteiro Alcarva - DIAP Regional de Évora;
+«Procurador da República [nome] - DIAP Regional de Évora;
 
-Procurador da República Luís Carlos Pereira Pais Silva Lopes - SEIVD de Sintra - NAP e NFC;
+Procurador da República [nome] - SEIVD de Sintra - NAP e NFC;
 
-Procuradora da República Ana Catarina Ferreira de Carvalho - SEIVD de Lisboa - NAP e NFC;
+Procuradora da República [nome] - SEIVD de Lisboa - NAP e NFC;
 
-Procuradora da República Cláudia Susana Antunes Ferreira Calheiros Caldas - DIAP Regional de Lisboa;
+Procuradora da República [nome] - DIAP Regional de Lisboa;
 
-Procuradora da República Filipa Margarida Mesquita Vilhena Madeira Clemente - SEIVD de Lisboa - NAP e NFC;
+Procuradora da República [nome] - SEIVD de Lisboa - NAP e NFC;
 
-Procuradora da República Lusa Tatiana Pinto César Correia de Paiva - DIAP Regional de Évora;
+Procuradora da República [nome] - DIAP Regional de Évora;
 
-Procuradora da República Maria Isabel Freitas dos Santos - DIAP Regional de Lisboa - Dirigente;
+Procuradora da República [nome] - DIAP Regional de Lisboa - Dirigente;
 
-Procuradora da República Paula Cristina Silva Nunes de Moura - DIAP Regional de Lisboa;
+Procuradora da República [nome] - DIAP Regional de Lisboa;
 
-Procuradora da República Rute Patrícia da Mota Miguéis - SEIVD do Porto - NAP e NFC;
+Procuradora da República [nome] - SEIVD do Porto - NAP e NFC;
 
-Procuradora da República Sílvia Catarina Pais Silva Lopes - SEIVD de Sintra - NAP e NFC;
+Procuradora da República [nome] - SEIVD de Sintra - NAP e NFC;
 
-Procuradora da República Sofia de Campos Corujeira Mesquita Mendes - SEIVD de Matosinhos - NAP e NFC.»
+Procuradora da República [nome] - SEIVD de Matosinhos - NAP e NFC.»
 
 8 de setembro de 2026. - A Secretária-Geral da Procuradoria-Geral da República, Carla Cristina Carvalho da Costa.
 

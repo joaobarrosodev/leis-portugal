@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1906199:por
 title: Deliberação n.º 138/2010
 short_title: null
-summary: Licença sem remuneração de longa duração da Chefe de Serviço de Pediatria Maria Margarida Gonçalves Lopes Silva
+summary: Licença sem remuneração de longa duração da Chefe de Serviço de Pediatria [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 06/01/2010:
 
-Maria Margarida Gonçalves Lopes Silva, Chefe de Serviço de Pediatria, deste Hospital - autorizada a licença sem remuneração de longa duração ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Fevereiro de 2010.
+[nome], Chefe de Serviço de Pediatria, deste Hospital - autorizada a licença sem remuneração de longa duração ao abrigo do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Fevereiro de 2010.
 
-8 de Janeiro de 2010. - A Técnica Superior, Maria Noémia R. Sequeira Santos.
+8 de Janeiro de 2010. - A Técnica Superior, [nome].
 
 202793297

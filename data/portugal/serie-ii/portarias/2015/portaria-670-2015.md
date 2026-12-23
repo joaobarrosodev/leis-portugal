@@ -4,8 +4,8 @@ id: pt:dre:70208835:por
 title: Portaria n.º 670/2015
 short_title: null
 summary: Altera a Portaria n.º 689/2008, de 22 de julho, que aprova a delimitação dos perímetros de proteção de captações
-  de águas subterrâneas incluídas nos polos de captação de Pinhal de Negreiros, Quinta do Peru, Poço Mouro, Santas, Faralhão,
-  Algeruz e Pinhal das Espanholas
+  de águas subterrâneas incluídas nos polos de captação de Pinhal de Negreiros, Quinta do Peru, [nome], Santas, Faralhão,
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ validation:
 
 O [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de setembro, alterado pelo [Decreto-Lei n.º 226-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237), de 31 de maio de 2007, estabelece as normas e os critérios para a delimitação de perímetros de proteção de captações de águas subterrâneas destinadas ao abastecimento público, com a finalidade de proteger a qualidade das águas dessas captações.
 
-Nos termos do disposto no n.º 1 do artigo 4.º do referido [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de setembro, através da Portaria n.º 689/2008, de 22 de julho, foi aprovada a delimitação dos perímetros de proteção de captações de águas subterrâneas destinadas ao abastecimento público da Águas do Sado, S. A., incluídas nos polos de captação designados por Pinhal de Negreiros, Quinta do Peru, Poço Mouro, Santas, Faralhão, Algeruz e Pinhal das Espanholas.
+Nos termos do disposto no n.º 1 do artigo 4.º do referido [Decreto-Lei n.º 382/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1999-559021), de 22 de setembro, através da Portaria n.º 689/2008, de 22 de julho, foi aprovada a delimitação dos perímetros de proteção de captações de águas subterrâneas destinadas ao abastecimento público da Águas do Sado, S. A., incluídas nos polos de captação designados por Pinhal de Negreiros, Quinta do Peru, [nome], Santas, Faralhão, [nome].
 
 Na sequência da construção de duas novas captações de águas subterrâneas no polo de captação de Pinhal de Negreiros, designadas por CBR5 e CBR6, verificou-se a necessidade de proceder à alteração da Portaria n.º 689/2008, de 22 de julho, com o objetivo de modificar a zona de proteção alargada das captações designadas por JK4, JK14, JK15 e PS1 e aprovar as zonas de proteção para as novas captações.
 

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:183941549:por
 title: Aviso (extrato) n.º 10566/2022
 short_title: null
-summary: Conclusão do período experimental com sucesso na carreira e categoria de técnico superior de José Fernando de Bastos
-  Nabo
+summary: Conclusão do período experimental com sucesso na carreira e categoria de técnico superior de [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Aviso (extrato) n.º 10566/2022
 
-Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, concluído o procedimento de oferta de colocação (POC), respeitante ao procedimento concursal na modalidade de recrutamento centralizado, conduzido pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (INA), aberto pelo [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), retificado pela [Declaração de Retificação n.º 654-A/2020](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/654-a-2020-143853872), de 28 de setembro, foi celebrado entre a Polícia Judiciária, representada pelo Diretor Nacional da Polícia Judiciária, Luís António Trindade Nunes das Neves, contrato de trabalho em funções públicas por tempo indeterminado, cuja ata, com a avaliação final do período experimental, foi homologada nos termos do disposto no artigo 46.º da Lei de Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, dando-se como concluído o período experimental, com sucesso na carreira e na categoria de Técnico Superior, do seguinte trabalhador:
+Nos termos do disposto na alínea b) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua redação atual, torna-se público que, concluído o procedimento de oferta de colocação (POC), respeitante ao procedimento concursal na modalidade de recrutamento centralizado, conduzido pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (INA), aberto pelo [Aviso (extrato) n.º 14752-A/2020](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14752-a-2020-143741487), retificado pela [Declaração de Retificação n.º 654-A/2020](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/654-a-2020-143853872), de 28 de setembro, foi celebrado entre a Polícia Judiciária, representada pelo Diretor Nacional da Polícia Judiciária, [nome], contrato de trabalho em funções públicas por tempo indeterminado, cuja ata, com a avaliação final do período experimental, foi homologada nos termos do disposto no artigo 46.º da Lei de Trabalho em Funções Públicas, aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, dando-se como concluído o período experimental, com sucesso na carreira e na categoria de Técnico Superior, do seguinte trabalhador:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/05/101000000/0006200062.pdf)
 

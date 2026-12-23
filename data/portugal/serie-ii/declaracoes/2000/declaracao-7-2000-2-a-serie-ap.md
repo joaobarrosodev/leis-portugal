@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Declaração n.º 7/2000 (2.ª série) - AP. - Por despacho do conselho de administração deste Hospital de 10 de Fevereiro de 2000:
 
-Cessa a prática de horário acrescido, de 42 horas semanais, a partir de 2 de Março de 2000, a profissional, Maria Teresa do Vale Fonseca Gomes de Figueiredo, técnica superior de saúde, com a categoria de assistente principal, área de farmácia.
+Cessa a prática de horário acrescido, de 42 horas semanais, a partir de 2 de Março de 2000, a profissional, [nome], técnica superior de saúde, com a categoria de assistente principal, área de farmácia.
 
 Por despacho do conselho de administração deste Hospital de 15 de Março de 2000:
 
-Autorizado o regime de horário acrescido de 42 horas semanais, à técnica superior de saúde, com a categoria de assistente principal, área de farmácia, Maria Teresa do Vale Fonseca Gomes de Figueiredo, com efeitos a 15 de Março de 2000.
+Autorizado o regime de horário acrescido de 42 horas semanais, à técnica superior de saúde, com a categoria de assistente principal, área de farmácia, [nome], com efeitos a 15 de Março de 2000.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

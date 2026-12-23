@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,30 +100,30 @@ validation:
 
 Por despacho de 25-09-2024 de Sua Ex.ª o Secretário de Estado Adjunto da Presidência, foi autorizada a consolidação definitiva das mobilidades intercarreiras na carreira e categoria de Técnico Superior, nos termos do artigo 99.º da Lei n.º 35/2014, de 20 de junho, dos seguintes trabalhadores:
 
-Anabela Campos Freitas;
+[nome];
 
-Ana Margarida Rosado Pimenta;
+[nome];
 
-Ana Sofia Borges Sousa;
+[nome];
 
-Cláudia Maria Geitoeira dos Santos Martins;
+[nome];
 
-Francisco Manuel Cabeças Praia Azul;
+[nome];
 
-Heloísa Maria Correia Barradas;
+[nome];
 
-Isabel Maria Nunes Grade Cristina Rodrigues;
+[nome];
 
-José João Trindade Bento;
+[nome];
 
-Miguel Joaquim Tavares Cebolas;
+[nome];
 
-Rita Isabel Silva Paz;
+[nome];
 
-Svetlana Victorovna Kabelevskaia Oliveira Alves;
+[nome];
 
-Tiago Filipe da Silva Marques.
+[nome].
 
-Foi também autorizada a consolidação definitiva da mobilidade intercarreiras na carreira e categoria de Assistente Técnico da trabalhadora Regina Maria Cortesão Antunes da Silva.
+Foi também autorizada a consolidação definitiva da mobilidade intercarreiras na carreira e categoria de Assistente Técnico da trabalhadora [nome].
 
 As referidas consolidações produzem efeitos à data do Despacho.

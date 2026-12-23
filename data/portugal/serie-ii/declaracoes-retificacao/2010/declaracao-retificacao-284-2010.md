@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2709838:por
 title: Declaração de Rectificação n.º 284/2010
 short_title: null
-summary: Rectifica o aviso n.º 2658/2010 - mestrado em Dentisteria Restauradora e Estética, do Instituto Superior de Ciências
-  da Saúde Egas Moniz
+summary: Rectifica o aviso n.º 2658/2010 - mestrado em [nome], do Instituto Superior de Ciências da Saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +90,13 @@ Tendo-se verificado um erro na publicação no Diário da República, 2.ª séri
 
 5 de Fevereiro de 2010. - O Presidente da Direcção, José António Mesquita Martins dos Santos.
 
-Estrutura e plano de estudos do mestrado em Dentisteria Restauradora e Estética
+Estrutura e plano de estudos do mestrado em [nome]
 
 1 - Estabelecimento de ensino - Egas Moniz - Cooperativa de Ensino Superior, C. R. L.
 
-2 - Unidade orgânica - Instituto Superior de Ciências da Saúde Egas Moniz.
+2 - Unidade orgânica - Instituto Superior de Ciências da Saúde [nome].
 
-3 - Curso - Dentisteria Restauradora e Estética.
+3 - Curso - [nome].
 
 4 - Grau - mestre.
 
@@ -109,7 +110,7 @@ Estrutura e plano de estudos do mestrado em Dentisteria Restauradora e Estética
 
 9 - Áreas científicas e créditos que devem ser reunidos para obtenção do grau ou diploma:
 
-Mestre em Dentisteria Restauradora e Estética
+Mestre em [nome]
 
 QUADRO N.º 1
 
@@ -121,7 +122,7 @@ Egas Moniz - Cooperativa de Ensino Superior, C. R. L.
 
 Instituto Superior de Saúde Egas Moniz
 
-Dentisteria Restauradora e Estética
+[nome]
 
 Mestrado
 

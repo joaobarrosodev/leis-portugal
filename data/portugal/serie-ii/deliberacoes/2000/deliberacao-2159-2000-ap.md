@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,21 +96,21 @@ Deliberação n.º 2159/2000 - AP. - Por deliberação do conselho de administra
 
 Autorizada a celebração de contrato de trabalho a termo certo, pelo prazo de três meses, renovável por um único e igual período se necessário, ao abrigo do disposto nos n.os 3 e 4, do artigo 18.º-A, do ESNS, aprovado pelo [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, acrescentado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercerem funções de enfermeiros de nível 1, remuneração correspondente ao índice 107, da carreira de enfermagem, com início a 27 de Outubro de 2000:
 
-Alexandra Sofia Ferreira dos Santos.
+[nome].
 
-Anabela Vila Real Dias Fadigas.
+[nome].
 
-Carla Alexandra Machado M. Almeida.
+[nome].
 
-Carla Isabel Amaral Lopes.
+[nome].
 
-Carlos Alberto Almeida Miguel.
+[nome].
 
-Cecília Emanuela Leitão Costa F. Rocha.
+[nome].
 
-Cláudia Cecília Farias da Silva.
+[nome].
 
-Cristina Ann Amaral.
+[nome].
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

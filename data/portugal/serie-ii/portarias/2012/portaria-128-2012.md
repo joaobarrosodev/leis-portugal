@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3056159:por
 title: Portaria n.º 128/2012
 short_title: null
-summary: Portaria de ingresso no quadro da TEN TOCC 133506-F, Filipa Isabel Carneiro Ferreira Aires
+summary: Portaria de ingresso no quadro da TEN TOCC [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Quadro de Oficiais TOCC
 
 Alferes graduada em Tenente, a:
 
-TEN TOCC 133506 F Filipa Isabel Carneiro Ferreira Aires - CA
+TEN TOCC [número] F [nome] - CA
 
 Conta a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 
 Preenche vaga em aberto no respetivo Quadro.
 
-É colocada na respetiva lista de antiguidade imediatamente à esquerda do TENG/TOCC 133179-F Filipe António Ribeiro Paiva.
+É colocada na respetiva lista de antiguidade imediatamente à esquerda do TENG/TOCC [número] [nome].
 
 Mantém a posição remuneratória em que se encontra.
 

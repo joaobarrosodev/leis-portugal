@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Para os devidos efeitos, declara-se que o aviso n.º 12590/2009, publicado no Di
 
 Assim onde se lê:
 
-"por despacho do Director Regional Adjunto, António Leite datado de 2 de Junho de 2009".
+"por despacho do Director Regional Adjunto, [nome] datado de 2 de Junho de 2009".
 
 deve ler-se:
 

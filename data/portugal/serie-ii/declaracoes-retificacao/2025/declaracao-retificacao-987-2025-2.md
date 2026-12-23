@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 25206/2025/2](htt
 | Nome | Posição Remuneratória | Nível Remuneratório | Data de produção de efeitos |  |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] |  |
-| Elsa Márita Inácio Ferreira | 1.ª | 7 | 1/07/2025 |  |
+| [nome] | 1.ª | 7 | 1/07/2025 |  |
 | [...] | [...] | [...] | [...] | » |
 
 deve ler-se:
@@ -103,7 +105,7 @@ deve ler-se:
 | Nome | Posição Remuneratória | Nível Remuneratório | Data de produção de efeitos |  |
 | --- | --- | --- | --- | --- |
 | [...] | [...] | [...] | [...] |  |
-| Elsa Márita Inácio Ferreira | 7.ª | 13 | 1/07/2025 |  |
+| [nome] | 7.ª | 13 | 1/07/2025 |  |
 | [...] | [...] | [...] | [...] | » |
 
 20 de outubro de 2025. - O Presidente do Conselho Diretivo, Nuno Banza.

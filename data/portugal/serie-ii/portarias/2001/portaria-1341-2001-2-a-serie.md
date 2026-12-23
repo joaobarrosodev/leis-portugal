@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,22 +106,22 @@ Oficiais RHL RC:
 
 Tenente:
 
-ALF RHL 126221-B, Diana Luzia Fernandes Lafuente - CPSIFA.
+ALF RHL [número], [nome] - CPSIFA.
 
-ALF RHL 126196-H, Anabela Silva Ramalho - DS.
+ALF RHL [número], [nome] - DS.
 
-ALF RHL 126154-B, Sandra Maria Guerreiro Branquinho Arvelos - CPSIFA.
+ALF RHL [número], [nome] - CPSIFA.
 
-ALF RHL 126169-L, Cláudia Raquel Tavares Conde - BALUM.
+ALF RHL [número], [nome] - BALUM.
 
-ALF RHL 126195-K, Manuela Maria Soares Pontes - CLAFA.
+ALF RHL [número], [nome] - CLAFA.
 
-ALF RHL 125945-J, Paula Alexandra Castanheira da Silva Martins - AM1.
+ALF RHL [número], [nome] - AM1.
 
-ALF RHL 126220-D, Maria José Alves Fonseca - CPSIFA.
+ALF RHL [número], [nome] - CPSIFA.
 
 Contam a antiguidade e os efeitos administrativos desde 9 de Junho de 2001.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-28 de Junho de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, Rui Alberto Fidalgo Ferreira, TGEN/PILAV.
+28 de Junho de 2001. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal, [nome], TGEN/PILAV.

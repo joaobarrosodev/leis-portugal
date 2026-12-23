@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Declaração n.º 57/2001 (2.ª série):
 
-Alcina da Fonseca Ussemane Pires Corrente - declara-se que, em 31 de Dezembro de 1999, foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como operadora de reprografia, em comissão de serviço, da Secretaria-Geral do Tribunal da Comarca de Aveiro.
+[nome] - declara-se que, em 31 de Dezembro de 1999, foi, nos termos do n.º 2 do artigo 7.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, convertida em definitiva a sua nomeação como operadora de reprografia, em comissão de serviço, da Secretaria-Geral do Tribunal da Comarca de Aveiro.
 
 30 de Janeiro de 2000. - A Directora de Serviços, Helena Almeida.

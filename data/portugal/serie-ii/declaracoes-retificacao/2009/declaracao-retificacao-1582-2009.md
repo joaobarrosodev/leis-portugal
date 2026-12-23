@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ deverá ler-se:
 
 "...Coordenador Técnico da carreira geral de Assistente Técnico - 2.ª posição remuneratória - nível remuneratório 17 a que corresponde a remuneração mensal de 1.304, 46 (euro) ..."
 
-23 de Junho de 2009. - A Vogal Executiva do Conselho de Administração, Margarida Moura Theias, Mestre.
+23 de Junho de 2009. - A Vogal Executiva do Conselho de Administração, [nome], Mestre.
 
 201941849

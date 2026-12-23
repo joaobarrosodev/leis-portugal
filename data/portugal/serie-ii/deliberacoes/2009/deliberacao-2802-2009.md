@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2802/2009
 
-Nos termos do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, comunica-se o convite às seguintes entidades: Alexandre Barbosa Borges, S. A.; Construbracara - Construções, S.A e Domingos da Silva Teixeira, S. A., para além das já publicitadas no Diário da República, 2.ª série - n.º 141, de 23 de Julho de 2009.
+Nos termos do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, comunica-se o convite às seguintes entidades: [nome], S. A.; Construbracara - Construções, S.A e [nome], S. A., para além das já publicitadas no Diário da República, 2.ª série - n.º 141, de 23 de Julho de 2009.
 
 24 de Setembro de 2009. - O Presidente da Câmara, Francisco Soares Mesquita Machado.
 

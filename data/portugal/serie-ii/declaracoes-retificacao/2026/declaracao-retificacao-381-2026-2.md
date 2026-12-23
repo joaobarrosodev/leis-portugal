@@ -4,8 +4,7 @@ id: pt:dre:1112913444:por
 title: Declaração de Retificação n.º 381/2026/2
 short_title: null
 summary: Retifica o Aviso n.º 9002/2026/2, de 21 de abril, respeitante à contratação em funções públicas, por tempo indeterminado,
-  do docente Armando Paulo Ferreira Loureiro como professor associado com agregação na Universidade de Trás-os-Montes e Alto
-  Douro.
+  do docente [nome] como professor associado com agregação na Universidade de Trás-os-Montes e Alto Douro.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

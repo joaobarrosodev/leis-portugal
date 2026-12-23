@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,22 +156,22 @@ j) Seis exemplares da lição no âmbito da Tecnologia de Produtos Naturais.
 
 9 - O júri do concurso terá a seguinte constituição:
 
-Presidente - Licenciada Maria da Graça Pinheiro das Neves Veloso Paes de Faria, professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa e vice-presidente do Instituto Politécnico de Lisboa.
+Presidente - Licenciada [nome], professora-coordenadora do quadro do Instituto Superior de Engenharia de Lisboa e vice-presidente do Instituto Politécnico de Lisboa.
 
 Vogais efectivos:
 
-Prof.ª Doutora Helena Margarida Pereira, professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
+Prof.ª [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade Técnica de Lisboa.
 
-Prof.ª Doutora Maria Margarida Lopes Figueiredo, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Prof.ª [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Prof. Doutor José Virgílio de Sousa Coelho Prata, professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Prof. Doutor José Augusto Paixão Coelho, professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 Vogais suplentes:
 
-Prof. Doutor Amin Mahamed Sadrudine Vissanji Karmali, professor-coordenador com agregação do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador com agregação do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
-Prof. Doutor João Miguel Alves da Silva, professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
+Prof. [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa, do Instituto Politécnico de Lisboa.
 
 31 de Julho de 2002. - A Vice-Presidente do Conselho Directivo, Maria Ana de Carvalho Viana Baptista.

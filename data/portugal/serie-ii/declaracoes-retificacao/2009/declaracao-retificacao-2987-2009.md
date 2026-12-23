@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Declaração de rectificação n.º 2987/2009
 
 Para os devidos efeitos se torna público que o aviso n.º 19 447/2009, publicado no Diário da República, 2.ª série, n.º 210, de 29 de Outubro, saiu com incorrecção, que assim se rectifica:
 
-No ponto 4, onde se lê «despacho proferido no passado dia 03 de Agosto, pelo Exmo. Senhor Presidente da Câmara Municipal» deve ler-se «despacho proferido no passado dia 2 de Setembro pelo Exmo. Senhor Eng. João Rebelo, vice-presidente da Câmara Municipal, em substituição do Exmo. Senhor Presidente».
+No ponto 4, onde se lê «despacho proferido no passado dia 03 de Agosto, pelo Exmo. Senhor Presidente da Câmara Municipal» deve ler-se «despacho proferido no passado dia 2 de Setembro pelo Exmo. Senhor Eng. [nome], vice-presidente da Câmara Municipal, em substituição do Exmo. Senhor Presidente».
 
-Paços do Município de Coimbra, 29 de Outubro de 2009. - (Por Subdelegação), A Directora Municipal de Administração e Finanças, (Isabel Azevedo, Dr.ª).
+Paços do Município de Coimbra, 29 de Outubro de 2009. - (Por Subdelegação), A Directora Municipal de Administração e Finanças, ([nome], Dr.ª).
 
 302634325

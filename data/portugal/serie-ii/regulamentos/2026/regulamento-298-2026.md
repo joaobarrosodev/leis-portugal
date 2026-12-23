@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Regulamento do Solar do Alvarinho
 
 Nota justificativa
 
-O Solar do Alvarinho, é a casa Mãe da Rota do Alvarinho, inserido num edifício seiscentista na Zona Histórica, tem como objetivo a promoção e divulgação do vinho Alvarinho e outros produtos locais.
+O Solar do Alvarinho, é a casa [nome], inserido num edifício seiscentista na Zona Histórica, tem como objetivo a promoção e divulgação do vinho Alvarinho e outros produtos locais.
 
 Por ser a montra por excelência dos produtos locais desde 1997, o Solar do Alvarinho esteve sujeito a uma grande intervenção, com o objetivo de ser mais atrativo para quem nos visita.
 

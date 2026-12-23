@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Nos termos do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicaç
 
 Assim, onde se lê:
 
-«1 - Nomeia-se a superintendente Mónica Landeiro Rodrigues, da Polícia de Segurança Pública, em comissão de serviço, para exercer as funções no cargo de Cooperation Officer in EU Affairs Unit Within Strategy, Governance and External Relations Division at Frontex, por um período de três anos, prorrogável uma única vez, até ao limite de cinco anos.»
+«1 - Nomeia-se a superintendente [nome], da Polícia de Segurança Pública, em comissão de serviço, para exercer as funções no cargo de Cooperation Officer in EU Affairs Unit Within Strategy, Governance and External Relations Division at Frontex, por um período de três anos, prorrogável uma única vez, até ao limite de cinco anos.»
 
 deve ler-se:
 
-«1 - Nomeia-se a superintendente Mónica Landeiro Rodrigues, da Polícia de Segurança Pública, em comissão de serviço, em regime de secondment, para exercer as funções no cargo de Cooperation Officer in EU Affairs Unit Within Strategy, Governance and External Relations Division at Frontex, com efeitos a 1 de fevereiro de 2025, data do efetivo início de funções, por um período de três anos, prorrogável uma única vez, até ao limite de cinco anos.»
+«1 - Nomeia-se a superintendente [nome], da Polícia de Segurança Pública, em comissão de serviço, em regime de secondment, para exercer as funções no cargo de Cooperation Officer in EU Affairs Unit Within Strategy, Governance and External Relations Division at Frontex, com efeitos a 1 de fevereiro de 2025, data do efetivo início de funções, por um período de três anos, prorrogável uma única vez, até ao limite de cinco anos.»
 
 7 de abril de 2025. - A Ministra da Administração Interna, Margarida Blasco.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1196862895:por
 title: Deliberação n.º 1302/2026
 short_title: null
-summary: Ratificação dos atos praticados pelo então delegado regional do Alentejo, mestre Arnaldo Pereira Gonçalves Frade.
+summary: Ratificação dos atos praticados pelo então delegado regional do Alentejo, mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1302/2026
 
-O Conselho Diretivo do Instituto do Emprego e da Formação Profissional, I. P., delibera, ao abrigo do artigo 164.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, ratificar todos os atos praticados pelo então Delegado Regional do Alentejo, o mestre Arnaldo Pereira Gonçalves Frade, entre 1 de maio e 14 de junho de 2026, que se compreendam no âmbito das competências identificadas na Deliberação n.º I/DLB/116/2026/CD, de 27 de outubro e que respeitem os termos e limites na mesma estabelecidos.
+O Conselho Diretivo do Instituto do Emprego e da Formação Profissional, I. P., delibera, ao abrigo do artigo 164.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, ratificar todos os atos praticados pelo então Delegado Regional do Alentejo, o mestre [nome], entre 1 de maio e 14 de junho de 2026, que se compreendam no âmbito das competências identificadas na Deliberação n.º I/DLB/116/2026/CD, de 27 de outubro e que respeitem os termos e limites na mesma estabelecidos.
 
 2026-11-16. - O Presidente do Conselho Diretivo, Domingos Jorge Ferreira Lopes.
 

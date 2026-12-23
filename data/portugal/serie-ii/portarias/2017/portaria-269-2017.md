@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 269/2017
 
-A Tabacaria Mónaco foi fundada em 1875, numa loja pombalina situada entre o Chiado elegante e intelectual e o Rossio histórico. A sua feição atual resultou de um projeto decorativo encomendado em 1893 ao arquiteto Rosendo Carvalheira, então em início de carreira, que mobilizou um grupo excecional de artistas e artesãos, conjugando as cerâmicas de Rafael Bordalo Pinheiro, e as pinturas murais de António Ramalho, com exímios trabalhos de marcenaria.
+A Tabacaria Mónaco foi fundada em 1875, numa loja pombalina situada entre o Chiado elegante e intelectual e o Rossio histórico. A sua feição atual resultou de um projeto decorativo encomendado em 1893 ao arquiteto [nome], então em início de carreira, que mobilizou um grupo excecional de artistas e artesãos, conjugando as cerâmicas de [nome], e as pinturas murais de [nome], com exímios trabalhos de marcenaria.
 
 O espaço representa um notável exemplo da integração das artes, com arquitetura, escultura e pintura trabalhadas numa perspetiva conjunta, de claro gosto burguês, conjugando com humor e leveza a tradição lusitana e o apelo da Europa cosmopolita e glamorosa fin de siécle. Partindo do aproveitamento do exíguo espaço existente, conseguiu-se uma notável composição artística e arquitetónica que articula elementos, géneros e estilos (painéis de azulejos com temática «moderna» e caricatural, pintura naturalista, mobiliário neoclássico, caixilharias neogóticas, entalhamentos neobarrocos) num cenário de gosto eclético, característico do final de Oitocentos, conservado até hoje com notável integridade.
 

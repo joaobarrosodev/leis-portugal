@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Edital n.º 628/2003 (2.ª série)
 
-Edital n.º 628/2003 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com os Decretos-Leis n.os [166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho de 17 de Março de 2003 da presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, sob proposta do conselho científico, encontra-se aberto, pelo prazo de 30 dias a contar desde a data da publicação do presente edital no Diário da República, concurso documental interno geral para o recrutamento de um assistente da carreira de pessoal docente do ensino superior politécnico na área científica de Enfermagem de Saúde Mental e Psiquiátrica.
+Edital n.º 628/2003 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, conjugado com os Decretos-Leis n.os [166/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-1992-274440), de 5 de Agosto, e [204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, torna-se público que, por despacho de 17 de Março de 2003 da presidente do conselho directivo da Escola Superior de Enfermagem de [nome], sob proposta do conselho científico, encontra-se aberto, pelo prazo de 30 dias a contar desde a data da publicação do presente edital no Diário da República, concurso documental interno geral para o recrutamento de um assistente da carreira de pessoal docente do ensino superior politécnico na área científica de Enfermagem de Saúde Mental e Psiquiátrica.
 
 2 - O concurso é válido exclusivamente para o lugar posto a concurso.
 
@@ -106,7 +108,7 @@ Edital n.º 628/2003 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei
 
 4 - Conteúdo funcional - o descrito no n.º 1 do artigo 3.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho.
 
-5 - Local de trabalho - Escola Superior de Enfermagem de Maria Fernanda Resende e outros locais onde a Escola desenvolve as suas actividades.
+5 - Local de trabalho - Escola Superior de Enfermagem de [nome] e outros locais onde a Escola desenvolve as suas actividades.
 
 6 - Vencimento e regalias sociais - de acordo com a tabela remuneratória da carreira docente do ensino superior politécnico e a demais legislação aplicável aos direitos dos funcionários públicos.
 
@@ -118,7 +120,7 @@ Edital n.º 628/2003 (2.ª série). - 1 - Nos termos do disposto no [Decreto-Lei
 
 9.1 - As candidaturas deverão ser formalizadas mediante requerimento segundo as regras estabelecidas no artigo 30.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho.
 
-9.2 - O requerimento a solicitar a admissão ao concurso é dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de Maria Fernanda Resende, entregue pessoalmente na Secção de Pessoal, Expediente Geral e Arquivo ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, dele constando os seguintes elementos:
+9.2 - O requerimento a solicitar a admissão ao concurso é dirigido à presidente do conselho directivo da Escola Superior de Enfermagem de [nome], entregue pessoalmente na Secção de Pessoal, Expediente Geral e Arquivo ou remetido pelo correio, em carta registada com aviso de recepção, para a referida Escola, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, dele constando os seguintes elementos:
 
 a) Identificação completa (nome completo, filiação, naturalidade, estado civil, data de nascimento, número e data do bilhete de identidade e serviço emissor, número fiscal de contribuinte, residência e telefone);
 
@@ -170,23 +172,23 @@ g) Trabalhos realizados - descrição sucinta que permita avaliar a sua importâ
 
 11 - Ao júri reserva-se a possibilidade de solicitar informações complementares ou realizar entrevista, se tal for considerado necessário.
 
-12 - A divulgação da lista de aprovação dos candidatos far-se-á por afixação no quadro de informação geral existente no rés-do-chão do edifício da Escola Superior de Enfermagem de Maria Fernanda Resende, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, após publicação do respectivo edital no Diário da República.
+12 - A divulgação da lista de aprovação dos candidatos far-se-á por afixação no quadro de informação geral existente no rés-do-chão do edifício da Escola Superior de Enfermagem de [nome], sita na Avenida do Brasil, 53-B, 1700-063 Lisboa, após publicação do respectivo edital no Diário da República.
 
-13 - O júri do concurso é constituído pelos seguintes docentes da Escola Superior de Enfermagem de Maria Fernanda Resende:
+13 - O júri do concurso é constituído pelos seguintes docentes da Escola Superior de Enfermagem de [nome]:
 
-Presidente - Professora-coordenadora Maria da Conceição Pina Teixeira.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-adjunta Maria da Conceição Lima Anjo.
+Professora-adjunta [nome].
 
-Professora-adjunta Maria Margarida Nogueira Mota Guedes.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professor-adjunto António Fernando Alves Marrucho.
+Professor-adjunto [nome].
 
-Professora-coordenadora Maria Teresa dos Santos Rebelo.
+Professora-coordenadora [nome].
 
 13.1 - O 1.º vogal efectivo substituirá o presidente nas sua faltas e impedimentos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Deliberação n.º 20/2005
 
-Deliberação n.º 20/2005. - A firma Sandoz, GmbH, titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 20/2005. - A firma [nome], GmbH, titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Aciclovir Sandoz 5%, creme, creme 50 mg/g, concedida em 13 de Novembro de 1998, consubstanciada na autorização com os registos n.os 2819589, 2819688 e 2819787;
+[nome] 5%, creme, creme 50 mg/g, concedida em 13 de Novembro de 1998, consubstanciada na autorização com os registos n.os 2819589, 2819688 e [número];
 
-Amlodipina Sandoz 5 mg comprimidos, comprimido 5 mg, concedida em 12 de Fevereiro de 2004;
+[nome] 5 mg comprimidos, comprimido 5 mg, concedida em 12 de Fevereiro de 2004;
 
-Amlodipina Sandoz 10 mg comprimidos, comprimido 10 mg, concedida em 12 de Fevereiro de 2004;
+[nome] 10 mg comprimidos, comprimido 10 mg, concedida em 12 de Fevereiro de 2004;
 
 requereu ao INFARMED a revogação dos mesmos.
 

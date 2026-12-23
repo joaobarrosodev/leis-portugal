@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1371/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 1 de Junho de 2001:
 
-José Carlos da Silva Mano Dias, técnico superior estagiário, em contrato administrativo de provimento - nomeado definitivamente, na categoria de técnico superior de 2.ª classe da carreira técnica superior de serviço social, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos à data da publicação.
+[nome], técnico superior estagiário, em contrato administrativo de provimento - nomeado definitivamente, na categoria de técnico superior de 2.ª classe da carreira técnica superior de serviço social, do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência, com efeitos à data da publicação.
 
 11 de Junho de 2001. - Pela Direcção Regional do Centro, a Vogal, Adelaide Maria Carvalho China.

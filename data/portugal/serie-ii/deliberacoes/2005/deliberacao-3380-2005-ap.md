@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 3380/2005 - AP
 
-Deliberação n.º 3380/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 28 de Junho de 2005, foi renovado o regime de horário acrescido, quarenta e duas horas semanais, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com a enfermeira especialista Carla Alexandra Correia da Silva, com efeitos a 28 de Junho de 2005, pelo período de um ano.
+Deliberação n.º 3380/2005 - AP. - Por deliberação do conselho de administração deste Hospital de 28 de Junho de 2005, foi renovado o regime de horário acrescido, quarenta e duas horas semanais, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, com a enfermeira especialista [nome], com efeitos a 28 de Junho de 2005, pelo período de um ano.
 
 17 de Agosto de 2005. - O Presidente do Conselho de Administração, Serafim Machado e Sousa.

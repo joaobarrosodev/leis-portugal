@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180310533:por
 title: Deliberação n.º 311/2022
 short_title: null
-summary: Cessação de comissão de serviço de Susana Alexandra de Almeida Martins no cargo de chefe de divisão do Núcleo de
-  Gestão Financeira
+summary: Cessação de comissão de serviço de [nome] no cargo de chefe de divisão do Núcleo de Gestão Financeira
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ validation:
 
 # Deliberação n.º 311/2022
 
-Cessação de Comissão de Serviço da Chefe de Divisão do Núcleo de Gestão Financeira do Alto Comissariado para as Migrações, IP, Licenciada Susana Alexandra de Almeida Martins
+Cessação de Comissão de Serviço da Chefe de Divisão do Núcleo de Gestão Financeira do Alto Comissariado para as Migrações, IP, Licenciada [nome]
 
-Nos termos conjugados da alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com fundamento no disposto na subalínea iv) da alínea e) do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, torna-se público que por despacho do Conselho Diretivo do Alto Comissariado para as Migrações, I. P., foi cessada a pedido da licenciada Susana Alexandra de Almeida Martins, a comissão de serviço no cargo de Chefe de Divisão do Núcleo de Gestão Financeira, deste Instituto, com efeitos a 31 de dezembro de 2021, para o qual tinha sido nomeada, como dirigente intermédio de 2.º grau em regime de substituição.
+Nos termos conjugados da alínea d) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com fundamento no disposto na subalínea iv) da alínea e) do n.º 1 do artigo 25.º do Estatuto do Pessoal Dirigente da Administração Central, Local e Regional do Estado, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, torna-se público que por despacho do Conselho Diretivo do Alto Comissariado para as Migrações, I. P., foi cessada a pedido da licenciada [nome], a comissão de serviço no cargo de Chefe de Divisão do Núcleo de Gestão Financeira, deste Instituto, com efeitos a 31 de dezembro de 2021, para o qual tinha sido nomeada, como dirigente intermédio de 2.º grau em regime de substituição.
 
 4 de janeiro de 2022. - O Vogal do Conselho Diretivo, José Reis.
 

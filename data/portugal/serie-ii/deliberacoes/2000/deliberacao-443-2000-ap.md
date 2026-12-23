@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,83 +90,83 @@ Nomeadas as direcções dos seguintes Centros de Saúde:
 
 Centro de Saúde de Barcelinhos:
 
-Directora - Dr.ª Maria Helena Brito de Oliveira Neves Pereira.
+Directora - Dr.ª [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria de Fátima Rodrigues Neiva Pacheco.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - assistente administrativo principal, Francisco José Neves Pereira.
+Vogal administrativo - assistente administrativo principal, [nome].
 
 Centro de Saúde de Braga I:
 
-Director - Dr. José António Pereira Fernandes.
+Director - Dr. [nome].
 
-Vogal de Enfermagem - enfermeira-chefe, Maria de Lurdes Macedo.
+Vogal de Enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - chefe de secção, Maria da Conceição da Cunha Osório.
+Vogal administrativo - chefe de secção, [nome].
 
 Centro de Saúde de Cabeceiras de Basto:
 
-Director - Dr. Serafim China Pereira.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria da Conceição Mendes Pinto Gonçalves.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - chefe de secção, Inácio Valadares Teixeira.
+Vogal administrativo - chefe de secção, [nome].
 
 Centro de Saúde de Fafe:
 
-Director - Dr. Raul Jorge Fernandes da Cunha.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeiro-chefe, Albertino Domingues.
+Vogal de enfermagem - enfermeiro-chefe, [nome].
 
-Vogal administrativo - chefe de secção, Orlanda do Céu Freitas Gonçalves.
+Vogal administrativo - chefe de secção, [nome].
 
 Centro de Saúde da Póvoa de Lanhoso:
 
-Director - Dr.ª Maria Helena Barbosa de Albuquerque Pardal de Oliveira.
+Director - Dr.ª [nome].
 
-Vogal de enfermagem - enfermeira especialista, Elisabeth Vieira Barros Cruz.
+Vogal de enfermagem - enfermeira especialista, [nome].
 
-Vogal administrativo - chefe de secção, Cristiano de Brandão Lopes.
+Vogal administrativo - chefe de secção, [nome].
 
 Centro de Saúde das Taipas:
 
-Director - Maria de Lourdes Alheiros Pinto Lisboa.
+Director - [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria Rosa Martins Pimenta Duarte e Sousa.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - assistente administrativa especialista, Maria Ercília Pinto Teixeira de Carvalho.
+Vogal administrativo - assistente administrativa especialista, [nome].
 
 Centro de Saúde de Terras de Bouro:
 
-Director - Dr. Henrique Manuel da Silva Botelho.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeiro graduado, António de Sousa.
+Vogal de enfermagem - enfermeiro graduado, [nome].
 
-Vogal administrativo - assistente administrativo especialista, José Vieira Martins.
+Vogal administrativo - assistente administrativo especialista, [nome].
 
 Centro de Saúde de Vieira do Minho:
 
-Director - Dr. Alfredo Inácio Abreu Ramalho.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Isabel Maria.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - assistente administrativa especialista, Maria da Conceição Leite Almeida Forte.
+Vogal administrativo - assistente administrativa especialista, [nome].
 
 Centro de Saúde de Vila Verde:
 
-Director - Dr. Rogério Pinto da Costa.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria Leonor Leitão Teixeira.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - chefe de secção, Joaquina Carolina Rocha Dias Pinheiro.
+Vogal administrativo - chefe de secção, [nome].
 
 Centro de Saúde de Vizela:
 
-Director - Dr. Miguel de Meneses Craveiro Costa.
+Director - Dr. [nome].
 
-Vogal de enfermagem - enfermeira-chefe, Maria Isabel Azevedo Couto Ribeiro Fontes.
+Vogal de enfermagem - enfermeira-chefe, [nome].
 
-Vogal administrativo - chefe de secção, Maria da Conceição Cruz Carvalho Martins.
+Vogal administrativo - chefe de secção, [nome].
 
 (Isentos de fiscalização prévia do Tribunal de Contas. Não são devidos emolumentos.)
 

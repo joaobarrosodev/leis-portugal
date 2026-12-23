@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:208441031:por
 title: Deliberação n.º 272/2023
 short_title: null
-summary: Designação, em regime de substituição, da mestre Ana Marta Alexandre de Lemos para o cargo de chefe de divisão do
-  Gabinete de Gestão Orçamental e Financeira do Instituto de Proteção e Assistência na Doença, I. P.
+summary: Designação, em regime de substituição, da mestre [nome] para o cargo de chefe de divisão do Gabinete de Gestão Orçamental
+  e Financeira do Instituto de Proteção e Assistência na Doença, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Considerando a vacatura do cargo de chefia correspondente ao Gabinete de Gestão
 
 Considerando que importa proceder à designação do dirigente daquela unidade orgânica de forma a garantir o seu normal funcionamento, ainda que em regime de substituição;
 
-Designa-se, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços Organismos da Administração Pública, a mestre Ana Marta Alexandre de Lemos, técnica superior da Direção-Geral de Alimentação e Veterinária, para exercer o cargo de Chefe de Divisão do Gabinete de Gestão Orçamental e Financeira (GGOF), do Departamento de Recursos Financeiros da ADSE, I. P.;
+Designa-se, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que aprovou o Estatuto do Pessoal Dirigente dos Serviços Organismos da Administração Pública, a mestre [nome], técnica superior da Direção-Geral de Alimentação e Veterinária, para exercer o cargo de Chefe de Divisão do Gabinete de Gestão Orçamental e Financeira (GGOF), do Departamento de Recursos Financeiros da ADSE, I. P.;
 
 A trabalhadora possui os requisitos legais exigidos para provimento no respetivo cargo dirigente, bem como as capacidades, experiência e conhecimentos adequados ao perfil do lugar a prover, conforme Sinopse Curricular anexa.
 
@@ -105,31 +107,7 @@ A designação produz efeitos desde 1 de fevereiro de 2023.
 
 Sinopse curricular
 
-1 - Dados Pessoais:
-
-Nome: Ana Marta Alexandre de Lemos.
-
-2 - Habilitações Académicas:
-
-Pós-Graduação em Contabilidade e Fiscalidade no INDEG - Instituto Superior de Ciências do Trabalho e da Empresa, em 2018;
-
-Mestrado em Informática Aplicada à Sociedade da Informação e do Conhecimento no Instituto Superior de Ciências do Trabalho e da Empresa, em 2016;
-
-Licenciatura em Organização e Gestão de Empresas no Instituto Superior de Ciências do Trabalho e da Empresa, em 2002.
-
-3 - Formação Profissional mais relevante:
-
-Formação no âmbito do Centro de Business Analytics; Conceitos Genéricos de GERFIP e Processos de Receita Financeiro, promovida pela Entidade de Serviços Partilhados da Administração Pública, I. P. (eSPap I. P.), em maio de 2022;
-
-Formação no âmbito do SNC-AP - Transição em GERFIP para SNC-AP - Integração de Saldos, promovida pela Entidade de Serviços Partilhados da Administração Pública, I. P. (eSPap I. P.), em outubro de 2021;
-
-Formação no âmbito do Sistema de Normalização Contabilística para administrações públicas (SNC-AP) promovida pela Unidade de Implementação da Lei de Enquadramento Orçamental (UniLeo) e pela Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas (INA I. P.), de outubro de 2017 a maio de 2018;
-
-Formação no âmbito da Contabilidade Autárquica-POCAL, promovida pela Tecnin, em dezembro de 2011;
-
-Formação no âmbito da Lei das Finanças Locais, promovida pela Tecnin, de novembro de 2008 a fevereiro de 2009.
-
-4 - Experiência Profissional:
+[…]
 
 1 de outubro de 2021 - Técnica Superior na Divisão de Gestão Financeira na Direção Geral de Alimentação e Veterinária (DGAV);
 

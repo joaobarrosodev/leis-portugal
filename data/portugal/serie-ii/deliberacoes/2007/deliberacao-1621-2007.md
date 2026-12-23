@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1731713:por
 title: Deliberação n.º 1621/2007
 short_title: null
-summary: Prorrogação do regime de horário acrescido à técnica principal de farmácia Maria Teresa dos Santos Oliveira Botelho
+summary: Prorrogação do regime de horário acrescido à técnica principal de farmácia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1621/2007
 
-Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2007, foi autorizada a prorrogação do regime de horário acrescido à técnica de diagnóstico e terapêutica Maria Teresa dos Santos Oliveira Botelho, técnica principal de farmácia, com efeitos a partir de 1 de Setembro de 2007, até à contratação de novos elementos.
+Por deliberação do conselho de administração deste Hospital de 19 de Julho de 2007, foi autorizada a prorrogação do regime de horário acrescido à técnica de diagnóstico e terapêutica [nome], técnica principal de farmácia, com efeitos a partir de 1 de Setembro de 2007, até à contratação de novos elementos.
 
 24 de Julho de 2007. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

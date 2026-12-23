@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 551/2002
 
-Deliberação n.º 551/2002. - Considerando que a empresa Raul Vieira, Lda., requereu, ao abrigo do artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, autorização para introdução no mercado do produto farmacêutico homeopático Cineraria-Injeel (PFH/459/99), distribuído em Portugal pela mesma empresa;
+Deliberação n.º 551/2002. - Considerando que a empresa [nome], Lda., requereu, ao abrigo do artigo 13.º do [Decreto-Lei n.º 94/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-1995-513873), de 9 de Maio, autorização para introdução no mercado do produto farmacêutico homeopático Cineraria-Injeel (PFH/459/99), distribuído em Portugal pela mesma empresa;
 
 Considerando que o produto farmacêutico homeopático Cineraria-Injeel tem na sua composição a matéria-prima Cineraria maritima, que contém alcalóides pirrolizidinicos, que é uma das substâncias com características mutagénicas e carcinogénicas, na diluição D10;
 

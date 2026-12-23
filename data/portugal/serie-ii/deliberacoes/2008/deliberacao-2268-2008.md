@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2208901:por
 title: Deliberação n.º 2268/2008
 short_title: null
-summary: Acumulação de funções privadas - enfermeiro António Correia Pereira
+summary: Acumulação de funções privadas - enfermeiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho do Conselho de Administração do Centro Hospitalar de Coimbra, E.P.E., de 31.07.2008, no uso da competência delegada (Isento de Fiscalização Prévia do Tribunal de Contas), foi autorizada a acumulação de funções privadas a:
 
-António Correia Pereira, Enfermeiro Graduado (Nível 1) do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E.
+[nome], Enfermeiro Graduado (Nível 1) do quadro de pessoal do Centro Hospitalar de Coimbra, E.P.E.
 
 6 de Agosto de 2008. - O Director do Serviço de Gestão de Recursos Humanos, Jorge Teixeira.

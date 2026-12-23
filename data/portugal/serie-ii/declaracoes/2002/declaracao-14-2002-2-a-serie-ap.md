@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ Declaração n.º 14/2002 (2.ª série) - AP. - Por despacho do conselho de admi
 
 Autorizada a prorrogação do regime de trabalho de horário acrescido de quarenta e duas horas semanais, por mais um ano, com as seguintes profissionais de enfermagem desta instituição:
 
-Maria de Fátima de Loureiro Ribeiro Marques e Ana Luísa Penicheiro Jesus Correia, enfermeiras especialistas - com efeitos a 16 de Fevereiro de 2002.
+[nome], enfermeiras especialistas - com efeitos a 16 de Fevereiro de 2002.
 
-Vitória da Conceição Marques da Costa, enfermeira graduada - com efeitos a 1 de Fevereiro de 2002.
+[nome], enfermeira graduada - com efeitos a 1 de Fevereiro de 2002.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,15 +90,15 @@ Ao abrigo do disposto no artigo 9.º do Regulamento de Publicação de Actos no 
 
 Onde se lê:
 
-«3 - Filomena Maria Monteiro Rodrigues de Oliveira Magalhães - 1.º escalão, índice 340;
+«3 - [nome] - 1.º escalão, índice 340;
 
-4 - Isabel Margarida Nogueira de Oliveira Ribeiro Gomes - 1.º escalão, índice 340.»
+4 - [nome] - 1.º escalão, índice 340.»
 
 Deve ler -se:
 
-«3 - Filomena Maria Monteiro Rodrigues de Oliveira Magalhães - adjunta parlamentar especialista - 1.º escalão, índice 340;
+«3 - [nome] - adjunta parlamentar especialista - 1.º escalão, índice 340;
 
-4 - Isabel Margarida Nogueira de Oliveira Ribeiro Gomes - adjunta parlamentar especialista - 1.º escalão, índice 340.»
+4 - [nome] - adjunta parlamentar especialista - 1.º escalão, índice 340.»
 
 12 de Agosto de 2010. - A Secretária-Geral, Adelina Sá Carvalho.
 

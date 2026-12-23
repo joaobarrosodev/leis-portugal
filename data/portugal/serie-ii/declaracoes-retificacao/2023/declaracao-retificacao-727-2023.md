@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão o [Despacho n.º 8116/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8116-2023-216770755), de 4 de julho, publicado no Diário da República, 2.ª série, n.º 153, de 8 de agosto de 2023, retifica-se que onde se lê:
 
-«Paulo Jorge Fernando Gonçalves Dias»
+«[nome]»
 
 deve ler-se:
 
-«Paulo Fernando Gonçalves Dias»
+«[nome]»
 
 14 de setembro de 2023. - O Inspetor-Geral, Luís Capela.
 

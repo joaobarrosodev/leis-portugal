@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,19 +102,19 @@ Quadro de oficiais PA:
 
 Tenente-coronel:
 
-MAJ PA ADCN 032139-H, Fernando Marques do Nascimento Rijo, QGRSLANT.
+MAJ PA ADCN [número], [nome], QGRSLANT.
 
-MAJ PA ADCN 018041-G, João Nunes Sanches, SPJM.
+MAJ PA ADCN [número], [nome], SPJM.
 
-MAJ PA ADCN 032130-D, José António dos Reis Mendonça, DGPDN.
+MAJ PA ADCN [número], [nome], DGPDN.
 
-MAJ PA ADCN 031382-D, Paulo Alexandre Lucas de Almeida, MDN.
+MAJ PA ADCN [número], [nome], MDN.
 
-MAJ PA ADCN 020262-C, José Manuel Ventura da Silva, SPJM.
+MAJ PA ADCN [número], [nome], SPJM.
 
-MAJ PA Q 018049-B, Agostinho Barrento Marques, COFA.
+MAJ PA Q [número], [nome], COFA.
 
-Os cinco primeiros destes oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o sexto ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR PA 020264-K, Joaquim Maria Leitão dos Santos, verificada em 5 de Abril de 2004.
+Os cinco primeiros destes oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o sexto ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR PA [número], [nome], verificada em 5 de Abril de 2004.
 
 Contam a antiguidade e os efeitos administrativos desde 5 de Abril de 2004.
 

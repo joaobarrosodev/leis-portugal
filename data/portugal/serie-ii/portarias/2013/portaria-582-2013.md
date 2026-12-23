@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,18 +94,18 @@ validation:
 
 Manda o Chefe do Estado-Maior da Força Aérea que os militares em seguida mencionados, ingressem na especialidade Técnicos de Pessoal e Apoio Administrativo, da categoria de Oficiais do regime de contrato, no posto de Aspirante a Oficial, de acordo com o estabelecido na alínea a) do n.º 1 e n.º 4 do artigo 296.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por terem concluído a Instrução Complementar com aproveitamento em 25 de julho de 2013.
 
-ASPOFG TPAA 138289 G Ricardo Joel Simões Fernandes Pedro DP
+ASPOFG TPAA [número] G [nome]
 
-ASPOFG TPAA 138292 G José Dinarte Mendonça Gomes DINST
+ASPOFG TPAA [número] G [nome]
 
-ASPOFG TPAA 138291 J Bernardo Mendes de Sotto Mayor Pizarro CA
+ASPOFG TPAA [número] J [nome]
 
-ASPOFG TPAA 138290 L Márcio António Alonso Tina SAS
+ASPOFG TPAA [número] L [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 10 de abril de 2013.
 
 Mantêm a posição remuneratória em que se encontram.
 
-5 de agosto de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+5 de agosto de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea e após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 207193281

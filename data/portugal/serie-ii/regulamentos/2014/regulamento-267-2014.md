@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ validation:
 
 Ouvidos os Conselhos Técnico-Científico e Pedagógico, foi aprovado por Despacho do Diretor n.º 3/2013, de 12 de setembro, o Regulamento de Creditação do ISLA - Instituto Superior de Gestão e Administração de Santarém, nos termos do n.º 1 do artigo 45.º-A do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na redação que lhe foi dada pelos Decretos-Leis n.os [107/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), de 25 de junho, [230/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2009-489773), de 14 de setembro e [115/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2013-498487), de 7 de agosto, que se publica.
 
-6 de junho de 2014. - O Diretor, Domingos Martinho. - O Gerente, Manuel de Almeida Damásio.
+6 de junho de 2014. - O Diretor, Domingos Martinho. - O Gerente, [nome].
 
 Regulamento de Creditação do ISLA - Instituto Superior de Gestão e Administração de Santarém
 

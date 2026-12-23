@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -97,168 +99,168 @@ validation:
 
 # Despacho (extrato) n.º 5048/2022
 
-Por despacho do Presidente do Grupo Parlamentar do Partido Socialista, Deputado Eurico Brilhante Dias, de 4 de abril de 2022, nos termos do n.º 5 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, são nomeados para o exercício de funções no Grupo Parlamentar do Partido Socialista, com efeitos a 29 de março de 2022:
+Por despacho do Presidente do Grupo Parlamentar do Partido Socialista, Deputado [nome], de 4 de abril de 2022, nos termos do n.º 5 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, na sua atual redação, são nomeados para o exercício de funções no Grupo Parlamentar do Partido Socialista, com efeitos a 29 de março de 2022:
 
 Chefe do Gabinete:
 
-Marta Alexandra Correia da Costa.
+[nome].
 
 Adjunto:
 
-António José Fernandes Cancela.
+[nome].
 
-Mariana Polido Almeida.
+[nome].
 
-Nuno Alexandre Augusto Saraiva.
+[nome].
 
 Assessor, Nível I:
 
-Maria Ascensão Adirão Duarte.
+[nome].
 
-Ana Margarida Rocha Antunes.
+[nome].
 
 Assessor, Nível I, Escalão 1:
 
-Patrocínia Rodrigues do Vale César.
+[nome].
 
 Assessor, Nível II:
 
-Ana Luís Cleto Vaz Pimentel.
+[nome].
 
-João Luís Soeiro Graça Pina.
+[nome].
 
-João Manuel Alcario Rato.
+[nome].
 
-João Soares Palmeiro Novo.
+[nome].
 
-Luís Miguel Costa Andrade.
+[nome].
 
-Maria Luís Pereira Vaz.
+[nome].
 
-Pedro Duarte Silva.
+[nome].
 
-Rodrigo Sousa Oliveira.
+[nome].
 
-Susana Isabel Costa Dutra.
+[nome].
 
 Assessor, Nível III:
 
-Carla Maria Ferraz Dias Alves.
+[nome].
 
-Mário Nuno Duarte Jerónimo.
+[nome].
 
 Assessor, Nível IV:
 
-Carlos Alberto Pinto Ribeiro.
+[nome].
 
-Joana Ataíde Mota Melo Antunes.
+[nome].
 
-Miguel Gonçalves Póvoa de Figueiredo Bolito.
+[nome].
 
 Assessor, Nível V:
 
-Pedro Francisco Dias de Vasconcelos Almeida.
+[nome].
 
 Secretária de Direção:
 
-Ana Margarida Silvestre.
+[nome].
 
-Carla Maria Graça Saraiva Anjos.
+[nome].
 
-Fátima Mafalda Miguéns Castelo de Almeida.
+[nome].
 
-Maria de Fátima Ferreira Peres.
+[nome].
 
-Maria da Graça Oliveira Lima Pirralho.
+[nome].
 
-Patrícia Andreia Saraiva Moreirinhas.
+[nome].
 
 Secretária de Gabinete:
 
-Aida Alexandra dos Santos Silveira Santos.
+[nome].
 
-Alice Cristina Alves Caetano.
+[nome].
 
-Carla Lopes da Silva Correia.
+[nome].
 
-Célia de Jesus Pereira.
+[nome].
 
-Isabel de Fátima Amaral Rolim de Almeida.
+[nome].
 
-Isabel Maria Pires Martins.
+[nome].
 
-Luísa Maria da Costa Naicker.
+[nome].
 
-Maria João Gomes Henriques de Carvalho Pino.
+[nome].
 
-Maria João Rodrigues Pires Mourão dos Santos.
+[nome].
 
-Maria Madalena Moreira Serra.
+[nome].
 
-Maria Manuela Ferreira de Carvalho Saldanha da Cruz.
+[nome].
 
-Susana Maria Pereira da Costa.
+[nome].
 
 Técnico de Apoio, Nível I:
 
-António Jorge Moreira Ferreira.
+[nome].
 
-José Alberto Vaz Raimundo.
+[nome].
 
-José Manuel Torrejais Miranda.
+[nome].
 
-Manuel Salvador Araújo Senra.
+[nome].
 
-Maria Raquel Eduardo Silva.
+[nome].
 
-Nuno Miguel da Costa Pereira Jerónimo Martins.
+[nome].
 
 Técnico de Apoio, Nível II:
 
-Bruno Alexandre Nabais dos Santos.
+[nome].
 
-Carla Maria Almeida Sousa Dias.
+[nome].
 
-Carlos Alexandre Simões Godinho.
+[nome].
 
-Armando José César Solheiro.
+[nome].
 
-Maria Carolina Bolinhas Almeida.
+[nome].
 
 Técnico de Apoio, Nível III:
 
-Filipa Andreia Oliveira Matias.
+[nome].
 
-Iva Miguel Alves Mendes Guerra.
+[nome].
 
-Patrícia Sofia Meireles Aires Sampaio Lourenço.
+[nome].
 
-Vasco José Laranjo Valgrande e Patacas Gonçalves.
+[nome].
 
 Técnico de Apoio, Nível IV:
 
-Carlos César de Melo Osório de Mendonça.
+[nome].
 
 Técnico de Apoio, Nível V:
 
-Cláudia Raquel dos Santos Gonçalves Nunes.
+[nome].
 
 Assistente, Nível I:
 
-Catarina Ramos Correia.
+[nome].
 
 Assistente, Nível III:
 
-Maria Teresa Costa Azevedo Gomes.
+[nome].
 
 Motorista:
 
-Agostinho de Jesus Abrantes Pacheco.
+[nome].
 
-Frederico Miguel Valente Teixeira Santos Silva.
+[nome].
 
-Jaime Correia da Silva Matos.
+[nome].
 
-João José Batalha Castanheira.
+[nome].
 
-Marco André Almeida Carvalho Moreira Raposo.
+[nome].

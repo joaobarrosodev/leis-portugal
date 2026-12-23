@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 1147/2002 (2.ª série)
 
-Portaria n.º 1147/2002 (2.ª série). - Considerando extraordinários, relevantes e distintíssimos os serviços prestados pelo general piloto aviador António José Vaz Afonso, no momento em que se celebra o cinquentenário da Força Aérea, e atento o louvor n.º 499/2002, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2002, manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do artigo 31.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o general piloto aviador António José Vaz Afonso.
+Portaria n.º 1147/2002 (2.ª série). - Considerando extraordinários, relevantes e distintíssimos os serviços prestados pelo general piloto aviador [nome], no momento em que se celebra o cinquentenário da Força Aérea, e atento o louvor n.º 499/2002, publicado no Diário da República, 2.ª série, n.º 96, de 24 de Abril de 2002, manda o Ministro de Estado e da Defesa Nacional, nos termos da alínea a) do artigo 25.º, do artigo 31.º e do n.º 1 do artigo 62.º do Regulamento da Medalha Militar, aprovado pelo Decreto-Lei n.º 566/71, de 20 de Dezembro, condecorar com a medalha de ouro de serviços distintos o general piloto aviador [nome].
 
 9 de Julho de 2002. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

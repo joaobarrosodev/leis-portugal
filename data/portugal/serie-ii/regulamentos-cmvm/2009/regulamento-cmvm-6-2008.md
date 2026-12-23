@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ O presente Regulamento surge no âmbito do desenvolvimento do conteúdo e das es
 
 Com o intuito de estruturar o reporte da informação financeira por parte das entidades gestoras, de forma harmonizada, permitindo uma maior facilidade e celeridade de envio, o presente Regulamento altera o [Regulamento da CMVM n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/4-2007-848731), remetendo para Instrução da CMVM a concretização das especificações técnicas a que este deve obedecer.
 
-Assim, ao abrigo do disposto no n.º 3 do artigo 10.º, no n.º 3 do artigo 26.º, no n.º 5 do artigo 32.º, no n.º 4 do artigo 40.º e no artigo 44.º, todos do [Decreto-Lei n.º 357-C/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-c-2007-241224), de 31 de Outubro e no n.º 1 do artigo 369.º do Código dos Valores Mobiliários, ouvidos a Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a Euronext Lisbon - Sociedade Gestora de Mercados Regulamentados, S. A., o OMIP - Operador do Mercado Ibérico de Energia (Pólo Português), Sociedade Gestora de Mercado Regulamentado, S. A., a OMIClear - Sociedade de Compensação de Mercados de Energia, S.G.C.C.C.C., S. A., o OPEX - SGSNM, S. A., a Direcção do Pexsettle e a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o Conselho Directivo da CMVM aprovou o seguinte Regulamento:
+Assim, ao abrigo do disposto no n.º 3 do artigo 10.º, no n.º 3 do artigo 26.º, no n.º 5 do artigo 32.º, no n.º 4 do artigo 40.º e no artigo 44.º, todos do [Decreto-Lei n.º 357-C/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-c-2007-241224), de 31 de Outubro e no n.º 1 do artigo 369.º do Código dos Valores Mobiliários, ouvidos a Interbolsa - Sociedade Gestora de Sistemas de Liquidação e de Sistemas Centralizados de Valores Mobiliários, S. A., a [nome] - Sociedade Gestora de Mercados Regulamentados, S. A., o OMIP - Operador do Mercado Ibérico de Energia (Pólo Português), Sociedade Gestora de Mercado Regulamentado, S. A., a OMIClear - Sociedade de Compensação de Mercados de Energia, S.G.C.C.C.C., S. A., o OPEX - SGSNM, S. A., a Direcção do Pexsettle e a MTS Portugal - Sociedade Gestora do Mercado Especial de Dívida Pública, SGMR, S. A., o Conselho Directivo da CMVM aprovou o seguinte Regulamento:
 
 ###### Artigo 1.º — Alterações ao [Regulamento da CMVM n.º 4/2007](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/4-2007-848731)
 

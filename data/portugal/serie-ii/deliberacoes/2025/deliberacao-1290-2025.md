@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:939189040:por
 title: Deliberação n.º 1290/2025
 short_title: null
-summary: Designação, em regime de substituição, no cargo de chefe da Divisão de Atendimento, da licenciada Maria Raquel Ferreira
-  da Silva Moreira.
+summary: Designação, em regime de substituição, no cargo de chefe da Divisão de Atendimento, da licenciada [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +108,7 @@ validation:
 
 # Deliberação n.º 1290/2025
 
-Designação, em regime de substituição, no cargo de Chefe da Divisão de Atendimento, da Licenciada Maria Raquel Ferreira da Silva Moreira
+Designação, em regime de substituição, no cargo de Chefe da Divisão de Atendimento, da Licenciada [nome]
 
 Considerando que o [Decreto-Lei n.º 56/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2012-553603), de 12 de março, alterado pelos [Decreto-Lei n.º 55/2016](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2016-75207498), de 26 de agosto, [Decreto-Lei n.º 108/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), de 31 de dezembro, [Decreto-Lei n.º 101-D/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), de 7 de dezembro e [Decreto-Lei n.º 122/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921), de 31 de dezembro e a Portaria n.º 108/2013, de 15 de março, alterada pela Portaria n.º 170/2019, de 31 de maio, aprovaram, respetivamente a Orgânica e os Estatutos da Agência Portuguesa do Ambiente, I. P. (APA, I. P.);
 
@@ -115,7 +116,7 @@ Considerando a vacatura do lugar de Chefe da Divisão de Atendimento da APA, I. 
 
 O Conselho Diretivo da APA, I. P. delibera, nos termos dos n.os1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Proceder à designação, em regime de substituição, da Licenciada Maria Raquel Ferreira da Silva Moreira, no cargo de Chefe da Divisão de Atendimento.
+Proceder à designação, em regime de substituição, da Licenciada [nome], no cargo de Chefe da Divisão de Atendimento.
 
 A designada possui o perfil, experiência e conhecimentos adequados à prossecução das atribuições e objetivos do serviço e é dotada da necessária competência e aptidão para o exercício do cargo, conforme resulta da respetiva síntese curricular, anexa à presente deliberação.
 
@@ -125,40 +126,6 @@ A presente deliberação foi aprovada na reunião do Conselho Diretivo da APA, I
 
 Síntese curricular
 
-Dados pessoais:
-
-Nome: Maria Raquel Ferreira da Silva Moreira
-
-Data de Nascimento: [data].
-
-Habilitações académicas:
-
-Licenciatura em Ciências da Educação - Faculdade de Psicologia e de Ciências da Educação da Universidade do Porto.
-
-Pós-Graduação em Direito do Ordenamento, do Urbanismo e do Ambiente na Faculdade de Direito da Universidade de Coimbra
-
-Formação profissional:
-
-Frequência do Programa Doutoral em Território, Riscos e Políticas Públicas (3.º Ciclo) - Universidade de Aveiro
-
-Frequência da Especialização em Conservação Preventiva de Documentos Gráficos e Fotográficos - Faculdade de Letras da Universidade do Porto
-
-Proteção de Dados na Gestão da Informação - Faculdade de Letras da Universidade do Porto
-
-Regime Geral das Contraordenações - o processo contraordenacional e algumas questões práticas - IGAP - Instituto de Gestão e Administração Pública
-
-Instrução de Processos Jurídicos - Ministério do Ambiente e do Ordenamento do Território
-
-Contratação Pública - INA - Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas
-
-Sistema de Arquivo: A Produção, A Organização e a Avaliação (S29_2) (S29_1) - BAD Associação Portuguesa da Bibliotecários, Arquivistas e Documentalistas
-
-A Arquivística (S29_1) - BAD Associação Portuguesa da Bibliotecários, Arquivistas e Documentalistas
-
-Outras: Diversas ações de formação no âmbito RGPD, Segurança Cibernética, Recursos Hídricos e Ambiente.
-
-Atividade profissional:
-
-Desde 2010 até ao presente - Integrou o quadro de pessoal da Administração da Região Hidrográfica do Norte sendo, atualmente, Técnica Superior da Agência Portuguesa do Ambiente na Divisão Administrativa e Financeira da ARH do Norte
+[…]
 
 319625129

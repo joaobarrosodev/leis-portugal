@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Mobilidade intercarreiras dentro do mesmo órgão ou serviço
 
 Para os devidos efeitos, torne-se público que, de acordo com o previsto no artigo 92.º, e seguintes do anexo I da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, na sua atual redação, que aprovou a Lei Geral do Trabalho em Funções Públicas, por meu despacho, de 07 de abril de 2026, foi autorizada a mobilidade interna pelo período de 18 meses, com efeito a 01 de maio de 2026, do trabalhador titular de contrato de trabalho em funções públicas por tempo indeterminado, a saber:
 
-David Manuel Sousa Pinheiro, mobilidade intercarreiras de Assistente Técnico, para exercer funções de Técnico Superior na União de Freguesias da Cidade de Santarém, passando a auferir pela 1.ª posição nível 16 (1.499,15 euros).
+[nome], mobilidade intercarreiras de Assistente Técnico, para exercer funções de Técnico Superior na União de Freguesias da Cidade de Santarém, passando a auferir pela 1.ª posição nível 16 (1.499,15 euros).
 
 9 de abril de 2026. - O Presidente da União de Freguesias da Cidade de Santarém Alfredo Condeço Amante.
 

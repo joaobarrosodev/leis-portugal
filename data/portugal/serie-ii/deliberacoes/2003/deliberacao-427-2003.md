@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 427/2003
 
-Deliberação n.º 427/2003. - Por deliberação do conselho de administração de 18 de Dezembro de 2002, foi deliberado delegar no presidente do conselho de administração, Dr. Pedro dos Reis Pedroso de Lima, e no administrador-delegado, Dr. António Paraíso de Almeida Machado, as competências previstas nos n.os 9 a 40 do mapa II do anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, bem como subdelegar nos mesmos órgãos de administração as competências previstas nos n.os 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 e 1.7 do despacho n.º 21 428/2002, do Secretário de Estado Adjunto do Ministro da Saúde de 23 de Agosto de 2002, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002. A presente deliberação produz efeitos desde 2 de Novembro de 2002, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora delegados e subdelegados.
+Deliberação n.º 427/2003. - Por deliberação do conselho de administração de 18 de Dezembro de 2002, foi deliberado delegar no presidente do conselho de administração, Dr. [nome], e no administrador-delegado, Dr. [nome], as competências previstas nos n.os 9 a 40 do mapa II do anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, bem como subdelegar nos mesmos órgãos de administração as competências previstas nos n.os 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 e 1.7 do despacho n.º 21 428/2002, do Secretário de Estado Adjunto do Ministro da Saúde de 23 de Agosto de 2002, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002. A presente deliberação produz efeitos desde 2 de Novembro de 2002, ficando por este meio ratificados todos os actos entretanto praticados no âmbito dos poderes agora delegados e subdelegados.
 
 25 de Fevereiro de 2003. - O Director, Pedro dos Reis Pedroso de Lima.

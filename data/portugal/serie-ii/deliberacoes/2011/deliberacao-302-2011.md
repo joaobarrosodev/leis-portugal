@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2014672:por
 title: Deliberação n.º 302/2011
 short_title: null
-summary: Nomeação em regime de substituição no cargo de delegado distrital de Viação da Guarda do licenciado José Manuel Almeida
-  Cunha Coelho
+summary: Nomeação em regime de substituição no cargo de delegado distrital de Viação da Guarda do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,36 +110,16 @@ validation:
 
 Nomeação em regime de substituição
 
-Considerando a iminente vacatura do lugar de Delegado Distrital de Viação da Guarda, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear o licenciado José Manuel Almeida Cunha Coelho, para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
+Considerando a iminente vacatura do lugar de Delegado Distrital de Viação da Guarda, por se atingir o fim do prazo de nomeação do respectivo titular, o Conselho Directivo, no exercício dos poderes que lhe são conferidos pelo [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril, e pela Portaria n.º 545/2007, de 30 de Abril, delibera nomear o licenciado [nome], para exercer aquele cargo, em regime de substituição, nos termos dos n.os 1 e 2 do artigo 27.º, conjugado com o n.º 9 do artigo 21.º, ambos da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro e pela [Lei n.º 3-B/2010](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), de 28 de Abril, articulado com o [Despacho n.º 507/2010](https://diariodarepublica.pt/dr/detalhe/despacho/507-2010-1797459) de 30 de Novembro de 2009, publicado no Diário da República n.º 5, 2.ª série, de 8 de Janeiro de 2010.
 
 Mais deliberou o Conselho Directivo abrir concurso de recrutamento e selecção com vista ao provimento do referido cargo.
 
 A presente deliberação produz efeitos a partir de 17 de Janeiro de 2011.
 
-6 de Janeiro de 2011. - O Vogal, Jorge Batista e Silva, Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
+6 de Janeiro de 2011. - O Vogal, [nome], Presidente do IMTT, I. P., nos termos do artigo 15.º do C. P. A.
 
 Nota Curricular
 
-I - Dados pessoais:
-
-Nome - José Manuel Almeida Cunha Coelho
-
-Data de nascimento - [data]
-
-Nacionalidade - Portuguesa
-
-II - Habilitações literárias:
-
-Licenciatura em Engenharia Electrotécnica, ramo de Sistemas Industriais, pela Faculdade de Ciências e Tecnologia da Universidade de Coimbra
-
-III - Experiência profissional:
-
-Estágio na empresa Autoeuropa Automóveis Lda. - Maio a Outubro de 1998;
-
-Técnico Superior de 2.ª Classe da Direcção-Geral de Viação - Delegação Distrital de Viação da Guarda, de 6 de Maio de 1999 a 12 de Janeiro de 2004;
-
-Técnico Superior de 1.ª classe - Delegação Distrital de Viação da Guarda de 13 de Janeiro de 2004 a 30 de Dezembro de 2008;
-
-Técnico Superior Principal desde 31 de Dezembro de 2008.
+[…]
 
 204266362

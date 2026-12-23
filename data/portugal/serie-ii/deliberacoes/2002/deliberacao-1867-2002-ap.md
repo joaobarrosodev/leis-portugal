@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1867/2002 - AP. - Por deliberação de 23 de Janeiro de 2002 
 
 Ratificadas as renovações dos contratos de trabalho a termo certo celebrados pelo período de três meses, com a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, com os assistentes administrativos abaixo designados:
 
-Centro de Saúde de Aldoar - RRE Serpa Pinto:
+Centro de Saúde de Aldoar - [nome]:
 
-Jorge José Couto Almeida - com início em 23 de Janeiro de 2002.
+[nome] - com início em 23 de Janeiro de 2002.
 
-Centro de Saúde de Gondomar - RRE Sete Caminhos:
+Centro de Saúde de Gondomar - [nome]:
 
-Rosalina Fernanda Azevedo Silva Oliveira Ribeiro - com início em 23 de Janeiro de 2002.
+[nome] - com início em 23 de Janeiro de 2002.
 
 26 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

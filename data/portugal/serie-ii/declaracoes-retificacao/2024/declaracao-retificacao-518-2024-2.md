@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Onde se lê:
 
 "[…] Vogais efetivos:
 
-a) Professora Doutora Maria Isabel Cerqueira Alves, Professora Associada com agregação do Instituto Superior de Agronomia, Universidade de Lisboa. […]"
+a) Professora [nome], Professora Associada com agregação do Instituto Superior de Agronomia, Universidade de Lisboa. […]"
 
 deve ler-se:
 
 "[…] Vogais efetivos:
 
-a) Professora Doutora Isabel Maria Cerqueira Lopes Alves, Professora Associada com agregação do Instituto Superior de Agronomia, Universidade de Lisboa. […]"
+a) Professora [nome], Professora Associada com agregação do Instituto Superior de Agronomia, Universidade de Lisboa. […]"
 
 27 de junho de 2024. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

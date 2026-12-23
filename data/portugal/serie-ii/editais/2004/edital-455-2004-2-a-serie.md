@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,18 +148,18 @@ g) Trabalhos de investigação realizados - os elementos fornecidos deverão per
 
 11 - O júri terá a seguinte composição:
 
-Presidente - Prof. Doutor Mário José Miranda Ceia, professor-coordenador da Escola Superior de Educação integrada no Instituto Politécnico de Portalegre.
+Presidente - Prof. [nome], professor-coordenador da Escola Superior de Educação integrada no Instituto Politécnico de Portalegre.
 
 Vogais efectivos:
 
-Prof. Doutor António Gomes Alves Ferreira, professor associado da Universidade de Coimbra.
+Prof. [nome], professor associado da Universidade de Coimbra.
 
-Prof. Doutor Saul Neves de Jesus, professor catedrático da Universidade do Algarve.
+Prof. [nome], professor catedrático da Universidade do Algarve.
 
-Prof.ª Doutora Maria Teresa Pires de Medeiros, professora associada da Universidade dos Açores.
+Prof.ª [nome], professora associada da Universidade dos Açores.
 
-Prof.ª Doutora Ana Paula Pereira de Oliveira Cardoso, professora-coordenadora do Instituto Politécnico de Viseu.
+Prof.ª [nome], professora-coordenadora do Instituto Politécnico de Viseu.
 
-Prof.ª Doutora Irene da Purificação Gonçalves, professora-coordenadora do Instituto Politécnico de Coimbra.
+Prof.ª [nome], professora-coordenadora do Instituto Politécnico de Coimbra.
 
 10 de Março de 2004. - O Presidente, Nuno Manuel Grilo de Oliveira.

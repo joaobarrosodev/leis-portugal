@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1050/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 30 de Junho de 2003:
 
-Dr. Lino José Baptista Rodrigues Ribeiro, juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo - considerado na situação de disponibilidade a partir do dia 1 de Setembro de 2003 por, nessa data, findar a comissão de serviço em que se encontra na Região Administrativa Especial de Macau.
+Dr. [nome], juiz desembargador da Secção de Contencioso Administrativo do Tribunal Central Administrativo - considerado na situação de disponibilidade a partir do dia 1 de Setembro de 2003 por, nessa data, findar a comissão de serviço em que se encontra na Região Administrativa Especial de Macau.
 
-Dr. Lino José Baptista Rodrigues Ribeiro, juiz desembargador da Secção de Contencioso Administrativo, na situação de disponibilidade - colocado no mesmo Tribunal e Secção, com efeitos a partir de 1 de Setembro de 2003.
+Dr. [nome], juiz desembargador da Secção de Contencioso Administrativo, na situação de disponibilidade - colocado no mesmo Tribunal e Secção, com efeitos a partir de 1 de Setembro de 2003.
 
 3 de Julho de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

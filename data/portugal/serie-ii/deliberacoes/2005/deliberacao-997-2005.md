@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 997/2005. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 20 de Junho de 2005:
 
-Dr. Jorge Manuel Lopes de Sousa, juiz conselheiro, em exercício de funções como presidente do Tribunal Administrativo e Fiscal de Braga - dado por findo, a seu pedido, o mandato de presidente do mesmo Tribunal, com efeitos a partir de 15 de Setembro de 2005, sendo de registar os relevantes serviços que nessa qualidade prestou em prol da jurisdição administrativa fiscal. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], juiz conselheiro, em exercício de funções como presidente do Tribunal Administrativo e Fiscal de Braga - dado por findo, a seu pedido, o mandato de presidente do mesmo Tribunal, com efeitos a partir de 15 de Setembro de 2005, sendo de registar os relevantes serviços que nessa qualidade prestou em prol da jurisdição administrativa fiscal. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 8 de Julho de 2005. - O Presidente, Manuel Fernando dos Santos Serra.

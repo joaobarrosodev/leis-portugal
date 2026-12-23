@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1932/2000 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Norte, datada de 3 de Outubro de 2000:
 
-Joaquim da Silva Rocha - nomeado assistente graduado da carreira médica de clínica geral, na sequência de concurso de habilitação ao grau de consultor da carreira médica de clínica geral, a que se reporta a 2.ª série do Diário da República, n.º 145, de 26 de Junho de 1998, com efeitos a partir de 5 de Março de 1998.
+[nome] - nomeado assistente graduado da carreira médica de clínica geral, na sequência de concurso de habilitação ao grau de consultor da carreira médica de clínica geral, a que se reporta a 2.ª série do Diário da República, n.º 145, de 26 de Junho de 1998, com efeitos a partir de 5 de Março de 1998.
 
 25 de Outubro de 2000. - A Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

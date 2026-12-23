@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ Deliberação n.º 2879/2005 - AP. - Por deliberação de 16 de Fevereiro de 200
 
 Com efeitos a 1 de Julho de 2005:
 
-Ana Cristina R. Rodrigues Figueiras, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Helena Maria Ribeiro Duarte, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Fátima Pires Duarte, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria de Fátima Silva Moitas, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria Helena Amaral B. Oliveira Espregueira, enfermeira graduada.
+[nome], enfermeira graduada.
 
-Maria da Luz Fialho Oliveira Pedrosa Pereira, enfermeira especialista.
+[nome], enfermeira especialista.
 
-Patrícia Menezes Oliveira Duarte, enfermeira graduada.
+[nome], enfermeira graduada.
 
 Com efeitos a 4 de Julho de 2005:
 
-Cidália Maria Várzea Morais Oliveira, enfermeira graduada.
+[nome], enfermeira graduada.
 
 (Não carece de fiscalização prévia.)
 

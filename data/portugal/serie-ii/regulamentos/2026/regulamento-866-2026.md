@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Domingo: ___h00 - ___h00
 
 ###### Artigo 4.º — Inscrição
 
-1 - A participação no evento implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro| Telefone: 289889760 | E-mail: geral@uf-faro.pt até ao dia ___ de ___;
+1 - A participação no evento implica o preenchimento e assinatura da ficha de inscrição e do pagamento de uma taxa (Anexo I) devendo os interessados em participar efetuar a entrega da respetiva ficha de inscrição, por correio, e-mail ou pessoalmente na sede da União das Freguesias de Faro (Sé e São Pedro), localizada na Rua Reitor Teixeira Guedes, n.º 2 | 8004-026 Faro| Telefone: [número] | E-mail: geral@uf-faro.pt até ao dia ___ de ___;
 
 2 - A organização cede ao expositor uma ou mais tendas/stands eletrificados e com iluminação com as dimensões aproximadas de 3x3.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ Deliberação n.º 472/2000 - AP. - Por deliberação do conselho de administra�
 
 Nomeados, precedendo concurso, enfermeiros especialistas, área médico-cirúrgica:
 
-Jorge Luciano Leite Monteiro.
+[nome].
 
-Tibério Manuel Carvalho Nogueira.
+[nome].
 
-Maria Fonseca Vieira Dias Praça.
+[nome].
 
-Alcina Jesus Barreira.
+[nome].
 
 (Não carecem de visto nem anotação do Tribunal de Contas.)
 

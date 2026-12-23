@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 344/2005. - Por deliberação do conselho de administração deste Centro Hospitalar de 31 de Janeiro de 2005:
 
-Almerinda de Jesus Barbosa Seixas Cambão - nomeada assessora superior da carreira de técnico superior de saúde do ramo farmacêutico, por urgente conveniência de serviço, precedida de concurso, ficando exonerada da anterior categoria na data de aceitação da presente nomeação.
+[nome] - nomeada assessora superior da carreira de técnico superior de saúde do ramo farmacêutico, por urgente conveniência de serviço, precedida de concurso, ficando exonerada da anterior categoria na data de aceitação da presente nomeação.
 
 14 de Fevereiro de 2005. - O Vogal do Conselho de Administração, José Torcato M. Marques.

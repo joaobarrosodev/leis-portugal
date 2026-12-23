@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1274/2002 (2.ª série)
 
-Portaria n.º 1274/2002 (2.ª série). - Considerando que, de 26 de Abril de 1994 a 26 de Abril de 1997, o licenciado António Domingos Gonçalves Calado exerceu, em comissão de serviço, o cargo de chefe de divisão do ex-Instituto Português de Cartografia e Cadastro;
+Portaria n.º 1274/2002 (2.ª série). - Considerando que, de 26 de Abril de 1994 a 26 de Abril de 1997, o licenciado [nome] exerceu, em comissão de serviço, o cargo de chefe de divisão do ex-Instituto Português de Cartografia e Cadastro;
 
 Considerando que, no termo da comissão de serviço, foi criado para o interessado o lugar de assessor nos termos da portaria n.º 887/98, publicada no Diário da República, 2.ª série, n.º 195, de 25 de Agosto de 1998;
 
@@ -102,7 +104,7 @@ Considerando que, após a cessação da comissão de serviço, em 26 de Abril de
 
 Considerando que a substituição e a gestão corrente, posteriores à comissão de serviço, não podem ser autonomamente consideradas para efeitos do cômputo do módulo de tempo de funções dirigentes tendo em vista o acesso a categoria superior, nos termos do direito à carreira dos dirigentes;
 
-Considerando, ainda, que o licenciado António Domingos Gonçalves Calado se manteve no desempenho ininterrupto de funções dirigentes de 26 de Abril de 1994 até 1 de Abril de 2002 e que à data do início das funções dirigentes era titular da categoria de engenheiro agrónomo principal;
+Considerando, ainda, que o licenciado [nome] se manteve no desempenho ininterrupto de funções dirigentes de 26 de Abril de 1994 até 1 de Abril de 2002 e que à data do início das funções dirigentes era titular da categoria de engenheiro agrónomo principal;
 
 Considerando que o interessado perfez, no exercício ininterrupto de funções dirigentes, mais de dois módulos de tempo de serviço, o que lhe permite ascender a assessor principal da carreira de engenheiro agrónomo;
 
@@ -114,6 +116,6 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e das Cidades, Ordena
 
 2.º A criação do lugar a que se refere o número anterior produz efeitos a partir de 1 de Abril de 2002.
 
-3.º É revogada a portaria n.º 887/98, publicada no Diário da República, 2.ª série, n.º 195, de 25 de Agosto de 1998, na parte em que cria um lugar de assessor da carreira de engenheiro agrónomo para o licenciado António Domingos Gonçalves Calado.
+3.º É revogada a portaria n.º 887/98, publicada no Diário da República, 2.ª série, n.º 195, de 25 de Agosto de 1998, na parte em que cria um lugar de assessor da carreira de engenheiro agrónomo para o licenciado [nome].
 
 2 de Maio de 2002. - Pela Ministra de Estado e das Finanças, Suzana Maria de Moura Alves da Silva Toscano, Secretária de Estado da Administração Pública. - O Ministro das Cidades, Ordenamento do Território e Ambiente, Isaltino Afonso de Morais.

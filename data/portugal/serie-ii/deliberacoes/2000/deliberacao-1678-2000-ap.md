@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,15 +94,15 @@ validation:
 
 Deliberação n.º 1678/2000 - AP. - Por deliberação de 14 de Julho de 2000 do conselho de administração do Hospital Dr. Francisco Zagalo, foram celebrados contratos de trabalho a termo certo, por urgente conveniência de serviço, ao abrigo do artigo 19.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, na nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, pelo período de seis meses, renováveis por igual período, não podendo a sua duração total exceder o prazo de dois anos, para a categoria de assistente administrativo, e efeitos a partir de 17 de Julho de 2000, com:
 
-Arlete Carla Sousa Cardoso.
+[nome].
 
-Jorge Manuel Silva Lopes.
+[nome].
 
-Maria Júlia Silva Lamarão.
+[nome].
 
-Susana Gentil Pereira Magalhães Cardoso Alves.
+[nome].
 
-Teresa Maria Valente Silva Mendes.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

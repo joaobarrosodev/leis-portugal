@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ Por ter sido publicado com inexatidão, retifica-se que onde se lê:
 
 "Vogais Efetivos:
 
-1.º - Prof. Doutora Luísa Maria Correia Lopes Lobato, Assistente Graduada Sénior de Nefrologia do Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.
+1.º - Prof. [nome], Assistente Graduada Sénior de Nefrologia do Instituto Português de Oncologia de Coimbra Francisco Gentil, E. P. E.
 
-2.º - Dr. João Manuel Glória Coimbra, Assistente graduado Sénior de Nefrologia da Unidade Local de Saúde S. António, E. P. E.
+2.º - Dr. [nome], Assistente graduado Sénior de Nefrologia da Unidade Local de Saúde [nome], E. P. E.
 
 Vogais Suplentes:
 
 [...]
 
-2.º - Dr.ª Cristina Maria Rego de Freitas Mendes Jorge Assistente Graduado Sénior de Nefrologia da Unidade Local de Saúde S. António, E. P. E."
+2.º - Dr.ª [nome] Graduado Sénior de Nefrologia da Unidade Local de Saúde [nome], E. P. E."
 
 deve ler-se:
 
 "Vogais Efetivos:
 
-1.º Prof.ª Doutora Luísa Maria Correia Lopes Lobato, Assistente Graduada Sénior de Nefrologia da Unidade Local de Saúde de Santo António, E. P. E.
+1.º Prof.ª [nome], Assistente Graduada Sénior de Nefrologia da Unidade Local de Saúde de Santo António, E. P. E.
 
-2.º Dr. António Manuel Mendes de Matos Nunes Ramalheiro, Assistente Graduado Sénior de Nefrologia da Unidade Local de Saúde de Braga, E. P. E.
+2.º Dr. [nome], Assistente Graduado Sénior de Nefrologia da Unidade Local de Saúde de Braga, E. P. E.
 
 Vogais Suplentes:
 
 [...]
 
-2.º Dr.ª Cristina Maria Rego de Freitas Mendes Jorge, Assistente Graduada Sénior de Nefrologia da Unidade Local de Saúde de São José, E. P. E."
+2.º Dr.ª [nome], Assistente Graduada Sénior de Nefrologia da Unidade Local de Saúde de São José, E. P. E."
 
 1 de agosto de 2024. - O Diretor dos Recursos Humanos, Fernando José Andrade Ferreira de Almeida.
 

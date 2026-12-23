@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Ao abrigo do disposto na alínea f) do n.º 3 do artigo 5.º do anexo i do [Decr
 
 Onde se lê:
 
-«III - Armando da Silva Marques, Duarte Manuel Pinto Coelho de Almeida Bello, Fernando Ismael Fernandes Pimenta, Fernando Pinto Coelho de Almeida Bello, Francis Obirah Obikwelu, Jorge Ivayr Rodrigues da Fonseca, José Manuel Gentil Quina, Mário Gentil Quina, Patrícia Mbengani Bravo Mamona, Paulo Jorge Rodrigues e Sérgio Miguel Moreira Paulinho.»
+«III - [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].»
 
 deve ler-se:
 
-«III - Armando da Silva Marques, Duarte Manuel Pinto Coelho de Almeida Bello, Fernando Ismael Fernandes Pimenta, Fernando Pinto Coelho de Almeida Bello, Francis Obirah Obikwelu, José Manuel Gentil Quina, Mário Gentil Quina, Patrícia Mbengani Bravo Mamona, Paulo Jorge Rodrigues e Sérgio Miguel Moreira Paulinho.»
+«III - [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome].»
 
 9 de junho de 2026. - O Secretário-Geral Adjunto, Joaquim Cruz.
 

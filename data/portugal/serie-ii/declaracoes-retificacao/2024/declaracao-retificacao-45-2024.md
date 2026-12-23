@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 45/2024
 
-Por ter sido publicado com inexatidão no [Despacho n.º 9753/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9753-2023-221904014), inserto no Diário da República, 2.ª série, n.º 184, de 21 de setembro de 2023, dado referente à homologação da classificação profissional da docente Susana Isabel Farinha Leal de Oliveira, na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que na coluna «Grupo/Área» onde se lê «230» deve ler-se «530».
+Por ter sido publicado com inexatidão no [Despacho n.º 9753/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9753-2023-221904014), inserto no Diário da República, 2.ª série, n.º 184, de 21 de setembro de 2023, dado referente à homologação da classificação profissional da docente [nome], na sequência da conclusão do Curso de Profissionalização em Serviço, retifica-se que na coluna «Grupo/Área» onde se lê «230» deve ler-se «530».
 
 9 de janeiro de 2024. - A Diretora-Geral da Administração Escolar, Susana Maria Godinho Barreira Castanheira Lopes.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -121,7 +123,7 @@ Nos termos do n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://diariodarepu
 
 ###### Artigo 1.º — Classificação
 
-São desclassificadas duas construções situadas no adro da «Igreja de Nossa Senhora da Purificação de Montelavar e respetivo adro», no Largo da Igreja, Montelavar, União das Freguesias de Almargem do Bispo, Pêro Pinheiro e Montelavar, concelho de Sintra, distrito de Lisboa, classificadas como monumento de interesse público pela [Portaria n.º 740-CU/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-cu-2012-2213909), publicada no Diário da República, 2.ª série, n.º 248 (suplemento), de 24 de dezembro.
+São desclassificadas duas construções situadas no adro da «Igreja de Nossa Senhora da Purificação de Montelavar e respetivo adro», no Largo da Igreja, Montelavar, União das Freguesias de Almargem do Bispo, [nome], concelho de Sintra, distrito de Lisboa, classificadas como monumento de interesse público pela [Portaria n.º 740-CU/2012](https://diariodarepublica.pt/dr/detalhe/portaria/740-cu-2012-2213909), publicada no Diário da República, 2.ª série, n.º 248 (suplemento), de 24 de dezembro.
 
 ###### Artigo 2.º — Zona especial de proteção
 

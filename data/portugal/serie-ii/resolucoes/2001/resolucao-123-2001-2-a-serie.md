@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,9 +98,9 @@ Assim:
 
 Nos termos das alíneas e) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar como representante efectivo do Governo no Conselho Económico e Social, em substituição do embaixador João Pedro de Almeida da Silveira de Carvalho Borges, o embaixador João de Vallera.
+1 - Designar como representante efectivo do Governo no Conselho Económico e Social, em substituição do embaixador [nome], o embaixador [nome].
 
-2 - Designar como representante suplente do Governo no Conselho Económico e Social, em substituição do engenheiro Pedro Eduardo Passos da Cunha Serra, o Prof. Doutor Luís Eugénio Caldas Veiga da Cunha.
+2 - Designar como representante suplente do Governo no Conselho Económico e Social, em substituição do engenheiro [nome], o Prof. [nome].
 
 3 - A presente resolução produz efeitos a partir da data da respectiva assinatura.
 

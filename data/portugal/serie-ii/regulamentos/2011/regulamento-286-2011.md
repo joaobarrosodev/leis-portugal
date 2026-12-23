@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1041,7 +1043,7 @@ c) Não podem agravar gravemente, face à situação existente, as condições d
 
 2 - Estas áreas caracterizam-se por uma maior concentração de edificações, encontrando-se servidas por infraestruturas urbanas e destinando-se o solo predominantemente à construção.
 
-3 - Os Espaços Centrais de tipo I correspondem aos núcleos antigos da vila de Penedono e dos aglomerados de Penela da Beira e Póvoa de Penela.
+3 - Os Espaços Centrais de tipo I correspondem aos núcleos antigos da vila de Penedono e dos aglomerados de [nome].
 
 4 - Os Espaços Centrais de tipo II correspondem à área central da Vila de Penedono que não integra os Espaços Centrais de tipo I.
 
@@ -1205,7 +1207,7 @@ f) Tratamento de resíduos sólidos e tratamento de efluentes, terá de ser efec
 
 2 - Os Espaços Residenciais de tipo I localizam-se na Vila de Penedono, correspondendo a áreas de expansão urbana onde se pretende uma maior densidade habitacional e volumetria.
 
-3 - Os Espaços Residenciais de tipo II localizam-se nos aglomerados de Antas, Beselga, Castainço, Granja, Ourozinho, Penedono, Penela da Beira, Póvoa de Penela e Souto, correspondendo a áreas de expansão urbana onde se pretende manter uma densidade habitacional e volumetria baixas.
+3 - Os Espaços Residenciais de tipo II localizam-se nos aglomerados de Antas, Beselga, Castainço, Granja, Ourozinho, Penedono, Penela da Beira, [nome], correspondendo a áreas de expansão urbana onde se pretende manter uma densidade habitacional e volumetria baixas.
 
 ###### Artigo 57.º — Ocupações e utilizações
 
@@ -1835,13 +1837,13 @@ Imóveis Classificados como Monumento Nacional
 
 1 - Castelo de Penedono/Castelo do Magriço (Penedono) (MN, Decreto de 16 de Junho de 1910, DG n.º 136, de 23 de Junho de 1910, ZEP - DG n.º 239, de 14 de Outubro 1955);
 
-2 - Dólmen da Capela de Nossa Senhora do Monte (Penela da Beira) (MN, [Decreto n.º 44075](https://diariodarepublica.pt/dr/detalhe/decreto/44075-1961-184960), DG n.º 281, de 5 de Dezembro de 1961).
+2 - [nome] Senhora do Monte ([nome]) (MN, [Decreto n.º 44075](https://diariodarepublica.pt/dr/detalhe/decreto/44075-1961-184960), DG n.º 281, de 5 de Dezembro de 1961).
 
 Imóveis Classificados como Imóvel de Interesse Público
 
 3 - Pelourinho de Penedono (Penedono) (IIP, Decreto n.º 23122, DG n.º 231, de 11 de Outubro de 1933);
 
-4 - Pelourinho de Souto (Souto) (IIP, Decreto n.º 23122, DG n.º 231, de 11de Outubro de 1933).
+4 - Pelourinho de Souto ([nome]) (IIP, Decreto n.º 23122, DG n.º 231, de 11de Outubro de 1933).
 
 Outros Imóveis com Interesse
 
@@ -1903,35 +1905,35 @@ Arquitectura Religiosa
 
 32 - Igreja Matriz de São Pedro (Penedono)
 
-33 - Capela de N.S. da Piedade (Penela da Beira)
+33 - Capela de N.S. da Piedade ([nome])
 
-34 - Capela de Santo António (Penela da Beira)
+34 - Capela de Santo António ([nome])
 
-35 - Capela de Santo Tirso (Penela da Beira)
+35 - Capela de Santo Tirso ([nome])
 
-36 - Capela de São Sebastião (Penela da Beira)
+36 - Capela de São Sebastião ([nome])
 
-37 - Igreja Matriz de N.S. do Pranto (Penela da Beira)
+37 - Igreja Matriz de N.S. do Pranto ([nome])
 
-38 - Capela de Santo Aleixo (Póvoa de Penela)
+38 - Capela de Santo Aleixo ([nome])
 
-39 - Capela da Senhora da Piedade (Póvoa de Penela)
+39 - Capela da Senhora da Piedade ([nome])
 
-40 - Igreja de Santo Amaro (Póvoa de Penela)
+40 - Igreja de Santo Amaro ([nome])
 
-41 - Igreja Matriz de Santa Margarida (Póvoa de Penela)
+41 - Igreja Matriz de Santa Margarida ([nome])
 
-42 - Capela da Senhora da Lapa (Souto)
+42 - Capela da Senhora da Lapa ([nome])
 
-43 - Capela da Senhora da Piedade (Souto)
+43 - Capela da Senhora da Piedade ([nome])
 
-44 - Capela de Santa Bárbara (Souto)
+44 - Capela de Santa Bárbara ([nome])
 
-45 - Capela de São Sebastião (Souto)
+45 - Capela de São Sebastião ([nome])
 
-46 - Capela do Divino Espírito Santo (Souto)
+46 - Capela do Divino Espírito Santo ([nome])
 
-47 - Igreja Matriz de São Pedro (Souto)
+47 - Igreja Matriz de São Pedro ([nome])
 
 Arquitectura Civil Privada
 
@@ -1945,13 +1947,13 @@ Arquitectura Civil Privada
 
 52 - Casa com interesse (Penedono)
 
-53 - Solar (Penela da Beira)
+53 - Solar ([nome])
 
-54 - Solares Brasileiros (Penela da Beira)
+54 - Solares Brasileiros ([nome])
 
-55 - Casa brasonada (Souto)
+55 - Casa brasonada ([nome])
 
-56 - Solar (Souto)
+56 - Solar ([nome])
 
 Arquitectura Civil Pública
 
@@ -1969,11 +1971,11 @@ Arquitectura Civil Pública
 
 63 - Torre do Relógio (Penedono)
 
-64 - Edifício da Escola Primária (Penela da Beira)
+64 - Edifício da Escola Primária ([nome])
 
-65 - Torre do Relógio (Penela da Beira)
+65 - Torre do Relógio ([nome])
 
-66 - Torre do Relógio (Souto)
+66 - Torre do Relógio ([nome])
 
 Estruturas de Apoio
 
@@ -1983,15 +1985,15 @@ Estruturas de Apoio
 
 69 - Fonte de Mergulho (Penedono)
 
-70 - Lagar de azeite tradicional (Póvoa de Penela)
+70 - Lagar de azeite tradicional ([nome])
 
-71 - Fontanário (Souto)
+71 - Fontanário ([nome])
 
 Sítios e Conjuntos com Interesse
 
 Sítios
 
-S1 - Parque Maria Garcia (Penela da Beira)
+S1 - Parque Maria Garcia ([nome])
 
 Conjuntos
 
@@ -2001,19 +2003,19 @@ C2 - Conjunto, em A-do-Bispo (Penedono)
 
 C3 - Núcleo antigo de Penedono (Penedono)
 
-C4 - Conjunto, em Britelo (Penela da Beira)
+C4 - Conjunto, em Britelo ([nome])
 
-C5 - Conjunto, em Ponte da Veiga (Póvoa de Penela)
+C5 - Conjunto, em Ponte da Veiga ([nome])
 
-C6 - Conjunto, na Quinta da Retorta (Póvoa de Penela)
+C6 - Conjunto, na Quinta da Retorta ([nome])
 
 Património Arqueológico
 
-I - Lagariça da Laje do Queixo - Lagariça (Antas)
+I - [nome] - Lagariça (Antas)
 
 II - Lagariça dos Barrocais - Lagariça (Antas)
 
-III - Menir Vale de Maria Pais - Menir (Antas)
+III - Menir Vale de [nome] - Menir (Antas)
 
 IV - Sarcófago das Antas - Sarcófago (Antas)
 
@@ -2025,35 +2027,35 @@ VII - Sepultura das Prezinhas 1 - Sepultura (Antas)
 
 VIII - Sepultura das Prezinhas 2 - Sepultura (Antas)
 
-IX - Sepultura de Vale de Maria Pais 1 - Sepultura (Antas)
+IX - Sepultura de Vale de [nome] 1 - Sepultura (Antas)
 
-X - Sepultura de Vale de Maria Pais 10 - Sepultura (Antas)
+X - Sepultura de Vale de [nome] 10 - Sepultura (Antas)
 
-XI - Sepultura de Vale de Maria Pais 11 - Sepultura (Antas)
+XI - Sepultura de Vale de [nome] 11 - Sepultura (Antas)
 
-XII - Sepultura de Vale de Maria Pais 12 - Sepultura (Antas)
+XII - Sepultura de Vale de [nome] 12 - Sepultura (Antas)
 
-XIII - Sepultura de Vale de Maria Pais 13 - Sepultura (Antas)
+XIII - Sepultura de Vale de [nome] 13 - Sepultura (Antas)
 
-XIV - Sepultura de Vale de Maria Pais 14 - Sepultura (Antas)
+XIV - Sepultura de Vale de [nome] 14 - Sepultura (Antas)
 
-XV - Sepultura de Vale de Maria Pais 15 - Sepultura (Antas)
+XV - Sepultura de Vale de [nome] 15 - Sepultura (Antas)
 
-XVI - Sepultura de Vale de Maria Pais 2 - Sepultura (Antas)
+XVI - Sepultura de Vale de [nome] 2 - Sepultura (Antas)
 
-XVII - Sepultura de Vale de Maria Pais 3 - Sepultura (Antas)
+XVII - Sepultura de Vale de [nome] 3 - Sepultura (Antas)
 
-XVIII - Sepultura de Vale de Maria Pais 4 - Sepultura (Antas)
+XVIII - Sepultura de Vale de [nome] 4 - Sepultura (Antas)
 
-XIX - Sepultura de Vale de Maria Pais 5 - Sepultura (Antas)
+XIX - Sepultura de Vale de [nome] 5 - Sepultura (Antas)
 
-XX - Sepultura de Vale de Maria Pais 6 - Sepultura (Antas)
+XX - Sepultura de Vale de [nome] 6 - Sepultura (Antas)
 
-XXI - Sepultura de Vale de Maria Pais 7 - Sepultura (Antas)
+XXI - Sepultura de Vale de [nome] 7 - Sepultura (Antas)
 
-XXII - Sepultura de Vale de Maria Pais 8 - Sepultura (Antas)
+XXII - Sepultura de Vale de [nome] 8 - Sepultura (Antas)
 
-XXIII - Sepultura de Vale de Maria Pais 9 - Sepultura (Antas)
+XXIII - Sepultura de Vale de [nome] 9 - Sepultura (Antas)
 
 XXIV - Sepultura dos Carvalhais 1 - Sepultura (Antas)
 
@@ -2081,11 +2083,11 @@ XXXV. - Dólmen do Sangrino - Anta (Castainço, CNS - 7384)
 
 XXXVI - Sepultura de Vila Chã - Sepultura (Granja)
 
-XXXVII - Abrigo da Cova da Moura - Abrigo (Ourozinho)
+XXXVII - Abrigo da [nome] - Abrigo (Ourozinho)
 
-XXXVIII - Anta da Lameira de Cima 1 - Anta (Ourozinho, CNS - 316)
+XXXVIII - [nome] 1 - Anta (Ourozinho, CNS - 316)
 
-XXXIX - Anta da Lameira de Cima 2 - Anta (Ourozinho, CNS - 7322)
+XXXIX - [nome] 2 - Anta (Ourozinho, CNS - 7322)
 
 XL - Calçada Romana da Quinta do Vale do Outeiro - Calçada (Ourozinho)
 
@@ -2095,51 +2097,51 @@ XLII - Menir de Penedono - Menir (Penedono, CNS - 7386)
 
 XLIII.Sepultura em A-do-Bispo - Sepultura (Penedono)
 
-XLIV - Alminha do Marcadouro - Alminha (Penela da Beira)
+XLIV - Alminha do Marcadouro - Alminha ([nome])
 
-XLV - Calçada romana de Britelo - Calçada (Penela da Beira)
+XLV - Calçada romana de Britelo - Calçada ([nome])
 
-XLVI - Dólmen 2 da Lapinha - Monumento Megalítico (Penela da Beira, CNS - 23007)
+XLVI - Dólmen 2 da Lapinha - Monumento Megalítico ([nome], CNS - 23007)
 
-XLVII - Dólmen da Lapinha (Senhora do Monte 4) - Anta (Penela da Beira, CNS - 7383)
+XLVII - Dólmen da Lapinha (Senhora do Monte 4) - Anta ([nome], CNS - 7383)
 
-XLVIII - Dólmen da Penela da Beira/ Pendão - Dólmen (Penela da Beira, CNS - 23008)
+XLVIII - [nome]/ Pendão - Dólmen ([nome], CNS - [número])
 
-XLIX - Dólmen do Carvalhal (Senhora do Monte 2) - Anta (Penela da Beira, CNS - 7382)
+XLIX - Dólmen do Carvalhal (Senhora do Monte 2) - Anta ([nome], CNS - 7382)
 
-L - Dólmen do Turgal (Senhora do Monte 1) - Anta (Penela da Beira, CNS - 7381)
+L - Dólmen do Turgal (Senhora do Monte 1) - Anta ([nome], CNS - 7381)
 
-LI - Lagariça do Casteidal - Lagariça (Penela da Beira)
+LI - Lagariça do Casteidal - Lagariça ([nome])
 
-LII - Lagariça do Marcadouro - Lagariça (Penela da Beira)
+LII - Lagariça do Marcadouro - Lagariça ([nome])
 
-LIII - Marcadouro de Britelo ou mercadoura - Inscrições (Penela da Beira)
+LIII - Marcadouro de Britelo ou mercadoura - Inscrições ([nome])
 
-LIV - Pombais - Abrigo (Penela da Beira, CNS - 31484)
+LIV - Pombais - Abrigo ([nome], CNS - 31484)
 
-LV - Quinta das Fontelas - Achado isolado (Penela da Beira, CNS - 31483)
+LV - Quinta das Fontelas - Achado isolado ([nome], CNS - 31483)
 
-LVI - Rodelas - Inscrição (Penela da Beira)
+LVI - Rodelas - Inscrição ([nome])
 
-LVII - Sepultura da Gricha - Sepultura (Penela da Beira)
+LVII - Sepultura da Gricha - Sepultura ([nome])
 
-LVIII - Sepultura da Fonte Fria 1 - Sepultura (Penela da Beira)
+LVIII - Sepultura da Fonte Fria 1 - Sepultura ([nome])
 
-LIX - Sepultura da Fonte Fria 2 - Sepultura (Penela da Beira)
+LIX - Sepultura da Fonte Fria 2 - Sepultura ([nome])
 
-LX - Sepultura do Marcadouro de Britelo - Sepultura (Penela da Beira)
+LX - Sepultura do Marcadouro de Britelo - Sepultura ([nome])
 
-LXI - Sepultura de Vale de Pardieiros 1 - Sepultura (Penela da Beira)
+LXI - Sepultura de Vale de Pardieiros 1 - Sepultura ([nome])
 
-LXII - Sepultura de Vale de Pardieiros 2 - Sepultura (Penela da Beira)
+LXII - Sepultura de Vale de Pardieiros 2 - Sepultura ([nome])
 
-LXIII - Tapada do Vento - Abrigo (Penela da Beira, CNS - 30752)
+LXIII - Tapada do Vento - Abrigo ([nome], CNS - 30752)
 
-LXIV - Tapada do Vento - Achado isolado (Penela da Beira, CNS - 30753)
+LXIV - Tapada do Vento - Achado isolado ([nome], CNS - 30753)
 
-LXV - Ponte da Veiga - Estrutura (Penela da Beira, CNS - 31482)
+LXV - Ponte da Veiga - Estrutura ([nome], CNS - 31482)
 
-LXVI - Sepulturas da Muçagueira - Sepultura (Póvoa de Penela)
+LXVI - Sepulturas da Muçagueira - Sepultura ([nome])
 
 LXVII - Povoado da Quinta dos Carvalhais - Povoado (Antas)
 
@@ -2147,13 +2149,13 @@ LXVIII - Monte Airoso - Povoado (Granja, CNS - 11791)
 
 LXIX - Castelo de Penedono - Castelo (Penedono, CNS - 31238)
 
-LXX - Pombais - Recinto (Penela da Beira, CNS - 22980)
+LXX - Pombais - Recinto ([nome], CNS - 22980)
 
-LXXI - Povoado da Tapada do Vento - Povoado (Penela da Beira)
+LXXI - Povoado da Tapada do Vento - Povoado ([nome])
 
-LXXII - Povoado do Casteidal - Povoado (Penela da Beira)
+LXXII - Povoado do Casteidal - Povoado ([nome])
 
-LXXIII - Reboledo - Povoado (Penela da Beira, CNS - 19431)
+LXXIII - Reboledo - Povoado ([nome], CNS - 19431)
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/05/088000000/1990819930.pdf)
 

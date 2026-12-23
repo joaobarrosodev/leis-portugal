@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 59, d
 
 «(Referência C - com data de produção de efeitos a 01 de outubro de 2020)
 
-Filipa Alexandra Nascimento Freitas»
+[nome]»
 
 deve ler-se:
 
 «(Referência C - com data de produção de efeitos a 19 de outubro de 2020)
 
-Filipa Alexandra Nascimento Freitas»
+[nome]»
 
 6 de julho de 2022. - A Vice-Presidente, com o Pelouro dos Recursos Humanos, Élia Luísa Dias Gonçalves Ascensão.
 

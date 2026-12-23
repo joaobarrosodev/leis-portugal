@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear presidente do projecto "Coimbra, Capital Nacional da Cultura 2003" o Prof. Doutor Abílio Hernandez Cardoso, com o estatuto de encarregado de missão, junto do Ministro da Cultura, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente a director-geral, incluindo despesas de representação.
+1 - Nomear presidente do projecto "Coimbra, Capital Nacional da Cultura 2003" o Prof. [nome], com o estatuto de encarregado de missão, junto do Ministro da Cultura, nos termos do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com a remuneração correspondente a director-geral, incluindo despesas de representação.
 
 2 - Compete ao presidente do projecto:
 

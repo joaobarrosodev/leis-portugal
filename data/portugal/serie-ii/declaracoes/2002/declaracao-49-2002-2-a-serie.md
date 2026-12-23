@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 49/2002 (2.ª série)
 
-Declaração n.º 49/2002 (2.ª série). - Por ter sido indevidamente publicada no Diário da República, 2.ª série, n.º 199, de 28 de Agosto de 2001, a p. 14 679, a equiparação a bolseira pelo período de um ano, com efeitos a partir de 1 de Outubro de 2001, da licenciada Maria Teresa Pitta de Lacerda-Arôso, assistente, declara-se que a mesma deve ser considerada sem efeito.
+Declaração n.º 49/2002 (2.ª série). - Por ter sido indevidamente publicada no Diário da República, 2.ª série, n.º 199, de 28 de Agosto de 2001, a p. 14 679, a equiparação a bolseira pelo período de um ano, com efeitos a partir de 1 de Outubro de 2001, da licenciada [nome], assistente, declara-se que a mesma deve ser considerada sem efeito.
 
 31 de Janeiro de 2002. - O Chefe de Divisão, António P. Falcão.

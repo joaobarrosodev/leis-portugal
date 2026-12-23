@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 A atual Igreja Matriz de Grândola foi fundada em finais do século XIV ou inícios da centúria seguinte, sendo então uma capela dedicada a Nossa Senhora da Abendada, profundamente intervencionada numa campanha de obras patrocinada pela Ordem de Santiago nas primeiras décadas de Quinhentos e novamente em meados do mesmo século. Da última reforma resultou a ampliação do templo e a alteração do orago, que passou para Nossa Senhora da Assunção. As diversas campanhas que se sucederam entre os séculos XVII e XVIII recaíram essencialmente sobre a decoração e património integrado.
 
-A simplicidade e austeridade da estrutura chã conjugam-se com a relativa riqueza do interior, onde se destacam sobretudo o silhar de azulejos de padrão, certamente seiscentista, da nave, os revestimentos cerâmicos e a talha dourada barroca de estilo nacional dos altares laterais e dos retábulos que flanqueiam a capela-mor, o retábulo-mor de características neoclássicas, e ainda o Pentecostes da capela-mor, da autoria do pintor maneirista Fernão Gomes, executado em finais do século XVI.
+A simplicidade e austeridade da estrutura chã conjugam-se com a relativa riqueza do interior, onde se destacam sobretudo o silhar de azulejos de padrão, certamente seiscentista, da nave, os revestimentos cerâmicos e a talha dourada barroca de estilo nacional dos altares laterais e dos retábulos que flanqueiam a capela-mor, o retábulo-mor de características neoclássicas, e ainda o Pentecostes da capela-mor, da autoria do pintor maneirista [nome], executado em finais do século XVI.
 
 A classificação da Igreja de Nossa Senhora da Assunção, matriz de Grândola, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e urbanística.
 

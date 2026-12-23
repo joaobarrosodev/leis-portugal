@@ -4,7 +4,7 @@ id: pt:dre:1404332:por
 title: Declaração de Rectificação n.º 376/2011
 short_title: null
 summary: Rectificação do aviso n.º 2700/2011, publicado em 26 de Janeiro de 2011, respeitante à funcionária deste Agrupamento
-  de Escolas Maria da Conceição Roque Ferreira Lopes Fresco
+  de Escolas [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 376/2011
 
-Por inexactidão verificada no aviso n.º 2700/2011, publicado em 26 de Janeiro de 2011, respeitante à funcionária deste Agrupamento de Escolas Maria da Conceição Roque Ferreira Lopes Fresco, rectifica-se que onde se lê «Actual P. R., 17.ª e 20.ª» deve ler-se «Escalão anterior/índice 4.º/465» e onde se lê «Nova P. R./N. R.» deve ler-se «Escalão actual/índice, 5.º/480», conforme tabela abaixo apresentada:
+Por inexactidão verificada no aviso n.º 2700/2011, publicado em 26 de Janeiro de 2011, respeitante à funcionária deste Agrupamento de Escolas [nome], rectifica-se que onde se lê «Actual P. R., 17.ª e 20.ª» deve ler-se «Escalão anterior/índice 4.º/465» e onde se lê «Nova P. R./N. R.» deve ler-se «Escalão actual/índice, 5.º/480», conforme tabela abaixo apresentada:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/031000000/0791907919.pdf)
 

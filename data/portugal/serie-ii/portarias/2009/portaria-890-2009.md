@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1592939:por
 title: Portaria n.º 890/2009
 short_title: null
-summary: Revogação da portaria de promoção ao posto de TCOR do MAJ PILAV 086023-K Filipe José Pereira Azinheira
+summary: Revogação da portaria de promoção ao posto de TCOR do MAJ PILAV [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais PILAV
 
 Tenente-coronel:
 
-MAJ PILAV Q 086023-K Filipe José Pereira Azinheira CTSFA.
+MAJ PILAV Q [número] [nome].
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV059472-F Tito Augusto Pimenta de Quintanilha Mendonça, verificada em 27JUL09.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR PILAV059472-F [nome], verificada em 27JUL09.
 
 Conta a antiguidade e os efeitos administrativos desde 27JUL09.
 
@@ -110,6 +112,6 @@ Conta a antiguidade e os efeitos administrativos desde 27JUL09.
 
 É revogada a Portaria n.º 853/2009, publicada no DR, n.º 163, 2.ª série, de 24 de Agosto de 2009.
 
-24 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, João Manuel Sebastião Pereira Cristo, COR/PIL.
+24 de Agosto de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], COR/PIL.
 
 202340254

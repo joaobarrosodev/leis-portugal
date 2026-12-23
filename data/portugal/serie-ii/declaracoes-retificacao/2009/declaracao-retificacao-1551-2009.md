@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexactidão o [Aviso n.º 10701/2009](https://diariodarepublica.pt/dr/detalhe/aviso/10701-2009-1180972), publicado no Diário da República, 2.ª Série, n.º 111 de 9 de Junho de 2009, rectifica-se que onde se lê:
 
-"Eng.º Mário Jorge Alcario Grácio, Inspector Director, que substituirá a presidente nas suas faltas e impedimentos."
+"Eng.º [nome], Inspector Director, que substituirá a presidente nas suas faltas e impedimentos."
 
 deve ler-se
 
-"Eng.º Mário Pedro Alcario Grácio, Inspector Director, que substituirá a presidente nas suas faltas e impedimentos."
+"Eng.º [nome], Inspector Director, que substituirá a presidente nas suas faltas e impedimentos."
 
 9 de Junho de 2009. - A Directora de Serviços, Ana Maria Veríssimo.
 

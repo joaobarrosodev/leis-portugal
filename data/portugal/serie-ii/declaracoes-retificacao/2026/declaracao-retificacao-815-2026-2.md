@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão o [Aviso n.º 22764/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/22764-2026-1171008388), publicado no Diário da República, 2.ª série, n.º 179, de 15 de setembro de 2026, retifica-se que onde se lê:
 
-«Sumário: Conclusão, com sucesso, do período experimental na categoria de técnico superior de Cátia Alexandra Carola Pinto Coelho.»
+«Sumário: Conclusão, com sucesso, do período experimental na categoria de técnico superior de [nome].»
 
 deve ler-se:
 
-«Sumário: Conclusão, com sucesso, do período experimental na categoria de assistente técnico de Cátia Alexandra Carola Pinto Coelho.»
+«Sumário: Conclusão, com sucesso, do período experimental na categoria de assistente técnico de [nome].»
 
 15 de setembro de 2026. - O Reitor da Universidade Politécnica de Lisboa, Prof. Doutor António José da Cruz Belo.
 

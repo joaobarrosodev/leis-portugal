@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1841/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 9 de Agosto de 2001:
 
-Luís António Gonçalves da Silva, técnico de radiologia - autorizada a redução de horário praticado de trinta e cinco horas para dezassete horas e trinta minutos semanais, com efeitos a partir de 15 de Agosto de 2001.
+[nome], técnico de radiologia - autorizada a redução de horário praticado de trinta e cinco horas para dezassete horas e trinta minutos semanais, com efeitos a partir de 15 de Agosto de 2001.
 
 20 de Setembro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

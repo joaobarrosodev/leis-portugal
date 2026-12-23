@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Deliberação n.º 842/2005. - Delegação de competências. - O conselho admini
 
 2 - A competência para autorizar pagamentos, com a assinatura de um dos membros do conselho administrativo, após prévia autorização da despesa por dois membros do conselho administrativo.
 
-3 - A emissão de meios de pagamento com a assinatura de dois membros do conselho administrativo, sendo que, em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo, tendo em conta: o volume de pagamentos a efectuar, que qualquer pagamento carece de duas assinaturas para ser válido e que posteriormente todos os processos de despesa e pagamento são homologados em reunião de conselho administrativo; no uso das competências que me foram atribuídas pelo conselho administrativo da Faculdade de Belas-Artes da Universidade de Lisboa, ao abrigo do n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delego em Bernardina do Amparo Gomes da Costa Vilarinho, tesoureira da Faculdade de Belas-Artes, a competência para substituir um dos membros do conselho administrativo na emissão dos meios de pagamento, após formalização dos procedimentos atrás mencionados.
+3 - A emissão de meios de pagamento com a assinatura de dois membros do conselho administrativo, sendo que, em obediência ao princípio da desconcentração administrativa, que permite aos órgãos dirigentes da administração libertar-se de tarefas da gestão corrente a fim de poderem mais eficazmente prosseguir as atribuições que estão a seu cargo, tendo em conta: o volume de pagamentos a efectuar, que qualquer pagamento carece de duas assinaturas para ser válido e que posteriormente todos os processos de despesa e pagamento são homologados em reunião de conselho administrativo; no uso das competências que me foram atribuídas pelo conselho administrativo da Faculdade de Belas-Artes da Universidade de Lisboa, ao abrigo do n.º 2 do artigo 35.º do Código do Procedimento Administrativo e do artigo 29.º do [Decreto-Lei n.º 155/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-1992-275619), de 28 de Julho, delego em [nome], tesoureira da Faculdade de Belas-Artes, a competência para substituir um dos membros do conselho administrativo na emissão dos meios de pagamento, após formalização dos procedimentos atrás mencionados.
 
 4 - Esta deliberação revoga a deliberação n.º 1081/2004, de 22 de Junho, publicada no Diário da República, 2.ª série, n.º 196, de 20 de Agosto de 2004.
 

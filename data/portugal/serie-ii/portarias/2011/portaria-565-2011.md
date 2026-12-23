@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de Oficiais TMMA
 
 ALF GRAD TEN, o:
 
-TEN TMMA 132101 D Susana Isabel Cardoso Teixeira - BA6
+TEN TMMA [número] D [nome] - BA6
 
 ALF, o:
 
-CADJ MMA 130242 G Pedro Miguel Martins Carvalho - BA5
+[nome] [número] G [nome] - BA5
 
 Contam a antiguidade e os efeitos administrativos desde 01 de Outubro de 2010.
 

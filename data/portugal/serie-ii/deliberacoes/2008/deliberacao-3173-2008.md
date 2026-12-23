@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,39 +108,39 @@ Por deliberação do Conselho de Administração do Hospital de Magalhães Lemos
 
 Celebrado contrato de trabalho a termo resolutivo certo, pelo período de um ano, ao abrigo do n.º 3 artigo 18.º e dos n.º s 3 e 4 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, com a nova redacção e aditamentos dados pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março e [Decreto-Lei n.º 68/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), de 26 de Abril e [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), de 27 de Agosto, na redacção que lhe foi dada pelo [Decreto-Lei n.º 276-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), de 31 de Julho, com os seguintes enfermeiros:
 
-Joana Isabel Lobo Morais;
+[nome];
 
-Ana Cristina Ventura Santos;
+[nome];
 
-Inês Susana da Silva e Sousa;
+[nome];
 
-Barbara Catarina Ribeiro Silva;
+[nome];
 
-Ana Cristina Marques Gonçalves;
+[nome];
 
-José Manuel Morais Meira;
+[nome];
 
-Sofia Isabel Sampaio Vilar;
+[nome];
 
-Isabel Patrícia Bernardo da Silva;
+[nome];
 
-Joana Oliveira Neves;
+[nome];
 
-Georgina da Silveira Vasconcelos Moniz;
+[nome];
 
-Cláudia Vanessa Nunes Leal;
+[nome];
 
-Nídia Raquel Morais Ribeiro;
+[nome];
 
-Ruben Ramiro Carvalho Gomes de Almeida;
+[nome];
 
-Teresa Alexandra dos Santos Moreira;
+[nome];
 
-Mafalda Sofia Gomes Oliveira Silva;
+[nome];
 
-Pedro Miguel Carvalho Pais;
+[nome];
 
-Mónica Alexandra Ferreira Alves
+[nome]
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

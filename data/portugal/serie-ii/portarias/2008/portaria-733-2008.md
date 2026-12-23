@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3187780:por
 title: Portaria n.º 733/2008
 short_title: null
-summary: Promove ao posto de capitão-tenente da classe de marinha o 22791, primeiro-tenente graduado em capitão-tenente da
-  classe de marinha Rodrigo Gonzalez dos Paços
+summary: Promove ao posto de capitão-tenente da classe de marinha o [número], primeiro-tenente graduado em capitão-tenente
+  da classe de marinha [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente graduado em capitão-tenente da classe de Marinha:
 
-22791 Rodrigo Gonzalez dos Paços (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o número 2 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo estatuto, conforme previsto no número 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, em consequência da vacatura ocorrida em 24 de Julho de 2007, resultante da passagem à situação de adido ao quadro do 23886 capitão-tenente da classe de Marinha Paulo Luís Silva Neto, ficando colocado no 1.º escalão do novo posto.
+[número] [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 01 de Outubro de 2007, data a partir da qual lhe conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com o número 2 do artigo 175.º e para efeitos do número 2 do artigo 68.º, ambos do mesmo estatuto, conforme previsto no número 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, em consequência da vacatura ocorrida em 24 de Julho de 2007, resultante da passagem à situação de adido ao quadro do [número] capitão-tenente da classe de Marinha [nome], ficando colocado no 1.º escalão do novo posto.
 
-Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe respectivamente, à esquerda do 25591 capitão-tenente da classe de Marinha Rui Manuel Mendes Saraiva e à direita do 25290 capitão-tenente da classe de Marinha Jorge Miguel Morais Chumbo.
+Este oficial uma vez promovido, deverá ficar colocado na lista de antiguidade do seu posto e classe respectivamente, à esquerda do [número] capitão-tenente da classe de Marinha [nome] e à direita do [número] capitão-tenente da classe de Marinha [nome].
 
 31 de Julho de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

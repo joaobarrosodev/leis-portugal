@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 972/2011
 
-Para os devidos efeitos se rectifica que no edital n.º 93/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, relativo à abertura de concurso documental para dois professores associados da área disciplinar de Engenharia Industrial, de Serviços e Gestão da Faculdade de Engenharia da Universidade do Porto, a p. 5492, no que diz respeito à constituição do júri, onde se lê «Prof. Doutor Carlos Alberto Henggeler de Carvalho Antunes, professor catedrático da Faculdade de Economia da Universidade de Coimbra» deve ler-se «Prof. Doutor Carlos Alberto Henggeler de Carvalho Antunes, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra».
+Para os devidos efeitos se rectifica que no edital n.º 93/2011, publicado no Diário da República, 2.ª série, n.º 19, de 27 de Janeiro de 2011, relativo à abertura de concurso documental para dois professores associados da área disciplinar de Engenharia Industrial, de Serviços e Gestão da Faculdade de Engenharia da Universidade do Porto, a p. 5492, no que diz respeito à constituição do júri, onde se lê «Prof. [nome], professor catedrático da Faculdade de Economia da Universidade de Coimbra» deve ler-se «Prof. [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra».
 
 31 de Maio de 2011. - O Reitor, José C. D. Marques dos Santos.
 

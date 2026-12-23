@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -185,7 +187,7 @@ Apoio - atribuição de subsídio ou prestação de serviço.
 
 Apoio à Subsistência - subsídio temporário, com carácter de excepcionalidade, que visa colmatar insuficiência/ausência de rendimentos imprescindíveis à subsistência do agregado e não cobertas por outras prestações sociais.
 
-Barreiras Arquitectónicas - qualquer obstáculo que limita ou impede o acesso, a liberdade de movimento e a circulação com segurança dos indivíduos com mobilidade reduzida.
+[nome] - qualquer obstáculo que limita ou impede o acesso, a liberdade de movimento e a circulação com segurança dos indivíduos com mobilidade reduzida.
 
 Conselho Local de Acção Social (CLAS) - é composto pelo Presidente da Câmara Municipal ou Vereador com Competências Delegadas, que preside, e por representantes das entidades particulares sem fins lucrativos interessadas e de organismos da administração pública central implementados na mesma área.
 

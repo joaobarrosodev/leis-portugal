@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205994606:por
 title: Deliberação n.º 62/2023
 short_title: null
-summary: Delegação de poderes para a prática de atos na diretora de serviços de Regulamentação Jurídico-Económica Vera Lúcia
-  Jorge Gaiola
+summary: Delegação de poderes para a prática de atos na diretora de serviços de Regulamentação Jurídico-Económica [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +98,7 @@ Por sua vez o [Decreto-Lei n.º 28-A/2022](https://diariodarepublica.pt/dr/detal
 
 Assim, o Conselho Diretivo ao abrigo do disposto nos artigos 21.º, n.º 2, alínea b) da Lei-Quadro dos Institutos Públicos, conjugado com o artigo 44.º do Código do Procedimento Administrativo, delibera:
 
-1 - Delegar, na Diretora de Serviços de Regulamentação Jurídico-Económica, Licenciada Vera Lúcia Jorge Gaiola, com possibilidade de subdelegação, poderes para a prática dos seguintes atos:
+1 - Delegar, na Diretora de Serviços de Regulamentação Jurídico-Económica, Licenciada [nome], com possibilidade de subdelegação, poderes para a prática dos seguintes atos:
 
 1.1 - Decidir sobre a elegibilidade das entidades e autorizar a realização de despesa com a entidade beneficiária, que requeiram o apoio previsto na [Resolução do Conselho de Ministros n.º 29-E/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-e-2022-180720365), de 18.03, até ao limite de (euro) 100 000,00.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2417986:por
 title: Portaria n.º 948/2009
 short_title: null
-summary: Promoção ao posto de TEN do TENG ENGEL 129983-C José Manuel Rocha Leite
+summary: Promoção ao posto de TEN do TENG ENGEL [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais ENGEL:
 
 TENENTE, o:
 
-TENG ENGEL 129983 C, José Manuel Rocha Leite - DMA.
+TENG ENGEL [número] C, [nome] - DMA.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2008.
 
 Mantém o escalão remuneratório em que se encontra.
 
-13 de Março de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, Victor Manuel Lourenço Morato, TGEN/PILAV.
+13 de Março de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante do Pessoal, [nome], TGEN/PILAV.
 
 202389325

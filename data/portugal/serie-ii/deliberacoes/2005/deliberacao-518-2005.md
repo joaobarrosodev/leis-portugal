@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 518/2005
 
-Deliberação n.º 518/2005. - Ao abrigo do disposto no artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, conjugado com os artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho de administração do Hospital Distrital de Faro delega e subdelega no presidente do conselho de administração, Dr. José Carlos Gonçalves Júnior, com a faculdade de subdelegar, a prática dos seguintes actos:
+Deliberação n.º 518/2005. - Ao abrigo do disposto no artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, conjugado com os artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o conselho de administração do Hospital Distrital de Faro delega e subdelega no presidente do conselho de administração, Dr. [nome], com a faculdade de subdelegar, a prática dos seguintes actos:
 
 Conceder as autorizações necessárias ao gozo de direito a férias, dentro dos critérios definidos pelo conselho de administração.
 

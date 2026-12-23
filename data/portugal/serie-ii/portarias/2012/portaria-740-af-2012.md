@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 O Palácio da Carreira, construído em finais do século XVIII, constitui um dos mais característicos solares tardo-barrocos do Alentejo, destacando-se tanto pelas dimensões como pela exuberância decorativa de fachadas e interiores.
 
-Do conjunto arquitectónico, que inclui o palácio e os jardins e pátios anexos, faz parte um dos mais ricos acervos de azulejaria oitocentista do país. Nos interiores, os painéis de azulejos somam-se aos revestimentos de pinturas murais combinando o gosto eclético característico do reinado de D. Maria I com composições claramente neoclássicas, que aqui se substituem ao barroco tardio.
+Do conjunto arquitectónico, que inclui o palácio e os jardins e pátios anexos, faz parte um dos mais ricos acervos de azulejaria oitocentista do país. Nos interiores, os painéis de azulejos somam-se aos revestimentos de pinturas murais combinando o gosto eclético característico do reinado de [nome] I com composições claramente neoclássicas, que aqui se substituem ao barroco tardio.
 
-Entre a produção azulejar devem referir-se ainda os painéis do pintor Luís Ferreira, conhecido por "Ferreira das Tabuletas", possivelmente efetuados na Fábrica de Cerâmica da Viúva Lamego, em Lisboa.
+Entre a produção azulejar devem referir-se ainda os painéis do pintor [nome], conhecido por "[nome]", possivelmente efetuados na Fábrica de Cerâmica da Viúva Lamego, em Lisboa.
 
 A classificação do Palácio da Carreira reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o caráter matricial do bem, o seu valor estético e material intrínseco, a sua concepção arquitectónica e urbanística e a extensão do bem e o que nela se reflete do ponto de vista da memória coletiva.
 

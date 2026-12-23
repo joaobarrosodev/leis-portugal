@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1074756652:por
 title: Deliberação n.º 345/2026
 short_title: null
-summary: Designação, em regime de substituição, no cargo de diretora do Departamento de Gestão Financeira, da licenciada Paula
-  Isabel Morais Guerra da Fonseca e alteração da designação dos coordenadores de secção de processo executivo.
+summary: Designação, em regime de substituição, no cargo de diretora do Departamento de Gestão Financeira, da licenciada [nome]
+  e alteração da designação dos coordenadores de secção de processo executivo.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Com a entrada em vigor do [Decreto-Lei n.º 41/2026](https://diariodarepublica.p
 
 O Conselho Diretivo, em reunião ordinária de 26 de fevereiro de 2026, deliberou:
 
-1 - Designar, em regime de substituição, no cargo de Diretora do Departamento de Gestão Financeira, considerando a vacatura do lugar, ao abrigo da organização interna dos seus serviços, em conformidade com o disposto na Portaria n.º 417/2012, de 19 de dezembro, aplicável até à entrada em vigor de novos Estatutos, a licenciada Paula Isabel Morais Guerra da Fonseca.
+1 - Designar, em regime de substituição, no cargo de Diretora do Departamento de Gestão Financeira, considerando a vacatura do lugar, ao abrigo da organização interna dos seus serviços, em conformidade com o disposto na Portaria n.º 417/2012, de 19 de dezembro, aplicável até à entrada em vigor de novos Estatutos, a licenciada [nome].
 
 2 - Considerando que, nos termos do n.º 3 do artigo 2.º do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, que aprova a orgânica do IGFSS, I. P., na redação dada pelo [Decreto-Lei n.º 41/2026](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279), de 16 de fevereiro, os serviços desconcentrados a nível distrital passam a ser denominados núcleos de apoio ao contribuinte, os coordenadores de secção de processo executivo, passam a ser designados coordenadores de núcleo de apoio ao contribuinte.
 

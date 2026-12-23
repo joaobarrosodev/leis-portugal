@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 No Planalto de Castro Laboreiro conserva-se uma das mais expressivas concentrações de monumentos megalíticos de Portugal, alguns edificados há mais de 6 mil anos (a.n.e.), constituindo-se como o conjunto pré-histórico posicionado a cotas mais elevadas e mais setentrional do país, relevante pela dimensão, diversidade de estruturas e localização topográfica dos elementos no planalto.
 
-O conjunto, cuja organização se baseia exclusivamente na proximidade geográfica dos elementos, estendendo-se por uma área aproximada de 50 quilómetros, corresponde a sessenta e três monumentos megalíticos, duas estruturas líticas e um núcleo de arte rupestre, distribuídos por vinte grupos (Alto de Gontim, Alto da Basteira, Alto da Mansão do Guerreiro, Alto da Picota, Alto da Portela do Pau, Alto das Roçadas, Alto do Buscal, Alto dos Piornais, Arrazis, Barreiras Brancas, Corga de Portos, Fieiral, Giestoso, Lama do Brincadoiro, Lama do Rego, Meda, Meia Martins, Pedra Mourisca, Porcoito e Prados de Saba).
+O conjunto, cuja organização se baseia exclusivamente na proximidade geográfica dos elementos, estendendo-se por uma área aproximada de 50 quilómetros, corresponde a sessenta e três monumentos megalíticos, duas estruturas líticas e um núcleo de arte rupestre, distribuídos por vinte grupos (Alto de Gontim, Alto da Basteira, Alto da Mansão do Guerreiro, Alto da Picota, Alto da Portela do Pau, Alto das Roçadas, Alto do Buscal, Alto dos Piornais, Arrazis, Barreiras Brancas, Corga de Portos, Fieiral, Giestoso, [nome], [nome], Meda, [nome], Pedra Mourisca, [nome]).
 
 Os monumentos pré-históricos referidos no Planalto de Castro Laboreiro, destacando-se pelos seus bom estado de conservação, autenticidade, integridade e exemplaridade, a que acrescem elementos mais recentes com algumas pedreiras, vestígio da mineração de volfrâmio da região, vários abrigos de pastor e diversos açudes, conferem ao conjunto inegável valor patrimonial.
 

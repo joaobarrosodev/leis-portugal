@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594690:por
 title: Deliberação n.º 685/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Maria Adriana Moura Lopes de Sousa Machado para o cargo de direção
-  intermédia de 2.º grau de coordenadora do Gabinete de Acreditação de Entidades Formadoras.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de direção intermédia de 2.º grau de coordenadora
+  do Gabinete de Acreditação de Entidades Formadoras.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,52 +107,14 @@ Desta forma, são reforçadas as atribuições que lhe estão cometidas pelo [De
 
 Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabinetes, cargos de direção intermédia de 2.º grau, por forma a garantir o normal funcionamento dos serviços, distribuídos pelas respetivas áreas que estruturam o INEM, I. P.; Assim:
 
-Considerando que, a Licenciada Maria Adriana Moura Lopes de Sousa Machado, Enfermeira do mapa de pessoal do INEM,I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Acreditação de Entidades Formadoras da Área de Regulação, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, a Licenciada [nome], Enfermeira do mapa de pessoal do INEM,I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Acreditação de Entidades Formadoras da Área de Regulação, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Maria Adriana Moura Lopes de Sousa Machado, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete de Acreditação de Entidades Formadoras da Área de Regulação, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete de Acreditação de Entidades Formadoras da Área de Regulação, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota curricular
 
-Dados Pessoais:
-
-Nome: Maria Adriana Moura Lopes de Sousa Machado
-
-Data Nascimento: [data]
-
-Formação/Habilitações académicas e profissionais:
-
-Curso Geral de Enfermagem (Bacharelato em Enfermagem, 1989), E.S.E. Santa Maria, Porto, 1988;
-
-Licenciatura em Gestão de Recursos Humanos e Psicologia do Trabalho, ISLA - Instituto de Línguas e Administração, V. N. Gaia, 1997;
-
-Licenciatura em Enfermagem - Curso de Complemento de Formação em Enfermagem DL n.º 353/99 de 3 de setembro; E.S.E. de S. João, Porto, 2001;
-
-Curso de Pós-Licenciatura de Especialização em Enfermagem Médico-Cirúrgica, CESPU, Gandra, 2007;
-
-Pós-Graduação em Administração e Gestão da Saúde, Universidade Lusíada Norte, Porto, 2020; PADIS - Programa de Alta Direção de Instituições de Saúde, AESE, Porto, 2023.
-
-Experiência profissional:
-
-Coordenadora do Gabinete de Acreditação e Certificação do INEM, I. P., de setembro de 2021 até à presente data;
-
-Formadora no INEM, de 1998 até à presente data;
-
-Responsável do Centro de Formação da Delegação Regional do Norte do INEM, de dezembro de 2010 até setembro de 2021;
-
-Enfermagem BackOffice - Serviço Ambulâncias de Emergência (SAE), de 2005 a 2010, no INEM, Formação e Gestão do SAE da Delegação Regional do Norte;
-
-Enfermeira do SHEM, no INEM, de 1998 a 2016, Serviço de Helicópteros de Emergência Médica;
-
-Enfermeira da VMER, no INEM-DRN, de 2005 a 2016, Viatura Médica de Emergência e Reanimação;
-
-Enfermeira da VMER, no H. S. João, de 1997 a 2005, Viatura Médica de Emergência e Reanimação;
-
-Funções de Chefia de Enfermagem, de 2003 a 2005, no H. S. João, Serviço Cirurgia B Mulheres, Gestão do Serviço de Enfermagem;
-
-Enfermagem, de 1995 e 2003, no H. S. João, Enfermagem e Coordenação de Equipa no SU Geral Adultos;
-
-Enfermagem, de 1989 - 1994 H. S. João SU Geral Adultos e UCI Geral Adultos.
+[…]
 
 317684434

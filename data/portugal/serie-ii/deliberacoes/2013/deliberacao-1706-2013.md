@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ validation:
 
 Delegação de competências
 
-I - No uso da faculdade conferida pela alínea t) do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar no diretor executivo do Agrupamento de Centros de Saúde do Dão Lafões I, Dr. José Armando Marques Neves, competências para a prática dos seguintes atos no âmbito do respetivo ACES:
+I - No uso da faculdade conferida pela alínea t) do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos n.os 1 e 2 do artigo 35.º e dos artigos 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo delibera delegar no diretor executivo do Agrupamento de Centros de Saúde do Dão Lafões I, Dr. [nome], competências para a prática dos seguintes atos no âmbito do respetivo ACES:
 
 1 - No âmbito da gestão dos recursos humanos:
 

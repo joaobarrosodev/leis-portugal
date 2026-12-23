@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 2091/2010
 
-Por ter saído com inexactidão o despacho n.º 14247/2010, publicado no Diário da República, 2.ª série, n.º 178, de 13 de Setembro de 2010, rectifica-se que na listagem de professores contratados do ano lectivo de 2009-2010 onde se lê «Neuza Catarina Nobre da Rosa, do grupo 290, com a data de início de contrato a 06-10-2009», rectifica-se, eliminando o nome, grupo e data de início do contrato desta professora da referida lista.
+Por ter saído com inexactidão o despacho n.º 14247/2010, publicado no Diário da República, 2.ª série, n.º 178, de 13 de Setembro de 2010, rectifica-se que na listagem de professores contratados do ano lectivo de 2009-2010 onde se lê «[nome], do grupo 290, com a data de início de contrato a 06-10-2009», rectifica-se, eliminando o nome, grupo e data de início do contrato desta professora da referida lista.
 
-7 de Outubro 2010. - O Director, Rui Miguel Lourenço Filipe.
+7 de Outubro 2010. - O Director, [nome].
 
 203776345

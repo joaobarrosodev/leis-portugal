@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Declaração de rectificação n.º 1666/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 127, de 2 de Julho de 2010, a p. 36133, a deliberação (extracto) n.º 1159/2010, referente à nota curricular de Helena Maria da Costa de Sousa e Andrade, médica de saúde pública, rectifica-se que onde se lê «Nomeada Delegada de saúde Adjunta do ACES IV Algueirão - Rio de Mouro» deve ler-se «Nomeada delegada de saúde-adjunta do ACES IX Algueirão - Rio de Mouro», onde se lê «Nomeada 2.ª vogal efectiva das Juntas Médicas de Incapacidade do ACES IV Algueirão - Rio de Mouro» deve ler-se «Nomeada 2.ª vogal efectiva das juntas médicas de incapacidade do ACES IX Algueirão - Rio de Mouro», onde se lê «exerceu funções nas Delegações de Saúde da Lourinhã e de Alenquer de 1999 a 2001» deve ler-se «Durante o período que esteve na delegação de saúde de Sobral de Monte Agraço exerceu funções nas Delegações de Saúde da Lourinhã e de Alenquer de 1999 a 2001, em acumulação.» e onde se lê «nas Juntas Médicas de Incapacidade de Mafra e de Torres Vedras de 1997 a 2009» deve ler-se «nas juntas médicas de incapacidade de Mafra e de Torres Vedras de 1998 a 2009».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 127, de 2 de Julho de 2010, a p. [número], a deliberação (extracto) n.º 1159/2010, referente à nota curricular de [nome], médica de saúde pública, rectifica-se que onde se lê «Nomeada Delegada de saúde Adjunta do ACES IV Algueirão - Rio de Mouro» deve ler-se «Nomeada delegada de saúde-adjunta do ACES IX Algueirão - Rio de Mouro», onde se lê «Nomeada 2.ª vogal efectiva das Juntas Médicas de Incapacidade do ACES IV Algueirão - Rio de Mouro» deve ler-se «Nomeada 2.ª vogal efectiva das juntas médicas de incapacidade do ACES IX Algueirão - Rio de Mouro», onde se lê «exerceu funções nas Delegações de Saúde da Lourinhã e de Alenquer de 1999 a 2001» deve ler-se «Durante o período que esteve na delegação de saúde de Sobral de Monte Agraço exerceu funções nas Delegações de Saúde da Lourinhã e de Alenquer de 1999 a 2001, em acumulação.» e onde se lê «nas Juntas Médicas de Incapacidade de Mafra e de Torres Vedras de 1997 a 2009» deve ler-se «nas juntas médicas de incapacidade de Mafra e de Torres Vedras de 1998 a 2009».
 
 4 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

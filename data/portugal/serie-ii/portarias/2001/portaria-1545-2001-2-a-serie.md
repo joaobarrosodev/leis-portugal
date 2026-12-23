@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 1545/2001 (2.ª série)
 
-Portaria n.º 1545/2001 (2.ª série). - Considerando que a licenciada Vera Couto Sequeira Costa Palma, a exercer o cargo de directora de Serviços Pedagógicos da Direcção-Geral do Ensino Superior e pertencente ao quadro único de pessoal dos organismos e serviços centrais, regionais e tutelados do Ministério da Educação, requereu a criação do lugar de assessor principal;
+Portaria n.º 1545/2001 (2.ª série). - Considerando que a licenciada [nome], a exercer o cargo de directora de Serviços Pedagógicos da Direcção-Geral do Ensino Superior e pertencente ao quadro único de pessoal dos organismos e serviços centrais, regionais e tutelados do Ministério da Educação, requereu a criação do lugar de assessor principal;
 
 Considerando que a referida dirigente teria direito à criação do lugar de assessor, com efeitos reportados a 1 de Dezembro de 1993, por aplicação do disposto na redacção primitiva da alínea a) do n.º 2 do artigo 18.º do [Decreto-Lei n.º 323/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-1989-548210), de 26 de Setembro, com fundamento na cessação, naquela data, da comissão de serviço em que se encontrava nomeada à data da publicação do [Decreto-Lei n.º 34/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-1993-648134), de 13 de Fevereiro, nos termos previstos no seu artigo 3.º, mantido em vigor por força da alínea b) do artigo 40.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 

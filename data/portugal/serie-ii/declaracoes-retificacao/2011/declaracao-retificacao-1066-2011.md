@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1066/2011
 
-Por o aviso n.º 12 675/2011, publicado na 2.ª série do Diário da República, n.º 114, de 15 de Junho de 2011, conter algumas imprecisões, pelo presente se procede à devida correcção. Assim, rectifica-se que onde se lê «Ana Margarida dos Ramos Gaudêncio [...] posição remuneratória 1 e nível 5 da tabela remuneratória única» deve ler-se «Ana Margarida dos Ramos Gaudêncio [...] posição remuneratória 2 e nível 6 da tabela remuneratória única» e onde se lê «João Francisco Botelho [...] posição remuneratória 1 e nível 1 da tabela remuneratória única» deve ler-se «João Francisco Botelho [...] posição remuneratória 3 e nível 3 da tabela remuneratória única».
+Por o aviso n.º 12 675/2011, publicado na 2.ª série do Diário da República, n.º 114, de 15 de Junho de 2011, conter algumas imprecisões, pelo presente se procede à devida correcção. Assim, rectifica-se que onde se lê «[nome] [...] posição remuneratória 1 e nível 5 da tabela remuneratória única» deve ler-se «[nome] [...] posição remuneratória 2 e nível 6 da tabela remuneratória única» e onde se lê «[nome] [...] posição remuneratória 1 e nível 1 da tabela remuneratória única» deve ler-se «[nome] [...] posição remuneratória 3 e nível 3 da tabela remuneratória única».
 
 17 de Junho de 2011. - O Presidente, António Manuel Raimundo Barros.
 

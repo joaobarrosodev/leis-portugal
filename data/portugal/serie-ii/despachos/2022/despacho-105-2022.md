@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:177144357:por
 title: Despacho n.º 105/2022
 short_title: null
-summary: Autoriza o exercício de funções médicas, a tempo parcial, até 31 de dezembro de 2021, pelo aposentado Alcino Américo
-  da Silva Fernandes
+summary: Autoriza o exercício de funções médicas, a tempo parcial, até 31 de dezembro de 2021, pelo aposentado [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +112,7 @@ validation:
 
 # Despacho n.º 105/2022
 
-1 - Considerando a proposta da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências/Unidade de Alcoologia do Porto, e o parecer favorável do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., autorizo o exercício de funções médicas, a tempo parcial, até 31 de dezembro de 2021, pelo aposentado Alcino Américo da Silva Fernandes, nos termos e para os efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, sucessivamente prorrogado pelos Decretos-Leis n.os [94/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2013-497823), de 18 de julho, [53/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2015-66990217), de 15 de abril, [33/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), de 15 de maio, [84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), de 28 de junho e [50/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2020-139804818), de 7 de agosto, em conjugação com o artigo 54.º da [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro.
+1 - Considerando a proposta da Divisão de Intervenção nos Comportamentos Aditivos e nas Dependências/Unidade de Alcoologia do Porto, e o parecer favorável do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., autorizo o exercício de funções médicas, a tempo parcial, até 31 de dezembro de 2021, pelo aposentado [nome], nos termos e para os efeitos do estatuído no [Decreto-Lei n.º 89/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2010-334154), de 21 de julho, sucessivamente prorrogado pelos Decretos-Leis n.os [94/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2013-497823), de 18 de julho, [53/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2015-66990217), de 15 de abril, [33/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), de 15 de maio, [84/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), de 28 de junho e [50/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2020-139804818), de 7 de agosto, em conjugação com o artigo 54.º da [Lei n.º 75-B/2020](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), de 31 de dezembro.
 
 2 - O presente despacho produz efeitos a partir de 1 de outubro de 2021.
 

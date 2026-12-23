@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,31 +118,31 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas o 
 
 Representantes dos caçadores:
 
-Agnelo Fernandes dos Santos.
+[nome].
 
-Jacinto Cordeiro Guilherme.
+[nome].
 
 Representante dos agricultores:
 
-Mário Figueiredo da Silva.
+[nome].
 
-Nuno Mota.
+[nome].
 
 Autarca de freguesia:
 
-Tolentino de Oliveira Gomes.
+[nome].
 
 Representante da Direcção-Geral dos Recursos Florestais:
 
-Duarte Nuno Azevedo.
+[nome].
 
 Representante das associações de defesa do ambiente:
 
-João Manuel Tavares da Silva.
+[nome].
 
 Representante do Instituto da Conservação da Natureza:
 
-João Ricardo Espírito Santo.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, podem os mesmos fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

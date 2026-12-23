@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,7 +143,7 @@ Deste modo, constituindo uma das funções museológicas essenciais a definiçã
 
 Preâmbulo
 
-A realidade museológica de Santarém nasce com a publicação do alvará de 16 de Fevereiro de 1876, da iniciativa do Governador Civil do Distrito, José Ferreira da Cunha e Sousa (1813-1912). Com este alvará pretendia-se, simultaneamente, a criação de um Museu arqueológico e de um núcleo de exposições permanentes dos produtos das indústrias do distrito (Regulamento de 18 de Março de 1876).
+A realidade museológica de Santarém nasce com a publicação do alvará de 16 de Fevereiro de 1876, da iniciativa do Governador Civil do Distrito, [nome] (1813-1912). Com este alvará pretendia-se, simultaneamente, a criação de um Museu arqueológico e de um núcleo de exposições permanentes dos produtos das indústrias do distrito (Regulamento de 18 de Março de 1876).
 
 O local escolhido para a instalação do Museu de Santarém foi a igreja de São João do Alporão, então sede de uma sociedade particular de teatro. Após obras de remodelação que decorreram, sob a direcção das primeira e segunda comissões administrativas, entre 1877 e 1889, o Museu abriu ao público, com um figurino distrital, no ano de 1889, passando para a competência municipal apenas três anos depois, em 24 de Dezembro de 1892.
 
@@ -149,7 +151,7 @@ Após uma longa hibernação - em que o Museu de São João de Alporão se trans
 
 A redefinição do Museu, acima referida, permite definir o modus faciendi da actividade museológica de Santarém, que passará pela criação de um centro museológico, técnico e administrativo - o Museu da Cidade, edifício a construir futuramente.
 
-As bases fundamentais da realidade actual repousam numa estrutura polinucleada, integrando os núcleos já existentes: Núcleo de Exposições Temporárias de Arte e Arqueologia Medievais (Igreja de São João do Alporão), Núcleo Museológico do Tempo - 1.ª fase (Torre das Cabaças) e Casa-Museu Anselmo Braamcamp Freire - pinacoteca e livraria histórica heráldica e genealógica.
+As bases fundamentais da realidade actual repousam numa estrutura polinucleada, integrando os núcleos já existentes: Núcleo de Exposições Temporárias de Arte e Arqueologia Medievais (Igreja de São João do Alporão), Núcleo Museológico do Tempo - 1.ª fase (Torre das Cabaças) e Casa-Museu [nome] - pinacoteca e livraria histórica heráldica e genealógica.
 
 Assim, no uso dos poderes regulamentares conferidos às autarquias locais pelo artigo 241.º da Constituição da República Portuguesa, e no âmbito da competências prevista na alínea a) do n.º 2 do artigo 53.º conjugado com a alínea a) do n.º 6 do artigo 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e em cumprimento do disposto na [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516), de 19 de Agosto, foi elaborado o Regulamento da Política de Incorporações do Museu Municipal de Santarém.
 
@@ -179,9 +181,9 @@ Em consonância com o artigo 13.º da Lei-Quadro n.º 47/2004, de 19 de Agosto, 
 
 1 - As primeiras colecções, essencialmente ligadas à natureza do Museu, foram constituídas a partir de 1870-1876 e integradas no Museu Distrital. Entre 1876 e 1889 a colecção cresce no âmbito da política de protecção dos bens móveis levada a cabo pelo Governo Civil e que esteve na origem de um primeiro registo executado por colaboradores do Museu, ainda em finais da década de 80.
 
-2 - As colecções de arqueologia medieval e moderna (no conceito oitocentista de arqueologia) cresceram durante o primeiro quartel do século XX, formando o grosso do acervo do Museu de São João de Alporão, cujo catálogo manuscrito se deveu ao primeiro conservador - Laurentino Veríssimo. O entendimento que a Câmara Municipal tinha do Museu reflectiu-se tanto na estrutura de funcionamento como nos parcos orçamentos, tanto na ausência de política de aquisições como na manutenção das características expositivas das colecções.
+2 - As colecções de arqueologia medieval e moderna (no conceito oitocentista de arqueologia) cresceram durante o primeiro quartel do século XX, formando o grosso do acervo do Museu de São João de Alporão, cujo catálogo manuscrito se deveu ao primeiro conservador - [nome]. O entendimento que a Câmara Municipal tinha do Museu reflectiu-se tanto na estrutura de funcionamento como nos parcos orçamentos, tanto na ausência de política de aquisições como na manutenção das características expositivas das colecções.
 
-3 - O município articulava o Museu com o serviço da Biblioteca Municipal (Biblioteca Camões) e os funcionários da biblioteca também tratavam do Museu. Dificuldades orçamentais impediram sempre a Câmara de adquirir o edifício anexo à igreja de São João de Alporão para servir de apoio administrativo ao Museu, muito embora, em 1949, obtivesse a propriedade do monumento para poder nele manter o Museu.
+3 - O município articulava o Museu com o serviço da Biblioteca Municipal ([nome]) e os funcionários da biblioteca também tratavam do Museu. Dificuldades orçamentais impediram sempre a Câmara de adquirir o edifício anexo à igreja de São João de Alporão para servir de apoio administrativo ao Museu, muito embora, em 1949, obtivesse a propriedade do monumento para poder nele manter o Museu.
 
 ###### Artigo 5.º — Significado do espólio
 
@@ -209,7 +211,7 @@ Atendendo à forma como se foi desenvolvendo na última década a transformaçã
 
 a) Núcleo de Exposições Temporárias de Arte e Arqueologia Medievais;
 
-b) Pinacoteca da Casa-Museu Braamcamp Freire;
+b) [nome];
 
 c) Núcleo Museológico do Tempo.
 
@@ -273,7 +275,7 @@ d) Criar sinergias para construir um museu vivo.
 
 ###### Artigo 11.º — Critérios de avaliação
 
-1 - A partir da sua reestruturação (1992-1994) o Museu passou a integrar os espólios da pinacoteca de Anselmo Braamcamp Freire e o antigo acervo do Museu dos Coches (criado em 1945 e extinto em 1977) e outros bens culturais móveis (colecção de azulejos) depositados em outros espaços, além do espólio principal recolhido no antigo Museu Arqueológico de São João de Alporão. Pelas suas características, todos os objectos que constituem este acervo têm um valor excepcional e uma importância, nalguns casos, de âmbito nacional.
+1 - A partir da sua reestruturação (1992-1994) o Museu passou a integrar os espólios da pinacoteca de [nome] e o antigo acervo do Museu dos Coches (criado em 1945 e extinto em 1977) e outros bens culturais móveis (colecção de azulejos) depositados em outros espaços, além do espólio principal recolhido no antigo Museu Arqueológico de São João de Alporão. Pelas suas características, todos os objectos que constituem este acervo têm um valor excepcional e uma importância, nalguns casos, de âmbito nacional.
 
 2 - Junto à Reserva Museológica, ao mesmo tempo que se procede ao registo magnético dos bens culturais móveis, coordenam-se acções de conservação e restauro, de acordo com as competências dos técnicos e com os planos de acção aprovados anualmente. Para estes objectivos conta-se com uma oficina de conservação e restauro, criada em 1994, que anualmente conserva e restaura o património móvel de acordo com programa de actividades.
 

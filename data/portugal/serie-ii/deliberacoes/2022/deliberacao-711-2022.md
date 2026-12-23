@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 711/2022
 
-Nos termos do disposto na alínea a), do n.º 1, do artigo 37.º, do Regulamento Geral de Proteção de Dados, publicado no Jornal Oficial da União Europeia, Regulamento (EU) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados, conjugado com a alínea c), do n.º 3, do artigo 12.º, da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, foi deliberado pela Câmara Municipal de Vila Franca de Xira, na sua reunião ordinária de 1 de junho de 2022, designar como encarregada de proteção de dados a trabalhadora do mapa de pessoal dos Serviços Municipalizados de Água e Saneamento, Tânia Sofia Pinto Mendes de Jesus, integrada na carreira e categoria de técnico superior, cessando assim as funções do anteriormente designado encarregado de proteção de dados.
+Nos termos do disposto na alínea a), do n.º 1, do artigo 37.º, do Regulamento Geral de Proteção de Dados, publicado no Jornal Oficial da União Europeia, Regulamento (EU) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados, conjugado com a alínea c), do n.º 3, do artigo 12.º, da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, foi deliberado pela Câmara Municipal de Vila Franca de Xira, na sua reunião ordinária de 1 de junho de 2022, designar como encarregada de proteção de dados a trabalhadora do mapa de pessoal dos Serviços Municipalizados de Água e Saneamento, [nome], integrada na carreira e categoria de técnico superior, cessando assim as funções do anteriormente designado encarregado de proteção de dados.
 
 2 de junho de 2022. - O Presidente da Câmara Municipal, Fernando Paulo Ferreira.
 

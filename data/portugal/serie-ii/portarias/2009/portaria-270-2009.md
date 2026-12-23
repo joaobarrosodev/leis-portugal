@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2135085:por
 title: Portaria n.º 270/2009
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TMMEL 045197-F, Jorge Pinto de Araújo e do MAJ TMMEL 045160-G, Carlos Alberto Martins
-  Rodrigues
+summary: Promoção ao posto de TCOR do MAJ TMMEL [número], [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,14 +102,14 @@ Quadro de Oficiais TMMEL:
 
 Tenente-coronel:
 
-MAJ TMMEL ADCN 045197-F Jorge Pinto de Araújo IASFA
+MAJ TMMEL ADCN [número] [nome]
 
-MAJ TMMEL Q 045160-G Carlos Alberto Martins Rodrigues COFA
+MAJ TMMEL Q [número] [nome]
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMEL 040394-G José Fernando Baptista Gomes, verificada em 10 de Dezembro de 2008.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TMMEL [número] [nome], verificada em 10 de Dezembro de 2008.
 
 Contam a antiguidade e os efeitos administrativos desde 10 de Dezembro de 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-10 de Dezembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, Carlos Alberto de Carvalho Gromicho, MGEN/PILAV.
+10 de Dezembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, em exercício de funções, [nome], MGEN/PILAV.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -320,7 +322,7 @@ d) Sejam respeitadas as características socioculturais e ambientais da zona e a
 
 1 - Os estabelecimentos situados em locais onde se realizem arraiais ou festas populares, poderão manter-se em funcionamento enquanto durarem as festividades, de acordo com o horário das festas.
 
-2 - Noutras épocas festivas, nomeadamente nos períodos de Natal, Ano Novo, Páscoa, Queima das Fitas e Festas da Cidade, e em casos pontuais devidamente fundamentados, a Câmara Municipal poderá alargar os limites fixados no artigo 4.º do presente Regulamento.
+2 - Noutras épocas festivas, nomeadamente nos períodos de Natal, Ano Novo, Páscoa, Queima das [nome], e em casos pontuais devidamente fundamentados, a Câmara Municipal poderá alargar os limites fixados no artigo 4.º do presente Regulamento.
 
 ###### Artigo 9.º — Estabelecimentos mistos
 

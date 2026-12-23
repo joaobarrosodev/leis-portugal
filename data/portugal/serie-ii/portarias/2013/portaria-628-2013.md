@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +99,11 @@ validation:
 
 # Portaria n.º 628/2013
 
-A primitiva Igreja do Corpus Christi foi edificada a partir de 1648, em ação de graças após o falhado regicídio de D. João IV, intentado no local da Baixa lisboeta onde se ergue o templo e no decorrer da tradicional procissão do Corpo de Deus. O aproveitamento do episódio como instrumento de propaganda nacionalista e sinal de proteção divina do reino de Portugal, associado à devoção pelo Santíssimo Sacramento, fez deste um dos primeiros monumentos de celebração do sucesso da Restauração, integrável num conjunto de obras régias de forte carga ideológica.
+A primitiva Igreja do Corpus Christi foi edificada a partir de 1648, em ação de graças após o falhado regicídio de [nome], intentado no local da Baixa lisboeta onde se ergue o templo e no decorrer da tradicional procissão do Corpo de Deus. O aproveitamento do episódio como instrumento de propaganda nacionalista e sinal de proteção divina do reino de Portugal, associado à devoção pelo Santíssimo Sacramento, fez deste um dos primeiros monumentos de celebração do sucesso da Restauração, integrável num conjunto de obras régias de forte carga ideológica.
 
 O convento anexo foi edificado posteriormente, e entregue aos Carmelitas Descalços em 1661, embora as obras se tenham prolongado pelo menos até à primeira década do século seguinte. Com o Terramoto de 1755 e o incêndio subsequente, o cenóbio terá sofrido destruição quase total, ficando a igreja muito arruinada, embora possivelmente de pé. A reconstrução integrou os edifícios na malha ordenada da Baixa Pombalina, com o novo convento ocupando quase todo o quarteirão.
 
-A igreja setecentista reproduzirá pelo menos os traços fundamentais do templo original, concebido por Teodósio de Frias, sendo possível que tenha incorporado parte da estrutura sobrevivente, suposição permitida pela análise da planta e da sua inserção urbanística, bem como dos interiores, que conservam alçados marcados por grandes arcos redondos rematados por cimalha, articulados com as trompas de apoio ao zimbório, conformes às descrições coevas, para além de alguns revestimentos marmóreos de "embutido largo", muito empregue na arquitetura portuguesa da primeira metade do século XVII. A planta centralizada (quadrado de cantos cortados), que constitui caso único na Lisboa Pombalina, conserva igualmente o simbolismo do monumento anterior, evocando os temas da morte e ressurreição, conotação aproveitada aquando do sepultamento provisório de D. Luísa de Gusmão, em 1666.
+A igreja setecentista reproduzirá pelo menos os traços fundamentais do templo original, concebido por Teodósio de Frias, sendo possível que tenha incorporado parte da estrutura sobrevivente, suposição permitida pela análise da planta e da sua inserção urbanística, bem como dos interiores, que conservam alçados marcados por grandes arcos redondos rematados por cimalha, articulados com as trompas de apoio ao zimbório, conformes às descrições coevas, para além de alguns revestimentos marmóreos de "embutido largo", muito empregue na arquitetura portuguesa da primeira metade do século XVII. A planta centralizada (quadrado de cantos cortados), que constitui caso único na Lisboa Pombalina, conserva igualmente o simbolismo do monumento anterior, evocando os temas da morte e ressurreição, conotação aproveitada aquando do sepultamento provisório de [nome], em 1666.
 
 A atual frontaria é o resultado de uma série de alterações posteriores à extinção das ordens religiosas e à consequente venda e remodelação do templo e do convento para usos comerciais, nomeadamente o desaparecimento do portal de frontão curvo interrompido da igreja, substituído por três portas de verga reta no piso térreo e igual número de janelas de sacada no segundo andar. As janelas do terceiro andar mantiveram-se, embora com alterações, sendo ainda hoje encimadas pelo frontão contracurvado, único elemento da fachada a recordar a antiga função religiosa, apenas coadjuvado pelo zimbório octogonal sobressaindo da regularidade dos telhados pombalinos. No interior, então dividido em sobrados entretanto retirados, é hoje possível voltar a admirar a grande altura a que se eleva a cúpula, cujas oito janelas iluminam o esplendor dos mármores brancos, negros e rosa.
 

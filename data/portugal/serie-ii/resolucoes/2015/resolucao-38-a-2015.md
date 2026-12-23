@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,18 +142,16 @@ Assim:
 
 Nos termos dos n.os 1 a 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, dos n.os 1 e 4 do artigo 15.º dos Estatutos da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., aprovados em anexo ao [Decreto-Lei n.º 229/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2012-192440), de 26 de outubro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças, de Estado e dos Negócios Estrangeiros e da Economia, para completar o mandato em curso (2014-2016), Helena Maria Rodrigues Fernandes Malcata para o cargo de vogal executiva do conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças, de Estado e dos Negócios Estrangeiros e da Economia, para completar o mandato em curso (2014-2016), [nome] para o cargo de vogal executiva do conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E. P. E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva nota curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Estabelecer que a remuneração da nomeada obedece ao disposto na [Resolução do Conselho de Ministros n.º 16/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/16-2012-543034), de 14 de fevereiro, e à classificação atribuída pela [Resolução do Conselho de Ministros n.º 36/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2012-553924), de 26 de março, alterada pelas Resoluções do Conselho de Ministros n.os [97/2012](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/97-2012-191077), de 21 de novembro, [45/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/45-2013-498125), de 19 de julho, e [48/2013](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2013-498720), de 29 de julho, ficando esta autorizada, à semelhança dos restantes membros do conselho de administração, a optar pelo vencimento do lugar de origem, nos termos do disposto no n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro.
 
-3 - Estabelecer que a presente resolução produz efeitos a partir da data da nomeação do vogal Pedro Maria Santos Pessoa e Costa para o novo posto diplomático para o qual está indigitado.
+3 - Estabelecer que a presente resolução produz efeitos a partir da data da nomeação do vogal [nome] para o novo posto diplomático para o qual está indigitado.
 
 23 de julho de 2015. - O Primeiro-Ministro, Pedro Passos Coelho.
 
 ## ANEXO — Nota curricular
 
-Helena Maria Rodrigues Fernandes Malcata
-
-Nasceu em 15 de junho de 1966, em Almada, e licenciou-se em Direito pela Universidade Católica Portuguesa, tendo uma pós-graduação em Estudos Europeus também pela Universidade Católica Portuguesa; ingressou na carreira diplomática em 1992, tendo atualmente a categoria de Ministra Plenipotenciária; exerceu funções na Representação Permanente de Portugal junto da União Europeia, entre janeiro de 1998 e setembro de 2002; foi adjunta no Gabinete do Secretário de Estado dos Assuntos Europeus, de setembro de 2002 a março de 2005 e adjunta no Gabinete do Ministro de Estado e dos Negócios Estrangeiros, de março a dezembro de 2005; foi Chefe de Gabinete do Subsecretário de Estado Adjunto do Ministro dos Negócios Estrangeiros, de janeiro a junho de 2006; conselheira na Missão Permanente de Portugal junto da Organização das Nações Unidas, em Nova Iorque, de outubro de 2006 a novembro de 2010; exerceu depois funções de Diretora de Serviços de Política Externa e Segurança Comum, tendo, em abril de 2012, sido nomeada Subdiretora-geral na Direção Geral de Política Externa, no Ministério dos Negócios Estrangeiros.
+[…]
 
 100000115

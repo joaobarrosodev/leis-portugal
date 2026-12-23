@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 2373/2009
 
 Torna-se público que, nos avisos n.os 9869/2009, concursos A e B, e 9870/2009, publicados no Diário da República, 2.ª série, n.º 97, de 20 de Maio de 2009, por lapso, foi publicada com inexactidão a composição do júri. Assim, onde se lê:
 
-«Vogais suplentes: Dr. Bruno José Navarro Marçal, adjunto do GAP, e Sérgio dos Santos Tomé Paredes, vereador a tempo inteiro.»
+«Vogais suplentes: Dr. [nome], adjunto do GAP, e Sérgio dos Santos Tomé Paredes, vereador a tempo inteiro.»
 
 deve ler-se:
 
-«Vogais suplentes: engenheiro Mário Fernandes Pereira, técnico superior, e engenheiro Nuno Alexandre Branquinho Pinto, técnico superior.»
+«Vogais suplentes: engenheiro [nome], técnico superior, e engenheiro [nome], técnico superior.»
 
 14 de Setembro de 2009. - O Presidente da Câmara, Emílio António Pessoa Mesquita.
 

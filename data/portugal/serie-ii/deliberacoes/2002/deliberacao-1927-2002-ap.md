@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1927/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 17 de Julho de 2002:
 
-Dr. José Eduardo Portugal Leal Loureiro - nomeado, precedendo concurso público, chefe de serviço de neurologia do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos a partir de 1 de Julho de 2002. (Isento de visto do Tribunal de Contas.)
+Dr. [nome] - nomeado, precedendo concurso público, chefe de serviço de neurologia do quadro de pessoal do Hospital de São Teotónio - Viseu, por conveniência de serviço, com efeitos a partir de 1 de Julho de 2002. (Isento de visto do Tribunal de Contas.)
 
 2 de Setembro de 2002. - O Chefe de Repartição de Pessoal, António Martins da Silva.

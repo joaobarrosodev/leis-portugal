@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o Despacho n.º 10373/2024, divulgado no 
 
 Onde se lê:
 
-"Em cumprimento do disposto na alínea d) do n.º 1 do artigo 5.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público a cessação da relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas a termo resolutivo certo, por rescisão do respetivo contrato, da Investigadora Júnior, Doutora Inês de Abreu Ferreira, nos termos do artigo 304.º da Lei Geral do Trabalho em Funções Públicas aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 30 de agosto 2024."
+"Em cumprimento do disposto na alínea d) do n.º 1 do artigo 5.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público a cessação da relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas a termo resolutivo certo, por rescisão do respetivo contrato, da Investigadora Júnior, Doutora [nome], nos termos do artigo 304.º da Lei Geral do Trabalho em Funções Públicas aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 30 de agosto 2024."
 
 deve ler-se:
 
-"Em cumprimento do disposto na alínea d) do n.º 1 do artigo 5.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público a cessação da relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas a termo resolutivo certo, por rescisão do respetivo contrato, da Investigadora Júnior, Doutora Inês de Abreu Ferreira, nos termos do artigo 304.º da Lei Geral do Trabalho em Funções Públicas aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 1 de setembro 2024."
+"Em cumprimento do disposto na alínea d) do n.º 1 do artigo 5.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público a cessação da relação jurídica de emprego público, na modalidade de contrato de trabalho em funções públicas a termo resolutivo certo, por rescisão do respetivo contrato, da Investigadora Júnior, Doutora [nome], nos termos do artigo 304.º da Lei Geral do Trabalho em Funções Públicas aprovada em anexo à [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, com efeitos a 1 de setembro 2024."
 
 17 de setembro de 2024. - A Administradora, Doutora Lurdes Pedro.
 

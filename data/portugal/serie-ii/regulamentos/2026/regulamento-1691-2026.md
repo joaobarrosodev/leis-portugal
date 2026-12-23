@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -846,7 +848,7 @@ g) Assegurar a receção, divulgação e afixação de editais, avisos e outras 
 
 h) Receber, registar e encaminhar pedidos e ocorrências relacionados com a conservação e manutenção do espaço público, designadamente no âmbito dos espaços verdes, limpeza urbana, mobiliário urbano, vias, sarjetas e sumidouros, incluindo pedidos de recolha de resíduos volumosos ou monos, encaminhando-os para os serviços responsáveis pela respetiva intervenção;
 
-i) Receber, registar e encaminhar os pedidos de ocupação do espaço público e de publicidade, incluindo a receção e verificação formal dos elementos apresentados e, quando aplicável, o apoio à sua submissão nas plataformas eletrónicas, designadamente na Plataforma AMA, remetendo-os à Secção de Atividades Económicas para análise administrativa, instrução e acompanhamento dos procedimentos subsequentes;
+i) Receber, registar e encaminhar os pedidos de ocupação do espaço público e de publicidade, incluindo a receção e verificação formal dos elementos apresentados e, quando aplicável, o apoio à sua submissão nas plataformas eletrónicas, designadamente na [nome], remetendo-os à Secção de Atividades Económicas para análise administrativa, instrução e acompanhamento dos procedimentos subsequentes;
 
 j) Receber, registar e encaminhar os pedidos e processos relativos a mercados, feiras e venda ambulante, designadamente candidaturas, pedidos de autorização, alterações e justificações de faltas, assegurando a prestação de informações gerais e a articulação com a Secção de Atividades Económicas, a quem compete a respetiva análise e tramitação administrativa;
 
@@ -856,7 +858,7 @@ l) Receber e encaminhar os pedidos relativos aos serviços do cemitério, design
 
 m) Assegurar os procedimentos de inscrição e atendimento relacionados com as atividades promovidas pelo programa «Quarteira - Longevidade com Qualidade», designadamente inscrições e atualizações de dados na Academia do Saber, inscrições em excursões, oficinas, workshops, palestras e outras atividades, bem como o recebimento dos respetivos pagamentos;
 
-n) Receber e encaminhar pedidos e processos relativos a serviços disponibilizados por outras entidades ou em articulação com estas, designadamente Loulé Global, estacionamento, plataforma Queimas e Queimadas, Cartão Municipal Sénior e outros serviços que venham a ser disponibilizados no atendimento da Junta de Freguesia;
+n) Receber e encaminhar pedidos e processos relativos a serviços disponibilizados por outras entidades ou em articulação com estas, designadamente [nome], estacionamento, plataforma Queimas e Queimadas, Cartão Municipal Sénior e outros serviços que venham a ser disponibilizados no atendimento da Junta de Freguesia;
 
 o) Assegurar o atendimento e apoio aos utentes do Espaço Cidadão, prestando apoio na utilização dos serviços digitais disponibilizados pela Administração Pública e na realização dos respetivos procedimentos;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Edital n.º 1565/2004 (2.ª série)
 
-Edital n.º 1565/2004 (2.ª série). - Curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia. - 1 - Nos termos do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, e das Portarias n.os [268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, e [864/2004](https://diariodarepublica.pt/dr/detalhe/portaria/864-2004-525193), de 19 de Julho, torna-se pública a abertura de concurso para candidatura à matrícula e inscrição no curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia, para o ano lectivo de 2004-2005 para a Escola Superior de Saúde Dr. Lopes Dias (ESALD), do Instituto Politécnico de Castelo Branco.
+Edital n.º 1565/2004 (2.ª série). - Curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia. - 1 - Nos termos do [Decreto-Lei n.º 353/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/353-1999-582195), de 3 de Setembro, e das Portarias n.os [268/2002](https://diariodarepublica.pt/dr/detalhe/portaria/268-2002-265299), de 13 de Março, e [864/2004](https://diariodarepublica.pt/dr/detalhe/portaria/864-2004-525193), de 19 de Julho, torna-se pública a abertura de concurso para candidatura à matrícula e inscrição no curso de pós-licenciatura de especialização em Enfermagem de Saúde Materna e Obstetrícia, para o ano lectivo de 2004-2005 para a Escola Superior de Saúde Dr. [nome] (ESALD), do Instituto Politécnico de Castelo Branco.
 
 2 - Vagas/contingentes - são colocadas a concurso 25 vagas, sendo 7 afectas prioritariamente a candidatos oriundos de instituições com as quais a ESALD tenha firmado protocolos de formação e 7 afectas prioritariamente a candidatos que desenvolvam a sua actividade profissional principal e com carácter de permanência em instituições sediadas na área de influência da ESALD. As restantes 11 vagas destinam-se ao contingente geral.
 
@@ -114,7 +116,7 @@ b) Ser detentor do título profissional de enfermeiro;
 
 c) Ter pelo menos dois anos de experiência profissional como enfermeiro.
 
-4 - A candidatura é formulada em requerimento dirigido ao director da Escola Superior de Saúde Dr. Lopes Dias, dentro dos prazos previstos no n.º 10 do presente edital, através de impresso modelo a fornecer nos Serviços Académicos da ESALD.
+4 - A candidatura é formulada em requerimento dirigido ao director da Escola Superior de Saúde Dr. [nome], dentro dos prazos previstos no n.º 10 do presente edital, através de impresso modelo a fornecer nos Serviços Académicos da ESALD.
 
 5 - O requerimento de candidatura deve ser obrigatoriamente acompanhado dos seguintes documentos:
 

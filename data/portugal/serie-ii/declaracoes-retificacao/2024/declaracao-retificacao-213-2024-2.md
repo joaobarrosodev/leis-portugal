@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,11 +95,11 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 848/2024](https://diariodarepublica.pt/dr/detalhe/despacho/848-2024-838659742), de 24 de janeiro, publicado no Diário da República, 2.ª série, n.º 17, de 24 de janeiro de 2024, retifica-se que onde se lê:
 
-"[...] com a doutora Radia Ait El Cadi, na sequência de concurso de seleção internacional para um lugar de investigador, [...]"
+"[...] com a doutora [nome], na sequência de concurso de seleção internacional para um lugar de investigador, [...]"
 
 deve ler-se:
 
-"[...] com a Doutora Radia Ait El Cadi, na sequência de concurso de seleção internacional para um lugar de investigador (equiparado a investigador auxiliar), [...]"
+"[...] com a [nome], na sequência de concurso de seleção internacional para um lugar de investigador (equiparado a investigador auxiliar), [...]"
 
 E onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 638/2003 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte, datada de 30 de Abril de 2003:
 
-Ana Maria Cardoso Gonçalves Fonseca, Rosa Manuela Coelho Alves Pinto e Teresa Maria Gomes Moreira, técnicas especialistas - autorizadas as nomeações definitivas na categoria de técnicas especialistas, área de terapia ocupacional, da carreira técnica de diagnóstico e terapêutica, para o quadro de pessoal da Sub-Região de Saúde do Porto, Centro de Saúde do Bonfim, com efeitos reportados à data da deliberação.
+[nome], [nome], técnicas especialistas - autorizadas as nomeações definitivas na categoria de técnicas especialistas, área de terapia ocupacional, da carreira técnica de diagnóstico e terapêutica, para o quadro de pessoal da Sub-Região de Saúde do Porto, Centro de Saúde do Bonfim, com efeitos reportados à data da deliberação.
 
 22 de Maio de 2003. - Pelo Coordenador da Sub-Região, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 2/2002 - AP. - Por deliberação de 30 de Outubro de 2001 do conselho de administração da Administração Regional de Saúde do Centro, por delegação:
 
-Dina Maria dos Santos Neves, médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde Norton de Matos, pelo período de três meses, com início em 3 de Agosto de 2001.
+[nome], médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde Norton de Matos, pelo período de três meses, com início em 3 de Agosto de 2001.
 
-Manuel José Cozinheiro Fidalgo Rafael, médico de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde Norton de Matos, pelo período de três meses, com início em 3 de Agosto de 2001.
+[nome], médico de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde Norton de Matos, pelo período de três meses, com início em 3 de Agosto de 2001.
 
-Cristina Maria Dias Antunes, médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde Fernão de Magalhães, pelo período de três meses, com início em 3 de Agosto de 2001.
+[nome], médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde Fernão de Magalhães, pelo período de três meses, com início em 3 de Agosto de 2001.
 
-Brigitte Maria Ferreira Gomez, médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde de Eiras, pelo período de três meses, com início em 3 de Agosto de 2001.
+[nome], médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde de Eiras, pelo período de três meses, com início em 3 de Agosto de 2001.
 
-Emília Alcira Branco Almeida, médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde de Celas, pelo período de três meses, com início em 16 de Agosto de 2001.
+[nome], médica de clínica geral - ratificado o contrato de trabalho a termo certo, para o Centro de Saúde de Celas, pelo período de três meses, com início em 16 de Agosto de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:794862:por
 title: Deliberação n.º 1929/2010
 short_title: null
-summary: Subdelegação de competências no director de Compras Públicas da ANCP, E. P. E., Álvaro José Vaz Pinheiro de Almeida
+summary: Subdelegação de competências no director de Compras Públicas da ANCP, E. P. E., [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Deliberação n.º 1929/2010
 
-1 - Ao abrigo do n.º 2 do [Despacho n.º 11163/2010](https://diariodarepublica.pt/dr/detalhe/despacho/11163-2010-2925633), de 28 de Junho, do Secretário de Estado do Tesouro e Finanças, publicado no Diário da República, 2.ª série, n.º 131, de 8 de Julho de 2010, e nos termos do disposto no n.º 3 do artigo 12.º dos Estatutos da Agência Nacional de Compras Públicas, E. P. E. (ANCP), aprovados pelo [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de Fevereiro, e da [Deliberação n.º 1250/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/1250-2010-3096678) do Conselho de Administração, de 9 de Julho, publicada no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, subdelego no Director de Compras Públicas da ANCP, E. P. E., Álvaro José Vaz Pinheiro de Almeida, a competência para a prática dos seguintes actos no domínio da gestão das Compras Públicas:
+1 - Ao abrigo do n.º 2 do [Despacho n.º 11163/2010](https://diariodarepublica.pt/dr/detalhe/despacho/11163-2010-2925633), de 28 de Junho, do Secretário de Estado do Tesouro e Finanças, publicado no Diário da República, 2.ª série, n.º 131, de 8 de Julho de 2010, e nos termos do disposto no n.º 3 do artigo 12.º dos Estatutos da Agência Nacional de Compras Públicas, E. P. E. (ANCP), aprovados pelo [Decreto-Lei n.º 37/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2007-517987), de 19 de Fevereiro, e da [Deliberação n.º 1250/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/1250-2010-3096678) do Conselho de Administração, de 9 de Julho, publicada no Diário da República, 2.ª série, n.º 138, de 19 de Julho de 2010, subdelego no Director de Compras Públicas da ANCP, E. P. E., [nome], a competência para a prática dos seguintes actos no domínio da gestão das Compras Públicas:
 
 a) Determinar o envio para publicação em jornais oficiais, dos anúncios de abertura de Concursos Públicos previamente aprovados pelo Conselho de Administração;
 
@@ -116,8 +118,8 @@ f) No âmbito dos procedimentos de celebração de Acordos Quadro, conduzir o pr
 
 g) Assinar correspondência relativa a contratos de adesão voluntária ao Sistema Nacional de Compras Públicas.
 
-2 - O presente despacho produz efeitos desde 20 de Maio de 2010, ficando ratificados os actos entretanto praticados pelo Director de Compras Públicas da ANCP, E. P. E., Álvaro José Vaz Pinheiro de Almeida, no âmbito das matérias nele compreendidas.
+2 - O presente despacho produz efeitos desde 20 de Maio de 2010, ficando ratificados os actos entretanto praticados pelo Director de Compras Públicas da ANCP, E. P. E., [nome], no âmbito das matérias nele compreendidas.
 
-15 de Outubro de 2010. - O Conselho de Administração da ANCP, E. P. E.: Paulo Magina, Presidente do Conselho de Administração - João de Almeida, Vogal do Conselho de Administração.
+15 de Outubro de 2010. - O Conselho de Administração da ANCP, E. P. E.: Paulo Magina, Presidente do Conselho de Administração - [nome], Vogal do Conselho de Administração.
 
 203820887

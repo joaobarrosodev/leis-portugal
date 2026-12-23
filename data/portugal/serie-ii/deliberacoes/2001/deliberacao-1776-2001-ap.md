@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1776/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 6 de Setembro de 2001:
 
-Alcides Manuel Cavalheiro da Silva Guedes, assistente de fisioterapia, da carreira médica hospitalar, do quadro de pessoal deste Hospital - autorizada a licença sem vencimento de longa duração, com início a 1 de Outubro de 2001. (Isenta de visto do Tribunal de Contas.)
+[nome], assistente de fisioterapia, da carreira médica hospitalar, do quadro de pessoal deste Hospital - autorizada a licença sem vencimento de longa duração, com início a 1 de Outubro de 2001. (Isenta de visto do Tribunal de Contas.)
 
 11 de Setembro de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

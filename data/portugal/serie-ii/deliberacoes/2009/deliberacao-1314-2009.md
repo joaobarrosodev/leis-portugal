@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,13 +118,13 @@ ii) Autorizar as férias do pessoal afecto às áreas de actividade que supervis
 
 iii) Autorizar a realização de trabalho extraordinário.
 
-b) Delegar no vice-presidente, Eng.º Rui Afonso Lucas, a superintendência do Centro de Tecnologia da Formação, da Secretaria Académica e das Equipas Multidisciplinares de Formação de Dirigentes, de Formação em Sistemas e Tecnologias de Informação e de Formação em e-Learning, Pedagogia e Comunicação e ainda competências para a prática dos seguintes actos:
+b) Delegar no vice-presidente, Eng.º [nome], a superintendência do Centro de Tecnologia da Formação, da Secretaria Académica e das Equipas Multidisciplinares de Formação de Dirigentes, de Formação em Sistemas e Tecnologias de Informação e de Formação em e-Learning, Pedagogia e Comunicação e ainda competências para a prática dos seguintes actos:
 
 i) Autorizar despesas até Euros 25.000;
 
 ii) Autorizar as férias do pessoal afecto às áreas de actividade que supervisiona.
 
-c) Delegar no vogal, Prof. Amílcar Arantes, a superintendência do Centro de Documentação, do Departamento de Administração Geral e das Equipas Multidisciplinares de Formação de Quadros Superiores e de Formação de Quadros Administrativos e, ainda, a competência para a prática dos seguintes actos:
+c) Delegar no vogal, Prof. [nome], a superintendência do Centro de Documentação, do Departamento de Administração Geral e das Equipas Multidisciplinares de Formação de Quadros Superiores e de Formação de Quadros Administrativos e, ainda, a competência para a prática dos seguintes actos:
 
 i) Autorizar despesas até Euros 25.000;
 

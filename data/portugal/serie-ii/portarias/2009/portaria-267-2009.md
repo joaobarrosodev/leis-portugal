@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,22 +102,22 @@ Quadro de Oficiais TINF:
 
 Tenente-Coronel:
 
-MAJ TINF ADCN 048082-H Rui António Pereira de Almeida IASFA
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF ADCN 045166-F Rui Barata de Almeida Brito NPC-G
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF ADCN 057584-E Filipe José Galveias da Conceição
+MAJ TINF ADCN [número] [nome]
 
-Mendes dos Reis DINFA
+[nome]
 
-MAJ TINF ADCN 045198-D Carlos Manuel Ferreira de Passos DGIE
+MAJ TINF ADCN [número] [nome]
 
-MAJ TINF Q 048230-H Américo António da Silva Chaves COFA
+MAJ TINF Q [número] [nome]
 
-Os quatro primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quinto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF 034024-D António Carlos Veiga, verificada em 6 de Novembro de 2008.
+Os quatro primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o quinto oficial preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TINF [número] [nome], verificada em 6 de Novembro de 2008.
 
 Contam a antiguidade e os efeitos administrativos desde 6 de Novembro de 2008.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
-6 de Novembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+6 de Novembro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

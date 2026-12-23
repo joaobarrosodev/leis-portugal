@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 21/2024
 
-Por ter saído com inexatidão o Aviso (extrato) n.º 24790/2023, publicado no Diário da República, 2.ª série, n.º 244, de 20 de dezembro de 2023, retifica-se que onde se lê «[...] e Diana Maria Henriques Silva Rodrigues com efeitos a 01/12/2023.» deve ler-se «[...] e Dina Maria Henriques Silva Rodrigues com efeitos a 01/12/2023.».
+Por ter saído com inexatidão o Aviso (extrato) n.º 24790/2023, publicado no Diário da República, 2.ª série, n.º 244, de 20 de dezembro de 2023, retifica-se que onde se lê «[...] e [nome] com efeitos a 01/12/2023.» deve ler-se «[...] e [nome] com efeitos a 01/12/2023.».
 
 21 de dezembro de 2023. - A Vereadora, Maria João Regalo.
 

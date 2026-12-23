@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -205,7 +207,7 @@ c) Rigor e adequação dos conhecimentos demonstrados face ao tema proposto - 25
 
 1 - O Município de Odivelas, com sede na Rua Guilherme Gomes Fernandes, n.º 72, 2675-267 Odivelas, é a entidade responsável pelo tratamento dos dados pessoais, recolhidos pelos serviços municipais e no estrito âmbito das atribuições e competências do município.
 
-2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o(a) Encarregado(a) de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida Amália Rodrigues, n.º 27, 6.º Piso - Urbanização da Ribeirada, 2675-432 Odivelas.
+2 - As pessoas singulares (titulares dos dados) poderão contactar, por escrito, o(a) Encarregado(a) de Proteção de Dados (EPD) do Município de Odivelas, sobre todas as questões relacionadas com o tratamento dos seus dados e o exercício dos seus direitos, via correio eletrónico, através do endereço protecaodedados@cm-odivelas.pt, ou via correio postal, para a morada Avenida [morada] Piso - Urbanização [morada] Odivelas.
 
 3 - Os dados pessoais são recolhidos pelo Município de Odivelas para efeitos de participação no Concurso “Em Odivelas…Segurança Total”, em conformidade com o presente Regulamento.
 

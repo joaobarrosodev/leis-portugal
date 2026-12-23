@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2355/2010
 
-Para os devidos efeitos se torna público que, por ter sido publicado com inexactidão o aviso n.º 21274/2010, publicado no Diário da República, 2.ª série, n.º 206, de 22 de Outubro de 2010, rectifica-se que no n.º 23 onde se lê «Ref. G [...] António Manuel Sequeira Bento» deve ler-se «Referência C [...] António José Bento Sequeira».
+Para os devidos efeitos se torna público que, por ter sido publicado com inexactidão o aviso n.º 21274/2010, publicado no Diário da República, 2.ª série, n.º 206, de 22 de Outubro de 2010, rectifica-se que no n.º 23 onde se lê «Ref. G [...] [nome]» deve ler-se «Referência C [...] [nome]».
 
 26 de Outubro de 2010. - A Presidente da Câmara, Maria Isabel Fernandes da Silva Soares.
 

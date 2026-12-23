@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2797085:por
 title: Declaração de Rectificação n.º 1715/2010
 short_title: null
-summary: Rectificação do aviso n.º 15288/2010, referente ao júri de doutoramento em Engenharia Rural do candidato José Carlos
-  Baptista do Couto Barbosa
+summary: Rectificação do aviso n.º 15288/2010, referente ao júri de doutoramento em Engenharia Rural do candidato [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1715/2010
 
-Por ter saído com inexactidão o aviso n.º 15288/2010, publicado no Diário da República, 2.ª série, n.º 148, de 2 de Agosto de 2010, rectifica-se que onde se lê «Data: 26 de Julho de 2007 - Nome: Margarida Cabral, Cargo: Directora dos Serviços Académicos.» deve ler-se «Data: 26 de Julho de 2010. - Nome: Margarida Cabral, Cargo: Directora dos Serviços Académicos.»
+Por ter saído com inexactidão o aviso n.º 15288/2010, publicado no Diário da República, 2.ª série, n.º 148, de 2 de Agosto de 2010, rectifica-se que onde se lê «Data: 26 de Julho de 2007 - Nome: [nome]: Directora dos Serviços Académicos.» deve ler-se «Data: 26 de Julho de 2010. - Nome: [nome]: Directora dos Serviços Académicos.»
 
 18 de Agosto de 2010. - A Directora dos Serviços Académicos, Margarida Cabral.
 

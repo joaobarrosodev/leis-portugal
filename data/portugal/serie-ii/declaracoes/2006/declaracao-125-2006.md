@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -182,4 +184,4 @@ Este Regulamento, depois de aprovado pelo pleno do Conselho, deverá ser publica
 
 (Aprovado em reunião do Conselho de Acompanhamento dos Julgados de Paz de 19 de Julho de 2006.)
 
-24 de Julho de 2006. - O Presidente, J. O. Cardona Ferreira.
+24 de Julho de 2006. - O Presidente, [nome].

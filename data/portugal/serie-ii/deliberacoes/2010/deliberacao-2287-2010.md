@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2287/2010
 
-Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P., (ITIJ, I. P.), delibera delegar no respectivo presidente, Dr. Bruno Pinheiro de Sousa Rodrigues de Sá e em cada um dos respectivos vogais Dr.ª. Zaida Maria dos Anjos Gaspar de Barros Martinho Chora e Eng. Joaquim Vilar Morgado, as seguintes competências:
+Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, do n.º 1 do artigo 109.º do Código dos Contratos Públicos aprovado pelo [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), de 29 de Janeiro, o conselho directivo do Instituto das Tecnologias de Informação na Justiça, I. P., (ITIJ, I. P.), delibera delegar no respectivo presidente, Dr. [nome] e em cada um dos respectivos vogais Dr.ª. [nome]. [nome], as seguintes competências:
 
 1 - Da gestão orçamental e autorização de despesas:
 
@@ -134,17 +136,17 @@ Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo,
 
 3 - Pela presente delegação o Conselho Directivo do Instituto das Tecnologias de Informação na Justiça, I. P., delibera ainda proceder à distribuição das responsabilidades de coordenação genérica e de gestão corrente das diversas unidades orgânicas, nos seguintes termos:
 
-3.1 - Ao Presidente do Conselho Directivo Dr. Bruno Pinheiro de Sousa Rodrigues de Sá e à Vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora fica atribuída a responsabilidade conjunta de coordenação e gestão partilhada do Departamento de Desenvolvimento de Sistemas de Informação nos seguintes termos:
+3.1 - Ao Presidente do Conselho Directivo Dr. [nome] e à Vogal do Conselho Directivo, Dr.ª [nome] fica atribuída a responsabilidade conjunta de coordenação e gestão partilhada do Departamento de Desenvolvimento de Sistemas de Informação nos seguintes termos:
 
-a) Ao Presidente do Conselho Directivo Dr. Bruno Pinheiro de Sousa Rodrigues de Sá a área funcional e orgânica do Departamento de Desenvolvimento de Sistemas de Informação relativa ao Núcleo de Acompanhamento dos Sistemas de Informação nos Tribunais;
+a) Ao Presidente do Conselho Directivo Dr. [nome] a área funcional e orgânica do Departamento de Desenvolvimento de Sistemas de Informação relativa ao Núcleo de Acompanhamento dos Sistemas de Informação nos Tribunais;
 
-b) Á Vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora, fica atribuída a responsabilidade de coordenação e gestão das restantes áreas orgânicas e funcionais que integram o Departamento de Desenvolvimento de Sistemas de Informação.
+b) Á Vogal do Conselho Directivo, Dr.ª [nome], fica atribuída a responsabilidade de coordenação e gestão das restantes áreas orgânicas e funcionais que integram o Departamento de Desenvolvimento de Sistemas de Informação.
 
-3.2 - Ao Presidente do Conselho Directivo Dr. Bruno Pinheiro de Sousa Rodrigues de Sá, fica ainda atribuída a responsabilidade de coordenação e gestão do Departamento de Administração Geral, do Gabinete de Assessoria jurídica e do Gabinete de Inovação Organizacional de Sistemas de Informação;
+3.2 - Ao Presidente do Conselho Directivo Dr. [nome], fica ainda atribuída a responsabilidade de coordenação e gestão do Departamento de Administração Geral, do Gabinete de Assessoria jurídica e do Gabinete de Inovação Organizacional de Sistemas de Informação;
 
-3.3 - Á Vogal do Conselho Directivo, Dr.ª Zaida Maria dos Anjos Gaspar de Barros Martinho Chora, fica ainda atribuída a responsabilidade de coordenação e gestão do Gabinete de Certificação, Auditoria e Segurança.
+3.3 - Á Vogal do Conselho Directivo, Dr.ª [nome], fica ainda atribuída a responsabilidade de coordenação e gestão do Gabinete de Certificação, Auditoria e Segurança.
 
-3.4 - Ao Vogal do Conselho Directivo, Eng. Joaquim Vilar Morgado, fica atribuída a responsabilidade pela coordenação e gestão do Departamento de Infra-estruturas de Administração de Sistemas, do Departamento de Fornecimento de Serviços e do Núcleo de Gestão e Serviços de Rede
+3.4 - Ao Vogal do Conselho Directivo, Eng. [nome], fica atribuída a responsabilidade pela coordenação e gestão do Departamento de Infra-estruturas de Administração de Sistemas, do Departamento de Fornecimento de Serviços e do Núcleo de Gestão e Serviços de Rede
 
 4 - Pela presente deliberação ficam ratificados todos os actos praticados pelos membros do conselho directivo no âmbito das competências ora delegadas, desde 1 de Setembro de 2010.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,21 +174,21 @@ A entrega dos documentos fora do prazo da candidatura implica a exclusão do con
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Maria Teresa Figueira da Silva Santos Figueira, presidente do conselho directivo da Escola Superior de Enfermagem de Francisco Gentil.
+Presidente - [nome], presidente do conselho directivo da Escola Superior de Enfermagem de Francisco Gentil.
 
 Vogais efectivos:
 
-Maria Helena Pato Pita Negrão da Silva Pires, professora-coordenadora da Escola Superior de Enfermagem de Francisco Gentil.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Francisco Gentil.
 
-Maria Luísa de Lemos Pinto Coelho, professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de Bissaya Barreto.
 
-António Fernando Alves Marrucho, professor-coordenador da Escola Superior de Enfermagem de Maria Fernanda Resende.
+[nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
 Vogais suplentes:
 
-Maria Adriana Pereira Henriques, professora-coordenadora da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professora-coordenadora da Escola Superior de Enfermagem de [nome].
 
-Joaquim Paulo Cabral Oliveira, professor-coordenador da Escola Superior de Enfermagem de Artur Ravara.
+[nome], professor-coordenador da Escola Superior de Enfermagem de [nome].
 
 O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:946999:por
 title: Deliberação n.º 982/2007
 short_title: null
-summary: Autorização da cessação da licença sem vencimento de Manuel António Freixedas Torres
+summary: Autorização da cessação da licença sem vencimento de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 982/2007
 
-Por deliberação do concelho directivo do Instituto do Emprego e Formação Profissional de 24 de Abril de 2007, foi Manuel António Freixedas Torres, assistente administrativo especialista do quadro do Instituto do Emprego e Formação Profissional, autorizado a cessar a situação de licença sem vencimento de longa duração em que se encontra desde 1 de Maio de 1994. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do concelho directivo do Instituto do Emprego e Formação Profissional de 24 de Abril de 2007, foi [nome], assistente administrativo especialista do quadro do Instituto do Emprego e Formação Profissional, autorizado a cessar a situação de licença sem vencimento de longa duração em que se encontra desde 1 de Maio de 1994. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-30 de Abril de 2007. - O Director de Serviços, Antero felizardo Lúcio Brotas.
+30 de Abril de 2007. - O Director de Serviços, Antero felizardo [nome].

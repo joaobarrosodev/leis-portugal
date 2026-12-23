@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -419,7 +421,7 @@ b) Segurança do espaço e dos seus equipamentos, incluindo seguro obrigatório 
 
 9 - Não será financiada a implementação de um CID sempre que na sua proximidade existam respostas similares que possam servir os mesmos participantes.
 
-10 - Os CID que não atinjam os objetivos e resultados a que se proponham anualmente, nomeadamente ao nível das certificações, poderão em qualquer momento, mediante parecer fundamentado do Alto-Comissário para as Migrações, ver cessada a sua atividade.
+10 - [nome] que não atinjam os objetivos e resultados a que se proponham anualmente, nomeadamente ao nível das certificações, poderão em qualquer momento, mediante parecer fundamentado do Alto-Comissário para as Migrações, ver cessada a sua atividade.
 
 ### CAPÍTULO IV — Das Candidaturas
 
@@ -605,9 +607,9 @@ As alterações ao projeto aprovado em matéria de atividades, reformulações o
 
 3 - Para além do disposto no número anterior, a Medida IV tem um financiamento anual com o limite máximo de (euro) 12.500.
 
-4 - A aquisição de equipamento informático e de mobiliário só pode ser efetuada no primeiro ano de execução do projeto, até ao montante de (euro) 4.100, devendo os restantes (euro) 8.400 ser utilizados, no mesmo ano de execução, para pagamento das despesas com o Monitor CID.
+4 - A aquisição de equipamento informático e de mobiliário só pode ser efetuada no primeiro ano de execução do projeto, até ao montante de (euro) 4.100, devendo os restantes (euro) 8.400 ser utilizados, no mesmo ano de execução, para pagamento das despesas com o [nome].
 
-5 - No segundo e no terceiro ano de execução do projeto, a verba correspondente aos (euro) 4.100 deverá ser utilizada para aquisição de materiais informáticos e de software e ou de ações de formação no âmbito da Medida IV, estando qualquer uma destas despesas sujeita a autorização prévia do Alto-Comissário para as Migrações, devendo os restantes (euro) 8.400 ser igualmente utilizados para pagamento das despesas com o Monitor CID
+5 - No segundo e no terceiro ano de execução do projeto, a verba correspondente aos (euro) 4.100 deverá ser utilizada para aquisição de materiais informáticos e de software e ou de ações de formação no âmbito da Medida IV, estando qualquer uma destas despesas sujeita a autorização prévia do Alto-Comissário para as Migrações, devendo os restantes (euro) 8.400 ser igualmente utilizados para pagamento das despesas com o [nome]
 
 6 - Se os projetos se candidatarem à figura do Dinamizador Comunitário, será atribuído um financiamento cujo valor máximo anual se situa nos (euro) 7.200.
 

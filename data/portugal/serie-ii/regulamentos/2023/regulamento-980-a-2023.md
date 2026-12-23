@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221029903:por
 title: Regulamento n.º 980-A/2023
 short_title: null
-summary: Aprova o Regulamento de Atribuição de Prémios a Empreendedores(as) no âmbito do «Demo Day» do projeto Premier - projeto
-  72492 (Sistema de Apoio a Ações Coletivas), cofinanciado pelo Fundo Social Europeu através do Portugal 2020 e do Programa
+summary: Aprova o Regulamento de Atribuição de Prémios a Empreendedores(as) no âmbito do «[nome]» do projeto Premier - projeto
+  [número] (Sistema de Apoio a Ações Coletivas), cofinanciado pelo Fundo Social Europeu através do Portugal 2020 e do Programa
   Operacional Regional do Centro
 jurisdiction: portugal
 territory: null
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Regulamento n.º 980-A/2023
 
-Regulamento de atribuição de prémios a empreendedores/as no âmbito do "Demo Day" do projeto Premier - projeto 72492 (Sistema de Apoio a Ações Coletivas), cofinanciado pelo Fundo Social Europeu através do Portugal 2020 e do Programa Operacional Regional do Centro
+Regulamento de atribuição de prémios a empreendedores/as no âmbito do "[nome]" do projeto Premier - projeto [número] (Sistema de Apoio a Ações Coletivas), cofinanciado pelo Fundo Social Europeu através do Portugal 2020 e do Programa Operacional Regional do Centro
 
 Preâmbulo
 
@@ -120,7 +122,7 @@ De acordo com a [Lei n.º 4/2018](https://diariodarepublica.pt/dr/detalhe/lei/4-
 
 Foi ouvido o Conselho de Gestão e obtida a concordância das demais partes contratantes do projeto Premier.
 
-Considerando o enquadramento supra exposto, tendo ainda em conta as alíneas c), d) e f) e i) do n.º 1 do artigo 8.º do RJIES com correspondência nas alíneas c), d), f) e i) do n.º 1 do artigo 2.º dos Estatutos do Politécnico de Leiria, ao abrigo da alínea a) do n.º 2 do artigo 110.º e a alínea o) do n.º 1 do artigo 92.º, ambas do RJIES, em conjugação com a previsão da alínea n) do n.º 1 do artigo 44.º e da alínea a) do n.º 2 do artigo 121.º dos Estatutos do Politécnico de Leiria, aprovo o Regulamento de atribuição de prémios a empreendedores/as no âmbito do "Demo Day" do projeto Premier - projeto 72492 (Sistema de Apoio a Ações Coletivas), cofinanciado pelo Fundo Social Europeu através do Portugal 2020 e do Programa Operacional Regional do Centro, o qual se publica em anexo.
+Considerando o enquadramento supra exposto, tendo ainda em conta as alíneas c), d) e f) e i) do n.º 1 do artigo 8.º do RJIES com correspondência nas alíneas c), d), f) e i) do n.º 1 do artigo 2.º dos Estatutos do Politécnico de Leiria, ao abrigo da alínea a) do n.º 2 do artigo 110.º e a alínea o) do n.º 1 do artigo 92.º, ambas do RJIES, em conjugação com a previsão da alínea n) do n.º 1 do artigo 44.º e da alínea a) do n.º 2 do artigo 121.º dos Estatutos do Politécnico de Leiria, aprovo o Regulamento de atribuição de prémios a empreendedores/as no âmbito do "[nome]" do projeto Premier - projeto [número] (Sistema de Apoio a Ações Coletivas), cofinanciado pelo Fundo Social Europeu através do Portugal 2020 e do Programa Operacional Regional do Centro, o qual se publica em anexo.
 
 22 de agosto de 2023. - O Presidente, Carlos Manuel da Silva Rabadão.
 
@@ -166,21 +168,21 @@ b) Os projetos que façam parte das fileiras da Saúde e Bem-Estar e de Engineer
 
 4 - As candidaturas devem ser apresentadas no prazo estabelecido para o efeito, divulgado em https://advancepremier.pt/.
 
-5 - Os/as empreendedores/as devem entregar um business case com modelo de governação e um "Business Model Canvas" desenvolvido, até 3 dias de calendário antes do "Demo Day".
+5 - Os/as empreendedores/as devem entregar um business case com modelo de governação e um "Business Model Canvas" desenvolvido, até 3 dias de calendário antes do "[nome]".
 
 ###### Artigo 5.º — Júri
 
 1 - O júri é constituído por cinco elementos, sendo um representante de cada um dos promotores do projeto Premier, concretamente:
 
-a) Vítor Ferreira em representação do Politécnico de Leiria, que preside;
+a) [nome] em representação do Politécnico de Leiria, que preside;
 
-b) Henrique Carvalho em representação da Nerlei - Associação Empresarial da Região de Leiria;
+b) [nome] em representação da Nerlei - Associação Empresarial da Região de Leiria;
 
-c) Nuno Martinho em representação da Open - Associação para as Oportunidades Específicas de Negócio;
+c) [nome] em representação da Open - Associação para as Oportunidades Específicas de Negócio;
 
-d) Maria Eduarda Fernandes em representação da Startup Leiria - Associação para a Promoção do Empreendedorismo, Inovação e Novas Tecnologias;
+d) [nome] em representação da Startup Leiria - Associação para a Promoção do Empreendedorismo, Inovação e Novas Tecnologias;
 
-e) Miguel Silvestre em representação da Obitec - Associação Óbidos Ciência e Tecnologia.
+e) [nome] em representação da Obitec - Associação Óbidos Ciência e Tecnologia.
 
 2 - Em caso de conflito de interesses quanto aos elementos do júri, nos termos da lei geral, tem lugar a imediata substituição desse membro, divulgando-se a nova composição do júri.
 
@@ -212,11 +214,11 @@ A*20 % + B*20 % + C*10 % + D*20 % + E*20 % + F10 %
 
 ###### Artigo 7.º — Avaliação das candidaturas
 
-1 - A avaliação dos projetos pelo júri tem lugar no "Demo Day" que consiste no evento de apresentação dos "pitchs" dos modelos de negócio dos empreendedores e que marca o final do projeto Premier, cuja data de realização será divulgada em https://advancepremier.pt/.
+1 - A avaliação dos projetos pelo júri tem lugar no "[nome]" que consiste no evento de apresentação dos "pitchs" dos modelos de negócio dos empreendedores e que marca o final do projeto Premier, cuja data de realização será divulgada em https://advancepremier.pt/.
 
 2 - Os/as empreendedores/as apresentam os seus projetos ao júri com a duração máxima de cinco minutos.
 
-3 - Os/as empreendedores premiados/as são divulgados no "Demo Day".
+3 - Os/as empreendedores premiados/as são divulgados no "[nome]".
 
 ###### Artigo 8.º — Caracterização e pagamento dos prémios
 

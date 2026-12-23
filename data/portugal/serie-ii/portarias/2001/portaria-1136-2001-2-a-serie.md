@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1136/2001 (2.ª série)
 
-Portaria n.º 1136/2001 (2.ª série). - Considerando que em 20 de Janeiro de 2000 o licenciado José Fernandes Tavares, à data vice-presidente do Instituto Nacional de Engenharia e Tecnologia Industrial, cessou o exercício de funções dirigentes, e que reúne os requisitos para provimento na categoria de assessor principal, tendo requerido, nos termos legais, a criação do respectivo lugar;
+Portaria n.º 1136/2001 (2.ª série). - Considerando que em 20 de Janeiro de 2000 o licenciado [nome], à data vice-presidente do Instituto Nacional de Engenharia e Tecnologia Industrial, cessou o exercício de funções dirigentes, e que reúne os requisitos para provimento na categoria de assessor principal, tendo requerido, nos termos legais, a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
@@ -108,6 +110,6 @@ Manda o Governo, pelos Ministros da Economia e da Reforma do Estado e da Adminis
 
 2.º A criação do lugar em apreço produz efeitos a 20 de Janeiro de 2000.
 
-3.º É revogada a [Portaria n.º 1068/98](https://diariodarepublica.pt/dr/detalhe/portaria/1068-1998-187489), de 29 de Setembro, na parte relativa à criação de um lugar de assessor destinado ao licenciado José Fernandes Tavares, na área funcional de organizações internacionais, mercados externo/interno.
+3.º É revogada a [Portaria n.º 1068/98](https://diariodarepublica.pt/dr/detalhe/portaria/1068-1998-187489), de 29 de Setembro, na parte relativa à criação de um lugar de assessor destinado ao licenciado [nome], na área funcional de organizações internacionais, mercados externo/interno.
 
 4 de Junho de 2001. - O Ministro da Economia, Mário Cristina de Sousa. - Pelo Ministro da Reforma do Estado e da Administração Pública, Alexandre António Cantigas Rosa, Secretário de Estado da Administração Pública e da Modernização Administrativa.

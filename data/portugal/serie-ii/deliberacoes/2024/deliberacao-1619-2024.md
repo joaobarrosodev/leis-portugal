@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:900347450:por
 title: Deliberação n.º 1619/2024
 short_title: null
-summary: Nomeação da mestre Sónia Raquel dos Santos Gonçalves como diretora de serviços de Assessoria ao Conselho Diretivo.
+summary: Nomeação da mestre [nome] como diretora de serviços de Assessoria ao Conselho Diretivo.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 18 de setembro de 2024, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação da mestre, Sónia Raquel dos Santos Gonçalves, em regime de substituição, como Diretora de Serviços de Assessoria ao Conselho Diretivo, na dependência hierárquica do Conselho Diretivo da AIMA, I. P.
+1 - Proceder à nomeação da mestre, [nome], em regime de substituição, como Diretora de Serviços de Assessoria ao Conselho Diretivo, na dependência hierárquica do Conselho Diretivo da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Diretora de Serviços de Assessoria ao Conselho Diretivo, o cargo de dirigente intermédio de 2.º grau.
 
@@ -112,58 +114,6 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 18 de setembro de 2
 
 ## ANEXO — Nota Curricular
 
-I - Dados pessoais:
-
-Nome: Sónia Raquel dos Santos Gonçalves
-
-Data de Nascimento: [data]
-
-Naturalidade: Sé Nova, Coimbra
-
-II - Formação académica:
-
-Doutoranda - Frequência do Doutoramento em Administração Pública e Políticas Públicas, ISCSP/Universidade de Lisboa;
-
-Mestrado em Direito em Ciências Jurídico -Forenses (Direito e Contencioso Administrativo) - FDUL (2008-2011);
-
-Licenciatura em Direito, FDUC, Opção A - Jurídico-Forenses (1999);
-
-Pós-graduação em “Ciências e Práticas Jurídico-Forenses” - UAL (2004-2005);
-
-Pós-graduação em “Direito Europeu - vertente Direito” - FDUC (2001-2002);
-
-Pós-graduação em “Direitos Humanos e Democratização”, Curso de especialização em Direitos Humanos e Democratização, “Ius Gentium Conimbrigae” - FDUC (1999).
-
-III - Formação profissional:
-
-FORGEP - Programa de Formação em Gestão Pública - Dirigentes Intermédios (2015, INA) e CAP/INA;
-
-Advogada - Cédula válida/ Conselho Distrital de Coimbra da Ordem dos Advogados.
-
-IV - Experiência profissional:
-
-Professora convidada no ISCSP - Universidade de Lisboa (desde 2019);
-
-Chefe de Divisão da Contratação Pública e Património (Mobiliário e Imobiliário do Estado) - Secretaria-Geral do Ministério da Economia e do Mar, na prestação centralizada destes serviços às entidades da Economia (aos Gabinetes Ministeriais, DGAE, DGC, GEE, Compete2030, Fundo Azul, e outros) tais como gestão de instalações, de recursos patrimoniais mobiliários e imobiliários e da frota, logística, e-procurement, validação financeira e execução contratual; Responsável no Ministério da Economia da Unidade de Gestão Patrimonial da Economia -Património Imobiliário da Economia (SIIE/MEconomia); Responsável por diversos projetos e iniciativas ministeriais e interministeriais: Amianto na AP; ECO - AP na Economia; projetos co-financiados com fundos europeus /balcão2030; Iniciativas internacionais do Evento WebSummit/ Palácio Nacional da Ajuda;
-
-“Encontros da Economia 2023-Gabinete do Ministro da Economia e SGE”;
-
-Chefe da Divisão de Gestão da Contratação Pública e Património (DGCP) da Secretaria -Geral do Ministério da Economia e Transição Digital (SGEETD), no âmbito do apoio aos Gabinetes Ministeriais (5) e na prestação centralizada de serviços às entidades da Administração Direta do Ministério (COMPETE2020, DGAE, DGC, GEE, EMPD), na contratação pública, gestão da frota automóvel, TICs, execução contratual em geral e património mobiliário e imobiliário (desde 2017);
-
-Adjunta do Gabinete da Senhora Ministra da Justiça, Dra. Francisca Van Dunem, no XXI Governo Constitucional - MJ, GMJ (Dez. 2015);
-
-Chefe de Divisão da Divisão de Apoio à PCS da Economia - Contratação Pública e Património da Secretaria -Geral do Ministério da Economia (SGE/ME) - na implementação da prestação centralizada de serviços de contratação pública nos organismos da Administração Direta do Ministério da Economia (DGC, DGAE, GEE, DGEG, POVT, DRENorte, GPIAA, GISAF, DRECEntro, DRELVT, DREAlg. e DREAL) e apoio aos Gabinetes Ministeriais; e no alinhamento estratégico no domínio das TICs do Ministério da Economia, bem como a gestão patrimonial imobiliária (UGP da Economia) e administração mobiliária, incluindo gestão de comunicações móveis e gestão da frota automóvel (desde 2014);
-
-Assessora do Conselho Diretivo do Instituto da Segurança Social, I. P., nas áreas de património imobiliário, contratação pública e administração geral - ISS, IP - MTSS (2012 -2014);
-
-Assessoria jurídica no Departamento de Administração, Património e Obras (DAP) do Instituto da Segurança Social, I.P (ISS, MTSS - 2006 -2012), no âmbito da reengenharia de processos do Instituto com vista à centralização nacional dos serviços de contratação pública, património e administração geral;
-
-Jurista em funções de inspeção/fiscalização - Serviço de Fiscalização de Lisboa e Vale do Tejo - Gabinete de Fiscalização das IPSS e Outros Equipamentos Sociais (GFIPSSeOES - DFLVT - ISS, IP) - (out.2003 -julho 2006);
-
-Advogada do Conselho Diretivo do Instituto da Segurança Social, I.P (2002 -2007) e foi formadora nas temáticas das contraordenações e da instrução processual e da aplicação do RGIT (2002-2005 - Serviço de Fiscalização do Centro);
-
-Jurista e Instrutora de Inquéritos Crime do Gabinete de Ilícitos Criminais contra a Segurança Social (Gabinete de Ilícitos Criminais do Centro - Dep. Fiscalização - SRPFC), do ISSS. Ministério do Trabalho e Solidariedade (2002 -2005);
-
-Substituta do Procurador-Adjunto no Tribunal de Comarca de Oliveira de Frades, PGR Distrital de Coimbra - Círculo Judicial de Viseu - MP - PGR, Ministério da Justiça - 2000 -2001; Jurista Estagiária no Gabinete Jurídico e das Contraordenações - GJCO - CRSSC, MTSS (1999); - Integra o mapa de pessoal do ISS, I. P - MTSS como técnica superior.
+[…]
 
 318441768

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,9 +120,9 @@ b) Negar provimento ao recurso.
 
 Custas devidas pelo recorrente, fixando-se a taxa de justiça em 25 UC's, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro, ponderados os fatores referidos no n.º 1 do respetivo artigo 9.º
 
-Atesto o voto de conformidade do Juiz Conselheiro Lino Ribeiro, nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março (aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio). Joana Fernandes Costa
+Atesto o voto de conformidade do Juiz Conselheiro [nome], nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março (aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio). [nome]
 
-Lisboa, 19 de março de 2021. - Joana Fernandes Costa - Maria José Rangel de Mesquita - Gonçalo Almeida Ribeiro - João Pedro Caupers
+Lisboa, 19 de março de 2021. - [nome] - [nome] - [nome] - [nome]
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ c) O grau de conhecimento da teoria geral do direito administrativo e dos direit
 
 11 - A remuneração é efetuada de acordo com o disposto no n.º 4 do artigo 3.º do RO/CADA, isto é, pela "posição remuneratória imediatamente seguinte da respetiva categoria ou carreira".
 
-12 - O júri é composto pelo Presidente da CADA, Juiz Conselheiro António José Pimpão, que preside, pelo Prof. Doutor José Renato Gonçalves, Membro da CADA, e pelo Secretário da Comissão, Dr. Rui Álvaro de Figueiredo Ribeiro, sendo suplente o Dr. Antero Fernandes Rôlo, Membro da CADA.
+12 - O júri é composto pelo Presidente da CADA, Juiz Conselheiro [nome], que preside, pelo Prof. [nome], Membro da CADA, e pelo Secretário da Comissão, Dr. [nome], sendo suplente o Dr. [nome], Membro da CADA.
 
 13 - Os candidatos classificados podem ser providos por despacho do Presidente da CADA.
 

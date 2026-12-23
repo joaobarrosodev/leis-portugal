@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 39/2001
 
-Deliberação n.º 39/2001. - A sociedade NOVARTIS FARMA - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado do medicamento Ospen, comprimidos revestidos, em embalagens de 16 unidades, com as dosagens de 500 000, 1 000 000 e 1 500 000 UI, consubstanciada na autorização com os registos n.os 2393387, 2393486 e 2393585, respectivamente.
+Deliberação n.º 39/2001. - A sociedade [nome] - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado do medicamento Ospen, comprimidos revestidos, em embalagens de 16 unidades, com as dosagens de 500 000, 1 000 000 e 1 500 000 UI, consubstanciada na autorização com os registos n.os 2393387, 2393486 e 2393585, respectivamente.
 
-A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Ospen, comprimidos revestidos, em embalagens de 16 unidades, com as dosagens de 500 000, 1 000 000 e 1 500 000 UI.
+A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comercializar o medicamento Ospen, comprimidos revestidos, em embalagens de 16 unidades, com as dosagens de 500 000, 1 000 000 e [número] UI.
 
-Assim, a pedido da sociedade NOVARTIS FARMA - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Ospen, comprimidos revestidos, em embalagens de 16 unidades, com as dosagens de 500 000, 1 000 000 e 1 500 000 UI, consubstanciada na autorização com os registos n.os 2393387, 2393486 e 2393585, respectivamente, e anular o respectivo registo no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Ospen, comprimidos revestidos, em embalagens de 16 unidades, com as dosagens de 500 000, 1 000 000 e 1 500 000 UI, consubstanciada na autorização com os registos n.os 2393387, 2393486 e 2393585, respectivamente, e anular o respectivo registo no INFARMED.
 
 17 de Novembro de 2000. - O Conselho de Administração: (Assinaturas ilegíveis.)

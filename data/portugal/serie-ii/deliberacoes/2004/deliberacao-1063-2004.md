@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1063/2004. - Por despacho de 22 de Junho de 2004 do Secretário de Estado Adjunto do Ministro da Saúde:
 
-Dr.ª Berta de Jesus Bento Fernandes de Oliveira Cabanelas, chefe de serviço de radioterapia do quadro de pessoal deste Centro, em regime de trinta e cinco horas semanais, dedicação exclusiva - autorizada a sua passagem ao regime especial de prestação de trabalho designado por semana de quatro dias, ao abrigo do disposto no [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a partir de 1 de Agosto de 2004. (Isento de declaração de conformidade do Tribunal de Contas.)
+Dr.ª [nome], chefe de serviço de radioterapia do quadro de pessoal deste Centro, em regime de trinta e cinco horas semanais, dedicação exclusiva - autorizada a sua passagem ao regime especial de prestação de trabalho designado por semana de quatro dias, ao abrigo do disposto no [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414), de 18 de Agosto, a partir de 1 de Agosto de 2004. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 29 de Julho de 2004. - A Administradora, Marta Araújo.

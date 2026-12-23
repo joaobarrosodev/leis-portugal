@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ Por ter saído com inexatidão o Despacho n.º 11279/2026, publicado no Diário 
 
 Por meu despacho de 31.07.2026 (em substituição nos termos do n.º 1 do artigo 27.º dos Estatutos do IPL e do artigo 42.º do CPA), foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo, com categoria de Assistente Convidado, no período de 14.09.2026 a 12.02.2027, para a Escola Superior de Educação de Lisboa, auferindo o vencimento correspondente ao índice 100 da tabela do pessoal docente do ensino superior politécnico com os docentes:
 
-Ana Sofia dos Santos Correia Pagarim Nunes, em regime de tempo parcial 50 %;
+[nome], em regime de tempo parcial 50 %;
 
-Andreia Vieira Reis, em regime de tempo parcial 50 %;
+[nome], em regime de tempo parcial 50 %;
 
-João Miguel Marques Branco, em regime de tempo parcial 30 %;
+[nome], em regime de tempo parcial 30 %;
 
-Luís Miguel Domingos António, em regime de tempo parcial 30 %;
+[nome], em regime de tempo parcial 30 %;
 
-Mafalda Isabel Sousa Alves Carreira, em regime de tempo parcial 20 %;
+[nome], em regime de tempo parcial 20 %;
 
-Marília Freitas Rossi, em regime de tempo parcial 15 %;
+[nome], em regime de tempo parcial 15 %;
 
-Teresa Maria Póvoa Ramos, em regime de tempo parcial 20 %.»
+[nome], em regime de tempo parcial 20 %.»
 
 deve ler-se:
 
@@ -109,17 +111,17 @@ deve ler-se:
 
 Por meu despacho de 31.07.2026 (em substituição nos termos do n.º 1 do artigo 27.º dos Estatutos do IPL e do artigo 42.º do CPA), foram autorizados os contratos de trabalho em funções públicas a termo resolutivo certo, com categoria de Assistente Convidado, no período de 14.09.2026 a 12.02.2027, para a Escola Superior de Educação de Lisboa, auferindo o vencimento correspondente ao índice 100 da tabela do pessoal docente do ensino superior politécnico com os docentes:
 
-Ana Sofia dos Santos Correia Pagarim Nunes, em regime de tempo parcial 50 %;
+[nome], em regime de tempo parcial 50 %;
 
-Andreia Vieira Reis, em regime de tempo parcial 50 %;
+[nome], em regime de tempo parcial 50 %;
 
-João Miguel Marques Branco, em regime de tempo parcial 30 %;
+[nome], em regime de tempo parcial 30 %;
 
-Luís Miguel Domingos António, em regime de tempo parcial 30 %;
+[nome], em regime de tempo parcial 30 %;
 
-Mafalda Isabel Sousa Alves Carreira, em regime de tempo parcial 20 %;
+[nome], em regime de tempo parcial 20 %;
 
-Teresa Maria Póvoa Ramos, em regime de tempo parcial 20 %.»
+[nome], em regime de tempo parcial 20 %.»
 
 15 de setembro de 2026. - O Reitor da Universidade Politécnica de Lisboa, Prof. Doutor António José da Cruz Belo.
 

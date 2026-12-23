@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1309/2010
 
-Por ter saído com inexactidão o despacho n.º 10 025/2010, no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, rectifica-se que onde se lê «nomeio o Professor Doutor José Manuel Gaivéo» deve ler-se «nomeio, em comissão de serviço, o Prof. Doutor José Manuel Gaivéo».
+Por ter saído com inexactidão o despacho n.º 10 025/2010, no Diário da República, 2.ª série, n.º 113, de 14 de Junho de 2010, rectifica-se que onde se lê «nomeio o Professor Doutor [nome]» deve ler-se «nomeio, em comissão de serviço, o Prof. [nome]».
 
 30 de Junho de 2010. - O Presidente, Armando Pires.
 

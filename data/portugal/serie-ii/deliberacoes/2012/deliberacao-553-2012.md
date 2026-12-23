@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,7 +132,7 @@ validation:
 
 # Deliberação n.º 553/2012
 
-Ao abrigo dos n.os 1 e 2 do artigo 27.º dos Estatutos do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de dezembro, e atendendo ao Despacho n.º 13/XIX/MEE/2012 do Ministro da Economia e do Emprego que declarou, a seu pedido, a cessação de funções do vogal Dr. José Manuel Ferrari Careto, com efeitos a 30 de março de 2012, o Conselho de Administração deliberou, em 3 de abril de 2012, alterar a deliberação n.º 2429/2010, publicada no Diário da República, 2.ª série, n.º 248 de 24 de dezembro de 2010, alterada pela deliberação n.º 387/2011, publicada no Diário da República, 2.ª série, n.º 27, de 8 de fevereiro de 2010, nos seguintes termos:
+Ao abrigo dos n.os 1 e 2 do artigo 27.º dos Estatutos do ICP - Autoridade Nacional de Comunicações (ICP-ANACOM), publicados em anexo ao [Decreto-Lei n.º 309/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2001-576886), de 7 de dezembro, e atendendo ao Despacho n.º 13/XIX/MEE/2012 do Ministro da Economia e do Emprego que declarou, a seu pedido, a cessação de funções do vogal Dr. [nome], com efeitos a 30 de março de 2012, o Conselho de Administração deliberou, em 3 de abril de 2012, alterar a deliberação n.º 2429/2010, publicada no Diário da República, 2.ª série, n.º 248 de 24 de dezembro de 2010, alterada pela deliberação n.º 387/2011, publicada no Diário da República, 2.ª série, n.º 27, de 8 de fevereiro de 2010, nos seguintes termos:
 
 A. São revogados os pontos 3 e 17.
 
@@ -166,7 +168,7 @@ m) [Anterior alínea e).]
 
 n) [Anterior alínea f).]
 
-4 - Delegar no vogal do Conselho de Administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro os poderes necessários para:
+4 - Delegar no vogal do Conselho de Administração Prof. [nome] os poderes necessários para:
 
 a) [...]
 
@@ -210,13 +212,13 @@ t) Assegurar o sistema de gestão da qualidade dos laboratórios de acordo com a
 
 u) (anterior alínea e).
 
-12 - Autorizar o vogal do Conselho de Administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro a subdelegar na Diretora de Informação e Consumidores os poderes para autorizar o registo de utilizadores de estações do Serviço de Rádio Pessoal - Banda do Cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de março, com as alterações subsequentes, bem como para autorizar a emissão certificados de exame do serviço de amador, nos termos do [Decreto-Lei n.º 53/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653), de 2 de março, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM.
+12 - Autorizar o vogal do Conselho de Administração Prof. [nome] a subdelegar na Diretora de Informação e Consumidores os poderes para autorizar o registo de utilizadores de estações do Serviço de Rádio Pessoal - Banda do Cidadão, suas alterações e cancelamento, nos termos do [Decreto-Lei n.º 47/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2000-508468), de 24 de março, com as alterações subsequentes, bem como para autorizar a emissão certificados de exame do serviço de amador, nos termos do [Decreto-Lei n.º 53/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653), de 2 de março, relativamente a processos que corram trâmites pelo serviço de atendimento na sede do ICP-ANACOM.
 
-16 - Na ausência ou impedimento do vice-presidente do Conselho de Administração, Dr. Alberto Afonso Souto de Miranda, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro e, na ausência deste, no vogal. Dr. Filipe Alberto da Boa Baptista.
+16 - Na ausência ou impedimento do vice-presidente do Conselho de Administração, Dr. Alberto Afonso Souto de Miranda, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vogal Prof. [nome] e, na ausência deste, no vogal. Dr. [nome].
 
-18 - Na ausência do vogal do Conselho de Administração Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente Dr. Alberto Afonso Souto de Miranda e, na ausência deste pelo vogal Dr. Filipe Alberto da Boa Baptista.
+18 - Na ausência do vogal do Conselho de Administração Prof. [nome], as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente Dr. Alberto Afonso Souto de Miranda e, na ausência deste pelo vogal Dr. [nome].
 
-19 - Na ausência do vogal do Conselho de Administração Dr. Filipe Alberto da Boa Baptista, as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente Dr. Alberto Afonso Souto de Miranda e, na ausência deste, pelo vogal Prof. Doutor Eduardo Miguel Vicente de Almeida Cardadeiro.
+19 - Na ausência do vogal do Conselho de Administração Dr. [nome], as competências neste delegadas pelo Conselho de Administração têm-se por delegadas no vice-presidente Dr. Alberto Afonso Souto de Miranda e, na ausência deste, pelo vogal Prof. [nome].
 
 C. A presente deliberação produz efeitos a partir da data da sua publicação, considerando-se ratificados todos os atos praticados que se incluam no âmbito desta delegação de competências.
 

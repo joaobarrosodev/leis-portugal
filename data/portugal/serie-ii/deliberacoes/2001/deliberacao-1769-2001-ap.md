@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1769/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 29 de Agosto de 2001:
 
-Lídia Maria da Silva Marques Simões, enfermeira do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, precedendo concurso público, enfermeira, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], enfermeira do quadro de pessoal do Subgrupo Hospitalar dos Capuchos e Desterro - nomeada, precedendo concurso público, enfermeira, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Sérgio Luís Paulos Cordeiro, enfermeiro do quadro de pessoal do Hospital Distrital de Lamego - nomeado, precedendo concurso público, enfermeiro, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], enfermeiro do quadro de pessoal do Hospital Distrital de Lamego - nomeado, precedendo concurso público, enfermeiro, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Victor Manuel Gonçalves Ferreira, enfermeiro do quadro de pessoal do Hospital de São Pedro Gonçalves Telmo, Peniche - nomeado, precedendo concurso público, enfermeiro, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
+[nome], enfermeiro do quadro de pessoal do Hospital de São Pedro [nome], Peniche - nomeado, precedendo concurso público, enfermeiro, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar.
 
-Moisés Martins Rodrigues, enfermeiro do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeado, precedendo concurso público, enfermeiro, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
+[nome], enfermeiro do quadro de pessoal do Hospital de Cândido de Figueiredo, Tondela - nomeado, precedendo concurso público, enfermeiro, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos a partir de 17 de Setembro de 2001, por urgente conveniência de serviço.
 
 (Isenta de visto do Tribunal de Contas).
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,31 +94,31 @@ Homologação da lista unitária de ordenação final relativa ao procedimento c
 
 Torna-se público que, por deliberação do Conselho de Administração da Unidade Local de Saúde Almada Seixal, E. P. E. de 2 de setembro de 2025, foi homologada a lista unitária de ordenação final relativa ao procedimento concursal destinado ao preenchimento de 3 (três) postos de trabalho na categoria de enfermeiro especialista da carreira de enfermagem e especial de enfermagem em enfermagem de saúde materna e obstétrica, no âmbito do mapa de pessoal da Unidade Local de Saúde Almada Seixal, E. P. E., a que se reporta o [Aviso (extrato) n.º 14970/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/14970-2025-921436663), publicado na 2.ª série do Diário da República, n.º 114, de 16 de junho.
 
-1 - Sandra da Fonseca Valério e Lima de Campos - 14,05 valores
+1 - [nome] - 14,05 valores
 
-2 - Raquel Mendes Cerdeira - 13,8 valores
+2 - [nome] - 13,8 valores
 
-3 - Joana Ferreira Duarte - 13,698 valores
+3 - [nome] - 13,698 valores
 
-4 - Ana Cristina Santos Lourenço Dias - 13,593 valores
+4 - [nome] - 13,593 valores
 
-5 - Margarida Medeiros Cordeiro Lança - 13,563 valores
+5 - [nome] - 13,563 valores
 
-6 - Ana Filipa Martins Lopes Gonçalves Fernandes - 12,185 valores
+6 - [nome] - 12,185 valores
 
-7 - Vanessa Cristina Chora Saraiva - 12,16 valores
+7 - [nome] - 12,16 valores
 
-8 - Telma Gigliola Florinda Diogo - 12,15 valores
+8 - [nome] - 12,15 valores
 
-9 - Ana Lúcia Ferreira Pereira Vitorino - 11,936 valores
+9 - [nome] - 11,936 valores
 
-10 - Cintia Eunice Medinas da Cunha Ferreira Cebola - 11,5 valores
+10 - [nome] - 11,5 valores
 
-11 - Iolanda Maria da Rosa Rodrigues - 10,5 valores
+11 - [nome] - 10,5 valores
 
-12 - Catarina Perfeito de Oliveira Porto - 10,3 valores
+12 - [nome] - 10,3 valores
 
-13 - Maria Vieira Rodrigues - 9,857 valores
+13 - [nome] - 9,857 valores
 
 A presente homologação será disponibilizada na página eletrónica da Unidade Local de Saúde Almada Seixal, E. P. E.
 

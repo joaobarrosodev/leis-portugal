@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1823774:por
 title: Deliberação n.º 1965/2007
 short_title: null
-summary: Licença sem vencimento de longa duração da assistente graduada de psiquiatria Dr.ª Sara Miguel da Cunha Mariano
+summary: Licença sem vencimento de longa duração da assistente graduada de psiquiatria Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1965/2007
 
-Por deliberação do conselho de administração de 11 de Abril de 2007, foi autorizada a passagem à situação de licença sem vencimento de longa duração a Sara Miguel da Cunha Mariano, assistente graduada de psiquiatria do quadro de pessoal deste Hospital, com efeitos a 1 de Outubro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração de 11 de Abril de 2007, foi autorizada a passagem à situação de licença sem vencimento de longa duração a [nome], assistente graduada de psiquiatria do quadro de pessoal deste Hospital, com efeitos a 1 de Outubro de 2007. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 19 de Setembro de 2007. - O Vogal Executivo, Nuno Valença Pinto Ferreira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 1855/2001 (2.ª série)
 
-Portaria n.º 1855/2001 (2.ª série). - Mandam os Chefes dos Estados-Maiores do Exército e da Força Aérea, nos termos do disposto nos artigos 233.º, n.º 3, e 236.º, ambos do Código de Justiça Militar, reconduzir como juiz presidente do 3.º TMT de Lisboa, o COR PILAV RES 000247-L, Félix Manuel Pereira Rafael.
+Portaria n.º 1855/2001 (2.ª série). - Mandam os Chefes dos Estados-Maiores do Exército e da Força Aérea, nos termos do disposto nos artigos 233.º, n.º 3, e 236.º, ambos do Código de Justiça Militar, reconduzir como juiz presidente do 3.º TMT de Lisboa, o COR PILAV RES [número], [nome].
 
 Inicia o biénio em 16 de Outubro de 2001 e término em 15 de Outubro de 2003.
 

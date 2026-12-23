@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:908512:por
 title: Deliberação n.º 3315/2009
 short_title: null
-summary: Exoneração da assistente operacional Célia Maria Silva Marques
+summary: Exoneração da assistente operacional [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ validation:
 
 # Deliberação n.º 3315/2009
 
-Por deliberação do conselho de administração de 3 de Dezembro de 2009, foi autorizado o pedido de exoneração apresentado pelo assistente operacional Célia Maria Silva Marques do quadro residual de pessoal, nos termos do art. n.º 16 do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, por opção definitiva pelo regime de contrato individual de trabalho, mediante acordo escrito, tornando-se efectiva a cessação do vínculo à função pública à data desta publicação
+Por deliberação do conselho de administração de 3 de Dezembro de 2009, foi autorizado o pedido de exoneração apresentado pelo assistente operacional [nome] do quadro residual de pessoal, nos termos do art. n.º 16 do [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067) de 29 de Dezembro, por opção definitiva pelo regime de contrato individual de trabalho, mediante acordo escrito, tornando-se efectiva a cessação do vínculo à função pública à data desta publicação
 
 (Não carece de visto do Tribunal de Contas.)
 
-Data: 09/12/2009. - Nome: Maria Isabel Rodrigues Alves Bento. Cargo: Vogal do Conselho de Administração.
+Data: 09/12/2009. - Nome: [nome]. Cargo: Vogal do Conselho de Administração.
 
 202668679

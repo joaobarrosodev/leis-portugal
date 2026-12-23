@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1518322:por
 title: Portaria n.º 749/2007
 short_title: null
-summary: Nomeação do coronel 18842377, SMAT Mário Jorge de Sande Pimentel da Cruz
+summary: Nomeação do coronel [número], SMAT [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -79,8 +81,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:1483255:por
-  label: "Exonerado Mário Jorge de Sande Pimentel da Cruz, pela PORT.603/2010.06.08.2010.MNE, DR.IIS [152] de 06.08.2010\0\
-    \0"
+  label: "Exonerado [nome], pela PORT.603/2010.06.08.2010.MNE, DR.IIS [152] de 06.08.2010\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/603-2010-1483255
   date: '2010-08-06'
 - type: cites
@@ -107,6 +108,6 @@ validation:
 
 # Portaria n.º 749/2007
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, que, nos termos da alínea e) do n.º 1 do artigo 1.º, do artigo 3.º e do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de Maio, sob proposta do general Chefe do Estado-Maior do Exército, seja nomeado o coronel 18842377, SMAT Mário Jorge de Sande Pimentel da Cruz, para o cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo, em substituição do CMG AN 816873, José Arnaldo Teixeira Alves, que fica exonerado do referido cargo pela presente portaria, a qual produz efeitos a partir de 1 de Setembro de 2007.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, que, nos termos da alínea e) do n.º 1 do artigo 1.º, do artigo 3.º e do n.º 1 do artigo 8.º do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de Agosto, e da [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de Maio, sob proposta do general Chefe do Estado-Maior do Exército, seja nomeado o coronel [número], SMAT [nome], para o cargo de oficial de ligação junto à NAMSA (Pólo NAMSA), no Luxemburgo, em substituição do CMG AN [número], [nome], que fica exonerado do referido cargo pela presente portaria, a qual produz efeitos a partir de 1 de Setembro de 2007.
 
 19 de Julho de 2007. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

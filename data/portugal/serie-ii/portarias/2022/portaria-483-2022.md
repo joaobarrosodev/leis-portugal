@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182679743:por
 title: Portaria n.º 483/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Sílvia Cristina Chambel Silva
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 483/2022
 
-Louvo a Dr.ª Sílvia Cristina Chambel Silva pela enorme competência, rigor técnico, profissionalismo e elevado sentido de serviço público com que desempenhou as exigentes funções de técnica especialista na área financeira do meu Gabinete.
+Louvo a Dr.ª [nome] pela enorme competência, rigor técnico, profissionalismo e elevado sentido de serviço público com que desempenhou as exigentes funções de técnica especialista na área financeira do meu Gabinete.
 
 Possuidora de sólidos conhecimentos técnicos na área financeira, elevada capacidade de trabalho e um compromisso inabalável com a identificação de soluções sensatas para os complexos processos que acompanhou no meu Gabinete, a sua ação diligente, assertiva e pragmática foi determinante na atividade do Ministério da Defesa Nacional.
 
-Apoiada nos seus profundos conhecimentos da Administração Pública, num relacionamento cordial e um elevado sentido institucional, a Dr.ª Sílvia Chambel foi um elemento estruturante da atividade do Ministério da Defesa Nacional, assegurando a correta instrução dos processos financeiros, em articulação com as diferentes entidades da defesa e outros gabinetes ministeriais, onde se incluem os seus valiosos contributos para estabilização do modelo de financiamento de diversas instituições da defesa nacional.
+Apoiada nos seus profundos conhecimentos da Administração Pública, num relacionamento cordial e um elevado sentido institucional, a Dr.ª [nome] foi um elemento estruturante da atividade do Ministério da Defesa Nacional, assegurando a correta instrução dos processos financeiros, em articulação com as diferentes entidades da defesa e outros gabinetes ministeriais, onde se incluem os seus valiosos contributos para estabilização do modelo de financiamento de diversas instituições da defesa nacional.
 
-Merecem particular destaque a sua participação na análise financeira dos processos de despesa financiados pelo orçamento das entidades da defesa nacional, no acompanhamento da execução orçamental dos organismos da defesa nacional, na distribuição de fundos disponíveis e na alocação de recursos no âmbito da gestão flexível, descativação de verbas, bem como o seu afincado trabalho e rigor técnico na preparação, análise e emissão de pareceres relativos a pedidos dos organismos de alterações orçamentais, transição de saldos e demais questões relacionadas com as leis do Orçamento do Estado e contratação pública. Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª Sílvia Chambel, que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Merecem particular destaque a sua participação na análise financeira dos processos de despesa financiados pelo orçamento das entidades da defesa nacional, no acompanhamento da execução orçamental dos organismos da defesa nacional, na distribuição de fundos disponíveis e na alocação de recursos no âmbito da gestão flexível, descativação de verbas, bem como o seu afincado trabalho e rigor técnico na preparação, análise e emissão de pareceres relativos a pedidos dos organismos de alterações orçamentais, transição de saldos e demais questões relacionadas com as leis do Orçamento do Estado e contratação pública. Pelas razões enunciadas, expresso o meu público reconhecimento à Dr.ª [nome], que, pela sua elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais contribuiu significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Sílvia Cristina Chambel Silva.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

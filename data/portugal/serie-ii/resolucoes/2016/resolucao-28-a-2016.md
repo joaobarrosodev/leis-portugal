@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ iii) Fernanda Maria Pereira Asseiceira, Presidente da Câmara Municipal de Alcan
 
 b) Membros supletivos da Câmara das Regiões:
 
-i) Rodrigo Vasconcelos de Oliveira, Subsecretário Regional da Presidência para as Relações Externas do Governo Regional dos Açores;
+i) [nome], Subsecretário Regional da Presidência para as Relações Externas do Governo Regional dos Açores;
 
 ii) Rubina Maria Branco Leal Vargas, Secretária Regional da Inclusão e Assuntos Sociais do Governo Regional da Madeira;
 
@@ -168,7 +170,7 @@ ii) Joaquim Barbosa Ferreira Couto, Presidente da Câmara Municipal de Santo Tir
 
 iii) Ricardo Bruno Antunes Machado Rio, Presidente da Câmara Municipal de Braga;
 
-iv) Maria Elisabete Ferreira Correia de Matos, Vogal do Conselho Diretivo da Associação Nacional de Freguesias e Presidente da Assembleia de Freguesia de Torgueda.
+iv) [nome], Vogal do Conselho Diretivo da Associação Nacional de Freguesias e Presidente da Assembleia de Freguesia de Torgueda.
 
 6 de outubro de 2016. - Pelo Primeiro-Ministro, Augusto Ernesto Santos Silva, Ministro dos Negócios Estrangeiros.
 

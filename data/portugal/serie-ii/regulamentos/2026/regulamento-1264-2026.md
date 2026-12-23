@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Assim, nos termos do disposto nos artigos 112.º, n.º 7 e 241.º da Constituiç
 
 1 - O Programa é dirigido a todas as associações legalmente existentes, com sede social na Freguesia de Carnota e que desenvolvam as suas atividades na Freguesia em diferentes áreas, nomeadamente: educação, desporto, juventude, cultura, solidariedade social e saúde, imigração, ambiente, apoio à população sénior e outros grupos vulneráveis.
 
-2 - O Programa é igualmente dirigido a associações que não tendo sede na Freguesia, a sua intervenção seja de reconhecido interesse para a comunidade, bem como a grupos informais, compostos, total ou parcialmente, por residentes em Carnota.
+2 - O Programa é igualmente dirigido a associações que não tendo sede na Freguesia, a sua intervenção seja de reconhecido interesse para a comunidade, bem como a grupos informais, compostos, total ou parcialmente, por residentes em [morada].
 
 3 - Os grupos que não se apresentem legalmente constituídos, são elegíveis apenas para efeitos de apoios de natureza material ou logística, sem prejuízo da execução de apoio financeiro indireto, previsto no Artigo 16.º
 

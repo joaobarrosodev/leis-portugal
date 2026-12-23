@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Manuel Ramon Lecuona Lopez, professor catedrático da Escola Técnica Industrial, da Universidade de Valença.
+Doutor [nome], professor catedrático da Escola Técnica Industrial, da Universidade de Valença.
 
-Doutora Maria João Varela de Sena Magalhães Madeira Rodrigues, professora catedrática da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática da Faculdade de Arquitectura, da Universidade Técnica de Lisboa.
 
-Doutor António Jacinto Reis Vidigal, professor associado da Faculdade de Belas-Artes, da Universidade de Lisboa.
+Doutor [nome], professor associado da Faculdade de Belas-Artes, da Universidade de Lisboa.
 
-Doutor José Fernandes Carrola Pereira, professor associado da Faculdade de Belas-Artes, da Universidade de Lisboa.
+Doutor [nome], professor associado da Faculdade de Belas-Artes, da Universidade de Lisboa.
 
-Doutor Joaquim Pereira Pinto Vieira, professor associado da Faculdade de Arquitectura, da Universidade do Porto.
+Doutor [nome], professor associado da Faculdade de Arquitectura, da Universidade do Porto.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

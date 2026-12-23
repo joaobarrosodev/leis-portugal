@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,8 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:3320058:por
-  label: "Exonerado o vogal Eduardo Martinho Rosado Chalrito pela RES.78/2002(2ªSÉRIE).2002.11.07.PCM, DR.IIS [273] de 26/Nov/2002\0\
-    \0"
+  label: "Exonerado o vogal [nome] pela RES.78/2002(2ªSÉRIE).2002.11.07.PCM, DR.IIS [273] de 26/Nov/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/78-2002-3320058
   date: '2002-11-07'
 - type: cites
@@ -117,7 +118,7 @@ Assim:
 
 Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, para um mandato de três anos, o licenciado Manuel Alcindo Antunes Frasquilho para presidente do conselho de gerência do Metropolitano de Lisboa, E. P., e para vogais do mesmo órgão os licenciados Rui Manuel Rodrigues Simões, Tomaz Henrique Ferreira Leiria Pinto, Maria Regina Lourenço Ferreira e Eduardo Martinho Rosado Chalrito.
+1 - Nomear, para um mandato de três anos, o licenciado [nome] para presidente do conselho de gerência do Metropolitano de Lisboa, E. P., e para vogais do mesmo órgão os licenciados [nome], [nome], [nome].
 
 2 - Para efeitos do número anterior, os nomeados exercem as respectivas funções em comissão de serviço, nos termos do artigo 17.º do [Decreto-Lei n.º 558/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/558-1999-655312), de 17 de Dezembro.
 

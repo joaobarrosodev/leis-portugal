@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Ao abrigo do disposto no artigo 44.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e do disposto no artigo 3.º e no n.º 3 do artigo 5.º do [Decreto-Lei n.º 164/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2012-179291), de 31 de julho, o Conselho Diretivo do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P. (IGFEJ) deliberou por unanimidade, em reunião realizada em 09/05/2024, revogar o ponto 3 da [Deliberação n.º 600/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/600-2023-214255223), de 8 de maio, publicada no Diário da República, 2.ª série, n.º 113 de 13 de junho e delegar:
 
-1 - Na Diretora do Departamento de Gestão Patrimonial (DGP), Maria Beatriz Abranches Alvarinhas Fareleira, os poderes necessários para, no quadro do artigo 5.º dos Estatutos do IGFEJ, I. P.:
+1 - Na Diretora do Departamento de Gestão Patrimonial (DGP), [nome], os poderes necessários para, no quadro do artigo 5.º dos Estatutos do IGFEJ, I. P.:
 
 a) Autorizar a despesa, a decisão de contratar e a adjudicação com aquisição de bens e serviços até ao montante de €5.000,00 (cinco mil euros) e empreitadas até ao montante de €10.000,00 (dez mil euros), no âmbito das competências legais do DGP;
 
@@ -134,7 +136,7 @@ q) Aprovar contas finais no âmbito dos contratos de empreitada celebrados nos t
 
 r) Autorizar a cedência de espaços para utilização de curta duração.
 
-2 - No Diretor do Departamento de Gestão de Empreendimentos (DGE), Bruno César Diogo Martins Afonso, os poderes necessários para, no quadro do artigo 6.º dos Estatutos do IGFEJ, I. P.:
+2 - No Diretor do Departamento de Gestão de Empreendimentos (DGE), [nome], os poderes necessários para, no quadro do artigo 6.º dos Estatutos do IGFEJ, I. P.:
 
 a) Assinar e visar a correspondência do DGE considerada como mero expediente;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1094/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 10 234/2010, publicado no Diário da Republica, 2.ª série, n.º 100, de 24 de Maio de 2010, a p. 28 535, rectifica-se que onde se lê «Celeste Maria Ferreira R. Simões» deve ler-se «Celeste Maria Ferreira R. Simão».
+Por ter sido publicado com inexactidão o aviso n.º 10 234/2010, publicado no Diário da Republica, 2.ª série, n.º 100, de 24 de Maio de 2010, a p. 28 535, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 31 de Maio de 2010. - A Directora, Maria Isabel Paulino Rebeca Alves.
 

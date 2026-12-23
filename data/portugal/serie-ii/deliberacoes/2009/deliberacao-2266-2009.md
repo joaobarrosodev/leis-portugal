@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1434175:por
 title: Deliberação n.º 2266/2009
 short_title: null
-summary: Mobilidade especial por opção voluntária - Ana Luísa Vargues Dias
+summary: Mobilidade especial por opção voluntária - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 2266/2009
 
-Ana Luísa Vargues Dias, assistente operacional da carreira de assistente operacional do mapa de pessoal deste Hospital a exercer funções nesta Instituição em regime de contrato de trabalho em funções públicas por tempo indeterminado, colocada entre as posições remuneratórias 3.ª e 4.ª e entre os níveis 3.º e 4.º da tabela remuneratória única, a que corresponde a remuneração mensal de 621,34 (euro) (seiscentos e vinte e um euros e trinta e quatro cêntimos) - colocada em situação de mobilidade especial, por opção voluntária, nos termos do despacho n.º 6303-B/2009 do Ministério da Defesa e da Administração Pública.
+[nome], assistente operacional da carreira de assistente operacional do mapa de pessoal deste Hospital a exercer funções nesta Instituição em regime de contrato de trabalho em funções públicas por tempo indeterminado, colocada entre as posições remuneratórias 3.ª e 4.ª e entre os níveis 3.º e 4.º da tabela remuneratória única, a que corresponde a remuneração mensal de 621,34 (euro) (seiscentos e vinte e um euros e trinta e quatro cêntimos) - colocada em situação de mobilidade especial, por opção voluntária, nos termos do despacho n.º 6303-B/2009 do Ministério da Defesa e da Administração Pública.
 
 A presente deliberação produz efeitos a partir do dia seguinte ao da sua publicação.
 
-24 de Julho de 2009. - A Técnica Superior, Jacinta Charneca.
+24 de Julho de 2009. - A Técnica Superior, [nome].
 
 202112952

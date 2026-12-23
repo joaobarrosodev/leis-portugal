@@ -4,7 +4,7 @@ id: pt:dre:857146439:por
 title: Declaração de Retificação n.º 211/2024/2
 short_title: null
 summary: Retifica o Aviso n.º 4610/2024/2, publicado no Diário da República, 2.ª série, n.º 44, de 1 de março de 2024, respeitante
-  a Irene Martins Simões.
+  a [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Por ter sido publicado com inexatidão, retifica-se o Aviso n.º 4610/2024/2, in
 
 Onde se lê:
 
-"Irene Martins Simões - 5.ª P.R. - CTFPTI."
+"[nome] - 5.ª P.R. - CTFPTI."
 
 deve ler-se:
 
-"Irene Martins Simões - 5.ª P.R. - CTFPTRI."
+"[nome] - 5.ª P.R. - CTFPTRI."
 
 5 de março de 2024. - O Vogal do Conselho Diretivo da ARSC, I. P., Mário Manuel Guedes Teixeira Ruivo.
 

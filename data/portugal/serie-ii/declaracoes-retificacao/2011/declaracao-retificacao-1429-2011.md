@@ -4,7 +4,7 @@ id: pt:dre:1898331:por
 title: Declaração de Rectificação n.º 1429/2011
 short_title: null
 summary: Rectifica o despacho n.º 11 621/2011, publicado no Diário da República, 2.ª série, n.º 173, de 8 de Setembro de 2011,
-  referente à celebração de contrato de trabalho com Telma Maria Carril Rodrigues
+  referente à celebração de contrato de trabalho com [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1429/2011
 
-Por ter saído com inexactidão o despacho n.º 11 621/2011, publicado no Diário da República, 2.ª série, n.º 173, de 8 de Setembro de 2011, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora Telma Maria Carril Rodrigues, rectifica-se que onde se lê «nível remuneratório 2» deve ler-se «nível remuneratório 15».
+Por ter saído com inexactidão o despacho n.º 11 621/2011, publicado no Diário da República, 2.ª série, n.º 173, de 8 de Setembro de 2011, referente à celebração de contrato de trabalho em funções públicas por tempo indeterminado com a trabalhadora [nome], rectifica-se que onde se lê «nível remuneratório 2» deve ler-se «nível remuneratório 15».
 
 9 de Setembro de 2011. - A Secretária-Geral-Adjunta, em substituição do Secretário-Geral, Sandra Cavaca.
 

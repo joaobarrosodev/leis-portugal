@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:117391060:por
 title: Despacho (extrato) n.º 12104/2018
 short_title: null
-summary: Nomeia, em comissão de serviço, o mestre Samuel Frazão Martins como Técnico de Apoio do Centro de Gestão da Rede
-  Informática do Governo (CEGER)
+summary: Nomeia, em comissão de serviço, o mestre [nome] como Técnico de Apoio do Centro de Gestão da Rede Informática do
+  Governo (CEGER)
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Despacho (extrato) n.º 12104/2018
 
-Nos termos dos n.os 4 e 6 do artigo 5.º do [Decreto-Lei n.º 163/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2007-521251), de 3 de maio, mantido em vigor pelo artigo 12.º do [Decreto-Lei n.º 16/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2012-544426), de 26 de janeiro, e ao abrigo das competências que me foram subdelegadas pelo [Despacho n.º 5775/2018](https://diariodarepublica.pt/dr/detalhe/despacho/5775-2018-115499477), publicado no Diário da República 2.ª série, n.º 112, de 12 de junho, e obtida a anuência do serviço de origem, nomeio, em comissão de serviço, pelo período de dois anos, como Técnico de Apoio do Centro de Gestão da Rede Informática do Governo (CEGER), posicionado no escalão 3, o mestre Samuel Frazão Martins do mapa de pessoal da Universidade do Porto.
+Nos termos dos n.os 4 e 6 do artigo 5.º do [Decreto-Lei n.º 163/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2007-521251), de 3 de maio, mantido em vigor pelo artigo 12.º do [Decreto-Lei n.º 16/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2012-544426), de 26 de janeiro, e ao abrigo das competências que me foram subdelegadas pelo [Despacho n.º 5775/2018](https://diariodarepublica.pt/dr/detalhe/despacho/5775-2018-115499477), publicado no Diário da República 2.ª série, n.º 112, de 12 de junho, e obtida a anuência do serviço de origem, nomeio, em comissão de serviço, pelo período de dois anos, como Técnico de Apoio do Centro de Gestão da Rede Informática do Governo (CEGER), posicionado no escalão 3, o mestre [nome] do mapa de pessoal da Universidade do Porto.
 
 A presente nomeação produz efeitos a 1 de dezembro de 2018.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Retifica o Despacho n.º 12474/2026, publicado no Diário da República, 2.ª s�
 
 Por ter sido publicado com inexatidão o Despacho n.º 12474/2026, no Diário da República, 2.ª série, n.º 199, de 14 de outubro de 2026, retifica-se que onde se lê no ponto 2, «n.os 1 a 3 do Despacho n.º 13215/2023, de 28 de novembro, do Chefe do Estado-Maior da Força Aérea, publicado no Diário da República, 2.ª série, n.º 248, de 27 de dezembro de 2023» deve ler-se «n.os 1 a 3 do Despacho n.º 5959/2026, de 20 de abril, do Chefe do Estado-Maior da Força Aérea, publicado no Diário da República, 2.ª série, n.º 90, de 11 de maio de 2026».
 
-6 de novembro de 2026. - O Diretor, José Joaquim Marques Chambel, MGEN/ADMAER.
+6 de novembro de 2026. - O Diretor, [nome], MGEN/ADMAER.
 
 320061079

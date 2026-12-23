@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,10 +180,10 @@ Elaboração de programas;
 
 Presidente - Professor-coordenador Jorge Justino, presidente do Instituto Politécnico de Santarém.
 
-1.º vogal - Professor associado Doutor Carlos Alberto Agapito Galaricha, da Universidade de Aveiro.
+1.º vogal - Professor associado [nome], da Universidade de Aveiro.
 
-2.º vogal - Professora-coordenadora Doutora Maria José Monteiro de Sá-Correia, da Escola Superior de Educação de Viseu.
+2.º vogal - Professora-coordenadora [nome], da Escola Superior de Educação de Viseu.
 
-3.º vogal - Professora-coordenadora Doutora Maria Margarida Afonso Passos Morgado, da Escola Superior de Educação de Castelo Branco.
+3.º vogal - Professora-coordenadora [nome], da Escola Superior de Educação de Castelo Branco.
 
 22 de Abril de 2002. - O Presidente, Jorge Alberto Guerra Justino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Por ter saído com inexatidão o [Aviso n.º 10124/2023](https://diariodarepubli
 
 «Dr.ª Cristina Lasalete Cardoso Vieira, Presidente da Câmara Municipal do Marco de Canaveses, ao abrigo da competência da alínea t) do n.º 1 do artigo 35.º e da faculdade conferida pelo artigo 36.º e para os efeitos estatuído no artigo 56.º do Regime Jurídico aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em articulação com os artigos artigo 16.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, torna-se público que:
 
-Por decisão da Câmara Municipal Marco de Canaveses, Dra Cristina Vieira, ao abrigo do Despacho 28/GP/2023, de 06 de abril de 2023, procedeu-se à Delegação de competências no âmbito da Plataforma Econtas (Tribunal de Contas) no Chefe de Divisão de Finanças e Património - Dra. Clara Raquel Teixeira Pereira.
+Por decisão da Câmara Municipal Marco de Canaveses, Dra Cristina Vieira, ao abrigo do Despacho 28/GP/2023, de 06 de abril de 2023, procedeu-se à Delegação de competências no âmbito da Plataforma Econtas (Tribunal de Contas) no Chefe de Divisão de Finanças e Património - Dra. [nome].
 
 Os documentos supra referidos e que se dão como reproduzidos, encontram-se integralmente disponíveis para consulta, nos locais de estilo e na página da Câmara Municipal do Marco de Canaveses na internet em www.cm-marco-canaveses.pt»
 
@@ -108,7 +110,7 @@ deve ler-se:
 
 «Dr.ª Cristina Lasalete Cardoso Vieira, presidente da Câmara Municipal do Marco de Canaveses, ao abrigo da competência prevista na alínea t) do n.º 1 do artigo 35.º e da faculdade conferida pelo artigo 38.º e para os efeitos estatuído no artigo 56.º do Regime Jurídico aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, em articulação com o artigo 16.º da [Lei n.º 49/2012](https://diariodarepublica.pt/dr/detalhe/lei/49-2012-174801), de 29 de agosto, torna-se público que:
 
-Por decisão da presidente da Câmara Municipal Marco de Canaveses, Dr.ª Cristina Vieira, ao abrigo do Despacho n.º 28/GP/2023, de 6 de abril de 2023, procedeu-se à delegação de competências no âmbito da Plataforma Econtas (Tribunal de Contas) na chefe de divisão de Finanças e Património, Dr.ª Clara Raquel Teixeira Pereira.
+Por decisão da presidente da Câmara Municipal Marco de Canaveses, Dr.ª Cristina Vieira, ao abrigo do Despacho n.º 28/GP/2023, de 6 de abril de 2023, procedeu-se à delegação de competências no âmbito da Plataforma Econtas (Tribunal de Contas) na chefe de divisão de Finanças e Património, Dr.ª [nome].
 
 Os documentos supra referidos, e que se dão como reproduzidos, encontram-se integralmente disponíveis para consulta, através de edital, nos locais de estilo e na página da Câmara Municipal do Marco de Canaveses na internet em www.cm-marco-canaveses.pt»
 

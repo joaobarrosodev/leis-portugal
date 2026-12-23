@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 140/2024
 
-Na [Deliberação n.º 50/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/50-2024-836905466) publicada no Diário da República, 2.ª série, n.º 12, de 17 de janeiro de 2024, referente à designação, em regime de substituição, para cargo de dirigente intermédio de 2.º grau da licenciada Catarina Filipa Silva Martins, retifica-se que onde se lê «A presente deliberação produz efeitos a 01 de dezembro de 2024, inclusive» deve ler-se «A presente deliberação produz efeitos a 01 de dezembro de 2023, inclusive».
+Na [Deliberação n.º 50/2024](https://diariodarepublica.pt/dr/detalhe/deliberacao/50-2024-836905466) publicada no Diário da República, 2.ª série, n.º 12, de 17 de janeiro de 2024, referente à designação, em regime de substituição, para cargo de dirigente intermédio de 2.º grau da licenciada [nome], retifica-se que onde se lê «A presente deliberação produz efeitos a 01 de dezembro de 2024, inclusive» deve ler-se «A presente deliberação produz efeitos a 01 de dezembro de 2023, inclusive».
 
 8 de fevereiro de 2024. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

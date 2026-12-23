@@ -4,7 +4,7 @@ id: pt:dre:1525040:por
 title: Deliberação n.º 1825/2013
 short_title: null
 summary: Delegação de competências do conselho diretivo do Instituto de Informática, I. P., no vice-presidente licenciado
-  António Manuel de Passos Rapoula
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 No quadro das orientações definidas no Programa do XIX Governo Constitucional transpostas para a respetiva orgânica, aprovada pelo [Decreto-Lei n.º 86-A/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2011-622306), de 12 de julho, no que respeita à necessidade de se promover uma maior eficácia governativa e eficiência operacional assente na estrutura dos serviços e organismos atualmente existentes e até que se estabeleçam novos modelos de organização; tendo presente a orgânica do Instituto de Informática, I. P., aprovada pelo [Decreto-Lei n.º 196/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2012-175335), de 23 de agosto, bem como os seus Estatutos, aprovados pela Portaria n.º 138/2013, de 2 de abril; em consonância com as mencionadas orientações e ao abrigo do disposto no artigo 21.º da lei Quadro dos Institutos Públicos, aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, o Conselho Diretivo procedeu à distribuição, pelos respetivos membros, da gestão das áreas de atuação deste organismo, tornando-se necessário proceder às subsequentes delegações de competências.
 
-Nestes termos, o Conselho Diretivo delibera delegar no respetivo Vice-Presidente, licenciado António Manuel de Passos Rapoula, com a faculdade de subdelegação, ao abrigo e nos termos das normas constantes do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, a competência para a prática dos atos que se destinem a:
+Nestes termos, o Conselho Diretivo delibera delegar no respetivo Vice-Presidente, licenciado [nome], com a faculdade de subdelegação, ao abrigo e nos termos das normas constantes do n.º 1 do artigo 35.º do Código do Procedimento Administrativo, a competência para a prática dos atos que se destinem a:
 
 1 - No âmbito do Departamento de Gestão do Cliente:
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ validation:
 
 Portaria n.º 1033/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de alferes desde 5 de Maio de 1999, nos termos dos artigos 373.º e 374.º, n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes graduados em seguida mencionados:
 
-ALF GRAD SP LIC. DIREITO RC (05572391) José Miguel Fontes dos Santos Mendes.
+ALF GRAD SP LIC. DIREITO RC ([número]) [nome].
 
-ALF GRAD SP LIC. DIREITO RC (29595691) Patrícia Carla Pilão dos Santos.
+ALF GRAD SP LIC. DIREITO RC ([número]) [nome].
 
-ALF GRAD E ARQUITECTO RC (00436692) Paulo Alexandre Filipe Afecto.
+[nome] ([número]) [nome].
 
-ALF GRAD SP LIC. DIREITO RC (04499193) Sebastião Osório Mourão Bolas.
+ALF GRAD SP LIC. DIREITO RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

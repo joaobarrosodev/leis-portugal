@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205639890:por
 title: Despacho n.º 41/2023
 short_title: null
-summary: Designa para exercer funções de apoio técnico-administrativo a licenciada Maria José Campos Olivença Silva Nogueira
+summary: Designa para exercer funções de apoio técnico-administrativo a licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Despacho n.º 41/2023
 
-1 - Ao abrigo do disposto no n.º 2 do artigo 3.º, nos n.os 1, 2, 3 do artigo 11.º e do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376) de 20 de janeiro, designo para exercer as funções de apoio técnico-administrativo do meu Gabinete a licenciada Maria José Campos Olivença Silva Nogueira, técnica de administração tributária-adjunta da Autoridade Tributária e Aduaneira (AT).
+1 - Ao abrigo do disposto no n.º 2 do artigo 3.º, nos n.os 1, 2, 3 do artigo 11.º e do artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376) de 20 de janeiro, designo para exercer as funções de apoio técnico-administrativo do meu Gabinete a licenciada [nome], técnica de administração tributária-adjunta da Autoridade Tributária e Aduaneira (AT).
 
 2 - Para efeitos do disposto no artigo 12.º a nota curricular da designada é publicada em anexo ao presente despacho, que produz efeitos desde 2 de dezembro de 2022.
 
@@ -105,10 +107,6 @@ validation:
 
 Nota curricular
 
-Maria José Campos Olivença Silva Nogueira é natural de Lisboa.
-
-Licenciou-se em Antropologia no Instituto Superior de Ciências do Trabalho e da Empresa - ISCTE e frequentou o mestrado em Antropologia, especialização em Turismo e Património.
-
-Iniciou a sua atividade profissional na carreira administrativa no Serviço de Ação Social da Santa Casa da Misericórdia de Lisboa, transita posteriormente para a Secretaria-Geral do Ministério das Finanças. Ingressa em 2005 na carreira técnica de administração tributária adjunta na então Direção-Geral das Contribuições e Impostos (atual Autoridade Tributária e Aduaneira). Desde 2008 que exerce funções de apoio técnico administrativo nos Gabinetes dos Secretários de Estado dos Assuntos Fiscais dos XVII, XVIII, XIX, XX, XXI e XXIII Governos Constitucionais.
+[…]
 
 315982924

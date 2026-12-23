@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 # Resolução n.º 93/2006
 
-Manuel Ribeiro da Silva Pinto e Maria de Lurdes Pinto interpuseram, no Tribunal Administrativo e Fiscal do Porto, uma providência cautelar requerendo a suspensão da eficácia do despacho n.º 21 074-A/2004 (2.ª série), do Secretário de Estado Adjunto e das Obras Públicas, publicado no Diário da República, 2.ª série, n.º 241, de 13 de Outubro de 2004, despacho esse já impugnado na acção principal que corre termos no sobredito Tribunal sob o n.º 1841/06.0BEPRT.
+[nome] interpuseram, no Tribunal Administrativo e Fiscal do Porto, uma providência cautelar requerendo a suspensão da eficácia do despacho n.º 21 074-A/2004 (2.ª série), do Secretário de Estado Adjunto e das Obras Públicas, publicado no Diário da República, 2.ª série, n.º 241, de 13 de Outubro de 2004, despacho esse já impugnado na acção principal que corre termos no sobredito Tribunal sob o n.º 1841/06.0BEPRT.
 
 Considerando que:
 

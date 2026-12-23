@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1664073:por
 title: Deliberação n.º 2473/2009
 short_title: null
-summary: Ampliação/Requalificação EBI/JI - professora Ana Maria Ferreira Gordo
+summary: Ampliação/[nome]/JI - professora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Deliberação da Câmara Municipal do Crato, na sua reunião realizada aos 5 dia
 
 Para cumprimento do disposto no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se pública a deliberação supra identificada.
 
-316 - Empreitada de ampliação/requalificação EBI/JI - professora Ana Maria Ferreira Gordo - ajuste directo
+316 - Empreitada de ampliação/requalificação EBI/JI - professora [nome] - ajuste directo
 
 Pelo senhor Presidente foi apresentada a seguinte proposta:
 
@@ -106,7 +108,7 @@ Considerandos:
 
 3 - Nos termos do n.º 2, artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, o procedimento de ajuste directo pode ser adoptado para a celebração de contratos destinados à modernização do parque escolar e permite a celebração de contratos de empreitadas de obras públicas de valor inferior ao referido na alínea c) do artigo 7.º da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, ou seja de 5.150.000 euros;
 
-4 - Da conjugação do n.º 5, artigo 1.º e do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, é da competência da Câmara Municipal do Crato o enquadramento da empreitada de "Ampliação/Requalificação da EBI/JI - Prof.ª Ana Maria Ferreira Gordo" no eixo prioritário "Modernização do Parque Escolar", devendo a respectiva deliberação ser publicada, em simultâneo, no Diário da República e no portal da Internet dedicado aos contratos Públicos;
+4 - Da conjugação do n.º 5, artigo 1.º e do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, é da competência da Câmara Municipal do Crato o enquadramento da empreitada de "Ampliação/Requalificação da EBI/JI - Prof.ª [nome]" no eixo prioritário "Modernização do Parque Escolar", devendo a respectiva deliberação ser publicada, em simultâneo, no Diário da República e no portal da Internet dedicado aos contratos Públicos;
 
 5 - De acordo com a informação da técnica superior do Município do Crato, datada de 24 de Julho de 2009, anexa e parte integrante da presente proposta e de conformidade com o n.º 2, artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, o procedimento a adoptar deverá ser ajuste directo, devendo a entidade adjudicante convidar, pelo menos, três entidades distintas;
 
@@ -116,7 +118,7 @@ Considerandos:
 
 Assim, proponho:
 
-1 - Enquadrar a empreitada de "Ampliação/Requalificação da EBI/JI - Prof.ª Ana Maria Ferreira Gordo" no eixo prioritário "Modernização do Parque Escolar";
+1 - Enquadrar a empreitada de "Ampliação/Requalificação da EBI/JI - Prof.ª [nome]" no eixo prioritário "Modernização do Parque Escolar";
 
 2 - Autorizar, nos termos e para os efeitos dos artigos 36.º e 38.º do CCP conjugado com o n.º 2, artigos 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), a adopção do ajuste directo;
 
@@ -128,19 +130,19 @@ Assim, proponho:
 
 4.2 - Termover - Terraplanagens e Obras Públicas, SA;
 
-4.3 - Meia Bota - Construções, Lda.
+4.3 - [nome] - Construções, Lda.
 
 5 - Designar o júri do Procedimento, constituído pelos seguintes elementos:
 
-Presidente: Eng.º Daniel Matias Soeiro da Graça Pina;
+Presidente: Eng.º [nome];
 
-Vogal Efectivo: Dra. Ana Rosa Gonçalves Carita;
+Vogal Efectivo: Dra. [nome];
 
-Vogal Efectivo: Dra. Maria José Esteves Gomes da Costa;
+Vogal Efectivo: Dra. [nome];
 
-Vogal Suplente: Dra. Maria da Conceição Farinha Relvas Carpinteiro;
+Vogal Suplente: Dra. [nome];
 
-Vogal Suplente: Dra. Sónia Isabel Mourato Heitor Mirrado.
+Vogal Suplente: Dra. [nome].
 
 A Câmara deliberou aprovar, por unanimidade, a proposta do senhor Presidente.
 

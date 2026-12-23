@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Revogação do ato de Nomeação em Regime de Substituição, para o cargo de Direção Intermédia de 2.º Grau - Divisão de Serviços Gerais
 
-Por deliberação de 5 de fevereiro, do Conselho Executivo da Autoridade Metropolitana de Transportes do Porto e nos termos dos artigos 138.º, e 143.º, n.º 1 do Código do Procedimento Administrativo, aprovado pelo Decreto -Lei n.º 442/91, de 15 de novembro, na redação que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, procedeu à revogação do ato de nomeação em regime de substituição, da técnica superior Olga de Almeida Gonçalves no cargo de Chefe de Divisão de Serviços Gerais, deliberação tomada em sede de reunião de Conselho Executivo de 21 de novembro de 2012 e publicada na 2.ª série do Diário da República, em 3 de dezembro de 2012. A presente revogação tem efeitos retroativos a 1 de dezembro de 2012, nos termos do artigo 145, n.º 3 alínea a) do citado diploma.
+Por deliberação de 5 de fevereiro, do Conselho Executivo da Autoridade Metropolitana de Transportes do Porto e nos termos dos artigos 138.º, e 143.º, n.º 1 do Código do Procedimento Administrativo, aprovado pelo Decreto -Lei n.º 442/91, de 15 de novembro, na redação que lhe foi dada pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, procedeu à revogação do ato de nomeação em regime de substituição, da técnica superior [nome] no cargo de Chefe de Divisão de Serviços Gerais, deliberação tomada em sede de reunião de Conselho Executivo de 21 de novembro de 2012 e publicada na 2.ª série do Diário da República, em 3 de dezembro de 2012. A presente revogação tem efeitos retroativos a 1 de dezembro de 2012, nos termos do artigo 145, n.º 3 alínea a) do citado diploma.
 
 5 de fevereiro de 2013. - O Presidente do Conselho Executivo, Joaquim Cavalheiro.
 

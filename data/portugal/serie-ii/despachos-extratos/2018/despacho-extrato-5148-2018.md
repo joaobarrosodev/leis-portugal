@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:115366870:por
 title: Despacho (extrato) n.º 5148/2018
 short_title: null
-summary: Exoneração, a seu pedido, de Isabel Diana Bettencourt Melo de Castro, do cargo de assessora no Grupo Parlamentar
-  do Partido Social Democrata e nomeação do licenciado Luciano Manuel Calheiros Gomes, para o cargo de assessor do mesmo Grupo
-  Parlamentar
+summary: Exoneração, a seu pedido, de [nome], do cargo de assessora no Grupo Parlamentar do Partido Social Democrata e nomeação
+  do licenciado [nome], para o cargo de assessor do mesmo Grupo Parlamentar
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -100,6 +101,6 @@ validation:
 
 Nos termos do n.º 6 do artigo 46.º da Lei de Organização e Funcionamento dos Serviços da Assembleia da República, republicada pela Lei n.º 28/2003, de 30 de julho, por despacho do Presidente do Grupo Parlamentar do Partido Social Democrata, de 26 de abril de 2018:
 
-Isabel Diana Bettencourt Melo de Castro, - exonerada, a seu pedido, do cargo de assessora do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 1 de maio de 2018.
+[nome], - exonerada, a seu pedido, do cargo de assessora do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 1 de maio de 2018.
 
-Licenciado Luciano Manuel Calheiros Gomes - Professor do Agrupamento de Escolas de Paço de Sousa - nomeado para exercer as funções de assessor do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 1 de julho de 2018.
+Licenciado [nome] - Professor do Agrupamento de Escolas de Paço de Sousa - nomeado para exercer as funções de assessor do Grupo Parlamentar do Partido Social Democrata, com efeitos a partir do dia 1 de julho de 2018.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ validation:
 
 # Deliberação n.º 1551/2003 - AP
 
-Deliberação n.º 1551/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 24 de Setembro de 2003, foi nomeado provisoriamente, por urgente conveniência de serviço, com efeitos a 1 de Outubro de 2003, precedendo concurso, para a categoria de auxiliar de acção médica do quadro de pessoal do Hospital de Sousa Martins, Guarda, Alcino José Nunes Chibante, escalão 1, índice 139, nos termos dos Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359) e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro.
+Deliberação n.º 1551/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 24 de Setembro de 2003, foi nomeado provisoriamente, por urgente conveniência de serviço, com efeitos a 1 de Outubro de 2003, precedendo concurso, para a categoria de auxiliar de acção médica do quadro de pessoal do Hospital de Sousa Martins, Guarda, [nome], escalão 1, índice 139, nos termos dos Decretos-Leis n.os [427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, [231/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-1992-221359) e [413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro.
 
 29 de Setembro de 2003. - O Administrador-Delegado, Luís Carlos Clemente Amaral Figueiredo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Para os devidos efeitos se rectifica o [Despacho (extracto) n.º 9532/2007](http
 
 Onde se lê:
 
-«Paulina Cardoso da Costa, técnica do quadro único de vinculação do pessoal dos serviços externos do Ministério dos Negócios Estrangeiros.»
+«[nome], técnica do quadro único de vinculação do pessoal dos serviços externos do Ministério dos Negócios Estrangeiros.»
 
 deve ler-se:
 
-«Paulina Cardoso da Costa - Técnica da área de tradução do quadro único de vinculação do pessoal dos serviços externos do Ministério dos Negócios Estrangeiros.»
+«[nome] - Técnica da área de tradução do quadro único de vinculação do pessoal dos serviços externos do Ministério dos Negócios Estrangeiros.»
 
 24 de Março de 2009. - O Director, Francisco Guerra Tavares.
 

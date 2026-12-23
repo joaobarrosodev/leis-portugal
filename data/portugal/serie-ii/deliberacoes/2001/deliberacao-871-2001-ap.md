@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 871/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 29 de Março de 2001:
 
-Ana Branca Pina do Amaral Lopes Amaral, cozinheira do quadro de pessoal deste Hospital - autorizada a licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início a 1 de Abril de 2001. (Isenta de visto do Tribunal de Contas.)
+[nome], cozinheira do quadro de pessoal deste Hospital - autorizada a licença sem vencimento de longa duração, nos termos do artigo 78.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com início a 1 de Abril de 2001. (Isenta de visto do Tribunal de Contas.)
 
 30 de Março de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

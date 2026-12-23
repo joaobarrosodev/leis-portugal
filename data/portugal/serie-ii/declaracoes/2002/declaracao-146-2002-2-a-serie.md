@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -130,11 +132,11 @@ Regulamento do Plano de Pormenor da Zona Industrial de Messejana
 
 1 - A zona do Plano de Pormenor é assinalada na planta n.º 1 e é delimitada a:
 
-Norte - tecido urbano e horta do Sr. Serrenho;
+Norte - tecido urbano e horta do Sr. [nome];
 
-Sul - cerca da Sr.ª Maria Manuela Naires dos Anjos Palma e cemitério;
+Sul - cerca da Sr.ª [nome] e cemitério;
 
-Poente - cerca do Sr. António da Conceição Pinto;
+Poente - cerca do Sr. [nome];
 
 Nascente - caminho (terrenos camarários).
 

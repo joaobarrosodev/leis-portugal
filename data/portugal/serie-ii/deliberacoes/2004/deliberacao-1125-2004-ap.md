@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1125/2004 - AP. - Por deliberação do conselho de administração deste Hospital de 18 de Maio de 2004:
 
-Ana Isabel Aguiar Silva Basto Cardoso - nomeada para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de medicina interna, dedicação exclusiva, sendo rescindido o contrato administrativo de provimento a partir da posse.
+[nome] - nomeada para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de medicina interna, dedicação exclusiva, sendo rescindido o contrato administrativo de provimento a partir da posse.
 
-José Domingos Pereira Silva Leite Vieira - nomeado para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de cirurgia geral, dedicação exclusiva, sendo rescindido o contrato administrativo de provimento a partir da posse.
+[nome] - nomeado para o quadro deste Hospital, precedendo concurso, para o lugar de assistente de cirurgia geral, dedicação exclusiva, sendo rescindido o contrato administrativo de provimento a partir da posse.
 
-João Carlos Alves Conceição - nomeado para o quadro deste Hospital, precedendo concurso, para o lugar de assistente graduado de ortopedia, tempo completo, sendo exonerado do lugar que ocupava a partir da aceitação.
+[nome] - nomeado para o quadro deste Hospital, precedendo concurso, para o lugar de assistente graduado de ortopedia, tempo completo, sendo exonerado do lugar que ocupava a partir da aceitação.
 
 19 de Maio de 2004. - O Administrador Executivo, Carlos Oliveira.

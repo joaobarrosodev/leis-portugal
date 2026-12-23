@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206562993:por
 title: Aviso (extrato) n.º 1761/2023
 short_title: null
-summary: Renovação da comissão de serviço do licenciado Fernando Samuel Soares Gomes Barreira, no cargo de chefe de divisão
-  de Gestão dos Tribunais
+summary: Renovação da comissão de serviço do licenciado [nome], no cargo de chefe de divisão de Gestão dos Tribunais
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Aviso (extrato) n.º 1761/2023
 
-Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho de 2014, torna-se público que, por despacho da Senhora Diretora-Geral da Administração da Justiça de 29.08.2022, foi renovada a comissão de serviço do Licenciado Fernando Samuel Soares Gomes Barreira, no cargo de Chefe de Divisão da Divisão de Gestão dos Tribunais da Direção-Geral da Administração da Justiça, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a última redação dada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, com efeitos a 11 de novembro de 2022.
+Em cumprimento do disposto na alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho de 2014, torna-se público que, por despacho da Senhora Diretora-Geral da Administração da Justiça de 29.08.2022, foi renovada a comissão de serviço do Licenciado [nome], no cargo de Chefe de Divisão da Divisão de Gestão dos Tribunais da Direção-Geral da Administração da Justiça, ao abrigo do disposto no artigo 23.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com a última redação dada pela [Lei n.º 128/2015](https://diariodarepublica.pt/dr/detalhe/lei/128-2015-70179157), de 3 de setembro, com efeitos a 11 de novembro de 2022.
 
 9 de janeiro de 2023. - A Diretora de Serviços de Recursos Humanos, Susana Ribeiro.
 

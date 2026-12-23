@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1364354:por
 title: Portaria n.º 748/2009
 short_title: null
-summary: Promoção ao posto de TCOR do MAJ TODCI 042145-G, Alberto Jorge Pereira O'Neill Pedrosa
+summary: Promoção ao posto de TCOR do MAJ TODCI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais TODCI
 
 Tenente-Coronel:
 
-MAJTODCI Q042145-G, Alberto Jorge Pereira O'Neill Pedrosa, COFA
+MAJTODCI Q042145-G, [nome], COFA
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TODCI 049779-H Orlando Mira Dias, verificada em 04MAI09.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do TCOR TODCI [número] [nome], verificada em 04MAI09.
 
 Conta a antiguidade e os efeitos administrativos desde 04MAI09.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do TCOR TODCI 042144-J Carlos Manuel Almendra Ferreira.
+Fica colocado na respectiva lista de antiguidades à esquerda do TCOR TODCI [número] [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-4 de Maio de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+4 de Maio de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 202138662

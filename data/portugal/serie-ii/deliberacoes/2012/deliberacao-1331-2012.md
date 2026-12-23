@@ -4,8 +4,8 @@ id: pt:dre:1813566:por
 title: Deliberação n.º 1331/2012
 short_title: null
 summary: Procedimento concursal comum para preenchimento de 91 postos de trabalho de assistente técnico, da carreira de assistente
-  técnico, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Ana Maria Simões da Costa na categoria
-  de assistente técnico da carreira de assistente técnico, do mapa de pessoal do ACES Baixo Vouga I
+  técnico, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de assistente
+  técnico da carreira de assistente técnico, do mapa de pessoal do ACES Baixo Vouga I
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Por deliberação do Conselho Diretivo da ARSC, I. P., de 10 de maio de 2012:
 
-Na sequência do procedimento concursal comum para preenchimento de 91 postos de trabalho de Assistente Técnico, da carreira de Assistente Técnico, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com Ana Maria Simões da Costa na categoria de Assistente Técnico da carreira de Assistente Técnico, do mapa de pessoal do ACES Baixo Vouga I da Administração Regional do Centro, I. P., correspondente à 1.ª posição remuneratória, nível 5, da tabela remuneratória única da carreira de Assistente Técnico, a que corresponde a remuneração de 683,13 (euro) com efeitos a 1 de junho de 2012.
+Na sequência do procedimento concursal comum para preenchimento de 91 postos de trabalho de Assistente Técnico, da carreira de Assistente Técnico, celebrado o contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de Assistente Técnico da carreira de Assistente Técnico, do mapa de pessoal do ACES Baixo Vouga I da Administração Regional do Centro, I. P., correspondente à 1.ª posição remuneratória, nível 5, da tabela remuneratória única da carreira de Assistente Técnico, a que corresponde a remuneração de 683,13 (euro) com efeitos a 1 de junho de 2012.
 
 24 de setembro de 2012. - O Presidente do Conselho de Diretivo, Dr. José Manuel Azenha Tereso.
 

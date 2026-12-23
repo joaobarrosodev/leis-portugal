@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 690/2003 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 14 de Maio de 2003:
 
-Carla Sofia Amaro Fernandes - nomeada provisoriamente, precedendo concurso, técnica de 2.ª classe, área de análises clínicas e de saúde pública, da carreira técnica de diagnóstico e terapêutica (escalão 1, índice 110) do quadro de pessoal deste Hospital, com efeitos a 14 de Maio de 2003, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada provisoriamente, precedendo concurso, técnica de 2.ª classe, área de análises clínicas e de saúde pública, da carreira técnica de diagnóstico e terapêutica (escalão 1, índice 110) do quadro de pessoal deste Hospital, com efeitos a 14 de Maio de 2003, por ter sido declarada a urgente conveniência de serviço. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Maio de 2003. - A Administradora-Delegada, Anabela Chau.

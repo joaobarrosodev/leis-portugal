@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:784587:por
 title: Deliberação n.º 2938/2009
 short_title: null
-summary: Regresso de licença da técnica superior Susana Ferraz Aguiar Gaspar
+summary: Regresso de licença da técnica superior [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 2938/2009
 
-Por deliberação do Conselho Directivo, de 20 de Agosto de 2009, foi Susana Ferraz Aguiar Gaspar, técnica superior deste Instituto, na situação de Licença sem vencimento, autorizada a regressar ao serviço, nos termos do artigo 235.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, para lugar do mapa de pessoal deste mesmo Organismo, com efeitos a 24 de Agosto de 2009.
+Por deliberação do Conselho Directivo, de 20 de Agosto de 2009, foi [nome], técnica superior deste Instituto, na situação de Licença sem vencimento, autorizada a regressar ao serviço, nos termos do artigo 235.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, para lugar do mapa de pessoal deste mesmo Organismo, com efeitos a 24 de Agosto de 2009.
 
 14 de Outubro de 2009. - O Vice-Presidente do Conselho Directivo, Eliseu Fernandes.
 

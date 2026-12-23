@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 294/2000 - AP. - Em sua reunião de 6 de Janeiro de 2000, o conselho de administração do Hospital de São Teotónio - Viseu deliberou:
 
-Revogar a sua deliberação de 14 de Dezembro de 1998, que nomeou, precedendo concurso público, o enfermeiro graduado, José António Pereira da Costa, para o lugar de enfermeiro especialista da área de enfermagem médico-cirúrgica, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 15 de Dezembro de 1998.
+Revogar a sua deliberação de 14 de Dezembro de 1998, que nomeou, precedendo concurso público, o enfermeiro graduado, [nome], para o lugar de enfermeiro especialista da área de enfermagem médico-cirúrgica, da carreira de enfermagem, do quadro de pessoal do Hospital de São Teotónio - Viseu, por urgente conveniência de serviço, com efeitos a partir de 15 de Dezembro de 1998.
 
-Nomear o mesmo enfermeiro graduado, José António Pereira da Costa, para o lugar de enfermeiro especialista da área de enfermagem médico-cirúrgica, da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 16 de Março de 1999.
+Nomear o mesmo enfermeiro graduado, [nome], para o lugar de enfermeiro especialista da área de enfermagem médico-cirúrgica, da carreira de enfermagem do quadro de pessoal do Hospital de São Teotónio - Viseu, com efeitos reportados a 16 de Março de 1999.
 
 (Isentos de visto de Tribunal de Contas.)
 

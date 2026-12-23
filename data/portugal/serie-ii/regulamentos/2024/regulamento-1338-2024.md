@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:897251907:por
 title: Regulamento n.º 1338/2024
 short_title: null
-summary: Aprova o Regulamento da Biblioteca Engenheiro Machado Rodrigues.
+summary: Aprova o Regulamento da Biblioteca Engenheiro [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Regulamento n.º 1338/2024
 
-António José de Almeida Gonçalves, Presidente da Freguesia de Soutelo de Aguiar, torna público para efeitos do disposto nas alíneas d) e f) do n.º 1 do artigo 9.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 setembro, e tendo em vista o estabelecido na Lei das Finanças Locais ([Lei n.º 2/2007](https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789) de 15 Janeiro) sob propostas desta Freguesia e aprovadas em sessões Ordinárias da Assembleia de 30 de junho de 2024 e em 27 de setembro de 2024, é aprovado o Regulamento da Biblioteca Engenheiro Machado Rodrigues em vigor na Freguesia de Soutelo de Aguiar após a publicação no Diário da República.
+António José de Almeida Gonçalves, Presidente da Freguesia de Soutelo de Aguiar, torna público para efeitos do disposto nas alíneas d) e f) do n.º 1 do artigo 9.º, da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023) de 12 setembro, e tendo em vista o estabelecido na Lei das Finanças Locais ([Lei n.º 2/2007](https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789) de 15 Janeiro) sob propostas desta Freguesia e aprovadas em sessões Ordinárias da Assembleia de 30 de junho de 2024 e em 27 de setembro de 2024, é aprovado o Regulamento da Biblioteca Engenheiro [nome] em vigor na Freguesia de Soutelo de Aguiar após a publicação no Diário da República.
 
 1 - Condições de inscrição
 

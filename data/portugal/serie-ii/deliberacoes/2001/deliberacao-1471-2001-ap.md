@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1471/2001 - AP. - Por deliberações do conselho de administração de 13 e 27 de Junho, respectivamente:
 
-Maria Madalena dos Santos Pereira - nomeada provisoriamente, precedendo concurso, auxiliar de acção médica do quadro de pessoal deste Hospital com a remuneração mensal correspondente ao escalão 1, índice 134.
+[nome] - nomeada provisoriamente, precedendo concurso, auxiliar de acção médica do quadro de pessoal deste Hospital com a remuneração mensal correspondente ao escalão 1, índice 134.
 
-Luís Miguel Silva Seixas - nomeado provisoriamente enfermeiro do quadro de pessoal deste Hospital com a remuneração correspondente ao escalão 1, índice 110.
+[nome] - nomeado provisoriamente enfermeiro do quadro de pessoal deste Hospital com a remuneração correspondente ao escalão 1, índice 110.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

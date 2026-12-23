@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Declaração n.º 216/2002 (2.ª série). - Para efeitos do disposto no [Decreto-Lei n.º 335-A/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-a-1999-634950), de 20 de Agosto, declara-se que:
 
-1 - A localização da ligação à Covilhã, integrada no lanço IP 2 Alcaria-Teixoso (Belmonte), foi aprovada por despacho do presidente do IEP, engenheiro Pedro Cunha Serra, de 22 de Março de 2002.
+1 - A localização da ligação à Covilhã, integrada no lanço IP 2 Alcaria-Teixoso (Belmonte), foi aprovada por despacho do presidente do IEP, engenheiro [nome], de 22 de Março de 2002.
 
 2 - A zona de servidão non aedificandi a que se refere a alínea a) do n.º 1 do artigo 4.º do [Decreto-Lei n.º 335-A/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/335-a-1999-634950), de 20 de Agosto, é a que consta do mapa anexo.
 

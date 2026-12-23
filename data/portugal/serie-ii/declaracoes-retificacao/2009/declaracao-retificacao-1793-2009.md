@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1793/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª Série, n.º 136, de 16 de Julho de 2009, o aviso n.º 12586/2009, relativo à homologação de contratos docentes, rectifica-se que onde se lê «Henrique Miguel Fernandes Estevinho, início de funções 25-11-2008» deve ler-se «Henrique Miguel Fernandes Estevinho, início de funções 25-09-2008».
+Por ter saído com inexactidão no Diário da República, 2.ª Série, n.º 136, de 16 de Julho de 2009, o aviso n.º 12586/2009, relativo à homologação de contratos docentes, rectifica-se que onde se lê «[nome], início de funções 25-11-2008» deve ler-se «[nome], início de funções 25-09-2008».
 
 21 de Julho de 2009. - O Director, Francisco António Chaves de Melo.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ h) Prevenir situações de exclusão social e privação material.
 
 ###### Artigo 5.º — Funcionamento
 
-1 - O “Espaço Solidário” funciona sob a alçada da Ação Social da Junta de Freguesia de Matosinhos, sita na Rua Augusto Gomes, 313, 4450-053 Matosinhos.
+1 - O “Espaço Solidário” funciona sob a alçada da Ação Social da Junta de Freguesia de Matosinhos, sita na Rua [morada], [morada] Matosinhos.
 
 ###### Artigo 6.º — Período de funcionamento
 

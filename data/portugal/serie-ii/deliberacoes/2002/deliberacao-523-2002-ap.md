@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 523/2002 - AP. - Por deliberação de 18 de Dezembro de 2001 
 
 Ratificadas as renovações dos contratos de trabalho a termo certo, pelo período de três meses, celebrados com os seguintes médicos de clínica geral:
 
-Dina Maria dos Santos Neves - Centro de Saúde de Norton de Matos, com início em 3 de Novembro de 2001.
+[nome] - Centro de Saúde de Norton de Matos, com início em 3 de Novembro de 2001.
 
-Manuel José Cozinheiro Fidalgo Rafael - Centro de Saúde de Norton de Matos, com início em 3 de Novembro de 2001.
+[nome] - Centro de Saúde de Norton de Matos, com início em 3 de Novembro de 2001.
 
-Cristina Maria Dias Antunes - Centro de Saúde de Fernão de Magalhães, com início em 3 de Novembro de 2001.
+[nome] - Centro de Saúde de Fernão de Magalhães, com início em 3 de Novembro de 2001.
 
-Brigitte Maria Ferreira Gomez - Centro de Saúde de Eiras, com início em 3 de Novembro de 2001.
+[nome] - Centro de Saúde de Eiras, com início em 3 de Novembro de 2001.
 
-Emília Alcira Branco Almeida - Centro de Saúde de Celas, com início em 16 de Novembro de 2001.
+[nome] - Centro de Saúde de Celas, com início em 16 de Novembro de 2001.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

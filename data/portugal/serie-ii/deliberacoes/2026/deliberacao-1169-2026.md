@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Subdelegação de competências na Diretora de Serviço do Serviço de Gestão de Recursos Humanos do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E.
 
-Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, conjugados com o n.º 7 do artigo 391.º, in fine, do Código das Sociedades Comerciais, aplicável por força do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, e do disposto no n.º 2 do artigo 71.º, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, do Despacho n.º 2105/2025, de 10 de fevereiro, publicado no Diário da República, 2.ª série, n.º 32, de 14 de fevereiro, do [Aviso n.º 13067/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13067-2025-918951278), publicado no Diário da República, 2.ª série, n.º 98, de 22 de maio, Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, na qualidade Presidente do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega na Diretora de Serviços do Serviço de Gestão de Recursos Humanos, em regime de substituição, Ana Cristina Figueiredo da Costa Dias, a competência para a prática dos seguintes atos:
+Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, conjugados com o n.º 7 do artigo 391.º, in fine, do Código das Sociedades Comerciais, aplicável por força do disposto no n.º 1 do artigo 14.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 03 de outubro, e do disposto no n.º 2 do artigo 71.º, do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, do Despacho n.º 2105/2025, de 10 de fevereiro, publicado no Diário da República, 2.ª série, n.º 32, de 14 de fevereiro, do [Aviso n.º 13067/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/13067-2025-918951278), publicado no Diário da República, 2.ª série, n.º 98, de 22 de maio, Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, na qualidade Presidente do Conselho de Administração do Instituto Português de Oncologia de Lisboa Francisco Gentil, E. P. E., subdelega na Diretora de Serviços do Serviço de Gestão de Recursos Humanos, em regime de substituição, [nome], a competência para a prática dos seguintes atos:
 
 1 - Relativamente aos trabalhadores afetos ao respetivo serviço, praticar os seguintes atos:
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,7 +154,7 @@ Edital n.º 855-A/2003 (2.ª série) - AP. - Jaime Manuel Gonçalves Ramos, pres
 
 Assim, nos termos do n.º 2 do referido diploma legal, os interessados poderão dirigir, por escrito, as suas sugestões à Câmara Municipal dentro do prazo de 30 dias a contar da data da publicação no Diário da República do mencionado projecto do Regulamento. O documento encontra-se exposto, para consulta, na Divisão de Administração Urbanística e Obras Particulares (DAUOP), sita na Rua da Junta de Freguesia, 1 (2.º andar do edifício da Junta de Freguesia/Biblioteca), durante o horário normal de expediente (de segunda-feira a sexta-feira, das 9 horas às 12 horas e 30 minutos e das 14 horas às 16 horas e 30 minutos).
 
-E eu, João Manuel Marques Fernandes, chefe da Divisão de Administração Urbanística e Obras Particulares, o subscrevi.
+E eu, [nome], chefe da Divisão de Administração Urbanística e Obras Particulares, o subscrevi.
 
 31 de Outubro de 2003. - O Presidente da Câmara, Jaime Manuel Gonçalves Ramos.
 

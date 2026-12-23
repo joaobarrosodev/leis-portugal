@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,12 +96,12 @@ validation:
 
 # Deliberação n.º 419/2006
 
-Deliberação n.º 419/2006. - Considerando que a sociedade Eulália Baeta Pereira, Lda., com sede social na Rua Três, lote E, 1900 Lisboa, é detentora do alvará de armazém de comércio de medicamentos, concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo de alvará n.º 1220, de 29 de Maio de 1973, para as instalações sitas na Rua dos Cegos, 30-A, 1100 Lisboa;
+Deliberação n.º 419/2006. - Considerando que a sociedade [nome], Lda., com sede social na Rua Três, lote E, 1900 Lisboa, é detentora do alvará de armazém de comércio de medicamentos, concedido ao abrigo dos artigos 99.º e 100.º do [Decreto-Lei n.º 48547](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48547-1968-265130), de 27 de Agosto de 1968, com o registo de alvará n.º 1220, de 29 de Maio de 1973, para as instalações sitas na Rua dos Cegos, 30-A, 1100 Lisboa;
 
-Considerando que, com a entrada em vigor do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, a Sociedade Industrial Farmacêutica, S. A., que, por escritura de arrendamento e trespasse de 29 de Julho de 1995, adquiriu por trespasse o estabelecimento comercial de armazém de medicamentos sito na Rua dos Cegos, 30-A, 32 e 32-A, 1100 Lisboa, este anteriormente detido por Eulália Baeta Pereira, Lda., deu cumprimento ao disposto no artigo 16.º do referido [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, tendo requerido em 7 de Dezembro de 1995 a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano ao abrigo da mencionada legislação;
+Considerando que, com a entrada em vigor do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, a Sociedade Industrial Farmacêutica, S. A., que, por escritura de arrendamento e trespasse de 29 de Julho de 1995, adquiriu por trespasse o estabelecimento comercial de armazém de medicamentos sito na Rua [morada], 32 e 32-A, 1100 Lisboa, este anteriormente detido por [nome], Lda., deu cumprimento ao disposto no artigo 16.º do referido [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, tendo requerido em 7 de Dezembro de 1995 a obtenção de autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano ao abrigo da mencionada legislação;
 
 Considerando que, em 15 de Fevereiro de 2006, a Sociedade Industrial Farmacêutica, S. A., comunicou que não pretende exercer a actividade de distribuição por grosso de medicamentos de uso humano, ao abrigo do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, nas instalações sitas na Rua dos Cegos, 30-A, 32 e 32-A, 1100 Lisboa, e requereu que o pedido para obtenção da referida autorização para o exercício da actividade de distribuição por grosso de medicamentos de uso humano fosse considerado sem efeito:
 
-Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, e no artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, delibera revogar o alvará de armazém de medicamentos com o registo n.º 1220, de 29 de Maio de 1973, concedido a Eulália Baeta Pereira, Lda., e actualmente propriedade da Sociedade Industrial Farmacêutica, S. A., para as instalações sitas na Rua dos Cegos, 30-A, 1100 Lisboa, freguesia de Santiago, concelho de Lisboa, distrito de Lisboa.
+Assim, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento, ao abrigo do disposto na alínea l) do n.º 2 do artigo 10.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, no artigo 140.º, n.º 2, alínea b), do Código do Procedimento Administrativo, e no artigo 16.º do [Decreto-Lei n.º 135/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-1995-517789), de 9 de Junho, delibera revogar o alvará de armazém de medicamentos com o registo n.º 1220, de 29 de Maio de 1973, concedido a [nome], Lda., e actualmente propriedade da Sociedade Industrial Farmacêutica, S. A., para as instalações sitas na Rua dos Cegos, 30-A, 1100 Lisboa, freguesia de Santiago, concelho de Lisboa, distrito de Lisboa.
 
 16 de Março de 2006. - O Conselho de Administração: Vasco Maria, presidente - Hélder Mota Filipe, vice-presidente - Luísa Carvalho, vice-presidente - Emília Alves, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,21 +102,21 @@ Quadro de oficiais TABST:
 
 ALF GRAD TEN:
 
-TEN TABST 128135-G, Hugo Miguel da Mata Ferrão, AFA (*).
+TEN TABST [número], [nome], AFA (*).
 
 ALF:
 
-ASPOFG TABST 064738-B, Carlos Manuel Batista Dias, DA.
+ASPOFG TABST [número], [nome], DA.
 
-ASPOFG TABST 064680-G, Fernando José Augusto Cabouco, DA.
+ASPOFG TABST [número], [nome], DA.
 
 ALF GRAD TEN:
 
-TEN TABST 120313-E, Jorge Manuel Rodrigues da Fonseca, BA 5 (*).
+TEN TABST [número], [nome], BA 5 (*).
 
 ALF:
 
-ASPOFG TABST 064731-E, Manuel Mendonça Nunes, BA 4.
+ASPOFG TABST [número], [nome], BA 4.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2004.
 

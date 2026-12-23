@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1490704:por
 title: Portaria n.º 973/2007
 short_title: null
-summary: Promoção a major do capitão NIM 16175385, José Manuel Pais das Neves
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,12 +89,12 @@ validation:
 
 # Portaria n.º 973/2007
 
-Por portaria de 8 de Agosto de 2007 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, na alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o CAP MAT 16175385, José Manuel Pais das Neves.
+Por portaria de 8 de Agosto de 2007 do general Chefe do Estado-Maior do Exército, foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, na alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o CAP MAT [número], [nome].
 
 Este oficial conta a antiguidade do novo posto desde 19 de Abril de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ MAT 04679488, José Luís dos Santos Salsinha Ninitas.
+Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do MAJ MAT [número], [nome].
 
 19 de Setembro de 2007. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

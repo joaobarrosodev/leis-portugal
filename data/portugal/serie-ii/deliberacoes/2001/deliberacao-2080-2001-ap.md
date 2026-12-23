@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Deliberação n.º 2080/2001 - AP. - Por deliberação do conselho de administração de 8 de Novembro de 2001:
 
-Maria Reis da Silva, técnica de análises clínicas e de saúde pública de 1.ª classe - nomeada técnica de análises clínicas e de saúde pública principal, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
+[nome], técnica de análises clínicas e de saúde pública de 1.ª classe - nomeada técnica de análises clínicas e de saúde pública principal, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
 
-Paulo Jorge Polónio Vieira, técnico de análises clínicas e de saúde pública de 1.ª classe - nomeado técnico de análises clínicas e de saúde pública principal, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar.
+[nome], técnico de análises clínicas e de saúde pública de 1.ª classe - nomeado técnico de análises clínicas e de saúde pública principal, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar.
 
-Isabel Maria de Oliveira Luís, técnica de cardiopneumografia principal - nomeada técnica de cardiopneumografia especialista, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
+[nome], técnica de cardiopneumografia principal - nomeada técnica de cardiopneumografia especialista, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
 
-Isabel Maria Rodrigues de Almeida, técnica da cardiopneumografia de 1.ª classe - nomeada técnica de cardiopneumografia principal, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
+[nome], técnica da cardiopneumografia de 1.ª classe - nomeada técnica de cardiopneumografia principal, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
 
-Luís António Santo Amaro Ferreira, assistente graduado da gastrenterologia - nomeado chefe de serviço de gastrenterologia, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar.
+[nome], assistente graduado da gastrenterologia - nomeado chefe de serviço de gastrenterologia, precedendo concurso, ficando exonerado da categoria anterior a partir da aceitação do novo lugar.
 
 (Não carecem de visto do Tribunal de Contas.)
 

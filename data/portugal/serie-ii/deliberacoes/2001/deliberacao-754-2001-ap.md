@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 754/2001 - AP. - Por deliberação do conselho de administração de 15 de Fevereiro de 2001:
 
-Jorge da Cruz Domingues Cabral - nomeado com a categoria de chefe de serviço de anestesiologia da carreira médica hospitalar do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente. O regime de trabalho é o de tempo completo (trinta e cinco horas semanais), a que corresponde o escalão 1, índice 175. (Não está sujeita a fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado com a categoria de chefe de serviço de anestesiologia da carreira médica hospitalar do quadro de pessoal deste Hospital, mediante prévia aprovação em concurso, ficando exonerado do lugar que ocupava anteriormente. O regime de trabalho é o de tempo completo (trinta e cinco horas semanais), a que corresponde o escalão 1, índice 175. (Não está sujeita a fiscalização prévia do Tribunal de Contas.)
 
 19 de Março de 2001. - O Administrador-Delegado, Vasconcellos Guimarães.

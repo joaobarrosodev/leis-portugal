@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1135/2001 (2.ª série)
 
-Portaria n.º 1135/2001 (2.ª série). - Considerando que a licenciada Maria Alice Leite Martins da Costa Rodrigues, a exercer o cargo de directora de serviços, reúne os requisitos para provimento na categoria de assessor principal, tendo requerido, nos termos legais, a criação do respectivo lugar;
+Portaria n.º 1135/2001 (2.ª série). - Considerando que a licenciada [nome], a exercer o cargo de directora de serviços, reúne os requisitos para provimento na categoria de assessor principal, tendo requerido, nos termos legais, a criação do respectivo lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
@@ -106,6 +108,6 @@ Manda o Governo, pelos Ministros da Economia e da Reforma do Estado e da Adminis
 
 1.º É criado no quadro de pessoal da ex-Direcção-Geral do Comércio, aprovado pela [Portaria n.º 783/93](https://diariodarepublica.pt/dr/detalhe/portaria/783-1993-629865), de 6 de Setembro, um lugar de assessor principal da carreira técnica superior, na área funcional de organizações internacionais, mercados externo/interno, a extinguir quando vagar.
 
-2.º É revogada a [Portaria n.º 1068/98](https://diariodarepublica.pt/dr/detalhe/portaria/1068-1998-187489), de 29 de Setembro, na parte relativa à criação de um lugar de assessor destinado à licenciada Maria Alice Leite Martins da Costa Rodrigues, na área funcional de organizações internacionais, mercados externo/interno.
+2.º É revogada a [Portaria n.º 1068/98](https://diariodarepublica.pt/dr/detalhe/portaria/1068-1998-187489), de 29 de Setembro, na parte relativa à criação de um lugar de assessor destinado à licenciada [nome], na área funcional de organizações internacionais, mercados externo/interno.
 
 4 de Junho de 2001. - O Ministro da Economia, Mário Cristina de Sousa. - Pelo Ministro da Reforma do Estado e da Administração Pública, Alexandre António Cantigas Rosa, Secretário de Estado da Administração Pública e da Modernização Administrativa.

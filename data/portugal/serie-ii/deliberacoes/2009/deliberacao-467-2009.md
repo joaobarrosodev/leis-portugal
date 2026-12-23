@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1370994:por
 title: Deliberação n.º 467/2009
 short_title: null
-summary: Nomeação de José Eduardo Coelho dos Santos Oliveira na categoria de chefe de serviço de penumologia da carreira médica
-  hospitalar
+summary: Nomeação de [nome] na categoria de chefe de serviço de penumologia da carreira médica hospitalar
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração de 27 de Janeiro de 2009:
 
-José Eduardo Coelho dos Santos Oliveira, assistente graduado de pneumologia da carreira médica hospitalar deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de chefe de serviço de pneumologia, escalão 1, índice 175, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de dedicação exclusiva de 42 horas, ficando exonerado do lugar que ocupa, com efeitos à data da aceitação de nomeação no novo lugar.
+[nome], assistente graduado de pneumologia da carreira médica hospitalar deste Hospital - nomeado definitivamente, precedendo concurso, na categoria de chefe de serviço de pneumologia, escalão 1, índice 175, da carreira médica hospitalar do quadro de pessoal deste Hospital, no regime de trabalho de dedicação exclusiva de 42 horas, ficando exonerado do lugar que ocupa, com efeitos à data da aceitação de nomeação no novo lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

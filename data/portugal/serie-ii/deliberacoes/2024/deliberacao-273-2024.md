@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:853936200:por
 title: Deliberação n.º 273/2024
 short_title: null
-summary: Subdelegação de competências no vogal do conselho diretivo licenciado Pedro Filipe de Oliveira Guedes Pinto
+summary: Subdelegação de competências no vogal do conselho diretivo licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,13 +96,13 @@ Considerando que foi determinada pelo Conselho Diretivo, através da deliberaç�
 
 Considerando que foi atribuída por aquela deliberação ao Presidente do Conselho Diretivo, licenciado Fernando Miguel dos Santos Batista a responsabilidade de supervisão da área de gestão do portal Base e do Portal Nacional dos Fornecedores do Estado.
 
-Considerando que ao Vogal do Conselho Direto, licenciado Pedro Filipe de Oliveira Guedes Pinto, no início das suas funções e distribuição de pelouros, exarada em ata n.º 1 de 2021, de 11 de maio, foi-lhe atribuída as competências na área do Departamento Infraestruturas, de Aplicações e Arquiteturas, com exceção do Portal Base e Portal Nacional dos Fornecedores do Estado, as quais ficaram na alçada do Presidente do Conselho Diretivo, licenciado Fernando Miguel dos Santos Batista.
+Considerando que ao Vogal do Conselho Direto, licenciado [nome], no início das suas funções e distribuição de pelouros, exarada em ata n.º 1 de 2021, de 11 de maio, foi-lhe atribuída as competências na área do Departamento Infraestruturas, de Aplicações e Arquiteturas, com exceção do Portal Base e Portal Nacional dos Fornecedores do Estado, as quais ficaram na alçada do Presidente do Conselho Diretivo, licenciado Fernando Miguel dos Santos Batista.
 
 Considerando que se justifica uma reformulação de alguns dos procedimentos instituídos referente à operacionalidade técnica na área de gestão do portal Base e do Portal Nacional dos Fornecedores do Estado.
 
 Ao abrigo dos artigos 44.º a 50.º do Código do Procedimento Administrativo, nos artigos 21.º, n.os 1 e 2, e 38.º, n.º 3, da Lei Quadro dos Institutos Públicos aprovada pela [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua versão atual, e no n.º 3 do artigo 5.º da Lei Orgânica do IMPIC, I. P., aprovada pelo [Decreto-Lei n.º 232/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2015-70641446), de 13 de outubro, o Conselho Diretivo do IMPIC, I. P., em reunião de 04 de agosto de 2023, sem prejuízo das decisões quanto à gestão, conteúdos, funcionalidades e demais decisões relacionadas com questões legais e de medidas governamentais, manterem-se na competência do Presidente do Conselho Diretivo, licenciado Fernando Miguel dos Santos Batista, deliberou subdelegar:
 
-1 - No Vogal do Conselho Diretivo, licenciado Pedro Filipe de Oliveira Guedes Pinto, as questões relativas à operacionalidade técnica, infraestruturas, bem como gestão e avaliação da Equipa de Projeto da Contratação Pública Eletrónica.
+1 - No Vogal do Conselho Diretivo, licenciado [nome], as questões relativas à operacionalidade técnica, infraestruturas, bem como gestão e avaliação da Equipa de Projeto da Contratação Pública Eletrónica.
 
 2 - A presente subdelegação de competências produz efeitos desde a presente data, considerando-se ratificados todos os atos praticados em data anterior à presente deliberação.
 

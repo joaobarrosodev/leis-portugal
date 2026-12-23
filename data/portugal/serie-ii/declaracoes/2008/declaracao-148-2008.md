@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2188995:por
 title: Declaração n.º 148/2008
 short_title: null
-summary: Nomeação de José Luís Pereira Alves Calado no cargo de chefe de divisão de Sistemas de Informação, em comissão de
-  serviço
+summary: Nomeação de [nome] no cargo de chefe de divisão de Sistemas de Informação, em comissão de serviço
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,11 +98,11 @@ validation:
 
 Em conformidade com as disposições conjugadas no n.º 1 do artigo 20.º e n.os 1 e 2 do artigo 21.º, ambos, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476) de 15 de Janeiro, com a redacção dada pelo artigo 2.º da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, procedeu a Direcção-Geral das Autarquias Locais (DGAL), à abertura do procedimento concursal com vista ao provimento do cargo de Chefe de Divisão da Divisão de Sistemas de Informação da DGAL, tendo em conta o previsto, no [Decreto Regulamentar n.º 44/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/44-2007-521003), de 27 de Abril e na Portaria n.º 497/, de 30 de Abril.
 
-Findo o referido procedimento concursal e após ter sido dado cumprimento ao disposto no n.º 5 do já citado artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na redacção dada pelo artigo 2.º da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), a escolha recaiu no candidato, Lic. José Luís Pereira Alves Calado, por reunir as condições para o desempenho do cargo a prover, porquanto, inequivocamente, demonstrou ser detentor duma vasta e comprovada experiência profissional no exercício de funções relevantes para o cargo, nomeadamente, na área do lugar a prover, o que denota, que o nomeado em apreço é detentor da competência técnica e aptidão pretendidas para melhor prosseguir os objectivos da Divisão.
+Findo o referido procedimento concursal e após ter sido dado cumprimento ao disposto no n.º 5 do já citado artigo 21.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), na redacção dada pelo artigo 2.º da [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), a escolha recaiu no candidato, Lic. [nome], por reunir as condições para o desempenho do cargo a prover, porquanto, inequivocamente, demonstrou ser detentor duma vasta e comprovada experiência profissional no exercício de funções relevantes para o cargo, nomeadamente, na área do lugar a prover, o que denota, que o nomeado em apreço é detentor da competência técnica e aptidão pretendidas para melhor prosseguir os objectivos da Divisão.
 
 Assim, nos termos nos termos dos n.os 8 e 9 do artigo 21.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto:
 
-1 - Nomeio, em comissão de serviço, pelo período de 3 anos, a Lic. José Luís Pereira Alves Calado, Especialista de Informática de Grau 3/Nível 1, do quadro de pessoal desta Direcção-Geral, no cargo de Chefe de Divisão da Divisão de Sistemas de Informação da DGAL.
+1 - Nomeio, em comissão de serviço, pelo período de 3 anos, a Lic. [nome], Especialista de Informática de Grau 3/Nível 1, do quadro de pessoal desta Direcção-Geral, no cargo de Chefe de Divisão da Divisão de Sistemas de Informação da DGAL.
 
 2 - O presente despacho produz efeitos a 1 de Março de 2008.
 
@@ -111,7 +112,7 @@ Assim, nos termos nos termos dos n.os 8 e 9 do artigo 21.º, da [Lei n.º 2/2004
 
 Dados Pessoais
 
-Nome: José Luís Pereira Alves Calado
+Nome: [nome]
 
 Data de Nascimento: [data]
 

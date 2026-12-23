@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:839477369:por
 title: Portaria n.º 161/2024
 short_title: null
-summary: Altera a portaria que nomeia o Capitão-de-Mar-e-Guerra José Pedro Ramos de Oliveira como Adido de Defesa junto da
-  Embaixada de Portugal em Londres, Reino Unido, que passa a acumular funções de Adido de Defesa não residente em Estocolmo,
-  Oslo e Telavive
+summary: Altera a portaria que nomeia o Capitão-de-Mar-e-Guerra [nome] como Adido de Defesa junto da Embaixada de Portugal
+  em Londres, Reino Unido, que passa a acumular funções de Adido de Defesa não residente em Estocolmo, Oslo e Telavive
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -37,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Em virtude da introdução de um novo ciclo de estudos na oferta formativa da Un
 
 Assim, ponderado o sentido eminentemente favorável das presentes alterações, reconhece-se a necessidade urgente de conferir efeitos ao presente Regulamento, donde, em razão da plena execução e utilidade deste diploma, foi dispensada a audiência de interessados, ao abrigo do disposto na alínea b) do n.º 3 do artigo 100.º do Código do Procedimento Administrativo.
 
-Face ao antedito, nos termos do disposto na alínea o) do n.º 1 do artigo 25.º dos Estatutos da Universidade da Beira Interior, homologados por [Despacho Normativo n.º 10/2021](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-2021-159838337), publicados na 2.ª série do Diário da República, n.º 56, de 22 de março, aprovo as alterações ao Regulamento para a Atribuição de Bolsas no âmbito do Projeto UBImpulso, Green and Sustainable growth in a digital world, nos ­seguintes termos:
+Face ao antedito, nos termos do disposto na alínea o) do n.º 1 do artigo 25.º dos Estatutos da Universidade da Beira Interior, homologados por [Despacho Normativo n.º 10/2021](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-2021-159838337), publicados na 2.ª série do Diário da República, n.º 56, de 22 de março, aprovo as alterações ao Regulamento para a Atribuição de Bolsas no âmbito do Projeto UBImpulso, Green and Sustainable growth in a digital world, nos seguintes termos:
 
 ###### Artigo 1.º — Alterações
 
@@ -182,7 +184,7 @@ As alterações ao presente Regulamento entram em vigor no dia seguinte ao da su
 
 O presente Regulamento estabelece o regime de atribuição de bolsas para estudantes inscritos em ciclos de estudos de graduação, cursos não conferentes de grau e micro creditações ministradas na UBI, no âmbito dos Programas Impulso Jovens STEAM e Impulso Adultos.
 
-### CAPÍTULO II — BOLSAS “BJI-UBI BOLSAS JOVEM IMPULSO, BOLSA UBI BRIGHT STAR E UBI QUALIFICA”
+### CAPÍTULO II — BOLSAS “BJI-UBI BOLSAS JOVEM IMPULSO, BOLSA [nome]”
 
 ###### Artigo 2.º — Âmbito
 
@@ -192,7 +194,7 @@ O presente Regulamento estabelece o regime de atribuição de bolsas para estuda
 
 a) “BJI-UBI Bolsas Jovem Impulso”: bolsas destinadas a estudantes em estágios curriculares e estágios profissionais em entidades públicas e privadas;
 
-b) “Bolsa UBI Bright Star”: bolsas destinadas aos estudantes que obtiveram o maior aumento relativo nas classificações do ano e/ou semestre atual face ao ano anterior, em cada curso;
+b) “Bolsa UBI [nome]”: bolsas destinadas aos estudantes que obtiveram o maior aumento relativo nas classificações do ano e/ou semestre atual face ao ano anterior, em cada curso;
 
 c) “UBI Qualifica”: bolsas destinadas a estudantes provenientes da cooperação com a EPABI-QUALIFICA.
 
@@ -218,7 +220,7 @@ d) Estejam inscritos obrigatoriamente como estudantes a tempo integral.
 
 a) A “BJI-UBI Bolsas Jovem Impulso”: estudantes inscritos em cursos das áreas STEAM, com melhor média ponderada do ano e/ ou semestre anterior, arredondada até às centésimas, mediante a indicação departamental do enquadramento do estágio;
 
-b) A “Bolsa UBI Bright Star”: estudantes que obtiveram o maior aumento relativo da média ponderada das classificações de todas as UCs que integrem os anos e/ ou semestre curriculares anteriores do ciclo de estudo em que foi obtida aprovação, arredondada até às centésimas;
+b) A “Bolsa UBI [nome]”: estudantes que obtiveram o maior aumento relativo da média ponderada das classificações de todas as UCs que integrem os anos e/ ou semestre curriculares anteriores do ciclo de estudo em que foi obtida aprovação, arredondada até às centésimas;
 
 c) A “UBI Qualifica”: estudantes inscritos em cursos do Departamento de Artes, da Faculdade de Artes e Letras da UBI, provenientes da Parceria com a Escola Profissional de Artes da Covilhã e que obtiveram melhor média ponderada das classificações de todas as UCs do ano e/ ou semestre anterior, arredondada até às centésimas.
 
@@ -478,13 +480,13 @@ A duração da bolsa corresponde ao período de um ano letivo completo.
 
 A UBI reserva-se o direito de cancelar a bolsa atribuída no âmbito deste concurso e exigir a restituição de quaisquer montantes já recebidos pelo estudante, caso seja comprovada a prestação de declarações falsas acerca de assuntos pertinentes à concessão da bolsa. A mesma medida aplica-se se o estudante for condenado em processo disciplinar, mudar de instituição ou alterar o curso.
 
-### CAPÍTULO V — BOLSAS “BOLSA UBI YOUNG BRIGHT STAR”
+### CAPÍTULO V — BOLSAS “BOLSA [nome]”
 
 ###### Artigo 32.º — Âmbito
 
 1 - A Universidade da Beira Interior institui bolsas de incentivo para a distinção anual de estudantes do ensino secundário inscritos em cursos das áreas STEAM nos agrupamentos de escolas e escolas não agrupadas parceiras do Programa Impulso Jovem STEAM da UBI.
 
-2 - Às bolsas instituídas nos termos do n.º 1 é atribuída a denominação de Bolsas “Bolsa UBI Young Bright Star”.
+2 - Às bolsas instituídas nos termos do n.º 1 é atribuída a denominação de Bolsas “Bolsa UBI [nome]”.
 
 ###### Artigo 33.º — Requisitos
 
@@ -504,7 +506,7 @@ b) O nome, número de aluno, IBAN, morada, contacto telefónico e endereço de c
 
 ###### Artigo 35.º — Número de bolsas
 
-1 - O número de bolsas "Bolsa UBI Young Bright Star” a serem atribuídas é definido anualmente por Despacho Reitoral, sob proposta da Vice-Reitoria de Ensino, Assuntos Académicos e Empregabilidade, em articulação com a Pró-Reitoria de Acompanhamento de projetos estratégicos e institucionais.
+1 - O número de bolsas "Bolsa UBI [nome]” a serem atribuídas é definido anualmente por Despacho Reitoral, sob proposta da Vice-Reitoria de Ensino, Assuntos Académicos e Empregabilidade, em articulação com a Pró-Reitoria de Acompanhamento de projetos estratégicos e institucionais.
 
 2 - O Despacho Reitoral mencionado no n.º 1 deve ser publicado e divulgado junto das escolas parceiras do Programa Impulso Jovem STEAM da UBI, bem como junto dos potenciais candidatos às bolsas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 1239/2005. - Devidamente homologada por deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 23 de Agosto de 2005, faz-se pública a classificação final de saída do internato médico de ginecologia/obstetrícia, época de Junho-Julho de 2005, obtida pela interna a seguir mencionada:
 
-Ana Paula Afonso Pereira Gomes Simões - 19,15 valores.
+[nome] - 19,15 valores.
 
 Nos termos do n.º 1 do artigo 23.º do [Decreto-Lei n.º 203/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703), de 18 de Agosto, e do Regulamento dos Internatos Complementares, aprovado pela [Portaria n.º 695/95](https://diariodarepublica.pt/dr/detalhe/portaria/695-1995-476721), de 30 de Junho, a classificação confere-lhe o grau de assistente de ginecologia/obstetrícia.
 

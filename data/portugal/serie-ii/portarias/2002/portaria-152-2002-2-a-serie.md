@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 152/2002 (2.ª série)
 
-Portaria n.º 152/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes da classe de técnico superior naval em regime de contrato Luís Quaresma dos Santos (9101301), Inês Isabel Vicente Caetano (9100901), Cláudia Alexandre Vitorino Caeiro (9102001), Carla Cristina Martins Pica (9101601), José Miguel Pereira Moreira (9101201), Sérgio Filipe Santos Nota Moreira (9101101), Amália Luísa Oeiras de Oliveira (9101801), José Manuel Correia Laia Gomes de Carvalho (9101901), Pedro Alexandre Correia Ramos da Costa (9102101), Vasco Miguel da Silva Gama Frade de Almeida (9101701), Cecília Margarida Alcobia Granja Pereira (9101501) e Rita de Azevedo do Amaral Domingos (9101001), que concluíram com aproveitamento a instrução militar, a contar de 14 de Dezembro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
+Portaria n.º 152/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante os cadetes da classe de técnico superior naval em regime de contrato [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]), [nome] ([número]) e [nome] ([número]), que concluíram com aproveitamento a instrução militar, a contar de 14 de Dezembro de 2001, data a partir da qual lhes é contada a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
 Estes oficiais, após a sua promoção e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe.
 

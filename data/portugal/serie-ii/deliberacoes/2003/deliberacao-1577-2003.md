@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1577/2003. - Por despacho do Secretário de Estado Adjunto do Ministro da Saúde de 8 de Setembro de 2003:
 
-Dr.ª Maria Odete Carreira das Neves, assistente hospitalar de cardiologia do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a licença sem vencimento de longa duração, com início a 8 de Setembro de 2003. (Isento de visto do Tribunal de Contas.)
+Dr.ª [nome], assistente hospitalar de cardiologia do quadro de pessoal do Hospital de São Teotónio, S. A., Viseu - autorizada a licença sem vencimento de longa duração, com início a 8 de Setembro de 2003. (Isento de visto do Tribunal de Contas.)
 
 30 de Setembro de 2003. - O Chefe de Repartição de Pessoal, António Martins da Silva.

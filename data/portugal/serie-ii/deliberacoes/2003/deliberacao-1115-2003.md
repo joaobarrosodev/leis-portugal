@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,8 +102,8 @@ validation:
 
 Deliberação n.º 1115/2003. - Por deliberação de 10 de Julho de 2003 do conselho de administração deste Hospital:
 
-Alexandra Bûchel Marques dos Reis Matos e Ana Paula Vilas - nomeadas definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de medicina interna da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
+[nome] - nomeadas definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de medicina interna da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
 
-Lucía Maria Ayala Gascón - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de anatomia patológica da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
+[nome] - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de assistente de anatomia patológica da carreira médica hospitalar do quadro de pessoal do Hospital Garcia de Orta, S. A., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pela [Portaria n.º 988/2000](https://diariodarepublica.pt/dr/detalhe/portaria/988-2000-540175), de 14 de Outubro, e pela [Portaria n.º 1374/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1374-2002-432183), de 22 de Outubro, em regime de trabalho de dedicação exclusiva (quarenta e duas horas semanais).
 
 14 de Julho de 2003. - Pelo Conselho de Administração, Paulo Martins.

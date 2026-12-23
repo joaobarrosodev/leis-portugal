@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,8 +104,8 @@ A lista de classificação final foi publicada no Diário da República, 2.ª s�
 
 Nome ... Categoria ... Escalão ... Índice
 
-Cristina Maria Pinheiro Ferreira Grilo ... Enfermeira graduada ... 1 ... 125
+[nome] ... Enfermeira graduada ... 1 ... 125
 
-Ana Raquel Antunes da Cruz Margato ... Enfermeira, nível 1 ... 2 ... 115
+[nome] ... Enfermeira, nível 1 ... 2 ... 115
 
 30 de Julho de 2002. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

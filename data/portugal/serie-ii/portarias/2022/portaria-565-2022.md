@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:185330690:por
 title: Portaria n.º 565/2022
 short_title: null
-summary: Nomeação do Capitão Piloto-Aviador Pedro Gonçalo Morgado Marques para o cargo de Piloto Instrutor no programa Euro-NATO
-  Joint Jet Pilot Training (ENJJPT)
+summary: Nomeação do Capitão Piloto-Aviador [nome] para o cargo de Piloto Instrutor no programa Euro-NATO Joint [nome] Training
+  (ENJJPT)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 565/2022
 
-Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior da Força Aérea, nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, e do [Despacho n.º 27676/2007](https://diariodarepublica.pt/dr/detalhe/despacho/27676-2007-1882831), de 10 de dezembro, dos Ministros da Defesa Nacional e das Finanças, nomear, com efeitos a partir de 8 de fevereiro de 2023, o Capitão Piloto-Aviador 136737-E, Pedro Gonçalo Morgado Marques, para o cargo de Piloto Instrutor no programa Euro-NATO Joint Jet Pilot Training (ENJJPT), a desempenhar em Sheppard Air Force Base, no Texas, nos Estados Unidos da América.
+Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior da Força Aérea, nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, e do [Despacho n.º 27676/2007](https://diariodarepublica.pt/dr/detalhe/despacho/27676-2007-1882831), de 10 de dezembro, dos Ministros da Defesa Nacional e das Finanças, nomear, com efeitos a partir de 8 de fevereiro de 2023, o Capitão Piloto-Aviador [número], [nome], para o cargo de Piloto Instrutor no programa Euro-NATO Joint [nome] Training (ENJJPT), a desempenhar em Sheppard Air Force Base, no Texas, nos Estados Unidos da América.
 
 14 de junho de 2022. - O Ministro dos Negócios Estrangeiros, João Titterington Gomes Cravinho. - 9 de junho de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

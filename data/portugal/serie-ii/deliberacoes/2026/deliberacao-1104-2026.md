@@ -4,7 +4,7 @@ id: pt:dre:1173180197:por
 title: Deliberação n.º 1104/2026
 short_title: null
 summary: Delegação de competências no presidente do Instituto de Investigação em Biomateriais, Biodegradáveis e Biomiméticos,
-  Prof. Doutor Rui Luís Gonçalves Reis.
+  Prof. [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decr
 
 De harmonia com o disposto no n.º 4 do artigo 95.º do RJIES, no n.º 2 do artigo 47.º dos Estatutos da Universidade do Minho, e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo e no artigo 109.º do Código dos Contratos Públicos, o Conselho de Gestão, em reunião de 17 de setembro de 2026, deliberou, por unanimidade:
 
-1 - Delegar no Presidente do Instituto de Investigação em Biomateriais, Biodegradáveis e Biomiméticos, Professor Doutor Rui Luís Gonçalves Reis, no âmbito da competência administrativa e competência de gestão da respetiva UO, a competência para a prática dos atos a seguir indicados:
+1 - Delegar no Presidente do Instituto de Investigação em Biomateriais, Biodegradáveis e Biomiméticos, Professor Doutor [nome], no âmbito da competência administrativa e competência de gestão da respetiva UO, a competência para a prática dos atos a seguir indicados:
 
 a) Autorizar as despesas com deslocações em serviço ao estrangeiro no âmbito das equiparações a bolseiro de docentes por períodos até 120 dias, desde que os respetivos encargos, caso existam, sejam cabimentados por dimensões próprias;
 

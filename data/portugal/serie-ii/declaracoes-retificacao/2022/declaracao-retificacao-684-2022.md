@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Por meu despacho de 5 de julho de 2022, havendo a necessidade de retificar as co
 
 A alteração do ponto 1.8. do [Despacho n.º 105/2022](https://diariodarepublica.pt/dr/detalhe/despacho/105-2022-177144357), de 12 de maio, que passa a ter a seguinte redação:
 
-«1.8 - Prof.ª Doutora Ana Fialho Silva - Qualidade, Planeamento e Finanças.»
+«1.8 - Prof.ª [nome] - Qualidade, Planeamento e Finanças.»
 
 É alterado no que concerne o [Despacho n.º 105/2022](https://diariodarepublica.pt/dr/detalhe/despacho/105-2022-177144357), de 12 de maio, publicado no Diário da República pelo [Despacho n.º 7231/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7231-2022-184434636) (2.ª série), de 6 de junho.
 

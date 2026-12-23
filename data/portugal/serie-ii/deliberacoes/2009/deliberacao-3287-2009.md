@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1022715:por
 title: Deliberação n.º 3287/2009
 short_title: null
-summary: Nomeação da técnica de cardiopneumologia Ana Bernardo
+summary: Nomeação da técnica de cardiopneumologia [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 3287/2009
 
-Por deliberação do Conselho de Administração em 02/12/2009, na sequência da homologação, da lista de classificação final do concurso interno de acesso misto para provimento de dois lugares na categoria de Técnico Principal da Carreira Técnica de Diagnóstico e Terapêutica - Área de Cardiopneumologia para o mapa de pessoal do Hospital do Litoral Alentejano, e concluído todos os trâmites relativamente ao mesmo, Ana Luísa dos Santos Bernardo, pertencente ao mapa de Pessoal do Hospital Garcia de Horta, E. P.E contratada em regime de contrato de trabalho em funções públicas por tempo indeterminado, para o Mapa de Pessoal do Hospital do Litoral Alentejano, ao abrigo do disposto na Lei n.º.12-A/2008, de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, na categoria de Técnico Principal de Cardiopneumologia, 1.º Escalão, índice 155, da Carreira de Técnico de Diagnóstico e Terapêutica, ficando exonerada do lugar de origem a partir da data da aceitação do lugar.
+Por deliberação do Conselho de Administração em 02/12/2009, na sequência da homologação, da lista de classificação final do concurso interno de acesso misto para provimento de dois lugares na categoria de Técnico Principal da Carreira Técnica de Diagnóstico e Terapêutica - Área de Cardiopneumologia para o mapa de pessoal do Hospital do Litoral Alentejano, e concluído todos os trâmites relativamente ao mesmo, [nome], pertencente ao mapa de Pessoal do Hospital Garcia de Horta, E. P.E contratada em regime de contrato de trabalho em funções públicas por tempo indeterminado, para o Mapa de Pessoal do Hospital do Litoral Alentejano, ao abrigo do disposto na Lei n.º.12-A/2008, de 27 de Fevereiro e na [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, na categoria de Técnico Principal de Cardiopneumologia, 1.º Escalão, índice 155, da Carreira de Técnico de Diagnóstico e Terapêutica, ficando exonerada do lugar de origem a partir da data da aceitação do lugar.
 
 (Isento de fiscalização prévia do Tribunal de Contas).
 

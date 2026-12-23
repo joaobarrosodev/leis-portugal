@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1406/2004. - Por deliberação de 19 de Outubro de 2004 do conselho de administração deste Centro:
 
-Teresa Maria Caldeira Martins, investigadora auxiliar, da carreira de investigação científica, do quadro deste Centro, a praticar o regime de tempo integral - autorizada a prática de regime de dedicação exclusiva, nos termos do n.º 2 do artigo 51.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, a partir de 3 de Janeiro de 2005.
+[nome], investigadora auxiliar, da carreira de investigação científica, do quadro deste Centro, a praticar o regime de tempo integral - autorizada a prática de regime de dedicação exclusiva, nos termos do n.º 2 do artigo 51.º do [Decreto-Lei n.º 124/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996), de 20 de Abril, a partir de 3 de Janeiro de 2005.
 
 9 de Novembro de 2004. - O Administrador Hospitalar, Carlos Gante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais TPAA:
 
 Tenente-coronel:
 
-MAJ TPAA Q 032120-G, Manuel Fernando Matias de Sousa Pereira, DP.
+MAJ TPAA Q [número], [nome], DP.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR TPAA 014070-J, Aníbal António Gonçalves, verificada em 4 de Julho de 2005.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do TCOR TPAA [número], [nome], verificada em 4 de Julho de 2005.
 
 Conta a antiguidade e os efeitos administrativos desde 4 de Julho de 2005.
 

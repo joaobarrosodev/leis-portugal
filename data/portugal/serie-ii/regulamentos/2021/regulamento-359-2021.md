@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -145,7 +147,7 @@ c) Os profissionais nacionais de Estados-Membros da União Europeia ou do Espaç
 
 a) Os profissionais de fisioterapia que, em conformidade com as disposições legais aplicáveis, exercem a profissão de fisioterapeuta;
 
-b) Os titulares de cédula profissional de fisioterapeuta, emitida nos termos do [Decreto-Lei n.º 320/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1999-423057), de 11 de agosto.
+b) Os titulares de cédula profissional de fisioterapeuta, emitida nos termos do [Decreto-Lei n.º [número]](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1999-423057), de 11 de agosto.
 
 3 - A inscrição de nacionais de Estados terceiros cujas qualificações tenham sido obtidas fora de Portugal, e aos quais se aplique o disposto na alínea c) do n.º 1, depende igualmente da garantia de reciprocidade de tratamento, nos termos de convenção internacional, incluindo convenção celebrada entre a Ordem e a autoridade congénere do país de origem do interessado.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,7 +129,7 @@ Torna público, para cumprimento do disposto no artigo 130.º do Código do Proc
 
 Para constar e devidos efeitos, se publica o presente Edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, Alexandra Sofia Carlos Mota Luís, Diretora do Departamento de Administração Geral, em regime de substituição, o subscrevi.
+E eu, [nome], Diretora do Departamento de Administração Geral, em regime de substituição, o subscrevi.
 
 7 de maio de 2014. - O Vice-Presidente da Câmara, Dr. Carlos Manuel Antunes Bernardes.
 
@@ -209,7 +211,7 @@ Para efeitos do presente regulamento, considera-se:
 
 1 - [...]
 
-2 - Os residentes em ZP podem circular para acesso ao respetivo estacionamento privativo.
+2 - Os residentes em [morada] podem circular para acesso ao respetivo estacionamento privativo.
 
 ###### Artigo 13.º — Utilização e Duração do Estacionamento nas BER, BM e BR
 

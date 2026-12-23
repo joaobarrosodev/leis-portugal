@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Deve ler-se:
 
 "(...) [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18-09, alterada e republicada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11-01 (...)"
 
-25 de Março de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos, Organização, Informática, Actividades Económicas e Serviços Urbanos, e Serviço de Saúde Ocupacional, Carlos Manuel Coelho Revés.
+25 de Março de 2009. - O Vereador dos Serviços Municipais de Recursos Humanos, Organização, Informática, Actividades Económicas e Serviços Urbanos, e Serviço de Saúde Ocupacional, [nome].
 
 301639151

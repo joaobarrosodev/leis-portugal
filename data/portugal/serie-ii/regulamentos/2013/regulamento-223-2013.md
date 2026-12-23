@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ Considerando o supra exposto, elaborou-se o presente "Projeto de Regulamento Mun
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento define as condições para a utilização da Incubadora de Empresas "Baía do Seixal", sita na Praceta do Mercado, n.º 2, 2840-492, na Freguesia do Seixal.
+O presente Regulamento define as condições para a utilização da Incubadora de Empresas "Baía do Seixal", sita na Praceta [morada], [morada], na Freguesia do Seixal.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -181,7 +183,7 @@ f) Declaração de situação regularizada junto dos serviços de Segurança Soc
 
 3 - Após verificação dos requisitos constantes no número anterior, a Câmara Municipal do Seixal poderá exigir a apresentação de outros documentos considerados relevantes para a fase de seleção das candidaturas, sendo salvaguardada a confidencialidade dos documentos submetidos.
 
-4 - A viabilidade da admissão das candidaturas é avaliada pelo Júri constituído por 2 elementos da Câmara Municipal, designados por Despacho do Presidente da Câmara Municipal, e 1 representante do Madan Parque - Associação Parque de Ciência e Tecnologia Almada/Setúbal, de acordo com os critérios indicados no artigo seguinte.
+4 - A viabilidade da admissão das candidaturas é avaliada pelo Júri constituído por 2 elementos da Câmara Municipal, designados por Despacho do Presidente da Câmara Municipal, e 1 representante do [nome] - Associação Parque de Ciência e Tecnologia Almada/Setúbal, de acordo com os critérios indicados no artigo seguinte.
 
 5 - A decisão será comunicada, num prazo máximo de quinze dias úteis após a entrega da candidatura.
 

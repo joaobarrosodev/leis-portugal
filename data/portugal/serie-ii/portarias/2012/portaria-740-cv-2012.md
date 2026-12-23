@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,11 +101,11 @@ validation:
 
 # Portaria n.º 740-CV/2012
 
-A Casa Silva Gomes é um dos emblemáticos projetos de Raul Lino para o Monte Estoril, na génese do que viria a ser a "Casa Portuguesa". Desenhada em 1899 pelo arquiteto para os Silva Gomes, a obra estava concluída em 1902.
+A Casa Silva [nome] é um dos emblemáticos projetos de [nome] para o Monte Estoril, na génese do que viria a ser a "Casa Portuguesa". Desenhada em 1899 pelo arquiteto para os [nome], a obra estava concluída em 1902.
 
 A moradia é uma peça de arquitetura sólida, cujos volumes são unificados pelas características decorativas de gosto mudéjar, em harmonia com o jardim envolvente. A planta é composta por dois grandes volumes, diferenciados em altura e ao nível da cobertura. A fachada principal mantém esta diferenciação através de dois corpos distintos: o principal, de dois andares, antecedido por alpendre que corresponde ao espaço térreo da grande varanda, e um secundário, de registo único.
 
-A classificação da Casa Silva Gomes reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o génio do respetivo criador; o valor estético do bem; a conceção arquitetónica e paisagística.
+A classificação da Casa Silva [nome] reflete os seguintes critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro: o génio do respetivo criador; o valor estético do bem; a conceção arquitetónica e paisagística.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação do imóvel e a relação particular que este detém com o meio urbano envolvente. A sua fixação visa proteger a área patrimonial circundante ao monumento, pretendendo salvaguardar alguns dos elementos de caracterização e valorização urbana e ambiental do Monte Estoril.
 
@@ -115,7 +117,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Casa Silva Gomes, na Avenida das Acácias, 24, Monte Estoril, freguesia do Estoril, concelho de Cascais, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a Casa Silva [nome], na Avenida das Acácias, 24, Monte Estoril, freguesia do Estoril, concelho de Cascais, distrito de Lisboa, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

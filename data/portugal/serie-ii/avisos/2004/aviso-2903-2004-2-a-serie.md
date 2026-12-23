@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 # Aviso n.º 2903/2004 (2.ª série)
 
-Aviso n.º 2903/2004 (2.ª série). - A seu pedido, foi exonerado, por despacho de 27 de Janeiro de 2004 da Ministra da Ciência e do Ensino Superior, o Prof. Doutor Pedro António Martins Mendes do cargo de gestor da IOCTI.
+Aviso n.º 2903/2004 (2.ª série). - A seu pedido, foi exonerado, por despacho de 27 de Janeiro de 2004 da Ministra da Ciência e do Ensino Superior, o Prof. [nome] do cargo de gestor da IOCTI.
 
 18 de Fevereiro de 2004. - O Secretário-Geral, António Raul Capaz Coelho.

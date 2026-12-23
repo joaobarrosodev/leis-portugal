@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ Nos termos do n.º 2 do artigo 148.º do Código do Procedimento Administrativo 
 
 No n.º 8, alínea a), n.º 1), relativamente à especialidade TOCC, onde se lê «Qualquer curso superior, desde que o candidato já seja oficial do RC ou da especialidade TOCC, ou sargento da especialidade OPCOM.» deve ler-se «Qualquer curso superior, desde que o candidato já seja oficial do RC da especialidade TOCC ou sargento da especialidade OPCOM.».
 
-14 de Julho de 2010. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+14 de Julho de 2010. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 203488252

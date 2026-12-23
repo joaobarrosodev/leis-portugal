@@ -4,8 +4,7 @@ id: pt:dre:927097961:por
 title: Declaração de Retificação n.º 694/2025/2
 short_title: null
 summary: Declara sem efeito o Despacho n.º 7047/2025, de 27 de junho, referente à renovação da comissão de serviço da licenciada
-  Carla Margarida Mendes Grilo de Matos Dias no cargo de coordenador de serviço do Centro de Documentação e Informação da
-  Escola Superior de Educação.
+  [nome] no cargo de coordenador de serviço do Centro de Documentação e Informação da Escola Superior de Educação.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 694/2025/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 2 de janeiro de 2025, e obtido parecer favorável da entidade emitente, declara-se sem efeito o Despacho n.º 7047/2025, publicado no Diário da República, 2.ª série, n.º 122, de 27 de junho de 2025, referente à renovação da comissão de serviço da licenciada Carla Margarida Mendes Grilo de Matos Dias no cargo de coordenador de serviço do Centro de Documentação e Informação da Escola Superior de Educação, decorrente de ter sido publicado em duplicado o teor deste ato.
+Para os devidos efeitos, observado o disposto nos n.os2, 5, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 2 de janeiro de 2025, e obtido parecer favorável da entidade emitente, declara-se sem efeito o Despacho n.º 7047/2025, publicado no Diário da República, 2.ª série, n.º 122, de 27 de junho de 2025, referente à renovação da comissão de serviço da licenciada [nome] no cargo de coordenador de serviço do Centro de Documentação e Informação da Escola Superior de Educação, decorrente de ter sido publicado em duplicado o teor deste ato.
 
 10 de julho de 2025. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

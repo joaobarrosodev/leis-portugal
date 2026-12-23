@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -757,7 +759,7 @@ h) Responsável pelo Compressor e ARICAS;
 
 i) Secretariado;
 
-j) Busca e Salvamento com Binómio Cinotécnico.
+j) Busca e Salvamento com [nome].
 
 3 - A designação ocasional pode ser feita por qualquer superior hierárquico direto do designado, comunicada imediatamente ao chefe de serviço e registada no seu relatório.
 

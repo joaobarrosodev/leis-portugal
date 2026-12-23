@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Luís Manuel Sancho Moniz Pereira, professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutor José Manuel Esgalhado Valença, professor catedrático da Universidade do Minho.
+Doutor [nome], professor catedrático da Universidade do Minho.
 
-Doutor Jorge Manuel Menezes Guimarães de Almeida, professor catedrático da Faculdade de Ciências da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Ciências da Universidade do Porto.
 
-Doutor José Manuel Cunha Leal Molarinho Carmo, professor catedrático da Universidade da Madeira.
+Doutor [nome], professor catedrático da Universidade da Madeira.
 
-Doutor António Francisco Ferreira dos Santos, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Amílcar dos Santos Costa Sernadas, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Maria Cristina Sales Viana Serôdio Sernadas, professor catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutora [nome], professor catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Luís Henrique Martins Borges de Almeida, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutor Carlos Alberto Varelas da Rocha, professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
-Doutora Ana Bela Ferreira Cruzeiro Zambrini, professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
+Doutora [nome], professora catedrática do Instituto Superior Técnico, da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

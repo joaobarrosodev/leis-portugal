@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TABST
 
 Tenente-coronel:
 
-MAJ TABST Q 012905-E, José Luís Fernandes Vicente - DGMFA.
+MAJ TABST Q [número], [nome] - DGMFA.
 
-MAJ TABST Q 012910-A, Carlos Manuel da Cruz Carvalheiro - DA.
+MAJ TABST Q [número], [nome] - DA.
 
-Preenchem as vagas em aberto no respectivo quadro especial, verificadas em 1 de Fevereiro de 2000, pela passagem à situação de reserva do TCOR TABST 009364-F, José Alberto Pereira Crespo, e pela passagem à situação de adido do TCOR TABST 003261, António Pires Teixeira Pinto.
+Preenchem as vagas em aberto no respectivo quadro especial, verificadas em 1 de Fevereiro de 2000, pela passagem à situação de reserva do TCOR TABST [número], [nome], e pela passagem à situação de adido do TCOR TABST [número], [nome].
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Fevereiro de 2000.
 

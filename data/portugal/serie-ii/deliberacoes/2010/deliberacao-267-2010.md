@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2014020:por
 title: Deliberação n.º 267/2010
 short_title: null
-summary: Nomeação em regime de substituição do técnico superior Dr. Ângelo Machado Barroso para coordenador do Departamento
-  de Gestão do Património
+summary: Nomeação em regime de substituição do técnico superior Dr. [nome] para coordenador do Departamento de Gestão do Património
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 267/2010
 
-De forma a assegurar a regularidade do exercício das funções do Departamento de Gestão do Património, Arrendamento e Obras, da Delegação do Porto, até se concretizarem os procedimentos necessários ao recrutamento para o cargo de dirigente intermédio de 2.º grau, o Conselho Directivo deliberou, nomear em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, da técnico superior do Mapa de Pessoal do IHRU, Dr. Ângelo Machado Barroso, como coordenador do Departamento de Gestão do Património, Arrendamento e Obras, por considerar que tem perfil adequado para o exercício de funções de coordenação.
+De forma a assegurar a regularidade do exercício das funções do Departamento de Gestão do Património, Arrendamento e Obras, da Delegação do Porto, até se concretizarem os procedimentos necessários ao recrutamento para o cargo de dirigente intermédio de 2.º grau, o Conselho Directivo deliberou, nomear em regime de substituição, nos termos do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e pela [Lei n.º 64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, da técnico superior do Mapa de Pessoal do IHRU, Dr. [nome], como coordenador do Departamento de Gestão do Património, Arrendamento e Obras, por considerar que tem perfil adequado para o exercício de funções de coordenação.
 
 O nomeado tem direito à totalidade das remunerações e demais abonos e regalias atribuídos pelo exercício do cargo.
 

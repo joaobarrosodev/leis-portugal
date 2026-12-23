@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1170953:por
 title: Deliberação n.º 777/2012
 short_title: null
-summary: Foi autorizada a consolidação da mobilidade de Renato Martins Fernandes, assistente operacional, pertencente ao mapa
-  de pessoal do Instituto Português do Sangue e da Transplantação, I. P., para o mapa de pessoal da Administração Regional
-  de Saúde de Lisboa e Vale do Tejo, I. P.
+summary: Foi autorizada a consolidação da mobilidade de [nome], assistente operacional, pertencente ao mapa de pessoal do
+  Instituto Português do Sangue e da Transplantação, I. P., para o mapa de pessoal da Administração Regional de Saúde de Lisboa
+  e Vale do Tejo, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Deliberação n.º 777/2012
 
-Por deliberação de 22/05/2012 do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a consolidação da mobilidade de Renato Martins Fernandes, assistente operacional, pertencente ao mapa de pessoal do Instituto Português do Sangue e da Transplantação, I. P., para o mapa de pessoal da Administração Regional de Saúde de Lisboa Vale Tejo, I. P., de acordo com do n.º 2 do artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, e com a redação que lhe foi dada pela [Lei n.º 64-A/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2011-243768), de 30 de dezembro.
+Por deliberação de 22/05/2012 do Conselho Diretivo da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., foi autorizada a consolidação da mobilidade de [nome], assistente operacional, pertencente ao mapa de pessoal do Instituto Português do Sangue e da Transplantação, I. P., para o mapa de pessoal da Administração Regional de Saúde de Lisboa Vale Tejo, I. P., de acordo com do n.º 2 do artigo 64.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, e com a redação que lhe foi dada pela [Lei n.º 64-A/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2011-243768), de 30 de dezembro.
 
 28 de maio de 2012. - O Presidente do Conselho Diretivo da ARSLVT, I. P., Dr. Luís Manuel Paiva Gomes Cunha Ribeiro.
 

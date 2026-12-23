@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,21 +98,21 @@ Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor Gabriel Ruiz Cabrero, professor catedrático da Escola Técnica Superior de Arquitectura da Universidade Politécnica de Madrid.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura da Universidade Politécnica de Madrid.
 
-Doutor António Miranda Regojo Borges, professor catedrático da Escola Técnica Superior de Arquitectura da Universidade Politécnica de Madrid.
+Doutor [nome], professor catedrático da Escola Técnica Superior de Arquitectura da Universidade Politécnica de Madrid.
 
-Doutor Domingos Manuel Campelo Tavares, professor catedrático da Faculdade de Arquitecutra da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitecutra da Universidade do Porto.
 
-Doutor Alexandre Vieira Pinto Alves Costa, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor Manuel Correia Fernandes, professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade do Porto.
 
-Doutor José Deodoro Faria Troufa-Real, professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor José Manuel Ressano Garcia Lamas, professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Arquitectura da Universidade Técnica de Lisboa.
 
-Doutor Mário Júlio Teixeira Kruger, professor associado da Faculdade de Engenharia da Universidade de Coimbra.
+Doutor [nome], professor associado da Faculdade de Engenharia da Universidade de Coimbra.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

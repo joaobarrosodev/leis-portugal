@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 852/2011
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2011, a pp. 18207 e 18211, a deliberação n.º 1058/2011, rectifica-se a mesma e, assim, onde se lê:
 
-«Licenciada Maria João de Abreu Clemente Duarte dos Santos, Procuradora-Adjunta no DIAP de Évora, como Auxiliar, colocada no DIAP de Évora, como Efectiva;
+«Licenciada [nome], Procuradora-Adjunta no DIAP de Évora, como Auxiliar, colocada no DIAP de Évora, como Efectiva;
 
 [...]
 
-Licenciada Diana Sofia Neiva de Araújo, Procuradora-Adjunta na Comarca de Angra do Heroísmo, como Auxiliar, transferida para a Comarca de Porto de Mós, como Auxiliar;»
+Licenciada [nome], Procuradora-Adjunta na Comarca de Angra do Heroísmo, como Auxiliar, transferida para a Comarca de Porto de Mós, como Auxiliar;»
 
 deve ler-se:
 
-«Licenciada Maria João de Abreu Clemente Duarte Vasques, procuradora-adjunta no DIAP de Évora, como auxiliar, colocada no DIAP de Évora, como efectiva;
+«Licenciada [nome], procuradora-adjunta no DIAP de Évora, como auxiliar, colocada no DIAP de Évora, como efectiva;
 
 [...]
 
-Licenciada Diana Sofia Neiva de Araújo, procuradora-adjunta na Comarca de Angra do Heroísmo, como auxiliar, transferida para a Comarca de Porto de Mós, como efectiva;»
+Licenciada [nome], procuradora-adjunta na Comarca de Angra do Heroísmo, como auxiliar, transferida para a Comarca de Porto de Mós, como efectiva;»
 
 9 de Maio de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

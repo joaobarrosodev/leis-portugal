@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Doutor Manuel Alves de Oliveira, Presidente da Câmara Municipal de Ovar:
 
 Faz público, em cumprimento do disposto no artigo 91.º, n.º 1 da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, conjugado com o disposto nos artigos 117.º a contrario e 118.º, n.º 1 do [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, que, cumpridas as formalidades legais exigidas, a Assembleia Municipal de Ovar, na sua reunião ordinária realizada no dia 21 de dezembro de 2012, aprovou, sob proposta da Câmara Municipal, ao abrigo do estabelecido nos artigos 53.º, n.º 2 alíneas a) e e) e 64.º, n.º 6, alínea a) da [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, a Alteração ao Regulamento Municipal de Urbanização e Edificação e Taxas Urbanísticas, que consta do terceiro aditamento, sobre a epígrafe "Redução do valor de taxas", que se anexa ao presente Edital e vai ser publicado no Diário da República e no site do Município de Ovar, www.cm-ovar.pt.
 
-E eu, Susana Cristina Teixeira Pinto, Diretora de Departamento Administrativo, Jurídico e Financeiro, o subscrevi.
+E eu, [nome], Diretora de Departamento Administrativo, Jurídico e Financeiro, o subscrevi.
 
 25 de janeiro de 2013. - O Presidente da Câmara Municipal, Doutor Manuel Alves de Oliveira.
 

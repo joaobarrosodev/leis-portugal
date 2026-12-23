@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:186724394:por
 title: Despacho (extrato) n.º 9159/2022
 short_title: null
-summary: Concessão da Medalha de Assiduidade de Segurança Pública (Uma Estrela) a militares da Guarda Nacional Republicana
+summary: Concessão da Medalha de Assiduidade de Segurança Pública ([nome]) a militares da Guarda Nacional Republicana
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Despacho (extrato) n.º 9159/2022
 
-Por despacho de Sua Ex.ª O Ministro da Administração Interna, de 07 de junho de 2022, foi concedida a Medalha de Assiduidade de Segurança Pública (Uma Estrela), a que se refere o artigo 22.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, aos seguintes militares desta Guarda:
+Por despacho de Sua Ex.ª O Ministro da Administração Interna, de 07 de junho de 2022, foi concedida a Medalha de Assiduidade de Segurança Pública ([nome]), a que se refere o artigo 22.º do [Decreto-Lei n.º 177/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-1982-392849), de 12 de maio, aos seguintes militares desta Guarda:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2022/07/144000000/0004700048.pdf)
 

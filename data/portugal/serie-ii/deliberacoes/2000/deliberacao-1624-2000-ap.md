@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 1624/2000 - AP
 
-Deliberação n.º 1624/2000 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'Iago do Outão respectivamente de 23 e 28 de Agosto de 2000:
+Deliberação n.º 1624/2000 - AP. - Por deliberação dos conselhos de administração do Hospital de São Bernardo - Setúbal e do Hospital Ortopédico Sant'[nome] respectivamente de 23 e 28 de Agosto de 2000:
 
-Mário Jorge Costa de Carvalho, enfermeiro do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções de trinta e cinco horas semanais, com efeito a partir de 28 de Agosto de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro do Hospital de São Bernardo - Setúbal - autorizado a praticar o regime de acumulação de funções de trinta e cinco horas semanais, com efeito a partir de 28 de Agosto de 2000. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-29 de Agosto 2000. - A Vogal do Conselho de Administração, Olga Ferreira.
+29 de Agosto 2000. - A Vogal do Conselho de Administração, [nome].

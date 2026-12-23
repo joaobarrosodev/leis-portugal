@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2075/2004 - AP. - Por deliberação de 16 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Ana Margarida Santos Almeida - contratada em regime de contrato de trabalho a termo certo, com efeitos a 13 de Setembro de 2004, por um período de três meses, eventualmente renovável, com a categoria de auxiliar de apoio e vigilância, no Centro de Saúde de Vale de Cambra. (Isento de visto do Tribunal de Contas.)
+[nome] - contratada em regime de contrato de trabalho a termo certo, com efeitos a 13 de Setembro de 2004, por um período de três meses, eventualmente renovável, com a categoria de auxiliar de apoio e vigilância, no Centro de Saúde de Vale de Cambra. (Isento de visto do Tribunal de Contas.)
 
 12 de Outubro de 2004. - O Coordenador, Paulo Jorge Maia.

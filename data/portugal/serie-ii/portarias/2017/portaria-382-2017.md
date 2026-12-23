@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -175,7 +177,7 @@ Todos os imóveis que constituem a ZEP, com exceção dos seguintes:
 
 iii) Em circunstâncias excecionais podem ser demolidos:
 
-- As construções existentes no logradouro da rua de Dom Vasco, 40 a 42 e a construção sem número de polícia encostada à Igreja, no Largo da Boa-Hora;
+- As construções existentes no logradouro da rua de [nome], 40 a 42 e a construção sem número de polícia encostada à Igreja, no Largo da Boa-Hora;
 
 - Os edifícios que, em situação de catástrofe resultante de fenómenos de natureza imprevisível, forem identificados através de vistoria técnica pelas entidades oficiais competentes.
 

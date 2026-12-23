@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 153/2006. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 23 de Janeiro de 2006:
 
-Dr. Vítor Manuel Marques Meira, juiz conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - desligado do serviço para efeitos de jubilação/aposentação. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], juiz conselheiro da Secção de Contencioso Tributário do Supremo Tribunal Administrativo - desligado do serviço para efeitos de jubilação/aposentação. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 24 de Janeiro de 2006. - O Presidente, Manuel Fernando dos Santos Serra.

@@ -28,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,9 +105,9 @@ a) Nada obstar a que a coligação do Partido Popular Monárquico (PPM) e o Part
 
 b) Determinar a anotação da coligação constante do anexo ao presente Acórdão, procedendo-se à publicação, passagem de certidão e notificação previstas nos n.os 2 e 4 do artigo 18.º da LEOAL.
 
-Atesto o voto de conformidade do Senhor Conselheiro Lino Rodrigues Ribeiro nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março (aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio). Maria José Rangel de Mesquita.
+Atesto o voto de conformidade do Senhor [nome] nos termos do disposto no artigo 15.º-A do [Decreto-Lei n.º 10-A/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053), de 13 de março (aditado pelo artigo 3.º do [Decreto-Lei n.º 20/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), de 1 de maio). [nome].
 
-Lisboa, 26 de julho de 2021. - Maria José Rangel de Mesquita - Gonçalo de Almeida Ribeiro - Joana Fernandes Costa - João Pedro Caupers.
+Lisboa, 26 de julho de 2021. - [nome] - [nome] - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,7 +166,7 @@ i) Os responsáveis pelos seguintes organismos de assistência social com interv
 
 j) O representante das associações económicas, patronais e sindicais, até ao limite de três;
 
-k) Os seguintes cidadãos ou instituições de reconhecida idoneidade: o Padre Carlos Querido da Silva, o Santuário de Nossa Senhora de Fátima, José Nunes Morgado, e Maria Alice Pereira.
+k) Os seguintes cidadãos ou instituições de reconhecida idoneidade: o [nome], o Santuário de Nossa Senhora de Fátima, [nome], e [nome].
 
 ###### Artigo 5.º — Presidência
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 550/2005
 
-Deliberação n.º 550/2005. - Por deliberação de 22 de Março de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a licença sem vencimento de longa duração ao enfermeiro graduado Paulo Manuel da Costa Galego com efeitos a partir de 1 de Abril de 2005.
+Deliberação n.º 550/2005. - Por deliberação de 22 de Março de 2005 do conselho de administração do Hospital Garcia de Orta, S. A., foi autorizada a licença sem vencimento de longa duração ao enfermeiro graduado [nome] com efeitos a partir de 1 de Abril de 2005.
 
 1 de Abril de 2005. - Pelo Conselho de Administração, o Presidente, Álvaro Carvalho.

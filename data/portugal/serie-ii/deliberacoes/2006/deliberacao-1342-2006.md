@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas do n.º 1 do artigo 12.º do [Decreto-Lei n.º 495/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/495-1999-684845), de 18 de Novembro, dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA) e do despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, publicado sob o n.º 15 044/2006, no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2006, e tendo presente a distribuição de pelouros pelos seus membros constante da deliberação de 1 de Setembro de 2005, publicada sob o n.º 1270/2005, no Diário da República, 2.ª série, n.º 182, de 21 de Setembro de 2005, o conselho de administração do Instituto Nacional da Farmácia e do Medicamento deliberou:
 
-1 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo do referido despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, no seu presidente, Prof. Doutor Vasco António de Jesus Maria, e, nos casos de ausência, falta ou impedimento deste, na sua vogal Dr.ª Emília Alves da Silva, no âmbito da gestão de interna dos recursos humanos, a competência para a prática dos seguintes actos:
+1 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo do referido despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, no seu presidente, Prof. [nome], e, nos casos de ausência, falta ou impedimento deste, na sua vogal Dr.ª [nome], no âmbito da gestão de interna dos recursos humanos, a competência para a prática dos seguintes actos:
 
 a) Autorizar a prestação e o pagamento do trabalho extraordinário, nos termos da alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, para além dos limites fixados nos n.os 1 e 2 da citada disposição legal e com observância do disposto no n.º 1 do artigo 3.º do mesmo diploma;
 
@@ -186,7 +188,7 @@ e) Autorizar pedidos de equiparação a bolseiro no País ou no estrangeiro, nos
 
 f) Autorizar as comissões gratuitas de serviço previstas no n.º 3 do despacho n.º 23/87, de 25 de Novembro, publicado no Diário da República, 2.ª série, n.º 7, de 9 de Janeiro de 1988.
 
-2 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do referido despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, na sua vice-presidente Dr.ª Maria Luísa Gonçalves Carvalho e, nos casos de ausência, falta ou impedimento desta, no seu vice-presidente Prof. Doutor Hélder Dias Mota Filipe a competência para a prática dos seguintes actos:
+2 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA e tendo presente o conteúdo do referido despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, na sua vice-presidente Dr.ª [nome] e, nos casos de ausência, falta ou impedimento desta, no seu vice-presidente Prof. [nome] a competência para a prática dos seguintes actos:
 
 a) Autorizar a introdução no mercado de medicamentos de uso humano e a renovação destas autorizações, bem como suspendê-las ou revogá-las nos termos do regime aprovado pelo [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, com a redacção resultante dos Decretos-Leis n.os [249/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-1993-380317) de 9 de Julho, [209/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-1994-223070), de 6 de Agosto, [272/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1995-668482), de 23 de Outubro, [291/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-1998-241415), de 17 de Setembro, e [242/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2000-560266), de 26 de Setembro, da [Lei n.º 84/2001](https://diariodarepublica.pt/dr/detalhe/lei/84-2001-375404), de 3 de Agosto, e dos Decretos-Leis n.os [249/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2003-481731), de 11 de Outubro, [90/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2004-223427), de 20 de Abril, e [97/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2004-223178), de 23 de Abril;
 
@@ -196,7 +198,7 @@ c) Conceder autorizações de introdução de medicamentos no mercado, mediante 
 
 d) Autorizar as alterações de rotulagem e do folheto informativo, nos termos do n.º 1 do artigo 10.º do [Decreto-Lei n.º 101/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-1994-264965), de 19 de Abril, na redacção dada pelo [Decreto-Lei n.º 283/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2000-614350), de 10 de Novembro, e pelo [Decreto-Lei n.º 81/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2004-218536), de 10 de Abril.
 
-3 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo do referido despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, na sua vogal Dr.ª Emília Alves da Silva e, nos casos de ausência, falta ou impedimento desta, no seu presidente, Prof. Doutor Vasco António de Jesus Maria, a competência para a prática dos seguintes actos:
+3 - Subdelegar, com a faculdade de subdelegar, nos termos do n.º 2 do artigo 36.º do CPA, e tendo presente o conteúdo do referido despacho de subdelegação de competências do Secretário de Estado da Saúde de 26 de Junho de 2006, na sua vogal Dr.ª [nome] e, nos casos de ausência, falta ou impedimento desta, no seu presidente, Prof. [nome], a competência para a prática dos seguintes actos:
 
 a) Decidir no âmbito de procedimento simplificado e nos termos do n.º 1 do artigo 5.º do [Decreto-Lei n.º 118/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-1992-302737), de 25 de Junho, os pedidos de comparticipação de medicamentos resultantes da adequação da dimensão das embalagens dos medicamentos, nos termos previstos na [Portaria n.º 1471/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1471-2004-219566), de 21 de Dezembro;
 

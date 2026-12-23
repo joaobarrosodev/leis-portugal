@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, declara-se que o [Louvor n.º 1062/2022](https://diario
 
 Onde se lê:
 
-«Público louvor à Dr.ª Lídia da Conceição Morgado Ferreira Serra Lopes»
+«Público louvor à Dr.ª [nome]»
 
 deve ler-se:
 
-«Público louvor à Dr.ª Lídia da Conceição Morgado Ferreira Serra Alves»
+«Público louvor à Dr.ª [nome]»
 
 27 de junho de 2022. - A Diretora do Departamento de Gestão e Administração Geral, Sara Magalhães.
 

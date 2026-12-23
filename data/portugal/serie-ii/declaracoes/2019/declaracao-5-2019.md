@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:118813229:por
 title: Declaração n.º 5/2019
 short_title: null
-summary: Declara sem efeito o contrato de trabalho em funções públicas celebrado com Maria Amélia Conceição Galiere Ildefonso,
-  publicitada sob o aviso n.º 17813/2018, de 3 de dezembro
+summary: Declara sem efeito o contrato de trabalho em funções públicas celebrado com [nome], publicitada sob o aviso n.º 17813/2018,
+  de 3 de dezembro
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Declaração n.º 5/2019
 
-Declara-se sem efeito a celebração de contrato de trabalho em funções públicas com Maria Amélia Conceição Galiere Ildefonso, publicitada sob o aviso n.º 17813/2018, de 3 de dezembro, no âmbito do procedimento concursal na modalidade de relação jurídica de emprego público por tempo indeterminado, restrito a candidatos abrangidos pelo PREVPAP, a afetar ao Centro Distrital de Setúbal, publicitado através da Oferta de Emprego OE201805/0969, de 18 de maio, em virtude de impedimento legal da própria.
+Declara-se sem efeito a celebração de contrato de trabalho em funções públicas com [nome], publicitada sob o aviso n.º 17813/2018, de 3 de dezembro, no âmbito do procedimento concursal na modalidade de relação jurídica de emprego público por tempo indeterminado, restrito a candidatos abrangidos pelo PREVPAP, a afetar ao Centro Distrital de Setúbal, publicitado através da Oferta de Emprego OE201805/0969, de 18 de maio, em virtude de impedimento legal da própria.
 
 9 de janeiro de 2019. - O Presidente do Conselho Diretivo, Rui Fiolhais.
 

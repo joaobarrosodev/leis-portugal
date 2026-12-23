@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 140/2000 - AP. - Por deliberação do conselho de administração de 2 de Novembro de 1999:
 
-Sandra Margarida de Jesus Leite - renovado o contrato de trabalho a termo certo, por mais seis meses, como assistente administrativa, com efeitos desde 27 de Novembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - renovado o contrato de trabalho a termo certo, por mais seis meses, como assistente administrativa, com efeitos desde 27 de Novembro de 1999. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Dezembro de 1999. - O Presidente do Conselho de Administração, José Manuel Bento Sampaio.

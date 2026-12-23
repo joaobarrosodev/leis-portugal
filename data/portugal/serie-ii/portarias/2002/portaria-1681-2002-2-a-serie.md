@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Portaria n.º 1681/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, interino, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante o seguinte cadete da classe de técnicos navais em regime de contrato:
 
-9101302, João Carlos Galaio da Silva.
+[número], [nome].
 
 Este oficial concluiu com aproveitamento a instrução militar, a contar de 18 de Outubro de 2002, data a partir da qual lhe conta a respectiva antiguidade e lhe é devido o vencimento do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 9101401, aspirante da classe de técnicos navais em regime de contrato Rui Pedro Pousadas da Rosa Canha Couteiro.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número], aspirante da classe de técnicos navais em regime de contrato [nome].
 
 6 de Novembro de 2002. - O Chefe do Estado-Maior da Armada, interino, Francisco António Torres Vidal Abreu, vice-almirante.

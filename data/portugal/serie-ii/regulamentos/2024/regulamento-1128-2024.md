@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -1004,7 +1006,7 @@ d) (Revogada.)
 
 1 - Cabe à Câmara Municipal de Braga fixar o montante a afetar, em cada ano económico, a este regime de apoio ao arrendamento.
 
-2 - O montante a afetar em cada ano económico é comum aos dois regimes de apoio direto à habitação: RADA e RADE.
+2 - O montante a afetar em cada ano económico é comum aos dois regimes de apoio direto à habitação: [nome].
 
 3 - O montante referido no número anterior constitui limite à atribuição de benefícios no RADA, e a falta de disponibilidade de verbas constitui fundamento bastante para a não atribuição do subsídio, nos termos disciplinados pelo presente Regulamento.
 
@@ -1070,7 +1072,7 @@ Os pedidos de renovação formulados nos termos do artigo anterior por agregados
 
 1 - O apoio será pago ao beneficiário mensalmente, entre o dia 17 e o dia 30 de cada mês, por transferência bancária.
 
-2 - Para efeitos do disposto no número anterior deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit ou por via eletrónica para o e-mail rada@bragahabit.pt, cópia do recibo ou comprovativo do pagamento ao senhorio da última renda vencida, sem prejuízo da entrega por carta ou pessoalmente na sede da BragaHabit.
+2 - Para efeitos do disposto no número anterior deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit ou por via eletrónica para o e-mail [número], cópia do recibo ou comprovativo do pagamento ao senhorio da última renda vencida, sem prejuízo da entrega por carta ou pessoalmente na sede da BragaHabit.
 
 ###### Artigo 62.º — Exclusão
 
@@ -1186,7 +1188,7 @@ h) Tenha recusado apoio habitacional da BragaHabit, sem justificação séria e 
 
 1 - Cabe à Câmara Municipal de Braga fixar o montante a afetar, em cada ano económico, a este regime de apoio ao empréstimo.
 
-2 - O montante a afetar em cada ano económico é comum aos dois regimes de apoio direto à habitação: RADA e RADE.
+2 - O montante a afetar em cada ano económico é comum aos dois regimes de apoio direto à habitação: [nome].
 
 3 - O montante referido no número anterior constitui limite à atribuição de benefícios no RADE, e a falta de disponibilidade de verbas constitui fundamento bastante para a não atribuição do subsídio, nos termos disciplinados pelo presente Regulamento.
 
@@ -1240,7 +1242,7 @@ Os pedidos de renovação formulados nos termos do artigo anterior por agregados
 
 1 - O apoio será pago ao beneficiário mensalmente, entre o dia 17 e o dia 30 de cada mês, por transferência bancária.
 
-2 - Para efeitos do disposto no número anterior deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit ou por via eletrónica para o e-mail rade@bragahabit.pt, cópia do comprovativo do pagamento à entidade bancária da última prestação vencida.
+2 - Para efeitos do disposto no número anterior deverá o beneficiário entregar entre o dia 5 e 17 do mesmo mês, na sede da BragaHabit ou por via eletrónica para o e-mail [número], cópia do comprovativo do pagamento à entidade bancária da última prestação vencida.
 
 ###### Artigo 77.º — Exclusão
 

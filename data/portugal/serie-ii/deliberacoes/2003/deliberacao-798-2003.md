@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 798/2003. - Por deliberação de 12 de Março de 2003 do conselho de administração do Hospital Pedro Hispano, S. A.:
 
-Maria Luísa Canelhas Azevedo Sousa, assistente de ginecologia/obstetrícia - concedida licença sem vencimento por 90 dias, a partir de 14 de Março de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente de ginecologia/obstetrícia - concedida licença sem vencimento por 90 dias, a partir de 14 de Março de 2003. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 7 de Abril de 2003. - A Administradora, Cristina Fiuza Branco.

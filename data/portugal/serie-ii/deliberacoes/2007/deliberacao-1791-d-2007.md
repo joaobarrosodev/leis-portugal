@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -238,7 +240,7 @@ I - Área Científica de Português (Crítica Literária, Linguística, Literatu
 
 16 - Teoria da Literatura I.
 
-17 - Estruturas Sintácticas e Semânticas do Português.
+17 - Estruturas [nome] do Português.
 
 18 - Literatura Portuguesa do Simbolismo ao Modernismo.
 
@@ -258,7 +260,7 @@ II - Área Científica das Línguas Clássicas:
 
 5 - Latim V.
 
-6 - Grego I.
+6 - [nome]
 
 7 - Grego II = 42 ECTS.
 

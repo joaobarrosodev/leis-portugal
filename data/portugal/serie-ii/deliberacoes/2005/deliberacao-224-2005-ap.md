@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 224/2005 - AP. - Por deliberação dos conselhos de administração das Administrações Regionais de Saúde do Centro e de Lisboa e Vale do Tejo de 21 de Outubro e de 10 de Novembro de 2004, respectivamente:
 
-Rosária de Oliveira Farias Coimbras, assistente administrativa especialista, carreira de oficial administrativo - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Hospital de Reynaldo dos Santos, para o quadro de pessoal da Administração Regional de Saúde do Centro, Centro de Saúde de Alcobaça, com efeitos a 1 de Janeiro de 2005.
+[nome], assistente administrativa especialista, carreira de oficial administrativo - autorizada a transferência do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, Hospital de Reynaldo dos Santos, para o quadro de pessoal da Administração Regional de Saúde do Centro, Centro de Saúde de Alcobaça, com efeitos a 1 de Janeiro de 2005.
 
 21 de Dezembro de 2004. - O Coordenador, Luís Armando da Silva Morato.

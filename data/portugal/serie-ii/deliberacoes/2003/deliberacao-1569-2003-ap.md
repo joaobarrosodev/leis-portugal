@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1569/2003 - AP. - Por deliberação de 10 de Outubro de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Lénea Matos Candeias, enfermeira graduada - autorizada a concessão da prorrogação do regime de horário acrescido para o Centro de Saúde de São Sebastião, com efeitos a 4 de Novembro de 2003, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada - autorizada a concessão da prorrogação do regime de horário acrescido para o Centro de Saúde de São Sebastião, com efeitos a 4 de Novembro de 2003, ao abrigo do artigo 55.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro, conjugado com o estabelecido no despacho n.º 3/92, de 5 de Fevereiro, do Secretário de Estado Adjunto do Ministro da Saúde, publicado no Diário da República, 2.ª série, n.º 46, de 24 de Fevereiro. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Outubro de 2003. - A Directora de Serviços de Administração Geral, Eduarda Paula Régio.

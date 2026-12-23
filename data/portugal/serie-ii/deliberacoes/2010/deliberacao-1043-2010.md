@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1245577:por
 title: Deliberação n.º 1043/2010
 short_title: null
-summary: Delegação de poderes no presidente do conselho directivo do ISS, I. P., Edmundo Emílio Mão de Ferro Martinho
+summary: Delegação de poderes no presidente do conselho directivo do ISS, I. P., [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ No caso do Gabinete de Planeamento (GP), até pelas inúmeras e complexas funç�
 
 Ora, por ser um órgão colegial, legalmente sujeito a normas rígidas que, de modo imperativo, se impõem ao seu funcionamento, o conselho directivo não pode alcançar esse desiderato. Esta circunstância aconselha a que se deleguem os meios inerentes à consecução dos atribuições em causa no membro que ora é responsável pela área de actuação em que se movem os serviços do organismo encarregados dessa mesma área., serviços esses que, tal como resulta do citado artigo 16.º, têm por missão, de entre outras, assegurar o planeamento das acções do ISS, I. P. e o controlo da sua execução, elaborar informações técnicas de apoio às actividades do Instituto e preparar programas para melhorar a cobertura das respostas sociais,
 
-1 - Nestes termos, ao abrigo do preceituado no artigo 35.º do CPA e no artigo 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na sua redacção actual, o Conselho Directivo delibera delegar no Presidente, Edmundo Emílio Mão de Ferro Martinho, com a faculdade de subdelegar, os poderes necessários para, relativamente ao Gabinete de Planeamento (GP), coordenar a actividade desenvolvida pelo esse mesmo Gabinete, desse modo emitindo as instruções que achar por necessárias e convenientes ao funcionamento dos respectivos serviço, tomando as medidas concretas que julgar como mais adequadas ao cumprimento dos objectivos em causa, aprovando os respectivos plano anual e relatório de actividades e despachando e decidindo todos os processos e assuntos melhor concretizadas nas alíneas a) a i) do n.º 2 do mesmo artigo, neles incluindo a elaboração, a gestão e o controlo da parte do orçamento relativa aos projectos a inscrever e inscritos no PIDDAC do Programa PO17 - Serviços e Equipamentos Sociais, bem como para proceder às alterações orçamentais para que está legalmente habilitado e à avaliação final da respectiva execução.
+1 - Nestes termos, ao abrigo do preceituado no artigo 35.º do CPA e no artigo 5.º, n.º 4 da orgânica do ISS, IP, aprovada pelo [Decreto-Lei n.º 214/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2007-638526), de 29 de Maio, na sua redacção actual, o Conselho Directivo delibera delegar no Presidente, [nome], com a faculdade de subdelegar, os poderes necessários para, relativamente ao Gabinete de Planeamento (GP), coordenar a actividade desenvolvida pelo esse mesmo Gabinete, desse modo emitindo as instruções que achar por necessárias e convenientes ao funcionamento dos respectivos serviço, tomando as medidas concretas que julgar como mais adequadas ao cumprimento dos objectivos em causa, aprovando os respectivos plano anual e relatório de actividades e despachando e decidindo todos os processos e assuntos melhor concretizadas nas alíneas a) a i) do n.º 2 do mesmo artigo, neles incluindo a elaboração, a gestão e o controlo da parte do orçamento relativa aos projectos a inscrever e inscritos no PIDDAC do Programa PO17 - Serviços e Equipamentos Sociais, bem como para proceder às alterações orçamentais para que está legalmente habilitado e à avaliação final da respectiva execução.
 
 2 - No que respeita ao pessoal que presta serviço no mencionado Gabinete, são-lhe também delegados os poderes necessários para, ao abrigo do mesmo bloco normativo e desde que desde que, precedendo o indispensável e prévio cabimento orçamental, sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do conselho directivo sobre a matéria:
 
@@ -128,6 +130,6 @@ Ora, por ser um órgão colegial, legalmente sujeito a normas rígidas que, de m
 
 3 - A presente deliberação, que entra imediatamente em vigor, produz efeitos reportados a 17 de Dezembro de 2009, e por força dela e do disposto no artigo 137.º do CPA, ficam ratificados todos os actos praticados pelo referido dirigente no âmbito das matérias por ela abrangidas.
 
-Data: 10.Fevereiro.2010. - Nome: Edmundo Martinho, cargo: Presidente, Pelo Conselho Directivo.
+Data: 10.Fevereiro.2010. - Nome: [nome], cargo: Presidente, Pelo Conselho Directivo.
 
 203361081

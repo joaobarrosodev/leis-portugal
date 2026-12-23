@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1956168:por
 title: Rectificação n.º 1/2009
 short_title: null
-summary: Rectificação da publicação da delegação de funções na docente Filomena Gominho, no âmbito do processo de avaliação
-  de desempenho de docentes
+summary: Rectificação da publicação da delegação de funções na docente [nome], no âmbito do processo de avaliação de desempenho
+  de docentes
 jurisdiction: portugal
 territory: null
 document_type: rectificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +89,8 @@ validation:
 
 # Rectificação n.º 1/2009
 
-Por ter sido publicado com inexactidão o despacho de delegação de competências para a prática de actos no âmbito do processo de avaliação de desempenho de docentes na docente Filomena Gominho, no Diário da República, 2.ª série, n.º 206, de 23 de Outubro de 2008, [Despacho (extracto) n.º 26966/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/26966-2008-3229259), solicita-se que seja feita a seguinte rectificação:
+Por ter sido publicado com inexactidão o despacho de delegação de competências para a prática de actos no âmbito do processo de avaliação de desempenho de docentes na docente [nome], no Diário da República, 2.ª série, n.º 206, de 23 de Outubro de 2008, [Despacho (extracto) n.º 26966/2008](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/26966-2008-3229259), solicita-se que seja feita a seguinte rectificação:
 
-Onde se lê: «A Presidente da Comissão Administrativa Provisória, Ludovina Pereira de Jesus» deve ler-se: «A Coordenadora do Departamento, Maria de Lourdes Guedes»
+Onde se lê: «A Presidente da Comissão Administrativa Provisória, [nome]» deve ler-se: «A Coordenadora do Departamento, [nome]»
 
 15 de Dezembro de 2008. - A Presidente da Comissão Administrativa Provisória, Ludovina Pereira de Jesus.

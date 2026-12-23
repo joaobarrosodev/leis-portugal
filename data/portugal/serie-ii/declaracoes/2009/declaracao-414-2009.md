@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Direcção Regional Educação do Alentejo - Contratos de Associação - Contrat
 
 Direcção Educação do Algarve
 
-Data: 30/09/2009. - Nome: João S. Baptista, Cargo: Secretário-Geral.
+Data: 30/09/2009. - Nome: [nome], Cargo: Secretário-Geral.
 
 MAPA - [Lei n.º 26/94](https://diariodarepublica.pt/dr/detalhe/lei/26-1994-218491), de 19 de Agosto - 1.º semestre 2009
 
@@ -178,7 +180,7 @@ Colégios de Coop. Cercis
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/235000000/4921749228.pdf)
 
-Contratos Patrocinio
+[nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2009/12/235000000/4921749228.pdf)
 

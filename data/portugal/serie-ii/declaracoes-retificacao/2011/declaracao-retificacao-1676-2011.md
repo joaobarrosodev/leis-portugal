@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1676/2011
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 191, de 4 de Outubro de 2011, a p. 39542, o despacho n.º 13249/2011, rectifica-se que onde se lê «Maria João Plácido Sampaio Cardoso» deve ler-se «Maria João Plácido Cardoso Sampaio».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 191, de 4 de Outubro de 2011, a p. [número], o despacho n.º 13249/2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 6 de Outubro de 2011. - O Director-Geral, Alberto Rodrigues Coelho.
 

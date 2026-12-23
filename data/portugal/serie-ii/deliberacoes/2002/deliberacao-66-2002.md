@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -134,14 +136,14 @@ f) Estatuto editorial.
 
 3.5 - A grelha de programas que se propõem emitir, as linhas gerais de programação e o respectivo horário são ajustados a este tipo de operador;
 
-3.6 - De acordo com o seu estatuto editorial, a MEDIABORBA - Sociedade de Comunicação Social, Unipessoal, Lda., a emitir com a denominação "Rádio Borba", assume-se uma emissora que pauta a sua actividade pelo respeito pelos princípios éticos e deontológicos, pelos direitos, liberdades e garantias consignados na Constituição Portuguesa, enquadrando o seu exercício dentro dos limites legalmente estabelecidos, garantindo o rigor e pluralismo informativo, cumprindo assim com o estabelecido no n.º 4 do artigo 8.º da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro;
+3.6 - De acordo com o seu estatuto editorial, a MEDIABORBA - Sociedade de Comunicação Social, Unipessoal, Lda., a emitir com a denominação "[nome]", assume-se uma emissora que pauta a sua actividade pelo respeito pelos princípios éticos e deontológicos, pelos direitos, liberdades e garantias consignados na Constituição Portuguesa, enquadrando o seu exercício dentro dos limites legalmente estabelecidos, garantindo o rigor e pluralismo informativo, cumprindo assim com o estabelecido no n.º 4 do artigo 8.º da [Lei n.º 2/97](https://diariodarepublica.pt/dr/detalhe/lei/2-1997-582407), de 18 de Janeiro;
 
 3.7 - Analisado o estudo da viabilidade económico-financeira constante do processo, verifica-se que estão satisfeitos os requisitos tidos como necessários à viabilização do parecer favorável desta Alta Autoridade;
 
 3.8 - Nestes termos, a AACS, analisado o processo relativo ao pedido de transmissão do alvará para o exercício de radiodifusão sonora, do Centro Cultural de Borba, a favor de MEDIABORBA - Sociedade de Comunicação Social, Unipessoal, Lda., delibera, de acordo com o disposto na alínea b) do artigo 4.º da [Lei n.º 43/98](https://diariodarepublica.pt/dr/detalhe/lei/43-1998-435421), de 6 de Agosto, e nos termos do [Decreto-Lei n.º 130/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-1997-347689), de 27 de Maio, autorizar a transmissão do referido alvará do concelho de Borba, que emite em FM, na frequência de 93,8 MHz.
 
-Esta transmissão foi aprovada por unanimidade com votos de Armando Torres Paulo (presidente), José Garibaldi (vice-presidente), Artur Portela, Sebastião Lima Rego, Joel Frederico da Silveira, Jorge Pegado Liz, Carlos Veiga Pereira e José Manuel Mendes.
+Esta transmissão foi aprovada por unanimidade com votos de [nome] (presidente), [nome] (vice-presidente), [nome], [nome], [nome], [nome], [nome].
 
-(Relatora: Fátima Resende.)
+(Relatora: [nome].)
 
 9 de Janeiro de 2002. - O Presidente, Armando Torres Paulo.

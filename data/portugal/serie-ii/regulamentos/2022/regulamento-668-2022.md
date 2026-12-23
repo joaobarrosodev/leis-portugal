@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ O [Decreto-Lei n.º 11/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 Considerando a Portaria n.º 198/2020, de 18 de agosto que regulamenta os concursos para ingresso nos ciclos de estudos de licenciatura ou integrados de mestrado ministrados em estabelecimentos de ensino superior privado por titulares dos cursos de dupla certificação de nível secundário e cursos artísticos especializados.
 
-Considerando a inclusão da referida legislação, a Egas Moniz - Cooperativa de Ensino Superior, CRL., entidade instituidora da Escola Superior de Saúde Egas Moniz (ESSEM), torna público a alteração ao [Regulamento n.º 680/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/680-2021-167846668) de 20 de julho publicado no Diário da República, 2.ª série (R.EM.DE.05_05), após aprovação pelos órgãos competentes deste estabelecimento de ensino.
+Considerando a inclusão da referida legislação, a Egas Moniz - Cooperativa de Ensino Superior, CRL., entidade instituidora da Escola Superior de Saúde [nome] (ESSEM), torna público a alteração ao [Regulamento n.º 680/2021](https://diariodarepublica.pt/dr/detalhe/regulamento/680-2021-167846668) de 20 de julho publicado no Diário da República, 2.ª série (R.EM.DE.05_05), após aprovação pelos órgãos competentes deste estabelecimento de ensino.
 
 5 de julho de 2022. - O Presidente da Direção, José João Baltazar Mendes.
 
@@ -127,7 +129,7 @@ Regulamento dos Concursos Especiais de Acesso e Ingresso no Ensino Superior
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente Regulamento disciplina o acesso e ingresso no ensino superior, na Escola Superior de Saúde Egas Moniz (doravante ESSEM), através dos concursos especiais a que se refere o DecretoLei n.º 113/2014 de 16 de julho, na sua redação atual.
+1 - O presente Regulamento disciplina o acesso e ingresso no ensino superior, na Escola Superior de Saúde [nome] (doravante ESSEM), através dos concursos especiais a que se refere o DecretoLei n.º 113/2014 de 16 de julho, na sua redação atual.
 
 2 - Os regimes regulados pelo presente Regulamento aplicam-se ao acesso e ingresso na ESSEM para a frequência de ciclos de estudos de licenciatura, adiante genericamente designados por cursos.
 

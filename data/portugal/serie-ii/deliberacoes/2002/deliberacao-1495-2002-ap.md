@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1495/2002 - AP. - Por deliberação do conselho de administração de 5 de Junho de 2002:
 
-Olga do Céu Almeida Ferreira, com a categoria de auxiliar de apoio e vigilância, escalão 7, índice 197 - autorizada a reclassificação, nos termos do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Dezembro, para a categoria de costureira, da área de pessoal operário, escalão 7, índice 207, com efeitos à data da deliberação do conselho de administração. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], com a categoria de auxiliar de apoio e vigilância, escalão 7, índice 197 - autorizada a reclassificação, nos termos do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Dezembro, para a categoria de costureira, da área de pessoal operário, escalão 7, índice 207, com efeitos à data da deliberação do conselho de administração. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 11 de Junho de 2002. - A Administradora-Delegada, Maria Regina Vieira.

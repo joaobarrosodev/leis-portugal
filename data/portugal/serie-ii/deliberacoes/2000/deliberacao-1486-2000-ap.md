@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1486/2000 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 27 de Julho de 2000:
 
-Cecília Augusta Reis da Silva Ramos - autorizada a praticar o regime de horário acrescido, por um ano, com início em 1 de Agosto de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a praticar o regime de horário acrescido, por um ano, com início em 1 de Agosto de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 2 de Agosto de 2000. - Pelo Conselho de Administração, o Director Clínico, José Ilídio Ribeiro.

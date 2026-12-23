@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 287/2002
 
-Deliberação n.º 287/2002. - A firma FINADIL - Produtos Químicos e Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Meloxicam Finadil, supositório, 7,5 mg, concedida em 8 de Dezembro de 1999, consubstanciada na autorização com os registos n.os 3282282, 3282381, 3282480, 3059284, 3282589, 3294782, 3294881, 3294980, 3295086 e 3295185.
+Deliberação n.º 287/2002. - A firma FINADIL - Produtos Químicos e Farmacêuticos, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], supositório, 7,5 mg, concedida em 8 de Dezembro de 1999, consubstanciada na autorização com os registos n.os [número], 3282381, 3282480, 3059284, 3282589, 3294782, 3294881, 3294980, 3295086 e 3295185.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Meloxicam Finadil, supositório, 7,5 mg, nas apresentações de blister - 6 unidades, blister - 7 unidades, blister - 10 unidades, blister - 12 unidades, blister - 20 unidades, blister - 30 unidades, blister - 50 unidades, blister - 60 unidades, blister - 120 unidades, blister - 500 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], supositório, 7,5 mg, nas apresentações de blister - 6 unidades, blister - 7 unidades, blister - 10 unidades, blister - 12 unidades, blister - 20 unidades, blister - 30 unidades, blister - 50 unidades, blister - 60 unidades, blister - 120 unidades, blister - 500 unidades.
 
-Assim, a pedido da sociedade FINADIL - Produtos Químicos e Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Meloxican Finadil, supositório, 7,5 mg, consubstanciada nos registos n.os 3282282, 3282381, 3282480, 3059284, 3282589, 3294782, 3294881, 3294980, 3295086, 3295185, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade FINADIL - Produtos Químicos e Farmacêuticos, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], supositório, 7,5 mg, consubstanciada nos registos n.os [número], [número], [número], [número], [número], [número], [número], 3294980, 3295086, 3295185, e anular os respectivos registos no INFARMED.
 
 14 de Fevereiro de 2002. - O Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 677/2004 (2.ª série)
 
-Portaria n.º 677/2004 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas, do Estado-Maior da Armada e do Estado-Maior do Exército exonerar a contar de 18 de Março de 2004, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o COR TMS 09201673, José dos Santos Matias, do cargo SC-001 Military Assistant Cinc Southlant, no Quartel-General Regional Sul do Atlântico (RHQ-Southlant).
+Portaria n.º 677/2004 (2.ª série). - Mandam os Chefes do Estado-Maior-General das Forças Armadas, do Estado-Maior da Armada e do Estado-Maior do Exército exonerar a contar de 18 de Março de 2004, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o COR TMS [número], [nome], do cargo SC-001 Military [nome], no Quartel-General Regional Sul do Atlântico (RHQ-Southlant).
 
 2 de Junho de 2004. - O Chefe do Estado-Maior-General das Forças Armadas, José Manuel Garcia Mendes Cabeçadas, almirante. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante. - O Chefe do Estado-Maior do Exército, Luís Vasco Valença Pinto, general.

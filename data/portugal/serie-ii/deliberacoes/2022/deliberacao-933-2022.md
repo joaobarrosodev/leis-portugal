@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:192202032:por
 title: Deliberação n.º 933/2022
 short_title: null
-summary: Designação em regime de substituição do licenciado João Paulo Teixeira Branco no cargo de diretor técnico do Centro
-  de Educação e Desenvolvimento de D. Maria Pia
+summary: Designação em regime de substituição do licenciado [nome] no cargo de diretor técnico do Centro de Educação e Desenvolvimento
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,17 +89,17 @@ validation:
 
 # Deliberação n.º 933/2022
 
-Ao abrigo do disposto nos artigos 20.º, n.º 2, e 27.º, ambos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, torna-se público que, em reunião realizada no dia 28/07/2022, o Conselho Diretivo, desta Casa Pia de Lisboa, I. P. (doravante CPL, IP), deliberou designar em regime de substituição, no cargo de Diretor Técnico do Centro de Educação e Desenvolvimento (doravante CED) de D. Maria Pia - cargo de direção intermédia de 3.º grau -, o licenciado João Paulo Teixeira Branco, com efeitos a 01/09/2022.
+Ao abrigo do disposto nos artigos 20.º, n.º 2, e 27.º, ambos, do estatuto do pessoal dirigente dos serviços e organismos da administração central, regional e local do Estado (EPD), aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação vigente, torna-se público que, em reunião realizada no dia 28/07/2022, o Conselho Diretivo, desta Casa Pia de Lisboa, I. P. (doravante CPL, IP), deliberou designar em regime de substituição, no cargo de Diretor Técnico do Centro de Educação e Desenvolvimento (doravante CED) de [nome] - cargo de direção intermédia de 3.º grau -, o licenciado [nome], com efeitos a 01/09/2022.
 
 1 de agosto de 2022. - O Vogal do Conselho Diretivo, José Manuel Martins Lucas.
 
 Nota relativa ao currículo académico e profissional
 
-João Paulo Teixeira Branco, nasceu em Arcos, concelho de Anadia, distrito de Aveiro, no dia 30 de março de 1970.
+[nome], nasceu em Arcos, concelho de Anadia, distrito de Aveiro, no dia [data].
 
 Licenciou-se em Matemática - Ramo educacional pela Universidade de Coimbra, em 2006.
 
-Desempenhou funções de professor, desde novembro de 2006, na CPL, IP, tendo lecionado no CED Pina Manique, no CED Jacob Rodrigues Pereira, no CED António Aurélio da Costa Ferreira - Centro novas Oportunidades, e no CED D. Maria Pia.
+Desempenhou funções de professor, desde novembro de 2006, na CPL, IP, tendo lecionado no [nome], no [nome], no [nome] - Centro novas Oportunidades, e no [nome].
 
 De 1997 a 2009, desempenhou funções como deputado municipal, na Assembleia Municipal de Anadia, sendo 2.º secretário da mesa da assembleia e representante do município do conselho geral do Centro Hospitalar e Universitário de Coimbra.
 
@@ -109,6 +111,6 @@ Fez inúmeras formações quase todas ligadas à matemática e ao processo educa
 
 Em 2022, será candidato ao doutoramento em Matemática Aplicada e Modelação, pela Universidade Aberta.
 
-Atualmente no CED D. Maria Pia, desde 2018, desempenhou ainda funções de diretor de turma e atualmente é subcoordenador de departamento curricular de matemática e ciências exatas.
+Atualmente no [nome], desde 2018, desempenhou ainda funções de diretor de turma e atualmente é subcoordenador de departamento curricular de matemática e ciências exatas.
 
 315580086

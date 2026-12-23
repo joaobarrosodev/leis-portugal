@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,11 +86,11 @@ validation:
 
 Deliberação n.º 119/2002 - AP. - Por deliberação do conselho de administração de 6 de Dezembro de 2001:
 
-Maria Lucília de Jesus Martins, assistente graduada de pediatria - nomeada chefe de Serviço de Pediatria, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
+[nome], assistente graduada de pediatria - nomeada chefe de Serviço de Pediatria, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
 
-Maria Juliana Ferreira da Costa Salvador, técnica profissional de 1.ª classe/BAD - nomeada técnica profissional principal/BAD, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
+[nome], técnica profissional de 1.ª classe/BAD - nomeada técnica profissional principal/BAD, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
 
-Luísa Maria Garcia Verdete Azevedo, enfermeira especialista em saúde infantil e pediátrica - nomeada enfermeira-chefe, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
+[nome], enfermeira especialista em saúde infantil e pediátrica - nomeada enfermeira-chefe, precedendo concurso, ficando exonerada da categoria anterior a partir da aceitação do novo lugar.
 
 (Não carece de visto do Tribunal de Contas.)
 

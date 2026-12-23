@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Declaração de rectificação n.º 371/2010
 
 Por ter saído com inexactidão o aviso n.º 3008/2010 no Diário da República, 2.ª série, n.º 32, de 16 de Fevereiro de 2010, rectifica-se que onde se lê:
 
-«Foi nomeada em regime de substituição, a Inspectora Principal do quadro de pessoal da Inspecção Geral do Ambiente do Ordenamento do Território, Engenheira Ana Cristina Domingues de Almeida Caldeira, no cargo de Directora do Departamento de Fluxos Especias e Mercados de Resíduos, da Agência Portuguesa do Ambiente.»
+«Foi nomeada em regime de substituição, a Inspectora Principal do quadro de pessoal da Inspecção Geral do Ambiente do Ordenamento do Território, Engenheira [nome], no cargo de Directora do Departamento de Fluxos Especias e Mercados de Resíduos, da Agência Portuguesa do Ambiente.»
 
 deve ler-se:
 
-«Foi nomeada, em regime de substituição, a inspectora superior, da carreira de inspecção superior, do quadro de pessoal da Inspecção-Geral do Ambiente e do Ordenamento do Território, engenheira Ana Cristina Domingues de Almeida Caldeira no cargo de directora do Departamento de Fluxos Especias e Mercados de Resíduos, da Agência Portuguesa do Ambiente.»
+«Foi nomeada, em regime de substituição, a inspectora superior, da carreira de inspecção superior, do quadro de pessoal da Inspecção-Geral do Ambiente e do Ordenamento do Território, engenheira [nome] no cargo de directora do Departamento de Fluxos Especias e Mercados de Resíduos, da Agência Portuguesa do Ambiente.»
 
 18 de Fevereiro de 2010. - A Directora, Fernanda Piedade Martins Chilrito Mendes Bernardo.
 

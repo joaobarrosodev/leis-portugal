@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1884547:por
 title: Deliberação n.º 3265/2009
 short_title: null
-summary: Delegação de competências na licenciada Maria Alice Monteiro da Silva Bastos
+summary: Delegação de competências na licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Delegação de competências
 
-Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no artigo 5.º n.º 3 do [Decreto-Lei n.º 397-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-a-2007-529217), de 31 de Dezembro, o Conselho Directivo delibera delegar na licenciada Maria Alice Monteiro da Silva Bastos, Directora Executivo do Centro de Educação e Desenvolvimento (CED) Santa Clara, sem prejuízo do poder de avocação, as seguintes competências:
+Ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo e no artigo 5.º n.º 3 do [Decreto-Lei n.º 397-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-a-2007-529217), de 31 de Dezembro, o Conselho Directivo delibera delegar na licenciada [nome], Directora Executivo do Centro de Educação e Desenvolvimento (CED) Santa Clara, sem prejuízo do poder de avocação, as seguintes competências:
 
 1 - No âmbito da gestão administrativa:
 

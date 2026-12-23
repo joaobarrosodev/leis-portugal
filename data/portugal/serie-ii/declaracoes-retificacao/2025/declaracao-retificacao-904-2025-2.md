@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,15 +96,15 @@ Onde se lê:
 
 | Colaborador | Posição remuneratória a 31/03/2025 | Nível remuneratório a 31/03/2025 | Posição remuneratória a 01/04/2025 | Nível remuneratório a 01/04/2025 |
 | --- | --- | --- | --- | --- |
-| Andreia Sofia Furtado de Almeida | 3.ª | 26 | 3.ª | 27 |
-| João Paulo Gonçalves Alves da Silva | 1.ª | 17 | 1.ª | 19 |
+| [nome] | 3.ª | 26 | 3.ª | 27 |
+| [nome] | 1.ª | 17 | 1.ª | 19 |
 
 deve ler-se:
 
 | Colaborador | Posição Remuneratória a 31/03/2025 | Nível remuneratório a 31/03/2025 | Posição remuneratória a 01/04/2025 | Nível remuneratório a 01/04/2025 |
 | --- | --- | --- | --- | --- |
-| Cláudia Susana Calado Aldeias | 3.ª | 26 | 3.ª | 27 |
-| Sandra Flora dos Santos Franco Figueiras | 4.ª | 30 | 4.ª | 31 |
+| [nome] | 3.ª | 26 | 3.ª | 27 |
+| [nome] | 4.ª | 30 | 4.ª | 31 |
 
 29 de setembro de 2025. - O Diretor-Geral da Entidade Orçamental, Jaime Alves.
 

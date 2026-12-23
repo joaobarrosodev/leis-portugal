@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Considerando as atribuições e competências do extinto Instituto Nacional de Intervenção e Garantia Agrícola (INGA), a que sucedeu o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), enumeradas no n.º 1 do artigo 5.º do [Decreto-Lei n.º 76/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2003-239616), de 19 de Abril, que adopta as medidas complementares de luta contra a encefalopatia espongiforme bovina no domínio da alimentação animal, nomeadamente, contratar e custear as operações de recolha e transporte de cadáveres de animais mortos recolhidos e concentrados pela ACOS na unidade intermédia (SIRCA - Ovinos e Caprinos);
 
-Considerando que, na sequência do concurso público para prestação dos serviços descritos, foi celebrado um contrato com o consórcio Luís Leal e ITS, com efeito de 1 de Janeiro a 31 de Dezembro de 2007, e possibilidade de renovação da prestação durante dois anos, de acordo com a alínea g) do n.º 1 do artigo 86.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de Junho;
+Considerando que, na sequência do concurso público para prestação dos serviços descritos, foi celebrado um contrato com o consórcio [nome], com efeito de 1 de Janeiro a 31 de Dezembro de 2007, e possibilidade de renovação da prestação durante dois anos, de acordo com a alínea g) do n.º 1 do artigo 86.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 08 de Junho;
 
 Considerando que, através da Portaria n.º 1084/2006, publicada no Diário da República, 2.ª série, n.º 132, de 11 de Julho de 2006, foi autorizada a repartição de encargos relativos ao contrato a celebrar com a entidade a quem viesse a ser adjudicado o citado concurso público;
 
@@ -109,7 +111,7 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Agricultura, do 
 
 ###### Artigo 1.º
 
-Fica o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), autorizado a alterar a repartição de encargos, relativos ao contrato celebrado com o consórcio Luís Leal e ITS, no âmbito do concurso supracitado, da seguinte forma, e a cujos montantes acrescerá o IVA à taxa legal que vigorar:
+Fica o Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), autorizado a alterar a repartição de encargos, relativos ao contrato celebrado com o consórcio [nome], no âmbito do concurso supracitado, da seguinte forma, e a cujos montantes acrescerá o IVA à taxa legal que vigorar:
 
 2008 - (euro) 826 364,04;
 

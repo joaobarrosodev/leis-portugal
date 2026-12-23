@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2135774:por
 title: Declaração de Rectificação n.º 512/2009
 short_title: null
-summary: Rectificação referente ao aviso de nomeação, em regime de comissão de serviço, de Carlos Manuel da Costa Brilhante
-  para exercer funções de adjunto no Gabinete de Apoio Pessoal à Presidência da Câmara Municipal
+summary: Rectificação referente ao aviso de nomeação, em regime de comissão de serviço, de [nome] para exercer funções de
+  adjunto no Gabinete de Apoio Pessoal à Presidência da Câmara Municipal
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 512/2009
 
-Pelo presente despacho rectifico o aviso n.º 2867/2009, publicado no Diário da República, 2.ª série - n.º 22 de 2 de Fevereiro de 2009, mencionando que por despacho, de 15 de Dezembro de 2008, foi nomeado, pela Presidente da Câmara Municipal de Ponta Delgada, ao abrigo da alínea b) do n.º 1 do artigo 73.º da Lei 169/99 de 18 de Setembro o cidadão Carlos Miguel da Costa Brilhante para, em Comissão de Serviço, exercer funções de Adjunto no Gabinete de Apoio Pessoal à Presidência.
+Pelo presente despacho rectifico o aviso n.º 2867/2009, publicado no Diário da República, 2.ª série - n.º 22 de 2 de Fevereiro de 2009, mencionando que por despacho, de 15 de Dezembro de 2008, foi nomeado, pela Presidente da Câmara Municipal de Ponta Delgada, ao abrigo da alínea b) do n.º 1 do artigo 73.º da Lei 169/99 de 18 de Setembro o cidadão [nome] para, em Comissão de Serviço, exercer funções de Adjunto no Gabinete de Apoio Pessoal à Presidência.
 
 A referida nomeação produz efeitos a partir de 1 de Janeiro de 2009, sendo que no aviso citado onde se lê «(...)para constituir o meu Gabinete de Apoio Pessoal,» deverá ler-se « Gabinete de Apoio Pessoal à Presidência da Câmara Municipal,»
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Em virtude de ter sido publicado com inexactidão no Diário da República, 2.ª
 
 [...]
 
-Dr.ª Maria Helena Sereno Gouveia - Assistente Graduada de Estomatologia - Centro Hospitalar de Lisboa Central, E. P. E. - Hospital D. Estefânia»
+Dr.ª [nome] - Assistente Graduada de Estomatologia - Centro Hospitalar de Lisboa Central, E. P. E. - Hospital D. Estefânia»
 
 deve ler-se:
 
@@ -98,7 +100,7 @@ deve ler-se:
 
 [...]
 
-Dr.ª Maria Helena Sereno Gouveia, assistente graduada de estomatologia - Hospital de S. João, E. P. E.»
+Dr.ª [nome], assistente graduada de estomatologia - Hospital de S. João, E. P. E.»
 
 2 de Março de 2011. - O Coordenador da Unidade Funcional da Secretaria do Conselho, Jorge Gonçalves.
 

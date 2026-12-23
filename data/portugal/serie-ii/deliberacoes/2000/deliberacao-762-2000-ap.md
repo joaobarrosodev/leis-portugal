@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,54 +88,54 @@ Deliberação n.º 762/2000 - AP. - Por deliberação do conselho de administra�
 
 Autorizadas a praticar o regime de horário acrescido, com efeitos a 1 de Dezembro de 1999, as seguintes enfermeiras:
 
-Maria Cecília Rodrigues Faria Rego.
+[nome].
 
-Maria Carla Silva Gonçalves Rodrigues Silva.
+[nome].
 
-Carla Fernanda Lisboa Pacheco.
+[nome].
 
-Carla Maria Martins.
+[nome].
 
-Carlos Filipe Guerra Soares.
+[nome].
 
-Paulo Sérgio Morais Martins.
+[nome].
 
-Rui Fernando Leal Soares da Costa.
+[nome].
 
-Sara Conceição Rodrigues Luís.
+[nome].
 
-Paula Cristina Malheiro dos Santos.
+[nome].
 
-Maria Paula Barroso Vilas Boas Miranda.
+[nome].
 
-Maria Glória Moreira de Sá.
+[nome].
 
-Maria de Jesus Morais Domingues.
+[nome].
 
-Margarida Maria Bolota Belchior.
+[nome].
 
-Sérgio Vasco Almeida Macedo.
+[nome].
 
-Isidro Tavares Campas.
+[nome].
 
-Maria Elizabete Azevedo Pereira.
+[nome].
 
-Marta Cristina Amorim Pedrosa.
+[nome].
 
-Augusta Maria Soares Rocha Moreira Tavares.
+[nome].
 
-Sónia Luísa Oliveira Dias.
+[nome].
 
-Sónia Fernanda Machado Pereira.
+[nome].
 
-Maria da Luz Pinho Ferreira Pinto.
+[nome].
 
-Iracema Barreira Alves Santos Assis.
+[nome].
 
-Helena Maria Oleiro Carvalho Moreira - com efeitos a 1 de Janeiro de 2000.
+[nome] - com efeitos a 1 de Janeiro de 2000.
 
-Maria Irene Gomes dos Santos Silva - com efeitos a 1 de Janeiro de 2000.
+[nome] - com efeitos a 1 de Janeiro de 2000.
 
-Maria Idália Fernandes Norte Santos - com efeitos a 1 de Janeiro de 2000.
+[nome] - com efeitos a 1 de Janeiro de 2000.
 
 5 de Abril de 2000. - O Presidente do Conselho de Administração, António Joaquim Sousa e Silva.

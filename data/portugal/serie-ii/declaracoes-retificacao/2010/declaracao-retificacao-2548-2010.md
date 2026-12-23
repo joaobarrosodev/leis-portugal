@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,89 +93,89 @@ A publicação da listagem (extracto) n.º 216/2010 no Diário da República, 2.
 
 Candidatos admitidos
 
-1 - Ana Patrícia dos Santos Leonardo.
+1 - [nome].
 
-2 - Ana Sofia Campos Nabais.
+2 - [nome].
 
-3 - António José de Carvalho Quitério.
+3 - [nome].
 
-4 - Carlos Manuel Reis Monteiro Pratas.
+4 - [nome].
 
-5 - Eulália Sofia Ferreira Dias.
+5 - [nome].
 
-6 - Gisela Pinho Ferreira.
+6 - [nome].
 
-7 - Idália Maria Monteiro da Silva.
+7 - [nome].
 
-8 - João Francisco das Neves Veloso.
+8 - [nome].
 
-9 - Jorge Manuel da Costa Gomes.
+9 - [nome].
 
-10 - Lara Cristina Rodrigues Guerra.
+10 - [nome].
 
-11 - Luís Miguel Marques Ribeiro.
+11 - [nome].
 
-12 - Maria Inês de Araújo Fernandes.
+12 - [nome].
 
-13 - Maria João Henriques Almeida.
+13 - [nome].
 
-14 - Maria João Simões Santos Viais.
+14 - [nome].
 
-15 - Marta Ferreira da Cunha.
+15 - [nome].
 
-16 - Paula Margarida Alves Carvalho.
+16 - [nome].
 
-17 - Pedro Filipe Navais Neves Renca.
+17 - [nome].
 
-18 - Rui Manuel Domingues Cavaleiro.
+18 - [nome].
 
-19 - Sandra da Conceição Reis Pádua Cruz.
+19 - [nome].
 
-20 - Susete Ferreira Loureiro.
+20 - [nome].
 
-21 - Vasco Rafael Gonçalves Nunes.
+21 - [nome].
 
-22 - Vera Mónica Nunes Valério Batista.
+22 - [nome].
 
 Candidatos excluídos
 
-1 - Ana Catarina Gomes Garcia (a).
+1 - [nome] (a).
 
-2 - Ana Margarida Noronha Narra (a).
+2 - [nome] (a).
 
-3 - Andreia Marisa T. de M. Sampaio (a).
+3 - [nome] (a).
 
-4 - Carina Guerreiro Ferreira (a).
+4 - [nome] (a).
 
-5 - Carlos André Nunes Agostinho (a).
+5 - [nome] (a).
 
-6 - Cátia Eliana da Silva Melo (a).
+6 - [nome] (a).
 
-7 - Cristina Isabel dos Reis Abrunheiro (a).
+7 - [nome] (a).
 
-8 - Cristina Maria Fernandes dos Santos (a).
+8 - [nome] (a).
 
-9 - Daniela Filipa Ramos Guerra (a).
+9 - [nome] (a).
 
-10 - Emanuel Fernandes de Almeida Rodrigues (b).
+10 - [nome] (b).
 
-11 - Inês Margarida Martins Camões (a).
+11 - [nome] (a).
 
-12 - Inês Tabau Orvalho (a).
+12 - [nome] (a).
 
-13 - Ivone Manuela Simão Frade (c).
+13 - [nome] (c).
 
-14 - Joana Catarina Cardoso Gonçalves (a).
+14 - [nome] (a).
 
-15 - Leandro Correia de Oliveira (a).
+15 - [nome] (a).
 
-16 - Lisbeth Vanessa dos Reis Gonçalves (a).
+16 - [nome] (a).
 
-17 - Rita Carolina Aminta Fernandes (a).
+17 - [nome] (a).
 
-18 - Romeu Filipe Dias Jorge (a).
+18 - [nome] (a).
 
-19 - Tânia Sofia Pereira Correia (a).
+19 - [nome] (a).
 
 (a) Excluído por não comprovar ser titular de uma relação jurídica de emprego público previamente estabelecida, por tempo indeterminado, como previsto na alínea b) do n.º 8.2 do aviso de abertura.
 

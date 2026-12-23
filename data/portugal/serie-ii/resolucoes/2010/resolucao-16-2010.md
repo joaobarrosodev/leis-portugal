@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,13 +113,13 @@ A Concordata entre a República Portuguesa e a Santa Sé, assinada em 18 de Maio
 
 A Concordata estabelece nos artigos 23.º e 29.º a constituição de uma comissão bilateral e de uma comissão paritária para o desenvolvimento da cooperação quanto a bens da Igreja que integrem o património cultural português, incumbindo à República Portuguesa a designação dos seus representantes.
 
-Considerando que o embaixador Filipe Augusto Ruivo Guterres, designado para integrar a comissão bilateral pela resolução n.º 31/2007 (2.ª série), de 11 de Julho, atingiu o limite de idade para exercício de funções públicas, cumpre proceder à sua substituição.
+Considerando que o embaixador [nome], designado para integrar a comissão bilateral pela resolução n.º 31/2007 (2.ª série), de 11 de Julho, atingiu o limite de idade para exercício de funções públicas, cumpre proceder à sua substituição.
 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve o seguinte:
 
-1 - Designar o embaixador Joaquim Rafael Caimoto Duarte para integrar a comissão bilateral a que se refere o artigo 23.º da Concordata entre a República Portuguesa e a Santa Sé, assinada em 18 de Maio de 2004, na cidade do Vaticano.
+1 - Designar o embaixador [nome] para integrar a comissão bilateral a que se refere o artigo 23.º da Concordata entre a República Portuguesa e a Santa Sé, assinada em 18 de Maio de 2004, na cidade do Vaticano.
 
 2 - Manter a restante composição da comissão bilateral nos termos definidos na resolução n.º 31/2007 (2.ª série), de 11 de Julho.
 

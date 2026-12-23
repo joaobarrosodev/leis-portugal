@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Edital n.º 440/2003 (2.ª série) - AP. - Engenheiro Jorge Codinha Antunes Barroso, presidente da Câmara Municipal do concelho da Nazaré:
 
-Faço saber, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que em reunião ordinária desta Câmara Municipal de 14 de Abril de 2003, foi deliberado aprovar a elaboração (rectificação das propostas do plano em execução) do Plano de Pormenor de Caixins Norte - Nazaré, estabelecendo-se o prazo de seis meses para a sua elaboração.
+Faço saber, nos termos do n.º 1 do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que em reunião ordinária desta Câmara Municipal de 14 de Abril de 2003, foi deliberado aprovar a elaboração (rectificação das propostas do plano em execução) do Plano de Pormenor de [nome] - Nazaré, estabelecendo-se o prazo de seis meses para a sua elaboração.
 
 Para constar se passou o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 

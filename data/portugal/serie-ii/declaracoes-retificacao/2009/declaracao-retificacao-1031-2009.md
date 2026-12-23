@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2068039:por
 title: Declaração de Rectificação n.º 1031/2009
 short_title: null
-summary: Rectificação do posto do comandante Mendes dos Santos
+summary: Rectificação do posto do comandante [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1031/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2009, a p. 9103, o n.º 1 despacho n.º 7114/2009, de 19 de Fevereiro, rectifica-se que onde se lê «Capitão-de-mar-e-guerra Manuel Patrocínio Mendes dos Santos» deve ler-se «Capitão-de-fragata Manuel Patrocínio Mendes dos Santos».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 47, de 9 de Março de 2009, a p. 9103, o n.º 1 despacho n.º 7114/2009, de 19 de Fevereiro, rectifica-se que onde se lê «Capitão-de-mar-e-guerra [nome]» deve ler-se «Capitão-de-fragata [nome]».
 
 12 de Março de 2009. - O Comandante-Geral da Polícia Marítima, José Manuel Penteado e Silva Carreira, vice-almirante.
 

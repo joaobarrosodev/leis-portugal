@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 10/2006 (2.ª série)
 
-Declaração n.º 10/2006 (2.ª série). - Considerando que a execução do projecto de assistência técnica - plano de formação, organização e apetrechamento do Centro de Formação Profissional Comandante Hoji Ya Henda está concluído e que, portanto, deixou de fazer sentido a autorização de encargos em anos económicos futuros relativa ao mesmo, dá-se sem efeito a publicação no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2005, do despacho conjunto n.º 217/2005, de 28 de Fevereiro, dos Ministros das Finanças e da Administração Pública e dos Negócios Estrangeiros e das Comunidades Portuguesas.
+Declaração n.º 10/2006 (2.ª série). - Considerando que a execução do projecto de assistência técnica - plano de formação, organização e apetrechamento do Centro de Formação Profissional Comandante [nome] está concluído e que, portanto, deixou de fazer sentido a autorização de encargos em anos económicos futuros relativa ao mesmo, dá-se sem efeito a publicação no Diário da República, 2.ª série, n.º 48, de 9 de Março de 2005, do despacho conjunto n.º 217/2005, de 28 de Fevereiro, dos Ministros das Finanças e da Administração Pública e dos Negócios Estrangeiros e das Comunidades Portuguesas.
 
 30 de Dezembro de 2005. - Pelo Ministro de Estado e dos Negócios Estrangeiros, João Titterington Gomes Cravinho, Secretário de Estado dos Negócios Estrangeiros e da Cooperação. - O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos.

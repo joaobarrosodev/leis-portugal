@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 902/2009
 
-Rectificação ao aviso n.º 4775/2009, publicado no Diário da República n.º 43 de 3 de Março, relativo à nomeação para o cargo de Secretária do Gabinete de Apoio Pessoal: Onde se lê "Cláudia Gisele Rocha Babo" deve ler-se "Cláudia Isabel Rocha de Sousa Babo".
+Rectificação ao aviso n.º 4775/2009, publicado no Diário da República n.º 43 de 3 de Março, relativo à nomeação para o cargo de Secretária do Gabinete de Apoio Pessoal: Onde se lê "[nome]" deve ler-se "[nome]".
 
 10 de Março de 2009. - O Presidente da Câmara, Pedro Oliveira Pinto.
 

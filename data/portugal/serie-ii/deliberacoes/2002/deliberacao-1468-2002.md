@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1468/2002
 
-Deliberação n.º 1468/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa Fresenius Kabi Pharma Portugal, Lda., de harmonização de datas de autorização de introdução no mercado do medicamento Água Esterilizada para Injectáveisd, solvente para uso parentérico, 100%, AIM de 9 de Setembro de 1999, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a autorização de introdução no mercado do medicamento indicado será válida até 31 de Janeiro de 2003, devendo a empresa Fresenius Kabi Pharma Portugal, Lda., requererer a sua renovação, nos termos do artigo 13.º citado, até 31 de Outubro de 2002, sob pena de caducidade.
+Deliberação n.º 1468/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento deliberou, ao abrigo do disposto no artigo 110.º, n.º 1, do Código do Procedimento Administrativo, conjugado com o artigo 13.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, na sua redacção actual, deferir o pedido formulado pela empresa [nome], Lda., de harmonização de datas de autorização de introdução no mercado do medicamento Água Esterilizada para Injectáveisd, solvente para uso parentérico, 100%, AIM de 9 de Setembro de 1999, que consiste na renúncia a parte do prazo de validade daquela autorização. Em conformidade, a autorização de introdução no mercado do medicamento indicado será válida até 31 de Janeiro de 2003, devendo a empresa [nome], Lda., requererer a sua renovação, nos termos do artigo 13.º citado, até 31 de Outubro de 2002, sob pena de caducidade.
 
 10 de Setembro de 2002. - O Conselho de Administração: Rui Santos Ivo, presidente - António Faria Vaz, vice-presidente - António Marques da Costa, vice-presidente - Manuel Neves Dias, vogal - Alexandra Bordalo, vogal.

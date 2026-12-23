@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 1165/2003 (2.ª série)
 
-Portaria n.º 1165/2003 (2.ª série). - Considerando que a licenciada Maria Cândida Pereira, inspectora superior do quadro de pessoal da extinta Inspecção-Geral da Segurança Social, exerce, desde 7 de Dezembro de 1999, funções dirigentes e reúne as condições para ser promovida na categoria de inspector superior principal e que requereu a criação do correspondente lugar;
+Portaria n.º 1165/2003 (2.ª série). - Considerando que a licenciada [nome], inspectora superior do quadro de pessoal da extinta Inspecção-Geral da Segurança Social, exerce, desde 7 de Dezembro de 1999, funções dirigentes e reúne as condições para ser promovida na categoria de inspector superior principal e que requereu a criação do correspondente lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 5, 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 98/2001 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 20 de Dezembro de 2000:
 
-Dr. Rui António Correia Monteiro, assistente graduado da carreira médica de clínica geral, do quadro da Sub-Região de Saúde de Setúbal, Centro de Saúde do Bonfim - promovido, ao abrigo do disposto no artigo 32.º do [Decreto-Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-1999-172108), à categoria de chefe de serviço da carreira médica de clínica geral, em lugar criado e a extinguir quando vagar do mesmo Centro de Saúde, conforme a portaria n.º 1995/2000, produzindo efeitos a 20 de Fevereiro de 1999, considerando-se exonerado da anterior categoria a partir da data de aceitação do novo lugar.
+Dr. [nome], assistente graduado da carreira médica de clínica geral, do quadro da Sub-Região de Saúde de Setúbal, Centro de Saúde do Bonfim - promovido, ao abrigo do disposto no artigo 32.º do [Decreto-Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-1999-172108), à categoria de chefe de serviço da carreira médica de clínica geral, em lugar criado e a extinguir quando vagar do mesmo Centro de Saúde, conforme a portaria n.º 1995/2000, produzindo efeitos a 20 de Fevereiro de 1999, considerando-se exonerado da anterior categoria a partir da data de aceitação do novo lugar.
 
 21 de Dezembro de 2000. - A Presidente do Conselho de Administração, Ana Jorge.

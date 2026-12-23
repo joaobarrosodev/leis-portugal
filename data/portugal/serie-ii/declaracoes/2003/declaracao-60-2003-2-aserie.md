@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ validation:
 
 # Declaração n.º 60/2003 (2.ª série)
 
-Declaração n.º 60/2003 (2.ª série). - Torna-se público que, por despacho do director-geral de 22 de Janeiro de 2003, foi registado o Plano de Pormenor de Vila Velha no âmbito do Programa Polis Vila Real, no município de Vila Real, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
+Declaração n.º 60/2003 (2.ª série). - Torna-se público que, por despacho do director-geral de 22 de Janeiro de 2003, foi registado o Plano de Pormenor de Vila Velha no âmbito do Programa [nome], no município de Vila Real, cujo Regulamento, planta de implantação e planta de condicionantes se publicam em anexo.
 
 Nos termos da alínea c) do n.º 3 do artigo 148.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, publica-se também em anexo a deliberação da Assembleia Municipal de Vila Real de 18 de Novembro de 2002 que aprovou o Plano.
 
@@ -163,7 +165,7 @@ Certidão
 
 Certifico que na segunda reunião da sessão extraordinária da Assembleia Municipal realizada no dia 18 de Novembro de 2002 consta, entre outros, o assunto seguinte:
 
-Apreciar e deliberar sobre a aprovação do Plano de Pormenor de Vila Velha no âmbito do Programa Polis Vila Real, nos termos do artigo 69.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, em conjugação com a alínea a) do n.º 3 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro (deliberação do executivo de 30 de Outubro de 2002).
+Apreciar e deliberar sobre a aprovação do Plano de Pormenor de Vila Velha no âmbito do Programa [nome], nos termos do artigo 69.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, em conjugação com a alínea a) do n.º 3 do artigo 53.º do [Decreto-Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1999-323948), de 18 de Setembro, na redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro (deliberação do executivo de 30 de Outubro de 2002).
 
 Deliberação - aprovado, por maioria.
 
@@ -189,7 +191,7 @@ O Plano de Pormenor de Vila Velha abrange uma área de 6,2 ha, estando assinalad
 
 ###### Artigo 3.º — Objectivos e estratégia
 
-O Plano de Pormenor de Vila Velha, Programa Polis Vila Real, tem por objectivo a preservação do património edificado e arqueológico da respectiva área de intervenção, o estabelecimento das regras de utilização do solo e das condições da sua edificação visando a requalificação urbana de um modo geral e em particular os seguintes itens:
+O Plano de Pormenor de Vila Velha, Programa [nome], tem por objectivo a preservação do património edificado e arqueológico da respectiva área de intervenção, o estabelecimento das regras de utilização do solo e das condições da sua edificação visando a requalificação urbana de um modo geral e em particular os seguintes itens:
 
 a) Obstar à desertificação da Vila Velha, vocacionando-a para novos usos residenciais e actividades de lazer e turismo;
 

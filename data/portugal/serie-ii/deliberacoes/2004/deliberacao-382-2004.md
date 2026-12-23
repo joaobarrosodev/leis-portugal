@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -332,36 +334,36 @@ Total destes três anos - 6 créditos.
 
 1.º semestre:
 
-1) "Problemáticas das culturas ibéricas na época moderna", Maria de Lurdes Correia Fernandes - trinta horas, 2 créditos, 9 ECTS;
+1) "Problemáticas das culturas ibéricas na época moderna", [nome] - trinta horas, 2 créditos, 9 ECTS;
 
-2) "Crítica textual", Rogelio Ponce de León Romeo - trinta horas, 2 créditos, 9 ECTS;
+2) "Crítica textual", [nome] - trinta horas, 2 créditos, 9 ECTS;
 
-3) "Cultura e religião na época moderna", Pedro Tavares - trinta horas, 2 créditos, 9 ECTS;
+3) "Cultura e religião na época moderna", [nome] - trinta horas, 2 créditos, 9 ECTS;
 
-4) "Geografia histórica da península ibérica" - João Garcia, trinta horas, 2 créditos, 9 ECTS.
+4) "Geografia histórica da península ibérica" - [nome], trinta horas, 2 créditos, 9 ECTS.
 
 2.º semestre - o aluno deverá escolher duas disciplinas do grupo I e duas do grupo II:
 
 Grupo I:
 
-1) Biografia e Hagiografia na Península Ibérica na Época Moderna, Maria de Lurdes Correia Fernandes - trinta horas, 2 créditos, 8 ECTS;
+1) Biografia e Hagiografia na Península Ibérica na Época Moderna, [nome] - trinta horas, 2 créditos, 8 ECTS;
 
-2) Historiografia gramatical na Penísula Ibérica na Época Moderna - Rogelio Ponce de León, 30 horas, 2 créditos, 8 ECTS.
+2) Historiografia gramatical na Penísula Ibérica na Época Moderna - [nome], 30 horas, 2 créditos, 8 ECTS.
 
 3) Ciência e Literatura na Península Ibérica no Século XVIII, Zulmira C Santos - trinta horas, 2 créditos, 8 ECTS.
 
 Grupo II:
 
-1) Religião e Política: Contexto Ibérico da Diplomacia Portuguesa dos Séculos XVII e XVIII, Pedro Tavares - quinze horas, 1 crédito, 4 ECTS;
+1) Religião e Política: Contexto Ibérico da Diplomacia Portuguesa dos Séculos XVII e XVIII, [nome] - quinze horas, 1 crédito, 4 ECTS;
 
-2) Cartografia Antiga da Península Ibérica, João Garcia - quinze horas, 1 crédito, 4 ECTS;
+2) Cartografia Antiga da Península Ibérica, [nome] - quinze horas, 1 crédito, 4 ECTS;
 
-3) Relações de sucessos na Península Ibérica na Época Moderna - Ana Martínez Pereira - quinze horas, 1 crédito, 4 ECTS.
+3) Relações de sucessos na Península Ibérica na Época Moderna - [nome] - quinze horas, 1 crédito, 4 ECTS.
 
 Comissão coordenadora do curso:
 
-Maria de Lurdes Correia Fernandes (presidente).
+[nome] (presidente).
 
-Pedro Vilas Boas Tavares.
+[nome].
 
-Rogelio Ponce de León Romeo.
+[nome].

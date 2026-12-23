@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,17 +91,17 @@ Assim, onde se lê:
 
 "[...]
 
-Margarida de Araújo Capucho Miletto e Simone Marisa Oliveira Faria, integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Moure e Ribeira do Neiva [...]
+[nome], integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Moure e Ribeira do Neiva [...]
 
-Elisabete dos Santos Sousa, Bernardete Eliana Martins Sousa, Nadine Sofia Oliveira Araújo, Susana Paula Pereira Fernandes e Dalila Conceição Silva Reis, integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Moure e Ribeira do Neiva [...]"
+[nome], [nome], [nome], [nome], integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Moure e Ribeira do Neiva [...]"
 
 deve ler-se:
 
 "[...]
 
-Margarida de Araújo Capucho Miletto e Simone Marisa Oliveira Faria, integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Prado [...]
+[nome], integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Prado [...]
 
-Elisabete dos Santos Sousa, Bernardete Eliana Martins Sousa, Nadine Sofia Oliveira Araújo, Susana Paula Pereira Fernandes e Dalila Conceição Silva Reis, integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Vila Verde [...]".
+[nome], [nome], [nome], [nome], integradas na carreira/categoria de Assistente Operacional, para desempenharem funções no Serviço de Educação - Agrupamento de Escolas de Vila Verde [...]".
 
 16 de outubro de 2024. - O Vereador do Pelouro da Educação, Ação Social e Desenvolvimento Económico, Dr. Manuel de Oliveira Lopes.
 

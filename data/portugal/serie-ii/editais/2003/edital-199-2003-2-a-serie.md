@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,23 +92,23 @@ validation:
 
 # Edital n.º 199/2003 (2.ª série)
 
-Edital n.º 199/2003 (2.ª série). - Por despacho de 3 de Fevereiro de 2003 do reitor da Universidade Técnica de Lisboa, professor José Dias Lopes da Silva, é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo edital n.º 772/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 118, de 22 de Maio de 2002, para provimento de quatro lugares de professor catedrático do Grupo II - Gestão do Instituto Superior de Economia e Gestão, nos seguintes termos:
+Edital n.º 199/2003 (2.ª série). - Por despacho de 3 de Fevereiro de 2003 do reitor da Universidade Técnica de Lisboa, professor [nome], é constituído, de acordo com o estabelecido no artigo 45.º do [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, ratificado pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho, o júri do concurso documental aberto pelo edital n.º 772/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 118, de 22 de Maio de 2002, para provimento de quatro lugares de professor catedrático do Grupo II - Gestão do Instituto Superior de Economia e Gestão, nos seguintes termos:
 
 Presidente - Reitor da Universidade Técnica de Lisboa.
 
 Vogais:
 
-Doutor José Manuel Trindade Neves Adelino, professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Economia da Universidade Nova de Lisboa.
 
-Doutor Manuel José da Rocha Armada, professor catedrático da Escola de Economia e Gestão da Universidade do Minho.
+Doutor [nome], professor catedrático da Escola de Economia e Gestão da Universidade do Minho.
 
 Doutora Minoo Farhangmehr, professora catedrática da Escola de Economia e Gestão da Universidade do Minho.
 
-Doutor Nuno João de Oliveira Valério, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor João da Silva Ferreira, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
-Doutor Vítor Fernando da Conceição Gonçalves, professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
+Doutor [nome], professor catedrático do Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa.
 
 (Não carece de visto do Tribunal de Contas.)
 

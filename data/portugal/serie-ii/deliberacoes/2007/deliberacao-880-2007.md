@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1179212:por
 title: Deliberação n.º 880/2007
 short_title: null
-summary: Autorizada a acumulação de funções privadas do assistente graduado de cirugia geral João Manuel Victor de Almeida
+summary: Autorizada a acumulação de funções privadas do assistente graduado de cirugia geral [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 880/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 15 de Março de 2007, foi autorizada a acumulação de funções privadas no Centro Médico Nacional, S. A., e no Gabinete Médico Legal de Beja a João Manuel Victor de Almeida, assistente graduado de cirurgia geral do quadro de pessoal do Hospital José Joaquim Fernandes, Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 15 de Março de 2007, foi autorizada a acumulação de funções privadas no Centro Médico Nacional, S. A., e no Gabinete Médico Legal de Beja a [nome], assistente graduado de cirurgia geral do quadro de pessoal do Hospital José [nome], Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 24 de Abril de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

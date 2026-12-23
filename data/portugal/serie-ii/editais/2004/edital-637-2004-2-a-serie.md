@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,19 +156,19 @@ g) Lista completa dos documentos apresentados.
 
 8 - Constituição do júri - o júri tem a seguinte constituição:
 
-Presidente - Professora-coordenadora Nídia Maria Dias Azinheira Rebelo Braz.
+Presidente - Professora-coordenadora [nome].
 
 Vogais efectivos:
 
-Professora-coordenadora Maria Emília Pinto dos Santos (Escola Superior de Saúde do Alcoitão).
+Professora-coordenadora [nome] (Escola Superior de Saúde do Alcoitão).
 
-Professora-adjunta Ana Paula Fonseca da Costa Carvalho.
+Professora-adjunta [nome].
 
 Vogais suplentes:
 
-Professora-coordenadora Maria José Baltazar dos Reis de Pinto Gouveia.
+Professora-coordenadora [nome].
 
-Professora-adjunta Maria Dulce da Mota Antunes de Oliveira Estêvão.
+Professora-adjunta [nome].
 
 A presidente do júri será substituída, nas suas faltas e impedimentos, pela 1.ª vogal efectiva.
 

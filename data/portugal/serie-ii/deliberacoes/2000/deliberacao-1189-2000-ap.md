@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1189/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 31 de Maio de 2000:
 
-Maria Augusta Almeida Mendes Borga, enfermeira graduada do quadro do Hospital de Júlio de Matos - nomeada, precedendo concurso, enfermeira, nível 1, escalão 6, índice 190, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 1 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço. Tendo em conta o [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, à data da nomeação passará a enfermeira graduada, por já possuir os anos necessários à categoria. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro do Hospital de Júlio de Matos - nomeada, precedendo concurso, enfermeira, nível 1, escalão 6, índice 190, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos a 1 de Junho de 2000, por ter sido declarada a urgente conveniência de serviço. Tendo em conta o [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, à data da nomeação passará a enfermeira graduada, por já possuir os anos necessários à categoria. (Isento de fiscalização prévia do Tribunal de Contas.)
 
-26 de Junho de 2000. - A Enfermeira-Directora, Amélia Cepa Matias.
+26 de Junho de 2000. - A Enfermeira-Directora, [nome].

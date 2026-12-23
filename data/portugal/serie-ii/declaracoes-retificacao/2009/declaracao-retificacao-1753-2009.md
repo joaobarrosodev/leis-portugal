@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1753/2009
 
-Por ter saído com inexactidão o despacho n.º 15331/2009, publicado no Diário da República, 2.ª série, n.º 129 de 7 de Julho de 2009, onde se lê "isabete da Cruz Dias" deve ler-se "Elisabete da Cruz Dias".
+Por ter saído com inexactidão o despacho n.º 15331/2009, publicado no Diário da República, 2.ª série, n.º 129 de 7 de Julho de 2009, onde se lê "isabete da [nome]" deve ler-se "[nome]".
 
 13 de Julho de 2009. - A Directora, Maria de Fátima Moreira Borges.
 

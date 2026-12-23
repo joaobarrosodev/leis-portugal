@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -184,7 +186,7 @@ b) Os candidatos da lista de suplentes têm cinco dias úteis, a partir da data 
 
 Regulamento do mestrado em Artes do Vidro
 
-8.1 - Funcionamento - o curso terá uma comissão coordenadora constituída pelo proponente, professor Carvalho e Melo da FBAUL, pelo professor Michael E. Taylor e pelo investigador-coordenador Doutor António Pires de Matos.
+8.1 - Funcionamento - o curso terá uma comissão coordenadora constituída pelo proponente, professor [nome], pelo professor [nome] e pelo investigador-coordenador Doutor [nome].
 
 8.2 - Áreas científicas e unidades de crédito:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 491/2001 (2.ª série)
 
-Edital n.º 491/2001 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
+Edital n.º 491/2001 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
 
 1 - Autorizado por seu despacho de 26 de Junho de 2001, encontra-se aberto, pelo prazo de 30 dias seguidos a contar da publicação deste edital no Diário da República, concurso documental para a admissão de um assistente do 1.º triénio para a área científica de Mecânica dos Sólidos e Estruturas, para o Departamento de Mecânica Aplicada, para integrar o corpo docente da Escola Superior de Tecnologia e Gestão de Bragança deste Instituto Politécnico.
 
@@ -154,12 +156,12 @@ h) Certidão de registo criminal.
 
 8 - O júri terá a seguinte constituição:
 
-Presidente - Prof. Doutor Paulo Jorge de Melo Matias Faria de Vila Real, professor associado da Universidade de Aveiro.
+Presidente - Prof. Doutor [nome], professor associado da Universidade de Aveiro.
 
 Vogais:
 
-Mestra Maria da Conceição Baixinho Figueiredo Dias, professora-adjunta da Escola Superior de Tecnologia e Gestão de Bragança.
+[nome], professora-adjunta da Escola Superior de Tecnologia e Gestão de Bragança.
 
-Mestre Pedro Nuno Gonçalves Nogueiro, professor-adjunto da Escola Superior de Tecnologia de Gestão de Mirandela.
+Mestre [nome], professor-adjunto da Escola Superior de Tecnologia de Gestão de Mirandela.
 
 28 de Junho de 2001. - O Presidente, Dionísio Afonso Gonçalves.

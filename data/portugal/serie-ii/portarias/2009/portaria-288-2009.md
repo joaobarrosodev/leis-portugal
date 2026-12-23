@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,40 +98,40 @@ Quadro de Oficiais PILAV
 
 Tenente:
 
-ALF PILAV 130722-D Ricardo Miguel de Oliveira e Santos BA1
+ALF PILAV [número] [nome] BA1
 
-ALF PILAV 130772-L João Manuel dos Santos Marreiros BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 130771-B Pedro Manuel Amaro Sampaio Hilário BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 130730-E Diamantino José Costa Ferreira BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131413-A Jorge Alexandre Valente Lobo BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 130695-C Hugo Filipe Almeida Máximo BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131531-F Tomás Filipe Esperança Virgílio BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131425-E Gonçalo Jorge Veiga Trindade BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131433-F Diogo Miguel Beja Pereira Bento BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131444-A Guilherme Alexandre Monteiro Borges Lopes Guerra BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131447-F João Miguel Martins Gonçalves BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131449-B Pedro Alves Luís BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131454-J Gonçalo Manuel Dias Silva Mourato BA6
+ALF PILAV [número] [nome] BA6
 
-ALF PILAV 131535-J Ayaz Manuel Flores Lakhani BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 131424-G Luís Manuel do Bem Nunes da Rocha BA11
+ALF PILAV [número] [nome] BA11
 
-ALF PILAV 130702-K Pedro Gonçalo Pereira Bernardo de Lemos Martins BA11
+ALF PILAV [número] [nome] BA11
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT08.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12 do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+1 de Outubro de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais TMMA:
 
 Major:
 
-CAP TMMA Q (059731-H) Carlos Manuel Santos de Jesus - SDFA.
+CAP TMMA Q ([número]) [nome] - SDFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMMA (059767-J) Carlos Manuel Vicente Neves, verificada em 15 de Fevereiro de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TMMA ([número]) [nome], verificada em 15 de Fevereiro de 2002.
 
 Conta a antiguidade e os efeitos administrativos desde 15 de Fevereiro de 2002.
 

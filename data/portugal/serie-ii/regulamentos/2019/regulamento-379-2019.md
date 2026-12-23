@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,7 +156,7 @@ As alterações legislativas, entretanto, verificadas, introduziram algumas modi
 
 Considerando que a fiscalização do cumprimento das disposições do Código da Estrada e legislação complementar incumbe às Câmaras Municipais, nas vias públicas sob a respetiva jurisdição, podendo tal competência ser exercida, pelo pessoal de fiscalização de empresas públicas municipais designado para o efeito e que, como tal seja considerado ou equiparado a autoridade ou seu agente, conforme decorre respetivamente do disposto na alínea d) do n.º 1 e da alínea c) do n.º 2 do artigo 5 do DL n.º 44/2005 de 23 de fevereiro.
 
-Por contrato de delegação de poderes o Município da Nazaré delegou na Nazaré Qualifica, E. M. Unipessoal, Lda., os poderes e competências de fiscalização do estacionamento público urbano, no Município da Nazaré, sujeito ao pagamento de taxa, em zonas devidamente delimitadas e sinalizadas da via ou vias sob jurisdição municipal e parques de estacionamento, no subsolo ou à superfície em cumprimento do Código da Estrada e Legislação Complementar, nos quais se incluem os poderes de bloqueamento e remoção de veículos, bem como, os poderes necessários para cobrar, liquidar e arrecadar as taxas, preços e coimas respetivas, com exceção de tudo o que diga respeito à eventual atribuição do selo de residente;
+Por contrato de delegação de poderes o Município da Nazaré delegou na [nome], E. M. Unipessoal, Lda., os poderes e competências de fiscalização do estacionamento público urbano, no Município da Nazaré, sujeito ao pagamento de taxa, em zonas devidamente delimitadas e sinalizadas da via ou vias sob jurisdição municipal e parques de estacionamento, no subsolo ou à superfície em cumprimento do Código da Estrada e Legislação Complementar, nos quais se incluem os poderes de bloqueamento e remoção de veículos, bem como, os poderes necessários para cobrar, liquidar e arrecadar as taxas, preços e coimas respetivas, com exceção de tudo o que diga respeito à eventual atribuição do selo de residente;
 
 Numa lógica de custo/benefício indissociável da entrada em vigor do presente Regulamento, e considerando que a sua natureza jurídica é, exclusivamente, executória e subordinada ao regime jurídico em vigor, importa, aqui, destacar que a latitude das medidas nele consagradas têm como objetivo central a devida clarificação e operacionalização do conjunto de conceitos e ou soluções procedimentais, legalmente consagradas, clarificação essa que irá, seguramente, beneficiar a simplificação da aprovação e execução dos procedimentos administrativos em causa.
 
@@ -258,7 +260,7 @@ Título de Estacionamento
 
 1 - A Tabela Geral das Taxas a aplicar nas zonas de estacionamento de duração limitada consta do Anexo II que faz parte integrante do presente Regulamento.
 
-2 - As taxas são cobradas pela empresa municipal Nazaré Qualifica, E. M. Unipessoal, Lda., no exercício das competências que lhe foram delegadas pelo Município da Nazaré.
+2 - As taxas são cobradas pela empresa municipal [nome], E. M. Unipessoal, Lda., no exercício das competências que lhe foram delegadas pelo Município da Nazaré.
 
 3 - O período mínimo de cobrança não poderá exceder os 15 minutos, de acordo com a taxa aprovada para a zona.
 
@@ -280,7 +282,7 @@ f) Outros veículos autorizados pela Câmara Municipal da Nazaré, em casos exce
 
 ###### Artigo 11.º — Exclusão de Responsabilidade
 
-O pagamento das taxas e preços por ocupação de lugares de estacionamento não constitui o Município da Nazaré nem a Nazaré Qualifica, E. M., Unipessoal Lda., em qualquer tipo de responsabilidade perante o utilizador, por eventuais danos, furtos, perdas ou deteriorações dos veículos ou dos bens que se encontrem no seu interior quando os veículos se encontrem em zonas de estacionamento.
+O pagamento das taxas e preços por ocupação de lugares de estacionamento não constitui o Município da Nazaré nem a [nome], E. M., [nome]., em qualquer tipo de responsabilidade perante o utilizador, por eventuais danos, furtos, perdas ou deteriorações dos veículos ou dos bens que se encontrem no seu interior quando os veículos se encontrem em zonas de estacionamento.
 
 ###### Artigo 12.º — Equipamento
 
@@ -414,7 +416,7 @@ No interior das zonas de estacionamento de duração limitada, o estacionamento 
 
 ###### Artigo 25.º — Competência de Fiscalização
 
-1 - A fiscalização do cumprimento das disposições constantes do presente Regulamento é da competência das autoridades policiais, da Câmara Municipal e da empresa municipal Nazaré Qualifica, E. M. Unipessoal, Lda., no exercício das competências, poderes e prerrogativas de autoridade que lhe foram delegadas para o efeito pela Câmara Municipal, com as limitações decorrentes dos respetivos estatutos e será exercida através do pessoal da fiscalização designado para o efeito e que, como tal, seja considerado equiparado a autoridade ou seu agente, após credenciação pela Autoridade Nacional de Segurança Rodoviária.
+1 - A fiscalização do cumprimento das disposições constantes do presente Regulamento é da competência das autoridades policiais, da Câmara Municipal e da empresa municipal [nome], E. M. Unipessoal, Lda., no exercício das competências, poderes e prerrogativas de autoridade que lhe foram delegadas para o efeito pela Câmara Municipal, com as limitações decorrentes dos respetivos estatutos e será exercida através do pessoal da fiscalização designado para o efeito e que, como tal, seja considerado equiparado a autoridade ou seu agente, após credenciação pela Autoridade Nacional de Segurança Rodoviária.
 
 2 - O pessoal de fiscalização deterá as competências e prerrogativas de autoridade pública destinadas à fiscalização, nos termos da lei e normas regulamentares aplicáveis, do cumprimento de todas as disposições legais e do presente regulamento municipal, dispondo dos mais amplos poderes administrativos e de autoridade cuja delegação seja em direito, permitida.
 

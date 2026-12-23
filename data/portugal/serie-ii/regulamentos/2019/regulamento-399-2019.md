@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -122,7 +124,7 @@ a) Brasão: Escudo de prata, com uma faixeta ondeada de azul, entre a faixeta fl
 
 b) Brocante: régua T de ouro, guarnecida de negro e posta em pala;
 
-c) Envolve o escudo pela parte superior, um listel com a frase em latim «PAULO MAJORA CANAMUS», escrita em caracteres góticos minúsculos;
+c) Envolve o escudo pela parte superior, um listel com a frase em latim «[nome]», escrita em caracteres góticos minúsculos;
 
 d) Todo o conjunto é circundado pela frase, em maiúsculas, OET - ORDEM DOS ENGENHEIROS TÉCNICOS.
 
@@ -240,7 +242,7 @@ b) A individualidades de reconhecido mérito, em cerimónias relevantes para a O
 
 a) A Face A é composta pela imagem de arquivo do Boletim do Grémio Técnico Português, com a insígnia da Ordem no centro inferior circundado com a frase MAIS DE 160 ANOS AO SERVIÇO DA ENGENHARIA, na parte superior e na parte inferior 1852 - ACOP - GRÉMIO TÉCNICO PORTUGUÊS - APET - ANET - OET - 2015;
 
-b) A Face B é composta pela imagem de arquivo do Grémio Técnico Português, com um listel com a frase em latim «PAULO MAJORA CANAMUS», escrita em carateres góticos maiúsculos, sendo circuncidado pela frase LEI N.º 157/2015 - UMA NOVA ERA PARA OS ENGENHEIROS TÉCNICOS, na parte superior, e na parte inferior O ORGULHO DE SER E SABER SER ENGENHEIRO TÉCNICO.
+b) A Face B é composta pela imagem de arquivo do Grémio Técnico Português, com um listel com a frase em latim «[nome]», escrita em carateres góticos maiúsculos, sendo circuncidado pela frase LEI N.º 157/2015 - UMA NOVA ERA PARA OS ENGENHEIROS TÉCNICOS, na parte superior, e na parte inferior O ORGULHO DE SER E SABER SER ENGENHEIRO TÉCNICO.
 
 3 - A medalha é cunhada em dourado (apenas atribuída pelo Bastonário) ou em prateado (atribuída pelo Bastonário e pelos Presidentes da Secções Regionais), com a insígnia da Ordem dos Engenheiros Técnicos a cores, de acordo com o referido no n.º 1 do artigo 1.º
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,232 +94,232 @@ Grupo/Carreira/Nome ... Categoria anterior ... Categoria a 1 deJulho de 2000
 
 Pessoal auxiliar:
 
-Adelaide Maria Potra Mocho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Adélia Casinha Teles ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Aida Nascimento Carvalho Almeida ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Alda Maria Sousa Martins Baptista ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Angelina Faria Guimarães ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Angelino de Jesus Duarte Penas ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-António Amândio Ferreira Afonso ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Arminda Maria Barão Fernandes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Arminda das Neves dos Santos Mendes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Carlota da Conceição Barros Rodrigues Correia Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Celestino Duarte Jesus Francisco ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Cidália Belchior Lima ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Custódia Maria Grilo Maurício Guerreiro Moreira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Dália Maria Rainho Gracio Tavares Coelho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Dicelina da Conceição Almeida ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Domingas Paula de Brito Gomes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Domingos de Matos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Domingos Matos Estevão ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Ermelinda Cabeleira Santos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Ester da Conceição Gomes Gonçalves Osório ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Fátima do Céu Ferreira Elias ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Felisbela Coelho Gonçalves Rodrigues ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Fernanda da Conceição Lourenço Ferreira Marques ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Florinda Ribeiro Fernandes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Francisca Dores Santos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Guiomar da Conceição Nunes Santos Torcato ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Helena Alves Ramos Santiago Rodrigues Nascimento ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Hermínia Maria Denões Carreira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Idalina da Conceição Santos Corte Real ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Ilda da Ascenção Costa Santos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Ilda Conceição Espírito Santo Pereira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Ilda Remédios Francisco de Magalhães ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Isabel Maria da Mota de Azevedo Duarte ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Isaura Coelho Vasconcelos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Isaura Rosa César ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-José Manuel Rosa Oliveira Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-José Teixeira Cunha ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Judite Maria Vidal Ramos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Júlia Celeste Costa Leão Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Libânia Batista Gonçalves Mendes Lourenço ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Lídia Ferreira Galante Veiga ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Lúcia Fátima Gonçalves Barbosa Nunes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Lurdes Gertrudes Silva Carvalho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Luzia da Costa Morgado de Oliveira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Manuel Francisco Ribeiro Chaves ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Manuel Joaquim Silva Batista ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Alice Lourenço Louro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Alice Ribeiro Cardoso ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Amélia de Oliveira Marques ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Amélia Silva Lino ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Antónia Catalino Oliveira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Armanda Oliveira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Balbina Santana Brasão Faviana .... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] .... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Cândida Martins Miguel ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Cândida Silva Sapo ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Cardoso Gonçalves ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria do Carmo Ribeiro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Carolina Céu Botelho Almeida ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Carolina Martins Cautela Dias ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria da Conceição Santos Almeida Lúcio Santos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria da Conceição Costa Rodrigues ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria da Conceição Gonçalves Moreira Duarte ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria da Conceição Serra Pinto Mendes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Cristina Vaz Afonso ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Custódia Gonçalves Rodrigues Moreira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Dolores Sobral Marcelino Peixinho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Fátima Aguiar Monteiro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Fátima Almeida Borralho Malha Santos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Fátima Barquinha Romeiro Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Fátima Ferreira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Fátima Horta Dias Lázaro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Fátima Pires Trilho Simões ... Auxiliar de acção médica ... Auxiliar de acção médica principal.4$P Maria Fernanda Marques Oliveira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.4$P [nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Fernanda Martins Pereira Ângelo ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Fernanda Tavares Leal Fonseca ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria da Graça Pereira Carneiro Gonçalves ... Auxiliar de acção médica ... Auxiliar de acção médica principal.4$P Maria da Graça Pires Vaz Afonso ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.4$P [nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Guilhermina Silva Santos Monteiro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Helena Narciso Pereira Lopes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Irene Monteiro Rita Pinto ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Isabel Mendes Martins Pinto ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Isabel Fernandes Sousa Rocha ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Isaura Correia Coelho Lopes ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Jesus Travisco Moura Monteiro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria José Gomes Rodrigues ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria José dos Santos Marques ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Julieta Lourenço ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Leonarda Jesus Fialho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Luciana Conceição Mera ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Ludovina Ré Coelho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Luísa Oliveira Marreiros Roque Reis ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Lurdes Antunes Oliveira Guimarães ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Lurdes Costa Ramos Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria de Lurdes Ferreira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Madalena Alves Carvalho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Manuela Galvão Silva Teixeira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Perpétua Caetano ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Rosa Marques Pires Neto ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Rosa Miranda Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria do Rosário Bernardino ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria do Rosário Freire ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Teresa Pereira Esteves ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Maria Urbana Silva Ladeira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Marina Manuela Santos Pinho ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Noémia da Conceição Ferreira Cabaco Ripado ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Olinda Santos Dias ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Palmira Pereira Carneiro ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Palmira Rosário Possidónio Gonçalves Santos ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Raul Alves da Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Rita Maria Alves Gonçalves ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Rogério Manuel Leitão Xavier Pereira ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Rui Coelho Franco ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Séfora Maria Neves Gaveta Mestre ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Teresa da Conceição Chambel Antão ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Virgínia de Jesus Escada da Silva ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
-Vítor Manuel Ribeiro Delgado ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
+[nome] ... Auxiliar de acção médica ... Auxiliar de acção médica principal.
 
 16 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -169,7 +171,7 @@ h) Entidades que, não estando sedeadas no Concelho, pretendam realizar estágio
 
 1 - O recinto desportivo é composto por um edifício, com dois balneários/vestiários/duches, duas salas de serventia aos árbitros, duas salas técnicas, uma bancada, uma área de jogo e duas áreas de circulação.
 
-2 - O recinto desportivo dispõe ainda de uma zona de paragem e estacionamento com rampa de acesso e capacidade para estacionamento de 17 carros. Este local situa-se na Estrada Regional 1-2 de Ponta Delgada em frente ao recinto, contudo não é de serventia exclusiva, tratando-se de um estacionamento público.
+2 - O recinto desportivo dispõe ainda de uma zona de paragem e estacionamento com rampa de acesso e capacidade para estacionamento de 17 carros. Este local situa-se na Estrada [morada]-2 de Ponta Delgada em frente ao recinto, contudo não é de serventia exclusiva, tratando-se de um estacionamento público.
 
 ###### Artigo 5.º — Área
 
@@ -259,7 +261,7 @@ O Pavilhão Municipal de Ponta Delgada reúne as condições necessárias para a
 
 ###### Artigo 16.º — Paragem e estacionamento de viaturas
 
-O recinto desportivo está próximo de 1 zona de estacionamento com capacidade para 17 veículos, sem lugares reservados a utentes de mobilidade condicionada. O acesso é feito pela Estrada Regional 1-2 de Ponta Delgada e a sua utilização não é restrita uma vez que se trata de um Parque de Estacionamento público de múltipla serventia (Casa do Povo, Pavilhão, RIAC, entre outros).
+O recinto desportivo está próximo de 1 zona de estacionamento com capacidade para 17 veículos, sem lugares reservados a utentes de mobilidade condicionada. O acesso é feito pela Estrada [morada]-2 de Ponta Delgada e a sua utilização não é restrita uma vez que se trata de um Parque de Estacionamento público de múltipla serventia (Casa do Povo, Pavilhão, RIAC, entre outros).
 
 ###### Artigo 17.º — Viaturas pertencentes às forças de segurança, ao Serviço Regional de Proteção Civil e Bombeiros dos Açores, bombeiros e serviços de emergência médica
 

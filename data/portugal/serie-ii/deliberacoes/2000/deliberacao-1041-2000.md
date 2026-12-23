@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1041/2000
 
-Deliberação n.º 1041/2000. - O conselho de administração do Instituto Portuário do Norte, em sua sessão realizada em 29 de Junho de 2000, em conjugação com o despacho do presidente do conselho de administração do Instituto Marítimo-Portuário de 25 de Maio de 2000, deliberou autorizar a requisição de Floriano Fernandes Enes do Vale, pelo período de um ano, para exercer funções no Instituto Portuário do Norte, com efeitos a partir de 1 de Julho de 2000, inclusive, em conformidade com o disposto no artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a categoria de fiscal técnico de obras e apetrechamento portuários (GP 4 - GD 1 - BR 17). (Não carece de visto ou anotação do Tribunal de Contas.)
+Deliberação n.º 1041/2000. - O conselho de administração do Instituto Portuário do Norte, em sua sessão realizada em 29 de Junho de 2000, em conjugação com o despacho do presidente do conselho de administração do Instituto Marítimo-Portuário de 25 de Maio de 2000, deliberou autorizar a requisição de [nome], pelo período de um ano, para exercer funções no Instituto Portuário do Norte, com efeitos a partir de 1 de Julho de 2000, inclusive, em conformidade com o disposto no artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a categoria de fiscal técnico de obras e apetrechamento portuários (GP 4 - GD 1 - BR 17). (Não carece de visto ou anotação do Tribunal de Contas.)
 
 3 de Julho de 2000. - A Presidente do Conselho de Administração, Marcília Montenegro.

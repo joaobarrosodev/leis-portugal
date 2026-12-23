@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ Nos termos do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublic
 
 ###### Artigo 1.º
 
-É autorizada a Guarda Nacional Republicana a assumir os encargos relativos à construção do Posto Territorial da Guarda Nacional Republicana de Almancil, no prédio rústico, sito em Barros de Almancil, descrito na Conservatória do Registo Predial de Loulé sob o n.º 34 182, inscrito na respetiva matriz predial sob o artigo n.º 1119, na Freguesia de Almancil, Concelho de Loulé, até ao montante máximo de (euro) 1.150.000, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Guarda Nacional Republicana a assumir os encargos relativos à construção do Posto Territorial da Guarda Nacional Republicana de Almancil, no prédio rústico, sito em [nome], descrito na Conservatória do Registo Predial [nome] sob o n.º [número] 182, inscrito na respetiva matriz predial sob o artigo n.º [número], na Freguesia de Almancil, Concelho de Loulé, até ao montante máximo de (euro) 1.150.000, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

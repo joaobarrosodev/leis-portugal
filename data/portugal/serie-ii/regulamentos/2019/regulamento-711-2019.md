@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -258,7 +260,7 @@ c) Propor a transformação em projetos das propostas que reúnam todas as condi
 
 2 - Durante a análise das propostas pode haver lugar a contactos com os proponentes sempre que sobre essas persistam dúvidas ou riscos de exclusão, com vista ao seu melhoramento.
 
-3 - Os cidadãos/ãs que não concordarem com a forma de adaptação das propostas a projeto, ou com a não-adaptação de proposta a projeto, poderão reclamar através do email orcamento.participativo@barreiro.pt, no período de consulta pública.
+3 - Os cidadãos/ãs que não concordarem com a forma de adaptação das propostas a projeto, ou com a não-adaptação de proposta a projeto, poderão reclamar através do email [número], no período de consulta pública.
 
 4 - As reclamações que possam surgir serão apreciadas pelos serviços municipais competentes.
 
@@ -362,7 +364,7 @@ Décima sexta
 
 Esclarecimentos
 
-Para mais informações ou esclarecimentos adicionais, poderá ser contactada a equipa do OPBarreiro através do email orcamento.participativo@barreiro.pt.
+Para mais informações ou esclarecimentos adicionais, poderá ser contactada a equipa do OPBarreiro através do email [número].
 
 Décima sétima
 

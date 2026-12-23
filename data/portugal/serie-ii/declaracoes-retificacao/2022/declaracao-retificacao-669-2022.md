@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +93,15 @@ Por ter saído com inexatidão o [Aviso (extrato) n.º 13609/2022](https://diari
 
 Assim, onde se lê:
 
-«Rui Manuel da Costa Melo, no cargo de Chefe da Divisão de Ambiente, com efeitos a 30 de maio de 2022;
+«[nome], no cargo de Chefe da Divisão de Ambiente, com efeitos a 30 de maio de 2022;
 
-Lina Maria Canada Abreu Nunes, no cargo de Chefe da Divisão de Economia e Turismo, com efeitos a 23 de maio de 2022.»
+[nome], no cargo de Chefe da Divisão de Economia e Turismo, com efeitos a 23 de maio de 2022.»
 
 Deve ler-se:
 
-«Rui Manuel da Costa Melo, no cargo de chefe da Divisão de Ambiente, com efeitos a 23 de maio de 2022;
+«[nome], no cargo de chefe da Divisão de Ambiente, com efeitos a 23 de maio de 2022;
 
-Lina Maria Canada Abreu Nunes, no cargo de chefe da Divisão de Economia e Turismo, com efeitos a 30 de maio de 2022.»
+[nome], no cargo de chefe da Divisão de Economia e Turismo, com efeitos a 30 de maio de 2022.»
 
 19 de julho de 2022. - O Presidente da Câmara Municipal, Sérgio Fernando da Silva Costa.
 

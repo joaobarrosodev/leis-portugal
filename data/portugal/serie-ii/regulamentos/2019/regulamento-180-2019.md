@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 Regulamento Orçamento Participativo
 
-João Albino Rainho Ataíde das Neves torna público, ao abrigo do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, que foi aprovado pela Assembleia Municipal em sessão ordinária realizada em 14 de dezembro de 2018, sob proposta da Câmara Municipal de 26 de novembro de 2018, ao abrigo da alínea d) do artigo 15.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e da alínea k) do n.º 1, do artigo 33.º e da alínea g), n.º 1, do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o presente Regulamento Municipal de Orçamento Participativo, para entrar em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República, que a seguir se publicita.
+[nome] torna público, ao abrigo do disposto no artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e no artigo 139.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, que foi aprovado pela Assembleia Municipal em sessão ordinária realizada em 14 de dezembro de 2018, sob proposta da Câmara Municipal de 26 de novembro de 2018, ao abrigo da alínea d) do artigo 15.º da [Lei n.º 73/2013](https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528), de 3 de setembro e da alínea k) do n.º 1, do artigo 33.º e da alínea g), n.º 1, do artigo 25.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, o presente Regulamento Municipal de Orçamento Participativo, para entrar em vigor no dia seguinte à sua publicação na 2.ª série do Diário da República, que a seguir se publicita.
 
 De acordo com o artigo 101.º do Código do Procedimento Administrativo, e na sequência da deliberação da Câmara Municipal de 30 de julho de 2018, o projeto de regulamento foi submetido a consulta pública pelo prazo de 30 dias, publicitado no site institucional do Município da Figueira da Foz e publicado no Diário da República de 22 de agosto de 2018, 2.ª série.
 

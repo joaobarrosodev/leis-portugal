@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 1040/2000
 
-Deliberação n.º 1040/2000. - O conselho de administração, em sua sessão realizada em 29 de Junho de 2000, deliberou, com efeitos a partir de 1 de Julho de 2000, inclusive, nomear, em comissão de serviço, Maria Elisabete de Miranda Lopes Viana no cargo de chefe do Serviço de Comunicação e Promoção Comercial, nível de chefia IV, ao abrigo do estabelecido na alínea i) do artigo 16.º dos estatutos do IPN, aprovados pelo [Decreto-Lei n.º 242/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-1999-392034), de 28 de Junho, e do n.º 1 do artigo 11.º do Estatuto de Pessoal das Administrações Portuárias (EPAP), aprovado pelo [Decreto-Lei n.º 421/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/421-1999-667362), de 21 de Outubro. (Não carece de visto ou anotação do Tribunal de Contas.)
+Deliberação n.º 1040/2000. - O conselho de administração, em sua sessão realizada em 29 de Junho de 2000, deliberou, com efeitos a partir de 1 de Julho de 2000, inclusive, nomear, em comissão de serviço, [nome] no cargo de chefe do Serviço de Comunicação e Promoção Comercial, nível de chefia IV, ao abrigo do estabelecido na alínea i) do artigo 16.º dos estatutos do IPN, aprovados pelo [Decreto-Lei n.º 242/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-1999-392034), de 28 de Junho, e do n.º 1 do artigo 11.º do Estatuto de Pessoal das Administrações Portuárias (EPAP), aprovado pelo [Decreto-Lei n.º 421/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/421-1999-667362), de 21 de Outubro. (Não carece de visto ou anotação do Tribunal de Contas.)
 
 3 de Julho de 2000. - A Presidente do Conselho de Administração, Marcília Montenegro.

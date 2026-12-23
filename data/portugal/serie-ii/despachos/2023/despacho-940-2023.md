@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:206250058:por
 title: Despacho n.º 940/2023
 short_title: null
-summary: Promoção a Cabo da Ponte do 34000585 António Manuel Pereira Montes
+summary: Promoção a Cabo da Ponte do [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,11 +112,11 @@ Ao abrigo do ponto 38), da alínea c), do n.º 2, do [Despacho n.º 6985/2022](h
 
 Por concurso, à categoria de cabo da ponte do grupo 4 TM do QPMM, nos termos do disposto no n.º 5 do artigo 12.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril, o seguinte patrão de costa do grupo 4 - TM:
 
-34000585, António Manuel Pereira Montes
+[número], [nome]
 
-que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c), e d) do n.º 2.º e na alínea d) do n.º 4.º do grupo 4 - Troço do Mar da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, a contar de 1 dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade em consequência da vaga do 34000885 Avelino da Mota e Silva, por ter sido desligado do serviço nessa data.
+que satisfaz as condições gerais e especiais de promoção previstas nas alíneas a), b), c), e d) do n.º 2.º e na alínea d) do n.º 4.º do grupo 4 - Troço do Mar da [Portaria n.º 334/84](https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258), de 4 de junho, a contar de 1 dezembro de 2022, data a partir da qual lhe conta a respetiva antiguidade em consequência da vaga do [número] [nome], por ter sido desligado do serviço nessa data.
 
-Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de maquinista chefe do TM do grupo 4 - TM do QPMM, à esquerda do 34000587 maquinista chefe do TM Basílio Pires Gonçalves.
+Este militarizado, uma vez promovido, deverá ser colocado na lista de antiguidade na categoria de maquinista chefe do TM do grupo 4 - TM do QPMM, à esquerda do [número] maquinista chefe do TM [nome].
 
 A promoção obedece ao efetivo autorizado constante na [Portaria n.º 258/82](https://diariodarepublica.pt/dr/detalhe/portaria/258-1982-599935), de 11 de março, na sua redação atual, é realizada de acordo com o Plano de Promoções nas Forças Armadas para 2022 e destina-se a prover necessidades imprescindíveis identificadas na estrutura orgânica da Marinha e da Autoridade Marítima Nacional, a exercer funções nos termos dos n.os 3, 4 e 6 do artigo n.º 2.º do [Decreto-Lei n.º 282/76](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1976-502192), de 20 de abril.
 

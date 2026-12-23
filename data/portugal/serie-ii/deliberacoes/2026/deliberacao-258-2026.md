@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1070724125:por
 title: Deliberação n.º 258/2026
 short_title: null
-summary: Designação da licenciada Sandrina Fernandes Martins, em regime de substituição, no cargo de diretora do Departamento
-  de Investigação, Formação e Documentação.
+summary: Designação da licenciada [nome], em regime de substituição, no cargo de diretora do Departamento de Investigação,
+  Formação e Documentação.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,33 +89,11 @@ validation:
 
 # Deliberação n.º 258/2026
 
-Torna-se público que, por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses proferida em sessão de 29 de janeiro de 2026 foi designada a Licenciada Sandrina Fernandes Martins, em regime de substituição, no cargo de Diretora do Departamento de Investigação, Formação e Documentação, com efeitos a partir de 1 de fevereiro de 2026, nos termos do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, na observância dos requisitos legais exigidos para o provimento do cargo e por se considerar ser possuidora do perfil pretendido para exercício do cargo, conforme decorre do respetivo currículo académico e profissional, conforme nota curricular anexa.
+Torna-se público que, por deliberação do Conselho Diretivo do Instituto Nacional de Medicina Legal e Ciências Forenses proferida em sessão de 29 de janeiro de 2026 foi designada a Licenciada [nome], em regime de substituição, no cargo de Diretora do Departamento de Investigação, Formação e Documentação, com efeitos a partir de 1 de fevereiro de 2026, nos termos do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação atual, na observância dos requisitos legais exigidos para o provimento do cargo e por se considerar ser possuidora do perfil pretendido para exercício do cargo, conforme decorre do respetivo currículo académico e profissional, conforme nota curricular anexa.
 
 Nota curricular
 
-Sandrina Fernandes Martins.
-
-Formação académica e profissional:
-
-Licenciatura em Línguas e Literaturas Modernas, variante de Estudos Portugueses, pela Faculdade de Letras da Universidade de Coimbra.
-
-Curso de Especialização em Ciências Documentais - Arquivo, pela Faculdade de Letras da Universidade de Lisboa.
-
-Parte curricular do Mestrado em Gestão de Sistemas de Informação, pelo ISCTE - Instituto Universitário de Lisboa.
-
-Formação complementar:
-
-Formação diversificada nas áreas da gestão da informação e documentação, preservação digital, transformação digital, sistemas de gestão da qualidade, gestão de processos, gestão da mudança e comunicação institucional.
-
-Funções:
-
-Desde 2017 até ao presente, Técnica Superior no Instituto Nacional de Medicina Legal e Ciências Forenses, I. P. (INMLCF), com responsabilidades na área da documentação e comunicação. Participação em projetos financiados pelo Plano de Recuperação e Resiliência, no âmbito da preservação digital da Justiça e da gestão documental. Representante do INMLCF em grupos de trabalho do Ministério da Justiça nas áreas da gestão documental, classificação, avaliação e preservação digital, tendo colaborado na elaboração da Portaria de Gestão Documental do Ministério da Justiça. Responsável da qualidade dos processos gestão e planeamento nacional e de gestão das tecnologias de informação e comunicação, no âmbito do sistema de gestão da qualidade do INMLCF. Representante do INMLCF no âmbito da comunicação do Ministério da Justiça e membro da equipa de comunicação do INMLCF.
-
-De 2007 a 2017, Técnica Superior e Coordenadora do Núcleo de Gestão de Expediente e Arquivo da Escola Superior de Enfermagem de Lisboa, com responsabilidades ao nível do planeamento, organização e coordenação de serviços, implementação de sistemas de gestão documental, avaliação e organização de fundos documentais, definição de circuitos documentais e elaboração de regulamentos, manuais e procedimentos, membro da equipa da qualidade. Participação em procedimentos de contratação pública, júris de procedimentos concursais e projetos interinstitucionais coordenados pela Direção-Geral do Livro, dos Arquivos e das Bibliotecas, no âmbito da criação de um instrumento comum para a gestão de informação na Administração Pública.
-
-Produção científica:
-
-Autora e coautora de artigos científicos apresentados em congressos internacionais na área do marketing público e não lucrativo.
+[…]
 
 4 de março de 2026. - O Diretor do Departamento de Administração Geral, Nuno Ferreira de Almeida.
 

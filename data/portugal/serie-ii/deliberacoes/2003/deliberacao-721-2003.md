@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 721/2003. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 5 de Maio de 2003:
 
-Dr. Jorge Miguel Barroso de Aragão Seia, juiz de direito, a exercer funções no Tribunal Administrativo de Círculo do Porto - nomeado para exercer, em regime de acumulação, as funções de juiz auxiliar no 2.º Juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância do Porto. (Isenta de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], juiz de direito, a exercer funções no Tribunal Administrativo de Círculo do Porto - nomeado para exercer, em regime de acumulação, as funções de juiz auxiliar no 2.º Juízo, 1.ª Secção, do Tribunal Tributário de 1.ª Instância do Porto. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 6 de Maio de 2003. - O Presidente, Manuel Fernando dos Santos Serra.

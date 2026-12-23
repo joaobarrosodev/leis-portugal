@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1980/2001 (2.ª série)
 
-Portaria n.º 1980/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 do GEN CEME foi, promovido ao posto de tenente-coronel o MAJ CAV (13726185) Rogério da Piedade Fernandes dos Santos, nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto. A antiguidade deste oficial no novo posto é contada desde 1 de Setembro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do posto de tenente-coronel, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Fica na situação de supranumerário no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando transitoriamente uma vaga do QE de superior de apoio. Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR CAV (11982484) Paulo José Malaca da Cunha Filipe.
+Portaria n.º 1980/2001 (2.ª série). - Por portaria de 24 de Outubro de 2001 do GEN CEME foi, promovido ao posto de tenente-coronel o MAJ CAV ([número]) [nome], nos termos do n.º 1 do artigo 184.º e da alínea b) do artigo 217.º do EMFAR, por satisfazer as condições gerais e especiais de promoção estabelecidas nos artigos 56.º, 218.º, alínea d), e 242.º do referido Estatuto. A antiguidade deste oficial no novo posto é contada desde 1 de Setembro de 2001, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do posto de tenente-coronel, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto. Fica na situação de supranumerário no respectivo QE, nos termos do n.º 1 do artigo 175.º do EMFAR, ocupando transitoriamente uma vaga do QE de superior de apoio. Fica posicionado na lista geral de antiguidade do seu quadro especial à esquerda do TCOR CAV ([número]) [nome].
 
 7 de Novembro de 2001. - O Chefe da Repartição, José Caetano de Almeida e Sousa, COR ART.

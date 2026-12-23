@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 955/2010
 
-Por ter sido publicado com inexactidão o aviso n.º 8272/2010, publicado no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2010, rectifica-se onde se lê «15. - A constituição do júri é a seguinte: Vogais efectivos: 3.º Dr. Carlos Alberto Caseiro Marques» deverá ler-se: «15 - A constituição do júri é a seguinte: [...] Vogais efectivos: [...] 3.º Dr. Carlos Alfredo Caseiro Marques».
+Por ter sido publicado com inexactidão o aviso n.º 8272/2010, publicado no Diário da República, 2.ª série, n.º 80, de 26 de Abril de 2010, rectifica-se onde se lê «15. - A constituição do júri é a seguinte: Vogais efectivos: 3.º Dr. [nome]» deverá ler-se: «15 - A constituição do júri é a seguinte: [...] Vogais efectivos: [...] 3.º Dr. [nome]».
 
 7 de Maio de 2010. - O Presidente do Conselho de Administração, José Manuel Gonçalves André.
 

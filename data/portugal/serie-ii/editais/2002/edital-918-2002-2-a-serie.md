@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,19 +178,19 @@ Entrevista profissional de selecção (EPS).
 
 13 - O júri do concurso terá a seguinte composição:
 
-Presidente - Marília da Conceição Silva Loureiro Simões, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vogais efectivos:
 
-Clarinda Maria dos Prazeres Ferreira da Silva da Rocha Cruzeiro, professora-coordenadora, que substituirá a presidente nas suas faltas e impedimentos.
+[nome], professora-coordenadora, que substituirá a presidente nas suas faltas e impedimentos.
 
-Elisabete Pinheiro Alves Mendes Fonseca, professora-adjunta.
+[nome], professora-adjunta.
 
 Vogais suplentes:
 
-Maria Arminda Gomes, professora-adjunta.
+[nome], professora-adjunta.
 
-Marília Maria Andrade Marques da Conceição e Neves, professora-adjunta.
+[nome], professora-adjunta.
 
 Todos os elementos do júri são professores na Escola.
 

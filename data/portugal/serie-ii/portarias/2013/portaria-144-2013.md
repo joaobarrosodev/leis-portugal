@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 144/2013
 
-Projetado em 1954 pelo Arquiteto Carlos Loureiro, o Edifício Parnaso é já uma referência na história da arquitetura portuguesa, concretizando com elevada qualidade artística e construtiva os princípios da arquitetura modernista, da Carta de Atenas e da Organização dos Arquitetos Modernos (ODAM), de que o autor foi membro ativo.
+Projetado em 1954 pelo Arquiteto [nome], o Edifício Parnaso é já uma referência na história da arquitetura portuguesa, concretizando com elevada qualidade artística e construtiva os princípios da arquitetura modernista, da Carta de Atenas e da Organização dos Arquitetos Modernos (ODAM), de que o autor foi membro ativo.
 
 Destaca-se o domínio das escalas, a utilização de volumes simples que se articulam de forma harmoniosa e a qualidade plástica global. O edifício mantém um generoso afastamento em relação à via pública, o que permite criar um espaço de desafogo, mas consegue simultaneamente impor uma presença marcante no cenário urbano, conjugação que evidencia rigor técnico e talento.
 

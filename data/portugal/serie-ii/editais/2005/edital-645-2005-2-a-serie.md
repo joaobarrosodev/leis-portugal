@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Edital n.º 645/2005 (2.ª série)
 
-Edital n.º 645/2005 (2.ª série). - Dionísio Afonso Gonçalves, professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
+Edital n.º 645/2005 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Bragança, torna público, nos termos dos artigos 5.º, 7.º, 10.º, 15.º e 17.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, que:
 
 1 - Autorizado por seu despacho de 22 de Fevereiro de 2005, se encontra aberto, pelo prazo de 30 dias seguidos contados a partir da data de publicação deste edital no Diário da República, um concurso documental para recrutamento de um professor-adjunto para o Departamento de Ciências Sociais, área científica de Artes e Culturas, para integrar o corpo docente da Escola Superior de Tecnologia e Gestão de Mirandela (ESTGM), deste Instituto.
 
@@ -180,12 +182,12 @@ caso o júri decida pela não existência de entrevista.
 
 12 - As candidaturas serão apreciadas por um júri que terá a seguinte composição:
 
-Presidente - Dr. Gaspar Martins Pereira, professor associado da FL/UP.
+Presidente - Dr. [nome], professor associado da FL/UP.
 
 Vogais:
 
-Dr.ª Helena Maria Lopes Genésio, professora-adjunta da ESE/IPB.
+Dr.ª [nome], professora-adjunta da ESE/IPB.
 
-Dr. Vítor Fernando Silva Simões Alves, professor-adjunto da ESTiG/IPB.
+Dr. [nome], professor-adjunto da ESTiG/IPB.
 
 8 de Junho de 2005. - Pelo Presidente, (Assinatura ilegível.)

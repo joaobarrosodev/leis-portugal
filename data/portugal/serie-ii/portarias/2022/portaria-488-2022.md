@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182679748:por
 title: Portaria n.º 488/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente técnico Eduardo Manuel Rodrigues Aires
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 4.ª classe, ao assistente técnico [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 488/2022
 
-Louvo o assistente técnico Eduardo Manuel Rodrigues Aires pela forma exemplar, muito competente, dedicada e com permanente disponibilidade como desempenhou as suas funções de apoio técnico-administrativo do meu Gabinete.
+Louvo o assistente técnico [nome] pela forma exemplar, muito competente, dedicada e com permanente disponibilidade como desempenhou as suas funções de apoio técnico-administrativo do meu Gabinete.
 
 No desempenho das suas funções, revelou sempre excelentes qualidades de trabalho e brio profissional, demonstrando elevado empenho em proveito do serviço. Funcionário íntegro, leal e com uma atitude serena, sensata e correta, sempre executou as suas tarefas na área de tratamento de texto documental e atendimento telefónico, nomeadamente aos antigos combatentes, de forma rigorosa, consistente e educada.
 
 Destaca-se, em particular, o seu trabalho na área do registo de entradas, saídas e controlo de toda a documentação classificada, de maneira eficiente e profissional, evidenciando um elevado sentido de responsabilidade.
 
-Pelo exposto, é de inteira e elementar justiça dar público conhecimento do meu muito apreço pela forma excecionalmente meritória como o assistente técnico Eduardo Manuel Rodrigues Aires soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a atividade do meu Gabinete, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelo exposto, é de inteira e elementar justiça dar público conhecimento do meu muito apreço pela forma excecionalmente meritória como o assistente técnico [nome] soube sempre interpretar e executar as tarefas que lhe foram cometidas, de cuja ação resultou um importante apoio para a atividade do meu Gabinete, devendo os serviços por si prestados serem reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente técnico Eduardo Manuel Rodrigues Aires.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 4.ª classe, ao assistente técnico [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

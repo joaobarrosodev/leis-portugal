@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Cessação de relação jurídica de emprego público por motivo de aposentaçã
 
 Para os devidos efeitos se torna público que no [Aviso n.º 9075/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/9075-2024-863194149), inserido no Diário da República, 2.ª série, n.º 83, de 29 de abril de 2024, foi publicado um nome com inexatidão, que, assim, se retifica. Onde se lê:
 
-"João António Ribeiro Canhoto, posição 1 nível 5 da Tabela Remuneratória Única, com efeitos a 01 de março de 2024."
+"[nome], posição 1 nível 5 da Tabela Remuneratória Única, com efeitos a 01 de março de 2024."
 
 deve ler-se:
 
-"António João Ribeiro Canhoto, posição 1, nível 5, da Tabela Remuneratória Única, com efeitos a 1 de março de 2024."
+"[nome], posição 1, nível 5, da Tabela Remuneratória Única, com efeitos a 1 de março de 2024."
 
 22 de maio de 2024. - O Presidente da Câmara Municipal, José António Rondão Almeida.
 

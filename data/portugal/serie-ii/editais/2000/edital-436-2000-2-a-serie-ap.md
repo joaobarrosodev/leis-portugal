@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -517,7 +519,7 @@ A Câmara Municipal poderá aprovar projectos de ocupação do espaço público,
 
 ###### Artigo 39.º — Disposições complementares
 
-As ocupações do espaço público com equipamento urbano, mobiliário urbano ou suportes publicitários, que se pretendam efectuar em áreas de intervenção que venham a ser definidas pela Câmara Municipal de Castro Marfim terão de obedecer cumulativamente ao disposto no presente Regulamento e às condições técnicas complementares, que se encontram definidas em normativas municipais especificas.
+As ocupações do espaço público com equipamento urbano, mobiliário urbano ou suportes publicitários, que se pretendam efectuar em áreas de intervenção que venham a ser definidas pela Câmara Municipal de [nome] terão de obedecer cumulativamente ao disposto no presente Regulamento e às condições técnicas complementares, que se encontram definidas em normativas municipais especificas.
 
 ## TÍTULO V
 

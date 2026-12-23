@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1674/2001 - AP. - Por deliberação do conselho de administraçlão do Serviço de Prevenção e Tratamento da Toxicodependência de 2 de Agosto de 2001:
 
-Rui Manuel Nunes Ladeira, enfermeiro graduado do quadro de pessoal do Hospital Distrital da Figueira da Foz - autorizado o regime de acumulação de funções de dezassete horas e trinta minutos semanais, na Direcção Regional do Serviço de Prevenção e Tratamento da Toxicodependência - CAT da Figueira da Foz, com efeitos à data de início de funções.
+[nome], enfermeiro graduado do quadro de pessoal do Hospital Distrital da Figueira da Foz - autorizado o regime de acumulação de funções de dezassete horas e trinta minutos semanais, na Direcção Regional do Serviço de Prevenção e Tratamento da Toxicodependência - CAT da Figueira da Foz, com efeitos à data de início de funções.
 
 21 de Agosto de 2001. - A Presidente, Maria da Luz Vaz Patto.

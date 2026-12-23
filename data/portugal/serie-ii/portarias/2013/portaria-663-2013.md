@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,17 +107,17 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 4 de outubro de 2013, promover ao posto de major, nos termos do disposto nos artigos 56.º, 60.º e 240.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazerem as condições gerais e especiais de promoção os seguintes Oficiais:
 
-Capitão de Infantaria, 03750294, Ricardo Bruno da Mota Pires.
+Capitão de Infantaria, [número], [nome].
 
-Capitão de Infantaria, 11852594, António José Feliciano Marques.
+Capitão de Infantaria, [número], [nome].
 
-Capitão de Infantaria, 09634095, João Pedro Alves da Loura.
+Capitão de Infantaria, [número], [nome].
 
 Os referidos oficiais contam a antiguidade do novo posto desde 1 de janeiro de 2013, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrados na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
 Têm direito ao vencimento pelo novo posto desde o dia seguinte ao da publicação do diploma de promoção no Diário da República, nos termos do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro (Orçamento do Estado para 2013).
 
-Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e quadro especial à esquerda do Major de Infantaria, 18018794, Hugo Miguel da Silva Rodrigues.
+Estes oficiais, uma vez promovidos e tal como vão ordenados, deverão ser colocados na lista de antiguidades do seu posto e quadro especial à esquerda do Major de Infantaria, [número], [nome].
 
 Ficam na situação de quadro, ao abrigo do artigo 172.º do EMFAR.
 

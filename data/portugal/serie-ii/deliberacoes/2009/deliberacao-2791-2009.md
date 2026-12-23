@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Deliberação n.º 2791/2009
 
-Por deliberação do Conselho de Administração do Instituto de Oftalmologia Dr. Gama Pinto de 15 de Julho de 2009:
+Por deliberação do Conselho de Administração do Instituto de Oftalmologia Dr. [nome] de 15 de Julho de 2009:
 
-Maria Luísa Coutinho Pereira dos Santos Martins, chefe de serviço de oftalmologia do quadro de pessoal deste Instituto - autorizada a redução de uma hora no horário semanal (de 41 horas para 40 horas semanais), ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 6 de Março, produzindo efeitos a 16 de Junho de 2009.
+[nome], chefe de serviço de oftalmologia do quadro de pessoal deste Instituto - autorizada a redução de uma hora no horário semanal (de 41 horas para 40 horas semanais), ao abrigo do n.º 10 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425) de 6 de Março, produzindo efeitos a 16 de Junho de 2009.
 
 28 de Setembro de 2009. - O Administrador-Delegado, J. Pereira Né.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,21 +85,21 @@ validation:
 
 # Declaração n.º 34/2026/2
 
-Considerando o pedido de escusa apresentado pelo Doutor José Carlos Fernandes Teixeira, Professor Catedrático do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por despacho de 13 de fevereiro de 2025, do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de professor auxiliar, na área disciplinar de Termofluidos e Tecnologias Energéticas da Escola de Engenharia, relativo ao Edital n.º 565/2025, publicado no Diário da República, 2.ª série, n.º 60, de 26 de março de 2025, o qual passa a ter a seguinte composição:
+Considerando o pedido de escusa apresentado pelo Doutor [nome], Professor Catedrático do Departamento de Engenharia Mecânica da Escola de Engenharia da Universidade do Minho, o qual mereceu a minha concordância, autorizo a alteração da composição do Júri, nomeado por despacho de 13 de fevereiro de 2025, do concurso documental, de âmbito internacional, de recrutamento para um posto de trabalho de professor auxiliar, na área disciplinar de Termofluidos e Tecnologias Energéticas da Escola de Engenharia, relativo ao Edital n.º 565/2025, publicado no Diário da República, 2.ª série, n.º 60, de 26 de março de 2025, o qual passa a ter a seguinte composição:
 
 Presidente: Reitor da Universidade do Minho
 
 Vogais:
 
-Doutora Alexandra Maria Pinheiro da Silva Ferreira Rodrigues Pinto, Professora Catedrática do Departamento de Engenharia Química da Faculdade de Engenharia da Universidade do Porto;
+Doutora [nome], Professora Catedrática do Departamento de Engenharia Química da Faculdade de Engenharia da Universidade do Porto;
 
-Doutor Vítor António Ferreira da Costa, Professor Catedrático, Departamento de Engenharia Mecânica, Universidade de Aveiro;
+Doutor [nome], Professor Catedrático, Departamento de Engenharia Mecânica, Universidade de Aveiro;
 
-Doutor José Carlos Páscoa Marques, Professor Catedrático do Departamento de Engenharia Eletromecânica da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático do Departamento de Engenharia Eletromecânica da Universidade da Beira Interior;
 
-Doutora Ana Luísa Almaça da Cruz Fernando, Professora Associada do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Doutora [nome], Professora Associada do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Doutora Maria Margarida Boavida Pontes Gonçalves, Professora Associada do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa
+Doutora [nome], Professora Associada do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa
 
 7 de maio de 2026. - O Reitor da Universidade do Minho, Pedro Miguel Ferreira Martins Arezes.
 

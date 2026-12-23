@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1636/2005
 
-Deliberação n.º 1636/2005. - A firma Ethypharm, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos Ibuprofene Sparklets Ethypharm, Granulado a 100 mg, concedida em 9 de Junho de 1995, consubstanciada na autorização com o registo n.º 2293587, e Ibuprofene Sparklets Ethypharm, Granulado a 200 mg, concedida em 9 de Junho de 1995, consubstanciada na autorização com o registo n.º 2293785, requereu ao INFARMED a revogação da mesma, conforme ofício de 7 de Outubro de 2005.
+Deliberação n.º 1636/2005. - A firma [nome], S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos [nome], Granulado a 100 mg, concedida em 9 de Junho de 1995, consubstanciada na autorização com o registo n.º [número], e [nome], Granulado a 200 mg, concedida em 9 de Junho de 1995, consubstanciada na autorização com o registo n.º 2293785, requereu ao INFARMED a revogação da mesma, conforme ofício de 7 de Outubro de 2005.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

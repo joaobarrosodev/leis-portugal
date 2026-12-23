@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,19 +92,19 @@ Por ter saído com inexatidão o Edital n.º 937/2026, publicado no Diário da R
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal, Universidade de Évora;
+Doutor [nome], Professor Coordenador Principal, Universidade de Évora;
 
-Doutor César João Vicente da Fonseca, Professor Coordenador com agregação, Universidade de Évora;
+Doutor [nome], Professor Coordenador com agregação, Universidade de Évora;
 
-Doutora Helena Maria de Sousa Lopes Reis do Arco, Professora Coordenadora, Instituto Politécnico de Portalegre;
+Doutora [nome], Professora Coordenadora, Instituto Politécnico de Portalegre;
 
-Doutor Rogério Manuel Ferrinho Ferreira, Professor Coordenador, Instituto Politécnico de Beja;
+Doutor [nome], Professor Coordenador, Instituto Politécnico de Beja;
 
-Doutora Cristina Rosa Soares Lavareda Baixinho, Professora Coordenadora, Universidade de Lisboa;
+Doutora [nome], Professora Coordenadora, Universidade de Lisboa;
 
-Doutora Maria Alice Góis Ruivo, Professora Coordenadora, Instituto Politécnico de Setúbal;
+Doutora [nome], Professora Coordenadora, Instituto Politécnico de Setúbal;
 
-Doutor Pedro Miguel dos Santos Dinis Parreira, Professor Coordenador Principal, Universidade de Coimbra.»
+Doutor [nome], Professor Coordenador Principal, Universidade de Coimbra.»
 
 deve ler-se:
 
@@ -112,17 +114,17 @@ deve ler-se:
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal, Universidade de Évora;
+Doutor [nome], Professor Coordenador Principal, Universidade de Évora;
 
-Doutor César João Vicente da Fonseca, Professor Coordenador com agregação, Universidade de Évora;
+Doutor [nome], Professor Coordenador com agregação, Universidade de Évora;
 
-Doutora Helena Maria de Sousa Lopes Reis do Arco, Professora Coordenadora, Instituto Politécnico de Portalegre;
+Doutora [nome], Professora Coordenadora, Instituto Politécnico de Portalegre;
 
-Doutor Rogério Manuel Ferrinho Ferreira, Professor Coordenador, Instituto Politécnico de Beja;
+Doutor [nome], Professor Coordenador, Instituto Politécnico de Beja;
 
-Doutora Cristina Rosa Soares Lavareda Baixinho, Professora Coordenadora, Universidade de Lisboa;
+Doutora [nome], Professora Coordenadora, Universidade de Lisboa;
 
-Doutora Maria Alice Góis Ruivo, Professora Coordenadora, Instituto Politécnico de Setúbal.»
+Doutora [nome], Professora Coordenadora, Instituto Politécnico de Setúbal.»
 
 9 de setembro de 2026. - O Administrador da Universidade de Évora, José Biléu Ventura.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,12 +162,12 @@ g) Trabalhos de investigação técnicos ou didácticos realizados - os elemento
 
 12 - O júri será constituído pelos seguintes elementos:
 
-Presidente - Doutor António José dos Santos Neto, professor associado da Universidade de Évora.
+Presidente - Doutor [nome], professor associado da Universidade de Évora.
 
 Vogais:
 
-Doutora Maria de Fátima Carmona Simões da Paixão, professora-adjunta da Escola Superior de Educação de Castelo Branco.
+Doutora [nome], professora-adjunta da Escola Superior de Educação de Castelo Branco.
 
-Mestre Helena Margarida Luís Ramos Tomás, professora-adjunta da Escola Superior de Educação de Castelo Branco.
+Mestre [nome], professora-adjunta da Escola Superior de Educação de Castelo Branco.
 
 2 de Agosto de 2002. - O Presidente, Nuno Manuel Grilo de Oliveira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 903/2026
 
-Através da [Resolução do Conselho de Ministros n.º 72/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/72-2026-1087907681), de 22 de abril, a Presidência do Conselho de Ministros procedeu à designação do Presidente do Conselho de Administração da Unidade Local de Saúde de Entre Douro e Vouga, E. P. E, para completar o mandato em curso do atual Conselho de Administração, designado pelo Despacho n.º 1567/2024, do Diretor Executivo do SNS, de 8 de fevereiro, nos termos dos n.os 2, 4 e 5 do artigo 69.º e do n.º 1 do artigo 77.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, do artigo 12.º, dos n.os 1 a 3 do artigo 13.º, do artigo 15.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, das alíneas d) e g) do artigo 199.º da Constituição, Carlos Alberto Couto da Silva. Mantendo em funções Carlos Manuel Ferreira Carvalho, no cargo de Diretor Clínico para a área dos Cuidados de Saúde Hospitalares, Marisa de Fátima Lemos Carvalho no cargo de Diretora Clínica para a área dos Cuidados de Saúde Primários, Sara Cristina da Silva Pereira, no cargo de Enfermeira Diretora, e Rita Manuela Lopes Moutinho, no cargo de Vogal Executiva com o pelouro financeiro.
+Através da [Resolução do Conselho de Ministros n.º 72/2026](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/72-2026-1087907681), de 22 de abril, a Presidência do Conselho de Ministros procedeu à designação do Presidente do Conselho de Administração da Unidade Local de Saúde de Entre Douro e Vouga, E. P. E, para completar o mandato em curso do atual Conselho de Administração, designado pelo Despacho n.º 1567/2024, do Diretor Executivo do SNS, de 8 de fevereiro, nos termos dos n.os 2, 4 e 5 do artigo 69.º e do n.º 1 do artigo 77.º do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, do artigo 12.º, dos n.os 1 a 3 do artigo 13.º, do artigo 15.º e da alínea c) do n.º 3 do artigo 20.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, das alíneas d) e g) do artigo 199.º da Constituição, Carlos Alberto Couto da Silva. Mantendo em funções [nome], no cargo de Diretor Clínico para a área dos Cuidados de Saúde Hospitalares, [nome] no cargo de Diretora Clínica para a área dos Cuidados de Saúde Primários, [nome], no cargo de Enfermeira Diretora, e [nome], no cargo de Vogal Executiva com o pelouro financeiro.
 
 Neste âmbito, propõe-se a delegação de competências, nos termos do artigo 76.º do Estatuto do Serviço Nacional de Saúde, em:
 
@@ -191,7 +193,7 @@ h) Elaborar propostas referentes à gestão dos trabalhadores assistente técnic
 
 i) Promover a verificação domiciliária da doença dos trabalhadores, bem como a sua submissão a junta médica.
 
-2 - Competências do Diretor Clínico para a área dos cuidados de saúde hospitalares, Dr. Carlos Carvalho:
+2 - Competências do Diretor Clínico para a área dos cuidados de saúde hospitalares, Dr. [nome]:
 
 2.1 - Ao Diretor Clínico compete a direção de produção clínica hospitalar da ULSEDV, que compreende a coordenação da assistência prestada aos doentes no âmbito das unidades de prestação de cuidados hospitalares e a qualidade, correção e prontidão dos cuidados de saúde prestados, designadamente:
 
@@ -261,7 +263,7 @@ Serviço de Inovação e Investigação Clínica;
 
 Responsável pelo Acesso à Informação.
 
-3 - Competências da Diretora Clínica para a área dos cuidados de saúde primários, Dr.ª Marisa de Fátima Lemos Carvalho:
+3 - Competências da Diretora Clínica para a área dos cuidados de saúde primários, Dr.ª [nome]:
 
 3.1 - À Diretora Clínica compete a direção dos cuidados de saúde primários da ULSEDV, que compreende a coordenação da assistência prestada aos doentes no âmbito das unidades prestadoras de cuidados de saúde primários e a qualidade, correção e prontidão dos cuidados de saúde prestados, designadamente:
 
@@ -317,7 +319,7 @@ Serviço de Psicologia;
 
 v) Elaborar propostas referentes à gestão dos trabalhadores técnicos superiores, designadamente participar no processo de admissão e de mobilidade desses profissionais dos serviços por si acompanhados.
 
-4 - Competências da Enfermeira Diretora, Enf.ª Sara Pereira:
+4 - Competências da Enfermeira Diretora, Enf.ª [nome]:
 
 4.1 - Compete à Enfermeira Diretora a coordenação técnica da atividade de enfermagem da ULSEDV, velando pela sua qualidade, designadamente:
 
@@ -371,7 +373,7 @@ Serviço de Vigilância e Transportes;
 
 Unidade de Formação.
 
-5 - Competências do Vogal Executivo, Dr.ª Rita Moutinho:
+5 - Competências do Vogal Executivo, Dr.ª [nome]:
 
 5.1 - De acordo com as diretivas do Conselho de Administração, compete a este Vogal Executivo coordenar e realizar a gestão dos serviços abaixo referidos, praticando para tal os atos considerados necessários, desde que não constituam competências exclusivas de outros membros e ou do Conselho de Administração:
 

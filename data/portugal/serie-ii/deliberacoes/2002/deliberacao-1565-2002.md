@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ validation:
 
 # Deliberação n.º 1565/2002
 
-Deliberação n.º 1565/2002. - Delegação de competências. - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, e dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 3 de Outubro, o conselho de administração do Hospital de São Francisco Xavier delega e subdelega na administradora-delegada Dr.ª Maria Adelaide Roque Peres Lourenço Cardoso a competência para a prática dos seguintes actos:
+Deliberação n.º 1565/2002. - Delegação de competências. - Ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 19/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1988-506396), de 21 de Janeiro, do artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Julho, e dos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, e no uso da faculdade conferida pelo despacho do Secretário de Estado Adjunto do Ministro da Saúde n.º 21 428/2002, de 3 de Outubro, o conselho de administração do Hospital de São Francisco Xavier delega e subdelega na administradora-delegada Dr.ª [nome] a competência para a prática dos seguintes actos:
 
 1 - Por delegação:
 
@@ -190,8 +192,8 @@ Deliberação n.º 1565/2002. - Delegação de competências. - Ao abrigo do n.�
 
 2.6 - Conceder adiantamentos a empreiteiros e fornecedores de bens e serviços, desde que observados os condicionalismos previstos nos n.os 1, 2 e 3 do artigo 72.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, e no artigo 214.º do [Decreto-Lei n.º 59/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-1999-152526), de 2 de Março.
 
-3 - A administradora-delegada Dr.ª Maria Adelaide Roque Peres Lourenço Cardoso fica autorizada a subdelegar todas ou parte das competências que por este despacho lhe são delegadas ou subdelegadas.
+3 - A administradora-delegada Dr.ª [nome] fica autorizada a subdelegar todas ou parte das competências que por este despacho lhe são delegadas ou subdelegadas.
 
 4 - Este despacho produz efeitos desde 8 de Abril de 2002, ficando por este meio ratificados todos os actos que, no âmbito dos poderes delegados e subdelegados, tenham sido praticados pela dirigente referida.
 
-17 de Outubro de 2002. - O Conselho de Administração: Ana Maria Branco Aleixo, directora - Mariete Santos Pires Sá Nogueira, directora clínica - Fernanda Maria Rosa, enfermeira-directora.
+17 de Outubro de 2002. - O Conselho de Administração: [nome], directora - [nome], directora clínica - [nome], enfermeira-directora.

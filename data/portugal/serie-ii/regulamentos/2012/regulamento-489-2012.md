@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -275,7 +277,7 @@ b) Adequação do lugar e ou posto disponível às características da embarcaç
 
 2 - A utilização do fundeadouro está condicionada à retirada da embarcação de recreio por parte do proprietário, seu representante ou locador, por um período de 48 horas seguidas, a ocorrer de dois em dois meses, preferencialmente ao fim de semana.
 
-3 - O utilizador de lugar de amarração em fundeadouro deve informar o Serviço de Marinheiro através de requerimento em formulário tipo ou para o endereço de correio eletrónico: est.nautica.baia.seixal@cm-seixal.pt, com a maior antecedência possível, dos períodos em que o respetivo lugar de amarração se encontrará vago ou disponível por períodos de tempo iguais ou superiores a 36 horas, bem como da respetiva data e hora de reocupação.
+3 - O utilizador de lugar de amarração em fundeadouro deve informar o Serviço de Marinheiro através de requerimento em formulário tipo ou para o endereço de correio eletrónico: [número], com a maior antecedência possível, dos períodos em que o respetivo lugar de amarração se encontrará vago ou disponível por períodos de tempo iguais ou superiores a 36 horas, bem como da respetiva data e hora de reocupação.
 
 4 - Durante o período de ausência referido no número anterior, a Câmara Municipal do Seixal poderá autorizar a amarração de outra embarcação naquele local, comprovada que seja a detenção de autorização válida, sendo garantido um lugar à data e hora de regresso indicada pelo utilizador.
 

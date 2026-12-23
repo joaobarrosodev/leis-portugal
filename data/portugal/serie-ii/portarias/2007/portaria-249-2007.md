@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,15 +106,15 @@ validation:
 
 Por deliberação do Conselho de Chefes de Estado-Maior de 4 de Janeiro de 2007, confirmada pelo Conselho Superior de Defesa Nacional em 9 de Janeiro de 2007, ao abrigo do disposto nos n.os 2 e 3 do artigo 28.º da Lei de Defesa Nacional e das Forças Armadas, aprovada pela [Lei n.º 29/82](https://diariodarepublica.pt/dr/detalhe/lei/29-1982-379327), de 11 de Dezembro, com as alterações introduzidas pela [Lei n.º 18/95](https://diariodarepublica.pt/dr/detalhe/lei/18-1995-461220), de 13 de Julho, nos termos do n.º 3 do artigo 214.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, são promovidos ao posto de tenente-general os seguintes oficiais:
 
-MGEN PILAV 013012-F, Luís Filipe Montes Palma de Figueiredo.
+MGEN PILAV [número], [nome].
 
-MGEN PILAV 013010-K, José Maria Pessoa.
+MGEN PILAV [número], [nome].
 
-MGEN PILAV 014563-H, António Carlos Mimoso e Carvalho.
+MGEN PILAV [número], [nome].
 
-MGEN PILAV 001982-J, Alfredo dos Santos Pereira da Cruz.
+MGEN PILAV [número], [nome].
 
-MGEN PILAV 013957-C, Victor Manuel Lourenço Morato.
+MGEN PILAV [número], [nome].
 
 Estes oficiais contam a antiguidade do novo posto desde 4 de Janeiro de 2007, data a partir da qual lhes são devidos os respectivos vencimentos, nos termos do n.º 4 do artigo 214.º do EMFAR.
 

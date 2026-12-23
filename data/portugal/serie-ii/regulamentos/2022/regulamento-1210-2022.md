@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,9 +103,9 @@ As Atividades de Animação e de Apoio à Família (AAAF) e o conjunto de ativid
 
 A CAF no 1.º CEB destina-se a assegurar o acompanhamento dos alunos antes e/ou depois das atividades curriculares e de enriquecimento curricular, e/ou durante os períodos de interrupção das atividades letivas e Férias Escolares de Verão, excetuando o mês de agosto.
 
-No âmbito da legislação vigente, a Junta de Freguesia do Parque das Nações, como entidade executante e em estreita articulação e colaboração com os Agrupamentos de Escolas Eça de Queirós e Fernando Pessoa e o Município de Lisboa, pretende promover diversas atividades de ocupação de tempos livres.
+No âmbito da legislação vigente, a Junta de Freguesia do Parque das Nações, como entidade executante e em estreita articulação e colaboração com os Agrupamentos de Escolas [nome] e o Município de Lisboa, pretende promover diversas atividades de ocupação de tempos livres.
 
-As disposições estão em consonância com o disposto no Protocolo tripartido celebrado entre a Junta de Freguesia do Parque das Nações, a Câmara Municipal de Lisboa e os Agrupamentos de Escolas Eça de Queirós e Fernando Pessoa.
+As disposições estão em consonância com o disposto no Protocolo tripartido celebrado entre a Junta de Freguesia do Parque das Nações, a Câmara Municipal de Lisboa e os Agrupamentos de Escolas [nome].
 
 O presente Regulamento tem como objetivo estabelecer as normas legais e os procedimentos de funcionamento das AAAF e da CAF, nas escolas públicas da Freguesia do Parque das Nações.
 
@@ -217,7 +219,7 @@ b) Interrupção Letiva de Final do 1.º Semestre (quando aplicável);
 
 c) Interrupção Letiva de Carnaval;
 
-d) Interrupção Letiva da Páscoa;
+d) Interrupção Letiva [nome];
 
 e) Férias Escolares de Verão.
 
@@ -307,7 +309,7 @@ Atrasos na saída das crianças serão alvo de uma penalização monetária de a
 
 ###### Artigo 13.º — Mensalidades
 
-De acordo com o Protocolo celebrado entre a Junta de Freguesia do Parque das Nações, a Câmara Municipal de Lisboa e os Agrupamentos de Escolas Eça de Queirós e Fernando Pessoa, e tendo como referência a lista de classificação da Ação Social Escolar (ASE), o valor a pagamento da mensalidade é definido com base na Capitação do Agregado Familiar, distribuída por 3 escalões, nos termos do estabelecido naquele protocolo tripartido.
+De acordo com o Protocolo celebrado entre a Junta de Freguesia do Parque das Nações, a Câmara Municipal de Lisboa e os Agrupamentos de Escolas [nome], e tendo como referência a lista de classificação da Ação Social Escolar (ASE), o valor a pagamento da mensalidade é definido com base na Capitação do Agregado Familiar, distribuída por 3 escalões, nos termos do estabelecido naquele protocolo tripartido.
 
 AAAF
 

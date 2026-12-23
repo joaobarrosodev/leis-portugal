@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1087385:por
 title: Portaria n.º 203/2013
 short_title: null
-summary: Classifica como monumento de interesse público a Casa das Terçarias, na Rua Associação S. M. Santana e Costa, 20
-  a 24, Moura, freguesia de São João Batista, concelho de Moura, distrito de Beja, e fixa a zona especial de proteção do mesmo
-  monumento
+summary: Classifica como monumento de interesse público a Casa das Terçarias, na Rua Associação [nome], 20 a 24, Moura, freguesia
+  de São João Batista, concelho de Moura, distrito de Beja, e fixa a zona especial de proteção do mesmo monumento
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +108,7 @@ validation:
 
 A Casa das Terçarias, de suposta fundação quatrocentista, constitui um imóvel de considerável valor histórico. Embora estando hoje em dia bastante descaracterizado, ainda apresenta alguns vestígios da estrutura medieval, como a porta ogival ou o cunhal em cantaria do piso térreo.
 
-O interesse destes vestígios arquitetónicos é no entanto ultrapassado pelo seu valor histórico e simbólico, relacionado com as Terçarias de Moura, acordo preliminar ao célebre Tratado das Alcáçovas, e pelo qual se acordavam os casamentos de D. Isabel e D. João de Castela com os portugueses D. Afonso e D. Joana. De acordo com a tradição local, esta casa seria a mesma onde residiu a pequena corte dos jovens infantes durante o período em que permaneceram na vila de Moura em regime de terçaria, ao cuidado da Infanta D. Beatriz de Viseu.
+O interesse destes vestígios arquitetónicos é no entanto ultrapassado pelo seu valor histórico e simbólico, relacionado com as Terçarias de Moura, acordo preliminar ao célebre Tratado das Alcáçovas, e pelo qual se acordavam os casamentos de [nome] com os portugueses [nome]. De acordo com a tradição local, esta casa seria a mesma onde residiu a pequena corte dos jovens infantes durante o período em que permaneceram na vila de Moura em regime de terçaria, ao cuidado da [nome].
 
 A classificação da Casa das Terçarias reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético e material intrínseco, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva e à sua importância do ponto de vista da investigação histórica.
 
@@ -121,7 +122,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificada como monumento de interesse público a Casa das Terçarias, na Rua Associação S. M. Santana e Costa, 20 a 24, Moura, freguesia de São João Batista, concelho de Moura, distrito de Beja, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
+É classificada como monumento de interesse público a Casa das Terçarias, na Rua Associação [nome], 20 a 24, Moura, freguesia de São João Batista, concelho de Moura, distrito de Beja, conforme planta de delimitação constante do anexo à presente portaria e que desta faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

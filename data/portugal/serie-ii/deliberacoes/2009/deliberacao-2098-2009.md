@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,35 +93,35 @@ Ampliação e modernização do JI de Óbidos
 
 Presente a saída interna n.º 10 270/2009, com a data de hoje, que se transcreve:
 
-«Apresenta-se o documento de apoio à organização do processo de ajuste directo em CD fornecido pelo Ministério da Educação, o projecto de execução, o PSS e PPGR, desenvolvidos pelo Arq.º estagiário Diogo Leitão e Eng.º Rui Resende, para a obra de ampliação e modernização do JI de Óbidos, com uma estimativa global para os trabalhos de construção civil de 100 000 euros + IVA e um prazo de execução de 90 dias seguidos.
+«Apresenta-se o documento de apoio à organização do processo de ajuste directo em CD fornecido pelo Ministério da Educação, o projecto de execução, o PSS e PPGR, desenvolvidos pelo Arq.º estagiário [nome].º [nome], para a obra de ampliação e modernização do JI de Óbidos, com uma estimativa global para os trabalhos de construção civil de 100 000 euros + IVA e um prazo de execução de 90 dias seguidos.
 
 A obra consiste na ampliação e modernização do actual jardim-de-infância, tendo em vista melhorar a qualidade do seu serviço público e aumentar a sua lotação para 50 crianças com idades compreendidas entre os 3 e 5 anos.
 
 Caso mereça aprovação, propõe-se o lançamento nos termos do n.º 2 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, de um procedimento por ajuste directo, após a devida cabimentação, com convite às seguintes entidades, entre outras:
 
-António Mendes Henriques, Lda.;
+[nome], Lda.;
 
-Capinha Construções, Lda.;
+[nome], Lda.;
 
 Engidomus, Lda.
 
 Para este efeito propõe-se que o júri tenha a seguinte constituição:
 
-Presidente: Vereador Pedro Félix;
+Presidente: Vereador [nome];
 
-Vogal efectivo: Vereador Paulo Leandro;
+Vogal efectivo: Vereador [nome];
 
-Vogal efectivo: Arq.º José Chaves;
+Vogal efectivo: Arq.º [nome];
 
-Vogal suplente: Eng.º Rui Resende;
+Vogal suplente: Eng.º [nome];
 
-Vogal suplente: Alda Santos.
+Vogal suplente: [nome].
 
-Mais se propõe que nas suas faltas e impedimentos o presidente do júri seja substituído pelo vogal efectivo vereador Paulo Leandro.
+Mais se propõe que nas suas faltas e impedimentos o presidente do júri seja substituído pelo vogal efectivo vereador [nome].
 
 À consideração superior.
 
-O Técnico Superior, José Rosária Chaves.»
+O Técnico Superior, [nome].»
 
 A Câmara considerando que:
 
@@ -143,21 +145,21 @@ III - A intervenção visa responder aos anseios da comunidade local, suprindo, 
 
 Lista de entidades a convidar
 
-António Mendes Henriques, Lda.
+[nome], Lda.
 
-Capinha Construções, Lda.
+[nome], Lda.
 
 ENGIDOMUS, Lda.
 
 DUÓBIDOS - Construções, Lda.
 
-Marcos Félix Timóteo & Filhos, Lda.
+[nome] & Filhos, Lda.
 
-Jaime Almeida, Lda.
+[nome], Lda.
 
 EMPREITOESTE - Sociedade de Construções e Empreitadas, Lda.
 
-Virgílio Santos - Construções, Lda.
+[nome] - Construções, Lda.
 
 GUCANOR - Construção Civil, Lda.
 

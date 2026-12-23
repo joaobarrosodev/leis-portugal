@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 244/2006
 
-Deliberação n.º 244/2006. - A firma Sociedade J. Neves, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 244/2006. - A firma Sociedade [nome], Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Zitrozina, pó para suspensão oral a 40 mg/ml, concedida em 4 de Dezembro de 2001, consubstanciada na autorização com os registos n.os 3549896, 3549995 e 4717195;
 

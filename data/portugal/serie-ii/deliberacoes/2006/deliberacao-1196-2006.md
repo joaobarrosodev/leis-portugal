@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1196/2006
 
-Por deliberação de 22 de Junho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, foi autorizada a nomeação de Maria da Nazaré Lourenço Tavares, técnica principal de radiologia, como coordenadora da área de radiologia, com efeitos a partir de 26 de Junho de 2006, nos termos do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
+Por deliberação de 22 de Junho de 2006 do conselho de administração do Hospital Amato Lusitano - Castelo Branco, foi autorizada a nomeação de [nome], técnica principal de radiologia, como coordenadora da área de radiologia, com efeitos a partir de 26 de Junho de 2006, nos termos do artigo 11.º do [Decreto-Lei n.º 564/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768), de 21 de Dezembro.
 
 Estas funções de coordenação são exercidas pelo período de quatro anos, prorrogável, nos termos do n.º 3 do artigo 11.º do mesmo decreto-lei. (Isento de fiscalização prévia do Tribunal de Contas.)
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2961430:por
 title: Declaração n.º 407/2009
 short_title: null
-summary: Renúncia do conselheiro Manuel Fernando dos Santos Serra ao cargo de Presidente do Supremo Tribunal Administrativo
+summary: Renúncia do conselheiro [nome] ao cargo de Presidente do Supremo Tribunal Administrativo
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,11 +87,11 @@ validation:
 
 # Declaração n.º 407/2009
 
-Declara-se que o Senhor Juiz Conselheiro Manuel Fernando dos Santos Serra apresentou, nesta data, declaração escrita de renúncia ao cargo de Presidente do Supremo Tribunal Administrativo, com a expressa menção de que se manterá no pleno exercício dessas funções até à tomada de posse do novo titular do cargo.
+Declara-se que o Senhor [nome] apresentou, nesta data, declaração escrita de renúncia ao cargo de Presidente do Supremo Tribunal Administrativo, com a expressa menção de que se manterá no pleno exercício dessas funções até à tomada de posse do novo titular do cargo.
 
 Data: Lisboa, 16 de Novembro de 2009
 
-Nome: João Carlos Marques da Silva
+Nome: [nome]
 
 Cargo: O Secretário do Supremo Tribunal Administrativo
 

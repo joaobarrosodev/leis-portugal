@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 911/2010
 
-Por ter saído com inexactidão o aviso n.º 22 021/2009, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2009, rectifica-se que, a p. 49 566, onde se lê «Alberto Pinto, técnico da administração tributária, nível i» deve ler-se «Alberto Pinto, adjunto chefe de finanças, nível i,».
+Por ter saído com inexactidão o aviso n.º 22 021/2009, publicado no Diário da República, 2.ª série, n.º 237, de 9 de Dezembro de 2009, rectifica-se que, a p. 49 566, onde se lê «[nome], técnico da administração tributária, nível i» deve ler-se «[nome], adjunto chefe de finanças, nível i,».
 
 30 de Abril de 2010. - O Presidente do Conselho Directivo, Francisco Bandeira.
 

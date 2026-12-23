@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,20 +87,20 @@ validation:
 
 Manda o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 02-08-2008, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Alferes a seguir mencionados:
 
-ALF RC NIM 05146794, Flávia Ribeiro de Campos - GCSel Lisboa;
+ALF RC NIM [número], [nome] - GCSel Lisboa;
 
-ALF RC NIM 13706195, João Pedro Rico dos Santos - UnAp/EME;
+ALF RC NIM [número], [nome] - UnAp/EME;
 
-ALF RC NIM 02282094, Manuel Alberto de Almeida Baptista - HMB;
+ALF RC NIM [número], [nome] - HMB;
 
-ALF RC NIM 02746498, Luís Miguel Mota Gaspar - UnAp/Cmd Op;
+ALF RC NIM [número], [nome] - UnAp/Cmd Op;
 
-ALF RC NIM 09744297, Salete Rodrigues Pereira - CPAE;
+ALF RC NIM [número], [nome] - CPAE;
 
-ALF RC NIM 18530895, Mário Eduardo Ribeiro G. N. Mathiotte - RAG/Cmd Log;
+ALF RC NIM [número], [nome] - RAG/Cmd Log;
 
-ALF RC NIM 19238398, Cristiano Jesus Santos - 2.ºBIMec/Brig Mec;
+ALF RC NIM [número], [nome] - 2.ºBIMec/Brig Mec;
 
-ALF RC NIM 19241995, Rui Miguel da Silva Tavares dos Santos Sousa - UnAp/EME.
+ALF RC NIM [número], [nome] - UnAp/EME.
 
-18 de Agosto de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+18 de Agosto de 2008. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,13 +112,13 @@ Delegação de competências
 
 Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo e do preceituado no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e no uso da faculdade conferida pelos despachos, do Secretário de Estado da Saúde, n.os 16 789/2005 (2.ª série), de 15 de Julho, publicado no Diário da República, 2.ª série, de 3 de Agosto de 2005, e, da Secretária de Estado Adjunta e da Saúde, 21 437/2005 (2.ª série), de 14 de Setembro, publicado no Diário da República, 2.ª série, de 12 de Outubro de 2005, e considerando a alteração na composição deste órgão, o conselho de administração do Hospital de Faro delega nos seus membros as seguintes responsabilidades e competências:
 
-1 - Na presidente do conselho de administração, Ana Paula Pereira Gonçalves:
+1 - Na presidente do conselho de administração, [nome]:
 
 1.1 - A responsabilidade pelas áreas de gestão de materiais, de gestão de doentes, gestão de recursos humanos, higiene e segurança no trabalho, instalações e equipamentos, assim como, sem prejuízo das competências conferidas pelo [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), aos órgãos de direcção técnica, acompanhar o desenvolvimento da actividade assistencial;
 
 1.2 - Dar posse ao pessoal, designadamente o pessoal dirigente, e autorizar os funcionários e agentes a tomarem posse em local diferente daqueles em que foram colocados, prorrogar o respectivo prazo e solicitar que aquela seja conferida pela autoridade administrativa ou por agente diplomático ou consular;
 
-1.3 - Decidir sobre queixas e reclamações apresentadas pelos utentes ou seus familiares, sem prejuízo das competências delegadas no vogal executivo, Dr António Pina;
+1.3 - Decidir sobre queixas e reclamações apresentadas pelos utentes ou seus familiares, sem prejuízo das competências delegadas no vogal executivo, Dr [nome];
 
 1.4 - Autorizar despesas ou actos que, necessários ao exercício das suas funções, não excedam o valor ou a responsabilidade de Euro 100 000, desde que com cabimento orçamental;
 
@@ -176,7 +178,7 @@ Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35
 
 1.32 - Autorizar a inscrição e participação de funcionários e agentes em estágios, congressos, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, realizadas no País ou no estrangeiro, em regime de comissão gratuita de serviço, após cumprimento das disposições legais e regulamentares;
 
-2 - No vogal executivo, Francisco Manuel Dionísio Serra:
+2 - No vogal executivo, [nome]:
 
 2.1 - A responsabilidade pelas áreas do planeamento e controlo de gestão, sistemas e tecnologias de informação, serviços financeiros e departamento de formação;
 
@@ -208,7 +210,7 @@ Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35
 
 2.15 - Autorizar a realização de estágios profissionais, com recurso a financiamento do IEFP, e os correspondentes encargos para o Hospital;
 
-2.16 - Executar os actos da competência do vogal executivo, Dr António Pina, nas suas ausências ou impedimentos;
+2.16 - Executar os actos da competência do vogal executivo, Dr [nome], nas suas ausências ou impedimentos;
 
 2.17 - Autorizar a inscrição e participação de funcionários e agentes em estágios, congressos, seminários, colóquios, cursos de formação ou outras iniciativas semelhantes, realizadas no País ou no estrangeiro, em regime de comissão gratuita de serviço, após cumprimento das disposições legais e regulamentares;
 
@@ -222,7 +224,7 @@ Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35
 
 2.22 - Autorizar a prestação de trabalho extraordinário que não exceda um terço do vencimento, de acordo com as determinações legais em vigor e tendo em conta os limites definidos pelo conselho de administração;
 
-3 - No vogal executivo, António Miguel Ventura Pina:
+3 - No vogal executivo, [nome]:
 
 3.1 - A responsabilidade pelos serviços gerais/área hoteleira, segurança e tratamento de resíduos, expediente e arquivo geral e recepção/encaminhamento do utente, com supervisão do gabinete do utente;
 
@@ -240,7 +242,7 @@ Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35
 
 3.8 - Autorizar as deslocações em serviço no território nacional, bem como o pagamento de ajudas de custo, e o transporte em veículo oficial, em transporte público ou a utilização de automóvel próprio, no que diz respeito ao pessoal que lhe está afecto;
 
-4 - Na directora clínica, Maria Helena Marques Pereira Branco Gomes, sem prejuízo das competência próprias que lhe estão atribuídas no artigo 12.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal médico, técnico superior de saúde, técnico superior de serviço social, técnico de diagnóstico e terapêutica, afectos às áreas assistenciais, assim como as relativas a autorização de despesas decorrentes da prestação de cuidados no exterior:
+4 - Na directora clínica, [nome], sem prejuízo das competência próprias que lhe estão atribuídas no artigo 12.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal médico, técnico superior de saúde, técnico superior de serviço social, técnico de diagnóstico e terapêutica, afectos às áreas assistenciais, assim como as relativas a autorização de despesas decorrentes da prestação de cuidados no exterior:
 
 4.1 - Dar parecer para a admissão e mobilidade externa do pessoal médico, técnico superior de saúde, técnico superior de serviço social e técnico de diagnóstico e terapêutica;
 
@@ -278,7 +280,7 @@ Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35
 
 4.18 - Autorizar a prestação de trabalho extraordinário que não exceda um terço do vencimento, de acordo com as determinações legais em vigor e tendo em conta os limites definidos pelo conselho de administração;
 
-5 - Na enfermeira-directora Maria Filomena do Rosário Rafael Martins, sem prejuízo das competências próprias que lhe estão atribuídas no artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais:
+5 - Na enfermeira-directora [nome], sem prejuízo das competências próprias que lhe estão atribuídas no artigo 13.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, as seguintes responsabilidades nas áreas do pessoal de enfermagem e do pessoal auxiliar que exerça funções em serviços assistenciais:
 
 5.1 - Dar parecer para a admissão e mobilidade externa de pessoal;
 
@@ -314,9 +316,9 @@ Por deliberação de 29 de Agosto de 2007 e ao abrigo do disposto nos artigos 35
 
 8 - A responsabilidade pelo Gabinete Jurídico será exercida da seguinte forma:
 
-8.1 - No que diz respeito à área de assessoria jurídica e contencioso administrativo, reportará à presidente do conselho de administração Ana Paula Pereira Gonçalves;
+8.1 - No que diz respeito à área de assessoria jurídica e contencioso administrativo, reportará à presidente do conselho de administração [nome];
 
-8.2 - No que diz respeito ao contencioso extra-judicial e judicial reportará ao vogal executivo Francisco Manuel Dionísio Serra.
+8.2 - No que diz respeito ao contencioso extra-judicial e judicial reportará ao vogal executivo [nome].
 
 9 - A presente delegação produz efeitos a partir de 3 de Agosto de 2007, ficando por este meio ratificados todos os actos que no âmbito dos poderes agora delegados tenham sido praticados pelos referidos elementos do conselho de administração.
 

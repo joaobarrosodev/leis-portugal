@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1475/2000 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 7 de Julho de 2000:
 
-Celsa Maria Varandas Santa Pissarra, assistente, área de psiquiatria, da carreira médica hospitalar, do quadro de pessoal desta Direcção Regional - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, nos termos do artigo 9.º e dos n.os 2 e 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), com início a 1 de Agosto de 2000.
+[nome], assistente, área de psiquiatria, da carreira médica hospitalar, do quadro de pessoal desta Direcção Regional - autorizada a passagem ao regime de trabalho de dedicação exclusiva de quarenta e duas horas semanais, nos termos do artigo 9.º e dos n.os 2 e 3 do artigo 31.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), com início a 1 de Agosto de 2000.
 
 18 de Julho de 2000. - A Presidente, Maria da Luz Vaz Patto.

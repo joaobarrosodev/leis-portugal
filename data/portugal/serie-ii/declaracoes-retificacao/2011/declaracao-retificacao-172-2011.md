@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 172/2011
 
-Para os devidos efeitos se rectifica que no despacho (extracto) n.º 17021/2010, publicado no Diário da República, 2.ª série, n.º 218, de 10 de Novembro de 2010, a p. 55634, na parte que respeita ao relatório do conselho científico sobre o contrato de trabalho em funções públicas por tempo indeterminado como professora auxiliar da Doutora Cláudia Salomé Lima Dias, onde se lê «Porto e FADEUP, 22 de Julho de 2010. - A Presidente do Conselho Científico, Prof.ª Doutora Maria de Fátima Aires Pereira Marinho Saraiva»deve ler-se «Porto e FADEUP, 22 de Julho de 2010. - A Presidente do Conselho Científico, Prof.ª Doutora Maria Joana Mesquita Cruz Barbosa de Carvalho».
+Para os devidos efeitos se rectifica que no despacho (extracto) n.º 17021/2010, publicado no Diário da República, 2.ª série, n.º 218, de 10 de Novembro de 2010, a p. 55634, na parte que respeita ao relatório do conselho científico sobre o contrato de trabalho em funções públicas por tempo indeterminado como professora auxiliar da Doutora [nome], onde se lê «Porto e FADEUP, 22 de Julho de 2010. - A Presidente do Conselho Científico, Prof.ª Doutora Maria de Fátima Aires Pereira Marinho Saraiva»deve ler-se «Porto e FADEUP, 22 de Julho de 2010. - A Presidente do Conselho Científico, Prof.ª Doutora Maria Joana Mesquita Cruz Barbosa de Carvalho».
 
 13 de Janeiro de 2011. - O Reitor, José Carlos Diogo Marques dos Santos.
 

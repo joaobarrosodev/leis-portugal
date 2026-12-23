@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,20 +86,20 @@ validation:
 
 Deliberação n.º 1292/2003. - Por deliberação de 25 de Junho de 2003 do conselho de administração deste Centro:
 
-Maria Adélia Reis Gonçalves e Maria Conceição Marques Mineiro, enfermeiras especialistas, nível 2, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de um ano.
+[nome], enfermeiras especialistas, nível 2, do quadro deste Centro - autorizadas a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de um ano.
 
-Maria Graciete Neves Seco Lopes, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de seis meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de seis meses.
 
-Maria Cristina Pimenta Alves Marques, enfermeira graduada, nível 1, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 10 de Julho de 2003, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro de pessoal deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 10 de Julho de 2003, pelo período de seis meses.
 
-Alícia Henriques Amigo, enfermeira, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de seis meses.
+[nome], enfermeira, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de seis meses.
 
-Cristina Maria Gonçalves Banaco Melo, enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 15 de Julho de 2003, pelo período de seis meses.
+[nome], enfermeira graduada, nível 1, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 15 de Julho de 2003, pelo período de seis meses.
 
-Maria João Tocantins Pais Figueiredo, enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de três meses.
+[nome], enfermeira especialista, nível 2, do quadro deste Centro - autorizada a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de três meses.
 
-Fernando Manuel Trindade Coelho Rego, Isaura Silva Pereira Ralgel, Maria Conceição Brito Estevães, Maria Isabel Matos Vilhena Sustelo Rosa, Natividade Alves Ferreira e Thea Sheila Charles, enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de três meses.
+[nome], [nome], [nome], [nome], [nome], enfermeiros graduados, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de três meses.
 
-Dina Teresa Andrade Baião e Gonçalo Alexandre Santos Geraldo, enfermeiros, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de três meses.
+[nome], enfermeiros, nível 1, do quadro deste Centro - autorizados a praticar o regime de horário acrescido (quarenta e duas horas semanais) a partir de 1 de Julho de 2003, pelo período de três meses.
 
 12 de Agosto de 2003. - O Administrador, Carlos Santos.

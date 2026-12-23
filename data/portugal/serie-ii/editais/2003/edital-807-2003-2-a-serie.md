@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -136,22 +138,22 @@ Presidente - Doutor José Manuel Torres Farinha, presidente do Instituto Polité
 
 Vogais efectivos:
 
-Doutor Joaquim Manuel Sampaio Cabral, professor catedrático do Instituto Superior Técnico.
+Doutor [nome], professor catedrático do Instituto Superior Técnico.
 
-Doutor Carlos Albino Veiga da Costa, professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Engenharia, da Universidade do Porto.
 
-Doutora Maria Margarida Lopes de Figueiredo, professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.
 
-Engenheiro Vitorino Matos Beleza, professor-coordenador do Instituto Superior de Engenharia do Porto.
+Engenheiro [nome], professor-coordenador do Instituto Superior de Engenharia do Porto.
 
-Doutor João Miguel Alves da Silva, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
-Doutor Luís Jorge Assunção Martins, professor-coordenador do Instituto Superior de Engenharia de Coimbra.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Coimbra.
 
 Vogais suplentes:
 
-Doutora Margarida Maria Brito Loebe Guimarães, professora-coordenadora do Instituto Superior de Engenharia do Porto.
+Doutora [nome], professora-coordenadora do Instituto Superior de Engenharia do Porto.
 
-Doutor José Virgílio Sousa Coelho Prata, professor-coordenador do Instituto Superior de Engenharia de Lisboa.
+Doutor [nome], professor-coordenador do Instituto Superior de Engenharia de Lisboa.
 
 26 de Junho de 2003. - O Presidente, José Manuel Torres Farinha.

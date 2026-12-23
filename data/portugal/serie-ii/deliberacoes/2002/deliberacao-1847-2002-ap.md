@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,80 +88,80 @@ Deliberação n.º 1847/2002 - AP. - Por deliberação de 25 de Março de 2002 d
 
 Centro de Saúde de Amarante:
 
-Paula Alexandra Nóbrega Sales Gomes - início em 5 de Dezembro de 2001.
+[nome] - início em 5 de Dezembro de 2001.
 
-Carla Alexandra Castro Teixeira - início em 22 de Novembro de 2001.
+[nome] - início em 22 de Novembro de 2001.
 
 Centro de Saúde de Barão do Corvo:
 
-Marisa Isabel Pinto Marinheiro - início em 30 de Novembro de 2001.
+[nome] - início em 30 de Novembro de 2001.
 
 Centro de Saúde de Boa Nova:
 
-Bruno Madureira Lima - início em 29 de Novembro de 2001.
+[nome] - início em 29 de Novembro de 2001.
 
 Centro de Saúde de Campanhã:
 
-Paula Isabel Vieira Gomes Azevedo Fonseca - início em 27 de Novembro de 2001.
+[nome] - início em 27 de Novembro de 2001.
 
 Centro de Saúde de Carvalhos:
 
-Anabela Teixeira Rocha - início em 4 de Dezembro de 2001.
+[nome] - início em 4 de Dezembro de 2001.
 
-Sílvia Condesso Correia - início em 12 de Dezembro de 2001.
+[nome] - início em 12 de Dezembro de 2001.
 
-Magda Cristina Gomes Sousa - início em 20 de Novembro de 2001.
+[nome] - início em 20 de Novembro de 2001.
 
 Centro de Diagnóstico Pneumológico:
 
-Andreia Catilina Soares Martins - início em 10 de Dezembro de 2001.
+[nome] - início em 10 de Dezembro de 2001.
 
 Centro de Saúde de Felgueiras:
 
-Ana Filipa Santos - início em 3 de Janeiro de 2002.
+[nome] - início em 3 de Janeiro de 2002.
 
-Jacinto Almeida Gomes - início em 9 de Janeiro de 2002.
+[nome] - início em 9 de Janeiro de 2002.
 
 Centro de Saúde de Lousada:
 
-Susana Teresa Soares Silva - início em 26 de Dezembro de 2001.
+[nome] - início em 26 de Dezembro de 2001.
 
-Márcio Costa Bateira - início em 21 de Dezembro de 2001.
+[nome] - início em 21 de Dezembro de 2001.
 
 Centro de Saúde de Paços de Ferreira:
 
-Andreia Cristina Moreira Garcez - início em 20 de Novembro de 2001.
+[nome] - início em 20 de Novembro de 2001.
 
-Cristina Morais Neves Viana - início em 10 de Janeiro de 2002.
+[nome] - início em 10 de Janeiro de 2002.
 
-Susana Daniela Carvalho Sousa - início em 9 de Janeiro de 2002.
+[nome] - início em 9 de Janeiro de 2002.
 
 Centro de Saúde de Paranhos:
 
-Isilda Maria Aguiar Matos - início em 3 de Janeiro de 2002.
+[nome] - início em 3 de Janeiro de 2002.
 
 Centro de Saúde de Paredes:
 
-Sandra Cristina Ribeiro Ferreira - início em 12 de Dezembro de 2001.
+[nome] - início em 12 de Dezembro de 2001.
 
-Teófilo Ângelo Dias Sousa - início em 24 de Dezembro de 2001.
+[nome] - início em 24 de Dezembro de 2001.
 
 Centro de Saúde de Penafiel:
 
-João José Soares Faria - início em 12 de Dezembro de 2001.
+[nome] - início em 12 de Dezembro de 2001.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Luciana Alexandra Gomes Amorim Rodrigues Duarte - início em 4 de Dezembro de 2001.
+[nome] - início em 4 de Dezembro de 2001.
 
 Centro de Saúde de São Pedro Cova:
 
-Marta Isabel Marques Gonçalves - início em 20 de Novembro de 2001.
+[nome] - início em 20 de Novembro de 2001.
 
 Centro de Saúde de Soares dos Reis:
 
-Diana Margarida Moreira Sanches - início em 4 de Dezembro de 2001.
+[nome] - início em 4 de Dezembro de 2001.
 
-Sílvia Andreia Oliveira Pereira - início em 25 de Dezembro de 2001.
+[nome] - início em 25 de Dezembro de 2001.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1316/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 13 de Março de 2002:
 
-Dr. Manuel António Pina de Carvalho, chefe de serviço de patologia clínica do quadro do Hospital de Santa Marta - autorizada a licença sem vencimento por um ano, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 11 de Março de 2002.
+Dr. [nome], chefe de serviço de patologia clínica do quadro do Hospital de Santa Marta - autorizada a licença sem vencimento por um ano, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com efeitos a partir de 11 de Março de 2002.
 
-Por deliberação do conselho de administração do Hospital de Santa Marta de 7 de Maio de 2002, foi autorizada a renovação da licença sem vencimento por um ano à enfermeira do nível I do quadro deste Hospital Rosaly Maria de Ledo Pinto Ribeiro, nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 10 de Julho de 2002.
+Por deliberação do conselho de administração do Hospital de Santa Marta de 7 de Maio de 2002, foi autorizada a renovação da licença sem vencimento por um ano à enfermeira do nível I do quadro deste Hospital Rosaly [nome], nos termos do disposto no artigo 76.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a partir de 10 de Julho de 2002.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

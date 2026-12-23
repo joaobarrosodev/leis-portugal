@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1225/2003 - AP. - Por deliberação de 1 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Alentejo, ratificada em 5 de Agosto de 2003 pelo conselho de administração da Administração Regional de Saúde do Alentejo, no uso de competências subdelegadas:
 
-Sandra Luzia Esteves Oliveira - autorizada a celebração de contrato de trabalho a termo certo, por três meses, ao abrigo do n.º 3 do artigo 18.º-A, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo artigo 2.º do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções equivalentes às de técnica superior, área de psicologia, nos serviços de âmbito sub-regional desta Sub-Região de Saúde, com início em 1 de Julho de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - autorizada a celebração de contrato de trabalho a termo certo, por três meses, ao abrigo do n.º 3 do artigo 18.º-A, aditado ao [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, pelo artigo 2.º do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para exercer funções equivalentes às de técnica superior, área de psicologia, nos serviços de âmbito sub-regional desta Sub-Região de Saúde, com início em 1 de Julho de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 21 de Agosto de 2003. - A Coordenadora, Dorinda Maria Carvalho Gomes Calha.

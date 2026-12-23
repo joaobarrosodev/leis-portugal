@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 990/2002. - Por deliberação de 23 de Maio de 2002 do conselho directivo:
 
-Maria Helena Casanova Alves, Jorge Manuel Barata Martins, Maria Leonor Cruz dos Santos e José Avelino da Costa Ribeiro, do quadro de pessoal deste Instituto, Delegação de Lisboa - nomeados técnicos superiores principais do mesmo quadro, remunerados pelo escalão 2, índice 475, ficando com a presente nomeação posicionados no escalão 1, índice 510.
+[nome], [nome], [nome], do quadro de pessoal deste Instituto, Delegação de Lisboa - nomeados técnicos superiores principais do mesmo quadro, remunerados pelo escalão 2, índice 475, ficando com a presente nomeação posicionados no escalão 1, índice 510.
 
-Maria de Jesus Afonso Gaspar Bento, Maria Fernanda Teixeira de Almeida e Leonel Silva Antunes, do quadro de pessoal deste Instituto, Delegação de Lisboa - nomeados técnicos superiores principais do mesmo quadro, remunerados pelo escalão 4, índice 545, ficando com a presente nomeação posicionados no escalão 2, índice 560, considerando-se exonerados do lugar anterior a partir da aceitação do novo lugar.
+[nome], [nome], do quadro de pessoal deste Instituto, Delegação de Lisboa - nomeados técnicos superiores principais do mesmo quadro, remunerados pelo escalão 4, índice 545, ficando com a presente nomeação posicionados no escalão 2, índice 560, considerando-se exonerados do lugar anterior a partir da aceitação do novo lugar.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

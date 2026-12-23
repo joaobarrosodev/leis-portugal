@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,29 +93,29 @@ I. O Decreto-Lei 34/2009, de 6 de Fevereiro, veio, no essencial, estabelecer med
 
 II. O Município de Gondomar tem vindo a efectivar medidas tendentes ao melhoramento do parque escolar, nomeadamente com a construção de novas escolas, bem como a dotar todos os estabelecimentos de educação e ensino da rede pública das condições imprescindíveis a um bom desempenho do sistema educativo;
 
-III. O Centro Escolar da Boavista - Lourinha, em Rio Tinto, está previsto na Carta Educativa, em primeira prioridade, o qual permitirá, para além de melhorar as condições de aprendizagem na freguesia de Rio Tinto, que apresenta valores abaixo da média nacional, possibilitar o funcionamento da escola a tempo inteiro com todas as actividades de enriquecimento curricular, terminar com a ocorrência de turmas duplas nas escolas do 1.º CEB de Boavista e Lourinha, sem refeitório, e implementar o serviço de fornecimento de refeições. Pretende-se, ainda, generalizar a oferta da educação pré-escolar na freguesia;
+III. O Centro Escolar da Boavista - [nome], em Rio Tinto, está previsto na Carta Educativa, em primeira prioridade, o qual permitirá, para além de melhorar as condições de aprendizagem na freguesia de Rio Tinto, que apresenta valores abaixo da média nacional, possibilitar o funcionamento da escola a tempo inteiro com todas as actividades de enriquecimento curricular, terminar com a ocorrência de turmas duplas nas escolas do 1.º [nome], sem refeitório, e implementar o serviço de fornecimento de refeições. Pretende-se, ainda, generalizar a oferta da educação pré-escolar na freguesia;
 
-IV. Assim, a aquisição de serviços para a elaboração do projecto de execução do Centro Escolar de Boavista - Lourinha, em Rio Tinto de acordo com a fundamentação acima aduzida, enquadra-se no eixo prioritário "Modernização do parque escolar", nos termos da al. a) do n.º 1 do artigo 1.º do DL 34/2009, de 6 de Fevereiro, cuja competência, em termos de estabelecimento da prioridade, de acordo com o n.º 5 do mesmo artigo, é da Câmara Municipal.
+IV. Assim, a aquisição de serviços para a elaboração do projecto de execução do Centro Escolar de Boavista - [nome], em Rio Tinto de acordo com a fundamentação acima aduzida, enquadra-se no eixo prioritário "Modernização do parque escolar", nos termos da al. a) do n.º 1 do artigo 1.º do DL 34/2009, de 6 de Fevereiro, cuja competência, em termos de estabelecimento da prioridade, de acordo com o n.º 5 do mesmo artigo, é da Câmara Municipal.
 
 V. O valor do contrato não deverá exceder o montante de 110.000,00(euro) (cento e dez mil euros), IVA não incluído, a satisfazer pela dotação orçamental, conforme informação anexa dos serviços da Contabilidade, para um prazo de execução não superior a 60 dias;
 
 Proponho que a Câmara Municipal delibere:
 
-1 - Nos termos da al. a) do n.º 1 e 5, do artigo 1.º do Decreto-Lei 34/2009 de 6 de Fevereiro, estabelecer como prioridade, de acordo com a fundamentação acima aduzida, no âmbito do eixo prioritário "Modernização do parque escolar", para a elaboração do projecto de execução do Centro Escolar da Boavista - Lourinha, em Rio Tinto;
+1 - Nos termos da al. a) do n.º 1 e 5, do artigo 1.º do Decreto-Lei 34/2009 de 6 de Fevereiro, estabelecer como prioridade, de acordo com a fundamentação acima aduzida, no âmbito do eixo prioritário "Modernização do parque escolar", para a elaboração do projecto de execução do Centro Escolar da Boavista - [nome], em Rio Tinto;
 
-2 - Aprovar, a abertura do procedimento, por ajuste directo, ao abrigo do n.º 2 do artigo 1.º e do n.º 2 do artigo 5.º, ambos do Decreto-Lei 34/2009, de 6 de Fevereiro, para a aquisição de serviços para a elaboração do projecto de execução do Centro Escolar da Boavista - Lourinha, em Rio Tinto, cujo preço contratual não deve exceder 110.000,00 (cento e dez mil euros), acrescido de IVA, à taxa legal em vigor, a satisfazer pela dotação orçamental, conforme informação anexa da Contabilidade e para um prazo de execução não superior a 60 dias;
+2 - Aprovar, a abertura do procedimento, por ajuste directo, ao abrigo do n.º 2 do artigo 1.º e do n.º 2 do artigo 5.º, ambos do Decreto-Lei 34/2009, de 6 de Fevereiro, para a aquisição de serviços para a elaboração do projecto de execução do Centro Escolar da Boavista - [nome], em Rio Tinto, cujo preço contratual não deve exceder 110.000,00 (cento e dez mil euros), acrescido de IVA, à taxa legal em vigor, a satisfazer pela dotação orçamental, conforme informação anexa da Contabilidade e para um prazo de execução não superior a 60 dias;
 
 3 - Para a condução do procedimento, nos termos do artigo 67.º do CCP, aprovado pelo DL 18/2008, de 29 de Janeiro, a designação do seguinte Júri:
 
-Eng.º José Leonel das Neves Teixeira Ramos (Presidente)
+Eng.º [nome] (Presidente)
 
-Eng.º Mário Joaquim Ferreira da Silva (1.º Vogal efectivo)
+Eng.º [nome] (1.º Vogal efectivo)
 
-Arq. José Eurico Mendes Dias (2.º Vogal efectivo)
+Arq. [nome] (2.º Vogal efectivo)
 
-Eng.º Paulo Fernando Lopes Lima (Vogal suplente)
+Eng.º [nome] (Vogal suplente)
 
-Arq. António José Espinheira Rio (Vogal suplente)
+Arq. [nome] (Vogal suplente)
 
 Nas suas faltas ou impedimentos o Presidente do Júri é substituído pelo 1.º vogal efectivo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Declaração de rectificação n.º 2961/2009
 
-Foi publicado no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, o despacho n.º 24628/2009, relativo à cedência de interesse público de Ana Paula da Conceição Gomes da Fonseca, da Agência Nacional para a Qualificação, I. P., para prestar funções no Gabinete da Ministra da Educação, com a seguinte inexactidão, que ora se rectifica:
+Foi publicado no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2009, o despacho n.º 24628/2009, relativo à cedência de interesse público de [nome], da Agência Nacional para a Qualificação, I. P., para prestar funções no Gabinete da Ministra da Educação, com a seguinte inexactidão, que ora se rectifica:
 
-No n.º 1, onde se lê «Nomeio Ana Paula da Conceição Gomes Pinota da Fonseca, assistente administrativa, para prestar funções na área de imprensa, em regime de comissão de serviço, através de requisição feita à Agencia Nacional para a Qualificação, I. P.» deve ler-se «Nomeio Ana Paula da Conceição Gomes da Fonseca, assistente técnica da Agência Nacional para a Qualificação, I. P., para prestar funções na área de imprensa, em regime de comissão de serviço, através de cedência de interesse público.».
+No n.º 1, onde se lê «Nomeio [nome], assistente administrativa, para prestar funções na área de imprensa, em regime de comissão de serviço, através de requisição feita à Agencia Nacional para a Qualificação, I. P.» deve ler-se «Nomeio [nome], assistente técnica da Agência Nacional para a Qualificação, I. P., para prestar funções na área de imprensa, em regime de comissão de serviço, através de cedência de interesse público.».
 
 26 de Novembro de 2009. - A Chefe do Gabinete, Maria Helena Fernandes Caniço.
 

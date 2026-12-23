@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Portaria n.º 1343/2003 (2.ª série). - Considerando o disposto nos n.os 3 e 6 do artigo 25.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a redacção que lhe foi dada pelo artigo único do [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho;
 
-Considerando que a licenciada Maria Joana Bento Silva Santos, assessora principal do quadro da Direcção-Geral da Administração Pública, requereu a sua transferência para o quadro da Direcção-Geral dos Impostos, em lugar a extinguir quando vagar:
+Considerando que a licenciada [nome], assessora principal do quadro da Direcção-Geral da Administração Pública, requereu a sua transferência para o quadro da Direcção-Geral dos Impostos, em lugar a extinguir quando vagar:
 
 Manda o Governo, pela Ministra de Estado e das Finanças, que seja criado no quadro de pessoal da Direcção-Geral dos Impostos, constante da [Portaria n.º 663/94](https://diariodarepublica.pt/dr/detalhe/portaria/663-1994-299463), de 19 de Julho, um lugar de assessor principal, da carreira técnica superior, a extinguir quando vagar.
 

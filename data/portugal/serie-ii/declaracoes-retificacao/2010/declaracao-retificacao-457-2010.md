@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 457/2010
 
-Para os devidos efeitos se rectifica que no edital n.º 871/2009, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009, relativo à abertura de concurso de professor associado do Departamento de Engenharia Civil - área do Departamento de Engenharia Civil da Faculdade de Engenharia da Universidade do Porto, na p. 31 874, no que diz respeito à constituição do júri, onde se lê «Professor Doutor José Fernando Gomes Fernandes, Professor Catedrático da Escola de Engenharia da Universidade do Minho» deve ler-se «Professor Doutor José Fernando Gomes Mendes, professor catedrático da Escola de Engenharia da Universidade do Minho».
+Para os devidos efeitos se rectifica que no edital n.º 871/2009, publicado no Diário da República, 2.ª série, n.º 153, de 10 de Agosto de 2009, relativo à abertura de concurso de professor associado do Departamento de Engenharia Civil - área do Departamento de Engenharia Civil da Faculdade de Engenharia da Universidade do Porto, na p. 31 874, no que diz respeito à constituição do júri, onde se lê «Professor Doutor [nome], Professor Catedrático da Escola de Engenharia da Universidade do Minho» deve ler-se «Professor Doutor [nome], professor catedrático da Escola de Engenharia da Universidade do Minho».
 
 1 de Março de 2010. - O Reitor, José Carlos Diogo Marques dos Santos.
 

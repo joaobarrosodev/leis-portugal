@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 670/2025/2
 
-Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 16565/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16565-2025-923681435), no Diário da República, 2.ª série, n.º 127, de 4 de julho de 2025, retifica-se que onde se lê «[...] foi designada em regime de substituição, para o cargo de Diretora de Serviços Financeiros, da Direção-Geral da Administração da Justiça, a Licenciada Isabel Marina Carvalho Paulo Ribeiro, [...] com efeitos a 09.07.2025.» deve ler-se «[...] foi designada em regime de substituição, para o cargo de diretora de serviços Financeiros, da Direção-Geral da Administração da Justiça, a licenciada Isabel Marina Carvalho Paulo Ribeiro, [...] com efeitos a 9 de junho de 2025.».
+Por ter sido publicado com inexatidão o [Aviso (extrato) n.º 16565/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/16565-2025-923681435), no Diário da República, 2.ª série, n.º 127, de 4 de julho de 2025, retifica-se que onde se lê «[...] foi designada em regime de substituição, para o cargo de Diretora de Serviços Financeiros, da Direção-Geral da Administração da Justiça, a Licenciada [nome], [...] com efeitos a 09.07.2025.» deve ler-se «[...] foi designada em regime de substituição, para o cargo de diretora de serviços Financeiros, da Direção-Geral da Administração da Justiça, a licenciada [nome], [...] com efeitos a 9 de junho de 2025.».
 
 14 de julho de 2025. - A Diretora-Geral, Filipa Lemos Caldas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 O ISLA - Santarém, Educação e Cultura, Sociedade Unipessoal, L.da, entidade instituidora do ISLA Santarém - Instituto Politécnico, procede ao abrigo da alínea g) do artigo 3.º do [Decreto-Lei n.º 74/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), de 24 de março, na sua redação atual, à publicação do Regulamento de Atribuição do Título de Especialista.
 
-2 de junho de 2025. - O Gerente, Manuel de Almeida Damásio.
+2 de junho de 2025. - O Gerente, [nome].
 
 ISLA Santarém - Instituto Politécnico
 

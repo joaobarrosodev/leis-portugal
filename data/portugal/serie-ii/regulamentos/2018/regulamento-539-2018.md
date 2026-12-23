@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Dando cumprimento ao disposto na [Lei n.º 37/2003](https://diariodarepublica.pt
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2018/08/155000000/2214922151.pdf)
 
-Pode ser efetuado um desconto de 20 % para os membros do Consórcio Lisbon Living+ (https://www.ulisboa.pt/info/lisbon-living)
+Pode ser efetuado um desconto de 20 % para os membros do Consórcio [nome]+ (https://www.ulisboa.pt/info/lisbon-living)
 
 Cada módulo isolado tem um custo de 350 (euro)
 

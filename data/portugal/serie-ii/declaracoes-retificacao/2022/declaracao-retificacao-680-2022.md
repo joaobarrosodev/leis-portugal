@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 135, de 14 de julho de 2022, o [Despacho (extrato) n.º 8668/2022](https://diariodarepublica.pt/dr/detalhe/despacho-extrato/8668-2022-186029254), respeitante à consolidação da mobilidade na carreira e categoria de técnico superior no mapa de pessoal do Serviço de Estrangeiros e Fronteiras (SEF), retifica-se que onde se lê:
 
-«[...] consolidação da mobilidade na categoria de técnico superior da trabalhadora Isabel Cristina Respício Valente de Almeida Lopes, [...] com efeitos à mesma data»
+«[...] consolidação da mobilidade na categoria de técnico superior da trabalhadora [nome], [...] com efeitos à mesma data»
 
 deve ler-se:
 
-«[...] consolidação da mobilidade na categoria de técnico superior da trabalhadora Isabel Cristina Respício Valente de Almeida Lopes, [...] com efeitos a 1 de março de 2021»
+«[...] consolidação da mobilidade na categoria de técnico superior da trabalhadora [nome], [...] com efeitos a 1 de março de 2021»
 
 29 de julho de 2022. - O Diretor Nacional do Serviço de Estrangeiros e Fronteiras, Fernando António Parreiral Pinheiro da Silva.
 

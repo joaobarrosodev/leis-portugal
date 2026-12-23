@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 701/2002 - AP. - Após parecer favorável do Departamento de Recursos Humanos da Saúde e com a concordância da funcionária e do IROMA e ainda por deliberação do conselho de administração deste Hospital de 31 de Janeiro de 2002:
 
-Maria de Lurdes Ruas Correia Tavares - autorizada a reclassificação profissional e respectiva integração no quadro de pessoal deste Hospital para a categoria de auxiliar de acção médica, nos termos previstos no n.º 4 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a 1 de Janeiro de 2002 a que corresponde o escalão 1, índice 137.
+[nome] - autorizada a reclassificação profissional e respectiva integração no quadro de pessoal deste Hospital para a categoria de auxiliar de acção médica, nos termos previstos no n.º 4 do artigo 6.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, com efeitos a 1 de Janeiro de 2002 a que corresponde o escalão 1, índice 137.
 
 19 de Fevereiro de 2002. - O Administrador-Delegado, Vítor Manuel Ferreira Seabra.

@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -989,7 +991,7 @@ O presente regulamento entra em vigor no dia seguinte ao da publicação legal."
 
 Por último, torna público que o regulamento será publicado na 2.ª série do Diário da República e na página do Município, bem como que as plantas referidas no n.º 1 do artigo 41.º apenas serão objeto de publicação na página do Município. Será afixado nos lugares públicos do estilo.
 
-E eu, Paula Cristina Pinheiro Vasconcelos Mateus, Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
+E eu, [nome], Chefe de Divisão Administrativa Geral da Câmara Municipal de Valença o subscrevi.
 
 4 de maio de 2022. - O Presidente da Câmara, José Manuel Vaz Carpinteira.
 

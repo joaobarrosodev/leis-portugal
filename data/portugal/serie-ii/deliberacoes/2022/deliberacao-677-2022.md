@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,29 +86,29 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E.P.E., foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Diana Santos Matos, Médica Interna de Formação Especifica de Medicina Geral e Familiar, no Hospital Lusíadas em Albufeira e na Santa Casa da Misericórdia de Portimão;
+[nome], Médica Interna de Formação Especifica de Medicina Geral e Familiar, no Hospital Lusíadas em Albufeira e na Santa Casa da Misericórdia de Portimão;
 
-Alexandra Cristina Gamito Madeira, Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S.A. (Davita), em Beja;
+[nome], Enfermeira, na Eurodial - Centro de Nefrologia e Diálise de Leiria, S.A. (Davita), em Beja;
 
-Alexandra de Lurdes Lemos Lopes Rodrigues, Técnica Superior de Diagnóstico e Terapêutica - Área de Radiologia, no Centro de Imagiologia do Baixo Alentejo;
+[nome], Técnica Superior de Diagnóstico e Terapêutica - Área de Radiologia, no Centro de Imagiologia do Baixo Alentejo;
 
-Ana Paula Repas dos Santos Ladeira, Assistente Graduada Hospitalar de Ginecologia/Obstetrícia, na Empresa Soambisul, em Beja;
+[nome], Assistente Graduada Hospitalar de Ginecologia/Obstetrícia, na Empresa Soambisul, em Beja;
 
-Gabriela Mesquita dos Reis, Médica Interna de Formação Especifica de Pediatria, na Trofa Saúde no Porto;
+[nome], Médica Interna de Formação Especifica de Pediatria, na Trofa Saúde no Porto;
 
-Paula Alexandra Antunes Calado, Técnica Superior de Diagnóstico e Terapêutica - Área de Radiologia, na Santa Casa da Misericórdia de Serpa;
+[nome], Técnica Superior de Diagnóstico e Terapêutica - Área de Radiologia, na Santa Casa da Misericórdia de Serpa;
 
-João Paulo Rodrigues da Conceição Anastácio, Técnico Superior de Diagnóstico e Terapêutica - Área de Radiologia, na Santa Casa da Misericórdia de Serpa;
+[nome], Técnico Superior de Diagnóstico e Terapêutica - Área de Radiologia, na Santa Casa da Misericórdia de Serpa;
 
-Filipa Alves dos Santos, Técnica Superior de Diagnóstico e Terapêutica - Área de Fisioterapia, no Lar Nobre Freire em Beja;
+[nome], Técnica Superior de Diagnóstico e Terapêutica - Área de Fisioterapia, no Lar [nome] em Beja;
 
-Aida Maria de Matos Pardal, Enfermeira, no Centro de Formação Profissional "O Inovinter", em Beja;
+[nome], Enfermeira, no Centro de Formação Profissional "O Inovinter", em Beja;
 
-António Joaquim Inácio Páscoa, Enfermeiro, no Centro de Formação Profissional "O Inovinter", em Beja;
+[nome], Enfermeiro, no Centro de Formação Profissional "O Inovinter", em Beja;
 
-Verónica Sofia do Carmo Aquilino, Médica Interna de Formação Especifica de Medicina Geral e Familiar, na Clínica da Mulher em Faro e no Centro Hospitalar e Universitário do Algarve, EPE, em Faro;
+[nome], Médica Interna de Formação Especifica de Medicina Geral e Familiar, na Clínica da Mulher em Faro e no Centro Hospitalar e Universitário do Algarve, EPE, em Faro;
 
-Alexandra Sofia Roxo Ferreira, Técnica Superior de Diagnóstico e Terapêutica - Área de Análises Clínica e de Saúde Pública, na Synlab em Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Técnica Superior de Diagnóstico e Terapêutica - Área de Análises Clínica e de Saúde Pública, na Synlab em Beja. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 14 de maio de 2022. - A Presidente do Conselho de Administração, Maria da Conceição Margalha.
 

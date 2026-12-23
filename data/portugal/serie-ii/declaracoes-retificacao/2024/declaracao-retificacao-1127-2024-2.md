@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Para os devidos efeitos, observando o disposto no artigo 5.º da [Lei n.º 74/98
 
 Onde se lê:
 
-«3 - Nos termos do estabelecido nas alíneas b), c), d), e g), do n.º 4 do Despacho do Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional n.º 1026/2024, de 12 de janeiro de 2024, publicado no Diário da República (2.ª série) n.º 19, de 26 de janeiro de 2024, e ainda ao abrigo dos artigos 4.º e 5.º do Estatuto do Pessoal da Polícia Marítima (EPPM), aprovado pelo [Decreto-Lei n.º 248/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656), de 21 de setembro, alterado pelos Decretos-Leis n.os220/2005, de 23 de dezembro, e 235/2012, de 31 de outubro, subdelego nos Comandantes Regionais da Polícia Marítima dos Açores, Comodoro Paulo Jorge da Conceição Lopes; do Norte, Capitão-de-mar-e-guerra Rui Pedro Gomes Fernando da Silva Lampreia; do Centro, Capitão-de-mar-e-guerra Paulo Alexandre Rodrigues Vicente; do Sul, Capitão-de-mar-e-guerra Mário Vasco Lopes de Figueiredo, e da Madeira, Capitão-de-mar-e-guerra Rui Manuel Rodrigues Teixeira, a competência para:
+«3 - Nos termos do estabelecido nas alíneas b), c), d), e g), do n.º 4 do Despacho do Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional n.º 1026/2024, de 12 de janeiro de 2024, publicado no Diário da República (2.ª série) n.º 19, de 26 de janeiro de 2024, e ainda ao abrigo dos artigos 4.º e 5.º do Estatuto do Pessoal da Polícia Marítima (EPPM), aprovado pelo [Decreto-Lei n.º 248/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656), de 21 de setembro, alterado pelos Decretos-Leis n.os220/2005, de 23 de dezembro, e 235/2012, de 31 de outubro, subdelego nos Comandantes Regionais da Polícia Marítima dos Açores, [nome]; do Norte, Capitão-de-mar-e-guerra [nome]; do Centro, Capitão-de-mar-e-guerra [nome]; do Sul, Capitão-de-mar-e-guerra [nome], e da Madeira, Capitão-de-mar-e-guerra [nome], a competência para:
 
 a) Autorizar pedidos de transporte nos termos dos números 3, 9 e 11 do Despacho n.º 53/87, de 03 de setembro, do Almirante Chefe do Estado-Maior da Armada, efetuados pelo pessoal da Polícia Marítima (PM) que preste serviço nos CR e nos comandos na sua dependência;
 
@@ -108,7 +110,7 @@ d) Autorizar as deslocações normais que resultem da própria natureza orgânic
 
 deve ler-se:
 
-«3 - Nos termos do estabelecido nas alíneas b), c), d), f) e g) do n.º 4 do Despacho do Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional n.º 1026/2024, de 12 de janeiro de 2024, publicado no Diário da República (2.ª série) n.º 19, de 26 de janeiro de 2024, e ainda ao abrigo dos artigos 4.º e 5.º do Estatuto do Pessoal da Polícia Marítima (EPPM), aprovado pelo [Decreto-Lei n.º 248/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656), de 21 de setembro, alterado pelos Decretos-Leis n.os220/2005, de 23 de dezembro, e 235/2012, de 31 de outubro, subdelego nos Comandantes Regionais da Polícia Marítima dos Açores, Comodoro Paulo Jorge da Conceição Lopes; do Norte, Capitão-de-mar-e-guerra Rui Pedro Gomes Fernando da Silva Lampreia; do Centro, Capitão-de-mar-e-guerra Paulo Alexandre Rodrigues Vicente; do Sul, Capitão-de-mar-e-guerra Mário Vasco Lopes de Figueiredo, e da Madeira, Capitão-de-mar-e-guerra Rui Manuel Rodrigues Teixeira, a competência para:
+«3 - Nos termos do estabelecido nas alíneas b), c), d), f) e g) do n.º 4 do Despacho do Almirante Chefe do Estado-Maior da Armada e Autoridade Marítima Nacional n.º 1026/2024, de 12 de janeiro de 2024, publicado no Diário da República (2.ª série) n.º 19, de 26 de janeiro de 2024, e ainda ao abrigo dos artigos 4.º e 5.º do Estatuto do Pessoal da Polícia Marítima (EPPM), aprovado pelo [Decreto-Lei n.º 248/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656), de 21 de setembro, alterado pelos Decretos-Leis n.os220/2005, de 23 de dezembro, e 235/2012, de 31 de outubro, subdelego nos Comandantes Regionais da Polícia Marítima dos Açores, [nome]; do Norte, Capitão-de-mar-e-guerra [nome]; do Centro, Capitão-de-mar-e-guerra [nome]; do Sul, Capitão-de-mar-e-guerra [nome], e da Madeira, Capitão-de-mar-e-guerra [nome], a competência para:
 
 a) Autorizar pedidos de transporte nos termos dos números 3, 9 e 11 do Despacho n.º 53/87, de 03 de setembro, do Almirante Chefe do Estado-Maior da Armada, efetuados pelo pessoal da Polícia Marítima (PM) que preste serviço nos CR e nos comandos na sua dependência;
 

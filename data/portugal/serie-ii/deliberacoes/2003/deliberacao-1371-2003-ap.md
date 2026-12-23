@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1371/2003 - AP. - Por deliberação do conselho de administração de 16 de Setembro de 2003:
 
-Maria Deolinda Macedo Castro, Maria do Carmo Fernandes Lemos, escalão 3, índice 200, e Maria Natividade Ferreira de Castro, Luzia da Silva Mendes Pereira, Maria Manuela Oliveira Guimarães, Ana Cristina Mendes Oliveira, Maria da Conceição Araújo Peixoto, Maria Alzira Ribeiro Teixeira, Maria Armandina Camelo Martins Teixeira, Maria Arminda Alves Freitas, Jorge Armando Nogueira Castro, Maria de Lurdes Mendes Gonçalves, Maria de Lurdes Novais Costa, Maria do Sameiro Freitas Ribeiro, Maria do Céu Castro Cunha, Maria Helena Barros Soares Martins, Maria Lopes da Costa, Albertina Costa Sousa, Guilherme de Freitas, Alberto Sérgio Pereira Baptista, Adriano Mendes, Maria do Sameiro Castro Fernandes Rocha, Joaquim Avelino Carvalho Magalhães, Maria de Fátima Magalhães Pires, Maria Arminda Castro Ferreira Mendes, José Manuel Gonçalves Castro, Elsa Maria Von Doellinger Freitas Cunha, Olinda Rosa Costa Sampaio, Maria da Conceição Ferreira Ribeiro, Albertina Maria Cunha Oliveira, Elvira Alves Lopes e Alzira Novais Costa, escalão 1, índice 177 - nomeados definitivamente, por urgente conveniência de serviço, a partir de 16 de Setembro de 2003, na categoria de auxiliar de acção médica principal, da carreira de auxiliar de acção médica, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], escalão 3, índice 200, e [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], escalão 1, índice 177 - nomeados definitivamente, por urgente conveniência de serviço, a partir de 16 de Setembro de 2003, na categoria de auxiliar de acção médica principal, da carreira de auxiliar de acção médica, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Setembro de 2003. - O Presidente do Conselho de Administração, José Alberto Dias dos Santos.

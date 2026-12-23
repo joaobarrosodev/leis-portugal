@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 6/2004 (2.ª série)
 
-Portaria n.º 6/2004 (2.ª série). - Considerando que o licenciado José Maria de Pinho Moreira de Azevedo, assessor da carreira técnica superior, iniciou o desempenho de funções dirigentes como chefe de divisão em 5 de Novembro de 1991, as quais cessaram em 17 de Junho de 1996;
+Portaria n.º 6/2004 (2.ª série). - Considerando que o licenciado [nome], assessor da carreira técnica superior, iniciou o desempenho de funções dirigentes como chefe de divisão em 5 de Novembro de 1991, as quais cessaram em 17 de Junho de 1996;
 
 Considerando que iniciou novas funções dirigentes em 18 de Junho de 1996 e cessou estas mesmas funções com efeitos a 1 de Fevereiro de 2003;
 

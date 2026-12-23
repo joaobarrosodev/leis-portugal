@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP), no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com a última redação dada pelo [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, e da sua Lei Orgânica, aprovada pelo [Decreto-Lei n.º 87/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2007-520468), de 29 de março e em conformidade com o disposto nos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, com a última redação dada pela [Lei n.º 30/2008](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), de 10 de julho, deliberou, na sua reunião de 02 de abril 2012, o seguinte:
 
-1 - Delegar no licenciado Nuno Tiago dos Santos Russo Diretor Regional da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, abreviadamente designada por DRAPLVT, as competências necessárias e circunscritas à área geográfica desta Direção Regional para celebrar os contratos de financiamento, com exceção daqueles em que a DRAPLVT intervenha na qualidade de beneficiária, relativos às operações aprovadas, no âmbito do Programa para a Rede Rural Nacional, abreviadamente designado por PRRN, nos termos do n.º 1 do artigo 15.º do Regulamento de Aplicação do Programa para a Rede Rural Nacional, aprovado e anexo à Portaria n.º 501/2010, de 16 de julho,
+1 - Delegar no licenciado [nome] Regional da Direção Regional de Agricultura e Pescas de Lisboa e Vale do Tejo, abreviadamente designada por DRAPLVT, as competências necessárias e circunscritas à área geográfica desta Direção Regional para celebrar os contratos de financiamento, com exceção daqueles em que a DRAPLVT intervenha na qualidade de beneficiária, relativos às operações aprovadas, no âmbito do Programa para a Rede Rural Nacional, abreviadamente designado por PRRN, nos termos do n.º 1 do artigo 15.º do Regulamento de Aplicação do Programa para a Rede Rural Nacional, aprovado e anexo à Portaria n.º 501/2010, de 16 de julho,
 
 2 - Ratificar os atos entretanto praticados no âmbito dos poderes acima delegados a partir de 21 de maio de 2010 até à publicação da presente deliberação, data a partir do qual produzirá os seus efeitos.
 

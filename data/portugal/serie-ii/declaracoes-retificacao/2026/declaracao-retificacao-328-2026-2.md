@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ deve ler-se:
 
 «1 - Ao abrigo da delegação do Chefe do Estado-Maior da Força Aérea (CEMFA), determino que os militares em seguida mencionados ingressem na categoria de Praças do regime de contrato, no posto, especialidade, e data abaixo indicada, de acordo com o estabelecido na alínea c) do n.º 1 e do n.º 4 do artigo 259.º conjugado com a alínea c) do n.º 1 do artigo 269.º do Estatuto dos Militares das Forças Armadas, aprovado pelo [Decreto-Lei n.º 90/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942), de 29 de maio, na sua redação atual, e com o n.º 2 do Despacho do CEMFA n.º 43/2023, de 30 de maio, por terem concluído com aproveitamento a respetiva Instrução Complementar:»
 
-16 de abril de 2026. - O Comandante do Pessoal, interino, Luís Miguel Gomes Graça, Major-General Piloto Aviador.
+16 de abril de 2026. - O Comandante do Pessoal, interino, [nome], Major-General Piloto Aviador.
 
 319988879

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2506589:por
 title: Portaria n.º 281/2012
 short_title: null
-summary: Passagem à situação de reserva do COR ADMAER 074455-H, João Carlos Valverde Rosado
+summary: Passagem à situação de reserva do COR ADMAER [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais ADMAER
 
-COR ADMAER SUPRA -e 074455-H João Carlos Valverde Rosado - DP
+COR ADMAER SUPRA -e [número] [nome] - DP
 
 Conta esta situação desde 02 de julho de 2012
 
-2 de julho de 2012. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, interino, José Alberto Fangueiro da Mata, COR/PILAV.
+2 de julho de 2012. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, interino, [nome], COR/PILAV.
 
 206226335

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 # Edital n.º 453/2002 (2.ª série) - AP
 
-Edital n.º 453/2002 (2.ª série) - AP. - Júlio Alberto Francisco, presidente da Junta de Freguesia de São Romão de Aregos, faz público, em cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo, que a Junta de Freguesia de São Romão, na sua reunião de 26 de Maio de 2002, aprovou o projecto de alteração do Regulamento do Cemitério da Freguesia de São Romão de Aregos, que irá manter-se em apreciação pública pelo prazo de 30 dias úteis contados da data da publicação do presente edital no Diário da República.
+Edital n.º 453/2002 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia de São Romão de Aregos, faz público, em cumprimento do disposto no artigo 118.º do Código do Procedimento Administrativo, que a Junta de Freguesia de São Romão, na sua reunião de 26 de Maio de 2002, aprovou o projecto de alteração do Regulamento do Cemitério da Freguesia de São Romão de Aregos, que irá manter-se em apreciação pública pelo prazo de 30 dias úteis contados da data da publicação do presente edital no Diário da República.
 
 Quaisquer sugestões e ou eventuais reclamações deverão ser dirigidas por escrito ao presidente da Junta de Freguesia dentro do prazo já referido.
 

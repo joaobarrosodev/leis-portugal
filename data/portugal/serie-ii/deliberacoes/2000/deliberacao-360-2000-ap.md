@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 360/2000 - AP. - Por deliberação de 30 de Dezembro de 1999 do conselho de administração:
 
-Ana Maria Gomes Duarte, enfermeira, nível 1, do quadro de pessoal deste Hospital - autorizada a acumulação de funções na Escola Superior de Enfermagem de Calouste Gulbenkian, ao abrigo da alínea d) do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, no ano lectivo de 1999-2000, no período de 3 a 21 de Janeiro, com a carga horária até 18 horas semanais.
+[nome], enfermeira, nível 1, do quadro de pessoal deste Hospital - autorizada a acumulação de funções na Escola Superior de Enfermagem de Calouste Gulbenkian, ao abrigo da alínea d) do artigo 31.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, no ano lectivo de 1999-2000, no período de 3 a 21 de Janeiro, com a carga horária até 18 horas semanais.
 
 20 de Janeiro de 2000. - O Administrador Hospitalar, Américo Fernando Sereno Afonso.

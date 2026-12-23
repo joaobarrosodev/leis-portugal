@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2498130:por
 title: Deliberação n.º 1705/2009
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª Maria de Lourdes Nunes
-  Almeida dos Santos Ferreira
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com a Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +96,7 @@ validation:
 
 # Deliberação n.º 1705/2009
 
-Por deliberação do Conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 9 de Junho de 2009, precedendo de concurso interno condicionado, para provimento de um lugar de Chefe de Serviço de Dermatologia do mapa residual de pessoal do ex-Hospital do Barlavento Algarvio, foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Maria de Lourdes Nunes Almeida dos Santos Ferreira, ao abrigo do n.º 69 da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026) de 11 de Março, conjugado com o n.º 3 do artigo 9.º e artigo 20.º, todos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos à data da publicação. (Isento de Fiscalização Prévia do Tribunal de Contas).
+Por deliberação do Conselho de administração do Centro Hospitalar do Barlavento Algarvio, E.P.E., datada de 9 de Junho de 2009, precedendo de concurso interno condicionado, para provimento de um lugar de Chefe de Serviço de Dermatologia do mapa residual de pessoal do ex-Hospital do Barlavento Algarvio, foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], ao abrigo do n.º 69 da [Portaria n.º 177/97](https://diariodarepublica.pt/dr/detalhe/portaria/177-1997-515026) de 11 de Março, conjugado com o n.º 3 do artigo 9.º e artigo 20.º, todos da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de Fevereiro e do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11 de Setembro, com efeitos à data da publicação. (Isento de Fiscalização Prévia do Tribunal de Contas).
 
 15 de Junho de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.
 

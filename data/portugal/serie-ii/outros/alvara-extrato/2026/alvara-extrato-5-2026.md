@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -98,7 +100,7 @@ Ordem da Liberdade
 
 Grande-Oficial
 
-Engenheiro Adriano Mário da Cunha Lucas, a título póstumo.
+Engenheiro [nome], a título póstumo.
 
 Por alvará de 2 de março de 2026:
 
@@ -106,7 +108,7 @@ Ordem da Instrução Pública
 
 Comendador
 
-Prof.ª Doutora Maria do Rosário Lopes Amaro da Costa da Luz Carneiro.
+Prof.ª [nome].
 
 Por alvará de 28 de fevereiro de 2026:
 
@@ -114,11 +116,11 @@ Ordem Militar de Cristo
 
 Grã-Cruz
 
-General José Nunes da Fonseca.
+General [nome].
 
 Por alvará de 26 de fevereiro de 2026:
 
-Ordem Militar de Sant’Iago da Espada
+Ordem Militar de Sant’[nome]
 
 Membro Honorário
 
@@ -136,13 +138,13 @@ Ordem Militar de Cristo
 
 Grande-Colar
 
-S. Majestade o Rei de Espanha Felipe VI.
+S. Majestade o Rei de [nome].
 
 Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-S. Majestade a Rainha de Espanha Letizia.
+S. Majestade a Rainha de [nome].
 
 Por alvará de 2 de fevereiro de 2026:
 
@@ -150,7 +152,7 @@ Ordem do Infante D. Henrique
 
 Grande-Colar
 
-S. Alteza Eminentíssima o Príncipe Grão-Mestre da Ordem Soberana e Militar de Malta, Frei John Timothy Dunlap, de nacionalidade canadiana.
+[nome] o [nome] da Ordem Soberana e Militar de Malta, [nome], de nacionalidade canadiana.
 
 Por alvará de 28 de janeiro de 2026:
 
@@ -158,15 +160,15 @@ Ordem do Mérito
 
 Grã-Cruz
 
-Björn Erik Savén, de nacionalidade sueca.
+[nome], de nacionalidade sueca.
 
 Por alvará de 9 de janeiro de 2026:
 
-Ordem Militar de Sant’Iago da Espada
+Ordem Militar de Sant’[nome]
 
 Grã-Cruz
 
-Lídia Guerreiro Jorge.
+[nome].
 
 Por alvará de 7 de janeiro de 2026:
 
@@ -174,7 +176,7 @@ Ordem de Camões
 
 Oficial
 
-Dr. Tiago Landeiro Leitão Santos Marques.
+Dr. [nome].
 
 Por alvará de 15 de dezembro de 2025:
 
@@ -182,7 +184,7 @@ Ordem da Instrução Pública
 
 Grã-Cruz
 
-Prof. Doutor Carlos Eduardo Rego da Costa Salema.
+Prof. [nome].
 
 Por alvará de 23 de novembro de 2025:
 
@@ -190,7 +192,7 @@ Ordem do Infante D. Henrique
 
 Grã-Cruz
 
-Manuel António da Mota, a título póstumo.
+[nome], a título póstumo.
 
 Por alvará de 29 de julho de 2025:
 
@@ -198,23 +200,23 @@ Ordem Militar de Avis
 
 Grande-Oficial
 
-Major-General Aquilino José António Torrado.
+Major-General [nome].
 
-Major-General João Paulo de Almeida.
+Major-General [nome].
 
-Major-General Vítor Hugo Dias de Almeida.
+Major-General [nome].
 
 Comendador
 
-Tenente-Coronel Carla Susana Torres Fernandes Ramos.
+Tenente-Coronel [nome].
 
-Tenente-Coronel Elisa Maria Fernandes Coimbra.
+Tenente-Coronel [nome].
 
-Tenente-Coronel Hélder Jorge Prata Pinto.
+Tenente-Coronel [nome].
 
 Oficial
 
-Major Alexandre Lopes Coelho.
+Major [nome].
 
 Por alvará de 29 de julho de 2025:
 
@@ -222,7 +224,7 @@ Ordem do Mérito
 
 Comendador
 
-Doutor José Luís Carvalho.
+Doutor [nome].
 
 Por alvará de 10 de junho de 2025:
 
@@ -230,41 +232,41 @@ Ordem do Infante D. Henrique
 
 Comendador
 
-Dr. Joaquim Cavaqueiro Mestre.
+Dr. [nome].
 
-Prof. Doutor Pedro Manuel Gonçalves Lourtie.
+Prof. [nome].
 
 Ordem do Mérito
 
 Comendador
 
-Dr. Francisco José Miranda Rodrigues.
+Dr. [nome].
 
-Dr.ª Maria Martins Gonçalves Gois Ferreira.
+Dr.ª [nome].
 
-Engenheiro Paulo Conceição Rocha da Silva.
+Engenheiro [nome].
 
-Prof. Doutor José Raimundo Gomes Quintal.
+Prof. [nome].
 
 Ordem da Instrução Pública
 
 Grã-Cruz
 
-Prof. Doutor Alberto Manuel Sampaio Castro Amaral.
+Prof. [nome].
 
 Ordem da Liberdade
 
 Comendador
 
-Dr. Álvaro Manuel Ribeiro Garcia de Vasconcelos.
+Dr. [nome].
 
 Oficial
 
-Professor João Carlos Nunes Caixinha.
+Professor [nome].
 
 Membro Honorário
 
-Externato da Apresentação de Maria.
+[nome].
 
 Escola Secundária Francisco Franco.
 
@@ -282,4 +284,4 @@ Ordem do Mérito
 
 Comendador
 
-Patrícia Fernandes Sampaio.
+[nome].

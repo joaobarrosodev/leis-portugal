@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Por ter saído com inexatidão a publicação do [Despacho (extrato) n.º 13447/
 
 | Nome | Carreira/Categoria | Posição | Nível Remuneratório | Data/Efeitos |
 | --- | --- | --- | --- | --- |
-| Maria Alexandra Rocha Costa Silva Santiago | Assistência Técnica | 1 | 16 | 24.10.2025 |
+| [nome] | Assistência Técnica | 1 | 16 | 24.10.2025 |
 
 deve ler-se:
 
 | Nome | Carreira/Categoria | Posição | Nível Remuneratório | Data/Efeitos |
 | --- | --- | --- | --- | --- |
-| Maria Alexandra Rocha Costa Silva Santiago | Técnica superior | 1 | 16 | 24.10.2025 |
+| [nome] | Técnica superior | 1 | 16 | 24.10.2025 |
 
 27 de novembro de 2025. - A Diretora de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

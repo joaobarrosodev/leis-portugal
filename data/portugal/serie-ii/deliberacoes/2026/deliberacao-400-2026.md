@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,19 +104,19 @@ a) O [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-
 
 b) O Conselho Diretivo em sua reunião extraordinária de 4 de março de 2026, ao abrigo da deliberação n.º 36/2026, estabeleceu a afetação de unidades orgânicas aos seus membros e atribui-lhes as respetivas competências para o efetivo exercício de funções;
 
-c) Por essa mesma deliberação, e em relação ao Vice-Presidente da área da Agricultura e Pescas, José Bernardo Nunes foram mantidas as competências de que já era titular, relativas à Unidade de Investimento na Agricultura e Pescas e as relativas à Unidade Agroalimentar e Licenciamentos;
+c) Por essa mesma deliberação, e em relação ao Vice-Presidente da área da Agricultura e Pescas, [nome] foram mantidas as competências de que já era titular, relativas à Unidade de Investimento na Agricultura e Pescas e as relativas à Unidade Agroalimentar e Licenciamentos;
 
 Considerando ainda:
 
-d) O atual impedimento, por motivos de saúde, do Vice-Presidente José Bernardo Nunes, para o exercício de funções e não sendo ainda possível prever o período necessário para o seu regresso;
+d) O atual impedimento, por motivos de saúde, do Vice-Presidente [nome], para o exercício de funções e não sendo ainda possível prever o período necessário para o seu regresso;
 
 e) A efetiva necessidade de este Instituto continuar a assegurar a prossecução das suas atribuições e o exercício de competências na Unidade de Investimento na Agricultura e Pescas, de que se salientam as relativas à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao Mar 2030.
 
 O Conselho Diretivo da CCDR Lisboa e Vale do Tejo, I. P; em reunião ordinária datada de 18 de março de 2026, no âmbito das competências próprias constantes do artigo 21.º da Lei-Quadro dos Institutos Públicos, a saber a [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, e ao abrigo do disposto nos artigos 44.º a 49.º do Código do Procedimento Administrativo, conjugado com o disposto no n.º 2 do artigo 9.º do Anexo ao [Decreto-Lei n.º 36/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633), de 26 de maio, na sua atual redação, deliberou proceder à seguinte avocação e subsequente delegação de poderes e sem prejuízo do direito de avocação:
 
-1 - Avocar para o Conselho Diretivo, as competências de que o Vice-Presidente José Bernardo Nunes é titular relativas à Unidade de Investimento na Agricultura e Pescas, no que exclusivamente diz respeito à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030, constantes da [Deliberação n.º 251/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/251-2025-908071091), publicada na 2.ª série do Diário da República de 20 de fevereiro de 2025 e mantidas pela deliberação n.º 36/2026, do dia 4 de março de 2026, deste Conselho Diretivo.
+1 - Avocar para o Conselho Diretivo, as competências de que o Vice-Presidente [nome] é titular relativas à Unidade de Investimento na Agricultura e Pescas, no que exclusivamente diz respeito à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030, constantes da [Deliberação n.º 251/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/251-2025-908071091), publicada na 2.ª série do Diário da República de 20 de fevereiro de 2025 e mantidas pela deliberação n.º 36/2026, do dia 4 de março de 2026, deste Conselho Diretivo.
 
-2 - Delegar no Vice-Presidente José Manuel Pereira Alho, as competências avocadas em 1), exclusivamente respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030, tudo no sentido de este Instituto continuar a prosseguir as suas atribuições e exercer as suas competências no âmbito da Unidade de Investimento na Agricultura e Pescas.
+2 - Delegar no Vice-Presidente [nome], as competências avocadas em 1), exclusivamente respeitantes à validação das propostas de parecer no âmbito das candidaturas ao PEPAC e ao MAR2030, tudo no sentido de este Instituto continuar a prosseguir as suas atribuições e exercer as suas competências no âmbito da Unidade de Investimento na Agricultura e Pescas.
 
 3 - A presente deliberação produz efeitos na data da sua tomada.
 

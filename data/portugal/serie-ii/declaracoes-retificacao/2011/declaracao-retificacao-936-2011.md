@@ -4,8 +4,8 @@ id: pt:dre:2521652:por
 title: Declaração de Rectificação n.º 936/2011
 short_title: null
 summary: Rectificação do anúncio n.º 6220/2011, publicado no Diário da República, 2.ª série, n.º 90, de 10 de Maio de 2011,
-  relativo à abertura de procedimento de classificação da Casa Moisés Eugénio de Almeida, freguesia de Cascais, concelho de
-  Cascais, distrito de Lisboa
+  relativo à abertura de procedimento de classificação da Casa Moisés [nome], freguesia de Cascais, concelho de Cascais, distrito
+  de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 Declaração de rectificação n.º 936/2011
 
-Por ter sido publicado com inexactidão o anúncio n.º 6220/2011 no Diário da República, 2.ª série, n.º 90, de 10 de Maio de 2011, relativo à abertura de procedimento de classificação da Casa Moisés Eugénio de Almeida, freguesia de Cascais, concelho de Cascais, distrito de Lisboa, procede-se, através da presente declaração, à rectificação do então publicado.
+Por ter sido publicado com inexactidão o anúncio n.º 6220/2011 no Diário da República, 2.ª série, n.º 90, de 10 de Maio de 2011, relativo à abertura de procedimento de classificação da Casa Moisés [nome], freguesia de Cascais, concelho de Cascais, distrito de Lisboa, procede-se, através da presente declaração, à rectificação do então publicado.
 
-Assim, onde se lê «(casa Authougia)» deve ler-se «(Casa Athouguia)» e onde se lê «sob traça de Ruy Jervis DÁthouguia» deve ler-se «sob traça de Ruy Jervis d'Athouguia».
+Assim, onde se lê «(casa Authougia)» deve ler-se «(Casa Athouguia)» e onde se lê «sob traça de [nome] DÁthouguia» deve ler-se «sob traça de [nome]».
 
 25 de Maio de 2011. - O Director, Gonçalo Couceiro.
 

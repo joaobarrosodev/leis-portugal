@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -463,7 +465,7 @@ b) Os caracteres todos preenchidos.
 
 obedece às seguintes regras:
 
-a) Os ficheiros estão formatados como estrutura XML (Extensible Markup Language) bem formada, em termos de:
+a) Os ficheiros estão formatados como estrutura XML ([nome]) bem formada, em termos de:
 
 i) Declaração inicial;
 

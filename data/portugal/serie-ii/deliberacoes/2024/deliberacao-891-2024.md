@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:871917092:por
 title: Deliberação n.º 891/2024
 short_title: null
-summary: Nomeação, em regime de substituição, de Fernando Carlos Alves Martins no cargo de ­diretor da Unidade de Agricultura
-  e Pescas, da Comissão de Coordenação e Desenvolvimento ­Regional do Centro, I. P.
+summary: Nomeação, em regime de substituição, de [nome] no cargo de diretor da Unidade de Agricultura e Pescas, da Comissão
+  de Coordenação e Desenvolvimento Regional do Centro, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ O Conselho Diretivo da CCDRC, I. P. é a entidade competente para a designação
 
 Assim, o Conselho Diretivo da CCDRC, I. P., na reunião de 07/03/2024, deliberou:
 
-1 - Nomear em regime de substituição Fernando Carlos Alves Martins, no cargo de Diretor da Unidade de Agricultura e Pescas.
+1 - Nomear em regime de substituição [nome], no cargo de Diretor da Unidade de Agricultura e Pescas.
 
 2 - O nomeado possui os requisitos legais exigidos, a competência técnica, aptidão, experiência profissional e formação adequadas para o exercício do cargo e para prosseguir as atribuições e objetivos do serviço, conforme é evidenciado na nota curricular anexa.
 
@@ -125,72 +127,6 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nota curricular
 
-1 - Dados biográficos:
-
-Nome: Fernando Carlos Alves Martins;
-
-Data de nascimento: [data];
-
-Naturalidade: Vila de Rei.
-
-2 - Habilitações literárias:
-
-Licenciatura em Agronomia, pelo Instituto Superior de Agronomia da Universidade Técnica de Lisboa, concluída em 1989.
-
-3 - Experiência profissional:
-
-Desde 15 de dezembro de 2018 exercício, em regime de comissão de serviços, do cargo de Diretor Regional de Agricultura e Pescas do Centro;
-
-Desde 5 de outubro de 2012 a 14 de dezembro de 2018 exercício das funções de Diretor de Serviços de Controlo e Estatística da DRAP Centro;
-
-Desde julho de 2013 exercício das funções de Coordenador Regional dos Planos de Controlo Oficial dos Géneros Alimentícios de Origem não Animal;
-
-2007-2012 - Diretor de Serviços de Planeamento e Controlo da DRAP Centro;
-
-2004-2007 - Diretor de Serviços de Planeamento e Política Agroalimentar da DRABI;
-
-2000-2004 - Chefe de Divisão de Estudos da Direção de Serviços de Planeamento e Política Agroalimentar da DRABI. Coordenação Operacional da estrutura de apoio técnico à coordenação da Medida AGRIS no âmbito do Programa Operacional do Centro;
-
-1997-2000 - Técnico da Divisão de Estudos da Direção de Serviços de Planeamento e Política Agroalimentar da DRABI;
-
-1989-1997 - Técnico Superior na Zona Agrária do Pinhal Sul, Sertã;
-
-Coordenação dos serviços da Zona Agrária do Pinhal Sul;
-
-Colaboração em atividades e programas de desenvolvimento rural promovidas pelo Instituto de Desenvolvimento Agrário da Região Centro; Iniciativa comunitária ADAPT, projetos CAPRINOVA e POLIFEMO.
-
-4 - Formação profissional relevante:
-
-Participação em diversas ações de formação e especialização no domínio da Segurança Alimentar: controlo nas agroindústrias, rastreabilidade, auditoria HACCP, controlo de higiene na produção primária;
-
-Participação em diversas formações e projetos no âmbito da Modernização Administrativa;
-
-Curso de Gestão de Projetos - Instituto Nacional de Administração;
-
-Processos internos para monitorização do QUAR e SIADAP 2 - Instituto Nacional de Administração;
-
-A avaliação dos Serviços no SIADAP - Construção dos QUAR - Instituto Nacional de Administração;
-
-Balanced Scorecard Avançado na Administração Pública - Instituto Nacional de Administração;
-
-FORGEP - Programa de Formação em Gestão Pública, Instituto Nacional de Administração;
-
-Cursos de gestão estratégica e gestão por objetivos - Instituto Nacional de Administração;
-
-Seminário de alta direção - Instituto Nacional de Administração;
-
-Seminário sobre o conselho coordenação de avaliação - Instituto Nacional de Administração;
-
-Curso de estratégia de planeamento e conceção de projetos - STE;
-
-Curso de Avaliação dos Serviços no SIADAP - Construção do QUAR através do BSC - Instituto Nacional de Administração;
-
-Curso de especialização em marketing e comercialização de produtos agroalimentares - Instituto de Desenvolvimento Agrário da Região Centro;
-
-Curso de técnicos conselheiros em política agrícola comum e perspetivas de evolução da agricultura portuguesa - Instituto de Estruturas Agrárias e de Desenvolvimento Rural;
-
-Participação no programa in - PME - Gestão de PME’ - Associação Industrial Portuguesas;
-
-Diversas formações na área da formação profissional: formadores, animadores coordenadores, com participação em diversos programas de iniciativas comunitárias.
+[…]
 
 317752952

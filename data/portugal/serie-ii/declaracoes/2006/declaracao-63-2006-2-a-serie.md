@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Direcção-Geral de Inovação e de Desenvolvimento Curricular
 
 Contribuinte ... Estabelecimento ... Total acumulado (em euros)
 
-504112279 ... Associação Amigos da Fundação Yehudi Menuhin ... 49 500
+[número] ... Associação Amigos da Fundação [nome] ... 49 500
 
 501377662 ... Instituto de Apoio à Criança ... 16 787,90
 
@@ -166,17 +168,17 @@ Colégio Senhora da Graça ... 51 280
 
 Colégio Luso-Britânico ... 35 398
 
-Jardim Infantil Senhora da Conceição ... 20 848
+Jardim Infantil Senhora da Conceição ... [número]
 
-Externato Infanta D. Maria ... 28 925
+[nome] ... 28 925
 
 Contratos simples
 
-Nossa Senhora da Conceição ... 27 514
+Nossa Senhora da Conceição ... [número]
 
-Externato Oratório de S. José ... 278 522
+[nome] ... [número]
 
-Colégio Laura Vicuna ... 41 211
+Colégio [nome] ... 41 211
 
 Colégio Luso-Britânico ... 101 888
 
@@ -194,9 +196,9 @@ Conservatório Regional de Évora - Eborae ... 87 362
 
 Contratos de associação
 
-Cooperativa Ensino de Alvito ... 187 873
+Cooperativa Ensino de Alvito ... [número]
 
-Externato António Sérgio ... 626 518
+[nome] ... 626 518
 
 Colégio Nossa Senhora da Graça ... 1 177 551
 
@@ -240,7 +242,7 @@ Chasfa, Lda. ... 21 555,85
 
 Externato Dr. João Lúcio ... 46 512,92
 
-Colégio Bernardete J. Romeira ... 65 817,84
+Colégio [nome] ... 65 817,84
 
 Externato Jardim Inf. Torraltinha, Lda. ... 54 810,01
 
@@ -250,13 +252,13 @@ Colégio Internacional de Vilamoura ... 37 329,29
 
 Colégio Nossa Senhora do Alto ... 26 960,62
 
-Externato Menino Jesus ... 33 474,85
+[nome] ... 33 474,85
 
 Colégio A Penina ... 20 764,30
 
 Externato Ti-Té ... 28 620,00
 
-Externato Coração de Maria ... 21 060,44
+[nome] ... 21 060,44
 
 Jardim-de-Infância Nova Terra ... 26 189,71
 
@@ -264,9 +266,9 @@ Jardim-de-Infância O Bambino ... 28 516,43
 
 Jardim-de-Infância A Casa da Avó ... 19 446,02
 
-Jardim-Escola João de Deus - Faro ... 23 668,40
+Jardim-Escola [nome] - Faro ... 23 668,40
 
-Jardim-Escola João de Deus S. Bartolomeu Messines ... 31 045,26
+Jardim-Escola [nome] ... 31 045,26
 
 Conservatória de Música Joly Braga Santos ... 59 269,44
 
@@ -278,7 +280,7 @@ Associação Conservatório de Albufeira ... 40 892,79
 
 Associação Conservatório de Vila Real de Santo António ... 21 011,84
 
-Conservatório Regional do Algarve Maria Campina ... 77 033,97
+Conservatório Regional do Algarve [nome] ... 77 033,97
 
 Centro de Reeducação Médica-Pedagógica, Lda. ... 88 559,05
 
@@ -286,7 +288,7 @@ Associação Portuguesa de Paralisia Cerebral - Faro ... 108 052,74
 
 Coop. de Reeducação e Apoio à Criança Excepcional de Portimão ... 87 575,92
 
-Fundação Irene Rolo ... 33 109,83
+Fundação [nome] ... 33 109,83
 
 Assoc. Algarvia Pais Amigos Crianças Diminuídas Mentais - Faro ... 44 407,46
 
@@ -298,23 +300,23 @@ Estabelecimentos de ensino particular e cooperativo
 
 Contratos de associação/contratos de patrocínio/contratos simples/ contratos de desenvolvimento e contratos de programa.
 
-2.º Jardim-Escola João de Deus Coimbra ... 20 849,40
+2.º Jardim-Escola [nome] ... 20 849,40
 
 Academia de Música do Orfeão de Ovar ... 77 799,28
 
 Academia de Música e Dança do Fundão ... 197 051,02
 
-Centro de Cultura Pedro Álvares Cabral ... 70 403,26
+Centro de Cultura [nome] ... 70 403,26
 
 Centro Estudos Educativos de Ançã ... 1 163 470,93
 
 Colégio Cidade Roda ... 880 572,44
 
-Colégio Conciliar Maria Imaculada ... 984 284,98
+Colégio Conciliar [nome] ... 984 284,98
 
-Colégio D. José I ... 871 799,40
+Colégio [nome] I ... 871 799,40
 
-Colégio da Imaculada Conceição - Cernache ... 1 683 561,91
+Colégio da [nome] - Cernache ... 1 683 561,91
 
 Colégio da Rainha Santa Isabel ... 1 012 590,24
 
@@ -332,13 +334,13 @@ Colégio de S. Martinho ... 1 262 226,55
 
 Colégio de S. Teotónio ... 1 066 969,13
 
-Colégio Dinis de Melo ... 1 497 207,74
+Colégio [nome] ... 1 497 207,74
 
-Colégio Dr. Luís Pereira da Costa ... 2 097 661,47
+Colégio Dr. Luís [nome] ... 2 097 661,47
 
-Colégio Imaculada Conceição - Viseu ... 551 634,69
+Colégio [nome] - Viseu ... 551 634,69
 
-Colégio João de Barros ... 1 923 403,51
+Colégio [nome] ... 1 923 403,51
 
 Colégio Nossa Senhora da Apresentação ... 3 040 562,72
 
@@ -346,15 +348,15 @@ Colégio Nossa Senhora da Assunção ... 1 375 075,51
 
 Colégio Nossa Senhora de Fátima - Leiria ... 642 455,55
 
-Colégio Salesiano S. João Bosco ... 507 724,18
+Colégio [nome] ... 507 724,18
 
 Colégio Senhor dos Milagres ... 640 897,35
 
-Conservatório da Música David de Sousa ... 212 868,71
+[nome] ... 212 868,71
 
-Conservatório de Música de Águeda ... 80 055,12
+[nome] ... 80 055,12
 
-Conservatório de Música de Seia - Collegium Musicum ... 75 467,05
+Conservatório de Música de Seia - [nome] ... 75 467,05
 
 Conservatório Regional de Castelo Branco ... 179 064,72
 
@@ -362,7 +364,7 @@ Conservatório Regional de Coimbra ... 121 045,43
 
 Conservatório Regional de Música da Covilhã ... 71 271,84
 
-Conservatório Regional de Música Dr. José Azeredo Perdigão ... 133 580,52
+Conservatório Regional de Música Dr. [nome] ... 133 580,52
 
 Cooperativa de Ensino de Coimbra, C. R. L. ... 525 548,32
 
@@ -384,15 +386,15 @@ Escola Jean Piaget ... 1 031 412,78
 
 Escola Pedro Teixeira ... 880 529,17
 
-Escola Regional Dr. José Dinis da Fonseca - Arrifana ... 804 158,78
+Escola Regional Dr. [nome] - Arrifana ... 804 158,78
 
-Escola Regional Dr. José Dinis da Fonseca - Cerdeira ... 554 002,14
+Escola Regional Dr. [nome] - Cerdeira ... 554 002,14
 
 Estabelecimento de Ensino Santa Joana ... 306 911,06
 
-Externato Capitão Santiago de Carvalho ... 931 669,44
+[nome] ... 931 669,44
 
-Externato Liceal Albergaria dos Doze ... 628 270,04
+[nome] ... 628 270,04
 
 Externato Nossa Senhora de Fátima ... 345 338,76
 
@@ -426,7 +428,7 @@ Jardim-de-Infância A Escolinha - Leiria ... 19 951,91
 
 Jardim-de-Infância Colégio Português - Esgueira ... 29 927,86
 
-Jardim-Escola João de Deus - Leiria ... 21 923,46
+Jardim-Escola [nome] - Leiria ... 21 923,46
 
 Acção social escolar
 
@@ -436,7 +438,7 @@ Centro de Estudos Educativos de Ançã ... 47 987,24
 
 Colégio Cidade Roda, Lda. ... 35 499,96
 
-Colégio D. José I ... 21 394,36
+Colégio [nome] I ... 21 394,36
 
 Colégio da Albergaria, Lda. ... 20 974,36
 
@@ -446,13 +448,13 @@ Colégio de S. Mamede ... 26 811,77
 
 Colégio de S. Martinho, Estabelecimento de Ensino, Lda. ... 37 817,55
 
-Colégio Dinis de Melo ... 63 016,20
+Colégio [nome] ... 63 016,20
 
 Colégio Dr. Luís Pereira Costa ... 78 021,47
 
-Colégio Imaculada Conceição - Inst. Inácio de Loyola ... 17 848,98
+Colégio [nome] - Inst. [nome] ... 17 848,98
 
-Colégio João de Barros, S. A. ... 47 533,06
+Colégio [nome], S. A. ... 47 533,06
 
 Colégio Nossa Senhora da Apresentação ... 45 353,87
 
@@ -464,9 +466,9 @@ Escola Evaristo Nogueira ... 25 795,30
 
 Escola Pedro Teixeira ... 33 693,93
 
-Escola Regional Dr. Dinis Fonseca ... 36 205,79
+Escola Regional Dr. [nome] ... 36 205,79
 
-Externato Capitão Santiago Carvalho ... 28 710,86
+[nome] ... 28 710,86
 
 Instituto D. João V ... 73 415,32
 
@@ -486,7 +488,7 @@ Instituto Vasco da Gama - PROMEP ... 15 976,95
 
 Instituto Vaz Serra ... 32 517,83
 
-Nuclisol Jean Piaget ... 43 355,91
+[nome] ... 43 355,91
 
 Estabelecimentos de ensino especial
 
@@ -498,13 +500,13 @@ Beneficiário ... Montante (em euros)
 
 ARCIAL - Associação para Recuperação de Crianças Inadaptadas ... 29 190,12
 
-ARCIL - Associação para Recuperação de Cidadãos Inadaptados da Lousã ... 71 654,44
+ARCIL - Associação para Recuperação de Cidadãos [nome] ... 71 654,44
 
 ASSOL - Associação de Solidariedade Social de Lafões ... 65 055,91
 
 CASCI - Centro de Acção Social do Concelho de Ílhavo ... 106 118,98
 
-CERCIAG - Cooperativa para a Educação e Reabilitação de Crianças Inadaptadas de Águeda ... 41 068,92
+CERCIAG - Cooperativa para a Educação e Reabilitação de Crianças [nome] ... 41 068,92
 
 CERCIAV - Cooperativa para a Educação e Reabilitação de Crianças Inadaptadas - Aveiro ... 38 727,34
 
@@ -562,11 +564,11 @@ APEPBT - Escola Profissional de Trancoso ... 289 187,23
 
 APEPCB - Escola Profissional do Fundão ... 109 582,92
 
-Associação Agostinho Roseta - Escola Profissional ... 45 281,16
+Associação [nome] - Escola Profissional ... 45 281,16
 
-Associação Diogo de Azambuja - Escola Profissional Agrícola Afonso Duarte ... 105 161,49
+Associação [nome] - Escola Profissional Agrícola [nome] ... 105 161,49
 
-Associação Diogo de Azambuja - Escola Profissional de Montemor ... 161 546,53
+Associação [nome] - Escola Profissional de Montemor ... 161 546,53
 
 Associação Recreativa Coimbra Artística - Escola Artes Coimbra ... 91 669,55
 
@@ -600,7 +602,7 @@ Fundação Escola Prof. de Leiria ... 204 751,87
 
 Fundação Escola Profissional de Idanha-a-Nova ... 82 058,23
 
-Fundação Joaquim Santos - Escola Prof. de Torredeita ... 179 631,54
+Fundação [nome] - Escola Prof. de Torredeita ... 179 631,54
 
 IG - Instituto Gouveia - Escola Prof., Lda. ... 99 954,06
 
@@ -612,13 +614,13 @@ ITAPC - Instituto Tecnológico Artístico Prof. Coimbra ... 141 733,74
 
 Ovar Forma - Escola Profissional de Cortegaça ... 75 702,11
 
-Pombal Prof. - Sociedade Educação e Ensino Prof. Pombal ... 166 121,10
+[nome]. - Sociedade Educação e Ensino Prof. [nome] ... 166 121,10
 
 PROFICADEMUS - Escola Prof. de Santa Comba Dão ... 66 840,33
 
 PROSENA - Escola Prof. Serra da Estrela ... 93 655,79
 
-PROTOENSINO - Ensino e Formação Prof., Lda. ... 183 590,85
+PROTOENSINO - Ensino e Formação Prof., [nome]. ... 183 590,85
 
 Sicó Formação - Ensino Prof., S. A. ... 238 615,05
 
@@ -634,17 +636,17 @@ Estabelecimento de ensino ... Total (em euros)
 
 Centro de Estudos de Fátima ... 41 995,49
 
-Colégio Infante Santo ... 22 144
+[nome] ... 22 144
 
 Colégio de S. Miguel ... 38 552,56
 
 Escola Salesiana de Manique ... 58 153,95
 
-Externato João Alberto Faria ... 16 262,19
+[nome] ... 16 262,19
 
 Externato de Penafirme ... 49 339,26
 
-Colégio Sagrado Coração de Maria ... 28 503,10
+Colégio [nome] ... 28 503,10
 
 Estabelecimentos de ensino particular e cooperativo
 
@@ -662,7 +664,7 @@ Academia de Dança Contemporânea ... 65 912
 
 Academia de Música de Santa Cecília ... 372 313,82
 
-Academia de Música e Belas-Artes Luísa Todi ... 157 392,33
+Academia de Música e [nome] ... 157 392,33
 
 ADAPECIL - Assoc. de Amor para a Educ. Crianças Inadaptadas ... 98 882,38
 
@@ -672,11 +674,11 @@ APERCIM - Assoc. para Educ. e Reab. de Crianças Inadaptadas de Mafra ... 125 93
 
 Associação Escola Alemã de Lisboa ... 36 074,17
 
-Associação Escola 31 de Janeiro ... 72 606
+Associação Escola 31 de Janeiro ... [número]
 
-Associação da Creche Ester Yanz ... 26 882,76
+Associação da Creche [nome] ... 26 882,76
 
-Associação Operária de Palma e Arredores ... 29 759,56
+Associação [nome] ... 29 759,56
 
 Associação Pró-Infância Santo António de Lisboa ... 60 328,22
 
@@ -690,7 +692,7 @@ APPACDM de Santarém ... 94 870,93
 
 APPACDM de Setúbal ... 219 783,94
 
-Instituto de Surdos-Mudos da Imaculada Conceição ... 91 867,99
+Instituto de Surdos-Mudos da Imaculada [nome] ... 91 867,99
 
 LPDM - Liga Deficientes Motores ... 247 577,97
 
@@ -704,13 +706,13 @@ CEERIA - Centro de Educação Especial e Rec. Infantil de Alcobaça ... 124 864,
 
 Centro Alfredo Pinheiro ... 26 902,36
 
-Centro Cultural e Rec. Cruzeiro e Rio Seco ... 41 435,32
+Centro Cultural e Rec. [nome] ... 41 435,32
 
 Centro de Educação Especial a Flauta Mágica ... 195 378,61
 
 Centro de Educação Especial do Concelho de Rio Maior O Ninho ... 64 554,05
 
-Centro de Educação Especial Rainha D. Leonor ... 285 922,56
+Centro de Educação Especial Rainha [nome] ... 285 922,56
 
 Centro de Educação Terapêutica do Restelo ... 334 351,62
 
@@ -730,11 +732,11 @@ Centro Hellen Keller ... 141 208,20
 
 Centro Associação Paroquial S. João das Lampas ... 31 674,24
 
-Cerci Flor da Vida ... 57 080,46
+[nome] ... 57 080,46
 
-Cerci Lisboa - Centro de Olivais ... 281 912,75
+[nome] - Centro de Olivais ... 281 912,75
 
-Cerci Póvoa - Coop. de Educação e Reab. Crianças Inadaptadas, C. R. L. ... 78 752,71
+[nome] - Coop. de Educação e Reab. Crianças Inadaptadas, C. R. L. ... 78 752,71
 
 CERCIAMA - Coop. de Educ. e Reab. de Crianças Inadaptadas da Amadora ... 104 548,26
 
@@ -746,7 +748,7 @@ CERCIMB 1 - Coop. para a Educ. e Reab. Crianças Inadaptadas da Moita e Barreiro
 
 CERCIMB 2 - Coop. para a Educ. e Reab. Crianças Inadaptadas da Moita e Barreiro, C. R. L. - Moita ... 164 292,36
 
-CERCINA - Coop. de Ensino e Reab. de Crianças Inadaptadas da Nazaré ... 90 708,21
+CERCINA - Coop. de Ensino e Reab. de Crianças [nome] ... 90 708,21
 
 CERCIP - Coop. de Educ. e Reab. de Crianças Inadaptadas, C. R. L. ... 116 444,27
 
@@ -764,11 +766,11 @@ Colégio Académico ... 41 574,94
 
 Colégio Académico de Cascais ... 24 516,68
 
-Colégio Álvaro Vidal ... 113 903
+Colégio [nome] ... 113 903
 
 Colégio as Descobertas ... 202 063,22
 
-Colégio Bartolomeu Dias ... 1 213 741,78
+Colégio [nome] ... 1 213 741,78
 
 Colégio Boa Sorte ... 41 054,56
 
@@ -782,11 +784,11 @@ Colégio da Vila ... 23 967,76
 
 Colégio das Arroteias ... 34 382,06
 
-Colégio D. Filipa ... 178 048,50
+Colégio [nome] ... 178 048,50
 
-Colégio D. Luísa Sigea ... 27 198,68
+Colégio [nome] ... 27 198,68
 
-Colégio D. Pedro V ... 19 958,07
+Colégio [nome] V ... 19 958,07
 
 Colégio de Reeducação Pedagógica ... 387 101,15
 
@@ -794,29 +796,29 @@ Colégio de S. Miguel ... 2 519 658,57
 
 Colégio Decroly ... 342 855,02
 
-Colégio Diocesano Andrade Corvo ... 26 476,69
+Colégio [nome] ... 26 476,69
 
-Colégio do Amor de Deus ... 211 726,02
+Colégio do [nome] ... 211 726,02
 
 Colégio do Parque do Falcão ... 32 644,55
 
 Colégio do Rosário ... 22 271,70
 
-Colégio do Sagrado Coração de Maria - Fátima ... 1 122 865,95
+Colégio do [nome] - Fátima ... 1 122 865,95
 
 Colégio do Vale ... 75 858,07
 
-Colégio Eduardo Claparede ... 280 954,53
+Colégio [nome] ... 280 954,53
 
 Colégio Guadalupe ... 44 152,71
 
-Colégio Manuel Bernardes ... 76 396,65
+Colégio [nome] ... 76 396,65
 
-Colégio Maria Auxiliadora ... 50 730,12
+Colégio [nome] ... 50 730,12
 
 Colégio Maristas de Carcavelos ... 99 298,49
 
-Colégio Minerva ... 69 805,96
+[nome] ... 69 805,96
 
 Colégio Mira-Rio ... 35 615,49
 
@@ -824,7 +826,7 @@ Colégio Nuno Álvares Pereira ... 27 932,68
 
 Colégio O Cocas ... 36 275,68
 
-Colégio O Infante de Belas ... 28 933,80
+Colégio O [nome] de Belas ... 28 933,80
 
 Colégio O Mundo da Criança ... 19 873,93
 
@@ -844,7 +846,7 @@ Colégio Quinta do Lago ... 35 609,80
 
 Colégio Quinta dos Girassóis ... 73 295,67
 
-Colégio Sá de Miranda ... 65 646,16
+Colégio [nome] ... 65 646,16
 
 Colégio S. João de Brito ... 253 868,52
 
@@ -852,7 +854,7 @@ Colégio Santa Doroteia ... 33 233,92
 
 Colégio Santa Maria ... 35 514,51
 
-Colégio Tapada das Mercês ... 68 725,47
+Colégio [nome] ... 68 725,47
 
 Colégio Valsassina ... 43 869,80
 
@@ -860,15 +862,15 @@ Colégio Vasco da Gama ... 255 098,41
 
 Colónia Infantil de Educação Popular ... 92 304,84
 
-Conservatório de Música do Choral Phydellius ... 56 153,36
+[nome] ... 56 153,36
 
-Conservatório Regional D. Dinis ... 208 693,74
+Conservatório Regional [nome] ... 208 693,74
 
 Conservatório Regional de Caldas da Rainha ... 86 623,66
 
 Conservatório Regional de Setúbal ... 225 409,59
 
-Conservatório Siva Marques ... 45 829,71
+[nome] ... 45 829,71
 
 Externato Machado de Castro ... 440 870,32
 
@@ -906,11 +908,11 @@ Creche e Jardim-de-Infância Palmo e Meio ... 20 949,51
 
 ENSICOOP - Cooperativa Ens. Cultura, C. R. L. - Externato S. José ... 161 287,46
 
-Escola Avé Maria ... 23 831,52
+Escola Avé [nome] ... 23 831,52
 
-Escola de Música Luís António Maldonado Rodrigues ... 92 312,72
+Escola de Música [nome] ... 92 312,72
 
-Escola de Dança Ana Mangericão ... 29 544,64
+Escola de Dança [nome] ... 29 544,64
 
 Escola de Música Canto Firme de Tomar ... 63 352
 
@@ -918,13 +920,13 @@ Escola de Música de nossa Senhora do Cabo ... 351 958,54
 
 Escola de Música de Santarém ... 39 491,97
 
-Escola de Música Jaime Chavinha ... 44 828,79
+Escola de Música [nome] ... 44 828,79
 
 Escola de Música Leal da Câmara ... 109 726,88
 
 Escola de Pedro Nunes ... 42 307,63
 
-Escola de Santa Teresa do Menino Jesus ... 20 809,84
+Escola de Santa Teresa do Menino [nome] ... 20 809,84
 
 Escola Educação Especial Os Moinhos ... 102 500,56
 
@@ -934,11 +936,11 @@ Escola Nova Apostólica ... 86 047,39
 
 Escola Primária de Sant'Ana ... 58 429,68
 
-Escola Selecta Amadeu Andrés ... 64 161,15
+Escola Selecta [nome] ... 64 161,15
 
 Escola Salesiana de Manique ... 3 482 842,91
 
-Escola Técnica e Liceal Salesiana de Santo António ... 83 069,26
+Escola Técnica e [nome] ... 83 069,26
 
 Escolinha do Largo ... 20 001,08
 
@@ -952,29 +954,29 @@ Externato a Nova Toca ... 46 629,53
 
 Externato Abc ... 63 818,02
 
-Externato Académico - Cruz de Pau ... 17 384,12
+Externato Académico - [nome] ... 17 384,12
 
 Externato Alfa-Beta ... 18 570,12
 
-Externato Alfred Binet ... 499 033,12
+[nome] ... 499 033,12
 
 Externato Aljubarrota ... 23 600,81
 
-Externato Álvares Cabral ... 17 087,53
+[nome] ... 17 087,53
 
-Externato Anita ... 21 784,96
+[nome] ... 21 784,96
 
 Externato Calimero ... 17 773,53
 
 Externato Camilo Castelo Branco ... 27 348,04
 
-Externato Cesário Verde ... 103 979,84
+[nome] ... 103 979,84
 
 Externato Ciderela ... 32 861,45
 
 Externato Champagnat ... 33 416,12
 
-Externato Cooperativo da Benedita ... 2 800 880,08
+[nome] ... 2 800 880,08
 
 Externato Crisfal ... 33 734,11
 
@@ -986,7 +988,7 @@ Externato das Escravas do Sagrado Coração de Jesus ... 41 229,03
 
 Externato das Pedras Negras ... 31 186,21
 
-Externato de Ensino Pré-Escolar Mimã ... 20 310,65
+Externato de Ensino [nome] ... 20 310,65
 
 Externato de Nossa Senhora das Dores ... 36 251,28
 
@@ -994,15 +996,15 @@ Externato de Penafirme ... 4 002 955,66
 
 Externato do Orel ... 19 106,42
 
-Externato D. Fuas Roupinho ... 1 560 391,76
+[nome] ... 1 560 391,76
 
-Externato D. João VI ... 39 116,82
+[nome] ... 39 116,82
 
 Externato Dr. Mário Madeira ... 17 834
 
 Externato Eça de Queirós ... 41 755,22
 
-Externato Eduarda Maria ... 29 748,05
+[nome] ... 29 748,05
 
 Externato Educação Popular ... 39 356,36
 
@@ -1012,9 +1014,9 @@ Externato Florbela Espanca ... 42 450,54
 
 Externato Grandes de Portugal ... 28 360,80
 
-Externato Grão Vasco ... 171 923,52
+[nome] ... 171 923,52
 
-Externato Infante Santo ... 19 185
+[nome] ... 19 185
 
 Externato Infantil e Primário O Nial ... 24 450,42
 
@@ -1024,21 +1026,21 @@ Externato Infantil O Baloiço ... 33 427,02
 
 Externato Infantil O Trevo ... 30 171,97
 
-Externato Jardim Infantil Príncipe Perfeito ... 15 975,24
+[nome] ... 15 975,24
 
-Externato João Alberto Faria ... 3 198 682,71
+[nome] ... 3 198 682,71
 
-Externato João XXIII ... 21 875,25
+[nome] ... 21 875,25
 
-Externato Júlio César ... 642 857,85
+[nome] ... 642 857,85
 
-Externato Júlio Dinis ... 33 018,49
+[nome] ... 33 018,49
 
 Externato Liceal da Casa de S. Vicente de Aulo ... 189 058,63
 
 Externato Luís de Camões - Rio Maior ... 81 989,37
 
-Externato Maria Montessori ... 23 429,54
+[nome] ... 23 429,54
 
 Externato Marista de Lisboa ... 73 424,57
 
@@ -1092,13 +1094,13 @@ Externato Os Primeiros Passos ... 49 064,85
 
 Externato Olias ... 24 642,13
 
-Externato Padre António Vieira ... 17 253,75
+[nome] ... 17 253,75
 
-Externato Paroquial de Colares ... 59 203,48
+[nome] ... 59 203,48
 
-Externato Paulo VI ... 21 088,08
+[nome] ... 21 088,08
 
-Externato Pica Pau ... 76 921,09
+[nome] ... 76 921,09
 
 Externato Pré-Primário Mega Kids ... 32 717,08
 
@@ -1112,9 +1114,9 @@ Externato Rainha Santa - Secção ... 61 222,92
 
 Externato Raio de Sol ... 66 549,64
 
-Externato Roque Gameiro ... 25 922,92
+[nome] ... 25 922,92
 
-Externato Rosarinho ... 25 898,31
+[nome] ... 25 898,31
 
 Externato Rumo ao Sucesso ... 312 365,05
 
@@ -1128,17 +1130,17 @@ Externato S. Jorge ... 16 510,72
 
 Externato S. José ... 72 357,11
 
-Externato S. Miguel Arcanjo ... 112 270,68
+[nome] ... 112 270,68
 
 Externato de Santo Adrião ... 53 277,60
 
-Externato Sebastião da Gama ... 30 915,32
+[nome] ... 30 915,32
 
 Externato Séneca ... 18 009,46
 
 Externato Senhora do Monte ... 39 681,94
 
-Externato Tim Tim ... 38 149,01
+[nome] ... 38 149,01
 
 Externato Vidas em Flor ... 58 736,53
 
@@ -1156,23 +1158,23 @@ Infantário S. Cristóvão ... 20 891,66
 
 Instituto de Ciência Educativas ... 193 260,17
 
-Instituto de Música Vitorino Matono ... 54 565,30
+Instituto de Música [nome] ... 54 565,30
 
 Instituto Educativo do Ribatejo (Colégio Santo) ... 1 023 482,86
 
-Instituto Jacob Rodrigues Pereira (S. Marçal) ... 27 932,68
+Instituto Jacob [nome] ([nome]) ... 27 932,68
 
 Jardim-Escola a Cabaninha ... 32 424,47
 
-Jardim-Escola João de Deus Estrela ... 20 666,88
+Jardim-Escola [nome] ... 20 666,88
 
-Jardim-Escola João de Deus - Alvalade ... 42 850,20
+Jardim-Escola [nome] - Alvalade ... 42 850,20
 
-Jardim-Escola João de Deus - Torres Novas ... 22 784,52
+Jardim-Escola [nome] - Torres Novas ... 22 784,52
 
-Jardim-Escola João de Deus - Alcobaça ... 28 543,68
+Jardim-Escola [nome] - Alcobaça ... 28 543,68
 
-Jardim-Escola João de Deus ... 27 321,84
+Jardim-Escola [nome] ... 27 321,84
 
 Jardim-Escola O Bosque ... 20 045,86
 
@@ -1186,9 +1188,9 @@ Jardim-de-Infância a Quintarola I ... 15 994,08
 
 Jardim-de-Infância Bela Vista ... 19 359,89
 
-Jardim-de-Infância Canteiro dos Sonhos ... 27 232,11
+Jardim-de-Infância [nome] ... 27 232,11
 
-Jardim-de-Infância Garassol Dourado ... 49 693,46
+Jardim-de-Infância [nome] ... 49 693,46
 
 Jardim-de-Infância Irmanadora ... 17 346,69
 
@@ -1202,7 +1204,7 @@ Jardim-de-Infância O Rei na Barriga ... 27 932,68
 
 Jardim-de-Infância O Xururuca ... 17 781,36
 
-Jardim-de-Infância Os Amiguinhos de Terlu ... 47 617,85
+Jardim-de-Infância [nome] ... 47 617,85
 
 Jardim-de-Infância Os Meus Amigos ... 18 347,71
 
@@ -1210,7 +1212,7 @@ Jardim-de-Infância Nova Árvore ... 22 263,57
 
 Jardim-de-Infância Pinheirinho Verde ... 32 980,07
 
-Jardim-de-Infância Rosa Branca ... 20 949,51
+Jardim-de-Infância [nome] ... 20 949,51
 
 Jardim Infantil a Nova Escola ... 21 139,71
 
@@ -1226,13 +1228,13 @@ Jardim Infantil O Petiz ... 46 895,94
 
 Jardim Infantil O Pintainho ... 89 559,07
 
-Jardim Infantil Pirilampo do Cruzeiro ... 18 211,47
+Jardim Infantil [nome] ... 18 211,47
 
 Jardim Infantil Santa Margarida ... 18 923
 
-NUCLISOL - Jean Piaget (Chelas) ... 31 140,72
+NUCLISOL - [nome] (Chelas) ... 31 140,72
 
-O Cantinho dos Amigos ... 52 311,50
+O [nome] ... 52 311,50
 
 O Jardim Encantado ... 17 305,01
 
@@ -1398,7 +1400,7 @@ Didáxis - Soc. Coop. Ensino ... 4 334 032,04
 
 Esc. Coop. de Vale S. Cosme ... 2 869 208,21
 
-Externato Delfim Ferreira ... 2 177 986,18
+[nome] ... 2 177 986,18
 
 Externato S. Miguel de Refojos ... 659 645,71
 
@@ -1408,7 +1410,7 @@ Colégio Vizela ... 542 267,47
 
 Colégio Ult. Nossa Senhora da Paz ... 269 495,19
 
-Externato Liceal Torre D. Chama ... 658 775,69
+[nome] ... 658 775,69
 
 Colégio de Gaia ... 1 943 220,56
 
@@ -1418,7 +1420,7 @@ Colégio Internato dos Carvalhos ... 2 278 342,54
 
 Colégio S. Gonçalo ... 1 138 120,23
 
-Externato Paulo VI ... 701 137,48
+[nome] ... 701 137,48
 
 Externato de Vila Meã ... 2 398 222,17
 
@@ -1426,7 +1428,7 @@ Grande Colégio Universal ... 397 645,56
 
 INED - Inst. Educ. e Desenvolvimento ... 467 187,09
 
-Instituto Nun' Álvares ... 2 942 669,21
+Instituto Nun' [nome] ... 2 942 669,21
 
 ANCORENSIS - Coop. Ensino, C. R. L. ... 2 333 051,03
 
@@ -1452,7 +1454,7 @@ Instituição ... Montante (em euros)
 
 APECDA de Braga ... 80 277,24
 
-Creche de Braga - Centro Nossa Senhora Perpétuo Socorro ... 75 430,23
+Creche de Braga - Centro Nossa Senhora [nome] ... 75 430,23
 
 APPACDM da Trofa ... 85 120,87
 
@@ -1464,7 +1466,7 @@ APPACDM de Vila Nova de Gaia ... 215 138,26
 
 APPACDM de Matosinhos ... 162 111,45
 
-Obra Social e Cultural Silva Cardoso ... 61 043,12
+Obra Social e Cultural [nome] ... 61 043,12
 
 APECDA do Porto ... 113 928,36
 
@@ -1530,7 +1532,7 @@ Ensino especial - Colégios
 
 Estabelecimento de ensino ... Montante (em euros)
 
-Ext. Ana Sullivan ... 186 697,93
+Ext. [nome] ... 186 697,93
 
 Escola Red. Pedag. das Antas ... 127 957,02
 
@@ -1554,27 +1556,27 @@ Refeitórios escolares
 
 Estabelecimentos de ensino ... Montante (em euros)
 
-Coop. Ensino Didálvi (Alvito S. Pedro) ... 26 612,79
+Coop. Ensino Didálvi ([nome]) ... 26 612,79
 
 Coop. Ensino Didáxis - Filial 02 ... 33 762,88
 
 Coop. Vale S. Cosme - Filial 01 ... 43 752,26
 
-Ext. Inf. D. Henrique ... 20 900,86
+Ext. Inf. [nome] ... 20 900,86
 
-Ext. Lic. Torre D. Chama ... 21 973,43
+Ext. Lic. [nome] D. Chama ... 21 973,43
 
-Inst. Educ. P. Afonso Luisier S. J. ... 54 136,79
+Inst. Educ. [nome] ... 54 136,79
 
 Ext. Vila Meã ... 22 886,64
 
 Coop. Ancorensis ... 30 443,35
 
-Externato Neves ... 21 402,73
+[nome] ... 21 402,73
 
 Col. Salesiano Poiares ... 20 866,43
 
-Esc. Prof. Minas Borralha ... 20 304,00
+Esc. Prof. [nome] ... 20 304,00
 
 Col. Nossa Senhora da Boavista ... 30 450,89
 

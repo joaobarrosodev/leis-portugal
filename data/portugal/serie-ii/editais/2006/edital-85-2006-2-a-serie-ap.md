@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,6 +140,6 @@ Os interessados poderão dirigir, por escrito, as suas sugestões à Câmara Mun
 
 Para constar, se publica o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume.
 
-E eu, José Mendes Marques, chefe da Divisão de Serviços Urbanos e Ambiente do Departamento de Obras e Meio Ambiente, o subscrevi.
+E eu, [nome], chefe da Divisão de Serviços Urbanos e Ambiente do Departamento de Obras e Meio Ambiente, o subscrevi.
 
 3 de Janeiro de 2006. - O Vereador do Pelouro, Nuno Ribeiro Canta.

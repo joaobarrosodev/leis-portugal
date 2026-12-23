@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 774/2011
 
-Por ter saído com inexactidão no aviso n.º 3576/2011, publicado no Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011, rectifica-se que onde se lê «Sónia Marisa Oliveira Silvério Fernandes» deve ler-se «Sónia Marisa Oliveira Silvério Fernando».
+Por ter saído com inexactidão no aviso n.º 3576/2011, publicado no Diário da República, 2.ª série, n.º 24, de 3 de Fevereiro de 2011, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 20 de Abril de 2011. - O Presidente do Conselho de Administração, Carlos Manuel Ferreira de Sá.
 

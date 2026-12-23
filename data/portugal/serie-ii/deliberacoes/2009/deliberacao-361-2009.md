@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2022327:por
 title: Deliberação n.º 361/2009
 short_title: null
-summary: Promoção à categoria de técnico de 1.ª classe de terapia ocupacional de Tiago Santos Gomes
+summary: Promoção à categoria de técnico de 1.ª classe de terapia ocupacional de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 22.01.2009 do Conselho de Administração deste Hospital:
 
-Precedendo concurso interno de acesso limitado cuja lista de classificação final foi homologada por deliberação de 17.12.2008 do Conselho de Administração deste Hospital, promovido, à categoria de Técnico de 1.ª classe de Terapia Ocupacional da carreira de Técnico de Diagnóstica e Terapêutica do mapa de pessoal deste Hospital, com efeitos a partir da data da publicação do Diário da República, - Tiago dos Santos Gomes. (Isento de fiscalização prévia do TC)
+Precedendo concurso interno de acesso limitado cuja lista de classificação final foi homologada por deliberação de 17.12.2008 do Conselho de Administração deste Hospital, promovido, à categoria de Técnico de 1.ª classe de Terapia Ocupacional da carreira de Técnico de Diagnóstica e Terapêutica do mapa de pessoal deste Hospital, com efeitos a partir da data da publicação do Diário da República, - [nome]. (Isento de fiscalização prévia do TC)
 
-26 de Janeiro de 2009. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+26 de Janeiro de 2009. - A Técnica Superior de Recursos Humanos, [nome].

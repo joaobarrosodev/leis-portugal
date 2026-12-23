@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2374438:por
 title: Deliberação n.º 151/2008
 short_title: null
-summary: Nomeação da Dr.ª Anabela Pereira Leão como assistente principal - ramo de laboratório
+summary: Nomeação da Dr.ª [nome] como assistente principal - ramo de laboratório
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração do Centro Hospitalar de Vila Nova de Gaia/Espinho, E.P.E., de 03/01/2008:
 
-Anabela Pereira Leão, nomeada Assistente Principal - Ramo Laboratório, 1º escalão, índice 135.
+[nome], nomeada Assistente Principal - Ramo Laboratório, 1º escalão, índice 135.
 
 4 de Janeiro de 2008. - O Vogal do Conselho de Administração, Adelino Paulo Gouveia.

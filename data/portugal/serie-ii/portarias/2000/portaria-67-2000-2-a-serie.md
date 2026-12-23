@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ Quadro de oficiais TINF:
 
 Major:
 
-CAP TINF Q 033256-K, António Manuel Pita Gundar - DINFA.
+CAP TINF Q [número], [nome] - DINFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido ao quadro do MAJ TINF 018033-F, João de Jesus Correia, verificada em 8 de Fevereiro de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido ao quadro do MAJ TINF [número], [nome], verificada em 8 de Fevereiro de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 26 de Março de 1999.
 
-Fica colocado na respectiva lista de antiguidade à esquerda do MAJ TINF 034032-E, Carlos Alberto da Assunção Lopes.
+Fica colocado na respectiva lista de antiguidade à esquerda do MAJ TINF [número], [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, aditado pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2013985:por
 title: Portaria n.º 87/2010
 short_title: null
-summary: Nomeação, com efeitos desde 1 de Dezembro de 2009, do sargento-ajudante MMA Ivo Gabriel Viegas da Rocha para o cargo
-  «AGK O2F 0280 Flight Engineer» na NAEW&C FC E3A Component, em Geilenkirchen, Alemanha. Exoneração, com efeitos desde 1 de
-  Novembro de 2009, do sargento-ajudante MMA Manuel António Faria Ferreira
+summary: Nomeação, com efeitos desde 1 de Dezembro de 2009, do sargento-ajudante [nome] para o cargo «AGK O2F 0280 Flight
+  Engineer» na NAEW&C FC E3A Component, em Geilenkirchen, Alemanha. Exoneração, com efeitos desde 1 de Novembro de 2009, do
+  sargento-ajudante [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 Manda o Governo, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior da Força Aérea, nos termos da alínea a) do n.º 3 do artigo 1.º, do artigo 2.º e do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, conjugado com o n.º 3 do artigo 27.º do [Decreto-Lei n.º 48/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1993-657443), de 26 de Fevereiro:
 
-1) Nomear, com efeitos desde 1 de Dezembro de 2009, o sargento-ajudante MMA 043562-H, Ivo Gabriel Viegas da Rocha, para o cargo «AGK O2F 0280 Flight Engineer» na NAEW&C FC E3A Component, em Geilenkirchen, Alemanha;
+1) Nomear, com efeitos desde 1 de Dezembro de 2009, o sargento-ajudante MMA [número], [nome], para o cargo «AGK O2F 0280 Flight Engineer» na NAEW&C FC E3A Component, em Geilenkirchen, Alemanha;
 
-2) Exonerar, com efeitos desde 1 de Novembro de 2009, o sargento-ajudante MMA 066348-E, Manuel António Faria Ferreira, do cargo «AGK O2F 0280 Flight Engineer» na NAEW&C FC E3A Component, em Geilenkirchen, Alemanha.
+2) Exonerar, com efeitos desde 1 de Novembro de 2009, o sargento-ajudante MMA [número], [nome], do cargo «AGK O2F 0280 Flight Engineer» na NAEW&C FC E3A Component, em Geilenkirchen, Alemanha.
 
 12 de Janeiro de 2010. - O Ministro de Estado e dos Negócios Estrangeiros, Luís Filipe Marques Amado. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

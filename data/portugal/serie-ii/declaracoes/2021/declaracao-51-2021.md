@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 51/2021
 
-Declara-se que fica sem efeito a inclusão de Maria Mercês Pinto, encarregada operacional da Escola Básica Secundária Dr. Luís Maurílio Silva Dantas, publicada no Diário da República, n.º 88, 2.ª série, de 6 de maio de 2021 ([Aviso n.º 8372/2021](https://diariodarepublica.pt/dr/detalhe/aviso/8372-2021-162825365)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
+Declara-se que fica sem efeito a inclusão de [nome], encarregada operacional da Escola Básica Secundária Dr. Luís Maurílio Silva Dantas, publicada no Diário da República, n.º 88, 2.ª série, de 6 de maio de 2021 ([Aviso n.º 8372/2021](https://diariodarepublica.pt/dr/detalhe/aviso/8372-2021-162825365)) em virtude de ter sido revogado o ato que lhe concedeu a aposentação.
 
 2021-06-01. - O Diretor Central, Vasco Sérgio Costa.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Torna público que a Câmara Municipal de Ovar, na sua reunião ordinária reali
 
 Para constar e legais efeitos se torna público este edital e outros de igual teor que vão ser afixados nos lugares de estilo.
 
-E eu, Mário Rui Almeida Barata, substituto legal do director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], substituto legal do director do Departamento Administrativo e Financeiro, o subscrevi.
 
 25 de Agosto de 2004. - O Presidente da Câmara, Armando França Rodrigues Alves.
 

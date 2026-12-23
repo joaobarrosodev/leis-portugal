@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 6.º dos estatutos da Empresa de Gestão Partilhada de Recursos da Administração Pública, E. P. E., aprovados pelo [Decreto-Lei n.º 25/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2007-518190), de 7 de Fevereiro, nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Doutor José António Cordeiro Gomes, o mestre Eugénio Manuel de Lima Antunes e a licenciada Ana Maria Pereira Vaz nos cargos, respectivamente, de presidente e de vogais do conselho de administração da Empresa de Gestão Partilhada de Recursos da Administração Pública, E. P. E.
+1 - Nomear, sob proposta do Ministro de Estado e das Finanças, o Doutor [nome], o mestre [nome] e a licenciada [nome] nos cargos, respectivamente, de presidente e de vogais do conselho de administração da Empresa de Gestão Partilhada de Recursos da Administração Pública, E. P. E.
 
 2 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 

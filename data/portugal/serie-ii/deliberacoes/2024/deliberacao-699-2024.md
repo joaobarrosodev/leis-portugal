@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865809886:por
 title: Deliberação n.º 699/2024
 short_title: null
-summary: Designação, em regime de substituição, da licenciada Ana Isabel Brás da Silva Cristão para o cargo de direção intermédia
-  de 2.º grau de coordenadora do Gabinete de Gestão Orçamental e Investimento.
+summary: Designação, em regime de substituição, da licenciada [nome] para o cargo de direção intermédia de 2.º grau de coordenadora
+  do Gabinete de Gestão Orçamental e Investimento.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,44 +109,14 @@ Importa, por isso, proceder à designação das(os) Coordenadoras(es) dos Gabine
 
 Assim:
 
-Considerando que, a Licenciada Ana Isabel Brás da Silva Cristão, Técnica Superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Gestão Orçamental e Investimento, compreendido no Departamento de Gestão Financeira, da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
+Considerando que, a Licenciada [nome], Técnica Superior do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., é detentora de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Coordenadora do Gabinete de Gestão Orçamental e Investimento, compreendido no Departamento de Gestão Financeira, da Área de Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante
 
-O Conselho Diretivo designou, em regime de substituição, a Licenciada Ana Isabel Brás da Silva Cristão, nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete de Gestão Orçamental e Investimento da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, a Licenciada [nome], nos termos e ao abrigo do disposto no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Coordenadora do Gabinete de Gestão Orçamental e Investimento da Área de Suporte, do Instituto Nacional de Emergência Médica, I. P., com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Dados pessoais:
-
-Nome: Ana Isabel Brás da Silva Cristão
-
-Data de nascimento: [data]
-
-Natural de: Lisboa
-
-Habilitações académicas e profissionais:
-
-Licenciatura em Auditoria, pelo Instituto Superior de Contabilidade e Administração de Lisboa (ISCAL).
-
-Bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração de Lisboa (ISCAL).
-
-Experiência profissional relevante para o exercício das funções:
-
-Coordenadora do Gabinete de Gestão Orçamental e Investimentos, no Instituto Nacional de Emergência Médica, I. P., no Departamento de Gestão Financeira, desde 1 de julho de 2020;
-
-Técnica Superior na Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., no Núcleo de Gestão Financeira, de 1 de novembro de 2006 a 30 de junho de 2020;
-
-Técnica no Hospital de Santa Maria, atual Centro Hospitalar Lisboa Norte, E. P. E., no Departamento Financeiro, de 29 de novembro de 1999 a 31 de outubro de 2006.
-
-Formação complementar mais relevante:
-
-FORGEP - Programa de Formação em Gestão Pública.
-
-Curso de Especialização em Compras e Contratação Pública.
-
-Participação na Conferência sobre Sistema de Normalização Contabilística para as Administrações Públicas - SNC-AP;
-
-Diversas Formações em sistema informático ERP/SAP-Orçamento e Execução Orçamental, Contas a Pagar, Contas a Receber e Operações de Tesouraria, Gestão de Imobilizado e Operações de Contabilidade Financeira e Reporting;
+[…]
 
 317684523

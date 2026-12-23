@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ a) No reitor, Prof. Doutor António Manuel Seixas Sampaio da Nóvoa, a competên
 
 b) No vice-reitor, Prof. Doutor António Manuel Barros Gomes de Vallêra, a competência para autorizar despesas no âmbito da Reitoria e dos serviços dependentes, prevista na alínea b) do n.º 2 e na alínea b) do n.º 3 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, até ao montante Euro 200 000;
 
-c) Na administradora, mestre Maria Luísa Machado Cerdeira, a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da reitoria até ao montante de Euro 50 000;
+c) Na administradora, mestre [nome], a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da reitoria até ao montante de Euro 50 000;
 
-d) Na directora de serviços Administrativos, licenciada Maria Isabel Nobre Duarte Cabral, a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de Euro 5000 e para autorizar os respectivos pagamentos, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas. Para efeitos de autorização de pagamentos, a directora, licenciada Maria Isabel Nobre Duarte Cabral, será substituída na sua ausência pelo chefe da Divisão de Recursos Financeiros, licenciado Luís Manuel Lameiro Santos;
+d) Na directora de serviços Administrativos, licenciada [nome], a competência para autorizar despesas com a aquisição de bens e serviços no âmbito da Reitoria até ao montante de Euro 5000 e para autorizar os respectivos pagamentos, bem como todos os restantes pagamentos respeitantes a despesas já autorizadas. Para efeitos de autorização de pagamentos, a directora, licenciada [nome], será substituída na sua ausência pelo chefe da Divisão de Recursos Financeiros, licenciado [nome];
 
-e) Na presidente da direcção do Museu Nacional de História Natural, Doutora Maria da Graça Morgado Ramalhinho, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000;
+e) Na presidente da direcção do Museu Nacional de História Natural, Doutora [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000;
 
-f) Na directora do Museu de Ciência, Prof.ª Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000;
+f) Na directora do Museu de Ciência, Prof.ª [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000;
 
-g) No presidente da direcção do Instituto Geofísico do Infante D. Luís, Prof. Doutor Jorge Miguel Alberto Miranda, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000;
+g) No presidente da direcção do Instituto Geofísico do Infante D. Luís, Prof. [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000;
 
-h) No director executivo do Complexo Interdisciplinar, Doutor António Sá Fonseca, a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000.
+h) No director executivo do Complexo Interdisciplinar, Doutor [nome], a competência para autorizar despesas com a aquisição de bens e serviços até ao montante de Euro 5000.
 
 2 - O conselho administrativo deliberou também autorizar a presidente da direcção do Museu Nacional de História Natural a subdelegar nos directores dos respectivos departamentos a competência para autorizar despesas com aquisição de bens e serviços até ao montante de Euro 5000.
 
@@ -112,8 +114,8 @@ h) No director executivo do Complexo Interdisciplinar, Doutor António Sá Fonse
 
 4 - Consideram-se ratificados todos os actos praticados desde 23 de Maio de 2006 pelos delegados no âmbito definido pela presente deliberação.
 
-4.1 - Consideram-se igualmente ratificados todos os actos praticados desde 26 de Maio de 2006 pela Doutora Maria da Graça Morgado Ramalhinho no âmbito da presente delegação.
+4.1 - Consideram-se igualmente ratificados todos os actos praticados desde 26 de Maio de 2006 pela Doutora [nome] no âmbito da presente delegação.
 
-4.2 - Consideram-se ainda ratificados todos os actos praticados desde 16 de Agosto de 2006 pela Prof.ª Doutora Ana Maria de Carvalho Barbosa da Cruz de Sousa Eiró no âmbito da presente delegação.
+4.2 - Consideram-se ainda ratificados todos os actos praticados desde 16 de Agosto de 2006 pela Prof.ª [nome] no âmbito da presente delegação.
 
 21 de Dezembro de 2006. - O Reitor, António Sampaio da Nóvoa.

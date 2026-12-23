@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,45 +91,45 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de 03 de Outubro de 2011 de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente da Arma de infantaria no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante, 06491905, Luís Augusto Ferreira Calado, 15,13
+Aspirante, [número], [nome], 15,13
 
-Aspirante, 05541206, Pedro Daniel de Barros Gonçalves Meneses, 14,35
+Aspirante, [número], [nome], 14,35
 
-Aspirante, 09807804, Gonçalo Amaro Bernardo Pereira, 14,18
+Aspirante, [número], [nome], 14,18
 
-Aspirante, 08676306, Miguel Alexandre das Neves Nunes Gameiro, 14,03
+Aspirante, [número], [nome], 14,03
 
-Aspirante, 05084403, Luís Miguel da Cunha Medeiros, 13,72
+Aspirante, [número], [nome], 13,72
 
-Aspirante, 11577805, José Afonso Fontinha André, 13,72
+Aspirante, [número], [nome], 13,72
 
-Aspirante, 10861604, Marco André Oliveira Lopes, 13,49
+Aspirante, [número], [nome], 13,49
 
-Aspirante, 12807602, Gabriel António de Sousa Batista, 13,41
+Aspirante, [número], [nome], 13,41
 
-Aspirante, 15066900, João Salvador das Neves Correia, 13,40
+Aspirante, [número], [nome], 13,40
 
-Aspirante, 12984805, Cláudio Daniel Torres da Cruz, 13,30
+Aspirante, [número], [nome], 13,30
 
-Aspirante, 11719805, Cláudio Miguel Henriques Pires, 13,26
+Aspirante, [número], [nome], 13,26
 
-Aspirante, 11744906, Marco António Ribeiro Caldas Domingues, 13,25
+Aspirante, [número], [nome], 13,25
 
-Aspirante, 10747105, Amadeu Jorge de Figueiredo Lopes, 13,09
+Aspirante, [número], [nome], 13,09
 
-Aspirante, 15471605, André Árias Miranda Novais, 13,06
+Aspirante, [número], [nome], 13,06
 
-Aspirante, 13436705, Joaquim José Correia da Silva Tavares, 12,92
+Aspirante, [número], [nome], 12,92
 
-Aspirante, 03786205, Tiago de Vilarigues Baião, 12,85
+Aspirante, [número], [nome], 12,85
 
-Aspirante, 16358404, Mauro André da Fonseca Ferreira, 12,78
+Aspirante, [número], [nome], 12,78
 
-Aspirante, 02441104, Márcio Filipe dos Santos Pinto, 12,53
+Aspirante, [número], [nome], 12,53
 
-Aspirante, 05551000, Michael Rodrigues Cabral, 12,24
+Aspirante, [número], [nome], 12,24
 
-Aspirante, 11803004, Andreia Verónica Martins Freitas, 12,03
+Aspirante, [número], [nome], 12,03
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2011, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

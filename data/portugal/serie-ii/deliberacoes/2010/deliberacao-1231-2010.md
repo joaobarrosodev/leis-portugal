@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:863069:por
 title: Deliberação n.º 1231/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Herminio Dias Carrasqueira como
-  técnico especialista de Dietética
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] como técnico especialista
+  de Dietética
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,8 +85,8 @@ validation:
 
 # Deliberação n.º 1231/2010
 
-Por deliberação de 08.07.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Herminio Dias Carrasqueira, na categoria de Técnico Especialista de Dietética da carreira de técnico de diagnóstico e terapêutica do mapa deste Hospital, com efeitos à data da publicação.
+Por deliberação de 08.07.2010 do Conselho de Administração deste Hospital, e precedendo concurso, foi autorizado a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Técnico Especialista de Dietética da carreira de técnico de diagnóstico e terapêutica do mapa deste Hospital, com efeitos à data da publicação.
 
-09.07.2010 - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+09.07.2010 - A Técnica Superior de Recursos Humanos, [nome].
 
 203470967

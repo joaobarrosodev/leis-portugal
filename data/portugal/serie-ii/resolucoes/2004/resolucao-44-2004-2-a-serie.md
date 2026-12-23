@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,11 +117,11 @@ Assim:
 
 Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Exonerar os licenciados Rui Manuel da Silva Rodrigues Guerra, Natércia Maria Franco de Barros Miranda e Vítor Manuel Borges Ramos das funções de coordenadores, respectivamente, das componentes "Promoção da saúde", "Melhoria do acesso" e "Reforço das parcerias".
+1 - Exonerar os licenciados [nome], [nome] das funções de coordenadores, respectivamente, das componentes "Promoção da saúde", "Melhoria do acesso" e "Reforço das parcerias".
 
 2 - Alterar o n.º 2 do artigo 5.º do anexo I da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, que passa a ter a seguinte redacção:
 
-"De molde a permitir melhorar a eficácia e aumentar a coordenação no âmbito da Intervenção Operacional da Saúde, dada a grande diversidade e a especificidade das acções que estão programadas, são nomeados coordenadores das componentes 'Promoção da saúde e reforço de parcerias', 'Formação dos activos' e 'Melhoria do acesso', respectivamente, os licenciados Natércia Maria Franco de Barros Miranda, Rui Manuel da Silva Rodrigues Guerra e João Campos Vargas Moniz, atento o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, para concederem o necessário apoio à gestora mencionada no n.º 1 no exercício das suas funções, com as remunerações correspondentes a vogal do conselho de administração de empresa pública do grupo B, nível 1, podendo optar pelo vencimento do lugar de origem."
+"De molde a permitir melhorar a eficácia e aumentar a coordenação no âmbito da Intervenção Operacional da Saúde, dada a grande diversidade e a especificidade das acções que estão programadas, são nomeados coordenadores das componentes 'Promoção da saúde e reforço de parcerias', 'Formação dos activos' e 'Melhoria do acesso', respectivamente, os licenciados [nome], [nome], atento o disposto no artigo 28.º da [Lei n.º 4/2004](https://diariodarepublica.pt/dr/detalhe/lei/4-2004-603475), de 15 de Janeiro, para concederem o necessário apoio à gestora mencionada no n.º 1 no exercício das suas funções, com as remunerações correspondentes a vogal do conselho de administração de empresa pública do grupo B, nível 1, podendo optar pelo vencimento do lugar de origem."
 
 3 - Estabelecer que o prazo para a execução da missão corresponde ao período de vigência da intervenção operacional "Saúde XXI", nos termos previstos no n.º 14 da [Resolução do Conselho de Ministros n.º 27/2000](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/27-2000-274021), de 16 de Maio, sem prejuízo de poder ser dado por findo, em qualquer momento, por despacho do Ministro da Saúde, o exercício das funções referidas no número anterior.
 

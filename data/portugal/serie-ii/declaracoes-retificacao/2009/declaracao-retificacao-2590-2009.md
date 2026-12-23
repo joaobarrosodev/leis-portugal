@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1218119:por
 title: Declaração de Rectificação n.º 2590/2009
 short_title: null
-summary: Rectificação respeitante à cessação da comissão de serviço do licenciado António Manuel Antunes de Morais
+summary: Rectificação respeitante à cessação da comissão de serviço do licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2590/2009
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 19 288/2009, respeitante à cessação da comissão de serviço do licenciado António Manuel Antunes de Morais, da Faculdade de Medicina Veterinária, publicado no Diário da República, 2.ª série, n.º 161, de 20 de Agosto de 2009, rectifica-se que onde se lê «Faculdade de Motricidade Humana;» deve ler-se «Faculdade de Medicina Veterinária;».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 19 288/2009, respeitante à cessação da comissão de serviço do licenciado [nome], da Faculdade de Medicina Veterinária, publicado no Diário da República, 2.ª série, n.º 161, de 20 de Agosto de 2009, rectifica-se que onde se lê «Faculdade de Motricidade Humana;» deve ler-se «Faculdade de Medicina Veterinária;».
 
 30 de Setembro de 2009. - O Presidente, Luís Manuel Morgado Tavares.
 

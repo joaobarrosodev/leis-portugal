@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3922/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 28 de Outubro de 2005:
 
-Joana Isabel Ferreira Ramos - autorizada a renovação do contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Mortágua, pelo período de três meses, a partir de 16 de Novembro de 2005.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como enfermeira, a exercer funções no Centro de Saúde de Mortágua, pelo período de três meses, a partir de 16 de Novembro de 2005.
 
 10 de Novembro de 2005. - O Coordenador, José Carlos Coelho Ferreira de Almeida.

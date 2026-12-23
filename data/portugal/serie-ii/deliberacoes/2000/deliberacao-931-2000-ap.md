@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,26 +90,26 @@ Autorizada a prorrogação do regime de horário acrescido de 42 horas semanais,
 
 A partir de 4 de Março de 2000:
 
-Glória Maria Duarte Ferreira.
+[nome].
 
 A partir de 9 de Março de 2000:
 
-Emília Paula Barbosa Sousa Lopes Alves.
+[nome].
 
 A partir de 14 de Março de 2000:
 
-Eugénia Maria C. Ribeiro Oliveira Silva.
+[nome].
 
 A partir de 31 de Março de 2000:
 
-Maria Albertina Soares Gomes da Cruz.
+[nome].
 
-Maria Adelina Silva Monteiro Mota Teixeira.
+[nome].
 
-Maria Lília Fernandes Ferreira Costa.
+[nome].
 
-Margarida Maria Dias Castro Paupério Reis.
+[nome].
 
-Manuel Jorge Freitas Almeida.
+[nome].
 
 10 de Maio de 2000. - O Administrador-Delegado, Manuel Andrade.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Declaração de rectificação n.º 3016/2009
 
 Por despacho do inspector-geral do Trabalho de 12 de Novembro de 2009, foi alterado o júri do procedimento concursal comum para recrutamento de 20 postos de trabalho na carreira de assistente técnico, publicado no Diário da República, 2.ª série, n.º 179, de 15 de Setembro de 2009, de p. 37 649 a p. 37 651, que passa a ter a seguinte constituição:
 
-«Presidente - Ana Paula Bernardino da Silva Rosa, técnica superior de 1.ª classe.
+«Presidente - [nome], técnica superior de 1.ª classe.
 
-1.º Vogal efectivo: Cristina Isabel Amaro Mestre Revez, assessora principal, que substituirá a presidente do júri nas suas faltas e impedimentos.
+1.º Vogal efectivo: [nome], assessora principal, que substituirá a presidente do júri nas suas faltas e impedimentos.
 
-2.º Vogal efectivo: Isabel Pereira dos Santos, técnica superior de 2.ª classe.
+2.º Vogal efectivo: [nome], técnica superior de 2.ª classe.
 
-1.º vogal suplente - Manuel José de Macedo Cartaxo Lopes, assistente de administração escolar.
+1.º vogal suplente - [nome], assistente de administração escolar.
 
-2.º Vogal suplente - Isabel Leonor Nunes de Avelar Marques, assistente administrativa especialista.»
+2.º Vogal suplente - [nome], assistente administrativa especialista.»
 
 24 de Novembro de 2009. - A Subinspectora-Geral, Isabel Maria Canha Delgado Figueiredo Vilar.
 

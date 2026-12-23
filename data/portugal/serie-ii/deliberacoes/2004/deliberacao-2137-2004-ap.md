@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2137/2004 - AP. - Por deliberação de 16 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Francisco Manuel Dias Nogueira Lopes - autorizada a celebração do contrato de trabalho a termo certo para a categoria de auxiliar de apoio e vigilância, por um período de três meses, com início em 13 de Setembro de 2004, para o Centro de Saúde de Eiras. (Isento de fiscalização do Tribunal de Contas.)
+[nome] - autorizada a celebração do contrato de trabalho a termo certo para a categoria de auxiliar de apoio e vigilância, por um período de três meses, com início em 13 de Setembro de 2004, para o Centro de Saúde de Eiras. (Isento de fiscalização do Tribunal de Contas.)
 
 22 de Outubro de 2004. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

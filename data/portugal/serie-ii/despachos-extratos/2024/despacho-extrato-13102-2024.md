@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -97,7 +99,7 @@ validation:
 
 # Despacho (extrato) n.º 13102/2024
 
-Licenciado José Augusto Rodrigues de Sá, Procurador da República no Juízo de Comércio de Oliveira de Azeméis, Comarca de Aveiro, cessa funções por efeito de aposentação/jubilação.
+Licenciado [nome], Procurador da República no Juízo de Comércio de Oliveira de Azeméis, Comarca de Aveiro, cessa funções por efeito de aposentação/jubilação.
 
 > Retificado pelo/a [Declaração de Retificação n.º 1014/2024/2 - Diário da República n.º 230/2024, Série II de 2024-11-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1014-2024-898014575), com efeitos a partir de 2024-11-06.
 

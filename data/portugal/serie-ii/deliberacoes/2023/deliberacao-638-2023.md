@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214683939:por
 title: Deliberação n.º 638/2023
 short_title: null
-summary: Subdelegação de competências na diretora do Serviço de Recursos Humanos, Dr.ª Ana Cristina Fernandes
+summary: Subdelegação de competências na diretora do Serviço de Recursos Humanos, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Deliberação n.º 638/2023
 
-Ao abrigo do disposto nos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual e nos termos dos Estatutos constantes do Capítulo IV do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, aplicáveis ao Centro Hospitalar Universitário Lisboa Norte, E. P. E., por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, que remete para o regime jurídico e Estatutos aplicáveis às unidades de saúde com natureza de entidades públicas empresariais ([Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto), e no uso dos poderes que me foram delegados pelo Conselho de Administração, através da deliberação datada de 03 de fevereiro de 2023, nomeadamente os referenciados nos pontos 4.2.1.1. da referida Delegação de Competências, subdelego na Diretora do Serviço de Recursos Humanos, Dr.ª Ana Cristina Fernandes, a competência para a prática dos seguintes atos:
+Ao abrigo do disposto nos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual e nos termos dos Estatutos constantes do Capítulo IV do [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, aplicáveis ao Centro Hospitalar Universitário Lisboa Norte, E. P. E., por força do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 23/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2008-248228), de 8 de fevereiro, que remete para o regime jurídico e Estatutos aplicáveis às unidades de saúde com natureza de entidades públicas empresariais ([Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto), e no uso dos poderes que me foram delegados pelo Conselho de Administração, através da deliberação datada de 03 de fevereiro de 2023, nomeadamente os referenciados nos pontos 4.2.1.1. da referida Delegação de Competências, subdelego na Diretora do Serviço de Recursos Humanos, Dr.ª [nome], a competência para a prática dos seguintes atos:
 
 No âmbito da Gestão de Recursos Humanos do Centro Hospitalar Universitário Lisboa Norte, E. P. E., (CHULN):
 

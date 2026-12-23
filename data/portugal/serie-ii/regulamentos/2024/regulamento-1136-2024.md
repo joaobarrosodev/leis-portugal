@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ e) [...]
 
 1 - As alterações decorrentes do presente regulamento entram em vigor no primeiro dia do mês seguinte ao da sua publicação no Diário da República.
 
-2 - Os montantes das taxas de inscrição devidas pela inscrição na Ordem, nos colégios de especialidades, de competências e nas secções de subespecialidades, bem como pela realização de exames e pela emissão da cédula profissional, previstas no anexo ao [Regulamento n.º 530/2019](https://diariodarepublica.pt/dr/detalhe/regulamento/530-2019-122806187) da Ordem dos Médicos, mantêm-se em vigor até à aprovação de atualização que poderá ser proposta pela Assembleia de Representantes ao novo Conselho de Supervisão a constituir, nos termos da [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), 19 de janeiro.
+2 - Os montantes das taxas de inscrição devidas pela inscrição na Ordem, nos colégios de especialidades, de competências e nas secções de subespecialidades, bem como pela realização de exames e pela emissão da cédula profissional, previstas no anexo ao [Regulamento n.º [número]](https://diariodarepublica.pt/dr/detalhe/regulamento/530-2019-122806187) da Ordem dos Médicos, mantêm-se em vigor até à aprovação de atualização que poderá ser proposta pela Assembleia de Representantes ao novo Conselho de Supervisão a constituir, nos termos da [Lei n.º 9/2024](https://diariodarepublica.pt/dr/detalhe/lei/9-2024-837135329), 19 de janeiro.
 
 3 - Com a entrada em vigor do presente regulamento, considera-se revogado o regulamento de isenção do dever de pagamento taxas, aprovado por deliberação do Conselho Nacional Executivo da Ordem dos Médicos, em 31 de maio de 2005.
 

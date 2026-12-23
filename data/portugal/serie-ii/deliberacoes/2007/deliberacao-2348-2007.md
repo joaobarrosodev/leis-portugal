@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2407394:por
 title: Deliberação n.º 2348/2007
 short_title: null
-summary: Nomeações definitivas na categoria de chefe de serviço de cardiologia do Dr. Carlos Alberto Barroca Catarino e do
-  Dr. Hélder Horta Pereira
+summary: Nomeações definitivas na categoria de chefe de serviço de cardiologia do Dr. [nome]. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +92,6 @@ validation:
 
 # Deliberação n.º 2348/2007
 
-Por deliberação de 6 de Novembro de 2007 do conselho de administração deste Hospital, foram Carlos Alberto Barroca Catarino e Hélder Horta Pereira nomeados definitivamente, precedendo concurso de acesso limitado na categoria de chefe de serviço de cardiologia, carreira médica hospitalar, no quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pelas Portarias n.º 988/2000, de 14 de Outubro, e 1374/2002, de 22 de Outubro.
+Por deliberação de 6 de Novembro de 2007 do conselho de administração deste Hospital, foram [nome] nomeados definitivamente, precedendo concurso de acesso limitado na categoria de chefe de serviço de cardiologia, carreira médica hospitalar, no quadro de pessoal do Hospital Garcia de Orta, E. P. E., aprovado pela [Portaria n.º 754/94](https://diariodarepublica.pt/dr/detalhe/portaria/754-1994-224783), de 17 de Agosto, alterado pela [Portaria n.º 674/95](https://diariodarepublica.pt/dr/detalhe/portaria/674-1995-475764), de 28 de Junho, pelas Portarias n.º 988/2000, de 14 de Outubro, e 1374/2002, de 22 de Outubro.
 
 8 de Novembro de 2007. - O Presidente do Conselho de Administração, Álvaro Eiras Carvalho.

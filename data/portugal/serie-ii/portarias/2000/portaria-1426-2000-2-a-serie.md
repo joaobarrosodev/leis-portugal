@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Portaria n.º 1426/2000 (2.ª série). - Por portaria de 27 de Julho de 2000 do GEN CEME:
 
-ALF GRAD FARM 17685493, Carla Beatriz Rodrigues Veiros - promovida ao posto de alferes, ingressando nos QP do quadro especial de farmácia desde 1 de Julho de 2000, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, nas vagas autorizadas pelo despacho n.º 24 463/99, de 22 de Novembro, do MDN, contando a antiguidade no posto de alferes desde 1 de Outubro de 1999, tendo direito aos vencimentos do posto de alferes no primeiro escalão desde 1 de Julho de 2000, data de ingresso no QP, e sendo inscrita na lista de antiguidade do seu quadro especial nos termos do n.º 1 do artigo 178.º do EMFAR.
+ALF GRAD FARM [número], [nome] - promovida ao posto de alferes, ingressando nos QP do quadro especial de farmácia desde 1 de Julho de 2000, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, nas vagas autorizadas pelo despacho n.º 24 463/99, de 22 de Novembro, do MDN, contando a antiguidade no posto de alferes desde 1 de Outubro de 1999, tendo direito aos vencimentos do posto de alferes no primeiro escalão desde 1 de Julho de 2000, data de ingresso no QP, e sendo inscrita na lista de antiguidade do seu quadro especial nos termos do n.º 1 do artigo 178.º do EMFAR.
 
 1 de Agosto de 2000. - O Chefe da Repartição, Mário Augusto Mourato Cabrita, coronel de artilharia.

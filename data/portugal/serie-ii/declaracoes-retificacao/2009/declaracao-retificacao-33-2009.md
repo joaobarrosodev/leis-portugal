@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Por ter sido publicado com inexactidão o [Despacho n.º 31876/2008](https://diariodarepublica.pt/dr/detalhe/despacho/31876-2008-905435), no D.R. n.º 241, 2.ª série, de 15 de Dezembro, rectifica-se o seguinte:
 
-Onde se lê «Ana Margarida Gago Pontes de Lima Sampaio Ramos» deve ler-se «Ana Margarida Gago Pontes de Brito Lima Sampaio Ramos» e onde se lê «O presente despacho produz efeitos à data da aceitação da nomeação» deve ler-se «O presente despacho produz efeitos à data a partir da qual a funcionária cessou as funções de dirigente».
+Onde se lê «[nome]» deve ler-se «[nome]» e onde se lê «O presente despacho produz efeitos à data da aceitação da nomeação» deve ler-se «O presente despacho produz efeitos à data a partir da qual a funcionária cessou as funções de dirigente».
 
 17 de Dezembro de 2008. - O Director Regional, José Leite Pereira.

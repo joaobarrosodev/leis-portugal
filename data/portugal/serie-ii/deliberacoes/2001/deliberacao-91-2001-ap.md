@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,17 +96,17 @@ Deliberação n.º 91/2001 - AP. - Por deliberações do conselho de administra�
 
 De 26 de Outubro de 2000 - acta n.º 51/2000:
 
-Adília de Aguiar Pereira, Alice Maria Rodrigues Esteves Sousa, Anabela Moreira Marques, Arminda Lúcia Almeida Ferreira Carvalho, Carla Casimira de Almeida, Carla Fernanda Pereira da Silva, Carla Lourenço da Costa Fernandes, Filipe José Santos Gonçalves Rodrigues, Graça Maria Ferreira de Almeida, Maria da Conceição Peixoto Quintais e Silva de Almeida, Maria Isabel Figueiredo Cunha, Olinda Maria Soares Rebelo dos Santos, Sandra Isabel Rodrigues Soares Magalhães, todos auxiliares de acção médica - reclassificados na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999, com excepção de Olinda Maria Soares Rebelo Santos que reporta a 26 de Maio de 2000.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], todos auxiliares de acção médica - reclassificados na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999, com excepção de [nome] que reporta a 26 de Maio de 2000.
 
-Ana Carla Rodrigues Brinca, Fernando Rocha Oliveira, Jorge Machado de Sá, Maria Eduarda de Campos Pereira e Paulo Roberto de Almeida Pereira, auxiliares de apoio e vigilância - reclassificados na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999.
+[nome], [nome], [nome], [nome], auxiliares de apoio e vigilância - reclassificados na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999.
 
 De 1 de Agosto de 2000 - acta n.º 38/2000:
 
-Fernanda Maria Gonçalves Henriques de Sousa, Isabel Maria Silva Loureiro, e Maria Amélia Sousa Esteves, todos auxiliares de acção médica - reclassificados na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999.
+[nome], [nome], e [nome], todos auxiliares de acção médica - reclassificados na categoria de assistente administrativo com efeitos reportados a 26 de Novembro de 1999.
 
 De 3 de Agosto de 2000 - acta n.º 39/2000:
 
-Marília de Lurdes Machado Carvalho de Azevedo, técnica profissional de 2.ª classe - reclassificada na categoria de técnico superior de 2.ª classe com efeitos reportados a 26 de Novembro de 1999.
+[nome], técnica profissional de 2.ª classe - reclassificada na categoria de técnico superior de 2.ª classe com efeitos reportados a 26 de Novembro de 1999.
 
 Nos termos do n.º 2 do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro, são aditadas ao quadro de pessoal do Hospital de São Teotónio - Viseu, aprovado pela [Portaria n.º 641/96](https://diariodarepublica.pt/dr/detalhe/portaria/641-1996-177382), de 8 de Novembro, os lugares necessários à integração de todos estes funcionários reclassificados.
 

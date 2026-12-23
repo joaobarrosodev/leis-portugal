@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Portaria n.º 103/2005 (2.ª série)
 
-Portaria n.º 103/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação ao 11507270, motorista de embarcações salva-vidas principal do QPC/ISN Custódio da Cruz Bárbara, constante da relação adjunta desta portaria, da qual faz parte integrante.
+Portaria n.º 103/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, em harmonia com a proposta do director do Instituto de Socorros a Náufragos, que seja concedida a medalha de cobre de filantropia e dedicação ao [número], motorista de embarcações salva-vidas principal do QPC/ISN [nome], constante da relação adjunta desta portaria, da qual faz parte integrante.
 
 10 de Janeiro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.
 
 Medalha de cobre de filantropia e dedicação
 
-11507270, motorista de embarcações salva-vidas principal do QPC/ISN Custódio da Cruz Bárbara - pelas suas excelentes qualidades profissionais e de carácter que o creditam como um funcionário excepcional, e ainda pela sua permanente disponibilidade, espírito de cooperação e sentido profundo das suas responsabilidades demonstradas ao longo de todo o tempo de serviço que tem prestado no porto de Olhão, e onde poderão ser salientadas inúmeras acções de salvamento, algumas delas mediáticas e com risco da pópria vida, que lhe mereceram o tratamento carinhoso de "Tio Custódio" pelas gratas populações das ilhas da Culatra e de Armona, muito contribuindo com a sua acção para o cumprimento da missão humanitária deste Instituto.
+[número], motorista de embarcações salva-vidas principal do QPC/ISN [nome] - pelas suas excelentes qualidades profissionais e de carácter que o creditam como um funcionário excepcional, e ainda pela sua permanente disponibilidade, espírito de cooperação e sentido profundo das suas responsabilidades demonstradas ao longo de todo o tempo de serviço que tem prestado no porto de Olhão, e onde poderão ser salientadas inúmeras acções de salvamento, algumas delas mediáticas e com risco da pópria vida, que lhe mereceram o tratamento carinhoso de "[nome]" pelas gratas populações das ilhas da Culatra e de Armona, muito contribuindo com a sua acção para o cumprimento da missão humanitária deste Instituto.

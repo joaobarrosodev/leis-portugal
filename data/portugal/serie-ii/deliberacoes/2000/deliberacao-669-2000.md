@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 669/2000. - Por deliberação de 11 de Maio de 2000 do conselho directivo:
 
-Manuel Alexandre de Lemos Miranda Magalhães, Anselmo Luís da Silva Guimarães e Isabel Maria Gomes Loureiro, técnicos profissionais especialistas de 1.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados técnicos profissionais especialistas principais do referido Instituto, precedendo concurso de provimento, ficando posicionados no escalão 4, índice 345, e escalão 2, índice 315, respectivamente, considerando-se exonerados dos lugares anteriores a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], técnicos profissionais especialistas de 1.ª classe do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social - nomeados técnicos profissionais especialistas principais do referido Instituto, precedendo concurso de provimento, ficando posicionados no escalão 4, índice 345, e escalão 2, índice 315, respectivamente, considerando-se exonerados dos lugares anteriores a partir da data da aceitação do novo lugar. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
-22 de Maio de 2000. - O Assessor do Conselho Directivo, Rui Corrêa de Mello.
+22 de Maio de 2000. - O Assessor do Conselho Directivo, [nome].

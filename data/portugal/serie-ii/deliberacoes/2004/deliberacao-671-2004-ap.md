@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 671/2004 - AP. - Por deliberação do conselho de administração de 20 de Fevereiro de 2004:
 
-José Miguel Mondim Rodrigues, auxiliar de acção médica - autorizada a rescisão do contrato de trabalho a termo certo, com efeitos a partir de 1 de Março de 2004.
+[nome], auxiliar de acção médica - autorizada a rescisão do contrato de trabalho a termo certo, com efeitos a partir de 1 de Março de 2004.
 
 25 de Fevereiro de 2004. - O Presidente do Conselho de Administração, Alfredo Lacerda Cabral.

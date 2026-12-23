@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1879/2003. - Por deliberação do conselho de administração do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia do Porto, S. A., de 18 de Novembro de 2003:
 
-Dr.ª Ana Maria Tavares de Matos - autorizada a equiparação a bolseiro no período de 1 de Outubro de 2003 a 1 de Outubro de 2004. (Isento de declaração de conformidade do Tribunal de Contas.)
+Dr.ª [nome] - autorizada a equiparação a bolseiro no período de 1 de Outubro de 2003 a 1 de Outubro de 2004. (Isento de declaração de conformidade do Tribunal de Contas.)
 
 27 de Novembro de 2003. - A Administradora, Marta Araújo.

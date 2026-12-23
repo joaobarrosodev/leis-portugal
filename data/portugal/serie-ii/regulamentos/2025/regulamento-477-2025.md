@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2351,7 +2353,7 @@ d) Tenham sido apresentadas com manifesta má-fé ou o seu conteúdo seja vexat�
 
 8 - Aplicar-se-á às sugestões e elogios ou louvores apresentados pelos utilizadores o previsto nos números anteriores, com as necessárias adaptações.
 
-9 - Nos termos e para os efeitos do artigo 18.º da [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70215248), de 8 de setembro, na sua última redação, os utilizadores que sejam pessoas singulares, poderão submeter eventuais conflitos de consumo à apreciação do Tribunal de Consumo do Porto, (CICAP) identificando o respetivo contacto (Rua Damião de Góis, 31, Loja 6, 4050-225 Porto, telefone: 225508349, endereço eletrónico: cicap@cicap.pt).
+9 - Nos termos e para os efeitos do artigo 18.º da [Lei n.º 144/2015](https://diariodarepublica.pt/dr/detalhe/lei/144-2015-70215248), de 8 de setembro, na sua última redação, os utilizadores que sejam pessoas singulares, poderão submeter eventuais conflitos de consumo à apreciação do Tribunal de Consumo do Porto, (CICAP) identificando o respetivo contacto (Rua Damião de Góis, 31, Loja 6, 4050-225 Porto, telefone: [número], endereço eletrónico: [número]).
 
 10 - Quando, em caso de litígio resultante dos serviços de águas, os utilizadores optem por recorrer a mecanismos de resolução extrajudicial de conflitos, suspende-se, no decurso, os prazos previstos nos n.os1 e 4 do artigo 10.º da [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366), de 26 de julho, na sua última redação.
 

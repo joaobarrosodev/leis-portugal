@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,20 +178,20 @@ d) Gerir de forma eficaz e eficiente a utilização e conservação dos equipame
 
 3 - O presente despacho produz efeitos desde 6 de Novembro de 2006, ficando por este meio ratificados todos os actos praticados no âmbito dos poderes ora delegados.
 
-4 - Os vogais do Conselho de Administração são os licenciados Manuel Ribeiro Cardoso e Maria do Rosário Torégão Romão Sequeira Gil.
+4 - Os vogais do Conselho de Administração são os licenciados [nome].
 
 5 - Os delegados das Delegações Regionais são:
 
-Delegação Regional do Norte - Licenciado Adelino Fernando do Vale Ferreira
+Delegação Regional do Norte - Licenciado [nome]
 
-Delegação Regional do Centro - Licenciado António Carlos Ramalheira
+Delegação Regional do Centro - Licenciado [nome]
 
-Delegação Regional de Lisboa e Vale do Tejo - Licenciado Adelino de Jesus Antunes
+Delegação Regional de Lisboa e Vale do Tejo - Licenciado [nome]
 
-Delegação Regional do Alentejo - Licenciado António Marciano Graça Lopes
+Delegação Regional do Alentejo - Licenciado [nome]
 
-Delegação Regional do Algarve - Licenciado António João Brito Camacho.
+Delegação Regional do Algarve - Licenciado [nome].
 
-6 - A Directora Coordenadora do Departamento de Planeamento e Administração Geral é a Licenciada Maria Margarida Miraldes Pintassilgo Monteiro
+6 - A Directora Coordenadora do Departamento de Planeamento e Administração Geral é a Licenciada [nome]
 
 24 de Maio de 2007. - O Presidente do Conselho de Administração, João Castel-Branco Goulão.

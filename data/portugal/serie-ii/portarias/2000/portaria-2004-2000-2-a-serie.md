@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,12 +110,12 @@ Quadro de oficiais ENGEL
 
 Major:
 
-CAP ENGEL Q 082186-B, Armando Carlos Marcos Correia de Barros - CFMTFA.
+CAP ENGEL Q [número], [nome] - CFMTFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ ENGEL 008647-K, Nélson Miranda Franco, verificada em 16 de Agosto de 1999.
+Preenche a vaga em aberto no respectivo quadro especial pela promoção ao posto imediato do MAJ ENGEL [número], [nome], verificada em 16 de Agosto de 1999.
 
 Conta a antiguidade e os efeitos administrativos desde 16 de Agosto de 1999.
 
 À data, é integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 14.º do [Decreto-Lei n.º 57/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-1990-334625), de 14 de Fevereiro, aditado pelo n.º 1 do artigo 5.º do [Decreto-Lei n.º 98/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-1992-515599), de 28 de Maio.
 
-8 de Novembro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, António José Vaz Afonso, TGEN/PILAV.
+8 de Novembro de 2000. - O Chefe do Estado-Maior da Força Aérea, interino, [nome], TGEN/PILAV.

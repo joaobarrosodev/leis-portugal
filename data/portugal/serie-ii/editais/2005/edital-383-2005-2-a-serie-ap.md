@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -247,7 +249,7 @@ c) Em toda a Praça da República (excepto cargas e descargas);
 
 d) Lado Poente da Rua da Liga dos Amigos do Souto da Casa, no sentido descendente, desde o Largo de São Gonçalo até ao quintal da Casa Grandela;
 
-e) Na Rua do Prof. Eurico Ramos, proibido estacionar ou parar (excepto para cargas e descargas), desde a Praça da República até ao início do loteamento João Martins Freire;
+e) Na Rua do Prof. Eurico Ramos, proibido estacionar ou parar (excepto para cargas e descargas), desde a Praça da República até ao início do loteamento [nome];
 
 f) Em toda a sua extensão, do lado Norte da Rua Dr. Alfredo Ramos, no sentido descendente e até à estrada nacional;
 

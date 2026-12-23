@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,17 +105,17 @@ Ao abrigo do n.º 2 do artigo 26.º dos estatutos da Fundação INATEL, aprovado
 
 1 - Nomear, pelo período de três anos, sob proposta do Ministro do Trabalho e da Solidariedade Social, os seguintes membros do conselho de administração da Fundação INATEL:
 
-a) Presidente - Vítor Manuel Sampaio Caetano Ramalho;
+a) Presidente - [nome];
 
-b) Vice-presidente - Carlos António Gomes Mamede;
+b) Vice-presidente - [nome];
 
 c) Vogais:
 
-Cristina Paula Casal Baptista;
+[nome];
 
-José António Moreira Marques; e
+[nome]; e
 
-Rogério Manuel Coelho Fernandes.
+[nome].
 
 2 - Determinar que a presente resolução produz efeitos a partir de 1 de Setembro de 2008.
 

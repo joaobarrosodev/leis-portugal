@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,83 +94,83 @@ Em cumprimento com o disposto do artigo 4.º da [Lei n.º 35/2014](https://diari
 
 | Nome | Carreira/Categoria | Posição | Nível |
 | --- | --- | --- | --- |
-| Adriano António Coelho Rocha | Assistente Operacional | 5 | 5 |
-| Afonso Henrique Rocha Vieira | Assistente Técnico | 10 | 10 |
-| Agostinho Ferreira Santos | Assistente Operacional | 9 | 9 |
-| Agostinho José Rocha Sousa | Assistente Operacional | 7 | 7 |
-| Amadeu José Ferreira Vieira | Assistente Operacional | 5 | 5 |
-| Ana Lúcia Santos Pacheco | Assistente Operacional | 7 | 7 |
-| António Fernando Rodrigues Queirós | Técnico Superior | 4 | 23 |
-| António José Moreira Costa | Assistente Operacional | 8 | 8 |
-| António Rocha Sousa | Assistente Operacional | 9 | 9 |
-| Armando José Pinto Amorim | Assistente Técnico | 4 | 9 |
-| Arminda Rocha Vieira Moreira | Assistente Operacional | 5 | 5 |
-| Aurora Rodrigues Silva | Assistente Técnico | 7 | 12 |
-| Belisário Rocha Sousa | Assistente Operacional/Encarregado Operacional | 7 | 14 |
-| Belmiro Pinto Silva | Assistente Operacional | 5 | 5 |
-| Benedita Rosa Moreiras Ferreira Nunes | Assistente Técnico/Coordenador Técnico | 4 | 22 |
-| Camila Silva Pinto Rodrigues | Assistente Operacional | 5 | 5 |
-| Cândida Nunes Vieira Almeida | Assistente Operacional | 6 | 6 |
-| Carla Cristina Mendes Vieira | Técnico Superior | 5 | 27 |
-| Carla Susana Alves Dias | Técnico Superior | 3 | 19 |
-| Carolina Manuela Barbosa Ferreira | Assistente Operacional | 8 | 8 |
-| Cidália Augusta Moreira Costa | Assistente Operacional | 5 | 5 |
-| Cidália Maria Pereira Soares | Técnico Superior | 3 | 19 |
-| Cristina Isabel Meireles Pinheiro | Técnico Superior | 5 | 27 |
-| David Manuel Silva Mota | Assistente Operacional | 6 | 6 |
-| Dinis António Barros | Técnico Superior | 6 | 6 |
-| Elsa Cristina Soares Rocha Carvalho Dias | Técnico Superior | 5 | 27 |
-| Elsa Margarida Moreira Fonseca | Técnico Superior | 4 | 23 |
-| Emília Gomes Nunes Luís | Assistente Operacional | 6 | 6 |
-| Eva Fernanda Azevedo Sousa Silva | Assistente Operacional | 5 | 5 |
-| Fernando Amadeu Ferreira Soares | Assistente Técnico | 11 | 16 |
-| Fernando Nunes Rocha | Assistente Operacional/Encarregado Operacional | 3 | 10 |
-| Gloria Fernanda Roque Camilo | Assistente Operacional | 7 | 7 |
-| Gonçalo Rui Pereira Silva | Assistente Técnico | 3 | 8 |
-| Ivone Manuel Gonçalves Freitas Sá | Técnico Superior | 9 | 42 |
-| Joaquim Fernando Rocha Fernandes | Assistente Operacional | 3 | 10 |
-| Joaquim Manuel Gomes Couto | Assistente Operacional | 7 | 7 |
-| José Luís Moreiras Ferreira Nunes | Assistente Técnico | 11 | 16 |
-| José Manuel Conde Pinho Faria | Técnico Superior | 5 | 27 |
-| José Manuel Silvares Vieira | Técnico Superior | 3 | 19 |
-| José Roger Couto Castro | Assistente Técnico | 4 | 9 |
-| Josefina Barbosa Silva | Assistente Operacional | 5 | 5 |
-| Manuel Fernando Duarte Gonçalves | Assistente Operacional | 8 | 8 |
-| Manuel Joaquim Matos Sousa | Assistente Operacional | 8 | 8 |
-| Manuel Ribeiro | Assistente Técnico | 10 | 15 |
-| Manuel Rocha Barbosa Silva | Assistente Operacional | 8 | 8 |
-| Maria Adélia Oliveira Silva | Assistente Operacional | 5 | 5 |
-| Maria Albertina Pereira Reis | Assistente Operacional | 5 | 5 |
-| Maria Alice Garcês Mesquita | Assistente Técnico | 3 | 8 |
-| Maria Alzira Jesus Ferreira Vieira | Assistente Operacional | 5 | 5 |
-| Maria Augusta Moreira Lopes | Assistente Operacional | 5 | 5 |
-| Maria Augusta Teixeira Silva | Assistente Técnico/Coordenador Técnico | 4 | 22 |
-| Maria Céu Cunha Rocha | Assistente Operacional | 5 | 5 |
-| Maria Clara Teixeira Moura | Assistente Técnico | 7 | 12 |
-| Maria Conceição Ferreira | Assistente Operacional | 5 | 5 |
-| Maria Emília Carvalho Pires Verdial | Assistente Técnico/Coordenador Técnico | 3 | 20 |
-| Maria Fátima Soares Gomes | Assistente Operacional | 5 | 5 |
-| Maria Fernanda Ferreira Gomes | Assistente Operacional | 7 | 7 |
-| Maria Gloria Leal Ferreira Pimenta | Assistente Operacional | 5 | 5 |
-| Maria José Vaz Ribeiro Soares | Assistente Técnico/Coordenador Técnico | 3 | 20 |
-| Maria La Salete Gomes Moreira | Assistente Operacional | 5 | 5 |
-| Maria Lúcia Moreira Soares | Assistente Operacional | 5 | 5 |
-| Maria Lurdes Alves Queiroz Patrício | Técnico Superior | 4 | 23 |
-| Maria Manuela Pereira Dias Santos | Assistente Técnico | 4 | 9 |
-| Maria Manuela Silva Meireles Moreira | Assistente Técnico | 8 | 13 |
-| Maria Manuela Soares Silva | Assistente Operacional | 5 | 5 |
-| Maria Rosário Silva Marques | Técnico Superior | 5 | 27 |
-| Maria Teresa Teixeira Campos | Assistente Técnico/Coordenador Técnico | 3 | 20 |
-| Marisa Elsa Ferraz Rocha Soares | Técnico Superior | 4 | 23 |
-| Paula Manuela Braga Sousa | Assistente Operacional | 5 | 5 |
-| Paulo João Nunes Vieira | Assistente Operacional | 7 | 7 |
-| Paulo Jorge Teixeira Carvalho Pinto | Assistente Operacional | 9 | 9 |
-| Ricardo Miguel Coelho Gomes | Assistente Operacional | 5 | 5 |
-| Rui Gabriel Vieira Guedes | Assistente Técnico | 4 | 9 |
-| Sandra Marlene Ferreira Martins | Assistente Técnico | 3 | 8 |
-| Sandra Susana Costa Soares | Técnico Superior | 4 | 23 |
-| Sara Raquel Vieira Pereira Cruz | Assistente Técnico | 3 | 8 |
-| Sérgio José Barbosa Rocha | Assistente Operacional | 6 | 6 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico | 10 | 10 |
+| [nome] | Assistente Operacional | 9 | 9 |
+| [nome] | Assistente Operacional | 7 | 7 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 7 | 7 |
+| [nome] | Técnico Superior | 4 | 23 |
+| [nome] | Assistente Operacional | 8 | 8 |
+| [nome] | Assistente Operacional | 9 | 9 |
+| [nome] | Assistente Técnico | 4 | 9 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico | 7 | 12 |
+| [nome] | Assistente Operacional/Encarregado Operacional | 7 | 14 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico/Coordenador Técnico | 4 | 22 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 6 | 6 |
+| [nome] | Técnico Superior | 5 | 27 |
+| [nome] | Técnico Superior | 3 | 19 |
+| [nome] | Assistente Operacional | 8 | 8 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Técnico Superior | 3 | 19 |
+| [nome] | Técnico Superior | 5 | 27 |
+| [nome] | Assistente Operacional | 6 | 6 |
+| [nome] | Técnico Superior | 6 | 6 |
+| [nome] | Técnico Superior | 5 | 27 |
+| [nome] | Técnico Superior | 4 | 23 |
+| [nome] | Assistente Operacional | 6 | 6 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico | 11 | 16 |
+| [nome] | Assistente Operacional/Encarregado Operacional | 3 | 10 |
+| [nome] | Assistente Operacional | 7 | 7 |
+| [nome] | Assistente Técnico | 3 | 8 |
+| [nome] | Técnico Superior | 9 | 42 |
+| [nome] | Assistente Operacional | 3 | 10 |
+| [nome] | Assistente Operacional | 7 | 7 |
+| [nome] | Assistente Técnico | 11 | 16 |
+| [nome] | Técnico Superior | 5 | 27 |
+| [nome] | Técnico Superior | 3 | 19 |
+| [nome] | Assistente Técnico | 4 | 9 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 8 | 8 |
+| [nome] | Assistente Operacional | 8 | 8 |
+| [nome] | Assistente Técnico | 10 | 15 |
+| [nome] | Assistente Operacional | 8 | 8 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico | 3 | 8 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico/Coordenador Técnico | 4 | 22 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico | 7 | 12 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico/Coordenador Técnico | 3 | 20 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 7 | 7 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico/Coordenador Técnico | 3 | 20 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Técnico Superior | 4 | 23 |
+| [nome] | Assistente Técnico | 4 | 9 |
+| [nome] | Assistente Técnico | 8 | 13 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Técnico Superior | 5 | 27 |
+| [nome] | Assistente Técnico/Coordenador Técnico | 3 | 20 |
+| [nome] | Técnico Superior | 4 | 23 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Operacional | 7 | 7 |
+| [nome] | Assistente Operacional | 9 | 9 |
+| [nome] | Assistente Operacional | 5 | 5 |
+| [nome] | Assistente Técnico | 4 | 9 |
+| [nome] | Assistente Técnico | 3 | 8 |
+| [nome] | Técnico Superior | 4 | 23 |
+| [nome] | Assistente Técnico | 3 | 8 |
+| [nome] | Assistente Operacional | 6 | 6 |
 
 11 de julho de 2024. - O Vereador dos Recursos Humanos, Dr. Rodrigo dos Santos Lopes.
 

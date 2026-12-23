@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,19 +93,19 @@ Ao abrigo do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicaç�
 
 No sumário onde se lê:
 
-«Designa, em regime de substituição, o licenciado João Manuel Grossinho Gonçalves para exercer o cargo de diretor-geral da Segurança Social»
+«Designa, em regime de substituição, o licenciado [nome] para exercer o cargo de diretor-geral da Segurança Social»
 
 deve ler-se:
 
-«Designa, em regime de substituição, o Doutor João Manuel Grossinho Gonçalves para exercer o cargo de diretor-geral da Segurança Social.»
+«Designa, em regime de substituição, o Doutor [nome] para exercer o cargo de diretor-geral da Segurança Social.»
 
 No n.º 1 onde se lê:
 
-«designo, em regime de substituição, o licenciado João Manuel Grossinho Gonçalves para exercer o cargo de diretor-geral da Segurança Social»
+«designo, em regime de substituição, o licenciado [nome] para exercer o cargo de diretor-geral da Segurança Social»
 
 deve ler-se:
 
-«designo, em regime de substituição, o Doutor João Manuel Grossinho Gonçalves para exercer o cargo de diretor-geral da Segurança Social»
+«designo, em regime de substituição, o Doutor [nome] para exercer o cargo de diretor-geral da Segurança Social»
 
 20 de fevereiro de 2025. - A Secretária de Estado da Segurança Social, Susana Filipa de Moura Lima.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 07 de Outubro de 2010 de SExa o general Chefe do Estado-Maior do Exército ingressaram no Quadro Permanente da Arma de engenharia e foram promovidos ao posto de alferes e tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Tenente aluno 00342303 João Amílcar Rodrigues Marques 14,08
+Tenente aluno [número] [nome] 14,08
 
-Tenente aluno 14761102 Sérgio Rodrigo da Silva Santos 13,31
+Tenente aluno [número] [nome] 13,31
 
-Tenente aluno 11990302 Bruno Miguel Ribeiro Martins 13,02
+Tenente aluno [número] [nome] 13,02
 
-Tenente aluno 08590702 Jorge Manuel Batista Ferreira 12,66
+Tenente aluno [número] [nome] 12,66
 
 Contam a antiguidade no posto de Alferes desde 01 de Outubro de 2008.
 

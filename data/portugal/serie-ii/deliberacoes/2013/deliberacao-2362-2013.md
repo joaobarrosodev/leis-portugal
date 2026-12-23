@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -262,7 +264,7 @@ p) Participar, em representação da Parque Escolar, às entidades competentes q
 
 ###### Artigo 5.º
 
-São delegadas, no Diretor de Planeamento e Apoio à Gestão, Eng. João Carlos Ligorne Pereira Fernandes, as seguintes competências, no âmbito das atribuições da respetiva Direção:
+São delegadas, no Diretor de Planeamento e Apoio à Gestão, Eng. [nome], as seguintes competências, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -278,7 +280,7 @@ f) Requerer a emissão de pareceres prévios, junto da Agência para a Moderniza
 
 ###### Artigo 6.º
 
-São delegadas no Diretor de Auditoria Interna, Eng. João António Carneiro da Silva, as seguintes competências, no âmbito das atribuições da respetiva Direção:
+São delegadas no Diretor de Auditoria Interna, Eng. [nome], as seguintes competências, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -292,7 +294,7 @@ e) Denunciar, nos termos legalmente admissíveis, contratos referentes a despesa
 
 ###### Artigo 7.º
 
-São delegadas, na Diretora de Recursos Humanos, Dr.ª Paula Irene Martins Campino Afonso Silva, as seguintes competências, no âmbito das atribuições da respetiva Direção:
+São delegadas, na Diretora de Recursos Humanos, Dr.ª [nome], as seguintes competências, no âmbito das atribuições da respetiva Direção:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos, a apresentar perante entidades públicas e privadas, relativos a matéria laboral e de recursos humanos;
 
@@ -314,7 +316,7 @@ i) Comunicar, às empresas seguradoras, os acidentes de trabalho ocorridos com t
 
 ###### Artigo 8.º
 
-São delegadas, na Secretária-Geral, Dr.ª Alexandra Viana Ribeiro, as seguintes competências, no âmbito das atribuições da Secretaria-Geral:
+São delegadas, na Secretária-Geral, Dr.ª [nome], as seguintes competências, no âmbito das atribuições da Secretaria-Geral:
 
 a) Subscrever declarações, requerimentos ou quaisquer outros documentos a apresentar perante entidades públicas e privadas, relativos a assuntos de natureza corrente;
 
@@ -360,7 +362,7 @@ b) Cumprimento do disposto nas normas legais aplicáveis sobre tal matéria, des
 
 1 - Nos termos do disposto no artigo 36.º do Código do Procedimento Administrativo, ficam os Dirigentes aqui identificados, autorizados a praticar atos de subdelegação de poderes, nos termos seguintes:
 
-a) Eng. Luís José Borges Martins e Eng. José Victor de Macedo e Brito Pereira Nunes, autorizados a subdelegar, nos Diretores Coordenadores, nos Diretores Coordenadores Adjuntos ou nos Diretores de Projeto de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas e), g), l), m), n) e v) do artigo 1.º, bem como, com faculdade de subdelegação, os poderes constantes das alíneas f), h), i), j), o), p), q), r) w) e x) do mesmo artigo 1.º, os quais, quando conferidos aos Diretores Coordenadores ou aos Diretores Coordenadores Adjuntos, podem ser subdelegados, sem faculdade de subdelegação, nos Diretores de Projeto, de si direta e hierarquicamente dependentes. Ficam também autorizados a subdelegar, sem faculdade de subdelegação, nos seus Adjuntos, os poderes conferidos na alínea b), c) e t), do mesmo artigo 1.º;
+a) Eng. [nome]. José Victor de Macedo e Brito Pereira Nunes, autorizados a subdelegar, nos Diretores Coordenadores, nos Diretores Coordenadores Adjuntos ou nos Diretores de Projeto de si direta e hierarquicamente dependentes, sem faculdade de subdelegação, os poderes conferidos nas alíneas e), g), l), m), n) e v) do artigo 1.º, bem como, com faculdade de subdelegação, os poderes constantes das alíneas f), h), i), j), o), p), q), r) w) e x) do mesmo artigo 1.º, os quais, quando conferidos aos Diretores Coordenadores ou aos Diretores Coordenadores Adjuntos, podem ser subdelegados, sem faculdade de subdelegação, nos Diretores de Projeto, de si direta e hierarquicamente dependentes. Ficam também autorizados a subdelegar, sem faculdade de subdelegação, nos seus Adjuntos, os poderes conferidos na alínea b), c) e t), do mesmo artigo 1.º;
 
 b) Eng. Fernando Jorge Militão Gonçalves, autorizado a subdelegar, sem faculdade de subdelegação, nos Diretores de Área ou, na falta de Diretores de Área, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas d), e), f), j) e k) do artigo 2.º;
 
@@ -368,9 +370,9 @@ c) Dr.ª Sandra Sofia Coelho Rodrigues, autorizada a subdelegar, sem faculdade d
 
 d) Dr.ª Leonor Maria Barros de Castro Relvas de Assunção, autorizada a subdelegar, sem faculdade de subdelegação, nos Diretores de Área ou, na falta de Diretores de Área, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas a), b), e), g), h), i), j), l), m), n) e o) do artigo 4.º
 
-e) Dr.ª Paula Irene Martins Campino Afonso Silva, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas b), c), e i) do artigo 7.º;
+e) Dr.ª [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos nas alíneas b), c), e i) do artigo 7.º;
 
-f) Dr.ª Alexandra Viana Ribeiro, autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos pelas alíneas c), e), g) e j) do artigo 8.º
+f) Dr.ª [nome], autorizada a subdelegar, sem faculdade de subdelegação, nos trabalhadores de si direta e hierarquicamente dependentes, os poderes conferidos pelas alíneas c), e), g) e j) do artigo 8.º
 
 2 - Todos os atos praticados ao abrigo da delegação ou subdelegação de competências serão reportados mensalmente ao delegante ou subdelegante.
 

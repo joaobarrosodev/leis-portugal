@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -220,7 +222,7 @@ c) Monta-cargas - seis anos.
 
 ###### Artigo 5.º — Acidentes
 
-1 - As EMA e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMS todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
+1 - [nome] e os proprietários das instalações, directamente ou através daquelas, são obrigados a participar à CMS todos os acidentes ocorridos nas instalações, no prazo máximo de três dias após a ocorrência, devendo essa comunicação ser imediata no caso de haver vítimas mortais, feridos graves ou prejuízos materiais importantes.
 
 2 - Sempre que dos acidentes resultem mortes, ferimentos graves ou prejuízos materiais importantes a EI procede à imediata imobilização e selagem das instalações, por solicitação da CMS, enquanto realiza uma inspecção às instalações a fim de ser elaborado um relatório técnico que faça a descrição pormenorizada do acidente.
 
@@ -282,9 +284,9 @@ b) Contrato de manutenção completa, destinado a manter a instalação em boas 
 
 2 - Os instaladores devem entregar na CMS, até 31 de Janeiro e 31 de Julho de cada ano, uma lista em suporte informático com a relação de todas as instalações que colocaram em serviço no município de Sabrosa nos seis meses anteriores.
 
-3 - As EMA devem entregar à CMS, até 60 dias após a publicação do presente Regulamento, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis no município de Sabrosa.
+3 - [nome] devem entregar à CMS, até 60 dias após a publicação do presente Regulamento, uma lista em suporte informático com todas as instalações por cuja manutenção sejam responsáveis no município de Sabrosa.
 
-4 - As EMA devem entregar na CMS, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município de Sabrosa.
+4 - [nome] devem entregar na CMS, até 31 de Outubro de cada ano, uma lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis no município de Sabrosa.
 
 ### CAPÍTULO IV — Taxas e sanções
 
@@ -338,7 +340,7 @@ c) De 1000 euros a 5000 euros, o funcionamento de um ascensor, monta-cargas, esc
 
 1 - A competência para a fiscalização do cumprimento das disposições relativas às instalações previstas neste diploma compete à CMS, sem prejuízo das competências atribuídas por lei a outras entidades.
 
-2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às EMA e EI, no âmbito das competências atribuídas à DGGE.
+2 - O disposto no número anterior não prejudica a execução das acções necessárias à realização de auditorias às [nome], no âmbito das competências atribuídas à DGGE.
 
 ###### Artigo 16.º — Omissões
 

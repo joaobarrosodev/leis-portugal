@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,23 +102,23 @@ validation:
 
 Deliberação n.º 980/2003. - Delegação de competências. - Nos termos e ao abrigo do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, conjugado com o n.º 2 do artigo 27.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, e com o n.º 3 do artigo 22.º do [Decreto-Lei n.º 219/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-1993-265699), de 16 de Junho, a direcção do Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, delega nos delegados e subdelegados a seguir indicado com a faculdade de subdelegação, e sem prejuízo do poder de avocação, as competências próprias constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, especificadas no n.º 1, no âmbito das respectivas unidades orgânicas:
 
-Delegado em Beja - Ana Isabel Respeita Canejo Machado;
+Delegado em Beja - [nome];
 
-Delegado em Bragança - António das Neves Soares Ferreira;
+Delegado em Bragança - [nome];
 
-Delegado em Coimbra - Maria Amália de Carvalho Barreira Alves Correia;
+Delegado em Coimbra - [nome];
 
-Delegado em São João da Madeira - Mário José Dias dos Santos;
+Delegado em São João da Madeira - [nome];
 
-Subdelegado nas Caldas da Rainha - Vítor Manuel Araújo Bernardo;
+Subdelegado nas Caldas da Rainha - [nome];
 
-Subdelegado em Portimão - Eduarda Cristina Correia Canelas;
+Subdelegado em Portimão - [nome];
 
-Subdelegado em Torres Vedras - Rui Manuel José Barbosa;
+Subdelegado em Torres Vedras - [nome];
 
-Subdelegado em Vila Franca de Xira - Esmeraldina Rita Ferro Péguinho;
+Subdelegado em Vila Franca de Xira - [nome];
 
-Subdelegado em Vila Nova de Famalicão - Maria da Conceição Ferreira Henriques.
+Subdelegado em Vila Nova de Famalicão - [nome].
 
 1 - Competências delegadas nos dirigentes acima referidos:
 
@@ -154,4 +156,4 @@ Subdelegado em Vila Nova de Famalicão - Maria da Conceição Ferreira Henriques
 
 8 - Ficam desde já ratificados todos os actos entretanto praticados em conformidade com a presente delegação de competências.
 
-23 de Junho de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - Nuno Ângelo Rainho Ataíde das Neves, inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.
+23 de Junho de 2003. - A Direcção: João Manuel Teixeira da Veiga e Moura, presidente - [nome], inspector-geral - Eduardo Alfredo Pereira Rafael Leandro, vice-presidente.

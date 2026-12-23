@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2544075:por
 title: Portaria n.º 520/2010
 short_title: null
-summary: Promoção a major do capitão NIM 22020292, Rui Santos
+summary: Promoção a major do capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 06 de Janeiro de 2010 de S. Exa. o general Chefe do Estado-Maior do Exército foi promovido ao posto de major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-CAP INF 22020292 - Rui Jorge Roma Pais dos Santos.
+CAP INF [número] - [nome].
 
 Este oficial conta a antiguidade no novo posto desde 01 de Outubro de 2009, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ INF 14944391 - Óscar Manuel Verdelho Fontoura.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ INF [número] - [nome].
 
 DARH, em Porto 22 de Março de 2010. - O Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
 

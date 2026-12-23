@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 505/2010
 
-Após a publicação com inexactidão, no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, a pp. 7639 e 7640, da declaração de rectificação n.º 340/2010, rectifica-se que onde se lê «Paulo Jorge Contumélias Tavares, major TPAA» deve ler-se «Rui José da Silva Grilo, major TINF».
+Após a publicação com inexactidão, no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, a pp. 7639 e 7640, da declaração de rectificação n.º 340/2010, rectifica-se que onde se lê «[nome], major TPAA» deve ler-se «[nome], major TINF».
 
 25 de Fevereiro de 2010. - O Director, Álvaro Sabino Guerreiro, VALM.
 

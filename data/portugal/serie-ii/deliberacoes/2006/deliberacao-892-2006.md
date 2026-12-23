@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 892/2006
 
-Por deliberação do conselho de administração do Hospital do Litoral Alentejano de 10 de Maio de 2006, foi autorizado a Paula Cristina Carvalho Alves da Silva, assistente graduada de anestesiologia, 1.º escalão, índice 145, do quadro de pessoal do Centro Hospitalar de Lisboa (zona central), em comissão extraordinária de serviço no Hospital do Litoral Alentejano, o regime de dedicação exclusiva, com quarenta e duas horas semanais, com efeitos a 15 de Maio de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital do Litoral Alentejano de 10 de Maio de 2006, foi autorizado a [nome], assistente graduada de anestesiologia, 1.º escalão, índice 145, do quadro de pessoal do Centro Hospitalar de Lisboa (zona central), em comissão extraordinária de serviço no Hospital do Litoral Alentejano, o regime de dedicação exclusiva, com quarenta e duas horas semanais, com efeitos a 15 de Maio de 2006. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Maio de 2006. - A Presidente do Conselho de Administração, Adelaide Belo.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -363,7 +365,7 @@ i1) Monumento Nacional (MN):
 
 (i) Castelo de Montemor-o-Velho, compreendendo a igreja anexa;
 
-(ii) Igreja de Nossa Senhora dos Anjos, compreendendo o túmulo de Diogo de Azambuja, e claustro anexo.
+(ii) Igreja de Nossa Senhora dos Anjos, compreendendo o túmulo de [nome], e claustro anexo.
 
 i2) Monumento de Interesse Público (MIP):
 
@@ -371,7 +373,7 @@ i2) Monumento de Interesse Público (MIP):
 
 (ii) Convento de Almiara, também designado por Mosteiro de Verride;
 
-(iii) Paço do Infante D. Pedro, incluindo a capela e o celeiro;
+(iii) [nome], incluindo a capela e o celeiro;
 
 (iv) Casa com janela manuelina e jardim da Quinta do Lapuz.
 
@@ -381,7 +383,7 @@ i3) Imóvel de Interesse Público (IIP):
 
 (ii) Igreja de São Martinho, matriz de Montemor-o-Velho;
 
-(iii) Teatro Ester de Carvalho (antigo Teatro Infante D. Manuel);
+(iii) Teatro [nome] (antigo Teatro [nome]);
 
 (iv) Igreja da Misericórdia e respetiva Casa do Despacho da antiga vila de Pereira, incluindo os seus retábulos de talha, painéis de azulejo e teto pintado;
 
@@ -1575,7 +1577,7 @@ c) Na área do Paul do Taipal a construção de edifícios de apoio a atividades
 
 Os Espaços Destinados a Equipamentos e Infraestruturas correspondem a áreas onde se pretende instalar equipamentos e outras estruturas de apoio às atividades compatíveis com o solo rústico, que não justificam o estatuto de solo urbano:
 
-a) Correspondem a áreas destinadas a acolher unidades agropecuárias, localizadas em Arazede e Meãs do Campo, com o objetivo de centralizar as diversas funções de criação, exploração e abrigo de espécies pecuárias;
+a) Correspondem a áreas destinadas a acolher unidades agropecuárias, localizadas em [nome], com o objetivo de centralizar as diversas funções de criação, exploração e abrigo de espécies pecuárias;
 
 b) Correspondem ainda a espaços ocupados por equipamentos de utilização coletiva, instalações e respetivo mobiliário de recreio e lazer e a espaços que se pretende que sirvam de apoio ao Centro de Alto Rendimento de Montemor-o-Velho.
 
@@ -2755,9 +2757,9 @@ Identificadores das imagens e respetivos endereços do sítio do SNIT
 
 83000 - [https://ssaigt.dgterritorio.pt/i/POrd_83000_0610_PO_ZA..jpg](https://ssaigt.dgterritorio.pt/i/POrd_83000_0610_PO_ZA..jpg)
 
-83001 - [https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_RAN..jpg](https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_RAN..jpg)
+[número] - [https://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]..jpg](https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_RAN..jpg)
 
-83001 - [https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_REN..jpg](https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_REN..jpg)
+[número] - [https://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]..jpg](https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_REN..jpg)
 
 83001 - [https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_RIRRD..jpg](https://ssaigt.dgterritorio.pt/i/PCond_83001_0610_CO_RIRRD..jpg)
 

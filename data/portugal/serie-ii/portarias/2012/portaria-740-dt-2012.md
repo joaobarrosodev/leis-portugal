@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,11 +108,11 @@ validation:
 
 # Portaria n.º 740-DT/2012
 
-A Quinta do General, em Borba, representa uma singularidade no contexto do património paisagístico e arquitetónico do Alentejo. À invulgar erudição do seu traçado junta-se a grande qualidade da escultura de jardim e a complexidade do sistema hidráulico, componente fundamental da organização dos espaços exteriores. Originalmente designada Quinta do Mosteiro, a atual denominação é uma evocação do general D. Dinis de Melo e Castro, 1.º Conde de Galveias, cujo filho terá reconstruído a casa em meados do século XVII.
+A Quinta do General, em Borba, representa uma singularidade no contexto do património paisagístico e arquitetónico do Alentejo. À invulgar erudição do seu traçado junta-se a grande qualidade da escultura de jardim e a complexidade do sistema hidráulico, componente fundamental da organização dos espaços exteriores. Originalmente designada Quinta do Mosteiro, a atual denominação é uma evocação do general [nome], 1.º Conde de Galveias, cujo filho terá reconstruído a casa em meados do século XVII.
 
 A Quinta do General constitui uma típica quinta de recreio maneirista, mantendo ainda hoje a estrutura inicial do jardim, de grande exuberância e riqueza compositiva, associando a produção agrícola aos espaços de lazer. A casa insere-se na tipologia da arquitetura solarenga seiscentista, de planimetria em U desenvolvida horizontalmente através de alçados de linhas sóbrias e austeras, inspiradas na tratadística italiana. Merecem particular destaque a loggia, voltada para o jardim, a vasta cozinha de serviço, os exemplares de património integrado (incluindo os elementos não originais da quinta) e a composição geral do edifício, de grande harmonia e elegância.
 
-A propriedade é composta por jardins de buxo, mata, pomares e áreas de cultivo, casas de fresco e fontes de mergulho, sendo uma destas originária do Palácio Galveias do Campo Pequeno, em Lisboa. Do conjunto fazem parte elementos arquitetónicos e decorativos de grande interesse patrimonial, como a Fonte de São Pedro, a capela com altar exterior, utilizado durante as Guerras de Restauração como espaço de missa campal, os nichos para estátuas, a estatuária em terracota, os painéis de azulejos ou as ruínas fingidas com alegretes, de construção mais tardia, entre outros.
+A propriedade é composta por jardins de buxo, mata, pomares e áreas de cultivo, casas de fresco e fontes de mergulho, sendo uma destas originária do [nome], em Lisboa. Do conjunto fazem parte elementos arquitetónicos e decorativos de grande interesse patrimonial, como a Fonte de São Pedro, a capela com altar exterior, utilizado durante as Guerras de Restauração como espaço de missa campal, os nichos para estátuas, a estatuária em terracota, os painéis de azulejos ou as ruínas fingidas com alegretes, de construção mais tardia, entre outros.
 
 A classificação da Quinta do General reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica, urbanística e paisagística.
 

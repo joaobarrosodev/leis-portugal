@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -292,7 +294,7 @@ Cmin = classificação mínima a que corresponde aprovação na escala de classi
 
 Cmax = classificação máxima da escala de classificação final estrangeira.
 
-c) Para os Estados Unidos da América, Malta e Reino Unido devem ser aplicadas as tabelas específicas, de acordo com a legislação em vigor.
+c) Para os Estados Unidos da América, [nome] Unido devem ser aplicadas as tabelas específicas, de acordo com a legislação em vigor.
 
 ###### Artigo 12.º — Princípios e procedimentos para a creditação de experiência profissional
 

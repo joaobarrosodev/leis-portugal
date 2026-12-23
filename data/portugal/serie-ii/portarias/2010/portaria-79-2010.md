@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Portaria n.º 79/2010
 
-O Decreto do Governo n.º 44 452, de 5 de Julho de 1962, procedeu à classificação da Capela e Claustro da Mitra, na Herdade da Mitra, freguesia de Nossa Senhora da Tourega, concelho e distrito de Évora. Todavia, a Quinta do Paço de Valverde compreende o Convento de Bom Jesus de Valverde e a Capela e Claustro da Mitra, um dos conjuntos arquitectónicos mais representativos do Renascimento em Portugal. Já existente nos inícios do século xvi, é nos meados desta centúria que, sob o impulso do cardeal D. Henrique, se amplia e desenvolve a quinta enquanto espaço de lazer e de recreio, através da criação duma vasta área de jardim, horto e mata, pontuada por diversos elementos arquitectónicos.
+O Decreto do Governo n.º 44 452, de 5 de Julho de 1962, procedeu à classificação da Capela e Claustro da Mitra, na Herdade da Mitra, freguesia de Nossa Senhora da Tourega, concelho e distrito de Évora. Todavia, a Quinta do Paço de Valverde compreende o Convento de Bom [nome] e a Capela e Claustro da Mitra, um dos conjuntos arquitectónicos mais representativos do Renascimento em Portugal. Já existente nos inícios do século xvi, é nos meados desta centúria que, sob o impulso do cardeal [nome], se amplia e desenvolve a quinta enquanto espaço de lazer e de recreio, através da criação duma vasta área de jardim, horto e mata, pontuada por diversos elementos arquitectónicos.
 
 O carácter ortogonal da quinta, apoiado por um elaborado sistema de rega, destaca-se na rigorosa compartimentação do espaço e na introdução de diversos elementos lúdicos e decorativos, em que a água surge como elemento aglutinador.
 

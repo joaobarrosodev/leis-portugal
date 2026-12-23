@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 884/2013
 
-A Casa da Quintã tem provável origem numa torre residencial quatrocentista, com capela anexa, da qual restam apenas alguns vestígios arquitetónicos. O edifício atual foi levantado no século XVII, segundo modelo característico da arquitetura solarenga tardo-maneirista e barroca nortenha, possivelmente na sequência da instituição do Morgado dos Salgados de Esporões, em 1670.
+A Casa da Quintã tem provável origem numa torre residencial quatrocentista, com capela anexa, da qual restam apenas alguns vestígios arquitetónicos. O edifício atual foi levantado no século XVII, segundo modelo característico da arquitetura solarenga tardo-maneirista e barroca nortenha, possivelmente na sequência da instituição do [nome], em 1670.
 
 A casa, desenvolvendo-se em torno de um pátio, é constituída pelo solar com alpendre, incluindo capela, cozinha e dependências anexas, pela vacaria, pelo palheiro, pela eira e pelos jardins de buxo. O conjunto edificado é delimitado por muro ameado com portão de aparato, típica continuidade anacrónica dos elementos militares na arquitetura civil das casas nobres minhotas da época. A capela de Santa Ana, aparentemente fundada no início do século XV e sucessivamente reedificada em 1531 e em 1798, conserva no interior um conjunto de azulejos maneiristas policromos em ponta de diamante, bem como o retábulo-mor maneirista de talha dourada e policromada, integrando tábuas alusivas à lenda de São Martinho e uma imagem de Santa Ana com a Virgem, de manufatura mais tardia.
 

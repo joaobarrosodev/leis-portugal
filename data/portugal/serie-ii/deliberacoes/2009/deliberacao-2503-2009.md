@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ Empreitada de construção da Escola Básica do 1.º Ciclo e Jardim-de-Infância
 
 Jorge Manuel da Cunha Mendes Riso, Vice-Presidente da Câmara Municipal de Alenquer, torna pública, nos termos e para os efeitos previstos no n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, a deliberação tomada pela Câmara Municipal de Alenquer em reunião ordinária de 17 de Agosto de 2009, do seguinte teor:
 
-«7 - Empreitada da obra de "Construção da Escola Básica do 1.º Ciclo e Jardim-de-Infância de Cabanas de Torres" - Ratificação de Despacho: - Informação n.º 165, datada de 04 do corrente mês de Agosto, do Director do Departamento de Fomento e Serviços Urbanos, Joaquim António Rodrigues Pereira, do seguinte teor:
+«7 - Empreitada da obra de "Construção da Escola Básica do 1.º Ciclo e Jardim-de-Infância de Cabanas de Torres" - Ratificação de Despacho: - Informação n.º 165, datada de 04 do corrente mês de Agosto, do Director do Departamento de Fomento e Serviços Urbanos, [nome], do seguinte teor:
 
 De acordo com a deliberação da Câmara Municipal, tomada na reunião ordinária de 20 de Julho de 2009, os serviços técnicos deste Departamento procederam à organização de um novo processo de concurso relativo à empreitada da obra de "Construção da Escola Básica do 1.º ciclo e Jardim-de-Infância de Cabanas de Torres", o qual submeto à aprovação de V. Exa.
 
@@ -131,11 +133,11 @@ Costa & Carvalho, S. A.;
 
 Paulo & Filhos, S. A.;
 
-Construções Pragosa, S. A.;
+[nome], S. A.;
 
 Bosogol - Construções e Obras Públicas, S. A.;
 
-Sociedade de Construções José Coutinho, S. A.
+Sociedade de Construções [nome], S. A.
 
 b) As peças do procedimento devem ser disponibilizadas gratuitamente às entidades convidadas.
 
@@ -145,15 +147,15 @@ b) As peças do procedimento devem ser disponibilizadas gratuitamente às entida
 
 Presidente: Jorge Manuel da Cunha Mendes Riso, Vereador;
 
-1.º Vogal efectivo: Joaquim António Rodrigues Pereira, Director do Departamento de Fomento e Serviços Urbanos;
+1.º Vogal efectivo: [nome], Director do Departamento de Fomento e Serviços Urbanos;
 
-2.º Vogal efectivo: Hugo Renato Cardona Cardoso, Técnico Superior;
+2.º Vogal efectivo: [nome], Técnico Superior;
 
-3.º Vogal efectivo: Maria Alexandra Reis Subtil, Técnica Superior;
+3.º Vogal efectivo: [nome], Técnica Superior;
 
-4.º Vogal efectivo: Bruno Miguel Carvalho Ribeiro, Técnico Superior.
+4.º Vogal efectivo: [nome], Técnico Superior.
 
-O Director do Departamento de Fomento e Serviços Urbanos substituirá o Presidente nas suas faltas e impedimentos, sendo os restantes membros substituídos pelos Técnicos Superiores Maria Emília Lima Henriques, Gonçalo Maia Vieira Domingos e Ana Maria Rodrigues Pereira.
+O Director do Departamento de Fomento e Serviços Urbanos substituirá o Presidente nas suas faltas e impedimentos, sendo os restantes membros substituídos pelos Técnicos Superiores [nome], [nome].
 
 4 - Que seja delegada ao abrigo do n.º 2 do artigo 69.º do Código dos Contratos Públicos competência no júri do procedimento para:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1556/2005. - Por deliberação do conselho de administração do Hospital de São Teotónio, S. A., de 27 de Outubro de 2005:
 
-Dr.ª Margarida Cristina Vilas Boas Travassos, assistente de psiquiatria da carerira médica hospitalar do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeada assistente graduada de psiquiatria do quadro de pessoal do mesmo Hospital, nos termos da alínea b) do n.º 1 do artigo 23.º, conjugado com o artigo 30.º, do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+Dr.ª [nome], assistente de psiquiatria da carerira médica hospitalar do quadro de pessoal do extinto Hospital de São Teotónio - Viseu - nomeada assistente graduada de psiquiatria do quadro de pessoal do mesmo Hospital, nos termos da alínea b) do n.º 1 do artigo 23.º, conjugado com o artigo 30.º, do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 7 de Novembro de 2005. - O Director de Recursos Humanos, Fernando Almeida.

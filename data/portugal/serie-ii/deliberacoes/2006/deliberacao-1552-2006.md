@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Por despachos do director da Faculdade, proferidos por delegação:
 
 De 3 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor José Carlos Lemos Machado, professor auxiliar, no período de 31 de Outubro a 6 de Novembro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor auxiliar, no período de 31 de Outubro a 6 de Novembro de 2006.
 
 De 17 de Outubro de 2006:
 
-Foi concedida equiparação a bolseiro fora do País ao Doutor José Luís Medina Vieira, professor catedrático, no período de 25 a 27 de Outubro de 2006.
+Foi concedida equiparação a bolseiro fora do País ao Doutor [nome], professor catedrático, no período de 25 a 27 de Outubro de 2006.
 
 18 de Outubro de 2006. - O Secretário, Manuel Sobral Torres.

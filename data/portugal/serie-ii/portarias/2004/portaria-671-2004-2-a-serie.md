@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,18 +96,18 @@ Portugal, como membro fundador da NATO, com uma importante posição estratégic
 
 Para atingir esse objectivo, foi necessário um trabalho aturado de persuasão no seio da NATO, bem como, a nível bilateral, junto de alguns dos aliados, onde naturalmente avultam os EUA.
 
-Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sedeado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint Analysis Lessons Learned Centre (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO dentro da estrutura de forças.
+Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sedeado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint [nome] (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO dentro da estrutura de forças.
 
 Ao conseguir atingir estes objectivos, em particular a manutenção no seu território de um comando de segundo nível, Portugal obteve um importante sucesso na sua política de segurança e defesa e da sua política externa.
 
-Como comandante em chefe do SOUTHLANT, o vice-almirante Américo da Silva Santos levou a cabo uma acção de elevado relevo, ao emprestar a sua facilidade de relacionamento na estrutura militar da NATO para, por um lado, sensibilizar os seus pares para a bondade da argumentação portuguesa e, por outro, recolher a visão e sensibilidade das autoridades militares da NATO e dos países aliados.
+Como comandante em chefe do SOUTHLANT, o vice-almirante [nome] levou a cabo uma acção de elevado relevo, ao emprestar a sua facilidade de relacionamento na estrutura militar da NATO para, por um lado, sensibilizar os seus pares para a bondade da argumentação portuguesa e, por outro, recolher a visão e sensibilidade das autoridades militares da NATO e dos países aliados.
 
-A acção do vice-almirante Silva Santos, levada a cabo com grande equilíbrio, por forma a não pôr em causa o seu dever de neutralidade enquanto alto comando militar da NATO, contribuiu, no entanto, de forma activa, como é dever dos quadros internacionais da Organização, para o encontro de uma solução equilibrada que serve os interesses da Aliança e que satisfaz os interesses de Portugal como país membro.
+A acção do vice-almirante [nome], levada a cabo com grande equilíbrio, por forma a não pôr em causa o seu dever de neutralidade enquanto alto comando militar da NATO, contribuiu, no entanto, de forma activa, como é dever dos quadros internacionais da Organização, para o encontro de uma solução equilibrada que serve os interesses da Aliança e que satisfaz os interesses de Portugal como país membro.
 
-Foi neste contexto que o vice-almirante Silva Santos levou ao conhecimento dos seus pares, comandantes militares da NATO, a argumentação portuguesa, não de um ponto de vista nacional, mas pelas virtualidades que, na sua visão militar, as opções continham. Igualmente soube, de forma avisada e oportuna, trazer ao conhecimento dos decisores portugueses as objecções ou dúvidas levantadas relativamente às propostas nacionais, permitindo assim o esclarecimento em tempo dos comandos da NATO das razões que suportavam as propostas portuguesas.
+Foi neste contexto que o vice-almirante [nome] levou ao conhecimento dos seus pares, comandantes militares da NATO, a argumentação portuguesa, não de um ponto de vista nacional, mas pelas virtualidades que, na sua visão militar, as opções continham. Igualmente soube, de forma avisada e oportuna, trazer ao conhecimento dos decisores portugueses as objecções ou dúvidas levantadas relativamente às propostas nacionais, permitindo assim o esclarecimento em tempo dos comandos da NATO das razões que suportavam as propostas portuguesas.
 
-Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o vice-almirante Américo da Silva Santos pela forma exemplar como soube, como comandante militar da NATO, sem pôr em causa os seus deveres de lealdade perante os aliados que representou, colaborar para encontrar a melhor solução, que satisfazendo os interesses de Portugal, é também uma boa solução para a NATO, confirmando desta forma as elevadas qualidades que o guindaram ao importante cargo internacional em que prestigiou Portugal, as suas Forças Armadas e a defesa nacional.
+Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o vice-almirante [nome] pela forma exemplar como soube, como comandante militar da NATO, sem pôr em causa os seus deveres de lealdade perante os aliados que representou, colaborar para encontrar a melhor solução, que satisfazendo os interesses de Portugal, é também uma boa solução para a NATO, confirmando desta forma as elevadas qualidades que o guindaram ao importante cargo internacional em que prestigiou Portugal, as suas Forças Armadas e a defesa nacional.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o vice-almirante Américo Silva Santos.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e da alínea a) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o vice-almirante [nome].
 
 28 de Maio de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

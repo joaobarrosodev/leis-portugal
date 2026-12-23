@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,6 +152,6 @@ Os encargos orçamentais resultantes da execução do presente despacho são sat
 
 O presente despacho entra em vigor no dia seguinte ao da sua publicação.
 
-2 de dezembro de 2024. - O Vice-Presidente do Conselho Superior da Magistratura, Juiz Conselheiro Dr. Luís Miguel Ferreira de Azevedo Mendes.
+2 de dezembro de 2024. - O Vice-Presidente do Conselho Superior da Magistratura, Juiz Conselheiro Dr. [nome].
 
 318421022

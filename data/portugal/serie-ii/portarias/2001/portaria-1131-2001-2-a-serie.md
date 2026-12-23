@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1131/2001 (2.ª série)
 
-Portaria n.º 1131/2001 (2.ª série). - Considerando que o licenciado Miguel Augusto Ribeiro Costa, reverificador assessor da carreira técnica superior aduaneira, foi nomeado, em regime de comissão de serviço, no cargo de director da Alfândega de Ponta Delgada em 26 de Março de 1997, cargo em que ainda se mantém, reúne os requisitos exigíveis para o acesso à categoria de reverificador assessor principal e requereu a criação do correspondente lugar;
+Portaria n.º 1131/2001 (2.ª série). - Considerando que o licenciado [nome], reverificador assessor da carreira técnica superior aduaneira, foi nomeado, em regime de comissão de serviço, no cargo de director da Alfândega de Ponta Delgada em 26 de Março de 1997, cargo em que ainda se mantém, reúne os requisitos exigíveis para o acesso à categoria de reverificador assessor principal e requereu a criação do correspondente lugar;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

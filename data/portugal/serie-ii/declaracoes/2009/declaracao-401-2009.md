@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:909241:por
 title: Declaração n.º 401/2009
 short_title: null
-summary: Reeleição do juiz conselheiro Dr. Luís António Noronha Nascimento como presidente do Supremo Tribunal de Justiça
+summary: Reeleição do juiz conselheiro Dr. [nome] como presidente do Supremo Tribunal de Justiça
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 # Declaração n.º 401/2009
 
-Por eleição realizada no dia 12 de Novembro de 2009, foi reeleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 49.º, n.º 1, da [Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), de 28 de Agosto, o Juiz Conselheiro Dr. Luís António Noronha Nascimento.
+Por eleição realizada no dia 12 de Novembro de 2009, foi reeleito Presidente do Supremo Tribunal de Justiça, nos termos do artigo 49.º, n.º 1, da [Lei n.º 52/2008](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), de 28 de Agosto, o Juiz Conselheiro Dr. [nome].
 
 12 de Novembro de 2009. - O Administrador, Pedro dos Santos Gonçalves Antunes.
 

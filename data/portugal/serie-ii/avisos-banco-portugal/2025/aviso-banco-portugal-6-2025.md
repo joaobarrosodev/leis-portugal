@@ -38,7 +38,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ e) Outras comunicações respeitantes às matérias referidas nas alíneas anter
 
 2 - Em caso de indisponibilidade ou de inoperacionalidade técnica da forma de apresentação prevista no número anterior, bem como em situações de força maior, o interessado obtém, no sítio da Internet do Banco de Portugal, versão editável do formulário de autorização, de acordo com o modelo constante do Anexo I ao presente Aviso.
 
-3 - Nas situações referidas no número anterior, após o preenchimento do modelo constante do Anexo I ao presente Aviso, o interessado procede ao seu envio para o endereço de correio eletrónico gestoresdecreditos@bportugal.pt, acompanhado dos meios comprovativos e outros elementos documentais devidos.
+3 - Nas situações referidas no número anterior, após o preenchimento do modelo constante do Anexo I ao presente Aviso, o interessado procede ao seu envio para o endereço de correio eletrónico [número], acompanhado dos meios comprovativos e outros elementos documentais devidos.
 
 ###### Artigo 6.º — Instrução do pedido de autorização
 
@@ -313,7 +315,7 @@ b) A modificação dos elementos previstos nas alíneas c) a g) do n.º 1 do art
 
 3 - Em caso de indisponibilidade ou de inoperacionalidade técnica da forma de apresentação prevista no número anterior, bem como em situações de força maior, o gestor de créditos utiliza versão editável do formulário de comunicação de alteração ao registo, disponibilizado no sítio da Internet do Banco de Portugal.
 
-4 - Nas situações referidas no número anterior, após o preenchimento do formulário, o gestor de créditos procede ao seu envio para o endereço de correio eletrónico gestoresdecreditos@bportugal.pt, acompanhado dos documentos que comprovam essas alterações.
+4 - Nas situações referidas no número anterior, após o preenchimento do formulário, o gestor de créditos procede ao seu envio para o endereço de correio eletrónico [número], acompanhado dos documentos que comprovam essas alterações.
 
 ###### Artigo 10.º — Atualização dos elementos constantes do registo
 
@@ -657,7 +659,7 @@ c) Os contactos para efeitos de reclamações no Estado-Membro de acolhimento.
 
 6 - Em caso de indisponibilidade ou de inoperacionalidade técnica da forma de apresentação prevista no número anterior, bem como em situações de força maior, o gestor de créditos obtém, no sítio da internet do Banco de Portugal, versão editável do formulário constante do Anexo V ao presente Aviso.
 
-7 - Nas situações referidas no número anterior, após o preenchimento do formulário, o gestor de créditos procede ao seu envio para o endereço de correio eletrónico gestoresdecreditos@bportugal.pt.
+7 - Nas situações referidas no número anterior, após o preenchimento do formulário, o gestor de créditos procede ao seu envio para o endereço de correio eletrónico [número].
 
 #### SECÇÃO II — GESTORES DE CRÉDITOS AUTORIZADOS NOUTROS ESTADOS-MEMBROS
 
@@ -719,7 +721,7 @@ c) A data de revogação ou de caducidade da autorização no Estado-Membro de o
 
 2 - Em caso de indisponibilidade ou de inoperacionalidade técnica da forma de prestação da informação prevista no número anterior, bem como em situações de força maior, o gestor de créditos utiliza versão editável do formulário de comunicação de informação sobre a subcontratação, de acordo com o modelo constante do Anexo VI ao presente Aviso.
 
-3 - Nas situações referidas no número anterior, após o preenchimento do modelo constante do Anexo VI ao presente Aviso, o gestor de créditos procede ao seu envio para o endereço de correio eletrónico gestoresdecreditos@bportugal.pt.
+3 - Nas situações referidas no número anterior, após o preenchimento do modelo constante do Anexo VI ao presente Aviso, o gestor de créditos procede ao seu envio para o endereço de correio eletrónico [número].
 
 4 - O gestor de créditos presta ao Banco de Portugal informação sobre a subcontratação de atividades de gestão de créditos noutros Estados-Membros da União Europeia através do preenchimento e submissão do formulário eletrónico previsto no n.º 5 do artigo 26.º do presente Aviso, sendo aplicáveis à prestação dessa informação o disposto nos n.os 6 e 7 do artigo 26.º e a alínea b) do n.º 3 do artigo 29.º do presente Aviso.
 
@@ -765,7 +767,7 @@ A lista dos elementos documentais que devem acompanhar o pedido de autorização
 
 As mensagens de correio eletrónico remetidas para o endereço de:
 
-eletrónico gestoresdecreditos@bportugal.pt
+eletrónico [número]
 
 não podem exceder os 30 MB. No caso de não ser possível enviar todos os elementos documentais numa única mensagem de correio eletrónico, as mensagens subsequentes deverão conter, em assunto, o Número de Identificação de Pessoa Coletiva (NIPC) do Interessado.
 
@@ -1026,7 +1028,7 @@ O tratamento de dados recolhidos não importa decisões individuais automatizada
 
 Os dados pessoais recolhidos podem ser comunicados a autoridades congéneres, organizações internacionais e demais entidades de países terceiros, no âmbito dos poderes de cooperação com estas autoridades. Na ausência de uma decisão de adequação, os dados pessoais apenas serão transferidos para um país terceiro ou organização internacional mediante a prestação de garantias adequadas, em cumprimento do artigo 46.º do RGPD e artigo 48.º do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018 (Regulamento (UE) 2018/1725). Em situações excecionais, as transferências de dados pessoais poderão ser efetuadas em cumprimento do artigo 49.º do RGPD e do artigo 50.º do Regulamento (UE) 2018/1725.
 
-Os dados relativos aos membros dos órgãos de administração, dos titulares de participações qualificadas do gestor de créditos, membros do órgão de administração que dirigem a atividade da pessoa coletiva titular de participações qualificadas no gestor de créditos e beneficiários efetivos das participações qualificadas nas pessoas coletivas titulares de participações qualificadas no gestor de créditos serão transmitidos ao Sistema de Informação das ESAs estabelecido nos termos do artigo 31.º-A dos Regulamentos fundadores da EBA, da ESMA e da EIOPA 5. Informação adicional sobre o tratamento dos dados através deste Sistema de Informação pode ser consultada através do link DATA PROTECTION STATEMENT - ESAs INFORMATION SYSTEM 6.
+Os dados relativos aos membros dos órgãos de administração, dos titulares de participações qualificadas do gestor de créditos, membros do órgão de administração que dirigem a atividade da pessoa coletiva titular de participações qualificadas no gestor de créditos e beneficiários efetivos das participações qualificadas nas pessoas coletivas titulares de participações qualificadas no gestor de créditos serão transmitidos ao Sistema de Informação das ESAs estabelecido nos termos do artigo 31.º-A dos Regulamentos fundadores da EBA, da [nome] 5. Informação adicional sobre o tratamento dos dados através deste Sistema de Informação pode ser consultada através do link DATA PROTECTION STATEMENT - ESAs INFORMATION SYSTEM 6.
 
 8 - Direitos:
 
@@ -1052,7 +1054,7 @@ Mediante correio eletrónico para o info@bportugal.pt.
 
 Caso considerem que os seus direitos não foram devidamente atendidos e pretendam reclamar, os titulares podem dirigir-se à EPD através dos seguintes meios:
 
-Mediante correio eletrónico para o encarregado.protecao.dados@bportugal.pt; ou
+Mediante correio eletrónico para o [número]; ou
 
 Via postal:
 
@@ -1167,7 +1169,7 @@ Quanto às questões colocadas nos pontos abaixo, a referência a processos de c
 
 ATTACHMENT IV
 
-INDIVIDUAL QUESTIONNAIRE ON SUITABILITY, KNOWLEDGE AND EXPERIENCE (ENGLISH VERSION)
+INDIVIDUAL [nome], KNOWLEDGE AND EXPERIENCE (ENGLISH VERSION)
 
 General completion instructions
 
@@ -1196,7 +1198,7 @@ Providing false or incomplete declarations, or omitting information, may constit
 
 SECTION I
 
-DECLARATION REGARDING THE INFORMATION PROVIDED IN THE QUESTIONNAIRE
+[nome]
 
 I, ___ (full name of the natural person completing the questionnaire), hereby declare on my word of honour that the information provided in this questionnaire is complete and true, and that I have not omitted any facts that may be relevant to the decision on this request.
 
@@ -1212,7 +1214,7 @@ Signature: ___
 
 SECTION II
 
-SUITABILITY QUESTIONNAIRE
+[nome]
 
 A - Identification of the Respondent:
 
@@ -1270,7 +1272,7 @@ O formulário não deve ser impresso para preenchimento e posterior digitalizaç
 
 O gestor de créditos pode remeter ao Banco de Portugal elementos documentais relativos às informações adicionais prestadas no Ponto 3 da Secção I. do presente formulário. A nomenclatura desses elementos documentais deve conter menção explícita aos pontos do formulário a que tais elementos se reportam.
 
-O formulário e os elementos documentais que lhe servirem de suporte devem ser remetidos para o endereço de eletrónico gestoresdecreditos@bportugal.pt.
+O formulário e os elementos documentais que lhe servirem de suporte devem ser remetidos para o endereço de eletrónico [número].
 
 As mensagens de correio eletrónico remetidas para o referido endereço não podem exceder os 30 MB. No caso de não ser possível enviar todos os elementos documentais numa única mensagem de correio eletrónico, as mensagens subsequentes deverão conter, em assunto, o Número de Identificação de Pessoa Coletiva (NIPC) do gestor de créditos.
 
@@ -1392,7 +1394,7 @@ Mediante correio eletrónico para o info@bportugal.pt.
 
 Caso considerem que os seus direitos não foram devidamente atendidos e pretendam reclamar, os titulares podem dirigir-se à EPD através dos seguintes meios:
 
-Mediante correio eletrónico para o encarregado.protecao.dados@bportugal.pt; ou
+Mediante correio eletrónico para o [número]; ou
 
 Via postal:
 
@@ -1566,7 +1568,7 @@ Mediante correio eletrónico para o info@bportugal.pt.
 
 Caso considerem que os seus direitos não foram devidamente atendidos e pretendam reclamar, os titulares podem dirigir-se à EPD através dos seguintes meios:
 
-Mediante correio eletrónico para o encarregado.protecao.dados@bportugal.pt; ou
+Mediante correio eletrónico para o [número]; ou
 
 Via postal:
 
@@ -1616,7 +1618,7 @@ A identificação dos elementos documentais que devem acompanhar a informação 
 
 As mensagens de correio eletrónico remetidas para o endereço de eletrónico:
 
-gestoresdecreditos@bportugal.pt
+[número]
 
 não podem exceder os 30 MB. No caso de não ser possível enviar todos os elementos documentais numa única mensagem de correio eletrónico, as mensagens subsequentes deverão conter, em assunto, o Número de Identificação de Pessoa Coletiva (NIPC) do Interessado.
 
@@ -1675,7 +1677,7 @@ Devem ser identificados todos os titulares de participações qualificadas na pe
 
 (4) Aprovado pelo [Decreto-Lei n.º 298/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1992-448953), de 31 de dezembro, na redação em vigor.
 
-(5) Cf. Orientações da EBA, ESMA e EIOPA n.º JC/GL 2024 88, de 20 de novembro de 2024, sob o nome “Orientações Conjuntas relativas ao sistema estabelecido pelas Autoridades Europeias de Supervisão para o intercâmbio de informações pertinentes para a avaliação da adequação dos titulares de participações qualificadas, dos membros dos órgãos de administração e dos titulares de funções essenciais das instituições financeiras e dos intervenientes nos mercados financeiros pelas autoridades competentes”.
+(5) Cf. Orientações da EBA, [nome] n.º JC/GL 2024 88, de 20 de novembro de 2024, sob o nome “Orientações Conjuntas relativas ao sistema estabelecido pelas Autoridades Europeias de Supervisão para o intercâmbio de informações pertinentes para a avaliação da adequação dos titulares de participações qualificadas, dos membros dos órgãos de administração e dos titulares de funções essenciais das instituições financeiras e dos intervenientes nos mercados financeiros pelas autoridades competentes”.
 
 (6) Joint Guidelines on the exchange of information relevant to fit and proper assessments - EIOPA.
 

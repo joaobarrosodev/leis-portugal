@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -218,79 +220,79 @@ Presidente - Directora do Gabinete das Relações Internacionais.
 
 Bibliotecas:
 
-Efectivo - Engenheiro José Luís Borbinha.
+Efectivo - Engenheiro [nome].
 
-Suplente - Dr.ª Rosa Marcelino Galvão.
+Suplente - Dr.ª [nome].
 
 Arquivos:
 
-Efectivo - Dr.ª Maria do Carmo Jasmins Dias Farinha.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr. António Manuel da Salvação Frazão.
+Suplente - Dr. [nome].
 
 Artes visuais:
 
-Efectivo - Dr.ª Alexandra Costa e Sousa.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr.ª Joana Sousa Monteiro.
+Suplente - Dr.ª [nome].
 
 Conservação e restauro/património arquitectónico:
 
-Efectivo - Dr.ª Maria José Moinhos.
+Efectivo - Dr.ª [nome].
 
-Suplente - Arquitecto Manuel Lacerda.
+Suplente - [nome].
 
 Conservação e restauro/património móvel:
 
-Efectivo - Dr.ª Ana Isabel Seruya.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr.ª Gabriela Carvalho.
+Suplente - Dr.ª [nome].
 
 Conservação e restauro em cinema:
 
-Efectivo - Filipe Boavida.
+Efectivo - [nome].
 
-Suplente - Dr.ª Sara Moreira.
+Suplente - Dr.ª [nome].
 
 Fotografia:
 
 Produção fotográfica e fotografia digital:
 
-Efectivo - Dr. José Afonso Furtado.
+Efectivo - Dr. [nome].
 
-Suplente - Dr.ª Maria Teresa Siza.
+Suplente - Dr.ª [nome].
 
 Formação em conservação e restauro:
 
-Efectivo - Engenheiro Luís Pavão.
+Efectivo - Engenheiro [nome].
 
-Suplente - Dr.ª Inês Gil.
+Suplente - Dr.ª [nome].
 
 Arqueologia:
 
-Efectivo - Dr.ª Maria Isabel Prudêncio.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr. José Eduardo Mateus.
+Suplente - Dr. [nome].
 
 Artes do espectáculo:
 
 Dança:
 
-Efectivo - Dr.ª Maria de Assis Swinnerton.
+Efectivo - Dr.ª [nome].
 
-Suplente - Dr.ª Maria José Fazenda Martins.
+Suplente - Dr.ª [nome].
 
 Teatro:
 
-Efectivo - Dr. Paulo Rui Abreu de Gouveia.
+Efectivo - Dr. [nome].
 
-Suplente - Dr. António Solmer.
+Suplente - Dr. [nome].
 
 Música:
 
-Efectivo - Dr. Mário Mateus.
+Efectivo - Dr. [nome].
 
-Suplente - Professora Maria José Artiaga.
+Suplente - Professora [nome].
 
 3 - Os resultados do concurso devem poder ser divulgados até ao final do mês de Julho, para não pôr em causa a possibilidade de os candidatos seguirem a formação pretendida e a utilidade da bolsa que lhes tenha sido concedida, bem como a viabilidade de aplicação, na prática, das conclusões resultantes do processo de seriação dos mesmos.
 

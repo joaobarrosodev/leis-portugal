@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611336:por
 title: Deliberação n.º 882/2012
 short_title: null
-summary: Exonera a assessora de farmácia Dr.ª Paula Cristina Barata Goulão Bártolo
+summary: Exonera a assessora de farmácia Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 882/2012
 
-Por deliberação de 14 de março de 2012, do Conselho de Administração do Centro Hospitalar Cova da Beira, E. P. E., foi à Dr.ª Paula Cristina Barata Goulão Bártolo, Assessora de Farmácia, autorizada a cessação do contrato de trabalho em funções públicas nos termos da alínea b) do artigo 32.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro, com efeitos a 9 de abril de 2012.
+Por deliberação de 14 de março de 2012, do Conselho de Administração do Centro Hospitalar Cova da Beira, E. P. E., foi à Dr.ª [nome], Assessora de Farmácia, autorizada a cessação do contrato de trabalho em funções públicas nos termos da alínea b) do artigo 32.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663) de 27 de fevereiro, com efeitos a 9 de abril de 2012.
 
 22 de junho de 2012. - O Presidente do Conselho de Administração, Prof. Doutor Miguel Castelo Branco Craveiro Sousa.
 

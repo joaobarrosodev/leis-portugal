@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2797740:por
 title: Portaria n.º 406/2012
 short_title: null
-summary: Nomeia o capitão-tenente da classe de Marinha Pedro Daniel Vinhas Silva para o cargo de capitão do Porto de Peniche
+summary: Nomeia o capitão-tenente da classe de Marinha [nome] para o cargo de capitão do Porto de Peniche
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 406/2012
 
-Manda o chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o 21789 Capitão-tenente da classe de Marinha Pedro Daniel Vinhas Silva para o cargo de capitão do Porto de Peniche, em substituição do 25587 Capitão-de-fragata da classe de Marinha Luís Filipe Patrocínio Tomás, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o chefe do Estado-Maior da Armada e Autoridade Marítima Nacional, nomear o [número] Capitão-tenente da classe de Marinha [nome] para o cargo de capitão do Porto de Peniche, em substituição do [número] Capitão-de-fragata da classe de Marinha [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 21-08-2012. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

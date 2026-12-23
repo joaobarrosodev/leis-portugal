@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1144707524:por
 title: Regulamento n.º 853/2026
 short_title: null
-summary: Política de Incorporações Museu de Arqueologia e Etnografia de Elvas António Tomás Pires.
+summary: Política de Incorporações Museu de Arqueologia e Etnografia de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ validation:
 
 # Regulamento n.º 853/2026
 
-José António Rondão Almeida, Presidente da Câmara Municipal de Elvas, faz público e de acordo com os artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de janeiro, que a Política de Incorporações Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, entra em vigor no dia útil seguinte à sua publicação no Diário da República. Esta decisão surge após o documento ter sido submetido a consulta pública por deliberação de 11 de fevereiro de 2026 e, concluído esse período, analisado em reunião de Executivo a 22 de abril de 2026. Finalmente, o regulamento foi submetido à Assembleia Municipal em sessão ordinária de 26 de junho de 2026, onde mereceu aprovação por unanimidade.
+José António Rondão Almeida, Presidente da Câmara Municipal de Elvas, faz público e de acordo com os artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 04/2015, de 7 de janeiro, que a Política de Incorporações Museu de Arqueologia e Etnografia de [nome], entra em vigor no dia útil seguinte à sua publicação no Diário da República. Esta decisão surge após o documento ter sido submetido a consulta pública por deliberação de 11 de fevereiro de 2026 e, concluído esse período, analisado em reunião de Executivo a 22 de abril de 2026. Finalmente, o regulamento foi submetido à Assembleia Municipal em sessão ordinária de 26 de junho de 2026, onde mereceu aprovação por unanimidade.
 
 30 de junho de 2026. - O Presidente da Câmara Municipal de Elvas, José António Rondão Almeida.
 
-Política de Incorporações Museu de Arqueologia e Etnografia de Elvas António Tomás Pires
+Política de Incorporações Museu de Arqueologia e Etnografia de [nome]
 
 Preâmbulo
 
@@ -112,9 +114,9 @@ A Política de Incorporações do Museu de Arqueologia e Etnografia de Elvas (do
 
 ###### Artigo 2 — Enquadramento Histórico
 
-O Museu de Arqueologia e Etnografia de Elvas António Tomás Pires, atualmente instalado no antigo edifício da Manutenção Militar de Elvas, foi fundado em 1880, na sequência de uma proposta apresentada em reunião de câmara a 22 de junho desse ano, que visava a criação de uma Secção de Arqueologia e Numismática no edifício da Biblioteca Municipal de Elvas, inaugurada a 10 de junho. Esta secção tinha como objetivo conservar objetos históricos descobertos ou dispersos pelo concelho, assumindo desde então um papel essencial na salvaguarda do património cultural local.
+O Museu de Arqueologia e Etnografia de [nome], atualmente instalado no antigo edifício da Manutenção Militar de Elvas, foi fundado em 1880, na sequência de uma proposta apresentada em reunião de câmara a 22 de junho desse ano, que visava a criação de uma Secção de Arqueologia e Numismática no edifício da Biblioteca Municipal de Elvas, inaugurada a 10 de junho. Esta secção tinha como objetivo conservar objetos históricos descobertos ou dispersos pelo concelho, assumindo desde então um papel essencial na salvaguarda do património cultural local.
 
-A 19 de agosto de 1919, esta secção passou a designar-se Museu Arqueológico e Etnográfico António Tomás Pires, em homenagem à relevante atividade desenvolvida por António Tomás Pires em prol da salvaguarda do património cultural do concelho de Elvas. Em 2004, na sequência da integração da Biblioteca Municipal na Rede Nacional de Bibliotecas Públicas, o Museu foi encerrado ao público, ficando as suas coleções salvaguardadas em reserva museológica. A 1 de junho de 2021, o Museu reabriu ao público num edifício reabilitado e devidamente adaptado à sua função, reafirmando a sua missão de preservar, estudar e divulgar o património arqueológico e etnográfico do concelho de Elvas.
+A 19 de agosto de 1919, esta secção passou a designar-se Museu Arqueológico e Etnográfico [nome], em homenagem à relevante atividade desenvolvida por [nome] em prol da salvaguarda do património cultural do concelho de Elvas. Em 2004, na sequência da integração da Biblioteca Municipal na Rede Nacional de Bibliotecas Públicas, o Museu foi encerrado ao público, ficando as suas coleções salvaguardadas em reserva museológica. A 1 de junho de 2021, o Museu reabriu ao público num edifício reabilitado e devidamente adaptado à sua função, reafirmando a sua missão de preservar, estudar e divulgar o património arqueológico e etnográfico do concelho de Elvas.
 
 ###### Artigo 3 — Contextualização Histórica das Incorporações
 
@@ -146,7 +148,7 @@ Sala do Artesanato (“Bonecos de Estremoz”, cantis, azeitoneiros, caixas de a
 
 Sala da Cerâmica (bens culturais em faiança e porcelana dos séculos XV a XX, espólio do Club Elvense, entre outras tipologias que, embora não pertencendo à categoria de cerâmica, foram inseridas neste núcleo);
 
-Sala Capela e Silva (bonecos esculpidos em pau de buxo representativos da vida rural);
+Sala [nome] (bonecos esculpidos em pau de buxo representativos da vida rural);
 
 Sala da Música (com instrumentos musicais e outros objetos ligados à produção e emissão de som);
 

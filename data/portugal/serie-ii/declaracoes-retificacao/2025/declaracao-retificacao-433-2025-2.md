@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,37 +88,37 @@ Considerando que o Edital n.º 737/2025, publicado no Diário da República, 2.�
 
 Assim, no ponto iv do Edital n.º 737/2025, na composição do júri, onde se lê:
 
-«Doutor Ramon Villares, Professor Catedrático, Universidade de Santiago de Compostela;
+«Doutor [nome], Professor Catedrático, Universidade de Santiago de Compostela;
 
-Doutor António Sáez Delgado, Professor Catedrático da Escola de Ciências Sociais da Universidade de Évora;
+Doutor [nome], Professor Catedrático da Escola de Ciências Sociais da Universidade de Évora;
 
-Doutora Ângela Maria Valadas Fernandes, Professora Associada da Faculdade de Letras da Universidade de Lisboa;
+Doutora [nome], Professora Associada da Faculdade de Letras da Universidade de Lisboa;
 
-Doutor Gabriel Augusto Coelho Magalhães, Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
+Doutor [nome], Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
 
-Doutor José Ignacio Vázquez Diéguez, Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
+Doutor [nome], Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
 
-Doutor Pedro António Albuquerque e Castro de Almeida Cardim, Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutor João Luís da Costa Campos Vieira Lisboa, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutora Isabel Rute Araújo Branco, Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
+Doutora [nome], Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
 
 deve ler-se:
 
-«Doutor Ramon Villares, Professor Catedrático, Universidade de Santiago de Compostela;
+«Doutor [nome], Professor Catedrático, Universidade de Santiago de Compostela;
 
-Doutor António Sáez Delgado, Professor Catedrático da Escola de Ciências Sociais da Universidade de Évora;
+Doutor [nome], Professor Catedrático da Escola de Ciências Sociais da Universidade de Évora;
 
-Doutor Gabriel Augusto Coelho Magalhães, Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
+Doutor [nome], Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
 
-Doutor José Ignacio Vázquez Diéguez, Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
+Doutor [nome], Professor Associado da Faculdade de Artes e Letras da Universidade da Beira Interior;
 
-Doutor João Luís da Costa Campos Vieira Lisboa, Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutor Pedro António Albuquerque e Castro de Almeida Cardim, Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
+Doutor [nome], Professor Associado com Agregação da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa;
 
-Doutora Isabel Rute Araújo Branco, Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
+Doutora [nome], Professora Associada da Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa.»
 
 17 de abril de 2025. - O Subdiretor, Prof. Doutor Rui Pedro Julião.
 

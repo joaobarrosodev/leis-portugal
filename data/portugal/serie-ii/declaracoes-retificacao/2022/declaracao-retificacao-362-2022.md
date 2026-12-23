@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,11 +104,11 @@ Tendo havido um erro material no [Aviso n.º 7565/2022](https://diariodarepublic
 
 Onde se lê:
 
-«torna-se público que, por despacho de 18 de dezembro de 2017, do Diretor Municipal de Recursos Humanos, foi determinado a conclusão com sucesso, do período experimental na carreira/categoria de Técnico Superior (Engenharia Ambiente), aberto pelo [Aviso n.º 19412/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19412-2018-117543975), publicado no Diário da República, 2.ª série, n.º 251, de 31 de dezembro de 2018, das trabalhadoras, Patrícia de Neves Porto, Ana Filipa Vieira Alves, Mafalda Sofia Coelho Simplício, Joana Margarida Norte da Silva, Maria Sofia Sousa Gonçalves de Almeida Lince Rosa e Ana Sofia Dias da Mota Duarte.»
+«torna-se público que, por despacho de 18 de dezembro de 2017, do Diretor Municipal de Recursos Humanos, foi determinado a conclusão com sucesso, do período experimental na carreira/categoria de Técnico Superior (Engenharia Ambiente), aberto pelo [Aviso n.º 19412/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19412-2018-117543975), publicado no Diário da República, 2.ª série, n.º 251, de 31 de dezembro de 2018, das trabalhadoras, [nome], [nome], [nome], [nome], [nome].»
 
 deve ler-se:
 
-«torna-se público que foi determinada a conclusão com sucesso do período experimental na carreira/categoria de técnico superior (engenharia do ambiente), na sequência de aprovação no procedimento concursal para a constituição de reservas de recrutamento aberto pelo [Aviso n.º 19412/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19412-2018-117543975), publicado no Diário da República, 2.ª série, n.º 251, de 31 de dezembro de 2018, da trabalhadora Patrícia das Neves Porto, por meu despacho de 3 de dezembro de 2021, e das trabalhadoras Ana Filipa Vieira Alves, Mafalda Sofia Coelho Simplício, Joana Margarida Norte da Silva, Maria Sofia Sousa Gonçalves de Almeida Lince Rosa e Ana Sofia Dias da Mota Duarte, por meu despacho de 1 de abril de 2022.».
+«torna-se público que foi determinada a conclusão com sucesso do período experimental na carreira/categoria de técnico superior (engenharia do ambiente), na sequência de aprovação no procedimento concursal para a constituição de reservas de recrutamento aberto pelo [Aviso n.º 19412/2018](https://diariodarepublica.pt/dr/detalhe/aviso/19412-2018-117543975), publicado no Diário da República, 2.ª série, n.º 251, de 31 de dezembro de 2018, da trabalhadora [nome], por meu despacho de 3 de dezembro de 2021, e das trabalhadoras [nome], [nome], [nome], [nome], por meu despacho de 1 de abril de 2022.».
 
 Competência subdelegada - Despacho n.º 3/DMRH/2022, de 3 de janeiro, publicado no Boletim Municipal n.º 1455, de 6 de janeiro de 2022.
 

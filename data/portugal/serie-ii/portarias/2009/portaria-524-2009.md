@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -129,25 +131,25 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Bernardo António Ribeiro Silva.
+[nome].
 
-João Carlos Caramona Ribeiro Duro.
+[nome].
 
-João José Sardoeira Pereira da Silva.
+[nome].
 
 Representantes dos agricultores:
 
-Joaquim de Magalhães Antunes.
+[nome].
 
-Valdemar Pinheiro Colho de Abreu.
+[nome].
 
 Autarca de freguesia:
 
-António Bastos Teixeira.
+[nome].
 
 Representante da Autoridade Florestal Nacional:
 
-Julieta Manuela Ribeiro Sampaio Calçada Duarte.
+[nome].
 
 > Alterado pelo/a [Portaria n.º 638/2009](https://diariodarepublica.pt/dr/detalhe/portaria/638-2009-3594945), publicado em 2009-06-24.
 

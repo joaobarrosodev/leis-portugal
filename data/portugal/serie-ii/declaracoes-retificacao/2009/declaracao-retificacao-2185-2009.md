@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Tendo-se verificado um erro na publicação no Diário da República, 2.ª série, n.º 72, de 14 de Abril, do [Aviso n.º 8086/2009](https://diariodarepublica.pt/dr/detalhe/aviso/8086-2009-1159397), rectifica-se que no anexo, a estrutura curricular e o plano de estudos da Licenciatura em Análises Clínicas e Saúde Pública, deverão ter a redacção constante do anexo à presente rectificação.
 
-25 de Agosto 2009. - O Presidente, José Manuel dos Santos Henriques.
+25 de Agosto 2009. - O Presidente, [nome].
 
 ## ANEXO — Estrutura curricular e plano de estudos conducente à obtenção do grau de licenciado em Análises Clínicas e Saúde Publica
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 203/2002 - AP. - Por deliberação de 22 de Novembro de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Sofia Costa Carneirinho, enfermeira graduada, nível 1, do quadro deste Centro e Ana Teresa Silva Gonçalves, enfermeira graduada, nível 1, do quadro dos HUC - autorizada a permuta, nos termos do artigo 26.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586). (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada, nível 1, do quadro deste Centro e Ana Teresa Silva Gonçalves, enfermeira graduada, nível 1, do quadro dos HUC - autorizada a permuta, nos termos do artigo 26.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586). (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 10 de Dezembro de 2001. - Pelo Conselho de Administração, o Presidente, Manuel António L. Silva.

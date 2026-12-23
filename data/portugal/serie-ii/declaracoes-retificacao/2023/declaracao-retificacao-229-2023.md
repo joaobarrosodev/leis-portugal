@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,11 +109,11 @@ deve ler-se:
 
 Onde se lê:
 
-«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Senhor Vice-Reitor, Prof. Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Paulo Maria de Freitas Teixeira, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Senhor Vice-Reitor, Prof. Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
 
 deve ler-se:
 
-«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Senhor Vice-Reitor, Prof. Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal Paulino Maria de Freitas Teixeira, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
+«Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a pelo Senhor Vice-Reitor, Prof. Doutor Luís José Proença de Figueiredo Neves, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra que, em igual caso de impedimento, será substituído/a pelo/a Vogal [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.»
 
 13 de março de 2023. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

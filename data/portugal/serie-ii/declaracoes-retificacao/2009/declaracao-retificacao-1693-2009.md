@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Para os devidos efeitos rectifica-se o aviso n.º 16507/2008, publicado na 2.ª 
 
 Assim, onde se lê "Renovações por 3 anos:
 
-1 Licenciado em Psicologia: Filipa Raquel Teixeira Baptista; a partir de 01 de Março de 2008;"
+1 Licenciado em Psicologia: [nome]; a partir de 01 de Março de 2008;"
 
 Deve ler-se "Renovações por 1 ano:
 
-1 Licenciado em Psicologia: Filipa Raquel Teixeira Baptista; a partir de 01 de Março de 2008;"
+1 Licenciado em Psicologia: [nome]; a partir de 01 de Março de 2008;"
 
 25 de Junho de 2009. - O Presidente da Câmara, José Apolinário.
 

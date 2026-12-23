@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,7 +146,7 @@ José Maria da Cunha Costa, Presidente da Câmara Municipal de Viana do Castelo,
 
 Mais se informa que o presente Projeto de Regulamento está disponível para consulta no Serviço de Atendimento ao Município (SAM) desta Câmara Municipal, sito no Passeio das Mordomas da Romaria, durante o horário de expediente, bem como na página eletrónica do município, www.cm-viana-castelo.pt.
 
-As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no SAM da Câmara Municipal, enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
+As sugestões deverão ser formuladas por escrito, dirigidas ao Presidente da Câmara Municipal de Viana do Castelo, podendo ser apresentadas no [nome], enviadas por correio para a Câmara Municipal de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, ou por correio eletrónico, para consultapublica@cm-viana-castelo.pt, dentro do prazo suprarreferido.
 
 Projeto de Regulamento de Gestão das Praias Marítimas no Município de Viana do Castelo
 
@@ -414,7 +416,7 @@ II. Procedimentos
 
 1 - O requerente deverá formalizar a apresentação de candidatura ou pedido de licenciamento através do preenchimento de formulário próprio, conforme modelo, disponível no Serviço de Atendimento ao Munícipe (SAM) e no site municipal em www.cm-viana-castelo.pt;
 
-2 - O formulário pode ser entregue presencialmente no SAM, remetido por correio eletrónico para sam@cm-viana-castelo.pt, ou por correio normal para o Município de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, para posterior análise e emissão do respetivo título de utilização dos recursos hídricos e cobrança de taxa.
+2 - O formulário pode ser entregue presencialmente no SAM, remetido por correio eletrónico para [número], ou por correio normal para o Município de Viana do Castelo, Passeio das Mordomas da Romaria, 4904-877 Viana do Castelo, para posterior análise e emissão do respetivo título de utilização dos recursos hídricos e cobrança de taxa.
 
 3 - Para a instrução correta do pedido devem ser entregues todos os documentos necessários, conforme consta do respetivo formulário (anexo D), sob pena de não apreciação da candidatura e rejeição liminar do pedido.
 
@@ -640,7 +642,7 @@ h) Nos termos da [Lei n.º 40/2012](https://diariodarepublica.pt/dr/detalhe/lei/
 
 i) Deve existir um plano de emergência e segurança que, entre outros elementos considerados pertinentes, deverá incluir: procedimento a adotar pela Escola em situação de emergência; lista dos colaboradores da escola a desempenhar funções de direção e orientação do treino, bem como contactos da Escola e dos seus responsáveis e entidades a contactar em caso de emergência;
 
-j) Todo o incidente deve ser comunicado ao Comando Local da Polícia Marítima (CLPM) de Viana do Castelo (+351 916352352);
+j) Todo o incidente deve ser comunicado ao Comando Local da Polícia Marítima (CLPM) de Viana do Castelo ([número]);
 
 k) O plano de emergência deve estar sempre disponível no local onde a atividade é exercida e ser do conhecimento de instrutores e instruendos;
 

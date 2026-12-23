@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2606/2009
 
-Por ter saído com inexactidão o aviso n.º 18146/2009, publicado no Diário da República, 2.ª série, n.º 200, de 15 de Outubro de 2009, onde se lê «1.ª Arlete Ribeiro António - 9,25» deve ler-se «1.ª Arlete Ribeiro António - 19,25» e onde se lê «4.ª Maria Celeste Godinho» deve ler-se «Maria Celeste Godinho Palricas».
+Por ter saído com inexactidão o aviso n.º 18146/2009, publicado no Diário da República, 2.ª série, n.º 200, de 15 de Outubro de 2009, onde se lê «1.ª [nome] - 9,25» deve ler-se «1.ª [nome] - 19,25» e onde se lê «4.ª [nome]» deve ler-se «[nome]».
 
 15 de Outubro de 2009. - A Directora, Ermelinda do Carmo Coutinho Mendes.
 

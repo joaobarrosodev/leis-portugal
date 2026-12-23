@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3360407:por
 title: Portaria n.º 539/2009
 short_title: null
-summary: Promoção a tenente RC da alferes RC NIM 01294395, Sónia Mendes
+summary: Promoção a tenente RC da alferes RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,8 +87,8 @@ validation:
 
 Manda S. Ex.ª o Chefe de Estado-Maior do Exército promover ao Posto de Tenente desde 25Mar09, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, a Alferes a seguir mencionada:
 
-ALF RC NIM 01294395, Sónia Maria de Sousa Reis Mendes - ETP.
+ALF RC NIM [número], [nome] - ETP.
 
-14 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+14 de Abril de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 201740896

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1000/2001 - AP. - Por deliberação do conselho de administração do Serviço de Prevenção e Tratamento da Toxicodependência de 20 de Abril de 2001:
 
-Maria de Fátima Mendes da Cunha e Maria Fernanda Garcia Mendes Ferreira, técnicas superiores principais do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, na categoria de assessora, área de programação, coordenação de acções, programas e projectos no âmbito social e familiar, da carreira técnica superior do mesmo quadro, com efeitos à data da publicação.
+[nome], técnicas superiores principais do quadro de pessoal da Direcção Regional do Centro do Serviço de Prevenção e Tratamento da Toxicodependência - promovidas, precedendo concurso, na categoria de assessora, área de programação, coordenação de acções, programas e projectos no âmbito social e familiar, da carreira técnica superior do mesmo quadro, com efeitos à data da publicação.
 
 26 de Abril de 2001. - A Presidente, Maria da Luz Vaz Patto.

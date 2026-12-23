@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,32 +99,32 @@ Mapa 1 - Resultados eleitorais por Comissão de Coordenação de Desenvolvimento
 
 | CCDR, I. P. | Cargo | Candidatos | N.º de eleitores inscritos | N.º de votantes | Votos brancos | Votos nulos | N.º de votos nas candidaturas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Norte | Presidente | António Augusto Magalhães da Cunha | 4 126 | 3928 | 139 | 23 | 1562 |
-| Presidente | Álvaro Manuel Reis Santos | 2204 |  |  |  |  |  |
-| Vice-Presidente | Ricardo Jorge e Silva Bento | 86 | 79 | 4 | 0 | 75 |  |
-| Centro | Presidente | José Agostinho Ribau Esteves | 2 860 | 2647 | 459 | 96 | 2092 |
-| Vice-Presidente | Nuno José do Nascimento Rodrigues Madeira de Almeida | 77 | 73 | 5 | 0 | 68 |  |
-| LVT | Presidente | Maria Teresa Mourão de Almeida | 1 998 | 1849 | 434 | 117 | 1298 |
-| Vice-Presidente | José Manuel Pereira Alho | 52 | 47 | 1 | 1 | 45 |  |
-| Alentejo | Presidente | Ricardo Miguel Furtado Pinheiro | 1 284 | 934 | 210 | 28 | 696 |
-| Vice-Presidente | Aníbal Sousa Reis Coelho da Costa | 47 | 39 | 3 | 0 | 36 |  |
-| Algarve | Presidente | José Apolinário Nunes Portada | 500 | 469 | 86 | 27 | 356 |
-| Vice-Presidente | Jorge Manuel do Nascimento Botelho | 16 | 12 | 0 | 0 | 12 |  |
+| Norte | Presidente | [nome] | 4 126 | 3928 | 139 | 23 | 1562 |
+| Presidente | [nome] | 2204 |  |  |  |  |  |
+| Vice-Presidente | [nome] | 86 | 79 | 4 | 0 | 75 |  |
+| Centro | Presidente | [nome] | 2 860 | 2647 | 459 | 96 | 2092 |
+| Vice-Presidente | [nome] | 77 | 73 | 5 | 0 | 68 |  |
+| LVT | Presidente | [nome] | 1 998 | 1849 | 434 | 117 | 1298 |
+| Vice-Presidente | [nome] | 52 | 47 | 1 | 1 | 45 |  |
+| Alentejo | Presidente | [nome] | 1 284 | 934 | 210 | 28 | 696 |
+| Vice-Presidente | [nome] | 47 | 39 | 3 | 0 | 36 |  |
+| Algarve | Presidente | [nome] | 500 | 469 | 86 | 27 | 356 |
+| Vice-Presidente | [nome] | 16 | 12 | 0 | 0 | 12 |  |
 
 Mapa 2 - Eleitos por Comissão de Coordenação de Desenvolvimento Regional, I. P. e por cargo
 
 | CCDR | Cargo | Eleitos |
 | --- | --- | --- |
-| Norte | Presidente | Álvaro Manuel Reis Santos |
-| Vice-Presidente | Ricardo Jorge e Silva Bento |  |
-| Centro | Presidente | José Agostinho Ribau Esteves |
-| Vice-Presidente | Nuno José do Nascimento Rodrigues Madeira de Almeida |  |
-| LVT | Presidente | Maria Teresa Mourão de Almeida |
-| Vice-Presidente | José Manuel Pereira Alho |  |
-| Alentejo | Presidente | Ricardo Miguel Furtado Pinheiro |
-| Vice-Presidente | Aníbal Sousa Reis Coelho da Costa |  |
-| Algarve | Presidente | José Apolinário Nunes Portada |
-| Vice-Presidente | Jorge Manuel do Nascimento Botelho |  |
+| Norte | Presidente | [nome] |
+| Vice-Presidente | [nome] |  |
+| Centro | Presidente | [nome] |
+| Vice-Presidente | [nome] |  |
+| LVT | Presidente | [nome] |
+| Vice-Presidente | [nome] |  |
+| Alentejo | Presidente | [nome] |
+| Vice-Presidente | [nome] |  |
+| Algarve | Presidente | [nome] |
+| Vice-Presidente | [nome] |  |
 
 30 de janeiro de 2026. - A Subdiretora-Geral, Tânia Mourato.
 

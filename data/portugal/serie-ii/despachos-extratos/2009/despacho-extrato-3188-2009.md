@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3192351:por
 title: Despacho (extracto) n.º 3188/2009
 short_title: null
-summary: Celebração de contrato administrativo de provimento com Nuno Alexandre Paulo Borges como técnico superior principal
-  para o Instituto Politécnico de Viseu
+summary: Celebração de contrato administrativo de provimento com [nome] como técnico superior principal para o Instituto Politécnico
+  de Viseu
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Por despacho de 22-12-2008 do Senhor Presidente do Instituto Politécnico de Viseu.
 
-Nuno Alexandre Paulo Borges, Técnico Superior de 1.ª Classe do Instituto Politécnico de Viseu, celebrado contrato administrativo de provimento precedendo concurso, como Técnico Superior Principal, do grupo de pessoal não docente da mesma Instituição, com efeitos à data da outorga (05-01-2009).
+[nome], Técnico Superior de 1.ª Classe do Instituto Politécnico de Viseu, celebrado contrato administrativo de provimento precedendo concurso, como Técnico Superior Principal, do grupo de pessoal não docente da mesma Instituição, com efeitos à data da outorga (05-01-2009).
 
 19 de Janeiro de 2009. - O Vice-Presidente, Pedro Rodrigues.

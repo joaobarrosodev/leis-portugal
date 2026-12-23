@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -160,19 +162,19 @@ d) Quaisquer outros documentos que os candidatos entendam dever apresentar por c
 
 13 - O júri terá a seguinte composição:
 
-Presidente - Dr.ª Margarida Maria Mendes de Barros Navarro de Meneses, vice-presidente do conselho directivo da ESEV.
+Presidente - Dr.ª [nome], vice-presidente do conselho directivo da ESEV.
 
 Vogais efectivos:
 
-Dr.ª Liseta Rocha Pereira Neto, secretária da ESEV.
+Dr.ª [nome], secretária da ESEV.
 
-Eduardo Jorge dos Santos Vasconcelos, técnico superior de 1.ª classe.
+[nome], técnico superior de 1.ª classe.
 
 Vogais suplentes:
 
-Maria de Lurdes Martins de Almeida Neves, técnica superior de 1.ª classe.
+[nome], técnica superior de 1.ª classe.
 
-Dr.ª Ana Maria de Campos Pessanha de Meneses, assessora da carreira técnica superior de BD.
+Dr.ª [nome], assessora da carreira técnica superior de BD.
 
 14 - O presidente do júri será substituído nas suas faltas ou impedimentos pelo 1.º vogal efectivo.
 

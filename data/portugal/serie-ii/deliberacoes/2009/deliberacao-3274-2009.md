@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,6 +120,6 @@ Deliberação genérica n.º 19
 
 3 - Não são abrangidos pela presente deliberação os graus académicos efectuados em regime de franquia, entendendo-se por franquia, para efeitos da presente deliberação, o regime pelo qual instituições de ensino superior outorgam graus académicos em territórios exteriores ao país em que são desenvolvidos.
 
-Lisboa, 24 Novembro de 2009. - O Presidente da Comissão de Reconhecimento de Graus Estrangeiros, António Morão Dias.
+Lisboa, 24 Novembro de 2009. - O Presidente da Comissão de Reconhecimento de Graus Estrangeiros, [nome].
 
 202656658

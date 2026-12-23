@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,46 +105,46 @@ Nos termos do disposto no n.º 3 do artigo 95.º do Regime Jurídico das Institu
 | --- | --- | --- | --- |
 | Unidade Orgânica \| Serviço \| Projeto ou atividade | Responsável | Valor inicial | Valor anual |
 |  |  |  |  |
-| Núcleo do Turismo... | Dr.ª Catarina Alexandra Rodrigues Freire... | 500 | 2 500 |
-| Centro de Estudos Superiores da Universidade de Coimbra em Alcobaça. | Dr.ª Margarida Mendes Coelho Anastácio... | 800 | 2 400 |
-| Administração... | Dr. Luís Carlos Bento Rodrigues... | 1 000 | 5 000 |
-| Biblioteca Geral... | Professor Doutor Manuel José de Freitas Portela... | 500 | 2 500 |
-| Arquivo... | Prof. Doutora Maria Cristina Vieira de Freitas... | 500 | 1 000 |
-| Imprensa... | Prof. Doutora Carlota Isabel Leitão Pires Simões... | 500 | 1 000 |
-| Centro de Documentação 25 de Abril... | Prof. Doutora Maria Cristina Vieira de Freitas... | 500 | 2 500 |
-| Museu da Ciência... | Prof. Doutor Paulo Renato Pereira Trincão... | 350 | 4 200 |
-| Teatro Académico de Gil Vicente... | Prof. Doutor Sílvio Manuel Rodrigues Correia dos Santos | 1 000 | 4 000 |
-| Estádio Universitário... | Dr.ª Ana Filipa Evaristo Mendes Godinho... | 400 | 4 000 |
-| Jardim Botânico... | Dr.ª Maria Teresa Girão da Cruz... | 300 | 3 000 |
-| Faculdade de Letras... | Prof. Doutor Albano António Cabral Figueiredo... | 1 500 | 12 000 |
-| Faculdade de Direito... | Prof. Doutora Sandra Cristina Farinha Abrantes Passinhas Videira. | 1 000 | 5 000 |
-| Faculdade de Medicina... | Prof. Doutor Carlos Manuel Silva Robalo Cordeiro... | 1 500 | 10 000 |
-| Faculdade de Ciências e Tecnologia... | Prof. Doutor Paulo Eduardo Aragão Aleixo e Neves de Oliveira. | 1 500 | 5 000 |
-| Departamento de Arquitetura... | Prof. Doutor Luís Miguel Maldonado de Vasconcelos Correia. | 500 | 2 000 |
-| Departamento de Ciências da Terra... | Prof. Doutor Alcides José Sousa Castilho Pereira... | 1 000 | 1 500 |
-| Departamento de Ciências da Vida... | Prof. Doutor Miguel Ângelo do Carmo Pardal... | 1 500 | 12 000 |
-| Departamento de Engenharia Civil... | Prof. Doutor Nuno Eduardo da Cruz Simões... | 1 000 | 5 000 |
-| Departamento de Engenharia Eletrotécnica e de Computadores. | Prof. Doutor Rui Pedro Duarte Cortesão... | 1 000 | 5 000 |
-| Departamento de Engenharia Informática | Prof. Doutor Jorge Manuel de Oliveira Henriques... | 1 500 | 6 000 |
-| Departamento de Engenharia Mecânica | Prof. Doutor Adélio Manuel Rodrigues Gaspar... | 1 500 | 7 500 |
-| Departamento de Engenharia Química... | Prof. Doutor Marco Paulo Seabra dos Reis... | 1 000 | 5 000 |
-| Departamento de Física... | Prof. Doutor João Carlos Lopes Carvalho... | 500 | 2 500 |
-| Departamento de Matemática... | Prof. Doutor José Augusto Mendes Ferreira... | 1 500 | 5 000 |
-| Departamento de Química... | Prof. Doutor Artur José Monteiro Valente... | 1 000 | 3 000 |
-| Observatório Geofísico e Astronómico... | Prof. Doutor João Manuel de Morais Barros Fernandes | 1 000 | 1 000 |
-| Faculdade de Farmácia... | Prof. Doutor Fernando Jorge dos Ramos... | 1 500 | 8 000 |
-| Faculdade de Economia... | Prof. Doutor Álvaro Francisco Rodrigues Garrido... | 500 | 2 500 |
-| Faculdade de Psicologia e Ciências da Educação. | Prof.ª Doutora Maria Paula Barbas de Albuquerque Paixão. | 1 000 | 10 000 |
-| Faculdade de Ciências do Desporto e Educação Física. | Prof. Doutor Vasco Parreiral Simões Vaz... | 500 | 1 000 |
-| Instituto de Investigação Interdisciplinar... | Prof. Doutor João Ramalho de Sousa Santos... | 500 | 2 500 |
-| Instituto de Ciências Nucleares Aplicadas à Saúde. | Prof. Doutor Antero José Pena Afonso de Abrunhosa... | 1 000 | 2 500 |
-| Colégio das Artes... | Prof. Pedro Filipe Rodrigues Pousada... | 1 000 | 3 000 |
-| EI0443 - EC - Estudos Contemporâneos | Prof. Doutor José António Oliveira Martins... | 500 | 2 000 |
-| PS0143 - Algoteca da Universidade de Coimbra. | Prof.ª Doutora Lília Maria Antunes dos Santos... | 150 | 1 800 |
-| IT0193.01 - NTMENACE - UC (CNC)... | Prof. Doutor Nuno Miguel da Silva Empadinhas... | 1 000 | 2 000 |
-| IT0309 - Campus Figueira 2023... | Dr. Nuno Ricardo Furtado Dias Mendonça... | 1 000 | 5 000 |
-| IT0139 - Análises COVID - Laborató-rio UC | Prof.ª Doutora Ana Miguel Duarte Matos Silva... | 100 | 1 000 |
-| Projeto MIA Portugal... | Dr.ª Ana Sofia Paulo Varanda... | 1 000 | 2 500 |
+| Núcleo do Turismo... | Dr.ª [nome]... | 500 | 2 500 |
+| Centro de Estudos Superiores da Universidade de Coimbra em Alcobaça. | Dr.ª [nome]... | 800 | 2 400 |
+| Administração... | Dr. [nome]... | 1 000 | 5 000 |
+| Biblioteca Geral... | Professor Doutor [nome]... | 500 | 2 500 |
+| Arquivo... | Prof. [nome]... | 500 | 1 000 |
+| Imprensa... | Prof. [nome]... | 500 | 1 000 |
+| Centro de Documentação 25 de Abril... | Prof. [nome]... | 500 | 2 500 |
+| Museu da Ciência... | Prof. [nome]... | 350 | 4 200 |
+| Teatro Académico de [nome]... | Prof. [nome] | 1 000 | 4 000 |
+| Estádio Universitário... | Dr.ª [nome]... | 400 | 4 000 |
+| Jardim Botânico... | Dr.ª [nome]... | 300 | 3 000 |
+| Faculdade de Letras... | Prof. [nome]... | 1 500 | 12 000 |
+| Faculdade de Direito... | Prof. [nome]. | 1 000 | 5 000 |
+| Faculdade de Medicina... | Prof. [nome]... | 1 500 | 10 000 |
+| Faculdade de Ciências e Tecnologia... | Prof. [nome]. | 1 500 | 5 000 |
+| Departamento de Arquitetura... | Prof. [nome]. | 500 | 2 000 |
+| Departamento de Ciências da Terra... | Prof. [nome]... | 1 000 | 1 500 |
+| Departamento de Ciências da Vida... | Prof. [nome]... | 1 500 | 12 000 |
+| Departamento de Engenharia Civil... | Prof. [nome]... | 1 000 | 5 000 |
+| Departamento de Engenharia Eletrotécnica e de Computadores. | Prof. [nome]... | 1 000 | 5 000 |
+| Departamento de Engenharia Informática | Prof. [nome]... | 1 500 | 6 000 |
+| Departamento de Engenharia Mecânica | Prof. [nome]... | 1 500 | 7 500 |
+| Departamento de Engenharia Química... | Prof. [nome]... | 1 000 | 5 000 |
+| Departamento de Física... | Prof. [nome]... | 500 | 2 500 |
+| Departamento de Matemática... | Prof. [nome]... | 1 500 | 5 000 |
+| Departamento de Química... | Prof. [nome]... | 1 000 | 3 000 |
+| Observatório Geofísico e Astronómico... | Prof. [nome] | 1 000 | 1 000 |
+| Faculdade de Farmácia... | Prof. [nome]... | 1 500 | 8 000 |
+| Faculdade de Economia... | Prof. [nome]... | 500 | 2 500 |
+| Faculdade de Psicologia e Ciências da Educação. | Prof.ª [nome]. | 1 000 | 10 000 |
+| Faculdade de Ciências do Desporto e Educação Física. | Prof. [nome]... | 500 | 1 000 |
+| Instituto de Investigação Interdisciplinar... | Prof. [nome]... | 500 | 2 500 |
+| Instituto de Ciências Nucleares Aplicadas à Saúde. | Prof. [nome]... | 1 000 | 2 500 |
+| Colégio das Artes... | Prof. [nome]... | 1 000 | 3 000 |
+| EI0443 - EC - Estudos Contemporâneos | Prof. [nome]... | 500 | 2 000 |
+| PS0143 - Algoteca da Universidade de Coimbra. | Prof.ª [nome]... | 150 | 1 800 |
+| IT0193.01 - NTMENACE - UC (CNC)... | Prof. [nome]... | 1 000 | 2 000 |
+| IT0309 - Campus Figueira 2023... | Dr. [nome]... | 1 000 | 5 000 |
+| IT0139 - Análises COVID - Laborató-rio UC | Prof.ª [nome]... | 100 | 1 000 |
+| Projeto [nome]... | Dr.ª [nome]... | 1 000 | 2 500 |
 |  |  | 34 600 | 163 400 |
 
 2 - Autorizar os/as responsáveis identificados/as no número anterior a realizar e pagar despesas através de fundo de maneio constituído, por conta das seguintes rubricas orçamentais:

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,75 +84,75 @@ validation:
 
 # Portaria n.º 846/2008
 
-Manda o Chefe do Estado-Maior da Armada, promover no posto de Aspirante a Oficial os Cadetes do Curso "ALM Roboredo e Silva" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 08 de Setembro de 2008, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
+Manda o Chefe do Estado-Maior da Armada, promover no posto de Aspirante a Oficial os Cadetes do Curso "[nome]" que concluíram com aproveitamento o 4.º ano da Escola Naval, pela ordem que vão indicados, a contar de 08 de Setembro de 2008, nos termos do artigo 195.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86 de 28 de Agosto de 1986.
 
 Marinha
 
-20304 Guilherme Pereira Rosinha
+[número] [nome]
 
-21204 Miguel Leal De Faria Dias Pinheiro
+[número] [nome] De [nome]
 
-22604 António Augusto Ramos Carvalho
+[número] [nome]
 
-21004 Pedro Miguel De Castro Pinho
+[número] [nome]
 
-23904 João Miguel Rosado Gaspar
+[número] [nome]
 
-24104 Pedro Igor Quintela Marçal
+[número] [nome]
 
-26404 João Filipe Morais Braz
+[número] [nome]
 
-23604 Marina Rita Cardoso Miranda
+[número] [nome]
 
-24304 José Manuel Quintal Pereira
+[número] [nome]
 
-21904 Tiago Miguel Vieira
+[número] [nome]
 
-24703 José Miguel Neves De Sousa Assis Santa
+[número] [nome]
 
-24704 Joel Filipe Félix Dos Santos Simões
+[número] [nome]
 
-21504 João Duarte Ventura Da Cruz
+[número] [nome]
 
-21404 Fernando José Miranda De Moura E Silva
+[número] [nome] De [nome]
 
-25103 Tiago Alexandre Pereira Rangel
+[número] [nome]
 
-24804 Manuel Ferreira Macário
+[número] [nome]
 
-21804 Nuno Miguel Martins Moreira Da Costa
+[número] [nome]
 
 Administração Naval
 
-22504 Liliana Sofia Marques De Azevedo
+[número] [nome]
 
-22204 Sara Eirô Pinto
+[número] [nome]
 
-20804 João Nuno Gomes Pereira
+[número] [nome]
 
 Engenheiros Navais
 
-20004 Tiago Pedro Giesta Martins EN-AEL
+[número] [nome]
 
-20504 Carla Alexandra Fernandes Maiorgas EN-MEC
+[número] [nome]
 
-25704 Paulo Jorge Rodrigues Da Mota EN-MEC
+[número] [nome]
 
-25304 Diogo Francisco Lucas Da Cruz EN-AEL
+[número] [nome]
 
-24404 Rodrigo Serrano Dos Santos EN-AEL
+[número] [nome]
 
-25004 João Filipe Duarte Dos Santos EN-MEC
+[número] [nome]
 
-26904 Nuno Miguel Leite Dos Santos EN-MEC
+[número] [nome]
 
-21704 João Daniel Santos Gardete EN-AEL
+[número] [nome]
 
-23303 Rogério Manuel Nascimento Palma Rodrigues EN-AEL
+[número] [nome]
 
-25404 Jorge Bruno Alves Nogueira EN-AEL
+[número] [nome]
 
-23503 Hugo Andrade Luz EN-AEL
+[número] [nome]
 
 1 - Estes oficiais uma vez promovidos, serão colocados na escala de antiguidades do seu posto e classe, pela ordem como vão indicados.
 

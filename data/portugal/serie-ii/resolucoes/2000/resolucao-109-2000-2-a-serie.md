@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -78,8 +80,7 @@ relationships:
   date: '2005-06-05'
 - type: amended_by
   target: pt:dre:983084:por
-  label: "Renovada a nomeação do Prof. Arq. Nuno Rodrigues Martins Portas, pela RES.31/2008.12.09.2008.PCM, DR.IIS [177] de\
-    \ 12.09.2008\08\0"
+  label: "Renovada a nomeação do Prof. Arq. [nome], pela RES.31/2008.12.09.2008.PCM, DR.IIS [177] de 12.09.2008\08\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/31-2008-983084
   date: '2008-09-12'
 - type: cites
@@ -104,13 +105,13 @@ validation:
 
 Resolução n.º 109/2000 (2.ª série). - Através da resolução n.º 50/98 (2.ª série), publicada em 14 de Abril de 1998, foram designados os elementos do Conselho Nacional do Ambiente e Desenvolvimento Sustentável a que se reporta a alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto.
 
-Considerando que dois desses elementos -Dr. Artur Eduardo Brochado dos Santos Silva e Prof. Doutor José Joaquim Dinis Reis - resignaram das suas funções;
+Considerando que dois desses elementos -Dr. [nome]. Doutor [nome] - resignaram das suas funções;
 
 Assim:
 
 Nos termos das alíneas e) e g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, ao abrigo da alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, o Dr. António Carlos dos Santos e o Prof. Arquitecto Nuno Rodrigues Martins Portas elementos do Conselho Nacional do Ambiente e Desenvolvimento Sustentável.
+1 - Designar, ao abrigo da alínea b) do artigo 3.º do [Decreto-Lei n.º 221/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-1997-195800), de 20 de Agosto, o Dr. [nome] e o Prof. [nome] elementos do Conselho Nacional do Ambiente e Desenvolvimento Sustentável.
 
 2 - A presente resolução produz efeitos a partir da data da sua assinatura.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:917049:por
 title: Portaria n.º 307/2011
 short_title: null
-summary: Passagem à situação de reforma do TCOR ART NIM 07694178, Jorge Gomes da Costa Saraiva
+summary: Passagem à situação de reforma do TCOR ART NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,12 +85,12 @@ validation:
 
 # Portaria n.º 307/2011
 
-Manda o Chefe do Estado-Maior do Exército que o TCOR ART NIM 07694178 Jorge Gomes da Costa Saraiva transite para a:
+Manda o Chefe do Estado-Maior do Exército que o TCOR ART NIM [número] [nome] transite para a:
 
 Situação de reforma
 
 Nos termos da alínea b) do n.º 1 do Artigo 159.º do EMFAR, conjugado com o Dec Lei n.º 166/05 de 23 de Setembro, devendo ser considerado nesta situação desde 20 de Agosto de 2010.
 
-25 de Janeiro de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, Jorge Ferreira de Brito, COR INF.
+25 de Janeiro de 2011. - Por delegação do Director de Administração dos Recursos Humanos, após delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Chefe da Repartição de Reserva Reforma e Disponibilidade, [nome], COR INF.
 
 204283453

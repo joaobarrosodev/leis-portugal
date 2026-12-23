@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3394278:por
 title: Declaração de Rectificação n.º 1058/2011
 short_title: null
-summary: Rectificação ao regime de horário parcial de Susana Margarida Alves Feliciano
+summary: Rectificação ao regime de horário parcial de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1058/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 86, de 4 de Maio de 2011, a deliberação (extracto) n.º 1108/2011, rectifica-se que onde se lê «foi a Susana Margarida Alves Feliciano, Técnica de 1.ª classe de Ortóptica da Carreira de Técnico de Diagnóstico e Terapêutica do mapa de pessoal deste Hospital, autorizada a prática do regime de trabalho a tempo parcial,[...]com efeitos a 21 de Março de 2011.» deve ler-se «foi a Susana Margarida Alves Feliciano, técnica de 1.ª classe de ortóptica da carreira de técnico de diagnóstico e terapêutica do mapa de pessoal deste Hospital, autorizada a prática do regime de trabalho a tempo parcial,[...]no período de 21 de Março a 1 de Junho de 2011.».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 86, de 4 de Maio de 2011, a deliberação (extracto) n.º 1108/2011, rectifica-se que onde se lê «foi a [nome], Técnica de 1.ª classe de Ortóptica da Carreira de Técnico de Diagnóstico e Terapêutica do mapa de pessoal deste Hospital, autorizada a prática do regime de trabalho a tempo parcial,[...]com efeitos a 21 de Março de 2011.» deve ler-se «foi a [nome], técnica de 1.ª classe de ortóptica da carreira de técnico de diagnóstico e terapêutica do mapa de pessoal deste Hospital, autorizada a prática do regime de trabalho a tempo parcial,[...]no período de 21 de Março a 1 de Junho de 2011.».
 
 17 de Junho de 2011. - O Administrador, Licínio Oliveira de Carvalho.
 

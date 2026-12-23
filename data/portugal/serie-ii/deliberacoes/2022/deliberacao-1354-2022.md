@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:204865227:por
 title: Deliberação n.º 1354/2022
 short_title: null
-summary: Delegação de competências na vogal do conselho diretivo, Sara Maria Murta Ribeiro, para a instrução e submissão do
-  processo a visto do Tribunal de Contas e subscrição de formulário da DGO para efeitos de assunção de compromissos plurianuais
+summary: Delegação de competências na vogal do conselho diretivo, [nome], para a instrução e submissão do processo a visto
+  do Tribunal de Contas e subscrição de formulário da DGO para efeitos de assunção de compromissos plurianuais
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ No que respeita aos documentos que devem instruir os processos sujeitos a visto 
 
 A instrução de processo de assunção de compromissos plurianuais a parecer da Tutela e a autorização do Ministro das Finanças, de acordo com diretrizes e orientações da DGO, requerem submissão de formulário eletrónico obrigatório.
 
-Ao abrigo das disposições conjugadas no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 4 do artigo 81.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na versão atualizada, do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e nos artigos 44.º e 46.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o conselho diretivo do IGFSS, IP, em reunião ordinária de 25 de novembro de 2022, delibera delegar na vogal do conselho diretivo, Sara Maria Murta Ribeiro:
+Ao abrigo das disposições conjugadas no n.º 6 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, do n.º 4 do artigo 81.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de agosto, na versão atualizada, do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e nos artigos 44.º e 46.º do [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, o conselho diretivo do IGFSS, IP, em reunião ordinária de 25 de novembro de 2022, delibera delegar na vogal do conselho diretivo, [nome]:
 
 1 - A competência para a instrução e submissão do processo a visto do Tribunal de Contas, com faculdade de subdelegação.
 

@@ -27,6 +27,8 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,7 +75,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:2999661:por
-  label: "Exonerado o Dr. Tomé Pinho Gil pela RES.21-A/99(2ªSÉRIE).1999.02.11.PCM, DR.IIS [43]2ºSUPL de 20/Fev/1999\0\0"
+  label: "Exonerado o Dr. [nome] pela RES.21-A/99(2ªSÉRIE).1999.02.11.PCM, DR.IIS [43]2ºSUPL de 20/Fev/1999\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/resolucao/21-a-1999-2999661
   date: '1999-02-11'
 article_structure:

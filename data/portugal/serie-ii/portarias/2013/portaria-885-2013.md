@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 # Portaria n.º 885/2013
 
-O Convento de Santo António, em Vila Cova de Alva, foi edificado entre 1713 e 1723, devendo-se a sua instituição a Luís da Costa Faria, natural de Arganil e titular de diversos cargos na administração do reino, sepultado no transepto da igreja, e igualmente patrocinador da reforma da matriz e da construção da ponte local sobre o rio Alva.
+O Convento de Santo António, em Vila Cova de Alva, foi edificado entre 1713 e 1723, devendo-se a sua instituição a [nome], natural de Arganil e titular de diversos cargos na administração do reino, sepultado no transepto da igreja, e igualmente patrocinador da reforma da matriz e da construção da ponte local sobre o rio Alva.
 
 A reconstituição dos espaços originais é hoje muito dificultada pelas intervenções realizadas no conjunto, que já havia sofrido fortes danos com as Invasões Francesas, após a extinção das Ordens Religiosas de 1834, que o descaracterizaram profundamente. Ainda assim, o claustro, em torno do qual se desenvolviam as dependências conventuais, a igreja e a Sala do Capítulo, ficando as celas no andar superior, muito possivelmente a par de um hospício de que restam alguns vestígios, mantém no geral a sua sobriedade original.
 

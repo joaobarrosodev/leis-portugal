@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 259/2000. - Por deliberação de 22 de Fevereiro de 2000 do conselho directivo:
 
-António José Tavares Carrilho, estagiário da carreira técnica superior com contrato administrativo de provimento no quadro de pessoal deste Centro Regional - nomeado definitivamente, precedendo concurso, na categoria de técnico superior de 2.ª classe, área de organização, com efeitos reportados a 10 de Maio de 1999. A presente deliberação revoga e substitui na parte referente ao ora nomeado, a deliberação de 20 de Abril de 1999, que o nomeou estagiário da carreira técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 107, de 8 de Maio de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], estagiário da carreira técnica superior com contrato administrativo de provimento no quadro de pessoal deste Centro Regional - nomeado definitivamente, precedendo concurso, na categoria de técnico superior de 2.ª classe, área de organização, com efeitos reportados a 10 de Maio de 1999. A presente deliberação revoga e substitui na parte referente ao ora nomeado, a deliberação de 20 de Abril de 1999, que o nomeou estagiário da carreira técnica superior, conforme publicação no Diário da República, 2.ª série, n.º 107, de 8 de Maio de 1999. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Fevereiro de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

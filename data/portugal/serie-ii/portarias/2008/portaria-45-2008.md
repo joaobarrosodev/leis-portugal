@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,25 +98,25 @@ Quadro de Oficiais PILAV
 
 Tenente:
 
-ALF PILAV 128622 G, Hugo Daniel Louro Jorge, BA5
+ALF PILAV [número] G, [nome], BA5
 
-ALF PILAV 129817 J, Bruno Miguel Martins Farinha, BA11
+ALF PILAV [número] J, [nome], BA11
 
-ALF PILAV 123706 D, Nuno Tiago Macedo de Castro Goulart, BA11
+ALF PILAV [número] D, [nome], BA11
 
-ALF PILAV 129871 C, João António Nunes Gil Conde, BA11
+ALF PILAV [número] C, [nome], BA11
 
-ALF PILAV 128618 J, Manuel Artur Correia Alves da Costa, BA11
+ALF PILAV [número] J, [nome], BA11
 
-ALF PILAV 128737 A, Pedro Daniel Genro Pereira, BA5
+ALF PILAV [número] A, [nome], BA5
 
-ALF PILAV 129808 K, Bruno Filipe Lopes Marques, BA1
+ALF PILAV [número] K, [nome], BA1
 
-ALF PILAV 129810 A, Telmo António Gonçalves de Oliveira, BA1
+ALF PILAV [número] A, [nome], BA1
 
-ALF PILAV 128616 B, David Nuno Miranda Madeira Coito, BA11
+ALF PILAV [número] B, [nome], BA11
 
-ALF PILAV 129815 B, Eloi Carlos Araújo Lopes, BA11
+ALF PILAV [número] B, [nome], BA11
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT06.
 

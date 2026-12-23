@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 1568/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérc
 
 Passagem à situação de reserva:
 
-TGEN NIM 50990711, José Casimiro Gomes Gonçalves Aranha, nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 24 de Junho de 2000. Fica com a remuneração mensal de 917 999$00. Conta 58 anos e 7 meses de serviço, nos termos do artigo 45.º do EMFAR.
+TGEN NIM [número], [nome], nos termos da alínea a) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 24 de Junho de 2000. Fica com a remuneração mensal de 917 999$00. Conta 58 anos e 7 meses de serviço, nos termos do artigo 45.º do EMFAR.
 
 16 de Agosto de 2000. - Pelo Chefe de Estado-Maior do Exércio, por delegação, o Ajudante-General, José Pedro da Cruz, tenente-general.

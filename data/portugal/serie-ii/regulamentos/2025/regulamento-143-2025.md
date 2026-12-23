@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -167,7 +169,7 @@ O presente Regulamento aprova o procedimento de autorização de manutenção de
 
 7 - É da responsabilidade do cuidador assegurar que todos os elementos da colónia são levados ao médico veterinário municipal para os efeitos mencionados no número anterior, sendo o cuidador responsável pelo transporte dos animais.
 
-8 - O cuidador mantém registo de todas as saídas ou entradas de novos animais na colónia, reportando-o por escrito ao Município da Moita, utilizando para o efeito o email do Gabinete Veterinário Municipal, gab.vetmun@cm-moita.pt.
+8 - O cuidador mantém registo de todas as saídas ou entradas de novos animais na colónia, reportando-o por escrito ao Município da Moita, utilizando para o efeito o email do Gabinete Veterinário Municipal, [número].
 
 9 - O cuidador procura assegurar que a dimensão da colónia não põe em causa a tranquilidade da vizinhança, bem como a salubridade, a saúde pública e a segurança de pessoas, animais e bens.
 

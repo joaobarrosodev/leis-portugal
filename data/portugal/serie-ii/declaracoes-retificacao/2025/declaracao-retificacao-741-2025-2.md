@@ -4,8 +4,8 @@ id: pt:dre:928480328:por
 title: Declaração de Retificação n.º 741/2025/2
 short_title: null
 summary: Retifica o Aviso n.º 19776/2025/2, publicado no Diário da República, 2.ª série, n.º 150, de 6 de agosto de 2025,
-  referente à mobilidade intercarreiras (dentro do mesmo órgão ou serviço) do trabalhador assistente operacional Nuno Miguel
-  dos Santos Sousa, para a carreira e categoria de assistente técnico.
+  referente à mobilidade intercarreiras (dentro do mesmo órgão ou serviço) do trabalhador assistente operacional [nome], para
+  a carreira e categoria de assistente técnico.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 # Declaração de Retificação n.º 741/2025/2
 
-Nos termos do disposto no n.º 1 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, torna-se público a retificação ao [Aviso n.º 19776/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/19776-2025-927905741), publicado no Diário da República, 2.ª série, n.º 150, de 6 de agosto de 2025, referente à mobilidade intercarreiras (dentro do mesmo órgão ou serviço) do trabalhador assistente operacional Nuno Miguel dos Santos Sousa, para a carreira e categoria de assistente técnico, que continha inexatidões que, infra, se retificam:
+Nos termos do disposto no n.º 1 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, e no artigo 5.º da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de novembro, alterada e republicada pela [Lei n.º 43/2014](https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900), de 11 de julho, torna-se público a retificação ao [Aviso n.º 19776/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/19776-2025-927905741), publicado no Diário da República, 2.ª série, n.º 150, de 6 de agosto de 2025, referente à mobilidade intercarreiras (dentro do mesmo órgão ou serviço) do trabalhador assistente operacional [nome], para a carreira e categoria de assistente técnico, que continha inexatidões que, infra, se retificam:
 
-No [Aviso n.º 19776/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/19776-2025-927905741), no corpo de texto, onde se lê «Pedro Jorge Sá Nogueira Dinis» deve ler-se «Nuno Miguel dos Santos Sousa».
+No [Aviso n.º 19776/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/19776-2025-927905741), no corpo de texto, onde se lê «[nome]» deve ler-se «[nome]».
 
 6 de agosto de 2025. - O Presidente da Direção da AINTAR, Paulo Jorge Catalino de Almeida Ferraz.
 

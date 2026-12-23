@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Portaria n.º 1065/2004 (2.ª série)
 
-Portaria n.º 1065/2004 (2.ª série). - Pela portaria n.º 1004/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 165, de 19 de Julho de 2000, foi autorizada a cessão ao município de Azambuja, a título definitivo, e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do imóvel denominado "Palácio do Arouca", composto pelo prédio rústico e urbano inscrito na matriz predial rústica sob o artigo 55 e na matriz urbana sob o artigo 22 da freguesia de Alcoentre, descrito na Conservatória do Registo Predial sob o n.º 01284/170495 e registado a favor do Estado Português pela inscrição G-1, para instalação de um centro de dia/lar de idosos.
+Portaria n.º 1065/2004 (2.ª série). - Pela portaria n.º 1004/2000 (2.ª série), publicada no Diário da República, 2.ª série, n.º 165, de 19 de Julho de 2000, foi autorizada a cessão ao município de Azambuja, a título definitivo, e nos termos do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, do imóvel denominado "Palácio do Arouca", composto pelo prédio rústico e urbano inscrito na matriz predial rústica sob o artigo [número] e na matriz urbana sob o artigo [número] da freguesia de Alcoentre, descrito na Conservatória do Registo Predial sob o n.º [número] e registado a favor do Estado Português pela inscrição G-1, para instalação de um centro de dia/lar de idosos.
 
 O município de Azambuja pretende, agora, que o imóvel comporte duas valências distintas: centro de dia para a terceira idade e actividades culturais.
 

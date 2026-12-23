@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -127,25 +129,25 @@ O conselho diretivo do Instituto de Financiamento da Agricultura e Pescas, I. P.
 
 1 - Delegar nos dirigentes do IFAP a seguir discriminados:
 
-a) João Pedro Soares Bandeira Silva Veloso, Diretor do Gabinete de Planeamento e Relações Comunitárias;
+a) [nome], Diretor do Gabinete de Planeamento e Relações Comunitárias;
 
-b) Henrique Manuel dos Santos Ramos Vicente, Diretor do Gabinete de Auditoria;
+b) [nome], Diretor do Gabinete de Auditoria;
 
-c) João Carlos Lopes Pinto, Diretor do Gabinete de Inovação e Qualidade;
+c) [nome], Diretor do Gabinete de Inovação e Qualidade;
 
-d) Marlene Rocha Diniz, Diretora do Departamento de Ajudas Diretas;
+d) [nome], Diretora do Departamento de Ajudas Diretas;
 
-e) Maria do Rosário Gama Martins dos Santos de Sousa Sequeira, Diretora do Departamento de Apoios ao Investimento;
+e) [nome], Diretora do Departamento de Apoios ao Investimento;
 
-f) Sandra Marina Azevedo Ferreira Barata Vicente de Garcia, Diretora do Departamento de Controlo;
+f) [nome], Diretora do Departamento de Controlo;
 
-g) Fausto Manuel das Neves Portugal, Diretor do Departamento de Sistemas de Informação;
+g) [nome], Diretor do Departamento de Sistemas de Informação;
 
-h) Lélio Simões Guerreiro Amado, Diretor do Departamento Financeiro;
+h) [nome], Diretor do Departamento Financeiro;
 
-i) Abel Costa Bravo, Diretor do Departamento Jurídico e de Devedores;
+i) [nome], Diretor do Departamento Jurídico e de Devedores;
 
-j) Maria José Dias da Silva Formosinho, Diretora do Departamento de Administração Geral e Recursos Humanos; k) João Avelino Gonçalves Batista, Diretor do Departamento de Apoios Comunitários na Região Autónoma da Madeira; para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
+j) [nome], Diretora do Departamento de Administração Geral e Recursos Humanos; k) [nome], Diretor do Departamento de Apoios Comunitários na Região Autónoma da Madeira; para aplicação no âmbito estrito das respetivas unidades orgânicas, as seguintes competências:
 
 1.1 - Competências gerais de gestão:
 
@@ -195,19 +197,19 @@ d) Realizar a audiência prévia nos termos dos artigos 100.º e seguintes do CP
 
 1.2.4 - Delegar no Diretor do Departamento Financeiro e para aplicação no âmbito estrito do respetivo Departamento, as competências para:
 
-a) Autorizar, conjuntamente com Francisco da Conceição Motaco, ou Filipe Tiago Pereira Morais, ou José Carlos Ferreira Correia, o cancelamento de hipoteca e a liberação de outras garantias constituídas a favor do IFAP, bem como a emissão de declarações de liquidação de dívida;
+a) Autorizar, conjuntamente com [nome], ou [nome], ou [nome], o cancelamento de hipoteca e a liberação de outras garantias constituídas a favor do IFAP, bem como a emissão de declarações de liquidação de dívida;
 
-b) Assinar, conjuntamente com José Carlos Ferreira Correia ou Francisco da Conceição Motaco, credenciais ao abrigo do protocolo do acordo relativo ao Crédito PAR;
+b) Assinar, conjuntamente com [nome] ou [nome], credenciais ao abrigo do protocolo do acordo relativo ao Crédito PAR;
 
-c) Autorizar, conjuntamente com José Carlos Ferreira Correia ou Francisco da Conceição Motaco, pedidos de mutuários do Crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministrosn.º 245/80, de 03 de julho, publicada no Diário da República, 1.ª série, n.º 159, de 12 de julho de 1980;
+c) Autorizar, conjuntamente com [nome] ou [nome], pedidos de mutuários do Crédito PAR para reembolsos antecipados, desde que assegurado o cumprimento das condições fixadas na Resolução do Conselho de Ministrosn.º 245/80, de 03 de julho, publicada no Diário da República, 1.ª série, n.º 159, de 12 de julho de 1980;
 
-d) Movimentar as contas de depósitos à ordem abertas em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com Fernando José Ribeiro Correia, Francisco da Conceição Motaco e Virgílio Neves da Silva, de acordo comas seguintes regras:
+d) Movimentar as contas de depósitos à ordem abertas em nome do IFAP, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar tudo o necessário ao mencionado fim de movimentação das contas, conjuntamente com [nome], [nome], de acordo comas seguintes regras:
 
 d.1) Assinatura, por dois elementos referidos em d), para valor igualou inferior a (euro) 15.000,00, inclusive;
 
-d.2) Assinatura, por dois elementos, sendo um obrigatoriamente Lélio Simões Guerreiro Amado e o outro um dos referidos em d), para valor igual ou inferior a (euro) 50.000,00, inclusive, e superior a (euro) 15.000,00;
+d.2) Assinatura, por dois elementos, sendo um obrigatoriamente [nome] e o outro um dos referidos em d), para valor igual ou inferior a (euro) 50.000,00, inclusive, e superior a (euro) 15.000,00;
 
-d.3) Assinatura, por Lélio Simões Guerreiro Amado e por um membro do Conselho Diretivo, de cheques ou ordens de transferência de valor superior a (euro) 50.000,00;
+d.3) Assinatura, por [nome] e por um membro do Conselho Diretivo, de cheques ou ordens de transferência de valor superior a (euro) 50.000,00;
 
 e) Autorizar as despesas, os pagamentos, mediante prévia declaração de cabimento orçamental, prestada pelo competente serviço do IFAP, e outorgar ou denunciar os contratos de aquisição de bens e de serviços necessários ao funcionamento do IFAP, de valor igual ou inferior a (euro) 5.000,00;
 
@@ -279,11 +281,11 @@ h) Promover e praticar todas os atos necessários à publicação, obrigatória,
 
 1.2.7 - Delegar no Diretor do Departamento de Apoios Comunitários na Região Autónoma da Madeira e para aplicação no âmbito estrito do respetivo Departamento, as competências para:
 
-a) Movimentar a conta de depósitos à ordem abertas em nome do IFAP, no Funchal, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar todos os atos necessários ao mencionado fim de movimentação da referida conta, conjuntamente com Maria José Andrade Abreu e Duarte Sérgio Gaspar Vasconcelos, de acordo com as seguintes regras:
+a) Movimentar a conta de depósitos à ordem abertas em nome do IFAP, no Funchal, para sacar e endossar cheques, emitir ordens de transferência e, em geral, para assinar e praticar todos os atos necessários ao mencionado fim de movimentação da referida conta, conjuntamente com [nome], de acordo com as seguintes regras:
 
 a.1) Assinatura, por dois elementos referidos em a), de valor igual ou inferior a (euro)1.000,00, inclusive;
 
-a.2) Assinatura conjunta, por um dos elementos referidos em a), sendo a outra obrigatoriamente a de João Avelino Gonçalves Batista, de valor superior a (euro) 1.000,00;
+a.2) Assinatura conjunta, por um dos elementos referidos em a), sendo a outra obrigatoriamente a de [nome], de valor superior a (euro) 1.000,00;
 
 b) Representar o IFAP, em todos os atos que respeitem ao condomínio, relativamente às frações em que estejam instalados os serviços regionais;
 
@@ -291,35 +293,35 @@ c) No âmbito das respetivas medidas, e quando for caso disso, outorgar contrato
 
 d) Realizar a audiência prévia, nos termos dos artigos 100.º e seguintes do CPA, decorrente da aplicação do artigo 30.º do Regulamento (CE) n.º 65/2011, da Comissão, de 27 de janeiro;
 
-e) Designar, para efeitos da alínea h) do n.º 1.1 da presente deliberação, Maria José Andrade Abreu e Duarte Sérgio Gaspar Vasconcelos, como coautorizadores no âmbito específico do Departamento de Apoios Comunitários na Região Autónoma da Madeira.
+e) Designar, para efeitos da alínea h) do n.º 1.1 da presente deliberação, [nome], como coautorizadores no âmbito específico do Departamento de Apoios Comunitários na Região Autónoma da Madeira.
 
 2 - Designar os seguintes substitutos dos dirigentes do IFAP:
 
-a) O Diretor do Gabinete de Planeamento e Relações Comunitárias, João Pedro Soares Bandeira Silva Veloso é substituído nas suas ausências e impedimentos por Paulo Jorge Ferreira Lafuente de Oliveira;
+a) O Diretor do Gabinete de Planeamento e Relações Comunitárias, [nome] é substituído nas suas ausências e impedimentos por [nome];
 
-b) O Diretor do Gabinete de Auditoria, Henrique Manuel dos Santos Ramos Vicente, é substituído nas suas ausências e impedimentos por Maria Margarida Quintela Ribeiro Andrade;
+b) O Diretor do Gabinete de Auditoria, [nome], é substituído nas suas ausências e impedimentos por [nome];
 
-c) O Diretor do Gabinete de Inovação e Qualidade, João Carlos Lopes Pinto, é substituído nas suas ausências e impedimentos por António Luís Nobre Anastácio;
+c) O Diretor do Gabinete de Inovação e Qualidade, [nome], é substituído nas suas ausências e impedimentos por [nome];
 
-d) A Diretora do Departamento de Ajudas Diretas, Marlene Rocha Diniz, é substituída nas suas ausências e impedimentos por Maria de Fátima Lisboa Leitão;
+d) A Diretora do Departamento de Ajudas Diretas, [nome], é substituída nas suas ausências e impedimentos por [nome];
 
-e) A Diretora do Departamento de Apoios ao Investimento, Maria do Rosário Gama Martins dos Santos de Sousa Sequeira, é substituída nas suas ausências e impedimentos por António Moita Brites;
+e) A Diretora do Departamento de Apoios ao Investimento, [nome], é substituída nas suas ausências e impedimentos por [nome];
 
-f) A Diretora do Departamento de Controlo, Sandra Marina Azevedo Ferreira Barata Vicente de Garcia, é substituída nas suas ausências e impedimentos por André Manuel Delfim Padrão da Silva Ferrão;
+f) A Diretora do Departamento de Controlo, [nome], é substituída nas suas ausências e impedimentos por [nome];
 
-g) O Diretor do Departamento de Sistemas de Informação, Fausto Manuel das Neves Portugal, é substituído nas suas ausências e impedimentos por Jorge Alexandre Bandeira Guerreiro;
+g) O Diretor do Departamento de Sistemas de Informação, [nome], é substituído nas suas ausências e impedimentos por [nome];
 
-h) O Diretor do Departamento Financeiro, Lélio Simões Guerreiro Amado, é substituído nas suas ausências e impedimentos por Fernando José Ribeiro Correia;
+h) O Diretor do Departamento Financeiro, [nome], é substituído nas suas ausências e impedimentos por [nome];
 
-i) O Diretor do Departamento Jurídico e de Devedores, Abel da Costa Bravo, é substituído nas suas ausências e impedimentos por Sandra Maria Sousa de Almeida;
+i) O Diretor do Departamento Jurídico e de Devedores, [nome], é substituído nas suas ausências e impedimentos por [nome];
 
-j) A Diretora do Departamento de Administração Geral e Recursos Humanos, Maria José Dias da Silva Formosinho, é substituída nas suas ausências e impedimentos por Carlos Américo dos Santos Pestana Trindade;
+j) A Diretora do Departamento de Administração Geral e Recursos Humanos, [nome], é substituída nas suas ausências e impedimentos por [nome];
 
-k) O Diretor do Departamento de Apoios Comunitários na Região Autónoma da Madeira, João Avelino Gonçalves Batista, é substituído nas suas ausências e impedimentos por Maria José Abreu.
+k) O Diretor do Departamento de Apoios Comunitários na Região Autónoma da Madeira, [nome], é substituído nas suas ausências e impedimentos por [nome].
 
 3 - Determinar que as competências objeto da presente delegação podem ser subdelegadas, mediante proposta dos dirigentes mencionados no n.º 1 da presente Deliberação dirigida ao Conselho Diretivo.
 
-4 - Delegar na Secretária do Conselho Diretivo, Isabel Maria da Mota Veiga e Neta, as competências específicas para:
+4 - Delegar na Secretária do Conselho Diretivo, [nome], as competências específicas para:
 
 a) Assinar correspondência e documentos de divulgação, junto das unidades orgânicas do Instituto, dos extratos das atas das Deliberações tomadas pelo Conselho Diretivo, de acordo com as suas orientações e instruções;
 

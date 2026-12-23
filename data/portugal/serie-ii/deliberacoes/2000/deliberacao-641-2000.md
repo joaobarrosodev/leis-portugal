@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 641/2000
 
-Deliberação n.º 641/2000. - 1 - Ao abrigo do disposto no artigo 5.º do [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255), de 18 de Agosto, e do artigo 6.º do [Decreto-Lei n.º 94-D/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-d-1998-474480), de 17 de Abril, a comissão instaladora do Fundo de Apoio ao Estudante delega no seu presidente, Prof. Doutor Manuel Brandão de Vasconcelos Alves, a competência para:
+Deliberação n.º 641/2000. - 1 - Ao abrigo do disposto no artigo 5.º do [Decreto-Lei n.º 215/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1997-208255), de 18 de Agosto, e do artigo 6.º do [Decreto-Lei n.º 94-D/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-d-1998-474480), de 17 de Abril, a comissão instaladora do Fundo de Apoio ao Estudante delega no seu presidente, Prof. [nome], a competência para:
 
 a) Praticar todos os actos constantes do mapa II anexo à [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
@@ -106,4 +108,4 @@ d) Elaborar o projecto de lei orgânica e respectivo quadro de pessoal, por form
 
 2 - Esta deliberação produz efeitos a partir de 1 de Fevereiro de 2000, considerando-se ratificados todos os actos praticados no seu âmbito pelo delegado desde a referida data.
 
-15 de Maio de 2000. - A Comissão Instaladora: Manuel Brandão Alves - Mafalda Leónidas - Elsa Justino.
+15 de Maio de 2000. - A Comissão Instaladora: [nome] - [nome] - [nome].

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,19 +91,19 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 26 de setembro de 2013, ingressar no Quadro Permanente da Arma de Transmissões no posto de tenente, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Alferes aluno, 12174106, Ruben Fernando Coelho Rodrigues - 14,60
+Alferes aluno, [número], [nome] - 14,60
 
-Alferes aluno, 14955306, Luís Filipe Fonseca Regada - 14,36
+Alferes aluno, [número], [nome] - 14,36
 
-Alferes aluno, 15817301, Jorge Filipe Sousa Roças - 14,06
+Alferes aluno, [número], [nome] - 14,06
 
-Alferes aluno, 02550006, Gonçalo Correia Soeiro - 13,80
+Alferes aluno, [número], [nome] - 13,80
 
-Alferes aluno, 15188306, Francisco Domingues Jorge - 13,68
+Alferes aluno, [número], [nome] - 13,68
 
-Alferes aluno, 04154005, José João Pereira Rocha Cordeiro - 13,19
+Alferes aluno, [número], [nome] - 13,19
 
-Alferes aluno, 08841905, Frederic Gonçalves da Mota - 12,91
+Alferes aluno, [número], [nome] - 12,91
 
 Contam a antiguidade no posto de Alferes desde 01 de outubro de 2011.
 

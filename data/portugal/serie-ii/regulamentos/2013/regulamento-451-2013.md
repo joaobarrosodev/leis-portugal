@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -224,7 +226,7 @@ c) No caso de Mudança de Curso: os créditos a atribuir dependem do grau de pro
 
 O presente documento foi aprovado em sessão do Conselho Científico a 26 fevereiro 2013.
 
-26 de fevereiro 2013. - O Diretor da ESAI, Vitor Reis.
+26 de fevereiro 2013. - O Diretor da ESAI, [nome].
 
 ## ANEXO I — Creditação de Competências Adquiridas em Contexto de Formação e de Experiência Profissional
 

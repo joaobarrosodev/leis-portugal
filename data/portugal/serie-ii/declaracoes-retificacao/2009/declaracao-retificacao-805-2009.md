@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Rectificação ao [Despacho n.º 6590/2009](https://diariodarepublica.pt/dr/detalhe/despacho/6590-2009-3380465) - nomeação precedendo concurso interno de acesso misto, na categoria de assessor, da carreira técnica superior do quadro privativo da ex-Direcção-Geral dos Recursos Naturais.
 
-Por ter saído com inexactidão o Despacho, n.º 6590/2009, 2 série, no Diário da República, n.º 42, de 2 de Março, rectifica-se que onde se lê, "...Maria Felisbina Lopes Quadrado, Maria da Conceição de Jesus dos Santos", deve-se ler, "...Maria Felisbina Lopes Quadrado, Ana Maria Martins Telhado, Maria da Conceição de Jesus dos Santos...".
+Por ter saído com inexactidão o Despacho, n.º 6590/2009, 2 série, no Diário da República, n.º 42, de 2 de Março, rectifica-se que onde se lê, "...[nome], [nome]", deve-se ler, "...[nome], [nome], [nome]...".
 
 2 de Março de 2009. - O Presidente, Orlando Borges.

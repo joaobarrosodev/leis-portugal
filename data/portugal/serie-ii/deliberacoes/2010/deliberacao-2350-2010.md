@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -859,20 +861,20 @@ USF Forte - Av. 25 de Abril, 2625-468 Forte da Casa
 
 USF Vila Longa - Rua Prof. Reynaldo dos Santos, Lote-19, 2625-623 Vialonga
 
-UCSP de Alhandra - Rua João de Deus N.º 19, 2600-445 Alhandra
+UCSP de Alhandra - Rua [morada], [morada] Alhandra
 
-UCSP de Alverca do Ribatejo - Praceta da Filarmónica, Quinta das Drogas, 2615-042 Alverca
+UCSP de Alverca do Ribatejo - Praceta da Filarmónica, Quinta [morada]-042 Alverca
 
-UCSP de Arcena - Rua dos Cravos, 2615-300 Alverca
+UCSP de Arcena - Rua [morada] Alverca
 
-UCSP de Castanheira do Ribatejo - Rua Dr. José Azeredo Perdigão, 2600-645 Castanheira do Ribatejo
+UCSP de Castanheira do Ribatejo - Rua [morada] Castanheira do Ribatejo
 
-UCSP de Povoa de Santa Iria - Av. D. Vicente Afonso Valente, 2625-215 Povoa de Santa Iria
+UCSP de Povoa de Santa Iria - Av. [morada]-215 Povoa de Santa Iria
 
 UCSP de Vila Franca de Xira - Rua 1.º de Dezembro, n.º 59, 2600-225 Vila Franca de Xira
 
 USP - Av. 25 de Abril, 2625-468 Forte da Casa
 
-URAP - Praceta da Filarmónica, Quinta das Drogas, 2615-042 Alverca.
+URAP - Praceta da Filarmónica, Quinta [morada]-042 Alverca.
 
 204053048

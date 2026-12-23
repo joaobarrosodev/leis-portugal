@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,7 +280,7 @@ b.1) Edifícios públicos de reconhecido valor arquitectónico:
 
 b.1.1) Mosteiro S. Miguel de Refojos de Basto (identificado como n.º 3 na planta de condicionantes);
 
-b.1.2) Antigo Tribunal do Couto de Refojos de Basto / Casa do Barão de Basto/Casa Municipal (identificado como n.º 4 na planta de condicionantes);
+b.1.2) Antigo Tribunal do [nome] / Casa do Barão de Basto/Casa Municipal (identificado como n.º 4 na planta de condicionantes);
 
 b.1.3) Casa da Cadeia / Casa das Pereiras / Antiga Casa da Câmara (identificada como n.º 5 na planta de condicionantes);
 
@@ -572,7 +574,7 @@ i) Área de construção para habitação de 70% a 80%, para comércio e serviç
 
 ###### Artigo 30.º — Características
 
-Os espaços incluídos nesta categoria são áreas localizadas na envolvente de traçados relevantes, designadamente a EN205, EN311, ER311, e de núcleos urbanos secundários, designadamente a Raposeira, Souto Longal, Pereiras , com uma ocupação urbana fragmentária e descontínua.
+Os espaços incluídos nesta categoria são áreas localizadas na envolvente de traçados relevantes, designadamente a EN205, EN311, ER311, e de núcleos urbanos secundários, designadamente a Raposeira, [nome], Pereiras , com uma ocupação urbana fragmentária e descontínua.
 
 ###### Artigo 31.º — Princípios e Regime
 
@@ -668,7 +670,7 @@ Designam-se por solos de equipamentos colectivos programados os espaços para im
 
 ###### Artigo 38.º — Definição
 
-1 - São considerados solos afectos à estrutura ecológica todos os sistemas de protecção dos valores e recursos naturais, culturais, agrícolas e florestais, necessários ao equilíbrio do sistema urbano, bem como os relativos à RAN e REN.
+1 - São considerados solos afectos à estrutura ecológica todos os sistemas de protecção dos valores e recursos naturais, culturais, agrícolas e florestais, necessários ao equilíbrio do sistema urbano, bem como os relativos à [nome].
 
 2 - Nos espaços afectos a esta estrutura, englobam-se, entre outros, todos os espaços verdes, designadamente as alamedas, praças, jardins públicos, parques urbanos, zonas de lazer e cortinas arbóreas.
 

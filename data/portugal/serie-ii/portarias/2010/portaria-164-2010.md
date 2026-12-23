@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TMAEQ
 
 ALF, o:
 
-ALF TMAEQ 133985 A, Luís Miguel Cabeça Marques BA6
+ALF TMAEQ [número] A, [nome] BA6
 
 Conta a antiguidade e os efeitos administrativos desde 01 de Outubro de 2008.
 
 Preenche vaga em aberto no respectivo Quadro.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TMAEQ 129985-K, Rui Pedro Massa de Andrade.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TMAEQ [número], [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

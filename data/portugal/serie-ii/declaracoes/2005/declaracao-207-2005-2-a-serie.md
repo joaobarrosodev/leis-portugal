@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 207/2005 (2.ª série)
 
-Declaração n.º 207/2005 (2.ª série). - Por despacho de 12 de Setembro de 2005 da directora nacional-adjunta para a área de recursos humanos, fica sem efeito o despacho (extracto) n.º 17 439/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 156, de 16 de Agosto de 2005, que concedeu licença sem vencimento pelo período de um ano à assessora principal Ana Maria Tavares de Almeida e Bessa, directora do Departamento de Gestão Financeira e Patrimonial da PSP, por a mesma ter desistido do pedido.
+Declaração n.º 207/2005 (2.ª série). - Por despacho de 12 de Setembro de 2005 da directora nacional-adjunta para a área de recursos humanos, fica sem efeito o despacho (extracto) n.º 17 439/2005 (2.ª série), publicado no Diário da República, 2.ª série, n.º 156, de 16 de Agosto de 2005, que concedeu licença sem vencimento pelo período de um ano à assessora principal [nome], directora do Departamento de Gestão Financeira e Patrimonial da PSP, por a mesma ter desistido do pedido.
 
 14 de Setembro de 2005. - O Director, João Carlos de Jesus Filipe Ribeiro, subintendente.

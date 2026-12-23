@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ Quadro de oficiais ENGEL:
 
 Tenente-coronel:
 
-MAJ ENGEL Q 064582-G, Diogo Nuno Trigueiros Garcia de Lemos Martel - COFA.
+MAJ ENGEL Q [número], [nome] - COFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ENGEL 035595-L, Ramiro Manuel Lopes Matos, verificada em 2 de Julho de 2001.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do TCOR ENGEL [número], [nome], verificada em 2 de Julho de 2001.
 
 Conta a antiguidade e os efeitos administrativos desde 2 de Julho de 2001.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1419/2011
 
-O despacho (extracto) n.º 11376/2011, publicado no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, a p. 36324, saiu com inexactidão, pelo que onde se lê «Maria João Simões Viais» deve ler-se «Maria João Simões Santos Viais».
+O despacho (extracto) n.º 11376/2011, publicado no Diário da República, 2.ª série, n.º 172, de 7 de Setembro de 2011, a p. [número], saiu com inexactidão, pelo que onde se lê «[nome]» deve ler-se «[nome]».
 
 13 de Setembro de 2011. - O Presidente do Conselho de Administração, Fernando Almeida.
 

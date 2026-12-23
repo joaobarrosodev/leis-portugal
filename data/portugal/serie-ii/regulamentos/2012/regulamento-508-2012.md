@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ Desta forma, o código de referência é aplicável apenas aos aeródromos exist
 
 Tal código de referência é atribuído pelo Instituto Nacional de Aviação Civil, I. P., de acordo com os critérios anteriormente referidos e com os requisitos constantes de regulamentação complementar.
 
-Face ao exposto, importa aprovar a regulamentação complementar necessária à determinação e atribuição dos códigos de referência dos aeródromos, tendo por referência o Anexo 14 à Convenção de Chicago, bem como o Documento 9157 (Aerodrome Design Manual), Parte 1 (Runways) e Parte 2 (Taxiways Aprons and Holding Bays), da Organização da Aviação Civil Internacional (OACI).
+Face ao exposto, importa aprovar a regulamentação complementar necessária à determinação e atribuição dos códigos de referência dos aeródromos, tendo por referência o Anexo 14 à Convenção de Chicago, bem como o Documento 9157 (Aerodrome Design Manual), Parte 1 (Runways) e Parte 2 ([nome] and [nome]), da Organização da Aviação Civil Internacional (OACI).
 
 Assim, o Conselho Diretivo do Instituto Nacional da Aviação Civil, I. P., ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 145/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2007-521008), de 27 de Abril, por deliberação de 28 de novembro de 2012, aprova o seguinte Regulamento:
 

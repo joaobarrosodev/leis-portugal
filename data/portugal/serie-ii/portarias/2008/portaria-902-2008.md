@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,89 +93,89 @@ Por portaria de 01 de Outubro de 2007, do Exmo. major-general director de Admini
 
 Infantaria
 
-Alferes 19220599 Paulo Alexandre Lourenço da Silva Gomes
+Alferes [número] [nome]
 
-Alferes 01945601 André Borges Martins
+Alferes [número] [nome]
 
-Alferes 09282200 Marco André Reis Silva
+Alferes [número] [nome]
 
-Alferes 02002000 Marco José Neves Sequeira
+Alferes [número] [nome]
 
-Alferes 02728501 Pedro Henrique Santos França
+Alferes [número] [nome]
 
-Alferes 06350496 António Manuel Matos Coelho Lopes
+Alferes [número] [nome]
 
-Alferes 08510798 Sérgio de Almeida Morais
+Alferes [número] [nome]
 
-Alferes 17367101 André Joaquim Teixeira Valente
+Alferes [número] [nome]
 
-Alferes 16115201 Nelson Filipe Neves Inácio
+Alferes [número] [nome]
 
-Alferes 18787601 Duarte Miguel Gouveia Martins
+Alferes [número] [nome]
 
-Alferes 18312799 Helder Clemente Rosa De Brito
+Alferes [número] [nome]
 
-Alferes 05082600 Nelson Miguel Gonçalves Ferreira
+Alferes [número] [nome]
 
-Alferes 15023101 Hugo Leandro Rodrigues Monteiro
+Alferes [número] [nome]
 
-Alferes 13849501 Miguel Maurício Leonor Fidalgo Pistola
+Alferes [número] [nome]
 
-Alferes 12892701 Nelson Miguel Oliveira Sousa
+Alferes [número] [nome]
 
-Alferes 05054400 Tiago Fonseca Albuquerque
+Alferes [número] [nome]
 
-Alferes 09827799 Rui Miguel dos Santos Alves
+Alferes [número] [nome]
 
-Alferes 10020200 David Emanuel Magalhães Gonçalves
+Alferes [número] [nome]
 
-Alferes 19511399 Daniel Filipe Vasconcelos P. Oliveira
+Alferes [número] [nome]
 
-Alferes 08580798 Xavier da Costa
+Alferes [número] [nome]
 
 Artilharia
 
-Alferes 17084001 Filipe Miguel Santos de Oliveira
+Alferes [número] [nome]
 
-Alferes 14757200 Cristina Maria Costa Pereira
+Alferes [número] [nome]
 
-Alferes 04778796 António Joaquim Félix Almeida
+Alferes [número] [nome]
 
-Alferes 14539099 Carlos Filipe Montezo Casquinha
+Alferes [número] [nome]
 
-Alferes 09438897 Alexis da Fonseca Vicente
+Alferes [número] [nome]
 
-Alferes 15433596 Tiago Ramos da Graça Silva Páscoa
+Alferes [número] [nome]
 
-Alferes 16536297 Carlos Jorge Cid Figueira
+Alferes [número] [nome]
 
-Alferes 04235401 Bruno Miguel Lucas Machado
+Alferes [número] [nome]
 
-Alferes 04089999 Patrícia Gonçalves Pires
+Alferes [número] [nome]
 
-Alferes 02194898 António Augusto da Silva de Almeida
+Alferes [número] [nome]
 
-Alferes 01521300 Telma Cecília Feitais da Silva
+Alferes [número] [nome]
 
 Cavalaria
 
-Tenente/G 05613296 Eduardo Jorge Pereira Gomes
+Tenente/G [número] [nome]
 
-Alferes 01385996 Flávio de Jesus da Graça Lima
+Alferes [número] [nome]
 
-Alferes 11718000 Miguel Ângelo da Costa Jorge
+Alferes [número] [nome]
 
-Alferes 05448998 Gonçalo Nuno Ascenso Silvestre
+Alferes [número] [nome]
 
-Alferes 18390799 André Filipe Capinha Maio
+Alferes [número] [nome]
 
-Alferes 11641300 Ricardo Filipe Ferreira Oliveira
+Alferes [número] [nome]
 
-Alferes 15746001 Gonçalo Nuno M. de Carvalho Morais Medeiros
+Alferes [número] [nome]
 
 Administração Militar
 
-Alferes 02953301 Marco Paulo Castro Leite
+Alferes [número] [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2007, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:849978:por
 title: Deliberação n.º 3230/2008
 short_title: null
-summary: Reclassificação profissional do funcionário Manuel Augusto Dias de Oliveira
+summary: Reclassificação profissional do funcionário [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Reclassificação profissional
 
-Considerando que o funcionário Manuel Augusto Dias de Oliveira, detém a categoria de Condutor de Máquinas e Veículos Especiais;
+Considerando que o funcionário [nome], detém a categoria de Condutor de Máquinas e Veículos Especiais;
 
 Considerando que desde o ano de 2006 vem desempenhando as funções próprias da categoria de Encarregado de Parque de Máquinas, pelo facto desde a data supra vir exercendo as funções de responsável pelo parque de viaturas desta Junta de Freguesia, bem como pelos funcionários com funções adstritas ao serviço;
 
@@ -98,7 +100,7 @@ Considerando que o referido funcionário detém a carta de condução de categor
 
 Considerando que a alínea e) do artigo 2.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708), de 9 de Setembro, consagra a figura da reclassificação profissional como um instrumento de mobilidade quando se verifiquem situações de desajustamento funcional, caracterizado pela não coincidência entre o conteúdo funcional da carreira de que o funcionário é titular e as funções efectivamente exercidas, potenciando assim as suas capacidades em benefício do interesse colectivo:
 
-O Executivo da Junta de Freguesia de Marinha Grande em sua reunião de 09 de Outubro de 2008, deliberou, por unanimidade, com os poderes que a lei vigente lhe confere, reclassificar profissionalmente o Funcionário Manuel Augusto Dias de Oliveira, para a categoria de Encarregado de Parque de Máquinas da Carreira de Pessoal Auxiliar, sendo posicionado, face ao disposto nos n.os 1 e 3 do artigo 1.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708) de 09/09, em escalão a que corresponda índice de vencimento idêntico ou, na sua falta, índice imediatamente superior.
+O Executivo da Junta de Freguesia de Marinha Grande em sua reunião de 09 de Outubro de 2008, deliberou, por unanimidade, com os poderes que a lei vigente lhe confere, reclassificar profissionalmente o Funcionário [nome], para a categoria de Encarregado de Parque de Máquinas da Carreira de Pessoal Auxiliar, sendo posicionado, face ao disposto nos n.os 1 e 3 do artigo 1.º do [Decreto-Lei n.º 218/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2000-577708) de 09/09, em escalão a que corresponda índice de vencimento idêntico ou, na sua falta, índice imediatamente superior.
 
 26 de Outubro de 2008. - O Presidente, Francisco Manuel de Carvalho Duarte.
 

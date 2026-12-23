@@ -4,7 +4,7 @@ id: pt:dre:1433892:por
 title: Despacho (extracto) n.º 17712/2009
 short_title: null
 summary: Autoriza o contrato de trabalho em funções públicas, por tempo indeterminado, como professor associado da Faculdade
-  de Medicina, de Nycolay Vsevolodovich Lukoyanov
+  de Medicina, de [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Por despacho de 24 de Julho de 2009, do Reitor da Universidade do Porto:
 
-Doutor Nycolai Vsevolodovich Lukoyanov - autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, como Professor Associado do 1.º Grupo (Morfologia) da Faculdade de Medicina desta Universidade, com efeitos a partir da data do referido despacho, na sequência de procedimento concursal e nas condições previstas no artigo 19.º, n.º 1, do Estatuto da Carreira Docente Universitária, sendo remunerado pelo escalão 1 - índice 220 da tabela remuneratória aplicável aos docentes universitários. (Não carece de Visto do Tribunal de Contas. Não são devidos emolumentos).
+Doutor [nome] - autorizada a celebração de contrato de trabalho em funções públicas, por tempo indeterminado, como Professor Associado do 1.º Grupo (Morfologia) da Faculdade de Medicina desta Universidade, com efeitos a partir da data do referido despacho, na sequência de procedimento concursal e nas condições previstas no artigo 19.º, n.º 1, do Estatuto da Carreira Docente Universitária, sendo remunerado pelo escalão 1 - índice 220 da tabela remuneratória aplicável aos docentes universitários. (Não carece de Visto do Tribunal de Contas. Não são devidos emolumentos).
 
 27 de Julho de 2009. - O Reitor, José C. D. Marques dos Santos.
 

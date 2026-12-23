@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Considerando que:
 
 No âmbito dos mecanismos de transição previstos na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, a Junta de Freguesia de Foros de Vale de Figueira procedeu à redenominação da carreira de integração da sua funcionária, notificando-a em conformidade;
 
-A funcionária Hedviges Custódia Martins Couveiro Simão, detém desde Janeiro de 2005 a categoria de Auxiliar Administrativo, havendo por isso transitado para a categoria de Assistente Operacional da carreira geral de Assistente Operacional, por força do disposto na alínea c) do n.º 1 do artigo. 100.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, bem como do artigo 7.º, do [Decreto-Lei n.º 121/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), de 11 de Julho e do Mapa VI que lhe é anexo
+A funcionária [nome], detém desde Janeiro de 2005 a categoria de Auxiliar Administrativo, havendo por isso transitado para a categoria de Assistente Operacional da carreira geral de Assistente Operacional, por força do disposto na alínea c) do n.º 1 do artigo. 100.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, bem como do artigo 7.º, do [Decreto-Lei n.º 121/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), de 11 de Julho e do Mapa VI que lhe é anexo
 
 Contudo, não se conformando com essa decisão de transição, a mesma trabalhadora veio alegar que exerce predominantemente funções de carácter administrativo, o que, em seu entender, deveria determinar a sua integração na categoria de assistente técnico da carreira geral de assistente técnico.
 

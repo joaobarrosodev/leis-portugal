@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -126,13 +128,13 @@ No âmbito das suas atribuições a APA, I. P., detém a competência para, no d
 
 A realização da obra de «Regularização do Leito Periférico Esquerdo» nos termos do supracitado diploma legal, surgiu da necessidade de se implementarem medidas que visam a redução do risco de inundações e das suas consequências prejudiciais na área da margem esquerda do Vale Central do Mondego, desde Coimbra até Pereira, protegendo povoações, vias de comunicações e infraestruturas hidráulicas de rega e enxugo dos campos agrícolas, tendo influência em duas das 22 zonas críticas identificadas como prioritárias. Estas medidas encontram-se incluídas no Plano de Gestão dos Riscos de Inundações, PGRI RH4, desenvolvido ao abrigo do [Decreto-Lei n.º 115/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2010-307873), de 22 de outubro que transpôs para a ordem jurídica nacional a Diretiva n.º 2007/60/CE, do Parlamento Europeu e do Conselho de 23 de outubro e estabeleceu um quadro para a avaliação e gestão dos riscos de inundações, em articulação com os planos de gestão de região hidrográfica (PGRH) de bacia do rio Mondego.
 
-Tendo em atenção que o local do projeto se encontra inserido imediatamente a seguir ao limite norte da Reserva Natural do Paúl de Arzila, sítio de importância comunitária e zona de proteção especial, a aprovação do projeto foi condicionada pela obtenção de parecer favorável do Instituto de Conservação da Natureza e das Florestas, o qual emitiu um parecer que reclamou a realização de um Estudo de Incidências Ambientais.
+Tendo em atenção que o local do projeto se encontra inserido imediatamente a seguir ao limite norte da Reserva Natural do [nome], sítio de importância comunitária e zona de proteção especial, a aprovação do projeto foi condicionada pela obtenção de parecer favorável do Instituto de Conservação da Natureza e das Florestas, o qual emitiu um parecer que reclamou a realização de um Estudo de Incidências Ambientais.
 
 Para o efeito foi adjudicado o Estudo de Incidências Ambientais, o qual procedeu à identificação e avaliação dos impactes ambientais passíveis de serem gerados pelo projeto a três níveis (incidências direcionadas - hidrodinâmica e Habitats). Sobre o mesmo, o ICNF emitiu parecer favorável condicionado ao cumprimento rigoroso das medidas de minimização nele propostas e ao cumprimento do Plano de Monitorização sobre a hidrologia e biodiversidade com um prazo não inferior a 5 anos, com apresentação de relatórios anuais e relatório final sistematizando os dados referentes ao período de monitorização.
 
 Para dar cumprimento a este parecer vinculativo, a Agência Portuguesa do Ambiente está a promover a ação da aquisição de serviços agora submetida a autorização prévia de assunção de compromissos plurianuais.
 
-Esta aquisição de serviços visa a monitorização, em fase de exploração, da Obra de Regularização do Leito Periférico Esquerdo, integrada no Aproveitamento Hidráulico do Mondego, no que respeita à sua interação sobre a área protegida do Paúl de Arzila.
+Esta aquisição de serviços visa a monitorização, em fase de exploração, da Obra de Regularização do Leito Periférico Esquerdo, integrada no Aproveitamento Hidráulico do Mondego, no que respeita à sua interação sobre a área protegida do [nome].
 
 O contrato desta referida aquisição de serviços irá dar lugar a encargos orçamentais em mais do que um ano económico pelo que, nos termos do disposto no n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/lei/8-2012-542996), de 21 de fevereiro, alterada e republicada pela [Lei n.º 22/2015](https://diariodarepublica.pt/dr/detalhe/lei/22-2015-66773610), de 17 de março, conjugado com o n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, a assunção dos encargos plurianuais daí decorrentes depende de autorização prévia conferida através de portaria.
 

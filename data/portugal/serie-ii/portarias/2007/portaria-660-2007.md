@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover, por antiguidade, ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do EMFAR, os capitães-tenentes da classe de engenheiros navais a seguir indicados:
 
-20186, Francisco Guilherme Belo de Matos Rebocho Antunes;
+[número], [nome];
 
-24285, Rui Manuel Ribeiro Parreira;
+[número], [nome];
 
-22486, Hélder Joaquim do Carmo Limpinho;
+[número], [nome];
 
-20486, Nuno Miguel Bulcão Sarmento;
+[número], [nome];
 
 (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Janeiro de 2007, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência de vacaturas resultantes de alteração do quadro.
 

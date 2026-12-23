@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1615/2002
 
-Deliberação n.º 1615/2002. - O conselho de administração do Hospital de Santa Marta, no uso da competência que lhe foi subdelegada pelo despacho ministerial n.º 21 482/2002, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, subdelega na administradora-delegada engenheira Isabel Maria Nunes Rodrigues Daniel Pinto Monteiro os seguintes poderes:
+Deliberação n.º 1615/2002. - O conselho de administração do Hospital de Santa Marta, no uso da competência que lhe foi subdelegada pelo despacho ministerial n.º 21 482/2002, publicado no Diário da República, 2.ª série, n.º 229, de 3 de Outubro de 2002, subdelega na administradora-delegada engenheira [nome] os seguintes poderes:
 
 1) Autorizar a prestação e o pagamento de trabalho extraordinário, nos termos previstos na alínea d) do n.º 3 do artigo 27.º do [Decreto-Lei n.º 259/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/259-1998-437237), de 18 de Agosto, para além dos limites fixados nos n.os 1 e 2 da mesma disposição legal;
 

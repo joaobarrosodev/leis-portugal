@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2640616:por
 title: Deliberação n.º 1358/2008
 short_title: null
-summary: Mobilidade recíproca entre Maria Ilídia Maia Pereira e Maria da Graça Duarte Pereira Cruz Corticeiro
+summary: Mobilidade recíproca entre [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação de 02 de Abril de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro, I.P.:
 
-Autorizada a troca de lugar de quadro, da Assistente Administrativo Principal, Maria Ilídia Maia Pereira, colocada na DERHAG, com a assistente administrativo especialista, Maria da Graça Duarte Pereira Cruz Corticeiro, da mesma carreira, colocada no Centro de Saúde de São Martinho do Bispo. (Não carece de fiscalização prévia do T.C.)
+Autorizada a troca de lugar de quadro, da Assistente Administrativo Principal, [nome], colocada na DERHAG, com a assistente administrativo especialista, [nome], da mesma carreira, colocada no Centro de Saúde de São Martinho do Bispo. (Não carece de fiscalização prévia do T.C.)
 
 29 de Abril de 2008. - O Presidente do Conselho Directivo, João Pedro Pimentel.

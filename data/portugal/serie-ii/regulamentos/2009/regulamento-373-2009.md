@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -411,7 +413,7 @@ Este Regulamento com as alterações introduzidas, entrará em vigor logo após 
 
 O Regulamento de Eleições e Referendos, com as alterações introduzidas pela deliberação da Assembleia de Representantes de 16/03/2002 e pela presente deliberação, é republicado em anexo.
 
-28 de Outubro de 2006. - A Mesa da Assembleia de Representantes: Francisco Sousa Soares, presidente da mesa da assembleia da Região Sul - Adolfo da Cunha Nunes Roque, presidente da mesa da assembleia da Região Centro - João Manuel da Costa Neves, em substituição de Luís Garcia Braga da Cruz, presidente da mesa da assembleia da Região Norte.
+28 de Outubro de 2006. - A Mesa da Assembleia de Representantes: Francisco Sousa Soares, presidente da mesa da assembleia da Região Sul - Adolfo da Cunha Nunes Roque, presidente da mesa da assembleia da Região Centro - [nome], em substituição de Luís Garcia Braga da Cruz, presidente da mesa da assembleia da Região Norte.
 
 Regulamento de eleições e referendos
 
@@ -817,7 +819,7 @@ A resolução dos casos omissos neste Regulamento deverá ser feita pela Comiss�
 
 Este Regulamento com as alterações introduzidas entrará em vigor logo após a sua aprovação pela Assembleia de Representantes e deverá ser divulgado no portal da electrónico da Ordem e publicado na Revista Ingenium ou publicação equivalente a nível nacional.
 
-28 de Outubro de 2006. - A Mesa da Assembleia de Representantes: Francisco Sousa Soares, presidente da mesa da assembleia da Região Sul - Adolfo da Cunha Nunes Roque, presidente da mesa da assembleia da Região Centro - João Manuel da Costa Neves, em substituição de Luís Garcia Braga da Cruz, presidente da mesa da assembleia da Região Norte.
+28 de Outubro de 2006. - A Mesa da Assembleia de Representantes: Francisco Sousa Soares, presidente da mesa da assembleia da Região Sul - Adolfo da Cunha Nunes Roque, presidente da mesa da assembleia da Região Centro - [nome], em substituição de Luís Garcia Braga da Cruz, presidente da mesa da assembleia da Região Norte.
 
 1 Redacção dada na AR de 28/10/2008.
 

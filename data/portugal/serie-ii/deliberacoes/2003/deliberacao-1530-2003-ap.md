@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,11 +96,11 @@ Deliberação n.º 1530/2003 - AP. - Por deliberação de sessão de 29 de Janei
 
 Assistente eventual de medicina interna:
 
-Luís Filipe Nunes Bento - 4 de Fevereiro de 2003.
+[nome] - 4 de Fevereiro de 2003.
 
 Técnica de diagnóstico e terapêutica de 2.ª classe - área de anatomia patológica, citológica e tanatológica:
 
-Sara Sofia Alves - 27 de Fevereiro de 2003.
+[nome] - 27 de Fevereiro de 2003.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

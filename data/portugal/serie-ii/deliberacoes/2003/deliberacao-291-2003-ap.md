@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 291/2003 - AP. - Por deliberação do conselho de administração deste Hospital de 20 de Novembro de 2002:
 
-Maria José de Almeida - nomeada provisoriamente, por urgente conveniência de serviço, fisioterapeuta de 2.ª classe da carreira técnica de diagnóstico e terapêutica, a que corresponde o escalão 1, índice 110, da estrutura remuneratória da referida carreira, com efeitos a 20 de Novembro de 2002.
+[nome] - nomeada provisoriamente, por urgente conveniência de serviço, fisioterapeuta de 2.ª classe da carreira técnica de diagnóstico e terapêutica, a que corresponde o escalão 1, índice 110, da estrutura remuneratória da referida carreira, com efeitos a 20 de Novembro de 2002.
 
 13 de Janeiro de 2003. - A Directora, Isabel Maria Raposo Garção Pires.

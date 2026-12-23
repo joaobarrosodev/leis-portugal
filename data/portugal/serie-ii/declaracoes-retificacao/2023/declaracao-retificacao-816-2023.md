@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Onde se lê:
 | Nome | Grupo | QZP | Índice |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Hélder Albertino Carneiro Afonso... | 910 | 02 | 167 |
+| [nome] | 910 | 02 | 167 |
 
 deve ler-se:
 
 | Nome | Grupo | QZP | Índice |
 | --- | --- | --- | --- |
 |  |  |  |  |
-| Hélder Albertino Carneiro Afonso... | 910 | 07 | 167 |
+| [nome] | 910 | 07 | 167 |
 
 16 de outubro de 2023. - O Diretor, Albino José Teixeira Pinto.
 

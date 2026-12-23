@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611674:por
 title: Portaria n.º 636/2011
 short_title: null
-summary: Passagem à situação de reserva do TCOR SGE NIM 06950373, José Manuel Carneiro Bernardino
+summary: Passagem à situação de reserva do TCOR SGE NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Portaria n.º 636/2011
 
-Manda o Chefe do Estado-Maior do Exército que o TCOR SGE NIM 06950373 José Manuel Carneiro Bernardino, transite para a:
+Manda o Chefe do Estado-Maior do Exército que o TCOR SGE NIM [número] [nome], transite para a:
 
 Situação de reserva
 
 nos termos da alínea a) do N.º 1 do Artigo 152.º do EMFAR, conjugado com o n.º 2 do Artigo 3.º do Decreto-Lei n.º 166/05 de 23Set., devendo ser considerado nesta situação desde 29 de Março de 2011.
 
-14 de Junho de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, Rui Fernando Baptista Moura, major-general.
+14 de Junho de 2011. - Por delegação do Comandante do Pessoal do Exército, após delegação do Chefe do Estado-Maior do Exército, o Director de Administração de Recursos Humanos, [nome], major-general.
 
 204826656

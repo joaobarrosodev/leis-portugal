@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:221610943:por
 title: Portaria n.º 494/2023
 short_title: null
-summary: Classifica como conjunto de interesse público os Passos Processionais de Borba e fixa a respetiva zona especial de
-  proteção
+summary: Classifica como conjunto de interesse público os [nome] e fixa a respetiva zona especial de proteção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,11 +104,11 @@ validation:
 
 # Portaria n.º 494/2023
 
-Os quatro Passos Processionais de Borba, destinados à prática devocional da Via Sacra, foram erguidos entre as décadas de 1750 e 1760. O percurso, recriado com frequência no período barroco, e culminando nos dois Passos existentes na Igreja Matriz, era composto por sete Estações, três interiores e quatro exteriores. Estas últimas, incluindo arquiteturas autónomas ou integradas em frentes urbanas, são particularmente imponentes, assumindo grande protagonismo na cidade.
+Os quatro [nome], destinados à prática devocional da Via Sacra, foram erguidos entre as décadas de 1750 e 1760. O percurso, recriado com frequência no período barroco, e culminando nos dois Passos existentes na Igreja Matriz, era composto por sete Estações, três interiores e quatro exteriores. Estas últimas, incluindo arquiteturas autónomas ou integradas em frentes urbanas, são particularmente imponentes, assumindo grande protagonismo na cidade.
 
-Fortemente vinculadas às comunidades locais, estas notáveis e singulares estruturas, fruto de uma única campanha construtiva, distinguem-se de outros exemplares próximos pela sua monumentalidade, qualidade arquitetónica e riqueza, e coerência ornamentais. As fachadas e os retábulos, tirando partido dos mármores da região, conjugam-se com telas a óleo, pinturas murais e estuques decorativos, todos alusivos à Paixão de Cristo.
+Fortemente vinculadas às comunidades locais, estas notáveis e singulares estruturas, fruto de uma única campanha construtiva, distinguem-se de outros exemplares próximos pela sua monumentalidade, qualidade arquitetónica e riqueza, e coerência ornamentais. As fachadas e os retábulos, tirando partido dos mármores da região, conjugam-se com telas a óleo, pinturas murais e estuques decorativos, todos alusivos à [nome].
 
-A classificação dos Passos Processionais de Borba reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação dos [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico ou religioso, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e urbanística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a implantação do conjunto dos Passos, a sua condição destacada na organização da cidade e a sua relação com a envolvente, nomeadamente com a malha urbana setecentista de Borba.
 
@@ -121,7 +122,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo 1.º — Classificação
 
-1 - São classificados como conjunto de interesse público (CIP) os Passos Processionais de Borba (Passo Processional do Alto da Praça, Paço Processional da Rua de 13 de Janeiro, Passo Processional da Rua de São Bartolomeu e Passo Processional da Rua do Marquês de Marialva), em Borba, freguesia de Borba (São Bartolomeu), concelho de Borba, distrito de Évora, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
+1 - São classificados como conjunto de interesse público (CIP) os [nome] (Passo [nome] do Alto da Praça, [nome] de 13 de Janeiro, Passo [nome] da Rua de São Bartolomeu e Passo [nome] da Rua do Marquês de Marialva), em Borba, freguesia de Borba (São Bartolomeu), concelho de Borba, distrito de Évora, conforme planta constante do anexo à presente portaria e da qual faz parte integrante.
 
 2 - Nos termos do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, na sua redação atual, são fixadas as seguintes restrições:
 
@@ -129,7 +130,7 @@ a) Bens imóveis, ou grupos de bens imóveis, que:
 
 i) Devem ser preservados integralmente:
 
-Os quatro Passos Processionais devem ser conservados integralmente, apenas sendo admitidas obras de conservação e restauro.
+Os quatro [nome] devem ser conservados integralmente, apenas sendo admitidas obras de conservação e restauro.
 
 ii) Identificação das condições e da periodicidade de obras de conservação de bens imóveis ou grupos de bens imóveis:
 

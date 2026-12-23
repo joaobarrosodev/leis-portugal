@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3486234:por
 title: Despacho (extracto) n.º 5782/2009
 short_title: null
-summary: Equiparação a bolseiro da Doutora Cândida Fernanda Antunes Ribeiro
+summary: Equiparação a bolseiro da Doutora [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por despacho de 05 de Fevereiro de 2009, do Director da Faculdade de Letras, proferido por delegação de competências do Reitor da Universidade do Porto:
 
-Doutora Cândida Fernanda Antunes Ribeiro, Professora Associada, desta Faculdade, concedida equiparação a bolseiro, fora do País, nos períodos de 19 a 24 de Fevereiro e de 05 a 08 de Março de 2009.
+Doutora [nome], Professora Associada, desta Faculdade, concedida equiparação a bolseiro, fora do País, nos períodos de 19 a 24 de Fevereiro e de 05 a 08 de Março de 2009.
 
 10 de Fevereiro de 2009. - O Director, Jorge Fernandes Alves.

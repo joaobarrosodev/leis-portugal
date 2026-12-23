@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 1710/2000 - AP
 
-Deliberação n.º 1710/2000 - AP. - Por deliberação tomada em 28 de Agosto de 2000, e em sede de execução de sentença proferida na 1.ª Secção do Tribunal Administrativo do Círculo de Lisboa no âmbito do processo n.º 589-A/97, o conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil declarou a nulidade da anterior deliberação do mesmo conselho de 22 de Outubro de 1997, que nomeou a enfermeira Rosa Graciete dos Santos Loureiro Marques Pacheco enfermeira-supervisora, precedendo aprovação em concurso.
+Deliberação n.º 1710/2000 - AP. - Por deliberação tomada em 28 de Agosto de 2000, e em sede de execução de sentença proferida na 1.ª Secção do Tribunal Administrativo do Círculo de Lisboa no âmbito do processo n.º 589-A/97, o conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil declarou a nulidade da anterior deliberação do mesmo conselho de 22 de Outubro de 1997, que nomeou a enfermeira [nome] enfermeira-supervisora, precedendo aprovação em concurso.
 
 11 de Setembro de 2000. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

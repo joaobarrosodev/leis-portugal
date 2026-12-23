@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:180330358:por
 title: Portaria n.º 367/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional ao Sargento-Chefe Jorge Manuel Heitor Domingos
+summary: Louvor e concessão da Medalha da Defesa Nacional ao Sargento-Chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 367/2022
 
-Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o 03096186, Sargento-Chefe do Serviço de Material Jorge Manuel Heitor Domingos, pela elevada competência técnica, extraordinário profissionalismo, sentido do dever, dedicação e eficiência que tem demonstrado no desempenho das suas funções no Centro Nacional de Catalogação (CNC), sediado na Direção-Geral de Recursos da Defesa Nacional.
+Louvo, por proposta do diretor-geral de Recursos da Defesa Nacional, o [número], Sargento-Chefe do Serviço de Material [nome], pela elevada competência técnica, extraordinário profissionalismo, sentido do dever, dedicação e eficiência que tem demonstrado no desempenho das suas funções no Centro Nacional de Catalogação (CNC), sediado na Direção-Geral de Recursos da Defesa Nacional.
 
-Militar extremamente dedicado, com especial interesse em adquirir novos conhecimentos técnicos na função que exerce desde 2013 enquanto catalogador e, desde 2018, por mérito próprio, como catalogador-chefe, o Sargento-Chefe Jorge Domingos revela capacidades acima da média no que respeita à passagem de conhecimento, com um sentido pedagógico extraordinário, capacidade de iniciativa, espírito de sacrifício e dedicação ímpar.
+Militar extremamente dedicado, com especial interesse em adquirir novos conhecimentos técnicos na função que exerce desde 2013 enquanto catalogador e, desde 2018, por mérito próprio, como catalogador-chefe, o Sargento-Chefe [nome] revela capacidades acima da média no que respeita à passagem de conhecimento, com um sentido pedagógico extraordinário, capacidade de iniciativa, espírito de sacrifício e dedicação ímpar.
 
 A sua capacidade de decisão e dinamismo, aliados ao seu elevado espírito de cooperação e de excelente relacionamento interpessoal, permitiram-lhe ser reconhecido pela equipa que coordena, factos que, aliados aos seus vastos conhecimentos técnico-profissionais e elevada experiência em catalogação, permitiram ao CNC e, consequentemente, a Portugal alcançar excelentes resultados, comparativamente no conjunto de mais de sessenta países aderentes ao Sistema OTAN de Catalogação.
 
-Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais que, no âmbito técnico-profissional, são evidenciados pelo Sargento-Chefe Jorge Domingos, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões expostas, é da mais elementar justiça que manifesto o meu reconhecimento público pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais que, no âmbito técnico-profissional, são evidenciados pelo Sargento-Chefe [nome], contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao 03096186, Sargento-Chefe do Serviço de Material Jorge Manuel Heitor Domingos.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 25.º, na alínea a) do artigo 26.º e na alínea d) do n.º 1 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, 4.ª classe, ao [número], Sargento-Chefe do Serviço de Material [nome].
 
 3 de março de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

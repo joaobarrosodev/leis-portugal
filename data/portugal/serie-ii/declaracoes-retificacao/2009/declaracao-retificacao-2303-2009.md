@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1349809:por
 title: Declaração de Rectificação n.º 2303/2009
 short_title: null
-summary: Agrupamento Vertical de Escolas de Terras do Baixo Neiva - rectificação do aviso n.º 15 408/2009, publicado no Diário
+summary: Agrupamento Vertical de Escolas de Terras do [nome] - rectificação do aviso n.º 15 408/2009, publicado no Diário
   da República, 2.ª série, n.º 170, de 2 de Setembro de 2009, procedimento concursal comum para a ocupação de um posto de
   trabalho em funções públicas a termo resolutivo certo parcial
 jurisdiction: portugal
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ No ponto 8.1.2 do aviso onde se lê «conforme descritas no ponto 6 do presente 
 
 No ponto 8.1.3 do aviso onde se lê «conforme descritas no ponto 6 do presente aviso» deverá ler-se «conforme descritas no ponto 2 do presente aviso».
 
-No ponto 9 do aviso onde se lê «Vogais suplentes: David Rodrigues de Passos Ribeiro, Acessor» deverá ler-se «Vogais suplentes: David Rodrigues de Passos Ribeiro, Assessor».
+No ponto 9 do aviso onde se lê «Vogais suplentes: [nome], Acessor» deverá ler-se «Vogais suplentes: [nome], Assessor».
 
 2 de Setembro de 2009. - O Director, Manuel António Lima Torres Ribeiro.
 

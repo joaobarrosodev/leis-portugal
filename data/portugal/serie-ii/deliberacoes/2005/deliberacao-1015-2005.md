@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1015/2005. - Por deliberação do Conselho Superior do Ministério Público de 11 de Julho de 2005:
 
-Licenciado José de Azevedo Maia, procurador-geral-adjunto, inspector do Ministério Público - renovada por mais três anos, com efeitos a partir de 24 de Julho, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome], procurador-geral-adjunto, inspector do Ministério Público - renovada por mais três anos, com efeitos a partir de 24 de Julho, a comissão de serviço que vem exercendo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2005. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.

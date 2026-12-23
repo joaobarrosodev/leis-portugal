@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 1 - Nos termos do disposto nos artigos 30.º e 33.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho (LTFP), conjugado com o artigo 11.º da portaria n.º 233/2022, de 9 de setembro, torna-se público que por despacho de 09/07/2026 do Reitor da Universidade de Évora, se encontra aberto, pelo prazo de dez dias úteis contados a partir da data de publicação do presente aviso, procedimento concursal na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, tendo em vista o preenchimento de um posto de trabalho, da carreira e categoria de técnico superior, previsto e não ocupado no mapa de pessoal da Universidade de Évora, no âmbito do RH INOVA, Aviso - Designação ALT2030-2024-12 - Contratação de Recursos Humanos Altamente Qualificados em infraestruturas científicas, instituições científicas e tecnológicas e Laboratórios Colaborativos, Código da Operação ALT2030-FSE+-01781000.
 
-2 - Local de trabalho - CREATE - Centro de Investigação em Ciência e Tecnologia para o Sistema Terra e Energia, Colégio Luis Verney, Rua Romão Ramalho, n.º 59, 7002-554 Évora.
+2 - Local de trabalho - CREATE - Centro de Investigação em Ciência e Tecnologia para o Sistema Terra e Energia, Colégio [nome], Rua Romão Ramalho, n.º 59, 7002-554 Évora.
 
 3 - Caracterização dos postos de trabalho: O posto de trabalho carateriza-se pelo exercício de funções na carreira geral de técnico superior, tal como descrito no anexo a que se refere o n.º 2 do artigo 88.º da [Lei n.º 35/2004](https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399), de 20 de junho (LTFP). Tarefas a desempenhar:
 
@@ -198,7 +200,7 @@ b1) Com fundamento na superveniência de conhecimentos técnicos e científicos 
 
 b2) Com fundamento em reserva de revogação, em resultado da verificação das circunstâncias específicas previstas no regime geral de aplicação dos fundos europeus do Portugal 2030 e do Fundo para o Asilo, a Migração e a Integração para o período de programação de 2021-2027, [Decreto-Lei n.º 20-A/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2023-210543862) de 22 de março, na redação vigente, bem como nas disposições dos artigos 6.º, 11.º, 112.º e 116.º do Regulamento Específico da Área Temática Inovação e Transição Digital (REITD), [Portaria n.º 103-A/2023](https://diariodarepublica.pt/dr/detalhe/portaria/103-a-2023-211717115), de 12 de abril na sua atual redação, e, ainda, nos artigos n.º 7, 8 e 111.º deste diploma (cf. página 6 do Aviso com o Código ALT2030-2024-12, ao abrigo do qual é aberto o presente Concurso).
 
-10 - O aviso integral do concurso será disponibilizado na Bolsa de Emprego Público (BEP), no endereço www.bep.gov.pt e na plataforma eletrónica de recrutamento da Universidade de Évora no endereço https://recrutamento.uevora.pt (refª TS_RHAQ_CREATE).
+10 - O aviso integral do concurso será disponibilizado na Bolsa de Emprego Público (BEP), no endereço www.bep.gov.pt e na plataforma eletrónica de recrutamento da Universidade de Évora no endereço https://recrutamento.uevora.pt (refª [nome]).
 
 11/08/2026. - O Administrador da Universidade de Évora, José Biléu Ventura.
 

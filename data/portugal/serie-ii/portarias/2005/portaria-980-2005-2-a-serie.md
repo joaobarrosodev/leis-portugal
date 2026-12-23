@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de oficiais TMAEQ:
 
 Major:
 
-CAP TMAEQ 057402-D, António Rodrigues Alves, CTA.
+CAP TMAEQ [número], [nome], CTA.
 
-CAP TMAEQ 057395-H, César João Gonçalves da Silva, DGMFA.
+CAP TMAEQ [número], [nome], DGMFA.
 
-CAP TMAEQ 062179-L, Abel Duarte de Oliveira, DINST.
+CAP TMAEQ [número], [nome], DINST.
 
-CAP TMAEQ 062175-H, Armando José Carapinha Estalagem, CTA.
+CAP TMAEQ [número], [nome], CTA.
 
-CAP TMAEQ 050360-G, Carlos Manuel Gralha Fortunato, DMA.
+CAP TMAEQ [número], [nome], DMA.
 
 Preenchem as vagas em aberto no respectivo quadro especial criadas pelo despacho n.º 32/05/A, de 29 de Julho, do CEMFA.
 

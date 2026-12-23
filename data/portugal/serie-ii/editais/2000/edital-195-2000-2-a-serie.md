@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,14 +146,14 @@ c) Disponibilidade para leccionar no Pólo Educacional de Lamego e na Escola Sup
 
 Júri do concurso:
 
-Presidente - Doutor Alberto Antas de Barros, professor-coordenador da Escola Superior de Comunicação Social de Lisboa.
+Presidente - Doutor [nome], professor-coordenador da Escola Superior de Comunicação Social de Lisboa.
 
 Vogais efectivos:
 
-Mestre Álvaro Manuel Teixeira Bonito, professor-adjunto da Escola Superior de Educação de Viseu.
+Mestre [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
-Mestre Dulce Ricardina Mendes de Barros, professora da Escola Superior de Educação de Viseu.
+Mestre [nome], professora da Escola Superior de Educação de Viseu.
 
-Vogal suplente - Dr. Jorge Manuel Fraga de Mendonça, professor-adjunto da Escola Superior de Educação de Viseu.
+Vogal suplente - Dr. [nome], professor-adjunto da Escola Superior de Educação de Viseu.
 
 1 de Março de 2000. - O Presidente, João Pedro Barros.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -202,19 +204,19 @@ Entrevista individual.
 
 17 - O júri do concurso terá a seguinte composição:
 
-Presidente - Felismina Rosa Parreira Mendes, professora-coordenadora da Escola Superior de Enfermagem de São João de Deus.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de São João de Deus.
 
 Vogais efectivos:
 
-João Barradas Ferreira Durão, professor-coordenador da Escola Superior de Enfermagem de São João de Deus.
+[nome], professor-coordenador da Escola Superior de Enfermagem de São João de Deus.
 
-Ilda Maria Baptista Real Ribeiro, professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
 
 Vogais suplentes:
 
-Maria Margarida Santana Fialho Sim Sim, professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
 
-Maria Felícia Canaverde Pereira, professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
+[nome], professora-adjunta da Escola Superior de Enfermagem de São João de Deus.
 
 18 - O júri reserva-se a possibilidade de solicitar informações complementares, se tal for considerado necessário.
 

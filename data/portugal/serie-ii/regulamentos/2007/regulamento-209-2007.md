@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3046719:por
 title: Regulamento n.º 209/2007
 short_title: null
-summary: Regulamento do Cais dos Pescadores da Mota
+summary: Regulamento do Cais dos Pescadores [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -125,7 +127,7 @@ validation:
 
 Considerando que:
 
-a) Aquando da activação do Cais dos Pecadores da Mota não estavam ainda construídos os armazéns de aprestos destinados a apoiar o exercício da actividade piscatória que ali se vem desenvolvendo;
+a) Aquando da activação do Cais dos [nome] não estavam ainda construídos os armazéns de aprestos destinados a apoiar o exercício da actividade piscatória que ali se vem desenvolvendo;
 
 b) Entretanto, está a Câmara Municipal de Ílhavo em condições de disponibilizar essa capacidade adicional aos operadores envolvidos;
 
@@ -133,9 +135,9 @@ c) O Regulamento Interno do Cais dos Pescadores não previa as condições de at
 
 d) Urge proceder à activação e regulamentar esta nova funcionalidade, adequando-a também ao regime previsto no Cais dos Pescadores da Costa Nova, equipamento em tudo semelhante ao da Mota, na Gafanha da Encarnação:
 
-Proponho o aditamento de novos artigos e alíneas ao referido Regulamento, que passarão a ser os 2.º, 4.º, n.º 1, 11.º, n.º 5, 12.º e 14.º e a renumeração dos seguintes do actual Regulamento Interno do Cais dos Pescadores da Mota, de forma que a sua redacção passe a ser a seguinte:
+Proponho o aditamento de novos artigos e alíneas ao referido Regulamento, que passarão a ser os 2.º, 4.º, n.º 1, 11.º, n.º 5, 12.º e 14.º e a renumeração dos seguintes do actual Regulamento Interno do Cais dos Pescadores [nome], de forma que a sua redacção passe a ser a seguinte:
 
-"Regulamento Interno do Cais dos Pescadores da Mota (Gafanha da Encarnação)
+"Regulamento Interno do Cais dos Pescadores [nome] (Gafanha da Encarnação)
 
 Preâmbulo
 
@@ -143,9 +145,9 @@ O presente Regulamento foi elaborado nos termos do disposto no artigo 240.º da 
 
 1.º
 
-1 - O presente Regulamento interno visa definir as normas de funcionamento do Cais dos Pescadores da Mota, na Gafanha da Encarnação (adiante designado abreviadamente apenas por Cais dos Pescadores), e deverá ser cumprido por todos os seus utilizadores e visitantes.
+1 - O presente Regulamento interno visa definir as normas de funcionamento do Cais dos Pescadores [nome], na Gafanha da Encarnação (adiante designado abreviadamente apenas por Cais dos Pescadores), e deverá ser cumprido por todos os seus utilizadores e visitantes.
 
-2 - Todas as instalações, equipamentos e meios que constituem o Cais dos Pescadores da Mota são propriedade da Câmara Municipal de Ílhavo (adiante também designada abreviadamente apenas por Câmara).
+2 - Todas as instalações, equipamentos e meios que constituem o Cais dos Pescadores [nome] são propriedade da Câmara Municipal de Ílhavo (adiante também designada abreviadamente apenas por Câmara).
 
 2.º
 
@@ -255,7 +257,7 @@ A Câmara Municipal fornece água e energia eléctrica (quando terminada a 2.ª 
 
 1 - Aos titulares dos lugares de amarração poderão ser atribuídos armazéns de aprestos, também designados arrumos, dos 32 edificados e nas seguintes condições:
 
-a) O titular do direito de amarração terá de candidatar-se à atribuição de arrumos, nos termos definidos pela Câmara Municipal, sendo que os impressos respeitantes à candidatura bem como os termos em que a mesma se processa estarão disponíveis no secretariado da Presidência da Câmara e nos serviços da DAG da Câmara Municipal;
+a) O titular do direito de amarração terá de candidatar-se à atribuição de arrumos, nos termos definidos pela Câmara Municipal, sendo que os impressos respeitantes à candidatura bem como os termos em que a mesma se processa estarão disponíveis no secretariado da Presidência da Câmara e nos serviços da [nome];
 
 b) Na atribuição dos armazéns de aprestos será dada preferência aos titulares que comprovadamente exerçam a actividade piscatória como principal fonte de rendimento do respectivo agregado familiar e utilizem, de forma habitual, artes de pesca de maiores dimensões.
 
@@ -275,7 +277,7 @@ b) Na atribuição dos armazéns de aprestos será dada preferência aos titular
 
 13.º
 
-1 - Todos os utilizadores e visitantes do Cais dos Pescadores da Mota ficam obrigados às normas do presente Regulamento e ainda àquelas que posteriormente venham a ser fixadas pela Câmara Municipal de Ílhavo e são responsáveis pelos danos e avarias que provoquem, bem como a limpeza dos detritos e resíduos sólidos que produzam.
+1 - Todos os utilizadores e visitantes do Cais dos Pescadores [nome] ficam obrigados às normas do presente Regulamento e ainda àquelas que posteriormente venham a ser fixadas pela Câmara Municipal de Ílhavo e são responsáveis pelos danos e avarias que provoquem, bem como a limpeza dos detritos e resíduos sólidos que produzam.
 
 2 - Quando os utilizadores não procederem à reparação dos estragos e avarias que provoquem ou à remoção dos resíduos depositados em locais indevidos, nos prazos fixados pela Câmara Municipal, esta executará aqueles trabalhos, sendo as despesas por conta dos utilizadores.
 

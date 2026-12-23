@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Deliberação n.º 1603/2003
 
-Deliberação n.º 1603/2003. - A firma Sanofi-Synthelabo - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Fluocaril Bi-fluoré 180 Gel Morango, gele dental, 1,77 mg/g + 7,6 mg/g, 20 mg, concedida em 9 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8766402 e 8766410.
+Deliberação n.º 1603/2003. - A firma Sanofi-Synthelabo - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento [nome] 180 Gel Morango, gele dental, 1,77 mg/g + 7,6 mg/g, 20 mg, concedida em 9 de Agosto de 1989, consubstanciada na autorização com os registos n.os 8766402 e 8766410.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Fluocaril Bi-fluoré 180 Gel Morango, gele dental, 1,77 mg/g + 7,6 mg/g, nas apresentações de bisnaga - 50 ml e bisnaga - 75 ml.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome] 180 Gel Morango, gele dental, 1,77 mg/g + 7,6 mg/g, nas apresentações de bisnaga - 50 ml e bisnaga - 75 ml.
 
-Assim, a pedido da sociedade Sanofi-Synthelabo - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Fluocaril Bi-fluoré 180 Gel Morango, gele dental, 1,77 mg/g + 7,6 mg/g, consubstanciada nos registos n.os 8766402 e 8766410, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Sanofi-Synthelabo - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome] 180 Gel Morango, gele dental, 1,77 mg/g + 7,6 mg/g, consubstanciada nos registos n.os [número] e [número], e anular os respectivos registos no INFARMED.
 
 Mais delibera o conselho de administração do INFARMED, nos termos do artigo 16.º do [Decreto-Lei n.º 72/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-1991-478253), de 8 de Fevereiro, que a presente revogação seja publicada no Diário da República, 2.ª série.
 

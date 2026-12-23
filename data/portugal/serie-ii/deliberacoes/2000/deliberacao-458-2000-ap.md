@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 458/2000 - AP. - Por deliberação do conselho de administração deste Hospital de 29 de Fevereiro de 2000:
 
-Autorizada a transição para a categoria de enfermeiro graduado, escalão 1, índice 112, do enfermeiro, Pedro Miguel Monteiro Mendes Freire de Oliveira, nos termos do Decreto-Lei n.° 437/91, de 8 de Novembro, com a nova redacção do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e particularmente da circular normativa do Departamento de Recursos Humanos da Saúde n.º 7/99, de 19 de Agosto, ponto 3 (contagem integral do tempo efectivo de exercício de funções, bem como situações de interrupção fixadas no ponto 3.1), com efeitos a 1 de Julho de 1998. (Isento de fiscalização prévia do Tribunal de Contas.)
+Autorizada a transição para a categoria de enfermeiro graduado, escalão 1, índice 112, do enfermeiro, [nome], nos termos do Decreto-Lei n.° 437/91, de 8 de Novembro, com a nova redacção do [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), de 30 de Dezembro, e particularmente da circular normativa do Departamento de Recursos Humanos da Saúde n.º 7/99, de 19 de Agosto, ponto 3 (contagem integral do tempo efectivo de exercício de funções, bem como situações de interrupção fixadas no ponto 3.1), com efeitos a 1 de Julho de 1998. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2000. - O Presidente do Conselho de Administração, Fernando Neves Portal e Silva.

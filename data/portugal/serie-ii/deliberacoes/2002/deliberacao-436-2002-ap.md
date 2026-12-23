@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 436/2002 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 19 de Dezembro de 2001:
 
-Fernanda Maria Coroadinha Paulino Cruz, auxiliar de acção médica do quadro deste Hospital - exonerada do quadro deste Hospital, a partir de 2 de Janeiro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de acção médica do quadro deste Hospital - exonerada do quadro deste Hospital, a partir de 2 de Janeiro de 2002. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 22 de Janeiro de 2002. - A Administradora-Delegada, Isabel Pinto Monteiro.

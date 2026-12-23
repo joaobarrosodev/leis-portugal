@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72966565:por
 title: Regulamento n.º 911/2015
 short_title: null
-summary: Regulamento do Concurso Literário Pedro da Fonseca
+summary: Regulamento do Concurso Literário [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,17 +101,17 @@ validation:
 
 # Regulamento n.º 911/2015
 
-João Paulo Marçal Lopes Catarino, Presidente da Câmara Municipal de Proença-a-Nova, torna público, para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Proença-a-Nova, na sua sessão ordinária realizada no dia 25 de setembro de 2015, sob proposta da Câmara Municipal, aprovou o Regulamento do Concurso Literário Pedro da Fonseca, o qual foi objeto dos trâmites previstos no artigo 98.º do Código do Procedimento Administrativo.
+João Paulo Marçal Lopes Catarino, Presidente da Câmara Municipal de Proença-a-Nova, torna público, para os efeitos previstos no artigo 139.º do Código do Procedimento Administrativo, que a Assembleia Municipal de Proença-a-Nova, na sua sessão ordinária realizada no dia 25 de setembro de 2015, sob proposta da Câmara Municipal, aprovou o Regulamento do Concurso Literário [nome], o qual foi objeto dos trâmites previstos no artigo 98.º do Código do Procedimento Administrativo.
 
 O Regulamento citado encontra-se publicitado na página eletrónica do Município http://www.cm-proencanova.pt e poderá ser consultado nos serviços camarários.
 
 14 de dezembro de 2015. - O Presidente da Câmara João Paulo Marçal Lopes Catarino.
 
-Regulamento do Concurso Literário Pedro da Fonseca
+Regulamento do Concurso Literário [nome]
 
 Preâmbulo
 
-A ideia de criar este "Concurso Literário", a ser promovido anualmente pelo Município de Proença-a-Nova, tem fundamentalmente dois objetivos específicos que são, por um lado a vontade de homenagear o autor que deu nome ao "Concurso Literário Pedro da Fonseca", natural do Concelho de Proença-a-Nova, e por outro, a necessidade de incentivar a criatividade literária, bem como o gosto pela escrita e pela leitura, consolidando uma atividade que estimule o envolvimento efetivo das pessoas.
+A ideia de criar este "Concurso Literário", a ser promovido anualmente pelo Município de Proença-a-Nova, tem fundamentalmente dois objetivos específicos que são, por um lado a vontade de homenagear o autor que deu nome ao "Concurso Literário [nome]", natural do Concelho de Proença-a-Nova, e por outro, a necessidade de incentivar a criatividade literária, bem como o gosto pela escrita e pela leitura, consolidando uma atividade que estimule o envolvimento efetivo das pessoas.
 
 A aprovação do presente regulamento tem em vista fixar um conjunto de regras, por forma a garantir uma correta avaliação dos trabalhos que serão apresentados no âmbito desta iniciativa.
 
@@ -125,17 +127,17 @@ O presente regulamento é elaborado ao abrigo do previsto nos artigos 112.º e 2
 
 ###### Artigo 2.º — Âmbito e objeto
 
-1 - O Município de Proença-a-Nova institui o "Prémio Literário Pedro da Fonseca", no sentido de promover a escrita, incentivar a criatividade literária e o gosto pela leitura, divulgar novos talentos literários e homenagear o insigne filósofo natural deste concelho.
+1 - O Município de Proença-a-Nova institui o "Prémio Literário [nome]", no sentido de promover a escrita, incentivar a criatividade literária e o gosto pela leitura, divulgar novos talentos literários e homenagear o insigne filósofo natural deste concelho.
 
-2 - O "Prémio Literário Pedro da Fonseca" destina-se a premiar trabalhos inéditos nas modalidades de prosa (conto e romance) e poesia.
+2 - O "Prémio Literário [nome]" destina-se a premiar trabalhos inéditos nas modalidades de prosa (conto e romance) e poesia.
 
 ###### Artigo 3.º — Periodicidade
 
-O "Prémio Literário Pedro da Fonseca" será atribuído anualmente, até deliberação em contrário do Município de Proença-a-Nova.
+O "Prémio Literário [nome]" será atribuído anualmente, até deliberação em contrário do Município de Proença-a-Nova.
 
 ###### Artigo 4.º — Destinatários
 
-O "Prémio Literário Pedro da Fonseca" é aberto a cidadãos naturais ou residentes em países de língua oficial portuguesa.
+O "Prémio Literário [nome]" é aberto a cidadãos naturais ou residentes em países de língua oficial portuguesa.
 
 ###### Artigo 5.º — A Participação
 
@@ -171,7 +173,7 @@ bb) Nome, ano de nascimento, naturalidade, morada, contacto telefónico e e-mail
 
 Município de Proença-a-Nova
 
-Concurso Literário Pedro da Fonseca
+Concurso Literário [nome]
 
 Av. do Colégio
 

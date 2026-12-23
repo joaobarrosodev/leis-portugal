@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Portaria n.º 199/2003 (2.ª série). - Manda o Chefe do Estado-Maior do Exército que o militar em seguida mencionado tenha a situação que a seguir lhe vai indicada:
 
-CAP MED (02078381) José Alberto de Morais Antas - passa à situação de reserva, nos termos do n.º 2 do artigo 186.º, conjugado com o n.º 2 do artigo 155.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 30 de Agosto de 2002. Fica com a remuneração mensal de Euro 1588,18. Conta 25 anos, 7 meses e 6 dias de serviço, nos termos do artigo 45.º do EMFAR.
+CAP MED ([número]) [nome] - passa à situação de reserva, nos termos do n.º 2 do artigo 186.º, conjugado com o n.º 2 do artigo 155.º, ambos do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 30 de Agosto de 2002. Fica com a remuneração mensal de Euro 1588,18. Conta 25 anos, 7 meses e 6 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 12 de Dezembro de 2002. - Por subdelegação do Chefe do Estado-Maior do Exército, o Director de Administração e Mobilização do Pessoal, José Manuel Freire Nogueira, major-general.

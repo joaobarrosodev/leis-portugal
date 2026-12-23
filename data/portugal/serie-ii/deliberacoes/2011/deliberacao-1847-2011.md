@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Por deliberação do Conselho de Administração deste Hospital de 08/09/2011:
 
-Francisco Javier Moreno Fortado, Assistente Hospitalar RCFP, deste Hospital - autorizada a Equiparação a Bolseiro a tempo parcial, pelo período de 3 anos, ao abrigo dos artigos 234 e 235 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Outubro de 2011.
+[nome], Assistente Hospitalar RCFP, deste Hospital - autorizada a Equiparação a Bolseiro a tempo parcial, pelo período de 3 anos, ao abrigo dos artigos 234 e 235 da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975) de 11/09, a partir de 01 de Outubro de 2011.
 
-14 de Setembro de 2011. - A Técnica Superior dos Recursos Humanos, Jacinta Charneca.
+14 de Setembro de 2011. - A Técnica Superior dos Recursos Humanos, [nome].
 
 205132738

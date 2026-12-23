@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -362,7 +364,7 @@ B - Encargos autorizados pelo órgão de direção da IP ao abrigo do [Despacho 
 | 055 - Transportes Ferroviários... | 8 929 243,89 | 2 932 693,78 | 2 041 850,00 | 140 833,33 | 0,00 | 14 044 621,00 |  | 12 074 969,00 |  |  |  |  |
 | Aquisição de Aparelhos de Dilatação Bidirecionais para Aplicação na Linha do Douro nas Pontes de Gonçalo Joanes, Vale do Nedo e Pocinho. | Materiais | D.02 | 368 400,00 |  |  |  |  | 368 400,00 | Aquisição de aparelhos de dilatação bidirecionais para aplicação na Linha do Douro nas Pontes de Gonçalo Joanes, Vale do Nedo e Pocinho. | 368 400,00 | 2024 | [Despacho n.º 8958/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8958-2023-221101813), de 31/08 |
 | Aquisição de Aparelhos de Via Estreita para Aplicação na Linha do Vouga. | Materiais | D.02 | 487 500,00 |  |  |  |  | 487 500,00 | Aquisição de aparelhos de via estreita para aplicação na Linha do Vouga. | 487 500,00 | 2024 | [Despacho n.º 7977/2023](https://diariodarepublica.pt/dr/detalhe/despacho/7977-2023-216597120), de 2/08 |
-| Aquisição de Aparelhos de Via para a Linha do Douro - PK 151,335 (Saída Ponte Ferradosa) a PK 163,100 (Freixo Numão). | Materiais | D.02 | 591 800,00 |  |  |  |  | 591 800,00 | Aquisição de aparelhos de via para a Linha do Douro - PK 151,335 (saída Ponte Ferradosa) a PK 163,100 (Freixo Numão). | 591 800,00 | 2024 | [Despacho n.º 8507/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8507-2023-220169769), de 22/08 |
+| Aquisição de Aparelhos de Via para a Linha do Douro - PK 151,335 ([nome]) a PK 163,100 (Freixo Numão). | Materiais | D.02 | 591 800,00 |  |  |  |  | 591 800,00 | Aquisição de aparelhos de via para a Linha do Douro - PK 151,335 (saída Ponte Ferradosa) a PK 163,100 (Freixo Numão). | 591 800,00 | 2024 | [Despacho n.º 8507/2023](https://diariodarepublica.pt/dr/detalhe/despacho/8507-2023-220169769), de 22/08 |
 | Aquisição de Sistema de Talonamento para a Linha do Vouga. | Materiais | D.02 | 462 000,00 |  |  |  |  | 462 000,00 | Aquisição de Sistema de Talonamento para a Linha do Vouga. | 462 000,00 | 2024 | [Despacho n.º 9022/2023](https://diariodarepublica.pt/dr/detalhe/despacho/9022-2023-221165563), de 01/09 |
 | Manutenção de Veículos e Equipamentos Ferroviários (2024/2026). | n. a. | D.02 | 704 166,67 | 845 000,00 | 845 000,00 | 140 833,33 |  | 2 535 000,00 | Manutenção de Veículos e Equipamentos Ferroviários. | 2 535 000,00 | 2024-2027 | [Despacho n.º 6766/2023](https://diariodarepublica.pt/dr/detalhe/despacho/6766-2023-214724326), de 23/06 |
 | PME-SGS-IP-Plano de melhoria e evolução do SGS Ferroviário_2023_2024 (para cumprimento do Regulamento Delegado (EU) n.º 2018/762). | Gestão e Fiscalização | D.02 | 274 706,22 | 203 043,78 |  |  |  | 477 750,00 | Desenvolvimento e implementação dos projetos e ações do plano de melhoria e evolução do Sistema de Gestão de Segurança - 2.ª fase. | 477 750,00 | 2024-2025 | [Despacho n.º 10505/2023](https://diariodarepublica.pt/dr/detalhe/despacho/10505-2023-222693991), de 12/10 |

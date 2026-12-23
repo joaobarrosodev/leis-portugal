@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,44 +87,44 @@ validation:
 
 Manda SExa o Chefe de Estado-Maior do Exército promover ao Posto de Alferes desde 09Mar10, nos termos da alínea a) do n.º 1 do artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-Asp RC NIM 03938598, Cláudia Suzana Martins Mendes - EPC;
+Asp RC NIM [número], [nome] - EPC;
 
-Asp RC NIM 08258501, Melani Martins da Costa - EPC;
+Asp RC NIM [número], [nome] - EPC;
 
-Asp RC NIM 06800003, Hélder Tiago Martins de Oliveira - EPC;
+Asp RC NIM [número], [nome] - EPC;
 
-Asp RC NIM 09130104, Isabel Cristina Pereira Ribeiro - EPC;
+Asp RC NIM [número], [nome] - EPC;
 
-Asp RC NIM 14627200, Paulo Celso Lopes Pinto - RA 5;
+Asp RC NIM [número], [nome] - RA 5;
 
-Asp RC NIM 12160003, Pedro Miguel Barbosa Morais - CR Braga;
+Asp RC NIM [número], [nome] - CR Braga;
 
-Asp RC NIM 13148200, Vítor Manuel Dias Magalhães - EPT;
+Asp RC NIM [número], [nome] - EPT;
 
-Asp RC NIM 00404504, Carlos Miguel Marinho Pinto Ferreira - CTOE;
+Asp RC NIM [número], [nome] - CTOE;
 
-Asp RC NIM 17065200, Orlando Miguel Martins Viegas - CR Viseu;
+Asp RC NIM [número], [nome] - CR Viseu;
 
-Asp RC NIM 08344600, Ana Isabel Brites - CR Funchal;
+Asp RC NIM [número], [nome] - CR Funchal;
 
-Asp RC NIM 02415401, Albino Daniel Almeida Magalhães - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 06317903, Fábio Luís Magalhães da Costa Gomes - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 03379000, Henrique Dinis Pinto da Silva - RI 13;
+Asp RC NIM [número], [nome] - RI 13;
 
-Asp RC NIM 16612003, Rita Filomena Antunes da Silva - UnAp/EME;
+Asp RC NIM [número], [nome] - UnAp/EME;
 
-Asp RC NIM 14207901, Constantino Mendes Cidade - EPA;
+Asp RC NIM [número], [nome] - EPA;
 
-Asp RC NIM 09234402, Cecília Carolina Freitas Teles de Meneses Malheiro - RAAA1;
+Asp RC NIM [número], [nome] - RAAA1;
 
-Asp RC NIM 09988404, Timóteo Zacarias Duarte Ferreira - RAAA1;
+Asp RC NIM [número], [nome] - RAAA1;
 
-Asp RC NIM 00008400, Eder Alberto Pinheiro de Sousa - RTransp;
+Asp RC NIM [número], [nome] - RTransp;
 
-Asp RC NIM 04900599, Bruno Filipe Vieira Oliveira - ETP.
+Asp RC NIM [número], [nome] - ETP.
 
-14 de Junho de 2010. - Por subdelegação do COR TIR INF DARH, após subdelegação do TGEN AGE, por delegação do GEN CEME, o Chefe da Repartição, José António da Fonseca e Sousa, COR INF.
+14 de Junho de 2010. - Por subdelegação do COR TIR INF DARH, após subdelegação do TGEN AGE, por delegação do GEN CEME, o Chefe da Repartição, [nome], COR INF.
 
 204282302

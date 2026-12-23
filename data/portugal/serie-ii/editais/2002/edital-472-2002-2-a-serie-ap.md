@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,4 +104,4 @@ E eu, (Assinatura ilegível), director do Departamento de Obras Urbanismo e Meio
 
 E para constar se fez este e outros de igual teor que vão ser afixados nos locais públicos do costume.
 
-30 de Agosto de 2002. - Pelo Presidente da Câmara, o Vice-Presidente José Alberto Pereira.
+30 de Agosto de 2002. - Pelo Presidente da Câmara, o Vice-Presidente [nome].

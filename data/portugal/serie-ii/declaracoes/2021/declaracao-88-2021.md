@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -333,7 +335,7 @@ Maçainhas (1:10 000);
 
 Porto da Carne (1:10 000);
 
-Trinta-Meios-Fernão Joanes (1:10 000);
+Trinta-Meios-[nome] (1:10 000);
 
 Valhelhas (1:10 000);
 
@@ -751,7 +753,7 @@ Corujeira;
 
 Famalicão da Serra;
 
-Mizarela/Pêro Soares;
+Mizarela/[nome];
 
 Vale de Amoreira;
 
@@ -1063,7 +1065,7 @@ Renovar, reabilitar, preservar, recuperar, salvaguardar, são algumas das palavr
 
 A Guarda, cidade antiga e rica de monumentos e valores de arquitetura tradicional, espontânea e erudita, terá também de encarar o seu futuro no respeito pelo passado, pela preservação dos seus valores, patentes no seu centro histórico, já bastante danificado. Para isso pretende contribuir o presente Regulamento, disciplinando as intervenções e auxiliando os munícipes nas suas pretensões.
 
-2 - Antecedentes. - Em fevereiro de 1981 foi realizado na Guarda um seminário subordinado ao tema "Vida nova nos velhos centros", com o apoio da Fundação Antero de Quental. Entre as conclusões aprovadas distinguiram-se as "10 regras para a recuperação do centro histórico", apresentadas pelo arquiteto Nuno Portas. Sugeriu-se também à Câmara que fosse fornecido apoio técnico aos munícipes desejando investir no centro histórico. Estas e outras conclusões foram posteriormente aprovadas por unanimidade em sessão da Câmara e as "10 regras" passaram a ser o primeiro regulamento para o centro histórico da Guarda.
+2 - Antecedentes. - Em fevereiro de 1981 foi realizado na Guarda um seminário subordinado ao tema "Vida nova nos velhos centros", com o apoio da Fundação Antero de Quental. Entre as conclusões aprovadas distinguiram-se as "10 regras para a recuperação do centro histórico", apresentadas pelo arquiteto [nome]. Sugeriu-se também à Câmara que fosse fornecido apoio técnico aos munícipes desejando investir no centro histórico. Estas e outras conclusões foram posteriormente aprovadas por unanimidade em sessão da Câmara e as "10 regras" passaram a ser o primeiro regulamento para o centro histórico da Guarda.
 
 Em junho de 1982 foi apresentado à Câmara um trabalho de um grupo de estudantes da Universidade Técnica de Aachen intitulado "Reabilitação do centro histórico da Guarda". Este trabalho, sendo uma espécie de plano de salvaguarda, foi aprovado pela Câmara e tem sido utilizado igualmente na prática de licenciamentos, sendo, juntamente com as "10 regras" acima mencionadas, o suporte teórico do presente Regulamento, do qual a experiência diária destes últimos seis anos constitui o desenvolvimento em pormenor.
 

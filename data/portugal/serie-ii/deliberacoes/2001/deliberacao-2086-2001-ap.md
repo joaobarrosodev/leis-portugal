@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ Deliberação n.º 2086/2001 - AP. - Por deliberação do conselho de administra
 
 Com efeitos a partir de 15 de Setembro de 2001:
 
-António Jorge Lopes Oliveira.
+[nome].
 
-Susana Paula Silva Francisco.
+[nome].
 
 13 de Novembro de 2001. - A Chefe de Secção, Maria Carmo Martins.

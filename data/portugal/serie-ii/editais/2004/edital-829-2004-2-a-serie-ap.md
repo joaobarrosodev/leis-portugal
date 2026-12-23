@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -2108,7 +2110,7 @@ e) Entidade inspectora (EI) - a empresa habilitada a efectuar inspecções a ins
 
 3 - Para efeitos de responsabilidade criminal ou civil, presume-se que os contratos de manutenção integram sempre os requisitos mínimos estabelecidos por lei.
 
-4 - As EMA são obrigadas a comunicar à CMM, as situações em que, exigindo o elevador obras de manutenção e tendo o proprietário sido informado este recusou a sua realização.
+4 - [nome] são obrigadas a comunicar à CMM, as situações em que, exigindo o elevador obras de manutenção e tendo o proprietário sido informado este recusou a sua realização.
 
 5 - Caso seja detectada situação de grave risco para o funcionamento da instalação, a EMA deve proceder à sua imediata imobilização, dando disso conhecimento, por escrito, ao proprietário e à CMM, no prazo de quarenta e oito horas:
 
@@ -2142,11 +2144,11 @@ d) Data da última inspecção efectuada e prazo de validade da mesma.
 
 1 - Só podem exercer a actividade de manutenção de instalações no município de Matosinhos as entidades inscritas na DGE, em registo próprio.
 
-2 - As EMA devem entregar nos serviços competentes da CMM, até 31 de Dezembro de cada ano, lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis, dentro do concelho de Matosinhos e data da última inspecção realizada em cada uma dessas instalações.
+2 - [nome] devem entregar nos serviços competentes da CMM, até 31 de Dezembro de cada ano, lista em suporte informático com a relação das instalações por cuja manutenção sejam responsáveis, dentro do concelho de Matosinhos e data da última inspecção realizada em cada uma dessas instalações.
 
 3 - O modelo da listagem referido no número anterior, será fornecido pela CMM às EMA em suporte informático.
 
-4 - As EMA devem elaborar um cadastro técnico da instalação, que deverá ser disponibilizado à CMM sempre que esta o solicite, ou à EI no acto da inspecção.
+4 - [nome] devem elaborar um cadastro técnico da instalação, que deverá ser disponibilizado à CMM sempre que esta o solicite, ou à EI no acto da inspecção.
 
 ### CAPÍTULO III — Inspecção
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -291,7 +293,7 @@ b) No caso de o interessado ter já efectuado a sua inscrição na organização
 
 10.º
 
-Jóia de Inscrição
+[nome]
 
 1- A inscrição na OMD obriga ao pagamento de uma jóia, cujo montante é fixado por deliberação do Conselho Directivo, nos termos estatutários.
 

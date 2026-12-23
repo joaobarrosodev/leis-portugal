@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,10 +96,10 @@ validation:
 
 # Declaração n.º 19/2018
 
-Em execução urgente da Deliberação 23/2018 (ponto 4), de 09 do corrente, do Conselho dos Julgados de Paz; visto o disposto nos artºs. 25.º n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, artigo 8 n.º 1 a) do Regulamento Geral deste Conselho, artigo 3 n.º 1 da Portaria 253/2014, de 02.12 e artigo 3 n.º 1 proémio e b) do Regulamento aprovado por aquela Portaria; e obtida informação financeira favorável da Direção Geral da Política de Justiça; o Conselho dos Julgados de Paz nomeia o concursado Dr. Carlos Manuel Encarnação Ferreira, Juiz de Paz auxiliar do Julgado de Paz do Seixal durante três meses, a começar no dia seguinte àquele em que o ora nomeado cessar funções de auxiliar no Julgado de Paz de Lisboa, o que ocorrerá quando tomar posse o próximo Juiz de Paz titular do Julgado de Paz de Lisboa.
+Em execução urgente da Deliberação 23/2018 (ponto 4), de 09 do corrente, do Conselho dos Julgados de Paz; visto o disposto nos artºs. 25.º n.º 2 e 65 n.º 3 a) da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), na redação da [Lei n.º 54/2013](https://diariodarepublica.pt/dr/detalhe/lei/54-2013-498679), de 31.07, artigo 8 n.º 1 a) do Regulamento Geral deste Conselho, artigo 3 n.º 1 da Portaria 253/2014, de 02.12 e artigo 3 n.º 1 proémio e b) do Regulamento aprovado por aquela Portaria; e obtida informação financeira favorável da Direção Geral da Política de Justiça; o Conselho dos Julgados de Paz nomeia o concursado Dr. [nome], Juiz de Paz auxiliar do Julgado de Paz do Seixal durante três meses, a começar no dia seguinte àquele em que o ora nomeado cessar funções de auxiliar no Julgado de Paz de Lisboa, o que ocorrerá quando tomar posse o próximo Juiz de Paz titular do Julgado de Paz de Lisboa.
 
 Publique-se na 2.ª série do Diário da República.
 
-8 de maio de 2018. - O Presidente, J. O. Cardona Ferreira, Juiz Conselheiro.
+8 de maio de 2018. - O Presidente, [nome], Juiz Conselheiro.
 
 311330444

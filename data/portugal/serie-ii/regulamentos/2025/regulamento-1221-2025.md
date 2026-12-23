@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Alteração à Tabela de Taxas
 
-João Pedro Andrade da Silva Cruz, vice-presidente da câmara municipal de Mangualde, torna público que, por deliberação da câmara na reunião extraordinária de 19 de setembro de 2025 foi proposta à assembleia municipal que, na sua sessão de 30 de setembro de 2025, a aprovou, a presente “Alteração à Tabela de Taxas” anexa ao “Regulamento Geral de Taxas e Tabela do Município de Mangualde” alvo de publicação em 25 de junho de 2025. Com a presente publicação, entram em vigor apenas tais alterações à tabela de taxas, mantendo-se inalterado o teor do Regulamento.
+[nome], vice-presidente da câmara municipal de Mangualde, torna público que, por deliberação da câmara na reunião extraordinária de 19 de setembro de 2025 foi proposta à assembleia municipal que, na sua sessão de 30 de setembro de 2025, a aprovou, a presente “Alteração à Tabela de Taxas” anexa ao “Regulamento Geral de Taxas e Tabela do Município de Mangualde” alvo de publicação em 25 de junho de 2025. Com a presente publicação, entram em vigor apenas tais alterações à tabela de taxas, mantendo-se inalterado o teor do Regulamento.
 
 9 de outubro de 2025. - O Vice-Presidente da Câmara, em substituição do Presidente, João Pedro Andrade da Silva Cruz.
 

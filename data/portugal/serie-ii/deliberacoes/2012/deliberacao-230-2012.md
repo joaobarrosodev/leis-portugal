@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,49 +102,49 @@ Por deliberação de 30 de dezembro de 2011 do Conselho Diretivo desta Administr
 
 ACES Douro I - Marão e Douro Norte:
 
-Amélia Maria Pereira Miguel Machado.
+[nome].
 
-Teresa Maria Rodrigues Trigo Moutinho.
+[nome].
 
 ACES Tâmega II - Vale de Sousa Sul:
 
-Joana Filipa Valinho dos Santos Marques.
+[nome].
 
 ACES Ave II - Guimarães/Vizela:
 
-Ana Raquel Araújo Fernandes Rodrigues.
+[nome].
 
 ACES Alto Trás-os-Montes II - Alto Tâmega e Barroso:
 
-Sandrine Jorge Ferreira.
+[nome].
 
-Eunice Isabel Rodrigues Gomes.
+[nome].
 
 ACES Douro II - Douro Sul:
 
-Cidália Madalena Nunes.
+[nome].
 
-Madalena Fernandes Pássaro.
+[nome].
 
 ACES Ave III - Famalicão:
 
-Marisa Felgueiras Borlido.
+[nome].
 
 ACES Ave I - Terras de Basto:
 
-Regina Fernandes Amaro.
+[nome].
 
-Ana Raquel Veríssimo Gabriel.
+[nome].
 
-ACES Tâmega III - Vale de Sousa Norte:
+ACES Tâmega III - Vale de [nome]:
 
-Fátima Maria Lopes Salgueiro.
+[nome].
 
 ACES Tâmega I - Baixo Tâmega:
 
-Isabel Maria Alexandra Geraldes.
+[nome].
 
-Ana Catarina Tiago Guerra.
+[nome].
 
 2012/02/13. - O Vogal do Conselho Diretivo, Dr. Ponciano Manuel Castanheira de Oliveira.
 

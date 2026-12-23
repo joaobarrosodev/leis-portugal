@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -164,19 +166,19 @@ f) Outras actividades consideradas relevantes.
 
 13 - O júri nomeado para o presente concurso tem a seguinte constituição:
 
-Presidente - Maria Manuela Guerreiro Passarinho Amaral, directora da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+Presidente - [nome], directora da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
 Vogais efectivos:
 
-Ana Paula Lampreia Banza Zarcos Palma, professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
-Maria das Dores Mesquita Pontes, professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
 Vogais suplentes:
 
-Maria Dulce dos Santos Santiago Fernandes Soares, professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
-Ana Cristina da Silva Romão Afonso Martins, professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
+[nome], professora-adjunta da Escola Superior de Enfermagem do Instituto Politécnico de Beja.
 
 13.1 - O 1.º vogal efectivo substituirá a presidente nas suas faltas e impedimentos.
 

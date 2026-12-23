@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -264,7 +266,7 @@ d) Regulamento interno, se possuir;
 
 e) Cartão de contribuinte e cartão da segurança social;
 
-f) Documento que certifique a situação tributária e contributiva regularizadas, da entidade promotora perante a Autoridade Tributária e da Segurança Social, através de certidão emitida pelos responsáveis dos serviços ou, em alternativa, seja dado consentimento de consulta eletrónica da situação tributária, através do sítio da internet da DGCI (www.e-financas.gov.pt) e da situação contributiva através da Segurança Social Direta (www.seg-social.pt), facultando-se os necessários dados do Município (N.º NISS: 20003276124, N.º NIF: 502661038);
+f) Documento que certifique a situação tributária e contributiva regularizadas, da entidade promotora perante a Autoridade Tributária e da Segurança Social, através de certidão emitida pelos responsáveis dos serviços ou, em alternativa, seja dado consentimento de consulta eletrónica da situação tributária, através do sítio da internet da DGCI (www.e-financas.gov.pt) e da situação contributiva através da Segurança Social Direta (www.seg-social.pt), facultando-se os necessários dados do Município (N.º NISS: [número], N.º NIF: 502661038);
 
 g) Documento com o número de identificação bancária (IBAN);
 

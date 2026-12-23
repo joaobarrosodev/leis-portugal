@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Declaração de Retificação n.º 574/2026/2
 
-Considerando que o Despacho n.º 7547/2026, de 17 de junho, publicado no Diário da República, 2.ª série, n.º 115, de 17 de junho de 2026, que subdelegou as competências na licenciada Carla Irene Costa Farto, contém inexatidões materiais que importa corrigir, bem como a necessidade de proceder a um aditamento, no uso dos poderes que me foram delegados pela Deliberação n.º 14/2026, de 7 de abril, do conselho diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., determino:
+Considerando que o Despacho n.º 7547/2026, de 17 de junho, publicado no Diário da República, 2.ª série, n.º 115, de 17 de junho de 2026, que subdelegou as competências na licenciada [nome], contém inexatidões materiais que importa corrigir, bem como a necessidade de proceder a um aditamento, no uso dos poderes que me foram delegados pela Deliberação n.º 14/2026, de 7 de abril, do conselho diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., determino:
 
 1 - Retificar o Despacho n.º 7547/2026, de 17 de junho, publicado no Diário da República, 2.ª série, n.º 115, de 17 de junho de 2026, nos pontos 1.3, 1.7 e 1.11, onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ Portaria n.º 1630/2000 (2.ª série). - Manda o Chefe do Estado-Maior da Força
 
 a) TMMA:
 
-SOLCAD TMMA SEN 129416-E, Guida Maria da Silva Oliveira - CFMTFA - conta a antiguidade e os efeitos administrativos desde 7 de Junho de 2000.
+SOLCAD TMMA SEN [número], [nome] - CFMTFA - conta a antiguidade e os efeitos administrativos desde 7 de Junho de 2000.
 
-21 de Setembro de 2000. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal em Exercício, Pedro Manuel Pacheco Jorge Barreiros, MGEN/MED.
+21 de Setembro de 2000. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante de Pessoal em Exercício, [nome], MGEN/MED.

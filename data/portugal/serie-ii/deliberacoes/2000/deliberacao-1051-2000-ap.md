@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ Deliberação n.º 1051/2000 - AP. - Por deliberação de 16 de Maio de 2000 do 
 
 Nomeados, na categoria de assistente de medicina interna, da carreira médica hospitalar, os seguintes funcionários:
 
-Mário Carlos de Jesus Amaro - com efeitos a 16 de Maio de 2000.
+[nome] - com efeitos a 16 de Maio de 2000.
 
-Luísa Maria Dias Rodrigues Xavier - com efeitos a 1 de Junho de 2000.
+[nome] - com efeitos a 1 de Junho de 2000.
 
 (Isentos de visto do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 528/2003
 
-Deliberação n.º 528/2003. - Delegação de competências no presidente do conselho directivo - contra-ordenações e coimas. - 1 - Ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, no artigo 35.º, n.º 1, do Código do Procedimento Administrativo, no artigo 2.º do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, por esse decreto-lei aprovados, o conselho directivo delega, com a faculdade de subdelegação, no seu presidente, licenciado José Afonso Mouralak Ribeiro de Castro, a competência para, na área do território nacional, decidir sobre os processos de contra-ordenações instaurados a beneficiários no âmbito do regime jurídico das prestações da segurança social e para aplicar coimas.
+Deliberação n.º 528/2003. - Delegação de competências no presidente do conselho directivo - contra-ordenações e coimas. - 1 - Ao abrigo do disposto no artigo 15.º do [Decreto-Lei n.º 64/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1989-612243), de 25 de Fevereiro, no artigo 35.º, n.º 1, do Código do Procedimento Administrativo, no artigo 2.º do [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social, por esse decreto-lei aprovados, o conselho directivo delega, com a faculdade de subdelegação, no seu presidente, licenciado [nome], a competência para, na área do território nacional, decidir sobre os processos de contra-ordenações instaurados a beneficiários no âmbito do regime jurídico das prestações da segurança social e para aplicar coimas.
 
 2 - A presente deliberação produz efeitos imediatos, ficando desde já ratificados todos os actos no entretanto praticados pelo referido dirigente no âmbito das matérias por ela abrangidas, nos termos do artigo 137.º do Código do Procedimento Administrativo.
 

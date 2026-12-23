@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,45 +92,45 @@ Por ter saído com inexatidão o [Edital n.º 1911/2023](https://diariodarepubli
 
 «Vogais:
 
-Doutora Margarida Maria Telo da Gama, Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Maria Adelaide de Almeida Pedro de Jesus, Professora Catedrática Aposentada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática Aposentada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor João Pinheiro da Providência e Costa, Professor Catedrático da Faculdade de Ciências da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade da Beira Interior;
 
-Doutor Leonel Augusto Pires Seabra de Sousa, Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor Paulo Rodrigues Lima Vargas Moniz, Professor Catedrático da Faculdade de Ciências da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade da Beira Interior;
 
-Doutor João Manuel Borregana Lopes dos Santos, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Doutora Maria Teresa de la Peña Stadler, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor José Manuel González-Méijome, Professor Catedrático da Escola de Ciências da Universidade do Minho;
+Doutor [nome], Professor Catedrático da Escola de Ciências da Universidade do Minho;
 
-Doutora Maria Isabel Silva Ferreira Lopes, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutora Margarida Maria Telo da Gama, Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutora Maria Adelaide de Almeida Pedro de Jesus, Professora Catedrática Aposentada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática Aposentada da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor João Pinheiro da Providência e Costa, Professor Catedrático da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Universidade da Beira Interior;
 
-Doutor Leonel Augusto Pires Seabra de Sousa, Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
+Doutor [nome], Professor Catedrático do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutor Paulo Rodrigues Lima Vargas Moniz, Professor Catedrático da Universidade da Beira Interior;
+Doutor [nome], Professor Catedrático da Universidade da Beira Interior;
 
-Doutor Joaquim Marques Ferreira dos Santos, Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor João Manuel Borregana Lopes dos Santos, Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
+Doutor [nome], Professor Catedrático da Faculdade de Ciências da Universidade do Porto;
 
-Doutora Maria Teresa de la Peña Stadler, Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior Técnico da Universidade de Lisboa;
 
-Doutora Maria Isabel Silva Ferreira Lopes, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 9 de novembro de 2023. - O Reitor, Mário Lino Barata Raposo.
 

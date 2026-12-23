@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1906/2011
 
-Tendo sido publicado com inexactidão o despacho de conversão automática do exercício de funções a título transitório em exercício de funções por tempo indeterminado em lugar vago do mapa de pessoal da Autoridade Florestal Nacional do trabalhador Mário Lopes do Cabo, no Diário da República, 2.ª série, n.º 121, de 25 de Junho de 2010, sob o despacho n.º 10601/2010, rectifica-se que onde se lê «e do trabalhador Mário Lopes do Cabo com a categoria de assistente operacional da carreira de assistente operacional» deve ler-se «e do trabalhador Mário Lopes do Cabo com a categoria de encarregado operacional da carreira de assistente operacional».
+Tendo sido publicado com inexactidão o despacho de conversão automática do exercício de funções a título transitório em exercício de funções por tempo indeterminado em lugar vago do mapa de pessoal da Autoridade Florestal Nacional do trabalhador [nome], no Diário da República, 2.ª série, n.º 121, de 25 de Junho de 2010, sob o despacho n.º 10601/2010, rectifica-se que onde se lê «e do trabalhador [nome] com a categoria de assistente operacional da carreira de assistente operacional» deve ler-se «e do trabalhador [nome] com a categoria de encarregado operacional da carreira de assistente operacional».
 
 31 de Outubro de 2011. - O Vice-Presidente, Manuel Gabriel.
 

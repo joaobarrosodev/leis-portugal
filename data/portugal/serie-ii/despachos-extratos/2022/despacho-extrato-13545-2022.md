@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,17 +88,17 @@ Por despachos do Reitor, foram autorizadas as celebrações de contratos de trab
 
 De 22 de agosto de 2022:
 
-Doutora Cátia Moreira de Sousa como Professora Auxiliar Convidada, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
+Doutora [nome] como Professora Auxiliar Convidada, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
 
-Doutora Maria de Guadalupe Gonçalves Cabral como Professora Auxiliar Convidada, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
+Doutora [nome] como Professora Auxiliar Convidada, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
 
-Doutor Gonçalo Maria Morão Neto d'Almeida como Professor Auxiliar Convidado, em tempo integral, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
+Doutor [nome] como Professor Auxiliar Convidado, em tempo integral, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
 
-Doutora Ana Catarina Silva Gregório da Costa Martins como Professora Auxiliar Convidada, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
+Doutora [nome] como Professora Auxiliar Convidada, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
 
 De 12 de setembro de 2022:
 
-Doutor António Ferreira de Melo Júnior como Professor Auxiliar Convidado, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
+Doutor [nome] como Professor Auxiliar Convidado, em dedicação exclusiva, com efeitos a 1 de setembro de 2022 até 31 de agosto de 2022.
 
 (Isentos de fiscalização prévia do T.C.)
 

@@ -4,7 +4,7 @@ id: pt:dre:1270563:por
 title: Deliberação n.º 129/2010
 short_title: null
 summary: Deliberação do conselho directivo que autoriza a prorrogação dos regimes de trabalho de horário acrescido de 42 horas
-  semanais a enfermeiros dos regimes remuneratórios experimentais de Ramalde e Serpa Pinto
+  semanais a enfermeiros dos regimes remuneratórios experimentais de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,24 +89,24 @@ Por deliberação do Conselho de Administração, de 11 de Novembro de 2006, da 
 
 Regime Remuneratório Experimental de Ramalde
 
-Berta Maria Silva Regueiras, com efeitos a 01 de Março de 2007
+[nome], com efeitos a 01 de Março de 2007
 
-Carla Manuela Dixe Gonçalves Domingues, com efeitos a 01 de Março de 2007
+[nome], com efeitos a 01 de Março de 2007
 
-Maria Isabel Amorim Dantas, com efeitos a 01 de Março de 2007
+[nome], com efeitos a 01 de Março de 2007
 
-Maria Raquel Rodrigues Coelho Santos, com efeitos a 01 de Março de 2007
+[nome], com efeitos a 01 de Março de 2007
 
-Paula Cristina Silva Azevedo, com efeitos a 01 de Março de 2007
+[nome], com efeitos a 01 de Março de 2007
 
-Eugénia Maria Costa Ribeiro Oliveira Silva, com efeitos a 14 de Fevereiro de 2007
+[nome], com efeitos a 14 de Fevereiro de 2007
 
-Regime Remuneratório Experimental de Serpa Pinto
+Regime Remuneratório Experimental de [nome]
 
-Ermelinda Esteves Gorgueira Nicolau, com efeitos a 25 de Abril de 2007
+[nome], com efeitos a 25 de Abril de 2007
 
-Fátima Judite Correia Pires, com efeitos a 02 de Maio de 2007
+[nome], com efeitos a 02 de Maio de 2007
 
-Data: 10/12/2009. - Nome: Maria Judite Castro Oliveira, Cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 10/12/2009. - Nome: [nome]: Directora do Departamento de Gestão e Administração Geral.
 
 202787773

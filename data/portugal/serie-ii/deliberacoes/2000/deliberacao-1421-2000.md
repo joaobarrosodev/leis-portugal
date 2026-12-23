@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1421/2000. - Por despacho de 25 de Outubro de 2000 do vogal do conselho directivo deste Centro Regional:
 
-Maria Margarida Mouzinho Mourato, assessora de serviço social do quadro de pessoal deste Centro Regional - nomeada assessora principal da carreira técnica superior de serviço social, no mesmo quadro, para o lugar criado pela Portaria n.º 1452/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 224, de 27 de Setembro de 2000, a extinguir quando vagar, considerando-se exonerada do cargo anterior com efeitos a partir da data de aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], assessora de serviço social do quadro de pessoal deste Centro Regional - nomeada assessora principal da carreira técnica superior de serviço social, no mesmo quadro, para o lugar criado pela Portaria n.º 1452/2000 (2.ª série), publicado no Diário da República, 2.ª série, n.º 224, de 27 de Setembro de 2000, a extinguir quando vagar, considerando-se exonerada do cargo anterior com efeitos a partir da data de aceitação. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 27 de Outubro de 2000. - Pelo Conselho Directivo, a Directora de Serviços de Gestão de Pessoal, Zélia Brito.

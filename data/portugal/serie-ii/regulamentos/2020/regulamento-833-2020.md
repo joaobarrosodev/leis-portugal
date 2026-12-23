@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1375,7 +1377,7 @@ e) Pagamento.
 
 3 - Tendo em conta a execução orçamental, o Presidente da Câmara pode adotar, a qualquer momento, um regime de autorização prévia de cabimentos acima de determinado montante, bem como para a autorização prévia de compromissos.
 
-###### Artigo 77.º — Assunção do Compromisso
+###### Artigo 77.º — [nome]
 
 1 - O compromisso consiste na obrigação de efetuar pagamentos a terceiros em contrapartida do fornecimento de bens e serviços ou da satisfação de outras condições.
 
@@ -2691,7 +2693,7 @@ A emissão de declarações ou notas biográficas é feita mediante requerimento
 
 a) Verificação de que a Entidade Beneficiária se encontra legalmente constituída por escritura pública, nos termos do artigo 167.º e seguintes do Código Civil, e que os atos de constituição e estatutos das associações foram objeto do devido registo e publicados no Diário da República ou no Portal da Justiça;
 
-b) O disposto no número anterior não se aplica às Instituições Canonicamente Eretas, devendo verificar-se, nestes casos, que cumprem as disposições da Secção II do Capítulo II do Estatuto das Instituições Particulares de Solidariedade Social ([Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), de 25 de fevereiro);
+b) O disposto no número anterior não se aplica às Instituições [nome], devendo verificar-se, nestes casos, que cumprem as disposições da Secção II do Capítulo II do Estatuto das Instituições Particulares de Solidariedade Social ([Decreto-Lei n.º 119/83](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-1983-311401), de 25 de fevereiro);
 
 c) Apresentação do número de Identificação Fiscal da Entidade, emitido pelo Registo Nacional de Pessoas Coletivas, documento inerente ao registo da constituição do organismo;
 

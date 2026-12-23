@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2133117:por
 title: Portaria n.º 202/2007
 short_title: null
-summary: Concessão da medalha de serviços distintos, grau prata, ao tenente-coronel de infantaria Fernando Manuel Pereira
-  de Albuquerque
+summary: Concessão da medalha de serviços distintos, grau prata, ao tenente-coronel de infantaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,16 +88,16 @@ validation:
 
 # Portaria n.º 202/2007
 
-Louvo o tenente-coronel de infantaria NIM 17766982, Fernando Manuel Pereira de Albuquerque pela forma excepcionalmente dedicada, altamente competente e empenhada como exerceu as funções de director técnico do projecto n.º 5, "Centro de Instrução de Operações de Apoio à Paz", no âmbito da cooperação técnico-militar com a República de Angola.
+Louvo o tenente-coronel de infantaria NIM [número], [nome] pela forma excepcionalmente dedicada, altamente competente e empenhada como exerceu as funções de director técnico do projecto n.º 5, "Centro de Instrução de Operações de Apoio à Paz", no âmbito da cooperação técnico-militar com a República de Angola.
 
 Oficial dotado de excelentes qualidades militares, sensato, ponderado e com elevado espírito de iniciativa, aliadas a um correcto sentido das responsabilidades, desenvolveu um trabalho inteligente, intenso e profícuo, revelando-se um excelente colaborador dos seus superiores, fazendo justiça à confiança em si depositada, muito contribuindo para a prossecução dos objectivos da execução da política de cooperação técnico-militar com a República de Angola.
 
-Ao longo da sua comissão de serviço, o tenente-coronel Fernando Albuquerque revelou excepcionais aptidões de estudo, análise, concepção e planeamento, para que as Forças Armadas de Angola adquirissem todos os instrumentos necessários no âmbito das operações de paz, sempre com alto sentido prospectivo, permanente disponibilidade, invulgar capacidade de trabalho, organização e persistência, reflectindo um notável espírito de missão e esclarecida noção do dever.
+Ao longo da sua comissão de serviço, o tenente-coronel [nome] revelou excepcionais aptidões de estudo, análise, concepção e planeamento, para que as Forças Armadas de Angola adquirissem todos os instrumentos necessários no âmbito das operações de paz, sempre com alto sentido prospectivo, permanente disponibilidade, invulgar capacidade de trabalho, organização e persistência, reflectindo um notável espírito de missão e esclarecida noção do dever.
 
 É também de elementar justiça realçar a qualidade do seu contributo nas intervenções por si efectuadas em diversas palestras e seminários organizados pelas autoridades militares angolanas, que muito contribuíram para a imagem de credibilidade e eficiência da CTM portuguesa, mercê do conjunto das suas elevadas capacidades intelectuais, técnicas e de liderança, aliadas às suas exemplares qualidades morais e humanas e elevado espírito de bem servir os interesses nacionais.
 
-Pelas excepcionais qualidades militares e humanas apontadas, excepcional capacidade de trabalho, elevado espírito de sacrifício, bem como pelos vincados referenciais éticos, aliados a dotes de extraordinária correcção, lealdade, obediência, honestidade e apurado sentido de camaradagem, é pois justo que reconheça os serviços prestados pelo tenente-coronel Fernando Manuel Pereira de Albuquerque qualificando-os como extraordinários, relevantes e distintos, deles tendo resultado honra e lustre para o Ministério da Defesa Nacional.
+Pelas excepcionais qualidades militares e humanas apontadas, excepcional capacidade de trabalho, elevado espírito de sacrifício, bem como pelos vincados referenciais éticos, aliados a dotes de extraordinária correcção, lealdade, obediência, honestidade e apurado sentido de camaradagem, é pois justo que reconheça os serviços prestados pelo tenente-coronel [nome] qualificando-os como extraordinários, relevantes e distintos, deles tendo resultado honra e lustre para o Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de infantaria NIM 17766982, Fernando Manuel Pereira de Albuquerque.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto nos artigos 13.º e 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de serviços distintos, grau prata, ao tenente-coronel de infantaria NIM [número], [nome].
 
 22 de Dezembro de 2006. - O Ministro da Defesa Nacional, Henrique Nuno Pires Severiano Teixeira.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 Nos termos dos artigos 35.º a 40.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e atento o disposto na alínea a) do n.º 1 do artigo 21.º da Lei Quadro dos Institutos Públicos, bem como no n.º 2 do artigo 5.º do [Decreto-Lei n.º 137/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2007-521029), de 27 de Abril, o Conselho Directivo do Instituto Financeiro para o Desenvolvimento Regional deliberou definir o seguinte modelo de delegação de funções de certificação e pagamento:
 
-1 - Delegar na Vice-Presidente, Dra. Dina Ferreira, as competências em matéria de certificação de despesa, apresentação das declarações de despesa à Comissão Europeia no âmbito do FEDER e FC, relativamente ao QCA III, ao QREN, às Iniciativas Comunitárias e a outros programas relativamente aos quais o IFDR assegure as funções equivalentes à autoridade de certificação.
+1 - Delegar na Vice-Presidente, Dra. [nome], as competências em matéria de certificação de despesa, apresentação das declarações de despesa à Comissão Europeia no âmbito do FEDER e FC, relativamente ao QCA III, ao QREN, às Iniciativas Comunitárias e a outros programas relativamente aos quais o IFDR assegure as funções equivalentes à autoridade de certificação.
 
-2 - Delegar no Vice-Presidente, Dr. Eliseu Fernandes, as decisões em matéria de transferências financeiras e pagamento às autoridades de gestão, aos organismos intermédios e aos beneficiários no âmbito do FEDER e FC, relativamente ao QCA III, ao QREN, às Iniciativas Comunitárias e a outros programas relativamente aos quais o IFDR assegure as funções equivalentes à entidade pagadora.
+2 - Delegar no Vice-Presidente, Dr. [nome], as decisões em matéria de transferências financeiras e pagamento às autoridades de gestão, aos organismos intermédios e aos beneficiários no âmbito do FEDER e FC, relativamente ao QCA III, ao QREN, às Iniciativas Comunitárias e a outros programas relativamente aos quais o IFDR assegure as funções equivalentes à entidade pagadora.
 
 3 - Nas situações de ausência e impedimento as competências ora delegadas são exercidas pelo Presidente.
 

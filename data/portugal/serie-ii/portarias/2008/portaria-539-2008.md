@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2720205:por
 title: Portaria n.º 539/2008
 short_title: null
-summary: Promoção ao posto de TEN do TENG TMMA 129996-E, Ana Rita Brito dos Santos
+summary: Promoção ao posto de TEN do TENG TMMA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,12 +98,12 @@ Quadro de Oficiais TMMA
 
 Tenente:
 
-TENG TMMA Q 129996-E, Ana Rita Brito dos Santos, BA5
+TENG TMMA Q [número], [nome], BA5
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT07.
 
-Fica colocada na respectiva lista de antiguidades imediatamente à direita do TEN TMMA 120292-J, Carlos José Caracho Tadeia.
+Fica colocada na respectiva lista de antiguidades imediatamente à direita do TEN TMMA [número], [nome].
 
 É integrada no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12 do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18AGO.
 
-7 de Abril de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Victor Manuel Lourenço Morato, TGEN/PILAV.
+7 de Abril de 2008. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

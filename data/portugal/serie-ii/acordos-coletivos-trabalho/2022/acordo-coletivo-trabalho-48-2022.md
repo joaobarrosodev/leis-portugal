@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,19 +103,19 @@ Nestes termos, é estabelecido, neste contexto, o presente Acordo Coletivo de Em
 
 Pela Junta de Freguesia de São Clemente (Loulé)
 
-Carlos Filipe Gabriel de Sousa, Presidente da Junta de Freguesia:
+[nome], Presidente da Junta de Freguesia:
 
-André Teixeira Correia, Secretária da Junta de Freguesia:
+[nome], Secretária da Junta de Freguesia:
 
-Ana Margarida Guerreiro Mendes, Tesoureiro da Junta de Freguesia:
+[nome], Tesoureiro da Junta de Freguesia:
 
-Maria da Conceição Leite Esteves Duarte, Vogal da Junta de Freguesia:
+[nome], Vogal da Junta de Freguesia:
 
-Luís Manuel Amélio Pinguinha, Vogal da Junta de Freguesia:
+[nome], Vogal da Junta de Freguesia:
 
 Pelo SINTAP, Sindicato dos Trabalhadores d Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé e na qualidade de dirigente nacional e mandatário:
+[nome] e na qualidade de dirigente nacional e mandatário:
 
 ### CAPÍTULO I — Área, âmbito e vigência
 
@@ -339,21 +341,21 @@ Pelo Empregador Público:
 
 Pela Junta de Freguesia de São Clemente (Loulé):
 
-Carlos Filipe Gabriel de Sousa, Presidente da Junta de Freguesia.
+[nome], Presidente da Junta de Freguesia.
 
-André Teixeira Correia, Secretária da Junta de Freguesia.
+[nome], Secretária da Junta de Freguesia.
 
-Ana Margarida Guerreiro Mendes, Tesoureiro da Junta de Freguesia.
+[nome], Tesoureiro da Junta de Freguesia.
 
-Maria da Conceição Leite Esteves Duarte, Vogal da Junta de Freguesia.
+[nome], Vogal da Junta de Freguesia.
 
-Luís Manuel Amélio Pinguinha, Vogal da Junta de Freguesia.
+[nome], Vogal da Junta de Freguesia.
 
 Pela Associação Sindical:
 
 Pelo SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos:
 
-João Paulo dos Santos Barnabé e na qualidade de dirigente nacional e mandatário:
+[nome] e na qualidade de dirigente nacional e mandatário:
 
 Depositado em 27 de setembro de 2022, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 38/2022, a fls. 39 do Livro n.º 3.
 

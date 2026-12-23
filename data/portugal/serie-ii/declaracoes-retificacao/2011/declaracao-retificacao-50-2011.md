@@ -4,7 +4,7 @@ id: pt:dre:2096669:por
 title: Declaração de Rectificação n.º 50/2011
 short_title: null
 summary: Republica, rectificando-a, a celebração do contrato de trabalho em funções públicas a termo resolutivo certo, categoria
-  de leitor, com a Dr.ª Susana Maria Pimenta
+  de leitor, com a Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Por ter saído com inexactidão o despacho (extracto) n.º 18 648/2010, publicad
 
 «Por despacho de 5 de Novembro de 2010, do reitor da Universidade de Trás-os-Montes e Alto Douro:
 
-Dr.ª Susana Maria Araújo Gonçalves Magalhães Pimenta - celebrado contrato de trabalho em funções públicas, a termo resolutivo certo, como leitora, com efeitos a partir de 26 de Outubro de 2010, com direito ao vencimento mensal correspondente ao escalão 1, índice 140, a que se refere o anexo n.º 1 do [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de Novembro. (Isento de fiscalização prévia do Tribunal de Contas.)»
+Dr.ª [nome] - celebrado contrato de trabalho em funções públicas, a termo resolutivo certo, como leitora, com efeitos a partir de 26 de Outubro de 2010, com direito ao vencimento mensal correspondente ao escalão 1, índice 140, a que se refere o anexo n.º 1 do [Decreto-Lei n.º 408/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1989-673395), de 18 de Novembro. (Isento de fiscalização prévia do Tribunal de Contas.)»
 
 21 de Dezembro de 2010. - O Administrador, Rui Jorge Santos.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2908/2009
 
-Por ter saído com inexactidão a deliberação n.º 3093/2009, publicado no Diário da República, 2.ª série, n.º 219, de 11 Novembro de 2009, onde se lê «Joel David Valente Guerreiro, técnico especialista de informática» deve ler-se «Joel David Valente Guerreiro, especialista de informática».
+Por ter saído com inexactidão a deliberação n.º 3093/2009, publicado no Diário da República, 2.ª série, n.º 219, de 11 Novembro de 2009, onde se lê «[nome], técnico especialista de informática» deve ler-se «[nome], especialista de informática».
 
 18 de Novembro de 2009. - A Vogal do Conselho de Administração, Maria da Conceição Chagas Saúde.
 

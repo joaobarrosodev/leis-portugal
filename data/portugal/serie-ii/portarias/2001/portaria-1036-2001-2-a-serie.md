@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Portaria n.º 1036/2001 (2.ª série)
 
-Portaria n.º 1036/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 283.º do Código de Justiça Militar, nomear o tenente-coronel da Força Aérea António Macedo Alves para o cargo de promotor de justiça junto do Supremo Tribunal Militar, em substituição do coronel de artilharia José Manuel da Silva Agordela, exonerado em 10 de Junho de 2001, por transitar nesta data para a situação de reserva.
+Portaria n.º 1036/2001 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas e o Chefe do Estado-Maior da Força Aérea, nos termos do artigo 283.º do Código de Justiça Militar, nomear o tenente-coronel da Força Aérea [nome] para o cargo de promotor de justiça junto do Supremo Tribunal Militar, em substituição do coronel de artilharia [nome], exonerado em 10 de Junho de 2001, por transitar nesta data para a situação de reserva.
 
 A presente portaria produz efeitos em 11 de Junho de 2001.
 

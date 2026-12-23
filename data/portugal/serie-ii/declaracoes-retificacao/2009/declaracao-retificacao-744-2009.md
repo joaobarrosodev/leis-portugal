@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,10 +92,10 @@ Por ter saído com inexactidão o aviso (extracto) n.º 6861/2007, no Diário da
 
 Onde se lê:
 
-«... José Manuel Oliveira Castro, no cargo de chefe do Serviço de Finanças de Vila Nova de Gaia 2, por vacatura do lugar, com efeitos reportados a 31.01.07...»
+«... [nome], no cargo de chefe do Serviço de Finanças de Vila Nova de Gaia 2, por vacatura do lugar, com efeitos reportados a 31.01.07...»
 
 Deve ler-se:
 
-«... José Manuel Oliveira Castro, no cargo de chefe do Serviço de Finanças de Vila Nova de Gaia 2, por vacatura do lugar, com efeitos a 01.02.07...»
+«... [nome], no cargo de chefe do Serviço de Finanças de Vila Nova de Gaia 2, por vacatura do lugar, com efeitos a 01.02.07...»
 
 2 de Março de 2009. - O Director de Serviços, Laudelino Pinheiro.

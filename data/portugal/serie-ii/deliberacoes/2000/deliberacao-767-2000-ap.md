@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 767/2000 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 5 de Abril de 2000:
 
-Lucília Maria Suspiro Alves de Castro Mendonça, enfermeira graduada, do quadro do Hospital de D. Estefânia - autorizada a redução de horário para 24 horas semanais num período compreendido entre 1 de Abril de 2000 e Fevereiro de 2001, ao abrigo da alínea b) do n.º 1 e do n.º 3 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
+[nome], enfermeira graduada, do quadro do Hospital de D. Estefânia - autorizada a redução de horário para 24 horas semanais num período compreendido entre 1 de Abril de 2000 e Fevereiro de 2001, ao abrigo da alínea b) do n.º 1 e do n.º 3 do artigo 54.º do [Decreto-Lei n.º 437/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/437-1991-331852), de 8 de Novembro.
 
 18 de Abril de 2000. - A Administradora-Delegada, Teresa Sustelo.

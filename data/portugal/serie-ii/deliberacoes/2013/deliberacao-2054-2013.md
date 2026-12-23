@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ validation:
 
 Ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, do n.º 3 do artigo 5.º do [Decreto-Lei n.º 34/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2012-543036), de 14 de fevereiro, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, republicada em anexo ao [Decreto-Lei n.º 5/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395), de 17 de janeiro, da Portaria n.º 158/2012, de 22 de maio, do n.º 31 do Regulamento de Transporte de Doente, (RTD) aprovado pela [Portaria n.º 1147/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1147-2001-614364), de 28-setembro, alterada pelas Portarias n.º 1301-A/2002, de 28-setembro, n.º 402/2007, de 10 de abril, e n.º 142-A/2012, de 15-maio, e republicado em anexo à Declaração de Retificação n.º 36/2012, de 13-julho,conjugado com o n.º 1 do artigo 13.º do [Decreto-Lei n.º 38/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1992-187932), de 28 de março e o artigo 33.º do Dec. -Lei n.º 433/82, de 27 de outubro que aprovou o Regime Geral das Contraordenações (RGCO) na redação vigente, o Conselho de Diretivo delibera delegar competências nos seguintes termos:
 
-1 - No Vogal do Conselho Diretivo, Dr. Júlio Paulo Candeias Pedro a competência para determinar a instauração e a instrução de processos de contraordenação, designar o instrutor bem como as diligências necessárias para a sua conclusão e a consequente remissão para decisão ao Conselho Diretivo.
+1 - No Vogal do Conselho Diretivo, Dr. [nome] a competência para determinar a instauração e a instrução de processos de contraordenação, designar o instrutor bem como as diligências necessárias para a sua conclusão e a consequente remissão para decisão ao Conselho Diretivo.
 
 2 - Determinar o arquivamento de processos de contraordenação, sempre que:
 

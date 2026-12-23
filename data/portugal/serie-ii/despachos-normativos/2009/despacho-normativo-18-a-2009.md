@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -1138,7 +1140,7 @@ Entidades de direito privado subsidiárias da Universidade a que se refere o n.�
 
 a) Associação para a Formação Profissional e Investigação da Universidade de Aveiro (UNAVE), associação privada sem fins lucrativos, constituída em 10 de Julho de 1986;
 
-b) Fundação João Jacinto Magalhães, fundação de direito privado, constituída em 18 de Novembro de 1991;
+b) Fundação [nome], fundação de direito privado, constituída em 18 de Novembro de 1991;
 
 c) grupUNAVE-Inovação e Serviços, Lda., sociedade comercial por quotas, constituída em 9 de Julho de 1998;
 

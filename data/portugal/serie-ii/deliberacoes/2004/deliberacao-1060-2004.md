@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1060/2004
 
-Deliberação n.º 1060/2004. - Em reunião do conselho administrativo dos Serviços de Acção Social do Instituto Politécnico de Beja, realizada no dia 3 de Maio de 2004, foi deliberado que, nos termos e para os efeitos previstos nos artigos 35.º a 40.º, todos do Código do Procedimento Administrativo, e do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o conselho administrativo dos Serviços de Acção Social delega no seu administrador, Dr. Manuel Pedro Saborida Gonçalves, a competência para autorizar despesas com aquisição de bens e serviços, cujo valor não ultrapasse Euro 4987,98.
+Deliberação n.º 1060/2004. - Em reunião do conselho administrativo dos Serviços de Acção Social do Instituto Politécnico de Beja, realizada no dia 3 de Maio de 2004, foi deliberado que, nos termos e para os efeitos previstos nos artigos 35.º a 40.º, todos do Código do Procedimento Administrativo, e do disposto no artigo 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, o conselho administrativo dos Serviços de Acção Social delega no seu administrador, Dr. [nome], a competência para autorizar despesas com aquisição de bens e serviços, cujo valor não ultrapasse Euro 4987,98.
 
 Deliberou ainda este órgão colegial pela ratificação de todos os actos praticados pelo administrador dos Serviços de Acção Social anteriores à publicação do presente despacho e que constituem objecto da presente delegação.
 

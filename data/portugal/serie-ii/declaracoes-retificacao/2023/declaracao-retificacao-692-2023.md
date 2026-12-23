@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,23 +98,23 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 167, de 29 de agosto de 2023, o [Edital n.º 1602/2023](https://diariodarepublica.pt/dr/detalhe/edital/1602-2023-221029578), retifica-se que onde se lê:
 
-«Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, com a redação introduzida pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, o Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, Prof. Doutor Virgílio António Cruz Machado, faz saber que, por despacho do Reitor da Universidade NOVA de Lisboa»
+«Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, com a redação introduzida pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, o Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, Prof. [nome], faz saber que, por despacho do Reitor da Universidade NOVA de Lisboa»
 
 deve ler-se:
 
-«Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, com a redação introduzida pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, o Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, Prof. Doutor José Júlio Alves Alferes, faz saber que, por despacho do Reitor da Universidade NOVA de Lisboa»
+«Nos termos do artigo 39.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de novembro, com a redação introduzida pelo [Decreto-Lei n.º 205/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), de 31 de agosto, o Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, Prof. [nome], faz saber que, por despacho do Reitor da Universidade NOVA de Lisboa»
 
 E onde se lê:
 
 «X - Composição do Júri:
 
-Presidente: Doutor Virgílio António Cruz Machado, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.»
+Presidente: Doutor [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.»
 
 deve ler-se:
 
 «X - Composição do Júri:
 
-Presidente: Doutor José Júlio Alves Alferes, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.»
+Presidente: Doutor [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade NOVA de Lisboa, por delegação de competência.»
 
 (Isento de fiscalização prévia do T.C.)
 

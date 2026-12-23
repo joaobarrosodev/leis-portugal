@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,6 +108,6 @@ validation:
 
 # Portaria n.º 1951/2001 (2.ª série)
 
-Portaria n.º 1951/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o ALF TABST Q (120311-J) Paulo César Marques Picado (DGMFA) seja promovido ao posto de tenente (quadro de oficiais TABST), nos termos do n.º 1 do artigo 184.º e da alínea e) do artigo 217.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º e na alínea a) do n.º 1 do artigo 218.º do mesmo Estatuto e na alínea a) do n.º 1 do artigo 289.º do EMFAR aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, atento o disposto no artigo 29.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, considerando as alterações introduzidas pela [Lei n.º 12-A/2000](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2000-240467), de 24 de Junho, e pelos Decretos-Leis n.os [66/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2001-386786), de 22 de Fevereiro, e [232/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2001-515633), de 25 de Agosto. Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos dos n.os 1 e 6 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
+Portaria n.º 1951/2001 (2.ª série). - Manda o Chefe do Estado-Maior da Força Aérea que o ALF TABST Q ([número]) [nome] (DGMFA) seja promovido ao posto de tenente (quadro de oficiais TABST), nos termos do n.º 1 do artigo 184.º e da alínea e) do artigo 217.º do Estatuto dos Militares das Forças Armadas aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, por satisfazer as condições gerais e especiais de promoção estabelecidas no artigo 56.º e na alínea a) do n.º 1 do artigo 218.º do mesmo Estatuto e na alínea a) do n.º 1 do artigo 289.º do EMFAR aprovado pelo [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), de 24 de Janeiro, atento o disposto no artigo 29.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, considerando as alterações introduzidas pela [Lei n.º 12-A/2000](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2000-240467), de 24 de Junho, e pelos Decretos-Leis n.os [66/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2001-386786), de 22 de Fevereiro, e [232/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2001-515633), de 25 de Agosto. Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2001. É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos dos n.os 1 e 6 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 
 9 de Outubro de 2001. - O Chefe do Estado-Maior da Força Aérea, António José Vaz Afonso, general.

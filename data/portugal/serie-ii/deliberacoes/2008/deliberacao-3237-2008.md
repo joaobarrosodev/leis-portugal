@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,64 +96,10 @@ Considerando que o exercício daquele cargo de direcção se efectua em regime d
 
 Considerando por último que o Regulamento do Pessoal de Direcção do IDT, I. P. se encontra ainda para aprovação dos Ministros de Estado e das Finanças e da Saúde em cumprimento do estatuído no artigo 17.º dos Estatutos, e sem prejuízo da ulterior aprovação e publicação do mesmo;
 
-O Conselho Directivo delibera designar o licenciado António Manuel Figueiredo Maia, Assessor da carreira Técnica Superior de Saúde - ramo de psicologia clínica do quadro de pessoal transitório do IDT, em comissão de serviço mediante cedência especial nos termos previstos no Código do Trabalho e no n.º 2 do artigo 10.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, ao abrigo do n.º 7 do artigo 1.º dos Estatutos do IDT, I. P., aprovados pela Portaria n.º 648/2007, de 30 de Maio, para as funções de Delegado Regional da Delegação Regional de Lisboa e Vale do Tejo, cujo perfil e aptidão para o desempenho do cargo são evidenciados na sinopse curricular anexa à presente deliberação, dela fazendo parte integrante, ao qual cabe o exercício das competências previstas no artigo 8.º dos Estatutos do IDT, I. P. e as que lhe venham a ser delegadas ou subdelegadas, com efeitos a 1 de Outubro de 2008.
+O Conselho Directivo delibera designar o licenciado [nome], Assessor da carreira Técnica Superior de Saúde - ramo de psicologia clínica do quadro de pessoal transitório do IDT, em comissão de serviço mediante cedência especial nos termos previstos no Código do Trabalho e no n.º 2 do artigo 10.º da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, ao abrigo do n.º 7 do artigo 1.º dos Estatutos do IDT, I. P., aprovados pela Portaria n.º 648/2007, de 30 de Maio, para as funções de Delegado Regional da Delegação Regional de Lisboa e Vale do Tejo, cujo perfil e aptidão para o desempenho do cargo são evidenciados na sinopse curricular anexa à presente deliberação, dela fazendo parte integrante, ao qual cabe o exercício das competências previstas no artigo 8.º dos Estatutos do IDT, I. P. e as que lhe venham a ser delegadas ou subdelegadas, com efeitos a 1 de Outubro de 2008.
 
 25 de Setembro de 2008 - O Conselho Directivo: João Castel-Branco Goulão, presidente; Manuel Ribeiro Cardoso, vogal; Maria do Rosário Torégão Romão Sequeira Gil, vogal.
 
-## ANEXO — Sinopse Curricular de António Manuel Figueiredo Maia
+## ANEXO — Sinopse Curricular de [nome]
 
-Habilitações:
-
-Curso de mestrado em Psicopatologia e Psicologia Clínica em 1989-1990, Instituto Superior de Psicologia Aplicada e o Centre de Recherches et Études Freudiennes (Univ. Paris x).
-
-Licenciado em Psicologia na área de Psicologia Clínica em 1986, pela Faculdade de Psicologia e Ciências da Educação da Universidade de Lisboa.
-
-Curso de Psicoterapia da Criança e do Adolescente, Centro de Saúde Mental Infantil e Juvenil de Lisboa - Clínica Psiquiátrica da Adolescência e Juventude, 1987.
-
-Curso de Formação de Formadores em Educação Sexual e Planeamento Familiar, Organizado pelo Movimento de Defesa da Vida e Subsidiado pelo Fundo Social Europeu, em Lisboa de Maio a Setembro de 1987.
-
-Formação Psicanalítica Pessoal, Instituto Português de Psicanálise 1985-1991.
-
-Curso de Terapia Familiar e Intervenção Sistémica, Sociedade Portuguesa de Terapia Familiar, 1990-92.
-
-Experiência profissional:
-
-Clínica Psiquiátrica da Adolescência e Juventude do Centro de Saúde Mental Infantil e Juvenil de Lisboa (1986-1988).
-
-Grupo permanente de análise da problemática relacionada com a jurisdição de menores e família, do centro de estudos judiciários (1988-1991).
-
-Equipa de prevenção primária do centro de estudos e profilaxia da droga (1988).
-
-Projecto Vida, linha vida (198-19/89).
-
-Centro de Atendimento a Toxicodependentes das Taipas. Consulta de extensão de Oeiras (1988/91).
-
-Centro Psicotécnico da Força Aérea (1991-1992).
-
-Gabinete de Prevenção da Toxicodependência/Plano Municipal de Prevenção da Toxicodependência da Câmara Municipal de Lisboa (1992-1997).
-
-Psicólogo no Centro de Atendimento a Toxicodependentes de Xabregas (1997/2001).
-
-Dirigiu o Gabinete de Estudos e Planeamento do Serviço de Prevenção e Tratamento da Toxicodependência (2001-2003).
-
-Subdelegado Regional da Delegação Regional de Lisboa e Vale do Tejo do Instituto da Droga e da Toxicodependência (Setembro 2006/Setembro 2008).
-
-Actualmente delegado regional da Delegação Regional de Lisboa e Vale do Tejo do Instituto da Droga e da Toxicodependência (desde Setembro de 2008);
-
-Revista Toxicodependência(s). Membro do Conselho Redactorial da Revista 'Toxicodependência(s).
-
-Membro associado da Sociedade Portuguesa de Terapia Familiar (desde 1993). Supervisor: Prof. Dr. Daniel Sampaio;
-
-Várias comunicações.
-
-Cooperação Internacional: Chargé de Suivi do Projecto Sécu-Cités Drogues-Med-Urbs do Forum Européen pour la Sécurité Urbaine (1993-1995).
-
-Publicações. tem vários trabalhos publicados em revistas da especialidade. livro (em colaboração) Traços e Riscos de Vida: uma Abordagem Qualitativa dos Modos de Vida Juvenis, Porto, Edição Ambar, 1999.
-
-Cursos e acções de formação.
-
-Projectos de investigação.
-
-Actividade docente.
-
-Supervisão institucional.
+[…]

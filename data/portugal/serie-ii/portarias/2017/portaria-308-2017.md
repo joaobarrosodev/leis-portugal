@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ No âmbito da sua missão, compete-lhe ainda garantir a total operacionalidade d
 
 A execução de todos os serviços e processos que asseguram o funcionamento e manutenção do atual SIP, bem como as ferramentas de software que são utilizadas no desenvolvimento e suporte das várias aplicações que o integram, são suportados por uma infraestrutura tecnológica dedicada que disponibiliza todos os recursos de computação e "software" necessários.
 
-O SIP é, assim, suportado em grande parte por uma plataforma de hardware e software UNISYS ClearPath, a qual tem por finalidade o apoio à gestão e disponibilidade das respetivas bases de dados, aplicações, serviços e processos dos ambientes de produção, teste e desenvolvimento que lhe são inerentes.
+O SIP é, assim, suportado em grande parte por uma plataforma de hardware e software [nome], a qual tem por finalidade o apoio à gestão e disponibilidade das respetivas bases de dados, aplicações, serviços e processos dos ambientes de produção, teste e desenvolvimento que lhe são inerentes.
 
 A utilização da referida plataforma tem por base um contrato de locação de hardware e software e manutenção da respetiva infraestrutura, outorgado entre o Instituto de Informática, I. P., e a UNISYS, S.L.U. (Espanha), que vigora até 31 de dezembro de 2017.
 

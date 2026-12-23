@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,6 +120,6 @@ Conclusão
 
 Ao abrigo do disposto na alínea f) do artigo 70.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, a Alta Autoridade para a Comunicação Social, tendo presente a falência do operador, decretada por sentença judicial, transitada em julgado, do Tribunal Judicial de Chaves, de 1 de Dezembro de 2000, delibera revogar o alvará concedido à RDT - Radiodifusão Transmontana, C. R. L., para o exercício da actividade de radiodifusão sonora na frequência 103.6 MHz, do concelho de Chaves.
 
-Esta deliberação foi aprovada por unanimidade com votos de Maria de Lurdes Monteiro e José Garibaldi (relatores), Armando Torres Paulo, Artur Portela, Sebastião Lima Rego, João Amaral, Manuela Matos, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos de [nome] (relatores), [nome], [nome], [nome], [nome], [nome], [nome].
 
 28 de Abril de 2004. - O Presidente, Armando Torres Paulo.

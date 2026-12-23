@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -221,7 +223,7 @@ e) A [Lei n.º 23/96](https://diariodarepublica.pt/dr/detalhe/lei/23-1996-408366
 
 a) Acessórios: peças ou elementos que efetuam as transições nas tubagens, como curvas, reduções uniões, etc.;
 
-b) Águas do Norte Alentejano, S. A.: entidade responsável pelo abastecimento em alta de água para abastecimento público, adiante designada por ADNA;
+b) [nome], S. A.: entidade responsável pelo abastecimento em alta de água para abastecimento público, adiante designada por ADNA;
 
 c) Águas pluviais: águas que resultam da precipitação, originadas quer em áreas urbanas quer em áreas industriais e apresentam geralmente menores quantidades de matéria poluente, particularmente de origem orgânica. Consideram-se equiparadas a águas pluviais as provenientes de regas de jardim e espaços verdes, de lavagem de arruamentos, passeios, pátios e parques de estacionamento, normalmente recolhidas por sarjetas, sumidouros e ralos;
 
@@ -1183,7 +1185,7 @@ e) Valor da componente variável resultante da sua aplicação em cada escalão,
 
 f) Preços aplicados a eventuais serviços auxiliares do serviço de águas residuais que tenham sido prestados;
 
-g) Informação, em caixa autónoma, relativa ao custo médio unitário dos serviços prestados pela Águas do Norte Alentejano S. A. (entidade gestora do serviço em alta).
+g) Informação, em caixa autónoma, relativa ao custo médio unitário dos serviços prestados pela [nome] (entidade gestora do serviço em alta).
 
 3 - A reclamação do consumidor contra a faturação apresentada não o exime da obrigação do seu pagamento, sem prejuízo da restituição das diferenças que posteriormente se verifique que venham a ter direito.
 
@@ -1381,7 +1383,7 @@ c) a manutenção do nível de proteção da saúde humana com o material adotad
 
 ## ANEXO II — Normas de descarga
 
-As presentes normas são definidas de acordo com o estipulado nos apêndices 2, 3 e 4 do Regulamento do Serviço Público de Saneamento de Águas Residuais do Sistema Multimunicipal do Norte Alentejano, da Águas do Norte Alentejano, S. A., entidade gestora do sistema em alta.
+As presentes normas são definidas de acordo com o estipulado nos apêndices 2, 3 e 4 do Regulamento do Serviço Público de Saneamento de Águas Residuais do Sistema Multimunicipal do Norte Alentejano, da [nome], S. A., entidade gestora do sistema em alta.
 
 Valores limite de emissão de parâmetros característicos de Águas Residuais Urbanas
 

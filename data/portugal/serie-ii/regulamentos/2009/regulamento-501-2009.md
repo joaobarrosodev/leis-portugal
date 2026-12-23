@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -346,7 +348,7 @@ Os Serviços Científicos têm como função principal o apoio a actividades esp
 
 Sem prejuízo da criação de outras, o ITQB conta com as seguintes unidades de serviços científicos:
 
-a) Centro de Ressonância Magnética António Xavier (CERMAX).
+a) Centro de Ressonância Magnética [nome] (CERMAX).
 
 São funções do CERMAX o desenvolvimento da técnica de ressonância magnética nuclear (rmn) numa vasta gama de aplicações, que incluem, entre outros, a determinação de estruturas de proteínas ou pequenas moléculas, estudos metabólicos, de ciência dos materiais e de rmn "in vivo".
 
@@ -472,6 +474,6 @@ k) Gestão de resíduos: controlo, armazenamento e expedição para destino fina
 
 A Área de Manutenção e Oficinas apoia também a actividade laboratorial, nomeadamente no fabrico de protótipos e reparações de equipamento específico laboratorial. Compete-lhe ainda a coordenação e fiscalização de execução das obras de beneficiação, manutenção e reparação executadas com recurso a meios externos
 
-Instituto de Tecnologia Química e Biológica, 10 de Dezembro de 2009. - José Artur Martinho Simões, Director.
+Instituto de Tecnologia Química e Biológica, 10 de Dezembro de 2009. - [nome], Director.
 
 202675182

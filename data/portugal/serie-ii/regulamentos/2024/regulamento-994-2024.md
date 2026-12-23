@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:885970002:por
 title: Regulamento n.º 994/2024
 short_title: null
-summary: Aprova o Regulamento Municipal de Gestão da Área de Localização Empresarial da Benedita.
+summary: Aprova o Regulamento Municipal de Gestão da Área de Localização Empresarial [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Regulamento n.º 994/2024
 
-Para os devidos efeitos se torna público o Regulamento Municipal de Gestão da Área de Localização Empresarial da Benedita, aprovado pela Assembleia Municipal de Alcobaça em sua sessão extraordinária realizada no dia 31 de julho de 2024, na sequência de proposta aprovada pela Câmara Municipal de Alcobaça em sua reunião extraordinária realizada no dia 26 de julho de 2024:
+Para os devidos efeitos se torna público o Regulamento Municipal de Gestão da Área de Localização Empresarial [nome], aprovado pela Assembleia Municipal de Alcobaça em sua sessão extraordinária realizada no dia 31 de julho de 2024, na sequência de proposta aprovada pela Câmara Municipal de Alcobaça em sua reunião extraordinária realizada no dia 26 de julho de 2024:
 
-Regulamento Municipal de Gestão da Área de Localização Empresarial da Benedita
+Regulamento Municipal de Gestão da Área de Localização Empresarial [nome]
 
 Nota Justificativa
 
-Localizada na Quinta da Serra, junto ao Itinerário Complementar 2 (IC2), na Benedita, a denominada ALEB (Área de Localização Empresarial da Benedita) conta com uma área de 53,7 hectares, dividida em 73 parcelas que se destinam à instalação de indústria, logística, armazenagem, comércio e serviços.
+Localizada na Quinta da Serra, junto ao Itinerário Complementar 2 (IC2), na Benedita, a denominada ALEB (Área de Localização Empresarial [nome]) conta com uma área de 53,7 hectares, dividida em 73 parcelas que se destinam à instalação de indústria, logística, armazenagem, comércio e serviços.
 
 Trata-se de uma infraestrutura com dimensão e impacto regional, mas que se pretende venha a dar novo impulso à zona sul do concelho de Alcobaça, onde estão instaladas várias empresas de renome nacional e internacional abrangendo diversos setores, como sendo a cutelaria, o calçado, a marroquinaria e a extração da pedra, entre muitos outros.
 
@@ -130,9 +132,9 @@ Ao abrigo do estatuído no artigo 241.º da Constituição, conjugado com o arti
 
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento tem por objeto definir as regras a que obedece a gestão da infraestrutura de acolhimento empresarial denominada Área de Localização Empresarial da Benedita, adiante designada por ALEB, incluindo os procedimentos aplicáveis à venda dos respetivos lotes de terreno.
+1 - O presente regulamento tem por objeto definir as regras a que obedece a gestão da infraestrutura de acolhimento empresarial denominada Área de Localização Empresarial [nome], adiante designada por ALEB, incluindo os procedimentos aplicáveis à venda dos respetivos lotes de terreno.
 
-2 - Para efeitos do disposto no número anterior, entende-se por ALEB a zona territorialmente delimitada, afeta à instalação de atividades industriais, de logística, de armazenagem, de comércio e de serviços, devidamente identificada em anexo ao regulamento do Plano de Pormenor da Área de Localização Empresarial da Benedita, conforme [Deliberação n.º 17/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2017-105711402), publicada no Diário da República, 2.ª série, n.º 5, de 6 de janeiro de 2017, adiante designado por Plano.
+2 - Para efeitos do disposto no número anterior, entende-se por ALEB a zona territorialmente delimitada, afeta à instalação de atividades industriais, de logística, de armazenagem, de comércio e de serviços, devidamente identificada em anexo ao regulamento do Plano de Pormenor da Área de Localização Empresarial [nome], conforme [Deliberação n.º 17/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/17-2017-105711402), publicada no Diário da República, 2.ª série, n.º 5, de 6 de janeiro de 2017, adiante designado por Plano.
 
 3 - O presente regulamento não prejudica o disposto nas demais normas legais e regulamentares aplicáveis.
 

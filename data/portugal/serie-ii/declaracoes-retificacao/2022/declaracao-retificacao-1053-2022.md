@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ Onde se lê:
 
 «[...] torna-se público que, por despacho de 24 de outubro de 2022, da Senhora Diretora do Departamento de Gestão de Recursos Humanos, foi determinado a conclusão com sucesso, do período experimental na carreira/categoria de Técnico Superior (Medicina Veterinária), aberto pelo [Aviso n.º 11232/2019](https://diariodarepublica.pt/dr/detalhe/aviso/11232-2019-123036525), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019, dos seguintes trabalhadores:
 
-Ana Sofia Silva Lopes e Joana Braga Gomes Tavares.»
+[nome].»
 
 deve ler-se:
 
 «[...] torna-se público que, por meu despacho de 25 de outubro de 2022, foi determinado a conclusão com sucesso do período experimental na carreira/categoria de técnico superior (Medicina Veterinária), na sequência de aprovação no procedimento concursal comum aberto pelo [Aviso n.º 11232/2019](https://diariodarepublica.pt/dr/detalhe/aviso/11232-2019-123036525), publicado no Diário da República, 2.ª série, n.º 129, de 9 de julho de 2019, dos seguintes trabalhadores:
 
-Ana Filipa Silva Lopes e Joana Braga Gomes Tavares.»
+[nome].»
 
 Competência subdelegada - Despacho n.º 3/DMRH/2022, de 3 de janeiro, publicado no Boletim Municipal n.º 1455, de 6 de janeiro de 2022.
 

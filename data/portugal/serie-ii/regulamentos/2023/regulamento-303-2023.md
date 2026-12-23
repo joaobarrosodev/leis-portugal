@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -149,7 +151,7 @@ d) Festa da Flor e dos Sabores (em parceria com AEP, em maio);
 
 e) Festas do Corpo de Deus/Festas da Cidade e do Concelho (maio/junho);
 
-f) Noite Branca (julho) o Festival da Moura Encantada (julho);
+f) Noite Branca (julho) o Festival da [nome] (julho);
 
 g) Sentir o Verão em Penafiel (de junho a setembro);
 
@@ -165,7 +167,7 @@ Para além de outros meios de publicidade legalmente exigíveis, a Câmara Munic
 
 ###### Artigo 4.º — Requisitos dos candidatos a produtores
 
-Podem candidatar-se a produtores à iniciativa "Mercadinhos da Nossa Terra", todos os agricultores e artesãos de Penafiel e de toda a região do Tâmega e Sousa que produzam produtos locais de qualidade, com uma pegada ecológica muito reduzida, designadamente: vinho verde, artesanato diverso, compotas e licores, doces tradicionais diversos (bolinhos de amor, pão podre, tortas de S. Martinho), subprodutos do melão casca de carvalho, nomeadamente as compotas, os snacks e os bombons, a Cebola Garrafal do Vale do Sousa e a sua semente inscrita no catálogo nacional de variedades, a Sopa seca de Duas Igrejas, Frutas e produtos hortícolas frescos, Ervas aromáticas, chás e afins.
+Podem candidatar-se a produtores à iniciativa "Mercadinhos da Nossa Terra", todos os agricultores e artesãos de Penafiel e de toda a região do Tâmega e Sousa que produzam produtos locais de qualidade, com uma pegada ecológica muito reduzida, designadamente: vinho verde, artesanato diverso, compotas e licores, doces tradicionais diversos (bolinhos de amor, pão podre, tortas de S. Martinho), subprodutos do melão casca de carvalho, nomeadamente as compotas, os snacks e os bombons, a [nome] do Vale do Sousa e a sua semente inscrita no catálogo nacional de variedades, a Sopa seca de Duas Igrejas, Frutas e produtos hortícolas frescos, Ervas aromáticas, chás e afins.
 
 ###### Artigo 5.º — Apresentação das candidaturas
 

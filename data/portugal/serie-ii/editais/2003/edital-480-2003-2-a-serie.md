@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -170,19 +172,19 @@ d) Resultado de entrevista, se julgada necessária.
 
 12 - O júri do concurso terá a seguinte constituição:
 
-Presidente - António Cipriano Afonso Pinheiro, professor catedrático da Universidade de Évora.
+Presidente - [nome], professor catedrático da Universidade de Évora.
 
 Vogais efectivos:
 
-José Paulo Pimentel Castro Coelho, professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
+[nome], professor associado do Instituto Superior de Agronomia da Universidade Técnica de Lisboa.
 
-Ricardo Carvalho Bruno Ferreira, professor-adjunto da Escola Superior Agrária de Elvas.
+[nome], professor-adjunto da Escola Superior Agrária de Elvas.
 
 Vogais suplentes:
 
-Joaquim António Belchior Mourato, administrador do Instituto Politécnico de Portalegre.
+[nome], administrador do Instituto Politécnico de Portalegre.
 
-Gonçalo Júdice Pargana Antunes Barradas, presidente do conselho directivo da Escola Superior Agrária de Elvas.
+[nome], presidente do conselho directivo da Escola Superior Agrária de Elvas.
 
 13 - O 1.º vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

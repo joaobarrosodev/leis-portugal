@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1699/2009
 
-Carolina José Alves de Amorim, Directora da Escola Básica Integrada com Jardim de Infância de Távora nomeia para o cargo de Adjunta da Directora, ao abrigo do disposto no artigo 24.º do Decreto-Lei 75/2008, de 22 de Abril, Ana Isabel Martins Ribeiro com início de funções no dia 25 de Maio de 2009.
+[nome], Directora da Escola Básica Integrada com Jardim de Infância de Távora nomeia para o cargo de Adjunta da Directora, ao abrigo do disposto no artigo 24.º do Decreto-Lei 75/2008, de 22 de Abril, [nome] com início de funções no dia 25 de Maio de 2009.
 
 12 de Junho de 2009. - A Directora, Carolina José Alves de Amorim.
 

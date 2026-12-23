@@ -37,7 +37,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -180,7 +182,7 @@ c) Ouvir os estudantes, esclarecer dúvidas no âmbito das suas competências ou
 
 d) Participar nas reuniões ordinárias da comissão pedagógica de curso ou solicitar reuniões extraordinárias, quando necessário.
 
-###### Artigo 7.º — Tutor e Mentor de Turma
+###### Artigo 7.º — Tutor e [nome]
 
 1 - Caso o curso tenha mais de duas turmas por ano, o Coordenador de Curso deve propor Tutores para cada turma. O Tutor de Turma, proposto pelo coordenador de curso, é nomeado pelo Conselho Pedagógico. O Tutor responde ao Coordenador de Ano.
 

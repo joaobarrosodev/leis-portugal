@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Para os devidos efeitos se torna público, nos termos dos artigos 45.º a 51.º 
 
 Conclusão com sucesso do período experimental:
 
-Carla Betânia Ferreira da Silva e Piedade Silva - 19,80 valores
+[nome] - 19,80 valores
 
 Nos termos do disposto na alínea a) do n.º 2 do art. 48.º da LTFP, o tempo de duração do período experimental é contado para todos os efeitos legais.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:208272396:por
 title: Portaria n.º 116/2023
 short_title: null
-summary: Prorrogação da comissão de serviço do Capitão-de-Mar-e-Guerra Nuno Miguel Bulcão Sarmento para o cargo «N-00B Deputy
-  Project Manager» no NATO Seasparrow Project Office, em Washington, nos Estados Unidos da América
+summary: Prorrogação da comissão de serviço do Capitão-de-Mar-e-Guerra [nome] para o cargo «N-00B Deputy Project Manager»
+  no NATO Seasparrow Project Office, em Washington, nos Estados Unidos da América
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, a pedido do NATO Seasparrow Project Office e ouvido o Chefe do Estado-Maior da Armada, nos termos do disposto nos artigos 1.º, 2.º, 3.º, e 5.º e no n.º 2 do artigo 6.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, na sua redação atual, o seguinte:
 
-1 - Prorrogar, por um ano, a comissão de serviço do 20486, Capitão-de-Mar-e-Guerra ENAEL Nuno Miguel Bulcão Sarmento, no cargo «N-00B Deputy Project Manager», no NATO Seasparrow Project Office, em Washington, nos Estados Unidos da América, para a qual foi nomeado através da [Portaria n.º 455/2020](https://diariodarepublica.pt/dr/detalhe/portaria/455-2020-135391637), publicada no Diário da República, 2.ª série, n.º 112, de 9 de junho de 2020.
+1 - Prorrogar, por um ano, a comissão de serviço do [número], Capitão-de-Mar-e-Guerra ENAEL [nome], no cargo «N-00B Deputy Project Manager», no NATO Seasparrow Project Office, em Washington, nos Estados Unidos da América, para a qual foi nomeado através da [Portaria n.º 455/2020](https://diariodarepublica.pt/dr/detalhe/portaria/455-2020-135391637), publicada no Diário da República, 2.ª série, n.º 112, de 9 de junho de 2020.
 
 2 - A presente portaria produz efeitos a partir de 24 de agosto de 2023.
 

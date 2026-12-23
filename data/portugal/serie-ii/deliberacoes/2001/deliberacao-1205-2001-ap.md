@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1205/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu:
 
-Moisés de Brito Correia Vaz e Maria José Alves dos Reis, técnicos de 2.ª classe de análises clínicas e de saúde pública da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de Santa Luzia de Elvas - nomeados, precedendo concurso público, para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
+[nome], técnicos de 2.ª classe de análises clínicas e de saúde pública da carreira de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de Santa Luzia de Elvas - nomeados, precedendo concurso público, para idêntico lugar do quadro de pessoal do Hospital de São Teotónio - Viseu, com exoneração das actuais funções à data de aceitação do novo lugar. (Isento de visto do Tribunal de Contas.)
 
 5 de Junho de 2001. - O Chefe de Repartição de Pessoal, António Martins da Silva.

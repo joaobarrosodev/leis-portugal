@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1927169:por
 title: Declaração de Rectificação n.º 561/2009
 short_title: null
-summary: Rectificação - renovação de CAP - Doutor Mário Júlio Pereira Bessa da Costa, da Escola Superior de Tecnologia e Gestão
-  de Oliveira do Hospital
+summary: Rectificação - renovação de CAP - Doutor [nome], da Escola Superior de Tecnologia e Gestão de Oliveira do Hospital
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 561/2009
 
-Por ter saído com inexactidão o texto do Despacho n.º 24432/2008, publicado no Diário da República, 2.ª Série, n.º 188, de 29 de Setembro de 2008, relativo à renovação de contratação Doutor Mário Júlio Pereira Bessa da Costa - rectifica-se onde se lê términos a 16 de Setembro de 2010 deve ler-se términos a 16 de Setembro de 2009.
+Por ter saído com inexactidão o texto do Despacho n.º 24432/2008, publicado no Diário da República, 2.ª Série, n.º 188, de 29 de Setembro de 2008, relativo à renovação de contratação Doutor [nome] - rectifica-se onde se lê términos a 16 de Setembro de 2010 deve ler-se términos a 16 de Setembro de 2009.
 
 17 de Fevereiro de 2009. - O Presidente, José Manuel Torres Farinha.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,8 @@ derived_material:
 validation:
   status: validated
   checked_at: '2026-10-23T15:11:31Z'
-  warnings: []
+  warnings:
+  - 'A fonte mudou o texto e os cortes de dados de particulares não encaixam nele: ficou o texto anterior.'
   errors: []
 ---
 
@@ -110,9 +113,9 @@ Assim:
 
 Nos termos da alínea d) do artigo 199.º da Constituição, e ao abrigo do artigo 37.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, conjugado com o n.º 1 do artigo 33.º do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, o Conselho de Ministros resolve:
 
-1 - Exonerar, a seu pedido, o Prof. Doutor Pedro Manuel Barbosa Veiga do cargo de gestor da Intervenção Operacional da Sociedade da Informação (IOSI).
+1 - Exonerar, a seu pedido, o Prof. [nome] do cargo de gestor da Intervenção Operacional da Sociedade da Informação (IOSI).
 
-2 - Nomear, por urgente conveniência de serviço, sob proposta do Ministro Adjunto do Primeiro-Ministro, o licenciado Francisco Jaime Batista do Paço Quesado para o cargo de gestor da (IOSI), com o estatuto de encarregado de missão, junto daquele membro do Governo, para proceder à gestão técnica, administrativa e financeira da intervenção operacional, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1.
+2 - Nomear, por urgente conveniência de serviço, sob proposta do Ministro Adjunto do Primeiro-Ministro, o licenciado [nome] para o cargo de gestor da (IOSI), com o estatuto de encarregado de missão, junto daquele membro do Governo, para proceder à gestão técnica, administrativa e financeira da intervenção operacional, nos termos do [Decreto-Lei n.º 54-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-a-2000-249799), de 7 de Abril, com a remuneração correspondente a presidente do conselho de administração de empresa pública do grupo B, nível 1.
 
 3 - Fazer corresponder o prazo para a execução da missão do gestor agora nomeado ao da vigência da respectiva intervenção operacional, incluindo o período necessário à apresentação do relatório final.
 
@@ -124,54 +127,4 @@ Nos termos da alínea d) do artigo 199.º da Constituição, e ao abrigo do arti
 
 Curriculum vitae
 
-I - Identificação
-
-Nome: Francisco Jaime Batista do Paço Quesado.
-
-Morada: [morada].
-
-Telefones: [número].
-
-e-mail: [número]
-
-Data de nascimento: [data].
-
-Estado civil: solteiro.
-
-Bilhete de identidade n.º [número].
-
-II - Habilitações académicas
-
-Licenciatura em Economia, na Faculdade de Economia da Universidade do Porto, em 1989, com uma média final de 14,4 valores.
-
-Pós-graduação em Estudos Europeus, na Faculdade de Direito da Universidade de Coimbra, em 1990, com uma média final de 15 valores.
-
-Mestrado em Gestão (MBA), na Escola de Gestão da Universidade do Porto, em 1990, com uma média final de 16 valores.
-
-Mestrado em Teoria e Ciência Política, no Instituto de Estudos Políticos da Universidade Católica Portuguesa, em 1998.
-
-III - Formação específica
-
-Formação actualizada em línguas (inglês e francês), TIC e temáticas da inovação e excelência empresarial.
-
-IV - Experiência profissional
-
-Director financeiro, administrativo e de controlo de gestão de várias empresas e unidades de negócio do Grupo Amorim, entre 1990 e 1997.
-
-Gestor das áreas de empresas e relações internacionais da AEP Associação Empresarial de Portugal, entre 1997 e 2000.
-
-Director-geral da AINP - Agência para o Investimento no Norte de Portugal, desde 2000.
-
-Assistente da Faculdade de Economia da Universidade do Porto, entre 1989 e 1994, onde leccionou a cadeira de Microeconomia.
-
-Assistente convidado da Universidade Católica do Porto, entre 1991 e 1995, onde leccionou, na licenciatura e pós-graduação em Gestão, as cadeiras de Planeamento Estratégico e Estratégia Empresarial.
-
-Assistente do Instituto Superior de Administração e Gestão do Porto, entre 1990 e 2000, onde leccionou a cadeira de Gestão Previsional.
-
-Formador na área de Planeamento e Estratégia Empresarial em vários cursos, simpósios, seminários e workshops desde 1990, em Portugal e no estrangeiro.
-
-V - Actividades complementares
-
-Participante, como orador, em inúmeros seminários sobre inovação, competitividade, excelência empresarial e sociedade da informação.
-
-Colaborador habitual de jornais (Expresso, Diário Económico) e revistas (Cadernos de Economia, Empresas), nas áreas da inovação, competitividade e excelência empresarial.
+[…]

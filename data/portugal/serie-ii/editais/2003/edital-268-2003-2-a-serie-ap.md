@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,7 +158,7 @@ O presente Regulamento entrará em vigor 5 dias após a sua publicação na 2.ª
 
 Para constar se publica o presente e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu, José António Cunha, director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu, [nome], director do Departamento Administrativo e Financeiro, o subscrevi.
 
 27 de Fevereiro de 2003. - A Presidente da Câmara, Maria Amélia Macedo Antunes.
 

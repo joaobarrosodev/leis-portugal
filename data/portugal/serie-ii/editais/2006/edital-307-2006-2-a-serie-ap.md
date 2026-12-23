@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 307/2006 (2.ª série) - AP
 
-Edital n.º 307/2006 (2.ª série) - AP. - Carlos Augusto Boticas Teixeira, presidente da Junta de Freguesia de Cavês, do município de Cabeceiras de Bastos, torna público que a Junta de Freguesia de Cavês, em sua reunião ordinária de 1 de Abril de 2006, deliberou, após análise da proposta de regulamento de taxas e licenças, e em conformidade com o disposto no n.º 1 do artigo 118.º do Código do Procedimento Administrativo, submeter à apreciação pública para recolha de sugestões e ou reclamações, pelo prazo de 30 dias a partir da data de publicação do presente edital na 2.ª série no Diário da República.
+Edital n.º 307/2006 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia de Cavês, do município de Cabeceiras de Bastos, torna público que a Junta de Freguesia de Cavês, em sua reunião ordinária de 1 de Abril de 2006, deliberou, após análise da proposta de regulamento de taxas e licenças, e em conformidade com o disposto no n.º 1 do artigo 118.º do Código do Procedimento Administrativo, submeter à apreciação pública para recolha de sugestões e ou reclamações, pelo prazo de 30 dias a partir da data de publicação do presente edital na 2.ª série no Diário da República.
 
 Durante aquele período a propsota de regulamento poderá ser consultada na Secretaria desta Junta de Freguesia, dentro das horas do expediente e sobre ele serem formuladas por escrito, as observações tidas por convenientes, dirigidas ao presidente da Junta de Freguesia.
 

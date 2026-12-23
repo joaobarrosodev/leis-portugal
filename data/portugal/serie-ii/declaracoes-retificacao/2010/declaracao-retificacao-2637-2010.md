@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2637/2010
 
-Por ter saído com inexactidão o n.º 10 do aviso n.º 25718/2010, publicado no Diário da República, 2.ª série, n.º 238, de 10 de Dezembro de 2010, rectifica-se que onde se lê «sita na morada atrás referida» deve ler-se «sita na Avenida da República, 79, 1069-218 Lisboa».
+Por ter saído com inexactidão o n.º 10 do aviso n.º 25718/2010, publicado no Diário da República, 2.ª série, n.º 238, de 10 de Dezembro de 2010, rectifica-se que onde se lê «sita na morada atrás referida» deve ler-se «sita na Avenida [morada], [morada] Lisboa».
 
 O prazo para a apresentação de candidaturas estabelecido no n.º 1 do aviso n.º 25718/2010 recomeça a sua contagem a partir da presente publicação.
 

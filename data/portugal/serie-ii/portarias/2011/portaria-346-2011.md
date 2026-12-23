@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1332300:por
 title: Portaria n.º 346/2011
 short_title: null
-summary: Nomeação do sargento-chefe MMT José Luís Machado Torres Barroso para o cargo de amanuense/arquivista - Gabinete Conjunto
-  do Adido de Defesa na Cidade da Praia
+summary: Nomeação do sargento-chefe MMT [nome] para o cargo de amanuense/arquivista - Gabinete Conjunto do Adido de Defesa
+  na Cidade da Praia
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,9 +107,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, com a nova redacção que lhe foi dada pelas Portarias n.os [1108/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1108-2000-593536), de 27 de Novembro, [743/2004](https://diariodarepublica.pt/dr/detalhe/portaria/743-2004-517596), de 30 de Junho (todas publicadas no Diário da República, 1.ª série-B), e 117/2010, de 2 de Fevereiro, publicada no Diário da República, 2.ª série, n.º 34, de 18 de Fevereiro:
 
-1 - Exonerar o sargento-ajudante H (127978) Carlos Manuel da Costa Vieira do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal na Cidade da Praia, República de Cabo Verde, para o qual foi nomeado pela portaria n.º 407/2008, de 17 de Julho de 2007, publicado no Diário da República, 2.ª série, n.º 70, 9 de Abril de 2008.
+1 - Exonerar o sargento-ajudante H ([número]) [nome] do cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal na Cidade da Praia, República de Cabo Verde, para o qual foi nomeado pela portaria n.º 407/2008, de 17 de Julho de 2007, publicado no Diário da República, 2.ª série, n.º 70, 9 de Abril de 2008.
 
-2 - Nomear o sargento-chefe MMT (039604-E) José Luís Machado Torres Barroso para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal na Cidade da Praia, República de Cabo Verde.
+2 - Nomear o sargento-chefe MMT ([número]) [nome] para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal na Cidade da Praia, República de Cabo Verde.
 
 A presente portaria produz efeitos a partir de 12 de Julho de 2010. (Isenta de visto do Tribunal de Contas.)
 

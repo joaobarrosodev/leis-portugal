@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ a) Os estudantes que tenham estado inscritos e matriculados num curso superior n
 
 b) Os estudantes que tenham estado matriculados e inscritos em estabelecimentos de ensino superior estrangeiro e que façam prova da titularidade de um grau ou matrícula no ensino superior estrangeiro num curso definido como superior pela legislação do país em causa, e que demonstrem curricularmente possuir competências académicas e profissionais adequadas ao ingresso e progressão no curso de Licenciatura em Enfermagem;
 
-3 - Podem requerer o reingresso os estudantes que tenham estado matriculados e inscritos na Escola Superior de Enfermagem de Coimbra bem como nas ex-escolas Superior de Enfermagem de Bissaya Barreto e Superior de Enfermagem Dr. Ângelo da Fonseca.
+3 - Podem requerer o reingresso os estudantes que tenham estado matriculados e inscritos na Escola Superior de Enfermagem de Coimbra bem como nas ex-escolas Superior de Enfermagem de Bissaya Barreto e Superior de Enfermagem Dr. [nome].
 
 4 - O requerimento está sujeito aos emolumentos fixados pela Escola Superior de Enfermagem de Coimbra.
 

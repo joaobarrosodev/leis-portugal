@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,13 +100,13 @@ Considerando o teor do parecer emitido pelo Conselho Coordenador de Avaliação 
 
 Determino ao abrigo do disposto no n.º 2 e 3 do artigo 48.º e nos termos e com os fundamentos do [Despacho n.º 1/2010](https://diariodarepublica.pt/dr/detalhe/despacho/1-2010-1948824), a alteração da posição remuneratória do seguinte funcionário:
 
-José Luís Pinheiro Pimentinha - fica posicionado na 2.ª posição remuneratória, nível remuneratório 7 da carreira de Assistente Técnico.
+[nome] - fica posicionado na 2.ª posição remuneratória, nível remuneratório 7 da carreira de Assistente Técnico.
 
 Considerando o n.º 7 do artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, e considerando a inexistência de lei especial em contrário, a presente alteração do posicionamento remuneratório reporta-se a 1 de Janeiro de 2010;
 
 Ao presente despacho junta-se extracto da acta da reunião do Conselho Coordenador de Avaliação com o parecer fundamentado da alteração do posicionamento remuneratório emitido.
 
-"Considerando o estipulado no n.º 1 do Artigo 48.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, o Conselho Coordenador de Avaliação, apreciou a alteração do posicionamento remuneratório para a posição imediatamente a seguir à que se encontrava em 31 de Dezembro de 2009, do Assistente Técnico José Luís Pinheiro Pimentinha.
+"Considerando o estipulado no n.º 1 do Artigo 48.º, da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, o Conselho Coordenador de Avaliação, apreciou a alteração do posicionamento remuneratório para a posição imediatamente a seguir à que se encontrava em 31 de Dezembro de 2009, do Assistente Técnico [nome].
 
 Verificou que:
 

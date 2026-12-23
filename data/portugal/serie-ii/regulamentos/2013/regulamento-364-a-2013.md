@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -266,7 +268,7 @@ O PNRVT tem início junto à barragem de Foz Tua, prolongando-se para norte, ao 
 
 No município de Alijó, o PNRVT perfaz um total de 5454 ha tendo origem na barragem e prolonga-se para norte, ao longo do vale do Tua, abrangendo, em parte ou na totalidade, as freguesias de Canedo (6 ha), S. Mamede de Riba Tua (1399 ha), Alijó (457 ha), Amieiro (639 ha) e Carlão (1740 ha), virando depois para NO, ao longo do vale do Tinhela (margem direita), pelas freguesias de Carlão, Santa Eugénia (526 ha), Pegarinhos (657 ha) e Pópulo (apenas 30 ha), entrando em seguida no município de Murça.
 
-O município de Murça inclui 2983 ha na área do PNRVT. O limite inicia-se no vale do Tinhela (margem esquerda), abrangendo as zonas ribeirinhas das freguesias de Folhoso (244 ha), Murça (56 ha), Noura (684 ha) e Candedo (1527 ha), até à foz do Tinhela. Em seguida, prossegue para norte, numa estreita faixa que abrange parte da freguesia de Candedo (na fronteira com o município de Mirandela), Noura e Palheiros (472 ha), de forma a incluir algumas áreas de valor patrimonial relevantes (Castro de Palheiros).
+O município de Murça inclui 2983 ha na área do PNRVT. O limite inicia-se no vale do Tinhela (margem esquerda), abrangendo as zonas ribeirinhas das freguesias de Folhoso (244 ha), Murça (56 ha), Noura (684 ha) e Candedo (1527 ha), até à foz do Tinhela. Em seguida, prossegue para norte, numa estreita faixa que abrange parte da freguesia de Candedo (na fronteira com o município de Mirandela), [nome] (472 ha), de forma a incluir algumas áreas de valor patrimonial relevantes (Castro de Palheiros).
 
 No município de Mirandela, estão incluídos 5122 ha, na sua maioria correspondendo a parte das freguesias ribeirinhas do Tua mas, nalguns casos (e.g. Abreiro, Avidagos) abrangendo também áreas mais afastadas do rio, de forma a englobar áreas relevantes (a nível natural e ou patrimonial) próximas. Assim, a partir da foz do Tinhela, o limite retorna ao vale do Tua, pela margem direita, abrangendo as freguesias de Abreiro (1998 ha), Avidagos (62 ha), Navalho (521 ha), Barcel (409 ha), Valverde (1170 ha), Marmelos (721 ha), Mirandela (141 ha), Sucçães (40 ha) e Cabanelas (2 ha) até um pouco acima da confluência dos rios Rabaçal e Tuela, continuando o curso do rio Tua pela margem esquerda até à fronteira com o município de Vila Flor. Neste percurso, segue ao longo das freguesias de Sucçães, Mirandela, S. Salvador (6 ha), Marmelos, Frechas (52 ha) e Valverde.
 

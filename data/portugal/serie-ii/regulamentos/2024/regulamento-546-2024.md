@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,7 +160,7 @@ g) Indicar um diretor técnico a quem, entre o mais, compete assumir a direção
 
 4 - Sem prejuízo de outras que venham a surgir, constituem instalação desportiva municipal:
 
-a) Campo Municipal Agostinho Pereira Carreira;
+a) Campo Municipal [nome];
 
 b) Campos de Ténis Municipais.
 
@@ -168,7 +170,7 @@ d) Piscinas Municipais Cobertas e Descobertas;
 
 e) Polidesportivo de Carvoeiro;
 
-f) Polidesportivo Mário Coluna (Cerejal);
+f) Polidesportivo [nome] (Cerejal);
 
 g) Campo Padel;
 

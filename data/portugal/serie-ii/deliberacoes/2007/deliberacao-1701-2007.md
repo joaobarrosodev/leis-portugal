@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1070198:por
 title: Deliberação n.º 1701/2007
 short_title: null
-summary: Reclassificação profissional de Fernanda Nazaré Miranda de Vilhena Marcelino para a categoria de técnico superior
-  de 1.ª classe
+summary: Reclassificação profissional de [nome] para a categoria de técnico superior de 1.ª classe
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,6 +92,6 @@ validation:
 
 # Deliberação n.º 1701/2007
 
-Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I. P., de 1 de Junho de 2007, foi autorizada a reclassificação profissional de Fernanda Nazaré Miranda de Vilhena Marcelino para a categoria de técnico superior de 1.ª classe, com efeitos a 1 de Junho de 2007, de acordo com o n.º 1 do artigo 18.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, na redacção conferida pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
+Por deliberação do conselho directivo da Administração Regional de Saúde do Norte, I. P., de 1 de Junho de 2007, foi autorizada a reclassificação profissional de [nome] para a categoria de técnico superior de 1.ª classe, com efeitos a 1 de Junho de 2007, de acordo com o n.º 1 do artigo 18.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, na redacção conferida pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
 
 7 de Agosto de 2007. - A Vogal do Conselho Directivo, Maria Suzete dos Santos Gonçalves.

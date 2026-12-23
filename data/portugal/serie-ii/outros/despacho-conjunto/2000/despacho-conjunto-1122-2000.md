@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Despacho conjunto n.º 1122/2000. - Considerando o disposto no artigo 1.º do [Decreto-Lei n.º 392/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-1999-670992), de 1 de Outubro;
 
-Considerando que Maria Fernandes Marques de Jesus, assessora do quadro de pessoal do Instituto de Gestão e Alienação do Património Habitacional do Estado, exerceu ininterruptamente funções de direcção e chefia na administração pública de Macau no período compreendido entre 16 de Junho de 1989 e 1 de Março de 1998;
+Considerando que [nome], assessora do quadro de pessoal do Instituto de Gestão e Alienação do Património Habitacional do Estado, exerceu ininterruptamente funções de direcção e chefia na administração pública de Macau no período compreendido entre 16 de Junho de 1989 e 1 de Março de 1998;
 
 Considerando que, nos termos do n.º 1 do artigo 2.º e dos n.os 1 e 3 do artigo 3.º do citado diploma legal, reúne os requisitos exigidos para o provimento na categoria de assessor principal e requereu a criação do respectivo lugar;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ Declaração de rectificação n.º 650/2009
 
 Por ter sido publicada com inexactidão a deliberação n.º 538/2009, de 5 de Fevereiro, mediante a qual se procede à revogação de delegação de competências e à delegação de competências, relativas às Secções de Processo Executivo de Lisboa I e II e Porto I e II, publicada no Diário da República, 2.ª série, n.º 37, de 23 de Fevereiro de 2009, rectifica-se que:
 
-Onde se lê: "O Conselho Directivo - José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco - Teresa Paula Mota Raimundo.", deve ler-se: "O Conselho Directivo - José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco."
+Onde se lê: "O Conselho Directivo - [nome] - [nome] - [nome] - [nome].", deve ler-se: "O Conselho Directivo - [nome] - [nome] - [nome]."
 
-23 de Fevereiro de 2009. - O Conselho Directivo: José Augusto Antunes Gaspar - Nelson da Silva Ferreira - Joaquina Maria Franco.
+23 de Fevereiro de 2009. - O Conselho Directivo: [nome] - [nome] - [nome].

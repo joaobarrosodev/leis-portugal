@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,6 +91,6 @@ validation:
 
 Deliberação n.º 2093/2004 - AP. - Por deliberação do conselho de administração do Centro Hospitalar de Lisboa (Zona Central) de 7 de Outubro de 2004:
 
-Dr.ª Beatriz Maria de Lacerda Melo Ferreira - autorizada a promoção à categoria de assistente graduada de anestesiologia, por avaliação curricular, de harmonia com o disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
+Dr.ª [nome] - autorizada a promoção à categoria de assistente graduada de anestesiologia, por avaliação curricular, de harmonia com o disposto na alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março.
 
 14 de Outubro de 2004. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

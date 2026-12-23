@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 1305/2002
 
-Deliberação n.º 1305/2002. - A firma Janssen Farmacêutica Portugal, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento Prepulsid Quicklet, comprimido dispersível de 5 mg, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com os registos n.os 3090982, 3091089 e 3091188.
+Deliberação n.º 1305/2002. - A firma Janssen Farmacêutica Portugal, Lda., é titular da autorização de introdução no mercado (AIM) do medicamento [nome], comprimido dispersível de 5 mg, concedida em 9 de Fevereiro de 2000, consubstanciada na autorização com os registos n.os 3090982, 3091089 e 3091188.
 
-A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento Prepulsid Quicklet, comprimido dispersível de 5 mg, nas apresentações blister-16 unidades, blister-28 unidades e blister-56 unidades.
+A titular da AIM vem solicitar a sua revogação, uma vez que deixou de ter interesse no medicamento [nome], comprimido dispersível de 5 mg, nas apresentações blister-16 unidades, blister-28 unidades e blister-56 unidades.
 
-Assim, a pedido da sociedade Janssen Farmacêutica Portugal, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Prepulsid Quicklet, comprimido dispersível de 5 mg, consubstanciada nos registos n.os 3090982, 3091089 e 3091188, e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade Janssen Farmacêutica Portugal, Lda., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento [nome], comprimido dispersível de 5 mg, consubstanciada nos registos n.os [número], [número] e [número], e anular os respectivos registos no INFARMED.
 
 12 de Julho de 2002. - Pelo Conselho de Administração: Vasco Maria, presidente - Rogério Gaspar, vice-presidente - Emília Alves, vogal.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 2003/2004 (2.ª série)
 
-Edital n.º 2003/2004 (2.ª série). - Abílio Lima de Carvalho, professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
+Edital n.º 2003/2004 (2.ª série). - [nome], professor catedrático e presidente do Instituto Politécnico de Viana do Castelo, faz saber que:
 
 1 - Em conformidade com o [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, encontra-se aberto, pelo prazo de 30 dias, concurso de provas públicas com vista ao recrutamento de um professor-coordenador para o subgrupo disciplinar de Antropologia, História e Geografia e Ecologia Humana, para provimento de um lugar do quadro do pessoal docente da Escola Superior de Tecnologia e Gestão, aprovado pela [Portaria n.º 376/96](https://diariodarepublica.pt/dr/detalhe/portaria/376-1996-406574), de 20 de Agosto.
 
@@ -136,10 +138,10 @@ Presidente - Prof. Doutor Abílio Lima de Carvalho, presidente do Instituto Poli
 
 Vogais:
 
-Doutora Rosa Fernanda Moreira da Silva, professora catedrática do Departamento de Geografia da Faculdade de Letras da Universidade do Porto.
+Doutora [nome], professora catedrática do Departamento de Geografia da Faculdade de Letras da Universidade do Porto.
 
-Doutor Joaquim Manuel Pantoja Nazareth, professor catedrático da Faculdade de Ciências Sociais da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Sociais da Universidade Nova de Lisboa.
 
-Doutor João Carlos de Freitas Arriscado Nunes, professor associado da Faculdade de Economia da Universidade de Coimbra.
+Doutor [nome], professor associado da Faculdade de Economia da Universidade de Coimbra.
 
 30 de Novembro de 2004. - O Presidente, A. Lima de Carvalho.

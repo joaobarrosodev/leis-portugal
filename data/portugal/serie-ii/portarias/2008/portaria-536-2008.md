@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2066189:por
 title: Portaria n.º 536/2008
 short_title: null
-summary: Abate ao quadro permanente do tenente MED NIM 01506194, Paulo Jorge Rodrigues Monteiro
+summary: Abate ao quadro permanente do tenente [nome] [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Portaria n.º 536/2008
 
-Por portaria de 24 de Abril de 2008 do ajudante-general do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007, de 22 de Setembro de 2006, do GEN CEME, inserto no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, foi abatido aos quadros permanentes o TEN MED NIM 01506194, Paulo Jorge Rodrigues Monteiro, do HMR-2, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 22 de Abril de 2008.
+Por portaria de 24 de Abril de 2008 do ajudante-general do Exército, no uso da delegação de competências conferida pelo despacho n.º 4316/2007, de 22 de Setembro de 2006, do GEN CEME, inserto no Diário da República, 2.ª série, n.º 49, de 9 de Março de 2007, foi abatido aos quadros permanentes o TEN MED NIM [número], [nome], do HMR-2, nos termos da alínea c) do n.º 1 do artigo 170.º do EMFAR, a partir de 22 de Abril de 2008.
 
 13 de Maio de 2008.- O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

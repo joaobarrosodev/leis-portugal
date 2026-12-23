@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1178,7 +1180,7 @@ Iluminação, apoios, luminárias, lâmpadas:
 
 A - Zonas Urbanas (Redes Aéreas e Subterrâneas):
 
-A 1 - Iluminância e Uniformidades Globais Recomendadas:
+A 1 - [nome]:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/02/029000000/0765407670.pdf)
 
@@ -1186,11 +1188,11 @@ A 2 - Lâmpadas:
 
 De arruamentos:
 
-Tipo Master SON PIA da Philips ou equivalente de 150 W e 250 W.
+Tipo [nome] ou equivalente de 150 W e 250 W.
 
 De jardim:
 
-Tipo Master SON PIA da Philips ou equivalente de 150 W.
+Tipo [nome] ou equivalente de 150 W.
 
 A 3 - Balastros:
 

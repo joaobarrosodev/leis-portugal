@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,19 +96,19 @@ O Conselho dos Julgados de Paz, reunido em Pleno, na sessão de 27.09.2019 aprov
 
 Julgado de Paz de Agrupamento de concelhos sediado em Oliveira do Bairro:
 
-Juíza de Paz, Dr.ª Maria Isabel de Sousa Correia Belém.
+Juíza de Paz, Dr.ª [nome].
 
 Julgado de Paz de Agrupamento de Cantanhede/Montemor-o-Velho/Mira:
 
-Juíza de Paz, Dr.ª Joana Rita Oliveira Sampaio.
+Juíza de Paz, Dr.ª [nome].
 
 Julgado de Paz de Agrupamento do Oeste:
 
-Juíza de Paz, Dr.ª Sónia Isabel Dos Santos Pinheiro.
+Juíza de Paz, Dr.ª [nome].
 
 Julgado de Paz de Cascais:
 
-Juíza de Paz interina no Julgado de Paz de Cascais, Dr.ª Maria Elena Burgoa Y Arenales Macedo Dias.
+Juíza de Paz interina no Julgado de Paz de Cascais, Dr.ª [nome].
 
 3 de outubro de 2019. - A Presidente, em exercício do Conselho dos Julgados de Paz, Maria Paula da Graça Cardoso
 

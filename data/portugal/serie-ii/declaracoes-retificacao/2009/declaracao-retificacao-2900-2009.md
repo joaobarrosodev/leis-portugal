@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,17 +143,17 @@ EP - experiência profissional.
 
 9 - Júri do concurso:
 
-Presidente - Helena Maria Leite de Matos Silva Gil Moreira, vice-presidente do conselho directivo da ESEL.
+Presidente - [nome], vice-presidente do conselho directivo da ESEL.
 
-1.º vogal efectivo - Maria Isabel Velasco, secretário da ESEL.
+1.º vogal efectivo - [nome], secretário da ESEL.
 
-2.º vogal efectivo - José Manuel Rito Coruchinho, encarregado operacional da ESEL.
+2.º vogal efectivo - [nome], encarregado operacional da ESEL.
 
-1.º vogal suplente - Isaura dos Anjos Pinheiro Fernandes, coordenadora técnica da ESEL.
+1.º vogal suplente - [nome], coordenadora técnica da ESEL.
 
-2.º vogal suplente - Márcia Maria Martins Ramos, assistente técnica da ESEL.
+2.º vogal suplente - [nome], assistente técnica da ESEL.
 
-10 - As actas do júri estão disponíveis na Secção de Pessoal da ESEL, sita na Avenida do Brasil, 53-B, 1700-063 Lisboa.
+10 - As actas do júri estão disponíveis na Secção de Pessoal da ESEL, sita na Avenida [morada], [morada] Lisboa.
 
 11 - Forma de apresentação das candidaturas: a formalização das candidaturas é obrigatoriamente realizada mediante o formulário de candidatura ao procedimento concursal, aprovado pelo despacho n.º 11321/2009, da directora-geral da DGAEP, publicado no Diário da República, 2.ª série, n.º 89, de 8 de Maio de 2009, disponível no site da ESEL (www.esel.pt). A apresentação da candidatura pode ser efectuada por correio, sob registo e com aviso de recepção, para a morada da Escola Superior de Enfermagem de Lisboa, Avenida do Brasil, 53-B, 1700-063 Lisboa, ou via correio electrónico, através do endereço recursoshumanos@esel.pt, até ao termo do prazo fixado. Em caso de opção pelo correio electrónico, os documentos deverão ser, igualmente, datados e assinados, podendo ser remetidos em formato digital (pdf). Pode ainda entregar-se a candidatura pessoalmente naquela morada - das 9 horas e 30 minutos às 12 horas e 30 minutos e das 14 às 17 horas.
 

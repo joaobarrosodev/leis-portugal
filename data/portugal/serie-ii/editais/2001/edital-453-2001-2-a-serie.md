@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -158,12 +160,12 @@ f) Documento comprovativo de terem satisfeito a Lei do Serviço Militar.
 
 11 - O júri é constituído por:
 
-Presidente - Doutora Teresa Maria Sena de Vasconcelos, professora-coordenadora da Escola Superior de Educação de Lisboa.
+Presidente - Doutora [nome], professora-coordenadora da Escola Superior de Educação de Lisboa.
 
 Vogais:
 
-Doutor Armindo José Rodrigues, professor-coordenador da Escola Superior de Educação de Lisboa.
+Doutor [nome], professor-coordenador da Escola Superior de Educação de Lisboa.
 
-Doutora Maria Emília Monteiro Nabuco, equiparada a professora-coordenadora da Escola Superior de Educação de Lisboa.
+Doutora [nome], equiparada a professora-coordenadora da Escola Superior de Educação de Lisboa.
 
 14 de Maio de 2001. - A Presidente do Conselho Directivo, Amália da Conceição Garrido Bárrios.

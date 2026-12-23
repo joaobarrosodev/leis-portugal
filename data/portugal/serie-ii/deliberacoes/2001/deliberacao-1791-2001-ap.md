@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Deliberação n.º 1791/2001 - AP. - Por deliberação de 31 de Agosto de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Maria Lucília Vaz Neves - nomeada definitivamente, em resultado de concurso, técnica de análises clínicas e de saúde pública especialista da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos a 31 de Agosto de 2001, ficando exonerada da categoria anterior a partir desta data.
+[nome] - nomeada definitivamente, em resultado de concurso, técnica de análises clínicas e de saúde pública especialista da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos a 31 de Agosto de 2001, ficando exonerada da categoria anterior a partir desta data.
 
-Helena Maria Almeida Alaiz Santos - nomeada definitivamente, em resultado de concurso, assistente principal do ramo de genética da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos a 31 de Agosto de 2001, ficando exonerada da categoria anterior a partir desta data.
+[nome] - nomeada definitivamente, em resultado de concurso, assistente principal do ramo de genética da carreira do pessoal técnico de diagnóstico e terapêutica do quadro deste Centro, com efeitos a 31 de Agosto de 2001, ficando exonerada da categoria anterior a partir desta data.
 
 31 de Agosto de 2001. - A Chefe de Divisão de Gestão de Recursos Humanos, em regime de substituição, Ana Luísa Figueiras.

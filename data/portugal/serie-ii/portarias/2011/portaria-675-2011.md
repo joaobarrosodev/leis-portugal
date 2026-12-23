@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2654268:por
 title: Portaria n.º 675/2011
 short_title: null
-summary: Promoção ao posto de MAJ do MAJG TODCI 076347-A, Luís Manuel Mosca Ribeiro
+summary: Promoção ao posto de MAJ do MAJG TODCI [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,16 +102,16 @@ Quadro de Oficiais TODCI
 
 Major:
 
-MAJG TODCI, ADCN 076347-A Luís Manuel Mosca Ribeiro - COA
+MAJG TODCI, ADCN [número] [nome] - COA
 
 Mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, pelo que não ocupa a vaga no respectivo quadro especial.
 
 Conta a antiguidade e os efeitos administrativos desde 29 Jan 2008.
 
-Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TODCI 076354-D Fernando Paulo Serra lopes.
+Fica colocado na respectiva lista de antiguidades à esquerda do MAJ TODCI [número] [nome] lopes.
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 Ago.
 
-8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+8 de Julho de 2011. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204966592

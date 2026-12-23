@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 231/2023
 
-Por ter sido publicado com inexatidão o [Aviso n.º 3230/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3230-2023-207483779), no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, torna-se público que, no ponto 13, onde se lê «Professor Doutor Francisco Mondragão Rodrigues, Professor Coordenador do Instituto Politécnico do Porto.» deve ler-se «Professor Doutor Francisco Mondragão Rodrigues, Professor Coordenador do Instituto Politécnico de Portalegre.»
+Por ter sido publicado com inexatidão o [Aviso n.º 3230/2023](https://diariodarepublica.pt/dr/detalhe/aviso/3230-2023-207483779), no Diário da República, 2.ª série, n.º 33, de 15 de fevereiro de 2023, torna-se público que, no ponto 13, onde se lê «Professor Doutor [nome], Professor Coordenador do Instituto Politécnico do Porto.» deve ler-se «Professor Doutor [nome], Professor Coordenador do Instituto Politécnico de Portalegre.»
 
 15 de março de 2023. - O Presidente do Instituto Politécnico de Bragança, Prof. Doutor Orlando Isidoro Afonso Rodrigues.
 

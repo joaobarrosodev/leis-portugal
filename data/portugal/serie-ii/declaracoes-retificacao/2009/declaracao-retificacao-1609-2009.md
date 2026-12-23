@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os efeitos previstos no n.º9 do artigo 21.º da Portaria 83-A/2009 de 22-0
 
 Para o referido efeito republica-se a constituição do júri na íntegra:
 
-Presidente: Dr.ª Ângela Maria Ribeiro Soares, Técnica Superior;
+Presidente: Dr.ª [nome], Técnica Superior;
 
-Vogais efectivos: Arq.to João Augusto da Cruz Brás, Técnico Superior/Arquitecto e Dr. Fernando José Aleixo, Chefe de Divisão Administrativa e Financeira;
+Vogais efectivos: Arq.to [nome], Técnico Superior/Arquitecto e Dr. [nome], Chefe de Divisão Administrativa e Financeira;
 
-Vogais suplentes: engenheira Angelina Maria Pereira da Cunha, Chefe de Divisão de Abastecimento Público, Ambiente e Serviços Urbanos e Dr.ª Clara Sofia Pires Veiga Afonso, Técnica Superior.
+Vogais suplentes: engenheira [nome], Chefe de Divisão de Abastecimento Público, Ambiente e Serviços Urbanos e Dr.ª [nome], Técnica Superior.
 
 Rectifica-se ainda, os pontos 9.1.3 e 9.2.3.
 

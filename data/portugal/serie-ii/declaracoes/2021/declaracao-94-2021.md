@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Alteração por adaptação do Plano Diretor Municipal de Arronches
 
 Fermelinda de Jesus Pombo Carvalho, Presidente da Câmara Municipal de Arronches, declara, para os efeitos consignados no [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio (Regime Jurídico de Instrumentos de Gestão Territorial - RJIGT), ter sido aprovada, por maioria, a Alteração por Adaptação do Plano Diretor Municipal de Arronches (PDM), com o seguinte teor da deliberação tomada:
 
-«A Senhora Presidente apresentou uma informação da Divisão de Obras e Serviços urbanos comunicando a necessidade de integrar os Planos de Ordenamento do Parque Natural da Serra de S. Mamede e da Albufeira da Barragem do Caia no Regulamento do Plano Diretor Municipal de Arronches, conforme dispõe o [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio. A integração daqueles instrumentos de planeamento processa-se através da aprovação de uma alteração por adaptação ao PDM, documento que aqui se considera como transcrito e fica arquivado na pasta anexa ao presente livro de atas, sob o n.º 35, que transpõe para este último o conteúdo daqueles instrumentos de planeamento. Após uma troca de impressões, em que se considerou não fazer sentido esta obrigação legal, foi deliberado, por maioria, com a abstenção do Senhor Vereador Carlos Rodrigues e os votos favoráveis dos restantes membros, aprovar a alteração em causa e remeter o processo à Assembleia Municipal para posterior transmissão à Comissão de Coordenação e Desenvolvimento Regional do Alentejo.»
+«A Senhora Presidente apresentou uma informação da Divisão de Obras e Serviços urbanos comunicando a necessidade de integrar os Planos de Ordenamento do Parque Natural da Serra de S. Mamede e da Albufeira da Barragem do Caia no Regulamento do Plano Diretor Municipal de Arronches, conforme dispõe o [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio. A integração daqueles instrumentos de planeamento processa-se através da aprovação de uma alteração por adaptação ao PDM, documento que aqui se considera como transcrito e fica arquivado na pasta anexa ao presente livro de atas, sob o n.º 35, que transpõe para este último o conteúdo daqueles instrumentos de planeamento. Após uma troca de impressões, em que se considerou não fazer sentido esta obrigação legal, foi deliberado, por maioria, com a abstenção do Senhor [nome] e os votos favoráveis dos restantes membros, aprovar a alteração em causa e remeter o processo à Assembleia Municipal para posterior transmissão à Comissão de Coordenação e Desenvolvimento Regional do Alentejo.»
 
 Paços do Município de Arronches, 16 de julho de 2021. - A Presidente da Câmara, Fermelinda de Jesus Pombo Carvalho.
 
@@ -130,7 +132,7 @@ Artigo 5.º
 
 Áreas não abrangidas por níveis de proteção
 
-As áreas urbanas, os aglomerados rurais e os espaços de indústria extrativa, tal como identificados nos instrumentos de Gestão Territorial em vigor à data da publicação do POPNSS Mamede, são Áreas não abrangidas por níveis de proteção.
+As áreas urbanas, os aglomerados rurais e os espaços de indústria extrativa, tal como identificados nos instrumentos de Gestão Territorial em vigor à data da publicação do POPNSS [nome], são Áreas não abrangidas por níveis de proteção.
 
 Artigo 12.º
 
@@ -416,7 +418,7 @@ b) Estão sujeitas a autorização do ICNF, de acordo com o regulamento específ
 
 9 - No Parque Natural da Serra de S. Mamede constituem Áreas de intervenção específica onde deverão ocorrer ações conducentes à recuperação de habitats, à manutenção de usos com interesse para a conservação da natureza, à promoção da investigação científica e da educação ambiental, bem como de desenvolvimento local e ocorrem em duas tipologias:
 
-1) Áreas de intervenção específica para a conservação da natureza e da biodiversidade destinadas à realização de ações de manutenção, recuperação e gestão de habitats que se apresentem degradados ou que apresentem interesse e valor para a promoção da investigação científica ou de educação ambiental. Monte Rei, Rio Xévora, Vale Lourenço/Ribeira de Arronches, Monte Nasce Água/Ribeira de Soverete, Ribeira de S. Pedro, Penhas da Botilheira, Serra do Almo, Serra do Monte Novo, Carcavão/Serra de Louções; Serra da Pedra Torta, Estrada de Portalegre/Alegrete.
+1) Áreas de intervenção específica para a conservação da natureza e da biodiversidade destinadas à realização de ações de manutenção, recuperação e gestão de habitats que se apresentem degradados ou que apresentem interesse e valor para a promoção da investigação científica ou de educação ambiental. Monte Rei, Rio Xévora, Vale Lourenço/Ribeira de Arronches, Monte Nasce Água/Ribeira de Soverete, Ribeira de S. Pedro, Penhas da Botilheira, Serra do Almo, Serra do Monte Novo, Carcavão/Serra de Louções; Serra da [nome], Estrada de Portalegre/Alegrete.
 
 2) Áreas de intervenção específica para a valorização cultural e patrimonial destinadas à realização de ações conducentes à valorização do património arquitetónico e arqueológico e de recuperação das estruturas tradicionais e sua vocação para o turismo como atividade de suporte da economia local: Alegrete.
 

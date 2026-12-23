@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,32 +86,32 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do número 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente em conformidade com o previsto na alínea e) do artigo 216.º do mesmo Estatuto, os seguintes guardas-marinhas da classe de Marinha:
 
-21401 Pedro Torres dos Santos Vacas de Carvalho
+[número] [nome]
 
-23202 Duarte Franco Rainha do Amaral Pessoa
+[número] [nome]
 
-24101 Pedro Fernando de Sousa Vieira
+[número] [nome]
 
-25001 Pedro Miguel de Sousa Henriques Vitorino
+[número] [nome]
 
-23101 Alexandre Manuel Oliveira de Sousa Robalo
+[número] [nome]
 
-25101 Flávio André Pereira Eusébio
+[número] [nome]
 
-24401 Paulo Ricardo Oliveira Macedo da Silva
+[número] [nome]
 
-24801 Paulo Miguel Faria
+[número] [nome]
 
-22502 Luís Filipe Moreira Alfarroba
+[número] [nome]
 
-24602 Pedro Nuno Nero Luís
+[número] [nome]
 
-9602001 Ivo Miguel Romaneiro Pinto (g2ten)
+[número] [nome] (g2ten)
 
-23302 Dora Cristina Teles Godinho
+[número] [nome]
 
-(no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto e deixando o guarda-marinha Ivo Miguel Romaneiro Pinto de estar graduado no posto de segundo-tenente.
+(no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 01 de Outubro de 2008, data a partir da qual lhes conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto de acordo com a alínea a) do número 1 do artigo 175.º e para efeitos do número 2 do artigo 68.º ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto e deixando o guarda-marinha [nome] de estar graduado no posto de segundo-tenente.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 25500 segundo-tenente da classe de Marinha Helder Miguel Marques Araújo.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] segundo-tenente da classe de Marinha [nome].
 
 16 de Dezembro de 2008. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -232,19 +234,19 @@ Entrevista profissional de selecção, caso o júri entenda ser necessário.
 
 16 - A constituição do júri será a seguinte:
 
-Presidente - Albano Agostinho Gomes Alves, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
+Presidente - [nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
 
 Vogais efectivos:
 
-José Luís Padrão Exposto, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
+[nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
 
-José Manuel Barros, secretário da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
+[nome], secretário da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
 
 Vogais suplentes:
 
-Paulo Jorge Teixeira Matos, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
+[nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
 
-José Carlos Rufino Amaro, professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
+[nome], professor-adjunto da Escola Superior de Tecnologia e Gestão deste Instituto Politécnico.
 
 O primeiro vogal efectivo substituirá o presidente nas suas faltas e impedimentos.
 

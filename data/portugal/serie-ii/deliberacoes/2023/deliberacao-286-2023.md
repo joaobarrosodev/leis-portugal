@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:208584365:por
 title: Deliberação n.º 286/2023
 short_title: null
-summary: Designação, em comissão de serviço, da técnica superior das áreas de diagnóstico e terapêutica especialista Maria
-  Alexandra Alves Madeira Marques de Queiroz Martins para o exercício de funções de coordenação
+summary: Designação, em comissão de serviço, da técnica superior das áreas de diagnóstico e terapêutica especialista [nome]
+  para o exercício de funções de coordenação
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 286/2023
 
-Faz-se público que, por deliberação do Conselho Diretivo desta Administração Regional de Saúde do Norte, I. P., exarada em ata de reunião havida em 2023.02.20, foi, nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190) de 31 de agosto, designada, em regime de comissão de serviço, a técnica superior das áreas de diagnóstico e terapêutica especialista, da profissão de técnico de higiene oral, Maria Alexandra Alves Madeira Marques de Queiroz Martins para o exercício de funções de coordenação das áreas de higiene oral e terapia da fala no Agrupamento de Centros de Saúde do Grande Porto V - Porto Ocidental, pelo período de três anos, com efeitos àquela data.
+Faz-se público que, por deliberação do Conselho Diretivo desta Administração Regional de Saúde do Norte, I. P., exarada em ata de reunião havida em 2023.02.20, foi, nos termos do n.º 2 do artigo 12.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190) de 31 de agosto, designada, em regime de comissão de serviço, a técnica superior das áreas de diagnóstico e terapêutica especialista, da profissão de técnico de higiene oral, [nome] para o exercício de funções de coordenação das áreas de higiene oral e terapia da fala no Agrupamento de Centros de Saúde do Grande Porto V - Porto Ocidental, pelo período de três anos, com efeitos àquela data.
 
 2023-03-03. - A Vice-Presidente do Conselho Diretivo, Maria Clara Vieira de Castro Cabanas.
 

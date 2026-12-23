@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ Assim, nos termos do disposto no artigo 2.º e no n.º 3 do artigo 7.º do [Decr
 
 Manda o Governo, pelo Ministro da Segurança Social e do Trabalho, o seguinte:
 
-1.º É transferido para a titularidade do Instituto de Gestão Financeira da Segurança Social, independentemente de quaisquer formalidades, o prédio urbano situado na Rua do Capitão Jorge Ribeiro, 34, em Tavira, inscrito na matriz predial urbana sob o artigo 123 da freguesia de Santa Luzia, descrito na Conservatória de Registo Predial de Tavira sob o n.º 7173, a fl. 149 do livro B-18, com inscrição de aquisição a favor do Centro Regional de Segurança Social de Faro.
+1.º É transferido para a titularidade do Instituto de Gestão Financeira da Segurança Social, independentemente de quaisquer formalidades, o prédio urbano situado na Rua do Capitão Jorge Ribeiro, 34, em Tavira, inscrito na matriz predial urbana sob o artigo [número] da freguesia de Santa Luzia, descrito na Conservatória de Registo Predial de Tavira sob o n.º [número], a fl. 149 do livro B-18, com inscrição de aquisição a favor do Centro Regional de Segurança Social de Faro.
 
 2.º A presente portaria constitui, para todos os efeitos legais, título bastante para a transmissão da propriedade do identificado imóvel, incluindo os de registo predial.
 

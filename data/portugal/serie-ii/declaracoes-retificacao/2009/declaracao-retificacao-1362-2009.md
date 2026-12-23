@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1362/2009
 
-Por ter sido publicado com inexactidão a homologação da proposta de transferência da docente Ana Mónica Cordeiro Dinis Neves, publicada no Diário da República n.º 42, 2 série de 2 de Março o (aviso n.º 4674/2009) homologação de contratos administrativos de provimento), onde se lê: Grupo - 100, deve ler-se Grupo - 910.
+Por ter sido publicado com inexactidão a homologação da proposta de transferência da docente [nome], publicada no Diário da República n.º 42, 2 série de 2 de Março o (aviso n.º 4674/2009) homologação de contratos administrativos de provimento), onde se lê: Grupo - 100, deve ler-se Grupo - 910.
 
 19 de Maio de 2009. - O Presidente do Conselho Executivo, Vítor Manuel do Casal Martins.
 

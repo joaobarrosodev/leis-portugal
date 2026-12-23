@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1276531:por
 title: Deliberação n.º 2111/2012
 short_title: null
-summary: Nomeado o chefe de serviço de ortopedia, Dr. Rui Eduardo Nobre Sousa, como diretor do serviço de urgência e emergência
+summary: Nomeado o chefe de serviço de ortopedia, Dr. [nome], como diretor do serviço de urgência e emergência
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, E. P. E., de 16 de maio de 2012:
 
-Rui Eduardo Nobre Sousa, Chefe de Serviço de Ortopedia, nomeado em Comissão de Serviço como Diretor do Serviço de Urgência e Emergência, a partir de 17 de maio de 2012. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], Chefe de Serviço de Ortopedia, nomeado em Comissão de Serviço como Diretor do Serviço de Urgência e Emergência, a partir de 17 de maio de 2012. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 17 de dezembro de 2012. - A Presidente do Conselho de Administração, Margarida Rebelo da Silveira.
 

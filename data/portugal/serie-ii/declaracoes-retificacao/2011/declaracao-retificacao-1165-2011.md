@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 1165/2011
 
 Por ter saído com inexactidão o aviso n.º 14301/2011, publicado no Diário da República, 2.ª série, n.º 135, de 15 de Julho de 2011, a p. 29661, rectifica-se que onde se lê:
 
-«23 - Composição do júri: Presidente - Dra. Ana Maria Martins de Sousa, Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional do Centro; Vogais efectivos - Eng.ª Rufina Lucília Marques Vilão, Chefe da Divisão Sub-Regional de Leiria; Vogais suplentes - Eng.ª Zulmira Ferreira Duarte, técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro; Dra. Ana Paula Oliveira Silva Paulino Lopes, técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro;»
+«23 - Composição do júri: Presidente - Dra. Ana Maria Martins de Sousa, Vice-Presidente da Comissão de Coordenação e Desenvolvimento Regional do Centro; Vogais efectivos - Eng.ª [nome], Chefe da Divisão Sub-Regional de Leiria; Vogais suplentes - Eng.ª [nome], técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro; Dra. [nome], técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro;»
 
 deve ler-se:
 
@@ -96,15 +98,15 @@ Presidente - Dr.ª Ana Maria Martins de Sousa, vice-presidente da Comissão de C
 
 Vogais efectivos:
 
-Engenheira Rufina Lucília Marques Vilão, chefe da Divisão Subregional de Leiria;
+Engenheira [nome], chefe da Divisão Subregional de Leiria;
 
-Engenheira Maria Francelina Rodrigues Alves Fino, técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro.
+Engenheira [nome], técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro.
 
 Vogais suplentes:
 
-Engenheira Zulmira Ferreira Duarte, técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro;
+Engenheira [nome], técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro;
 
-Dr.ª Ana Paula Oliveira Silva Paulino Lopes, técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro.»
+Dr.ª [nome], técnica superior da Comissão de Coordenação e Desenvolvimento Regional do Centro.»
 
 15 de Julho de 2011. - O Presidente, Alfredo Rodrigues Marques.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,13 +88,13 @@ validation:
 
 # Declaração de rectificação n.º 326/2011
 
-Por ter sido publicado com inexactidão o regulamento n.º 15/2011, relativo ao Regulamento do Programa Sócrates/Erasmus - Mobilidade de Docentes do Instituto Politécnico de Santarém, publicado no Diário da República, 2.ª série, n.º 6, de 10 de Janeiro de 2011, p. 1418, em anexo, se procede à sua republicação.
+Por ter sido publicado com inexactidão o regulamento n.º 15/2011, relativo ao Regulamento do Programa Sócrates/[nome] - Mobilidade de Docentes do Instituto Politécnico de Santarém, publicado no Diário da República, 2.ª série, n.º 6, de 10 de Janeiro de 2011, p. 1418, em anexo, se procede à sua republicação.
 
 26 de Janeiro de 2011. - O Presidente, Jorge Alberto Guerra Justino.
 
 ## ANEXO — Republicação do regulamento n.º 15/2011
 
-Ao abrigo das alíneas o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e n) do n.º 2 do artigo 27.º dos Estatutos do IPS, aprovo o Regulamento do Programa Sócrates/Erasmus - Mobilidade de Docentes do Instituto Politécnico de Santarém, constante do anexo a este despacho e que dele faz parte integrante.
+Ao abrigo das alíneas o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), de 10 de Setembro, e n) do n.º 2 do artigo 27.º dos Estatutos do IPS, aprovo o Regulamento do Programa Sócrates/[nome] - Mobilidade de Docentes do Instituto Politécnico de Santarém, constante do anexo a este despacho e que dele faz parte integrante.
 
 28 de Dezembro de 2010. - O Presidente, Jorge Alberto Guerra Justino.
 
@@ -102,13 +104,13 @@ Mobilidade de Docentes
 
 Preâmbulo
 
-A presidência do Instituto Politécnico de Santarém decidiu implementar um conjunto de medidas incentivadoras da internacionalização e da mobilidade, quer de alunos quer de docentes. No que se refere em particular ao Programa de Aprendizagem ao Longo da Vida/Subprograma Erasmus, procurar-se-á incrementar a mobilidade de estudantes, em todos os ciclos da sua formação, bem como a mobilidade de docentes.
+A presidência do Instituto Politécnico de Santarém decidiu implementar um conjunto de medidas incentivadoras da internacionalização e da mobilidade, quer de alunos quer de docentes. No que se refere em particular ao Programa de Aprendizagem ao Longo da Vida/[nome], procurar-se-á incrementar a mobilidade de estudantes, em todos os ciclos da sua formação, bem como a mobilidade de docentes.
 
-Assim, tendo em vista a harmonização de processos nas escolas do Instituto e a necessidade de promover, com transparência, a equidade entre elas, este documento pretende regular as condições de candidatura e selecção de docentes a bolsas de mobilidade, efectuadas ao abrigo do Subprograma Erasmus. Procura-se assim, dignificar o intercâmbio de docentes e reconhecê-lo como algo de essencial que - para além de contribuir para a valorização individual - contribui também para a melhoria da qualidade do ensino ministrado nas escolas do Instituto e para uma melhor inserção da instituição, quer no espaço europeu de ensino superior quer como no espírito e no modelo reflectidos nos documentos decorrentes da Declaração de Bolonha.
+Assim, tendo em vista a harmonização de processos nas escolas do Instituto e a necessidade de promover, com transparência, a equidade entre elas, este documento pretende regular as condições de candidatura e selecção de docentes a bolsas de mobilidade, efectuadas ao abrigo do [nome]. Procura-se assim, dignificar o intercâmbio de docentes e reconhecê-lo como algo de essencial que - para além de contribuir para a valorização individual - contribui também para a melhoria da qualidade do ensino ministrado nas escolas do Instituto e para uma melhor inserção da instituição, quer no espaço europeu de ensino superior quer como no espírito e no modelo reflectidos nos documentos decorrentes da Declaração de Bolonha.
 
 ###### Artigo 1.º — Objecto
 
-O presente Regulamento aplica-se à gestão da mobilidade do Programa Erasmus, em missão de ensino, dos docentes do Instituto Politécnico de Santarém.
+O presente Regulamento aplica-se à gestão da mobilidade do Programa [nome], em missão de ensino, dos docentes do Instituto Politécnico de Santarém.
 
 ###### Artigo 2.º — Gestão do Programa
 
@@ -116,15 +118,15 @@ O presente Regulamento aplica-se à gestão da mobilidade do Programa Erasmus, e
 
 2 - O Gabinete de Mobilidade e Cooperação Internacional, adiante designado por GMCI, assegura a execução dos actos que no âmbito daquela gestão vierem a ser praticados.
 
-3 - Em cada escola, a gestão do Programa é assegurada por um docente, designado «coordenador Erasmus», cabendo a sua nomeação ao órgão que nos respectivos estatutos para tal for competente.
+3 - Em cada escola, a gestão do Programa é assegurada por um docente, designado «coordenador [nome]», cabendo a sua nomeação ao órgão que nos respectivos estatutos para tal for competente.
 
-4 - A nomeação do coordenador Erasmus bem como a sua eventual substituição devem ser comunicadas ao GMCI.
+4 - A nomeação do coordenador [nome] bem como a sua eventual substituição devem ser comunicadas ao GMCI.
 
 ###### Artigo 3.º — Enquadramento e objectivos do Programa
 
-1 - A mobilidade de docentes no âmbito do Programa Erasmus visa permitir que os mesmos efectuem períodos de docência em instituições de ensino superior (IES) de outros países europeus.
+1 - A mobilidade de docentes no âmbito do Programa [nome] visa permitir que os mesmos efectuem períodos de docência em instituições de ensino superior (IES) de outros países europeus.
 
-2 - Para além da actividade lectiva, estas missões poderão conjugar outras actividades, nomeadamente a monitorização de alunos Erasmus, o desenvolvimento de novos projectos de cooperação ou, ainda, actividades de investigação.
+2 - Para além da actividade lectiva, estas missões poderão conjugar outras actividades, nomeadamente a monitorização de alunos [nome], o desenvolvimento de novos projectos de cooperação ou, ainda, actividades de investigação.
 
 3 - A mobilidade de docentes tem por objectivos:
 
@@ -168,7 +170,7 @@ b) Viagem.
 
 9 - Em cada escola será divulgado prévia e condicionalmente o número de bolsas de mobilidade de docentes a atribuir.
 
-10 - O descrito no número anterior é feito sem prejuízo de poderem ser enviados para mobilidade outros docentes com estatuto de docentes Erasmus, que eventualmente estejam interessados e cuja bolsa não lhes foi atribuída por falta de plafond para o efeito.
+10 - O descrito no número anterior é feito sem prejuízo de poderem ser enviados para mobilidade outros docentes com estatuto de docentes [nome], que eventualmente estejam interessados e cuja bolsa não lhes foi atribuída por falta de plafond para o efeito.
 
 11 - O montante das bolsas de mobilidade é fixado anualmente e é variável consoante o país de acolhimento.
 
@@ -196,7 +198,7 @@ e = percentagem de docentes enviados pela escola no total de docentes enviados n
 
 4 - A aplicação da fórmula definida no número anterior é feita sem prejuízo da garantia da atribuição de pelo menos uma bolsa a cada escola desde que as mesmas sejam atempadamente solicitadas.
 
-5 - O coordenador Erasmus, ao definir os critérios de selecção, deve valorizar e priorizar o envolvimento dos docentes nos assuntos referentes ao acompanhamento dos estudantes Erasmus, principalmente estudantes «Incoming».
+5 - O coordenador [nome], ao definir os critérios de selecção, deve valorizar e priorizar o envolvimento dos docentes nos assuntos referentes ao acompanhamento dos estudantes [nome], principalmente estudantes «Incoming».
 
 6 - Deve também ser dada prioridade a docentes que nunca beneficiaram de uma bolsa de mobilidade para docentes.
 
@@ -210,17 +212,17 @@ e = percentagem de docentes enviados pela escola no total de docentes enviados n
 
 2 - A candidatura é feita para efectuar mobilidade junto de uma instituição de acolhimento, constante da lista de instituições de ensino superior com quem o IPS tem acordos bilaterais para o efeito.
 
-3 - A candidatura é apresentada ao respectivo coordenador Erasmus, sendo da responsabilidade deste a definição de critérios para o efeito e a consequente selecção dos candidatos.
+3 - A candidatura é apresentada ao respectivo coordenador [nome], sendo da responsabilidade deste a definição de critérios para o efeito e a consequente selecção dos candidatos.
 
-4 - Compete ainda ao coordenador Erasmus definir os prazos de candidatura e enviar ao GMCI a lista de docentes seleccionados, os montantes envolvidos e a lista de instituições estrangeiras que irão acolher a mobilidade de cada um dos docentes.
+4 - Compete ainda ao coordenador [nome] definir os prazos de candidatura e enviar ao GMCI a lista de docentes seleccionados, os montantes envolvidos e a lista de instituições estrangeiras que irão acolher a mobilidade de cada um dos docentes.
 
-5 - O coordenador Erasmus deve enviar até ao dia 1 de Outubro de cada ano as candidaturas referentes ao 1.º semestre e até ao dia 15 de Fevereiro as candidaturas referentes ao 2.º semestre.
+5 - O coordenador [nome] deve enviar até ao dia 1 de Outubro de cada ano as candidaturas referentes ao 1.º semestre e até ao dia 15 de Fevereiro as candidaturas referentes ao 2.º semestre.
 
 ###### Artigo 8.º — Relatórios de mobilidade
 
 1 - O docente - após o seu regresso do período de mobilidade - terá de realizar obrigatoriamente um relatório que será preenchido segundo as normas fixadas pela agência nacional e enviado a este organismo.
 
-2 - Por iniciativa própria ou por determinação do respectivo coordenador, poderá ainda realizar um outro relatório - a ser entregue ao coordenador Erasmus - no qual deve focar a experiência que viveu e todos os outros aspectos que entenda como relevantes.
+2 - Por iniciativa própria ou por determinação do respectivo coordenador, poderá ainda realizar um outro relatório - a ser entregue ao coordenador [nome] - no qual deve focar a experiência que viveu e todos os outros aspectos que entenda como relevantes.
 
 ###### Artigo 9.º — Direitos
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,27 +117,27 @@ validation:
 
 # Deliberação n.º 1047/2022
 
-Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, os membros do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, Carlos Alberto Jesus Nunes, Vice-Presidente, Maria Clara Vieira de Castro Cabanas e a Vogal Paula Alexandra Sousa Duarte, por deliberação datada de 1 de setembro de 2022, subdelegam nos seguintes dirigentes:
+Nos termos e ao abrigo do disposto nos artigos 44.º, 46.º e 47.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso da faculdade conferida pelo n.º 2 do artigo 6.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Pública, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, os membros do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., o seu Presidente, [nome], Vice-Presidente, [nome] e a Vogal [nome], por deliberação datada de 1 de setembro de 2022, subdelegam nos seguintes dirigentes:
 
-a) Senhora Dr.ª Maria Graça Costa Azevedo, como diretora do departamento de gestão e administração geral (cargo de direção intermédia de 1.º grau);
+a) Senhora Dr.ª [nome], como diretora do departamento de gestão e administração geral (cargo de direção intermédia de 1.º grau);
 
-b) Senhor Dr. Fernando José Martins Tavares, como diretor do departamento de estudos e planeamento (cargo de direção intermédia de 1.º grau);
+b) Senhor Dr. [nome], como diretor do departamento de estudos e planeamento (cargo de direção intermédia de 1.º grau);
 
-c) Senhora Dr.ª Maria José Correia Marques, como diretora do departamento de recursos humanos (cargo de direção intermédia de 1.º grau);
+c) Senhora Dr.ª [nome], como diretora do departamento de recursos humanos (cargo de direção intermédia de 1.º grau);
 
-d) Senhora Dr.ª Maria Neto de Miranda Araújo, como diretora do departamento de saúde pública (cargo de direção intermédia de 1.º grau);
+d) Senhora Dr.ª [nome], como diretora do departamento de saúde pública (cargo de direção intermédia de 1.º grau);
 
-e) Senhora Dr.ª Fernanda Maria Ribeiro de Sousa Leite Oliveira, como diretora do departamento de contratualização (cargo de direção intermédia de 1.º grau);
+e) Senhora Dr.ª [nome], como diretora do departamento de contratualização (cargo de direção intermédia de 1.º grau);
 
-f) Senhor Dr. Miguel Alexandre da Costa Cardoso, como coordenador do gabinete jurídico e do cidadão (cargo de direção intermédia de 2.º grau);
+f) Senhor Dr. [nome], como coordenador do gabinete jurídico e do cidadão (cargo de direção intermédia de 2.º grau);
 
-g) Senhora Engenheira Maria Madalena Pereira de Barros, como coordenadora da unidade de auditoria e controlo interno (cargo de direção intermédia de 2.º grau);
+g) Senhora Engenheira [nome], como coordenadora da unidade de auditoria e controlo interno (cargo de direção intermédia de 2.º grau);
 
-h) Senhora Dr.ª Teresa Aldegundes Dias Valente Neves Guimarães, como coordenadora da unidade de gestão financeira (cargo de direção intermédia de 2.º grau);
+h) Senhora Dr.ª [nome], como coordenadora da unidade de gestão financeira (cargo de direção intermédia de 2.º grau);
 
-i) Senhora Dr.ª Paula Cristina Marques Silva, como coordenadora da unidade de logística e compras (cargo de direção intermédia de 2.º grau);
+i) Senhora Dr.ª [nome], como coordenadora da unidade de logística e compras (cargo de direção intermédia de 2.º grau);
 
-j) Senhora Dr.ª Kerstin Hoffmeister, como coordenadora da divisão de intervenção nos comportamentos aditivos e nas dependências (cargo de direção intermédia de 2.º grau);
+j) Senhora Dr.ª [nome], como coordenadora da divisão de intervenção nos comportamentos aditivos e nas dependências (cargo de direção intermédia de 2.º grau);
 
 1 - As seguintes competências:
 

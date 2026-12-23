@@ -4,7 +4,7 @@ id: pt:dre:2459322:por
 title: Declaração de Rectificação n.º 399/2009
 short_title: null
 summary: Rectificação do despacho (extracto) n.º 3501/2009, publicado no Diário da República, n.º 18, em 27 de Janeiro de
-  2009, referente a Joaquim Filipe Peixoto dos Santos
+  2009, referente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,6 +87,6 @@ validation:
 
 Declaração de rectificação n.º 399/2009
 
-Por ter saído com inexactidão a publicação do despacho (extracto) n.º 3501/2009, de Joaquim Filipe Peixoto dos Santos, publicado na página 4060 do DR, 2.ª série, n.º 18, de 2009.01.27, rectifica-se que onde se lê «com efeitos a partir de 1 de Fevereiro de 2008 e» deve ler-se «com efeitos a partir de 1 de Dezembro de 2008».
+Por ter saído com inexactidão a publicação do despacho (extracto) n.º 3501/2009, de [nome], publicado na página 4060 do DR, 2.ª série, n.º 18, de 2009.01.27, rectifica-se que onde se lê «com efeitos a partir de 1 de Fevereiro de 2008 e» deve ler-se «com efeitos a partir de 1 de Dezembro de 2008».
 
 2 de Fevereiro de 2009. - O Vice-Presidente, José Freitas Santos.

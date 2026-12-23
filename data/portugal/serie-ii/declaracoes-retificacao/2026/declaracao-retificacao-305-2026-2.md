@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:1086129740:por
 title: Declaração de Retificação n.º 305/2026/2
 short_title: null
-summary: Retifica o Despacho n.º 4605/2026, de 8 de abril, que procede à designação da licenciada Ana Rita Aleman Ferreira
-  Serrano, em regime de substituição, para exercer o cargo de vogal do conselho diretivo do Instituto da Segurança Social,
-  I. P., publicado no Diário da República, 2.ª série, n.º 68, de 8 de abril de 2026.
+summary: Retifica o Despacho n.º 4605/2026, de 8 de abril, que procede à designação da licenciada [nome], em regime de substituição,
+  para exercer o cargo de vogal do conselho diretivo do Instituto da Segurança Social, I. P., publicado no Diário da República,
+  2.ª série, n.º 68, de 8 de abril de 2026.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração de Retificação n.º 305/2026/2
 
-Ao abrigo do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, conjugado com o disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos legalmente previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do Despacho n.º 4605/2026, de 8 de abril, publicado no Diário da República, 2.ª série, n.º 68, de 8 de abril de 2026, o qual designou Ana Rita Aleman Ferreira Serrano para o exercício das funções de vogal do conselho diretivo do Instituto da Segurança Social, I. P., procede-se à sua retificação nos seguintes termos:
+Ao abrigo do disposto nos n.os2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, conjugado com o disposto nos n.os1 e 2 do artigo 174.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na sua redação atual, com os efeitos retroativos legalmente previstos e sob a mesma forma e publicidade do ato retificado, considerando a existência de inexatidão constante do Despacho n.º 4605/2026, de 8 de abril, publicado no Diário da República, 2.ª série, n.º 68, de 8 de abril de 2026, o qual designou [nome] para o exercício das funções de vogal do conselho diretivo do Instituto da Segurança Social, I. P., procede-se à sua retificação nos seguintes termos:
 
 No 4.º parágrafo, onde se lê «Considerando que será solicitada à Comissão de Recrutamento e Seleção para a Administração Pública (CReSAP) a abertura de procedimento concursal para o cargo de vice-presidente do conselho diretivo do Instituto de Gestão de Fundos de Capitalização da Segurança Social, I. P., em obediência às regras de recrutamento, seleção e provimento dos cargos de direção superior da Administração Pública;», deve ler-se «Considerando que será solicitada à Comissão de Recrutamento e Seleção para a Administração Pública (CReSAP) a abertura de procedimento concursal para o cargo de vogal do conselho diretivo do Instituto da Segurança Social, I. P., em obediência às regras de recrutamento, seleção e provimento dos cargos de direção superior da Administração Pública;».
 

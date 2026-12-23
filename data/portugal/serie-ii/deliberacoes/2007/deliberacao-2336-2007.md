@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1525702:por
 title: Deliberação n.º 2336/2007
 short_title: null
-summary: Rescisão do contrato administrativo de provimento de Luís Francisco Romero Pérez, assistente eventual de cirurgia
-  geral
+summary: Rescisão do contrato administrativo de provimento de [nome], assistente eventual de cirurgia geral
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +88,6 @@ validation:
 
 # Deliberação n.º 2336/2007
 
-Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 9 de Outubro de 2007, foi autorizado o pedido de rescisão do contrato administrativo de provimento a Luís Francisco Romero Pérez, assistente eventual de cirurgia geral no Hospital José Joaquim Fernandes, Beja, ao abrigo do artigo 30.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 15 de Outubro de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Por deliberação do conselho de administração do Centro Hospitalar do Baixo Alentejo, E. P. E., de 9 de Outubro de 2007, foi autorizado o pedido de rescisão do contrato administrativo de provimento a [nome], assistente eventual de cirurgia geral no Hospital José [nome], Beja, ao abrigo do artigo 30.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, a partir de 15 de Outubro de 2007. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 7 de Novembro de 2007. - O Presidente do Conselho de Administração, Rui Sousa Santos.

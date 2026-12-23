@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,55 +90,55 @@ Para os devidos efeitos se torna público que, por ter sido divulgado com inexac
 
 Candidato aprovado:
 
-José Manuel Vieira Coelho e Nobre Furtado 13,9 valores.
+[nome] 13,9 valores.
 
 Candidatos excluídos:
 
-Ana Beatriz Gonçalves Gregório.
+[nome].
 
-Ana Filipa Mascarenhas Alão de Oliveira.
+[nome].
 
-Ana Lúcia Marreiros Ventura.
+[nome].
 
-Ana Paula Batalha Lopes.
+[nome].
 
-Andreia Sofia Lopes Rodrigues Pessoa.
+[nome].
 
-Bruno Filipe de Oliveira Matias.
+[nome].
 
-Bruno Miguel Vaz Lopes.
+[nome].
 
-Filipa do Carmo Guilherme Martins.
+[nome].
 
-Helena Peres Merca Guerreiro Teles.
+[nome].
 
-Hugo Alexandre Benigno dos Santos.
+[nome].
 
-Inês Oliveira Brito Palma.
+[nome].
 
-João Miguel dos Reis Batista.
+[nome].
 
-José Alberto Fernandes Simões.
+[nome].
 
-Luís Edgar Nunes Carraquiço.
+[nome].
 
-Luís Ricardo Rodrigues Gabriel Bentes.
+[nome].
 
-Maria de Fátima Salvador Cristóvão de Almeida Castro.
+[nome].
 
-Mariline Jani Craveiro Nóbrega.
+[nome].
 
-Raquel Susana de Carvalho Boto.
+[nome].
 
-Ricardo Filipe Guerreiro Benedito.
+[nome].
 
-Rui Filipe Silva Duarte.
+[nome].
 
-Sofia da Silva Vieira Carvalho Araújo.
+[nome].
 
-Telma Neto Viegas.
+[nome].
 
-Teresa Isabel Pires Gonçalves.
+[nome].
 
 Verificou-se a inexistência de candidatos para o exercício destas funções, que se encontrem em situação de mobilidade especial.
 

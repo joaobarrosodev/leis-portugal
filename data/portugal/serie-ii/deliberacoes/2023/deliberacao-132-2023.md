@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:207056330:por
 title: Deliberação n.º 132/2023
 short_title: null
-summary: Nomeação em regime de substituição da mestre Diana Rute da Cunha Afonso como diretora do Departamento de Planeamento
-  e Gestão de Recursos Humanos na Saúde
+summary: Nomeação em regime de substituição da mestre [nome] como diretora do Departamento de Planeamento e Gestão de Recursos
+  Humanos na Saúde
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,50 +99,12 @@ O [Decreto-Lei n.º 35/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei
 
 Com a vacatura do cargo de Diretor do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde, torna-se necessário proceder à nomeação de um dirigente em regime de substituição.
 
-Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 20 de janeiro, deliberou nomear em regime de substituição a mestre Diana Rute da Cunha Afonso no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo. A presente nomeação produz efeitos a 23 de janeiro de 2023.
+Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 20 de janeiro, deliberou nomear em regime de substituição a mestre [nome] no cargo de Diretora do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo. A presente nomeação produz efeitos a 23 de janeiro de 2023.
 
 25 de janeiro de 2023. - O Presidente do Conselho Diretivo, Victor Herdeiro.
 
 Nota Curricular
 
-Dados Pessoais
-
-Nome: Diana Rute da Cunha Afonso
-
-Data de nascimento: [data].
-
-Formação Académica
-
-Frequência do XLIX Curso de Especialização em Administração Hospitalar da Escola Nacional de Saúde Pública da Universidade Nova de Lisboa (2020).
-
-Curso de especialização em contratos administrativos, Centro de Estudos de Direito Público e Regulação da Universidade de Coimbra (2018);
-
-Curso de especialização em avaliação de propostas, Centro de Estudos de Direito Público e Regulação da Universidade de Coimbra (2018);
-
-Curso de especialização em procedimentos de contratação pública, Centro de Estudos de Direito Público e Regulação da Universidade de Coimbra (2018);
-
-Pós-graduada em Direito Fiscal das Empresas, Instituto de Direito das Empresas da Universidade de Coimbra (2011);
-
-Mestre em Ciências Jurídico-Civilísticas pela Universidade de Coimbra (2011);
-
-Licenciada em Direito pela Universidade de Coimbra (2008).
-
-Percurso Profissional
-
-Coordenadora da Unidade de Planeamento, Gestão, Recrutamento e Monitorização de Recursos Humanos da Saúde, do Departamento de Planeamento e Gestão de Recursos Humanos na Saúde da Administração Central do Sistema de Saúde, I. P. (de junho de 2022 a janeiro de 2023)
-
-Técnica Especialista no Gabinete do Secretário de Estado Adjunto e da Saúde do XXII Governo Constitucional (de setembro de 2020 a março de 2022);
-
-Técnica Especialista no Gabinete do Secretário de Estado da Saúde do XXII Governo Constitucional (de abril de 2020 a setembro de 2020);
-
-Técnica Superior no Serviço de Gestão dos Recursos Humanos da Administração da Universidade de Coimbra (de julho de 2015 a abril de 2020);
-
-Advogada Associada na AVM - Advogados, Lisboa (de fevereiro de 2015 a julho de 2015);
-
-Advogada em prática individual (de julho de 2012 a fevereiro de 2015);
-
-Advogada estagiária (2.ª fase) no escritório de F. Leitão da Cunha, Advogado, Vila Nova de Famalicão (de junho de 2009 a julho de 2012);
-
-Advogada estagiária (1.ª fase) no escritório de Raul Soares de Almeida, Advogado, Mira (de outubro de 2008 a junho de 2009).
+[…]
 
 316104406

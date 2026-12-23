@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ validation:
 
 Nos termos e ao abrigo das disposições conjugadas dos artigos 35.º a 37.º do Código do Procedimento Administrativo (CPA), do [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), de 26 de Julho, que aprovou a orgânica do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P. (INFARMED, I.P.) e dos estatutos do INFARMED, I.P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, o conselho directivo do INFARMED, I.P. delibera:
 
-1 - Delegar, com a faculdade de subdelegar, no seu presidente, Prof. Doutor Vasco António de Jesus Maria, e, nos casos de ausência, falta ou impedimento deste, no seu vice-presidente Prof. Doutor Hélder Dias Mota Filipe, todas as competências conferidas por lei e pelos estatutos do INFARMED, I.P. aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Avaliação Económica e Observação do Mercado, do Gabinete de Planeamento e Qualidade, do Gabinete Jurídico e de Contencioso e do Gabinete de Aconselhamento Regulamentar e Científico.
+1 - Delegar, com a faculdade de subdelegar, no seu presidente, Prof. [nome], e, nos casos de ausência, falta ou impedimento deste, no seu vice-presidente Prof. [nome], todas as competências conferidas por lei e pelos estatutos do INFARMED, I.P. aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Avaliação Económica e Observação do Mercado, do Gabinete de Planeamento e Qualidade, do Gabinete Jurídico e de Contencioso e do Gabinete de Aconselhamento Regulamentar e Científico.
 
-2 - Delegar, com a faculdade de subdelegar, na sua vice-presidente Dr.ª Maria Luísa Gonçalves Carvalho e, nos casos de ausência, falta ou impedimento desta, no seu vice-presidente Prof. Doutor Hélder Dias Mota Filipe, todas as competências conferidas por lei e pelos estatutos do INFARMED, I.P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Avaliação de Medicamentos, da Direcção de Gestão do Risco de Medicamentos, da Direcção de Produtos de Saúde e do Organismo Notificado, e, designadamente, a competência para a prática dos seguintes actos:
+2 - Delegar, com a faculdade de subdelegar, na sua vice-presidente Dr.ª [nome] e, nos casos de ausência, falta ou impedimento desta, no seu vice-presidente Prof. [nome], todas as competências conferidas por lei e pelos estatutos do INFARMED, I.P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Avaliação de Medicamentos, da Direcção de Gestão do Risco de Medicamentos, da Direcção de Produtos de Saúde e do Organismo Notificado, e, designadamente, a competência para a prática dos seguintes actos:
 
 a) Autorizar a introdução no mercado de medicamentos de uso humano, incluindo autorizações de utilização especial e autorizações excepcionais por razões de saúde pública, registo simplificado de medicamentos homeopáticos e registo de utilização tradicional de medicamentos à base de plantas, e a renovação destas autorizações, bem como suspendê-las ou revogá-las nos termos do regime aprovado pelo [Decreto-Lei n.º 176/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2006-540387), de 30 de Agosto;
 
@@ -114,7 +116,7 @@ d) Praticar os actos relativos ao exercício das competências concedidas por le
 
 e) Autorizar a transmissão de dados para as bases de dados europeias de registo de ensaios clínicos de uso humano.
 
-3 - Delegar, com a faculdade de subdelegar, no seu vice-presidente Prof. Doutor Hélder Dias Mota Filipe e, nos casos de ausência, falta ou impedimento deste, na sua vice-presidente Dr.ª Maria Luísa Gonçalves Carvalho as competências conferidas por lei e pelos estatutos do INFARMED, I.P. aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Comprovação da Qualidade, da Direcção de Gestão de Informação e Comunicação e da Direcção de Inspecção e Licenciamentos, e, em especial, quanto a esta, os poderes para a prática dos seguintes actos:
+3 - Delegar, com a faculdade de subdelegar, no seu vice-presidente Prof. [nome] e, nos casos de ausência, falta ou impedimento deste, na sua vice-presidente Dr.ª [nome] as competências conferidas por lei e pelos estatutos do INFARMED, I.P. aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Comprovação da Qualidade, da Direcção de Gestão de Informação e Comunicação e da Direcção de Inspecção e Licenciamentos, e, em especial, quanto a esta, os poderes para a prática dos seguintes actos:
 
 a) Autorizar o fabrico e a importação de medicamentos de uso humano e experimentais;
 
@@ -130,7 +132,7 @@ f) Autorizar os averbamentos de transmissão de propriedade e cessões de explor
 
 g) No âmbito do regime relativo aos estupefacientes e substâncias psicotrópicas, autorizar o cultivo, produção, fabrico, emprego, comércio, distribuição, importação, exportação, introdução, expedição, trânsito, detenção a qualquer título e uso de plantas, substâncias e preparações compreendidas nas tabelas I a IV do [Decreto-Lei n.º 15/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178), de 22 de Janeiro, nos termos do [Decreto Regulamentar n.º 61/94](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1994-619306), de 12 de Outubro.
 
-4 - Delegar, com a faculdade de subdelegar, no seu vogal Dr. António Manuel Oliveira das Neves e, nos casos de ausência, falta ou impedimento deste, no seu presidente, Prof. Doutor Vasco António de Jesus Maria, todas as competências conferidas por lei e pelos estatutos do INFARMED, I.P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Sistemas e Tecnologias de Informação e da Direcção de Recursos Humanos, Financeiros e Patrimoniais, e, em particular, no âmbito da gestão de recursos humanos sujeitos ao regime geral da função pública ou com relação jurídica de emprego privado e sem prejuízo dos poderes delegados e subdelegados nos directores, a competência para a prática dos seguintes actos:
+4 - Delegar, com a faculdade de subdelegar, no seu vogal Dr. [nome] e, nos casos de ausência, falta ou impedimento deste, no seu presidente, Prof. [nome], todas as competências conferidas por lei e pelos estatutos do INFARMED, I.P., aprovados pela Portaria n.º 810/2007, de 27 de Julho, relativamente à esfera de intervenção da Direcção de Sistemas e Tecnologias de Informação e da Direcção de Recursos Humanos, Financeiros e Patrimoniais, e, em particular, no âmbito da gestão de recursos humanos sujeitos ao regime geral da função pública ou com relação jurídica de emprego privado e sem prejuízo dos poderes delegados e subdelegados nos directores, a competência para a prática dos seguintes actos:
 
 a) Autorizar o gozo e a acumulação de férias;
 

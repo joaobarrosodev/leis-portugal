@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3227085:por
 title: Portaria n.º 624/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, à licenciada Carla Daniela Palma Horta Monteiro
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, à licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 624/2011
 
-Ao cessar as minhas funções como Ministro da Defesa Nacional, louvo a licenciada Carla Daniela Palma Horta Monteiro pelo profissionalismo, competência e dedicação com que desempenhou as funções de adjunta jurídica no meu Gabinete.
+Ao cessar as minhas funções como Ministro da Defesa Nacional, louvo a licenciada [nome] pelo profissionalismo, competência e dedicação com que desempenhou as funções de adjunta jurídica no meu Gabinete.
 
 O seu trabalho foi sobretudo importante no acompanhamento jurídico das matérias relativas ao Exército, tendo-se destacado pelo rigor e exigência que colocou na análise dos aspectos legais e contratuais respeitantes a diversos programas de equipamento.
 
 Interveio também em outros processos desenvolvidos por diferentes direcções-gerais do Ministério, a todos conquistando pelo empenho e proficiência. Demonstrou, assim, uma versatilidade de que muito lucrou todo o Gabinete.
 
-Atento tudo quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como a licenciada Carla Daniela Palma Horta Monteiro desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Atento tudo quanto precede, expresso o meu público reconhecimento pela forma altamente meritória como a licenciada [nome] desempenhou as suas funções, contribuindo significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, à licenciada Carla Daniela Palma Horta Monteiro.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, à licenciada [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

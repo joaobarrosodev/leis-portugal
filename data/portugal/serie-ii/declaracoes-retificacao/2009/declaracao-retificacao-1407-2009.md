@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1407/2009
 
 Por ter saído com inexactidão a deliberação (extracto) n.º 1017/2006, publicado no Diário da República 2.ª série, n.º 135 de 14.07.2006 rectifica-se que onde se lê:
 
-«Patrícia Cláudia Fernandes José, nomeada provisoriamente, precedendo concurso, enfermeira, escalão 1, índice 114»
+«[nome], nomeada provisoriamente, precedendo concurso, enfermeira, escalão 1, índice 114»
 
 Deve ler-se:
 
-«Patrícia Cláudia Fernandes José, nomeada provisoriamente, precedendo concurso, enfermeira, escalão 2, índice 119»
+«[nome], nomeada provisoriamente, precedendo concurso, enfermeira, escalão 2, índice 119»
 
 A presente rectificação produz efeitos a 11.08.2006.
 

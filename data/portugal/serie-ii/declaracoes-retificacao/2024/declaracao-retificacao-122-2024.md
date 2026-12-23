@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Retifica o [Aviso n.º 2097/2024](https://diariodarepublica.pt/dr/detalhe/aviso/
 
 O [Aviso n.º 2097/2024](https://diariodarepublica.pt/dr/detalhe/aviso/2097-2024-839220228), publicado no Diário da República, 2.ª série, n.º 19, de 26 de janeiro de 2024, com o sumário «Nomeação de vários dirigentes em regime de substituição» é objeto de retificação nos seguintes termos:
 
-Onde se lê «Ricardo Manuel Horta Patrício, Chefe do Serviço de Gestão de Armazém e Equipamentos (cargo de direção intermédia 5.º grau);» deve ler-se «Ricardo Manuel Horta Patrício, Chefe do Serviço de Gestão de Armazém e Equipamentos (cargo de direção intermédia 4.º grau);».
+Onde se lê «[nome], Chefe do Serviço de Gestão de Armazém e Equipamentos (cargo de direção intermédia 5.º grau);» deve ler-se «[nome], Chefe do Serviço de Gestão de Armazém e Equipamentos (cargo de direção intermédia 4.º grau);».
 
-30 de janeiro de 2024. - O Presidente da Câmara Municipal, Enf.º Jorge Henrique Fernandes de Almeida.
+30 de janeiro de 2024. - O Presidente da Câmara Municipal, Enf.º [nome].
 
 317309639

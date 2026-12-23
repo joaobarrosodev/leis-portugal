@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 200/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 5 de Setembro de 2003, ratificada pelo conselho de administração da Administração Regional de Saúde do Centro em 19 de Dezembro de 2003:
 
-Catarina Machado Escudeiro e Catarina Alexandra Cardoso Tomás, enfermeiras - celebrados contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos de 18 de Setembro a 17 de Dezembro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiras - celebrados contratos de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, com efeitos de 18 de Setembro a 17 de Dezembro de 2003. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 9 de Janeiro de 2004. - A Administradora-Delegada, Maria do Rosário Sabino.

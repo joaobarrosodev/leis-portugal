@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Declaração de rectificação n.º 1415/2009
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 81, de 27 de Abril de 2009 a pág. 16927, a lista de antiguidade de procuradores da República relativa ao ano de 2008, rectifica-se a mesma, e assim onde se lê:
 
-"345 José Soalheiro Régio
+"345 [nome]
 
-346 Rui António dos Reis Rodrigues
+346 [nome]
 
-347 Ana Paula Nunes Viana da Silva
+347 [nome]
 
-348 João Paulo Ferraz Carreira
+348 [nome]
 
-349 José Manuel Gonçalves Oliveira Fonseca"
+349 [nome]"
 
 deve ler-se:
 
-"345 Rui António dos Reis Rodrigues
+"345 [nome]
 
-346 Ana Paula Nunes Viana da Silva
+346 [nome]
 
-347 João Paulo Ferraz Carreira
+347 [nome]
 
-348 José Manuel Gonçalves Oliveira Fonseca
+348 [nome]
 
-349 José Soalheiro Régio"
+349 [nome]"
 
 20 de Maio de 2009. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

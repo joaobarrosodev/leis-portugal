@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,6 +99,6 @@ deve ler-se:
 
 "1 - Caracterização do posto de trabalho - Desempenho de funções de conceção e aplicação nas áreas de gestão e arquitetura de sistemas informáticos, infraestruturas tecnológicas e engenharia de software."
 
-4 de outubro de 2024. - O Chefe da Repartição de Militarizados e Civis, Paulo Jorge Mateus, Capitão-de-Mar-e-Guerra.
+4 de outubro de 2024. - O Chefe da Repartição de Militarizados e Civis, [nome], Capitão-de-Mar-e-Guerra.
 
 318194459

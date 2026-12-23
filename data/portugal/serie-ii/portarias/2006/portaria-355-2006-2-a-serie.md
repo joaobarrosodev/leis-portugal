@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Portaria n.º 355/2006 (2.ª série)
 
-Portaria n.º 355/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de primeiro-tenente os segundos-tenentes da classe de médicos navais 7100105, Paulo Sérgio Alves Vera Cruz Pinto (especialista em ORL) e 7100205, Nélson Nuno Pita de Olim (especialista em cirurgia geral) (no quadro), a contar de 19 de Agosto de 2005, data a partir da qual lhes são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado estatuto.
+Portaria n.º 355/2006 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo das disposições conjugadas do n.º 3 do artigo 69.º e da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), graduar no posto de primeiro-tenente os segundos-tenentes da classe de médicos navais [número], [nome] (especialista em ORL) e [número], [nome] (especialista em cirurgia geral) (no quadro), a contar de 19 de Agosto de 2005, data a partir da qual lhes são devidos os vencimentos correspondentes ao 1.º escalão do posto de graduação nos termos do n.º 2 do artigo 68.º e do n.º 2 do artigo 69.º do mencionado estatuto.
 
 27 de Janeiro de 2006. - O Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.

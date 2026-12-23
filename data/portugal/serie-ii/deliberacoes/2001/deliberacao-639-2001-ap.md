@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,19 +86,19 @@ validation:
 
 Deliberação n.º 639/2001 - AP. - Por deliberação de 17 de Outubro de 2000 do conselho de administração deste Centro:
 
-Hélder Filipe Oliveira Almeida, Teresa Isabel Corticeiro dos Santos, Dulce Margarida Cota P. Melo, Raquel Maria Soares Amado, Fernando Jorge Rodrigues Henriques, Mónica Inês Vieira Faria de Castro, Otília Simões Tibúrcio, Carina Alexandra Domingues Antunes, Sónia Marisa da Silva Barracho, Susana Margarida Ferreira A. Simões, Maria Odete Godinho Borges, Andreia Patrícia Soares B. Gomes, Sónia Cristina Sá Casimiro Pereira, Valdemar Henriques Rodrigues, Cláudia Loureiro dos Santos, Sandra Sereno Dias, Jacinto Emanuel Nunes F. Carlos, Cristina Maria Marques França, Pedro Miguel Madaleno Cardoso, Paula Cristina Cabral Esteves, Elsa Clara Zagalo Miranda e Elisabete da Silva Fernandes, enfermeiros, nível 1, em regime de CAP neste Centro - nomeados definitivamente enfermeiros, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], enfermeiros, nível 1, em regime de CAP neste Centro - nomeados definitivamente enfermeiros, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
 
 Por deliberação de 11 de Julho de 2000 do conselho de administração deste Centro:
 
-Lucília Maria Ferreira Fernandes e Aurora Maria Tomás Sequeira, enfermeiras, nível 1, em regime de CAP nos HUC - nomeadas definitivamente enfermeiras, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
+[nome], enfermeiras, nível 1, em regime de CAP nos HUC - nomeadas definitivamente enfermeiras, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
 
-Maria Cristina Busto Fernandes e Cláudia Isabel Gonçalves da Silva, enfermeiras, nível 1, em regime de CAP nos HUC - nomeadas definitivamente enfermeiras, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 11 de Dezembro de 2000, mediante prévia aprovação em concurso.
+[nome], enfermeiras, nível 1, em regime de CAP nos HUC - nomeadas definitivamente enfermeiras, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 11 de Dezembro de 2000, mediante prévia aprovação em concurso.
 
-Sandra Isabel Batista Godinho, enfermeira, nível 1, do quadro do CRO de Lisboa - nomeada definitivamente enfermeira, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
+[nome], enfermeira, nível 1, do quadro do CRO de Lisboa - nomeada definitivamente enfermeira, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
 
-Maria Isabel Ferreira Matos Hansdak e Nélson Jacinto Pais - nomeados provisoriamente enfermeiros, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
+[nome] - nomeados provisoriamente enfermeiros, nível 1, do quadro deste Centro, por conveniência de serviço, com efeitos a partir de 27 de Novembro de 2000, mediante prévia aprovação em concurso.
 
-Cristina Isabel Rodrigues Quinteiro - nomeada provisoriamente enfermeira, nível 1, do quadro deste Centro, mediante prévia aprovação em concurso.
+[nome] - nomeada provisoriamente enfermeira, nível 1, do quadro deste Centro, mediante prévia aprovação em concurso.
 
 (Isentas de fiscalização prévia do Tribunal de Contas.)
 

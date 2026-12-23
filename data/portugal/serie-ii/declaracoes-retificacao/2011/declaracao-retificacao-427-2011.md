@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,21 +94,21 @@ validation:
 
 Rectificação do aviso n.º 4178/2011, inserto no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011
 
-No seguimento da abertura de procedimento concursal, aberto por aviso n.º 4178/2011, publicado no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011, para preenchimento de uma vaga de professor-adjunto, na área de História da Arte, na modalidade de relação jurídica de emprego público por tempo indeterminado, verifica-se a necessidade de se proceder à alteração do júri do mesmo. Assim, nos termos do n.º 1 do artigo 21.º do Estatuto da Carreira Docente (ECDESP), republicado em anexo ao [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), de 31 de Agosto, com as alterações introduzidas pela [Lei n.º 7/2010](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030) de, 13 de Maio, torna-se público que, por despacho do presidente do Instituto Politécnico de Tomar de 11 de Fevereiro de 2011, foi autorizada a alteração da composição do júri, em virtude de se ter verificado a cessação de funções do Doutor António Pedro Machado Gonçalves Dias, professor catedrático da Faculdade de Letras da Universidade de Coimbra, pelo que se publica a nova constituição do júri do referido procedimento concursal:
+No seguimento da abertura de procedimento concursal, aberto por aviso n.º 4178/2011, publicado no Diário da República, 2.ª série, n.º 28, de 9 de Fevereiro de 2011, para preenchimento de uma vaga de professor-adjunto, na área de História da Arte, na modalidade de relação jurídica de emprego público por tempo indeterminado, verifica-se a necessidade de se proceder à alteração do júri do mesmo. Assim, nos termos do n.º 1 do artigo 21.º do Estatuto da Carreira Docente (ECDESP), republicado em anexo ao [Decreto-Lei n.º 207/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), de 31 de Agosto, com as alterações introduzidas pela [Lei n.º 7/2010](https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030) de, 13 de Maio, torna-se público que, por despacho do presidente do Instituto Politécnico de Tomar de 11 de Fevereiro de 2011, foi autorizada a alteração da composição do júri, em virtude de se ter verificado a cessação de funções do Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Coimbra, pelo que se publica a nova constituição do júri do referido procedimento concursal:
 
 Presidente - Doutor Eugénio Manuel Carvalho Pina de Almeida, presidente do Instituto Politécnico de Tomar.
 
 Vogais:
 
-Doutor Vítor Manuel Guimarães Veríssimo Serrão, professor catedrático da Faculdade de Letras da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Letras da Universidade de Lisboa.
 
-Doutor Fernando António Baptista Pereira, professor associado da Faculdade de Belas-Artes da Universidade de Lisboa.
+Doutor [nome], professor associado da Faculdade de Belas-Artes da Universidade de Lisboa.
 
-Doutor Luís Manuel Mota Santos Figueira, professor-coordenador da Escola Superior de Gestão de Tomar.
+Doutor [nome], professor-coordenador da Escola Superior de Gestão de Tomar.
 
-Doutor José Alberto Machado, professor catedrático da Universidade de Évora.
+Doutor [nome], professor catedrático da Universidade de Évora.
 
-Doutora Maria João Baptista Neto, professora associada com agregação do Departamento de História da Faculdade de Letras da Universidade de Coimbra.
+Doutora [nome], professora associada com agregação do Departamento de História da Faculdade de Letras da Universidade de Coimbra.
 
 11 de Fevereiro de 2011. - O Presidente, Eugénio Manuel Carvalho Pina de Almeida.
 

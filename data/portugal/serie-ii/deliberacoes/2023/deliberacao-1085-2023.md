@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:223337986:por
 title: Deliberação n.º 1085/2023
 short_title: null
-summary: Delega competências na Dr.ª Carla Sofia Sales Leal Araújo, vogal executiva do conselho de administração do Centro
-  Hospitalar Universitário de São João, E. P. E.
+summary: Delega competências na Dr.ª [nome], vogal executiva do conselho de administração do Centro Hospitalar Universitário
+  de São João, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1085/2023
 
-O Conselho de Administração do Centro Hospitalar Universitário de São João, EPE, em reunião de 12 de janeiro de 2023, sem prejuízo da observância dos limites e pressupostos estabelecidos na Lei e demais normas aplicáveis em matéria de realização de despesa com aquisição de bens e serviços, ao abrigo das competências previstas nos Estatutos, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, deliberou atribuir à Vogal Executiva do Conselho de Administração, Sra. Dra. Carla Sofia Sales Leal Araújo, a competência para:
+O Conselho de Administração do Centro Hospitalar Universitário de São João, EPE, em reunião de 12 de janeiro de 2023, sem prejuízo da observância dos limites e pressupostos estabelecidos na Lei e demais normas aplicáveis em matéria de realização de despesa com aquisição de bens e serviços, ao abrigo das competências previstas nos Estatutos, aprovados pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, deliberou atribuir à Vogal Executiva do Conselho de Administração, Sra. Dra. [nome], a competência para:
 
 1 - Prática de todos os atos tendentes à formação de contratos de empreitadas, locação e aquisição de bens móveis e serviços, de acordo com o Código dos Contratos Públicos, até ao limite de 10.000,00 (euro) (sem IVA);
 

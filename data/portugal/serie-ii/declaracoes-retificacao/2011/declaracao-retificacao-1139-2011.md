@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -272,9 +274,9 @@ EAC = entrevista de avaliação de competências.
 
 13.2 - Consideram-se excluídos do respectivo procedimento os candidatos que obtenham classificação inferior a 9,5 valores num dos métodos ou fases, não lhe sendo aplicado o método ou fase seguintes, bem como aqueles que não compareçam à aplicação de qualquer método que exija a sua presença.
 
-14 - Júri do concurso - presidente: Luís Jorge Guedes Nereu, assistente técnico; vogais efectivos: Florbela Alexandra Nezário Amaro, técnica superior, que substituirá o presidente nas suas faltas e impedimentos, e Carla Maria Silva Palma, técnica superior.
+14 - Júri do concurso - presidente: [nome], assistente técnico; vogais efectivos: [nome], técnica superior, que substituirá o presidente nas suas faltas e impedimentos, e [nome], técnica superior.
 
-Vogais suplentes: Cláudia Sofia Trindade de Albuquerque, técnica superior, e Rosa Manuela Morais Trole Galante, técnica superior.
+Vogais suplentes: [nome], técnica superior, e [nome], técnica superior.
 
 14.1 - Todos os elementos do júri são trabalhadores do Município de Vidigueira.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ validation:
 
 # Portaria n.º 740-AG/2012
 
-Construída nos Anos 50 do século XX sob projeto do arquiteto Manuel Tainha, a Pousada de Santa Bárbara constitui um dos exemplos paradigmáticos dos princípios da Arquitetura Moderna Portuguesa.
+Construída nos Anos 50 do século XX sob projeto do arquiteto [nome], a Pousada de Santa Bárbara constitui um dos exemplos paradigmáticos dos princípios da Arquitetura Moderna Portuguesa.
 
 Na forma como expõe e materializa a clareza funcional do projeto, na forma como conjuga a diferenciação volumétrica, no apelo aos materiais locais e num forte sentido de espaço interno, a adopção de uma expressão contemporânea está patente na fachada noroeste, integralmente revestida a blocos de granito, e no corpo sul, assente sobre pilares xistosos autóctones.
 

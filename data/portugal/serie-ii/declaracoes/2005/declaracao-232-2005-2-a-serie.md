@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,15 +86,15 @@ validation:
 
 Declaração n.º 232/2005 (2.ª série). - Em conformidade com o despacho de 20 de Outubro de 2005 do presidente do Instituto da Conservação da Natureza, declara-se que a composição do júri dos concursos abaixo indicados se considera alterada conforme se segue:
 
-Presidente da comissão directiva do Parque Natural do Sudoeste Alentejano e Costa Vicentina, a que se refere o aviso n.º 8888/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0125) - vogais efectivos: engenheira Maria Fernanda Coelho Santiago, vice-presidente do Instituto do Ambiente, e Prof. Doutor António Manuel Soares Serrano, professor associado com agregação da Universidade de Évora.
+Presidente da comissão directiva do Parque Natural do Sudoeste Alentejano e Costa Vicentina, a que se refere o aviso n.º 8888/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0125) - vogais efectivos: engenheira [nome], vice-presidente do Instituto do Ambiente, e Prof. [nome], professor associado com agregação da Universidade de Évora.
 
-Presidente da comissão directiva do Parque Natural do Vale do Guadiana, a que se refere o aviso n.º 8889/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0127) - vogais efectivos: engenheira Maria Fernanda Coelho Santiago, vice-presidente do Instituto do Ambiente, e Prof. Doutor António Manuel Soares Serrano, professor associado com agregação da Universidade de Évora.
+Presidente da comissão directiva do Parque Natural do Vale do Guadiana, a que se refere o aviso n.º 8889/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0127) - vogais efectivos: engenheira [nome], vice-presidente do Instituto do Ambiente, e Prof. [nome], professor associado com agregação da Universidade de Évora.
 
-Presidente da comissão directiva do Parque Natural da Serra de São Mamede, a que se refere o aviso n.º 8890/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0128) - vogais efectivos: engenheira Maria Fernanda Coelho Santiago, vice-presidente do Instituto do Ambiente, e Prof. Doutor António Manuel Soares Serrano, professor associado com agregação da Universidade de Évora.
+Presidente da comissão directiva do Parque Natural da Serra de São Mamede, a que se refere o aviso n.º 8890/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0128) - vogais efectivos: engenheira [nome], vice-presidente do Instituto do Ambiente, e Prof. [nome], professor associado com agregação da Universidade de Évora.
 
-Director de serviços de Apoio às Áreas Protegidas, a que a que se refere o aviso n.º 8891/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0133) - vogais efectivos: Dr.ª Luísa Maria Branco dos Santos Mota Delgado, vice-presidente do Instituto da Água, e Prof. Doutor João António Muralha Ribeiro Farinha, professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
+Director de serviços de Apoio às Áreas Protegidas, a que a que se refere o aviso n.º 8891/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0133) - vogais efectivos: Dr.ª [nome], vice-presidente do Instituto da Água, e Prof. [nome], professor auxiliar da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa.
 
-Director de serviços da Conservação da Natureza, a que a que se refere o aviso n.º 8892/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0134) - vogais efectivos: Dr.ª Luísa Maria Branco dos Santos Mota Delgado, vice-presidente do Instituto da Água, e Prof. Doutor Jorge Manuel Mestre Marques Palmeirim, professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
+Director de serviços da Conservação da Natureza, a que a que se refere o aviso n.º 8892/2005, publicado no Diário da República, 2.ª série, n.º 197, de 13 de Outubro de 2005, e publicitado na BEP em 12 de Outubro de 2005 (OE200510/0134) - vogais efectivos: Dr.ª [nome], vice-presidente do Instituto da Água, e Prof. [nome], professor auxiliar da Faculdade de Ciências da Universidade de Lisboa.
 
 O prazo de entrega das candidaturas considera-se prorrogado 10 dias úteis a partir de 21 de Outubro de 2005, data da publicitação da alteração da composição do júri na BEP.
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:145698872:por
 title: Portaria n.º 613/2020
 short_title: null
-summary: Classifica como monumento de interesse público a Loja Confeitaria Nacional, piso térreo e primeiro andar, incluindo
-  o património móvel integrado, na Praça da Figueira, 18-A a D e na Rua dos Correeiros, 238, Lisboa, freguesia de Santa Maria
-  Maior, concelho e distrito de Lisboa
+summary: Classifica como monumento de interesse público a [nome], piso térreo e primeiro andar, incluindo o património móvel
+  integrado, na Praça da Figueira, 18-A a D e na Rua dos Correeiros, 238, Lisboa, freguesia de Santa Maria Maior, concelho
+  e distrito de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ validation:
 
 # Portaria n.º 613/2020
 
-Apesar da instabilidade social e económica provocada pela Guerra Civil entre Liberais e Absolutistas, Balthazar Rodrigues Castanheiro fundava, em 1829, a Confeitaria Nacional, junto à Praça da Figueira - o principal e mais central mercado, ao ar livre, da cidade pombalina -, conseguindo, rapidamente, transformar o espaço - único no seu género - num dos lugares de eleição das elites lisboetas. Pela originalidade e qualidade dos seus produtos, o proprietário recebeu inúmeras distinções, conquistando, para além de fama e reconhecimento, um lugar firmemente ancorado no ramo, que terá sido, após a sua morte em 1869, herdado pelo seu filho mais novo, Baltazar Rodrigues Castanheiro Júnior.
+Apesar da instabilidade social e económica provocada pela Guerra Civil entre Liberais e Absolutistas, [nome] fundava, em 1829, a Confeitaria Nacional, junto à Praça da Figueira - o principal e mais central mercado, ao ar livre, da cidade pombalina -, conseguindo, rapidamente, transformar o espaço - único no seu género - num dos lugares de eleição das elites lisboetas. Pela originalidade e qualidade dos seus produtos, o proprietário recebeu inúmeras distinções, conquistando, para além de fama e reconhecimento, um lugar firmemente ancorado no ramo, que terá sido, após a sua morte em 1869, herdado pelo seu filho mais novo, [nome].
 
-O novo proprietário procedeu a melhoramentos no estabelecimento e recrutou oficiais confeiteiros em Madrid e Paris que conferiram maior credibilidade e reconhecimento aos seus produtos, adquirindo o estatuto de fornecedor da Casa Real até à proclamação da República. Baltazar Júnior trouxe de Paris um confeiteiro cuja fama terá sido proporcional à do Bolo Rei que confecionava, considerado, ainda hoje, um elemento indispensável nas mesas natalícias e do dia de «Reis» dos portugueses.
+O novo proprietário procedeu a melhoramentos no estabelecimento e recrutou oficiais confeiteiros em Madrid e Paris que conferiram maior credibilidade e reconhecimento aos seus produtos, adquirindo o estatuto de fornecedor da Casa Real até à proclamação da República. [nome] trouxe de Paris um confeiteiro cuja fama terá sido proporcional à do [nome] que confecionava, considerado, ainda hoje, um elemento indispensável nas mesas natalícias e do dia de «Reis» dos portugueses.
 
 Em 1872, o estabelecimento, já dotado de iluminação a gás e telefone, expandiu-se para o primeiro andar, onde passou a funcionar um elegante salão, decorado ao gosto e com o requinte da época, que encerrou em data incerta.
 
 Em 1920, a quase centenária Confeitaria Nacional, inaugurou uma sala de chá ao lado da loja, o que permitiu estender a atividade da confeitaria à pastelaria. Apesar de terem sido realizadas remodelações posteriores, o património integrado dessa época permaneceu no estabelecimento tendo sido muito valorizado pela intervenção realizada entre 1999 e 2002, quando foi iniciada a atividade de restauração no primeiro andar. Encontram-se também preservados o mobiliário e as pinturas que decoram o teto da loja desde o século XIX.
 
-A classificação da Loja Confeitaria Nacional, piso térreo e primeiro andar, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao interesse do bem como testemunho notável de vivências ou factos históricos, ao valor estético, técnico ou material intrínseco do bem e à conceção arquitetónica e urbanística.
+A classificação da [nome], piso térreo e primeiro andar, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao génio do respetivo criador, ao interesse do bem como testemunho notável de vivências ou factos históricos, ao valor estético, técnico ou material intrínseco do bem e à conceção arquitetónica e urbanística.
 
 Foram cumpridos os procedimentos de audição dos interessados, previstos no artigo 27.º da referida lei e no artigo 25.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, de acordo com o disposto no Código do Procedimento Administrativo.
 
@@ -114,7 +116,7 @@ Ao abrigo do disposto no n.º 2 do artigo 28.º da [Lei n.º 107/2001](https://d
 
 ###### Artigo único — Classificação
 
-É classificada como monumento de interesse público a Loja Confeitaria Nacional, piso térreo e primeiro andar, incluindo o património móvel integrado, na Praça da Figueira, n.º 18-A a D, e na Rua dos Correeiros, n.º 238, em Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificada como monumento de interesse público a [nome], piso térreo e primeiro andar, incluindo o património móvel integrado, na Praça da Figueira, n.º 18-A a D, e na Rua dos Correeiros, n.º 238, em Lisboa, freguesia de Santa Maria Maior, concelho e distrito de Lisboa, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 8 de outubro de 2020. - A Secretária de Estado Adjunta e do Património Cultural, Ângela Carvalho Ferreira.
 

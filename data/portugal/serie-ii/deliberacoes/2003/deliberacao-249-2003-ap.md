@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 249/2003 - AP. - Por deliberação de 3 de Setembro de 2002 do conselho de administração do Hospital do Conde do Bracial, ratificado por deliberação de 4 de Dezembro de 2002 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-Vanessa Sofia Ribeiro Miguéis Gomes, enfermeira - contratada a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de 3 meses, com início a 26 de Outubro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira - contratada a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), de 15 de Janeiro, alterado pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de 3 meses, com início a 26 de Outubro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 20 de Janeiro de 2003. - A Administradora-Delegada, Mariana Raposo Correia.

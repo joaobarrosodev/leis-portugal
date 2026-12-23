@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2087420:por
 title: Deliberação n.º 1162/2013
 short_title: null
-summary: Designação em regime de substituição da licenciada Lúcia Maria Salgado Soares como diretora técnica do CED Jacob
-  Rodrigues Pereira
+summary: Designação em regime de substituição da licenciada [nome] como diretora técnica do [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,37 +92,11 @@ validation:
 
 # Deliberação n.º 1162/2013
 
-O Conselho Diretivo da Casa Pia de Lisboa, IP, na sequência da entrada em vigor da Portaria n.º 24/2013, de 24 de janeiro, que aprova os Estatutos da CPL, deliberou em 18 de abril de 2013, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, proceder à designação, em regime de substituição, para o cargo de diretora técnica do Centro de Educação e Desenvolvimento Jacob Rodrigues Pereira, cargo de direção intermédia de 3.º grau, a licenciada Lúcia Maria Salgado Soares, atendendo a que detém o perfil adequado ao cargo, reunindo os demais requisitos para o exercício do mesmo. A presente nomeação produz efeitos a 1 de maio de 2013, tendo sido autorizada a opção pelo vencimento da carreira de origem, nos termos do n.º 3 do artigo 31.º do diploma acima referido.
+O Conselho Diretivo da Casa Pia de Lisboa, IP, na sequência da entrada em vigor da Portaria n.º 24/2013, de 24 de janeiro, que aprova os Estatutos da CPL, deliberou em 18 de abril de 2013, nos termos e ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na redação dada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, proceder à designação, em regime de substituição, para o cargo de diretora técnica do Centro de Educação e Desenvolvimento [nome], cargo de direção intermédia de 3.º grau, a licenciada [nome], atendendo a que detém o perfil adequado ao cargo, reunindo os demais requisitos para o exercício do mesmo. A presente nomeação produz efeitos a 1 de maio de 2013, tendo sido autorizada a opção pelo vencimento da carreira de origem, nos termos do n.º 3 do artigo 31.º do diploma acima referido.
 
 Nota Curricular
 
-Lúcia Maria Salgado Soares
-
-Habilitações Académicas e Profissionais:
-
-Licenciatura em Línguas e Literaturas Modernas, Variante de Português/Inglês, pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, Lisboa 1989.
-
-Profissionalização, pela Escola Superior de Educação de Lisboa, no Grupo de Docência 220, Lisboa 1995.
-
-Percurso Profissional:
-
-Desde junho de 2010, exerce o cargo de Assessora de Direção do CED Jacob Rodrigues Pereira da Casa Pia de Lisboa, I. P. (CED JRP)
-
-2009/2013 - Membro da Comissão Pedagógica Permanente do CED JRP
-
-2008/2009 - Subcoordenadora do Departamento Curricular de Línguas, e Professora Avaliadora no CED JRP.
-
-2001/2008 - Assessora de Direção no CED D. Nuno Álvares Pereira da Casa Pia de Lisboa, IP (CED NAP), e Membro do Conselho Pedagógico do mesmo CED.
-
-2006/2007 - Membro da Equipa RIS (Criação do Novo Modelo de Rede Intervenção Social na CPL) pelo CED NAP
-
-1999/2001 - Subcoordenadora do Departamento Curricular de Línguas, da Casa Pia de Lisboa, para a Língua Inglesa.
-
-1996/1998 - Coordenadora de estágio, de três docentes da CPL, na Escola Superior de Educação de Lisboa.
-
-Maio de 1992 - Ingressou no mapa de pessoal da CPL.
-
-Setembro de 1989 - Iniciou funções docentes no CED D. Maria Pia da CPL.
+[…]
 
 9 de maio de 2013. - A Vice-Presidente do Conselho Diretivo, Maria Manuela Machado Araújo.
 

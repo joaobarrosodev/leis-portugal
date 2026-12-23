@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,4 +103,4 @@ c) Casos de inutilidade superveniente.
 
 2 - A presente deliberação produz efeitos desde 12 de Dezembro de 2007, data da tomada de posse do actual elenco da CADA.
 
-23 de Janeiro de 2008. - António José Pimpão, presidente - Osvaldo Castro - Luís Montenegro - David Duarte - João Miranda - Diogo Lacerda Machado - Antero Fernandes Rôlo - José Renato Gonçalves - João Perry da Câmara - Eduardo Campos.
+23 de Janeiro de 2008. - António José Pimpão, presidente - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Trata-se de uma alteração sujeita a regime simplificado, a qual incidiu sobre 
 
 Certidão
 
-João Fernando Barbosa Dias, 1.º secretário da Assembleia Municipal de Castelo de Paiva:
+[nome], 1.º secretário da Assembleia Municipal de Castelo de Paiva:
 
 Certifico que da acta da sessão ordinária da Assembleia Municipal de Castelo de Paiva, realizada no dia 23 de Fevereiro de 2000, consta a seguinte deliberação devidamente aprovada em minuta:
 

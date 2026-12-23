@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -784,7 +786,7 @@ Todas as normas, disposições e modo de pagamento relativo aos Mercados Municip
 
 Cobrança de um valor económico variável de acordo com o custo direto e indireto com base nos anos anteriores, com vista a otimizar e simplificar processos, sendo o valor das taxas a cobrar pela ocupação do espaço público em recintos improvisados de feira licenciada para o efeito, fixado de acordo com o princípio da proporcionalidade em função da localização, da área disponível do recinto de feira e da atividade económica a desenvolver como indicado.
 
-8 - Feiras das Festas do Senhor Jesus dos Navegantes de Paço de Arcos e Festas de Nossa Senhora das Dores de Laveiras, Caxias
+8 - Feiras das Festas do Senhor [nome], Caxias
 
 Elaboração do Processo (quadro 8.1)
 
@@ -804,7 +806,7 @@ Taxas a aplicar: 14,24 (euro)
 
 Taxas a aplicar para a ocupação dos espaços da Feira:
 
-8.1 - Feira das Festas de Paço de Arcos - Anexo B
+8.1 - Feira das Festas de [nome] - Anexo B
 
 8.2 - Feira das Festas de Laveiras - Anexo C
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -558,7 +560,7 @@ c) Independentemente do número, a notificação será feita nos termos previsto
 
 Artigo 4.º-E
 
-Prazo Máximo de Execução das Obras
+Prazo [nome] das Obras
 
 Para as operações urbanísticas sujeitas a licenciamento ou comunicação prévia, estabelece-se como prazo máximo de execução da obra, incluindo as prorrogações legalmente admissíveis, o prazo de 8 anos.
 
@@ -690,7 +692,7 @@ b) Caso o número de proprietários dos lotes constantes no alvará seja igual o
 
 c) Independentemente do número, a notificação será feita nos termos previstos na alínea anterior sempre que os proprietários forem desconhecidos ou de paradeiro desconhecido.
 
-###### Artigo 4.º-E — Prazo Máximo de Execução das Obras
+###### Artigo 4.º-E — Prazo [nome] das Obras
 
 Para as operações urbanísticas sujeitas a licenciamento ou comunicação prévia, estabelece-se como prazo máximo de execução da obra, incluindo as prorrogações legalmente admissíveis, o prazo de 8 anos.
 
@@ -992,11 +994,11 @@ e) A construção de equipamentos de apoio à educação, à saúde, ao desporto
 
 5 - Para efeitos de aplicação das taxas aqui previstas, são considerados os seguintes níveis no Município:
 
-Nível 1 - Areosa, Monserrate, St.ª M.ª Maior, Meadela, Darque, Afife, Carreço e St.ª Marta de Portuzelo.
+Nível 1 - Areosa, Monserrate, St.ª M.ª Maior, Meadela, Darque, Afife, Carreço e St.ª [nome].
 
 Nível 2 - V. N. Anha, Barroselas, Chafé, Castelo de Neiva, S. Romão do Neiva, Perre, Serreleis, Cardielos, S. Salvador da Torre, Vila Mou, Lanheses, Mazarefes, Vila Franca, Vila Fria, Subportela, Vila de Punhe e Mujães.
 
-Nível 3 - Freixieiro de Soutelo, Outeiro, Amonde, S. Lourenço da Montaria, Vilar de Murteda, Nogueira, Meixedo, Deão, Moreira de Geraz do Lima, St.ª M.ª de Geraz do Lima, St.ª Leocádia de Geraz do Lima, Portela de Susã, Deocriste, Alvarães e Carvoeiro.
+Nível 3 - Freixieiro de Soutelo, Outeiro, Amonde, S. Lourenço da Montaria, Vilar de Murteda, Nogueira, Meixedo, Deão, [nome], St.ª M.ª de Geraz do Lima, St.ª [nome], Portela de Susã, Deocriste, Alvarães e Carvoeiro.
 
 ###### Artigo 33.º — Cálculo da taxa pela realização, manutenção e reforço de infra-estruturas urbanísticas
 
@@ -1398,7 +1400,7 @@ O presente Regulamento terá início de produção de efeitos 15 dias após a su
 
 Para constar se lavrou o presente edital e outros de igual teor que vão ser afixados nos lugares públicos do estilo.
 
-E eu, Luis Filipe Neiva Marques Director do Departamento de Administração Geral desta Câmara Municipal, o subscrevi.
+E eu, [nome] do Departamento de Administração Geral desta Câmara Municipal, o subscrevi.
 
 Paços do Concelho de Viana do Castelo, 16 de Julho de 2010. - O Presidente da Câmara, José Maria da Cunha Costa.
 

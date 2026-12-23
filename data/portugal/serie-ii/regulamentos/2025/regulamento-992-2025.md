@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -631,7 +633,7 @@ Nos termos da lei, e mediante o presente regulamento, são criadas as seguintes 
 | 1.º | 14 | Outros Documentos (impresso próprio) | 3,00 € | --- € |
 | 2.º | Outros bens Serviços |  |  |  |
 | 2.º | 1. | Emblema Brasão da Junta de Freguesia | 5,00 € |  |
-| 2.º | 2. | Pin Junta de Freguesia | 5,00 € |  |
+| 2.º | 2. | [nome] de Freguesia | 5,00 € |  |
 | 2.º | 3. | Mapa da Freguesia | 5,00 € |  |
 
 (1)Taxas que poderão estar sujeitas a isenções de acordo com o artigo 4.º do atual Regulamento de Taxas.

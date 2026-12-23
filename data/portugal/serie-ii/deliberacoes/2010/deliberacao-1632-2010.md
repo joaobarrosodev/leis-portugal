@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,35 +101,35 @@ Em reunião de 15 de Junho de 2010, o Conselho de Administração do Banco de Po
 
 1 - Os departamentos incluídos nos pelouros atribuídos aos membros do Conselho de Administração são os seguintes:
 
-a) Departamento de Auditoria (DAU): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pela Administradora Senhora Dr.ª Maria Teodora Osório Pereira Cardoso;
+a) Departamento de Auditoria (DAU): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pela Administradora Senhora Dr.ª [nome];
 
-b) Departamento de Relações Internacionais (DRI): Governador Senhor Dr. Carlos da Silva Costa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Agostinho Martins de Matos;
+b) Departamento de Relações Internacionais (DRI): Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-c) Departamento de Contabilidade e Controlo (DCC): Vice-Governador Senhor Dr. José Agostinho Martins de Matos, substituído, nas suas ausências e impedimentos, pela Administradora Senhora Dr.ª Maria Teodora Osório Pereira Cardoso;
+c) Departamento de Contabilidade e Controlo (DCC): Vice-Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pela Administradora Senhora Dr.ª [nome];
 
-d) Departamento de Mercados e Gestão de Reservas (DMR): Vice-Governador Senhor Dr. José Agostinho Martins de Matos, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. José António da Silveira Godinho;
+d) Departamento de Mercados e Gestão de Reservas (DMR): Vice-Governador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-e) Departamento de Supervisão Bancária (DSB): Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. José António da Silveira Godinho;
+e) Departamento de Supervisão Bancária (DSB): Vice-Governador Senhor Prof. Doutor [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-f) Departamento de Emissão e Tesouraria (DET): Administrador Senhor Dr. Vítor Manuel da Silva Rodrigues Pessoa, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. José António da Silveira Godinho;
+f) Departamento de Emissão e Tesouraria (DET): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-g) Departamento de Gestão e Desenvolvimento de Recursos Humanos (DRH): Administrador Senhor Dr. Vítor Manuel da Silva Rodrigues Pessoa, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Agostinho Martins de Matos;
+g) Departamento de Gestão e Desenvolvimento de Recursos Humanos (DRH): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-h) Departamento de Organização, Sistemas e Tecnologias de Informação (DOI): Administrador Senhor Dr. Vítor Manuel da Silva Rodrigues Pessoa, substituído, nas suas ausências e impedimentos, pela Administradora Senhora Dr.ª Maria Teodora Osório Pereira Cardoso;
+h) Departamento de Organização, Sistemas e Tecnologias de Informação (DOI): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pela Administradora Senhora Dr.ª [nome];
 
-i) Departamento de Serviços de Apoio (DSA): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. Vítor Manuel da Silva Rodrigues Pessoa;
+i) Departamento de Serviços de Apoio (DSA): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-j) Departamento de Serviços Jurídicos (DJU): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves;
+j) Departamento de Serviços Jurídicos (DJU): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome];
 
-l) Departamento de Sistemas de Pagamentos (DPG): Administrador Senhor Dr. José António da Silveira Godinho, substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. Vítor Manuel da Silva Rodrigues Pessoa;
+l) Departamento de Sistemas de Pagamentos (DPG): Administrador Senhor Dr. [nome], substituído, nas suas ausências e impedimentos, pelo Administrador Senhor Dr. [nome];
 
-m) Departamento de Estudos Económicos (DEE): Administradora Senhora Dr.ª Maria Teodora Osório Pereira Cardoso, substituída, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. José Agostinho Martins de Matos;
+m) Departamento de Estudos Económicos (DEE): Administradora Senhora Dr.ª [nome], substituída, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Dr. [nome];
 
-n) Departamento de Estatística (DDE): Administradora Senhora Dr.ª Maria Teodora Osório Pereira Cardoso, substituída, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves.
+n) Departamento de Estatística (DDE): Administradora Senhora Dr.ª [nome], substituída, nas suas ausências e impedimentos, pelo Vice-Governador Senhor Prof. Doutor [nome].
 
-2 - É delegado no Vice-Governador Senhor Dr. José Agostinho Martins de Matos, enquanto responsável pelo DMR, o poder de designação do instrutor dos processos de contra-ordenação relativos a matérias da respectiva área de funções.
+2 - É delegado no Vice-Governador Senhor Dr. [nome], enquanto responsável pelo DMR, o poder de designação do instrutor dos processos de contra-ordenação relativos a matérias da respectiva área de funções.
 
-3 - São delegados no Vice-Governador Senhor Prof. Doutor Pedro Miguel de Seabra Duarte Neves, enquanto responsável pelo DSB, os seguintes poderes:
+3 - São delegados no Vice-Governador Senhor Prof. Doutor [nome], enquanto responsável pelo DSB, os seguintes poderes:
 
 a) Determinar a realização de inspecções no exercício dos poderes de supervisão legalmente cometidos ao banco de Portugal;
 
@@ -169,7 +171,7 @@ t) Despachar as queixas, denúncias e reclamações sobre actuações das instit
 
 u) Designar o instrutor dos processos de contra-ordenação relativos a matérias da área de funções do DSB.
 
-4 - São delegados no Administrador Senhor Dr. Vítor Manuel da Silva Rodrigues Pessoa, enquanto responsável pelo DET, os seguintes poderes:
+4 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DET, os seguintes poderes:
 
 a) Emitir para as entidades consulentes os pareceres e informações que lhe sejam solicitados, relativos a matérias da área de funções do DET;
 
@@ -177,7 +179,7 @@ b) Despachar as queixas, denúncias e reclamações relativas a matérias da ár
 
 c) Designar o instrutor dos processos de contra-ordenação relativos a matérias da área de funções do DET.
 
-5 - São delegados no Administrador Senhor Dr. José António da Silveira Godinho, enquanto responsável pelo DSA, os seguintes poderes:
+5 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DSA, os seguintes poderes:
 
 a) Decisão inicial de contratar em empreitadas de valor não superior a 250 000 euros, se a correspondente despesa estiver inscrita no orçamento administrativo, ou de valor não superior a 65 000 euros, se se tratar de aquisição extraordinária;
 
@@ -193,7 +195,7 @@ Resolução unilateral do contrato.
 
 d) Autorização da aquisição de objectos de arte, antiguidades e numismática de valor não superior a 30 000 euros, se a despesa estiver inscrita no orçamento administrativo do Banco, ou de valor não superior a 15 000 euros, no caso contrário.
 
-6 - São delegados no Administrador Senhor Dr. José António da Silveira Godinho, enquanto responsável pelo DPG, os seguintes poderes:
+6 - São delegados no Administrador Senhor Dr. [nome], enquanto responsável pelo DPG, os seguintes poderes:
 
 a) Decidir sobre a remoção do nome ou denominação de entidades que constem da listagem de utilizadores de cheque que oferecem risco;
 
@@ -203,7 +205,7 @@ c) Despachar as queixas, denúncias e reclamações relativas a matérias da ár
 
 d) Designar o instrutor dos processos de contra-ordenação relativos a matérias da área de funções do DPG.
 
-7 - São delegados na Administradora Senhora Dr.ª Maria Teodora Osório Pereira Cardoso, enquanto responsável pelo DDE, os seguintes poderes:
+7 - São delegados na Administradora Senhora Dr.ª [nome], enquanto responsável pelo DDE, os seguintes poderes:
 
 a) Despachar as queixas, denúncias e reclamações relativas a matérias da área de funções do DDE;
 

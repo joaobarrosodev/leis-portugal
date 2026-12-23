@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,14 +158,14 @@ j) Outras experiências relevantes e sua caracterização.
 
 12 - O júri é constituído pelos seguintes docentes da ESEnfCP:
 
-Presidente - Olga Maria da Cunha Rocha Costa e Silva, professora-coordenadora.
+Presidente - [nome], professora-coordenadora.
 
 Vogais efectivos:
 
-Graça Maria Ferreira Pimenta, professora-adjunta.
+[nome], professora-adjunta.
 
-Maria de Fátima Araújo Lopes Elias, professora-adjunta.
+[nome], professora-adjunta.
 
-Vogal suplente - Rosa Maria de Castro Alves, professora-adjunta.
+Vogal suplente - [nome], professora-adjunta.
 
 27 de Janeiro de 2006. - A Presidente do Conselho Directivo, Maria Arminda da Silva Mendes Carneiro da Costa.

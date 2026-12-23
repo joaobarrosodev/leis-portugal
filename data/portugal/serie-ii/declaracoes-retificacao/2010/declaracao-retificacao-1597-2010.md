@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1597/2010
 
-Para os devidos efeitos se torna público que, no aviso publicado no Diário da República, 2.ª série, n.º 130, de 7 de Julho de 2010, onde se lê «16-Composição do Júri, Referência A: Vogais efectivos - 1.º Luís Manuel Cardiga Lopes, Técnico Superior (Engenheiro Civil); Referência B: Vogais suplentes - 2.º Luís Manuel Cardiga Lopes, Técnico Superior (Engenheiro Civil);» deve ler-se «Referência A: vogais efectivos - 1.º Luís Manuel Cardiga Lopes, técnico superior (engenheiro técnico civil); referência B: vogais suplentes - 2.º Luís Manuel Cardiga Lopes, técnico superior (engenheiro técnico civil).»
+Para os devidos efeitos se torna público que, no aviso publicado no Diário da República, 2.ª série, n.º 130, de 7 de Julho de 2010, onde se lê «16-Composição do Júri, Referência A: Vogais efectivos - 1.º [nome], Técnico Superior (Engenheiro Civil); Referência B: Vogais suplentes - 2.º [nome], Técnico Superior (Engenheiro Civil);» deve ler-se «Referência A: vogais efectivos - 1.º [nome], técnico superior (engenheiro técnico civil); referência B: vogais suplentes - 2.º [nome], técnico superior (engenheiro técnico civil).»
 
 19 de Julho de 2010. - A Presidente da Câmara, Maria Irene da Conceição Barata Joaquim.
 

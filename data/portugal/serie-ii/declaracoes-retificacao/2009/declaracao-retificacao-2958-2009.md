@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2958/2009
 
-Por ter saído com inexactidão o despacho n.º 24 367/2009, publicado no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2009, a p. 45 087, rectifica-se que onde se lê «Dr.ª Maria José Leal Castanheira Neves, directora de serviços de Apoio Jurídico e às Autarquias Locais da Comissão de Coordenação e Desenvolvimento Regional do Centro» deve ler-se «Dr.ª Maria José Leal Castanheira Neves, directora de serviços de Apoio Jurídico e à Administração Local da Comissão de Coordenação e Desenvolvimento Regional do Centro».
+Por ter saído com inexactidão o despacho n.º 24 367/2009, publicado no Diário da República, 2.ª série, n.º 215, de 5 de Novembro de 2009, a p. 45 087, rectifica-se que onde se lê «Dr.ª [nome], directora de serviços de Apoio Jurídico e às Autarquias Locais da Comissão de Coordenação e Desenvolvimento Regional do Centro» deve ler-se «Dr.ª [nome], directora de serviços de Apoio Jurídico e à Administração Local da Comissão de Coordenação e Desenvolvimento Regional do Centro».
 
 16 de Novembro de 2009. - O Presidente, Alfredo Rodrigues Marques.
 

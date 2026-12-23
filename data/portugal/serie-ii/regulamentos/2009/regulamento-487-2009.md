@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,15 +98,15 @@ Preâmbulo
 
 Embora a Universidade de Coimbra possuísse desde muito cedo um apreciável acervo bibliográfico para uso dos mestres e escolares, o certo é que só em 12 de Fevereiro de 1513 a Biblioteca da Universidade, hoje Biblioteca Geral da Universidade de Coimbra (BGUC), aparece mencionada nos documentos do cartório universitário, podendo concluir-se daí que, nessa altura, era já considerável a importância patrimonial e cultural dos seus fundos.
 
-Com a transferência para Coimbra, nova época iria iniciar-se na história da Biblioteca, como mostra o alvará de 17 de Junho de 1541, em que D. João III ordena ao Reitor que encontrasse espaço para ela no Paço Real, onde acabava de se instalar a Universidade. Passo importante foi a criação do cargo de Guarda do Cartório e da Livraria, com a nomeação, em 1545, para aquelas funções, do cronista da Índia Fernão Lopes de Castanheda, seguindo-se, nos Estatutos de 1559, o seu primeiro regulamento, cujas disposições passariam, com algumas alterações, para os Estatutos conferidos à Universidade em 1591 por Filipe I. Os chamados Estatutos Velhos, confirmados por D. João IV em 1653, copiaram as determinações sobre a biblioteca consignadas nos anteriores.
+Com a transferência para Coimbra, nova época iria iniciar-se na história da Biblioteca, como mostra o alvará de 17 de Junho de 1541, em que [nome] ordena ao Reitor que encontrasse espaço para ela no [nome], onde acabava de se instalar a Universidade. Passo importante foi a criação do cargo de Guarda do Cartório e da Livraria, com a nomeação, em 1545, para aquelas funções, do cronista da [nome], seguindo-se, nos Estatutos de 1559, o seu primeiro regulamento, cujas disposições passariam, com algumas alterações, para os Estatutos conferidos à Universidade em 1591 por [nome] chamados Estatutos Velhos, confirmados por [nome] em 1653, copiaram as determinações sobre a biblioteca consignadas nos anteriores.
 
-No início do século XVIII, o reitorado de Nuno da Silva Teles foi um período áureo na história da Biblioteca, marcado pela construção de novo edifício, a Biblioteca Joanina, autorizada por provisão régia de 31 de Outubro de 1716, e cuja construção terminou cerca de dez anos depois. D. João V mandou comprar grandes quantidades de livros sobre várias áreas do conhecimento. Destas e de outras medidas pode ter-se uma ideia aproximada através da consulta do catálogo manuscrito elaborado em 1769.
+No início do século XVIII, o reitorado de [nome] foi um período áureo na história da Biblioteca, marcado pela construção de novo edifício, a Biblioteca Joanina, autorizada por provisão régia de 31 de Outubro de 1716, e cuja construção terminou cerca de dez anos depois. [nome] V mandou comprar grandes quantidades de livros sobre várias áreas do conhecimento. Destas e de outras medidas pode ter-se uma ideia aproximada através da consulta do catálogo manuscrito elaborado em 1769.
 
 Entretanto, com progressivo incremento, tinham vindo a constituir-se as bibliotecas dos colégios universitários (como o Colégio de S. Pedro), que ofereciam aos respectivos professores e alunos uma alternativa à leitura presencial na Biblioteca da Universidade e supriam muitas das suas lacunas. A reforma pombalina da Universidade, em 1772, configurou a criação e o incremento de bibliotecas sectoriais especializadas muito ricas, em especial nas novas Faculdades de Filosofia e de Matemática.
 
-Com a supressão das ordens religiosas, em 1834, verificou-se um razoável aumento patrimonial, graças às incorporações provenientes dos conventos e colégios extintos. Tal aumento, porém, se foi grande, poderia ter sido muito maior: basta pensar na "livraria" de Santa Cruz que foi levada por Alexandre Herculano para o Porto, embora deixando os grandes e valiosos livros de música.
+Com a supressão das ordens religiosas, em 1834, verificou-se um razoável aumento patrimonial, graças às incorporações provenientes dos conventos e colégios extintos. Tal aumento, porém, se foi grande, poderia ter sido muito maior: basta pensar na "livraria" de Santa Cruz que foi levada por [nome] para o Porto, embora deixando os grandes e valiosos livros de música.
 
-Depois da implantação da República, a Reforma Universitária de 1911, deu início a um processo de recuperação do qual viria a resultar a instituição actual sob o nome de Biblioteca Geral, com o fluxo bibliográfico proporcionado, a partir de 1932, pelo Depósito Legal, com o apoio ao Curso de Bibliotecário-Arquivista na Faculdade de Letras, em 1935, com a construção de novo edifício, pronto em 1956 mas só inaugurado em 1962, com uma considerável actividade editorial, após a extinção pelo Estado Novo da Imprensa da Universidade e com a incorporação, por compra ou doação, de acervos do mais elevado valor, entre os quais é justo destacar as livrarias do Visconde da Trindade, do Doutor Manuel Lopes de Almeida, do coronel Belisário Pimenta, de J. M. Oliveira Martins e do Doutor Luís de Albuquerque, bem como dos espólios documentais que pertenceram a Almeida Garrett, ao Doutor Mário de Figueiredo, ao Doutor Eugénio de Castro e ao Segundo Marquês de Alorna.
+Depois da implantação da República, a Reforma Universitária de 1911, deu início a um processo de recuperação do qual viria a resultar a instituição actual sob o nome de Biblioteca Geral, com o fluxo bibliográfico proporcionado, a partir de 1932, pelo Depósito Legal, com o apoio ao Curso de Bibliotecário-Arquivista na Faculdade de Letras, em 1935, com a construção de novo edifício, pronto em 1956 mas só inaugurado em 1962, com uma considerável actividade editorial, após a extinção pelo Estado Novo da Imprensa da Universidade e com a incorporação, por compra ou doação, de acervos do mais elevado valor, entre os quais é justo destacar as livrarias do Visconde da Trindade, do Doutor [nome], do coronel [nome], de [nome], bem como dos espólios documentais que pertenceram a Almeida Garrett, ao Doutor [nome], ao Doutor [nome] e ao Segundo [nome].
 
 No âmbito da sua actividade como biblioteca central da Universidade, foi responsável pela criação e coordenação do catálogo colectivo da Universidade de Coimbra e, desde a década de 80, ao impulsionar o processo de informatização das bibliotecas universitárias de Coimbra, contribuiu decisivamente para a integração de todas essas bibliotecas no Sistema Integrado de Informação Bibliográfica (SIIB-UC), que ganhou uma dinâmica acrescida com a instituição, em 2007, do Serviço Integrado de Bibliotecas da Universidade de Coimbra (SIBUC), que procura responder às necessidades decorrentes da gestão conjunta de meios biblioteconómicos da Universidade, da generalização dos processos de digitalização de Livro Antigo e da criação de repositórios digitais de acesso livre.
 
@@ -230,7 +232,7 @@ f) Exercer as competências que lhe forem delegadas ou subdelegadas pelo Directo
 
 1 - A Biblioteca Joanina constitui o principal depósito de Livro Antigo da Biblioteca Geral, cujos fundos são acessíveis nas instalações da BGUC.
 
-2 - A Biblioteca Joanina, que se reveste da maior relevância nacional e internacional, quer como repositório do livro antigo quer como Monumento Nacional, está aberta a visitas culturais e turísticas, no quadro das visitas ao Paço das Escolas, geridas em colaboração com a Reitoria da UC.
+2 - A Biblioteca Joanina, que se reveste da maior relevância nacional e internacional, quer como repositório do livro antigo quer como Monumento Nacional, está aberta a visitas culturais e turísticas, no quadro das visitas ao [nome], geridas em colaboração com a Reitoria da UC.
 
 2 - Em caso algum estas visitas devem prejudicar a boa manutenção do edifício e das obras nele guardadas.
 
@@ -356,6 +358,6 @@ A BGUC pode propor ao Reitor o estabelecimento de protocolos com instituições 
 
 O presente Regulamento poderá ser revisto, decorrido o prazo de um ano, por iniciativa do Reitor e ou do Director da BGUC, neste caso ouvida a Comissão Executiva.
 
-Data: 2 de Novembro de 2009. - Nome: Fernando Seabra Santos. Cargo: Reitor.
+Data: 2 de Novembro de 2009. - Nome: [nome]. Cargo: Reitor.
 
 202649765

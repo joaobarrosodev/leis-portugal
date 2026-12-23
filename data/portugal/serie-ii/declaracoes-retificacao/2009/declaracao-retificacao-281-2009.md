@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2021679:por
 title: Declaração de Rectificação n.º 281/2009
 short_title: null
-summary: Maria José Rosa Afonso Braga, rectificação do nome
+summary: '[nome], rectificação do nome'
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Declaração de rectificação n.º 281/2009
 
-Por ter sido publicado com inexactidão no Diário da República n.º 9, 2.ª Série, de 14.01.2009, despacho (extracto) n.º 1702/2009, rectifica-se que, onde se lê "Maria José Rosa Afonso Rosa" deve ler-se "Maria José Rosa Afonso Braga".
+Por ter sido publicado com inexactidão no Diário da República n.º 9, 2.ª Série, de 14.01.2009, despacho (extracto) n.º 1702/2009, rectifica-se que, onde se lê "[nome]" deve ler-se "[nome]".
 
 14 de Janeiro de 2009. - A Directora de Serviços, Maria Isabel Lopes Afonso Pereira Leitão.

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 Edital n.º 395/2005 (2.ª série) - AP. - Engenheiro José Agostinho Ribau Esteves, presidente da Câmara Municipal de Ílhavo:
 
-Torna público, nos termos da alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e, para os efeitos do artigo 91.º do mesmo diploma legal, que a Câmara Municipal de Ílhavo, na sua reunião do dia 16 de Maio corrente, sancionada pela maioria da respectiva Assembleia Municipal, na sua sessão extraordinária realizada no dia 24 deste mês de Maio, deliberou, por unanimidade, promover uma alteração ao Regulamento Interno do Cais dos Pescadores da Mota, Gafanha da Encarnação, o qual foi inicialmente aprovado em 11 e 20 de Dezembro de 2002, respectivamente, pelos órgãos atrás referidos, alteração essa consubstanciada na eliminação dos n.os 5, 5.1, 5.2 e 5.3 do artigo 2.º e do n.º 2 do artigo 11.º
+Torna público, nos termos da alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e, para os efeitos do artigo 91.º do mesmo diploma legal, que a Câmara Municipal de Ílhavo, na sua reunião do dia 16 de Maio corrente, sancionada pela maioria da respectiva Assembleia Municipal, na sua sessão extraordinária realizada no dia 24 deste mês de Maio, deliberou, por unanimidade, promover uma alteração ao Regulamento Interno do Cais dos Pescadores [nome], Gafanha da Encarnação, o qual foi inicialmente aprovado em 11 e 20 de Dezembro de 2002, respectivamente, pelos órgãos atrás referidos, alteração essa consubstanciada na eliminação dos n.os 5, 5.1, 5.2 e 5.3 do artigo 2.º e do n.º 2 do artigo 11.º
 
 Para constar se lavrou o presente edital e outros de igual teor, que vão ser afixados nos lugares públicos do costume e publicados no Diário da República, 2.ª série, e num jornal local.
 
@@ -114,25 +116,25 @@ E eu, (Assinatura ilegível), chefe da Divisão de Administração Geral, em reg
 
 27 de Maio de 2005. - O Presidente da Câmara, José Agostinho Ribau Esteves.
 
-Regulamento Interno do Cais dos Pescadores da Mota, Gafanha da Encarnação
+Regulamento Interno do Cais dos Pescadores [nome], Gafanha da Encarnação
 
 Alteração
 
 Considerando que:
 
-1 - Em 11 de Dezembro de 2002, a Câmara Municipal de Ílhavo aprovou o Regulamento Interno do Cais dos Pescadores da Mota, Gafanha da Encarnação;
+1 - Em 11 de Dezembro de 2002, a Câmara Municipal de Ílhavo aprovou o Regulamento Interno do Cais dos Pescadores [nome], Gafanha da Encarnação;
 
 2 - O mesmo Regulamento foi ratificado pela Assembleia Municipal de Ílhavo, em reunião de 20 de Dezembro de 2002 e, posteriormente, publicado no apêndice n.º 26 ao Diário da República, 2.ª série, n.º 36, de 12 de Fevereiro de 2003;
 
 3 - Nas várias alíneas do n.º 5 do artigo 2.º do referido Regulamento previu-se então a possibilidade de, excepcionalmente, os lugares de amarração disponíveis poderem vir a ser ocupados, a título precário, por embarcações de matrícula A-M (moliço) ou A-AV (recreio), nas condições descritas aí e no n.º 2 do artigo 11.º;
 
-4 - A construção do dito Cais dos Pescadores da Mota foi financiada pelo FEDER, a coberto do Programa MARIS - Componente Pesca do Programa Operacional da Região Centro (Eixo III - Medida 3.15 Pescas - infra-estruturas de Portos), constituindo o Projecto 42.03.15.FDR.004;
+4 - A construção do dito Cais dos Pescadores [nome] foi financiada pelo FEDER, a coberto do Programa MARIS - Componente Pesca do Programa Operacional da Região Centro (Eixo III - Medida 3.15 Pescas - infra-estruturas de Portos), constituindo o Projecto 42.03.15.FDR.004;
 
 5 - De entre as condições previstas para a aprovação da candidatura ao referido financiamento comunitário, avulta, porém, a circunstância de o referido equipamento se destinar exclusivamente a embarcações de pesca local;
 
 6 - Importa, por isso, promover a correcção do Regulamento em apreço, por forma a assegurar o cumprimento da condição referida supra em 5 e, consequentemente, a regularidade da candidatura e da respectiva comparticipação financeira;
 
-Proponho que, nos termos do disposto no artigo 64.º, n.º 6, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal proponha à Assembleia Municipal de Ílhavo a alteração do Regulamento Interno do Cais dos Pescadores da Mota, Gafanha da Encarnação, consubstanciada na eliminação dos n.º 5, 5.1, 5.2 e 5.3 do artigo 2.º e do n.º 2 do artigo 11.º, de forma a que o mesmo passe a ter a seguinte redacção:
+Proponho que, nos termos do disposto no artigo 64.º, n.º 6, alínea a) da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, na redacção que lhe foi dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Câmara Municipal proponha à Assembleia Municipal de Ílhavo a alteração do Regulamento Interno do Cais dos Pescadores [nome], Gafanha da Encarnação, consubstanciada na eliminação dos n.º 5, 5.1, 5.2 e 5.3 do artigo 2.º e do n.º 2 do artigo 11.º, de forma a que o mesmo passe a ter a seguinte redacção:
 
 Preâmbulo
 
@@ -140,7 +142,7 @@ O presente Regulamento foi elaborado nos termos do disposto no artigo 240.º da 
 
 1.º
 
-1 - O presente regulamento interno visa definir as normas de funcionamento do Cais dos Pescadores da Mota, na Gafanha da Encarnação, (adiante designado abreviadamente apenas por Cais dos Pescadores), e deverá ser cumprido por todos os seus utilizadores e visitantes.
+1 - O presente regulamento interno visa definir as normas de funcionamento do Cais dos Pescadores [nome], na Gafanha da Encarnação, (adiante designado abreviadamente apenas por Cais dos Pescadores), e deverá ser cumprido por todos os seus utilizadores e visitantes.
 
 2 - Todas as instalações, equipamentos e meios que constituem o Cais, dos Pescadores da Mota são propriedade da Câmara Municipal de Ílhavo (adiante também designada abreviadamente apenas por Câmara).
 
@@ -226,7 +228,7 @@ A Câmara Municipal fornece água e energia eléctrica (quando terminada a 2.ª 
 
 12.º
 
-Todos os utilizadores e visitantes do Cais dos Pescadores da Mota ficam obrigados às normas do presente Regulamento e ainda àquelas que posteriormente venham a ser fixadas pela Câmara Municipal de Ílhavo.
+Todos os utilizadores e visitantes do Cais dos Pescadores [nome] ficam obrigados às normas do presente Regulamento e ainda àquelas que posteriormente venham a ser fixadas pela Câmara Municipal de Ílhavo.
 
 13.º
 

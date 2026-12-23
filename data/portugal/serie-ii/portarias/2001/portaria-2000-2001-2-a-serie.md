@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Portaria n.º 2000/2001 (2.ª série)
 
-Portaria n.º 2000/2001 (2.ª série). - Pela portaria n.º 926/98 (2.ª série), de 5 de Setembro, foi derrogada a portaria n.º 740/75, de 13 de Dezembro, na parte em que expropriava 582,4442 ha do prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo 1 das secções I a I-8 da freguesia de Santo Agostinho, concelho de Moura.
+Portaria n.º 2000/2001 (2.ª série). - Pela portaria n.º 926/98 (2.ª série), de 5 de Setembro, foi derrogada a portaria n.º 740/75, de 13 de Dezembro, na parte em que expropriava 582,4442 ha do prédio rústico denominado "Herdade dos Machados", inscrito na matriz cadastral sob o artigo [número] das secções I a I-[número] da freguesia de Santo Agostinho, concelho de Moura.
 
 Posteriormente, verificou-se que a mesma enfermava de erro material, pois no seu texto omitia o lote n.º 41-CA, com a área de 22,5943 ha.
 

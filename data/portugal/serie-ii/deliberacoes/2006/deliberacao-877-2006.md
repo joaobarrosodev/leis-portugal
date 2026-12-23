@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 8 de Maio de 2006:
 
-Luciana Maria de Figueiredo Baranda Xavier foi nomeada assistente graduada de hematologia clínica, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 20 de Março de 2006.
+[nome] foi nomeada assistente graduada de hematologia clínica, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 20 de Março de 2006.
 
-Maria Angelina Lameirão Santos foi nomeada assistente graduada de patologia clínica, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 1 de Junho de 2006.
+[nome] foi nomeada assistente graduada de patologia clínica, em regime de trabalho de dedicação exclusiva, 1.º escalão, índice 145, com efeitos a 1 de Junho de 2006.
 
-Luís Manuel de Sousa Pinto Agrelos foi nomeado chefe de serviço de oftalmologia, em regime de trabalho de tempo completo, 2.º escalão, índice 185, com efeitos a 8 de Maio de 2006.
+[nome] foi nomeado chefe de serviço de oftalmologia, em regime de trabalho de tempo completo, 2.º escalão, índice 185, com efeitos a 8 de Maio de 2006.
 
-Maria da Luz Ferreira Barroso foi nomeada assistente de cirurgia plástica e reconstrutiva, em regime de trabalho de tempo completo, 2.º escalão, índice 130, com efeitos a 8 de Maio de 2006.
+[nome] foi nomeada assistente de cirurgia plástica e reconstrutiva, em regime de trabalho de tempo completo, 2.º escalão, índice 130, com efeitos a 8 de Maio de 2006.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

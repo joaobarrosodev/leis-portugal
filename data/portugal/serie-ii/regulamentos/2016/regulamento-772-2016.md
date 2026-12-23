@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -699,7 +701,7 @@ A realização por particulares de quaisquer trabalhos no cemitério fica sujeit
 
 ### CAPÍTULO XII — Disposições Gerais
 
-###### Artigo 62.º — Entrada e Saída de Viaturas
+###### Artigo 62.º — Entrada e [nome]
 
 No cemitério é proibida a entrada de viaturas particulares, salvo nos seguintes casos e após autorização da Junta de Freguesia:
 

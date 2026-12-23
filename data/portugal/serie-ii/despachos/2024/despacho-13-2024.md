@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:836027616:por
 title: Despacho n.º 13/2024
 short_title: null
-summary: Renova as comissões de serviço de Luís Miguel Pereira dos Santos, Anabela Barreira Antunes Serrão e Manuel António
-  Carvalho Gomes, respetivamente, nos cargos de presidente e vogais do conselho diretivo do Instituto de Avaliação Educativa,
-  I. P.
+summary: Renova as comissões de serviço de [nome], [nome], respetivamente, nos cargos de presidente e vogais do conselho diretivo
+  do Instituto de Avaliação Educativa, I. P.
 jurisdiction: portugal
 territory: null
 document_type: despacho
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +132,7 @@ Assim:
 
 Nos termos do n.º 2 do artigo 9.º e do n.º 3 do artigo 11.º do [Decreto-Lei n.º 102/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2013-498755), de 25 de julho, na sua redação atual, do n.º 1 do artigo 20.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na sua redação atual, do artigo 22.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, do n.º 3 do artigo 72.º do [Decreto-Lei n.º 32/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2022-183159328), de 9 de maio, na sua redação atual, e da [Resolução do Conselho de Ministros n.º 48/2022](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/48-2022-184242532), de 1 de junho, o Ministro das Finanças e o Ministro da Educação determinam:
 
-1 - Renovar as comissões de serviço de Luís Miguel Pereira dos Santos, Anabela Barreira Antunes Serrão e Manuel António Carvalho Gomes, respetivamente, nos cargos de presidente e vogais do conselho diretivo do Instituto de Avaliação Educativa, I. P., com fundamento nos resultados obtidos no respetivo exercício, conforme relatório apresentado nos termos do artigo 22.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que evidenciam a existência de aptidão, experiência profissional e capacidade de direção adequadas ao exercício das respetivas funções.
+1 - Renovar as comissões de serviço de [nome], [nome], respetivamente, nos cargos de presidente e vogais do conselho diretivo do Instituto de Avaliação Educativa, I. P., com fundamento nos resultados obtidos no respetivo exercício, conforme relatório apresentado nos termos do artigo 22.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, que evidenciam a existência de aptidão, experiência profissional e capacidade de direção adequadas ao exercício das respetivas funções.
 
 2 - Determinar que o presente despacho produz efeitos em 8 de fevereiro de 2024.
 

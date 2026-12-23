@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,7 +152,7 @@ Assim:
 
 Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Decreto-Lei n.º 233/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2005-469067), de 29 de dezembro, alterado e republicado pelo [Decreto-Lei n.º 244/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2012-191998), de 9 de novembro, dos n.os 2 e 3 do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, Elsa Maria Baião Ferreira Airoso Banza, para o cargo de vogal executivo do conselho de administração do Centro Hospitalar Barreiro Montijo, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
+1 - Nomear, sob proposta dos Ministros de Estado e das Finanças e da Saúde, [nome], para o cargo de vogal executivo do conselho de administração do Centro Hospitalar Barreiro Montijo, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho do cargo são evidenciados na respetiva sinopse curricular, que consta do anexo à presente resolução e da qual faz parte integrante.
 
 2 - Autorizar a nomeada a optar pelo vencimento do lugar de origem, nos termos do n.º 8 do artigo 28.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e conforme publicado no Diário da República, 1.ª série, de 25 de janeiro.
 
@@ -160,38 +162,6 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-NOME
-
-Elsa Maria Baião Ferreira Airoso Banza
-
-DATA DE NASCIMENTO
-
-14/02/1974
-
-EXPERIÊNCIA PROFISSIONAL
-
-2011 - Vogal do Conselho de Administração da Unidade Local de Saúde Castelo Branco, EPE
-
-2009 - Vogal do Conselho de Administração do Centro Hospitalar Cova da Beira, EPE
-
-2004 - Administradora Hospitalar no Hospital de Santa Marta, EPE, atualmente Centro Hospitalar de Lisboa Central, EPE, responsável pelo Serviço de Recursos Humanos, Formação, Saúde no Trabalho e vários serviços clínicos.
-
-1999 - Administradora Hospitalar no Hospital de Santa Maria, responsável pelo Serviço de Recursos Humanos e vários serviços clínicos.
-
-FORMAÇÃO ACADÉMICA
-
-2013 - Frequenta atualmente o Mestrado em Gestão de Unidades de Saúde, Universidade da Beira Interior
-
-2006 - Especialização em Sistemas de Informação para a Saúde, INA
-
-2003 - Especialização em Controlo de Gestão, ISCTE
-
-1999 - Pós-Graduação em Administração Hospitalar, Escola Nacional de Saúde Pública
-
-1997 - Licenciatura em Direito, Universidade Católica Portuguesa
-
-FORMAÇÃO PROFISSIONAL
-
-Nas áreas de coordenação e gestão de pessoas/equipas, planeamento, análise e implementação de projetos, contratualização interna, financiamento hospitalar, SIGIC, SIADAP, metodologia e resolução de problemas, sistema de gestão da qualidade, direito da função pública, sistemas de informação para a saúde, controlo interno, entre outras.
+[…]
 
 207126172

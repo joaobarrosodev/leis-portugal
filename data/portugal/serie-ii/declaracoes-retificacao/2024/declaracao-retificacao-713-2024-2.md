@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Por ter saído com inexatidão o [Aviso n.º 18353/2024/2](https://diariodarepub
 
 Para a Divisão Financeira, a Técnica Superior:
 
-Carolina Simões Batel, por despacho de 30 de julho 2024;
+[nome], por despacho de 30 de julho 2024;
 
 […]"
 
@@ -110,7 +112,7 @@ deve ler-se:
 
 Para a Divisão Informática, a técnica superior:
 
-Carolina Simões Batel, por despacho de 30 de julho 2024;
+[nome], por despacho de 30 de julho 2024;
 
 […]"
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 533/2004
 
-Deliberação n.º 533/2004. - Delegação de competências na vogal do conselho directivo licenciada Madalena de Sousa Monteiro Oliveira e Silva. - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo (CPA) e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social (ISSS), aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega na vogal licenciada Maria Madalena de Sousa Monteiro Oliveira e Silva, a quem foram distribuídas as áreas de actuação a que se refere o despacho de 2 de Agosto de 2002 do presidente do ISSS, a competência para a prática dos seguintes actos:
+Deliberação n.º 533/2004. - Delegação de competências na vogal do conselho directivo licenciada [nome]. - Ao abrigo do disposto no artigo 35.º, n.º 1, do Código do Procedimento Administrativo (CPA) e no artigo 7.º, n.º 2, dos Estatutos do Instituto de Solidariedade e Segurança Social (ISSS), aprovados pelo [Decreto-Lei n.º 316-A/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-a-2000-325765), de 7 de Dezembro, o conselho directivo delega na vogal licenciada [nome], a quem foram distribuídas as áreas de actuação a que se refere o despacho de 2 de Agosto de 2002 do presidente do ISSS, a competência para a prática dos seguintes actos:
 
 1 - Exercer, em matéria de recursos humanos, as competências atribuídas aos titulares dos cargos de direcção superior, previstas na [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, designadamente:
 

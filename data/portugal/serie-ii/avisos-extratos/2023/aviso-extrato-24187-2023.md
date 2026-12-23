@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:230093628:por
 title: Aviso (extrato) n.º 24187/2023
 short_title: null
-summary: Consolidação da mobilidade na categoria do assistente técnico Nuno Miguel Pereira Vieira no mapa de pessoal do Tribunal
-  Administrativo e Fiscal de Mirandela
+summary: Consolidação da mobilidade na categoria do assistente técnico [nome] no mapa de pessoal do Tribunal Administrativo
+  e Fiscal de Mirandela
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Aviso (extrato) n.º 24187/2023
 
-Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e no n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, torna-se público que por despacho da Senhora Subdiretora-Geral da Administração da Justiça de 25/10/2023, por delegação, foi autorizada a consolidação da mobilidade na categoria do assistente técnico, pertencente ao mapa de pessoal da Câmara Municipal de Porto, Nuno Miguel Pereira Vieira, para o mapa de pessoal do Tribunal Administrativo e Fiscal de Mirandela, com efeitos reportados 1 de junho de 2023, continuando a auferir a remuneração, correspondente à 2.ª posição remuneratória e ao 8.º nível remuneratório da carreira de assistente operacional, da Tabela Remuneratória Única.
+Em cumprimento do disposto na alínea b) do n.º 1 e no n.º 2 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, e no n.º 3 do artigo 99.º da Lei Geral do Trabalho em Funções Públicas, torna-se público que por despacho da Senhora Subdiretora-Geral da Administração da Justiça de 25/10/2023, por delegação, foi autorizada a consolidação da mobilidade na categoria do assistente técnico, pertencente ao mapa de pessoal da Câmara Municipal de Porto, [nome], para o mapa de pessoal do Tribunal Administrativo e Fiscal de Mirandela, com efeitos reportados 1 de junho de 2023, continuando a auferir a remuneração, correspondente à 2.ª posição remuneratória e ao 8.º nível remuneratório da carreira de assistente operacional, da Tabela Remuneratória Única.
 
 20 de novembro de 2023. - A Diretora de Serviços, Susana Ribeiro.
 

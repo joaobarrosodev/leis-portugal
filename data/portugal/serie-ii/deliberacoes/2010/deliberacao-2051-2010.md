@@ -4,7 +4,7 @@ id: pt:dre:1666444:por
 title: Deliberação n.º 2051/2010
 short_title: null
 summary: Nomeação, em comissão de serviço, como Vice-Procuradora-Geral da República da procuradora-geral adjunta, licenciada
-  Isabel Francisca Repsina Aleluia São Marcos
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 2051/2010
 
-Por deliberação do Conselho Superior do Ministério Público, de 8 de Novembro de 2010, a Procuradora-Geral-Adjunta, Licenciada Isabel Francisca Repsina Aleluia São Marcos é nomeada, em comissão de serviço, Vice-Procuradora-Geral da República.
+Por deliberação do Conselho Superior do Ministério Público, de 8 de Novembro de 2010, a Procuradora-Geral-Adjunta, Licenciada [nome] é nomeada, em comissão de serviço, Vice-Procuradora-Geral da República.
 
 Isento de fiscalização prévia do Tribunal de Contas.
 

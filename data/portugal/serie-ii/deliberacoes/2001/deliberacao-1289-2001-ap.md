@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1289/2001 - AP. - Por despacho de 6 de Abril de 2001 do Secretário de Estado dos Recursos Humanos e da Modernização da Saúde:
 
-José Francisco Carvalho Eufrásio, assistente hospitalar de cirurgia maxilo-facial do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a acumulação de funções privadas, fora das horas normais de serviço.
+[nome], assistente hospitalar de cirurgia maxilo-facial do quadro de pessoal deste Centro, de nomeação definitiva - autorizada a acumulação de funções privadas, fora das horas normais de serviço.
 
 9 de Maio de 2001. - A Administradora-Delegada, Maria Paula Apolinário Ferreira de Sousa.

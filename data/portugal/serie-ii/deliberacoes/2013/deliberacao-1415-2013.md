@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1830740:por
 title: Deliberação n.º 1415/2013
 short_title: null
-summary: Autoriza a equiparação a bolseiro, com dispensa parcial do exercício de funções, da trabalhadora Clara Sofia Gomes
-  Queirós de Campo
+summary: Autoriza a equiparação a bolseiro, com dispensa parcial do exercício de funções, da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Deliberação n.º 1415/2013
 
-Por Deliberação do Conselho Diretivo do Instituto de Segurança Social, IP, de 27 de maio de 2013, e ao abrigo de competência delegada pelo Secretário de Estado da Solidariedade e da Segurança Social, através do despacho n.º 14 588/2012, de 12/11, publicado no D. R., 2.ª série, n.º 218, de 12/11, é autorizada a equiparação a bolseiro, com dispensa parcial do exercício de funções, para frequência de curso de mestrado em gestão empresarial, à trabalhadora Clara Sofia Gomes Queirós de Campos, 4 dias por mês, durante oito meses, com início em 27 de maio de 2013.
+Por Deliberação do Conselho Diretivo do Instituto de Segurança Social, IP, de 27 de maio de 2013, e ao abrigo de competência delegada pelo Secretário de Estado da Solidariedade e da Segurança Social, através do despacho n.º 14 588/2012, de 12/11, publicado no D. R., 2.ª série, n.º 218, de 12/11, é autorizada a equiparação a bolseiro, com dispensa parcial do exercício de funções, para frequência de curso de mestrado em gestão empresarial, à trabalhadora [nome], 4 dias por mês, durante oito meses, com início em 27 de maio de 2013.
 
 8 de junho de 2013. - O Vogal do Conselho Diretivo, Luís Monteiro.
 

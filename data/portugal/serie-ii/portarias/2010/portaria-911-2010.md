@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1132629:por
 title: Portaria n.º 911/2010
 short_title: null
-summary: Ingresso no QP e graduação em tenente titular do TEN SAR 01907297, António Dias
+summary: Ingresso no QP e graduação em tenente titular do TEN SAR [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Por Portaria de 22 de Setembro de 2009 de S. Ex.ª o Chefe do Estado-Maior do Exército, nos termos do artigo 14.ª e alínea b) do n.º 3 do artigo 15.º do [Decreto-Lei n.º 93/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-1991-484415) de 26 de Fevereiro, com as alterações introduzidas pelo [Decreto-Lei n.º 54/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-1997-515444) de 06 de Março, ingressou no Quadro Permanente do serviço de Assistência Religiosa e foi graduado no posto de Tenente titular o:
 
-Tenente capelão Eventual 01907297 - António Joaquim Pinto Dias.
+Tenente capelão Eventual [número] - [nome].
 
 Conta a graduação no posto de Tenente Titular desde 16 de Setembro de 2008, data a partir da qual lhe são devidos os respectivos vencimentos.
 

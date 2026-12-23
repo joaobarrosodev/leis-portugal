@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,11 +100,11 @@ Por ter saído com inexatidão o [Aviso n.º 9308/2023](https://diariodarepublic
 
 Assim, onde se lê:
 
-«Designação de encarregada de proteção de dados do Município de Palmela [...] nos termos do artigo 12.º, n.º 3, alínea c) da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, foi designada a licenciada Cristina Isabel Craveiro Vicente de Sena Ferreira, jurista, integrada na carreira técnica superior do mapa de pessoal da Câmara Municipal de Palmela, como encarregada de proteção de dados do Município de Palmela»
+«Designação de encarregada de proteção de dados do Município de Palmela [...] nos termos do artigo 12.º, n.º 3, alínea c) da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), de 8 de agosto, foi designada a licenciada [nome], jurista, integrada na carreira técnica superior do mapa de pessoal da Câmara Municipal de Palmela, como encarregada de proteção de dados do Município de Palmela»
 
 deve ler-se:
 
-«Designação de responsável pelo acesso à informação do Município de Palmela [...] nos termos do artigo 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, foi designada a licenciada Cristina Isabel Craveiro Vicente de Sena Ferreira, jurista, integrada na carreira técnica superior do mapa de pessoal da Câmara Municipal de Palmela, como responsável pelo acesso à informação do Município de Palmela»
+«Designação de responsável pelo acesso à informação do Município de Palmela [...] nos termos do artigo 9.º da [Lei n.º 26/2016](https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807), de 22 de agosto, foi designada a licenciada [nome], jurista, integrada na carreira técnica superior do mapa de pessoal da Câmara Municipal de Palmela, como responsável pelo acesso à informação do Município de Palmela»
 
 29 de maio de 2023. - A Chefe da Divisão de Recursos Humanos, Joana Isabel Monteiro.
 

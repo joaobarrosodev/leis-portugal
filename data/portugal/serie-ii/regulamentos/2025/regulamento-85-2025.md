@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Regulamento n.º 85/2025
 
-Nos termos e ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com os artigos 7.º, n.os 1 e 2, alínea f) e 9.º, n.º 1, alínea f) do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, Hugo Ferraz de Abreu Perry da Câmara Vieira da Silva, Presidente da Junta de Freguesia de Campo de Ourique, torna público, ao abrigo da competência que lhe confere a alínea h), do n.º 1, do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia de Freguesia de Campo de Ourique, em sessão ordinária de 20 de dezembro de 2024, deliberou aprovar, após consulta pública, o Regulamento da Componente de Apoio à Família da Freguesia de Campo de Ourique, o qual entra em vigor no dia seguinte à publicação do presente aviso no Diário da República.
+Nos termos e ao abrigo do disposto no artigo 241.º da Constituição da República Portuguesa, conjugado com os artigos 7.º, n.os 1 e 2, alínea f) e 9.º, n.º 1, alínea f) do Regime Jurídico das Autarquias Locais, aprovado em anexo à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, [nome], Presidente da Junta de Freguesia de Campo de Ourique, torna público, ao abrigo da competência que lhe confere a alínea h), do n.º 1, do artigo 16.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que a Assembleia de Freguesia de Campo de Ourique, em sessão ordinária de 20 de dezembro de 2024, deliberou aprovar, após consulta pública, o Regulamento da Componente de Apoio à Família da Freguesia de Campo de Ourique, o qual entra em vigor no dia seguinte à publicação do presente aviso no Diário da República.
 
 8 de janeiro de 2025. - O Presidente da Junta de Freguesia de Campo de Ourique, Hugo Ferraz de Abreu Perry da Câmara Vieira da Silva.
 
@@ -123,7 +125,7 @@ De igual modo, a Câmara Municipal de Lisboa e a Junta de Freguesia de Campo de 
 
 Mais ainda, a Junta de Freguesia está na primeira linha de identificação das necessidades manifestadas pelas famílias e, como tal, torna-se essencial dar uma resposta social adequada, proporcionando a todos os alunos atividades lúdico-pedagógicas e assegurando o seu acompanhamento antes ou depois dos períodos letivos, independentemente da capacidade económica do agregado familiar a que pertencem.
 
-Atendendo às obrigações protocolares entre esta Junta de Freguesia, o Município de Lisboa, o Agrupamento de Escolas Manuel da Maia e o Agrupamento de Escolas Padre Bartolomeu de Gusmão, constituem-se como obrigações legais e contratuais desta Junta, o desenvolvimento do referido programa.
+Atendendo às obrigações protocolares entre esta Junta de Freguesia, o Município de Lisboa, o Agrupamento de Escolas [nome] e o Agrupamento de Escolas [nome], constituem-se como obrigações legais e contratuais desta Junta, o desenvolvimento do referido programa.
 
 Com efeito, atendendo à necessidade de regular o seu normal funcionamento em atinência aos princípios e objetivos que lhe estão na base, e considerando esta Junta de Freguesia necessária a elaboração de um Regulamento do Programa, foi aprovado pelo órgão executivo e pelo órgão deliberativo da Freguesia o Regulamento de Apoio à Família, identificado como [Regulamento n.º 652/2018](https://diariodarepublica.pt/dr/detalhe/regulamento/652-2018-116656407), publicado na 2.ª série do Diário da República, sob o n.º 197, a 12 de outubro de 2018.
 
@@ -376,7 +378,7 @@ A equipa das AAAF/CAF não se pode responsabilizar por roupa e/ou outros valores
 
 1 - As dúvidas, casos omissos e interpretações resultantes da aplicação do presente Regulamento Interno serão resolvidas pela Junta de Freguesia de Campo de Ourique.
 
-2 - Para qualquer eventual contacto com a Junta de Freguesia de Campo de Ourique para assuntos versados pelo presente Regulamento, fixam-se os seguintes canais de comunicação: educacao@jf-campodeourique.pt; contacto telefónico - 213931300.
+2 - Para qualquer eventual contacto com a Junta de Freguesia de Campo de Ourique para assuntos versados pelo presente Regulamento, fixam-se os seguintes canais de comunicação: educacao@jf-campodeourique.pt; contacto telefónico - [número].
 
 3 - Em alternativa, será possível contactar presencialmente os serviços administrativos da Junta de Freguesia de Campo de Ourique, no edifício-sede da Junta de Freguesia de Campo de Ourique, sito na Rua Azedo Gneco, 84.º, 2.º, 1350-039 Lisboa.
 

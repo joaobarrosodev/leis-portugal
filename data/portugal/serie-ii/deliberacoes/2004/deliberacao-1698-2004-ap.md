@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Deliberação n.º 1698/2004 - AP. - Por deliberação de 2 de Julho de 2004 do conselho de administração da Administração Regional de Saúde do Centro, ratificado pela mesma deliberação:
 
-Anabela Lourenço Soto Maior, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
 
-Márcia Sofia Marques Machado Marcelino, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
 
-Marco Paulo Gonçalves Moreira, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
 
-Maria Isabel de Sousa Almeida, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 15 de Março de 2004, por um período de três meses, com efeitos a 15 de Junho de 2004.
 
-Maria Manuela Alves Rodrigues, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 1 de Abril de 2004, por um período de três meses, com efeitos a 1 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 1 de Abril de 2004, por um período de três meses, com efeitos a 1 de Julho de 2004.
 
-Teresa Maria Santos Morgado, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 1 de Abril de 2004, por um período de três meses, com efeitos a 1 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 1 de Abril de 2004, por um período de três meses, com efeitos a 1 de Julho de 2004.
 
-Ilda Maria Mendes Tavares Andrade, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 5 de Abril de 2004, por um período de três meses, com efeitos a 5 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 5 de Abril de 2004, por um período de três meses, com efeitos a 5 de Julho de 2004.
 
-Luísa Manuela de Jesus Albuquerque, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 12 de Abril de 2004, por um período de três meses, com efeitos a 12 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 12 de Abril de 2004, por um período de três meses, com efeitos a 12 de Julho de 2004.
 
-Maria Laurinda Costa Batista Sargaço, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 14 de Abril de 2004, por um período de três meses, com efeitos a 14 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 14 de Abril de 2004, por um período de três meses, com efeitos a 14 de Julho de 2004.
 
-Rosa Maria Oliveira Dias, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 14 de Abril de 2004, por um período de três meses, com efeitos a 14 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 14 de Abril de 2004, por um período de três meses, com efeitos a 14 de Julho de 2004.
 
-Ana Margarida Rodrigues Simões, auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 19 de Abril de 2004, por um período de três meses, com efeitos a 19 de Julho de 2004.
+[nome], auxiliar de apoio e vigilância - autorizada a renovação do contrato de trabalho a termo certo, celebrado em 19 de Abril de 2004, por um período de três meses, com efeitos a 19 de Julho de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

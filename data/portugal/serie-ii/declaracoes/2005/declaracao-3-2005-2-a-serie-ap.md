@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Declaração n.º 3/2005 (2.ª série) - AP. - A Câmara Municipal de Melgaço torna público que, de acordo com o disposto no artigo 14.º, n.os 2 e 3, da [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, a Assembleia Municipal, na reunião ordinária realizada no dia 30 de Dezembro de 2004, deliberou, sob proposta do executivo de 13 de Dezembro de 2004, declarar a utilidade pública da expropriação, com carácter de urgência, de uma parcela de terreno a seguir referenciada e identificada na planta em anexo:
 
-Parcela de terreno com a área de 232 m2 a destacar de um prédio rústico, inscrito na matriz predial sob o artigo 66, com a área total de 4800 m2, sito no lugar de Galvão, freguesia da Vila, a confrontar a norte com o rio do Porto, a sul com a Estrada Nacional n.º 202, a nascente com António Esteves e a poente com David Amorim Gonçalves, pertencente a Maria Alberta Pereira de Castro, viúva, residente no dito lugar de Galvão, da freguesia da Vila, concelho de Melgaço.
+Parcela de terreno com a área de 232 m2 a destacar de um prédio rústico, inscrito na matriz predial sob o artigo [número], com a área total de [número] m2, sito no lugar de Galvão, freguesia da Vila, a confrontar a norte com o rio do Porto, a sul com a Estrada [morada], a nascente com [nome] e a poente com [nome], pertencente a [nome], viúva, residente no dito lugar de Galvão, da freguesia da Vila, concelho de Melgaço.
 
 A expropriação destina-se à construção do Espaço Museológico Memória e Fronteira, o qual se insere no processo de recuperação e revitalização da área envolvente do rio do Porto, na vila de Melgaço.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,7 +74,7 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:1334499:por
-  label: Renovada a nomeação de Ana Paula de Almeida Flausino, pela DECL.27/2014.12.02.2014.CJP-AR, DR.IIS [30] de 12.02.2014
+  label: Renovada a nomeação de [nome], pela DECL.27/2014.12.02.2014.CJP-AR, DR.IIS [30] de 12.02.2014
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/27-2014-1334499
   date: '2014-02-12'
 - type: cites
@@ -97,8 +99,8 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 13 de Janeiro de 2011, a seguinte nomeação de Juíza de Paz por um triénio:
 
-Deliberação n.º 1/2011 - A Dr.ª Ana Paula de Almeida Flausino, nomeada Juíza de Paz do Julgado de Paz de Lisboa, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
+Deliberação n.º 1/2011 - A Dr.ª [nome], nomeada Juíza de Paz do Julgado de Paz de Lisboa, por um triénio, a partir do que no momento desta deliberação ocorre, conforme requereu, nos termos do artigo 25.º, n.º 1 da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13.07. Sem necessidade de nova posse, porque continua no mesmo Julgado de Paz.
 
-24 de Janeiro de 2011. - O Presidente, J. O. Cardona Ferreira, juiz conselheiro.
+24 de Janeiro de 2011. - O Presidente, [nome], juiz conselheiro.
 
 204260716

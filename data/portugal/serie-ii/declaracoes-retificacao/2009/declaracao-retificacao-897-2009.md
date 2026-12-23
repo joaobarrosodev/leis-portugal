@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 Declaração de rectificação n.º 897/2009
 
-Maria Margarida Ferreira Silva, Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas Joaquim Inácio Cruz Sobral, avisa que por ter saído com inexactidão o Aviso (Extracto) n.º 13014/2008, a p. 19103, publicado no Diário a República, 2.ª Série, n.º 82, de 28 de Abril, rectifica-se que onde se lê "para o cargo de Professora do Quadro de Nomeação Provisória do Grupo 610 a Professora Ana Paula Leal Vitorino Ferreira", deve ler-se "para o cargo de Professora do Quadro de Nomeação Definitiva do Grupo 610 a Professora Ana Paula Leal Vitorino Ferreira"
+Maria Margarida Ferreira Silva, Presidente da Comissão Administrativa Provisória do Agrupamento de Escolas [nome], avisa que por ter saído com inexactidão o Aviso (Extracto) n.º 13014/2008, a p. [número], publicado no Diário a República, 2.ª Série, n.º 82, de 28 de Abril, rectifica-se que onde se lê "para o cargo de Professora do Quadro de Nomeação Provisória do Grupo 610 a Professora [nome]", deve ler-se "para o cargo de Professora do Quadro de Nomeação Definitiva do Grupo 610 a Professora [nome]"
 
 13 de Novembro de 2008. - A Presidente da Comissão Administrativa Provisória, Maria Margarida Ferreira Silva.

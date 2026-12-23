@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Edital n.º 309/2001 (2.ª série) - AP. - Miguel Boieiro, presidente da Câmara
 
 Torna público que, nos termos do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, que se encontrará patente para discussão pública, no edifício dos Paços do Concelho de Alcochete e na Junta de Freguesia de Samouco, a partir do próximo dia 30 de Julho e por um período de 60 dias, o Plano de Pormenor da Quinta da Praia - Samouco.
 
-As reclamações, observações ou sugestões poderão ser apresentadas por escrito nos locais indicados, por correio, dirigidas ao presidente da Câmara Municipal de Alcochete, Largo de São João, 2894-001 Alcochete, por fax: 212348690 ou por e-mail:geral@cm-alcochete.pt.
+As reclamações, observações ou sugestões poderão ser apresentadas por escrito nos locais indicados, por correio, dirigidas ao presidente da Câmara Municipal de Alcochete, Largo de São João, 2894-001 Alcochete, por fax: [número] ou por e-mail:geral@cm-alcochete.pt.
 
 25 de Junho de 2001. - O Presidente da Câmara, Miguel Boieiro.

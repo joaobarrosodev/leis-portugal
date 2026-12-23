@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ A Anta de Zedes, também designada localmente como "Casa da Moura", é conhecida
 
 A anta ostenta câmara poligonal, com oito esteios, e conserva ainda a laje de cobertura ou chapéu. Em três dos esteios regista-se a presença de pinturas a ocre, destacando-se a representação dum báculo. Apresenta um corredor curto, do tipo 1 + 1, e é possível que tenham subsistido vestígios duma mamoa envolvente.
 
-Apesar do desconhecimento de dados da utilização funerária do sítio, por ausência de escavações recentes, a arquitetura aponta para uma fase evoluída do megalitismo, integrável na primeira metade do 3.º milénio a.n.e., como "'dolmen de vestíbulo" com a entrada marcada por duas anteparas, num modelo similar à Anta de Fonte Coberta, em Chã de Alijó.
+Apesar do desconhecimento de dados da utilização funerária do sítio, por ausência de escavações recentes, a arquitetura aponta para uma fase evoluída do megalitismo, integrável na primeira metade do 3.º milénio a.n.e., como "'dolmen de vestíbulo" com a entrada marcada por duas anteparas, num modelo similar à Anta de Fonte Coberta, em [nome].
 
 A Anta de Zedes apresenta, assim, uma importância científica e patrimonial ao nível das primeiras arquiteturas megalíticas das primeiras sociedades camponesas em território transmontano.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,16 +98,16 @@ Quadro de Oficiais ENGAED
 
 Tenente, os:
 
-ALF ENGAED 132309 B Fernando Ricardo da Silva Lopes AFA
+ALF ENGAED [número] B [nome]
 
-ALF ENGAED 132312 B Nuno Miguel Seixas Lopes AFA
+ALF ENGAED [número] B [nome]
 
-ALF ENGAED 132299 A Nuno Feliciano da Silva Garcez AFA
+ALF ENGAED [número] A [nome]
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT09.
 
 São integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do D. L. n.º 328/99, de 18AGO.
 
-Ministério da Defesa Nacional, 30 de Dezembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+Ministério da Defesa Nacional, 30 de Dezembro de 2009. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 203156232

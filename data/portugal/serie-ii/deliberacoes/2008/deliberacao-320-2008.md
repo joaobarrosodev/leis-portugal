@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ Nomeados definitivamente precedendo concurso os candidatos classificados abaixo 
 
 Pessoal pertencente ao quadro de pessoal do Hospital
 
-Maria da Conceição Lopes Neto Abrantes - escalão 1 - índice 222
+[nome] - escalão 1 - índice 222
 
-Nuno Filipe Castanheira Lucas - escalão 1 índice - 222
+[nome] - escalão 1 índice - 222
 
-Maria de Fátima Massano Carvalho - escalão 1 índice 222
+[nome] - escalão 1 índice 222
 
 Os mesmos considerar-se-ão exonerados da anterior categoria à data da aceitação do novo lugar.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -725,9 +727,9 @@ Pela Associação Sindical:
 
 Pelo STMO - Sindicato dos Trabalhadores e Técnicos de Serviços do Município de Oeiras e de Entidades Públicas e Sociais da Área Metropolitana de Lisboa:
 
-Ricardo Miguel Patrício Alpande, na qualidade de Presidente da Direção.
+[nome], na qualidade de Presidente da Direção.
 
-Ana Filipa Prudêncio de Carvalho Vilar, na qualidade de Tesoureira.
+[nome], na qualidade de Tesoureira.
 
 Depositado em 17 de junho de 2019, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 59/2019, a fls. 11 do Livro n.º 3.
 

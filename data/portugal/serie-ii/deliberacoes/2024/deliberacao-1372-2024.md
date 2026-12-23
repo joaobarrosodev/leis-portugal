@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -152,9 +154,9 @@ e) As competências cometidas à Equipa de Planeamento e Gestão;
 
 f) As competências cometidas à Equipa de Marketing e Comunicação.
 
-2 - Delegar na Presidente Ana Sofia Rodrigues dos Reis Mota e no Vogal do Conselho Diretivo, João Carlos Roque Fernandes, as competências cometidas à Equipa de Relações Internacionais, e decidir de forma articulada sobre as mesmas.
+2 - Delegar na Presidente Ana Sofia Rodrigues dos Reis Mota e no Vogal do Conselho Diretivo, [nome], as competências cometidas à Equipa de Relações Internacionais, e decidir de forma articulada sobre as mesmas.
 
-3 - Delegar no Vogal do Conselho Diretivo João Carlos Roque Fernandes, as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA:
+3 - Delegar no Vogal do Conselho Diretivo [nome], as competências para decidir os assuntos relativos às áreas de missão e de atividade da AMA:
 
 a) As competências cometidas à Direção de Infraestruturas Tecnológicas;
 
@@ -240,7 +242,7 @@ f) A fiscalização do cumprimento das regras do [Decreto-Lei n.º 49/2024](http
 
 7 - No âmbito do artigo 42.º do Código do Procedimento Administrativo, nas ausências, faltas e impedimentos da Presidente do Conselho Diretivo ou da Vogal sua substituta legal, Mónica Catarina Pinheiro Letra, o Conselho Diretivo mais delibera que a respetiva suplência, quando solicitada é assegurada pelo dirigente intermédio de primeiro grau mais antigo na AMA, IP.
 
-9 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da Lei-Quadros dos Institutos Públicos, o Conselho Diretivo designa como secretário Francisco Jorge Gonçalves, Diretor do Gabinete Jurídico, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
+9 - No âmbito da alínea o) do n.º 1 do artigo 21.º, da Lei-Quadros dos Institutos Públicos, o Conselho Diretivo designa como secretário [nome], Diretor do Gabinete Jurídico, a quem caberá certificar atos e deliberações, e autorizar a restituição de documentos aos interessados.
 
 10 - Todas as delegações de competência do Conselho Diretivo nos seus membros são subdelegáveis.
 

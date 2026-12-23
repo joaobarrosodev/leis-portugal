@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de oficiais MED:
 
 Major:
 
-CAP MED Q 109176-L, João Carlos Santana Mairos, HFA.
+CAP MED Q [número], [nome], HFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ MED 017009-H, Manuel Eduardo Cardoso Belo de Carvalho, verificada em 1 de Dezembro de 2002.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do MAJ MED [número], [nome], verificada em 1 de Dezembro de 2002.
 
 Conta a antiguidade e os efeitos administrativos deste 1 de Dezembro de 2002.
 

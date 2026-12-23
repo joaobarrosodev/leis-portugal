@@ -4,7 +4,7 @@ id: pt:dre:1143846:por
 title: Deliberação n.º 956/2009
 short_title: null
 summary: Apreciação e votação da proposta de procedimento por ajuste directo para a construção da Escola Básica 1, 2 e 3 Frei
-  António das Chagas de Vidigueira, nos termos do n.º 5 do artigo 1.º do Decreto-Lei n.º 34/2009, de 6 de Fevereiro
+  António das [nome], nos termos do n.º 5 do artigo 1.º do Decreto-Lei n.º 34/2009, de 6 de Fevereiro
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,13 +89,13 @@ validation:
 
 # Deliberação n.º 956/2009
 
-Apreciação e votação da proposta de procedimento por ajuste directo para a construção da Escola Básica 1, 2 e 3 Frei António das Chagas de Vidigueira, nos termos do n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro.
+Apreciação e votação da proposta de procedimento por ajuste directo para a construção da Escola Básica 1, 2 e 3 Frei [nome], nos termos do n.º 5 do artigo 1.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro.
 
 O presidente apresentou à Câmara a seguinte proposta:
 
 A Câmara Municipal de Vidigueira pretende construir um novo edifício escolar para o 1.º, 2.º, e 3.º ciclos de escolaridade, que substitua o actual edifício de 2.º e 3.º Ciclos construído há 33 anos, e que aumente a capacidade de resposta do edifício afecto ao 1.º ciclo.
 
-O projecto de execução para Construção da Escola Básica 1, 2 e 3 Frei António das Chagas de Vidigueira 1.ª Fase e 2.ª Fase, foi aprovado por deliberação de Câmara de 17 de Dezembro de 2008.
+O projecto de execução para Construção da Escola Básica 1, 2 e 3 Frei [nome] 1.ª Fase e 2.ª Fase, foi aprovado por deliberação de Câmara de 17 de Dezembro de 2008.
 
 Para a execução da empreitada é necessário aprovar o programa de procedimento, o caderno de encargos e deliberar sobre a abertura do procedimento, nomeadamente através da aplicação das medidas excepcionais da contratação pública, na forma de ajuste directo, nos termos do n.º 2 do artigo 1.º, conjugado com o n.º 1 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, onde se prevê a modernização do parque escolar e que permite agilizar o processo de contratação pública.
 
@@ -103,7 +105,7 @@ Em cumprimento das disposições constantes no diploma acima referido devem ser 
 
 CONSTROPE - Construções, S. A.
 
-Aquino Construções, S. A.
+[nome], S. A.
 
 Consequi Construções, S. A.
 
@@ -111,7 +113,7 @@ Sociedade de Empreitadas Centrejo, Lda.
 
 Lena Construções, S. A.
 
-Sociedade de Construções José Coutinho.
+Sociedade de Construções [nome].
 
 Propõe-se ainda que de acordo com o disposto no artigo 67.º do Código dos Contratos Públicos a nomeação do júri do procedimento com a seguinte constituição:
 
@@ -119,9 +121,9 @@ Membros efectivos:
 
 Presidente - António Joaquim Fonseca Teles, vereador.
 
-Vogais efectivos: Arnaldo Filipe Baptista Martinho, técnico superior principal, e Rosa Manuela Morais Trole Galante, técnica superior.
+Vogais efectivos: [nome], técnico superior principal, e [nome], técnica superior.
 
-Vogais suplente: Hélder António Clemente Ordem, técnico superior, e José Caldas Rodrigues, chefe de divisão Administrativa e Financeira.
+Vogais suplente: [nome], técnico superior, e [nome], chefe de divisão Administrativa e Financeira.
 
 Face ao exposto a Câmara Municipal deliberou, por unanimidade, proceder ao ajuste directo de acordo com a proposta.
 

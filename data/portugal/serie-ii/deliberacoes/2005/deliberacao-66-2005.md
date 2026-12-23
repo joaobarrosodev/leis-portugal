@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 66/2005. - Por deliberações do conselho directivo do Centro Nacional de Protecção contra os Riscos Profissionais de 16 de Dezembro de 2004 e do conselho directivo do Instituto de Gestão Financeira da Segurança Social, I. P., de 27 de Dezembro de 2004:
 
-João António de Oliveira Tavares, técnico superior de 1.ª classe do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais - autorizada a transferência para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., com efeitos a 1 de Fevereiro de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnico superior de 1.ª classe do quadro de pessoal do Centro Nacional de Protecção contra os Riscos Profissionais - autorizada a transferência para idêntico lugar do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, I. P., com efeitos a 1 de Fevereiro de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 3 de Janeiro de 2005. - A Directora de Carreiras e Desenvolvimento, Isabel Rodrigues.

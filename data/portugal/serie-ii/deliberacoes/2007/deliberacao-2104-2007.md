@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2477858:por
 title: Deliberação n.º 2104/2007
 short_title: null
-summary: Acumulação de funções periciais - Carlos Alberto Marques Pereira
+summary: Acumulação de funções periciais - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Deliberação n.º 2104/2007
 
-Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 2 de Outubro de 2007, foi Carlos Alberto Marques Pereira, assistente graduado de ortopedia do quadro de pessoal deste Hospital, autorizado a acumular funções periciais fora das áreas de actuação das delegações do Instituto Nacional de Medicina Legal, para as quais foi seleccionado através de concurso publicado pelo aviso n.º 12 708/2007, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2007. (Isento de fiscalização do Tribunal de Contas.)
+Por deliberação do conselho de administração do Hospital Distrital da Figueira da Foz, E. P. E., de 2 de Outubro de 2007, foi [nome], assistente graduado de ortopedia do quadro de pessoal deste Hospital, autorizado a acumular funções periciais fora das áreas de actuação das delegações do Instituto Nacional de Medicina Legal, para as quais foi seleccionado através de concurso publicado pelo aviso n.º 12 708/2007, publicado no Diário da República, 2.ª série, n.º 134, de 13 de Julho de 2007. (Isento de fiscalização do Tribunal de Contas.)
 
 8 de Outubro de 2007. - A Vogal do Conselho de Administração, Isabel Bento.

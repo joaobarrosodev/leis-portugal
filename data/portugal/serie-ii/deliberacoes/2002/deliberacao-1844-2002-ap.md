@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,44 +88,44 @@ Deliberação n.º 1844/2002 - AP. - Por deliberação de 13 de Março de 2002 d
 
 Centro de Saúde de Aldoar:
 
-Luísa Catarina Faria Almeida - início em 22 de Janeiro de 2002.
+[nome] - início em 22 de Janeiro de 2002.
 
 Centro de Saúde de Amarante:
 
-Maria Isabel Lourenço Marques - início em 23 de Outubro de 2001.
+[nome] - início em 23 de Outubro de 2001.
 
-Sónia Margarida Ferreira Lopes - início em 13 de Novembro de 2001.
+[nome] - início em 13 de Novembro de 2001.
 
 Centro de Saúde de Barão do Corvo:
 
-Catarina Alexandra Costa Oliveira - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Helder António Moreira Pinto Lopes - início em 14 de Novembro de 2001.
+[nome] - início em 14 de Novembro de 2001.
 
-Pedro Miguel Almeida Melo - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
-Sandra Alexandra Martins Almeida - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
 Centro de Diagnóstico Pneumológico:
 
-Natália Maria Gonçalves Machado - início em 8 de Novembro de 2001.
+[nome] - início em 8 de Novembro de 2001.
 
 Centro de Saúde de Felgueiras:
 
-Joana Isabel Machado Osório - início em 2 de Janeiro de 2002.
+[nome] - início em 2 de Janeiro de 2002.
 
 Centro de Saúde de Paredes:
 
-Vera Lúcia Magalhães Barbosa - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
 Centro de Saúde da Póvoa de Varzim:
 
-Marlene Sofia de Azevedo Loureiro - início em 1 de Novembro de 2001.
+[nome] - início em 1 de Novembro de 2001.
 
 Centro de Saúde de Soares dos Reis:
 
-João Rolando Brás Azevedo - início em 13 de Novembro de 2001.
+[nome] - início em 13 de Novembro de 2001.
 
-Vera Mónica Pinheiro Almeida Rodrigues - início em 16 de Novembro de 2001.
+[nome] - início em 16 de Novembro de 2001.
 
 23 de Agosto de 2002. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

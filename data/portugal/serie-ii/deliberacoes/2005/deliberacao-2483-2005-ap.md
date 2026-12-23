@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 2483/2005 - AP. - Por deliberação de 29 de Abril de 2005 do conselho de administração da Administração Regional de Saúde do Centro, ratificado pela mesma deliberação:
 
-Jorge Daniel Santos Ferreira, motorista de ligeiros - autorizada a renovação, por um período de três meses, com efeitos a 24 de Abril de 2005, do contrato de trabalho a termo certo, celebrado em 24 de Janeiro de 2005.
+[nome], motorista de ligeiros - autorizada a renovação, por um período de três meses, com efeitos a 24 de Abril de 2005, do contrato de trabalho a termo certo, celebrado em 24 de Janeiro de 2005.
 
-Catarina Isabel Santos Almeida, motorista de ligeiros - autorizada a renovação, por um período de três meses, com efeitos a 10 de Abril de 2005, do contrato de trabalho a termo certo, celebrado em 10 de Janeiro de 2005.
+[nome], motorista de ligeiros - autorizada a renovação, por um período de três meses, com efeitos a 10 de Abril de 2005, do contrato de trabalho a termo certo, celebrado em 10 de Janeiro de 2005.
 
-Sara Margarida Almeida Soares, auxiliar de apoio e vigilância - autorizada a renovação, por um período de três meses, com efeitos a 6 de Abril de 2005, do contrato de trabalho a termo certo, celebrado em 6 de Janeiro de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - autorizada a renovação, por um período de três meses, com efeitos a 6 de Abril de 2005, do contrato de trabalho a termo certo, celebrado em 6 de Janeiro de 2005. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 13 de Junho de 2005. - O Coordenador, Luiz Miguel Santiago.

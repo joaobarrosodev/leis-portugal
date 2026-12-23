@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -216,7 +218,7 @@ a) Contactar através do n.º de telefone em caso de veículo em regime de AOV, 
 
 b) Contactar a companhia de seguros para o n.º de telefone indicado na apólice, de forma a activar a assistência em viagem;
 
-c) Contactar o n.º de telefone 253 60 14 50 do responsável da frota dos SASUM;
+c) Contactar o n.º de telefone [número] do responsável da frota dos SASUM;
 
 d) O veículo não deve ser abandonado até que seja efectuada a sua remoção.
 

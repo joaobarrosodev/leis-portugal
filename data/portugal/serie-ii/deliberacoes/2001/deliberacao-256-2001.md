@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Deliberação n.º 256/2001. - A Comissão Executiva, tendo deliberado em 2 de Maio de 2000, na sequência da sua recomposição, a atribuição de áreas de responsabilidades a cada um dos seus membros e dada a necessidade de colmatar a falta de delegação de competências em alguns destes, nos termos e ao abrigo do disposto no artigo 12.º, n.º 2, do Estatuto do Instituto do Emprego e Formação Profissional, aprovado pelo [Decreto-Lei n.º 247/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1985-182655), de 12 de Julho, na redacção resultante do [Decreto-Lei n.º 374/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/374-1997-419387), de 23 de Dezembro, e no artigo 35.º, n.º 2, do CPA, delibera:
 
-1 - Delegar em cada um dos seus vogais, Francisco Madelino, José Leitão e António Nogueira de Lemos, relativamente às áreas de responsabilidades que lhes foram atribuídas, competência para:
+1 - Delegar em cada um dos seus vogais, [nome], [nome], relativamente às áreas de responsabilidades que lhes foram atribuídas, competência para:
 
 1.1 - Despachar os assuntos de gestão corrente, com excepção dos reservados imperativamente ao plenário da Comissão Executiva por força de norma legal ou regulamentar.
 
@@ -102,7 +104,7 @@ Deliberação n.º 256/2001. - A Comissão Executiva, tendo deliberado em 2 de M
 
 1.4 - Consideram-se despesas a realizar no âmbito da gestão corrente das áreas de responsabilidade respectivas todas aquelas que, por via das respectivas atribuições, são por cada uma das áreas promovidas.
 
-2 - Delegar no Dr. António Nogueira de Lemos competência para autorizar a realização de trabalho suplementar.
+2 - Delegar no Dr. [nome] competência para autorizar a realização de trabalho suplementar.
 
 A presente delegação de competências é de aplicação imediata, considerando-se expressamente ratificados pela Comissão Executiva os actos que com ela se mostrem conformes praticados pelos delegatários até à presente data.
 

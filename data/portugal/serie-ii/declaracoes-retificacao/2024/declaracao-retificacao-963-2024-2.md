@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Vogais:
 
 [...]
 
-Doutora Maria Paula Macedo Rocha Malonek, Professora Catedrática da Faculdade de Engenharia da Universidade do Porto;»
+Doutora [nome], Professora Catedrática da Faculdade de Engenharia da Universidade do Porto;»
 
 deve ler-se:
 
@@ -115,7 +117,7 @@ Vogais:
 
 [...]
 
-Doutora Cláudia Rita Ribeiro Coelho Nunes Philippart, Professora Catedrática dos Instituto Superior Técnico da Universidade de Lisboa;»
+Doutora [nome], Professora Catedrática dos Instituto Superior Técnico da Universidade de Lisboa;»
 
 31 de outubro de 2024. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena da Silva Matos.
 

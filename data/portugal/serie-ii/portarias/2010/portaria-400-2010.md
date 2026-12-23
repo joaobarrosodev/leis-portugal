@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:3339208:por
 title: Portaria n.º 400/2010
 short_title: null
-summary: Classifica o conjunto urbano da Avenida da Boavista entre o Pinheiro Manso e a Avenida do Marechal Gomes da Costa,
-  sito na freguesia de Ramalde e Lordelo do Ouro, concelho e distrito do Porto, como conjunto de interesse público e fixa
-  a respectiva zona especial de protecção
+summary: Classifica o conjunto urbano da Avenida da Boavista entre o [nome] e a Avenida do Marechal Gomes da Costa, sito na
+  freguesia de Ramalde e Lordelo do Ouro, concelho e distrito do Porto, como conjunto de interesse público e fixa a respectiva
+  zona especial de protecção
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 400/2010
 
-A classificação do conjunto urbano da Avenida da Boavista entre o Pinheiro Manso e a Avenida do Marechal Gomes da Costa fundamenta-se no seu interesse urbanístico e arquitectónica. O conjunto é formado por moradias e palacetes que ilustram as principais linguagens arquitectónicas da 1.ª metade do século xx: linguagem beaux arts e ecléctica, que articula vocabulário neo-clássico com elementos ornamentais de filiação barroca; linguagem arte nova e art déco, onde se incluem magníficos exemplares de serralharia artística; arquitectura de veraneio de inspiração romântica, arquitectura modernista; linguagem português suave.
+A classificação do conjunto urbano da Avenida da Boavista entre o [nome] e a Avenida do Marechal Gomes da Costa fundamenta-se no seu interesse urbanístico e arquitectónica. O conjunto é formado por moradias e palacetes que ilustram as principais linguagens arquitectónicas da 1.ª metade do século xx: linguagem beaux arts e ecléctica, que articula vocabulário neo-clássico com elementos ornamentais de filiação barroca; linguagem arte nova e art déco, onde se incluem magníficos exemplares de serralharia artística; arquitectura de veraneio de inspiração romântica, arquitectura modernista; linguagem português suave.
 
 Trata-se de um conjunto exemplar de espaço habitacional das elites portuenses, inserido numa via estruturante da cidade do Porto.
 
@@ -119,7 +121,7 @@ Ao abrigo do disposto no n.º 5 do artigo 15.º, no artigo 18.º, no n.º 2 do a
 
 ###### Artigo 1.º
 
-É classificado como conjunto de interesse público (CIP) o conjunto urbano da Avenida da Boavista entre o Pinheiro Manso e a Avenida do Marechal Gomes da Costa, freguesias de Ramalde e Lordelo do Ouro, concelho e distrito do Porto.
+É classificado como conjunto de interesse público (CIP) o conjunto urbano da Avenida da Boavista entre o [nome] e a Avenida do Marechal Gomes da Costa, freguesias de Ramalde e Lordelo do Ouro, concelho e distrito do Porto.
 
 ###### Artigo 2.º
 

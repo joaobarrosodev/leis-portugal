@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,8 +96,8 @@ validation:
 
 # Portaria n.º 192/2005 (2.ª série)
 
-Portaria n.º 192/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei conjugado com o artigo 166.º e o n.º 1 do artigo 167.º do EMFAR, ingressar no quadro especial da classe de médicos navais, no posto de segundo-tenente, nos termos do n.º 26.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos, licenciados em Medicina, graduados em subtenente, 7100204, Raquel Celeste dos Santos Robalo, 7100304, Paula de Almeida Martins Leitão, 7100404, Cátia Marisa Quintela Mota, 7100504, Joana Santos Quadrado, 7100604, Rita Catarina Moacho Magalhães, 7100704, Hélder Duarte e Silva, 7100804, Sandra Henda Neto Foreid, 7100904, Mafalda Beatriz da Silva Miranda, a contar de 14 de Janeiro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do posto.
+Portaria n.º 192/2005 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), posto em vigor pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, com alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de Agosto, e atento o disposto no n.º 1 do artigo 4.º deste mesmo decreto-lei conjugado com o artigo 166.º e o n.º 1 do artigo 167.º do EMFAR, ingressar no quadro especial da classe de médicos navais, no posto de segundo-tenente, nos termos do n.º 26.º da [Portaria n.º 632/78](https://diariodarepublica.pt/dr/detalhe/portaria/632-1978-327993), de 21 de Outubro, os candidatos, licenciados em Medicina, graduados em subtenente, [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], [número], [nome], a contar de 14 de Janeiro de 2005, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os respectivos vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do posto.
 
-Estes oficiais, após o seu ingresso, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 7100104, segundo-tenente grad. em primeiro-tenente da classe de médicos navais Anabela Batista Alves.
+Estes oficiais, após o seu ingresso, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número], segundo-tenente grad. em primeiro-tenente da classe de médicos navais [nome].
 
 1 de Fevereiro de 2005. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

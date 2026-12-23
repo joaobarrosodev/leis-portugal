@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,7 +113,7 @@ Engenheiro Francisco Ivo de Lima Portela, Presidente da Câmara Municipal de Tá
 
 Torna público, que nos termos e para efeitos do disposto na alínea v) do n.º 1 do artigo 68.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com as alterações introduzidas pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e cumpridas as formalidades legais constantes do artigo 118.º do Código de Procedimento Administrativo, a Assembleia Municipal em sua Sessão Ordinária de 29 de Dezembro de 2010, sob proposta da Câmara Municipal, tomada em Reunião Extraordinária de 22 de Dezembro de 2010, deliberou por unanimidade aprovar o Regulamento Municipal para Atribuição de Bolsas de Estudo ao Ensino Superior.
 
-E eu António José Gonçalves dos Santos Vaz, Director do Departamento Administrativo e Financeiro, o subscrevi.
+E eu [nome], Director do Departamento Administrativo e Financeiro, o subscrevi.
 
 O referido regulamento e respectivos anexos entrarão em vigor no primeiro dia útil seguinte ao da sua publicação no Diário da República.
 

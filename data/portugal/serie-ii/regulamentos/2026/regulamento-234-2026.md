@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -147,7 +149,7 @@ Carlos Edgar Rodrigues Sá Albino, Presidente da Câmara Municipal da Moita, no 
 
 Assim, torna-se público que o referido projeto de regulamento e que integra o presente aviso para todos os efeitos legais, sem prejuízo das demais publicações legalmente previstas, se encontra também disponível ao público através de edital afixado nos lugares públicos do costume, no edifício sede do Município e onde se efetue atendimento ao público, e na Internet, no sítio institucional do Município da Moita em www.cm-moita.pt.
 
-Os eventuais contributos devem ser dirigidos, por escrito, à Câmara Municipal da Moita, endereçados ou entregues no Edifício Sede do Município, Praça da República, 2864-007 Moita, enviados através do fax n.º 212 801 008 ou do endereço de correio eletrónico gab.sjur@cm-moita.pt.
+Os eventuais contributos devem ser dirigidos, por escrito, à Câmara Municipal da Moita, endereçados ou entregues no Edifício Sede do Município, Praça da República, 2864-007 Moita, enviados através do fax n.º [número] ou do endereço de correio eletrónico [número].
 
 27 de fevereiro de 2026. - O Presidente da Câmara Municipal, Carlos Edgar Rodrigues Sá Albino.
 

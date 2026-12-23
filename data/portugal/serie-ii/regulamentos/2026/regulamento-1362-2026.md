@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -410,7 +412,7 @@ Cláusula 10.ª
 
 Gestor do contrato
 
-Para os devidos efeitos, é designado gestor do contrato a Chefe de Divisão Administrativa e Financeira, Gisela Maria de Castro Braz.
+Para os devidos efeitos, é designado gestor do contrato a Chefe de Divisão Administrativa e Financeira, [nome].
 
 Lajes do Pico, ___ de ___ de 2026
 

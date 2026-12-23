@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ Considerando igualmente a experiência decorrente da aplicação de regulamentos
 
 Considerando a inexistência de um regulamento que defina concretamente os moldes a que deverão obedecer o acesso de veículos às edificações bem como o seu parqueamento e a circulação no interior dessas edificações:
 
-Nestes termos, apresenta-se o Regulamento de Trânsito da Cidade de Moura, aprovado em Assembleia Municipal de 26 de Setembro de 2003, sob proposta da Câmara Municipal em reunião de 10 de Setembro do mesmo ano:
+Nestes termos, apresenta-se o Regulamento de Trânsito da Cidade [nome], aprovado em Assembleia Municipal de 26 de Setembro de 2003, sob proposta da Câmara Municipal em reunião de 10 de Setembro do mesmo ano:
 
 ### CAPÍTULO I — Âmbito de aplicação
 

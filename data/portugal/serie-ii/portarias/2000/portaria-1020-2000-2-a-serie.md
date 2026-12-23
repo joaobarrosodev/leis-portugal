@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,47 +95,47 @@ validation:
 
 Portaria n.º 1020/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exército promover ao posto de tenente desde 19 de Dezembro de 1999, nos termos dos artigos 395.º e 396.º , n.º 1, alínea a), ambos do [Decreto-Lei n.º 34-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-a-1990-626423), com as alterações verificadas por força do normativo do artigo 30.º do [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, contando a antiguidade e efeitos administrativos desde a mesma data, os alferes em seguida mencionados:
 
-ALF E SAP. ENGENHARIA RC (10579694) Adriano Ferreira da Rocha.
+ALF E SAP. ENGENHARIA RC ([número]) [nome].
 
-ALF TM EXPLOR. TRANSM. RC (30448893) Amílcar Duarte Teixeira Alexandre.
+ALF TM EXPLOR. TRANSM. RC ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (24454593) António José Dias Leitão.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (32803592) António Miguel Branquinho Adriano.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (20959091) Dennis Paulo da Silva Gomes Pelote.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF I ARMAS PES. CANHA RC (35137493) João Almeida Duque Martinho.
+ALF I ARMAS PES. [nome] ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (24789291) João Miguel Matos Gomes.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF E SAP. ENGENHARIA RC (24683693) João Paulo Luís Heleno.
+ALF E SAP. ENGENHARIA RC ([número]) [nome].
 
-ALF SP SECRETARIADO RC (14972792) José Luís Laranjeira Arrães.
+[nome] ([número]) [nome].
 
-ALF AM ADM. FINANÇAS RC (35579593) José Manuel Saraiva Vilanova Vasco.
+ALF AM ADM. FINANÇAS RC ([número]) [nome].
 
-ALF EF ED. FÍSICA RC (32936192) Luís António de Oliveira Vasconcelos.
+ALF EF ED. FÍSICA RC ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (08573992) Luís Filipe Sequeira Nunes.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF TM EXPLOR. TRANSM. RC (28541291) Marco Manuel Pereira dos Santos.
+ALF TM EXPLOR. TRANSM. RC ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (23550993) Miguel Júlio Justino.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF SP PROGRAMADOR RC (20732591) Paulo Jorge Almeida Januário.
+[nome] ([número]) [nome].
 
-ALF A AA MÍSSIL RC (30336693) Paulo Jorge de Jesus Marques.
+ALF A AA MÍSSIL RC ([número]) [nome].
 
-ALF A CAMP. INFO. OBS. LI RC (23962992) Paulo Jorge Soares Rodrigues.
+ALF A CAMP. INFO. OBS. LI RC ([número]) [nome].
 
-ALF TP OP. TRANSPORTES RC (37276192) Pedro Menéres Cudell Salgueiro.
+ALF TP OP. TRANSPORTES RC ([número]) [nome].
 
-ALF EF ED. FÍSICA RC (22315191) Rui Fernando Martins Carvalho.
+ALF EF ED. FÍSICA RC ([número]) [nome].
 
-ALF A CAMP. DIR. TIRO RC (15406292) Tomé Noiva Gonçalves.
+ALF A CAMP. DIR. TIRO RC ([número]) [nome].
 
-ALF A CAMP. DIR. TIRO RC (23585092) Vítor Manuel Teixeira da Silva.
+ALF A CAMP. DIR. TIRO RC ([número]) [nome].
 
 Por subdelegação do major-general DAMP, após subdelegação do tenente-general AGE, por delegação do general CEME.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +90,9 @@ validation:
 
 Deliberação n.º 1461/2005. - A firma B. Braun Medical, Lda., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
-Aminofilina Braun, Supositório a 400 mg, consubstanciada na autorização com o registo n.º 9930909;
+[nome], Supositório a 400 mg, consubstanciada na autorização com o registo n.º [número];
 
-Aminofilina Braun, Comprimido a 100 mg, consubstanciada na autorização com o registo n.º 9930800;
+[nome], Comprimido a 100 mg, consubstanciada na autorização com o registo n.º 9930800;
 
 requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 6 de Setembro de 2005.
 

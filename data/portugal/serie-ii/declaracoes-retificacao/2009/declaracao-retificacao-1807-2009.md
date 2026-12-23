@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1807/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 141, de 23 de Julho de 2009, o despacho (extracto) n.º 17057/2009/2009, rectifica-se que onde se lê «Professor Auxiliar José Carlos de Matos Paiva - 31 Agosto a 4 de Setembro de 2009» deve ler-se «Professor Auxiliar João Carlos de Matos Paiva - 31 Agosto a 4 de Setembro de 2009».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 141, de 23 de Julho de 2009, o despacho (extracto) n.º 17057/2009/2009, rectifica-se que onde se lê «Professor Auxiliar [nome] - 31 Agosto a 4 de Setembro de 2009» deve ler-se «Professor Auxiliar [nome] - 31 Agosto a 4 de Setembro de 2009».
 
 23 de Julho de 2009. - A Chefe de Divisão, Prazeres Freitas.
 

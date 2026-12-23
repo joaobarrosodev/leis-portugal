@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1098/2004 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 22 de Abril de 2004, ratificada pelo conselho de administração da Administração Regional de Saúde do Centro em 7 de Maio de 2004 (não carece de fiscalização prévia do Tribunal de Contas):
 
-Anabela Paixão Gomes Beirão e Isabel Remilde Nascimento Pedro, assistentes administrativas - renovados os contratos de trabalho a termo certo com este centro hospitalar com efeitos, respectivamente, de 9 de Maio a 8 de Agosto de 2004 e de 2 de Maio a 1 de Agosto de 2004, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março.
+[nome], assistentes administrativas - renovados os contratos de trabalho a termo certo com este centro hospitalar com efeitos, respectivamente, de 9 de Maio a 8 de Agosto de 2004 e de 2 de Maio a 1 de Agosto de 2004, ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março.
 
 31 de Maio de 2004. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

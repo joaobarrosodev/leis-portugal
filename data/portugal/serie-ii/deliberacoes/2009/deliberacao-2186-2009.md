@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Considerando o referido no n.º 5 do artigo 1.º do referido Decreto, deverá se
 
 Considerando que para o cumprimento do artigo 2, do referido Decreto a deliberação deverá ser publicada em simultâneo no Diário da República e no Portal Internet dedicado aos contratos públicos, onde deverão ser mencionadas, na ficha de publicitação, as entidades convidadas a apresentar proposta, com um mínimo de três entidades;
 
-Assim, proponho: A adopção do procedimento de ajuste directo para a celebração de contrato para a escolha de co-contratante para a Empreitada de Construção do Pólo Escolar de Rossas, com convite às seguintes empresas: Moreira Pinto, Lda. (Alvará 1475), Carlos Fernandes Mendes e Filhos, Lda. (Alvará n.º 5528), Construções Leite de Almeida e Filhos, Lda. (Alvará n.º 21307), António Pimenta, Construções, Lda. (Alvará n.º 23457) e Construções Carlos Pinho Lda. (Alvará n.º 26413)".
+Assim, proponho: A adopção do procedimento de ajuste directo para a celebração de contrato para a escolha de co-contratante para a Empreitada de Construção do Pólo Escolar de Rossas, com convite às seguintes empresas: [nome], Lda. (Alvará 1475), [nome], Lda. (Alvará n.º 5528), Construções Leite de [nome], Lda. (Alvará n.º [número]), [nome], Construções, Lda. (Alvará n.º [número]) e Construções [nome]. (Alvará n.º 26413)".
 
 A Câmara deliberou, decorrida votação nominal e por unanimidade, aprovar aquela proposta.»
 

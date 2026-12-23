@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,13 +170,13 @@ Presidente - Mestre Paulo Jorge Morais Alexandre, professor-adjunto e presidente
 
 Vogais efectivos:
 
-Prof. José Valentim da Silva Lemos, professor-adjunto da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Prof. José Pedro Micael Franco Caiado, professor-adjunto da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
-Mestre José Francisco da Silva Beja, professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
+Mestre [nome], professor-adjunto da Escola Superior de Música e das Artes do Espectáculo do Instituto Politécnico do Porto.
 
-Vogal suplente - Prof.ª Doutora Maria Eugénia Miranda Afonso Vasques, professora-coordenadora da Escola Superior de Teatro e Cinema.
+Vogal suplente - Prof.ª [nome], professora-coordenadora da Escola Superior de Teatro e Cinema.
 
 12 - Da decisão do júri não cabe recurso, salvo em caso de vício de forma.
 

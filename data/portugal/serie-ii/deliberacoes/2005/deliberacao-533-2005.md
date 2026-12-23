@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -188,7 +190,7 @@ Bases Anatomo-Fisiológicas e Farmacológicas do Sistema Nociceptivo ... 12 ... 
 
 Semiologia e Taxonomia da Dor ... 20 ... 1,3 ... 3,5
 
-Síndromes Dolorosos ... 52 ... 3,4 ... 11
+[nome] ... 52 ... 3,4 ... 11
 
 Terapêutica Farmacológica da Dor ... 36 ... 2,4 ... 7,5
 

@@ -5,7 +5,7 @@ title: Declaração de Retificação n.º 69/2026/2
 short_title: null
 summary: Retifica a Deliberação n.º 1534/2025, de 11 de dezembro, referente à delegação de competências, com faculdade de
   subdelegação, na diretora do Departamento de Gestão do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada
-  Ana Catarina Barbosa Costa Correia Botelho de Sousa.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 # Declaração de Retificação n.º 69/2026/2
 
-Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 1 de março de 2025, e obtido parecer favorável da entidade emitente, declara-se que a [Deliberação n.º 1534/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1534-2025-973409894), publicada no Diário da República, 2.ª série, n.º 238, de 11 de dezembro de 2025, referente à delegação de competências, com faculdade de subdelegação, na diretora do Departamento de Gestão do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada Ana Catarina Barbosa Costa Correia Botelho de Sousa, saiu com uma inexatidão no texto, pelo que se procede à sua retificação nos seguintes termos:
+Para os devidos efeitos, observado o disposto nos n.os2, 3, 4, 6 e 7 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, no uso de competência delegada pelo conselho de administração da Imprensa Nacional-Casa da Moeda, SA, em 1 de março de 2025, e obtido parecer favorável da entidade emitente, declara-se que a [Deliberação n.º 1534/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1534-2025-973409894), publicada no Diário da República, 2.ª série, n.º 238, de 11 de dezembro de 2025, referente à delegação de competências, com faculdade de subdelegação, na diretora do Departamento de Gestão do Instituto do Cinema e do Audiovisual, I. P. (ICA, I. P.), a licenciada [nome], saiu com uma inexatidão no texto, pelo que se procede à sua retificação nos seguintes termos:
 
 No fecho, onde se lê:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,18 +88,18 @@ validation:
 
 # Edital n.º 2002/2004 (2.ª série)
 
-Edital n.º 2002/2004 (2.ª série). - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Politécnico do Porto, na área de Tecnologia da Comunicação Áudio-Visual, disciplina de Fotografia, aberto pelo edital n.º 11 813/2004, publicado no Diário da República, 2.ª série, n.º 248, de 21 de Outubro de 2004 é constituído por:
+Edital n.º 2002/2004 (2.ª série). - [nome], professor catedrático da Universidade do Minho e presidente do Instituto Politécnico do Porto ao abrigo da alínea h) do artigo 16.º dos Estatutos homologados pelo [Despacho Normativo n.º 76/95](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1995-627206), publicado no Diário da República, 1.ª série-B, n.º 276, de 29 de Novembro de 1995, faz saber que o júri do concurso de provas públicas para o provimento de uma vaga de professor-coordenador do Instituto Politécnico do Porto, na área de Tecnologia da Comunicação Áudio-Visual, disciplina de Fotografia, aberto pelo edital n.º 11 813/2004, publicado no Diário da República, 2.ª série, n.º 248, de 21 de Outubro de 2004 é constituído por:
 
-Presidente - Luís de Jesus Santos Soares, professor catedrático da Universidade do Minho, e presidente do Instituto Politécnico do Porto.
+Presidente - [nome], professor catedrático da Universidade do Minho, e presidente do Instituto Politécnico do Porto.
 
 Vogais:
 
-Maria Filomena Molder, professora associada do Departamento de Filosofia da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
+[nome], professora associada do Departamento de Filosofia da Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa.
 
-António Quadros Ferreira, professor associado com agregação da Faculdade de Belas Artes da Universidade do Porto.
+[nome], professor associado com agregação da Faculdade de Belas Artes da Universidade do Porto.
 
-John Goto, professor de Arte da Universidade de Derby.
+[nome], professor de Arte da Universidade de Derby.
 
-Maria de Fátima Lambert, professora-coordenadora da Escola Superior de Educação do Instituto Politécnico do Porto.
+[nome], professora-coordenadora da Escola Superior de Educação do Instituto Politécnico do Porto.
 
 3 de Dezembro de 2004. - O Presidente, Luís J. S. Soares.

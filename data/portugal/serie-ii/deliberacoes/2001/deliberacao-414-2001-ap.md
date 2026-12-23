@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 414/2001 - AP. - Por deliberação do conselho de administração do Hospital Distrital de Lagos de 25 de Janeiro de 2001:
 
-Ana Maria Martins Ventura, técnica estagiária de serviço social - nomeada provisoriamente técnica superior de 2.ª classe da carreira técnica superior de serviço social do quadro de pessoal deste Hospital, com efeitos a partir de 25 de Janeiro de 2001, por ter sido declarada a urgente conveniência de serviço. (Isenta de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica estagiária de serviço social - nomeada provisoriamente técnica superior de 2.ª classe da carreira técnica superior de serviço social do quadro de pessoal deste Hospital, com efeitos a partir de 25 de Janeiro de 2001, por ter sido declarada a urgente conveniência de serviço. (Isenta de fiscalização prévia do Tribunal de Contas.)
 
 31 de Janeiro de 2001. - O Administrador-Delegado, Vítor de Carvalho Mota.

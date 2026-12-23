@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:907070:por
 title: Deliberação n.º 2395/2007
 short_title: null
-summary: Nomeação na categoria de técnica superior prinicipal de Ana Isabel Estevinho Marcolino
+summary: Nomeação na categoria de técnica superior prinicipal de [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,6 +85,6 @@ validation:
 
 # Deliberação n.º 2395/2007
 
-Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, IP, de 15 de Novembro de 2007, foi Ana Isabel Estevinho Marcolino, técnica superior de 1ª classe, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, IP, nomeada na categoria de técnica superior principal, do mesmo quadro de pessoal, remunerado pelo escalão 1, índice 510, com efeitos à data da deliberação do conselho directivo, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
+Por deliberação do conselho directivo do Instituto de Gestão Financeira da Segurança Social, IP, de 15 de Novembro de 2007, foi [nome], técnica superior de 1ª classe, do quadro de pessoal do Instituto de Gestão Financeira da Segurança Social, IP, nomeada na categoria de técnica superior principal, do mesmo quadro de pessoal, remunerado pelo escalão 1, índice 510, com efeitos à data da deliberação do conselho directivo, considerando-se exonerada do anterior lugar a partir da data da aceitação do novo lugar. (Isento de fiscalização prévia do Tribunal de Contas).
 
 19 de Novembro de 2007. - A Directora, Isabel Grilo.

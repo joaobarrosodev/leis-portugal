@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ Edital n.º 886/2005 (2.ª série). - O Prof. Doutor Leopoldo José Martinho Gui
 
 O presente concurso rege-se pelas disposições constantes dos artigos 37.º a 52.º do Estatuto da Carreira Docente Universitária, aprovado pelo [Decreto-Lei n.º 448/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673), de 13 de Novembro, alterado, por ratificação, pela [Lei n.º 19/80](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), de 16 de Julho.
 
-Os candidatos deverão entregar, dentro do prazo, os seus requerimentos instruídos com os documentos mencionados no respectivo edital, afixado nas instalações da Reitoria da Universidade Nova de Lisboa, Divisão Académica, Campus de Campolide, 4.º, gabinete 3/4, 1099-085 Lisboa, telefone: 213715615/6, fax: 213715621.
+Os candidatos deverão entregar, dentro do prazo, os seus requerimentos instruídos com os documentos mencionados no respectivo edital, afixado nas instalações da Reitoria da Universidade Nova de Lisboa, Divisão Académica, Campus de Campolide, 4.º, gabinete 3/4, 1099-085 Lisboa, telefone: [número]/6, fax: [número].
 
 I - Em conformidade com o artigo 40.º do citado Estatuto, ao concurso acima mencionado poderão apresentar-se:
 

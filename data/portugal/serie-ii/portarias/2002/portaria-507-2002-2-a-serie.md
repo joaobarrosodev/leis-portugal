@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 507/2002 (2.ª série)
 
-Portaria n.º 507/2002 (2.ª série). - Encontrando-se a exercer funções há mais de três anos continuados como director do Museu José Malhoa e presentemente director do Museu Nacional do Azulejo, o docente Paulo Roberto da Conceição Silva Henriques de nomeação definitiva, do 5.º grupo da Escola Secundária Delfim Guimarães, considerando o disposto no [Decreto-Lei n.º 384/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-1998-217322), de 27 de Novembro:
+Portaria n.º 507/2002 (2.ª série). - Encontrando-se a exercer funções há mais de três anos continuados como director do Museu [nome] e presentemente director do Museu Nacional do Azulejo, o docente [nome] de nomeação definitiva, do 5.º grupo da Escola Secundária Delfim Guimarães, considerando o disposto no [Decreto-Lei n.º 384/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-1998-217322), de 27 de Novembro:
 
 Manda o Governo, pelos Ministros das Finanças, da Cultura e da Reforma do Estado e da Administração Pública, o seguinte:
 

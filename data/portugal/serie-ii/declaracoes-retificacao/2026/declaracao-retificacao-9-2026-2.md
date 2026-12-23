@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,13 +93,13 @@ Para os devidos efeitos, retifica-se o [Aviso n.º 31399/2025/2](https://diariod
 
 «[…]
 
-Tiago André Borges Gaspar, categoria de Fiscal, da carreira especial de fiscalização, posição remuneratória 2 e nível 8.»
+[nome], categoria de Fiscal, da carreira especial de fiscalização, posição remuneratória 2 e nível 8.»
 
 deve ler-se:
 
 «[…]
 
-Tiago André Borges Gaspar, categoria de Fiscal, da carreira especial de fiscalização, posição remuneratória 1 e nível 7.»
+[nome], categoria de Fiscal, da carreira especial de fiscalização, posição remuneratória 1 e nível 7.»
 
 29 de dezembro de 2025. - O Presidente da Câmara, Alexandre Manuel Mouta Favaios.
 

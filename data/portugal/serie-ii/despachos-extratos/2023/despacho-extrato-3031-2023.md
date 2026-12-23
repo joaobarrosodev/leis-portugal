@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:208203467:por
 title: Despacho (extrato) n.º 3031/2023
 short_title: null
-summary: Contrato de trabalho em funções públicas por tempo indeterminado com Gualter Fernandes Martins Câmara na categoria
-  de professor auxiliar
+summary: Contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de professor auxiliar
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 3031/2023
 
-Por despacho da Reitora da Universidade dos Açores de 2 de fevereiro de 2023, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com Gualter Fernandes Martins Câmara na categoria de professor auxiliar da carreira docente universitária, na área científica de Ciência Animal, do mapa de pessoal da Universidade dos Açores, com um período experimental de 5 anos, com efeitos a 6 de fevereiro de 2023, e com a remuneração base correspondente ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
+Por despacho da Reitora da Universidade dos Açores de 2 de fevereiro de 2023, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome] na categoria de professor auxiliar da carreira docente universitária, na área científica de Ciência Animal, do mapa de pessoal da Universidade dos Açores, com um período experimental de 5 anos, com efeitos a 6 de fevereiro de 2023, e com a remuneração base correspondente ao escalão 1, índice 195, da tabela remuneratória da carreira docente universitária.
 
 17 de fevereiro de 2023. - A Administradora, Cíntia Ricardo Reis Machado.
 

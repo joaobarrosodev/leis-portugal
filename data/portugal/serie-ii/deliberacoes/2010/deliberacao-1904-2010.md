@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2333455:por
 title: Deliberação n.º 1904/2010
 short_title: null
-summary: Delegação de competências na vogal do conselho directivo licenciada Joaquina Maria Franco
+summary: Delegação de competências na vogal do conselho directivo licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ validation:
 
 Ao abrigo do disposto no artigo 35.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de Janeiro, do [Decreto-Lei n.º 215/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2007-638538), de 29 de Maio e da Portaria n.º 639/2007, de 30 de Maio, que aprovaram, respectivamente, a Lei-quadro dos Institutos Públicos, o diploma orgânico e os estatutos do Instituto de Gestão Financeira da Segurança Social, I. P., o conselho directivo do mesmo Instituto, delibera:
 
-1 - Delegar na Vogal Licenciada Joaquina Maria Franco, a competência para a prática dos seguintes actos:
+1 - Delegar na Vogal Licenciada [nome], a competência para a prática dos seguintes actos:
 
 1.1 - Assinar os acordos de reconhecimento de dívida e assunção de pagamento, referentes aos planos de pagamento de rendas vencidas e não pagas, ou a título de indemnizações por ocupações não tituladas;
 

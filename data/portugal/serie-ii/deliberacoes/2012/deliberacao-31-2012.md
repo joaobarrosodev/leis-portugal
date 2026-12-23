@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2150503:por
 title: Deliberação n.º 31/2012
 short_title: null
-summary: Delegação de competências do conselho de direção dos SSGNR no presidente, tenente-general Luís Manuel dos Santos
-  Newton Parreira, e no vice-presidente coronel de administração militar João Carlos Santos Carvalho
+summary: Delegação de competências do conselho de direção dos SSGNR no presidente, tenente-general [nome], e no vice-presidente
+  coronel de administração militar [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -117,7 +119,7 @@ validation:
 
 O Conselho de Direção dos Serviços Sociais da Guarda Nacional Republicana, em sua sessão de 2 de novembro de 2011, deliberou:
 
-1 - Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e nos termos da alínea d) do n.º 1 do artigo 9.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 8 de julho, no Presidente, Tenente-General Luís Manuel dos Santos Newton Parreira, com a faculdade de subdelegar no Vice-Presidente, competências para decidir e autorizar:
+1 - Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e nos termos da alínea d) do n.º 1 do artigo 9.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 8 de julho, no Presidente, Tenente-General [nome], com a faculdade de subdelegar no Vice-Presidente, competências para decidir e autorizar:
 
 a) Em matéria de gestão de pessoal:
 
@@ -157,7 +159,7 @@ v. A libertação de garantias bancárias ou depósitos de garantia respeitantes
 
 vi. A análise, instrução e decisão sobre todos os requerimentos, reclamações e outras situações de contencioso administrativo relacionadas com as competências ora delegadas;
 
-2 - Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e nos termos da alínea a) do artigo 10.º do Estatuto, no Vice-Presidente, Coronel de Administração Militar João Carlos Santos Carvalho, com a faculdade de subdelegar nos chefes de repartição, competências para:
+2 - Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de novembro, alterado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de janeiro, e nos termos da alínea a) do artigo 10.º do Estatuto, no Vice-Presidente, Coronel de Administração Militar [nome], com a faculdade de subdelegar nos chefes de repartição, competências para:
 
 1 - Despachar os processos relativos às prestações sociais, designadamente subsídios, mútuos e demais modalidades de proteção social previstas no artigo 44.º do Estatuto, bem como todo o expediente relativo aos serviços, autorizando as despesas inerentes àquelas prestações e as despesas correntes inerentes ao funcionamento dos serviços, outorgando os respetivos contratos ou escrituras ou nomeando para o efeito um representante;
 

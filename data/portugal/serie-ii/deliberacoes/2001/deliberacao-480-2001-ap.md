@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 480/2001 - AP
 
-Deliberação n.º 480/2001 - AP. - Por deliberação de 19 de Dezembro de 2000 do conselho de administração do Hospital de Garcia de Orta, foi autorizada a nomeação, em regime de substituição, como administrador de 1.ª classe do engenheiro Carlos Alberto Fraga Viegas dos Santos, administrador de 2.ª classe do quadro do Instituto Português de Oncologia de Francisco Gentil, Centro Regional de Lisboa, do 2.º grau do quadro único de administradores hospitalares, nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 1 de Janeiro de 2001, enquanto durar o impedimento do administrador de 1.ª classe Dr. Alfredo Afonso Lacerda Cabral, director do Hospital Ortopédico Santiago do Outão. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Deliberação n.º 480/2001 - AP. - Por deliberação de 19 de Dezembro de 2000 do conselho de administração do Hospital de Garcia de Orta, foi autorizada a nomeação, em regime de substituição, como administrador de 1.ª classe do engenheiro [nome], administrador de 2.ª classe do quadro do Instituto Português de Oncologia de Francisco Gentil, Centro Regional de Lisboa, do 2.º grau do quadro único de administradores hospitalares, nos termos do artigo 21.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, com efeitos a partir de 1 de Janeiro de 2001, enquanto durar o impedimento do administrador de 1.ª classe Dr. [nome], director do Hospital Ortopédico Santiago do Outão. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 1 de Fevereiro de 2001. - O Administrador-Delegado, José António Ferrão.

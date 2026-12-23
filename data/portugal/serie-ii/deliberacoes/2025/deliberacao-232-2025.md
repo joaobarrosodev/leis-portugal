@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ Ao abrigo do disposto no n.º 2 do artigo 9.º da Lei Orgânica das Comissões d
 
 b) Praticar todos os atos no domínio das seguintes temáticas, no âmbito dos correspondentes regimes jurídicos aplicáveis:
 
-i) Sistema Importante do Património Agrícola Mundial - Património Alimentar do Barroso;
+i) Sistema Importante do Património Agrícola Mundial - Património Alimentar [nome];
 
 ii) Sistema Nacional de Gestão Integrada de Fogos Rurais.»
 

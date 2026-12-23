@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,22 +87,22 @@ validation:
 
 Manda S. Ex.a. o Chefe de Estado Maior do Exército promover ao Posto de Alferes desde 14Abr09, nos termos da alínea a) do n.º 1 do Artigo 305.º do EMFAR, contando a antiguidade e efeitos administrativos desde a mesma data, os Aspirantes a Oficial a seguir mencionados:
 
-ASP RC NIM 02233002 Adriana Andreia Baptista Lopes Antunes - EPA;
+ASP RC NIM [número] [nome] - EPA;
 
-ASP RC NIM 04725298 Nilza do Rosário Prata Caeiro - EPA;
+ASP RC NIM [número] [nome] - EPA;
 
-ASP RC NIM 06391701 Vanda Cristina Almeida Borges - EPE;
+ASP RC NIM [número] [nome] - EPE;
 
-ASP RC NIM 04551299 Nuno Capão de Oliveira - RA 4;
+ASP RC NIM [número] [nome] - RA 4;
 
-ASP RC NIM 14666299 Augusto dos Santos Ferreira Conceição - RMan;
+ASP RC NIM [número] [nome] - RMan;
 
-ASP RC NIM 16573399 Fernando Jorge da Silva Araújo - RMan;
+ASP RC NIM [número] [nome] - RMan;
 
-ASP RC NIM 03477799 Rui Jorge Razões da Silva - ETP;
+ASP RC NIM [número] [nome] - ETP;
 
-ASP RC NIM 00091899 Vanessa Lourenço Costa - RG 2.
+ASP RC NIM [número] [nome] - RG 2.
 
-28 de Maio de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.
+28 de Maio de 2009. - Por subdelegação do Major-General DARH, após subdelegação do Tenente-General AGE, por delegação do General CEME, o Chefe da Repartição, [nome], COR INF.
 
 202111591

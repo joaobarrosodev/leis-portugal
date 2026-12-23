@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,8 +86,8 @@ validation:
 
 Declaração de rectificação n.º 211/2010
 
-Por ter sido publicado com inexactidão o despacho (extracto) n.º 1030/2010, inserto no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro de 2010, a p. 2173, rectifica-se que onde se lê «1-SARABAST RES-QPfe 079940-J, João Manuel Varela Gonçalves - MOB» deve ler-se «1SAR ABAST RES-QPfe 079940-J, João Manuel Varela Gonçalves - MOB».
+Por ter sido publicado com inexactidão o despacho (extracto) n.º 1030/2010, inserto no Diário da República, 2.ª série, n.º 10, de 15 de Janeiro de 2010, a p. 2173, rectifica-se que onde se lê «1-SARABAST RES-QPfe [número], [nome] - MOB» deve ler-se «1SAR ABAST RES-QPfe [número], [nome] - MOB».
 
-19 de Janeiro de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+19 de Janeiro de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 202855497

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Declaração n.º 11/2004 (2.ª série) - AP
 
-Declaração n.º 11/2004 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Vila Viçosa, na sua sessão de 27 de Fevereiro de 2004, deliberou a utilidade pública com carácter de urgência para efeitos de expropriação do prédio sito na freguesia de Conceição, concelho de Vila Viçosa, inscrito na Matriz Predial Rústica sob o artigo 204.º da Secção C e descrito na Conservatória do Registo Predial de Vila Viçosa com o n.º 01346/190296, averbado pela inscrição G-1 a favor de Rosalina Sardinha Malhado de Carvalho, viúva, Gonçalo José Esteves Malhado, casado com Maria Amália Fradique Santana Crato Malhado, José Carlos Esteves Malhado, casado com Maria da Conceição Candeias Ilaco Malhado e Maria Teresa Malhado de Carvalho Ramos, casada com Francisco Martins Ramos, por tal se mostrar indispensável para a construção da Biblioteca Municipal de Vila Viçosa.
+Declaração n.º 11/2004 (2.ª série) - AP. - Em cumprimento do disposto no n.º 1 do artigo 17.º do Código das Expropriações, aprovado pela [Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885), de 18 de Setembro, torna-se público que a Assembleia Municipal de Vila Viçosa, na sua sessão de 27 de Fevereiro de 2004, deliberou a utilidade pública com carácter de urgência para efeitos de expropriação do prédio sito na freguesia de Conceição, concelho de Vila Viçosa, inscrito na Matriz Predial Rústica sob o artigo [número].º da Secção C e descrito na Conservatória do Registo Predial de Vila Viçosa com o n.º [número], averbado pela inscrição G-1 a favor de [nome], viúva, [nome], casado com [nome], [nome], casado com [nome], casada com [nome], por tal se mostrar indispensável para a construção da Biblioteca Municipal de Vila Viçosa.
 
 22 de Março de 2004. - O Presidente da Câmara, Manuel João Fontainhas Condenado.

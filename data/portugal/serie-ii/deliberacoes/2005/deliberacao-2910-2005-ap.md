@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 2910/2005 - AP
 
-Deliberação n.º 2910/2005 - AP. - Nos termos do artigo 14.º, n.º 1, dos Estatutos do Instituto Nacional de Emergência Médica, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, o conselho directivo delibera delegar na Dr.ª Margarida Bentes de Oliveira a assinatura dos contratos individuais de trabalho por tempo indeterminado cuja celebração foi autorizada por despacho do Ministro de Estado e das Finanças, bem como a assinatura dos contratos de trabalho a termo resolutivo autorizados por despacho do Ministro das Finanças e da Administração Pública de 23 de Dezembro de 2004.
+Deliberação n.º 2910/2005 - AP. - Nos termos do artigo 14.º, n.º 1, dos Estatutos do Instituto Nacional de Emergência Médica, aprovados pelo [Decreto-Lei n.º 167/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2003-651282), de 29 de Julho, o conselho directivo delibera delegar na Dr.ª [nome] a assinatura dos contratos individuais de trabalho por tempo indeterminado cuja celebração foi autorizada por despacho do Ministro de Estado e das Finanças, bem como a assinatura dos contratos de trabalho a termo resolutivo autorizados por despacho do Ministro das Finanças e da Administração Pública de 23 de Dezembro de 2004.
 
 13 de Julho de 2005. - O Conselho Directivo: Luís Manuel Cunha Ribeiro, presidente - Pedro Homem e Sousa, vogal - José Pedro Lopes, vogal.

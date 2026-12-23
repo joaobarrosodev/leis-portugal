@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,23 +88,23 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Autorizada a acumulação de funções públicas na Escola Superior de Saúde de Beja, para o ano lectivo 2010/2011, aos seguintes profissionais desta Unidade Local de Saúde do Baixo Alentejo, E. P. E.:
 
-Bernardo Mendes Loff Barreto, Chefe de Serviço de Medicina Interna;
+[nome], Chefe de Serviço de Medicina Interna;
 
-Maurílio Domingos Agostinho Gaspar, Chefe de Serviço de Pediatria;
+[nome], Chefe de Serviço de Pediatria;
 
-Rogério Augusto Gonçalves Mestre, Assistente Graduado de Cirurgia Geral;
+[nome], Assistente Graduado de Cirurgia Geral;
 
-Telo Fialho Nunes Bettencourt Faria, Assistente Graduado de Medicina Interna;
+[nome], Assistente Graduado de Medicina Interna;
 
-Edmundo José Bragança de Sá, Chefe de Serviço de Clínica Geral;
+[nome], Chefe de Serviço de Clínica Geral;
 
-Luís Manuel Palma, Chefe de Serviço de Ortopedia;
+[nome], Chefe de Serviço de Ortopedia;
 
-Mónica Maria Moules Bettencourt, Técnica de 1.ª classe de Saúde Ambiental;
+[nome], Técnica de 1.ª classe de Saúde Ambiental;
 
-Daniela Alexandra Machado Duarte, Técnica de 2.ª classe de Saúde Ambiental;
+[nome], Técnica de 2.ª classe de Saúde Ambiental;
 
-Paula Cristina Rodrigues de Jesus, Enfermeira Graduada.
+[nome], Enfermeira Graduada.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

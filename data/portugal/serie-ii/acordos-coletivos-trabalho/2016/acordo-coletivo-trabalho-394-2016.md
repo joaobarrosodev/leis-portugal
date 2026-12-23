@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -318,17 +320,17 @@ Beja, 30 de janeiro de 2014
 
 Pelo Empregador Público
 
-António Francisco Cascalheira Pardal, Presidente da Junta de Freguesia de Nossa Senhora das Neves
+[nome], Presidente da Junta de Freguesia de Nossa Senhora das Neves
 
-Jorge Miguel Raposo da Mata, Secretário da Junta de Freguesia de Nossa Senhora das Neves
+[nome], Secretário da Junta de Freguesia de Nossa Senhora das Neves
 
-Maria Balbina Nobre Grazina, Tesoureira da Junta de Freguesia de Nossa Senhora das Neves
+[nome], Tesoureira da Junta de Freguesia de Nossa Senhora das Neves
 
 Pela Associação Sindical
 
-Vasco de Brito Soares Santana, Membro da Direção Nacional e mandatário do STAL
+[nome], Membro da Direção Nacional e mandatário do STAL
 
-Henrique Jesus Robalo Vilallonga, Membro da Direção Nacional e mandatário do STAL
+[nome], Membro da Direção Nacional e mandatário do STAL
 
 Depositado em 12 de agosto de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 250/2016, a fls. 38 do Livro n.º 2.
 

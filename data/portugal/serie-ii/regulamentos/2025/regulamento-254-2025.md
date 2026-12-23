@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -325,7 +327,7 @@ Aprovado em sessão da Assembleia de Freguesia do Beato de 11 de dezembro de 202
 
 | Atividade | Período de realização da atividade | Local | Dia | Horário | Faixa etária |
 | --- | --- | --- | --- | --- | --- |
-| Ginástica Moderada | Setembro a junho | Sede Vitória Clube de Lisboa - Espaço Ideias | 2.ª F e 5.ª F | 1.º turno: 14h30às 15h302.º Turno: 16h00 às 17h00 | S/limite de idade |
+| Ginástica Moderada | Setembro a junho | Sede [nome] - Espaço Ideias | 2.ª F e 5.ª F | 1.º turno: 14h30às 15h302.º Turno: 16h00 às 17h00 | S/limite de idade |
 | Cavaquinhos | Setembro a junho | Espaço Social | 5.ª F | 10h às 11h30 | S/limite de idade |
 | Pintura | Setembro a junho | GRC Onze Unidos | 3.ª F | 15h às 18h | S/ limite de idade |
 | Inglês | Setembro a junho | Paróquia do Esp. Santo | 5.ª F | 17h45 às 19h | S/limite de idade |

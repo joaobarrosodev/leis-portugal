@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 65/2023
 
-No [Aviso n.º 22220/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22220-2022-203679759), publicado no Diário da República, 2.ª série, n.º 224, de 21 de novembro de 2022, onde se lê «Sílvia de Jesus Cunha da Silva [...] com efeitos a 1 de novembro de 2022.» deve ler-se «Sílvia de Jesus Cunha da Silva [...] com efeitos a 1 de dezembro de 2022.».
+No [Aviso n.º 22220/2022](https://diariodarepublica.pt/dr/detalhe/aviso/22220-2022-203679759), publicado no Diário da República, 2.ª série, n.º 224, de 21 de novembro de 2022, onde se lê «[nome] [...] com efeitos a 1 de novembro de 2022.» deve ler-se «[nome] [...] com efeitos a 1 de dezembro de 2022.».
 
 20 de dezembro de 2022. - O Diretor do Departamento de Gestão Administrativa e Jurídica, Fernando Paulo Serra Barreiros.
 

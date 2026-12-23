@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1204/2010
 
-Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, na sua actual redacção, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 14/06/2010, deliberou ratificar o despacho do Sr. Presidente da Câmara exarado em 01/06/2010, que decidiu a abertura do procedimento concursal por ajuste directo, ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), para fornecimento de equipamento de cozinha para a Escola EB 2/3 de Mafra, com um preço base de 65.000,00 (euro), aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas EQUINOX - Equipamento de Inox, Lda.; SRH, Lda.; Tiago Sousa e Filhos, Lda. e USONOVO - Comércio de Equipamentos Hoteleiros, Lda.
+Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, na sua actual redacção, torna-se público que a Câmara Municipal de Mafra na sua reunião realizada no dia 14/06/2010, deliberou ratificar o despacho do Sr. Presidente da Câmara exarado em 01/06/2010, que decidiu a abertura do procedimento concursal por ajuste directo, ao abrigo do n.º 2 do artigo 5.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), para fornecimento de equipamento de cozinha para a Escola EB 2/3 de Mafra, com um preço base de 65.000,00 (euro), aprovando o Convite e Caderno de Encargos respectivos e a lista de entidades a convidar, constituída pelas empresas EQUINOX - Equipamento de Inox, Lda.; SRH, Lda.; [nome], Lda. e USONOVO - Comércio de Equipamentos Hoteleiros, Lda.
 
 1 de Julho de 2010. - O Presidente da Câmara, José Maria Ministro dos Santos, Eng.º
 

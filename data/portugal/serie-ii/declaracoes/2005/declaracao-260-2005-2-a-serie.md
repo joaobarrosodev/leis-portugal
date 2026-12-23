@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 260/2005 (2.ª série)
 
-Declaração n.º 260/2005 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.15.10.00/01-05.PP, em 25 de Novembro de 2005, o Plano de Pormenor do Pinhal Conde da Cunha, fases I a VI, no município do Seixal, ratificado pela [Resolução do Conselho de Ministros n.º 180/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/180-2005-481360), publicada no Diário da República, 1.ª série-B, n.º 221, de 17 de Novembro de 2005.
+Declaração n.º 260/2005 (2.ª série). - Torna-se público que esta Direcção-Geral registou com o n.º 03.15.10.00/01-05.PP, em 25 de Novembro de 2005, o Plano de Pormenor do [nome], fases I a VI, no município do Seixal, ratificado pela [Resolução do Conselho de Ministros n.º 180/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/180-2005-481360), publicada no Diário da República, 1.ª série-B, n.º 221, de 17 de Novembro de 2005.
 
 30 de Novembro de 2005. - Pelo Director-Geral, a Subdirectora-Geral, Isabel Moraes Cardoso.

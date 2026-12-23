@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -368,7 +370,7 @@ TABELA A
 
 Artes e Humanidades, Ciências, Ciências da Saúde, Ciências Sociais, Engenharias
 
-FRANCIS, International Bibliography of the Social Sciences, arts and Humanities Citation Index, Social Science Citation Index, Bibliography of the History of arts (RLG), Historical Abstracts, International Medieval Bibliography, Index Islamicus, RILMS Abstracts of Music Literature, Philosopher's Index, Répertoire Bibliographique, International Bibliography of Periodical Literature in Humanities and Social Sciences (IBZ), Bibliographie Lingüistique/Linguistic Bibliography (BL), Library and Information Science Abstracts, Science Citation Index, Social Sciences Citation Index, Econlite e Latindex, Science Citation Index, TRIS Electronic Bibliography Data, International Development Abstracts, International Civil Engineering Abstracts, Environmental Abstracts, Applied Mechanical Reviews, Applied Science and Technology Index e Avery Index to Architectural Periodicals.
+FRANCIS, International Bibliography of the Social Sciences, arts and Humanities Citation Index, Social Science Citation Index, Bibliography of the History of arts (RLG), Historical Abstracts, International Medieval Bibliography, Index Islamicus, RILMS Abstracts of Music Literature, Philosopher's Index, [nome], International Bibliography of Periodical Literature in Humanities and Social Sciences (IBZ), [nome]/Linguistic Bibliography (BL), Library and Information Science Abstracts, Science Citation Index, Social Sciences Citation Index, Econlite e Latindex, Science Citation Index, TRIS Electronic Bibliography Data, International Development Abstracts, International Civil Engineering Abstracts, Environmental Abstracts, Applied Mechanical Reviews, Applied Science and Technology Index e Avery Index to Architectural Periodicals.
 
 b) Artigos em publicações não indexadas, com revisão por pares:
 

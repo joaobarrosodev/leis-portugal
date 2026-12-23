@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,15 +130,15 @@ validation:
 
 # Edital n.º 262/2002 (2.ª série) - AP
 
-Edital n.º 262/2002 (2.ª série) - AP. - José Manuel Custódia Biscaia, presidente :da Câmara Municipal de Manteigas:
+Edital n.º 262/2002 (2.ª série) - AP. - [nome], presidente :da Câmara Municipal de Manteigas:
 
-Torna público que a Assembleia do Concelho de Manteigas, em sua sessão ordinária realizada em 26 de Abril do corrente ano, no uso da competência que lhe é conferida pela alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere à apreciação pública, aprovou o Regulamento Municipal de Urbanização e Edificação de Manteigas e Tabela de Taxas, que se publica em anexo.
+Torna público que a Assembleia do Concelho de Manteigas, em sua sessão ordinária realizada em 26 de Abril do corrente ano, no uso da competência que lhe é conferida pela alínea a) do n.º 2 do artigo 53.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, com a nova redacção dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, e depois de terem sido cumpridas as formalidades exigidas pelo Código do Procedimento Administrativo, designadamente no que se refere à apreciação pública, aprovou o Regulamento Municipal de Urbanização e Edificação de [nome], que se publica em anexo.
 
-O presente Regulamento Municipal de Urbanização e Edificação de Manteigas e Tabela de Taxas entra em vigor cinco dias após a sua publicação na 2.ª série no Diário da República.
+O presente Regulamento Municipal de Urbanização e Edificação de [nome] entra em vigor cinco dias após a sua publicação na 2.ª série no Diário da República.
 
 Pelo Presidente da Câmara, (Assinatura ilegível.)
 
-Regulamento Municipal de Urbanização e Edificação de Manteigas e Tabela de Taxas
+Regulamento Municipal de Urbanização e Edificação de [nome]
 
 O [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, introduziu as alterações profundas no regime jurídico do licenciamento municipal das operações de loteamento, das obras de urbanização e das obras particulares.
 
@@ -144,7 +146,7 @@ Face ao preceituado neste diploma legal, no exercício do seu poder regulamentar
 
 Visa-se, pois, com o presente Regulamento, estabelecer e definir aquelas matérias que o [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, remete para regulamento municipal, consignando-se ainda os princípios aplicáveis à urbanização e edificação, as regras gerais e critérios referentes às taxas devidas pela emissão de alvarás, pela realização, manutenção e reforço de infra-estruturas urbanísticas, bem como às compensações.
 
-Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado no [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações que lhe foram introduzidas pelo de [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, do determinado pelo Regulamento Geral das Edificações Urbanas, aprovado pelo [Decreto-Lei n.º 38382](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38382-1951-289214), de 7 de Agosto de 1951, com as alterações posteriormente introduzidas, do consignado na [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, e do estabelecido nos artigos 53.º, e 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterado pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal de Manteigas, em sua sessão de 26 de Abril do corrente ano, sob proposta da Câmara Municipal, aprova o seguinte Regulamento Municipal de Urbanização de Edificação de Manteigas.
+Assim, nos termos do disposto nos artigos 112.º, n.º 8, e 241.º da Constituição da República Portuguesa, do preceituado no [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com as alterações que lhe foram introduzidas pelo de [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho, do determinado pelo Regulamento Geral das Edificações Urbanas, aprovado pelo [Decreto-Lei n.º 38382](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38382-1951-289214), de 7 de Agosto de 1951, com as alterações posteriormente introduzidas, do consignado na [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, e do estabelecido nos artigos 53.º, e 64.º da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de Setembro, alterado pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de Janeiro, a Assembleia Municipal de Manteigas, em sua sessão de 26 de Abril do corrente ano, sob proposta da Câmara Municipal, aprova o seguinte Regulamento Municipal de Urbanização de Edificação [nome].
 
 ### CAPÍTULO I — Disposições gerais
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1451025:por
 title: Deliberação n.º 1881/2009
 short_title: null
-summary: Regime de semana de quatro dias - Vítor Joaquim de Jesus Carolino
+summary: Regime de semana de quatro dias - [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Vila Nova de Gaia de Gaia/Espinho, E. P. E. de 22/05/2009:
 
-Vítor Joaquim de Jesus Carolino, Assistente Neurocirurgia - autorizado a praticar o regime de trabalho designado por semana de quatro dias, ao abrigo do Dec. Lei n.º 325/99, de 18/8, com efeitos 01/06/2009.
+[nome], Assistente Neurocirurgia - autorizado a praticar o regime de trabalho designado por semana de quatro dias, ao abrigo do Dec. Lei n.º 325/99, de 18/8, com efeitos 01/06/2009.
 
 25 de Junho de 2009. - A Vogal do Conselho de Administração, Adelino Paulo Gouveia.
 

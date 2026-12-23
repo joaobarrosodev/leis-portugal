@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 972/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia de 2 de Julho de 2003:
 
-Helena Cristina Rodrigues de Sousa Ferreira, enfermeira especialista do quadro da Maternidade de Alfredo da Costa - nomeada precedendo concurso enfermeira especialista (área de saúde materna e obstétrica), escalão 4, índice 190, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
+[nome], enfermeira especialista do quadro da Maternidade de [nome] - nomeada precedendo concurso enfermeira especialista (área de saúde materna e obstétrica), escalão 4, índice 190, do quadro do Hospital de D. Estefânia. A presente nomeação produz efeitos à data da posse.
 
 21 de Julho de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

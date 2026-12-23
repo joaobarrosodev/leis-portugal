@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Deliberação n.º 924/2010
 
-Por deliberação de 11 de Maio de 2010 do conselho de administração deste Hospital e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de enfermeiro especialista em enfermagem de reabilitação, da carreira de enfermeiro do mapa de pessoal deste Hospital, com efeitos à data da publicação, com Antonino Luís Pereira Costa, Maria de Fátima Santos Antunes e António José Machado Pires Costa.
+Por deliberação de 11 de Maio de 2010 do conselho de administração deste Hospital e precedendo concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, na categoria de enfermeiro especialista em enfermagem de reabilitação, da carreira de enfermeiro do mapa de pessoal deste Hospital, com efeitos à data da publicação, com [nome], [nome].
 
-12 de Maio de 2010. - A Técnica Superior de Recursos Humanos, Jacinta Charneca.
+12 de Maio de 2010. - A Técnica Superior de Recursos Humanos, [nome].
 
 203257904

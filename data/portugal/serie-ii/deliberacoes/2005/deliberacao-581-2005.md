@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 581/2005. - Por deliberação do conselho de administração de 2 de Março de 2005:
 
-Bernardo Monteiro Carvalho, enfermeiro especialista em enfermagem médico-cirúrgica - concedido, a partir de 1 de Abril de 2005, o regime de horário acrescido, pelo prazo de seis meses. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeiro especialista em enfermagem médico-cirúrgica - concedido, a partir de 1 de Abril de 2005, o regime de horário acrescido, pelo prazo de seis meses. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 31 de Março de 2005. - A Administradora, Célia Gouveia Rosa.

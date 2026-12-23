@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2349108:por
 title: Deliberação n.º 3332/2008
 short_title: null
-summary: Delegação de competências na vogal licenciada Maria Isabel de Jesus da Silva Marques Vicente, no director de serviços
-  de Inspecção, Fiscalização e Contra-Ordenações, licenciado José Vitor Rebelo do Nascimento, e nos coordenadores dos Núcleos
-  de Fiscalização e Contra-Ordenações do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve
+summary: Delegação de competências na vogal licenciada [nome], no director de serviços de Inspecção, Fiscalização e Contra-Ordenações,
+  licenciado [nome], e nos coordenadores dos Núcleos de Fiscalização e Contra-Ordenações do Norte, Centro, Lisboa e Vale do
+  Tejo, Alentejo e Algarve
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,11 +106,11 @@ Delegação de competências na vogal, na DSIFCO e Núcleos de Fiscalização e 
 
 Ao abrigo do disposto no n.º 2 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, na redacção dada pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335),de 30 de Agosto, nos artigos 35.º a 40.º do Código do Procedimento Administrativo e tendo em conta o disposto nas alíneas f) e g) do n.º 3 do artigo 5.º do [Decreto-Lei n.º 147/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2007-520991), de 27 de Abril e no n.º 1 do artigo 15.º dos Estatutos aprovados pela Portaria n.º 545/2007, de 30 de Abril, o conselho directivo do Instituto da Mobilidade e dos Transportes Terrestres delibera, delegar, sem faculdade de subdelegação:
 
-1 - Na Vogal, licenciada Maria Isabel de Jesus da Silva Marques Vicente, os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, IP, aplicar sanções acessórias;
+1 - Na Vogal, licenciada [nome], os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, IP, aplicar sanções acessórias;
 
-2 - No Director de Serviços de Inspecção, Fiscalização e Contra-Ordenações, licenciado José Vítor Rebelo do Nascimento, os poderes para apreciar recursos, decidir o arquivamento de processos e para, no âmbito da gestão do sistema contra-ordenacional do IMTT, IP, assegurar a coordenação da actividade dos Núcleos de Fiscalização e Contra-Ordenações;
+2 - No Director de Serviços de Inspecção, Fiscalização e Contra-Ordenações, licenciado [nome], os poderes para apreciar recursos, decidir o arquivamento de processos e para, no âmbito da gestão do sistema contra-ordenacional do IMTT, IP, assegurar a coordenação da actividade dos Núcleos de Fiscalização e Contra-Ordenações;
 
-3 - Nos Coordenadores dos Núcleos de Fiscalização e Contra-Ordenações do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve, respectivamente, licenciados Maria Odete Mendes Monteiro Ferreira, Ana Cristina Rijo de Araújo e Silva, Manuel José Costa Doce Salsinha, Rosa D'Assunção Calado Carrilho Sequeira Calado, Ana Teresa Barrinhas Pacheco Rosa, os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, I.P., e nas respectivas áreas de jurisdição, promover a instrução dos processos de contra-ordenação, aplicar as correspondentes coimas e, no que respeita aos processos contra-ordenacionais previstos na [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de Julho, decidir o seu arquivamento;
+3 - Nos Coordenadores dos Núcleos de Fiscalização e Contra-Ordenações do Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve, respectivamente, licenciados [nome], [nome], [nome], [nome], [nome], os poderes para, no âmbito da actividade contra-ordenacional da competência do IMTT, I.P., e nas respectivas áreas de jurisdição, promover a instrução dos processos de contra-ordenação, aplicar as correspondentes coimas e, no que respeita aos processos contra-ordenacionais previstos na [Lei n.º 28/2006](https://diariodarepublica.pt/dr/detalhe/lei/28-2006-538026), de 4 de Julho, decidir o seu arquivamento;
 
 4 - Revogar as deliberações números 1773/2008 e 1774/2008, publicadas no Diário da República, 2.ª série, n.º 125, de 1 de Julho de 2008, e deliberação de 10 de Novembro de 2008, considerando-se salvaguardados e ratificados todos os actos anteriormente praticados ao abrigo e no âmbito das deliberações de delegação de competências ora revogadas.
 

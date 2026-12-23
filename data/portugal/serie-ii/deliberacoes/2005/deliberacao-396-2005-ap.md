@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,88 +88,88 @@ Deliberação n.º 396/2005 - AP. - Por deliberação do conselho de administra�
 
 Centro de Saúde de Amarante:
 
-Bruno António Pinto Silva Santos - 21 de Julho de 2004.
+[nome] - 21 de Julho de 2004.
 
-Ana Isabel Teixeira Zé Senhor - 19 de Julho de 2004.
+[nome] - 19 de Julho de 2004.
 
-Francisco Paulo Oliveira Silva - 19 de Julho de 2004.
+[nome] - 19 de Julho de 2004.
 
-Maria Teresa Teixeira Ferreira Pinto - 19 de Julho de 2004.
+[nome] - 19 de Julho de 2004.
 
 Centro de Saúde de Arcozelo e Boa Nova - Unidade de Arcozelo:
 
-Ana Paula Loureiro Vieira - 28 de Junho de 2004.
+[nome] - 28 de Junho de 2004.
 
-Sónia Isabel Cardoso Valente - 19 de Julho de 2004.
+[nome] - 19 de Julho de 2004.
 
 Centro de Saúde de Barão do Corvo:
 
-Ricardo Miguel Costa Braga - 6 de Julho de 2004.
+[nome] - 6 de Julho de 2004.
 
 Centro de Saúde de Carvalhosa e Foz do Douro - Unidade da Carvalhosa:
 
-Sónia Maria Martins Sousa Passos - 21 de Junho de 2004.
+[nome] - 21 de Junho de 2004.
 
 Centro de Saúde de Carvalhosa e Foz do Douro - Unidade da Foz do Douro:
 
-Carlos Miguel Cerqueira Saraiva - 28 de Junho de 2004.
+[nome] - 28 de Junho de 2004.
 
 Centro de Saúde dos Carvalhos:
 
-Joaquim Cerqueira Oliveira - 6 de Julho de 2004.
+[nome] - 6 de Julho de 2004.
 
-Tânia Marlene Conceição Guedes - 8 de Julho de 2004.
+[nome] - 8 de Julho de 2004.
 
 Centro de Saúde do Castelo da Maia:
 
-Ana João Carneiro - 13 de Julho de 2004.
+[nome] - 13 de Julho de 2004.
 
-Sandra Conceição Silva Pais - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
 Centro de Diagnóstico Pneumológico:
 
-Ana Paula Ribeiro Servo - 31 de Maio de 2004.
+[nome] - 31 de Maio de 2004.
 
-Andreia Liliana Mesquita Almeida - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
-Fátima Jesus Seixas Cordeiro Amaro - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
-Sónia Andreia Fernandes Lamego - 1 de Julho de 2004.
+[nome] - 1 de Julho de 2004.
 
 Centro de Saúde da Maia e Águas Santas - Unidade da Maia:
 
-Paula Cristina Santos Romano Silva - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
-Ana Isabel Moura Pinto - 14 de Junho de 2004.
+[nome] - 14 de Junho de 2004.
 
-Anabela Silva Gadelhe - 7 de Junho de 2004.
+[nome] - 7 de Junho de 2004.
 
-Patrícia Maria Páscoa Canhota - 21 de Junho de 2004.
+[nome] - 21 de Junho de 2004.
 
 Centro de Saúde de Paços de Ferreira:
 
-Cristina Isabel Sousa Teixeira - 19 de Julho de 2004.
+[nome] - 19 de Julho de 2004.
 
-Patrícia Isabel Martins Caseiro - 19 de Julho de 2004.
+[nome] - 19 de Julho de 2004.
 
 Centro de Saúde de Penafiel e Termas de São Vicente - Unidade de Termas de São Vicente:
 
-Sílvia Paula Pinto Ferreira - 14 de Julho de 2004.
+[nome] - 14 de Julho de 2004.
 
-Maria Líbia Pereira Figueiredo - 20 de Julho de 2004.
+[nome] - 20 de Julho de 2004.
 
-Maria Teresa Fernandes Moreira Alves Carneiro - 20 de Julho de 2004.
+[nome] - 20 de Julho de 2004.
 
 Centro de Saúde de Rio Tinto e São Pedro da Cova - Unidade de Rio Tinto:
 
-Rui Manuel Princepe Vieira - 4 de Agosto de 2004.
+[nome] - 4 de Agosto de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Modivas:
 
-Marta Alexandra Oliveira Rocha - 6 de Julho de 2004.
+[nome] - 6 de Julho de 2004.
 
 Centro de Saúde de Vila do Conde e Modivas - Unidade de Vila do Conde:
 
-Maria José Silva Augusto - 12 de Julho de 2004.
+[nome] - 12 de Julho de 2004.
 
 18 de Janeiro de 2005. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

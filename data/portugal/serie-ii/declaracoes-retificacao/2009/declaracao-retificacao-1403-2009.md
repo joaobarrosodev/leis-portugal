@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1403/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 86, de 5 de Maio de 2009 a deliberação (extracto) n.º 1284/2009, relativo às Assistentes Técnicas, rectifica-se que onde se lê: "... Paula Cristina Antunes Fidalgo Ferreira ..."; deve ler-se: "... Paula Cristina Antunes Fidalgo Ferreira Filipe ...".
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 86, de 5 de Maio de 2009 a deliberação (extracto) n.º 1284/2009, relativo às Assistentes Técnicas, rectifica-se que onde se lê: "... [nome] ..."; deve ler-se: "... [nome] ...".
 
 25 de Maio de 2009. - O Administrador, Licínio Oliveira de Carvalho.
 

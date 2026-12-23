@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:205378086:por
 title: Portaria n.º 949/2022
 short_title: null
-summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao Sargento-Mor Paulo Alexandre Veloso Gonçalves
+summary: Louva e concede a Medalha de Serviços Distintos, grau prata, ao Sargento-Mor [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 949/2022
 
-Louvo, por proposta da diretora-geral do Instituto da Defesa Nacional, o 12175184 Sargento-Mor ADMIL Paulo Alexandre Veloso Gonçalves, pela forma muito digna e proficiente como tem vindo a exercer funções desde fevereiro de 2012 como coordenador das áreas de gestão de recursos financeiros, materiais e logísticos do Instituto da Defesa Nacional, dando em todas as circunstâncias provas de excelentes dotes de carácter e de uma conduta exemplar.
+Louvo, por proposta da diretora-geral do Instituto da Defesa Nacional, o [número] Sargento-Mor ADMIL [nome], pela forma muito digna e proficiente como tem vindo a exercer funções desde fevereiro de 2012 como coordenador das áreas de gestão de recursos financeiros, materiais e logísticos do Instituto da Defesa Nacional, dando em todas as circunstâncias provas de excelentes dotes de carácter e de uma conduta exemplar.
 
-No exercício das suas funções, o Sargento-Mor Paulo Alexandre Veloso Gonçalves tem dado nota de uma dedicação ao serviço, baseada numa disponibilidade permanente, e no seu saber profissional radicado nos seus excelentes conhecimentos técnicos, que o levam a empenhar-se integralmente na realização de todos os trabalhos de incorporação e implementação das tecnologias inovadoras associadas ao controlo orçamental e logístico, nomeadamente, em matéria de aquisição de bens e serviços e de gestão de inventário, pugnando sempre por manter permanentemente atualizados os conteúdos desses sistemas e dos seus conhecimentos.
+No exercício das suas funções, o Sargento-Mor [nome] tem dado nota de uma dedicação ao serviço, baseada numa disponibilidade permanente, e no seu saber profissional radicado nos seus excelentes conhecimentos técnicos, que o levam a empenhar-se integralmente na realização de todos os trabalhos de incorporação e implementação das tecnologias inovadoras associadas ao controlo orçamental e logístico, nomeadamente, em matéria de aquisição de bens e serviços e de gestão de inventário, pugnando sempre por manter permanentemente atualizados os conteúdos desses sistemas e dos seus conhecimentos.
 
 Militar correto e educado, disciplinado e disciplinador, muito leal, que cultiva em alto grau as virtudes militares, tem exercido as funções que lhe estão atribuídas com notável proficiência, elevado sentido de responsabilidade, elevado sentido do dever, grande profissionalismo e grande ponderação.
 
 Militar ponderado, sociável e de conduta irrepreensível, tem revelado extraordinárias capacidades de trabalho e de organização, e relevantes qualidades pessoais e profissionais, de que se destacam a camaradagem e o espírito de cooperação, elevados dotes de caráter e espírito de lealdade, atributos que lhe permitiram granjear a estima de todos quantos servem no Instituto da Defesa Nacional.
 
-Ao longo da sua extensa carreira de quase 40 anos de serviço ativo, o Sargento-Mor Paulo Alexandre Veloso Gonçalves desempenhou diversas funções na sua área de especialidade, com destaque para diversas missões no estrangeiro, nomeadamente na NATO Maintenance and Supply Agency no Luxemburgo, na European Union Force na Bósnia-Herzegovina e na Cooperação Técnico-Militar em Angola, tendo o seu desempenho sempre sido considerado de elevado mérito, prestigiando além-fronteiras o país que representa.
+Ao longo da sua extensa carreira de quase 40 anos de serviço ativo, o Sargento-Mor [nome] desempenhou diversas funções na sua área de especialidade, com destaque para diversas missões no estrangeiro, nomeadamente na NATO Maintenance and Supply Agency no Luxemburgo, na European Union Force na Bósnia-Herzegovina e na Cooperação Técnico-Militar em Angola, tendo o seu desempenho sempre sido considerado de elevado mérito, prestigiando além-fronteiras o país que representa.
 
-Pelas razões expostas, numa altura em que cessa o serviço ativo, é da mais elementar justiça que seja publicamente reconhecida a elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais evidenciadas pelo Sargento-Mor Paulo Alexandre Veloso Gonçalves no exercício das suas funções, considerando os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultam honra e lustre para a Defesa Nacional e para o país.
+Pelas razões expostas, numa altura em que cessa o serviço ativo, é da mais elementar justiça que seja publicamente reconhecida a elevada competência técnico-profissional, extraordinário desempenho e relevantes qualidades pessoais evidenciadas pelo Sargento-Mor [nome] no exercício das suas funções, considerando os serviços por si prestados como extraordinários, relevantes e distintos, dos quais resultam honra e lustre para a Defesa Nacional e para o país.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, grau prata, ao 12175184 Sargento-Mor ADMIL Paulo Alexandre Veloso Gonçalves.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º e atento o disposto no artigo 13.º e na alínea a) do n.º 1 do artigo 16.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, na sua redação atual, concedo a Medalha de Serviços Distintos, grau prata, ao [número] Sargento-Mor ADMIL [nome].
 
 19 de dezembro de 2022. - A Ministra da Defesa Nacional, Maria Helena Chaves Carreiras.
 

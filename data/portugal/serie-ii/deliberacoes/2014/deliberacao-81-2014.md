@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1857192:por
 title: Deliberação n.º 81/2014
 short_title: null
-summary: Autorização da acumulação de funções privadas da assistente principal de saúde Carmen Maria Pereira dos Santos Soares
-  Ferreira
+summary: Autorização da acumulação de funções privadas da assistente principal de saúde [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +90,7 @@ validation:
 
 Por deliberação do Conselho de Administração do Centro Hospitalar de Entre o Douro e Vouga, E. P. E., de 7 de fevereiro de 2013:
 
-Carmen Maria Pereira dos Santos Soares Ferreira, assistente principal de saúde - ramo Laboratório do mapa de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - unidade de Santa Maria da Feira - autorizada a acumulação de funções privadas, ao abrigo do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, no Laboratório Moderno de Análises Clínicas de Espinho, Lda.
+[nome], assistente principal de saúde - ramo Laboratório do mapa de pessoal do Centro Hospitalar de Entre o Douro e Vouga, E. P. E. - unidade de Santa Maria da Feira - autorizada a acumulação de funções privadas, ao abrigo do artigo 28.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de fevereiro, no Laboratório Moderno de Análises Clínicas de Espinho, Lda.
 
 16 de dezembro de 2013. - O Presidente do Conselho de Administração, Fernando Silva.
 

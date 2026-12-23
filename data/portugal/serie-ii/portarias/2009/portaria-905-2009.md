@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1824936:por
 title: Portaria n.º 905/2009
 short_title: null
-summary: Promoção ao posto de COR do TCOR TPAA 020225-J, Henrique Manuel Leitão Faustino
+summary: Promoção ao posto de COR do TCOR TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais TPAA:
 
 Coronel:
 
-TCOR TPAA Q 020225-J Henrique Manuel Leitão Faustino - SAS.
+TCOR TPAA Q [número] [nome] - SAS.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA 032103-G José João Saleme dos Santos Nunes, verificada em 2ABR09.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de reserva do COR TPAA [número] [nome], verificada em 2ABR09.
 
 Conta a antiguidade e os efeitos administrativos desde 2ABR09.
 

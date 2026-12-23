@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,28 +86,28 @@ validation:
 
 Deliberação n.º 3319/2005 - AP. - Por deliberação do conselho de administração deste Centro Hospitalar de 28 de Julho de 2005, foi autorizado o exercício de funções em regime de horário acrescido, quarenta e duas horas semanais, a partir de 1 de Setembro de 2005, aos seguintes técnicos de diagnóstico e terapêutica de fisioterapia:
 
-Cristina Rute Brito Neto da Silva Maçanita Frois.
+[nome].
 
-Francisca Brígida Marreiros da Silva Nascimento.
+[nome].
 
-Joana Maria Viriato Rosa Roberto.
+[nome].
 
-Maria Fátima Gaudêncio dos Santos Tavares.
+[nome].
 
-Maria Isabel Gouveia Coelho.
+[nome].
 
-Maria Leonor Ferreira de Oliveira Manuel Adrião.
+[nome].
 
-Maria Manuela Fonseca Terras Marques.
+[nome].
 
-Maria Teresa Guerra Henriques.
+[nome].
 
-Maria Teresa Vieira de Freitas Simões Silva.
+[nome].
 
-Paula Margarida Pacheco Duarte.
+[nome].
 
-Pedro Fernando dos Santos Figueiredo Nobre.
+[nome].
 
-Sónia Cristina dos Santos Bernardino Paulo.
+[nome].
 
 8 de Setembro de 2005. - A Vogal Executiva do Conselho de Administração, Maria do Rosário Sabino.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,6 +96,6 @@ deve ler-se:
 
 «Esta avaliação é composta por três testes que serão executados pela seguinte ordem: extensões de braços, abdominais, corrida de 2400 m.»
 
-5 de Julho de 2011. - O Presidente da Comissão de Admissão, José Manuel Pinheiro Serôdio Fernandes, MGEN/PILAV.
+5 de Julho de 2011. - O Presidente da Comissão de Admissão, [nome], MGEN/PILAV.
 
 204876666

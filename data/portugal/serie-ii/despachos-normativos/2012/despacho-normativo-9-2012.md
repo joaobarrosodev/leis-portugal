@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -176,7 +178,7 @@ c) Identificação do navio objeto de subsídio;
 
 d) Custo total do investimento;
 
-e) Modelo «Moder 2012», disponível em www.imarpor.pt, opção «Informações - Áreas de Intervenção - Marinha de Comércio», devidamente preenchido e entregue em suporte informático ou enviado por correio eletrónico para o endereço: piddac.dtm@imarpor.pt.
+e) Modelo «Moder 2012», disponível em www.imarpor.pt, opção «Informações - Áreas de Intervenção - Marinha de Comércio», devidamente preenchido e entregue em suporte informático ou enviado por correio eletrónico para o endereço: [número].
 
 ## ANEXO II — Objetivos e critérios de classificação e hierarquização dos projetos de investimento
 

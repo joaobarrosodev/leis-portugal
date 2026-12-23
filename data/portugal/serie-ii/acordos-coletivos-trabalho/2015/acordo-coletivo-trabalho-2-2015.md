@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -346,7 +348,7 @@ Resolução de conflitos coletivos
 
 2 - As partes comprometem-se a usar de boa fé na condução e participação nas diligências de resolução de conflitos coletivos, designando com prontidão os representantes e comparecendo em todas as reuniões que para o efeito forem marcadas.
 
-Quinta Grande, 30 de outubro de 2014.
+Quinta [morada] de outubro de 2014.
 
 Pela Empregadora Pública:
 
@@ -354,13 +356,13 @@ João Cunha e Silva, na qualidade de Vice-presidente do Governo Regional da Made
 
 José Manuel Ventura Garcês, na qualidade de Secretário Regional do Plano e Finanças, responsável pela área das Finanças
 
-João dos Santos Rodrigues, na qualidade de Presidente da Junta de Freguesia da Quinta Grande.
+[nome], na qualidade de Presidente da Junta de Freguesia da Quinta Grande.
 
 Pela Associação Sindical:
 
-António João Mendonça Monteiro, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45º n.º 2 alínea e) dos Estatutos do Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45º n.º 2 alínea e) dos Estatutos do Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
-Maritza Moreira Abreu Pereira, na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45º n.º 2 alínea e) dos Estatutos do Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
+[nome], na qualidade de Membro da Direção Nacional e Mandatário, nos termos conjugados dos artigos 48.º e 45º n.º 2 alínea e) dos Estatutos do Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins.
 
 Depositado em 19 de dezembro de 2014, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 163/2014, a fls. 33 do livro n.º 1.
 

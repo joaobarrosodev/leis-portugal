@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 1246/2003 - AP. - Por deliberação do conselho de administração de 8 de Agosto de 2003:
 
-Lucília Maria Soares Marques Rebelo e Maria João Borges Pereira Martins - nomeadas provisoriamente para a categoria de técnico de 2.ª classe da área de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 112, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeadas provisoriamente para a categoria de técnico de 2.ª classe da área de análises clínicas e de saúde pública, da carreira de técnico de diagnóstico e terapêutica, escalão 1, índice 112, do quadro de pessoal do Hospital de São José de Fafe, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro, e alterado pela [Portaria n.º 934/94](https://diariodarepublica.pt/dr/detalhe/portaria/934-1994-626067), de 24 de Outubro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 12 de Agosto de 2003. - Pelo Conselho de Administração, a Enfermeira-Directora, Carmezinda Leite Martins.

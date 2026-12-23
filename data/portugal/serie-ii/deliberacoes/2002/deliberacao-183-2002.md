@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Deliberação n.º 183/2002. - Por deliberação do Conselho Superior do Minist�
 
 Rectificação à deliberação do Conselho Superior do Ministério Público de 11 de Julho de 2001:
 
-Licenciado António Manuel Machado, procurador-adjunto, na Comarca da Guarda, graduado como procurador da República desde 1999 - promovido a procurador da República e colocado na situação de disponibilidade.
+Licenciado [nome], procurador-adjunto, na Comarca da Guarda, graduado como procurador da República desde 1999 - promovido a procurador da República e colocado na situação de disponibilidade.
 
-Licenciado Paulo Jorge Vieira Morgado de Carvalho, procurador-adjunto, na Comarca de Almada, em comissão de serviço como docente no Centro de Estudos Judiciários - promovido por antiguidade a procurador da República e colocado no Tribunal Administrativo e Fiscal do Funchal, mantendo a referida comissão de serviço.
+Licenciado [nome], procurador-adjunto, na Comarca de Almada, em comissão de serviço como docente no Centro de Estudos Judiciários - promovido por antiguidade a procurador da República e colocado no Tribunal Administrativo e Fiscal do Funchal, mantendo a referida comissão de serviço.
 
-Licenciado Fernando Manuel da Luz Gomes, procurador-adjunto, na Comarca de Cascais - promovido por concurso (e não por antiguidade) a procurador da República e nomeado em regime de destacamento como auxiliar (e não como efectivo) para o Tribunal Administrativo e Fiscal do Funchal.
+Licenciado [nome], procurador-adjunto, na Comarca de Cascais - promovido por concurso (e não por antiguidade) a procurador da República e nomeado em regime de destacamento como auxiliar (e não como efectivo) para o Tribunal Administrativo e Fiscal do Funchal.
 
 A presente rectificação produz efeitos a partir de 17 de Setembro de 2001, data da publicação no Diário da República da deliberação do Conselho Superior do Ministério Público de 11 de Julho próximo passado.
 

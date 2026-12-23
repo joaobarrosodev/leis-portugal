@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ Por ter sido publicado com inexactidão na deliberação n.º 1211/2009, publica
 
 Rectifica-se onde se lê:
 
-«João José da Silva de Pina Manique, com a função de Assessoria para a Gestão na área dos Cuidados de Saúde Primários, que substituirá o Presidente do Conselho de Administração, nas suas ausências ou impedimentos.»
+«[nome], com a função de Assessoria para a Gestão na área dos Cuidados de Saúde Primários, que substituirá o Presidente do Conselho de Administração, nas suas ausências ou impedimentos.»
 
 deve ler-se:
 
-«João José da Silva de Pina Manique, com a função de Assessoria para a Gestão na área dos Cuidados de Saúde Primários.»
+«[nome], com a função de Assessoria para a Gestão na área dos Cuidados de Saúde Primários.»
 
 A presente rectificação produz efeitos a 20-01-2009.
 

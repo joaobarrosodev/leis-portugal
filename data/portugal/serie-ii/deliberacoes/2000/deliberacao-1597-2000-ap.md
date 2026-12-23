@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1597/2000 - AP. - Por deliberação de 14 de Julho de 2000 do Hospital da Senhora da Oliveira de Guimarães e despacho de 22 de Agosto de 2000 da chefe de Divisão de Gestão de Recursos Humanos, no uso de competência subdelegada:
 
-Maria da Glória da Costa Ribeiro, enfermeira de nível I - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 1 de Setembro de 2000, na Administração Regional de Saúde do Norte - Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso, em regime de dezoito horas semanais.
+[nome], enfermeira de nível I - autorizada a acumulação de funções e o início da mesma, com efeitos a partir de 1 de Setembro de 2000, na Administração Regional de Saúde do Norte - Sub-Região de Saúde do Porto, Centro de Saúde de Santo Tirso, em regime de dezoito horas semanais.
 
 29 de Agosto de 2000. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,118 +90,118 @@ validation:
 
 Por despacho do Vice-Presidente do Conselho Superior da Magistratura, de 28 de julho de 2025, nos termos do disposto no artigo 68.º, n.º 1, da [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), de 14 de janeiro, foram nomeados os seguintes auditores de justiça como juízes de direito em regime de estágio, com efeitos a partir de 16 de julho de 2025, inclusive, e colocados nas comarcas e juízos, a seguir a cada um indicados:
 
-Marta Alexandra Frias Borges - Tribunal Judicial da Comarca de Braga - Juízo local cível e juízo local criminal de Barcelos;
+[nome] - Tribunal Judicial da Comarca de Braga - Juízo local cível e juízo local criminal de Barcelos;
 
-Alexandra Caetano Domingues - Tribunal judicial da Comarca do Porto - Juízo local Cível e Juízo local criminal de Vila Nova de Gaia;
+[nome] - Tribunal judicial da Comarca do Porto - Juízo local Cível e Juízo local criminal de Vila Nova de Gaia;
 
-Joana Catarina Moreira Baptista - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Vila Nova de Famalicão;
+[nome] - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Vila Nova de Famalicão;
 
-Sandra Filipa da Silva Martins - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Matosinhos;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Matosinhos;
 
-Juliana Maria Silva Santos - Tribunal Judicial da Comarca do Porto Este - Juízo local cível e Juízo local criminal de Penafiel;
+[nome] - Tribunal Judicial da Comarca do Porto Este - Juízo local cível e Juízo local criminal de Penafiel;
 
-Sofia Aragão Assis Bandeira Costa - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal de Sintra;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal de Sintra;
 
-Mariana Príncipe Cardoso Gonçalves Borges - Tribunal Judicial da Comarca de Leiria - Juízo local cível e Juízo local criminal de Leiria;
+[nome] - Tribunal Judicial da Comarca de Leiria - Juízo local cível e Juízo local criminal de Leiria;
 
-Tatiana José Sousa Pereira - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal de Sintra;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal de Sintra;
 
-Gonçalo Emídio Faro Pimentel da Rocha Peixoto - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal da Amadora;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal da Amadora;
 
-Vanessa Sofia do Vale Cunha - Tribunal Judicial da Comarca de Santarém - Juízo de competência genérica de Rio Maior;
+[nome] - Tribunal Judicial da Comarca de Santarém - Juízo de competência genérica de Rio Maior;
 
-Pedro Miguel Vaz Silva - Tribunal Judicial da Comarca de Faro - Juízo local cível e Juízo local criminal de Faro;
+[nome] - Tribunal Judicial da Comarca de Faro - Juízo local cível e Juízo local criminal de Faro;
 
-Catarina Santos de Jesus Candeias - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal Oeiras;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal Oeiras;
 
-Ana Luísa Teixeira Neves Pereira Fernando - Tribunal Judicial da Comarca do Porto - Juízo local cível da Maia e Juízo local criminal de Vila do Conde;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível da Maia e Juízo local criminal de Vila do Conde;
 
-Ana Paula Reis Marques - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Braga;
+[nome] - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Braga;
 
-Telma Sofia Rodrigues Abreu Nabais - Tribunal Judicial da Comarca de Lisboa - Juízo local cível da Moita e Juízo local criminal do Montijo;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível da Moita e Juízo local criminal do Montijo;
 
-Madalena Patrícia da Silva Nascimento - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Barcelos;
+[nome] - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Barcelos;
 
-Ana Rita Soares da Costa - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Póvoa do Varzim;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Póvoa do Varzim;
 
-Catarina Fernandes de Oliveira Costa - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Aveiro;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Aveiro;
 
-Vera Mântua Guimarães - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal da Amadora;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal da Amadora;
 
-Francisca Moreira Ramires Amaral - Tribunal Judicial da Comarca de Viseu - Juízo de competência genérica de Santa Comba Dão e Juízo local criminal de Viseu;
+[nome] - Tribunal Judicial da Comarca de Viseu - Juízo de competência genérica de Santa Comba Dão e Juízo local criminal de Viseu;
 
-Joana Maria Eiró de Araújo Valente de Almeida - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal do Seixal;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal do Seixal;
 
-Patrícia Alexandrina Ferreira Coelho - Tribunal Judicial da Comarca de Lisboa - Juízo local cível de Lisboa e Juízo local criminal do Seixal;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível de Lisboa e Juízo local criminal do Seixal;
 
-Vasco António Martins Carrão - Tribunal Judicial da Comarca de Santarém - Juízo local cível e Juízo local criminal de Santarém;
+[nome] - Tribunal Judicial da Comarca de Santarém - Juízo local cível e Juízo local criminal de Santarém;
 
-Inês Maria Ferraz Viana - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Espinho;
+[nome] - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Espinho;
 
-Ana João Salgado Costa - Tribunal Judicial da Comarca do Porto - Juízo local Cível e Juízo local criminal de Vila Nova de Gaia;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local Cível e Juízo local criminal de Vila Nova de Gaia;
 
-Catarina Isabel Teodoro Fernandes - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal de Lisboa;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal de Lisboa;
 
-João Guilherme Dias de Carvalho Proença Fernandes - Tribunal Judicial da Comarca de Castelo Branco - Juízo local cível e Juízo local criminal de Castelo Branco;
+[nome] - Tribunal Judicial da Comarca de Castelo Branco - Juízo local cível e Juízo local criminal de Castelo Branco;
 
-Jorge Gabriel Trindade Marinho - Tribunal Judicial da Comarca Do Porto - Juízo local cível e Juízo local criminal de Valongo;
+[nome] - Tribunal Judicial da Comarca Do Porto - Juízo local cível e Juízo local criminal de Valongo;
 
-Bernardo Gonçalo Domingos da Costa Faria - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal do Seixal;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal do Seixal;
 
-Ana Sofia Baptista Cardoso - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Aveiro;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Aveiro;
 
-Raquel Alexandra Lourenço Afonso - Tribunal Judicial da Comarca de Setúbal - Juízo local cível e Juízo local criminal de Setúbal;
+[nome] - Tribunal Judicial da Comarca de Setúbal - Juízo local cível e Juízo local criminal de Setúbal;
 
-Sara Pinto Lopes Ferreira - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Espinho;
+[nome] - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Espinho;
 
-Ana Isabel Ribeiro da Costa Marinho - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Guimarães;
+[nome] - Tribunal Judicial da Comarca de Braga - Juízo local cível e Juízo local criminal de Guimarães;
 
-Maria Francisca da Silva Neves Palhinhas Afonso - Tribunal Judicial da Comarca de Lisboa - Juízo local cível da Moita e Juízo local criminal do Montijo;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível da Moita e Juízo local criminal do Montijo;
 
-Bianca Raquel Costa Bregas - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal de Lisboa;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível e Juízo local criminal de Lisboa;
 
-Helena Maria Mouta de Resende Pinto - Tribunal Judicial da Comarca de Coimbra - Juízo de competência genérica de Soure;
+[nome] - Tribunal Judicial da Comarca de Coimbra - Juízo de competência genérica de Soure;
 
-Mariana Nogueira Faria Estrada - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Ílhavo;
+[nome] - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Ílhavo;
 
-Iara Jéssica da Cunha Antunes - Tribunal Judicial da Comarca de Lisboa - Juízo local cível de Lisboa e Juízo local criminal do Seixal;
+[nome] - Tribunal Judicial da Comarca de Lisboa - Juízo local cível de Lisboa e Juízo local criminal do Seixal;
 
-Vanessa Filipa Taborda Oliveira - Tribunal Judicial da Comarca de Santarém - Juízo local cível e Juízo local criminal de Abrantes;
+[nome] - Tribunal Judicial da Comarca de Santarém - Juízo local cível e Juízo local criminal de Abrantes;
 
-Carla Filipa Cardoso Oliveira - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Matosinhos;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Matosinhos;
 
-Valeria Barbu - Tribunal Judicial da Comarca de Setúbal - Juízo local cível e Juízo local criminal de Setúbal;
+[nome] - Tribunal Judicial da Comarca de Setúbal - Juízo local cível e Juízo local criminal de Setúbal;
 
-Leonor Alvim Boto Lorena Santos - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível de Loures e Juízo local criminal de Cascais;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível de Loures e Juízo local criminal de Cascais;
 
-Ana Rita Teves Pereira - Tribunal Judicial da Comarca de Évora - Juízo local cível e Juízo local criminal de Évora;
+[nome] - Tribunal Judicial da Comarca de Évora - Juízo local cível e Juízo local criminal de Évora;
 
-Inês Caldeira Reis Rego Filipe Branco - Tribunal Judicial da Comarca de Faro - Juízo local cível e Juízo local criminal de Faro;
+[nome] - Tribunal Judicial da Comarca de Faro - Juízo local cível e Juízo local criminal de Faro;
 
-Marcela de Jesus Costa - Tribunal Judicial da Comarca de Aveiro - Juízo local cível e Juízo local criminal de Santa Maria da Feira;
+[nome] - Tribunal Judicial da Comarca de Aveiro - Juízo local cível e Juízo local criminal de Santa Maria da Feira;
 
-José Paulo Marreiros Madeira Bárbara - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal Oeiras;
+[nome] - Tribunal Judicial da Comarca de Lisboa Oeste - Juízo local cível e Juízo local criminal Oeiras;
 
-Maria Manuela Fernandes Gonçalves - Tribunal Judicial da Comarca de Leiria - Juízo local cível e Juízo local criminal de Leiria;
+[nome] - Tribunal Judicial da Comarca de Leiria - Juízo local cível e Juízo local criminal de Leiria;
 
-Nuna Brito Barbosa - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Matosinhos;
+[nome] - Tribunal Judicial da Comarca do Porto - Juízo local cível e Juízo local criminal de Matosinhos;
 
-Claudina Manuela Pereira da Silva Mota - Tribunal Judicial da Comarca de Coimbra - Juízo local cível de Coimbra e Juízo local criminal de Cantanhede;
+[nome] - Tribunal Judicial da Comarca de Coimbra - Juízo local cível de Coimbra e Juízo local criminal de Cantanhede;
 
-Jéssica Alexandra Sampaio da Costa - Tribunal Judicial da Comarca de Viseu - Juízo de competência genérica de Santa Comba Dão;
+[nome] - Tribunal Judicial da Comarca de Viseu - Juízo de competência genérica de Santa Comba Dão;
 
-Inês de Sousa Cardoso Rosa Domingos - Tribunal Judicial da Comarca de Faro - Juízo de competência genérica de Vila Real de Santo António e Juízo local criminal de Faro;
+[nome] - Tribunal Judicial da Comarca de Faro - Juízo de competência genérica de Vila Real de Santo António e Juízo local criminal de Faro;
 
-Catarina Maria Soares Peixoto - Tribunal Judicial da Comarca de Leiria - Juízo de competência genérica de Figueiró dos Vinhos;
+[nome] - Tribunal Judicial da Comarca de Leiria - Juízo de competência genérica de Figueiró dos Vinhos;
 
-Ana Salomé Barbosa Macedo Babo - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Ílhavo;
+[nome] - Tribunal Judicial da Comarca de Aveiro - Juízo de competência genérica de Ílhavo;
 
-Cláudia Virgínia Cruz da Silva - Tribunal Judicial da Comarca de Leiria - Juízo local cível e Juízo local criminal de Pombal
+[nome] - Tribunal Judicial da Comarca de Leiria - Juízo local cível e Juízo local criminal de Pombal
 
-Carla Patrícia Coutinho Ranito - Tribunal Judicial da Comarca de Setúbal - Juízo local cível de Grândola e Santiago do Cacém e Juízo local criminal de Santiago do Cacém.
+[nome] - Tribunal Judicial da Comarca de Setúbal - Juízo local cível de Grândola e Santiago do Cacém e Juízo local criminal de Santiago do Cacém.
 
 Posse no dia 05 de setembro de 2025, pelas 11.30 horas, nas instalações do Conselho Superior da Magistratura.
 
-29 de julho de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, Ana Cristina Dias Chambel Matias.
+29 de julho de 2025. - A Juíza-Secretária do Conselho Superior da Magistratura, [nome].
 
 319372839

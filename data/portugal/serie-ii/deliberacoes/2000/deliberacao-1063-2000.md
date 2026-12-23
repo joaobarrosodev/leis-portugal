@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,18 +90,18 @@ validation:
 
 Deliberação n.º 1063/2000. - Por deliberação do conselho de administração do Centro Regional do Porto do Instituto Português de Oncologia de Francisco Gentil de 20 de Julho de 2000 e em conformidade com o disposto na alínea b) do n.º 1 do artigo 44.º da secção VI do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, é alterado o júri do concurso externo geral de ingresso para preenchimento de um lugar vago de telefonista da carreira de pessoal dos serviços gerais, aberto pelo aviso n.º 19 283-FA/99 (2.ª série), publicado no Diário da República, 2.ª série, n.º 303, de 31 de Dezembro de 1999, o qual passa a ter a seguinte constituição:
 
-Presidente - Engenheiro Luís Miguel Azevedo Guimarães Sousa Moreira, técnico superior de 1.ª classe do IPO - Porto.
+Presidente - Engenheiro [nome], técnico superior de 1.ª classe do IPO - Porto.
 
 Vogais efectivos:
 
-Maria Alcina Xavier Pereira, assistente administrativa especialista do IPO - Porto.
+[nome], assistente administrativa especialista do IPO - Porto.
 
-Olívia Maria Alves Baptista Santa Comba, telefonista do IPO - Porto.
+[nome], telefonista do IPO - Porto.
 
 Vogais suplentes:
 
-Arménia Lopes Fernandes, telefonista do IPO - Porto.
+[nome], telefonista do IPO - Porto.
 
-Maria Rosa Lopes, telefonista do IPO - Porto.
+[nome], telefonista do IPO - Porto.
 
 25 de Julho de 2000. - O Administrador-Delegado, Manuel Andrade.

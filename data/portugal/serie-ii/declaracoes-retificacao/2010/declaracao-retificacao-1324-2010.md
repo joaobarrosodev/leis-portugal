@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2925643:por
 title: Declaração de Rectificação n.º 1324/2010
 short_title: null
-summary: Rectificação do nome da trabalhadora Anabela dos Santos Borges de Oliveira Augusto
+summary: Rectificação do nome da trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1324/2010
 
-Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2010, a p. 35 231, o aviso (extracto) n.º 12 841/2010, rectifica-se que onde se lê «Anabela dos Santos Augusto» deve ler-se «Anabela dos Santos Borges de Oliveira Augusto».
+Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 123, de 28 de Junho de 2010, a p. 35 231, o aviso (extracto) n.º 12 841/2010, rectifica-se que onde se lê «[nome]» deve ler-se «[nome]».
 
 2 de Julho de 2010. - A Chefe de Divisão, Ângela Santos.
 

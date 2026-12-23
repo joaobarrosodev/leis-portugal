@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -146,7 +148,7 @@ O presente Regulamento tem por objeto a definição das condições gerais de or
 
 ###### Artigo 3.º — Divulgação
 
-1 - Em cada ano será aberto concurso para a atribuição de lugares na FAO(1) cujo edital será afixado na Loja do Munícipe, sita na Praça Bartolomeu Dias, n.º 9, 2600-076 Vila Franca de Xira e nas juntas de freguesia.
+1 - Em cada ano será aberto concurso para a atribuição de lugares na FAO(1) cujo edital será afixado na Loja do Munícipe, sita na Praça [morada], [morada] Vila Franca de Xira e nas juntas de freguesia.
 
 2 - De igual modo será publicado no site da CMVFX(2) o edital para divulgação dos prazos de inscrição, pagamento das taxas municipais e composição da Comissão(3), bem como a planta de implantação da FAO(1).
 

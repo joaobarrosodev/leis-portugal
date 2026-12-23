@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1755/2002 - AP. - Por deliberação de 23 de Julho de 2002 do conselho de administração deste Hospital:
 
-José Daniel Carreira de Lencastre e Menezes, assistente graduado de cirurgia vascular do Hospital de Garcia de Orta - nomeado definitivamente, precedendo concurso, chefe de serviço de cirurgia vascular, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, em regime de trabalho de tempo completo (trinta e cinco horas semanais).
+[nome], assistente graduado de cirurgia vascular do Hospital de Garcia de Orta - nomeado definitivamente, precedendo concurso, chefe de serviço de cirurgia vascular, da carreira médica hospitalar, do quadro de pessoal do Hospital de Garcia de Orta, em regime de trabalho de tempo completo (trinta e cinco horas semanais).
 
-David de Sousa Gervásio, técnico estagiário - nomeado definitivamente, precedendo concurso e após avaliação de estágio com aproveitamento, na categoria de técnico de 2.ª classe da carreira de engenheiro técnico do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da deliberação do conselho de administração.
+[nome], técnico estagiário - nomeado definitivamente, precedendo concurso e após avaliação de estágio com aproveitamento, na categoria de técnico de 2.ª classe da carreira de engenheiro técnico do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da deliberação do conselho de administração.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

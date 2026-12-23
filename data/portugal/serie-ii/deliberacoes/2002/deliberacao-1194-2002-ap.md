@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1194/2002 - AP. - Por deliberação de 16 de Abril de 2002 do conselho de administração deste Hospital:
 
-Helena Maria Carapinha da Trindade Marques - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
+[nome] - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
 
-Maria do Céu Moreira Nunes - nomeada provisoriamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
+[nome] - nomeada provisoriamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
 
-Ana Cristina Martins Inácio Vidal - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
+[nome] - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
 
-Ana Cristina Veiga Sequeira - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
+[nome] - nomeada definitivamente, precedendo concurso interno geral de ingresso, na categoria de técnica de 2.ª classe de fisioterapia, da carreira de técnico de diagnóstico e terapêutica, do quadro de pessoal do Hospital de Garcia de Orta, com efeitos à data da publicação no Diário da República.
 
 (Isenta de fiscalização prévia do Tribunal de Contas.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -334,11 +336,11 @@ Pelo Empregador Público:
 
 Sérgio Humberto Rocha de Ávila, Vice-Presidente do Governo Regional dos Açores.
 
-Roberto Lúcio da Silva Pereira Monteiro, na qualidade de Presidente da Associação de Municípios da Região Autónoma dos Açores.
+[nome], na qualidade de Presidente da Associação de Municípios da Região Autónoma dos Açores.
 
 Pela Associação Sindical:
 
-Graça de Fátima Correia Cordeiro Cabral, na qualidade de mandatária do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
+[nome], na qualidade de mandatária do SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos.
 
 Depositado em 28 de abril 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 14/2015, a fls. 35 do Livro n.º 1.
 

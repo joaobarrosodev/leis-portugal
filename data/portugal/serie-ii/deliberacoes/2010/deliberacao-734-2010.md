@@ -4,7 +4,7 @@ id: pt:dre:2169200:por
 title: Deliberação n.º 734/2010
 short_title: null
 summary: Deliberação do Conselho Administrativo de autorização de despesas no Presidente da Escola Superior de Tecnologia
-  e Gestão de Viseu Dr. José Alberto da Costa Ferreira
+  e Gestão de Viseu Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,10 +85,10 @@ validation:
 
 # Deliberação n.º 734/2010
 
-Ao abrigo da deliberação n.º 604/2010 de 30 de Março do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República 2.ª série, n.º 62 de 30 de Março, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu deliberou em reunião de 8 de Abril subdelegar no seu Presidente, Sr. Dr. José Alberto da Costa Ferreira a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até 5 000(euro).
+Ao abrigo da deliberação n.º 604/2010 de 30 de Março do Presidente do Instituto Politécnico de Viseu, publicado no Diário da República 2.ª série, n.º 62 de 30 de Março, o Conselho Administrativo da Escola Superior de Tecnologia e Gestão de Viseu deliberou em reunião de 8 de Abril subdelegar no seu Presidente, Sr. Dr. [nome] a autorização de despesas relativas à locação e aquisição de bens móveis e serviços até 5 000(euro).
 
 Consideram-se ratificados todos os actos praticados pelo Presidente do Conselho Administrativo desde 8 de Abril, no âmbito dos poderes ora subdelegados.
 
-Escola Superior de Tecnologia de Viseu, 8 de Abril de 2010. - O Vice- Presidente da Escola Superior de Tecnologia e Gestão de Viseu, Doutor Paulo Moisés Almeida da Costa.
+Escola Superior de Tecnologia de Viseu, 8 de Abril de 2010. - O Vice- Presidente da Escola Superior de Tecnologia e Gestão de Viseu, Doutor [nome].
 
 203141093

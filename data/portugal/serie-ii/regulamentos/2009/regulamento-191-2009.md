@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -254,7 +256,7 @@ n) «RR», designação para o instrutor de voo com habilitação restrita para 
 
 o) «S», designação para o instrutor de voo com habilitação para a formação de instrutores de voo;
 
-p) «VMC» (Visual Meteorological Conditions) condições meteorológicas de voo visual.
+p) «VMC» (Visual [nome]) condições meteorológicas de voo visual.
 
 ###### Artigo 4.º — Classes de aeronaves de voo livre
 

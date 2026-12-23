@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,31 +87,31 @@ validation:
 
 Portaria n.º 263/2003 (2.ª série). - Por portaria de 4 de Fevereiro de 2003 do GEN CEME, foram graduados ao posto de aspirante a oficial aluno, nos termos ao artigo 69.º do EMFAR e do despacho n.º 66/CEME/01, de 14 Março, os seguintes militares:
 
-SCH ENG 04998373, Manuel João Diegues.
+SCH ENG [número], [nome].
 
-1SAR MAT 03314587, Carlos Gerónimo Martinho Moreira da Silva.
+1SAR MAT [número], [nome].
 
-1SAR INF 13226187, Victor Filinto da Silveira Correia.
+1SAR INF [número], [nome].
 
-1SAR CAV 16839888, João Paulo de Jesus Montez.
+1SAR CAV [número], [nome].
 
-1SAR CAV 04066288, Carlos António Santos Carretas.
+1SAR CAV [número], [nome].
 
-1SAR TM 05180487, Luís António Carvalho Lopes.
+1SAR TM [número], [nome].
 
-1SAR TM 05571387, José Joaquim Fernandes Palhau.
+1SAR TM [número], [nome].
 
-1SAR TM 12219189, Rui Miguel Lopes Marques.
+1SAR TM [número], [nome].
 
-1SAR SGE 08003689, António Manuel Martins Canha Vedor.
+1SAR SGE [número], [nome].
 
-1SAR ENG 09803590, João Miguel Carvalho da Silva Domingues.
+1SAR ENG [número], [nome].
 
-1SAR TM 07332891, Paulo António Girão Peralta.
+1SAR TM [número], [nome].
 
-1SAR MAT 06933690, Lino Jorge Batata.
+1SAR MAT [número], [nome].
 
-1SAR SGE 17633589, Fernando Francisco Cabrela Laureano.
+1SAR SGE [número], [nome].
 
 Contam a graduação no posto de aspirante a oficial aluno desde 24 de Fevereiro de 2003, sem prejuízo do regime remuneratório mais favorável.
 

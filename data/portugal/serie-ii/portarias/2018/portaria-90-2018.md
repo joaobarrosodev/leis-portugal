@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ Posteriormente, com a assinatura do "Acordo Final para o fim do conflito e a con
 
 Nesta sequência, o Conselho de Segurança das Nações Unidas, através da Resolução 2366 (2017), de 10 de julho de 2017, decidiu estabelecer uma segunda missão política na Colômbia, a Missão de Verificação das Nações Unidas na Colômbia (Missão de Verificação), por um período inicial de 12 meses, a fim de verificar o processo de reincorporação política, económica e social das FARC-EP, a implementação de garantias de segurança pessoal e coletiva, e a implementação de programas abrangentes sobre medidas de segurança e proteção para comunidades e organizações nos territórios.
 
-Esta Missão de Verificação participa e coordena, temporariamente, no trabalho do Mecanismo de Monitorização e Verificação (MVM - Monitoring and Verification Mechanism), para verificar o cumprimento do cessar-fogo temporário, bilateral e nacional entre o Governo da Colômbia e o Exército de Libertação Nacional (ELN), de acordo com o estabelecido pela Resolução 2381 (2017), de 5 de outubro de 2017, do Conselho de Segurança das Nações Unidas.
+Esta Missão de Verificação participa e coordena, temporariamente, no trabalho do Mecanismo de Monitorização e Verificação (MVM - Monitoring and [nome]), para verificar o cumprimento do cessar-fogo temporário, bilateral e nacional entre o Governo da Colômbia e o Exército de Libertação Nacional (ELN), de acordo com o estabelecido pela Resolução 2381 (2017), de 5 de outubro de 2017, do Conselho de Segurança das Nações Unidas.
 
 A República Portuguesa, como Estado-membro da ONU, permanece empenhada no cumprimento dos compromissos internacionais assumidos por esta Organização, tendo para o efeito respondido positivamente com um efetivo até três militares para exercer funções de observadores internacionais militares, na Colômbia.
 

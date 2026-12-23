@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -165,7 +167,7 @@ d) Reação de VDRL;
 
 e) Marcadores virais da hepatite B, C e vírus da imunodeficiência humana (HIV);
 
-f) Determinação do grupo sanguíneo (sistemas ABO e Rh).
+f) Determinação do grupo sanguíneo (sistemas [nome]).
 
 5 - Para esclarecimento diagnóstico, o médico que efetua o exame médico de seleção pode promover a submissão do candidato a outros exames complementares.
 
@@ -311,7 +313,7 @@ j) Ausência de sentido tricromático;
 
 k) Outras alterações do globo ocular e anexos, suscetíveis de diminuir a capacidade para o serviço policial.
 
-#### SECÇÃO IX — DOENÇAS DO OUVIDO E APÓFISE MASTÓIDEIA
+#### SECÇÃO IX — DOENÇAS DO OUVIDO E [nome]
 
 Consideram-se motivo de inaptidão, as seguintes doenças do ouvido, desde que sejam suscetíveis de diminuir a capacidade para o serviço policial:
 
@@ -371,7 +373,7 @@ d) Outras doenças dos dentes, língua, lábios ou mucosa oral que sejam suscet�
 
 Consideram-se motivo de inaptidão, as seguintes doenças do aparelho gastrointestinal, desde que sejam suscetíveis de diminuir a capacidade para o serviço policial:
 
-a) Doenças do estomago e duodeno ativas, incluindo gastrite ou duodenite crónica não tratadas ou com história de sequelas e/ou complicações pós-operatórias e doenças do intestino delgado e cólon, incluindo doenças do apêndice, doenças motilidade intestinal, ou doenças inflamatórias intestinais (Doença de Crohn ou Colite Ulcerosa) ou história de sequelas e/ou complicações pós-operatórias que resultem em perturbações que diminuam a capacidade para o serviço policial;
+a) Doenças do estomago e duodeno ativas, incluindo gastrite ou duodenite crónica não tratadas ou com história de sequelas e/ou complicações pós-operatórias e doenças do intestino delgado e cólon, incluindo doenças do apêndice, doenças motilidade intestinal, ou doenças inflamatórias intestinais (Doença de Crohn ou [nome]) ou história de sequelas e/ou complicações pós-operatórias que resultem em perturbações que diminuam a capacidade para o serviço policial;
 
 b) Doença hepática crónica;
 
@@ -407,7 +409,7 @@ i) Acne moderado-severo que inclui a presença de comedões, pápulas, pústulas
 
 j) Outras doenças crónicas da pele, faneras e do tecido celular subcutâneo suscetíveis de diminuir a capacidade para o serviço policial.
 
-#### SECÇÃO XV — DOENÇAS DO SISTEMA MÚSCULO-ESQUELÉTICO E TECIDO CONJUNTIVO
+#### SECÇÃO XV — DOENÇAS DO SISTEMA [nome]
 
 Consideram-se motivo de inaptidão, as seguintes doenças do sistema músculo-esquelético e do tecido conjuntivo, desde que sejam suscetíveis de diminuir a capacidade para o serviço policial:
 

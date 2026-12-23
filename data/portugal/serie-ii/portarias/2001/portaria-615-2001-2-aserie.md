@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -77,7 +79,7 @@ relationships:
   source: null
 - type: amended_by
   target: pt:dre:2084098:por
-  label: "Exonerado Teófilo Américo Santiago, pela PORT.1206/2002(2ªSÉRIE).2002.07.09.MNE DR.IIS [190] DE 19/AGO/2002\0\0"
+  label: "Exonerado [nome], pela PORT.1206/2002(2ªSÉRIE).2002.07.09.MNE DR.IIS [190] DE 19/AGO/2002\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/portaria/1206-2002-2084098
   date: '2002-07-09'
 - type: cites
@@ -110,8 +112,8 @@ Assim, ao abrigo do disposto no artigo 145.º do [Decreto-Lei n.º 275-A/2000](h
 
 Mandam os Ministros dos Negócios Estrangeiros e da Justiça o seguinte:
 
-1 - É nomeado oficial de ligação da Polícia Judiciária na República Federativa do Brasil o licenciado Teófilo Américo Santiago, coordenador superior de investigação criminal e subdirector nacional-adjunto.
+1 - É nomeado oficial de ligação da Polícia Judiciária na República Federativa do Brasil o licenciado [nome], coordenador superior de investigação criminal e subdirector nacional-adjunto.
 
-2 - É nomeado oficial de ligação da Polícia Judiciária na República de Cabo Verde o licenciado Manuel do Nascimento Pimentel, inspector-chefe.
+2 - É nomeado oficial de ligação da Polícia Judiciária na República de Cabo Verde o licenciado [nome], inspector-chefe.
 
 6 de Março de 2001. - O Ministro dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Justiça, António Luís Santos Costa.

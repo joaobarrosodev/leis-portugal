@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 108/2008
 
-Por ter saído com inexactidão no Diário da República n.º 36, de 20 de Fevereiro de 2008, a página 6717 - Portaria 198/2008 (2.ª série), que efectuou o ingresso na categoria de oficial na classe de Fuzileiros, os guardas-marinhas graduados 21002 Pedro Miguel Franco Preto e o 21102 Luís Henriques Gomes Goulart, solicita-se anular e considerar sem efeito a referida portaria.
+Por ter saído com inexactidão no Diário da República n.º 36, de 20 de Fevereiro de 2008, a página 6717 - Portaria 198/2008 (2.ª série), que efectuou o ingresso na categoria de oficial na classe de Fuzileiros, os guardas-marinhas graduados [número] [nome] e o [número] [nome], solicita-se anular e considerar sem efeito a referida portaria.
 
 3 de Março de 2008. - O Chefe do Gabinete, José Montenegro, contra-almirante.

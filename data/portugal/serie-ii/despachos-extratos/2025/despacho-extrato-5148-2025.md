@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:916745427:por
 title: Despacho (extrato) n.º 5148/2025
 short_title: null
-summary: Nomeação na categoria de chefe coordenador do chefe principal M/141936, José Miguel Alves Teixeira.
+summary: Nomeação na categoria de chefe coordenador do chefe principal M/[número], [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Despacho (extrato) n.º 5148/2025
 
-Por despacho de 03-04-2025, de Sua Exa o Diretor Nacional e por terem cessado os motivos que levaram à suspensão da promoção, é nomeado, na sequência do Concurso n.º 05/2023, na categoria de Chefe Coordenador, o Chefe Principal M/141936 José Miguel Alves Teixeira, do Comando Regional dos Açores, ocupando o seu lugar n.º 143, na lista de classificação final, com a antiguidade reportada a 10-01-2025 e efeitos remuneratórios a 23-01-2025.
+Por despacho de 03-04-2025, de Sua Exa o Diretor Nacional e por terem cessado os motivos que levaram à suspensão da promoção, é nomeado, na sequência do Concurso n.º 05/2023, na categoria de Chefe Coordenador, o Chefe Principal M/[número] [nome], do Comando Regional dos Açores, ocupando o seu lugar n.º 143, na lista de classificação final, com a antiguidade reportada a 10-01-2025 e efeitos remuneratórios a 23-01-2025.
 
 28 de março de 2025. - O Diretor do DRH, Luís Filipe Jorge de Almeida Guerra, superintendente.
 

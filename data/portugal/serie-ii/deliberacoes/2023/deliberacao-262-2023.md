@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:208285107:por
 title: Deliberação n.º 262/2023
 short_title: null
-summary: Delegação de competências no vice-reitor Prof. Doutor Eugénio Manuel de Faria Campos Ferreira
+summary: Delegação de competências no vice-reitor Prof. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ Considerando os Estatutos da Fundação Universidade do Minho, em anexo ao [Decr
 
 Considerando a Despacho RT-10/2023 relativo à aplicação de overheads, que revoga o Despacho RT-55/2011;
 
-De harmonia com o disposto no n.º 3 do artigo 4.º do Regulamento do Conselho de Gestão e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, em reunião de 9 de fevereiro de 2023, deliberou delegar no Vice-Reitor Professor Doutor Eugénio Manuel de Faria Campos Ferreira, tendo em vista uma gestão mais eficiente, a competência para a prática dos atos a seguir indicados, para as tipologias previstas no Despacho RT-10/2023:
+De harmonia com o disposto no n.º 3 do artigo 4.º do Regulamento do Conselho de Gestão e ao abrigo das disposições conjugadas nos artigos 44.º a 50.º do Código do Procedimento Administrativo, o Conselho de Gestão, em reunião de 9 de fevereiro de 2023, deliberou delegar no Vice-Reitor Professor Doutor [nome], tendo em vista uma gestão mais eficiente, a competência para a prática dos atos a seguir indicados, para as tipologias previstas no Despacho RT-10/2023:
 
 a) Deliberar sobre as propostas de criação de novas dimensões;
 

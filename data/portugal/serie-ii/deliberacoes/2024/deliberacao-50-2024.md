@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:836905466:por
 title: Deliberação n.º 50/2024
 short_title: null
-summary: Designação, em regime de substituição, para cargo de dirigente intermédio de 2.º grau da licenciada Catarina Filipa
-  Silva Martins
+summary: Designação, em regime de substituição, para cargo de dirigente intermédio de 2.º grau da licenciada [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,15 +92,13 @@ validation:
 
 # Deliberação n.º 50/2024
 
-Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 24 de novembro de 2023, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designada, em regime de substituição, para o cargo de dirigente intermédio de 2.º grau de Coordenadora da Área de Financeira e Administrativa do Departamento de Organização e Gestão de Pessoas, a licenciada Catarina Filipa Silva Martins, cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
+Por deliberação do Conselho Diretivo do Instituto de Informática, I. P., de 24 de novembro de 2023, ao abrigo do disposto no artigo 27.º do Estatuto do Pessoal Dirigente, aprovado pela [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro (EPD), na sua atual redação, por reunir os requisitos legais, é designada, em regime de substituição, para o cargo de dirigente intermédio de 2.º grau de Coordenadora da Área de Financeira e Administrativa do Departamento de Organização e Gestão de Pessoas, a licenciada [nome], cuja competência técnica, experiência profissional e formação, se afiguram plenamente adequadas ao desempenho do cargo, como resulta da respetiva nota curricular que se publica em anexo.
 
 A presente deliberação produz efeitos a 01 de dezembro de 2024, inclusive.
 
 Nota Curricular
 
-Catarina Filipa Silva Martins, nascida em [data], licenciada em Gestão de Empresas, pela Universidade Lusófona - Faculdade de Economia e Gestão, com primeiro ano do plano de estudos do Curso de Mestrado em Controlo de Gestão e dos Negócios, pelo Instituto Superior de Contabilidade e Administração de Lisboa e com formação complementar em Controlo Interno e Gestão do Risco, Lei do Enquadramento Orçamental, Técnicas Avançadas de Controlo de Gestão e Gestão dos Custos e O novo Regulamento Geral de Proteção de Dados - Regulamento (UE) n.º 679/2016, de 7 de maio de 2018.
-
-É técnica superior do mapa de pessoal do Instituto de Informática, I. P. De outubro de 2010 a outubro de 2014, exerceu funções de técnica financeira e administrativa na Administração Central do Sistema de Saúde, I. P. De março de 2015 a março de 2016, foi auxiliar de contabilidade na Limarge, L.da - Contabilidade, Gestão e Apoio Fiscal. De março de 2015 a setembro de 2015, exerceu funções de accounting na Volkswagen Financial Services. De outubro de 2016 a março de 2021, foi técnica superior exercendo funções no Departamento de Gestão e Financiamento de Prestações de Saúde, na Administração Central do Sistema de Saúde, I. P. É, desde março de 2021, técnica de gestão orçamental no Departamento de Organização e Gestão de Pessoas - Área de Organização, do Instituto de Informática, I. P..
+[…]
 
 27 de dezembro de 2023. - A Presidente do Conselho Diretivo do Instituto de Informática, I. P., Paula Margarida Barrocas Salgado.
 

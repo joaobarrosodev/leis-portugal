@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2530708:por
 title: Louvor (extracto) n.º 1710/2011
 short_title: null
-summary: Louvor concedido a Manuel André
+summary: Louvor concedido a [nome]
 jurisdiction: portugal
 territory: null
 document_type: louvor-extracto
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: consolidated
@@ -94,7 +96,7 @@ validation:
 
 Por despacho de 17 de Junho de 2011 do Presidente da Assembleia da República, Jaime Gama, publica-se o seguinte louvor:
 
-«Ao terminar as funções que desempenhei como Presidente da Assembleia da República durante a X e as XI Legislaturas, pretendo manifestar público louvor ao subcomissário José Manuel Rodrigues André, que exerceu funções de comandante da Esquadra da PSP da Assembleia da República até Agosto de 2009, e ao subcomissário Joaquim António Morgado Malheiro, actual comandante daquela Esquadra, pelo modo eficaz, excepcional zelo, aprumo e alto sentido de responsabilidade com que exerceram as respectivas funções.
+«Ao terminar as funções que desempenhei como Presidente da Assembleia da República durante a X e as XI Legislaturas, pretendo manifestar público louvor ao subcomissário [nome], que exerceu funções de comandante da Esquadra da PSP da Assembleia da República até Agosto de 2009, e ao subcomissário [nome], actual comandante daquela Esquadra, pelo modo eficaz, excepcional zelo, aprumo e alto sentido de responsabilidade com que exerceram as respectivas funções.
 
 Notifique-se e publique-se.
 

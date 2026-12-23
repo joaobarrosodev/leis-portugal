@@ -4,7 +4,7 @@ id: pt:dre:2553728:por
 title: Portaria n.º 817/2011
 short_title: null
 summary: Promove ao posto de capitão-tenente da classe do serviço especial o primeiro-tenente graduado em capitão-tenente
-  Alexandre Correia Nunes da Silva (no quadro)
+  [nome] (no quadro)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,9 +91,9 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após Despacho de concordância de 14 de Outubro de 2011, de S. Exa. o Secretário de Estado Adjunto e da Defesa Nacional, exarado no Ofício n.º 4110/CG de 4 de Outubro de 2011 da DGPRM, conjugado com o n.º 4 do artigo 24.º da [Lei n.º 55-A/2010](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942) de 31 de Dezembro, cessar a demora na promoção e promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, o primeiro-tenente graduado em capitão-tenente da classe do Serviço Especial:
 
-5502491 Alexandre Correia Nunes da Silva (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 22 de Novembro de 2010, data a partir da qual lhe conta a respectiva antiguidade e são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, ficando colocado na 1.ª posição remuneratória do novo posto.
+[número] [nome] (no quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 22 de Novembro de 2010, data a partir da qual lhe conta a respectiva antiguidade e são devidos os vencimentos do novo posto, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduado em capitão-tenente, ficando colocado na 1.ª posição remuneratória do novo posto.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do 67790 capitão-tenente da classe do Serviço Especial Paulo César Mosca Rodrigues.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e classe à esquerda do [número] capitão-tenente da classe do Serviço Especial [nome].
 
 4-11-2011. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

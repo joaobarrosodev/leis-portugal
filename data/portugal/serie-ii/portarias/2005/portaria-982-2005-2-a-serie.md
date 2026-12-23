@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais PA:
 
 Major:
 
-CAP PA 042170-H, José Emanuel Fonseca da Eira, DFMTFA.
+CAP PA [número], [nome], DFMTFA.
 
-CAP PA 042179-A, Carlos António de Azevedo Brás, AFA.
+CAP PA [número], [nome], AFA.
 
-CAP PA 033966-A, António Correia, COFA.
+CAP PA [número], [nome], COFA.
 
-CAP PA 045233-F, Carlos Alberto Amoroso Nunes, COFA.
+CAP PA [número], [nome], COFA.
 
 Preenchem as vagas em aberto no respectivo quadro especial criadas pelo despacho n.º 32/05/A, de 29 de Julho, do CEMFA.
 

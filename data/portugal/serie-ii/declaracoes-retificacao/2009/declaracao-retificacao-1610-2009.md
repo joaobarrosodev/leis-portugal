@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1451042:por
 title: Declaração de Rectificação n.º 1610/2009
 short_title: null
-summary: Rectificação relativa ao contrato de trabalho por tempo indeterminado de Maria de Fátima Gonçalves Azevedo e Ângela
-  Maria Ribeiro Soares
+summary: Rectificação relativa ao contrato de trabalho por tempo indeterminado de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1610/2009
 
-Para os devidos efeitos faz-se público a rectificação aos avisos desta Câmara Municipal, publicados no Diário da República, 2.ª série,n.º 57, pág. 11007, de 23 de Março de 2009 en.º 66, pág. 13339, de 03 de Abril de 2009, relativos à celebração dos Contratos de Trabalho por Tempo Indeterminado com as candidatas Maria de Fátima Gonçalves Azevedo e Ângela Maria Ribeiro Soares, que saíram com algumas inexactidões.
+Para os devidos efeitos faz-se público a rectificação aos avisos desta Câmara Municipal, publicados no Diário da República, 2.ª série,n.º 57, pág. 11007, de 23 de Março de 2009 en.º 66, pág. 13339, de 03 de Abril de 2009, relativos à celebração dos Contratos de Trabalho por Tempo Indeterminado com as candidatas [nome], que saíram com algumas inexactidões.
 
 Assim, onde se lê:
 

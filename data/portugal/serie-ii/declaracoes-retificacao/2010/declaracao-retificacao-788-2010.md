@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,25 +91,25 @@ Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n
 
 1.º No anexo i, onde se lê:
 
-«Lisboa/Secretaria-Geral das Varas Criminais - João Nuno da Veiga Lucas b)
+«Lisboa/Secretaria-Geral das Varas Criminais - [nome] b)
 
-Paredes/Secretaria-Geral - João da Silva Antunes a)»
+Paredes/Secretaria-Geral - [nome] a)»
 
 deve ler-se:
 
-«Lisboa/Secretaria-Geral das Varas Criminais - João Nuno da Veiga Lucas b)
+«Lisboa/Secretaria-Geral das Varas Criminais - [nome] b)
 
-Lisboa/S. G. Varas Cíveis, Juiz. Cíveis e P. I. Criminal - Luís António de Jesus Nunes da Cunha h)
+Lisboa/S. G. Varas Cíveis, Juiz. Cíveis e P. I. Criminal - [nome] h)
 
-Paredes/Secretaria-Geral - João da Silva Antunes a)»
+Paredes/Secretaria-Geral - [nome] a)»
 
 2.º No anexo ii, onde se lê:
 
-«Resende - Manuel Joaquim Alves Gonçalves f)»
+«Resende - [nome] f)»
 
 deve ler-se:
 
-«Amarante - Manuel Joaquim Alves Gonçalves f)»
+«Amarante - [nome] f)»
 
 3.º Nas notas de rodapé, onde se lê:
 

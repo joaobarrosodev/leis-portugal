@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2204/2009
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 114, de 16 de Junho de 2009, a p. 23 699, o despacho (extracto) n.º 13 863/2009 (2.ª série) relativo à licenciada Maria João Figueira Martins, rectifica-se que onde se lê «com efeitos a partir de 15 de Junho de 2007» deve ler-se «com efeitos a partir de 1 de Setembro de 2007».
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 114, de 16 de Junho de 2009, a p. 23 699, o despacho (extracto) n.º 13 863/2009 (2.ª série) relativo à licenciada [nome], rectifica-se que onde se lê «com efeitos a partir de 15 de Junho de 2007» deve ler-se «com efeitos a partir de 1 de Setembro de 2007».
 
 27 de Agosto de 2009. - O Secretário, João Mendes Jacinto.
 

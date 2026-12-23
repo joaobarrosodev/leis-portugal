@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 16727/2023](https://diariod
 
 No referido aviso, onde se lê:
 
-«João António Manso Araújo (3658), Encarregado Operacional, Posição Remuneratória 1.ª;»
+«[nome] (3658), Encarregado Operacional, Posição Remuneratória 1.ª;»
 
 deve ler -se:
 
-«João António Manso Araújo (3658), Coordenador Técnico, Posição Remuneratória 1.ª;»
+«[nome] (3658), Coordenador Técnico, Posição Remuneratória 1.ª;»
 
 8 de setembro de 2023. - A Vice-Presidente e Vereadora do Pelouro dos Recursos Humanos, Dr.ª Maria do Sameiro Macedo Araújo.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Edital n.º 831/2001 (2.ª série)
 
-Edital n.º 831/2001 (2.ª série). - 1 - João Esaú Toste Dinis, director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber que, na sequência da publicação da [Portaria n.º 1081/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2001-631210), de 5 de Setembro, e em cumprimento do despacho n.º 24 235/2001, publicado em 28 de Novembro, vai a Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL) realizar concursos especiais - titulares de cursos pós-secundários, ano lectivo 2001-2002, para os cursos bietápicos de licenciatura em tecnologias da saúde abaixo indicados:
+Edital n.º 831/2001 (2.ª série). - 1 - [nome], director da Escola Superior de Tecnologia da Saúde de Lisboa, faz saber que, na sequência da publicação da [Portaria n.º 1081/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2001-631210), de 5 de Setembro, e em cumprimento do despacho n.º 24 235/2001, publicado em 28 de Novembro, vai a Escola Superior de Tecnologia da Saúde de Lisboa (ESTeSL) realizar concursos especiais - titulares de cursos pós-secundários, ano lectivo 2001-2002, para os cursos bietápicos de licenciatura em tecnologias da saúde abaixo indicados:
 
 Curso de Análises Clínicas e de Saúde Pública (B+L) - 6 vagas;
 
@@ -116,22 +118,22 @@ As matrículas e inscrição terão lugar na sede da ESTeSL entre os dias 9 e 10
 
 3 - Júri:
 
-Presidente - Subdirector, professor-adjunto Manuel Correia.
+Presidente - Subdirector, professor-adjunto [nome].
 
 Vogais efectivos:
 
-Secretária da ESTeSL, Dr.ª Manuela Madureira.
+Secretária da ESTeSL, Dr.ª [nome].
 
-Professora-adjunta Luísa Maria Carvalho Veiga.
+Professora-adjunta [nome].
 
-Professora-adjunta Anabela Graça.
+Professora-adjunta [nome].
 
-Professora-adjunta Madalena Cabeçadas.
+Professora-adjunta [nome].
 
-Professora-adjunta Teresa Denis.
+Professora-adjunta [nome].
 
-Técnica superior Dr.ª Ana Paula Silva.
+Técnica superior Dr.ª [nome].
 
-Local da candidatura: sede da ESTeSL - Avenida de D. João II, lote 4.69.01, 1900-096 Lisboa, Telefone: 218980400, Faxe: 218980460.
+Local da candidatura: sede da ESTeSL - Avenida de D. João II, lote 4.69.01, 1900-096 Lisboa, Telefone: [número], Faxe: [número].
 
 5 de Dezembro de 2001 - O Director, João Esaú Toste Dinis.

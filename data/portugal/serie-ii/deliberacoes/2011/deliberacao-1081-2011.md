@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,6 +110,6 @@ O Conselho de Gestão, em reunião de 29 de Dezembro de 2010, deliberou ao abrig
 
 2 - Considerar ratificados todos os actos praticados pelo Presidente no âmbito dos poderes delegados desde 24 de Dezembro de 2010 até à publicação da presente deliberação no Diário da República.
 
-29 de Dezembro de 2010. - O Presidente do Conselho de Gestão: Luís Manuel Vicente Ferreira, Manuel Mendes da Cruz, António José Carvalho Marques.
+29 de Dezembro de 2010. - O Presidente do Conselho de Gestão: Luís Manuel Vicente Ferreira, [nome], [nome].
 
 204601978

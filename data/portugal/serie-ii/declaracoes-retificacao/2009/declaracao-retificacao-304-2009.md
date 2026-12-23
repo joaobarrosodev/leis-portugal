@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -140,7 +142,7 @@ Ao abrigo do disposto no n.º 4 do artigo 60.º do Regulamento de Relações Com
 
 4.º O presente despacho entra em vigor no dia seguinte ao da sua publicação.
 
-2 de Dezembro de 2008. - O Conselho de Administração: Vítor Santos - Maria Margarida de Lucena Corrêa de Aguiar - José Braz.
+2 de Dezembro de 2008. - O Conselho de Administração: [nome] - [nome] - [nome].
 
 ANEXO
 
@@ -164,7 +166,7 @@ I - Parte I - Leilão
 
 1.7 - O gás natural objecto do presente leilão destina-se a ser consumido exclusivamente em instalações situadas em território nacional português, com um consumo anual superior a 10 000 m3 (n), excluindo os centros electroprodutores em regime ordinário, ao abrigo do artigo 60.º do RRC.
 
-1.8 - Na classificação de 'centros electroprodutores em regime ordinário' incluem-se as instalações da Central Termoeléctrica do Ribatejo, Central Termoeléctrica do Carregado, Central Termoeléctrica da Tapada do Outeiro, bem como quaisquer novas centrais térmicas que não sejam classificadas como produção em regime especial.
+1.8 - Na classificação de 'centros electroprodutores em regime ordinário' incluem-se as instalações da Central Termoeléctrica do Ribatejo, Central Termoeléctrica do Carregado, Central [nome], bem como quaisquer novas centrais térmicas que não sejam classificadas como produção em regime especial.
 
 1.9 - O gás natural que venha a ser adquirido por Clientes ao abrigo do presente Leilão destina-se obrigatoriamente a consumo próprio e em instalações situadas em território nacional português, sendo aplicáveis as exclusões mencionadas em 1.7.
 
@@ -192,7 +194,7 @@ Rua Tomás da Fonseca, Torre C, 7.º Piso
 
 1600-209 Lisboa
 
-À atenção de: Pedro Porto
+À atenção de: [nome]
 
 2.2 - O presente Leilão é organizado pelo OMIP - Operador do Mercado Ibérico de Energia, S. G. M. R., S. A.
 
@@ -234,7 +236,7 @@ Rua Tomás da Fonseca, Torre C, 7.º Piso
 
 5.1 - As entidades que sejam pré-qualificadas podem solicitar esclarecimentos à Galp Gás Natural relativos à boa compreensão e interpretação dos elementos constantes deste documento e do Contrato de Fornecimento de Gás Natural, até 23/01/2009, para o seguinte endereço electrónico:
 
-leilaogasnatural@galpenergia.com
+[número]
 
 5.2 - Após a prestação de todos os esclarecimentos solicitados em 5.1 será elaborada a versão final da proposta de Contrato de Fornecimento de Gás Natural e respectivos anexos, sujeitos a apreciação prévia da ERSE, sendo os mesmos enviados aos Candidatos até 30/01/2009.
 
@@ -262,7 +264,7 @@ Valor Caução de Leilão = (Quantidade máxima pretendida m3 (n)/6) x Preço Ba
 
 7.1 - A Licitação será efectuada em Leilão electrónico a realizar em 10/02/2009, sem prejuízo de esta data poder vir a ser alterada, desde que seja comunicada nos termos previstos em 6.4.
 
-7.2 - O Leilão electrónico será realizado em lances sucessivos, pelo modelo "Ascending Clock Auction" - leilão de rondas ascendentes.
+7.2 - O Leilão electrónico será realizado em lances sucessivos, pelo modelo "[nome]" - leilão de rondas ascendentes.
 
 7.3 - A Galp Gás Natural enviará à ERSE, para aprovação, uma proposta das regras do leilão até 15/12/2008.
 
@@ -422,4 +424,4 @@ As quantidades fornecidas no âmbito do presente leilão poderão ser reduzidas,
 
 20.6 - Quaisquer acertos de facturação que sejam devidos, serão incluídos na factura mensal do mês em que se proceda a esses acertos, sendo o seu prazo de pagamento idêntico ao estipulado para o pagamento dessa factura, observando o disposto na lei sobre esta matéria.»
 
-26 de Janeiro de 2009. - O Conselho de Administração: Vítor Santos - Maria Margarida de Lucena Corrêa de Aguiar - José Braz.
+26 de Janeiro de 2009. - O Conselho de Administração: [nome] - [nome] - [nome].

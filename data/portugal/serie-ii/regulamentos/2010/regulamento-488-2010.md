@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -703,15 +705,15 @@ Os diplomas serão emitidos até 180 dias após a conclusão do curso.
 
 1 - As dissertações ou teses, os trabalhos de projecto e os relatórios de estágio estão sujeitas:
 
-a) a depósito de um exemplar em suporte de papel e de um exemplar em formato digital na Biblioteca António Quadros, do IADE;
+a) a depósito de um exemplar em suporte de papel e de um exemplar em formato digital na Biblioteca [nome], do IADE;
 
 b) a depósito legal de um exemplar em suporte de papel e de um exemplar em formato digital na Biblioteca Nacional;
 
 c) a depósito de um exemplar em formato digital no Observatório da Ciência e do Ensino Superior.
 
-2 - Os depósitos referidos no número anterior devem ser assegurados pelas Comissões Científicas dos mestrados junto da Biblioteca António Quadros, do IADE.
+2 - Os depósitos referidos no número anterior devem ser assegurados pelas Comissões Científicas dos mestrados junto da Biblioteca [nome], do IADE.
 
-3 - As remessas dos depósitos referidos nas alíneas b) e c) do n.º 1 são da responsabilidade da Biblioteca António Quadros, do IADE.
+3 - As remessas dos depósitos referidos nas alíneas b) e c) do n.º 1 são da responsabilidade da Biblioteca [nome], do IADE.
 
 ###### Artigo 46.º — Suspensão da contagem dos prazos
 

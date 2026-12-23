@@ -4,7 +4,7 @@ id: pt:dre:922316:por
 title: Declaração de Rectificação n.º 1800/2009
 short_title: null
 summary: Rectificação do despacho (extrato) n.º 11148/09, publicado no Diário da República, 2.ª série, n.º 86, de 5 de Maio
-  de Gastão Manuel Santos Correia Silva
+  de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Para os devidos efeitos se declara que no [Despacho (extracto) n.º 11148/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/11148-2009-2327979), publicado no Diário da República, 2.ª série, n.º 86 de 5 de Maio de 2009, na página 17613, saiu uma incorrecção que assim se rectifica:
 
-Onde se lê «Gastão Manuel Santos Correia Silva, Esc. Secundária de Tavira - 400464, QE/500, Professor, 218» deve ler-se «Gastão Manuel Santos Correia Silva, Esc. Secundária de Tavira - 400464, QE/500, Professor, 245».
+Onde se lê «[nome], Esc. Secundária de Tavira - [número], QE/500, Professor, 218» deve ler-se «[nome], Esc. Secundária de Tavira - [número], QE/500, Professor, 245».
 
 20 de Maio de 2009. - A Subdirectora-Geral, Idalete Gonçalves.
 

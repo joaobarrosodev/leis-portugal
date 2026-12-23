@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 # Declaração de rectificação n.º 2579/2009
 
-Por ter sido publicada com erro a designação da subconcessionária da subconcessão Auto-Estradas Transmontana constante do despacho n.º 17 580/2009, publicado no Diário da República, 2.ª série, n.º 146, de 30 de Julho de 2009, pelo qual foi declarada a utilidade pública com carácter de urgência, da expropriação das parcelas necessárias à execução da obra da A 4/IP 4 - Vila Real (Parada de Cunhos)-Quintanilha - lote 7-nó do IP 2/IP 4 e ligação à EN 15 - projecto de execução - expropriações - plantas parcelares 005-07PE-22-DR-05-13-001 a 006, venho, nos termos e para os efeitos do artigo 148.º do CPA, proceder à rectificação. Assim, onde se lê «AEXXI - Auto-Estradas XXI, S. A.» deve ler-se «Auto-Estradas XXI - Subconcessionária Transmontana, S. A.», devendo os encargos ser suportados pela subconcessionária Auto-Estradas XXI - Subconcessionária Transmontana, S. A.
+Por ter sido publicada com erro a designação da subconcessionária da subconcessão Auto-Estradas [nome] constante do despacho n.º 17 580/2009, publicado no Diário da República, 2.ª série, n.º 146, de 30 de Julho de 2009, pelo qual foi declarada a utilidade pública com carácter de urgência, da expropriação das parcelas necessárias à execução da obra da A 4/IP 4 - Vila Real (Parada de Cunhos)-Quintanilha - lote 7-nó do IP 2/IP 4 e ligação à EN 15 - projecto de execução - expropriações - plantas parcelares 005-07PE-[número]-13-001 a 006, venho, nos termos e para os efeitos do artigo 148.º do CPA, proceder à rectificação. Assim, onde se lê «AEXXI - Auto-Estradas XXI, S. A.» deve ler-se «Auto-Estradas XXI - [nome], S. A.», devendo os encargos ser suportados pela subconcessionária Auto-Estradas XXI - [nome], S. A.
 
 14 de Outubro de 2009. - O Secretário de Estado Adjunto, das Obras Públicas e das Comunicações, Paulo Jorge Oliveira Ribeiro de Campos.
 

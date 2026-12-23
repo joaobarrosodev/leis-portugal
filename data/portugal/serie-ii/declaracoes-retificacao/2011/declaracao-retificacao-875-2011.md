@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Declaração de rectificação n.º 875/2011
 
 Por ter saído com inexactidão no Diário da República, 2.ª série, n.º 93, de 13 de Maio de 2011, a p. 20 890, o despacho (extracto) n.º 7282/2011, rectifica-se que onde se lê:
 
-«Licenciado Luís Manuel da Cunha Viana de Lemos - Procurador-Adjunto, cessa funções por efeito de aposentação.»
+«Licenciado [nome] - Procurador-Adjunto, cessa funções por efeito de aposentação.»
 
 deve ler-se:
 
-«Licenciado Luís Manuel da Cunha Viana de Lemos - procurador-adjunto, cessa funções por efeito de aposentação/jubilação.»
+«Licenciado [nome] - procurador-adjunto, cessa funções por efeito de aposentação/jubilação.»
 
 13 de Maio de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

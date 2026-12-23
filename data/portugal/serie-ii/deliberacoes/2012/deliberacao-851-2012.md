@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 851/2012
 
-No uso da faculdade conferida pela alínea t) do n.º 1 do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., delibera delegar, com faculdade de subdelegação, na Dr.ª Maria Neto de Miranda Araújo, Delegada de Saúde Regional, a competência para a prática dos atos relativos à realização de vistorias, previstos no n.º 1 do artigo 14.º do [Decreto-Lei n.º 279/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-2009-491395), de 6 de outubro.
+No uso da faculdade conferida pela alínea t) do n.º 1 do artigo 20.º do [Decreto-Lei n.º 28/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675), de 22 de fevereiro, e em conformidade com o disposto nos artigos 35.º, 36.º e 37.º do Código do Procedimento Administrativo, o Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., delibera delegar, com faculdade de subdelegação, na Dr.ª [nome], Delegada de Saúde Regional, a competência para a prática dos atos relativos à realização de vistorias, previstos no n.º 1 do artigo 14.º do [Decreto-Lei n.º 279/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-2009-491395), de 6 de outubro.
 
 Esta deliberação produz efeitos à data da sua publicação.
 

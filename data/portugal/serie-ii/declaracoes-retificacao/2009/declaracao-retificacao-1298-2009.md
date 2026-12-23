@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Em virtude de ter sido publicado com inexactidão, no Diário da República, 2.�
 
 Onde se lê:
 
-- Doutor Carlos José Cândido Guerreiro Fortuna, Professor Catedrático da Faculdade de Engenharia da Universidade de Coimbra.
+- Doutor [nome], Professor Catedrático da Faculdade de Engenharia da Universidade de Coimbra.
 
 Deve ler-se:
 
-- Doutor Carlos José Cândido Guerreiro Fortuna, Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.
+- Doutor [nome], Professor Catedrático da Faculdade de Economia da Universidade de Coimbra.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

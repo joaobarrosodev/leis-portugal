@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -116,7 +118,7 @@ validation:
 
 Ao abrigo do n.º 3 do artigo 27.º dos Estatutos da Autoridade Nacional de Comunicações (ANACOM), aprovados pelo [Decreto-Lei n.º 39/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2015-66761449), de 16 de março, e atendendo à deliberação do Conselho de Administração, de 26 de abril de 2022, que designou o Responsável de Segurança, e tendo presente a [Deliberação n.º 191/2019](https://diariodarepublica.pt/dr/detalhe/deliberacao/191-2019-119486732), publicada no Diário da República, 2.ª série, n.º 31, de 13 de fevereiro de 2019, que se mantém parcialmente em vigor, na parte que respeita à delegação de poderes do Conselho de Administração nos seus membros, deliberou proceder à delegação de poderes nos seguintes termos:
 
-1 - Delegar no Responsável de Segurança (RdS), João Filipe Tomaz Alves, que também usa o nome abreviado de João Filipe Alves, os poderes necessários para:
+1 - Delegar no Responsável de Segurança (RdS), [nome], que também usa o nome abreviado de [nome], os poderes necessários para:
 
 a) Gerir o conjunto das medidas adotadas em matéria de requisitos de segurança e de notificação de incidentes, por força do artigo 5.º do [Decreto-Lei n.º 65/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2021-168697988), de 30 de julho, nos termos deste diploma legal e do Regime Jurídico da Segurança do Ciberespaço, conjugados com o [Regulamento n.º 183/2022](https://diariodarepublica.pt/dr/detalhe/regulamento/183-2022-179325870), de 21 de fevereiro;
 
@@ -140,7 +142,7 @@ j) Praticar todos os atos de gestão dos colaboradores afetos à área do Respon
 
 k) Autorizar a realização de despesas, até ao montante de (euro) 5.000 (cinco mil euros), não incluindo o imposto sobre o valor acrescentado, por cada ato, com exceção das que resultem da celebração de contratos visando a obtenção de estudos e consultoria externa consubstanciados em serviços e/ou tarefas de suporte e/ou instrumentais relativamente às decisões da ANACOM, ou no âmbito da coadjuvação ao Governo, situações em que a decisão de realizar a despesa é do Conselho de Administração, aferindo e acautelando, nos termos do artigo 43.º n.º 2 dos Estatutos, a existência de conflitos de interesse, quando estiver em causa, designadamente, a prestação de serviços nas áreas jurídica e económico-financeira;
 
-2 - Ratificar, para os devidos efeitos, todos os atos praticados desde o dia 15 de junho de 2022 (inclusive) que se incluam no âmbito desta delegação de poderes, pelo Responsável de Segurança (RdS), João Filipe Tomaz Alves.
+2 - Ratificar, para os devidos efeitos, todos os atos praticados desde o dia 15 de junho de 2022 (inclusive) que se incluam no âmbito desta delegação de poderes, pelo Responsável de Segurança (RdS), [nome].
 
 3 - A presente deliberação produz efeitos a partir da data da sua publicação no Diário da República.
 

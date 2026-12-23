@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ Torna público o Regulamento Municipal de Criação de Lugares de Estacionamento
 
 Estando assim cumpridos todos os requisitos materiais, orgânicos e formais, seguidamente se publica o mencionado Regulamento, para que todos os interessados dele tenham conhecimento, nos termos da legislação em vigor.
 
-E eu, Maria Margarida Lessa dos Santos, directora do Departamento de Administração Geral e de Finanças, o subscrevi.
+E eu, [nome], directora do Departamento de Administração Geral e de Finanças, o subscrevi.
 
 7 de Fevereiro de 2000. - O Vice-Presidente da Câmara, António Gonçalves Bragança Fernandes.
 

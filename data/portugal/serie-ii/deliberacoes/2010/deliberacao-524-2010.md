@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:988939:por
 title: Deliberação n.º 524/2010
 short_title: null
-summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com Maria de Fátima Neves de Barros
+summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado com [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 524/2010
 
-Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 23 de Fevereiro de 2010 precedendo de concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com Maria de Fátima Neves de Barros, na categoria de Enfermeira Chefe, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., com efeitos a 1 de Fevereiro de 2010. (Isento de Fiscalização Prévia do Tribunal de Contas)
+Por deliberação do Conselho de Administração do Centro Hospitalar do Barlavento Algarvio, E. P. E., datada de 23 de Fevereiro de 2010 precedendo de concurso, foi autorizada a celebração de contrato de trabalho em funções públicas por tempo indeterminado, com [nome], na categoria de Enfermeira Chefe, do mapa de pessoal do Centro Hospitalar do Barlavento Algarvio, E. P. E., com efeitos a 1 de Fevereiro de 2010. (Isento de Fiscalização Prévia do Tribunal de Contas)
 
 8 de Março de 2010. - A Vogal do Conselho de Administração, Dr.ª Maria da Conceição Chagas Saúde.
 

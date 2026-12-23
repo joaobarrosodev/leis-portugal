@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -204,133 +206,133 @@ Por estarem omissos nos despachos de nomeação os respectivos lugares de origem
 
 1 - Despacho n.º 8221/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Fernando Soto Almeida;
+Nome - [nome];
 
 Lugar de origem - INAC - Instituto Nacional de Aviação Civil.
 
 2 - Despacho n.º 8223/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Jorge Ayres Roza de Oliveira;
+Nome - [nome];
 
 Lugar de origem - Ministério dos Negócios Estrangeiros.
 
 3 - Despacho n.º 9590/2005 (2.ª série), publicado no Diário da República de 29 de Abril de 2005:
 
-Nome - Vítor Manuel Álvares Escária;
+Nome - [nome];
 
 Lugar de origem - ISEG - Instituto Superior de Economia e Gestão.
 
 4 - Despacho n.º 11 288/2005 (2.ª série), publicado no Diário da República de 19 de Maio de 2005:
 
-Nome - João Pedro Ferreira Ramos de Sousa;
+Nome - [nome];
 
 Lugar de origem - Conselho Superior da Magistratura.
 
 5 - Despacho n.º 9329/2005 (2.ª série), publicado no Diário da República de 27 de Abril de 2005:
 
-Nome - José Frederico Viola de Drummond Ludovice;
+Nome - [nome];
 
 Lugar de origem - Ministério dos Negócios Estrangeiros.
 
 6 - Despacho n.º 10 620/2005 (2.ª série), publicado no Diário da República de 12 de Maio de 2005:
 
-Nome - João Paulo Salazar Dias;
+Nome - [nome];
 
 Lugar de origem - Departamento de Prospectiva e Planeamento do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional.
 
 7 - Despacho n.º 16 203/2005 (2.ª série), publicado no Diário da República de 26 de Julho de 2005:
 
-Nome - Luísa Maria Marques Pais dos Santos;
+Nome - [nome];
 
 Lugar de origem - Ministério dos Negócios Estrangeiros.
 
 8 - Despacho n.º 12 039/2005 (2.ª série), publicado no Diário da República de 7 de Junho de 2005:
 
-Nome - Maria Isabel Pereira Simões Viegas;
+Nome - [nome];
 
 Lugar de origem - DGI - Direcção-Geral dos Impostos.
 
 9 - Despacho n.º 12 546/2006 (2.ª série), publicado no Diário da República de 16 de Junho de 2006:
 
-Nome - Patrícia Maria Santos Real Cadeiras;
+Nome - [nome];
 
 Lugar de origem - Ministério dos Negócios Estrangeiros.
 
 10 - Despacho n.º 8230/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Cristina Maria Marques Lopes;
+Nome - [nome];
 
 Lugar de origem - Instituto dos Resíduos do Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional.
 
 11 - Despacho n.º 8225/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Rute Moura Martins;
+Nome - [nome];
 
 Lugar de origem - Comissão de Coordenação do Desenvolvimento Regional de Lisboa e Vale do Tejo.
 
 12 - Despacho n.º 10 625/2005 (2.ª série), publicado no Diário da República de 12 de Maio de 2005:
 
-Nome - Isabel Maria Bobela-Motta da Silveira Ramos;
+Nome - [nome];
 
 Lugar de origem - Instituto do Consumidor.
 
 13 - Despacho n.º 8227/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Rui Paulo da Silva Soeiro Figueiredo;
+Nome - [nome];
 
 Lugar de origem - Gabinete de Estudos e de Planeamento de Instalações do Ministério da Administração Interna.
 
 14 - Despacho n.º 8222/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Ana Paula Guimarães Marinho Moreira;
+Nome - [nome];
 
 Lugar de origem - Instituto de Formação Turística.
 
 15 - Despacho n.º 8229/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Ana Cristina Alves de Aguiar Álvaro Leitão;
+Nome - [nome];
 
-Lugar de origem - Manuel Rui Azinhais Nabeiro, Lda.
+Lugar de origem - [nome], Lda.
 
 16 - Despacho n.º 8242/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Maria Dulce Leal Gonçalves;
+Nome - [nome];
 
 Lugar de origem - Direcção-Geral dos Assuntos Comunitários do Ministério dos Negócios Estrangeiros.
 
 17 - Despacho n.º 8246/2005 (2.ª série), publicado no Diário da República de 18 de Abril de 2005:
 
-Nome - Rita Maria Rodrigues da Silva Folha;
+Nome - [nome];
 
 Lugar de origem - ADP - Águas de Portugal, SGPS, S. A.
 
 18 - Despacho n.º 9333/2005 (2.ª série), publicado no Diário da República de 27 de Abril de 2005:
 
-Nome - Ana Isabel Nunes Tavares;
+Nome - [nome];
 
 Lugar de origem - Ministério da Cultura.
 
 19 - Despacho n.º 9330/2005 (2.ª série), publicado no Diário da República de 27 de Abril de 2005:
 
-Nome - Pedro Manuel Pereira Pinto Correia;
+Nome - [nome];
 
 Lugar de origem - CGD - Caixa Geral de Depósitos.
 
 20 - Despacho n.º 9589/2005 (2.ª série), publicado no Diário da República de 29 de Abril de 2005:
 
-Nome - António Alexandre Lopes Gonçalves Melo;
+Nome - [nome];
 
 Lugar de origem - ISCTE - Instituto Superior de Ciências do Trabalho e da Empresa.
 
 21 - Despacho n.º 10 623/2005 (2.ª série), publicado no Diário da República de 12 de Maio de 2005:
 
-Nome - Raul da Fonseca Fernandes Jorge;
+Nome - [nome];
 
 Lugar de origem - Instituto Superior de Agronomia.
 
 22 - Despacho n.º 11 661/2005 (2.ª série), publicado no Diário da República de 25 de Maio de 2005:
 
-Nome - David Manuel Velez Damião;
+Nome - [nome];
 
 Lugar de origem - Ministério dos Negócios Estrangeiros.
 

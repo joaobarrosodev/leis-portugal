@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 1009/2022
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 207, de 26 de outubro de 2022, no [Aviso n.º 20449/2022](https://diariodarepublica.pt/dr/detalhe/aviso/20449-2022-202677643), o n.º 6 do aviso de abertura do concurso a diretor(a) do Agrupamento de Escolas Luís de Sttau Monteiro, Loures, procede-se à seguinte retificação:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 207, de 26 de outubro de 2022, no [Aviso n.º 20449/2022](https://diariodarepublica.pt/dr/detalhe/aviso/20449-2022-202677643), o n.º 6 do aviso de abertura do concurso a diretor(a) do Agrupamento de Escolas [nome], Loures, procede-se à seguinte retificação:
 
 Onde se lê «Os documentos referidos no n.º 6 deverão ser entregues em papel e em suporte eletrónico» deve ler-se «Os documentos referidos no n.º 4 deverão ser entregues em papel e em suporte eletrónico».
 

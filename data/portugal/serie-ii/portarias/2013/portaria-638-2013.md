@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1876994:por
 title: Portaria n.º 638/2013
 short_title: null
-summary: Nomeação, do Capitão-Tenente Pedro Miguel Abrantes Viegas
+summary: Nomeação, do Capitão-Tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 # Portaria n.º 638/2013
 
-Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º, 7.º e 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e do Acordo técnico celebrado entre o Ministério da Defesa da República Portuguesa e o Ministério da Defesa do Reino de Espanha, relativo ao intercâmbio de um oficial entre o Estado-Maior-General das Forças Armadas de Portugal e o Estado-Maior da Defesa de Espanha, assinado em 13 de maio de 2013, nomear o capitão-tenente (22089) Pedro Miguel Abrantes Viegas para o cargo "Oficial Analista", no Estado Mayor de la Defensa, em Madrid, Reino de Espanha.
+Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do General Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º, 7.º e 8.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de novembro, e do Acordo técnico celebrado entre o Ministério da Defesa da República Portuguesa e o Ministério da Defesa do Reino de Espanha, relativo ao intercâmbio de um oficial entre o Estado-Maior-General das Forças Armadas de Portugal e o Estado-Maior da Defesa de Espanha, assinado em 13 de maio de 2013, nomear o capitão-tenente ([número]) [nome] para o cargo "Oficial Analista", no Estado Mayor de la Defensa, em Madrid, Reino de Espanha.
 
 Nos termos do artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de março, a duração normal da missão de serviço correspondente ao exercício deste cargo é de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

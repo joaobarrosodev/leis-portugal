@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 123/2002 - AP. - Por deliberações da Administração Regional de Saúde de Lisboa e Vale do Tejo de 26 de Setembro de 2001 e de 31 de Agosto de 2001 da Administração Regional de Saúde do Centro:
 
-Olga Manuela Caldeira Braga, enfermeira graduada do quadro de pessoal do Subgrupo Hospitalar do Hospital dos Capuchos e Desterro - autorizada a sua requisição para este Hospital, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a 1 de Dezembro de 2001. (Não carecem de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira graduada do quadro de pessoal do Subgrupo Hospitalar do Hospital dos Capuchos e Desterro - autorizada a sua requisição para este Hospital, ao abrigo do artigo 27.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, em regime de tempo completo, trinta e cinco horas semanais, com efeitos a 1 de Dezembro de 2001. (Não carecem de fiscalização prévia do Tribunal de Contas.)
 
 7 de Dezembro de 2001. - O Administrador-Delegado, Jorge Nobre Mourão.

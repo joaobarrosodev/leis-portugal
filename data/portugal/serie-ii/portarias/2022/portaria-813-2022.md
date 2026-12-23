@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 813/2022
 
-A Escola Primária do Bairro de São Miguel, projetada por Ruy Jervis d'Athouguia, constitui uma obra pioneira na implantação da arquitetura moderna no país, desenvolvida segundo os princípios racionalistas do Movimento Moderno e os modelos psicossociológicos centrados no desenvolvimento integrado e harmonioso das crianças.
+A Escola Primária do Bairro de São Miguel, projetada por [nome], constitui uma obra pioneira na implantação da arquitetura moderna no país, desenvolvida segundo os princípios racionalistas do Movimento Moderno e os modelos psicossociológicos centrados no desenvolvimento integrado e harmonioso das crianças.
 
 Destaca-se, antes de mais, a sua relação com o plano urbanístico de Alvalade, complementado pela ligação dos edifícios, e das próprias salas de aula, com os recreios, garantindo um eficaz aproveitamento das potencialidades da luminosidade, da amplitude e da arborização dos espaços exteriores no processo global de aprendizagem.
 

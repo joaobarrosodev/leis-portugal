@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:944666751:por
 title: Deliberação n.º 1406/2025
 short_title: null
-summary: Subdelegação de competências no diretor do Departamento de Proteção contra os Riscos Profissionais, Pedro Miguel
-  de Vilhena de Melo Machado.
+summary: Subdelegação de competências no diretor do Departamento de Proteção contra os Riscos Profissionais, [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1406/2025
 
-1 - No uso dos poderes que me foram conferidos pela [Deliberação n.º 1339/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1339-2025-941565480), do Conselho Diretivo, de 14 de outubro de 2025, publicada no Diário da República, 2.ª série, n.º 204, de 22 de outubro de 2025, e da Deliberação do Conselho Diretivo n.º 1341/2025, de 14 de outubro de 2025, publicada no Diário da República, 2.ª série, n.º 204, de 22 de outubro de 2025, nos termos e ao abrigo do disposto no artigo 46.º do Código do Procedimento Administrativo (CPA), subdelego, com faculdade de subdelegação, no licenciado Pedro Miguel de Vilhena de Melo Machado, Diretor do Departamento de Proteção contra os Riscos Profissionais (DPRP), e desde que sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do Conselho Diretivo, os poderes necessários para a prática dos atos que se destinem a prosseguir as funções enunciadas no artigo 9.º dos Estatutos do ISS, I. P., aprovados pela Portaria n.º 135/2012, de 8 de maio, na sua atual redação, emitindo instruções e efetuando as operações que julgar necessárias e convenientes à boa consecução desses objetivos, designadamente:
+1 - No uso dos poderes que me foram conferidos pela [Deliberação n.º 1339/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao/1339-2025-941565480), do Conselho Diretivo, de 14 de outubro de 2025, publicada no Diário da República, 2.ª série, n.º 204, de 22 de outubro de 2025, e da Deliberação do Conselho Diretivo n.º 1341/2025, de 14 de outubro de 2025, publicada no Diário da República, 2.ª série, n.º 204, de 22 de outubro de 2025, nos termos e ao abrigo do disposto no artigo 46.º do Código do Procedimento Administrativo (CPA), subdelego, com faculdade de subdelegação, no licenciado [nome], Diretor do Departamento de Proteção contra os Riscos Profissionais (DPRP), e desde que sejam observados os condicionalismos legais, os regulamentos aplicáveis e as orientações técnicas do Conselho Diretivo, os poderes necessários para a prática dos atos que se destinem a prosseguir as funções enunciadas no artigo 9.º dos Estatutos do ISS, I. P., aprovados pela Portaria n.º 135/2012, de 8 de maio, na sua atual redação, emitindo instruções e efetuando as operações que julgar necessárias e convenientes à boa consecução desses objetivos, designadamente:
 
 1.1 - Emitir instruções visando a boa consecução dos objetivos do Departamento, mormente para a aplicação de procedimentos e a definição de circuitos administrativos que visem a uniformização e modernização do sistema no respetivo âmbito funcional;
 

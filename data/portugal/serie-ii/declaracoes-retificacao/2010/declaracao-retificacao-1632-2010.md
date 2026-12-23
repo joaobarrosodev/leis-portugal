@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 Declaração de rectificação n.º 1632/2010
 
-Por ter saído com inexactidão o aviso n.º 14 617/2010, respeitante ao procedimento concursal para o preenchimento de um posto de trabalho na carreira e categoria de técnico superior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Julho de 2010, rectifica-se que onde se lê «Presidente: Isabel Maria Alves Pires, Técnica Superior, Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra» deve ler-se «Presidente - Isabel Maria Alves Pires, técnica superior, ARSLVT, I. P., serviços de âmbito regional - DSP».
+Por ter saído com inexactidão o aviso n.º 14 617/2010, respeitante ao procedimento concursal para o preenchimento de um posto de trabalho na carreira e categoria de técnico superior, do mapa de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra, publicado no Diário da República, 2.ª série, n.º 142, de 23 de Julho de 2010, rectifica-se que onde se lê «Presidente: [nome], Técnica Superior, Agrupamento de Centros de Saúde da Grande Lisboa VIII - Sintra-Mafra» deve ler-se «Presidente - [nome], técnica superior, ARSLVT, I. P., serviços de âmbito regional - DSP».
 
 3 de Agosto de 2010. - O Presidente do Conselho Directivo, Rui Gentil de Portugal e Vasconcelos Fernandes.
 

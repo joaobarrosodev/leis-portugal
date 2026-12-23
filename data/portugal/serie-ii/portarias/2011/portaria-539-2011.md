@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,34 +96,34 @@ Manda o Chefe do Estado-Maior da Força Aérea, que os militares destinados ao r
 
 TPAA:
 
-ASPOFG TPAA 136682 D, Raquel Verónica Fontes Quintas, CA.
+ASPOFG TPAA [número] D, [nome], CA.
 
-ASPOFG TPAA 136669 G, Tiago André Teixeira de Magalhães, DGMFA.
+ASPOFG TPAA [número] G, [nome], DGMFA.
 
-ASPOFG TPAA 136666 B, Hélder José Marques Pinto, CFMTFA.
+ASPOFG TPAA [número] B, [nome], CFMTFA.
 
-ASPOFG TPAA 136665 D, João Guilherme Jesus de Oliveira, CFMTFA.
+ASPOFG TPAA [número] D, [nome], CFMTFA.
 
-ASPOFG TPAA 136637 J, Francisco Duarte Nunes Ramos, DINST.
+ASPOFG TPAA [número] J, [nome], DINST.
 
-ASPOFG TPAA 136660 C, Charles Pereira Nogueira, CRFA.
+ASPOFG TPAA [número] C, [nome], CRFA.
 
-ASPOFG TPAA 136662 K, Ângelo Daniel Vale da Silva Valente de Pinho, BA5.
+ASPOFG TPAA [número] K, [nome], BA5.
 
-ASPOFG TPAA 136671 J, Ana Cátia Pereira da Silva Jorge, CFMTFA.
+ASPOFG TPAA [número] J, [nome], CFMTFA.
 
-ASPOFG TPAA 136668 J, Styvan Cyril Gonçalves Fernandes, AT1.
+ASPOFG TPAA [número] J, [nome], AT1.
 
-ASPOFG TPAA 136659 K, André Jorge Albino Mota, CFMTFA.
+ASPOFG TPAA [número] K, [nome], CFMTFA.
 
-ASPOFG TPAA 136734 L, Carlos Manuel Martins Pacheco, CFMTFA.
+ASPOFG TPAA [número] L, [nome], CFMTFA.
 
-ASPOFG TPAA 136661 A, Carla Sofia Carvalho Lameira, CFMTFA.
+ASPOFG TPAA [número] A, [nome], CFMTFA.
 
-ASPOFG TPAA 136667 L, Patrícia Susana da Silva Frias, BA11.
+ASPOFG TPAA [número] L, [nome], BA11.
 
 Contam a antiguidade e os efeitos administrativos desde 25 de Julho de 2009.
 
-7 de Maio de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, Carlos José Tia, TGEN/PILAV.
+7 de Maio de 2010. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 204659578

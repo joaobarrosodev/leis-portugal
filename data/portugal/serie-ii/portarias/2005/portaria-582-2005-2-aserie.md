@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Assim:
 
 Manda o Governo, pela Secretária de Estado do Tesouro e Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município da Figueira da Foz da casa florestal das Cruzinhas, n.º D-162, que se encontra inscrita na matriz predial urbana da freguesia de Quiaios sob o artigo 2531, descrita na 1.ª Conservatória do Registo Predial da Figueira da Foz na ficha n.º 7670/20050217 e registada, a favor do Estado Português, pela inscrição G.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município da Figueira da Foz da casa florestal das Cruzinhas, n.º D-162, que se encontra inscrita na matriz predial urbana da freguesia de Quiaios sob o artigo [número], descrita na 1.ª Conservatória do Registo Predial da Figueira da Foz na ficha n.º 7670/20050217 e registada, a favor do Estado Português, pela inscrição G.
 
 2.º Reconhecer o interesse público da cessão, uma vez que o imóvel se destina à instalação do Centro de Coordenação Florestal do Serviço Municipal de Protecção Civil.
 

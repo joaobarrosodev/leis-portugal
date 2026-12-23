@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:201089815:por
 title: Deliberação n.º 989/2022
 short_title: null
-summary: Designação do Dr. Paulo Ilídio dos Santos Paiva como presidente da Comissão Nacional de Farmácia e Terapêutica (CNFT)
+summary: Designação do Dr. [nome] como presidente da Comissão Nacional de Farmácia e Terapêutica (CNFT)
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,10 +117,10 @@ Atendendo a que um dos membros da CNFT, o presidente da mesma, passou a exercer 
 
 Assim, ao abrigo do disposto nos n.º 4 do [Despacho n.º 1729/2017](https://diariodarepublica.pt/dr/detalhe/despacho/1729-2017-106509261), publicado no Diário da República, 2.ª série, n.º 39, de 23 de fevereiro de 2017, o Conselho Diretivo do INFARMED, l. P. delibera o seguinte:
 
-1 - É designado Presidente da CNFT o Dr. Paulo Ilídio dos Santos Paiva, médico, Presidente da Comissão de Farmácia e Terapêutica do Centro Hospitalar Universitário do Porto, E. P. E., mantendo-se como VicePresidente a Dr.ª Nadine de Jesus Pinto Ribeiro Ferrão Gonçalves, farmacêutica, membro da Comissão de Farmácia e Terapêutica da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
+1 - É designado Presidente da CNFT o Dr. [nome], médico, Presidente da Comissão de Farmácia e Terapêutica do Centro Hospitalar Universitário do Porto, E. P. E., mantendo-se como VicePresidente a Dr.ª [nome], farmacêutica, membro da Comissão de Farmácia e Terapêutica da Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P.
 
 2 - A presente Deliberação produz efeitos a partir do dia seguinte ao da sua publicação.
 
-11 de agosto de 2022. - O Conselho Diretivo do INFARMED, I. P.: Rui Santos Ivo - Carlos Lima Alves - Erica Viegas.
+11 de agosto de 2022. - O Conselho Diretivo do INFARMED, I. P.: [nome] - [nome] - [nome].
 
 315675553

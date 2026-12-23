@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3412625:por
 title: Despacho (extracto) n.º 1154/2009
 short_title: null
-summary: Promoção, independentemente de concurso, do vigilante-recepcionista Paulo Jorge Bento Alves
+summary: Promoção, independentemente de concurso, do vigilante-recepcionista [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Despacho (extracto) n.º 1154/2009
 
-Por meu despacho de 26/12/2008 e nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, determino a promoção, em reconhecimento de excelência, independentemente de concurso, do vigilante-recepcionista de 2.ª classe Paulo Jorge Bento Alves na categoria de vigilante-recepcionista de 1.ª classe, carreira de vigilante-recepcionista, do quadro de pessoal do Museu Monográfico de Conímbriga, com efeitos a 1 de Julho de 2008.
+Por meu despacho de 26/12/2008 e nos termos da alínea b) do n.º 3 do artigo 15.º da [Lei n.º 10/2004](https://diariodarepublica.pt/dr/detalhe/lei/10-2004-541273), de 22 de Março, determino a promoção, em reconhecimento de excelência, independentemente de concurso, do vigilante-recepcionista de 2.ª classe [nome] na categoria de vigilante-recepcionista de 1.ª classe, carreira de vigilante-recepcionista, do quadro de pessoal do Museu Monográfico de Conímbriga, com efeitos a 1 de Julho de 2008.
 
 26 de Dezembro de 2008. - O Director, Manuel Bairrão Oleiro.

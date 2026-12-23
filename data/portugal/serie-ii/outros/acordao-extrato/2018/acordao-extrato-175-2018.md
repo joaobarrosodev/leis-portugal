@@ -30,7 +30,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,7 +122,7 @@ b) Julgar improcedentes os recursos interpostos pela Autoridade Tributária e Ad
 
 Custas devidas pela recorrente Autoridade Tributária e Aduaneira, fixando-se a taxa de justiça em 25 UC's, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 303/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-1998-235931), de 7 de outubro. Lisboa, 5 de abril de 2018
 
-Lisboa, 5 de abril de 2018. - Joana Fernandes Costa - Gonçalo Almeida Ribeiro (com declaração) - Maria José Rangel de Mesquita - João Pedro Caupers.
+Lisboa, 5 de abril de 2018. - [nome] - [nome] (com declaração) - [nome] - [nome].
 
 Texto integral do Acórdão disponível no sítio eletrónico do Tribunal Constitucional:
 

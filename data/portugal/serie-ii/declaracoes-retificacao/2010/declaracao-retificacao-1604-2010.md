@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1604/2010
 
-No aviso n.º 10 842/2010, publicado no Diário da República, 2.ª série, n.º 126, de 1 de Julho de 2010, e relativamente à delegação de competências do Dr. Nuno Manuel Peres Franco Caiado, rectifica-se o seguinte:
+No aviso n.º 10 842/2010, publicado no Diário da República, 2.ª série, n.º 126, de 1 de Julho de 2010, e relativamente à delegação de competências do Dr. [nome], rectifica-se o seguinte:
 
 Onde se lê «f) Assegurar a uniformização de procedimentos em Centro Educativo, quanto às autorizações de deslocação em serviço em território nacional, bem como quanto às autorizações do processamento dos correspondentes abonos ou despesas e pagamento das ajudas de custo a que haja lugar, antecipadas ou não, para superior decisão da Subdirector-Geral, Luís António Vaz do Couto» deve ler-se «f) Autorizar as deslocações em serviço em território nacional, bem como o processamento dos correspondentes abonos ou despesas e pagamento das ajudas de custo a que haja lugar, antecipadas ou não, dos trabalhadores da Vigilância Electrónica.».
 

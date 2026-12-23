@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1268963:por
 title: Deliberação n.º 1694/2012
 short_title: null
-summary: Delegação e subdelegação de competências do conselho diretivo do IGFSS, I. P., no vogal licenciado Rui Manuel Freitas
-  Corrêa de Mello
+summary: Delegação e subdelegação de competências do conselho diretivo do IGFSS, I. P., no vogal licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +92,7 @@ validation:
 
 # Deliberação n.º 1694/2012
 
-Nos termos do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação conferida pela Lei n.º 123/2012, de 20 de junho, bem como as constantes do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, que aprovou a orgânica do Instituto de Gestão Financeira da Segurança Social, I. P., e das competências subdelegadas por despacho n.º 14588/2012, de 6 de outubro, do Secretário de Estado da Solidariedade e da Segurança Social, publicado no Diário da República n.º 218, 2.ª série, de 12 de novembro de 2012, o conselho diretivo do mesmo instituto delibera delegar e subdelegar no membro do conselho diretivo responsável pelo Departamento de Gestão da Dívida, licenciado Rui Manuel Freitas Corrêa de Mello, a competência para a prática dos seguintes atos, sem prejuízo do poder de avocação:
+Nos termos do disposto nos artigos 35.º e 36.º do Código do Procedimento Administrativo, e no âmbito das competências próprias constantes do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, na redação conferida pela Lei n.º 123/2012, de 20 de junho, bem como as constantes do [Decreto-Lei n.º 84/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884), de 30 de março, que aprovou a orgânica do Instituto de Gestão Financeira da Segurança Social, I. P., e das competências subdelegadas por despacho n.º 14588/2012, de 6 de outubro, do Secretário de Estado da Solidariedade e da Segurança Social, publicado no Diário da República n.º 218, 2.ª série, de 12 de novembro de 2012, o conselho diretivo do mesmo instituto delibera delegar e subdelegar no membro do conselho diretivo responsável pelo Departamento de Gestão da Dívida, licenciado [nome], a competência para a prática dos seguintes atos, sem prejuízo do poder de avocação:
 
 1 - Rescindir os acordos resultantes de regularização de dívidas autorizados, independentemente do seu valor.
 

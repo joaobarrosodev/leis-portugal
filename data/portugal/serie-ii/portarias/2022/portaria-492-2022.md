@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182679752:por
 title: Portaria n.º 492/2022
 short_title: null
-summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Coronel Fernando Agostinho Almeida da Rocha
+summary: Louvor e concessão da Medalha de Serviços Distintos, de grau ouro, ao Coronel [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ validation:
 
 # Portaria n.º 492/2022
 
-Louvo o 111615-A, Coronel Piloto Aviador, Fernando Agostinho Almeida da Rocha, pela forma muito competente, dedicada e proficiente como desempenhou as funções de assessor militar no meu Gabinete, assegurando de forma eficiente a ligação à Força Aérea.
+Louvo o [número], Coronel Piloto Aviador, [nome], pela forma muito competente, dedicada e proficiente como desempenhou as funções de assessor militar no meu Gabinete, assegurando de forma eficiente a ligação à Força Aérea.
 
-Oficial dotado de uma sólida cultura geral e profundo conhecedor da estrutura e meios da Força Aérea, o Coronel Agostinho Rocha distinguiu-se no acompanhamento dos processos relacionados com este ramo das Forças Armadas, pela permanente e elevada competência técnico-profissional, pela apresentação de competentes e bem fundamentados pareceres, contribuindo assim, de forma isenta, cuidada e oportuna, com a sua experiência, inteligência e saber, para os respetivos processos de decisão.
+Oficial dotado de uma sólida cultura geral e profundo conhecedor da estrutura e meios da Força Aérea, o Coronel [nome] distinguiu-se no acompanhamento dos processos relacionados com este ramo das Forças Armadas, pela permanente e elevada competência técnico-profissional, pela apresentação de competentes e bem fundamentados pareceres, contribuindo assim, de forma isenta, cuidada e oportuna, com a sua experiência, inteligência e saber, para os respetivos processos de decisão.
 
 No âmbito da sua atividade de ligação à Força Aérea e a outras entidades externas, como por exemplo a Agência para a Gestão Integrada de Fogos Rurais ou a Autoridade Nacional de Emergência e Proteção Civil, é também de referir a sua capacidade de iniciativa e a capacidade de promover consensos e equilíbrios, que permitiram obter informação em tempo e com qualidade, para que as decisões fossem tomadas de forma oportuna e com clareza, colaborando, assim, para a promoção da eficácia da ação governativa na área da Defesa Nacional.
 
 Foi notório o seu bom senso e ponderação, o conhecimento de muitas e diversificadas matérias a cargo do meu Gabinete e ainda o seu espírito de missão, permitindo-lhe afirmar-se como uma referência de dinamismo, capacidade de organização, responsabilidade e vontade de bem servir. Destaca-se o acompanhamento atento da missão confiada à Força Aérea de comando e gestão centralizados dos meios aéreos de combate a incêndios florestais, a aquisição de sistemas de aeronaves não tripuladas, a locação pela Força Aérea de meios aéreos e a aquisição de serviços relativos à operação, manutenção e gestão da aeronavegabilidade dos meios próprios do Estado para o dispositivo de ataque inicial a empenhar no dispositivo especial de combate a incêndios rurais.
 
-Ao longo do seu desempenho de funções no meu Gabinete, o Coronel Agostinho Rocha demonstrou ser um militar de sublime postura institucional e integridade, pautando a sua atitude por um elevadíssimo sentido de missão, apurado bom senso, sentido do dever, espírito de disciplina e de obediência, lealdade e honestidade, salvaguardando, em todas as circunstâncias, os interesses das Forças Armadas, da Defesa Nacional e do seu País.
+Ao longo do seu desempenho de funções no meu Gabinete, o Coronel [nome] demonstrou ser um militar de sublime postura institucional e integridade, pautando a sua atitude por um elevadíssimo sentido de missão, apurado bom senso, sentido do dever, espírito de disciplina e de obediência, lealdade e honestidade, salvaguardando, em todas as circunstâncias, os interesses das Forças Armadas, da Defesa Nacional e do seu País.
 
-Pelo extraordinário conjunto de qualidades pessoais e profissionais reveladas, o brio profissional, o permanente exemplo que constituiu para todos os que com ele trabalharam, louvo o Coronel Fernando Agostinho Almeida da Rocha, sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
+Pelo extraordinário conjunto de qualidades pessoais e profissionais reveladas, o brio profissional, o permanente exemplo que constituiu para todos os que com ele trabalharam, louvo o Coronel [nome], sendo de toda a justiça considerar extraordinários, relevantes e distintíssimos os altos serviços prestados no meu Gabinete, tendo deles resultado honra e lustre para as Forças Armadas, para o Ministério da Defesa Nacional e para o País.
 
-Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao 111615-A, Coronel Piloto Aviador Fernando Agostinho Almeida da Rocha.
+Assim, nos termos da competência que me é conferida pelo n.º 1 do artigo 34.º, atento o disposto nos artigos 13.º e 14.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha de Serviços Distintos, de grau ouro, ao [número], Coronel Piloto Aviador [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

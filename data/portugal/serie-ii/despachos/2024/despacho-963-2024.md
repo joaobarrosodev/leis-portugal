@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,13 +85,13 @@ validation:
 
 # Despacho n.º 963/2024
 
-Por decisão do Presidente, Vice-presidente e Vogal do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., Dr. Carlos Nunes, Dr.ª Maria Clara Castro e Paula Duarte, respetivamente, no âmbito de competência subdelegada, foi autorizada a concessão de equiparação o bolseiro, no País, aos profissionais abaixo mencionados:
+Por decisão do Presidente, Vice-presidente e Vogal do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., Dr. [nome], Dr.ª [nome], respetivamente, no âmbito de competência subdelegada, foi autorizada a concessão de equiparação o bolseiro, no País, aos profissionais abaixo mencionados:
 
 | Nome do profissional | Grupo profissional | Local de trabalho | Despachos<br>de autorização | Período<br>da ausência | Regime de trabalho (PNT) | Área e Instituição de Formação |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
-| Carla Amorim Pinho... | Enfermeira... | ACES Entre Douro e Vouga I -Feira/Arouca. | 20/12/2023 | 11-09-2023<br>a 31/07/2024 | Tempo parcial de 21 horas semanais. | Realização do Curso de Doutoramento em Enfermagem, promovido pela Universidade de Coimbra. |
-| Marlene Isabel Moreda Fernandes... | Assistente Técnico. | ACES Douro II - Douro Sul. | 23/11/2023 | 23-10-2023<br>a 30-06-2024 | Tempo parcial de 18 horas semanais. | Realização do Estágio da Licenciatura em Serviço Social, promovido pelo Instituto Politécnico de Viseu - Tecnologia e Gestão de Lamego. |
+| [nome]... | Enfermeira... | ACES Entre Douro e Vouga I -Feira/Arouca. | 20/12/2023 | 11-09-2023<br>a 31/07/2024 | Tempo parcial de 21 horas semanais. | Realização do Curso de Doutoramento em Enfermagem, promovido pela Universidade de Coimbra. |
+| [nome]... | Assistente Técnico. | ACES Douro II - Douro Sul. | 23/11/2023 | 23-10-2023<br>a 30-06-2024 | Tempo parcial de 18 horas semanais. | Realização do Estágio da Licenciatura em Serviço Social, promovido pelo Instituto Politécnico de Viseu - Tecnologia e Gestão de Lamego. |
 
 2024-01-16. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

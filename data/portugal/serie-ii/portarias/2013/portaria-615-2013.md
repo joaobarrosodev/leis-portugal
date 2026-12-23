@@ -3,10 +3,9 @@ schema_version: '1.0'
 id: pt:dre:2529172:por
 title: Portaria n.º 615/2013
 short_title: null
-summary: Classifica como conjunto de interesse público o Conjunto constituído pelo Palace Hotel da Curia, Chalet Navega ou
-  Chalet das Rosas, Capela da Senhora do Livramento, Piscina Paraíso, garagem e jardins envolventes, na Avenida dos Plátanos,
-  na Curia, freguesia de Tamengos, concelho de Anadia, distrito de Aveiro, e fixa a zona especial de proteção do referido
-  conjunto
+summary: Classifica como conjunto de interesse público o Conjunto constituído pelo Palace Hotel da Curia, [nome] ou Chalet
+  das Rosas, Capela da Senhora do Livramento, [nome], garagem e jardins envolventes, na Avenida dos Plátanos, na Curia, freguesia
+  de Tamengos, concelho de Anadia, distrito de Aveiro, e fixa a zona especial de proteção do referido conjunto
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -28,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +105,13 @@ validation:
 
 O Palace Hotel da Curia é o mais emblemático edifício do concelho da Anadia, e um dos mais notáveis do país à data da sua inauguração, disponibilizando uma série de equipamentos que conjugavam o lazer e as atrações mundanas com uma vertente medicinal, ligada às vizinhas termas da Curia, constituindo uma das mais interessantes obras de hotelaria com vertente termal existentes em Portugal e fazendo parte de um grupo hoteleiro que integra vários imóveis de grande interesse patrimonial, como o Palace Hotel do Buçaco ou o Hotel Astória, em Coimbra.
 
-O edifício atual, construído entre 1922 e 1926, resultou da ampliação de um estabelecimento anterior, então remodelado pelo arquiteto Manuel Joaquim Norte Júnior, e do qual se conservou a fachada, composta por um corpo central reentrante terminando numa composição formada por um duplo frontão circular entre pilares e flanqueada por torreões, refletindo bem o gosto da década de 1920 e o estilo festivo e luxuoso da burguesia de então. A monumentalidade do edifício impõe-se não apenas no exterior, mas também nos espaços internos, com amplos vestíbulo e salões, galeria de lojas, barbearia e tabacaria, nos quais ainda se conserva o célebre ascensor de madeira e vidro biselado com proteções de ferro forjado desenhadas pelo próprio Norte Júnior.
+O edifício atual, construído entre 1922 e 1926, resultou da ampliação de um estabelecimento anterior, então remodelado pelo arquiteto [nome], e do qual se conservou a fachada, composta por um corpo central reentrante terminando numa composição formada por um duplo frontão circular entre pilares e flanqueada por torreões, refletindo bem o gosto da década de 1920 e o estilo festivo e luxuoso da burguesia de então. A monumentalidade do edifício impõe-se não apenas no exterior, mas também nos espaços internos, com amplos vestíbulo e salões, galeria de lojas, barbearia e tabacaria, nos quais ainda se conserva o célebre ascensor de madeira e vidro biselado com proteções de ferro forjado desenhadas pelo próprio Norte Júnior.
 
-Do conjunto edificado fazem ainda parte o Chalet Navega ou Chalet das Rosas, a primeira construção ali realizada, sob projeto do arquiteto Rafael Duarte de Melo, igualmente autor, em parceria com Deolindo Vieira, do primitivo hotel, bem como a garagem e os grandiosos jardins à francesa, de grande riqueza natural, a Piscina-Praia Paraíso, obra do arquiteto Raúl Martins executada pelo engenheiro José Bélard da Fonseca, e uma capela dedicada a Nossa Senhora do Livramento.
+Do conjunto edificado fazem ainda parte o [nome] ou Chalet das Rosas, a primeira construção ali realizada, sob projeto do arquiteto [nome], igualmente autor, em parceria com [nome], do primitivo hotel, bem como a garagem e os grandiosos jardins à francesa, de grande riqueza natural, a [nome], obra do arquiteto [nome] executada pelo engenheiro [nome], e uma capela dedicada a Nossa Senhora do Livramento.
 
 O arquiteto traduziu neste projeto o compromisso que caracteriza boa parte das suas obras, ou seja, a articulação entre a tradição académica eclética e a linguagem Arte Nova então em voga, presente essencialmente a nível decorativo, a par com o geometrismo indicativo de uma incursão no estilo Art Déco. Na piscina, a primeira de dimensões olímpicas feita em Portugal, imitando um deck de navio, surgem já linhas arquitetónicas modernistas.
 
-A classificação do Conjunto constituído pelo Palace Hotel da Curia, Chalet Navega ou Chalet das Rosas, Capela da Senhora do Livramento, Piscina Paraíso, garagem e jardins envolventes reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
+A classificação do Conjunto constituído pelo Palace Hotel da Curia, [nome] ou Chalet das Rosas, Capela da Senhora do Livramento, [nome], garagem e jardins envolventes reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica, urbanística e paisagística, e à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva.
 
 A zona especial de proteção (ZEP) tem em consideração a envolvente do conjunto, incluindo o edificado com interesse patrimonial ainda existente, bem como as restantes áreas detendo estreitas ligações de proximidade, nomeadamente campos agrícolas relacionados com a quinta. A sua fixação visa assegurar as perspetivas de contemplação e o contexto espacial dos imóveis, bem como os pontos de vista que constituem a bacia visual na qual se integram.
 
@@ -124,7 +125,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo 1.º — Classificação
 
-É classificado como conjunto de interesse público o Conjunto constituído pelo Palace Hotel da Curia, Chalet Navega ou Chalet das Rosas, Capela da Senhora do Livramento, Piscina Paraíso, garagem e jardins envolventes, na Avenida dos Plátanos, na Curia, freguesia de Tamengos, concelho de Anadia, distrito de Aveiro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
+É classificado como conjunto de interesse público o Conjunto constituído pelo Palace Hotel da Curia, [nome] ou Chalet das Rosas, Capela da Senhora do Livramento, [nome], garagem e jardins envolventes, na Avenida dos Plátanos, na Curia, freguesia de Tamengos, concelho de Anadia, distrito de Aveiro, conforme planta constante do anexo à presente portaria, da qual faz parte integrante.
 
 ###### Artigo 2.º — Zona especial de proteção
 

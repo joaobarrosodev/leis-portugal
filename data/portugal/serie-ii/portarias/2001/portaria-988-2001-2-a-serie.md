@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,7 +101,7 @@ validation:
 
 Portaria n.º 988/2001 (2.ª série). - Considerando o preceituado na alínea a) do n.º 2 e nos n.os 6, 7 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho;
 
-Considerando que a licenciada Maria Edetilde Gomes Pinheiro Mendes da Costa vem desempenhando funções dirigentes desde 20 de Outubro de 1993, exercendo à data funções como directora de serviços do Instituto de Gestão Informática e Financeira da Saúde reúne os requisitos legais para o acesso à categoria de assessora principal, tendo requerido ao abrigo do preceituado no n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a respectiva criação de lugar:
+Considerando que a licenciada [nome] vem desempenhando funções dirigentes desde 20 de Outubro de 1993, exercendo à data funções como directora de serviços do Instituto de Gestão Informática e Financeira da Saúde reúne os requisitos legais para o acesso à categoria de assessora principal, tendo requerido ao abrigo do preceituado no n.º 7 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a respectiva criação de lugar:
 
 Manda o Governo, pelos Ministros da Saúde e da Reforma do Estado e da Administração Pública, o seguinte:
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,29 +94,29 @@ No ponto XII «Constituição do júri», onde se lê:
 
 «Vogais:
 
-Doutora Isabel de Sá Nogueira, Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutora [nome], Professora Catedrática da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Luís Manuel Morgado Tavares, Professor Catedrático, Faculdade de Medicina Veterinária da Universidade de Lisboa.
+Doutor [nome], Professor Catedrático, Faculdade de Medicina Veterinária da Universidade de Lisboa.
 
-Doutora Maria de São José Garcia Alexandre, Professora Catedrática Aposentada da Faculdade de Farmácia da Universidade do Porto
+Doutora [nome], Professora Catedrática Aposentada da Faculdade de Farmácia da Universidade do Porto
 
-Doutora Maria Beatriz da Silva Lima, Professora Catedrática da Faculdade de Farmácia da Universidade de Lisboa.
+Doutora [nome], Professora Catedrática da Faculdade de Farmácia da Universidade de Lisboa.
 
-Doutor João Manuel Braz Gonçalves, Professor Catedrático da Faculdade de Farmácia da Universidade de Lisboa.»
+Doutor [nome], Professor Catedrático da Faculdade de Farmácia da Universidade de Lisboa.»
 
 deve ler-se:
 
 «Vogais:
 
-Doutora Isabel de Sá Nogueira, professora catedrática da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade Nova de Lisboa;
+Doutora [nome], professora catedrática da Faculdade de Ciências e Tecnologia/NOVA School of Science and Technology da Universidade Nova de Lisboa;
 
-Doutor Nuno Eduardo Moura dos Santos da Costa Taveira, professor catedrático do Instituto Universitário Egas Moniz;
+Doutor [nome], professor catedrático do Instituto Universitário Egas Moniz;
 
-Doutora Maria de São José Garcia Alexandre, professora catedrática aposentada da Faculdade de Farmácia da Universidade do Porto;
+Doutora [nome], professora catedrática aposentada da Faculdade de Farmácia da Universidade do Porto;
 
-Doutora Maria Beatriz da Silva Lima, professora catedrática da Faculdade de Farmácia da Universidade de Lisboa;
+Doutora [nome], professora catedrática da Faculdade de Farmácia da Universidade de Lisboa;
 
-Doutor João Manuel Braz Gonçalves, professor catedrático da Faculdade de Farmácia da Universidade de Lisboa.»
+Doutor [nome], professor catedrático da Faculdade de Farmácia da Universidade de Lisboa.»
 
 2 de dezembro de 2022. - A Diretora, Prof.ª Doutora Maria Beatriz da Silva Lima.
 

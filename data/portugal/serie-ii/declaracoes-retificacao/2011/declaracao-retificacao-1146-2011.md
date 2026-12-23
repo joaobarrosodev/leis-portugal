@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ Vogais:
 
 [...]
 
-Doutor Francisco José Zarco Carneiro Chaves, professor catedrático da Faculdade de Medicina da Universidade do Porto.»
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade do Porto.»
 
 deve ler-se:
 
@@ -106,7 +108,7 @@ Vogais:
 
 [...]
 
-Doutor José Agostinho Marques Lopes, professor catedrático da Faculdade de Medicina da Universidade do Porto.»
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade do Porto.»
 
 Constituição do júri:
 
@@ -114,23 +116,23 @@ Constituição do júri:
 
 Vogais:
 
-Doutor Antero Manuel Guimarães da Palma Carlos, professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Lisboa.
 
-Doutor José Agostinho Marques Lopes, professor catedrático da Faculdade de Medicina da Universidade do Porto.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade do Porto.
 
-Doutor João Francisco Martins Correia, professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
+Doutor [nome], professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Doutor Armando Lopes Porto, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutor Dinis da Silva Freitas, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutor Luís Augusto Pires da Costa Providência, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutora Maria Helena Saldanha Domingues Freire de Oliveira, professora catedrática da Faculdade de Medicina da Universidade de Coimbra.
+Doutora [nome], professora catedrática da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutor Mário da Silva Freitas, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.
 
-Doutor António Abel Garcia Meliço Silvestre, professor catedrático da Faculdade de Medicina da Universidade de Coimbra.»
+Doutor [nome], professor catedrático da Faculdade de Medicina da Universidade de Coimbra.»
 
 7 de Julho de 2011. - O Reitor, João Gabriel Silva.
 

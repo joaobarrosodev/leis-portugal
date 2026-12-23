@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -252,7 +254,7 @@ Zona/Nível II: Pico da Pedra, Rabo de Peixe e Calhetas - 45 euros;
 
 Zona/Nível III: Santa Bárbara, Ribeirinha, Maia e Porto Formoso - 35 euros
 
-Zona/Nível IV: Lomba da Maia, S. Brás, Lomba de S. Pedro, Fenais da Ajuda - 20 euros
+Zona/Nível IV: Lomba da Maia, S. Brás, [nome], Fenais da Ajuda - 20 euros
 
 3 - Cálculo do valor de C2 em euros - quando a operação de loteamento preveja a criação de lotes cujas construções a edificar criem servidões e acessibilidades diretas para arruamento(s) existente(s), devidamente pavimentado(s) e infraestruturado(s), será devida uma compensação a pagar ao Município, que resulta da seguinte fórmula:
 
@@ -458,7 +460,7 @@ j) Qualquer entidade coletiva ou individual, relativamente a inumações ou exum
 
 k) As inscrições nos passeios, de calçada ou joga, desde que resultem em embelezamento da Cidade.
 
-9 - Poderão requerer redução até 50 % do valor das taxas aplicáveis as pessoas singulares, nomeadamente Mordomos das Festas de Espírito Santo e até 75 % os proprietários de recintos itinerantes e improvisados, pelas atividades religiosas, culturais, desportivas, profissionais e recreativas que pretendam desenvolver.
+9 - Poderão requerer redução até 50 % do valor das taxas aplicáveis as pessoas singulares, nomeadamente [nome] e até 75 % os proprietários de recintos itinerantes e improvisados, pelas atividades religiosas, culturais, desportivas, profissionais e recreativas que pretendam desenvolver.
 
 10 - As isenções e reduções referidas nos números anteriores, quando não estejam especificamente previstas em lei ou regulamento municipal, serão concedidas por despacho do Presidente da Câmara Municipal, mediante requerimento dos interessados e apresentação de prova da qualidade em que requerem e dos requisitos exigidos para a concessão da isenção ou redução.
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 740-BU/2012
 
-O edifício onde está sedeada a Sociedade de Instrução e Beneficência A Voz do Operário foi projetado em 1912 pelo arquiteto Norte Júnior, ficando as obras concluídas em 1932, quando a instituição era já o mais importante núcleo de instrução primária de Lisboa. O imóvel constitui, hoje em dia, um raro testemunho da utilização do ferro como novo material de construção no início do século XX, e da sua adequação às tipologias de equipamentos de caráter cívico.
+O edifício onde está sedeada a Sociedade de Instrução e Beneficência A Voz do Operário foi projetado em 1912 pelo arquiteto [nome], ficando as obras concluídas em 1932, quando a instituição era já o mais importante núcleo de instrução primária de Lisboa. O imóvel constitui, hoje em dia, um raro testemunho da utilização do ferro como novo material de construção no início do século XX, e da sua adequação às tipologias de equipamentos de caráter cívico.
 
 O projeto carateriza-se pela conjugação entre a necessária funcionalidade do espaço interno e uma certa monumentalidade, bem patente na grande escadaria interior e no salão "nobre", revelando a intencionalidade de engrandecer a arquitetura de cariz social e assistencial, numa altura em que o operariado adquiria crescente expressão política. Do conjunto destacam-se as soluções encontradas para disponibilizar o máximo de superfície útil num terreno exíguo, bem como a ampla utilização do ferro, que permitiu uma ousadia formal visível, desde logo, na fachada eclética e de grande efeito cénico.
 

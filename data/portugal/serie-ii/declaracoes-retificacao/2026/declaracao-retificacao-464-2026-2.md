@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 464/2026/2
 
-Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 58, de 24 de março de 2026, o [Aviso n.º 6523/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/6523-2026-1076045956), de 5 de fevereiro, referente à cessação da mobilidade na carreira/categoria de técnico/a superior da trabalhadora Paula Sofia Magalhães Teixeira Oliveira, procede-se à seguinte retificação:
+Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 58, de 24 de março de 2026, o [Aviso n.º 6523/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/6523-2026-1076045956), de 5 de fevereiro, referente à cessação da mobilidade na carreira/categoria de técnico/a superior da trabalhadora [nome], procede-se à seguinte retificação:
 
 Na parte do Aviso onde se lê «[...] por meu despacho datado de 31 de janeiro de 2026 [...]» deve ler-se «[...] por meu despacho datado de 28 de janeiro de 2026 [...]».
 

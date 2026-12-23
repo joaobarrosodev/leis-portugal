@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1343/2005
 
-Deliberação n.º 1343/2005. - A firma LABESFAL - Laboratórios Almiro, S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos:
+Deliberação n.º 1343/2005. - A firma LABESFAL - [nome], S. A., titular da autorização de introdução no mercado (AIM) dos medicamentos:
 
 Dolacen, Supositórios a 25 mg, concedida em 26 de Maio de 1999, consubstanciada na autorização com o registo n.º 2940294;
 

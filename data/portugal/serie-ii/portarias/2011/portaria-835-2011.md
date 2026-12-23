@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,53 +84,53 @@ validation:
 
 # Portaria n.º 835/2011
 
-Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1, do artigo 167.º, no posto de guarda-marinha da classe de Marinha, a contar de 01 de Outubro de 2011, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas, os seguintes aspirantes do Curso "Comandante Nunes Ribeiro":
+Manda o Chefe do Estado-Maior da Armada, pelo disposto no artigo 240.º do Regulamento da Escola Naval, aprovado pela Portaria 471/86, de 28 de Agosto de 1986, abater ao efectivo do Corpo de Alunos da Escola Naval, e ingressar nos quadros permanentes de acordo com o n.º 1, do artigo 167.º, no posto de guarda-marinha da classe de Marinha, a contar de 01 de Outubro de 2011, de acordo com o artigo 213.º, ambos do Estatuto dos Militares das Forças Armadas, os seguintes aspirantes do Curso "Comandante [nome]":
 
-20106 Rui Miguel Aleixo Miguel Cândido
+[número] [nome]
 
-20906 Tiago José Mendes Lança
+[número] [nome]
 
-20306 Rui Miguel Santos Esteves
+[número] [nome]
 
-24705 Bruno Miguel Ribeiro Resende da Silva
+[número] [nome]
 
-20606 Hugo Daniel Almeida de Melo
+[número] [nome]
 
-24005 Marcos André Patronilho Duarte
+[número] [nome]
 
-21706 João Dos Santos Guerreiro
+[número] [nome]
 
-24006 Tiago Filipe de Carvalho Correia
+[número] [nome]
 
-25105 Luís António Cuco de Jesus
+[número] [nome]
 
-24505 João Manuel Cruz Lourenço
+[número] [nome]
 
-25505 Bruno Miguel Tristão de Brito
+[número] [nome]
 
-23905 Ana Sofia Bouça Junqueiro Vilas
+[número] [nome]
 
-22806 Tiago Filipe Das Chagas Fernandes
+[número] [nome]
 
-25705 Ricardo Alexandre de Sousa Nunes
+[número] [nome]
 
-22906 Vilma Maria Gaspar Amigo
+[número] [nome]
 
-22406 Ângelo Rafael Neves Dias
+[número] [nome]
 
-23006 João Samuel Pereira David
+[número] [nome]
 
-22606 Bruno José da Cunha Teixeira
+[número] [nome]
 
-24506 Marlene Do Nascimento Góis
+[número] [nome]
 
-21906 Renato Pinto Rosa Casimiro Gronita
+[número] [nome]
 
-23606 Cátia Sofia de Jesus Pacheco
+[número] [nome]
 
-23906 Marta Filipa Gonçalves Simões
+[número] [nome]
 
-Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda da 21905 guarda-marinha da classe de Marinha Sofia Alexandre dos Santos.
+Estes militares, uma vez ingressados e tal como vão ordenados, deverão ser colocados na escala de antiguidades do seu posto e classe à esquerda da [número] guarda-marinha da classe de Marinha [nome].
 
 Os vencimentos do novo posto são devidos a partir de 01 de Outubro de 2011, nos termos do n.º 2, do Artigo 68.º, do Estatuto dos Militares das Forças Armadas.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido detetada uma inexatidão no que se refere ao [Despacho n.º 963/202
 
 Onde se lê:
 
-"Marlene Isabel Moreda Fernandes"
+"[nome]"
 
 deve ler-se:
 
-"Marlene Isabel Moreda Gonçalves"
+"[nome]"
 
 15 de março de 2024. - A Vice-Presidente do Conselho Diretivo, Maria Clara Castro.
 

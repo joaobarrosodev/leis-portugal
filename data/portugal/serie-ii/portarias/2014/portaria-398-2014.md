@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -113,7 +115,7 @@ validation:
 
 O Conjunto constituído pela Igreja e Convento de Vilar de Frades, cerca e outros elementos construídos na sua envolvente, encontra-se classificado como monumento nacional (MN), conforme [Decreto n.º 7/2013](https://diariodarepublica.pt/dr/detalhe/decreto/7-2013-260674), publicado no Diário da República, 1.ª série, n.º 87, de 7 de maio.
 
-O mosteiro beneditino de Vilar de Frades, fundado em 566 pelo bispo São Martinho de Dume, reconstruído em 1070 e remodelado a partir do século XVI, ainda conserva um notável portal românico, a par de diversos elementos arquitetónicos e decorativos quinhentistas situados na área edificada e na cerca conventual, dos quais se destacam as obras manuelinas atribuídas a João Lopes o Velho e alguns revestimentos azulejares, talhas e pinturas de grande interesse.
+O mosteiro beneditino de Vilar de Frades, fundado em 566 pelo bispo São Martinho de Dume, reconstruído em 1070 e remodelado a partir do século XVI, ainda conserva um notável portal românico, a par de diversos elementos arquitetónicos e decorativos quinhentistas situados na área edificada e na cerca conventual, dos quais se destacam as obras manuelinas atribuídas a [nome] o Velho e alguns revestimentos azulejares, talhas e pinturas de grande interesse.
 
 O presente diploma define uma zona especial de proteção (ZEP) que tem em consideração a dimensão do conjunto classificado, a implantação dos edifícios na cerca conventual, a sua notável integração paisagística e a topografia envolvente.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 23/2011
 
-Por ter saído com inexactidão no Diário da República, n.º 247, de 23 de Dezembro de 2010, a p. 62213, o aviso (extracto) n.º 26992/2010 (2.ª série), rectifica-se onde se lê «5 de Novembro de 2010. - O Director de Finanças de Elvas, em substituição, Hilário Estêvão Cochicho Modas» deve ler-se «5 de Novembro de 2010. - O Director de Finanças de Évora, em substituição, Hilário Estêvão Cochicho Modas».
+Por ter saído com inexactidão no Diário da República, n.º 247, de 23 de Dezembro de 2010, a p. 62213, o aviso (extracto) n.º 26992/2010 (2.ª série), rectifica-se onde se lê «5 de Novembro de 2010. - O Director de Finanças de Elvas, em substituição, [nome]» deve ler-se «5 de Novembro de 2010. - O Director de Finanças de Évora, em substituição, [nome]».
 
 23 de Novembro de 2010. - A Directora de Serviços, em substituição, Ângela Santos.
 

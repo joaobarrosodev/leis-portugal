@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,6 +84,6 @@ validation:
 
 # Declaração n.º 125/2001 (2.ª série)
 
-Declaração n.º 125/2001 (2.ª série). - Em virtude de ter sido reintegrado no exercício de funções, desde 27 de Outubro de 2000, solicita-se a anulação da declaração (extracto) n.º 260/2000, publicada no Diário da República, 2.ª série, de 18 de Agosto de 2000, respeitante ao agente M/136233, Artur da Silva Ribeiro.
+Declaração n.º 125/2001 (2.ª série). - Em virtude de ter sido reintegrado no exercício de funções, desde 27 de Outubro de 2000, solicita-se a anulação da declaração (extracto) n.º 260/2000, publicada no Diário da República, 2.ª série, de 18 de Agosto de 2000, respeitante ao agente M/[número], [nome].
 
 21 de Fevereiro de 2001. - O Director do Gabinete, Joaquim Mendeiros Pedro.

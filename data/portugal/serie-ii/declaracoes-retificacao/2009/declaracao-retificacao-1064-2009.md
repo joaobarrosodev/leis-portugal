@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2216323:por
 title: Declaração de Rectificação n.º 1064/2009
 short_title: null
-summary: Rectificação da publicação da classificação profissional do docente João Carlos de Noronha Xavier Simões, publicada
-  com inexactidão no Diário da República, 2.ª série, n.º 8, de 13 de Janeiro de 2009
+summary: Rectificação da publicação da classificação profissional do docente [nome], publicada com inexactidão no Diário da
+  República, 2.ª série, n.º 8, de 13 de Janeiro de 2009
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Declaração de rectificação n.º 1064/2009
 
-Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída ao docente João Carlos de Noronha Xavier Simões nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, publicada no Diário da República n.º 8, 2.ª série, de 13 de Janeiro de 2009 ([Despacho n.º 1025/2009](https://diariodarepublica.pt/dr/detalhe/despacho/1025-2009-3412024)), rectifica-se que onde se lê «Grupo de recrutamento 550» deve ler-se «Grupo de recrutamento 540».
+Por terem sido publicados com inexactidão dados relativos à classificação profissional atribuída ao docente [nome] nos termos do disposto no n.º 3 do artigo 14.º do [Decreto-Lei n.º 287/88](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-1988-380135), de 19 de Agosto, com a redacção dada pelo [Decreto-Lei n.º 127/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2000-301017), de 6 de Julho, publicada no Diário da República n.º 8, 2.ª série, de 13 de Janeiro de 2009 ([Despacho n.º 1025/2009](https://diariodarepublica.pt/dr/detalhe/despacho/1025-2009-3412024)), rectifica-se que onde se lê «Grupo de recrutamento 550» deve ler-se «Grupo de recrutamento 540».
 
 7 de Abril de 2009. - O Director-Geral, Jorge Sarmento Morais.
 

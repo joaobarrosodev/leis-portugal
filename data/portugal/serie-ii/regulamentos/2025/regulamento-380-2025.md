@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Sendo necessário proceder a uma revisão do Regulamento Municipal de Atribuiç�
 
 Pretende-se (re)definir um conjunto de critérios cumulativos de acesso às bolsas de estudo, normas criteriosas da sua atribuição e de apreciação das candidaturas, com uma majoração específica para pessoas com necessidades especiais, sem descurar um âmbito mais lato de intervenção quando em causa estejam apenas situações relacionadas com a deslocação do estudante, em atenção às razões acima sumariadas.
 
-Finalmente, considerando a ação meritória de D. José Vieira Alvernaz no apoio a estudantes carenciados/as do concelho, o executivo propõe que o seu nome continue ligado à atribuição de bolsas de estudo.
+Finalmente, considerando a ação meritória de [nome] no apoio a estudantes carenciados/as do concelho, o executivo propõe que o seu nome continue ligado à atribuição de bolsas de estudo.
 
 À luz do atualmente disposto nos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, com a sua atual redação, encontram-se dispensadas quer a audiência de interessados, quer a consulta pública, tendo presente, por um lado, que o presente Regulamento não contempla matéria ou disposições suscetíveis de afetar de modo direto e imediato direitos e interesses legalmente protegidos dos cidadãos; e, de outro lado, que, a matéria que visa concretamente disciplinar entronca numa manifesta liberalidade do Município, que, por natureza, não é suscetível de ser ajustada com o universo potencial de interessados a que se destina, não tendo repercussão negativa ou condicionante sobre direitos e interesses legalmente protegidos dos cidadãos.
 

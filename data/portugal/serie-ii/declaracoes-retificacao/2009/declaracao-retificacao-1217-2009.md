@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ validation:
 
 # Declaração de rectificação n.º 1217/2009
 
-Para os devidos efeitos se torna público que no aviso do concurso externo de ingresso para reserva de recrutamento de estagiários para a carreira de polícia municipal, publicado no Diário da República, 2.ª série, n.º 6, em de 9 de Janeiro de 2009, no n.º 12. onde se lê «foram nomeados Agentes Municipais de 2.ª classe, os candidatos João Pedro da Silva Pinto, Susana Carolina Pereira de Sousa, Carlos Manuel Bessa Oliveira Campos, Cláudia Liliana Santos Costa, Natália Luísa Vasconcelos Pereira e Ângela Marina Azevedo Pinto» deve ler-se «foram contratados por tempo indeterminado, para exercício de funções públicas, nos termos da alínea b) dos n.os 2 e 6 do artigo 117.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), e de acordo com o regime previsto na [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Julho, para ocupação do posto de trabalho correspondente à categoria de agente municipal de 2.ª classe, da carreira de polícia municipal, a que corresponde o índice 199, com a remuneração de (euro) 683,13, constante do mapa de pessoal, os candidatos João Pedro da Silva Pinto, Susana Carolina Pereira de Sousa, Carlos Manuel Bessa Oliveira Campos, Cláudia Liliana Santos Costa, Natália Luísa Vasconcelos Pereira e Ângela Marina Azevedo Pinto».
+Para os devidos efeitos se torna público que no aviso do concurso externo de ingresso para reserva de recrutamento de estagiários para a carreira de polícia municipal, publicado no Diário da República, 2.ª série, n.º 6, em de 9 de Janeiro de 2009, no n.º 12. onde se lê «foram nomeados Agentes Municipais de 2.ª classe, os candidatos [nome], [nome], [nome], [nome], [nome]» deve ler-se «foram contratados por tempo indeterminado, para exercício de funções públicas, nos termos da alínea b) dos n.os 2 e 6 do artigo 117.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), e de acordo com o regime previsto na [Lei n.º 23/2004](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), de 22 de Julho, para ocupação do posto de trabalho correspondente à categoria de agente municipal de 2.ª classe, da carreira de polícia municipal, a que corresponde o índice 199, com a remuneração de (euro) 683,13, constante do mapa de pessoal, os candidatos [nome], [nome], [nome], [nome], [nome]».
 
 (Isento de visto do Tribunal de Contas.)
 

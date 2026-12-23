@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1127124:por
 title: Portaria n.º 53/2013
 short_title: null
-summary: Passagem à reserva do COR TPAA 032120-G, Manuel Pereira
+summary: Passagem à reserva do COR TPAA [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,10 +100,10 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TPAA
 
-COR TPAA ADCN 032120-G Manuel Fernando Matias de Sousa Pereira IASFA
+COR TPAA ADCN [número] [nome]
 
 Conta esta situação desde 30 de dezembro de 2012.
 
-3 de janeiro de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, José Alberto Fangueiro da Mata, MGEN/PILAV.
+3 de janeiro de 2013. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Diretor, [nome], MGEN/PILAV.
 
 206706399

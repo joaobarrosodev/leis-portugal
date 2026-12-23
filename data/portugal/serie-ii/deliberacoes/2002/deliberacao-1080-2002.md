@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 1080/2002. - Por deliberação de 20 de Junho de 2002 do conselho directivo:
 
-Manuel Garcia Tavares Proença e Ana Maria Lopes de Sousa Louro, do quadro de pessoal deste Instituto, Delegação de Castelo Branco - nomeados assistentes administrativos principais do mesmo quadro, remunerados pelo escalão 3, índice 211, ficando com a presente nomeação posicionados no escalão 2, índice 225.
+[nome], do quadro de pessoal deste Instituto, Delegação de Castelo Branco - nomeados assistentes administrativos principais do mesmo quadro, remunerados pelo escalão 3, índice 211, ficando com a presente nomeação posicionados no escalão 2, índice 225.
 
-António dos Santos Chamiço, do quadro de pessoal deste Instituto, Delegação de Castelo Branco - nomeado assistente administrativo principal do mesmo quadro, remunerado pelo escalão 4, índice 225, ficando com a presente nomeação posicionado no escalão 3, índice 235.
+[nome], do quadro de pessoal deste Instituto, Delegação de Castelo Branco - nomeado assistente administrativo principal do mesmo quadro, remunerado pelo escalão 4, índice 225, ficando com a presente nomeação posicionado no escalão 3, índice 235.
 
-Maria Adelaide da Silva Neves L. Henriques, do quadro de pessoal deste Instituto, Delegação de Castelo Branco - nomeada Assistente administrativa principal do mesmo quadro, remunerada pelo escalão 3, índice 211, ficando com a presente nomeação posicionada no escalão 2, índice 225.
+[nome], do quadro de pessoal deste Instituto, Delegação de Castelo Branco - nomeada Assistente administrativa principal do mesmo quadro, remunerada pelo escalão 3, índice 211, ficando com a presente nomeação posicionada no escalão 2, índice 225.
 
-Maria da Piedade Fragueiro Morão Salvado, do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Castelo Branco - nomeada assistente administrativa principal do quadro de pessoal deste Instituto, Delegação de Castelo Branco, remunerada pelo escalão 4, índice 225, ficando com a presente nomeação posicionada no escalão 3, índice 235.
+[nome], do quadro de pessoal do Centro Distrital de Solidariedade e Segurança Social de Castelo Branco - nomeada assistente administrativa principal do quadro de pessoal deste Instituto, Delegação de Castelo Branco, remunerada pelo escalão 4, índice 225, ficando com a presente nomeação posicionada no escalão 3, índice 235.
 
 (Exonerados dos lugares anteriores a partir da aceitação do novo lugar.)
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -139,7 +141,7 @@ Manda o Governo, pelo Ministro do Ambiente e da Ação Climática, ao abrigo dos
 
 4 - Determinar que os montantes previstos para cada um dos anos económicos de 2023, 2024 e 2025 podem ser acrescidos do saldo apurado no ano anterior.
 
-5 - Delegar, na Secretária-Geral Adjunta, Dr.ª Isabel Nico, todas as competências atribuídas ao órgão competente para a decisão de contratar, designadamente a escolha do procedimento, a própria decisão de contratar, a aprovação e retificação das peças do procedimento, a designação e substituição do júri do procedimento, a decisão de adjudicação e a aprovação e retificação da minuta do contrato, nos termos do disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos.
+5 - Delegar, na Secretária-Geral Adjunta, Dr.ª [nome], todas as competências atribuídas ao órgão competente para a decisão de contratar, designadamente a escolha do procedimento, a própria decisão de contratar, a aprovação e retificação das peças do procedimento, a designação e substituição do júri do procedimento, a decisão de adjudicação e a aprovação e retificação da minuta do contrato, nos termos do disposto no n.º 1 do artigo 109.º do Código dos Contratos Públicos.
 
 6 - A presente portaria entra em vigor no dia seguinte ao da sua publicação.
 

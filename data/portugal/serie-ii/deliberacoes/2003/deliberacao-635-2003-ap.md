@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 635/2003 - AP. - Por deliberação do presidente do conselho de administração da Administração Regional de Saúde do Norte de 9 de Abril de 2003:
 
-Isabel Maria Soares Oliveira Nogueira Hora, clínica geral - ratificada a renovação do contrato de trabalho a termo certo, com efeitos a partir de 1 de Dezembro de 2002, pelo período de três meses, em regime de trinta e cinco horas semanais, para o Centro de Saúde de Rebordosa.
+[nome], clínica geral - ratificada a renovação do contrato de trabalho a termo certo, com efeitos a partir de 1 de Dezembro de 2002, pelo período de três meses, em regime de trinta e cinco horas semanais, para o Centro de Saúde de Rebordosa.
 
 13 de Maio de 2003. - Pelo Coordenador, a Chefe de Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

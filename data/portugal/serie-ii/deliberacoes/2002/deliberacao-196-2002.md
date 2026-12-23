@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 196/2002. - Por deliberação de 8 de Janeiro de 2002 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Filomena Conceição Dias, do Centro de Saúde de Fernão de Magalhães - autorizada a equiparação a bolseiro, a fim de frequentar o curso de complemento de formação em Enfermagem, em tempo parcial (quatorze horas), durante o período de 1 de Outubro de 2001 a 31 de Julho de 2002. (Não carece de fiscalização do Tribunal de Contas.)
+[nome], do Centro de Saúde de Fernão de Magalhães - autorizada a equiparação a bolseiro, a fim de frequentar o curso de complemento de formação em Enfermagem, em tempo parcial (quatorze horas), durante o período de 1 de Outubro de 2001 a 31 de Julho de 2002. (Não carece de fiscalização do Tribunal de Contas.)
 
 28 de Janeiro de 2002. - Pela Coordenadora Sub-Regional, a Directora de Serviços, Adelaide Maria Carvalho China.

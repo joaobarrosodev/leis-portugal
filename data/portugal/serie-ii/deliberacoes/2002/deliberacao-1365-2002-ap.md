@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1365/2002 - AP. - Por deliberação do conselho de administração do Hospital de São Gonçalo de 12 de Abril de 2002:
 
-Laurinda Sousa Alves Monteiro - nomeada, precedendo concurso, enfermeira especialista, área de saúde materna e obstetrícia, por urgente conveniência de serviço, a partir de 12 de Abril de 2002. (Não carece de visto nem anotação do Tribunal de Contas.)
+[nome] - nomeada, precedendo concurso, enfermeira especialista, área de saúde materna e obstetrícia, por urgente conveniência de serviço, a partir de 12 de Abril de 2002. (Não carece de visto nem anotação do Tribunal de Contas.)
 
 15 de Maio de 2002. - O Administrador-Delegado, Vítor Manuel da Silva Macedo.

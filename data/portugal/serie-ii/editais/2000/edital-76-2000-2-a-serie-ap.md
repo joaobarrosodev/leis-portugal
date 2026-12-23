@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -142,7 +144,7 @@ Rua de Alão de Morais;
 
 Avenida do Dr. Renato Araújo (entre a Rua de Castilho e 5 de Outubro);
 
-Avenida do Dr. Renato Araújo (entre a Rua de 5 de Outubro e Dr. Maciel);
+Avenida do Dr. Renato Araújo (entre a Rua de 5 de Outubro e Dr. [nome]);
 
 Avenida do Dr. Renato Araújo (entre Rua do Dr. Maciel e Rua de Castilho);
 

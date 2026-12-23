@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -214,7 +216,7 @@ a) [...]
 
 b) [...]
 
-c) Moving Pictures Expert Group 4 Part 14 (MP4) com codificação vídeo H.264 AVC e codificação áudio MPEG-2 Audio Layer III (MP3) ou Advanced Audio Coding (AAC), quando se trate de documento vídeo.
+c) Moving Pictures Expert Group 4 Part 14 (MP4) com codificação vídeo H.264 AVC e codificação áudio MPEG-2 Audio Layer III (MP3) ou [nome] (AAC), quando se trate de documento vídeo.
 
 2 - Os ficheiros podem ser apresentados num ou em vários ficheiros (pastas) compactados no formato ZIP, não se admitindo a utilização de outros sistemas de compressão de dados.
 
@@ -398,7 +400,7 @@ a) Portable document format (PDF), preferencialmente na versão PDF/A e com cont
 
 b) Portable Network Graphics (PNG) ou Joint Photographic Experts Group (JPEG), quando o documento seja exclusivamente uma imagem;
 
-c) Moving Pictures Expert Group 4 Part 14 (MP4) com codificação vídeo H.264 AVC e codificação áudio MPEG-2 Audio Layer III (MP3) ou Advanced Audio Coding (AAC), quando se trate de documento vídeo.
+c) Moving Pictures Expert Group 4 Part 14 (MP4) com codificação vídeo H.264 AVC e codificação áudio MPEG-2 Audio Layer III (MP3) ou [nome] (AAC), quando se trate de documento vídeo.
 
 2 - Os ficheiros podem ser apresentados num ou em vários ficheiros (pastas) compactados no formato ZIP, não se admitindo a utilização de outros sistemas de compressão de dados.
 

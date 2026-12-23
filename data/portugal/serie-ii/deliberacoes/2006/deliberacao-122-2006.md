@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 122/2006. - Por deliberação do Conselho Superior dos Tribunais Administrativos e Fiscais de 23 de Janeiro de 2006:
 
-Dr.ª Maria Ivone Mendes Martins, juíza desembargadora em exercício de funções na Secção de Contencioso Tributário do Tribunal Central Administrativo Norte - transferida, por permuta, para idêntico lugar do Tribunal Central Administrativo Sul.
+Dr.ª [nome], juíza desembargadora em exercício de funções na Secção de Contencioso Tributário do Tribunal Central Administrativo Norte - transferida, por permuta, para idêntico lugar do Tribunal Central Administrativo Sul.
 
-Dr. Francisco António Pedrosa de Areal Rothes, juiz desembargador em exercício de funções na Secção de Contencioso Tributário do Tribunal Central Administrativo Sul - transferido, por permuta, para idêntico lugar do Tribunal Central Administrativo Norte.
+Dr. [nome], juiz desembargador em exercício de funções na Secção de Contencioso Tributário do Tribunal Central Administrativo Sul - transferido, por permuta, para idêntico lugar do Tribunal Central Administrativo Norte.
 
 (Posse: imediata.)
 

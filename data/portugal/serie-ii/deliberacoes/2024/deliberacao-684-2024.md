@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:865594689:por
 title: Deliberação n.º 684/2024
 short_title: null
-summary: Designação, em regime de substituição, do mestre Rui Manuel Barros Galhardo, para o cargo de direção intermédia de
-  1.º grau, de diretor do Departamento de Gestão Financeira.
+summary: Designação, em regime de substituição, do mestre [nome], para o cargo de direção intermédia de 1.º grau, de diretor
+  do Departamento de Gestão Financeira.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,34 +107,14 @@ Desta forma, são reforçadas as atribuições que lhe estão cometidas pelo [De
 
 Importa, por isso, proceder à designação das(os) Diretoras(es) dos Departamentos, cargos de direção intermédia de 1.º grau, por forma a garantir o normal funcionamento dos serviços, distribuídos pelas respetivas áreas que estruturam o INEM, I. P.; Assim:
 
-Considerando que, o mestre Rui Manuel Barros Galhardo, Inspetor do mapa de pessoal da Inspeção Geral da Defesa Nacional, é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Diretor do Departamento de Gestão Financeira da Área Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
+Considerando que, o mestre [nome], Inspetor do mapa de pessoal da Inspeção Geral da Defesa Nacional, é detentor de aptidão e competência técnica para o exercício das funções inerentes ao cargo de Diretor do Departamento de Gestão Financeira da Área Suporte, como resulta da nota curricular em anexo à presente Deliberação e que dela faz parte integrante.
 
-O Conselho Diretivo designou, em regime de substituição, o mestre Rui Manuel Barros Galhardo, nos termos e ao abrigo do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Diretor do Departamento de Gestão Financeira da Área Suporte, do Instituto Nacional de Emergência Médica, I. P. com efeitos a 5 de abril de 2024.
+O Conselho Diretivo designou, em regime de substituição, o mestre [nome], nos termos e ao abrigo do disposto no artigo 27.º, da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua versão atual, para exercer o cargo de Diretor do Departamento de Gestão Financeira da Área Suporte, do Instituto Nacional de Emergência Médica, I. P. com efeitos a 5 de abril de 2024.
 
 6 de maio de 2024. - O Vogal do Conselho Diretivo, Pedro Henrique Pires Lavinha.
 
 ## ANEXO — Nota Curricular
 
-Rui Manuel Barros Galhardo
-
-Data de nascimento: [data]
-
-Habilitações académicas e profissionais:
-
-Mestre em Economia e Políticas Públicas pelo ISCTE - Instituto Universitário de Lisboa (2017),
-
-Licenciado em Gestão pelo Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa (1995) e detentor de uma Pós-graduação em Contabilidade, Finanças Públicas e Gestão Orçamental (2004).
-
-Frequentou diversas formações de alto nível, das quais se destacam a Liderança Executiva na Administração Pública (2023), o Programa Avançado em Novos Desafios da Gestão Financeira Pública (2019), o FORGEP - Curso de Formação em Gestão Pública (2018), o PROGREDIR - Programa Especializado de Gestão para os Órgãos de Fiscalização do Crédito Agrícola (2017) e o PADIS - Programa de Alta Direção de Instituições de Saúde (2015).
-
-Possui ainda o Diploma de Especialização em Contratação Pública, a Introdução ao Controlo Financeiro no âmbito do Sistema de Controlo Interno da Administração Pública, o curso de Gestão do Desempenho Organizacional, o Programa de formação em SNC-AP - UNILEO e o Plano Oficial de Contabilidade Pública Avançado, para além de inúmeras formações na área financeira.
-
-Começou a sua carreira na área da consultoria e auditoria financeira, tendo ingressado na função pública em 2002.
-
-Em 2008 foi nomeado inspetor na Inspeção Geral da Defesa Nacional, carreira de origem que ainda hoje possui. É dirigente desde 2010 exercendo atualmente o cargo de Diretor do Departamento de Gestão Financeira do INEM, I. P., acumulando com o exercício de administrador não executivo da Caixa de Crédito Agrícola Mútuo de Sobral de Monte Agraço.
-
-Possui o Certificado de Competências Pedagógicas de Formador CCP desde 2002, tendo ministrado diversas formações na área financeira.
-
-Participou no grupo de trabalho de análise da LCPA - Lei dos Compromissos e Pagamentos em Atraso, da ANMP (Associação Nacional dos Municípios Portugueses) e foi membro do Grupo de Trabalho para o Sistema de Normalização Contabilística para as Administrações Públicas (SNC-AP), no âmbito do Ministério da Saúde.
+[…]
 
 317684426

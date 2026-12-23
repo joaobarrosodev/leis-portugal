@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -526,7 +528,7 @@ b) Formação exclusiva.
 
 a) Submissão na plataforma SIGEF;
 
-b) Via correio eletrónico para formacao.planeamento@ina.pt e, no caso de entidades internacionais, cooperacao@ina.pt.
+b) Via correio eletrónico para [número] e, no caso de entidades internacionais, [número].
 
 2 - Nos pedidos de formação à medida devem constar os seguintes elementos:
 

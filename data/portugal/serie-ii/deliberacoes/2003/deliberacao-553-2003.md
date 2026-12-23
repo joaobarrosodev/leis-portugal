@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,17 +94,17 @@ validation:
 
 Deliberação n.º 553/2003. - Por deliberação do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo de 6 de Março de 2003, proferida no âmbito das competências subdelegadas pelo Secretário de Estado Adjunto do Ministro da Saúde (despacho n.º 18 927/2002, de 26 de Agosto), foi ratificada a renovação dos contratos de trabalho a termo certo celebrados ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, pelo período de mais três meses, com as enfermeiras, e nas datas, a seguir mencionadas:
 
-Ana Margarida Moreira Dias da Silva - 7 de Janeiro de 2003.
+[nome] - 7 de Janeiro de 2003.
 
-Marta Parente de Figueiredo - 15 de Janeiro de 2003.
+[nome] - 15 de Janeiro de 2003.
 
-Inês Sampaio de Melo Frade - 15 de Janeiro de 2003.
+[nome] - 15 de Janeiro de 2003.
 
-Vânia Margarida Pereira Candeias - 23 de Janeiro de 2003.
+[nome] - 23 de Janeiro de 2003.
 
-Anabela Rodrigues Batista Ramos - ratificada a deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 18 de Setembro de 2002 que autorizou a celebração de contrato de trabalho a termo certo ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médica com grau de assistente de ginecologia/obstetrícia, pelo período de três meses, renováveis por idêntico período, com produção de efeitos a 19 de Setembro de 2002.
+[nome] - ratificada a deliberação do conselho de administração da Maternidade do Dr. Alfredo da Costa de 18 de Setembro de 2002 que autorizou a celebração de contrato de trabalho a termo certo ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médica com grau de assistente de ginecologia/obstetrícia, pelo período de três meses, renováveis por idêntico período, com produção de efeitos a 19 de Setembro de 2002.
 
-Anabela Rodrigues Baptista Ramos - ratificada a renovação do contrato de trabalho a termo certo celebrado ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médica com grau de assistente de ginecologia/obstetrícia, pelo período de mais três meses, com produção de efeitos a 19 de Dezembro de 2002.
+[nome] - ratificada a renovação do contrato de trabalho a termo certo celebrado ao abrigo do disposto no n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, na redacção que lhe foi dada pelo [Decreto-Lei n.º 53/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-1998-218954), de 11 de Março, para o exercício de funções equiparadas a médica com grau de assistente de ginecologia/obstetrícia, pelo período de mais três meses, com produção de efeitos a 19 de Dezembro de 2002.
 
 [Processos isentos de fiscalização prévia do Tribunal de Contas, nos termos da alínea g) do n.º 3 do artigo 114.º da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.]
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Comissão Progressiva da Povoação do Trinhão ... 3 500,00 ... 5-3-2003
 
 Associação Europeia dos Eleitos de Montanha ... 800,00 ... 5-3-2003
 
-Grupo Musical Fraternidade Pampilhosense ... 1 000,00 ... 5-3-2003
+Grupo Musical [nome] ... 1 000,00 ... 5-3-2003
 
 Associação Bombeiros Voluntários de Pamp. Serra ... 22 500,00 ... 5-3-2003
 
@@ -116,13 +118,13 @@ Junta de Freguesia de Dornelas do Zêzere ... 420,00 ... 5-3-2003
 
 Associação Desportiva e Cultural Dornelense ... 1 000,00 ... 19-3-2003
 
-Associação Empresarial Penedo do Granada ... 500,00 ... 19-3-2003
+Associação Empresarial [nome] ... 500,00 ... 19-3-2003
 
 Santa Casa da Misericórdia ... 20 000,00 ... 2-4-2003
 
 Liga de Melhoramentos de Praçais ... 2 000,00 ... 16-4-2003
 
-Liga de Melhoramentos de Sobral de Baixo ... 750,00 ... 21-5-2003
+Liga de Melhoramentos de [nome] ... 750,00 ... 21-5-2003
 
 Pefica - Associação de Municípios ... 433,57 ... 21-5-2003
 
@@ -138,11 +140,11 @@ Assoc. Solid. Convívio Social Cultural Rec. P. Serra ... 500,00 ... 16-7-2003
 
 Rancho Folclórico de Dornelas do Zêzere ... 1 000,00 ... 16-7-2003
 
-Associação Empresarial Penedo do Granada ... 3 000,00 ... 16-7-2003
+Associação Empresarial [nome] ... 3 000,00 ... 16-7-2003
 
-União Progressiva e Recreativa de Sobral de Cima ... 200,00 ... 6-8-2003
+União Progressiva e Recreativa de [nome] ... 200,00 ... 6-8-2003
 
-Grupo Musical Fraternidade Pampilhosense ... 2 500,00 ... 6-8-2003
+Grupo Musical [nome] ... 2 500,00 ... 6-8-2003
 
 Associação Bombeiros Voluntários de Pamp. Serra ... 12 500,00 ... 6-8-2003
 
@@ -170,7 +172,7 @@ LOUSAMEL, C. R. L ... 1 750,00 ... 15-10-2003
 
 Agrupamento Vertical Escalada de Pamp. Serra ... 150,00 ... 5-11-2003
 
-Associação Empresarial Penedo do Granada ... 1 500,00 ... 5-11-2003
+Associação Empresarial [nome] ... 1 500,00 ... 5-11-2003
 
 Liga Portuguesa contra o Cancro ... 250,00 ... 5-11-2003
 

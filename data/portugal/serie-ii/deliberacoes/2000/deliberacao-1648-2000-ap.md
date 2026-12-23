@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,30 +88,30 @@ Deliberação n.º 1648/2000 - AP. - Por deliberação de 21 de Junho de 2000 do
 
 Autorizada a prorrogação do regime de horário acrescido até 1 de Junho de 2001, ao pessoal de enfermagem abaixo indicado:
 
-Alexandrina Maria Marques Fernandes.
+[nome].
 
-Eugénia Klironomos Popinsky.
+[nome].
 
-Fernando Gonçalves Monteiro.
+[nome].
 
-Helena Maria Grego de Freitas Leal Nazaré Martins.
+[nome].
 
-Maria da Conceição Malheiro Meireles.
+[nome].
 
-Maria Elisabete Silva Santos Magalhães.
+[nome].
 
-Maria Isabel Alves Pereira Borges.
+[nome].
 
-Maria de Lurdes Freitas Carvalho.
+[nome].
 
-Maria Magdalena Pacheco de Goyri Pichel.
+[nome].
 
-Maria Paula Geada de Matos Trigo e Lourenço.
+[nome].
 
-Paula Cristina Gonçalves Fernandes.
+[nome].
 
-Paula Cristina da Rocha Dique Fernandes.
+[nome].
 
-Veneranda Maria Santos Craveiro.
+[nome].
 
 18 de Agosto de 2000. - O Administrador-Delegado, Manuel Andrade.

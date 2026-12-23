@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 849/2002
 
-Deliberação n.º 849/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido formulado pela proprietária e directora técnica de Farmácia Valente, sita no lugar de Vide, freguesia de São Martinho da Gândara, concelho de Oliveira de Azeméis, distrito de Aveiro, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de transferência para a Rua da Torre, lugar da Torre, freguesia de Fajões, concelho de Oliveira de Azeméis, distrito de Aveiro;
+Deliberação n.º 849/2002. - O conselho de administração do INFARMED - Instituto Nacional da Farmácia e do Medicamento, relativamente ao pedido formulado pela proprietária e directora técnica de [nome], sita no lugar de Vide, freguesia de São Martinho da Gândara, concelho de Oliveira de Azeméis, distrito de Aveiro, ao abrigo do n.º 16.º da [Portaria n.º 936-A/99](https://diariodarepublica.pt/dr/detalhe/portaria/936-a-1999-451591), de 22 de Outubro, de transferência para a Rua da Torre, lugar da Torre, freguesia de Fajões, concelho de Oliveira de Azeméis, distrito de Aveiro;
 
 Visto o parecer da comissão de avaliação de transferências, consubstanciado na proposta/DOLI/115, de 9 de Janeiro de 2002; analisada a exposição apresentada pela requerente em sede de audiência prévia e o parecer da comissão de avaliação de transferências, consubstanciado no parecer GJU/214, de 19 de Março de 2002:
 

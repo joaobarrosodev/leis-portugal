@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ Os interessados em apresentar quaisquer sugestões sobre o seu conteúdo deverã
 
 E para constar e cumprimento legal se publica este e outros de igual teor, que vão ser afixados nos lugares de estilo e publicados na 2.ª série do Diário da República e nos jornais, um de âmbito nacional e um regional editado na área do município.
 
-18 de Fevereiro de 2005. - Pelo Presidente da Câmara, o Vereador, António Botelho Pinto.
+18 de Fevereiro de 2005. - Pelo Presidente da Câmara, o Vereador, [nome].
 
 Regulamento de Publicidade do Município de Viseu
 

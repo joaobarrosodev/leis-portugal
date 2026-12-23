@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141129:por
 title: Portaria n.º 296/2008
 short_title: null
-summary: Promoção ao posto de COR do TCOR ENGAED 071784-D, João Carlos Lopes Barbosa
+summary: Promoção ao posto de COR do TCOR ENGAED [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,9 +102,9 @@ Quadro de Oficiais ENGAED:
 
 Coronel:
 
-TCOR ENGAED Q 071784-D, João Carlos Lopes Barbosa - AFA.
+TCOR ENGAED Q [número], [nome] - AFA.
 
-Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED 018577-K, Hélder Duarte de Barros e Brito, verificada em 21JAN08.
+Preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR ENGAED [número], [nome], verificada em 21JAN08.
 
 Conta a antiguidade e os efeitos administrativos desde 21JAN08.
 

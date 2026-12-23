@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982003:por
 title: Portaria n.º 777/2007
 short_title: null
-summary: Exoneração do tenente-coronel de artilharia (15754584) Mário Jorge Assis Ferreira da Silva
+summary: Exoneração do tenente-coronel de artilharia ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Portaria n.º 777/2007
 
-Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o tenente-coronel de artilharia (15754584) Mário Jorge Assis Ferreira da Silva do cargo deputy chief of staff executive assistant no Headquarters Supreme Allied Command Transformation (HQ SACT), em Norfolk, Estados Unidos da América, cargo para o qual foi nomeado pela portaria n.º 268/2004 (2.ª série), de 18 de Fevereiro, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 54, de 4 de Março de 2004.
+Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, exonerar o tenente-coronel de artilharia ([número]) [nome] do cargo deputy chief of staff executive assistant no Headquarters Supreme Allied Command Transformation (HQ SACT), em Norfolk, Estados Unidos da América, cargo para o qual foi nomeado pela portaria n.º 268/2004 (2.ª série), de 18 de Fevereiro, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 54, de 4 de Março de 2004.
 
 A presente portaria produz efeitos desde 5 de Abril de 2007. (Isenta de visto do Tribunal de Contas.)
 

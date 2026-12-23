@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,85 +98,85 @@ De harmonia com o disposto no artigo 38.º do [Decreto-Lei n.º 437/91](https://
 
 ... Valores
 
-1.º Maria Fernanda Gomes Pacheco ... 19,600
+1.º [nome] ... 19,600
 
-2.º Isabel Conceição Moura Marques Neves ... 19
+2.º [nome] ... 19
 
-3.º Estela Alves Gonçalinho Almeida ... 18,900
+3.º [nome] ... 18,900
 
-4.º Ana Margarida Costa Maia ... 18,625
+4.º [nome] ... 18,625
 
-5.º Maria de Fátima Sousa Ferreira ... 18,550
+5.º [nome] ... 18,550
 
-6.º Maria Conceição Veiga Guimarães ... 18,400
+6.º [nome] ... 18,400
 
-7.º Alice Maria Sousa Araújo Cordeiro ... 18,375
+7.º [nome] ... 18,375
 
-8.º Ana Maria Martins Morais ... 17,900
+8.º [nome] ... 17,900
 
-9.º Paulo César Sousa Carvalho (ver nota b) ... 17,600
+9.º [nome] (ver nota b) ... 17,600
 
-10.º Sandrina Bernardete Silva Oliveira Ferraz ... 17,600
+10.º [nome] ... 17,600
 
-11.º Sandra Cristina Evangelista Ferreira ... 17,250
+11.º [nome] ... 17,250
 
-12.º Maria Luz Amaral Reigado Gonçalves (ver nota b) ... 17,200
+12.º [nome] (ver nota b) ... 17,200
 
-13.º Victor Andrade Rocha ... 17,200
+13.º [nome] ... 17,200
 
-14.º Cristina Maria Carvalho Abreu Martins ... 17,175
+14.º [nome] ... 17,175
 
-15.º Ana Marisa Silva Duarte Bessa (ver nota c) ... 17,050
+15.º [nome] (ver nota c) ... 17,050
 
-16.º Maria Fernanda Rocha Mendes ... 17,050
+16.º [nome] ... 17,050
 
-17.º Paula Dores Pinto Janeiro ... 16,825
+17.º [nome] ... 16,825
 
-18.º Maria Emília Silva Vale ... 16,600
+18.º [nome] ... 16,600
 
-19.º Laurinda Conceição Santos Ventura ... 16,550
+19.º [nome] ... 16,550
 
-20.º Maria La Salete Fernandes Mota ... 16,325
+20.º [nome] ... 16,325
 
-21.º Carla Maria Pedro Costa Ferreira Oliveira ... 16,200
+21.º [nome] ... 16,200
 
-22.º Marta Rosário Azevedo Mota ... 15,925
+22.º [nome] ... 15,925
 
-23.º Maria João Jacinto Guerra ... 15,800
+23.º [nome] ... 15,800
 
-24.º Palmira Maria Bernardes Gouveia ... 15,675
+24.º [nome] ... 15,675
 
-25.º Andreia Catilina Soares Martins (ver nota b) ... 15,600
+25.º [nome] (ver nota b) ... 15,600
 
-26.º Maria Fátima Ferreira Silva (ver nota c) ... 15,600
+26.º [nome] (ver nota c) ... 15,600
 
-27.º Marco António Ramos Patinha Costa ... 15,600
+27.º [nome] ... 15,600
 
-28.º Alzira Maria Neves Dias Mota Silva ... 15,500
+28.º [nome] ... 15,500
 
-29.º Florbela Maria Carvalho Lopes Macieira ... 15,475
+29.º [nome] ... 15,475
 
-30.º Márcia Andreia Fontes Couto Conceição ... 15,250
+30.º [nome] ... 15,250
 
-31.º Maria Manuela Pereira Cunha ... 15,150
+31.º [nome] ... 15,150
 
-32.º Sandra Maria Andrade Pimenta ... 15,075
+32.º [nome] ... 15,075
 
-33.º Carla Henriqueta Costa Barbosa Pereira ... 14,750
+33.º [nome] ... 14,750
 
-34.º Maria Júlia Ferreira Fonseca Neves ... 14,700
+34.º [nome] ... 14,700
 
-35.º Maria Deolinda Ferreira Silva ... 13,900
+35.º [nome] ... 13,900
 
-36.º Maria José Andrade Madureira Sousa Mendes ... 13,850
+36.º [nome] ... 13,850
 
-37.º Maria João Silva Mota Monteiro ... 13,325
+37.º [nome] ... 13,325
 
-38.º Ana Cristina Soares Loureiro ... 12,250
+38.º [nome] ... 12,250
 
-39.º Maria Conceição Lopes ... 10,600
+39.º [nome] ... 10,600
 
-40.º Gracinda Maria Costa Ferreira ... 10,075
+40.º [nome] ... 10,075
 
 (nota a) Candidato já detentor da categoria.
 

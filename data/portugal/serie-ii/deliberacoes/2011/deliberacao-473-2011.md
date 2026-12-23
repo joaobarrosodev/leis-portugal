@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ validation:
 
 Em reunião da Direcção da Turismo de Lisboa e Vale do Tejo, datada de 06 de Dezembro de 2010, foi deliberado em cumprimento do disposto nos artigos 7.º e 8.º do [Decreto-Lei n.º 209/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2009-489486), de 3 de Setembro, e do disposto no artigo 47.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, a alteração do posicionamento remuneratório dos trabalhadores do mapa de pessoal da Turismo de Lisboa e Vale do Tejo, que reuniam os requisitos legais necessários, com efeitos a 1 de Janeiro de 2010. Assim, e em cumprimento do disposto na alínea b) do n.º 1 do artigo 37.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), torna-se público que se procedeu à outorga de contratos de trabalho por tempo indeterminado, nos termos do n.º 3 do artigo 17.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, em virtude da alteração remuneratória, com os seguintes trabalhadores:
 
-Orestes Tiago Marques Walter de Magalhães, carreira e categoria de Técnico Superior, 12.ª posição remuneratória, Jorge Humberto Mau Pinheiro da Silva, carreira e categoria de Técnico Superior, 12.ª posição remuneratória, Joaquim Manuel Sousa Cordeiro Moço, carreira de Assistente Técnico e categoria de Coordenador Técnico, 3.ª posição remuneratória.
+[nome], carreira e categoria de Técnico Superior, 12.ª posição remuneratória, [nome], carreira e categoria de Técnico Superior, 12.ª posição remuneratória, [nome], carreira de Assistente Técnico e categoria de Coordenador Técnico, 3.ª posição remuneratória.
 
 9 de Fevereiro de 2011. - O Presidente da Direcção da T-LVT, Joaquim Luís Rosa do Céu.
 

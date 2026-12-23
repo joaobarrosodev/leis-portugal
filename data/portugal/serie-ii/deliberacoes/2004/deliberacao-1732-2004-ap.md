@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Deliberação n.º 1732/2004 - AP
 
-Deliberação n.º 1732/2004 - AP. - Por deliberação de 29 de Abril de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso da competência subdelegada, foi autorizada a cessação da licença sem vencimento de longa duração, ao abrigo do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a Málaga Suely Maciel dos Santos, enfermeira graduada do Centro de Saúde da Amora, com efeitos a 26 de Julho de 2004. (Não carece de fiscalização prévia.)
+Deliberação n.º 1732/2004 - AP. - Por deliberação de 29 de Abril de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo, no uso da competência subdelegada, foi autorizada a cessação da licença sem vencimento de longa duração, ao abrigo do artigo 82.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, a [nome], enfermeira graduada do Centro de Saúde da Amora, com efeitos a 26 de Julho de 2004. (Não carece de fiscalização prévia.)
 
 4 de Agosto de 2004. - O Chefe de Divisão de Gestão de Recursos Humanos, Agostinho Ribeiro da Silva.

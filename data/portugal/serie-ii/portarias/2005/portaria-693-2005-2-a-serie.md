@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 693/2005 (2.ª série)
 
-Portaria n.º 693/2005 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos dos Decretos-Leis n.os 55/81, de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, 407/90, de 31 de Dezembro, e 84/95, de 28 de Abril, exonerar o capitão-tenente M (25485) Rui de Oliveira da Encarnação do cargo Staff Above Water Warfare Officer no Comando da Força Naval Permanente do Atlântico (COMSTANAVFORLANT 2004/2005), cargo para o qual foi nomeado pela portaria n.º 1525/2003 (2.ª série), de 11 de Novembro, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2003.
+Portaria n.º 693/2005 (2.ª série). - Manda o Governo da República Portuguesa, pelo Ministro de Estado e dos Negócios Estrangeiros e pelo Ministro da Defesa Nacional, por proposta do almirante Chefe do Estado-Maior-General das Forças Armadas, nos termos dos Decretos-Leis n.os 55/81, de 31 de Março, alterado pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro, 407/90, de 31 de Dezembro, e 84/95, de 28 de Abril, exonerar o capitão-tenente M ([número]) [nome] do cargo Staff Above Water Warfare Officer no Comando da Força Naval Permanente do Atlântico (COMSTANAVFORLANT 2004/2005), cargo para o qual foi nomeado pela portaria n.º 1525/2003 (2.ª série), de 11 de Novembro, dos Ministros de Estado e da Defesa Nacional e dos Negócios Estrangeiros e das Comunidades Portuguesas, publicada no Diário da República, 2.ª série, n.º 292, de 19 de Dezembro de 2003.
 
 A presente portaria produz efeitos desde 16 de Fevereiro de 2005. (Isenta de visto do Tribunal de Contas.)
 

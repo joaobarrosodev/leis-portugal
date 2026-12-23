@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter saído com inexatidão o [Despacho n.º 4608/2022](https://diariodarepublica.pt/dr/detalhe/despacho/4608-2022-182310103), inserido no Diário da República, 2.ª série, n.º 77, de 20 de abril de 2022, procede-se à sua retificação nos seguintes termos:
 
-Onde se lê «Maria Emília Santos Barata Nunes» deve ler-se «Maria Emiliana Santos Barata Nunes».
+Onde se lê «[nome]» deve ler-se «[nome]».
 
 26 de abril de 2022. - A Chefe de Divisão de Recursos Humanos, Alda Emília Bebiano de Castro Martins Oliveira Ribeiro.
 

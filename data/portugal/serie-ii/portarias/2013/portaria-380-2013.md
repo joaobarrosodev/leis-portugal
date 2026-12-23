@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3336978:por
 title: Portaria n.º 380/2013
 short_title: null
-summary: Promove ao posto de capitão-de-fragata da classe de farmacêuticos navais a 7100192, capitão-tenente Maria da Graça
-  Cardoso Marques
+summary: Promove ao posto de capitão-de-fragata da classe de farmacêuticos navais a [número], capitão-tenente [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,9 +92,9 @@ validation:
 
 # Portaria n.º 380/2013
 
-Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do mesmo estatuto, a capitão-tenente da classe de Farmacêuticos Navais 7100192, Maria da Graça Cardoso Marques (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de janeiro de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência da alteração do quadro especial, aprovado pelo despacho do ALM CEMA n.º 58/12, de 19 de dezembro de 2012. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocada na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
+Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), após despacho conjunto n.º 7178/2013, de 24 de maio, do Ministro de Estado e das Finanças e do Ministro da Defesa Nacional, promover por antiguidade ao posto de capitão-de-fragata, em conformidade com o previsto na alínea b) do artigo 216.º do mesmo estatuto, a capitão-tenente da classe de Farmacêuticos Navais [número], [nome] (adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente nos artigos 56.º e 227.º do mencionado estatuto, a contar de 1 de janeiro de 2013, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos daquele estatuto, em consequência da alteração do quadro especial, aprovado pelo despacho do ALM CEMA n.º 58/12, de 19 de dezembro de 2012. A promoção produz efeitos remuneratórios no dia seguinte ao da publicação da presente portaria, nos termos da alínea a) do n.º 7 do artigo 35.º da [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), de 31 de dezembro, ficando colocada na 1.ª posição remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 10289, capitão-de-fragata da classe de Farmacêuticos Navais José Mário Ribeiro da Silva dos Santos Miranda.
+Esta oficial, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número], capitão-de-fragata da classe de Farmacêuticos Navais [nome].
 
 5 de junho de 2013. - O Almirante Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

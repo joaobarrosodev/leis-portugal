@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3593219:por
 title: Declaração de Rectificação n.º 749/2011
 short_title: null
-summary: Rectifica o pedido de exoneração de Maria Elvira de Magalhães Vilela Pires Rito
+summary: Rectifica o pedido de exoneração de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 749/2011
 
-Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, a p. 14792, deliberação (extracto) n.º 818/2011, rectifica-se onde se lê «Maria Elvira de Magalhães Vilela Pires Rito, Assistente Graduada de Ginecologia/Obstetrícia, (...) exonerada a seu pedido» deve ler-se «Maria Elvira de Magalhães Vilela Pires Rito, assistente graduada de ginecologia/obstetrícia (...) exonerada a seu pedido desde 1 de Março de 2011».
+Por ter saído com inexactidão a publicação inserta no Diário da República, 2.ª série, n.º 62, de 29 de Março de 2011, a p. [número], deliberação (extracto) n.º 818/2011, rectifica-se onde se lê «[nome], Assistente Graduada de Ginecologia/Obstetrícia, (...) exonerada a seu pedido» deve ler-se «[nome], assistente graduada de ginecologia/obstetrícia (...) exonerada a seu pedido desde 1 de Março de 2011».
 
 14 de Abril de 2011. - A Directora do Serviço de Gestão de Recursos Humanos, Paula Cristina Silva Ribeiro.
 

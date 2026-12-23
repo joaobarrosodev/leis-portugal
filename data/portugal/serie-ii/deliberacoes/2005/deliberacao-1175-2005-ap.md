@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,8 +88,8 @@ validation:
 
 # Deliberação n.º 1175/2005 - AP
 
-Deliberação n.º 1175/2005 - AP. - Por deliberação do vogal do conselho de administração Miguel Paiva da Administração Regional de Saúde do Norte de 2 de Fevereiro de 2005:
+Deliberação n.º 1175/2005 - AP. - Por deliberação do vogal do conselho de administração [nome] da Administração Regional de Saúde do Norte de 2 de Fevereiro de 2005:
 
-Maria Teresa Silva Barros Azevedo - ratificada a autorização da renovação do contrato de trabalho a termo certo, pelo período de três meses, a partir de 1 de Dezembro de 2004, celebrado ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), com funções equiparadas a auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - ratificada a autorização da renovação do contrato de trabalho a termo certo, pelo período de três meses, a partir de 1 de Dezembro de 2004, celebrado ao abrigo do n.º 3 do artigo 18.º-A do [Decreto-Lei n.º 11/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006), com funções equiparadas a auxiliar de acção médica. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 2 de Março de 2005. - A Vogal Executiva, Maria Regina Vieira.

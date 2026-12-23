@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2785178:por
 title: Portaria n.º 507/2010
 short_title: null
-summary: Concede a medalha de defesa nacional de 2.ª classe ao licenciado Victor Manuel de Oliveira Lourenço
+summary: Concede a medalha de defesa nacional de 2.ª classe ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,9 +88,9 @@ validation:
 
 # Portaria n.º 507/2010
 
-Louvo o licenciado Victor Manuel de Oliveira Lourenço pela forma extremamente competente e dedicada como exerceu diversas funções na Direcção-Geral de Política de Defesa Nacional (DGPDN), até à aposentação, a seu pedido, em 1 de Abril de 2010.
+Louvo o licenciado [nome] pela forma extremamente competente e dedicada como exerceu diversas funções na Direcção-Geral de Política de Defesa Nacional (DGPDN), até à aposentação, a seu pedido, em 1 de Abril de 2010.
 
-No decurso da sua longa carreira, de mais de 37 anos, dedicada ao serviço público, o Dr. Victor Lourenço trabalhou em diversos serviços da Administração Pública, primeiro no Ministério Público, entre Maio de 1973 e Julho de 1979, depois como adjunto do Secretário de Estado da Defesa Nacional dos 7.º e 8.º Governos Constitucionais, entre Abril de 1981 e Junho de 1983, mais tarde como consultor jurídico do Serviço de Polícia Judiciária Militar, de Julho de 1979 a Dezembro de 1989, e na Direcção-Geral de Política de Defesa Nacional (DGPDN), desde Dezembro de 1989.
+No decurso da sua longa carreira, de mais de 37 anos, dedicada ao serviço público, o Dr. [nome] trabalhou em diversos serviços da Administração Pública, primeiro no Ministério Público, entre Maio de 1973 e Julho de 1979, depois como adjunto do Secretário de Estado da Defesa Nacional dos 7.º e 8.º Governos Constitucionais, entre Abril de 1981 e Junho de 1983, mais tarde como consultor jurídico do Serviço de Polícia Judiciária Militar, de Julho de 1979 a Dezembro de 1989, e na Direcção-Geral de Política de Defesa Nacional (DGPDN), desde Dezembro de 1989.
 
 Nos mais de 21 anos de serviço na DGPDN foi nomeado chefe de divisão de Planeamento e Coordenação, director do Departamento de Estudos e Coordenação e subdirector-geral de Política de Defesa Nacional, tendo mesmo assumido, interinamente e durante cerca de seis meses, as funções de director-geral.
 
@@ -106,11 +108,11 @@ No exercício das funções de subdirector-geral de Política de Defesa Nacional
 
 Apresentou, ainda, diversas conferências e proferiu várias palestras nas suas áreas de responsabilidade, tendo elaborado várias súmulas da DGPDN, contribuindo deste modo para divulgar a actividade desta Direcção-Geral bem como a qualidade do trabalho nela desenvolvido e dos seus colaboradores.
 
-Ao longo da sua carreira, o Dr. Victor Lourenço revelou um profundo conhecimento do sector da defesa, em especial do seu edifício jurídico e legislativo, nacional e internacional, consolidados numa longa carreira de contacto permanente com aquelas áreas jurídicas e de relacionamento externo, demonstrando elevadas competências profissionais e grande dedicação à causa pública, bem como uma postura pessoal de seriedade e bom senso, acção bem testemunhada pelos diversos louvores que recebeu dos seus superiores hierárquicos.
+Ao longo da sua carreira, o Dr. [nome] revelou um profundo conhecimento do sector da defesa, em especial do seu edifício jurídico e legislativo, nacional e internacional, consolidados numa longa carreira de contacto permanente com aquelas áreas jurídicas e de relacionamento externo, demonstrando elevadas competências profissionais e grande dedicação à causa pública, bem como uma postura pessoal de seriedade e bom senso, acção bem testemunhada pelos diversos louvores que recebeu dos seus superiores hierárquicos.
 
-Pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais evidenciadas, aliadas à sua extraordinária honestidade e apurado sentido de serviço público, o Dr. Victor Manuel de Oliveira Lourenço é merecedor que os seus serviços sejam reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pela elevada competência, extraordinário desempenho e relevantes qualidades pessoais evidenciadas, aliadas à sua extraordinária honestidade e apurado sentido de serviço público, o Dr. [nome] é merecedor que os seus serviços sejam reconhecidos como tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, nas alíneas a) do n.º 1 e b) do n.º 2 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de defesa nacional de 2.ª classe ao Dr. Victor Manuel de Oliveira Lourenço.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º e atento o disposto no artigo 25.º, nas alíneas a) do n.º 1 e b) do n.º 2 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha de defesa nacional de 2.ª classe ao Dr. [nome].
 
 22 de Junho de 2010. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

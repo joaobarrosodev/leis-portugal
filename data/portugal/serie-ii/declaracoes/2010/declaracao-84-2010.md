@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -73,14 +75,14 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:74118419:por
-  label: Renovada a nomeação, por mais 5 anos, de Sofia Ferreira Lopes de Campos Coelho, pelo(a) Declaração n.º 24/2016 -
-    Diário da República n.º 72/2016, Série II de 2016-04-13
+  label: Renovada a nomeação, por mais 5 anos, de [nome], pelo(a) Declaração n.º 24/2016 - Diário da República n.º 72/2016,
+    Série II de 2016-04-13
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/24-2016-74118419
   date: '2016-04-13'
 - type: amended_by
   target: pt:dre:74118420:por
-  label: Renovada a nomeação, por mais 5 anos, de Maria Manuela Alves Cardoso Ferreira de Freitas pelo(a) Declaração n.º 25/2016
-    - Diário da República n.º 72/2016, Série II de 2016-04-13
+  label: Renovada a nomeação, por mais 5 anos, de [nome] pelo(a) Declaração n.º 25/2016 - Diário da República n.º 72/2016,
+    Série II de 2016-04-13
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao/25-2016-74118420
   date: '2016-04-13'
 - type: cites
@@ -109,14 +111,14 @@ validation:
 
 O Conselho de Acompanhamento dos Julgados de Paz deliberou, em 24 de Março de 2010, as seguintes nomeações de juízes de paz por um triénio, nos termos do artigo 25.º, n.º 1, da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho:
 
-[Deliberação n.º 12/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/12-2010-1997985) - Dr.ª Sofia Ferreira Lopes de Campos Coelho, juíza de paz do Julgado de Paz de Sintra, nomeada, conforme requereu, juíza de paz durante um triénio a começar ao finalizar o que, actualmente, cumpre, considerando, designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, à análise dos relatórios mensais e à ponderação global que se faz da sua dedicação ao exercício da função, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho.
+[Deliberação n.º 12/2010](https://diariodarepublica.pt/dr/detalhe/deliberacao/12-2010-1997985) - Dr.ª [nome], juíza de paz do Julgado de Paz de Sintra, nomeada, conforme requereu, juíza de paz durante um triénio a começar ao finalizar o que, actualmente, cumpre, considerando, designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, à análise dos relatórios mensais e à ponderação global que se faz da sua dedicação ao exercício da função, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho.
 
-Deliberação n.º 13/2010 - Dr.ª Maria Manuela Alves Cardoso Ferreira de Freitas, juíza de paz do Julgado de Paz de Vila Nova de Gaia, nomeada, conforme requereu, juíza de paz durante um triénio a começar ao finalizar o que, actualmente, cumpre, considerando, designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, à análise dos relatórios mensais e à ponderação global que se faz da sua dedicação ao exercício da função, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho.
+Deliberação n.º 13/2010 - Dr.ª [nome], juíza de paz do Julgado de Paz de Vila Nova de Gaia, nomeada, conforme requereu, juíza de paz durante um triénio a começar ao finalizar o que, actualmente, cumpre, considerando, designadamente, a deliberação deste Conselho consequente à avaliação que lhe foi feita, à análise dos relatórios mensais e à ponderação global que se faz da sua dedicação ao exercício da função, nos termos do artigo 25.º da [Lei n.º 78/2001](https://diariodarepublica.pt/dr/detalhe/lei/78-2001-388220), de 13 de Julho.
 
 Sem necessidade de novas posses, visto que continuam nos julgados de paz onde se encontram.
 
 A publicar no Diário da República (2.ª série).
 
-26 de Março de 2010. - O Presidente, J. O. Cardona Ferreira.
+26 de Março de 2010. - O Presidente, [nome].
 
 203095459

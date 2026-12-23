@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,7 +103,7 @@ validation:
 
 Deliberação n.º 939/2002. - Na sequência das deliberações n.os 1863/2001 e 74/2002 do conselho directivo do Instituto de Gestão Financeira da Segurança Social, publicadas, respectivamente, no Diário da República, 2.ª série, n.os 258, de 7 de Novembro de 2001, e 23, de 28 de Janeiro de 2002, ao abrigo do disposto no n.º 2 do artigo 36.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, e nos termos do n.º 5 da deliberação n.º 1863/2001, supra-referida, e do despacho n.º 17201/2001 (2.ª série), do presidente do conselho directivo, publicado no Diário da República, 2.ª série, n.º 189, de 16 de Agosto de 2001, delibero subdelegar as seguintes competências:
 
-1 - No licenciado Manuel João Alves, director do Departamento Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores:
+1 - No licenciado [nome], director do Departamento Distrital de Contribuintes, Ilícitos Criminais e Contribuintes Devedores:
 
 a) Autorizar o início das férias e o seu gozo interpolado, bem como a sua acumulação parcial por interesse do serviço, de acordo com o mapa de férias superiormente aprovado;
 
@@ -131,7 +133,7 @@ m) Autorizar os pedidos formulados ao abrigo do Estatuto do Trabalhador-estudant
 
 n) Exercer, na minha ausência ou impedimento, as respectivas competências no âmbito do processo penal e do processo contra-ordenacional da segurança social.
 
-2 - No licenciado Arlindo José Francisco, director distrital de Contribuintes Devedores e Ilícitos Criminais:
+2 - No licenciado [nome], director distrital de Contribuintes Devedores e Ilícitos Criminais:
 
 a) Arquivar processos de contra-ordenações, quando tenha ocorrido o pagamento voluntário da coima, sem prejuízo da aplicação de eventuais sanções acessórias, nos termos do n.º 2 do artigo 50.º-A do [Decreto-Lei n.º 433/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1982-376273), de 27 de Outubro;
 
@@ -139,7 +141,7 @@ b) Justificar faltas dos funcionários e agentes e demais trabalhadores, sob a s
 
 c) Autorizar a condução de veículos afectos à sua direcção de serviços por funcionários sob a sua directa coordenação não posicionados na carreira de motorista, nos termos do disposto no n.º 2 do artigo 1.º do [Decreto-Lei n.º 490/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/490-1999-684065), de 17 de Novembro.
 
-3 - Na licenciada Marília José Pereira Jordão Alves Ferreira, directora distrital de Contribuintes:
+3 - Na licenciada [nome], directora distrital de Contribuintes:
 
 a) Assinar, em nome do IGFSS, as declarações de situação contributiva regularizada e não regularizada, bem como as declarações de inscrição dos contribuintes requeridas nos termos da lei aplicável;
 

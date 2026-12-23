@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2295177:por
 title: Deliberação n.º 1208/2008
 short_title: null
-summary: Renovação do contrato a termo certo de Maria José Afonso Briossos Nogueira para a categoria de auxiliar de acção
-  médica
+summary: Renovação do contrato a termo certo de [nome] para a categoria de auxiliar de acção médica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +86,7 @@ validation:
 
 Por despacho da vogal executiva do conselho de administração deste hospital, ratificado pelo conselho de administração da ARS do Alentejo, por sua deliberação de 9 de Janeiro de 2007.
 
-Maria José Afonso Brissos Nogueira, ratificação da renovação do contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Setembro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de auxiliar de acção médica.
+[nome], ratificação da renovação do contrato de trabalho a termo certo, por um período de três meses, com início em 6 de Setembro de 2006, nos termos do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, visando o exercício das funções inerentes à categoria de auxiliar de acção médica.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

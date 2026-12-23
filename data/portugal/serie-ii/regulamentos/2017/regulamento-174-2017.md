@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -186,7 +188,7 @@ Procuração (quando for um procurador);
 
 Fotocópia do cartão de contribuinte;
 
-Documento comprovativo do regime de ingresso ao ensino superior (Ficha ENES/DET ou outro, conforme a situação);
+Documento comprovativo do regime de ingresso ao ensino superior ([nome]/DET ou outro, conforme a situação);
 
 Certificado de habilitações com as disciplinas realizadas e respetiva classificação;
 

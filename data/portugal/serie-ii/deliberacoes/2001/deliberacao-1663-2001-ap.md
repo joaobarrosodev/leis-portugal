@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1663/2001 - AP. - Por deliberação do conselho de administração do Hospital de São Teotónio - Viseu de 9 de Agosto de 2001:
 
-Alexandra Maria Tiago Guerra, técnica de 2.ª classe de análises clínicas e de saúde pública, da carreira de de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada técnica de 1.ª classe de análises clínicas e de saúde pública, com efeitos reportados a 1 de Agosto de 2001, por conveniência de serviço, com exoneração das anteriores funções a partir desta data. (Isento de visto do Tribunal de Contas.)
+[nome], técnica de 2.ª classe de análises clínicas e de saúde pública, da carreira de de técnico de diagnóstico e terapêutica do quadro de pessoal do Hospital de São Teotónio - Viseu - nomeada técnica de 1.ª classe de análises clínicas e de saúde pública, com efeitos reportados a 1 de Agosto de 2001, por conveniência de serviço, com exoneração das anteriores funções a partir desta data. (Isento de visto do Tribunal de Contas.)
 
 13 de Agosto de 2001. - O Chefe de Repartição, António Martins da Silva.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1146591812:por
 title: Deliberação n.º 770/2026
 short_title: null
-summary: Manutenção da delegação de competências conferida ao diretor do Departamento de Serviços Partilhados, Álvaro Eduardo
-  da Costa Amaral, pela Deliberação n.º 529/2023, de 19 de maio.
+summary: Manutenção da delegação de competências conferida ao diretor do Departamento de Serviços Partilhados, [nome], pela
+  Deliberação n.º 529/2023, de 19 de maio.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Deliberação n.º 770/2026
 
-Torna-se público que, ao abrigo do disposto no n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, que aprovou a lei quadro dos institutos públicos, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, em reunião realizada no dia 07/05/2026, o Conselho Diretivo, da Casa Pia de Lisboa, I. P., deliberou manter a delegação de competências conferida ao Diretor do Departamento de Serviços Partilhados, Álvaro Eduardo da Costa Amaral pela [Deliberação n.º 529/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/529-2023-213289777), de 19 de maio, com efeitos a 1 de fevereiro de 2026.
+Torna-se público que, ao abrigo do disposto no n.º 3 do artigo 21.º da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, que aprovou a lei quadro dos institutos públicos, e dos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 07 de janeiro, em reunião realizada no dia 07/05/2026, o Conselho Diretivo, da Casa Pia de Lisboa, I. P., deliberou manter a delegação de competências conferida ao Diretor do Departamento de Serviços Partilhados, [nome] pela [Deliberação n.º 529/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/529-2023-213289777), de 19 de maio, com efeitos a 1 de fevereiro de 2026.
 
 2/07/2026. - A Diretora da Unidade de Recursos Humanos, Maria João Martins Ferreira.
 

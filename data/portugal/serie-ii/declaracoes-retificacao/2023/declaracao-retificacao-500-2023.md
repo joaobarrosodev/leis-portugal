@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,13 +95,13 @@ Assim, no referido [Despacho n.º 558/2023](https://diariodarepublica.pt/dr/deta
 
 «ULS de Matosinhos, com efeitos a 02/10/2022:
 
-Dr. Gustavo Gaspar Peixoto Duarte, assistente da carreira especial médica de saúde pública.»
+Dr. [nome], assistente da carreira especial médica de saúde pública.»
 
 deve ler-se:
 
 «ULS de Matosinhos, com efeitos a 02/10/2021:
 
-Dr. Gustavo Gaspar Peixoto Duarte, assistente da carreira especial médica de saúde pública.»
+Dr. [nome], assistente da carreira especial médica de saúde pública.»
 
 15 de março de 2023. - A Diretora-Geral da Saúde, Maria da Graça Gregório de Freitas.
 

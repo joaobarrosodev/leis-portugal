@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1262/2005
 
-Deliberação n.º 1262/2005. - No uso da faculdade conferida pelo artigo 36.º do Código do Procedimento Administrativo, o conselho de administração, em sessão de 29 de Agosto de 2005, delibera delegar na coordenadora da área de Recursos Humanos, licenciada Maria Isabel de Lacerda Matos, a competência para a prática dos seguintes actos:
+Deliberação n.º 1262/2005. - No uso da faculdade conferida pelo artigo 36.º do Código do Procedimento Administrativo, o conselho de administração, em sessão de 29 de Agosto de 2005, delibera delegar na coordenadora da área de Recursos Humanos, licenciada [nome], a competência para a prática dos seguintes actos:
 
 1) Justificar ou injustificar faltas, nos termos da legislação aplicável, nomeadamente do regime do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março, com excepção do pessoal dirigente e da carreira médica e de enfermagem;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:801964:por
 title: Portaria n.º 116/2011
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 07812983, António Vargas
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,13 +91,13 @@ validation:
 
 Por portaria de 31 de Dezembro de 2010 de S. Ex.ª o General Chefe do Estado-Maior do Exército, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), foi promovido por escolha ao posto de Coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas respectivamente nos artigos 56.º e 242.º do referido Estatuto, o:
 
-TCOR inf, 07812983, António Mário Bonito Afonso Vargas.
+TCOR inf, [número], [nome].
 
 Este oficial conta a antiguidade no novo posto desde 27 de Dezembro de 2010, em consequência de vacatura ocorrida nessa data e a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF, 07128782, Fernando Manuel Oliveira da Cruz.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do COR INF, [número], [nome].
 
 DARH, em Porto, 31 de Dezembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

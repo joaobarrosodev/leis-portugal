@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ d) A existência de outros apoios da Junta de Freguesia para a realização das 
 
 ###### Artigo 4.º — Requerimento de cedência de viatura
 
-1 - Os pedidos para a cedência de viaturas serão efetuados através de Requerimento, enviado para juntafreguesiamacieira@gmail.com, dirigido ao Presidente da Junta Freguesia de Macieira de Rates, com uma antecedência mínima de três dias sobre a data da desejada deslocação.
+1 - Os pedidos para a cedência de viaturas serão efetuados através de Requerimento, enviado para [número], dirigido ao Presidente da Junta Freguesia de Macieira de Rates, com uma antecedência mínima de três dias sobre a data da desejada deslocação.
 
 2 - Do requerimento referido no número anterior, constarão os seguintes elementos:
 

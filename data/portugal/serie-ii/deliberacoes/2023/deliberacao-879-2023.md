@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:221277715:por
 title: Deliberação n.º 879/2023
 short_title: null
-summary: Cessação de funções, em comissão de serviço, a seu pedido, do licenciado António Jorge do Céu Gramaxo Lopes da Silva,
-  auditor interno do Instituto de Oftalmologia Dr. Gama Pinto
+summary: Cessação de funções, em comissão de serviço, a seu pedido, do licenciado [nome], auditor interno do Instituto de
+  Oftalmologia Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,10 +93,10 @@ validation:
 
 # Deliberação n.º 879/2023
 
-1 - Por de deliberação do Conselho Diretivo do Instituto de Oftalmologia Dr. Gama Pinto, de 03 de julho de 2023, nos termos do disposto no n.º 11 do artigo 86.º do Estatuto do Serviço Nacional de Saúde aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, cessa funções, a seu pedido, no cargo de auditor interno do Instituto de Oftalmologia Dr. Gama Pinto, o Licenciado António Jorge do Céu Gramaxo Lopes da Silva, para o qual havia sido designado, em comissão de serviço, através do [Despacho n.º 7963/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7963-2022-185371639), publicada no Diário da República, 2.ª série, n.º 124, de 29 de junho de 2022.
+1 - Por de deliberação do Conselho Diretivo do Instituto de Oftalmologia Dr. [nome], de 03 de julho de 2023, nos termos do disposto no n.º 11 do artigo 86.º do Estatuto do Serviço Nacional de Saúde aprovado pelo [Decreto-Lei n.º 52/2022](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), de 4 de agosto, cessa funções, a seu pedido, no cargo de auditor interno do Instituto de Oftalmologia Dr. [nome], o Licenciado [nome], para o qual havia sido designado, em comissão de serviço, através do [Despacho n.º 7963/2022](https://diariodarepublica.pt/dr/detalhe/despacho/7963-2022-185371639), publicada no Diário da República, 2.ª série, n.º 124, de 29 de junho de 2022.
 
 2 - A referida cessação de funções produz efeitos a 01 de junho de 2023.
 
-3 de julho de 2023. - O Vogal Executivo do Conselho Diretivo do Instituto do Oftalmologia Dr. Gama Pinto, Eduardo Castela.
+3 de julho de 2023. - O Vogal Executivo do Conselho Diretivo do Instituto do Oftalmologia Dr. [nome], [nome].
 
 316764963

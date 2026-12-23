@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,14 +96,14 @@ Portugal, como membro fundador da NATO, com uma importante posição estratégic
 
 Para atingir esse objectivo, foi necessário um trabalho aturado de persuasão no seio da NATO, bem como, a nível bilateral, junto de alguns dos aliados, onde naturalmente avultam os EUA.
 
-Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sedeado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint Analysis Lessons Learned Centre (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO dentro da estrutura de forças.
+Portugal conseguiu, em condições negociais que exigiram experiência, inteligência e sentido do essencial, que a Aliança decidisse no sentido de que o novo Joint Headquarters Command ficasse sedeado em Oeiras, que fosse mantido um comando de primeiro nível no território dos EUA, o Supreme Allied Command Transformation (SACT), e que simultaneamente se mantivesse em território nacional o Joint [nome] (JALLC). Portugal assegurou ainda uma ligação funcional do Combined Air Operations Centre (CAOC) nacional aos comandos aéreos da NATO dentro da estrutura de forças.
 
 Ao conseguir atingir estes objectivos, em particular a manutenção no seu território de um comando de segundo nível, Portugal obteve um importante sucesso na sua política de segurança e defesa e da sua política externa.
 
-Como representante permanente de Portugal na NATO durante todo este processo de reestruturação de comandos, o embaixador Fernando Andersen Guimarães foi um elemento fundamental na frente negocial, assegurando a coordenação das directrizes políticas que informavam as posições portuguesas, promovendo activamente, em conjugação com o representante militar, a solidez da sua defesa nos diversos grupos de trabalho, através da equipa de diplomatas sob a sua direcção. Para além da sua actuação institucional, como chefe da missão diplomática, o embaixador Andersen Guimarães empenhou-se pessoalmente, com grande determinação, junto dos seus pares, argumentando no sentido da bondade das posições portuguesas nos aspectos estratégico, operacional e de racionalidade financeira.
+Como representante permanente de Portugal na NATO durante todo este processo de reestruturação de comandos, o embaixador [nome] foi um elemento fundamental na frente negocial, assegurando a coordenação das directrizes políticas que informavam as posições portuguesas, promovendo activamente, em conjugação com o representante militar, a solidez da sua defesa nos diversos grupos de trabalho, através da equipa de diplomatas sob a sua direcção. Para além da sua actuação institucional, como chefe da missão diplomática, o embaixador [nome] empenhou-se pessoalmente, com grande determinação, junto dos seus pares, argumentando no sentido da bondade das posições portuguesas nos aspectos estratégico, operacional e de racionalidade financeira.
 
-Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o embaixador Fernando Andersen Guimarães pela forma exemplar como, em permanente contacto com os Ministérios da Defesa Nacional e dos Negócios Estrangeiros, coordenou as acções de Portugal na NATO, no rigoroso cumprimento da estratégia nacionalmente definida, confirmando, assim, as qualidades que o creditam como um brilhante diplomata.
+Assim, é muito grato ao Ministro de Estado e da Defesa Nacional louvar o embaixador [nome] pela forma exemplar como, em permanente contacto com os Ministérios da Defesa Nacional e dos Negócios Estrangeiros, coordenou as acções de Portugal na NATO, no rigoroso cumprimento da estratégia nacionalmente definida, confirmando, assim, as qualidades que o creditam como um brilhante diplomata.
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o embaixador Fernando Andersen Guimarães.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado e da Defesa Nacional, nos termos do n.º 3 do artigo 34.º, do artigo 26.º e do n.º 2 do artigo 27.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha da defesa nacional de 1.ª classe o embaixador [nome].
 
 28 de Maio de 2004. - O Ministro de Estado e da Defesa Nacional, Paulo Sacadura Cabral Portas.

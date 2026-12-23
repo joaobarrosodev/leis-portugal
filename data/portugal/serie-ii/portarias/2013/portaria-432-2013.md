@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,9 +106,9 @@ validation:
 
 Manda o Governo da República Portuguesa, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do Almirante Chefe do Estado-Maior da Armada, nos termos da alínea e), do n.º 1 do artigo 1.º, artigo 3.º e n.º 1 do artigo 8.º, todos do [Decreto-Lei n.º 233/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-1981-576960), de 1 de agosto, e da [Portaria n.º 265/2000](https://diariodarepublica.pt/dr/detalhe/portaria/265-2000-274233), de 17 de maio:
 
-1 - Exonerar o tenente-coronel ADMAER João Carlos Marques Serrão Guedes Jorge do cargo de oficial de ligação junto à NATO Support Agency (NSPA), no Luxemburgo, para o qual foi nomeado pela Portaria n.º 603/2010, de 21 de julho, publicada no Diário da República, 2.ª série, de 6 de agosto de 2010;
+1 - Exonerar o tenente-coronel ADMAER [nome] do cargo de oficial de ligação junto à NATO Support Agency (NSPA), no Luxemburgo, para o qual foi nomeado pela Portaria n.º 603/2010, de 21 de julho, publicada no Diário da República, 2.ª série, de 6 de agosto de 2010;
 
-2 - Nomear o capitão-de-fragata AN António Edgar Pestana da Costa para o cargo de oficial de ligação junto à NSPA, no Luxemburgo.
+2 - Nomear o capitão-de-fragata AN [nome] para o cargo de oficial de ligação junto à NSPA, no Luxemburgo.
 
 A presente portaria produz efeitos a partir de 01 de setembro de 2013. (Isenta de visto do Tribunal de Contas.)
 

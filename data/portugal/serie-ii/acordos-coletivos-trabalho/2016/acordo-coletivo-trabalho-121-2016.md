@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Por outro lado, como o governo reconheceu, através do SEAP, na nota de esclarec
 
 Assim, o presente acordo de ACEEP celebrado, aprovando a manutenção das 35 horas semanais e 7 horas diárias, praticadas até à entrada em vigor da Lei referenciada, não traz qualquer prejuízo para a prestação de serviços públicos ou para a salvaguarda do interesse público, ambas concluem que o mesmo constitui o processo mais eficiente e digno para ambas as partes, quer em ordem à preservação dos direitos dos trabalhadores, quer também porque será o que melhor corresponde a uma mais racional gestão dos recursos humanos.
 
-Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Melgaço, representado pelo seu Presidente, Manoel Batista Calçada Pombal, e o Sindicato Nacional dos Trabalhadores da Administração Local, representado pelos dirigentes sindicais Ludovina Maria Gomes de Sousa e Baltazar Afonso Ferreira Gonçalves.
+Atendendo às especificidades dos serviços que as autarquias prestam aos seus munícipes e a todos os utentes, aos meios disponíveis para a prossecução dos objetivos, e aos interesses legítimos dos trabalhadores, ao abrigo do disposto nas alíneas a) e b) do n.º 3 e dos n.os 6 e 9 do artigo 347.º da citada lei, é estabelecido o presente Acordo Coletivo de Entidade Empregadora Pública, também designado por ACEEP, entre o Município de Melgaço, representado pelo seu Presidente, [nome], e o Sindicato Nacional dos Trabalhadores da Administração Local, representado pelos dirigentes sindicais [nome].
 
 ### CAPÍTULO I — Âmbito e Vigência
 
@@ -877,15 +879,15 @@ Pelo Empregador Público:
 
 Pelo Município de Melgaço, o Presidente da Câmara:
 
-Manoel Batista Calçada Pombal.
+[nome].
 
 Pela Associação Sindical:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional:
 
-Ludovina Maria Gomes de Sousa, na qualidade membro da Direção Nacional e mandatário nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª Série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade membro da Direção Nacional e mandatário nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª Série, n.º 3 de 22 de janeiro de 2014.
 
-Baltazar Afonso Ferreira Gonçalves, na qualidade de vice tesoureiro do Sindicato nos termos do disposto no artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª Série, n.º 3 de 22 de janeiro de 2014.
+[nome], na qualidade de vice tesoureiro do Sindicato nos termos do disposto no artigo 48.º dos Estatutos do STAL, publicados no Boletim do Trabalho e Emprego, 1.ª Série, n.º 3 de 22 de janeiro de 2014.
 
 Depositado em 28 de dezembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 469/2015, a fls. 97 do livro n.º 1.
 

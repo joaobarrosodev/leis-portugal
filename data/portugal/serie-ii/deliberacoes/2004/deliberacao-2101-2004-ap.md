@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,88 +88,88 @@ Deliberação n.º 2101/2004 - AP. - Por deliberação do conselho de administra
 
 Autorizada a rescisão do contrato de trabalho a termo certo, a partir das datas indicadas, com os seguintes trabalhadores:
 
-Marta Rafaela Costa Coelho - 15 de Maio de 2003.
+[nome] - 15 de Maio de 2003.
 
-Cláudio João C. F. Ferreira - 31 de Março de 2003.
+[nome] - 31 de Março de 2003.
 
-Maria Antonieta André Costa - 17 de Maio de 2003.
+[nome] - 17 de Maio de 2003.
 
 Denunciado no seu termo os contratos de trabalho a termo certo, nas datas indicadas, com os seguintes trabalhadores:
 
-Ana Luísa Andrade do Rego - 21 de Outubro de 2003.
+[nome] - 21 de Outubro de 2003.
 
-Ana Maria Soares Gonçalves Ferreira - 31 de Agosto de 2003.
+[nome] - 31 de Agosto de 2003.
 
-Clara Cláudia Soares Pereira - 31 de Outubro de 2003.
+[nome] - 31 de Outubro de 2003.
 
-Cristiana da Silva Vidinha - 2 de Setembro de 2003.
+[nome] - 2 de Setembro de 2003.
 
-Daniel Andrade Gonçalves - 2 de Setembro de 2003.
+[nome] - 2 de Setembro de 2003.
 
-José Fernando Oliveira dos Santos - 30 de Setembro de 2003.
+[nome] - 30 de Setembro de 2003.
 
-Liliana Fernanda Silva Sousa - 8 de Novembro de 2003.
+[nome] - 8 de Novembro de 2003.
 
-Maria Fátima Gomes Andrade - 31 de Outubro de 2003.
+[nome] - 31 de Outubro de 2003.
 
-Marinha Pereira Silva Figueiredo - 31 de Outubro de 2003.
+Marinha [nome] - 31 de Outubro de 2003.
 
-Paula Fernanda Ribeiro Almeida - 6 de Novembro de 2003.
+[nome] - 6 de Novembro de 2003.
 
-Sandra Maria Vieira Carvalho - 17 de Agosto de 2003.
+[nome] - 17 de Agosto de 2003.
 
-Sílvia Celeste Silva Martins Almeida - 31 de Outubro de 2003.
+[nome] - 31 de Outubro de 2003.
 
-Susana Marisa Marques Neto - 19 de Setembro de 2003.
+[nome] - 19 de Setembro de 2003.
 
-Maria Assunção Gonçalves Carneiro - 30 de Setembro de 2003.
+[nome] - 30 de Setembro de 2003.
 
-Olívia Assunção Lopes Gonçalves Torres - 31 de Agosto de 2003.
+[nome] - 31 de Agosto de 2003.
 
-Sandra Sofia Oliveira Barros - 31 de Agosto de 2003.
+[nome] - 31 de Agosto de 2003.
 
-António Miguel Ferreira Guimarães - 31 de Março de 2003.
+[nome] - 31 de Março de 2003.
 
-Isabel Maria Moura F. Cruz - 31 de Março de 2003.
+[nome] - 31 de Março de 2003.
 
-Maria Arnaldina Andrade Carneiro - 28 de Março de 2003.
+[nome] - 28 de Março de 2003.
 
-Mónica Rute Conde Silva - 31 de Março de 2003.
+[nome] - 31 de Março de 2003.
 
-Ana Maria Carneiro Ferreira Borges - 14 de Maio de 2003.
+[nome] - 14 de Maio de 2003.
 
-Maria Conceição Moreira Martins - 14 de Maio de 2003.
+[nome] - 14 de Maio de 2003.
 
-Susana Fátima Matos Marinho - 11 de Março de 2003.
+[nome] - 11 de Março de 2003.
 
-Ana Paula Oliveira Quintão - 14 de Março de 2003.
+[nome] - 14 de Março de 2003.
 
-Florinda Cristina Oliveira Paredes - 18 de Março de 2003.
+[nome] - 18 de Março de 2003.
 
-Mónica Susana Silva Gomes - 17 de Março de 2003.
+[nome] - 17 de Março de 2003.
 
-Gisela Mariana Rego Moreira - 1 de Março de 2003.
+[nome] - 1 de Março de 2003.
 
-Cláudia Manuela Ribeiro Oliveira - 7 de Fevereiro de 2003.
+[nome] - 7 de Fevereiro de 2003.
 
-Sílvia Liliana Ferreira Silva - 1 de Março de 2003.
+[nome] - 1 de Março de 2003.
 
-Paula Maria Resende Costa - 4 de Fevereiro de 2003.
+[nome] - 4 de Fevereiro de 2003.
 
-Vera Lúcia Silva Magalhães - 22 de Janeiro de 2003.
+[nome] - 22 de Janeiro de 2003.
 
-Mariana Sofia Moreira Neves - 18 de Fevereiro de 2003.
+[nome] - 18 de Fevereiro de 2003.
 
-Olga Maria Teixeira de Sousa - 28 de Fevereiro de 2003.
+[nome] - 28 de Fevereiro de 2003.
 
-Julieta de Fátima Sousa Almeida - 1 de Março de 2003.
+[nome] - 1 de Março de 2003.
 
-Filomena Laura Borges Soares - 11 de Fevereiro de 2003.
+[nome] - 11 de Fevereiro de 2003.
 
-Sandra Cristina Couto Alves - 31 de Janeiro de 2003.
+[nome] - 31 de Janeiro de 2003.
 
-Maria do Carmo Dias Ferreira - 31 de Janeiro de 2003.
+[nome] - 31 de Janeiro de 2003.
 
-Cláudia Sofia Mendes Pimenta - 31 de Janeiro de 2003.
+[nome] - 31 de Janeiro de 2003.
 
 12 de Outubro de 2004. - O Administrador Executivo, Carlos Oliveira.

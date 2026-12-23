@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,7 +102,7 @@ O Conselho de Gestão do Instituto Politécnico de Viseu, em reunião de 18 de m
 
 1 - No âmbito da Gestão Financeira:
 
-Nos membros do Conselho de Gestão, Professor Doutor José dos Santos Costa, Presidente, Professor Doutor João Manuel Vinhas Ramos Marques, Vice-Presidente, Professor Doutor João Paulo Rodrigues Balula, Vice-Presidente, Professora Doutora Helena Maria Vala Correia, Vice-Presidente e Dr.ª Carla Arminda Resende Coimbra, Administradora do Instituto, as seguintes competências:
+Nos membros do Conselho de Gestão, Professor Doutor [nome], Presidente, Professor Doutor [nome], Vice-Presidente, Professor Doutor [nome], Vice-Presidente, Professora [nome], Vice-Presidente e Dr.ª [nome], Administradora do Instituto, as seguintes competências:
 
 a) Autorizar a transferência de verbas entre contas bancárias afetas ao Instituto Politécnico de Viseu, no âmbito de uma gestão eficiente e articulada da tesouraria;
 
@@ -116,7 +118,7 @@ f) Autorizar a emissão e assinar certidões de dívida destinadas a cobrança c
 
 2 - No âmbito da Gestão de Recursos Humanos:
 
-Delegar na Senhora Administradora do Instituto, Dr.ª Carla Arminda Resende Coimbra, a competência para:
+Delegar na Senhora Administradora do Instituto, Dr.ª [nome], a competência para:
 
 a) Autorizar a emissão e assinar guias de reposição;
 

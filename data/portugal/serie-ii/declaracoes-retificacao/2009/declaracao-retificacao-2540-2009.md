@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 2540/2009
 
-Por ter saído com inexactidão o aviso (extracto) n.º 16910/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de Setembro de 2009, referente ao contrato da Doutora Joana Estêvão de Matos, rectifica-se que onde se lê «com efeitos a partir de 7 de Julho de 2008» deve ler-se «com efeitos a partir de 20 de Abril de 2009».
+Por ter saído com inexactidão o aviso (extracto) n.º 16910/2009, publicado no Diário da República, 2.ª série, n.º 188, de 28 de Setembro de 2009, referente ao contrato da Doutora [nome], rectifica-se que onde se lê «com efeitos a partir de 7 de Julho de 2008» deve ler-se «com efeitos a partir de 20 de Abril de 2009».
 
 7 de Outubro de 2009. - O Administrador, Luís Filipe Gonçalves Gaspar.
 

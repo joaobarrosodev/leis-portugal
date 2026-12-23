@@ -5,7 +5,7 @@ title: Declaração n.º 397/2008
 short_title: null
 summary: Aprovação da Assembleia Municipal da proposta de alteração por adaptação do Plano Director Municipal de Alcanena
   nos termos das disposições conjugadas na alínea a) do Artigo 97.º do Decreto-Lei 380/99, de 22 de Setembro, com as ulteriores
-  alterações introduzidas, em virtude da entrada em vigor do Plano de Pormenor de Moitas Venda.
+  alterações introduzidas, em virtude da entrada em vigor do Plano de Pormenor de [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 # Declaração n.º 397/2008
 
-Luís Manuel da Silva Azevedo, Presidente da Câmara Municipal de Alcanena, torna público que a Assembleia Municipal de Alcanena na sua sessão ordinária realizada em trinta de Setembro de dois mil e oito, deliberou aprovar a proposta de alteração por adaptação do Plano Director Municipal de Alcanena (Resolução de Conselho de Ministros n.º 98/94, publicada na 1.ª série-B, do Diário da República n.º 231, de 6 de Outubro) nos termos das disposições conjugadas na alínea a) do artigo 97.º do Decreto-Lei 380/99, de 22 de Setembro, com as ulteriores alterações introduzidas, em virtude da entrada em vigor do Plano de Pormenor de Moitas Venda.
+Luís Manuel da Silva Azevedo, Presidente da Câmara Municipal de Alcanena, torna público que a Assembleia Municipal de Alcanena na sua sessão ordinária realizada em trinta de Setembro de dois mil e oito, deliberou aprovar a proposta de alteração por adaptação do Plano Director Municipal de Alcanena (Resolução de Conselho de Ministros n.º 98/94, publicada na 1.ª série-B, do Diário da República n.º 231, de 6 de Outubro) nos termos das disposições conjugadas na alínea a) do artigo 97.º do Decreto-Lei 380/99, de 22 de Setembro, com as ulteriores alterações introduzidas, em virtude da entrada em vigor do Plano de Pormenor de [nome].
 
-A proposta consiste na reformulação de peças desenhadas constituintes do Plano Director Municipal, na área delimitada pela intervenção urbanística do Plano de Pormenor de Moitas Venda, nomeadamente a Planta de Ordenamento à escala 1/25 000, a Planta de Ordenamento à escala 1/10 000 e a Planta de Servidões e Restrições de Utilidade Pública, à escala 1/25 000.
+A proposta consiste na reformulação de peças desenhadas constituintes do Plano Director Municipal, na área delimitada pela intervenção urbanística do Plano de Pormenor de [nome], nomeadamente a Planta de Ordenamento à escala 1/25 000, a Planta de Ordenamento à escala 1/10 000 e a Planta de Servidões e Restrições de Utilidade Pública, à escala 1/25 000.
 
 Para constar e de acordo com o artigo 148.º do Decreto-Lei 380/99, de 22 de Setembro, com as suas ulteriores alterações, a presente declaração e peças desenhadas supra mencionadas, vão ser publicadas na 2.ª Série do Diário da República e afixadas nos lugares de estilo do Município.
 

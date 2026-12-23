@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ Das operações à vista a aguardar liquidação;
 
 Das operações a prazo que se vencem nos dois dias úteis seguintes;
 
-são reavaliadas em função das cotações indicativas divulgadas pelo Banco de Portugal, ou, na inexistência destas, pela utilização das cotações fornecidas por agências internacionais de informação financeira mundialmente reconhecidas, como sejam a Reuters, Bloomberg ou Moneyline Telerate.
+são reavaliadas em função das cotações indicativas divulgadas pelo Banco de Portugal, ou, na inexistência destas, pela utilização das cotações fornecidas por agências internacionais de informação financeira mundialmente reconhecidas, como sejam a Reuters, Bloomberg ou [nome].
 
 O método utilizado para a determinação das cotações referidas no parágrafo anterior deve ser mencionado no anexo.
 

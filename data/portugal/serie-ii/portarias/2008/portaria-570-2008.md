@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1183510:por
 title: Portaria n.º 570/2008
 short_title: null
-summary: Promoção a Major do Capitão NIM 17350791, João Frederico Albuquerque do Carmo
+summary: Promoção a Major do Capitão NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,12 +87,12 @@ validation:
 
 Por portaria de 06 de Março de 2008 de S.Exa. o General Chefe do Estado-Maior do Exército foi promovido ao posto de Major, nos termos do n.º 1 do artigo 183.º e da alínea c) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea c) do n.º 1 do 217.º e 240.º do referido Estatuto, o:
 
-CAP FARM 17350791 - João Frederico Albuquerque do Carmo.
+CAP FARM [número] - [nome].
 
 Este oficial conta a antiguidade do novo posto, desde 16 de Outubro de 2007, data a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do Decreto-Lei 328/99, de 18 de Agosto.
 
 É promovido para o Quadro.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ FARM 08504589 - Rui Manuel d'Ascensão Monteiro.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do MAJ FARM [número] - [nome].
 
 5 de Maio de 2008. - O Chefe da Repartição, Óscar Humberto Almeida Megre Barbosa, COR INF.

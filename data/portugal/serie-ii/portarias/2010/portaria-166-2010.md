@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1978233:por
 title: Portaria n.º 166/2010
 short_title: null
-summary: Ingresso no QP e promoção a alferes do tenente RC NIM 05732498, Simão Moreira
+summary: Ingresso no QP e promoção a alferes do tenente RC NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por portaria de 01 de Outubro de 2009 de S. Ex.ª o General Chefe do Estado-Maior do Exército, ingressou no Quadro Permanente da Arma de artilharia e foi promovido ao posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, o seguinte militar:
 
-Tenente RC aluno 05732498 Simão Manuel de Sousa Moreira 14,65
+Tenente RC aluno [número] [nome] 14,65
 
 Este oficial conta a antiguidade no novo posto desde 01 de Outubro de 2009, data a partir da qual lhe é devido o respectivo vencimento, ficando integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

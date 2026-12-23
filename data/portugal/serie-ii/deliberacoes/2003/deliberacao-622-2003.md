@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 Deliberação n.º 622/2003. - O conselho de direcção dos Serviços Sociais da Guarda Nacional Republicana, em sua sessão de 24 de Março de 2003, deliberou:
 
-a) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e nos termos da alínea a) do artigo 10.º do Estatuto, no vice-presidente coronel de infantaria João Amorim Esteves, com a faculdade de subdelegar nos chefes de repartição e da CERAPH, as competências para os seguintes actos de administração, representação, gestão orçamental e de realização de despesas:
+a) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e nos termos da alínea a) do artigo 10.º do Estatuto, no vice-presidente coronel de infantaria [nome], com a faculdade de subdelegar nos chefes de repartição e da CERAPH, as competências para os seguintes actos de administração, representação, gestão orçamental e de realização de despesas:
 
 1) Autorizar as despesas que hajam de efectuar-se com empreitadas de obras públicas e aquisição de serviços e bens até ao limite de Euro 75 000, nos termos da alínea b) do n.º 1 do artigo 17.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho;
 

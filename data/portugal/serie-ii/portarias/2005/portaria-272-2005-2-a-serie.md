@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,21 +106,21 @@ Quadro de oficiais MED:
 
 Capitão:
 
-CAPG MED 130179-K Q, Jorge Humberto Correia Guardado, DS.
+[nome] [número] Q, [nome], DS.
 
-CAPG MED 130180-C Q, Bruno Miguel Baião Fidalgo Ferreira, BA1.
+[nome] [número] Q, [nome], BA1.
 
-CAPG MED 130173-L Q, Maria Leonor Brito de Arriaga Correia Guedes Moller Miranda, BA6.
+[nome] [número] Q, [nome], BA6.
 
-CAPG MED 130178-A Q, Luís Carlos Cascais Moreira de Ascenção Gargate, BA6.
+[nome] [número] Q, [nome], BA6.
 
-CAPG MED 130164-A Q, Edite Maria Ferreira Mendes Cardoso e Serra, DS.
+[nome] [número] Q, [nome], DS.
 
-CAPG MED 130172-B Q, Ana Maria Almeida, DS.
+[nome] [número] Q, [nome], DS.
 
-CAPG MED 130165-K Q, Elsa Maria Cortez Fonseca, DS.
+[nome] [número] Q, [nome], DS.
 
-CAPG MED 130176-E Q, Cláudio Alexandre da Silva Caiado, DS.
+[nome] [número] Q, [nome], DS.
 
 Contam a antiguidade e os efeitos administrativos desde 1 de Outubro de 2003.
 

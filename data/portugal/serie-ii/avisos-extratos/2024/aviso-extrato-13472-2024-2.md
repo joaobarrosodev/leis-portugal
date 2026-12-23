@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,19 +97,19 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde de B
 
 2 - O júri do concurso tem a seguinte composição:
 
-Presidente: Luciana da Conceição Fernandes Carreiras Alves, responsável dos Serviços Hoteleiros da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.;
+Presidente: [nome], responsável dos Serviços Hoteleiros da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.;
 
 Vogais efetivos:
 
-Maria Manuela Gomes Dias, técnica superior do Serviço de Gestão de Recursos Humanos da Unidade Local de Saúde de Barcelos/Esposende, E. P. E., que substitui a presidente nas suas ausências e impedimentos;
+[nome], técnica superior do Serviço de Gestão de Recursos Humanos da Unidade Local de Saúde de Barcelos/Esposende, E. P. E., que substitui a presidente nas suas ausências e impedimentos;
 
-Fernanda Rosa Assunção Azeredo Silva, Enfermeira Gestora da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.
+[nome], Enfermeira Gestora da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.
 
 Vogais suplentes:
 
-Susana Alexandra Silva Ferreira, técnica auxiliar de saúde da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.
+[nome], técnica auxiliar de saúde da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.
 
-Paulo Venâncio da Silva Loureiro, assistente técnico do Serviço de Gestão de Recursos Humanos da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.
+[nome], assistente técnico do Serviço de Gestão de Recursos Humanos da Unidade Local de Saúde de Barcelos/Esposende, E. P. E.
 
 3 - Caracterização do Posto de Trabalho/conteúdo funcional:
 

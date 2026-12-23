@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,59 +94,59 @@ Para os devidos efeitos se rectifica o [Despacho (extracto) n.º 10660/2009](htt
 
 Júri A
 
-José Norberto Baeta Queirós, Juiz Conselheiro, Presidente;
+[nome], Juiz Conselheiro, Presidente;
 
-Carlos João Ferreira Lobato, Procurador da República;
+[nome], Procurador da República;
 
-Joaquim Gil, Advogado;
+[nome], Advogado;
 
-Manuel Afonso da Silva Pereira Vaz, Professor Universitário;
+[nome], Professor Universitário;
 
-Sofia Oliveira Pais, Professora Universitária.
+[nome], Professora Universitária.
 
 Suplentes:
 
-António Santa Cruz Gouveia Videira, Chefe de Divisão;
+[nome], Chefe de Divisão;
 
-Aurora Cunha, Docente Universitária;
+[nome], Docente Universitária;
 
-Ema de Sousa Raposo Inácio, Chefe de Divisão;
+[nome], Chefe de Divisão;
 
-Joaquim Moreira Gomes, Procurador da República;
+[nome], Procurador da República;
 
-Luís Fernando Correia Mendonça, Juiz Desembargador;
+[nome], Juiz Desembargador;
 
-Raquel Maria Resende Duarte de Carvalho, Docente Universitária»
+[nome], Docente Universitária»
 
 deve ler-se:
 
 «Júri A
 
-José Norberto Baeta Queirós, Juiz Conselheiro, Presidente;
+[nome], Juiz Conselheiro, Presidente;
 
-Carlos João Ferreira Lobato, Procurador da República;
+[nome], Procurador da República;
 
-Joaquim Gil, Advogado;
+[nome], Advogado;
 
-Manuel Afonso da Silva Pereira Vaz, Professor Universitário;
+[nome], Professor Universitário;
 
-Sofia Oliveira Pais, Professora Universitária.
+[nome], Professora Universitária.
 
 Suplentes:
 
-António Santa Cruz Gouveia Videira, Chefe de Divisão;
+[nome], Chefe de Divisão;
 
-Aurora Cunha, Docente Universitária;
+[nome], Docente Universitária;
 
-Ema de Sousa Raposo Inácio, Chefe de Divisão;
+[nome], Chefe de Divisão;
 
-Joaquim Moreira Gomes, Procurador da República;
+[nome], Procurador da República;
 
-Luís Fernando Correia Mendonça, Juiz Desembargador;
+[nome], Juiz Desembargador;
 
-Maria Luísa Alves da Silva Neto, Professora Universitária;
+[nome], Professora Universitária;
 
-Raquel Maria Resende Duarte de Carvalho, Docente Universitária.»
+[nome], Docente Universitária.»
 
 30 de Abril de 2009. - O Director-Adjunto, em substituição da Directora, José António Branco.
 

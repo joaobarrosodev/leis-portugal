@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:203803290:por
 title: Aviso (extrato) n.º 22400/2022
 short_title: null
-summary: Celebração de contrato de trabalho com Ana Maria Luísa de Freitas do Val Nunes
+summary: Celebração de contrato de trabalho com [nome]
 jurisdiction: portugal
 territory: null
 document_type: aviso-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

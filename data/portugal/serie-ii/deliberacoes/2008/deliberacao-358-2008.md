@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Considerando o disposto nos artigos 17.º e 27.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho e nos artigos 35.º e 36.º do Código do Procedimento Administrativo, o Conselho Administrativo do Instituto Politécnico de Setúbal deliberou o seguinte:
 
-1 - Delegar no Presidente, Professor Doutor Armando José Pinheiro Marques Pires, com a possibilidade de subdelegar e sem prejuízo do direito de avocação as seguintes competências:
+1 - Delegar no Presidente, Professor Doutor [nome], com a possibilidade de subdelegar e sem prejuízo do direito de avocação as seguintes competências:
 
 Autorizar a realização de despesas com a aquisição ou locação de bens e serviços ou empreitadas de obras públicas com observância das normas legais em vigor relativas à realização de despesas públicas, até aos seguintes limites:
 
@@ -100,7 +102,7 @@ Até 299.278,74 (euro) para despesas incluídas em planos de actividades que sej
 
 1.2 - Autorizar a realização de outras despesas referentes a actos de administração ordinária não enquadráveis no regime legal do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, mas incluídas nas atribuições deste Instituto Politécnico, desde que devidamente orçamentadas.
 
-2 - Delegar na Vogal, Ângela Maria Roque de Matos Noiva Gonçalves, a competência para autorizar a movimentação do fundo de maneio dos Serviços da Presidência do Instituto.
+2 - Delegar na Vogal, [nome], a competência para autorizar a movimentação do fundo de maneio dos Serviços da Presidência do Instituto.
 
 3 - São ratificados os actos praticados desde 1 de Agosto de 2007, no âmbito definido pela presente deliberação.
 

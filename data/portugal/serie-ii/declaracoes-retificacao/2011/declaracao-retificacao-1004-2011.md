@@ -4,8 +4,8 @@ id: pt:dre:1244742:por
 title: Declaração de Rectificação n.º 1004/2011
 short_title: null
 summary: Notificação por carta registada com aviso de recepção, quer a notificação pessoal, do interno de medicina geral e
-  familiar Borys Isayenko, de que contra si foi deduzida acusação no âmbito do processo disciplinar que lhe foi instaurado,
-  por despacho do signatário de 10 de Novembro de 2010
+  familiar [nome], de que contra si foi deduzida acusação no âmbito do processo disciplinar que lhe foi instaurado, por despacho
+  do signatário de 10 de Novembro de 2010
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,6 +200,6 @@ A CFSE dá publicidade à sua atividade e aos seus pareceres na forma que tiver 
 
 Nos casos omissos aplica-se a lei que regula o acesso aos documentos administrativos.
 
-28 de março de 2012. - O Presidente, Juiz Conselheiro José Manuel da Silva Santos Botelho. - A Deputada, Francisca Almeida. - O Deputado, Filipe Neto Brandão.
+28 de março de 2012. - O Presidente, Juiz Conselheiro José Manuel da Silva Santos Botelho. - A Deputada, [nome]. - O Deputado, [nome].
 
 206236493

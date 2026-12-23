@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -123,7 +125,7 @@ No [Edital n.º 1082/2022](https://diariodarepublica.pt/dr/detalhe/edital/1082-2
 
 [...]
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a Doutor Luís Jorge Fernando Jordão Coelho, Professor Catedrático no Departamento de Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, e que, em igual caso de impedimento, será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a Doutor [nome], Professor Catedrático no Departamento de Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, e que, em igual caso de impedimento, será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
@@ -131,7 +133,7 @@ deve ler-se:
 
 [...]
 
-Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a Doutor Jorge Fernando Jordão Coelho, Professor Catedrático no Departamento de Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, e que, em igual caso de impedimento, será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+Nas suas faltas e impedimentos, o/a Presidente do Júri será substituído/a Doutor [nome], Professor Catedrático no Departamento de Engenharia Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra, e que, em igual caso de impedimento, será substituído pelo Doutor Luís José Proença de Figueiredo Neves, Vice-Reitor e Professor Catedrático do Departamento de Ciências da Terra da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 No [Edital n.º 1083/2022](https://diariodarepublica.pt/dr/detalhe/edital/1083-2022-186724471), onde se lê:
 
@@ -141,7 +143,7 @@ No [Edital n.º 1083/2022](https://diariodarepublica.pt/dr/detalhe/edital/1083-2
 
 Vogais:
 
-Andréa da Rosa Sampaio, Professora Associada da Escola de Arquitetura e Urbanismo da Universidade Federal Fluminense;»
+[nome], Professora Associada da Escola de Arquitetura e Urbanismo da Universidade Federal Fluminense;»
 
 deve ler-se:
 
@@ -151,53 +153,53 @@ deve ler-se:
 
 Vogais:
 
-Andréa da Rosa Sampaio, Professora Titular da Escola de Arquitetura e Urbanismo da Universidade Federal Fluminense;»
+[nome], Professora Titular da Escola de Arquitetura e Urbanismo da Universidade Federal Fluminense;»
 
 No [Edital n.º 1092/2022](https://diariodarepublica.pt/dr/detalhe/edital/1092-2022-186770926), onde se lê:
 
 «VIII - Júri do concurso:
 
-Presidente: Paulo Eduardo Aragão Neves de Oliveira, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
+Presidente: [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
 
 Vogais:
 
-José Nuno Canongia Lopes, Professor Catedrático do Departamento de Engenharia Química do Instituto Superior Técnico;
+[nome], Professor Catedrático do Departamento de Engenharia Química do Instituto Superior Técnico;
 
-Maria Teresa Duarte, Professora Catedrática do Departamento de Engenharia Química do Instituto Superior Técnico;
+[nome], Professora Catedrática do Departamento de Engenharia Química do Instituto Superior Técnico;
 
-Ana Cristina Moreira Freire, Professora Catedrática do Departamento de Química e Bioquímica da Faculdade de Ciências da Universidade do Porto;
+[nome], Professora Catedrática do Departamento de Química e Bioquímica da Faculdade de Ciências da Universidade do Porto;
 
-Maria Fernanda de Jesus Rego Paiva Proença, Professora Catedrática da Escola de Ciências da Universidade do Minho;
+[nome], Professora Catedrática da Escola de Ciências da Universidade do Minho;
 
-Verónica Cortés de Zea Bermudez, Professora Catedrática do Departamento de Química da Universidade de Trás-os-Montes e Alto Douro;
+[nome], Professora Catedrática do Departamento de Química da Universidade de Trás-os-Montes e Alto Douro;
 
-Luís Guilherme da Silva Arnaut Moreira, Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Rui Fausto Martins Ribeiro da Silva Lourenço, Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+[nome], Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: Paulo Eduardo Aragão Neves de Oliveira, Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
+Presidente: [nome], Professor Catedrático e Diretor da Faculdade de Ciências e Tecnologia da Universidade de Coimbra
 
 Vogais:
 
-José Nuno Canongia Lopes, Professor Catedrático do Departamento de Engenharia Química do Instituto Superior Técnico;
+[nome], Professor Catedrático do Departamento de Engenharia Química do Instituto Superior Técnico;
 
-Maria Teresa Duarte, Professora Catedrática do Departamento de Engenharia Química do Instituto Superior Técnico;
+[nome], Professora Catedrática do Departamento de Engenharia Química do Instituto Superior Técnico;
 
-Ana Cristina Moreira Freire, Professora Catedrática do Departamento de Química e Bioquímica da Faculdade de Ciências da Universidade do Porto;
+[nome], Professora Catedrática do Departamento de Química e Bioquímica da Faculdade de Ciências da Universidade do Porto;
 
-Maria Fernanda de Jesus Rego Paiva Proença, Professora Catedrática da Escola de Ciências da Universidade do Minho;
+[nome], Professora Catedrática da Escola de Ciências da Universidade do Minho;
 
-Verónica Cortés de Zea Bermudez, Professora Catedrática do Departamento de Química da Universidade de Trás-os-Montes e Alto Douro;
+[nome], Professora Catedrática do Departamento de Química da Universidade de Trás-os-Montes e Alto Douro;
 
-Luís Guilherme da Silva Arnaut Moreira, Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Rui Fausto Martins Ribeiro da Silva Lourenço, Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Alberto António Caria Canelas Pais, Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
+[nome], Professor Catedrático do Departamento de Química da Faculdade de Ciências e Tecnologia da Universidade de Coimbra.»
 
 2 de agosto de 2022. - A Chefe da Divisão de Recrutamento e Gestão de Contratos, Lília Sofia Lopes Marques.
 

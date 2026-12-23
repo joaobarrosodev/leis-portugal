@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1176/2005 - AP. - Por deliberação de 22 de Fevereiro de 2005 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Joana Rita Fernandes Lucas - autorizada e ratificada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, para o exercício de funções inerentes à categoria de assistente administrativa do Centro de Saúde de Santa Clara, com efeitos a 17 de Janeiro de 2005.
+[nome] - autorizada e ratificada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, para o exercício de funções inerentes à categoria de assistente administrativa do Centro de Saúde de Santa Clara, com efeitos a 17 de Janeiro de 2005.
 
-Maria da Conceição Alberto Ervedeira - autorizada e ratificada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, para o exercício de funções inerentes à categoria de assistente administrativo do Centro de Saúde da Figueira da Foz, com efeitos a 8 de Março de 2005.
+[nome] - autorizada e ratificada a celebração de contrato de trabalho a termo certo, ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, pelo período de três meses, para o exercício de funções inerentes à categoria de assistente administrativo do Centro de Saúde da Figueira da Foz, com efeitos a 8 de Março de 2005.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

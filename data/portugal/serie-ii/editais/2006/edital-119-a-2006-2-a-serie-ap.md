@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -346,17 +348,17 @@ l) Apresentar a candidatura fora do prazo estipulado para o efeito.
 
 5 - O júri do concurso será, igualmente, constituído pelos seguintes elementos:
 
-a) Dr. José Apolinário Nunes Portada, presidente da Câmara Municipal de Faro, que, nas suas faltas e impedimentos, será substituído pelo vice-presidente engenheiro Augusto Miranda;
+a) Dr. José Apolinário Nunes Portada, presidente da Câmara Municipal de Faro, que, nas suas faltas e impedimentos, será substituído pelo vice-presidente engenheiro [nome];
 
 b) Dr. João Godinho Marques, vereador do pelouro da habitação;
 
 c) Paulo Jorge Neves dos Santos, vereador;
 
-d) Engenheira Jessy Cerqueira, directora do Gabinete de Projecto Municipal de Habitação;
+d) Engenheira [nome], directora do Gabinete de Projecto Municipal de Habitação;
 
-e) Dr. Virgílio Soares da Silva, director do Departamento de Administração Geral (suplente);
+e) Dr. [nome], director do Departamento de Administração Geral (suplente);
 
-f) Dr.ª Patrícia Coelho, técnica superior de 2.ª classe do Gabinete de Projecto Municipal de Habitação (suplente).
+f) Dr.ª [nome], técnica superior de 2.ª classe do Gabinete de Projecto Municipal de Habitação (suplente).
 
 6 - Terá lugar o sorteio de uma lista de candidatos efectivos e uma outra com igual número de candidatos suplentes, conforme a distribuição de fogos por tipologias e categorias específicas indicadas no n.º 2 do artigo 3.º
 

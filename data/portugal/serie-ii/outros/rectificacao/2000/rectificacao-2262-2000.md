@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Rectificação n.º 2262/2000
 
-Rectificação n.º 2262/2000. - Por ter sido publicado com inexactidão o aviso n.º 8389/99 (Diário da República, 2.ª série, n.º 106, de 7 de Maio de 1999), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê "Guilherme Selombo" deve ler-se "Guilherme Selombo Kalupeteka".
+Rectificação n.º 2262/2000. - Por ter sido publicado com inexactidão o aviso n.º 8389/99 (Diário da República, 2.ª série, n.º 106, de 7 de Maio de 1999), relativo à concessão da nacionalidade portuguesa, por naturalização, rectifica-se que onde se lê "[nome]" deve ler-se "[nome]".
 
 19 de Julho de 2000. - Pelo Director, a Técnica Superior, Ana Paula Costa.

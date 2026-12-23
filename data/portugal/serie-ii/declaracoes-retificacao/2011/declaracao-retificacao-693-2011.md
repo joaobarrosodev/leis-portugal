@@ -4,8 +4,7 @@ id: pt:dre:1090929:por
 title: Declaração de Rectificação n.º 693/2011
 short_title: null
 summary: Rectifica o despacho n.º 5339/2011, publicado no Diário da República, 2.ª série, n.º 61, de 28 de Março de 2011,
-  respeitante à nomeação da técnica superior Teresa Manuela Martins Antunes para o cargo de chefe de gabinete do reitor da
-  Universidade de Coimbra
+  respeitante à nomeação da técnica superior [nome] para o cargo de chefe de gabinete do reitor da Universidade de Coimbra
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +89,7 @@ validation:
 
 # Declaração de rectificação n.º 693/2011
 
-Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 61, de 28 de Março de 2011, rectifica-se o despacho n.º 5339/2011, respeitante à nomeação da técnica superior Teresa Manuela Martins Antunes para o cargo de Chefe de Gabinete do Reitor da Universidade de Coimbra:
+Por ter sido publicado com inexactidão no Diário da República, 2.ª série, n.º 61, de 28 de Março de 2011, rectifica-se o despacho n.º 5339/2011, respeitante à nomeação da técnica superior [nome] para o cargo de Chefe de Gabinete do Reitor da Universidade de Coimbra:
 
 Assim, onde se lê:
 
@@ -226,7 +227,7 @@ Desenvolvimento e liderança:
 
 Publicações:
 
-2006 - dissertação de mestrado 'Avaliação institucional nas universidades públicas portuguesas', realizada sob a orientação da Prof.ª Doutora Cláudia Sarrico, da Secção Autónoma de Ciências Sociais Jurídicas e Politicas da Universidade de Aveiro, tendo como arguente a Prof.ª Doutora Maria Margarida S. M. M. de Moura, da Universidade de Évora;
+2006 - dissertação de mestrado 'Avaliação institucional nas universidades públicas portuguesas', realizada sob a orientação da Prof.ª [nome], da Secção Autónoma de Ciências Sociais Jurídicas e Politicas da Universidade de Aveiro, tendo como arguente a Prof.ª [nome], da Universidade de Évora;
 
 2003 - 'As parcerias público-privado como vector de mudança', publicada no livro do INA Os Vectores da Mudança, pp. 312-319;
 

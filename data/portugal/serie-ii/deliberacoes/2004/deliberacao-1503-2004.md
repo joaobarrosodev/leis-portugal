@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Deliberação n.º 1503/2004
 
-Deliberação n.º 1503/2004. - 1 - Ao abrigo do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e nos termos dos artigos 35.º a 40.º do Código do Procedimento Administrativo, o conselho de administração delega e subdelega na administradora hospitalar, Maria de Lourdes Caixaria Bastos, competência para a prática, relativamente ao Serviço de Aprovisionamento do Centro Hospitalar de Lisboa (Zona Central) - Hospital de São José, dos seguintes actos:
+Deliberação n.º 1503/2004. - 1 - Ao abrigo do disposto no n.º 4 do artigo 6.º do [Decreto-Lei n.º 188/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680), de 20 de Agosto, e nos termos dos artigos 35.º a 40.º do Código do Procedimento Administrativo, o conselho de administração delega e subdelega na administradora hospitalar, [nome], competência para a prática, relativamente ao Serviço de Aprovisionamento do Centro Hospitalar de Lisboa (Zona Central) - Hospital de São José, dos seguintes actos:
 
 a) Aprovar os planos de férias anuais e autorizar posteriormente o seu gozo relativamente ao pessoal afecto ao Serviço;
 

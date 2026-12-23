@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:182135296:por
 title: Portaria n.º 464/2022
 short_title: null
-summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Isabel Maria Pereira dos Santos
+summary: Louvor e concessão da Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ validation:
 
 # Portaria n.º 464/2022
 
-Louvo a Dr.ª Isabel Maria Pereira dos Santos pela forma extremamente competente, zelosa, empenhada e frontal com que exerceu as exigentes funções de assessora de comunicação no meu Gabinete, bem como nos Gabinetes do Secretário de Estado Adjunto e da Defesa Nacional e da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
+Louvo a Dr.ª [nome] pela forma extremamente competente, zelosa, empenhada e frontal com que exerceu as exigentes funções de assessora de comunicação no meu Gabinete, bem como nos Gabinetes do Secretário de Estado Adjunto e da Defesa Nacional e da Secretária de Estado de Recursos Humanos e Antigos Combatentes.
 
 Dotada de inúmeras qualidades pessoais e profissionais, comunicadora nata, determinada e rigorosa, destaca-se a inexcedível capacidade de trabalho, de espírito de equipa e de diálogo com os diferentes interlocutores do universo da Defesa Nacional, em que se destaca a articulação com as Forças Armadas e diferentes áreas governativas. A sua ação foi particularmente preponderante no período em que a este Ministério couberam responsabilidades acrescidas na resposta do país à pandemia. A sua postura, assente no sentido prático, ponderação, disponibilidade e simpatia, granjeou estima e consideração de todos aqueles com quem trabalhou.
 
 Os elevados níveis de conhecimento e experiência profissionais, como jornalista e na área da assessoria mediática e política, qualidade técnica, sentido de missão e de responsabilidade facilitaram a sua integração nesta exigente área de soberania, qualidades que, aliadas ao relacionamento ímpar com todos os órgãos de comunicação social, foram essenciais para o acompanhamento das muitas matérias em que esteve envolvida, destacando-se, em particular, a coordenação, gestão e acompanhamento da comunicação das prioridades da Defesa Nacional no âmbito da Presidência Portuguesa do Conselho da União Europeia e as matérias relacionadas com a Defesa Nacional e Igualdade, bem como o Centro do Atlântico.
 
-Pelas razões enunciadas, expresso com satisfação o meu público reconhecimento à Dr.ª Isabel Maria Pereira dos Santos, pela sua elevada competência, lealdade e assinalável sentido de serviço público, que se traduziram num extraordinário desempenho assente nas relevantes qualidades pessoais manifestadas, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Pelas razões enunciadas, expresso com satisfação o meu público reconhecimento à Dr.ª [nome], pela sua elevada competência, lealdade e assinalável sentido de serviço público, que se traduziram num extraordinário desempenho assente nas relevantes qualidades pessoais manifestadas, tendo contribuído significativamente para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª Isabel Maria Pereira dos Santos.
+Assim, nos termos da competência que me é conferida pelo artigo 34.º e atento o disposto nos artigos 25.º e 26.º e n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de dezembro, concedo a Medalha da Defesa Nacional, de 1.ª classe, à Dr.ª [nome].
 
 15 de fevereiro de 2022. - O Ministro da Defesa Nacional, João Titterington Gomes Cravinho.
 

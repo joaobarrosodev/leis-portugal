@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ ANEXO I - Listas de Habitações a Concurso por sorteio
 
 ###### Artigo 1.º — Objeto do Regulamento
 
-1 - O presente Regulamento define as regras e critérios a que obedecerá o procedimento de atribuição do direito ao arrendamento apoiado de 36 habitações, propriedade do Município de Santa Maria da Feira, de tipologias T2 e T3, identificadas no Anexo I, sitas nas Freguesias de Arrifana, Caldas de São Jorge, Canedo, Fiães, Lobão, Lourosa, Milheirós de Poiares, Mozelos, Nogueira da Regedoura, Paços de Brandão, Rio Meão, Sanguedo, Santa Maria de Lamas, São João de Ver, São Paio de Oleiros, e União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo.
+1 - O presente Regulamento define as regras e critérios a que obedecerá o procedimento de atribuição do direito ao arrendamento apoiado de 36 habitações, propriedade do Município de Santa Maria da Feira, de tipologias T2 e T3, identificadas no Anexo I, sitas nas Freguesias de Arrifana, Caldas de São Jorge, Canedo, Fiães, Lobão, Lourosa, Milheirós de Poiares, Mozelos, [nome], Paços de Brandão, Rio Meão, Sanguedo, Santa Maria de Lamas, São João de Ver, São Paio de Oleiros, e União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo.
 
 2 - A atribuição das habitações em regime de arrendamento apoiado efetua-se mediante procedimento de concurso por sorteio, nos termos do disposto na alínea b), do artigo 7.º e artigo 9.º, da [Lei n.º 81/2014](https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853), de 19 de dezembro, na sua redação atual.
 
@@ -374,11 +376,11 @@ e) Algum dos elementos do agregado familiar tenha sido titular de um contrato de
 
 ###### Artigo 7.º — Instrução da candidatura
 
-1 - O presente Regulamento será disponibilizado aos interessados na página eletrónica do Município www.cm-feira.pt, e nas instalações do Departamento de Desenvolvimento Social, Saúde e Habitação da Câmara Municipal de Santa Maria da Feira, sito na Rua Dr. Elísio de Castro, n.º 30, 4520-213 Santa Maria da Feira, nos dias úteis, entre as 9h00 e as 17h00.
+1 - O presente Regulamento será disponibilizado aos interessados na página eletrónica do Município www.cm-feira.pt, e nas instalações do Departamento de Desenvolvimento Social, Saúde e Habitação da Câmara Municipal de Santa Maria da Feira, sito na Rua [morada], [morada] Santa Maria da Feira, nos dias úteis, entre as 9h00 e as 17h00.
 
 2 - As candidaturas deverão ser submetidas no balcão online, através de formulário próprio disponível na página eletrónica do Município www.cm-feira.pt.
 
-3 - Excecionalmente e em situações devidamente fundamentadas, os candidatos poderão solicitar atendimento para apoio na submissão de candidatura junto do Departamento de Desenvolvimento Social, Saúde e Habitação, ou através do telefone 256370800, opção 2.
+3 - Excecionalmente e em situações devidamente fundamentadas, os candidatos poderão solicitar atendimento para apoio na submissão de candidatura junto do Departamento de Desenvolvimento Social, Saúde e Habitação, ou através do telefone [número], opção 2.
 
 4 - Cada agregado familiar apenas poderá apresentar candidatura a uma das tipologias habitacionais, nos termos do n.º 2 do artigo anterior.
 
@@ -434,7 +436,7 @@ e) Algum dos elementos do agregado familiar tenha sido titular de um contrato de
 
 2 - O Aviso de abertura de candidaturas será publicado na página eletrónica do Município www.cm-feira.pt, bem como através da afixação de editais no edifício dos Paços do Concelho de Santa Maria da Feira e nas sedes das Juntas ou Uniões de Freguesia, sendo ainda divulgado nos meios de comunicação social local.
 
-3 - No prazo de dez (10) dias úteis após a publicação do Aviso de abertura, poderão ser solicitados esclarecimentos, por escrito, dirigidos à Câmara Municipal de Santa Maria da Feira - Departamento de Desenvolvimento Social, Saúde e Habitação, sito na Praça da República, 4520-174 Santa Maria da Feira, ou através do endereço de correio eletrónico: departamentosocialsaudehabitacao@cm-feira.pt.
+3 - No prazo de dez (10) dias úteis após a publicação do Aviso de abertura, poderão ser solicitados esclarecimentos, por escrito, dirigidos à Câmara Municipal de Santa Maria da Feira - Departamento de Desenvolvimento Social, Saúde e Habitação, sito na Praça [morada]-174 Santa Maria da Feira, ou através do endereço de correio eletrónico: departamentosocialsaudehabitacao@cm-feira.pt.
 
 ###### Artigo 9.º — Apreciação da candidatura
 
@@ -632,13 +634,13 @@ Observações: Os edifícios não dispõem de elevador de acesso às frações, 
 
 | N.º de ordem a sorteio | Freguesia | Morada | Fração | Tipologia | Área útil (m2) | Fração lugar de garagem |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Arrifana | Rua de Adoufe, n.º 546, 1.º Esq.3700-401 Arrifana | U | T2 | 84,96 | K |
-| 2 | Lourosa | Rua Bairro Social, n.º 163, 2.º Dto., 4535-021 Lourosa | R | T2 | 84,96 | C |
-| 3 | Milheirós de Poiares | Rua da Habitação Social, n.º 37, 2.º Dto.3700-738 Milheirós de Poiares | F | T2 | 83,02 | X |
-| 4 | Paços de Brandão | Travessa de Rio Maior, 131, 1.º Dto4535-327 Paços de Brandão | AI | T2 | 84,96 | O |
-| 5 | Sanguedo | Rua da Boa Nova, n.º 760, 2.º Esq.4505-588 Sanguedo | X | T2 | 84,96 | G |
-| 6 | São João de Ver | Praceta das Caniças, n.º 56, R/c Esq.4520-616 São João de Ver | Z | T2 | 84,96 | J |
-| 7 | São Paio de Oleiros | Travessa da Concharinha, n.º 53, 1.º Dto.4535-443 São Paio De Oleiros | V | T2 | 84,96 | L |
+| 1 | Arrifana | [morada] | U | T2 | 84,96 | K |
+| 2 | Lourosa | [morada] | R | T2 | 84,96 | C |
+| 3 | Milheirós de Poiares | [morada] | F | T2 | 83,02 | X |
+| 4 | Paços de Brandão | [morada] | AI | T2 | 84,96 | O |
+| 5 | Sanguedo | [morada] | X | T2 | 84,96 | G |
+| 6 | São João de Ver | [morada] | Z | T2 | 84,96 | J |
+| 7 | São Paio de Oleiros | [morada] | V | T2 | 84,96 | L |
 
 Lista 2
 
@@ -648,13 +650,13 @@ Observações: Os edifícios não dispõem de elevador de acesso às frações, 
 
 | N.º de ordem a sorteio | Freguesia | Morada | Fração | Tipologia | Área útil (m2) | Fração lugar de garagem |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Escapães | Rua Padre Américo Dias Pereira, n.º 135, 1.º Esq.4520-028 Escapães | C | T2 | 84,96 | AA |
-| 2 | Fiães | Rua Dr. Mário Castro, n.º 128, 2.º Dto.4505-360 Fiães | K | T2 | 97,20 | K |
-| 3 | Lobão | Rua da Habitação Social, n.º 31, 1.º Dto.4505-837 Lobão | AC | T2 | 84,96 | I |
-| 4 | Mozelos | Travessa da Cooperativa, n.º 91, R/C Esq.4535-534 Mozelos | A | T2 | 118 | Sem garagem |
-| 5 | Sanguedo | Rua da Boa Nova, n.º 758, 2.º Dto.4505-588 Sanguedo | R | T2 | 84,96 | F |
-| 6 | São João de Ver | Praceta das Caniças, n.º 56, 2.º Esq.4520-616 São João de Ver | AD | T2 | 84,96 | I |
-| 7 | São Paio de Oleiros | Travessa da Concharinha, n.º 45, 1.º Dto.4535-443 São Paio De Oleiros | P | T2 | 84,96 | L |
+| 1 | Escapães | [morada] | C | T2 | 84,96 | AA |
+| 2 | Fiães | [morada] | K | T2 | 97,20 | K |
+| 3 | Lobão | [morada] | AC | T2 | 84,96 | I |
+| 4 | Mozelos | [morada] | A | T2 | 118 | Sem garagem |
+| 5 | Sanguedo | [morada] | R | T2 | 84,96 | F |
+| 6 | São João de Ver | [morada] | AD | T2 | 84,96 | I |
+| 7 | São Paio de Oleiros | [morada] | P | T2 | 84,96 | L |
 
 Lista 3
 
@@ -664,15 +666,15 @@ Observações: Os edifícios não dispõem de elevador de acesso às frações, 
 
 | N.º de ordem a sorteio | Freguesia/União de freguesias | Morada | Fração | Tipologia | Área útil (m2) | Fração lugar de garagem |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Caldas de São Jorge | Rua da Habitação Social, n.º 69, 1.º Esq.4505-689 Caldas de São Jorge | AJ | T3 | 102,20 | K |
-| 2 | Canedo | Rua do Rio Douro, n.º 705, 2.º Dto.4525-281 Canedo | AX | T3 | 102,20 | X |
-| 3 | Fiães | Rua Dr. Mário Castro, n.º 132, 2.º Dto.4505-360 Fiães | Y | T3 | 95,80 | Y |
-| 4 | Fiães | Rua Almeida Garrett, n.º 36, 2.º Esq.4505-279 Fiães | AJ | T3 | 102,20 | C |
-| 5 | Lobão | Rua da Habitação Social, n.º 49, 1.º Dto.4505-837 Lobão | AI | T3 | 102,20 | P |
-| 6 | Lobão | Rua da Habitação Social, n.º 49, 1.º Esq.4505-837 Lobão | AH | T3 | 102,20 | O |
-| 7 | Mozelos | Travessa de Ermilhe de Cima, n.º 236, 1.º Esq.4535-253 Mozelos | AM | T3 | 102,20 | AG |
-| 8 | Rio Meão | Rua 7 da Zona Industrial, n.º 61, R/c Dto.4520-475 Rio Meão | AC | T3 | 97.58 | P |
-| 9 | União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo | Rua Ribeiras do Cáster, n.º 12, 1.º Dto.4520-246 Santa Maria da Feira | AB | T3 | 104,44 | J |
+| 1 | Caldas de São Jorge | [morada] | AJ | T3 | 102,20 | K |
+| 2 | Canedo | [morada] | AX | T3 | 102,20 | X |
+| 3 | Fiães | [morada] | Y | T3 | 95,80 | Y |
+| 4 | Fiães | [morada] | AJ | T3 | 102,20 | C |
+| 5 | Lobão | [morada] | AI | T3 | 102,20 | P |
+| 6 | Lobão | [morada] | AH | T3 | 102,20 | O |
+| 7 | Mozelos | [morada] | AM | T3 | 102,20 | AG |
+| 8 | Rio Meão | [morada] | AC | T3 | 97.58 | P |
+| 9 | União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo | [morada] | AB | T3 | 104,44 | J |
 
 Lista 4
 
@@ -682,18 +684,18 @@ Observações: Os edifícios não dispõem de elevador de acesso às frações, 
 
 | N.º de ordem a sorteio | Freguesia/União de freguesias | Morada | Fração | Tipologia | Área útil (m2) | Fração lugar de garagem |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Caldas de São Jorge | Rua da Habitação Social, n.º 87, 1.º Esq.4505-689 Caldas de São Jorge | AN | T3 | 102,20 | O |
-| 2 | Canedo | Rua do Rio Douro, n.º 751, 2.º Dto.4525-281 Canedo | AE | T3 | 102,20 | D |
-| 3 | Fiães | Rua Dr. Mário Castro, n.º 128, 2.º Esq.4505-360 Fiães | L | T3 | 100,30 | L |
-| 4 | Fiães | Rua Dr. Mário Castro, n.º 126, 2.º Dto.4505-360 Fiães | E | T3 | 119,30 | E |
-| 5 | Fiães | Rua Almeida Garrett, n.º 30, 2.º Esq.4505-279 Fiães | BC | T3 | 102,20 | U |
-| 6 | Lobão | Rua da Habitação Social, n.º 48, 2.º Esq.4505-837 Lobão | AJ | T3 | 102,20 | Q |
-| 7 | Lobão | Rua da Habitação Social, n.º 12, 2.º Dto.4505-837 Lobão | Y | T3 | 102,20 | F |
-| 8 | Milheirós de Poiares | Rua da Habitação Social, n.º 55, 1.º Dto3700-742 Milheirós de Poiares | J | T3 | 102,20 | AB |
-| 9 | Nogueira da Regedoura | Rua José Delfim, n.º 774500-757 Nogueira da Regedoura | G | T3 | 106,00 | 2(lote 8) |
-| 10 | Rio Meão | Rua 7 da Zona Industrial, n.º 61, 2.º Dto.4520-475 Rio Meão | AP | T3 | 98,75 | I |
-| 11 | Santa Maria de Lamas | Rua de São José, n.º 1740, 1.º Esq.4535-404 Santa Maria de Lamas | Z | T3 | 95.59 | J |
-| 12 | Sanguedo | Rua da Boa Nova, n.º 756, 2.º Esq.4505-588 Sanguedo | X | T3 | 102,20 | G |
-| 13 | União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo | Rua Ribeiras do Cáster, n.º 12, 3.º Esq.4520-246 Santa Maria da Feira | AI | T3 | 104,44 | E |
+| 1 | Caldas de São Jorge | [morada] | AN | T3 | 102,20 | O |
+| 2 | Canedo | [morada] | AE | T3 | 102,20 | D |
+| 3 | Fiães | [morada] | L | T3 | 100,30 | L |
+| 4 | Fiães | [morada] | E | T3 | 119,30 | E |
+| 5 | Fiães | [morada] | BC | T3 | 102,20 | U |
+| 6 | Lobão | [morada] | AJ | T3 | 102,20 | Q |
+| 7 | Lobão | [morada] | Y | T3 | 102,20 | F |
+| 8 | Milheirós de Poiares | [morada] | J | T3 | 102,20 | AB |
+| 9 | [nome] | [morada] | G | T3 | 106,00 | 2(lote 8) |
+| 10 | Rio Meão | [morada] | AP | T3 | 98,75 | I |
+| 11 | Santa Maria de Lamas | [morada] | Z | T3 | 95.59 | J |
+| 12 | Sanguedo | [morada] | X | T3 | 102,20 | G |
+| 13 | União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo | [morada] | AI | T3 | 104,44 | E |
 
 320005641

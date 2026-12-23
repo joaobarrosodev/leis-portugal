@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,33 +86,33 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo do estabelecido na alínea c) do n.º 1 do artigo 68.º conjugado com a alínea a) do artigo 304.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover ao posto de aspirante a oficial os cadetes graduados em aspirante da classe de Fuzileiros em Regime de Contrato
 
-9840608 Osvaldo Guerreiro Coelho Manuel
+[número] [nome]
 
-9600109 Nuno Miguel Martins Rocha Henriques
+[número] [nome]
 
-9602108 Carlos David Conceição Rei
+[número] [nome]
 
-9602409 Tiago André Gorgulho Arvelos
+[número] [nome]
 
-9602009 Uriel Rodrigo Repas dde Oliveira
+[número] [nome] dde Oliveira
 
-9601309 João Pedro Ferreira dos Santos Bica
+[número] [nome]
 
-9324808 Luís Miguel Soeiro Rebelo
+[número] [nome]
 
-9601209 Diogo Carneiro Borges
+[número] [nome]
 
-9600909 Gerson Tiny Cosme
+[número] [nome]
 
-9600008 David Nuno Casanova Miguens
+[número] [nome]
 
-9600709 João Miguel Duarte Silvério
+[número] [nome]
 
-9601409 Eduardo Filipe Basto Encarnação
+[número] [nome]
 
 que concluíram com aproveitamento a instrução militar, a contar de 08 de Abril de 2010, data a partir da qual deixam de estar graduados, lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o disposto no n.º 2 do artigo 68.º do EMFAR.
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do 9600408 subtenente da classe de Fuzileiros em Regime de Contrato António José Pereira Barbosa.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ser colocados na lista de antiguidade do seu posto e classe à esquerda do [número] subtenente da classe de Fuzileiros em Regime de Contrato [nome].
 
 Ministério da Defesa Nacional - Marinha, 03-05-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

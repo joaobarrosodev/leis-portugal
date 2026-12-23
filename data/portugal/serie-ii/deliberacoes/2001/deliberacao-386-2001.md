@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,10 +84,10 @@ validation:
 
 # Deliberação n.º 386/2001
 
-Deliberação n.º 386/2001. - A firma Novartis Farma - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Parlodel Lar, suspensão injectável 50 mg, concedida em 29 de Março de 1996, consubstanciada na autorização com o registo n.º 2374486.
+Deliberação n.º 386/2001. - A firma [nome] - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Parlodel Lar, suspensão injectável 50 mg, concedida em 29 de Março de 1996, consubstanciada na autorização com o registo n.º 2374486.
 
 A titular da AIM vem solicitar a sua revogação, uma vez que deixou de comercializar o medicamento Parlodel Lar, suspensão injectável 50 mg, na apresentação seringa pré-carregada.
 
-Assim, a pedido da sociedade Novartis Farma - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Parlodel Lar, suspensão injectável 50 mg, consubstanciada no registo n.º 2374486 e anular os respectivos registos no INFARMED.
+Assim, a pedido da sociedade [nome] - Produtos Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Parlodel Lar, suspensão injectável 50 mg, consubstanciada no registo n.º 2374486 e anular os respectivos registos no INFARMED.
 
 30 de Janeiro de 2001. - O Conselho de Administração: (Assinaturas ilegíveis.)

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,25 +97,25 @@ I - Considerando a necessidade de reforçar os recursos humanos na investigaçã
 
 II - A contratação será realizada no âmbito do Programa FCT-Tenure - 1.ª Edição, conforme publicado no Aviso de Abertura de Concurso (AAC) com a referência PRR n.º 02/C06-i06/2024, e no quadro da linha de financiamento prevista no artigo 137.º da Lei do Orçamento do Estado para 2024. Esta iniciativa visa promover a contratação de doutorados exclusivamente para posições permanentes, por integração na carreira de investigação científica, nos termos dos artigos 9.º ao 12.º do [Lei n.º 55/2025](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), de 28 de abril, que aprova o Estatuto da Carreira de Investigação Científica (ECIC) e o regime comum das carreiras próprias de investigação científica em regime de direito privado.
 
-III - Em conformidade com os normativos constantes do [Lei n.º 55/2025](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), de 28 de abril, da [Portaria n.º 427-B/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/427-b-2025-958688204), de 28 de novembro, e do Regulamento Interno dos Procedimentos Concursais da Carreira Especial de Investigação Científica do INIAV, I. P., aprovado pelo Regulamento n.º 1043/2026, de 6 de agosto, o Conselho Diretivo delibera aprovar a constituição do júri para o recrutamento de um/a Investigador/a Auxiliar, na área científica Animal and Dairy Science, correspondente à Área Científica do INIAV Sistema de Produção Animal: nutrição, alimentação e produto, para o Polo de Inovação de Santarém, com a referência 2023.12090.TENURE.023 - Assistant Researcher in Precision Livestock Farming, com a seguinte composição:
+III - Em conformidade com os normativos constantes do [Lei n.º 55/2025](https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977), de 28 de abril, da [Portaria n.º 427-B/2025/1](https://diariodarepublica.pt/dr/detalhe/portaria/427-b-2025-958688204), de 28 de novembro, e do Regulamento Interno dos Procedimentos Concursais da Carreira Especial de Investigação Científica do INIAV, I. P., aprovado pelo Regulamento n.º 1043/2026, de 6 de agosto, o Conselho Diretivo delibera aprovar a constituição do júri para o recrutamento de um/a Investigador/a Auxiliar, na área científica Animal and Dairy Science, correspondente à Área Científica do INIAV Sistema de Produção Animal: nutrição, alimentação e produto, para o Polo de Inovação de Santarém, com a referência 2023.12090.TENURE.023 - Assistant Researcher in [nome], com a seguinte composição:
 
-Presidente: Doutora Olga Mafalda Salvador Conde Moreira, Investigadora Principal do Instituto Nacional de Investigação Agrária e Veterinária, I. P.
+Presidente: Doutora [nome], Investigadora Principal do Instituto Nacional de Investigação Agrária e Veterinária, I. P.
 
 Vogais efetivos:
 
-Doutora Eleni Tsiplakou, Full Professor da Agricultural University of Athens, Department of Nutritional Physiology and Feeding;
+Doutora [nome], Full Professor da Agricultural University of Athens, Department of Nutritional Physiology and Feeding;
 
-Doutor Luís Alcino Pinto Monteiro da Conceição, Professor Coordenador do Instituto Politécnico de Portalegre;
+Doutor [nome], Professor Coordenador do Instituto Politécnico de Portalegre;
 
-Doutor Pedro Alexandre de Sousa Gonçalves, Professor Coordenador da Universidade de Aveiro;
+Doutor [nome], Professor Coordenador da Universidade de Aveiro;
 
-Doutor Vasco Manuel Fitas da Cruz, Professor Associado da Universidade de Évora.
+Doutor [nome], Professor Associado da Universidade de Évora.
 
 Vogais suplentes pela seguinte ordem de precedência:
 
-1.ª - Doutora Noémia do Céu Machado Farinha, Professora Coordenadora do Instituto Politécnico de Portalegre;
+1.ª - Doutora [nome], Professora Coordenadora do Instituto Politécnico de Portalegre;
 
-2.º - Doutor Renato Nuno Carolino, Investigador Principal do Instituto Nacional de Investigação Agrária e Veterinária, I. P.
+2.º - Doutor [nome], Investigador Principal do Instituto Nacional de Investigação Agrária e Veterinária, I. P.
 
 1 de setembro de 2026. - A Presidente do Conselho Diretivo, Maria Margarida da Costa Ferreira Correia de Oliveira.
 

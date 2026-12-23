@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,15 +88,15 @@ Deliberação n.º 1242/2000 - AP. - Por deliberação de 25 de Maio de 2000 do 
 
 Autorizado o regime de horário acrescido por um período de seis meses, com início em 1 de Junho de 2000, às seguintes enfermeiras especialistas de saúde materna e obstétrica:
 
-Ana Luísa Mendes Gomes Coelho.
+[nome].
 
-Anabela Capela Macedo Ribeiro Costa.
+[nome].
 
-Maria Sameiro Gonçalves Pinheiro.
+[nome].
 
-Maria José Novais Reis.
+[nome].
 
-Maria Rosário Pinto Coelho Silva Coto.
+[nome].
 
 (Isentos de fiscalização do Tribunal de Contas.)
 

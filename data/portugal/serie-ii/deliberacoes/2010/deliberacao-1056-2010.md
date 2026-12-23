@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2502988:por
 title: Deliberação n.º 1056/2010
 short_title: null
-summary: Deliberação do conselho directivo que autoriza a colocação em situação de mobilidade especial à trabalhadora Maria
-  Isabel Torres Machado
+summary: Deliberação do conselho directivo que autoriza a colocação em situação de mobilidade especial à trabalhadora [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,8 +88,8 @@ validation:
 
 # Deliberação n.º 1056/2010
 
-Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., exarada em 2010-04-21, foi autorizada, ao abrigo do n.º 5 do artigo 11 da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, a colocação voluntária em situação de mobilidade especial da trabalhadora Maria Isabel Torres Machado, pertencente ao mapa de pessoal da Administração Regional de Saúde do Norte, I. P./Agrupamento de Centros de Saúde do Douro I - Marão e Douro Norte/Centro de saúde de Alijó, com contrato de trabalho em funções públicas por tempo indeterminado, integrada na carreira de assistente operacional, posicionada entre o 4 e 5 nível remuneratório.
+Por deliberação do Conselho Directivo da Administração Regional de Saúde do Norte, I. P., exarada em 2010-04-21, foi autorizada, ao abrigo do n.º 5 do artigo 11 da [Lei n.º 53/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), de 7 de Dezembro, a colocação voluntária em situação de mobilidade especial da trabalhadora [nome], pertencente ao mapa de pessoal da Administração Regional de Saúde do Norte, I. P./Agrupamento de Centros de Saúde do Douro I - Marão e Douro Norte/Centro de saúde de Alijó, com contrato de trabalho em funções públicas por tempo indeterminado, integrada na carreira de assistente operacional, posicionada entre o 4 e 5 nível remuneratório.
 
-Data: 28/05/2010. - Nome: Maria Judite Castro Oliveira, Cargo: Directora do Departamento de Gestão e Administração Geral.
+Data: 28/05/2010. - Nome: [nome]: Directora do Departamento de Gestão e Administração Geral.
 
 203362507

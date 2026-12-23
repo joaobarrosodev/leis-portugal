@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ Elaborar, semestralmente, relatório ao Conselho Diretivo do ISS, I. P., com a f
 
 Elaborar, semestralmente, relatório de atividades desenvolvidas pela Equipa, promovendo a sistematização da toda a informação referente às queixas ou reclamações, para que, sempre que necessário, possa ser disponibilizada de forma pertinente e atempada.
 
-Designar como Coordenadora da Equipa de Projeto para a Gestão Integrada da Resposta Institucional, a licenciada Natalina Maria Branco Luís, técnica superior do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício destas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação, e pela qual auferirá a remuneração equivalente a Diretor de Núcleo;
+Designar como Coordenadora da Equipa de Projeto para a Gestão Integrada da Resposta Institucional, a licenciada [nome], técnica superior do mapa de pessoal do ISS, I. P., que detém a competência técnica e aptidão para o exercício destas funções, conforme evidencia a respetiva nota curricular anexa à presente Deliberação, e pela qual auferirá a remuneração equivalente a Diretor de Núcleo;
 
 A equipa de projeto terá a duração de 24 meses, podendo ser prorrogada se assim se justificar;
 
@@ -126,6 +128,6 @@ A presente deliberação produz efeitos a 13 de março de 2023.
 
 Nota Curricular
 
-Dados pessoais: Natalina Maria Branco Luís. Data de nascimento: [data]. Habilitação académica: Licenciatura em Assessoria de Direção pelo Instituto Politécnico da Guarda. Experiência profissional: Desde julho 2019, Instituto da Segurança Social, I. P. Técnica superior afeta ao Conselho Diretivo para a articulação com a Provedoria de Justiça. De setembro 2016 a junho 2019, Instituto da Segurança Social, I. P., Técnica superior no Departamento de Desenvolvimento Social. De setembro 2011 a agosto 2016, Instituto da Segurança Social, I. P., Técnica Superior no Departamento de Gestão e Controlo Financeiro. De novembro 2007 a setembro 2011, Instituto da Segurança Social, I. P., Secretária especializada do Conselho Diretivo do Instituto da Segurança Social, I. P. De março 2003 a novembro 2007, Instituto da Segurança Social, I. P., Secretária da Área de Investigação e Conhecimento do ISS, I. P. De abril 2002 a fevereiro 2003, Instituto da Segurança Social, I. P., Secretária da Unidade de Planeamento Estratégico do ISS, I. P. De dezembro 2001 a abril 2002, Gabinete do Secretário de Estado das Obras Públicas do Ministério do Equipamento Social, Secretária. De novembro 1999 a novembro 2001, Instituto Para o Desenvolvimento Social, I. P. do Ministério do Trabalho e da Solidariedade, Secretária da Unidade de Planeamento Estratégico do Instituto para o Desenvolvimento Social. De setembro 1998 a outubro 1999, Gabinete de Apoio Técnico ao Desenvolvimento Social, Secretária. De maio 1998 a agosto 1998, Gabinete de Apoio Técnico à Comissão Nacional do Rendimento Mínimo, Secretária. De agosto 1997 a abril 1998, Departamento Estatística, Estudos e Planeamento do Ministério da Segurança Social e da Solidariedade, Secretária.
+[…]
 
 316891663

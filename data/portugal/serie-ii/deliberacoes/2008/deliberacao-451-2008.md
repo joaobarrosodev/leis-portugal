@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1657818:por
 title: Deliberação n.º 451/2008
 short_title: null
-summary: Equiparação a bolseiro - Dr. Diego Medina Velasco
+summary: Equiparação a bolseiro - Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Por deliberação do Conselho de administração deste Hospital de 03.10.2007:
 
-Diego Medina Velasco, Interno do Internato Complementar de Cirurgia - autorizada a equiparação a bolseiro, para o período de 01.02.2008 a 30.04.2008.
+[nome], Interno do Internato Complementar de Cirurgia - autorizada a equiparação a bolseiro, para o período de 01.02.2008 a 30.04.2008.
 
 25 de Janeiro de 2008. - O Administrador Hospitalar, Victor M. G. Ribeiro Paulo.

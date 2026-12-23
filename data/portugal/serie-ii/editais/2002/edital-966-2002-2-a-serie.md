@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 966/2002 (2.ª série)
 
-Edital n.º 966/2002 (2.ª série). - O Doutor Adriano Pimpão, professor catedrático e reitor da Universidade do Algarve, faz saber, nos termos dos artigos 15.º, 17.º, 20.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
+Edital n.º 966/2002 (2.ª série). - O Doutor [nome], professor catedrático e reitor da Universidade do Algarve, faz saber, nos termos dos artigos 15.º, 17.º, 20.º e 21.º do [Decreto-Lei n.º 185/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678), de 1 de Julho, o seguinte:
 
 1 - Está aberto concurso documental, pelo prazo de 30 dias, para efeito de recrutamento de um professor-adjunto para provimento de um lugar na área científica de Sistemas e Tecnologias de Informação, grupo disciplinar de Sistemas e Tecnologias de Informação, do quadro de pessoal docente do Ensino Superior Politécnico da Universidade do Algarve, aprovado pela [Portaria n.º 367/96](https://diariodarepublica.pt/dr/detalhe/portaria/367-1996-406701), de 19 de Agosto, a que poderão concorrer licenciados em Matemática Aplicada com o grau de mestre em Engenharia de Sistemas e Computação que estejam nas seguintes condições:
 
@@ -152,13 +154,13 @@ g) Trabalhos de investigação, técnicos ou didácticos realizados: os elemento
 
 8 - Constituição do júri - o júri tem a seguinte constituição:
 
-a) Presidente - Professor-coordenador António Higino Tomás Machado.
+a) Presidente - Professor-coordenador [nome].
 
 b) Vogais efectivos:
 
-Professora-adjunta Célia Maria Quitério Ramos.
+Professora-adjunta [nome].
 
-Professora-adjunta Marisol de Brito Correia.
+Professora-adjunta [nome].
 
 O presidente do júri será substituído nas suas faltas e impedimentos pelo 1.º vogal efectivo.
 

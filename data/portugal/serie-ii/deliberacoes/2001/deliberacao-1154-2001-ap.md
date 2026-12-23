@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1154/2001 - AP. - Por deliberação de 9 de Maio de 2001 do conselho de administração deste organismo:
 
-Jorge Venâncio Santos Oliveira, chefe de serviço de radiologia - nomeado director do Serviço de Radiologia.
+[nome], chefe de serviço de radiologia - nomeado director do Serviço de Radiologia.
 
 11 de Maio de 2001. - O Vogal Executivo, Pedro Esteves.

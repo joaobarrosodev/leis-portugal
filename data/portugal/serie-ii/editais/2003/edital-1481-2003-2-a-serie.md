@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ validation:
 
 # Edital n.º 1481/2003 (2.ª série)
 
-Edital n.º 1481/2003 (2.ª série). - Em 28 de Outubro de 2003, dando cumprimento à deliberação do conselho directivo do Instituto de Solidariedade e Segurança Social de 28 de Agosto de 2003, proferida ao abrigo da alínea a) do artigo 39.º do [Decreto-Lei n.º 133-A/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-a-1997-158178), de 30 de Maio, foi encerrado o lar de idosos, propriedade de Maria do Céu Fonseca Abrantes e Fernando Mamede Tavares Abrantes, sito na Rua do Mestre Cardoso, 18, na Costa de Lavos, Figueira da Foz.
+Edital n.º 1481/2003 (2.ª série). - Em 28 de Outubro de 2003, dando cumprimento à deliberação do conselho directivo do Instituto de Solidariedade e Segurança Social de 28 de Agosto de 2003, proferida ao abrigo da alínea a) do artigo 39.º do [Decreto-Lei n.º 133-A/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-a-1997-158178), de 30 de Maio, foi encerrado o lar de idosos, propriedade de [nome], sito na Rua [morada], na Costa de Lavos, Figueira da Foz.
 
 10 de Dezembro de 2003. - O Presidente, José A. M. Ribeiro de Castro.

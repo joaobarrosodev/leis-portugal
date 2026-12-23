@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Declaração de rectificação n.º 885/2009
 
-Por ter saído com inexactidão o [Despacho (extracto) n.º 7353/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/7353-2009-2533674), publicado no DR n.º 49 de 11 de Março de 2009, onde se lê «do docente João Manuel» deve ler-se «do docente João Manuel Lopes da Cruz, com efeitos a 01 de Janeiro de 2009».
+Por ter saído com inexactidão o [Despacho (extracto) n.º 7353/2009](https://diariodarepublica.pt/dr/detalhe/despacho-extracto/7353-2009-2533674), publicado no DR n.º 49 de 11 de Março de 2009, onde se lê «do docente [nome]» deve ler-se «do docente [nome], com efeitos a 01 de Janeiro de 2009».
 
 17 de Março de 2009. - A Presidente do Conselho Executivo, Maria de Fátima dos Santos Rodrigues.

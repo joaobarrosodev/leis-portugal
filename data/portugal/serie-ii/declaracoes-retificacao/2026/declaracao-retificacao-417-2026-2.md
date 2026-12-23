@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,23 +101,23 @@ Onde se lê:
 
 Júri n.º 19 de Medicina Interna - Região Centro
 
-Ana Cristina Matias Cabral - Aprovada Ana Filipa Sequeira Oliveira - Aprovada
+[nome] - Aprovada [nome] - Aprovada
 
-Catarina Maria Gonçalves Faria - Aprovada
+[nome] - Aprovada
 
-Dália Carvalho Estevão Couvinhas Marques - Aprovada Élio Jorge Alves Rodrigues - Aprovado
+[nome] - Aprovada [nome] - Aprovado
 
-Fernando Jorge Rodrigues Henriques - Aprovado Hélia Cristina Marques Mateus - Aprovada
+[nome] - Aprovado [nome] - Aprovada
 
-João Bernardo Matias da Cunha Borges Fontes - Aprovado Jorge Miguel Ferreira Henriques - Aprovado
+[nome] - Aprovado [nome] - Aprovado
 
-José Pedro Mota da Fonseca - Aprovado
+[nome] - Aprovado
 
-Luís Filipe Linhares dos Santos - Não compareceu Manuel Lima de Carvalho - Desistiu
+[nome] - Não compareceu [nome] - Desistiu
 
-Marlene Morgado Louro - Aprovada
+[nome] - Aprovada
 
-Nelson João Fernandes Domingues - Aprovado»
+[nome] - Aprovado»
 
 deve ler-se:
 
@@ -123,33 +125,33 @@ deve ler-se:
 
 Júri n.º 19 de Medicina Interna - Região Centro
 
-Ana Cristina Matias Cabral - Aprovada
+[nome] - Aprovada
 
-Ana Filipa Sequeira Oliveira - Aprovada
+[nome] - Aprovada
 
-Catarina Maria Gonçalves Faria - Aprovada
+[nome] - Aprovada
 
-Dália Carvalho Estevão Couvinhas Marques - Aprovada
+[nome] - Aprovada
 
-Élio Jorge Alves Rodrigues - Aprovado
+[nome] - Aprovado
 
-Fernando Jorge Rodrigues Henriques - Aprovado
+[nome] - Aprovado
 
-Hélia Cristina Marques Mateus - Aprovada
+[nome] - Aprovada
 
-João Bernardo Matias da Cunha Borges Fontes - Aprovado
+[nome] - Aprovado
 
-Jorge Miguel Ferreira Henriques - Aprovado
+[nome] - Aprovado
 
-José Pedro Mota da Fonseca - Aprovado
+[nome] - Aprovado
 
-Luís Filipe Linhares dos Santos - Não compareceu
+[nome] - Não compareceu
 
-Manuel Lima de Carvalho - Desistiu
+[nome] - Desistiu
 
-Marlene Morgado Louro - Aprovada
+[nome] - Aprovada
 
-Nelson João Fernandes Domingues - Aprovado»
+[nome] - Aprovado»
 
 7 de maio de 2026. - O Diretor da Unidade do Diário da República da Imprensa Nacional-Casa da Moeda, SA, Bruno Pereira.
 

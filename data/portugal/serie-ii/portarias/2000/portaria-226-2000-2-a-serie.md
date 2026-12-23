@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ Portaria n.º 226/2000 (2.ª série). - Manda o Chefe do Estado-Maior do Exérci
 
 Passagem à situação de reserva:
 
-1SAR QAMAN (60151167) Manuel Pereira - nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Outubro de 1999, fica com a remuneração mensal de 230 850$00, conta 36 anos, 4 meses e 16 dias de serviço, nos termos do artigo 45.º do EMFAR.
+1SAR QAMAN ([número]) [nome] - nos termos da alínea c) do artigo 153.º do EMFAR, aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de Junho, devendo ser considerado nesta situação desde 1 de Outubro de 1999, fica com a remuneração mensal de 230 850$00, conta 36 anos, 4 meses e 16 dias de serviço, nos termos do artigo 45.º do EMFAR.
 
 25 de Novembro de 1999. - O Chefe do Estado-Maior do Exército, por subdelegação, o Director de Administração e Mobilização do Pessoal, António Luciano Fontes Ramos, major-general.

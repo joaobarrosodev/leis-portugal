@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 982/2003 - AP. - Por deliberação do conselho de administração de 1 de Julho de 2003:
 
-Helena Cristina Fernandes Pirão, técnica de 1.ª classe de farmácia, escalão 2, índice 135, do quadro do Hospital de Santa Cruz - nomeada, precedendo concurso, técnica principal de farmácia, escalão 1, índice 155, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerada do anterior lugar desde da data de aceitação da nomeação, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
+[nome], técnica de 1.ª classe de farmácia, escalão 2, índice 135, do quadro do Hospital de Santa Cruz - nomeada, precedendo concurso, técnica principal de farmácia, escalão 1, índice 155, do quadro do Subgrupo Hospitalar dos Capuchos e Desterro, ficando exonerada do anterior lugar desde da data de aceitação da nomeação, tendo sido obtida confirmação de cabimento orçamental da 12.ª Delegação da Direcção-Geral do Orçamento.
 
 4 de Julho de 2003. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

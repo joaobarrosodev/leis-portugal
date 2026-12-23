@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,28 +98,28 @@ validation:
 
 Termo e avaliação final do período experimental dos Assistentes Técnicos colocados na Polícia Judiciária
 
-Nos termos do disposto no artigo 46.º, n.º 5, da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho e no artigo 26.º, n.º 2, do Regulamento de Período Experimental da Polícia Judiciária, aprovado pelo Despacho n.º 56/2022-GADN, de 15 de setembro do Exmo. Senhor Diretor Nacional, Dr. Luís Neves, elaborado ao abrigo dos n.os1 e 2 do artigo 46.º do [Decreto-Lei n.º 138/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), de 13 de setembro, e nos termos do n.º 1 do artigo 75.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, concluído com sucesso o período experimental dos Assistentes Técnicos colocados na Polícia Judiciária, oriundos do procedimento concursal comum para o preenchimento de 50 postos de trabalho da carreira e categoria de Assistente Técnico, publicado pelo [Aviso (extrato) n.º 24194/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24194-2023-230093640), no Diário da República, 2.ª série, n.º 240, de 14 de dezembro, torna-se público que a lista com a avaliação final do período experimental dos referidos Assistentes Técnicos, que consta como anexo A à ata n.º 5 do Júri do Período Experimental, homologada por despacho do Exmo. Senhor Diretor Nacional Adjunto, Dr. Veríssimo Milhazes, de 23 de junho de 2025, será divulgada em Ordem de Serviço da Direção Nacional da Polícia Judiciária, disponibilizada na respetiva página da Intranet e nas instalações da Polícia Judiciária, dando-se como concluído com sucesso o período experimental dos Assistentes Técnicos infra identificados com as seguintes datas de termo do período experimental, conforme Despacho n.º 62/2025-GADN, de 24 de junho, proferido pelo Exmo. Senhor Diretor Nacional Adjunto, Dr. Veríssimo Milhazes:
+Nos termos do disposto no artigo 46.º, n.º 5, da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho e no artigo 26.º, n.º 2, do Regulamento de Período Experimental da Polícia Judiciária, aprovado pelo Despacho n.º 56/2022-GADN, de 15 de setembro do Exmo. Senhor Diretor Nacional, Dr. [nome], elaborado ao abrigo dos n.os1 e 2 do artigo 46.º do [Decreto-Lei n.º 138/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), de 13 de setembro, e nos termos do n.º 1 do artigo 75.º da Lei Geral do Trabalho em Funções Públicas, aprovada pela [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, concluído com sucesso o período experimental dos Assistentes Técnicos colocados na Polícia Judiciária, oriundos do procedimento concursal comum para o preenchimento de 50 postos de trabalho da carreira e categoria de Assistente Técnico, publicado pelo [Aviso (extrato) n.º 24194/2023](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/24194-2023-230093640), no Diário da República, 2.ª série, n.º 240, de 14 de dezembro, torna-se público que a lista com a avaliação final do período experimental dos referidos Assistentes Técnicos, que consta como anexo A à ata n.º 5 do Júri do Período Experimental, homologada por despacho do Exmo. Senhor Diretor Nacional Adjunto, Dr. [nome], de 23 de junho de 2025, será divulgada em Ordem de Serviço da Direção Nacional da Polícia Judiciária, disponibilizada na respetiva página da Intranet e nas instalações da Polícia Judiciária, dando-se como concluído com sucesso o período experimental dos Assistentes Técnicos infra identificados com as seguintes datas de termo do período experimental, conforme Despacho n.º 62/2025-GADN, de 24 de junho, proferido pelo Exmo. Senhor Diretor Nacional Adjunto, Dr. [nome]:
 
 | Nome | Classificação | Termo do Período Experimental |
 | --- | --- | --- |
-| Alisson Poltronieri | 15,43 | 30.03.2025 |
-| Ana Paula dos Santos Fernandes Coelho | 16,70 | 30.03.2025 |
-| André Alexandre Martins Rodrigues | 17,41 | 30.03.2025 |
-| Catarina Filipa Pereira Miguel | 15,43 | 30.03.2025 |
-| Jorge Alexandre da Silva Almeida | 13,98 | 31.03.2025 |
-| Luís Manuel Ruivo Martinho | 14,05 | 30.03.2025 |
-| Magda Cristina Monteiro da Silva | 16,42 | 30.03.2025 |
-| Marco António Ramos Beltrão | 16,21 | 30.03.2025 |
-| Maria Anabela Tavares Henriques | 15,25 | 30.03.2025 |
-| Maria de Fátima dos Santos Loureiro | 18,82 | 30.03.2025 |
-| Matilde Angelina Bernardes Correia | 18,15 | 31.03.2025 |
-| Paulo Jorge Barbosa Vieira | 17,55 | 31.03.2025 |
-| Rui Miguel Soares Antunes | 17,98 | 30.03.2025 |
-| Silvana Daniela Vaquinhas Custódio | 17,41 | 30.03.2025 |
-| Tatiana Cardoso Azevedo | 16,70 | 13.04.2025 |
-| Vanessa Carina Martins Batista | 16,98 | 30.03.2025 |
-| Vera Cristina Soeiro Gomes Nogueira | 18,95 | 30.03.2025 |
-| Vera Lúcia da Costa Pinho | 17,70 | 30.03.2025 |
+| [nome] | 15,43 | 30.03.2025 |
+| [nome] | 16,70 | 30.03.2025 |
+| [nome] | 17,41 | 30.03.2025 |
+| [nome] | 15,43 | 30.03.2025 |
+| [nome] | 13,98 | 31.03.2025 |
+| [nome] | 14,05 | 30.03.2025 |
+| [nome] | 16,42 | 30.03.2025 |
+| [nome] | 16,21 | 30.03.2025 |
+| [nome] | 15,25 | 30.03.2025 |
+| [nome] | 18,82 | 30.03.2025 |
+| [nome] | 18,15 | 31.03.2025 |
+| [nome] | 17,55 | 31.03.2025 |
+| [nome] | 17,98 | 30.03.2025 |
+| [nome] | 17,41 | 30.03.2025 |
+| [nome] | 16,70 | 13.04.2025 |
+| [nome] | 16,98 | 30.03.2025 |
+| [nome] | 18,95 | 30.03.2025 |
+| [nome] | 17,70 | 30.03.2025 |
 
 25 de junho de 2025. - A Diretora de Serviços de Gestão e Administração de Pessoal, Eugénia Simões Silva.
 

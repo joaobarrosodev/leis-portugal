@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,49 +97,49 @@ Por Portaria de 29 de Outubro de 2009 de S. Ex.ª o major-general director de Ad
 
 Técnicos de exploração de transmissões
 
-Tenente 12393888, José Luís Mendes Torres
+Tenente [número], [nome]
 
-Tenente 03200588, José Alexandre Russo Pinto
+Tenente [número], [nome]
 
 Técnicos de manutenção de transmissões
 
-Tenente 06954488, Augusto Manuel Andrade Santos
+Tenente [número], [nome]
 
 Técnicos de manutenção de material
 
-Tenente 05940089, Rui Manuel Gaspar Rodrigues
+Tenente [número], [nome]
 
-Tenente 01955989, Osvaldo José Maria
+Tenente [número], [nome]
 
-Tenente 06579890, Mário Fernandes dos Santos Constança
+Tenente [número], [nome]
 
 Técnicos de pessoal e secretariado
 
-Tenente 02087290, Carlos Alberto Domingues Salgado
+Tenente [número], [nome]
 
-Tenente 02687889, Joaquim José da Cunha Roberto
+Tenente [número], [nome]
 
-Tenente 13480588, Paulo José Ferreira Alves
+Tenente [número], [nome]
 
-Tenente 03542790, Rui Manuel Caeiro Ramalho
+Tenente [número], [nome]
 
 Técnicos de transportes
 
-Tenente 10569889, Manuel João Pires Cordeiro
+Tenente [número], [nome]
 
-Tenente 01977689, Luís Filipe Rosa Mourão Garcia
+Tenente [número], [nome]
 
-Tenente 01254191, Pedro Manuel Miranda Veríssimo
+Tenente [número], [nome]
 
 Técnicos de enfermagem, diagnóstico e terapêutica
 
-Tenente 00972493, António Manuel Almeida Moreira
+Tenente [número], [nome]
 
-Tenente 01175192, Emanuel Oliveira Lourenço
+Tenente [número], [nome]
 
-Tenente 04285290, António Manuel Ribeiro de Oliveira
+Tenente [número], [nome]
 
-Tenente 02446191, José Meirinhos Fidalgo
+Tenente [número], [nome]
 
 Estes oficiais contam a antiguidade do novo posto desde 01 de Outubro de 2009, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -764,7 +766,7 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 Aprovado em reunião do Conselho Pedagógico de 6 de julho de 2015.
 
-O Presidente do Conselho Pedagógico, Professor Doutor João Evangelista de Jesus Hipólito
+O Presidente do Conselho Pedagógico, Professor Doutor [nome]
 
 Aprovado em reunião de Direção da CEU, Cooperativa de Ensino Universitário, CRL, Entidade Instituidora de Universidade Autónoma de Lisboa, realizada em 29 de setembro de 2015.
 

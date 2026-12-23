@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,12 +90,12 @@ validation:
 
 Deliberação n.º 1522/2003 - AP. - Por deliberação do conselho de administração do Hospital de D. Estefânia, de 1 de Outubro de 2003, publica-se a lista dos funcionários do quadro de pessoal deste Hospital provido na carreira de costureira que passa a ser integrado no grupo de pessoal operário qualificado, por força da aplicação do disposto do n.º 1 do artigo 4.º do [Decreto-Lei n.º 413/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/413-1999-667145), de 15 de Outubro de 1999, com efeitos a 1 de Junho de 1999:
 
-Angelina Cabrita Martins Correia.
+[nome].
 
-Gracinda Estevinha Silva Gaspar.
+[nome].
 
-Maria Alice Albuquerque Moreno Veloso.
+[nome].
 
-Matilde Rosalina Pitorro Cocheno Rodrigues.
+[nome].
 
 16 de Outubro de 2003. - Pelo Conselho de Administração, a Administradora-Delegada, Fernanda Gíria.

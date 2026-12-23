@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,27 +86,27 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria de Jesus Fialho Caeiro, Enfermeira Especialista, acumulando funções no Instituto Politécnico de Beja.
+[nome], Enfermeira Especialista, acumulando funções no Instituto Politécnico de Beja.
 
-Nádia Sofia Romana Brito, Médica Interna de MGF, acumulando funções na Santa Casa de Misericórdia de Mértola - Unidade de Cuidados Continuados.
+[nome], Médica Interna de MGF, acumulando funções na Santa Casa de Misericórdia de Mértola - Unidade de Cuidados Continuados.
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduada de Medicina Geral e Familiar, acumulando funções na Escola Superior de Saúde Dr. Lopes Dias - Instituto Politécnico de Castelo Branco.
+[nome], Assistente Graduada de Medicina Geral e Familiar, acumulando funções na Escola Superior de Saúde Dr. [nome] - Instituto Politécnico de Castelo Branco.
 
-Maria de Jesus Rosa da Costa Lobo, Enfermeira, acumulando funções no serviço de Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo S. A.
+[nome], Enfermeira, acumulando funções no serviço de Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo S. A.
 
-Sónia Conceição Mestre Jacob, Enfermeira, acumulando funções na DaVita Beja.
+[nome], Enfermeira, acumulando funções na DaVita Beja.
 
-Josefa Cristina dos Reis Coelho, TSSS Psiquiatria, acumulando funções na ULSBA como formadora.
+[nome], TSSS Psiquiatria, acumulando funções na ULSBA como formadora.
 
-Renato Alexandre Serra Coelho, Enfermeiro, acumulando funções no serviço de Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo S. A.
+[nome], Enfermeiro, acumulando funções no serviço de Saúde Ocupacional da Somincor - Soc. Mineira de Neves-Corvo S. A.
 
-Cristina Maria Alves Palma, Enfermeira Especialista Saúde Comunitária, acumulando funções na ULSBA como formadora.
+[nome], Enfermeira [nome], acumulando funções na ULSBA como formadora.
 
-João Manuel Ildefonso Dias, Enfermeiro Especialista, acumulando funções em Regime de Profissão Liberal.
+[nome], Enfermeiro Especialista, acumulando funções em Regime de Profissão Liberal.
 
-Carina Isabel Martins Rodrigues, Enfermeira Especialista, acumulando funções no Instituto Piaget.
+[nome], Enfermeira Especialista, acumulando funções no Instituto Piaget.
 
-Ana Isabel Régua Pereira, Médica Interna MGF, acumulando funções na Interprev.
+[nome], Médica Interna MGF, acumulando funções na Interprev.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

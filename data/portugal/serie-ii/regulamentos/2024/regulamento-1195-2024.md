@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -237,7 +239,7 @@ c) Comunicar ao SAAS e técnico gestor do processo social qualquer situação an
 
 d) Cumprir com os encargos a que se encontra obrigada (alimentação e transporte);
 
-e) Participar nas sessões de avaliação da Atividade Socialmente Útil, quer com a Câmara Municipal de Moura, quer com o técnico gestor do processo social do SAAS Moura.
+e) Participar nas sessões de avaliação da Atividade Socialmente Útil, quer com a Câmara Municipal de Moura, quer com o técnico gestor do processo social do SAAS [nome].
 
 ###### Artigo 10.º — Direitos dos beneficiários
 
@@ -267,7 +269,7 @@ f) Zelar pela boa utilização dos recursos materiais, bens, equipamentos e uten
 
 g) Cumprir as regras e instruções de segurança, higiene e saúde no trabalho;
 
-h) Participar nas sessões de avaliação da Atividade Socialmente Útil, quer com a entidade parceira, quer com o técnico gestor do processo social do SAAS Moura (Serviço de Atendimento e Acompanhamento Social).
+h) Participar nas sessões de avaliação da Atividade Socialmente Útil, quer com a entidade parceira, quer com o técnico gestor do processo social do SAAS [nome] (Serviço de Atendimento e Acompanhamento Social).
 
 ###### Artigo 12.º — Regime de faltas
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ As Bases de Concessão do Sistema de Metro Ligeiro estipulam, na Base XXI, n.º 
 
 A Metro do Porto e a Sociedade de Transportes Colectivos do Porto, em conjunto com a Tutela Setorial, lançaram a 08 de agosto de 2014 o Concurso Público para a Subconcessão dos Sistemas de Transporte da Metro do Porto, S. A., e da Sociedade de Transportes Colectivos do Porto, S. A.
 
-Em 16 de janeiro de 2015 foi aprovado pelo Conselho de Administração de cada uma das Empresas o relatório de avaliação de propostas, o qual prevê a adjudicação do concurso ao consórcio Ferrocarril Metropolita de Barcelona, S. A./Transports Ciutat Comtal, S. A., que veio a constituir a sociedade designada por TCCMP, Lda.
+Em 16 de janeiro de 2015 foi aprovado pelo Conselho de Administração de cada uma das Empresas o relatório de avaliação de propostas, o qual prevê a adjudicação do concurso ao consórcio Ferrocarril Metropolita de Barcelona, S. A./[nome], S. A., que veio a constituir a sociedade designada por TCCMP, Lda.
 
 O contrato de Subconcessão entre a Metro do Porto, S. A., a TCCMP, Lda., foi assinado em 23 de abril de 2015.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ validation:
 
 # Despacho n.º 513/2024
 
-Nos termos dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, n.º 3-B/2010, de 28 de abril, n.º 64/2011, de 22 de dezembro, do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso das competências que me foram subdelegadas pelo Secretário de Estado da Educação através do [Despacho n.º 12077/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12077-2023-224872733), de 10 de novembro de 2023, publicado no Diário da República, 2.ª série, n.º 230, de 28 e novembro de 2023, delego e subdelego na Subdiretora-Geral da Direção-Geral da Administração Escolar, mestre Joana Maria Cachopas Fialho Gião, com a faculdade de subdelegação, a coordenação das matérias relacionadas com a Direção de Serviços de Concursos e Informática e com a Direção de Serviços de Gestão de Recursos Humanos e Formação, previstas, respetivamente, nos artigos 3.º e 4.º da Portaria n.º 30/2013, de 29 de janeiro, com poderes de:
+Nos termos dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, alterada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de dezembro, n.º 3-B/2010, de 28 de abril, n.º 64/2011, de 22 de dezembro, do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, e no uso das competências que me foram subdelegadas pelo Secretário de Estado da Educação através do [Despacho n.º 12077/2023](https://diariodarepublica.pt/dr/detalhe/despacho/12077-2023-224872733), de 10 de novembro de 2023, publicado no Diário da República, 2.ª série, n.º 230, de 28 e novembro de 2023, delego e subdelego na Subdiretora-Geral da Direção-Geral da Administração Escolar, mestre [nome], com a faculdade de subdelegação, a coordenação das matérias relacionadas com a Direção de Serviços de Concursos e Informática e com a Direção de Serviços de Gestão de Recursos Humanos e Formação, previstas, respetivamente, nos artigos 3.º e 4.º da Portaria n.º 30/2013, de 29 de janeiro, com poderes de:
 
 1 - Praticar os atos da competência dos titulares dos cargos de direção intermédia relativamente a dirigentes e a pessoal que se encontrem na sua dependência.
 
@@ -168,7 +170,7 @@ Nos termos dos n.os 2 e 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodare
 
 5 - Revogo o meu [Despacho n.º 5285/2021](https://diariodarepublica.pt/dr/detalhe/despacho/5285-2021-164090107), de 11 de maio de 2021, publicado no Diário da República, 2.ª série, n.º 102, de 26 de maio de 2021.
 
-6 - O presente despacho produz efeitos a 30 de março de 2022, ficando ratificados todos os atos praticados desde essa data pela subdiretora-geral, mestre Joana Maria Cachopas Fialho Gião, no âmbito dos poderes e competências ora delegados e subdelegados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo.
+6 - O presente despacho produz efeitos a 30 de março de 2022, ficando ratificados todos os atos praticados desde essa data pela subdiretora-geral, mestre [nome], no âmbito dos poderes e competências ora delegados e subdelegados, ao abrigo do disposto no n.º 3 do artigo 164.º do Código do Procedimento Administrativo.
 
 29 de dezembro de 2023. - A Diretora-Geral da Administração Escolar, Susana Maria Godinho Barreira Castanheira Lopes.
 

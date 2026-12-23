@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -172,7 +174,7 @@ O presente Regulamento e a correspondente Tabela de Tarifas Municipais são elab
 
 ###### Artigo 2.º — Objeto e âmbito
 
-O presente Regulamento estabelece a tarifa de qualidade das infraestruturas e ambiente a aplicar na Área de Intervenção da Quinta do Lago e Loteamentos Adjacentes (área abrangida pelo plano de urbanização da Quinta do Lago, loteamentos Pinheiros Altos, Valverde, Quinta Verde, Varandas do Lago, Clube do Ancão, Quinta do Mar, Quinta das Salinas, Encosta do Lago, empreendimentos turísticos Hotel Conrad, Hotel Magnólia, Hotel Formosa Park, Aldeamento Turístico Salinas Coutry Club, e edifícios e empreendimentos dispersos localizados na área de intervenção da Infraquinta, E. M.) freguesia de Almancil, Município de Loulé, fixando a sua incidência, isenções, liquidação, cobrança e pagamento, bem como fixa os respetivos quantitativos e sua fundamentação económico-financeira.
+O presente Regulamento estabelece a tarifa de qualidade das infraestruturas e ambiente a aplicar na Área de Intervenção da Quinta do Lago e Loteamentos Adjacentes (área abrangida pelo plano de urbanização da Quinta do Lago, loteamentos Pinheiros Altos, Valverde, Quinta Verde, Varandas do Lago, Clube do Ancão, Quinta do Mar, Quinta das Salinas, Encosta do Lago, empreendimentos turísticos Hotel Conrad, Hotel Magnólia, Hotel [nome], Aldeamento Turístico Salinas Coutry Club, e edifícios e empreendimentos dispersos localizados na área de intervenção da Infraquinta, E. M.) freguesia de Almancil, Município de Loulé, fixando a sua incidência, isenções, liquidação, cobrança e pagamento, bem como fixa os respetivos quantitativos e sua fundamentação económico-financeira.
 
 ###### Artigo 3.º — Âmbito de aplicação
 

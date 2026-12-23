@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1261/2000 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 10 de Maio de 2000:
 
-Dr. Eduardo Manuel Serra Brandão, assistente hospitalar graduado de cirurgia vascular do quadro do Hospital de Santa Marta, na situação de licença sem vencimento de longa duração - autorizado o regresso ao serviço, a partir de 2 de Agosto de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
+Dr. [nome], assistente hospitalar graduado de cirurgia vascular do quadro do Hospital de Santa Marta, na situação de licença sem vencimento de longa duração - autorizado o regresso ao serviço, a partir de 2 de Agosto de 2000. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 29 de Junho de 2000. - Pelo Conselho de Administração, a Administradora-Delegada, Isabel Pinto Monteiro.

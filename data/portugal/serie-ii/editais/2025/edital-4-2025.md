@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -331,19 +333,19 @@ Presidente: Reitor da Universidade de Lisboa.
 
 Vogais:
 
-Doctor Alcides José Sousa Castilho Pereira, Professor Catedrático do Departamento de Ciências da Terra, da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
+[nome], Professor Catedrático do Departamento de Ciências da Terra, da Faculdade de Ciências e Tecnologia da Universidade de Coimbra;
 
-Doutor José Carlos Ribeiro Kullberg, Professor Catedrático do Departamento de Ciências da Terra, da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
+Doutor [nome], Professor Catedrático do Departamento de Ciências da Terra, da Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa;
 
-Doutor Rui Manuel Soares Dias, Professor Catedrático do Departamento de Geociências da Escola de Ciências e Tecnologia da Universidade de Évora;
+Doutor [nome], Professor Catedrático do Departamento de Geociências da Escola de Ciências e Tecnologia da Universidade de Évora;
 
-Doutor Óscar Manuel Fernandes Cerveira Ferreira, Professor Associado com Agregação do Departamento de Ciências da Terra, do Mar e do Ambiente da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
+Doutor [nome], Professor Associado com Agregação do Departamento de Ciências da Terra, do Mar e do Ambiente da Faculdade de Ciências e Tecnologia da Universidade do Algarve;
 
-Doutor António Manuel Nunes Mateus, Professor Catedrático do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], Professor Catedrático do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.
 
-Doutora Maria da Conceição Pombo de Freitas, Professora Catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa;
 
-Doutor Filipe Medeiros Rosas, Professor Associado com Agregação do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.
+Doutor [nome], Professor Associado com Agregação do Departamento de Geologia da Faculdade de Ciências da Universidade de Lisboa.
 
 19 de dezembro de 2024. - O Diretor, Prof. Doutor Luís Manuel Pinto da Rocha Afonso Carriço.
 

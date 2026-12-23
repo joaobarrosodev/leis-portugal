@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Para os devidos efeitos, declara-se que o [Louvor n.º 1000/2022](https://diario
 
 Onde se lê:
 
-«Ao cessar funções como Presidente da Assembleia da República, é-me grato louvar Raquel Maria Teixeira da Silva, secretária do meu Gabinete, desde a XIII Legislatura, pela lealdade, solicitude, disponibilidade e dedicação com que sempre desempenhou as suas funções, contribuindo, assim, para o excelente trabalho realizado.
+«Ao cessar funções como Presidente da Assembleia da República, é-me grato louvar [nome], secretária do meu Gabinete, desde a XIII Legislatura, pela lealdade, solicitude, disponibilidade e dedicação com que sempre desempenhou as suas funções, contribuindo, assim, para o excelente trabalho realizado.
 
 23 de março de 2022. - O Presidente da Assembleia da República, Eduardo Ferro Rodrigues.»
 
 deve ler-se:
 
-«Ao cessar funções como Presidente da Assembleia da República, é-me grato louvar a Dr.ª Raquel Maria Teixeira da Silva, secretária do meu Gabinete, desde a XIII Legislatura, pela lealdade, solicitude, disponibilidade e dedicação com que sempre desempenhou as suas funções, contribuindo, assim, para o excelente trabalho realizado.
+«Ao cessar funções como Presidente da Assembleia da República, é-me grato louvar a Dr.ª [nome], secretária do meu Gabinete, desde a XIII Legislatura, pela lealdade, solicitude, disponibilidade e dedicação com que sempre desempenhou as suas funções, contribuindo, assim, para o excelente trabalho realizado.
 
 23 de março de 2022. - O Presidente da Assembleia da República, Eduardo Ferro Rodrigues.»
 

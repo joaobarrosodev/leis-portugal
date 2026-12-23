@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por deliberação do Conselho de Administração, de 07 de Abril de 2009:
 
-Maria Cândida Anjos Pacheco Fonseca Lopes Mendonça, Andreia Patrícia Pinto Pereira, Andrea Maria Correia da Silva, Cristina Maria Fernandes Moreira Bernardes, Dalila Sara Ochoa Santos Castro, Carlos Rui Martins Bernardes e Maria Purificação Magalhães Oliveira - enfermeiros graduados e Sérgio Hugo Oliveira Faria Ricardo e Andrea Maria Correia da Silva - enfermeiros - nomeados, precedendo concurso, enfermeiros especialistas, do quadro de pessoal deste Hospital.
+[nome], [nome], [nome], [nome], [nome], [nome] - enfermeiros graduados e [nome] - enfermeiros - nomeados, precedendo concurso, enfermeiros especialistas, do quadro de pessoal deste Hospital.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

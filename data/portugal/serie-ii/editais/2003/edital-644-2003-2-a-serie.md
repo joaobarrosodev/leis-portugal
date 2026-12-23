@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -150,18 +152,18 @@ Presidente - Prof. Doutor Jorge Alberto Guerra Justino, presidente do Instituto 
 
 Vogais efectivos:
 
-João Pina da Silva, professor-coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
+[nome], professor-coordenador da Escola Superior de Ciências Empresariais do Instituto Politécnico de Setúbal.
 
-Paulo Rita, professor associado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+[nome], professor associado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Alberto Augusto Pereira, professor associado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
+[nome], professor associado do Instituto Superior de Economia e Gestão, da Universidade Técnica de Lisboa.
 
-Ludgero Sequeira, professor-coordenador da Escola Superior de Economia e Gestão, Hotelaria e Turismo da Universidade do Algarve.
+[nome], professor-coordenador da Escola Superior de Economia e Gestão, Hotelaria e Turismo da Universidade do Algarve.
 
 Vogais suplentes:
 
-Maria Fernanda Ludovina Inácio Matias, professora-coordenadora da Escola Superior de Economia e Gestão, Hotelaria e Turismo da Universidade do Algarve.
+[nome], professora-coordenadora da Escola Superior de Economia e Gestão, Hotelaria e Turismo da Universidade do Algarve.
 
-Sebastião Teixeira, professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
+[nome], professor-coordenador do Instituto Superior de Contabilidade e Administração do Instituto Politécnico do Porto.
 
 30 de Abril de 2003. - O Presidente, Jorge Alberto Guerra Justino.

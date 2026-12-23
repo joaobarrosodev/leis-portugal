@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,42 +86,42 @@ validation:
 
 Portaria n.º 1588/2002 (2.ª série). - Manda o Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por diuturnidade ao posto de segundo-tenente, em conformidade com o previsto na alínea a) do n.º 1 do artigo 218.º do mesmo Estatuto, os seguintes subtenentes da classe de oficiais do serviço técnico, que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 228.º do mencionado Estatuto, a contar de 1 de Outubro de 2002, data a partir da qual se lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, nos termos do n.º 2 do artigo 68.º do EMFAR, ficando colocados no 1.º escalão do novo posto:
 
-318384, STEN STMEC Carlos Alberto Bandeira de Abreu.
+[número], [nome].
 
-114679, STEN STP Joaquim Manuel Mendes Grilo.
+[número], [nome].
 
-196879, STEN STU Luís Manuel Mateus Vaz.
+[número], [nome].
 
-340678, STEN STC José António Pastorinho Trindade.
+[número], [nome].
 
-190880, STEN STAEL Porfírio Vitorino de Oliveira Marinho.
+[número], [nome].
 
-108279, STEN STP José dos Santos Domingues.
+[número], [nome].
 
-169777, STEN STAEL Manuel José Borralho Albano.
+[número], [nome].
 
-93574, STEN STC José Tomás Bento Grazina Martinho.
+[número], [nome].
 
-256080, STEN STP Joaquim António Caldeira Silvério.
+[número], [nome].
 
-417081, STEN STH Francisco Pedro Marques Mourato.
+[número], [nome].
 
-235081, STEN STAEL Paulo Jorge Dias Martinho Monteiro.
+[número], [nome].
 
-727383, STEN STFZ Eduardo Matias Calvo.
+[número], [nome].
 
-161177, STEN STAEL José Manuel Machado Marques.
+[número], [nome].
 
-197780, STEN STH Francisco Manuel Conduto Pereira.
+[número], [nome].
 
-199278, STEN STMEC João António Gomes Cardoso.
+[número], [nome].
 
-184179, STEN STL Vítor Manuel Carrança Luís.
+[número], [nome].
 
-501882, STEN STH Paulo Batista Maia Marques.
+[número], [nome].
 
-251481, STEN STMEC Diamantino Fortio Lopes.
+[número], [nome].
 
-112080, STEN STP José Ascenço Pereira.
+[número], [nome].
 
 22 de Outubro de 2002. - O Chefe do Estado-Maior da Armada, José Manuel Garcia Mendes Cabeçadas, almirante.

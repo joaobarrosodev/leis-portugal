@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -331,7 +333,7 @@ c) Os percursos em que vai ser utilizado.
 
 O presente diploma entra em vigor no prazo de 90 dias após a sua publicação.
 
-31 de Julho de 2000. - O Conselho de Administração: Álvaro Neves da Silva (presidente) - António Vasco Guimarães da Silva (vogal) - Carlos Bento Nunes (vogal).
+31 de Julho de 2000. - O Conselho de Administração: [nome] (presidente) - [nome] (vogal) - [nome] (vogal).
 
 ## ANEXO — Modelo do título referido no artigo 4.º, n.º 3
 

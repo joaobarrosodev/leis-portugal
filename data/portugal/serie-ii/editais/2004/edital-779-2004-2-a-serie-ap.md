@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,8 +106,8 @@ validation:
 
 Edital n.º 779/2004 (2.ª série) - AP. - Contratos de trabalho a termo certo. - Para efeitos do disposto na alínea b) do n.º 1 do artigo 14.º e na alínea a) do n.º 2 do artigo 18.º, ambos do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 218/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), de 17 de Julho, aplicado à administração local pelo [Decreto-Lei n.º 409/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1991-288869), de 17 de Outubro, conjugado com o [Decreto-Lei n.º 168/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2003-651281), de 29 de Julho, e [Portaria n.º 1252/2003](https://diariodarepublica.pt/dr/detalhe/portaria/1252-2003-465262), de 31 de Outubro (Programa Emprego e Protecção Social - PEPS - Medida; "Emprego - Família" em-Família), com os seguintes trabalhadores:
 
-Sandra Margarida Simões Barata Lourenço - na categoria de técnico profissional de 2.ª classe, com o vencimento de 605,14 euros, correspondente ao 1.º escalão, índice 195, com início em 17 de Março de 2004, pelo período de 3 meses e 15 dias.
+[nome] - na categoria de técnico profissional de 2.ª classe, com o vencimento de 605,14 euros, correspondente ao 1.º escalão, índice 195, com início em 17 de Março de 2004, pelo período de 3 meses e 15 dias.
 
-Lúcia Cristina Cardoso Dias - na categoria de auxiliar administrativo, com o vencimento de 397,22 euros, correspondente ao 1.º escalão, índice 128, com início em 17 de Maio de 2004, pelo período de 3 meses e 23 dias.
+[nome] - na categoria de auxiliar administrativo, com o vencimento de 397,22 euros, correspondente ao 1.º escalão, índice 128, com início em 17 de Maio de 2004, pelo período de 3 meses e 23 dias.
 
 27 de Outubro de 2004. - O Presidente da Câmara, Diamantino Ribeiro André.

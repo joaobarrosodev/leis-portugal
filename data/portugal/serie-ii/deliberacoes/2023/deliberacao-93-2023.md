@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,15 +87,15 @@ validation:
 
 O Conselho Administrativo da Escola Superior de Educação do Instituto Politécnico de Coimbra, delibera delegar nos Presidentes das Comissões Científicas dos Departamentos a competência para, no ano económico de dois mil e vinte e três, autorizar o início de procedimento no âmbito da verba atribuída ao respetivo Departamento (Despacho n.º 1/2023 - P6):
 
-a) Rui Paulo de Moura Branco Simões - Departamento de Artes e Tecnologias
+a) [nome] - Departamento de Artes e Tecnologias
 
-b) Joana Lobo de Mesquita Simões Pires Fernandes - Departamento de Comunicação
+b) [nome] - Departamento de Comunicação
 
-c) Sílvia Maria Rodrigues da Cruz Parreiral - Departamento Educação, Desporto e Intervenção Social
+c) [nome] - Departamento Educação, Desporto e Intervenção Social
 
-d) Fernando Manuel Lourenço Martins - Departamento Formação de Educadores e Professores
+d) [nome] - Departamento Formação de Educadores e Professores
 
-e) Susana Maria Peixoto Godinho Lima - Departamento Turismo e Gastronomia
+e) [nome] - Departamento Turismo e Gastronomia
 
 10.01.2023. - O Presidente da Escola Superior de Educação de Coimbra, Doutor Rui Jorge da Silva Antunes.
 

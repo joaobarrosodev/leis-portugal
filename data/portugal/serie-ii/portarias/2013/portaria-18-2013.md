@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1794144:por
 title: Portaria n.º 18/2013
 short_title: null
-summary: Promoção a coronel do tenente-coronel NIM 07320186, Francisco Fernandes
+summary: Promoção a coronel do tenente-coronel NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ validation:
 
 Manda o General Chefe do Estado-Maior do Exército, por portaria de 31 de dezembro de 2012, promover ao posto de coronel, nos termos do n.º 1 do artigo 183.º e da alínea a) do artigo 216.º do Estatuto dos Militares das Forças Armadas (EMFAR), aprovado pelo [Decreto-Lei n.º 236/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000), de 25 de junho, com as alterações introduzidas pelo [Decreto-Lei n.º 197-A/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744), de 30 de agosto, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea e) do n.º 1 do 217.º e 242.º do referido Estatuto, o:
 
-Coronel graduado de engenharia, 07320186, Francisco António Amado Monteiro Fernandes
+Coronel graduado de engenharia, [número], [nome]
 
 O referido oficial conta a antiguidade do novo posto desde 30 de dezembro de 2012, nos termos do disposto na alínea b) do n.º 1 do artigo 175.º do EMFAR, ficando integrado na primeira posição da estrutura remuneratória do novo posto, conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
@@ -117,7 +119,7 @@ Tem direito ao vencimento pelo novo posto desde o dia seguinte ao da publicaçã
 
 Fica na situação de quadro no respetivo quadro especial, ao abrigo do artigo 172.º do EMFAR.
 
-Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do coronel de ENG, 03735777, Jorge Nunes Balazar.
+Fica posicionado na lista geral de antiguidades do seu quadro especial à esquerda do coronel de ENG, [número], [nome].
 
 A presente promoção é efetuada ao abrigo do disposto nos n.os 1 e 2 do artigo 20.º-A da [Lei n.º 64-B/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), de 30 de dezembro, aditado pelo artigo 4.º da [Lei n.º 20/2012](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), de 14 de maio, e na sequência da autorização concedida pelo [Despacho n.º 9878-B/2012](https://diariodarepublica.pt/dr/detalhe/despacho/9878-b-2012-2950015), de 20 de julho, de Suas Excelências os Ministros de Estado e das Finanças e da Defesa Nacional, publicado no Diário da República, 2.ª série, n.º 140, de 20 de julho de 2012.
 

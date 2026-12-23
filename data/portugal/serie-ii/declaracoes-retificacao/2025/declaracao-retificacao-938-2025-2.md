@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,85 +94,85 @@ Onde se lê:
 
 «Homologado por despacho, datado de 27 de junho de 2025, a conclusão com sucesso do período experimental dos/as seguintes trabalhadores/as, para a carreira/categoria de Assistente Operacional, na sequência do recrutamento do procedimento concursal comum, na modalidade de contrato de trabalho em funções públicas por tempo indeterminado, aberto por aviso publicitado na 2.ª série do Diário da República n.º 219, Aviso (extrato) n.º 25239/2024/2 de 12 de novembro:
 
-Ana Luísa Correia Flamino
+[nome]
 
-Ana Paula da Silva Rosa do Rego
+[nome]
 
-Carla Sofia da Silva Castelhano
+[nome]
 
-Dárida de Lurdes Naval Arsénio
+[nome]
 
-Elisabete Assunção Freire de Sousa
+[nome]
 
-Elisângela Soraya Prazeres Missandro
+[nome]
 
-Irene de Jesus Henriques da Costa Bertolo
+[nome]
 
-Isabel Maria Cabral Ribeiro
+[nome]
 
-Gonçalo Daniel Correia Silva
+[nome]
 
-Júlio Pereira Tavares
+[nome]
 
-Licínia Maria André Rosa de Andrade
+[nome]
 
-Márcia Regina dos Santos
+[nome]
 
-Marília de Fátima Palhares do Espírito Santo
+[nome]
 
-Natália Rodrigues Pereira
+[nome]
 
-Paula Alexandra Bartolomeu Lopes Junqueira
+[nome]
 
-Rosa Alexandra Matias Tavares
+[nome]
 
-Sandra Cristina da Silva Rosa Abrantes Bento
+[nome]
 
-Sérgio Manuel Modesto Pardal
+[nome]
 
-Sónia Manuel»
+[nome]»
 
 deve ler-se:
 
 «Homologado por despacho, datado de 27 de junho de 2025, a conclusão com sucesso do período experimental dos/as seguintes trabalhadores/as, para a carreira/categoria de Assistente Operacional, na sequência do recrutamento do procedimento concursal comum, na modalidade de contrato de trabalho em funções públicas a termo resolutivo certo, aberto por aviso publicitado na 2.ª série do Diário da República n.º 219, Aviso (extrato) n.º 25239/2024/2 de 12 de novembro:
 
-Ana Luísa Correia Flamino
+[nome]
 
-Ana Paula da Silva Rosa do Rego
+[nome]
 
-Carla Sofia da Silva Castelhano
+[nome]
 
-Dárida de Lurdes Naval Arsénio
+[nome]
 
-Elisabete Assunção Freire de Sousa
+[nome]
 
-Elisângela Soraya Prazeres Missandro
+[nome]
 
-Irene de Jesus Henriques da Costa Bertolo
+[nome]
 
-Isabel Maria Cabral Ribeiro
+[nome]
 
-Gonçalo Daniel Correia Silva
+[nome]
 
-Júlio Pereira Tavares
+[nome]
 
-Licínia Maria André Rosa de Andrade
+[nome]
 
-Márcia Regina dos Santos
+[nome]
 
-Marília de Fátima Palhares do Espírito Santo
+[nome]
 
-Natália Rodrigues Pereira
+[nome]
 
-Paula Alexandra Bartolomeu Lopes Junqueira
+[nome]
 
-Rosa Alexandra Matias Tavares
+[nome]
 
-Sandra Cristina da Silva Rosa Abrantes Bento
+[nome]
 
-Sérgio Manuel Modesto Pardal
+[nome]
 
-Sónia Manuel»
+[nome]»
 
 25 de setembro de 2025. - O Presidente da Câmara Municipal, Hugo Martins.
 

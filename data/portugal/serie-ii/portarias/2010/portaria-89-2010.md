@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2013987:por
 title: Portaria n.º 89/2010
 short_title: null
-summary: Nomeia o sargento-ajudante ETI José Manuel Xavier Rosado Marreiros no cargo «OMN OIX 0050 - staff assistant» no CC
-  - MAR HQ, em Northwood, Reino Unido, e exonera o sargento-chefe ETI José Manuel Serrudo Macedo
+summary: Nomeia o sargento-ajudante [nome] no cargo «[nome] 0050 - staff assistant» no CC - MAR HQ, em Northwood, Reino Unido,
+  e exonera o sargento-chefe [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,9 +95,9 @@ validation:
 
 Manda o Governo, pelos Ministros de Estado e dos Negócios Estrangeiros e da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 1.º, n.º 3, alínea a), 2.º, 5.º, 6.º e 7.º do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 232/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-2002-425924), de 2 de Novembro:
 
-1.º Nomear o sargento-ajudante ETI (717979) José Manuel Xavier Rosado Marreiros no cargo «OMN OIX 0050 - staff assistant» no CC - MAR HQ, em Northwood, Reino Unido, pelo prazo de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma, conforme prescreve o artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março.
+1.º Nomear o sargento-ajudante ETI ([número]) [nome] no cargo «[nome] 0050 - staff assistant» no CC - MAR HQ, em Northwood, Reino Unido, pelo prazo de três anos, sem prejuízo da antecipação do seu termo pela ocorrência de facto superveniente que obste o decurso normal da mesma, conforme prescreve o artigo 6.º, n.º 1, do [Decreto-Lei n.º 55/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-1981-389381), de 31 de Março.
 
-2.º Exonerar o sargento-chefe ETI (165476) José Manuel Serrudo Macedo, nomeado pela portaria n.º 1281/2006, de 6 de Setembro, na data em que o sargento agora nomeado assuma funções.
+2.º Exonerar o sargento-chefe ETI ([número]) [nome], nomeado pela portaria n.º 1281/2006, de 6 de Setembro, na data em que o sargento agora nomeado assuma funções.
 
 A presente portaria produz efeitos desde 1 de Novembro de 2009. (Isenta de visto do Tribunal de Contas.)
 

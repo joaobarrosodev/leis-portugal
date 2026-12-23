@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,15 +89,15 @@ Declaração de rectificação n.º 953/2011
 
 Por ter saído com inexactidão o aviso n.º 15701/2010, referente ao procedimento concursal comum para recrutamento de trabalhador com vista à constituição de relação jurídica de emprego público por tempo indeterminado para o preenchimento de quatro postos de trabalho na carreira e categoria de assistente operacional, no âmbito regional do mapa de pessoal da ARS Lisboa e Vale do Tejo, I. P., publicado no Diário da República, 2.ª série, n.º 152, de 6 de Agosto de 2010, verificando-se a cessação de funções públicas por motivos de aposentação do presidente e do 1.º vogal efectivo do júri do citado procedimento, procede-se à rectificação e republicação integral dos seus membros constitutivos:
 
-«Presidente - Maria da Natividade Jesus Marques Nascimento Gomes, assistente técnica, do ACES Grande Lisboa XI - Cascais.
+«Presidente - [nome], assistente técnica, do ACES Grande Lisboa XI - Cascais.
 
-1.º vogal efectivo - Paulo Luís de Carvalho, assistente técnico, do ACES Grande Lisboa XI - Cascais.
+1.º vogal efectivo - [nome], assistente técnico, do ACES Grande Lisboa XI - Cascais.
 
-2.º vogal efectivo - Cristina Maria da Silva Fernandes, assistente operacional, do ACES Grande Lisboa XI - Cascais.
+2.º vogal efectivo - [nome], assistente operacional, do ACES Grande Lisboa XI - Cascais.
 
-1.º vogal suplente - Maria Isabel Pacheco Pequeno Fernandes, assistente técnica, do ACES Grande Lisboa XI - Cascais.
+1.º vogal suplente - [nome], assistente técnica, do ACES Grande Lisboa XI - Cascais.
 
-2.º vogal suplente - Maria la Salette Baptista, assistente técnica, do ACES Grande Lisboa XI - Cascais.»
+2.º vogal suplente - [nome], assistente técnica, do ACES Grande Lisboa XI - Cascais.»
 
 Nos termos da lei, o novo júri dá continuidade e assume integralmente todas as operações do procedimento já efectuadas.
 

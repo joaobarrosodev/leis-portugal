@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,12 +176,12 @@ b) Maior experiência profissional na docência.
 
 11 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Enfermagem da Guarda em 17 de Maio de 2001, será a seguinte:
 
-Presidente - Abílio Madeira Figueiredo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+Presidente - [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
-1.º vogal - Ezequiel Martins Carrondo, professor-adjunto da Escola Superior de Enfermagem da Guarda.
+1.º vogal - [nome], professor-adjunto da Escola Superior de Enfermagem da Guarda.
 
-2.º vogal - Júlia Maria Correia Moura, assistente do 2.º triénio da Escola Superior de Enfermagem da Guarda.
+2.º vogal - [nome], assistente do 2.º triénio da Escola Superior de Enfermagem da Guarda.
 
-Suplente - Maria Hermínia Nunes Barbosa, assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
+Suplente - [nome], assistente do 1.º triénio da Escola Superior de Enfermagem da Guarda.
 
 2 de Julho de 2001. - O Presidente, Jorge Manuel Mendes.

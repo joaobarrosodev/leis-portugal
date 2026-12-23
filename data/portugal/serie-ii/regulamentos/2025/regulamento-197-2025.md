@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -128,7 +130,7 @@ Quanto aos benefícios, o Município regulariza a ocupação destes lotes, que f
 
 Quantos aos custos, posto que estes lotes foram inicialmente alienados no início deste século, e que a conjuntura histórica, social e económica tem se vindo a transformar progressivamente, a versão anterior do regulamento teria de sofrer uma concreta e necessária restruturação dos parâmetros. Esta atualização não irá acarretar qualquer custo para o Município.
 
-Em consequência, é elaborada a presente proposta de alteração ao Regulamento Candidaturas - Plano de Pormenor do Setor Poente de Carromeu, lote 25 e 33.
+Em consequência, é elaborada a presente proposta de alteração ao Regulamento Candidaturas - Plano de Pormenor do Setor Poente [nome], lote 25 e 33.
 
 Irão ser cumpridas as formalidades necessárias previstas nos artigos 98.º e seguintes do CPA com a respetiva constituição de interessados de forma a possibilitar a participação dos mesmos, sendo que, caso existam interessados, constituídos como tal no início do processo, será feita a audiência de interessados, nos termos do artigo 100.º do CPA - não há possibilidade de escolha entre uma das duas formas de participação nem uma utilização cumulativa de ambas as formas.
 
@@ -146,7 +148,7 @@ O presente regulamento procede à primeira alteração ao regulamento de candida
 
 ###### Artigo 3.º
 
-Justificação da metodologia de Alteração do Regulamento de Candidaturas para Venda de Lotes de Terreno 25 e 33, inseridos no Plano de Pormenor do Setor Poente de Carromeu
+Justificação da metodologia de Alteração do Regulamento de Candidaturas para Venda de Lotes de Terreno 25 e 33, inseridos no Plano de Pormenor do Setor Poente [nome]
 
 1 - O Regulamento de Candidaturas foi aprovado no ano de 1998, encontrando-se a sua estrutura formal com matérias dispersas nos diversos capítulos, e prevendo uma numeração de parágrafos que não possível atualmente de replicar, de 1 a 43, constituída por Introdução/Documentos/Tramitação/Critérios de Escalonamento e, por fim, Noções (sem numeração associada).
 
@@ -446,7 +448,7 @@ Artigo 14.º
 
 Projeto, Início e Conclusão da Construção
 
-1 - A moradia a edificar no lote a alienar, será erigida nos termos e de acordo com o Plano de Pormenor do Setor Poente de Carromeu em vigor à data, bem como demais legislações aplicáveis.
+1 - A moradia a edificar no lote a alienar, será erigida nos termos e de acordo com o Plano de Pormenor do Setor Poente [nome] em vigor à data, bem como demais legislações aplicáveis.
 
 2 - No prazo máximo de seis meses, após a feitura da escritura pública da compra e venda do lote, o adquirente fica obrigado a entregar nos serviços municipais o processo de licenciamento ou de comunicação prévia para a realização da respetiva obra de construção.
 

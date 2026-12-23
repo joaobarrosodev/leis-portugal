@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:208377169:por
 title: Deliberação n.º 270/2023
 short_title: null
-summary: Designação, em regime de substituição, do licenciado Paulo José Gomes Rodrigues da Cruz no cargo de chefe de divisão
-  de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I.
-  P.
+summary: Designação, em regime de substituição, do licenciado [nome] no cargo de chefe de divisão de Recursos Hídricos do
+  Interior da Administração da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,9 +89,9 @@ validation:
 
 # Deliberação n.º 270/2023
 
-Designação, em regime de substituição do licenciado Paulo José Gomes Rodrigues da Cruz no cargo de Chefe de Divisão de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P.
+Designação, em regime de substituição do licenciado [nome] no cargo de Chefe de Divisão de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P.
 
-Considerando que através da Deliberação n.º 38.2/CD/2022 de 15 de novembro, publicada sob o n.º 227/2023, no Diário da República, n.º 4 de 5 de janeiro, foi deliberado a não renovação da comissão de serviço do Licenciado Paulo José Gomes Rodrigues da Cruz, no cargo de Divisão de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve, atendendo que não foi manifestado interesse, pelo titular do cargo, na citada renovação, tendo sido ainda sido deliberada a manutenção no cargo, em regime de substituição do citado dirigente, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, até à designação de novo titular do cargo ou, no limite, pelo prazo máximo de 90 dias, com efeitos a 31/10/2022;
+Considerando que através da Deliberação n.º 38.2/CD/2022 de 15 de novembro, publicada sob o n.º 227/2023, no Diário da República, n.º 4 de 5 de janeiro, foi deliberado a não renovação da comissão de serviço do Licenciado [nome], no cargo de Divisão de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve, atendendo que não foi manifestado interesse, pelo titular do cargo, na citada renovação, tendo sido ainda sido deliberada a manutenção no cargo, em regime de substituição do citado dirigente, ao abrigo do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, até à designação de novo titular do cargo ou, no limite, pelo prazo máximo de 90 dias, com efeitos a 31/10/2022;
 
 Considerando que, decorrido que está o citado prazo sem ter sido possível identificar novo titular para o desempenho do citado cargo;
 
@@ -98,11 +99,11 @@ Considerando a fase crítica de implementação dos projetos em curso na ARH Alg
 
 Considerando que a ausência de responsável pela Divisão de Recursos Hídricos do Interior nesta fase traduzir-se-ia num impacte organizacional extremamente gravoso para o funcionamento da APA;
 
-Considerando que o Licenciado Paulo José Gomes Rodrigues da Cruz deu o seu consentimento para o efeito;
+Considerando que o Licenciado [nome] deu o seu consentimento para o efeito;
 
 O Conselho Diretivo da APA, I. P., deliberou, nos termos dos n.os 1 e 2 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual:
 
-Manter, em regime de substituição, como dirigente intermédio de 2.º grau, do Licenciado do Paulo José Gomes Rodrigues da Cruz no cargo de Chefe de Divisão de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P., com efeitos a 01/02/2023.
+Manter, em regime de substituição, como dirigente intermédio de 2.º grau, do Licenciado do [nome] no cargo de Chefe de Divisão de Recursos Hídricos do Interior da Administração da Região Hidrográfica do Algarve da Agência Portuguesa do Ambiente, I. P., com efeitos a 01/02/2023.
 
 A presente deliberação produz efeitos a 1 de fevereiro de 2023.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1141148:por
 title: Portaria n.º 313/2008
 short_title: null
-summary: Passagem à situação de reserva do CAP TMMEL 008830-H Rogério Gonçalves Palma
+summary: Passagem à situação de reserva do CAP TMMEL [número] [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,8 +92,8 @@ Manda o Chefe do Estado-Maior da Força Aérea que o oficial em seguida menciona
 
 Quadro de Oficiais TMMEL
 
-CAP TMMEL Q 008830-H Rogério Gonçalves Palma -DMA
+CAP TMMEL Q [número] [nome] -DMA
 
 Conta esta situação desde 05MAR08.
 
-5 de Março de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Américo Vilarinho Fernandes Alves, MGEN/PILAV.
+5 de Março de 2008. - Por subdelegação do Comandante do Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.

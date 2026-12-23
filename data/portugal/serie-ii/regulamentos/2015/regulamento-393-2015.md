@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:69789898:por
 title: Regulamento n.º 393/2015
 short_title: null
-summary: Regulamento sobre as Condições de Cedência e Utilização do Campo de Jogos Engenheiro Lopo de Carvalho
+summary: Regulamento sobre as Condições de Cedência e Utilização do Campo de Jogos Engenheiro [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ validation:
 
 # Regulamento n.º 393/2015
 
-Regulamento sobre as Condições de Cedência e Utilização do Campo de Jogos Engenheiro Lopo de Carvalho
+Regulamento sobre as Condições de Cedência e Utilização do Campo de Jogos Engenheiro [nome]
 
 Nota justificativa
 
@@ -105,15 +107,15 @@ Considerando que o desporto é indispensável ao funcionamento harmonioso da soc
 
 Considerando que a integração da prática regular da atividade física nos hábitos quotidianos dos cidadãos, a sua democratização, o incentivo à prática desportiva de alto rendimento e a promoção do entendimento do desporto como fator de inclusão, desenvolvimento e cultura, constituem incumbências das autarquias locais, a atingir, inclusive, mediante a disponibilização de infraestruturas devidamente qualificadas para o efeito, que possibilitem a todos os munícipes uma prática regular e condigna da essencial atividade desportiva.
 
-Considerando que foram realizados importantes investimentos que se materializaram na construção de infraestruturas desportivas municipais, nomeadamente no Campo de Jogos Engenheiro Lopo de Carvalho;
+Considerando que foram realizados importantes investimentos que se materializaram na construção de infraestruturas desportivas municipais, nomeadamente no Campo de Jogos Engenheiro [nome];
 
-Considerando que a execução do relvado sintético foi objeto de financiamento comunitário, através da operação POVT-15-0353-FEDER-000010 -"Requalificação do Campo Engenheiro Lopo de Carvalho - Execução de Relvado Sintético", realizada em 2012;
+Considerando que a execução do relvado sintético foi objeto de financiamento comunitário, através da operação POVT-15-0353-FEDER-[número] -"Requalificação do Campo Engenheiro [nome] - Execução de Relvado Sintético", realizada em 2012;
 
 Considerando que a referida operação não poderá ser encerrada, nem autorizado o pagamento do saldo final, sem que se apresente o regulamento que fixe o modelo de gestão da infraestrutura e as condições de utilização do Campo de Jogos por parte da população em geral;
 
 Impõe-se, desta forma, a regulamentação deste espaço de modo a agilizar e otimizar a sua utilização por todos aqueles que procuram a realização da prática desportiva, sendo que estas normas devem ser entendidas como um conjunto vasto de medidas que este município pretende implementar, no sentido de estreitar e evidenciar o relacionamento com os munícipes, associações e clubes desportivos;
 
-Assim, e tendo em consideração o poder regulamentar conferido às autarquias locais pelo disposto no artigo 241.º da Constituição da República Portuguesa, e nos termos e para os efeitos previstos na alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, propõe-se a aprovação da presente proposta de Regulamento sobre as Condições de Cedência e Utilização do Campo de Jogos Engenheiro Lopo de Carvalho.
+Assim, e tendo em consideração o poder regulamentar conferido às autarquias locais pelo disposto no artigo 241.º da Constituição da República Portuguesa, e nos termos e para os efeitos previstos na alínea k) do n.º 1 do artigo 33.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, propõe-se a aprovação da presente proposta de Regulamento sobre as Condições de Cedência e Utilização do Campo de Jogos Engenheiro [nome].
 
 Tratando-se de um regulamento que não contém disposições que afetem de modo direto e imediato direitos ou interesses legalmente protegidos dos cidadãos, e, paralelamente pela necessidade premente de o mesmo ser apresentado junto da entidade que formalizará o encerramento da operação de financiamento supra citada, ao abrigo do n.º 1 do artigo 100.º do Código do Procedimento Administrativo, conjugado com a alínea a) do n.º 3 deste mesmo artigo, decide-se pela não submissão do mesmo a audiência dos interessados.
 
@@ -121,13 +123,13 @@ O presente regulamento aprovado pela Câmara Municipal em 11 de junho de 2015, f
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece as normas gerais e as condições de cedência e de utilização do Campo de Jogos Engenheiro Lopo de Carvalho.
+O presente Regulamento estabelece as normas gerais e as condições de cedência e de utilização do Campo de Jogos Engenheiro [nome].
 
 ###### Artigo 2.º — Propriedade, Gestão e Administração
 
-1 - O Campo de Jogos Engenheiro Lopo de Carvalho é propriedade do Município de Ferreira do Zêzere e tem como finalidade principal a prestação de serviços desportivos à população em geral, bem como às associações, clubes, escolas e outras entidades.
+1 - O Campo de Jogos Engenheiro [nome] é propriedade do Município de Ferreira do Zêzere e tem como finalidade principal a prestação de serviços desportivos à população em geral, bem como às associações, clubes, escolas e outras entidades.
 
-2 - É da competência da Câmara Municipal de Ferreira do Zêzere a administração do Campo de Jogos Engenheiro Lopo de Carvalho que, deverá assegurar a gestão das instalações e analisar, dinamizar e superintender o funcionamento das diversas ações desportivas realizadas por qualquer utilizador do Campo.
+2 - É da competência da Câmara Municipal de Ferreira do Zêzere a administração do Campo de Jogos Engenheiro [nome] que, deverá assegurar a gestão das instalações e analisar, dinamizar e superintender o funcionamento das diversas ações desportivas realizadas por qualquer utilizador do Campo.
 
 ###### Artigo 3.º — Tipos de Utilização
 

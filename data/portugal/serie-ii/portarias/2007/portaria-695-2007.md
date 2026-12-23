@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e Finanças, o seguinte:
 
-1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município da Figueira da Foz de uma parcela de terreno com a área de 20 ha sita na freguesia de Lavos, concelho da Figueira da Foz, distrito de Coimbra, a destacar da Mata Nacional da Costa de Lavos, inscrita na matriz predial sob o artigo 1869 e descrita na Conservatória do Registo Predial da Figueira da Foz sob o n.º 49 552 e registada, a favor do Estado Português, pela inscrição n.º 21 334 a fl. 55 v.º do livro G-26.
+1 - Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão a título definitivo ao município da Figueira da Foz de uma parcela de terreno com a área de 20 ha sita na freguesia de Lavos, concelho da Figueira da Foz, distrito de Coimbra, a destacar da Mata Nacional da Costa de Lavos, inscrita na matriz predial sob o artigo [número] e descrita na Conservatória do Registo Predial da Figueira da Foz sob o n.º [número] 552 e registada, a favor do Estado Português, pela inscrição n.º 21 334 a fl. 55 v.º do livro G-26.
 
 2 - A referida parcela de terreno fica a confrontar do sul, nascente e poente com a Mata Nacional da Costa de Lavos e do norte com terrenos do Parque Industrial da Figueira da Foz.
 

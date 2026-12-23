@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Na prestação de contas de 2024 (últimas contas aprovadas) está presente a an
 
 A Freguesia e o Município têm dedicado uma especial importância à morfologia urbana da Freguesia, tendo disponibilizado um conjunto de planos que concorrem para a regeneração urbana, como a implementação da Área de Regeneração Urbana (ARU) - Zona Central de Meirinhas, em 2023, e a aprovação, em 2025, do “Estudo Urbanístico de Alinhamentos e Cérceas Meirinhas, Eixo Central ORU (Escola Primária - Largo da Igreja)”.
 
-Sucede que, em janeiro de 2026, a Tempestade Kristin veio agravar a deterioração, a inabitabilidade e o estado de conservação de várias construções que, além de não concorrerem para a harmonização urbanística, constituem riscos para a segurança rodoviária de peões e veículos, para a higiene pública e para a segurança de pessoas e bens.
+Sucede que, em janeiro de 2026, a [nome] veio agravar a deterioração, a inabitabilidade e o estado de conservação de várias construções que, além de não concorrerem para a harmonização urbanística, constituem riscos para a segurança rodoviária de peões e veículos, para a higiene pública e para a segurança de pessoas e bens.
 
 A Lei n.º 75/20213 de 12 de setembro institui o Regime Jurídico das Autarquias Locais.
 
@@ -156,7 +158,7 @@ Da criação da Área de Regeneração Urbana (ARU) - Zona Central de Meirinhas 
 
 Da aprovação do “Estudo Urbanístico de Alinhamentos e Cérceas - Eixo Central ORU” (2025).
 
-4 - A Tempestade Kristin (janeiro de 2026) agravou o estado de degradação de diversas construções, aumentando riscos para a segurança rodoviária, higiene pública e integridade de pessoas e bens.
+4 - A [nome] (janeiro de 2026) agravou o estado de degradação de diversas construções, aumentando riscos para a segurança rodoviária, higiene pública e integridade de pessoas e bens.
 
 5 - Nos termos da alínea j) do n.º 2 do artigo 7.º da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, a Freguesia dispõe de atribuições no domínio do ordenamento urbano e rural.
 

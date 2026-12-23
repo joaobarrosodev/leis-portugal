@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 686/2004 - AP. - Por deliberação do conselho de administração do Hospital de Sousa Martins, Guarda, de 18 de Fevereiro de 2004:
 
-Dr.ª Sílvia Alexandra Albuquerque e Castro, assistente de psiquiatria - nomeada no cargo de directora do serviço de psiquiatria com efeitos a partir de 1 de Fevereiro de 2004, em substituição do Dr. Paulo Alexandra Arroja de Almeida, por o mesmo ter apresentado o pedido de exoneração do referido cargo.
+Dr.ª [nome], assistente de psiquiatria - nomeada no cargo de directora do serviço de psiquiatria com efeitos a partir de 1 de Fevereiro de 2004, em substituição do Dr. [nome], por o mesmo ter apresentado o pedido de exoneração do referido cargo.
 
 23 de Fevereiro de 2004. - A Presidente do Conselho de Administração, Isabel Maria Raposo Garção Pires.

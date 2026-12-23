@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,67 +96,67 @@ Deliberação n.º 1525/2005 - AP. - Por deliberação da sessão de 2 de Setemb
 
 Técnicos superiores de 2.ª classe - ramo de farmácia:
 
-Ana Marta Hasse Azinhais Costa - 19 de Outubro de 2004.
+[nome] - 19 de Outubro de 2004.
 
-Rita Isabel Miranda Mendes Ferreira - 2 de Setembro de 2004.
+[nome] - 2 de Setembro de 2004.
 
 Enfermeiros de nível 1:
 
-Anabela Sousa Silva - 18 de Outubro de 2004.
+[nome] - 18 de Outubro de 2004.
 
-Ana Rita Silva Gama Campos - 8 de Novembro de 2004.
+[nome] - 8 de Novembro de 2004.
 
-Aranzazu Horrillo Carmona - 7 de Novembro de 2004.
+[nome] - 7 de Novembro de 2004.
 
-Bruno André Morgado Lima - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Cayetano Nudi Marianas - 8 de Novembro de 2004.
+[nome] - 8 de Novembro de 2004.
 
-Helena Maria Afonso Pereira - 18 de Outubro de 2004.
+[nome] - 18 de Outubro de 2004.
 
-Isabel Dias Conceição Sardinha - 20 de Setembro de 2004.
+[nome] - 20 de Setembro de 2004.
 
-Isabel Maria Vasquez Fuentes - 21 de Setembro de 2004.
+[nome] - 21 de Setembro de 2004.
 
-José Manuel Martins Queirós - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Liliana Isabel Costa Candeias - 18 de Outubro de 2004.
+[nome] - 18 de Outubro de 2004.
 
-Liliana Sofia Araújo Silva - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Luís Miguel Ribeiro Borges - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Maria Agustina Civico Bracero - 25 de Outubro de 2004.
+[nome] - 25 de Outubro de 2004.
 
-Maria Del Pilar Perez Morilla - 25 de Outubro de 2004.
+[nome] - 25 de Outubro de 2004.
 
-Maria Estela Azores Aguila - 8 de Novembro de 2004.
+[nome] - 8 de Novembro de 2004.
 
-Maria José Ariza Vela - 25 de Outubro de 2004.
+[nome] - 25 de Outubro de 2004.
 
-Maria Luísa Cavaleiro Ferreira Mousinho Figueiredo - 25 de Outubro de 2004.
+[nome] - 25 de Outubro de 2004.
 
-Marisa Manuela Moreira Leite - 18 de Outubro de 2004.
+[nome] - 18 de Outubro de 2004.
 
-Patrícia Perez Gonzalez - 13 de Novembro de 2004.
+[nome] - 13 de Novembro de 2004.
 
-Raquel Susana Araújo Pereira - 25 de Outubro de 2004.
+[nome] - 25 de Outubro de 2004.
 
-Sónia Alexandra Frias Correia - 2 de Novembro de 2004.
+[nome] - 2 de Novembro de 2004.
 
-Sónia Zulmira Ferreira Carvalho - 18 de Outubro de 2004.
+[nome] - 18 de Outubro de 2004.
 
-Vânia Maria Dionísio Ala - 20 de Outubro de 2004.
+[nome] - 20 de Outubro de 2004.
 
 Assistentes administrativos:
 
-Alexandra Sofia Costa Santana Sobral - 14 de Novembro de 2004.
+[nome] - 14 de Novembro de 2004.
 
-Carla Susana Mendes Maia Paulino - 6 de Novembro de 2004.
+[nome] - 6 de Novembro de 2004.
 
-Maria Alice Coutinho Protásio - 20 de Setembro de 2004.
+[nome] - 20 de Setembro de 2004.
 
-Paulo Miguel Saraiva Pimenta - 23 de Novembro de 2004.
+[nome] - 23 de Novembro de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

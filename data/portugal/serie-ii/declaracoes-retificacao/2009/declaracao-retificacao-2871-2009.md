@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2844151:por
 title: Declaração de Rectificação n.º 2871/2009
 short_title: null
-summary: Rectifica a acumulação de funções públicas de Paulo Gomes dos Santos
+summary: Rectifica a acumulação de funções públicas de [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 2871/2009
 
-Por ter sido publicada com inexactidão, no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2009, a deliberação (extracto) n.º 188/2009, relativa a Paulo Gomes dos Santos, rectifica-se que onde se lê «autorizada a acumulação de funções públicas, no Instituto Politécnico de Leiria - Escola Superior de Saúde» deve ler-se «autorizada a acumulação de funções públicas, na Escola Superior de Educação - Instituto Politécnico de Leiria».
+Por ter sido publicada com inexactidão, no Diário da República, 2.ª série, n.º 9, de 14 de Janeiro de 2009, a deliberação (extracto) n.º 188/2009, relativa a [nome], rectifica-se que onde se lê «autorizada a acumulação de funções públicas, no Instituto Politécnico de Leiria - Escola Superior de Saúde» deve ler-se «autorizada a acumulação de funções públicas, na Escola Superior de Educação - Instituto Politécnico de Leiria».
 
 13 de Novembro de 2009. - O Administrador, Licínio Oliveira de Carvalho.
 

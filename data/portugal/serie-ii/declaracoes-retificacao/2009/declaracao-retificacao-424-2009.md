@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração de rectificação n.º 424/2009
 
-Por ter saído com inexactidão o [Despacho n.º 3020/2009](https://diariodarepublica.pt/dr/detalhe/despacho/3020-2009-3191471), Diário da República, 2.ª série n.º 16 de 23 de Janeiro de 2009, relativo à nomeação de professores titulares, apôs concurso extraordinário, nos termos do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, rectifica-se onde se lê «Manuel José Antunes de Oliveira e Maria Isabel Dias Rodrigues Alves» deve ler-se «Manuel José Antunes de Almeida e Maria Isabel Rodrigues Dias Alves».
+Por ter saído com inexactidão o [Despacho n.º 3020/2009](https://diariodarepublica.pt/dr/detalhe/despacho/3020-2009-3191471), Diário da República, 2.ª série n.º 16 de 23 de Janeiro de 2009, relativo à nomeação de professores titulares, apôs concurso extraordinário, nos termos do [Decreto-Lei n.º 200/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2007-520607), de 22 de Maio, rectifica-se onde se lê «[nome]» deve ler-se «[nome]».
 
 4 de Fevereiro de 2009. - A Presidente do Conselho Executivo, Maria da Graça Martins Pereira Moura.

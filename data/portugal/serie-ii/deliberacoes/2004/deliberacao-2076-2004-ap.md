@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 2076/2004 - AP. - Por deliberação de 7 de Outubro de 2004 do conselho de administração da Administração Regional de Saúde do Centro, foram autorizadas as renovações dos contratos de trabalho a termo certo, celebrados ao abrigo do n.º 3 do artigo 18.º-A do Estatuto do Serviço Nacional de Saúde, com funções inerentes à categoria de enfermeiro, com as profissionais abaixo indicadas:
 
-Joana Andreia Pereira Almeida Magalhães, com efeitos a 10 de Agosto de 2004, para o Centro de Saúde de Mira.
+[nome], com efeitos a 10 de Agosto de 2004, para o Centro de Saúde de Mira.
 
-Nicoleta Raquel Ferreira Martins, com efeitos a 12 de Julho de 2004, para o Centro de Saúde de Santa Clara.
+[nome], com efeitos a 12 de Julho de 2004, para o Centro de Saúde de Santa Clara.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

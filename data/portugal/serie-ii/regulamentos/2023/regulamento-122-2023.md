@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -230,7 +232,7 @@ c) Declaração de residente, emitida nos termos do n.º 1 do artigo 12.º, ou d
 
 2 - A prova de qualidade de trabalhador é efetuada através de declaração emitida pelo empregador.
 
-3 - Beneficiará da qualidade de residente/trabalhador todo o utilizador (pessoa singular ou empresa) que resida, trabalhe ou tenha atividade empresarial ou comercial no anel compreendido entre a Rua do Carmo, Av. 25 de Abril, Rua de Monserrate, Largo Porto Seguro, Campo d'Agonia, Alameda João Alves Cerqueira, Praça da Liberdade e Alameda 5 de Outubro, de acordo com a planta constante do Anexo IV do presente Regulamento e que dele faz parte integrante.
+3 - Beneficiará da qualidade de residente/trabalhador todo o utilizador (pessoa singular ou empresa) que resida, trabalhe ou tenha atividade empresarial ou comercial no anel compreendido entre a Rua do Carmo, Av. 25 de Abril, Rua de Monserrate, Largo Porto Seguro, Campo d'Agonia, Alameda João Alves Cerqueira, Praça [morada] de Outubro, de acordo com a planta constante do Anexo IV do presente Regulamento e que dele faz parte integrante.
 
 ###### Artigo 13.º — Classe de veículos com acesso ao PECA
 

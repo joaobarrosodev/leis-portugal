@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1186/2004 - AP. - Por deliberação do conselho de administra
 
 Centro de Saúde de Negrelos:
 
-Vânia Maria Ribeiro Gonçalves - com início em 7 de Janeiro de 2004.
+[nome] - com início em 7 de Janeiro de 2004.
 
 Centro de Saúde de Santo Tirso:
 
-Rosa Conceição Ramos Carneiro Santos - com início em 22 de Dezembro de 2003.
+[nome] - com início em 22 de Dezembro de 2003.
 
 2 de Junho de 2004. - Pela Coordenadora, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

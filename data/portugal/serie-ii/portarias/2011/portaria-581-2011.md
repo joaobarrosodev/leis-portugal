@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ De acordo com os critérios e os pressupostos de classificação previstos na [L
 
 Assim, tendo em conta a necessidade de assegurar medidas especiais sobre o património cultural nacional, no quadro da obrigação do Estado de proteger e valorizar esse mesmo património cultural, o Governo entende que os bens a classificar através desta portaria devem ser objecto de especial protecção.
 
-O edifício do Mercado de Santana de Leiria, construído entre 1924 e 1931 e cujo projecto (1919) é do arquitecto Ernesto Korrodi, reveste-se ainda hoje de singular importância, quer pelas características arquitectónicas que apresenta, quer pelo seu papel na definição da área urbana desta zona.
+O edifício do Mercado de Santana de Leiria, construído entre 1924 e 1931 e cujo projecto (1919) é do arquitecto [nome], reveste-se ainda hoje de singular importância, quer pelas características arquitectónicas que apresenta, quer pelo seu papel na definição da área urbana desta zona.
 
 A construção do Convento de Nossa Senhora do Carmo de Tentúgal, também designado por Convento de Nossa Senhora da Natividade ou das Madres do Carmo, foi iniciada na segunda metade do século xvi (em 1560 ou 1565), restando hoje, do vasto complexo conventual, apenas a igreja e os coros (alto e baixo), a portaria e algumas dependências, formando um L, numa cuidada concepção arquitectónica e desenho harmonioso, bem como partes da cerca e da «cerquinha».
 
@@ -144,23 +146,23 @@ c) É fixada a zona especial de protecção (ZEP) da Igreja de São Bartolomeu, 
 
 ## ANEXO I
 
-O edifício do Mercado de Santana de Leiria, construído entre 1924 e 1931 e cujo projecto (1919) é do arquitecto Ernesto Korrodi, reveste-se ainda hoje de singular importância, quer pelas características arquitectónicas que apresenta, quer pelo seu papel na definição da área urbana desta zona.
+O edifício do Mercado de Santana de Leiria, construído entre 1924 e 1931 e cujo projecto (1919) é do arquitecto [nome], reveste-se ainda hoje de singular importância, quer pelas características arquitectónicas que apresenta, quer pelo seu papel na definição da área urbana desta zona.
 
 Efectivamente, quando foi erguido, originou a urbanização de um novo bairro, ainda hoje conhecido por Sant'Ana, na área do extinto convento do mesmo nome, próximo do Rossio, contribuindo como tal, a par com outras obras do mesmo arquitecto que dão conta da sua intensa actividade em Leiria, para uma nova imagem da cidade.
 
 Trata-se de um imóvel deveras interessante, com uma série de lojas de arcadas abertas para o exterior e com uma zona descoberta sob armações de ferro.
 
-A zona especial de protecção definida cruza-se com outras já existentes, nomeadamente a do Castelo de Leiria e da Capela de S. Pedro, estabelecendo uma protecção eficaz que se prolonga a nordeste até ao rio Liz, englobando a Praça Goa, Damão e Diu, visto que, muito embora se trate de uma área que agora se encontra qualificada, em qualquer momento pode vir a ser marcada por uma profusão indesejável de equipamentos e carecer de tratamento urbano adequado.
+A zona especial de protecção definida cruza-se com outras já existentes, nomeadamente a do Castelo de Leiria e da [nome], estabelecendo uma protecção eficaz que se prolonga a nordeste até ao rio Liz, englobando a Praça Goa, Damão e Diu, visto que, muito embora se trate de uma área que agora se encontra qualificada, em qualquer momento pode vir a ser marcada por uma profusão indesejável de equipamentos e carecer de tratamento urbano adequado.
 
 Teve também em atenção o contexto espacial e os «pontos de vista»/eixos visuais, que constituem a bacia visual em que se integra o imóvel, sendo que a relação urbana do edifício com a envolvente se encontra agora devidamente salvaguardada, considerando a «dimensão imaterial» associada aos novos eixos urbanos criados e directamente dependentes da construção deste edifício, virado para a cidade e para a sua vivência.
 
 ## ANEXO II
 
-A construção do Convento de Nossa Senhora do Carmo de Tentúgal, também designado por Convento de Nossa Senhora da Natividade ou das Madres do Carmo, foi iniciada por instâncias do então senhor da vila de Tentúgal, D. Francisco de Melo, na segunda metade do século xvi (em 1560 ou 1565), com a colaboração pecuniária da confraria de S. Pedro e S. Domingos de Tentúgal.
+A construção do Convento de Nossa Senhora do Carmo de Tentúgal, também designado por Convento de Nossa Senhora da Natividade ou das Madres do Carmo, foi iniciada por instâncias do então senhor da vila de Tentúgal, [nome], na segunda metade do século xvi (em 1560 ou 1565), com a colaboração pecuniária da confraria de S. Pedro e S. Domingos de Tentúgal.
 
-As primeiras carmelitas calçadas vieram do convento da Esperança de Beja e deram entrada na casa, que possuía uma função de carácter social de grande importância, em Setembro de 1572.
+As primeiras carmelitas calçadas vieram do convento da [nome] e deram entrada na casa, que possuía uma função de carácter social de grande importância, em Setembro de 1572.
 
-As obras do mosteiro foram orientadas entre 1584 e 1588 pelo mestre Tomé Velho, arquitecto e escultor, mas o edifício conventual, de gramática maneirista, é já obra do século xvii, com início em 1614 e término provável em 1693.
+As obras do mosteiro foram orientadas entre 1584 e 1588 pelo mestre [nome], arquitecto e escultor, mas o edifício conventual, de gramática maneirista, é já obra do século xvii, com início em 1614 e término provável em 1693.
 
 Do vasto complexo conventual hoje apenas resta a igreja e os coros (alto e baixo), a portaria e algumas dependências, formando um L, numa cuidada concepção arquitectónica e desenho harmonioso, bem como partes da cerca e da «cerquinha». Em frente, fica o edifício do hospital da confraria e da hospedaria.
 
@@ -178,15 +180,15 @@ Efectivamente, a sua importância e representatividade na cidade, relacionada co
 
 Na Praça Velha, onde, ao longo dos tempos, se fizeram peças teatrais e cerimónias fúnebres da quebra dos escudos, corridas de touros, autos de fé inquisitoriais, ficava ainda o cartório público dos tabeliães, a casa da câmara, os açougues do povo, o pelourinho, o hospital real e duas importantes igrejas, a Igreja de Santiago e esta Igreja de São Bartolomeu.
 
-Este templo ergue-se no topo do lado sul da praça, para a qual se vira, sendo delimitado pelos Adro de Cima e Adro de Baixo, e pela Rua dos Esteireiros. Trata-se de uma das mais antigas igrejas da cidade de Coimbra, da qual já havia notícia em 957, ano em que foi doada ao Mosteiro do Lorvão, sendo que este primeiro templo foi certamente arrasado nas invasões de Almançor, e posteriormente reconstruído em 1109. A igreja românica, que não tinha entrada para o lado da praça, mas para poente, teve que ser demolida no século xviii visto que ameaçava ruir. As obras do actual templo, onde intervieram artistas de renome, como o arquitecto Manuel Alves de Macomboa, em colaboração com Eusébio Vicente Valido, o pintor Pasquale Parente e o entalhador João Ferreira Quaresma, iniciaram-se a 16 de Julho de 1756.
+Este templo ergue-se no topo do lado sul da praça, para a qual se vira, sendo delimitado pelos Adro de Cima e Adro de Baixo, e pela Rua dos Esteireiros. Trata-se de uma das mais antigas igrejas da cidade de Coimbra, da qual já havia notícia em 957, ano em que foi doada ao Mosteiro do Lorvão, sendo que este primeiro templo foi certamente arrasado nas invasões de Almançor, e posteriormente reconstruído em 1109. A igreja românica, que não tinha entrada para o lado da praça, mas para poente, teve que ser demolida no século xviii visto que ameaçava ruir. As obras do actual templo, onde intervieram artistas de renome, como o arquitecto [nome], em colaboração com [nome], o pintor [nome] e o entalhador [nome], iniciaram-se a 16 de Julho de 1756.
 
 A Igreja apresenta uma planta simples, de nave única rectangular e capela-mor, de menores dimensões, com sacristia, do lado da epístola, e uma pequena capela que dá para a rua, com um dos passos da Paixão, o da Verónica, do lado do evangelho. A fachada principal, muito sóbria, está enquadrada por duas torres terminadas de forma bolbosa, com terraço central resguardado de balaústres, e apresenta um portal de vão de arco abatido, ladeado por colunas salientes, sobre o qual assenta uma varanda de balaústres, com janela de sacada de frontão triangular, sobrepujado de um grande óculo oval. A frontaria é delimitada por um gradeamento baixo.
 
-No interior, salientam-se os retábulos de talha dourada, barrocos, em especial o da capela-mor, da segunda metade do século xviii, que inclui uma grande tela alusiva ao martírio de São Bartolomeu, da autoria do pintor italiano Pasquale Parente. Os retábulos colaterais ao arco cruzeiro, em asa de cesto, são do mesmo estilo e época, dourados e marmoreados.
+No interior, salientam-se os retábulos de talha dourada, barrocos, em especial o da capela-mor, da segunda metade do século xviii, que inclui uma grande tela alusiva ao martírio de São Bartolomeu, da autoria do pintor italiano [nome]. Os retábulos colaterais ao arco cruzeiro, em asa de cesto, são do mesmo estilo e época, dourados e marmoreados.
 
-Destacam-se ainda, no corpo da Igreja, outros retábulos de capelas, dos finais do século xvi e xvii, estatuária, duas telas também de Pasquale Parente, hoje emolduradas em quadros, os dois púlpitos, sobre mísulas de pedra, com bacias de madeira simples e sobre-portas de concheado, e, à entrada, sob as torres, um átrio com um coro superior, resguardado por balaústres de secção triangular de pedra, com um pequeno órgão, de caixa simples, ao centro.
+Destacam-se ainda, no corpo da Igreja, outros retábulos de capelas, dos finais do século xvi e xvii, estatuária, duas telas também de [nome], hoje emolduradas em quadros, os dois púlpitos, sobre mísulas de pedra, com bacias de madeira simples e sobre-portas de concheado, e, à entrada, sob as torres, um átrio com um coro superior, resguardado por balaústres de secção triangular de pedra, com um pequeno órgão, de caixa simples, ao centro.
 
-A zona especial de protecção definida cruza-se com as já existentes da Igreja de Santiago, da Cerca de Coimbra (Arcos e Torres de Almedina) e do Paço de Sub-Ripas, Torre do Anto e Misericórdia de Coimbra, visto que, pelo facto de esta praça formar uma unidade indivisa, não fazia sentido o corte existente no edificado, que excluía zonas características da baixa coimbrã ou baixinha, agora integradas, e de forma a estabelecer uma protecção eficaz à Igreja de São Bartolomeu, pelas fortes relações urbanas que apresenta com a Praça Velha. Teve também em atenção o contexto espacial e os «pontos de vista»/eixos visuais, sendo que a relação urbana do templo com a envolvente se encontra agora devidamente preservada.
+A zona especial de protecção definida cruza-se com as já existentes da Igreja de Santiago, da Cerca de Coimbra (Arcos e Torres de Almedina) e do [nome], [nome], visto que, pelo facto de esta praça formar uma unidade indivisa, não fazia sentido o corte existente no edificado, que excluía zonas características da baixa coimbrã ou baixinha, agora integradas, e de forma a estabelecer uma protecção eficaz à Igreja de São Bartolomeu, pelas fortes relações urbanas que apresenta com a Praça Velha. Teve também em atenção o contexto espacial e os «pontos de vista»/eixos visuais, sendo que a relação urbana do templo com a envolvente se encontra agora devidamente preservada.
 
 ## ANEXO IV — [(ver documento original)](https://files.diariodarepublica.pt/2s/2011/06/113000000/2511825120.pdf)
 

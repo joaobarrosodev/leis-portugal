@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ A EPCE ficará sob a dependência da Presidente do Conselho Diretivo do IDiPD, I
 
 A equipa da EPCE será constituída até 5 trabalhadores do mapa de pessoal do IDiPD, I. P., tendo um deles o cargo de coordenador com remuneração correspondente à 6.ª posição da carreira geral de técnico superior.
 
-É nomeada coordenadora da Equipa projeto - Coordenação Estratégica, Cláudia Coelho Valente Brandão.
+É nomeada coordenadora da Equipa projeto - Coordenação Estratégica, [nome].
 
 A presente deliberação produz efeitos no dia 1 de junho de 2026, vigorando até ao término dos trabalhos no âmbito da Estratégia para os Direitos das Pessoas com Deficiência 2026-2030.
 
@@ -126,20 +128,6 @@ A presente deliberação produz efeitos no dia 1 de junho de 2026, vigorando at�
 
 Nota Curricular
 
-Dados biográficos: Cláudia Coelho Valente Brandão, nascida a [data], de nacionalidade portuguesa.
-
-Habilitações Académicas: Licenciada em Sociologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa (1999) e detentora de Formação Avançada em Governação Integrada: Perspetivas e Estratégias para a Intervenção em Problemas Sociais Complexos, pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (2015).
-
-Experiência Profissional: Exerce funções de Técnica Superior no Conselho Diretivo do Instituto para os Direitos das Pessoas com Deficiência, I. P. (IDiPD, I. P.), desde setembro de 2025, assegurando a coordenação da equipa e dos trabalhos conducentes à elaboração da Estratégia para os Direitos das Pessoas com Deficiência 2026-2030, bem como o apoio ao desenvolvimento de projetos inovadores e às atividades do Conselho Diretivo.
-
-Entre dezembro de 2016 e setembro de 2025 exerceu funções de Técnica Superior, no âmbito da gestão, acompanhamento e monitorização de programas financiados por fundos europeus: Programa Operacional Inclusão Social e Emprego (PO ISE) e Programa Operacional de Apoio às Pessoas Mais Carenciadas (PO APMC), posteriormente, no Programa PESSOAS 2030, assegurando atividades de análise técnica e financeira, monitorização da execução de projetos e verificação administrativa e no local. Desenvolveu igualmente atividades de formação, capacitação de entidades beneficiárias e organismos intermédios, e apoio à implementação e melhoria dos sistemas de informação.
-
-De maio de 2013 a dezembro de 2015 exerceu funções de Coordenadora de Projeto no âmbito do Programa Escolhas (5.ª Geração), assegurando o planeamento, coordenação, monitorização e avaliação da execução física e financeira do projeto, bem como a articulação com entidades parceiras e redes locais.
-
-Entre abril de 2008 e maio de 2013 exerceu funções de Técnica Superior de Intervenção Local na Santa Casa da Misericórdia de Almada, desenvolvendo atividades de acompanhamento psicossocial e intervenção comunitária no âmbito de projetos de inclusão social, qualificação e inserção (PAQPIEF, Programa Escolhas 4.ª Geração e RSI).
-
-De maio de 2001 a dezembro de 2007 exerceu funções de Diretora Técnica na Associação de Reformados, Pensionistas e Idosos do Concelho de Almada, exerceu funções de Diretora Técnica na Associação de Reformados, Pensionistas e Idosos do Concelho de Almada, sendo responsável pela coordenação técnica, gestão de equipas, planeamento e avaliação de atividades, gestão de recursos e representação institucional em estruturas de parceria e concertação social.
-
-Formação Profissional Complementar: Detentora do Certificado de Competências Pedagógicas (CCP) de formadora, possui formação especializada nas áreas de contratação pública, fiscalidade e finanças públicas, integridade e estratégias antifraude, fundos europeus (Portugal 2030 e custos simplificados), proteção de dados e acessibilidade digital.
+[…]
 
 320018312

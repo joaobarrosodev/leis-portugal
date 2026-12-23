@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Por ter sido publicado com inexactidão, no Diário da República, 2.ª série, n.º 2 de 5 de Janeiro de 2009, página n.º 363, aviso de nomeação, rectifica-se que onde se lê:
 
-"Para os devidos efeitos se torna público que, por despacho do Presidente da Câmara Municipal de 9 de Dezembro de 2008, foi nomeada para o lugar de Técnico Superior Generalista de 1.ª Classe na área de Engenharia Agrícola, a candidata Filipa Susana Tadeu Almeida Pires, aprovada no concurso interno de acesso limitado, cujo aviso de abertura foi afixado no placar da Divisão dos Recursos Humanos em 3 de Novembro de 2008.
+"Para os devidos efeitos se torna público que, por despacho do Presidente da Câmara Municipal de 9 de Dezembro de 2008, foi nomeada para o lugar de Técnico Superior Generalista de 1.ª Classe na área de Engenharia Agrícola, a candidata [nome], aprovada no concurso interno de acesso limitado, cujo aviso de abertura foi afixado no placar da Divisão dos Recursos Humanos em 3 de Novembro de 2008.
 
 A nomeação acima mencionada não está sujeita à fiscalização prévia do Tribunal de Contas, nos termos do n.º 1 do artigo 46.º, conjugado com o n.º 1 do artigo 114.º, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.
 
@@ -96,7 +98,7 @@ A candidata nomeada deverá tomar posse no prazo de 20 dias a contar da data da 
 
 deve ler-se:
 
-"Para os devidos efeitos se torna público que, por despacho do Presidente da Câmara Municipal de 9 de Dezembro de 2008, foi nomeada para o lugar de Técnico Superior Generalista de 1.ª Classe na área de Engenharia Agrícola, a candidata Filipa Susana Tadeu Almeida Pires, aprovada no concurso interno de acesso limitado, cujo aviso de abertura foi afixado no placar da Divisão dos Recursos Humanos em 3 de Novembro de 2008.
+"Para os devidos efeitos se torna público que, por despacho do Presidente da Câmara Municipal de 9 de Dezembro de 2008, foi nomeada para o lugar de Técnico Superior Generalista de 1.ª Classe na área de Engenharia Agrícola, a candidata [nome], aprovada no concurso interno de acesso limitado, cujo aviso de abertura foi afixado no placar da Divisão dos Recursos Humanos em 3 de Novembro de 2008.
 
 A nomeação acima mencionada produz efeitos à data do supra referido despacho e não está sujeita à fiscalização prévia do Tribunal de Contas, nos termos do n.º 1 do artigo 46.º, conjugado com o n.º 1 do artigo 114.º, da [Lei n.º 98/97](https://diariodarepublica.pt/dr/detalhe/lei/98-1997-193663), de 26 de Agosto.
 

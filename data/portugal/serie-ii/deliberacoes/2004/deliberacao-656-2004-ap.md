@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 656/2004 - AP. - Por deliberação de 11 de Dezembro de 2003 do conselho de administração do Hospital do Conde do Bracial, ratificado por deliberação de 8 de Janeiro de 2004 do conselho de administração da Administração Regional de Saúde de Lisboa e Vale do Tejo:
 
-João Miguel Lourenço Guerreiro, auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo pelo prazo de três meses, nos termos do n.º 3 do artigo 18.º-A do Decreto-lei n.º 53/98, de 11 de Março, com início a 2 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], auxiliar de apoio e vigilância - autorizada a celebração de contrato de trabalho a termo certo pelo prazo de três meses, nos termos do n.º 3 do artigo 18.º-A do Decreto-lei n.º 53/98, de 11 de Março, com início a 2 de Janeiro de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 16 de Fevereiro de 2004. - O Vogal do Conselho de Administração, Varandas de Sousa.

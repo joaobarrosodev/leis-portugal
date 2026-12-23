@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,11 +91,11 @@ validation:
 
 Por ter saído com inexatidão no Diário da República, 2.ª série, n.º 49, de 11 de março de 2025, retifica-se a [Deliberação (extrato) n.º 360/2025](https://diariodarepublica.pt/dr/detalhe/deliberacao-extrato/360-2025-910331627), pelo que, assim, onde se lê:
 
-«Por deliberação do Conselho Superior do Ministério Público, de 19 de fevereiro de 2025, é designado, para exercer funções, como Vogal do Conselho Consultivo da Procuradoria-Geral da República, o Procurador-Geral-Adjunto António, Lic. Carlos Tomás Ribeiro, mantendo as funções que vem exercendo, em comissão de serviço, junto do Supremo Tribunal Administrativo.»
+«Por deliberação do Conselho Superior do Ministério Público, de 19 de fevereiro de 2025, é designado, para exercer funções, como Vogal do Conselho Consultivo da Procuradoria-Geral da República, o [nome], Lic. [nome], mantendo as funções que vem exercendo, em comissão de serviço, junto do Supremo Tribunal Administrativo.»
 
 deve ler-se:
 
-«Por deliberação do Conselho Superior do Ministério Público, de 19 de fevereiro de 2025, é designado, para exercer funções, como vogal do conselho consultivo da Procuradoria-Geral da República, o procurador-geral-adjunto António Carlos Tomás Ribeiro em regime de acumulação, com as funções que vem exercendo em comissão de serviço, no Supremo Tribunal Administrativo.»
+«Por deliberação do Conselho Superior do Ministério Público, de 19 de fevereiro de 2025, é designado, para exercer funções, como vogal do conselho consultivo da Procuradoria-Geral da República, o procurador-geral-adjunto [nome] em regime de acumulação, com as funções que vem exercendo em comissão de serviço, no Supremo Tribunal Administrativo.»
 
 24 de abril de 2025. - A Secretária-Geral da Procuradoria-Geral da República, Carla Botelho.
 

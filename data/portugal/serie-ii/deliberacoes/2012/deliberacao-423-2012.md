@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2300129:por
 title: Deliberação n.º 423/2012
 short_title: null
-summary: Deliberação do Conselho Diretivo que autoriza a equiparação a bolseiro à enfermeira Graziela Maria da Conceição Almeida
+summary: Deliberação do Conselho Diretivo que autoriza a equiparação a bolseiro à enfermeira [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 423/2012
 
-Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., datada de 2012-01-19,no âmbito de competência subdelegada, foi autorizada a equiparação a bolseiro à enfermeira Graziela Maria da Conceição Almeida, a exercer funções no Agrupamento de Centros de Saúde do Grande Porto IX - Espinho/Gaia, para a realização de estágio, integrado no mestrado em enfermagem de saúde materna e obstetrícia, desenvolvido pela Escola Superior de Enfermagem do Porto, no período de 2011-12-05 a 2012-07-26, na modalidade de ausência a tempo parcial, pelo limite máximo de 21 horas semanais.
+Por deliberação do Conselho Diretivo da Administração Regional de Saúde do Norte, I. P., datada de 2012-01-19,no âmbito de competência subdelegada, foi autorizada a equiparação a bolseiro à enfermeira [nome], a exercer funções no Agrupamento de Centros de Saúde do Grande Porto IX - Espinho/Gaia, para a realização de estágio, integrado no mestrado em enfermagem de saúde materna e obstetrícia, desenvolvido pela Escola Superior de Enfermagem do Porto, no período de 2011-12-05 a 2012-07-26, na modalidade de ausência a tempo parcial, pelo limite máximo de 21 horas semanais.
 
 27/02/2012. - O Vogal do Conselho Diretivo, Rui Afonso Móia Pereira Cernadas.
 

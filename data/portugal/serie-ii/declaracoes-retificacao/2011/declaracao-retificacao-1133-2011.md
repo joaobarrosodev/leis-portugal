@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Declaração de rectificação n.º 1133/2011
 
-Torna-se público que, pela presente, se procede à rectificação do aviso n.º 13 549/2011, referente a celebrações de contratos de trabalho em funções públicas por tempo indeterminado publicitadas no Diário da República, 2.ª série, n.º 124, de 30 de Junho de 2011. Assim, onde se lê «Ana Lúcia de Pita Cardoso, com efeitos a 01 de Junho de 2011; [...] Guida Maria Reis Martins Santos, com efeitos a 13 de Setembro de 2011; Rui Henrique Neto Leandro e João Paulo Alves de Oliveira, com efeitos a 22 de Setembro de 2011» deve ler-se «Ana Lúcia de Pita Cardoso, com efeitos a 1 de Junho de 2010; [...] Guida Maria Reis Martins Santos, com efeitos a 13 de Setembro de 2010; Rui Henrique Neto Leandro e João Paulo Alves de Oliveira, com efeitos a 22 de Setembro de 2010».
+Torna-se público que, pela presente, se procede à rectificação do aviso n.º 13 549/2011, referente a celebrações de contratos de trabalho em funções públicas por tempo indeterminado publicitadas no Diário da República, 2.ª série, n.º 124, de 30 de Junho de 2011. Assim, onde se lê «[nome], com efeitos a 01 de Junho de 2011; [...] [nome], com efeitos a 13 de Setembro de 2011; [nome], com efeitos a 22 de Setembro de 2011» deve ler-se «[nome], com efeitos a 1 de Junho de 2010; [...] [nome], com efeitos a 13 de Setembro de 2010; [nome], com efeitos a 22 de Setembro de 2010».
 
 5 de Julho de 2011. - Por delegação de competências do Presidente da Câmara, o Vereador, Sérgio Paulo Matias Galvão.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -168,11 +170,11 @@ Presidente - Mestre Paulo Jorge Morais Alexandre, professor-adjunto e presidente
 
 Vogais efectivos:
 
-Prof. Doutor António Mendes dos Santos Moderno, professor catedrático da Universidade de Aveiro.
+Prof. [nome], professor catedrático da Universidade de Aveiro.
 
-Prof. Daniel António Levy Del-Negro Fernandes, professor-coordenador da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-coordenador da Escola Superior de Teatro e Cinema.
 
-Prof. Doutor Eduardo Manuel Carvalho Fernandes Geada, professor-adjunto da Escola Superior de Teatro e Cinema.
+Prof. [nome], professor-adjunto da Escola Superior de Teatro e Cinema.
 
 12 - Da decisão do júri não cabe recurso, salvo em caso de vício de forma.
 

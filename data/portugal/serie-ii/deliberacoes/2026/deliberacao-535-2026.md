@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,17 +105,17 @@ As presentes nomeações decorrem do procedimento concursal para ocupação de o
 
 As nomeações reportam-se aos seguintes gestores para os respetivos departamentos:
 
-Sr.ª Enf.ª Gestora Celeste Cristina Pinheiro Moniz para o Departamento de Cuidados de Proximidade e o Departamento de Saúde Pública;
+Sr.ª Enf.ª Gestora [nome] para o Departamento de Cuidados de Proximidade e o Departamento de Saúde Pública;
 
-Sr.ª Enf.ª Gestora Elsa Judite Mendes Pinto para o Departamento Médico;
+Sr.ª Enf.ª Gestora [nome] para o Departamento Médico;
 
-Sr. Enf. Gestor Joaquim da Manuel da Fonseca Moreira, para o Departamento Cirúrgico;
+Sr. Enf. Gestor [nome], para o Departamento Cirúrgico;
 
 Sr.ªEnf.ªGestoraPaulaAlexandraNascimentoMagalhães para o Departamento de Anestesiologia, Blocos e Medicina Intensiva;
 
-Sr. Enf. Gestor José Ribeiro da Costa Nunes, para o Departamento de Urgência e Imergência;
+Sr. Enf. Gestor [nome], para o Departamento de Urgência e Imergência;
 
-Sr.ª Enf.ª Gestora Cristina Susana Sousa Pinto para o Departamento de Psiquiatria e Saúde Mental.
+Sr.ª Enf.ª Gestora [nome] para o Departamento de Psiquiatria e Saúde Mental.
 
 2 de março de 2026. - O Presidente do Conselho de Administração, Dr. José Luís Gaspar.
 

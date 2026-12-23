@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1894/2002 - AP. - Por deliberação do conselho de administração de 6 de Agosto de 2002:
 
-Maria Margarida Soares Monteiro, auxiliar de acção médica do quadro deste Subgrupo Hospitalar - exonerada, a seu pedido, com efeitos a 1 de Maio de 2002.
+[nome], auxiliar de acção médica do quadro deste Subgrupo Hospitalar - exonerada, a seu pedido, com efeitos a 1 de Maio de 2002.
 
 13 de Agosto de 2002. - A Administradora do Serviço de Gestão de Recursos Humanos, Teresa Ribeiro.

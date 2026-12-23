@@ -4,7 +4,7 @@ id: pt:dre:1288079:por
 title: Deliberação n.º 3376/2009
 short_title: null
 summary: Prestação de serviços de coordenação e fiscalização, controlo de qualidade e coordenação de segurança da empreitada
-  de «Requalificação e ampliação da E. B. Dr. Vasco Moniz - Vila Franca de Xira»
+  de «Requalificação e ampliação da E. B. Dr. [nome] - Vila Franca de Xira»
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

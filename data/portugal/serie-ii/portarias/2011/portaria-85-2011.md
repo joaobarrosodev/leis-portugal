@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2096054:por
 title: Portaria n.º 85/2011
 short_title: null
-summary: Promoção a tenente-coronel do major NIM 13936086, Carlos Alves
+summary: Promoção a tenente-coronel do major NIM [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,13 +99,13 @@ validation:
 
 Por portaria de 06 de Dezembro de 2010 do Major-General Director de Administração de Recursos Humanos, no uso da subdelegação de competências conferidas pelo [Despacho n.º 6763/2010](https://diariodarepublica.pt/dr/detalhe/despacho/6763-2010-2221782) de 31 de Março, publicado no Diário da República, 2.ª série, n.º 74 de 16 de Abril de 2010 do Exmo Tenente-General Ajudante-General do Exército por delegação de SExa o General Chefe do Estado-Maior do Exército conferida pelo [Despacho n.º 3686/2010](https://diariodarepublica.pt/dr/detalhe/despacho/3686-2010-3605785) de 27 de Janeiro e publicado no Diário da República, 2.ª série, n.º 41, de 01 de Março de 2010, foi promovido ao posto de tenente-coronel, nos termos do n.º 1 do artigo 183.º e da alínea b) do artigo 216.º do EMFAR, por satisfazer às condições gerais e especiais de promoção estabelecidas nos artigos 56.º, alínea d) do n.º 1 do 217.º e 241.º do referido Estatuto, o:
 
-MAJ INF, 13936086, Carlos Alberto Rodrigues Alves
+MAJ INF, [número], [nome]
 
 Este oficial conta a antiguidade no novo posto desde 3 de Dezembro de 2010, em consequência de vacatura ocorrida nessa data e a partir da qual lhe são devidos os respectivos vencimentos, ficando integrado na primeira posição da estrutura remuneratória do novo posto conforme previsto no n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439) de 14 de Outubro.
 
 Mantém a situação de adido ao quadro pelo que nos termos do artigo 191.º do EMFAR não encerra vaga.
 
-Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do TCor Inf, 05312789, Francisco Manuel de Almeida Sousa.
+Fica posicionado na lista geral de antiguidades do seu Quadro Especial à esquerda do TCor Inf, [número], [nome].
 
 DARH, em Porto 22 de Dezembro de 2010. - O Chefe da Repartição, Francisco Xavier Ferreira de Sousa, COR CAV.
 

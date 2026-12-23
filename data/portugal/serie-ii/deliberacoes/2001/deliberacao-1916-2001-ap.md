@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,75 +88,75 @@ Deliberação n.º 1916/2001 - AP. - Por deliberação do conselho de administra
 
 Desde 1 de Outubro de 2001:
 
-Ana Cristina Martins Silva Alferes Vermelho.
+[nome].
 
-Ana Teresa Alves Diegas Gomes Cruz.
+[nome].
 
-Arminda Odete Barros Costa Rodrigues.
+[nome].
 
-Carla Cristina Alves Silva.
+[nome].
 
-Carolina Rosa Brandão Pinto.
+[nome].
 
-Cristina Conceição Silva Oliveira.
+[nome].
 
-Edite Moreira Barbosa.
+[nome].
 
-Fernanda Manuela Martins Fernandes.
+[nome].
 
-João Paulo Gomes Fernandes.
+[nome].
 
-José Martins Dias.
+[nome].
 
-Julieta Teixeira Mucha.
+[nome].
 
-Maria Adelaide Pereira Barbosa.
+[nome].
 
-Maria Manuela Morais Sousa.
+[nome].
 
-Marta Luísa Monteiro Rocha.
+[nome].
 
 Desde 7 de Outubro de 2001:
 
-Paula Conceição Leão Coutinho Machado.
+[nome].
 
 Desde 14 de Outubro de 2001:
 
-Ana Paula Dias Silva.
+[nome].
 
-Ana Paula Ferreira Marques Poças.
+[nome].
 
-Carla Susana Pereira Correia.
+[nome].
 
-Dalva Manuela Silva Pinto Costa.
+[nome].
 
-Isabel Maria Alves Rodrigues.
+[nome].
 
-Jorge Santos Morais.
+[nome].
 
-José António Jorge Miranda.
+[nome].
 
-Laurinda Gracinda Barbosa Silva.
+[nome].
 
-Maria Alice Afonso Martins.
+[nome].
 
-Maria Anatilde Arruela Ramos.
+[nome].
 
-Maria Manuela Ferreira Sousa.
+[nome].
 
-Maria Manuela Ribeiro Alves.
+[nome].
 
-Marta Tavares Camarinha Nunes.
+[nome].
 
-Olinda Rosa Barbosa Alves Pereira.
+[nome].
 
-Paula Maria Vieira Alves.
+[nome].
 
-Paula Susana Teixeira Rodrigues.
+[nome].
 
-Sandra Ferreira Lima.
+[nome].
 
-Sandra Maria Breia Lima.
+[nome].
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

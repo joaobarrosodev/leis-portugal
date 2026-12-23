@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 211/2003. - Por deliberação do conselho de administração do Centro Hospitalar do Médio Tejo de 10 de Outubro de 2002:
 
-Carlos Carreira Mamede - nomeado capelão do Centro Hospitalar (Hospital Rainha Santa Isabel, Torres Novas), com o vencimento base mensal de Euro 319,20, correspondente a um horário semanal de doze horas. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeado capelão do Centro Hospitalar (Hospital Rainha Santa Isabel, Torres Novas), com o vencimento base mensal de Euro 319,20, correspondente a um horário semanal de doze horas. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Janeiro de 2003. - O Vogal do Conselho de Administração, José Rianço Josué.

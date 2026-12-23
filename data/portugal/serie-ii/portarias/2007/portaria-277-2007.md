@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,27 +111,27 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Alpino Brandão de Pinho Noite Carlos Leite de Almeida.
+[nome].
 
-Carlos Neto de Oliveira Esteves.
+[nome].
 
 Representantes dos agricultores:
 
-António Brandão de Almeida.
+[nome].
 
-José Casimiro Tavares dos Santos.
+[nome].
 
 Representante das organizações não governamentais do ambiente:
 
-Manuel de Azevedo Brandão.
+[nome].
 
 Autarca de freguesia:
 
-Fernando Brandão Mendes.
+[nome].
 
 Representante da Direcção-Geral dos Recursos Florestais:
 
-Carlos Alberto Pereira.
+[nome].
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -653,7 +655,7 @@ I - O edifício
 
 1 - Caracterização do edifício
 
-O Museu da Covilhã encontra-se instalado num edifício de arquitetura Arte Nova localizado na Rua António Augusto de Aguiar, na Covilhã, tendo sido projetado por Ernesto Korrodi na década de 1920 para albergar o Banco Nacional Ultramarino, que aí funcionou à década de 80. A fachada do edifício mostra uma linguagem predominantemente clássica e de linhas simples, decorada por painéis de azulejos com motivos relacionados com o comércio e as Grandes navegações. Após o encerramento do banco, o edifício foi adquirido pela Câmara Municipal da Covilhã, que o destinou a serviços municipais. Sofreu a sua última remodelação entre 2014 e 2021, com vista à instalação do novo Museu da Covilhã.
+O Museu da Covilhã encontra-se instalado num edifício de arquitetura Arte Nova localizado na Rua António Augusto de Aguiar, na Covilhã, tendo sido projetado por [nome] na década de 1920 para albergar o Banco Nacional Ultramarino, que aí funcionou à década de 80. A fachada do edifício mostra uma linguagem predominantemente clássica e de linhas simples, decorada por painéis de azulejos com motivos relacionados com o comércio e as Grandes navegações. Após o encerramento do banco, o edifício foi adquirido pela Câmara Municipal da Covilhã, que o destinou a serviços municipais. Sofreu a sua última remodelação entre 2014 e 2021, com vista à instalação do novo Museu da Covilhã.
 
 1.1 - Localização e área envolvente
 
@@ -681,7 +683,7 @@ Quanto às áreas destinadas a reservas, o edifício apenas dispõe de dois espa
 
 2 - Acervo
 
-O acervo do MC é constituído por um vasto conjunto de bens culturais incorporados pelo próprio Museu, protocolados com várias instituições, pertencentes ao espólio da cidade ou cedidas por terceiros. Destaca-se no Piso 3 a coleção arqueológica da antiga Associação Cava Juliana, que já se encontrava à guarda do Município há vários anos.
+O acervo do MC é constituído por um vasto conjunto de bens culturais incorporados pelo próprio Museu, protocolados com várias instituições, pertencentes ao espólio da cidade ou cedidas por terceiros. Destaca-se no Piso 3 a coleção arqueológica da antiga Associação [nome], que já se encontrava à guarda do Município há vários anos.
 
 A inventariação das coleções é feita segundo as normas de inventário definidas. De acordo com a sua natureza e características, os bens são organizados por supercategorias, categorias e subcategorias, seguindo os princípios gerais de inventário definidos pelo ICOM, pela [Lei n.º 47/2004](https://diariodarepublica.pt/dr/detalhe/lei/47-2004-480516) LQMP.
 
@@ -701,7 +703,7 @@ A Sala Multiúsos (Piso - 1) permite a realização de diferentes eventos e o ac
 
 O percurso expositivo é de tipologia fechada e inicia-se no Piso 3, em sentido descente, terminando no Piso 0.
 
-Existem alguns bens integrados no espólio da Associação Cava Juliana que se encontram na Biblioteca Municipal, a aguardar deslocação para um espaço de Reversa a ser criado.
+Existem alguns bens integrados no espólio da Associação [nome] que se encontram na Biblioteca Municipal, a aguardar deslocação para um espaço de Reversa a ser criado.
 
 Todo o edifício possui sistema de alarme contrafogo e intrusão, com detetores de incêndio e de movimento.
 

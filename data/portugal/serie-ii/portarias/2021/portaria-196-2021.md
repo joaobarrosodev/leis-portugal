@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -118,7 +120,7 @@ validation:
 
 A Vila Berta, na Rua da Vila Berta à Graça, n.os 3 a 13 e 2 a 16, com acesso pela Rua do Sol à Graça, n.os 55 a 59, pelo Beco do Forno do Sol e pela Travessa do Pereira, entre os n.os 26 e 30, Lisboa, atual freguesia de São Vicente, encontra-se classificada como imóvel de interesse público (IIP), conforme [Decreto n.º 2/96](https://diariodarepublica.pt/dr/detalhe/decreto/2-1996-621157), publicado no Diário da República, 1.ª série-B, n.º 56, de 3 de janeiro de 1996.
 
-Projetada e construída, na primeira década do século xx, pelo arquiteto e industrial Joaquim Francisco Tojal, a Vila Berta constitui um núcleo habitacional com distintas tipologias, originalmente destinado, em grande parte, à pequena burguesia, diferenciando-se das habituais vilas operárias pela superior qualidade formal e material. Desta forma, o conjunto insere-se no domínio do património industrial, sobretudo pelo uso de materiais como o ferro e os azulejos de estampilha, resultantes de um período de laboração industrial, e não tanto pela inclusão nos protótipos das habitações operárias.
+Projetada e construída, na primeira década do século xx, pelo arquiteto e industrial [nome], a Vila Berta constitui um núcleo habitacional com distintas tipologias, originalmente destinado, em grande parte, à pequena burguesia, diferenciando-se das habituais vilas operárias pela superior qualidade formal e material. Desta forma, o conjunto insere-se no domínio do património industrial, sobretudo pelo uso de materiais como o ferro e os azulejos de estampilha, resultantes de um período de laboração industrial, e não tanto pela inclusão nos protótipos das habitações operárias.
 
 Esta singular vila lisboeta é uma das mais completas e interessantes do seu género que subsistem na cidade, caracterizando-se pela sua arquitetura eclética, que conjuga apontamentos Arte Nova, como os azulejos, com o uso do ferro forjado, tanto estrutural como ornamental, denunciando um nítido comprometimento estético com as propostas arquitetónicas fin de siécle que haviam já atingido o seu zénite no resto da Europa. Pela presente portaria, procede-se à revisão da classificação, de imóvel de interesse público (IIP) para conjunto de interesse público (CIP), com a consequente fixação das restrições julgadas convenientes, bem como à fixação da respetiva zona especial de proteção (ZEP).
 

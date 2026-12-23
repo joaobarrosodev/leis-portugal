@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,10 +86,10 @@ validation:
 
 Deliberação n.º 1860/2002 - AP. - Por deliberação de 20 de Fevereiro de 2002 do conselho de administração da Administração Regional de Saúde do Norte, foram ratificadas as renovações dos contratos de trabalho a termo certo celebrados pelo período de três meses, entre a Administração Regional de Saúde do Norte, Sub-Região de Saúde do Porto, e os assistentes administrativos abaixo designados:
 
-Centro de Saúde de Gondomar - RRE Sete Caminhos:
+Centro de Saúde de Gondomar - [nome]:
 
-Armando Bernardino Pontes Alves - início em 12 de Fevereiro de 2002.
+[nome] - início em 12 de Fevereiro de 2002.
 
-Carla Isabel Neves Martins - início em 12 de Fevereiro de 2002.
+[nome] - início em 12 de Fevereiro de 2002.
 
 26 de Agosto de 2002. - Pelo Coordenador, a Chefe da Divisão de Gestão de Recursos Humanos, Maria Leonor Eirado.

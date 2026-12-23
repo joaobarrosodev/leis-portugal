@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,34 +96,34 @@ Portaria n.º 253/2005 (2.ª série). - Manda o Chefe do Estado-Maior da Força 
 
 RHL:
 
-ASPOFG RHL-OFI 132866-C, Nuno Miguel Marques Ferreira, HFA.
+[nome] [número], [nome], HFA.
 
-ASPOFG RHL-OFI 132854-K, Vera Sofia Carrageta Pinto, CZAA.
+[nome] [número], [nome], CZAA.
 
-ASPOFG RHL-OFI 132867-A, Luís Filipe dos Santos Ferraz, DI.
+[nome] [número], [nome], DI.
 
-ASPOFG RHL-OFI 132864-G, Vanina Chantal de Oliveira Marques, DINST.
+[nome] [número], [nome], DINST.
 
-ASPOFG RHL-OFI 132850-G, Magda Alexandra Girão Ferrão, CRM.
+[nome] [número], [nome], CRM.
 
-ASPOFG RHL-OFI 132862-L, Joana Rita Cardão Gomes Quirino, SDFA.
+[nome] [número], [nome], SDFA.
 
-ASPOFG RHL-OFI 132865-E, João Carlos de Matos e Costa Afonso, IGFA.
+[nome] [número], [nome], IGFA.
 
-ASPOFG RHL-OFI 132845-L, Susana Alexandra Rebosa da Fonseca, CRM.
+[nome] [número], [nome], CRM.
 
-ASPOFG RHL-OFI 132848-E, Carla Maria Oliveira Romão, CRM.
+[nome] [número], [nome], CRM.
 
-ASPOFG RHL-OFI 132844-B, Sofia do Rosario Bolota Henriques Galopim, CRM.
+[nome] [número], [nome], CRM.
 
-ASPOFG RHL-OFI 132860-D, Ana Maria Gonçalves da Silva, DA.
+[nome] [número], [nome], DA.
 
-ASPOFG RHL-OFI 132849-C, Raquel Sofia Nunes Vacas, CRM.
+[nome] [número], [nome], CRM.
 
-ASPOFG RHL-OFI 132861-B, Elsa Catarina Figueiredo Pajote, CFMTFA.
+[nome] [número], [nome], CFMTFA.
 
-ASPOFG RHL-OFI 132852-C, Iris Patrícia Maia da Silva, CRM.
+[nome] [número], [nome], CRM.
 
 Contam a antiguidade e os efeitos administrativos desde 24 de Julho de 2004.
 
-31 de Janeiro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, João Manuel Mendes de Oliveira, TGEN/PILAV.
+31 de Janeiro de 2005. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.

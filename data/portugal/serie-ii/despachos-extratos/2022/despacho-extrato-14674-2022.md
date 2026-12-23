@@ -4,7 +4,7 @@ id: pt:dre:205128965:por
 title: Despacho (extrato) n.º 14674/2022
 short_title: null
 summary: Celebração de contrato de trabalho em funções públicas por tempo indeterminado como professora coordenadora com agregação
-  com Sandra Maria da Silva Figueiredo Aleixo
+  com [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -83,7 +85,7 @@ validation:
 
 # Despacho (extrato) n.º 14674/2022
 
-Por despacho do presidente do Instituto Politécnico de Lisboa, de 29 de novembro de 2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professora coordenadora com agregação, com a Doutora Sandra Maria da Silva Figueiredo Aleixo, decorrente da obtenção do título de agregado, com a remuneração mensal, correspondente ao escalão 1, índice 245, com início a 19.11.2022.
+Por despacho do presidente do Instituto Politécnico de Lisboa, de 29 de novembro de 2022, foi celebrado contrato de trabalho em funções públicas por tempo indeterminado, em regime de tenure, como professora coordenadora com agregação, com a Doutora [nome], decorrente da obtenção do título de agregado, com a remuneração mensal, correspondente ao escalão 1, índice 245, com início a 19.11.2022.
 
 13 de dezembro de 2022. - O Presidente do Instituto Superior de Engenharia de Lisboa,
 

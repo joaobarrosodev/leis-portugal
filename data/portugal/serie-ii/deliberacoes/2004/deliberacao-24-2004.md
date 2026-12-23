@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 24/2004. - Por deliberação do conselho de administração do Hospital de São Gonçalo, S. A., de 11 de Dezembro de 2003:
 
-José António da Silva Macieira - nomeado, precedendo concurso interno limitado de acesso, chefe de serviço de anestesiologia do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem de anotação do Tribunal de Contas.)
+[nome] - nomeado, precedendo concurso interno limitado de acesso, chefe de serviço de anestesiologia do quadro de pessoal do Hospital de São Gonçalo, S. A. (Não carece de visto nem de anotação do Tribunal de Contas.)
 
 12 de Dezembro de 2003. - O Presidente do Conselho de Administração, Carlos Aberto Vaz.

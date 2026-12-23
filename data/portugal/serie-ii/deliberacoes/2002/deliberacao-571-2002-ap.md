@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 571/2002 - AP. - Por deliberação do conselho de administração deste Centro de 8 de Janeiro de 2002:
 
-Licenciado Carlos Luís Neves Gante Ribeiro - nomeado, em regime de substituição, pelo período de seis meses, para o cargo de director dos Serviços de Gestão de Recursos Humanos do Centro Regional de Oncologia de Coimbra, do Instituto Português de Oncologia de Francisco Gentil, a partir de 8 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+Licenciado [nome] - nomeado, em regime de substituição, pelo período de seis meses, para o cargo de director dos Serviços de Gestão de Recursos Humanos do Centro Regional de Oncologia de Coimbra, do Instituto Português de Oncologia de Francisco Gentil, a partir de 8 de Janeiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Janeiro de 2002. - Pelo Conselho de Administração, o Administrador-Delegado, Carlos Manuel Gregório Santos.

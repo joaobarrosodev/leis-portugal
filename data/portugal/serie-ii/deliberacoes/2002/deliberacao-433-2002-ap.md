@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Deliberação n.º 433/2002 - AP
 
-Deliberação n.º 433/2002 - AP. - Por despacho da administradora-delegada do Hospital de D. Estefânia de 11 de Dezembro de 2001 foi autorizada a prorrogação do contrato de trabalho a termo certo, por seis meses, ao abrigo dos artigos 18.º e 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1989-619722), de 7 de Julho, com a categoria de técnica de 2.ª classe de fisioterapia, com efeitos a 2 de Novembro de 2001, com Alda Maria Vieira Fragolho.
+Deliberação n.º 433/2002 - AP. - Por despacho da administradora-delegada do Hospital de D. Estefânia de 11 de Dezembro de 2001 foi autorizada a prorrogação do contrato de trabalho a termo certo, por seis meses, ao abrigo dos artigos 18.º e 21.º do [Decreto-Lei n.º 427/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586), de 7 de Dezembro, com a nova redacção aduzida pelo [Decreto-Lei n.º 218/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1989-619722), de 7 de Julho, com a categoria de técnica de 2.ª classe de fisioterapia, com efeitos a 2 de Novembro de 2001, com [nome].
 
 28 de Janeiro de 2002. - A Administradora-Delegada, Teresa Sustelo.

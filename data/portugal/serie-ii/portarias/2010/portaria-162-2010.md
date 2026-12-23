@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TINF
 
 ALF GRAD TEN, o:
 
-TEN TINF 131778 E João Henrique Ferreira Bengalinha DCSI
+TEN TINF [número] E [nome]
 
 Conta a antiguidade e os efeitos administrativos desde 01OUT08.
 
 Preenche vaga em aberto no respectivo Quadro.
 
-É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TINF 128122-E Maria Ana Santos Côrte-Real.
+É colocado na respectiva lista de antiguidade imediatamente à esquerda do TEN/TINF [número] [nome].
 
 Mantém o escalão remuneratório em que se encontra.
 

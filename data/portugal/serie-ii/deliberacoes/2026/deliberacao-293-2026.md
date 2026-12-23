@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Para conhecimento dos interessados torna-se pública a lista unitária de ordenação final devidamente homologada por Deliberação do Conselho de Administração da Unidade Local de Saúde do Tâmega e Sousa, E. P. E., de 05 de fevereiro 2026, na sequência da abertura de Procedimento Concursal Simplificado para ocupação de 14 postos de trabalho na categoria de assistente hospitalar da carreira médica, do mapa de pessoal da Unidade Local de Saúde do Tâmega e Sousa, EPE. - Ref.ª H - Neurologia, autorizado por deliberação pelo Conselho de Administração em 18/12/2025, nos termos do [Decreto-Lei n.º 41/2024](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2024-869623319), de 21 de junho na sua redação atual e dos Despachos n.º 14920-A/2025 e 14920-B/2025, ambos do Gabinete da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 241, suplemento, de 16 de dezembro de 2025, publicado por Aviso n.º 31363-AE/2025/2 no Diário da República, 2.ª série, n.º 246, suplemento, de 23 de dezembro de 2025 e retificado por [Declaração de Retificação n.º 1177-A/2025/2](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1177-a-2025-992877932), n.º 248 de 26 de dezembro, em complemento com o aviso integral publicitado no sítio da Internet da ULS Tâmega e Sousa, EPE:
 
-1.º Dra. Ana Cristina Pinho Lopes da Mota - 10,43 valores.
+1.º Dra. [nome] - 10,43 valores.
 
 Da presente lista, cabe recurso nos termos da legislação em vigor. (Isento de fiscalização prévia do Tribunal de Contas.)
 

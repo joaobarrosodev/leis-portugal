@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ a) Concentração e preparação do Blocos nas instalações da ODPS, no Bairro 
 
 b) Os Blocos podem partir da sede das Instituições participantes ou de outro local, mediante indicação prévia à UFAFDN, contudo a concentração de todos os Blocos deverá ser no local de início do Cortejo;
 
-c) Início na rua do Passeio Alegre, junto à Rua n.º 1 do Bairro Rainha D Leonor, seguindo pela Cantareira, Passeio Alegre, Esplanada do Castelo, rua Coronel Raúl Peres, Avenida do Brasil, rua Senhora da Luz, rua de São Bartolomeu, terminando na Praia do Ourigo.
+c) Início na rua do [nome], junto à Rua n.º 1 do Bairro Rainha D Leonor, seguindo pela Cantareira, [nome], Esplanada do Castelo, rua Coronel [nome], Avenida do Brasil, rua Senhora da Luz, rua de São Bartolomeu, terminando na Praia do Ourigo.
 
 1) Tendo em conta o número de participantes, o início do Cortejo poderá ser na rua de Sobreiras
 
@@ -264,7 +266,7 @@ b) Certidão comprovativa da situação contributiva regularizada.
 
 geral@uf-aldoarfoznevogilde.pt
 
-Rua da Vilarinha, n.º 1090
+Rua [morada]
 
 4150 Porto.
 

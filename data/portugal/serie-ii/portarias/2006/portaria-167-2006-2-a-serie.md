@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Quadro de oficiais TOCART:
 
 Major:
 
-CAP TOCART ADCN 039585-E, Vítor Dias Amaro, GNS.
+CAP TOCART ADCN [número], [nome], GNS.
 
-CAP TOCART Q 059811-K, Renato José das Neves Pinheiro, BA 1.
+CAP TOCART Q [número], [nome], BA 1.
 
-O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TOCART 014303-A, Jaime de Gouveia Miranda Xavier, verificada em 14 de Novembro de 2005.
+O primeiro oficial mantém-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o segundo ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ TOCART [número], [nome], verificada em 14 de Novembro de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 14 de Novembro de 2005.
 

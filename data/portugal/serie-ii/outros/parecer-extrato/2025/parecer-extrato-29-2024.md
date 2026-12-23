@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -191,7 +193,7 @@ https://www.ministeriopublico.pt/sites/default/files/2025-03/pp2024029.pdf
 
 Este Parecer foi votado na sessão do Conselho Consultivo da Procuradoria-Geral da República de 28 de novembro de 2024.
 
-Amadeu Francisco Ribeiro Guerra - José Joaquim Arrepia Ferreira (relator) - Carlos Alberto Oliveira - Ricardo Lopes Dinis Pedro - Maria Carolina Durão Pereira - José Manuel Ribeiro de Almeida - Helena Maria de Carvalho Gomes de Melo - Eduardo André Folque da Costa Ferreira - João Conde Correia dos Santos.
+[nome] - [nome] (relator) - [nome] - [nome] - [nome] - [nome] - [nome] - [nome] - [nome].
 
 Este Parecer foi homologado por despacho de Sua Excelência a Ministra do Ambiente e Energia de 15 de janeiro de 2025.
 

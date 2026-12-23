@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,6 +98,6 @@ validation:
 
 # Portaria n.º 1054/2000 (2.ª série)
 
-Portaria n.º 1054/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministro de Estado e dos Negócios Estrangeiros e Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º, e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, nomear o primeiro-sargento CE (94470), Carlos Manuel Rosa Ferreira, para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Washington, Estados Unidos da América, em substituição do sargento-ajudante MELIAV (036632-D), José Francisco Risso Silveira, que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2000. (Isenta de visto do Tribunal de Contas.)
+Portaria n.º 1054/2000 (2.ª série). - Manda o Governo da República Portuguesa, pelos Ministro de Estado e dos Negócios Estrangeiros e Ministro da Defesa Nacional, por proposta do general Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 7.º, 8.º, e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1981-389378), de 31 de Março, e da [Portaria n.º 1001/99](https://diariodarepublica.pt/dr/detalhe/portaria/1001-1999-683041), de 10 de Novembro, nomear o primeiro-sargento CE ([número]), [nome], para o cargo de amanuense/arquivista do Gabinete Conjunto do Adido de Defesa junto da Embaixada de Portugal em Washington, Estados Unidos da América, em substituição do sargento-ajudante MELIAV ([número]), [nome], que fica exonerado do referido cargo pela presente portaria na data em que o sargento agora nomeado assuma funções, a qual produz efeitos a partir de 1 de Setembro de 2000. (Isenta de visto do Tribunal de Contas.)
 
 10 de Julho de 2000. - O Ministro de Estado e dos Negócios Estrangeiros, Jaime José Matos da Gama. - O Ministro da Defesa Nacional, Júlio de Lemos de Castro Caldas.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,13 +98,13 @@ Quadro de Oficiais TS:
 
 Alferes, o:
 
-1SAR SS 129736 J Filipe Gabriel Gouveia Garcia, CFMTFA
+1SAR SS [número] J [nome], CFMTFA
 
 Conta a antiguidade e os efeitos administrativos desde 01 de outubro de 2010.
 
 Fica na situação de supranumerário, nos termos do n.º 1 do artigo 174.º do Estatuto dos Militares das Forças Armadas.
 
-É colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/TS 131773-D Lourdes Triana Santos de Andrade.
+É colocado na respetiva lista de antiguidade imediatamente à esquerda da TEN/TS [número] [nome].
 
 É integrado na posição remuneratória 1 do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 

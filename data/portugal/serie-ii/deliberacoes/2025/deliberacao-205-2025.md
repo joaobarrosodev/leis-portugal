@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade Local de Saúde do Baixo Alentejo, foram autorizadas as acumulações de funções aos seguintes trabalhadores:
 
-Maria do Céu Seita Monge, Enfermeira, exercendo funções no serviço Básico de Urgência de Castro Verde, acumulando funções Santa Casa da Misericórdia de Serpa - Hospital de S. Paulo.
+[nome], Enfermeira, exercendo funções no serviço Básico de Urgência de Castro Verde, acumulando funções Santa Casa da Misericórdia de Serpa - Hospital de S. Paulo.
 
-Mariana José Borrelfo Galado, Enfermeira exercendo funções na Comissão Controlo de Infeção, acumulando funções no Institute for Healthcare Improvement IHI.
+[nome], Enfermeira exercendo funções na Comissão Controlo de Infeção, acumulando funções no Institute for Healthcare Improvement IHI.
 
-Sandra Manuela Guerreiro Albino, Enfermeira exercendo funções na UCC de Ferreira do Alentejo, acumulando funções CML Germano de Sousa.
+[nome], Enfermeira exercendo funções na UCC de Ferreira do Alentejo, acumulando funções CML [nome].
 
-Rui Edgar Ferreira da Costa, Enfermeiro exercendo funções na UCSP de Ferreira do Alentejo, acumulando funções Centro Paroquial de Bem-Estar Social de Ervidel.
+[nome], Enfermeiro exercendo funções na UCSP de Ferreira do Alentejo, acumulando funções Centro Paroquial de Bem-Estar Social de Ervidel.
 
-Maria Cristina Milheiro de Mira Galvão, Assistente Graduada de MGF, exercendo funções no serviço de Serviço Integrado de Cuidados Paliativos Beja+, acumulando funções no Instituto Politécnico de Leiria, Escola Superior de Saúde.
+[nome], Assistente Graduada de MGF, exercendo funções no serviço de Serviço Integrado de Cuidados Paliativos Beja+, acumulando funções no Instituto Politécnico de Leiria, Escola Superior de Saúde.
 
-Vanda Machado Ascensão Catita, Enfermeira exercendo funções no Hospital de Dia - Oncologia, acumulando funções na empresa Davita.
+[nome], Enfermeira exercendo funções no Hospital de Dia - Oncologia, acumulando funções na empresa Davita.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

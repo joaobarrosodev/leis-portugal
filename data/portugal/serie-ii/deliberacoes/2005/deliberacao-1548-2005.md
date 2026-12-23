@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,12 +88,12 @@ Deliberação n.º 1548/2005. - Por despachos do director da Faculdade, das data
 
 De 3 de Novembro de 2005:
 
-Ao Doutor Alberto António Moreira Caldas Afonso, professor auxiliar - concedida equiparação a bolseiro fora do País no período de 20 a 24 de Novembro de 2005.
+[nome], professor auxiliar - concedida equiparação a bolseiro fora do País no período de 20 a 24 de Novembro de 2005.
 
-Ao Doutor António José Pacheco Palha, professor catedrático - concedida equiparação a bolseiro fora do País no período de 16 a 20 de Novembro de 2005.
+[nome], professor catedrático - concedida equiparação a bolseiro fora do País no período de 16 a 20 de Novembro de 2005.
 
 De 4 de Novembro de 2005:
 
-À Licenciada Teresa Margarida da Fonseca Alves Loureiro, assistente estagiária - concedida equiparação a bolseiro no País no período de 21 a 25 de Novembro de 2005.
+À Licenciada [nome], assistente estagiária - concedida equiparação a bolseiro no País no período de 21 a 25 de Novembro de 2005.
 
 9 de Novembro de 2005. - O Secretário, Manuel Sobral Torres.

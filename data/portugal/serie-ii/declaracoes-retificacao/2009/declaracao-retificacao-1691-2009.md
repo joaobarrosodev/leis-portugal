@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Para os devidos efeitos, declara-se que o [Despacho n.º 15085/2009](https://diariodarepublica.pt/dr/detalhe/despacho/15085-2009-1930143), publicado no Diário da República, 2.ª série, n.º 127, de 3 de Julho de 2009, saiu com a seguinte inexactidão, que agora se rectifica:
 
-Assim onde se lê "nomeio subdirector do Agrupamento de Escolas de Gomes Eanes de Azurara em comissão de serviço o professor do Quadro do Agrupamento, Maria do Céu Pereira Esteves Gonçalves" deve ler-se "nomeio subdirector do Agrupamento de Escolas de Gomes Eanes de Azurara o professor do Quadro do Agrupamento, Maria do Céu Pereira Esteves Gonçalves."
+Assim onde se lê "nomeio subdirector do Agrupamento de Escolas de [nome] em comissão de serviço o professor do Quadro do Agrupamento, [nome]" deve ler-se "nomeio subdirector do Agrupamento de Escolas de [nome] o professor do Quadro do Agrupamento, [nome]."
 
 7 de Julho de 2009. - O Director, Fernando António Rodrigues Espinha.
 

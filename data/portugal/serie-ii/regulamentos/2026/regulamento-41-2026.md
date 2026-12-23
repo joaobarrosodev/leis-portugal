@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -162,7 +164,7 @@ xviii) A necessidade de autonomização das áreas da Saúde e do Desporto atent
 
 xix) Que a execução das competências delegadas pelo Estado Central na área da Saúde implica autonomia operacional, capacidade de planeamento e resposta técnica própria;
 
-xx) Que a coordenação de programas de promoção da saúde preventiva, saúde mental, saúde escolar, saúde pública, entre outros domínios, exigem articulação e relação direta com a ULSA Ave, ULS Fafe, estabelecimentos de ensino, entidades públicas e privadas, bem como outras organizações da sociedade civil;
+xx) Que a coordenação de programas de promoção da saúde preventiva, saúde mental, saúde escolar, saúde pública, entre outros domínios, exigem articulação e relação direta com a ULSA [nome], ULS Fafe, estabelecimentos de ensino, entidades públicas e privadas, bem como outras organizações da sociedade civil;
 
 xxi) Que a crescente responsabilização municipal na área da saúde, decorrente de quadros legais e de novas exigências associadas à prestação do serviço público de saúde, implica uma estrutura própria com autonomia funcional que permita garantir eficiência, rapidez e qualidade na resposta pública;
 
@@ -1227,7 +1229,7 @@ n) Identificar e avaliar incidentes críticos, necessidades de intervenção de 
 
 o) Gerir os recursos humanos afetos à coordenação da Loja e Espaço Cidadão e garantir o acolhimento e acreditação dos colaboradores das entidades parceiras;
 
-p) Acompanhar e analisar as necessidades de formação dos trabalhadores da Loja, ao nível técnico e comportamental, em conjunto com a Academia AMA, e promover as condições temporais e logísticas para a participação de todos na formação inicial e contínua;
+p) Acompanhar e analisar as necessidades de formação dos trabalhadores da Loja, ao nível técnico e comportamental, em conjunto com a [nome], e promover as condições temporais e logísticas para a participação de todos na formação inicial e contínua;
 
 q) Zelar pela imagem da Loja e promover o relacionamento com a comunidade onde a Loja está inserida;
 
@@ -3245,7 +3247,7 @@ n) Identificar e avaliar incidentes críticos, necessidades de intervenção de 
 
 o) Gerir os recursos humanos afetos à coordenação da Loja e Espaço Cidadão e garantir o acolhimento e acreditação dos colaboradores das entidades parceiras;
 
-p) Acompanhar e analisar as necessidades de formação dos trabalhadores da Loja, ao nível técnico e comportamental, em conjunto com a Academia AMA, e promover as condições temporais e logísticas para a participação de todos na formação inicial e contínua;
+p) Acompanhar e analisar as necessidades de formação dos trabalhadores da Loja, ao nível técnico e comportamental, em conjunto com a [nome], e promover as condições temporais e logísticas para a participação de todos na formação inicial e contínua;
 
 q) Zelar pela imagem da Loja e promover o relacionamento com a comunidade onde a Loja está inserida;
 
@@ -3981,7 +3983,7 @@ j) Realizar as correções excecionais dos apoios socioeconómicos, decorrentes 
 
 k) Elaborar e manter atualizada a Carta Educativa Municipal;
 
-l) Articular e colaborar com a CIM AVE nos projetos na área da Educação;
+l) Articular e colaborar com a [nome] nos projetos na área da Educação;
 
 m) Analisar e gerir os processos de atribuição de Bolsas de Estudo;
 
@@ -4227,9 +4229,9 @@ f) Zelar pela conservação e bom uso das instalações do Teatro Cinema;
 
 g) Solicitar o uso da imagem do Teatro Cinema, interna ou externa, para fins comerciais ou institucionais, em produtos, serviços, ou espetáculos realizados com patrocínio do Município;
 
-h) Gerir e manter atualizada a agenda e atualização de cinema a realizar na Sala Manoel de Oliveira;
+h) Gerir e manter atualizada a agenda e atualização de cinema a realizar na Sala [nome];
 
-i) Coordenar, apoiar e geria as atividades realizadas na Sala Manoel de Oliveira tais como: espetáculos nas áreas da música, dança e teatro, bem como conferências e palestras; reuniões, seminários, colóquios, conferências, tertúlias exposições, ações de formação e concertos e colaborar na respetiva programação;
+i) Coordenar, apoiar e geria as atividades realizadas na Sala [nome] tais como: espetáculos nas áreas da música, dança e teatro, bem como conferências e palestras; reuniões, seminários, colóquios, conferências, tertúlias exposições, ações de formação e concertos e colaborar na respetiva programação;
 
 j) Exercer as demais funções, procedimentos, tarefas ou atribuições que lhe forem cometidos por lei, norma, regulamento, deliberação, despacho ou determinação superior.
 

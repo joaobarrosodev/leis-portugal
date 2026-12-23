@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2544079:por
 title: Portaria n.º 523/2010
 short_title: null
-summary: Passagem à situação de reforma do CAP ADMAER RES-QPFE 018507-J, Adriano Baltazar Barata
+summary: Passagem à situação de reforma do CAP ADMAER RES-QPFE [número], [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Manda o Chefe do Estado-Maior da Força Aérea que o militar em seguida menciona
 
 Quadro de Oficiais ADMAER
 
-CAP ADMAER RES-QPfe 018507-J Adriano Baltazar Barata - MOB
+CAP ADMAER RES-QPfe [número] [nome] - MOB
 
 Conta esta situação desde 27 de Janeiro de 2009.
 
@@ -98,6 +100,6 @@ Transita para o ARQC desde a mesma data.
 
 O presente documento revoga a Portaria de passagem à Reforma datada de 25JAN09, referente ao militar supracitado, publicada no Diário da República, 2.ª série, n.º 22, de 02 de Fevereiro de 2009 (Portaria n.º 166/2009).
 
-Ministério da Defesa Nacional, 07 de Julho de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, Valdemar Oliveira Cabral, MGEN/PILAV.
+Ministério da Defesa Nacional, 07 de Julho de 2010. - Por delegação do Comandante de Pessoal da Força Aérea, após delegação do Chefe do Estado-Maior da Força Aérea, o Director, [nome], MGEN/PILAV.
 
 203487312

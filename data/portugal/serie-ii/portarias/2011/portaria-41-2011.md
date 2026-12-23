@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Manda o Almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os seguintes primeiros-tenentes da classe de Técnicos de Saúde:
 
-259075 Eduardo Jorge Santos Baptista (no quadro)
+[número] [nome] (no quadro)
 
-13173 Paulo Jorge Fernandes da Silva Martins (no quadro)
+[número] [nome] (no quadro)
 
-182780 Vítor Gregório Rodrigues Mendonça (adido ao quadro)
+[número] [nome] (adido ao quadro)
 
-166776 João Manuel Silva da Graça (no quadro)
+[número] [nome] (no quadro)
 
 que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 17 de Dezembro de 2010, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com o n.º 2 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, em consequência das vacaturas ocorridas em 01 de Janeiro de 2010, resultantes da alteração do quadro especial, aprovado pelo Despacho do ALM CEMA n.º 52/10 de 22 de Setembro de 2010, ficando colocados na 1.ª posição remuneratória do novo posto.
 

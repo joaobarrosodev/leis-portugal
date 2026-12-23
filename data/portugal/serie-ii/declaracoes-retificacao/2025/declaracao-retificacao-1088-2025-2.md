@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,7 +97,7 @@ Onde se lê:
 
 |  | Nome do trabalhador | Posicionamento remuneratório | Nível remuneratório | Montante remuneratório | Com efeitos a |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | [...]Sabine Rissamann[...] | [...]3.ª[...] | [...]27[...] | [...]2.026,26 €[...] | [...]11-11-2025[...] |  |
+|  | [[nome]] | [...]3.ª[...] | [...]27[...] | [...]2.026,26 €[...] | [...]11-11-2025[...] |  |
 
 »
 
@@ -105,7 +107,7 @@ deve ler-se:
 
 |  | Nome do trabalhador | Posicionamento remuneratório | Nível remuneratório | Montante remuneratório | Com efeitos a |  |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | [...]Sabine Rissmann[...] | [...]3.ª[...] | [...]27[...] | [...]2.026,26 €[...] | [...]11-11-2025[...] |  |
+|  | [[nome]] | [...]3.ª[...] | [...]27[...] | [...]2.026,26 €[...] | [...]11-11-2025[...] |  |
 
 »
 

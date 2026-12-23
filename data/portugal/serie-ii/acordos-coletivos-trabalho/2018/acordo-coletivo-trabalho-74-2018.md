@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1030,15 +1032,15 @@ Pelo Empregador Público:
 
 Pelo Município de Oeiras:
 
-Isaltino Afonso de Morais, na qualidade de Presidente do Município de Oeiras.
+[nome], na qualidade de Presidente do Município de Oeiras.
 
 Pela Associação Sindical:
 
 Pelo FESAP - Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos:
 
-José Joaquim Abraão, na qualidade de Secretário-Geral e Mandatário da FESAP, e
+[nome], na qualidade de Secretário-Geral e Mandatário da FESAP, e
 
-Carlos Miguel Dias Moreira, na qualidade de Mandatário do SINTAP.
+[nome], na qualidade de Mandatário do SINTAP.
 
 Depositado em 12 de março de 2018, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 49/2018, a fls. 80 do Livro n.º 2.
 

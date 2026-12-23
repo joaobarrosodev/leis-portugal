@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter saído com inexatidão, retifica-se que no Despacho n.º 11711/2025, publicado no Diário da República, 2.ª série, n.º 192, de 6 de outubro de 2025, onde se lê:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada Maria Inês Ângelo Borges Monteiro Soares, docente do Agrupamento de Escolas Artur Gonçalves, em Torres Novas.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada [nome], docente do Agrupamento de Escolas [nome], em Torres Novas.»
 
 deve ler-se:
 
-«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada Maria Inês Ângelo Borges Monteiro Soares, docente do Agrupamento de Escolas Templários, em Tomar.»
+«1 - Ao abrigo do disposto na alínea c) do n.º 1 do artigo 3.º, nos n.os1, 2 e 3 do artigo 11.º e no artigo 12.º do [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), de 20 de janeiro, designo como técnica especialista do meu Gabinete a licenciada [nome], docente do Agrupamento de Escolas Templários, em Tomar.»
 
 13 de outubro de 2025. - A Secretária de Estado da Administração Escolar, Maria Luísa Gaspar do Pranto Lopes de Oliveira.
 

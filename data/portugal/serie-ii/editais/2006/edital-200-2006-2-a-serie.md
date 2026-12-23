@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -208,13 +210,13 @@ Maior tempo de experiência profissional na prestação de cuidados na área da 
 
 11 - A composição do júri, aprovada pelo conselho científico da Escola Superior de Saúde da Guarda em 15 de Dezembro de 2005, é a seguinte:
 
-Presidente - Maria Elcínia Dinis da Silva Esteves, professora-adjunta da Escola Superior de Saúde de Castelo Branco.
+Presidente - [nome], professora-adjunta da Escola Superior de Saúde de Castelo Branco.
 
-1.º vogal efectivo - Carlos Alberto Figueira de Chaves, professor-adjunto da Escola Superior de Saúde de Castelo Branco.
+1.º vogal efectivo - [nome], professor-adjunto da Escola Superior de Saúde de Castelo Branco.
 
-2.º vogal efectivo - Idalina Fernandes Gaspar, professora-adjunta da Escola Superior de Saúde de Castelo Branco.
+2.º vogal efectivo - [nome], professora-adjunta da Escola Superior de Saúde de Castelo Branco.
 
-Vogal suplente - Ezequiel Martins Carrondo, professor-adjunto da Escola Superior de Saúde da Guarda.
+Vogal suplente - [nome], professor-adjunto da Escola Superior de Saúde da Guarda.
 
 12 - O 1.º vogal efectivo substitui o presidente nas suas faltas e impedimentos.
 

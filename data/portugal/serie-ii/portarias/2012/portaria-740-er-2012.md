@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ validation:
 
 # Portaria n.º 740-ER/2012
 
-A Casa e Capela de Santo António foram edificadas no último quartel do século XVII. O solar foi erigido para servir de casa de repouso aos frades do Mosteiro de Ferreirim, e a capela viria a ser instituída em 1680 pelo abade Domingos Homem de Miranda.
+A Casa e Capela de Santo António foram edificadas no último quartel do século XVII. O solar foi erigido para servir de casa de repouso aos frades do Mosteiro de Ferreirim, e a capela viria a ser instituída em 1680 pelo abade [nome].
 
 O solar maneirista possui um corpo principal de forma rectangular que, em conjunto com a capela, forma uma planta em L. A fachada, dividida em dois pisos, é marcada pela disposição simétrica das janelas, e no alçado posterior foi construída uma varanda de alpendre com pilares toscanos. O espaço interior foi dividido consoante as funcionalidades específicas da casa, estando as divisórias cobertas por tectos de madeira.
 

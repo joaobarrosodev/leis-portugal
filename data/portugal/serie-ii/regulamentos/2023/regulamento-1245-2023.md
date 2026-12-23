@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ O presente regulamento tem fundamento nos termos do disposto no artigo 241.º da
 
 ###### Artigo 3.º — Condições
 
-1 - O pedido de utilização da viatura deverá ser efetuado através do preenchimento de impresso próprio, disponível na Junta de Freguesia ou por email (junta.comporta@mail.telepac.pt) com, pelo menos 15 dias de antecedência sobre a data pretendida para a sua utilização.
+1 - O pedido de utilização da viatura deverá ser efetuado através do preenchimento de impresso próprio, disponível na Junta de Freguesia ou por email ([número]) com, pelo menos 15 dias de antecedência sobre a data pretendida para a sua utilização.
 
 2 - Do pedido de utilização deve constar:
 

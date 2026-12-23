@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,7 +99,7 @@ As sugestões ou observações ao referido Projeto de Regulamento deverão ser f
 
 Câmara Municipal da Calheta sita na Rua 25 de Abril, 9850-032 Calheta - São Jorge
 
-O endereço eletrónico: lucia.alves@cm-calheta.pt
+O endereço eletrónico: [número]
 
 13 de abril de 2022. - A Vereadora, Lúcia da Silva Alves.
 

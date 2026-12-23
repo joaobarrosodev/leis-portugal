@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 Ao abrigo do disposto nos n.os 2 e 3 do artigo 11.º do Regulamento de Publicação de Atos no Diário da República, aprovado pelo [Despacho Normativo n.º 16/2022](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2022-205457496), de 30 de dezembro, publicado no Diário da República, 2.ª série, n.º 238, de 11 de dezembro de 2025, foi publicado com a seguinte inexatidão, que assim se retifica:
 
-No texto do despacho, no n.º 1, alínea i), onde se lê «Superintender a avaliação de todos os projetos do agrupamento em colaboração com o adjunto Joaquim Luís Silva Teixeira;» deve ler-se «Superintender a avaliação de todos os projetos do agrupamento em colaboração com o adjunto Miguel Pedro Cardoso Madureira;».
+No texto do despacho, no n.º 1, alínea i), onde se lê «Superintender a avaliação de todos os projetos do agrupamento em colaboração com o adjunto [nome];» deve ler-se «Superintender a avaliação de todos os projetos do agrupamento em colaboração com o adjunto [nome];».
 
 13 de fevereiro de 2026. - O Diretor, Salvador da Costa Ferreira.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:153337703:por
 title: Regulamento n.º 24/2021
 short_title: null
-summary: Regulamento de Tarifas Específico da Marina do Porto da Figueira da Foz
+summary: Regulamento de Tarifas Específico da [nome] da Figueira da Foz
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ validation:
 
 # Regulamento n.º 24/2021
 
-O Conselho de Administração da APFF - Administração do Porto da Figueira da Foz, S. A., no uso das atribuições que lhe são conferidas pelo artigo 4.º do decreto-lei n.º 210/2008, de 3 de novembro, pelas alíneas c) e d) do artigo 11.º dos Estatutos que lhe são anexos, artigos 6.º e 7.º, ambos do decreto-lei n.º 273/2000, de 9 de novembro e artigos 12.º e 37.º, n.º 1, ambos do [Regulamento n.º 406/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/406-2017-107791351), de 24/07/2017, na sua reunião de 03 de novembro de 2020, deliberou aprovar o Regulamento de Tarifas Específico da Marina do Porto da Figueira da Foz, em anexo.
+O Conselho de Administração da APFF - Administração do Porto da Figueira da Foz, S. A., no uso das atribuições que lhe são conferidas pelo artigo 4.º do decreto-lei n.º 210/2008, de 3 de novembro, pelas alíneas c) e d) do artigo 11.º dos Estatutos que lhe são anexos, artigos 6.º e 7.º, ambos do decreto-lei n.º 273/2000, de 9 de novembro e artigos 12.º e 37.º, n.º 1, ambos do [Regulamento n.º 406/2017](https://diariodarepublica.pt/dr/detalhe/regulamento/406-2017-107791351), de 24/07/2017, na sua reunião de 03 de novembro de 2020, deliberou aprovar o Regulamento de Tarifas Específico da [nome] da Figueira da Foz, em anexo.
 
 23 de dezembro de 2020. - A Presidente do Conselho de Administração, Fátima Lopes Alves.
 
-Regulamento de Tarifas Específico da Marina do Porto da Figueira da Foz
+Regulamento de Tarifas Específico da [nome] da Figueira da Foz
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente regulamento disciplina a cobrança de taxas devidas pela utilização dos espaços, infraestruturas e serviços da Marina do Porto da Figueira da Foz.
+O presente regulamento disciplina a cobrança de taxas devidas pela utilização dos espaços, infraestruturas e serviços da [nome] da Figueira da Foz.
 
 ###### Artigo 2.º — Estacionamento nos passadiços
 
@@ -118,7 +120,7 @@ O presente regulamento disciplina a cobrança de taxas devidas pela utilização
 
 3 - Ao estacionamento nos passadiços da doca de recreio aplicam-se as taxas constantes dos anexos i e ii ao presente regulamento.
 
-4 - Nos casos em que uma embarcação permaneça na Marina de Recreio, por um período que abranja as duas épocas, ser-lhe-á aplicado o tarifário correspondente ao período de maior duração ou se a permanência for igual nas duas épocas ser-lhe-á aplicado o tarifário da época alta.
+4 - Nos casos em que uma embarcação permaneça na [nome], por um período que abranja as duas épocas, ser-lhe-á aplicado o tarifário correspondente ao período de maior duração ou se a permanência for igual nas duas épocas ser-lhe-á aplicado o tarifário da época alta.
 
 5 - O estacionamento nos passadiços, por períodos inferiores a 4 horas, está sujeito ao pagamento de uma taxa no valor de 35% da tarifa diária da respetiva classe, sendo sempre devida a taxa mínima de 5,12 (euro).
 

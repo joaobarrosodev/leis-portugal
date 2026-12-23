@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -496,7 +498,7 @@ Inorganic Functional Nanomaterials and Organic-Inorganic Hybrids
 
 G2 - Nanoestruturas e Cerâmicos Ferroicos Multifuncionais
 
-Multifunctional Ferroic Ceramics and Nanostructures
+[nome] and Nanostructures
 
 G3 - Materiais de Carbono, Compósitos e Revestimentos Funcionais
 

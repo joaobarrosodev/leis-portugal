@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ validation:
 
 O atual solar da Quinta do Hespanhol resulta da reconstrução, na segunda metade do século XVIII, de uma casa de origem bem mais remota, testemunhada ainda por parte de estruturas quatrocentistas conservadas no seu piso térreo, e por diversas cantarias de tipologia manuelina (complementadas por outras de cunho revivalista) e um elegante alpendre de feição italianizante, estes denunciando as obras sucessivas que terá sofrido no século XVI.
 
-A génese da propriedade estará ligada à figura do italiano Filippo Pallastrelli, pai do navegador Bartolomeu Perestrelo, cuja linhagem e sucessão mantiveram fortes ligações à região de Torres Vedras, fazendo da Quinta do Hespanhol a mais antiga casa senhorial portuguesa continuamente habitada pela mesma linhagem.
+A génese da propriedade estará ligada à figura do italiano [nome], pai do navegador [nome], cuja linhagem e sucessão mantiveram fortes ligações à região de Torres Vedras, fazendo da Quinta do Hespanhol a mais antiga casa senhorial portuguesa continuamente habitada pela mesma linhagem.
 
-Embora não esteja definitivamente comprovada, é ainda de realçar a invocada ligação desta família a Cristóvão Colombo que, segundo biografia apócrifa, teria casado com uma suposta filha de Bartolomeu Perestrelo, tema que tem constituído, ao longo dos séculos e até à atualidade, um dos mais fortes eixos simbólicos da história do solar.
+Embora não esteja definitivamente comprovada, é ainda de realçar a invocada ligação desta família a [nome] que, segundo biografia apócrifa, teria casado com uma suposta filha de [nome], tema que tem constituído, ao longo dos séculos e até à atualidade, um dos mais fortes eixos simbólicos da história do solar.
 
 A classificação do Solar da Quinta Velha do Hespanhol, incluindo o património móvel integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho notável de vivências ou factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção arquitetónica e paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e à sua importância do ponto de vista da investigação histórica ou científica.
 

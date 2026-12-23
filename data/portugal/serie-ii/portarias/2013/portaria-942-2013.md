@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,7 +98,7 @@ validation:
 
 # Portaria n.º 942/2013
 
-O Laboratório Regional de Saúde Pública - Dra. Laura Ayres (LRSP), integra o Departamento de Saúde Pública e Planeamento da ARS Algarve, L P., assumindo-se corno serviço essencial no apoio analítico às atividades desenvolvidas por esse Departamento, tanto de âmbito regional como local, no âmbito da vigilância sanitária, da investigação, e ainda no da cooperação com outras entidades ou setores.
+O Laboratório Regional de Saúde Pública - Dra. [nome] (LRSP), integra o Departamento de Saúde Pública e Planeamento da ARS Algarve, L P., assumindo-se corno serviço essencial no apoio analítico às atividades desenvolvidas por esse Departamento, tanto de âmbito regional como local, no âmbito da vigilância sanitária, da investigação, e ainda no da cooperação com outras entidades ou setores.
 
 Para o regular desenvolvimento da sua atividade, o LRSP necessita de meios que lhe permitam o diagnóstico e identificação das patologias, tornando-se necessária a aquisição de testes de Bioquímica, Imunologia e Serologia, dado o término dos contratos em vigor.
 

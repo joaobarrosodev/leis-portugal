@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,9 +96,9 @@ validation:
 
 # Deliberação n.º 1226/2013
 
-I - No âmbito do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, e em conformidade com o disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, atenta a deliberação n.º 811/2013, de 28 de março, os membros do Conselho Diretivo desta Administração Regional de Saúde, Dr. José Manuel Azenha Tereso, Presidente, Dr. Fernando José Ramos Lopes de Almeida, Vice-presidente, Dr. Luís Manuel Militão Mendes Cabral, Vogal, e Dr.ª Maria Augusta Mota Faria da Conceição, Vogal, subdelegam as seguintes competências:
+I - No âmbito do [Decreto-Lei n.º 22/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2012-543922), de 30 de janeiro, e em conformidade com o disposto nos artigos 36.º e 37.º do Código do Procedimento Administrativo, atenta a deliberação n.º 811/2013, de 28 de março, os membros do Conselho Diretivo desta Administração Regional de Saúde, Dr. [nome], Presidente, Dr. [nome], Vice-presidente, Dr. [nome], Vogal, e Dr.ª [nome], Vogal, subdelegam as seguintes competências:
 
-1 - No Diretor do Departamento de Saúde Pública, Dr. João Pedro Travassos de Carvalho Pimentel, com capacidade de subdelegação no Coordenador da Unidade de Investigação e Planeamento em Saúde, Dr. Eugénio Ferreira Neves Cordeiro, no âmbito da atividade desenvolvida pela mesma Unidade:
+1 - No Diretor do Departamento de Saúde Pública, Dr. [nome], com capacidade de subdelegação no Coordenador da Unidade de Investigação e Planeamento em Saúde, Dr. [nome], no âmbito da atividade desenvolvida pela mesma Unidade:
 
 a) Autorizar as deslocações em serviço em território nacional, decorrentes das funções e competências próprias dos seus profissionais, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais;
 
@@ -108,7 +110,7 @@ d) Propor alteração dos montantes dos fundos de maneio atribuídos no âmbito 
 
 e) Dirigir a instrução dos procedimentos administrativos no âmbito do respetivo Departamento, emitindo os despachos necessários ao seu normal desenvolvimento, nomeadamente, solicitar a outros serviços as informações e ou pareceres necessários.
 
-2 - Na Diretora do Departamento de Recursos Humanos, Dr.ª Maria Alzira Custódio Vaz:
+2 - Na Diretora do Departamento de Recursos Humanos, Dr.ª [nome]:
 
 a) Autorizar as deslocações em serviço em território nacional, decorrentes das funções e competências próprias dos seus profissionais, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais;
 
@@ -126,7 +128,7 @@ g) Autorizar o abono antecipado de ajudas de custo, até aos limites legais;
 
 h) Dirigir a instrução dos procedimentos administrativos no âmbito do respetivo Departamento, emitindo os despachos necessários ao seu normal desenvolvimento, nomeadamente, solicitar a outros serviços as informações e ou pareceres necessários.
 
-3 - No Diretor do Departamento de Planeamento e Contratualização, Dr. Maurício Loureiro Alexandre, com capacidade de subdelegação na Coordenadora da Unidade de Estudos e Planeamento, Dr.ª Isabel Gertrudes da Silva Romão Pechincha, no âmbito da atividade desenvolvida pela mesma Unidade:
+3 - No Diretor do Departamento de Planeamento e Contratualização, Dr. [nome], com capacidade de subdelegação na Coordenadora da Unidade de Estudos e Planeamento, Dr.ª [nome], no âmbito da atividade desenvolvida pela mesma Unidade:
 
 a) Autorizar as deslocações em serviço em território nacional, decorrentes das funções e competências próprias dos seus profissionais, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais;
 
@@ -134,7 +136,7 @@ b) Visar os boletins itinerários a remeter mensalmente ao serviço competente p
 
 c) Dirigir a instrução dos procedimentos administrativos no âmbito do respetivo Departamento, emitindo os despachos necessários ao seu normal desenvolvimento, nomeadamente, solicitar a outros serviços as informações e ou pareceres necessários.
 
-4 - No Diretor do Departamento de Gestão e Administração Geral, Dr. José Manuel Henriques Pinheiro, com capacidade de subdelegação na Coordenadora da Unidade de Aprovisionamento, Logística e Património, Dr.ª Patrícia Salomé Marques Neves, no âmbito da atividade desenvolvida pela mesma Unidade:
+4 - No Diretor do Departamento de Gestão e Administração Geral, Dr. [nome], com capacidade de subdelegação na Coordenadora da Unidade de Aprovisionamento, Logística e Património, Dr.ª [nome], no âmbito da atividade desenvolvida pela mesma Unidade:
 
 a) Autorizar as deslocações em serviço em território nacional decorrentes das funções e competências próprias dos seus profissionais, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais;
 
@@ -164,7 +166,7 @@ m) Oficiar a entidades externas, designadamente, convencionados, utentes, farmá
 
 n) Dirigir a instrução dos procedimentos administrativos no âmbito do respetivo Departamento, emitindo os despachos correntes necessários ao seu normal desenvolvimento, nomeadamente, solicitar a outros serviços as informações e ou pareceres necessários.
 
-5 - No Diretor do Departamento de Instalações e Equipamentos, Eng.º António Manuel Duarte Branco:
+5 - No Diretor do Departamento de Instalações e Equipamentos, Eng.º [nome]:
 
 a) Autorizar as deslocações em serviço em transporte adequado, decorrentes das funções e competências próprias dos seus profissionais, em território nacional, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais;
 
@@ -172,7 +174,7 @@ b) Visar os boletins itinerários a remeter mensalmente ao serviço competente p
 
 c) Dirigir a instrução dos procedimentos administrativos no âmbito do respetivo Departamento, emitindo os despachos necessários ao seu normal desenvolvimento, nomeadamente, solicitar a outros serviços as informações e ou pareceres necessários.
 
-6 - Na Coordenadora do Gabinete Jurídico e do Cidadão, Dr.ª Helena Maria Almeida Neves:
+6 - Na Coordenadora do Gabinete Jurídico e do Cidadão, Dr.ª [nome]:
 
 a) Autorizar as deslocações em serviço em território nacional, decorrentes das funções e competências próprias dos seus profissionais, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais
 
@@ -182,7 +184,7 @@ c) Responder aos pedidos de informação dos tribunais e autoridades judiciária
 
 d) Dirigir a instrução dos procedimentos administrativos no âmbito do respetivo Gabinete, emitindo os despachos necessários ao seu normal desenvolvimento, nomeadamente, solicitar a outros serviços as informações e ou pareceres necessários.
 
-7 - No Coordenador do Gabinete de Sistemas de Informação e Comunicações, Eng.º Ernesto Silva Seguro Fernandes:
+7 - No Coordenador do Gabinete de Sistemas de Informação e Comunicações, Eng.º [nome]:
 
 a) Autorizar as deslocações em serviço em território nacional, decorrentes das funções e competências próprias dos seus profissionais, qualquer que seja o meio de transporte, bem como o processamento dos correspondentes abonos ou despesas com a aquisição de bilhetes ou títulos de transporte e de ajudas de custo, antecipadas ou não, nos termos legais;
 

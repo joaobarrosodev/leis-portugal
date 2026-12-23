@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 299/2006 - AP. - Por deliberações do conselho de administração do Centro Hospitalar de Vila Nova de Gaia de 17 de Janeiro de 2006:
 
-Maria Claudina Baptista Carvalho Sousa Laroca - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 11 de Agosto de 2005.
+[nome] - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho de tempo completo, 1.º escalão, índice 145, com efeitos a 11 de Agosto de 2005.
 
-Maria Helena Coimbra Serra - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho a tempo completo, 1.º escalão, índice 145, com efeitos a 1 de Maio de 2005.
+[nome] - nomeada assistente graduada de ginecologia/obstetrícia, em regime de trabalho a tempo completo, 1.º escalão, índice 145, com efeitos a 1 de Maio de 2005.
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -151,7 +153,7 @@ a) Promover a coesão social e territorial e a qualificação urbana:
 
 i) Definição de um modelo de ordenamento que promova a colmatação estruturante e a contenção dos perímetros urbanos em detrimento de políticas expansionistas, permitindo a promoção da reabilitação dos centros urbanos e a regeneração de áreas degradadas, a rentabilização das infraestruturas, a racionalização e maior cobertura dos equipamentos públicos, a otimização dos movimentos pendulares e a salvaguarda dos recursos naturais;
 
-ii) Assunção do eixo urbano Fátima - Ourém - Caxarias - Freixianda, valorizando o perfil funcional de cada um dos aglomerados e o transporte ferroviário e reforçando o interface de Caxarias e sua articulação com o transporte público rodoviário no serviço do eixo urbano;
+ii) Assunção do eixo urbano [nome] - Ourém - Caxarias - Freixianda, valorizando o perfil funcional de cada um dos aglomerados e o transporte ferroviário e reforçando o interface de Caxarias e sua articulação com o transporte público rodoviário no serviço do eixo urbano;
 
 iii) Reforço da rede urbana de 2.º nível, base da autonomia funcional e da sustentabilidade social das unidades territoriais (UT) em que se divide o município;
 
@@ -179,7 +181,7 @@ v) Promoção do potencial do Vale do Nabão num contexto integrado e intermunic
 
 c) Potenciar as aptidões territoriais distintas num quadro de sustentabilidade ambiental e patrimonial:
 
-i) Promoção dos valores naturais, paisagísticos e culturais singulares de cada UT, enfatizando os fatores diferenciadores: Santuário de Fátima, Pegadas dos Dinossáurios, Agroal, Castelo de Ourém, Rio Nabão, Ribeiras da Salgueira, de Caxarias, do Olival, de Seiça e do Fárrio, Parque Natural da Serra de Aire e Candeeiros e Lombas de Fátima;
+i) Promoção dos valores naturais, paisagísticos e culturais singulares de cada UT, enfatizando os fatores diferenciadores: Santuário de Fátima, Pegadas dos Dinossáurios, Agroal, Castelo de Ourém, Rio Nabão, Ribeiras da Salgueira, de Caxarias, do Olival, de Seiça e do Fárrio, Parque Natural da Serra de [nome];
 
 ii) Assunção de que o património natural é um ativo económico e produtor dos serviços dos ecossistemas e, como tal, fator de promoção do bem-estar da população residente e utente;
 
@@ -407,7 +409,7 @@ f) Sobreiro e Azinheira.
 
 a) Áreas protegidas:
 
-i) Monumento Natural das Pegadas dos Dinossáurios;
+i) Monumento Natural das [nome];
 
 ii) Parque Natural de Serra de Aire e Candeeiros;
 
@@ -471,7 +473,7 @@ e) Sistema de Mobilidade.
 
 2 - Os sistemas estruturantes referidos no número anterior permitem definir sete grandes unidades territoriais (UT) em que se divide a totalidade do território concelhio:
 
-a) UT 1 - Fátima;
+a) UT 1 - [nome];
 
 b) UT 2 - Ourém;
 
@@ -483,7 +485,7 @@ e) UT 5 - Norte Florestal;
 
 f) UT 6 - Vale do Nabão;
 
-g) UT 7 - Vale do Lis e de Gondemaria.
+g) UT 7 - Vale do [nome].
 
 ###### Artigo 10.º — Sistema urbano
 
@@ -491,7 +493,7 @@ g) UT 7 - Vale do Lis e de Gondemaria.
 
 2 - Tendo presentes as funções desempenhadas por cada aglomerado da rede urbana, nomeadamente quanto ao tipo e âmbito espacial, o sistema urbano é composto por diferentes níveis de aglomerados:
 
-a) Nível 1 - Cidades de Ourém e Fátima;
+a) Nível 1 - Cidades de [nome];
 
 b) Nível 2 - Vilas de Caxarias, Vilar de Prazeres, Olival e Freixianda e os lugares de Atouguia, Gondemaria, Seiça e Alburitel;
 
@@ -547,7 +549,7 @@ c) O património paleontológico.
 
 ###### Artigo 14.º — Sistema de mobilidade
 
-1 - O sistema de mobilidade inclui as redes rodo e ferroviária, o aeródromo e os canais dedicados ou partilhados pela mobilidade suave, incluindo os caminhos de Fátima e Santiago e integrando também as suas estruturas de apoio, como sejam os postos intermodais.
+1 - O sistema de mobilidade inclui as redes rodo e ferroviária, o aeródromo e os canais dedicados ou partilhados pela mobilidade suave, incluindo os caminhos de [nome] e integrando também as suas estruturas de apoio, como sejam os postos intermodais.
 
 2 - A rede rodoviária subdivide-se, nos termos do presente regulamento, por níveis de abrangência e relevância, sendo que o plano privilegia:
 
@@ -587,7 +589,7 @@ d) Espaços naturais e paisagísticos;
 
 e) Espaços culturais:
 
-i) Monumento Natural das Pegadas dos Dinossáurios;
+i) Monumento Natural das [nome];
 
 ii) Santuário de Nossa Senhora da Ortiga;
 
@@ -621,7 +623,7 @@ Em função do uso dominante e das características morfotipológicas, o solo ur
 
 a) Espaços centrais:
 
-i) Nível I - Cidades de Ourém e de Fátima;
+i) Nível I - Cidades de [nome];
 
 ii) Nível II - Áreas centrais complementares;
 
@@ -641,9 +643,9 @@ ii) Núcleos empresariais.
 
 d) Espaços verdes:
 
-i) Parque da Cidade António Teixeira;
+i) Parque da Cidade [nome];
 
-ii) Mata Municipal António Pereira Afonso;
+ii) Mata Municipal [nome];
 
 iii) Parque das Pedreiras do Moimento.
 
@@ -1091,7 +1093,7 @@ e) Parques de campismo e caravanismo;
 
 f) Conjuntos turísticos (resorts) que englobem os empreendimentos referidos anteriormente, nas seguintes condições:
 
-i) A área mínima de cada NDT é de 70 hectares, podendo incluir áreas integradas em REN e RAN até um máximo de 40 % da área total de intervenção;
+i) A área mínima de cada NDT é de 70 hectares, podendo incluir áreas integradas em [nome] até um máximo de 40 % da área total de intervenção;
 
 ii) Densidade máxima de camas de cada NDT, aplicável no máximo a 40 % da área de intervenção, é de 50 camas/ha, excluindo os parques de campismo e de caravanismo;
 
@@ -1497,7 +1499,7 @@ d) Cabeço da Giesteira/Cabeço do Vento;
 
 e) Monte do Castelo de Ourém;
 
-f) Canhão Fluviocársico do Agroal.
+f) [nome].
 
 ###### Artigo 63.º — Disposições orientadoras comuns
 
@@ -1811,7 +1813,7 @@ b) Os cortes rasos com área superior a 1 ha.
 
 2 - Os espaços culturais compreendem:
 
-a) O Monumento Natural das Pegadas de Dinossáurios;
+a) O Monumento Natural das [nome];
 
 b) O Santuário de Nossa Senhora da Ortiga.
 
@@ -2047,7 +2049,7 @@ c) As de proteção da rede hidrográfica.
 
 3 - Os espaços centrais desdobram-se nas seguintes subcategorias, de acordo com a delimitação constante da planta de ordenamento:
 
-a) Nível I - Cidades de Ourém e de Fátima;
+a) Nível I - Cidades de [nome];
 
 b) Nível II - Áreas centrais complementares.
 
@@ -2071,7 +2073,7 @@ ii) Aljustrel.
 
 ###### Artigo 88.º — Regime de edificabilidade
 
-1 - Na ampliação ou na construção de novos edifícios nas zonas centrais das Cidades de Ourém e de Fátima, aplicam-se as seguintes regras:
+1 - Na ampliação ou na construção de novos edifícios nas zonas centrais das Cidades de [nome], aplicam-se as seguintes regras:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2020/07/142000000/0016400282.pdf)
 
@@ -2233,9 +2235,9 @@ b) Observância dos planos de vedação ou de fachada, das alturas das fachadas 
 
 2 - Os espaços verdes e de utilização coletiva destinam-se a usos e atividades recreativas e de lazer, desportivas e culturais, devendo ser dotados das instalações e mobiliário urbano que permitam e favoreçam a sua fruição pela população, integrando as seguintes categorias, sem prejuízo de outros existentes ou previstos, mas não identificados na Planta de Ordenamento:
 
-a) Parque da Cidade António Teixeira;
+a) Parque da Cidade [nome];
 
-b) Mata Municipal António Pereira Afonso;
+b) Mata Municipal [nome];
 
 c) Parque das Pedreiras do Moimento.
 
@@ -2249,7 +2251,7 @@ b) Equipamentos de caráter ambiental, cultural e desportivo.
 
 ###### Artigo 97.º — Regime de edificabilidade
 
-No Parque da Cidade António Teixeira, na Mata Municipal António Pereira Afonso e no Parque das Pedreiras do Moimento, admite-se a construção dos equipamentos, mobiliário urbano e instalações que promovam a sua utilização enquanto espaço de recreio e lazer em acordo com os seguintes parâmetros de edificabilidade:
+No Parque da Cidade [nome], na Mata Municipal [nome] e no Parque das Pedreiras do Moimento, admite-se a construção dos equipamentos, mobiliário urbano e instalações que promovam a sua utilização enquanto espaço de recreio e lazer em acordo com os seguintes parâmetros de edificabilidade:
 
 a) A altura total das construções não pode ultrapassar os 5 metros, devendo a localização das mesmas valorizar a integração paisagística:
 
@@ -2309,7 +2311,7 @@ a) Santuário de Fátima;
 
 b) Outros equipamentos.
 
-3 - Para efeitos do presente regulamento, o Santuário de Fátima compreende o Recinto do Rosário, como local de receção, permanência e oração, a Capelinha das Aparições, a Basílica de Nossa Senhora do Rosário, a Basílica da Santíssima Trindade, o Centro Pastoral Paulo VI e os edifícios religiosos envolventes.
+3 - Para efeitos do presente regulamento, o Santuário de Fátima compreende o Recinto do Rosário, como local de receção, permanência e oração, a Capelinha das Aparições, a Basílica de Nossa Senhora do Rosário, a [nome], o Centro Pastoral Paulo VI e os edifícios religiosos envolventes.
 
 4 - Nos espaços correspondentes a outros equipamentos, admite-se:
 
@@ -2321,7 +2323,7 @@ c) Se se verificar a desativação definitiva de um equipamento e a Câmara Muni
 
 ###### Artigo 101.º — Regime de edificabilidade
 
-1 - No Santuário de Fátima, sem prejuízo do que for definido no Plano de Urbanização da Cidade de Fátima, apenas são permitidas obras de conservação, alteração e ampliação, desde que a área resultante desta não seja superior a 10 % da preexistente.
+1 - No Santuário de Fátima, sem prejuízo do que for definido no Plano de Urbanização da Cidade [nome], apenas são permitidas obras de conservação, alteração e ampliação, desde que a área resultante desta não seja superior a 10 % da preexistente.
 
 2 - Nos espaços destinados a outros equipamentos estruturantes, devem ser respeitadas as seguintes condições:
 
@@ -2443,7 +2445,7 @@ a) Circulação pedonal;
 
 b) Rede ciclável, que pode ser individualizada em faixa própria, ou em coexistência com a faixa da rede rodoviária ou a via da rede pedonal.
 
-2 - Os percursos designados como de Caminhos de Fátima e Caminhos de Santiago são parte integrante da rede de mobilidade suave, devendo ser alvo de ações de eventual alteração de traçado e de reabilitação que garantam:
+2 - Os percursos designados como de Caminhos de [nome] são parte integrante da rede de mobilidade suave, devendo ser alvo de ações de eventual alteração de traçado e de reabilitação que garantam:
 
 a) A continuidade do percurso e a necessária segurança e conforto para os seus utentes, devendo, sempre que possível, ser totalmente segregados da rede rodoviária e protegidos fisicamente do trânsito desta;
 
@@ -2489,7 +2491,7 @@ f) Sítio de Interesse Comunitário de Sicó/Alvaiázere;
 
 g) Parque Natural da Serra de Aire e Candeeiros;
 
-h) Monumento Natural das Pegadas dos Dinossáurios.
+h) Monumento Natural das [nome].
 
 4 - A Estrutura Ecológica desdobra-se em dois níveis:
 
@@ -2793,7 +2795,7 @@ b) Possuam acesso direto a espaço ou via pública e a sua localização e confi
 
 ###### Artigo 127.º — Constituição
 
-1 - A redistribuição das mais valias atribuídas pelo plano ou resultantes da reclassificação do solo rústico em urbano é parametrizada e regulamentada no contexto dos planos de urbanização das cidades de Fátima e Ourém.
+1 - A redistribuição das mais valias atribuídas pelo plano ou resultantes da reclassificação do solo rústico em urbano é parametrizada e regulamentada no contexto dos planos de urbanização das cidades de [nome].
 
 2 - A parte da mais valia a que se refere o número anterior atribuída ao Município reverte para o Fundo Municipal de Sustentabilidade Ambiental e Urbanística, a regulamentar.
 
@@ -2817,7 +2819,7 @@ b) Possuam acesso direto a espaço ou via pública e a sua localização e confi
 
 ###### Artigo 130.º — Conteúdos programáticos
 
-1 - UT 1 - Fátima:
+1 - UT 1 - [nome]:
 
 a) Melhoria da acessibilidade terminal a equipamentos estruturantes, tais como aeródromo, Parque de Negócios de Fátima, Centro de Alto Rendimento;
 
@@ -2839,11 +2841,11 @@ f) Condicionamento do licenciamento de pedreiras na proximidade da ocupação ur
 
 g) Desenvolvimento do Parque de Negócios de Fátima;
 
-h) Promoção e valorização dos aglomerados com valor patrimonial como Ramila, Vale de Cavalos, Ortiga, Casal Farto, Montelo/Amoreira;
+h) Promoção e valorização dos aglomerados com valor patrimonial como Ramila, Vale de Cavalos, Ortiga, [nome], Montelo/Amoreira;
 
 i) Promoção de um Centro de Estágios Desportivos de caráter internacional;
 
-j) Salvaguarda e promoção do património natural e paisagístico: Lombas de Fátima, Planalto de São Mamede, Cabeço da Giesteira e Cabeço do Moinho.
+j) Salvaguarda e promoção do património natural e paisagístico: Lombas de Fátima, Planalto de São Mamede, [nome].
 
 2 - UT 2 - Ourém:
 
@@ -2865,9 +2867,9 @@ h) Promoção do mercado municipal e do espaço de feira enquanto indutores das 
 
 i) Requalificação das áreas para atividades económicas e incremento de sistemas de gestão promotores da sua operacionalidade;
 
-j) Promoção do Castelo e Paço do Conde;
+j) Promoção do Castelo e [nome];
 
-k) Disponibilização, requalificação e modernização de alguns equipamentos âncora como, por exemplo, a escola EB23 - Conde de Ourém, o Campo de Jogos da Caridade e as Piscinas Municipais, o Fórum Cultural Municipal, o pavilhão desportivo, entre outros;
+k) Disponibilização, requalificação e modernização de alguns equipamentos âncora como, por exemplo, a escola EB23 - [nome] de Ourém, o Campo de Jogos da Caridade e as Piscinas Municipais, o Fórum Cultural Municipal, o pavilhão desportivo, entre outros;
 
 l) Transformar o Centro Histórico numa zona exemplar e motivadora da transição para um modelo de vida mais sustentável, com melhor qualidade ambiental e promotor de eficiência energética e da redução da poluição do ar e do ruído;
 
@@ -2891,21 +2893,21 @@ c) Promoção do espaço turístico previsto na envolvente à localidade do Bair
 
 d) Preservação e valorização deste espaço de maior sensibilidade ambiental e paisagística enquanto corredor de ligação entre sítios da Rede Natura;
 
-e) Promoção do Monumento Natural das Pegadas dos Dinossáurios.
+e) Promoção do Monumento Natural das [nome].
 
 4 - UT 4 - Vale de transição Atouguia/Vilar dos Prazeres:
 
-a) Fomentar o eixo Ourém - Fátima, melhorando a conectividade entre as cidades;
+a) Fomentar o eixo Ourém - [nome], melhorando a conectividade entre as cidades;
 
 b) Requalificação urbana da vila de Vilar dos Prazeres, reforçando a imagem de centro urbano, mitigando o efeito de atravessamento viário proporcionado pela estrada regional;
 
-c) Qualificação do parque de Negócios de Vilar dos Prazeres, com a melhoria da sua ligação ao IC9;
+c) Qualificação do parque de Negócios de [nome], com a melhoria da sua ligação ao IC9;
 
 d) Disponibilização, requalificação e modernização de alguns equipamentos, como a reconversão do Jardim de Infância de Atouguia em Centro Escolar;
 
 e) Valorização do potencial agrícola e paisagístico do Vale das Silveiras;
 
-f) Promoção do património arquitetónico e cultural, como é exemplo a Capela de S. Sebastião.
+f) Promoção do património arquitetónico e cultural, como é exemplo a [nome].
 
 5 - UT 5 - Norte Florestal:
 
@@ -2913,7 +2915,7 @@ a) Implementação de uma plataforma intermodal junto da Estação Ferroviária 
 
 b) Salvaguardar o povoamento urbano existente, promovendo a sua consolidação e mitigando os riscos em termos de incêndios florestais;
 
-c) Reforçar a centralidade das Vilas do Olival e de Caxarias, em articulação com os espaços de atividades económicas;
+c) Reforçar a centralidade das [nome], em articulação com os espaços de atividades económicas;
 
 d) Salvaguardar as atividades existentes em solo rústico, nomeadamente a atividade pecuária;
 
@@ -2945,7 +2947,7 @@ d) Disponibilização, requalificação e modernização de alguns equipamentos,
 
 e) Salvaguardar e valorizar a riqueza ambiental e paisagística associada ao Vale do Rio Nabão e à nascente do Agroal, dinamizando equipamentos como o Parque da Natureza do Agroal, a praia fluvial e o percurso pedestre existente.
 
-7 - UT 7 - Vale do Lis e de Gondemaria:
+7 - UT 7 - Vale do [nome]:
 
 a) Salvaguardar o povoamento urbano existente, promovendo a sua consolidação e mitigando os riscos existentes em termos de incêndios florestais;
 
@@ -2971,7 +2973,7 @@ b) SUOPG do Castelo;
 
 c) SUOPG de Caxarias.
 
-d) SUOPG da Cidade de Fátima;
+d) [nome];
 
 e) SUOPG da Cidade de Ourém;
 
@@ -3037,7 +3039,7 @@ b) SUOPG do Castelo: ter por referência um Plano de Pormenor de Salvaguarda ou 
 
 c) SUOPG de Caxarias: operação de reabilitação urbana sistemática que estabelecerá as diferentes formas de execução.
 
-d) SUOPG da Cidade de Fátima: o uso, a ocupação e a transformação do solo regem-se pelo plano de urbanização em vigor.
+d) [nome]: o uso, a ocupação e a transformação do solo regem-se pelo plano de urbanização em vigor.
 
 e) SUOPG da Cidade de Ourém: tendo como referência elaboração de um plano de urbanização que estabelecerá as formas de execução.
 
@@ -3833,13 +3835,13 @@ Identificadores das imagens e respetivos endereços do sítio do SNIT (conforme 
 
 54739 - [http://ssaigt.dgterritorio.pt/i/POrd_54739_1421_PO_SAL_N.jpg](http://ssaigt.dgterritorio.pt/i/POrd_54739_1421_PO_SAL_N.jpg)
 
-54740 - [http://ssaigt.dgterritorio.pt/i/PCond_54740_1421_CO_RAN_N.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54740_1421_CO_RAN_N.jpg)
+[número] - [http://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]_N.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54740_1421_CO_RAN_N.jpg)
 
-54740 - [http://ssaigt.dgterritorio.pt/i/PCond_54740_1421_CO_RAN_S.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54740_1421_CO_RAN_S.jpg)
+[número] - [http://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]_S.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54740_1421_CO_RAN_S.jpg)
 
-54741 - [http://ssaigt.dgterritorio.pt/i/PCond_54741_1421_CO_REN_N.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54741_1421_CO_REN_N.jpg)
+[número] - [http://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]_N.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54741_1421_CO_REN_N.jpg)
 
-54741 - [http://ssaigt.dgterritorio.pt/i/PCond_54741_1421_CO_REN_S.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54741_1421_CO_REN_S.jpg)
+[número] - [http://ssaigt.dgterritorio.pt/i/PCond_[número]_[nome]_S.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54741_1421_CO_REN_S.jpg)
 
 54742 - [http://ssaigt.dgterritorio.pt/i/PCond_54742_1421_CO_OU_SERV_N.jpg](http://ssaigt.dgterritorio.pt/i/PCond_54742_1421_CO_OU_SERV_N.jpg)
 

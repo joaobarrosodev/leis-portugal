@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,29 +90,29 @@ validation:
 
 Deliberação n.º 167/2000. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil - Centro Regional do Porto de 27 de Janeiro de 2000, no uso das competências delegadas:
 
-Ana Maria Silva Matos Monteiro, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Aurélia Jesus Fonseca Soares, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 4, índice 160, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 4, índice 160, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Clotilde Martins Cruz Ferreira, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 4, índice 160, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 4, índice 160, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Jerónima Conceição Dias Santos, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Júlia Rosa Conceição Monteiro Fernandes, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Maria Nazaré Rodrigues Lopes Seara Costa, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de acção médica, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Francisco Maciel Vaz Pereira, auxiliar de alimentação do quadro de pessoal deste Centro - reclassificado para a categoria de auxiliar de apoio e vigilância, escalão 7, índice 195, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], auxiliar de alimentação do quadro de pessoal deste Centro - reclassificado para a categoria de auxiliar de apoio e vigilância, escalão 7, índice 195, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Joaquim Manuel da Mota, operador de lavandaria do quadro de pessoal deste Centro - reclassificado para a categoria de auxiliar de apoio e vigilância, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operador de lavandaria do quadro de pessoal deste Centro - reclassificado para a categoria de auxiliar de apoio e vigilância, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Joaquim Sousa Dias Magalhães, operador de lavandaria do quadro de pessoal deste Centro - reclassificado para a categoria de auxiliar de apoio e vigilância, escalão 7, índice 195, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operador de lavandaria do quadro de pessoal deste Centro - reclassificado para a categoria de auxiliar de apoio e vigilância, escalão 7, índice 195, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Josefina Adélia Neves Moura Silva, operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de telefonista, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], operadora de lavandaria do quadro de pessoal deste Centro - reclassificada para a categoria de telefonista, escalão 8, índice 210, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Paulo Manuel Barbosa Silva, auxiliar de alimentação e dietética, do quadro de pessoal deste Centro - reclassificado para a categoria de assistente administrativo, escalão 1, índice 190, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], auxiliar de alimentação e dietética, do quadro de pessoal deste Centro - reclassificado para a categoria de assistente administrativo, escalão 1, índice 190, ao abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
-Isaura Glória Freitas Silva, auxiliar de acção médica do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de alimentação e dietética, escalão 4, índice 160, a abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
+[nome], auxiliar de acção médica do quadro de pessoal deste Centro - reclassificada para a categoria de auxiliar de alimentação e dietética, escalão 4, índice 160, a abrigo do artigo 15.º do [Decreto-Lei n.º 497/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/497-1999-634930), de 19 de Novembro.
 
 (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 

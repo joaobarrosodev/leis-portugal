@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Deliberação n.º 1165/2000. - Devidamente homologada por deliberação do conselho de administração do Hospital Infante D. Pedro - Aveiro de 31 de Agosto de 2000 e em cumprimento do estabelecido na alínea b) do n.º 1 do artigo 40.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho, faz-se público que a lista de classificação final da avaliação do estágio da técnica superior de 2.ª classe (regime geral) será afixada no expositor anexo ao Serviço de Gestão de Recursos Humanos a partir da data da publicação do presente aviso no Diário da República.
 
-1.ª e única - Dr.ª Ilda Celeste de Carvalho Sequeira - 19 valores.
+1.ª e única - Dr.ª [nome] - 19 valores.
 
 Da homologação da lista cabe recurso hierárquico com efeito suspensivo, a interpor para o membro do Governo competente, no prazo de 10 dias úteis, de acordo com o estabelecido no n.º 2 do artigo 43.º do [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho.
 

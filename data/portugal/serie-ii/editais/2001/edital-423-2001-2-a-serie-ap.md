@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +94,7 @@ APPACDM - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental
 
 Associação Académica de Coimbra: atribuição de subsídio a diversos alunos finalistas de cursos superiores: 227 000$, deliberação de 16 de Janeiro de 2001.
 
-Associação Cultural e Recreativa de Lameira d'Ordem: atribuição de subsidio: 100 000$, deliberação de 3 de Abril de 2001.
+Associação Cultural e Recreativa de [nome]: atribuição de subsidio: 100 000$, deliberação de 3 de Abril de 2001.
 
 Associação Desportiva, Cultural e Recreativa de Corgas: atribuição de subsídio ao Rancho "Os Resineiros": 1 500 000$, deliberação de 5 de Junho de 2001.
 
@@ -100,11 +102,11 @@ Associação Desportiva e Cultural de Proença-a-Nova: atribuição de subsídio
 
 Associação Humanitária dos Bombeiros Voluntários de Proença-a-Nova: atribuição de subsídio: 1 500 000$, deliberação de 5 de Junho de 2001.
 
-Associação de Estudantes da Escola Superior de Enfermagem Dr. Lopes Dias - Castelo Branco: atribuição de subsídio a aluno finalista de curso superior: 25 000$, deliberação de 16 de Janeiro de 2001.
+Associação de Estudantes da Escola Superior de Enfermagem Dr. [nome] - Castelo Branco: atribuição de subsídio a aluno finalista de curso superior: 25 000$, deliberação de 16 de Janeiro de 2001.
 
 Associação de Estudantes da Escola Superior de Tecnologia da Saúde de Coimbra: atribuição de subsídio a aluno finalista de curso superior: 20 000$, deliberação de 16 de Janeiro de 2001.
 
-Carlos Alberto do Carmo Cardoso - Casal d'Ordem - indemnização por ocupação de parte de prédio rústico, sito em Moitas: 1 700 000$, deliberação de 7 de Novembro de 2000.
+[nome] - Casal [nome] - indemnização por ocupação de parte de prédio rústico, sito em Moitas: 1 700 000$, deliberação de 7 de Novembro de 2000.
 
 Casa do Povo de Sobreira Formosa: atribuição de subsídio para o Grupo de Danças e Cantares de Sobreira Formosa: 1 000 000$, deliberação de 19 de Junho de 2001.
 
@@ -124,11 +126,11 @@ Fernando d' Almeida Casa Nova - Alvito da Beira - indemnização por prejuízos 
 
 Instituto de S. Tiago - Cooperativa de Ensino, CRL - Sobreira Formosa - atribuição de subsídios para actividades extracurriculares: 315 000$, deliberação de 7 de Novembro de 2000; aos alunos finalistas: 115 115$, deliberação de 20 de Março de 2001.
 
-Isidro Farinha Cardoso - Moitas - indemnização por prejuízos causados na sua propriedade, sita em Moitas: 230 000$, deliberação de 6 de Fevereiro de 2001.
+[nome] - Moitas - indemnização por prejuízos causados na sua propriedade, sita em Moitas: 230 000$, deliberação de 6 de Fevereiro de 2001.
 
-José da Ascensão Bernardo - Proença-a-Nova - indemnização pela demolição de prédio urbano, sito na Rua da Fonte, em Proença-a-Nova: 1 500 000$, deliberação de 15 de Maio de 2001.
+[nome] - Proença-a-Nova - indemnização pela demolição de prédio urbano, sito na Rua da Fonte, em Proença-a-Nova: 1 500 000$, deliberação de 15 de Maio de 2001.
 
-Maria Amélia Farinha Mendes Figueira - Oliveiras - indemnização por prejuízos causados na Azenha de Froia: 500 000$, deliberação de 6 de Fevereiro de 2001.
+[nome] - Oliveiras - indemnização por prejuízos causados na Azenha de Froia: 500 000$, deliberação de 6 de Fevereiro de 2001.
 
 Pinhal Maior - Associação Desenvolvimento do Pinhal Interior Sul - Sertã: comparticipação financeira dos meses de Janeiro a Junho de 2001: 1 829 178$.
 

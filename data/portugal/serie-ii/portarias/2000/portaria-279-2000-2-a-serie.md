@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: partially_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -379,7 +381,7 @@ b) Ficha de avaliação individual (FAI) - anexos B e C.
 
 1 - O modelo da FAI é o constante dos anexos B (oficiais e sargentos) e C (praças).
 
-2 - Das FAI apenas é elaborado um exemplar, a enviar à chefia do Serviço de Pessoal, no prazo de 30 dias contados sobre a data a que se reportam.
+2 - [nome] apenas é elaborado um exemplar, a enviar à chefia do Serviço de Pessoal, no prazo de 30 dias contados sobre a data a que se reportam.
 
 3 - No caso de avaliação desfavorável, a FAI é enviada à entidade referida no número anterior nas seguintes situações:
 
@@ -567,7 +569,7 @@ b) No âmbito das FAI:
 
 1) Todas as FAI, periódicas ou extraordinárias, têm o mesmo valor;
 
-2) As FAI do posto de tenente-coronel são consideradas com coeficiente 2, enquanto todas as restantes têm coeficiente 1;
+2) [nome] do posto de tenente-coronel são consideradas com coeficiente 2, enquanto todas as restantes têm coeficiente 1;
 
 3) O cálculo da média ponderada de cada FAI, instituída por este Regulamento, obedece ao disposto no n.º 11 do artigo 15.º, sendo o resultado convertido na escala de 0 a 20 valores, através da multiplicação por 4;
 
@@ -629,7 +631,7 @@ e) No âmbito das provas de aptidão física:
 
 a) Daqueles cuja média ponderada se afasta significativamente da que vem recortando o perfil dos militares a que respeitam;
 
-b) Das possíveis discrepâncias entre FAI e RD e entre as valorações atribuídas pelas unidades;
+b) Das possíveis discrepâncias entre [nome] e entre as valorações atribuídas pelas unidades;
 
 c) Da importância dos cargos, funções e tarefas desempenhadas e ainda dos dados não quantificáveis pelo SAMMGNR constantes do seu currículo;
 

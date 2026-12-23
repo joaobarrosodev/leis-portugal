@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:214780621:por
 title: Deliberação n.º 654/2023
 short_title: null
-summary: Delegação de competências na diretora clínica, Dr.ª Maria Filomena Cardoso dos Santos Roque
+summary: Delegação de competências na diretora clínica, Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 654/2023
 
-O Conselho de Administração do Hospital Distrital de Santarém, E. P. E., reunido a 25 de maio de 2023, nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delega na Diretora Clínica, Drª. Maria Filomena Cardoso dos Santos Roque, as competências de coordenação das áreas de suporte à prestação de cuidados clínicos, promoção da gestão clínica, designadamente, em matéria de boas práticas, protocolos clínicos e da melhoria contínua, e de coordenação dos órgãos de apoio técnico, nomeadamente:
+O Conselho de Administração do Hospital Distrital de Santarém, E. P. E., reunido a 25 de maio de 2023, nos termos do disposto nos artigos 44.º a 50.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, delega na Diretora Clínica, Drª. [nome], as competências de coordenação das áreas de suporte à prestação de cuidados clínicos, promoção da gestão clínica, designadamente, em matéria de boas práticas, protocolos clínicos e da melhoria contínua, e de coordenação dos órgãos de apoio técnico, nomeadamente:
 
 1 - Grupo de Coordenação Local do Programa de Prevenção de Infeções e de Resistência aos Antimicrobianos (GCL-PPCIRA);
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,33 +91,33 @@ validation:
 
 Portaria n.º 1779/2001 (2.ª série). - Por portaria de 1 de Outubro de 2001 do GEN CEME, ingressaram, nos QP do serviço de administração militar e foram promovidos ao posto de alferes, nos termos do artigo 214.º e da alínea c) do n.º 1 do artigo 68.º do EMFAR, os seguintes militares:
 
-ASP AL (12998096) José Augusto de Sousa Silveira, EPAM - 14,48.
+ASP AL ([número]) [nome], EPAM - 14,48.
 
-TEN RC (36931292) Artur Manuel Vieira Saraiva, EPAM - 14,07.
+TEN RC ([número]) [nome], EPAM - 14,07.
 
-ASP AL (14093195) Nuno Miguel Cardoso Dias, EPT - 14,05.
+ASP AL ([número]) [nome], EPT - 14,05.
 
-ASP AL (18089896) António Marco Sá Machado, DSF - 13,94.
+ASP AL ([número]) [nome], DSF - 13,94.
 
-ASP AL (15307996) Eurico Manuel Vinhais Ribeiro, QG/GML - 13,74.
+ASP AL ([número]) [nome], QG/GML - 13,74.
 
-ASP AL (11279196) Nuno Ricardo Henriques, EPAM - 13,69.
+ASP AL ([número]) [nome], EPAM - 13,69.
 
-ASP AL (17760595) Elisa Maria Fernandes Coimbra, ESSM - 13,68.
+ASP AL ([número]) [nome], ESSM - 13,68.
 
-ASP AL (06820195) João Miguel Correia da Silva Tavares, EPE - 13,28.
+ASP AL ([número]) [nome], EPE - 13,28.
 
-ASP AL (03604396) Rui Filipe Ponteiro Henriques, IAEM - 12,81.
+ASP AL ([número]) [nome], IAEM - 12,81.
 
-ASP AL (05630394) José António Lourenço Campos Ramos, EPST - 12,80.
+ASP AL ([número]) [nome], EPST - 12,80.
 
-ASP AL (30916993) Jorge Manuel Sousa Santos, EPSM - 12,33.
+ASP AL ([número]) [nome], EPSM - 12,33.
 
-ASP AL (08724495) Merceana Maria Rebelo Pereira, IMPE - 12,15.
+ASP AL ([número]) [nome], IMPE - 12,15.
 
-ASP AL (04059395) Ana Margarida Henriques Arsénio, CF/ZMM - 12,07.
+ASP AL ([número]) [nome], CF/ZMM - 12,07.
 
-ASP AL (16333096) Luís Vítor Gomes Pinto, QG/ZMM - 11,68.
+ASP AL ([número]) [nome], QG/ZMM - 11,68.
 
 Estes oficiais contam a antiguidade desde 1 de Outubro de 2001, data a partir da qual têm direito ao vencimento do novo posto, ficando integrados no escalão 1 da estrutura remuneratória do posto de alferes, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

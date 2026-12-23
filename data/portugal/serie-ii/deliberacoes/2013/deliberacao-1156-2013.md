@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,27 +88,27 @@ Após homologação em 09 de maio de 2013 pelo Conselho de Administração do Ce
 
 Candidatos Aprovados:
 
-1.º Helena do Carmo Almeida Fernandes - 18.6 valores
+1.º [nome] - 18.6 valores
 
-2.º José Miguel Gomes de Sá - 18.45 valores
+2.º [nome] - 18.45 valores
 
-3.º Paula Cristina de Castro Rosa - 17.5 valores
+3.º [nome] - 17.5 valores
 
-4.º Magda Patrícia Salgado Fernandes - 16.8 valores
+4.º [nome] - 16.8 valores
 
-5.º Isabel Cristina Meira Leite Trindade - 16.7 valores
+5.º [nome] - 16.7 valores
 
-6.º Joana Cristina de Oliveira Carneiro - 16,0 valores
+6.º [nome] - 16,0 valores
 
 Candidatos excluídos por não comparecerem à entrevista:
 
-Ana Rita Lopes Vieira da Cruz
+[nome]
 
-Dália Carvalho Estêvão Couvinhas Marques
+[nome]
 
-Joana Antunes da Silva de Melo Pestana
+[nome]
 
-José Luís Bernardo Ribeiro de Almeida
+[nome]
 
 14 de maio de 2013. - O Presidente do Conselho de Administração, António Henrique Machado Capelas.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,7 +168,7 @@ c) Esteja matriculado em instituição de ensino superior pública, em curso sup
 
 1 - O processo para atribuição das bolsas de estudo está aberto, anualmente, até ao dia 15 de outubro.
 
-2 - A abertura do processo é divulgada através da afixação de Edital, nas redes sociais do município, nas Juntas de Freguesia e na sede do Agrupamento de Escolas Tenente-Coronel Adão Carrapatoso.
+2 - A abertura do processo é divulgada através da afixação de Edital, nas redes sociais do município, nas Juntas de Freguesia e na sede do Agrupamento de Escolas Tenente-Coronel [nome].
 
 ### CAPÍTULO II — Condições de acesso e critérios
 
@@ -244,7 +246,7 @@ k) Comprovativo de Número de Identificação Bancária (NIB).
 
 ###### Artigo 11.º — Comissão de análise das candidaturas
 
-As candidaturas serão objeto de avaliação por parte de uma comissão de análise designada anualmente pela Câmara Municipal de Vila Nova de Foz Côa, composta por 5 elementos, da Câmara Municipal de Vila Nova de Foz Côa e do Executivo do Agrupamento de Escolas Tenente-Coronel Adão Carrapatoso.
+As candidaturas serão objeto de avaliação por parte de uma comissão de análise designada anualmente pela Câmara Municipal de Vila Nova de Foz Côa, composta por 5 elementos, da Câmara Municipal de Vila Nova de Foz Côa e do Executivo do Agrupamento de Escolas Tenente-Coronel [nome].
 
 ###### Artigo 12.º — Incompatibilidades
 

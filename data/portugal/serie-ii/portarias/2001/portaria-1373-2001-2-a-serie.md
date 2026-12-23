@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ validation:
 
 # Portaria n.º 1373/2001 (2.ª série)
 
-Portaria n.º 1373/2001 (2.ª série). - Considerando que em 12 de Abril de 2000 cessou a comissão de serviço que o licenciado António Manuel Marques Nunes, inspector principal do quadro de pessoal do Serviço Nacional de Protecção Civil, vinha exercendo como presidente daquele serviço, cargo equiparado a director-geral;
+Portaria n.º 1373/2001 (2.ª série). - Considerando que em 12 de Abril de 2000 cessou a comissão de serviço que o licenciado [nome], inspector principal do quadro de pessoal do Serviço Nacional de Protecção Civil, vinha exercendo como presidente daquele serviço, cargo equiparado a director-geral;
 
 Considerando que o referido funcionário exerceu contínua e ininterruptamente funções dirigentes desde 19 de Março de 1986 até àquela data;
 

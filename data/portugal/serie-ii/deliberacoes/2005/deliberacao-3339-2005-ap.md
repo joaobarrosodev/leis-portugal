@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 3339/2005 - AP. - Por deliberação do conselho de administração de 7 de Setembro de 2005:
 
-Raquel Carlos Rodrigues Quelhas Lima, assistente graduada do quadro de pessoal deste Hospital - autorizada a licença sem vencimento, por um período de 90 dias, com início em 16 de Setembro de 2005, ao abrigo da alínea a) do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777). (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], assistente graduada do quadro de pessoal deste Hospital - autorizada a licença sem vencimento, por um período de 90 dias, com início em 16 de Setembro de 2005, ao abrigo da alínea a) do artigo 73.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777). (Isento de fiscalização prévia do Tribunal de Contas.)
 
 9 de Setembro de 2005. - O Vogal Executivo do Conselho de Administração, António Augusto Paul.

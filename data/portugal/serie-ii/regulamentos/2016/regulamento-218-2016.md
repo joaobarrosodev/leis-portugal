@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -731,7 +733,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -745,11 +747,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 ATX Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma Du Réel
 
@@ -835,11 +837,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (EFA)
 
@@ -847,7 +849,7 @@ Prémios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 
@@ -1127,7 +1129,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -1141,11 +1143,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 Atx Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -1231,11 +1233,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar Da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (Efa)
 
@@ -1243,7 +1245,7 @@ Prémios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional
 
@@ -1481,7 +1483,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -1495,11 +1497,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 Atx Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma Du Réel
 
@@ -1585,11 +1587,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar Da Academia de Hollywood
+[nome]
 
 Premios Academia Europeia de Cinema (Efa)
 
@@ -1597,7 +1599,7 @@ Premios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional
 
@@ -1839,7 +1841,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -1853,11 +1855,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 Atx Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -1943,11 +1945,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Premios Academia Europeia de Cinema (EFA)
 
@@ -1955,7 +1957,7 @@ Premios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 
@@ -2193,7 +2195,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -2207,11 +2209,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 ATX Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -2297,11 +2299,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Premios Academia Europeia de Cinema (EFA)
 
@@ -2309,7 +2311,7 @@ Premios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 
@@ -2573,7 +2575,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -2587,11 +2589,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 Atx Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -2677,11 +2679,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Premios Academia Europeia de Cinema (Efa)
 
@@ -2689,7 +2691,7 @@ Premios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 
@@ -2931,7 +2933,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -2945,11 +2947,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 ATX Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -3035,11 +3037,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Premios Academia Europeia de Cinema (EFA)
 
@@ -3047,7 +3049,7 @@ Premios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 
@@ -3805,7 +3807,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -3819,11 +3821,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 Atx Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -3909,11 +3911,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (Efa)
 
@@ -3921,7 +3923,7 @@ Prémios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 
@@ -4197,7 +4199,7 @@ Festival Internacional de Cinema de Cannes
 
 Festival Internacional de Cinema de Locarno
 
-Festival Internacional de Cinema de San Sebastián
+Festival Internacional de Cinema de [nome]
 
 Festival Internacional de Cinema de Toronto
 
@@ -4211,11 +4213,11 @@ Animated Dreams - Festival de Cinema de Animação
 
 ATX Television Festival
 
-BAFICI - Festival Internacional de Cinema Independente de Buenos Aires
+BAFICI - Festival Internacional de Cinema Independente de [nome]
 
 Banff World Media Festival
 
-Buff Festival Malmö
+[nome]
 
 Cinéma du Réel
 
@@ -4301,11 +4303,11 @@ Viennale - Festival Internacional de Cinema de Viena
 
 Prémios Internacionais:
 
-Annie Awards
+[nome]
 
 Cartoon D'or
 
-Óscar da Academia de Hollywood
+[nome]
 
 Prémios Academia Europeia de Cinema (Efa)
 
@@ -4313,7 +4315,7 @@ Prémios Goya
 
 Rose D'or
 
-The International Emmy Awards
+The International [nome]
 
 Festivais Internacionais em Território Nacional:
 

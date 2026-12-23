@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,14 +88,14 @@ Deliberação n.º 94/2001 - AP. - Por deliberação de 13 de Novembro de 2000 d
 
 Autorizada a concessão do horário acrescido (quarenta e duas horas semanais), por um período de três meses renováveis, com início a 1 de Dezembro de 2000, às seguintes enfermeiras do serviço de anestesia:
 
-Carla Cecília Cerqueira Silva Mendes;
+[nome];
 
-Rosa Maria Gonçalves Natal;
+[nome];
 
-Rosária Maria Amaro Teixeria;
+[nome];
 
-Sandra Maria Paiva Oliveira Fernandes;
+[nome];
 
-Simone Jesus Leite Fernandes.
+[nome].
 
 6 de Dezembro de 2000. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

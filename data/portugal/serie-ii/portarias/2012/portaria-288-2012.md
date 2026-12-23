@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1571426:por
 title: Portaria n.º 288/2012
 short_title: null
-summary: Nomeia o capitão-de-fragata M Rui Filipe Cebolas Amado para o cargo de capitão do Porto da Figueira da Foz
+summary: Nomeia o capitão-de-fragata M [nome] para o cargo de capitão do Porto da Figueira da Foz
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Portaria n.º 288/2012
 
-Manda o Chefe do Estado-Maior da Armada, nomear o 31184 Capitão-de-fragata da classe de Marinha Rui Filipe Cebolas Amado, para o cargo de capitão do Porto da Figueira da Foz, em substituição do 21284 Capitão-de-fragata da classe de Marinha Eduardo Jorge Malaquias Domingues, que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
+Manda o Chefe do Estado-Maior da Armada, nomear o [número] Capitão-de-fragata da classe de Marinha [nome], para o cargo de capitão do Porto da Figueira da Foz, em substituição do [número] Capitão-de-fragata da classe de Marinha [nome], que fica exonerado do referido cargo pela presente portaria na data em que o oficial agora nomeado assuma funções.
 
 29-04-2010. - O Almirante Chefe do Estado-Maior da Armada, Fernando José Ribeiro de Melo Gomes, almirante.
 

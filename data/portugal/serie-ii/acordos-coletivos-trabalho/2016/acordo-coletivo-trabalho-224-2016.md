@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ Considerando que a Câmara Municipal de Penacova, empenhada na maior eficácia e
 
 O Município de Penacova, representado pelo Presidente da Câmara Municipal, Humberto José Baptista Oliveira, e
 
-O SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e mandatário do SINTAP e Carlos Manuel Garção Ramos Bogalho, na qualidade de membro do Secretariado Nacional e Mandatário do SINTAP.
+O SINTAP, Sindicato dos Trabalhadores da Administração Pública e de Entidades com Fins Públicos, representado por [nome], na qualidade de Secretário Nacional e mandatário do [nome], na qualidade de membro do Secretariado Nacional e Mandatário do SINTAP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -605,9 +607,9 @@ Humberto José Baptista Oliveira, Presidente da Câmara Municipal de Penacova.
 
 Pela Associação Sindical:
 
-José Ribeiro Jacinto dos Santos, na qualidade de Secretário Nacional e mandatário do SINTAP.
+[nome], na qualidade de Secretário Nacional e mandatário do SINTAP.
 
-Carlos Manuel Garção Ramos Bogalho, na qualidade de membro do Secretariado Nacional e mandatário do SINTAP.
+[nome], na qualidade de membro do Secretariado Nacional e mandatário do SINTAP.
 
 Depositado em 10 de fevereiro de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 102/2016, a fls. 18 do livro n.º 2.
 

@@ -4,8 +4,7 @@ id: pt:dre:893763433:por
 title: Declaração de Retificação n.º 887/2024/2
 short_title: null
 summary: Retifica o Despacho n.º 12294/2024, publicado no Diário da República, 2.ª série, n.º 202, de 17 de outubro de 2024,
-  referente à designação da licenciada Carla Maria Ferreira de Oliveira como diretora de serviços de Contratação Pública,
-  em regime de substituição.
+  referente à designação da licenciada [nome] como diretora de serviços de Contratação Pública, em regime de substituição.
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +85,7 @@ validation:
 
 # Declaração de Retificação n.º 887/2024/2
 
-Por ter saído com inexatidão, retifica-se que, no Despacho n.º 12294/2024, publicado no Diário da República, 2.ª série, n.º 202, de 17 de outubro de 2024, referente à designação da licenciada Carla Maria Ferreira de Oliveira para exercer, em regime de substituição, as funções de diretora de serviços de Contratação Pública, na nota curricular, onde se lê:
+Por ter saído com inexatidão, retifica-se que, no Despacho n.º 12294/2024, publicado no Diário da República, 2.ª série, n.º 202, de 17 de outubro de 2024, referente à designação da licenciada [nome] para exercer, em regime de substituição, as funções de diretora de serviços de Contratação Pública, na nota curricular, onde se lê:
 
 "Desde 10 de fevereiro de 2019 até à data - técnica superior na Direção de Serviços de Contratação Pública da Secretaria-Geral da Educação e Ciência;
 

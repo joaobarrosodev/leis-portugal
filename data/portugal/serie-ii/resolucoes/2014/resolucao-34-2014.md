@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -141,9 +143,9 @@ Assim:
 
 Nos termos dos n.os 2 e 3 do artigo 6.º dos Estatutos do Teatro Nacional de São João, E.P.E., aprovados em anexo ao [Decreto-Lei n.º 159/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2007-521023), de 27 de abril, repristinado pela [Lei n.º 83-C/2013](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), de 31 de dezembro, do artigo 13.º do [Decreto-Lei n.º 71/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), de 27 de março, alterado e republicado pelo [Decreto-Lei n.º 8/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415), de 18 de janeiro, e da alínea d) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Designar, sob proposta da Ministra de Estado e das Finanças e do Secretário de Estado da Cultura, para o mandato 2014-2016, Francisca do Passo Valente Carneiro Fernandes, José Manuel Matos da Costa Silva e Sandra Bela de Oliveira Martins, respetivamente para os cargos de presidente e vogais do conselho de administração do Teatro Nacional de São João, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
+1 - Designar, sob proposta da Ministra de Estado e das Finanças e do Secretário de Estado da Cultura, para o mandato 2014-2016, [nome], [nome], respetivamente para os cargos de presidente e vogais do conselho de administração do Teatro Nacional de São João, E.P.E., cuja idoneidade, experiência e competências profissionais para o desempenho dos cargos são evidenciados nas respetivas sinopses curriculares, que constam do anexo à presente resolução e da qual fazem parte integrante.
 
-2 - Determinar que a presidente do conselho de administração, Francisca do Passo Valente Carneiro Fernandes, exerce as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro.
+2 - Determinar que a presidente do conselho de administração, [nome], exerce as competências previstas no n.º 4 do artigo 31.º do [Decreto-Lei n.º 133/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2013-500215), de 3 de outubro.
 
 3 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
@@ -151,48 +153,6 @@ Nos termos dos n.os 2 e 3 do artigo 6.º dos Estatutos do Teatro Nacional de Sã
 
 ## ANEXO — Sinopses curriculares
 
-Dados Pessoais
-
-Nome: Francisca do Passo Valente Carneiro Fernandes.
-
-Data de Nascimento: [data]
-
-Graus Académicos: Licenciatura em Direito, Universidade Católica Portuguesa, e Pós-graduação em Direito da Comunicação, Faculdade de Direito da Universidade de Coimbra.
-
-Experiência Profissional
-
-Desde 2009 é presidente do conselho de administração do Teatro Nacional de São João, E.P.E., entre 2007 e 2009 foi vogal do mesmo conselho de administração, entre 2002 e 2007 foi subdiretora administrativa e financeira no Teatro Nacional de São João, E.P.E., entre 1996 e 2002 exerceu a profissão de advogada em sociedade de advogados e em 1996 efetuou estágio remunerado no departamento jurídico do Banco de Portugal.
-
-Formação complementar
-
-Frequência do Curso do Programa de Direção de Empresas, Escola de Direção e Negócios, com a colaboração do IESE - Instituto de Estúdios Superiores de la Empresa (Universidade de Navarra), e participação em vários seminários e conferências entre 2006 e 2013.
-
-Nome: José Manuel Matos da Silva
-
-Data de Nascimento: [data]
-
-Graus Académicos: Licenciatura em Gestão, na área de especialização de Marketing, Faculdade de Economia da Universidade do Porto, e Pós-Graduação em Programa Geral de Gestão - Escola de Gestão do Porto.
-
-Experiência Profissional
-
-Desde 2009 é vogal do conselho de administração do Teatro Nacional de São João, E.P.E., entre 2008 e 2009 foi diretor de comunicação e relações externas do mesmo Teatro, entre 2004 e 2008 desempenhou as funções de gestor de comunicação institucional em empresa privada, em 2000 e 2004 foi gestor de projetos, entre 1998 e 1999 foi analista de marketing e entre 1997 e 1998 assessor de marketing, funções igualmente desenvolvidas em empresas privadas.
-
-Formação complementar
-
-Frequência de diversos cursos de formação complementar, nomeadamente de encenação e cinema, e participação em vários seminários e conferências entre 2005 e 2013.
-
-Nome: Sandra Bela de Oliveira Martins
-
-Data de Nascimento: [data]
-
-Graus Académicos: Licenciatura em Direito, com especialização na área contratual, Universidade Católica do Porto, e Pós Graduação em Proteção de Menores, Faculdade de Direito da Universidade de Coimbra.
-
-Experiência Profissional
-
-Desde 2006 exerce funções de assessora do conselho de administração do Teatro Nacional de São João, E.P.E., e entre 1995 e 2005 exerceu a advocacia em escritório de advogados.
-
-Formação complementar
-
-Frequência de vários cursos de formação complementar, nomeadamente na área da gestão, contratação e administração pública, e participação em vários seminários e conferências entre 2008 e 2013.
+[…]
 
 208234382

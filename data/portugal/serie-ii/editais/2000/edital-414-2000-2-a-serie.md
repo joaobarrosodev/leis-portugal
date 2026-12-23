@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -154,13 +156,13 @@ e) Expêriência profissional relevante.
 
 8 - As candidaturas serão apreciadas pelo seguinte júri:
 
-Doutora Mariana da Piedade Branco Alves Pereira, professora catedrática.
+Doutora [nome], professora catedrática.
 
-Doutora Ana Maria Roseta Morais, professora associada.
+Doutora [nome], professora associada.
 
-Doutora Isabel Maria Correia Pestana Ferreira das Neves, professora auxiliar.
+Doutora [nome], professora auxiliar.
 
-Doutora Maria Isabel Seixas Cunha Chagas, professora auxiliar.
+Doutora [nome], professora auxiliar.
 
 9 - Os resultados do concurso serão publicitados por afixação e comunicados aos candidatos através de ofício registado.
 

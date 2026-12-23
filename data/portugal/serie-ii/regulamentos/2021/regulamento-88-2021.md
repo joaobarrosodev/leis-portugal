@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Capítulo III - Caminhos, Arruamentos, Pavimentos Pedonais e Largos
 
 Capítulo IV - Jardins, Parques e Áreas Ajardinadas
 
-Capítulo V - Regos Foreiros, Água de Rega, Lavadouros e Fontanários
+Capítulo V - [nome], Água de Rega, Lavadouros e Fontanários
 
 Capítulo VI - Pesquisa e Captação de Água
 
@@ -381,9 +383,9 @@ h) Afixar cartazes ou anúncios.
 
 2 - A aplicação da coima que ao caso couber, não impede a participação por eventual responsabilidade criminal.
 
-### CAPÍTULO V — Regos Foreiros, Águas de Rega, Lavadouros e Fontanários
+### CAPÍTULO V — [nome], Águas de Rega, Lavadouros e Fontanários
 
-###### Artigo 22.º — Limpeza de Regos Foreiros
+###### Artigo 22.º — Limpeza de [nome]
 
 1 - É considerado rego foreiro, todo o curso de água que desague num local público.
 

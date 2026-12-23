@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:2087470:por
 title: Portaria n.º 303/2013
 short_title: null
-summary: Classifica como sítio de interesse público as Gravuras Rupestres do Outeiro dos Riscos, no lugar de Espirra Ovelha,
-  freguesia de Cepelos, concelho de Vale de Cambra, distrito de Aveiro
+summary: Classifica como sítio de interesse público as Gravuras [nome], no lugar de Espirra Ovelha, freguesia de Cepelos,
+  concelho de Vale de Cambra, distrito de Aveiro
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,13 +106,13 @@ validation:
 
 # Portaria n.º 303/2013
 
-O Outeiro dos Riscos é constituído por uma série de afloramentos graníticos que forma um monólito de tamanho considerável, situado no remate de uma plataforma a meia encosta da vertente ocidental da Serra do Arestal, onde se destacam diversas gravuras datáveis do Neolítico final ou da Idade do Bronze. As gravuras constam principalmente de círculos simples ou concêntricos, duplos e triplos, associados a covinhas e por vezes a apêndices radiais ou tangentes, encontrando-se igualmente semicírculos e arcos de círculo, espirais, entrelaçados, sulcos irregulares e traços geometrizantes.
+O [nome] dos Riscos é constituído por uma série de afloramentos graníticos que forma um monólito de tamanho considerável, situado no remate de uma plataforma a meia encosta da vertente ocidental da Serra do Arestal, onde se destacam diversas gravuras datáveis do Neolítico final ou da Idade do Bronze. As gravuras constam principalmente de círculos simples ou concêntricos, duplos e triplos, associados a covinhas e por vezes a apêndices radiais ou tangentes, encontrando-se igualmente semicírculos e arcos de círculo, espirais, entrelaçados, sulcos irregulares e traços geometrizantes.
 
 O primeiro conjunto de gravuras distribui-se por três panos definidos por fraturas naturais, em posição quase vertical, sendo composto por motivos de tamanho assinalável e quase exclusivamente circulares, com relevo para os concêntricos, alguns dos quais preenchidos com cruciformes. O segundo grupo ocupa uma pequena rocha de superfície irregular, que ostenta uma gravura composta por motivo linear encimado por espiral e um elemento reticulado associado a quatro quadrados.
 
 As gravuras do Outeiro dos Riscos, integradas no conjunto de arte rupestre da Bacia do Vouga e no grande complexo gravado do noroeste peninsular, nomeadamente no grupo de influência galaica, são semelhantes a outras encontradas em toda a Europa do Norte, estando geralmente associadas a rituais simbólico-religiosos. A sua presença contribui para dar a este sítio, já enriquecido por diversos testemunhos da presença romana, um valor patrimonial acrescido, para além de destacado interesse arqueológico.
 
-A classificação das Gravuras Rupestres do Outeiro dos Riscos reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico e religioso, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, à sua importância do ponto de vista da investigação histórica ou científica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
+A classificação das Gravuras [nome] reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao interesse do bem como testemunho simbólico e religioso, ao seu interesse como testemunho notável de vivências e factos históricos, ao seu valor estético, técnico e material intrínseco, à sua conceção paisagística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, à sua importância do ponto de vista da investigação histórica ou científica e às circunstâncias suscetíveis de acarretarem diminuição ou perda da sua perenidade ou integridade.
 
 Tendo em vista a necessidade de manter o sítio como testemunho de vivências e do que representa para a memória coletiva, toda a área agora classificada é considerada zona non aedificandi e deve ser integralmente preservada.
 
@@ -126,7 +128,7 @@ Sob proposta dos serviços competentes, nos termos do disposto no artigo 15.º, 
 
 ###### Artigo único — Classificação
 
-1 - São classificadas como sítio de interesse público as Gravuras Rupestres do Outeiro dos Riscos, no lugar de Espirra Ovelha, freguesia de Cepelos, concelho de Vale de Cambra, distrito de Aveiro, conforme planta constante do anexo à presente portaria, da qual é parte integrante.
+1 - São classificadas como sítio de interesse público as Gravuras [nome], no lugar de Espirra Ovelha, freguesia de Cepelos, concelho de Vale de Cambra, distrito de Aveiro, conforme planta constante do anexo à presente portaria, da qual é parte integrante.
 
 2 - Nos termos das alíneas b) e d) i) do n.º 1 do artigo 54.º do [Decreto-Lei n.º 309/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153), de 23 de outubro, alterado pelos Decretos-Lei n.º 115/2011, de 5 de dezembro, e n.º 265/2012, de 28 de dezembro, toda a área agora classificada é considerada zona non aedificandi. e deve ser integralmente preservada.
 

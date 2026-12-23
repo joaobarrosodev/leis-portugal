@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,26 +90,26 @@ Assim, onde se lê:
 
 | Classif. | Candidato | Nota Final |
 | --- | --- | --- |
-| 1 | Marta Joana Santos Castanheira Antunes Jacinto | 17,57 Valores |
+| 1 | [nome] | 17,57 Valores |
 
 deve ler-se:
 
 | Classif. | Candidato | Nota Final |
 | --- | --- | --- |
-| 1 | Marta Joana Santos Castanheira Antunes Jacinto | 17,57 Valores |
-| 2 | Marina Pedicino Gândara | 17,40 Valores |
-| 3 | Sofia Alexandra Ventura Vilas Boas | 16,90 Valores |
-| 4 | Sílvia Raquel Lopes Carvalho Patrício | 16,56 Valores |
-| 5 | Raquel Carvalho Marques | 16,20 Valores |
-| 6 | Sónia Alexandra Pascoal Ferreira | 16,03 Valores |
-| 7 | Ana Sofia Teodoro Bonito Rama | 16,00 Valores |
-| 8 | Ana Rita Nunes Plácido | 15,83 Valores |
-| 9 | Solange Isabel Lúcio Luís | 15,69 Valores |
-| 10 | Ana Cristina Costa Brandão | 15,68 Valores |
-| 11 | Adélia de Jesus Martins Franco Rodrigues | 14,97 Valores |
-| 12 | Fátima Maria Lourenço da Fonseca Trilho Costa | 14,81 valores |
-| 13 | Ana Filipa Silva Jorge | 14,80 Valores |
-| 14 | Eduarda Maria Gonçalves Patrício Gomes | 14,80 Valores |
+| 1 | [nome] | 17,57 Valores |
+| 2 | [nome] | 17,40 Valores |
+| 3 | [nome] | 16,90 Valores |
+| 4 | [nome] | 16,56 Valores |
+| 5 | [nome] | 16,20 Valores |
+| 6 | [nome] | 16,03 Valores |
+| 7 | [nome] | 16,00 Valores |
+| 8 | [nome] | 15,83 Valores |
+| 9 | [nome] | 15,69 Valores |
+| 10 | [nome] | 15,68 Valores |
+| 11 | [nome] | 14,97 Valores |
+| 12 | [nome] | 14,81 valores |
+| 13 | [nome] | 14,80 Valores |
+| 14 | [nome] | 14,80 Valores |
 
 Do presente deverá ser dado publicidade nos termos legais.
 

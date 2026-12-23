@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ Por ter saído com inexatidão o [Aviso n.º 14720/2025/2](https://diariodarepub
 
 [...]
 
-Ana Cecília Coelho Faustino;
+[nome];
 
 [...]
 
-Maura Milene Freitas de Almeida Sousa;
+[nome];
 
 [...]»
 
@@ -110,11 +112,11 @@ deve ler-se:
 
 [...]
 
-Ana Cecília Batista Coelho Faustino;
+[nome];
 
 [...]
 
-Maura Milene Freitas Santos Rocha;
+[nome];
 
 [...]»
 

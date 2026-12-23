@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,13 +92,13 @@ Deliberação n.º 1235/2002 - AP. - Por deliberação do conselho de administra
 
 Nome ... Categoria actual ... Escalão/índice ... Nova categoria ... Escalão/índice
 
-Conceição Rosa de Jesus Vieira Tomás ... Auxiliar de apoio e vigilância ... 5.º-170 ... Auxiliar de acção médica ... 5.º-170
+[nome] ... Auxiliar de apoio e vigilância ... 5.º-170 ... Auxiliar de acção médica ... 5.º-170
 
-Maria da Conceição Ferreira Gonçalves ... Auxiliar de apoio e vigilância ... 4.º-160 ... Auxiliar de acção médica ... 4.º-160
+[nome] ... Auxiliar de apoio e vigilância ... 4.º-160 ... Auxiliar de acção médica ... 4.º-160
 
-Odete Pereira da Silva ... Auxiliar de apoio e vigilância ... 8.º-210 ... Auxiliar de acção médica ... 8.º-210
+[nome] ... Auxiliar de apoio e vigilância ... 8.º-210 ... Auxiliar de acção médica ... 8.º-210
 
-Narcisa Monteiro Rodrigues ... Auxiliar de apoio e vigilância ... 2.º-142 ... Auxiliar de acção médica ... 2.º-142
+[nome] ... Auxiliar de apoio e vigilância ... 2.º-142 ... Auxiliar de acção médica ... 2.º-142
 
 (Não carecem de fiscalização prévia do Tribunal de Contas.)
 

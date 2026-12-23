@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -110,7 +112,7 @@ O Regulamento de Serviços do ISEP (REG007) de 30 de julho de 2010, está em vig
 
 Não há custos a apontar.
 
-Este regulamento esteve em consulta pública por 30 dias e foi aprovado por despacho da Presidente do ISEP, Prof.ª Doutora Maria João Viamonte, nos termos do disposto na alínea b) do n.º 1 do artigo 12.º dos estatutos do ISEP.
+Este regulamento esteve em consulta pública por 30 dias e foi aprovado por despacho da Presidente do ISEP, Prof.ª [nome], nos termos do disposto na alínea b) do n.º 1 do artigo 12.º dos estatutos do ISEP.
 
 1 de outubro de 2020. - A Presidente do ISEP, Doutora Maria João Viamonte.
 

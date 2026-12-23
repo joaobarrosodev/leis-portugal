@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ validation:
 
 # Portaria n.º 323/2003 (2.ª série)
 
-Portaria n.º 323/2003 (2.ª série). - Considerando que o licenciado António Alfredo da Silva Mota Lopes, técnico superior de 2.ª classe do quadro de pessoal da ex-Direcção Regional do Ambiente e Recursos Naturais - Centro, iniciou o desempenho de funções dirigentes em 25 de Setembro de 1989 como chefe de divisão, as quais cessaram em 29 de Maio de 1993;
+Portaria n.º 323/2003 (2.ª série). - Considerando que o licenciado [nome], técnico superior de 2.ª classe do quadro de pessoal da ex-Direcção Regional do Ambiente e Recursos Naturais - Centro, iniciou o desempenho de funções dirigentes em 25 de Setembro de 1989 como chefe de divisão, as quais cessaram em 29 de Maio de 1993;
 
 Considerando que iniciou novas funções dirigentes em 29 de Maio de 1993 e que, mantendo-se no seu exercício, requereu a criação do lugar de assessor principal;
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1118/2001 - AP. - Por deliberação de 30 de Maio de 2001 do conselho de administração da Administração Regional de Saúde do Centro:
 
-Maria Alcina Morgado Barbeiro, enfermeira (nível I), pertencente ao quadro de pessoal do Hospital Distrital da Figueira da Foz - autorizada a acumulação de funções no Centro de Saúde da Figueira da Foz, no regime de doze horas semanais, pelo período de seis meses. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira (nível I), pertencente ao quadro de pessoal do Hospital Distrital da Figueira da Foz - autorizada a acumulação de funções no Centro de Saúde da Figueira da Foz, no regime de doze horas semanais, pelo período de seis meses. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 15 de Maio de 2001. - Pela Coordenadora Sub-Regional, a Chefe de Divisão, Isabel M. H. C. Martins Reis.

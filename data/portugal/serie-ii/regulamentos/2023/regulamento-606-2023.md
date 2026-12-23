@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -109,7 +111,7 @@ Nota Justificativa
 
 Nos termos do disposto no artigo 7.º da Lei de Bases da Atividade Física e do Desporto ([Lei n.º 5/2007](https://diariodarepublica.pt/dr/detalhe/lei/5-2007-522787), de 16 de janeiro), incumbe à administração pública, na área do desporto, apoiar e desenvolver a prática desportiva regular e de alto rendimento, mediante a disponibilização dos meios técnicos, humanos e financeiros necessários, incentivando atividades de formação dos agentes desportivos e exercendo funções de fiscalização.
 
-A Câmara Municipal das Caldas da Rainha reconhece o papel determinante que o desporto assume no desenvolvimento humano, na aptidão física, intelectual e social, com benefícios comprovados na qualidade de vida dos indivíduos. É neste pressuposto, que o município tem vindo a desenvolver investimentos diversos para a criação de condições favoráveis à melhoria da situação desportiva e subsequente desenvolvimento (financiamento e construção de instalações desportivas, financiamento da atividade desportiva de clubes, financiamento, captação e organização de eventos desportivos de caráter local/regional, nacional e internacional, participação desde 2018/19 no projeto nacional Unidade de Apoio ao Alto Rendimento na Escola - UAARE (Direção-Geral da Educação em colaboração com o Instituto Português do Desporto e Juventude, I. P., Direção-Geral dos Estabelecimentos Escolares e Agrupamentos de Escolas/Agrupamento de Escolas Rafael Bordalo Pinheiro - Caldas da Rainha).
+A Câmara Municipal das Caldas da Rainha reconhece o papel determinante que o desporto assume no desenvolvimento humano, na aptidão física, intelectual e social, com benefícios comprovados na qualidade de vida dos indivíduos. É neste pressuposto, que o município tem vindo a desenvolver investimentos diversos para a criação de condições favoráveis à melhoria da situação desportiva e subsequente desenvolvimento (financiamento e construção de instalações desportivas, financiamento da atividade desportiva de clubes, financiamento, captação e organização de eventos desportivos de caráter local/regional, nacional e internacional, participação desde 2018/19 no projeto nacional Unidade de Apoio ao Alto Rendimento na Escola - UAARE (Direção-Geral da Educação em colaboração com o Instituto Português do Desporto e Juventude, I. P., Direção-Geral dos Estabelecimentos Escolares e Agrupamentos de Escolas/Agrupamento de Escolas [nome] - Caldas da Rainha).
 
 Considerando que os praticantes desportivos, pelo desempenho a nível nacional e/ou internacional, contribuem para uma referenciação positiva do município e das estruturas do sistema desportivo, pelo exemplo de disciplina, excelência e determinação, torna-se crucial que a Câmara Municipal das Caldas da Rainha crie e proporcione condições para que os praticantes continuem a desenvolver atividades desportivas com distinto grau de excelência, estimulando os mais jovens no mesmo sentido.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ De referir que a lotação da Secção XX esgotou em 2017, não sendo possível 
 
 A Junta de Freguesia, na qualidade de proprietária de cemitérios, deverá gerir, conservar e promover a limpeza dos mesmos, de acordo com a alínea hh) do n.º 1 do artigo 16.º do anexo da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua redação atual.
 
-Considerando a normal atividade e finalidade do Cemitério de Vale de Gião, sito na Rua do Casal, n.º 1, em Vila Nova de Poiares, pertença da Freguesia de Poiares - Santo André, NIF 501177388, sendo que a Junta é a entidade responsável pela administração do cemitério ao abrigo da alínea m) do artigo n.º 2 do [Decreto-Lei n.º 411/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1998-286106), de 30 de dezembro e à luz do respetivo enquadramento jurídico, foi elaborado projeto de Regulamento.
+Considerando a normal atividade e finalidade do Cemitério de Vale de Gião, sito na Rua [morada], em Vila Nova de Poiares, pertença da Freguesia de Poiares - Santo André, NIF 501177388, sendo que a Junta é a entidade responsável pela administração do cemitério ao abrigo da alínea m) do artigo n.º 2 do [Decreto-Lei n.º 411/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/411-1998-286106), de 30 de dezembro e à luz do respetivo enquadramento jurídico, foi elaborado projeto de Regulamento.
 
 Nos termos do artigo 101.º do Código do Procedimento Administrativo, o projeto deste regulamento foi submetido à apreciação pública, para recolha de sugestões durante trinta dias.
 

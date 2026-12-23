@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -97,9 +99,9 @@ validation:
 
 O Palacete dos Condes do Alto Mearim é representativo de uma tipologia urbanística e arquitetónica marcadamente burguesa, datável das últimas décadas do século xix. Foi objeto de alterações posteriores que, sem preterir o caráter tardo-romântico, acentuaram a nobreza deste edifício eclético.
 
-Nos interiores, reconhece-se a obra de Pereira Cão e as sumptuosas intervenções de Rebello de Andrade. Destaca-se a fachada posterior de vários pisos, centrada pela varanda porticada assente em quatro colunas jónicas, a partir da qual se desenvolve o jardim murado de dimensões consideráveis.
+Nos interiores, reconhece-se a obra de [nome] e as sumptuosas intervenções de Rebello de Andrade. Destaca-se a fachada posterior de vários pisos, centrada pela varanda porticada assente em quatro colunas jónicas, a partir da qual se desenvolve o jardim murado de dimensões consideráveis.
 
-O jardim de feição revivalista, distribui-se por terraços murados, onde canteiros geométricos de buxo, bancos e tanques de cantaria ou azulejos, se estruturam em torno de um eixo de simetria. Um pavilhão, ladeado por latadas e painéis de azulejos joaninos, atribuídos a Bartolomeu Antunes, remata esta composição.
+O jardim de feição revivalista, distribui-se por terraços murados, onde canteiros geométricos de buxo, bancos e tanques de cantaria ou azulejos, se estruturam em torno de um eixo de simetria. Um pavilhão, ladeado por latadas e painéis de azulejos joaninos, atribuídos a [nome], remata esta composição.
 
 A classificação do Palacete dos Condes do Alto Mearim, incluindo o jardim e o património integrado, reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao carácter matricial do bem, ao valor estético, técnico e material, à conceção arquitetónica, paisagística e urbanística, à sua extensão e ao que nela se reflete do ponto de vista da memória coletiva, e às circunstâncias suscetíveis de acarretarem diminuição ou perda da perenidade ou da integridade do bem.
 

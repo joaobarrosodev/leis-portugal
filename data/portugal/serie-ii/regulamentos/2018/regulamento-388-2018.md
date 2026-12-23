@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -174,7 +176,7 @@ De outra sorte, áreas preenchidas com manchas florestais e espécies nelas cont
 
 É o caso de inúmeras áreas como o Corgo de Lavra e de Perafita, Campo Pedroso, Caçadores e Flores em Perafita, das Cavadas e da Cavadinha em São Mamede de Infesta.
 
-É ainda a situação, com maior propriedade, das margens e encostas arborizadas do Rio Leça, compostas por salgueiros, amieiros, carvalho alvarinho, sobreiros e outras folhosas, dos povoamentos de sobreiro (Ponte do Carro e Monte das Pintas), dos povoamentos mistos de carvalho alvarinho, sobreiro, acer, amieiro, entre outras, numa extensão significativa para as características do concelho, da Quinta de Fafiães, em Leça do Balio, do povoamento de carvalho alvarinho - Quinta da Viscondessa, em Santa Cruz do Bispo, das manchas envolventes ao património classificado e que incluí o Castro de Guifões, a Necrópole Medieval de Montedouro, a Ponte do Carro e a Ponte de Guifões, inseridos em área florestal, considerados elementos a preservar.
+É ainda a situação, com maior propriedade, das margens e encostas arborizadas do [nome], compostas por salgueiros, amieiros, carvalho alvarinho, sobreiros e outras folhosas, dos povoamentos de sobreiro (Ponte do Carro e Monte das Pintas), dos povoamentos mistos de carvalho alvarinho, sobreiro, acer, amieiro, entre outras, numa extensão significativa para as características do concelho, da Quinta de Fafiães, em Leça do Balio, do povoamento de carvalho alvarinho - Quinta da Viscondessa, em Santa Cruz do Bispo, das manchas envolventes ao património classificado e que incluí o Castro de Guifões, a Necrópole Medieval de Montedouro, a Ponte do Carro e a Ponte de Guifões, inseridos em área florestal, considerados elementos a preservar.
 
 O Plano Regional de Ordenamento Florestal para aí converge.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,25 +92,25 @@ Assim, onde se lê:
 
 «6 - Composição do júri
 
-Presidente Maria Luísa Lourenço Pereira, Directora;
+Presidente [nome], Directora;
 
-Vogais efectivos Maria Isabel da Costa Lourenço Spranger, Subdirectora;
+Vogais efectivos [nome], Subdirectora;
 
-Vogais suplentes Alberto Augusto Piçarra Figueiredo, Coordenador do CNO»
+Vogais suplentes [nome], Coordenador do CNO»
 
 deve ler-se:
 
 «6 - Composição do júri:
 
-Presidente - Maria Luísa Lourenço Pereira, directora da Escola.
+Presidente - [nome], directora da Escola.
 
-1.º vogal efectivo - Maria Isabel da Costa Lourenço Spranger, subdirectora, que substitui a presidente nas suas faltas e impedimento.
+1.º vogal efectivo - [nome], subdirectora, que substitui a presidente nas suas faltas e impedimento.
 
-2.º vogal efectivo - Alberto Augusto Piçarra Figueiredo, coordenador do Centro Novas Oportunidades.
+2.º vogal efectivo - [nome], coordenador do Centro Novas Oportunidades.
 
-1.º vogal suplente - Fernando José Cardoso, ajunto da directora.
+1.º vogal suplente - [nome], ajunto da directora.
 
-2.º vogal suplente - Ana Paula Ferreira, coordenadora técnica.»
+2.º vogal suplente - [nome], coordenadora técnica.»
 
 9 de Agosto de 2011. - A Directora, Maria Luísa Lourenço Pereira.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,11 +90,11 @@ validation:
 
 Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.º 123, de 28 de junho de 2022, o [Aviso n.º 12886/2022](https://diariodarepublica.pt/dr/detalhe/aviso/12886-2022-185335343), retifica-se que onde se lê:
 
-«Filomena Carla Fernando da Perpétua, consolidação da mobilidade intercategorias na categoria de Coordenador Técnico (posição 5, nível 10 da tabela remuneratória única), com efeitos a 01 de maio de 2022.»
+«[nome], consolidação da mobilidade intercategorias na categoria de Coordenador Técnico (posição 5, nível 10 da tabela remuneratória única), com efeitos a 01 de maio de 2022.»
 
 deve ler-se:
 
-«Filomena Carla Fernando da Perpétua, consolidação da mobilidade intercategorias na categoria de Coordenador Técnico (posição 1, nível 14 da tabela remuneratória única), com efeitos a 1 de maio de 2022.»
+«[nome], consolidação da mobilidade intercategorias na categoria de Coordenador Técnico (posição 1, nível 14 da tabela remuneratória única), com efeitos a 1 de maio de 2022.»
 
 29 de junho de 2022. - O Presidente da Câmara, António Luciano da Silva Ribeiro.
 

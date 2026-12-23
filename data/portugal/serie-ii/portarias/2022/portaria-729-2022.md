@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:202619655:por
 title: Portaria n.º 729/2022
 short_title: null
-summary: Nomeação do Coronel Bertolino Miranda Ferreira para o cargo de adido de defesa junto da Embaixada de Portugal em
-  Maputo, República de Moçambique
+summary: Nomeação do Coronel [nome] para o cargo de adido de defesa junto da Embaixada de Portugal em Maputo, República de
+  Moçambique
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Manda o Governo, pelo Ministro dos Negócios Estrangeiros e pela Ministra da Defesa Nacional, nos termos dos artigos 1.º, 2.º, 3.º, 8.º, 9.º e 10.º, n.º 1, do [Decreto-Lei n.º 56/81](https://diariodarepublica.pt/dre/detalhe/decreto-lei/56-1981-389378), de 31 de março, na sua redação atual, e da [Portaria n.º 780/2015](https://diariodarepublica.pt/dre/detalhe/portaria/780-2015-70510001), de 28 de setembro, cumprida toda a tramitação legal inerente, o seguinte:
 
-1 - Nomear o 106811-D, COR ENGEL Bertolino Miranda Ferreira, para o cargo «121.150.001 - adido de defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Maputo, República de Moçambique, acumulando com idênticas funções em Adis Abeba, República Democrática da Etiópia e em Pretória, República da África do Sul, em substituição do 21384, Capitão-de-Mar-e-Guerra Paulo Manuel Gonçalves da Silva, que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
+1 - Nomear o [número], COR [nome], para o cargo «121.150.001 - adido de defesa», no Gabinete do Adido de Defesa junto da Embaixada de Portugal em Maputo, República de Moçambique, acumulando com idênticas funções em Adis Abeba, República Democrática da Etiópia e em Pretória, República da África do Sul, em substituição do [número], Capitão-de-Mar-e-Guerra [nome], que fica exonerado do cargo a partir da data em que o militar ora nomeado assuma funções.
 
 2 - A duração da comissão de serviço do referido cargo é de três anos, sem prejuízo de eventual prorrogação ou antecipação do seu termo pela ocorrência de facto superveniente que obste ao seu decurso normal.
 

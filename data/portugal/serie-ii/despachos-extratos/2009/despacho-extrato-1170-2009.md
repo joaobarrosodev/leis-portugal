@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3412896:por
 title: Despacho (extracto) n.º 1170/2009
 short_title: null
-summary: Nomeação do técnico superior de 2.ª classe de biblioteca e documentação Luís Alexandre de Sousa Oliveira
+summary: Nomeação do técnico superior de 2.ª classe de biblioteca e documentação [nome]
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,7 +86,7 @@ validation:
 
 Por despacho de 23 de Dezembro de 2008, do Presidente do Conselho Directivo da Escola Superior de Enfermagem do Porto:
 
-Luís Alexandre de Sousa Oliveira, técnico profissional especialista principal de biblioteca e documentação, do quadro de pessoal desta Escola, nomeado em comissão de serviço, precedendo concurso interno de ingresso, na categoria de técnico superior de 2.ª, da carreira de técnico superior de biblioteca e documentação, do quadro de pessoal desta Escola, escalão 1, índice 400, com produção de efeitos a partir de 23 de Dezembro de 2008.
+[nome], técnico profissional especialista principal de biblioteca e documentação, do quadro de pessoal desta Escola, nomeado em comissão de serviço, precedendo concurso interno de ingresso, na categoria de técnico superior de 2.ª, da carreira de técnico superior de biblioteca e documentação, do quadro de pessoal desta Escola, escalão 1, índice 400, com produção de efeitos a partir de 23 de Dezembro de 2008.
 
 (Isento de fiscalização prévia do Tribunal de Contas)
 

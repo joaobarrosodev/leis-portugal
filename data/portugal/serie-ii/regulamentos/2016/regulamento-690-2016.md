@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -226,7 +228,7 @@ Alíneas d), e) e f) do n.º 2, do artigo 23.º, artigo 32.º, alínea e) do n.�
 
 Isenções de taxas de utilização do Complexo Desportivo Municipal da Fonte da Prata
 
-1 - Estão isentas do pagamento de taxas devidas pela utilização do campo de relva sintética e do campo de resina acrílica, do Complexo Desportivo Municipal da Fonte da Prata, os menores de idade residentes na Fonte da Prata.
+1 - Estão isentas do pagamento de taxas devidas pela utilização do campo de relva sintética e do campo de resina acrílica, do Complexo Desportivo Municipal da Fonte da Prata, os menores de idade residentes na [morada].
 
 2 - Estão isentas do pagamento das taxas devidas pela utilização do campo de resina acrílica, do Complexo Desportivo Municipal da Fonte da Prata, os clubes, coletividades e associações, legalmente constituídos, com sede no concelho da Moita e os munícipes do concelho da Moita.
 

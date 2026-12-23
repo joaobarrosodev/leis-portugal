@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -181,7 +183,7 @@ b) Casa da Caturra, sala com uma lotação máxima de 50 lugares sentados ou 100
 
 c) Cafetaria;
 
-d) Sala Eurico, espaço expositivo;
+d) [nome], espaço expositivo;
 
 e) Átrios e espaços de circulação de público;
 

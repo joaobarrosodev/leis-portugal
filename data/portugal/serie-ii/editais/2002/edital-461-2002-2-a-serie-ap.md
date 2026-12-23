@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -326,7 +328,7 @@ d) No Bairro de Norton de Matos;
 
 e) Na Rua de Calouste Gulbenkian;
 
-f) Na Cruz de Celas e ruas confluentes;
+f) Na [nome] e ruas confluentes;
 
 g) Na zona da Solum;
 
@@ -720,7 +722,7 @@ Largo do Rossio, freguesia de Ribeira de Frades (válido apenas aos Domingos) - 
 
 D) Locais a que se refere o artigo 29.º (artesanato):
 
-Parque da Cidade, Dr. Manuel Braga - entrada sul - lugares n.os 1 a 4;
+Parque da Cidade, Dr. [nome] - entrada sul - lugares n.os 1 a 4;
 
 Junto ao Convento de Santa-Clara-a-Nova - lugares n.os 1 e 2.
 

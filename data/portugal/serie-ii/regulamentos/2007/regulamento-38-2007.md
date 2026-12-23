@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2126317:por
 title: Regulamento n.º 38/2007
 short_title: null
-summary: Alteração ao Regulamento Específico de Reconversão do Loteamento Clandestino da Quinta do Bom Jesus - Sobralinho
+summary: Alteração ao Regulamento Específico de Reconversão do Loteamento [nome] - Sobralinho
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,13 +104,13 @@ validation:
 
 # Regulamento n.º 38/2007
 
-Nos termos do artigo 130.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, publica-se a alteração ao Regulamento Específico de Reconversão do Loteamento Clandestino da Quinta do Bom Jesus, freguesia do Sobralinho, aprovado pela Assembleia Municipal na sua sessão ordinária realizada no dia 16 de Fevereiro de 2007, sob proposta da Câmara Municipal, aprovada na sua reunião ordinária de 17 de Janeiro de 2007, conforme consta do edital n.º 76/2007, afixado nos Paços do Município em 23 de Fevereiro de 2007.
+Nos termos do artigo 130.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, com as alterações introduzidas pelo [Decreto-Lei n.º 6/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1996-604850), de 31 de Janeiro, publica-se a alteração ao Regulamento Específico de Reconversão do Loteamento [nome], freguesia do Sobralinho, aprovado pela Assembleia Municipal na sua sessão ordinária realizada no dia 16 de Fevereiro de 2007, sob proposta da Câmara Municipal, aprovada na sua reunião ordinária de 17 de Janeiro de 2007, conforme consta do edital n.º 76/2007, afixado nos Paços do Município em 23 de Fevereiro de 2007.
 
-Alteração ao Regulamento Específico de Reconversão do Loteamento Clandestino da Quinta do Bom Jesus - Sobralinho
+Alteração ao Regulamento Específico de Reconversão do Loteamento [nome] - Sobralinho
 
 ###### Artigo 1.º — Âmbito de aplicação
 
-1 - O presente Regulamento faz parte integrante do pacto da associação da Câmara Municipal de Vila Franca de Xira com os proprietários ou titulares de outros direitos, ónus e encargos, aqui designados como interessados, de lotes ou habitações, situados no loteamento em fase de reconversão, denominado Quinta do Bom Jesus.
+1 - O presente Regulamento faz parte integrante do pacto da associação da Câmara Municipal de Vila Franca de Xira com os proprietários ou titulares de outros direitos, ónus e encargos, aqui designados como interessados, de lotes ou habitações, situados no loteamento em fase de reconversão, denominado [nome] do Bom [nome].
 
 2 - O Regulamento contempla as possíveis situações de cada interessado face à Câmara e aos demais interessados. Define critérios de cálculo das comparticipações individuais nos estudos de reconversão e nas obras de infra-estruturas, estabelece as respectivas modalidades de pagamento e os inerentes trâmites e fixa as responsabilidades de cada interessado pelo não cumprimento do pacto ou do próprio Regulamento, através de sanções adequadas.
 

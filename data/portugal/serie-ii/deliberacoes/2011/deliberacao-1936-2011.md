@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1531881:por
 title: Deliberação n.º 1936/2011
 short_title: null
-summary: Cessação do regime de trabalho designado semana de quatro dias do assistente graduado hospitalar Dr. Armando Manuel
-  Gonçalves Correia Pinto
+summary: Cessação do regime de trabalho designado semana de quatro dias do assistente graduado hospitalar Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +88,7 @@ validation:
 
 # Deliberação n.º 1936/2011
 
-Por deliberação do Conselho de Administração de 27.04.2011, foi autorizada a cessação da semana de 4 dias, do Assistente Graduado Hospitalar de Pediatria, Armando Manuel Gonçalves Correia Pinto, passando ao regime de trabalho de 35 horas semanais, com efeitos a partir de 01.05.2011 ao abrigo do artigo 5.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414) de 18 de Agosto.
+Por deliberação do Conselho de Administração de 27.04.2011, foi autorizada a cessação da semana de 4 dias, do Assistente Graduado Hospitalar de Pediatria, [nome], passando ao regime de trabalho de 35 horas semanais, com efeitos a partir de 01.05.2011 ao abrigo do artigo 5.º do [Decreto-Lei n.º 325/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1999-434414) de 18 de Agosto.
 
 29 de Setembro de 2011. - O Presidente do Conselho de Administração, Dr. José Maria Laranja Pontes.
 

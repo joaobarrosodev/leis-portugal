@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -210,7 +212,7 @@ A necessidade de fundamentar o valor das taxas (entenda-se, das taxas cujo funda
 
 Neste anexo, foram definidos, com rigor, os custos diretos e indiretos das diversas funções dos serviços prestados pelo Município de Tábua, prevendo-se regras de imputação destes custos a cada procedimento, ao qual corresponde uma taxa, agregando, assim, os diferentes custos suportados pela autarquia em função das diferentes prestações tributárias constantes da tabela.
 
-O presente Regulamento e a tabela das taxas que dele faz parte integrante, encontram-se em total conformidade com o Regime Geral das Taxas das Autarquias Locais e com a Lei das Finanças Locais, caracterizando-se, em linhas gerais, pela consagração do princípio da equivalência jurídica das taxas municipais, com o primado do princípio da equivalência económica, expressa na fundamentação económico financeira das taxas municipais através do estudo, elaborado pelo consultor financeiro Dr. Pedro Mota e Costa
+O presente Regulamento e a tabela das taxas que dele faz parte integrante, encontram-se em total conformidade com o Regime Geral das Taxas das Autarquias Locais e com a Lei das Finanças Locais, caracterizando-se, em linhas gerais, pela consagração do princípio da equivalência jurídica das taxas municipais, com o primado do princípio da equivalência económica, expressa na fundamentação económico financeira das taxas municipais através do estudo, elaborado pelo consultor financeiro Dr. [nome]
 
 Estes estudos descrevem os custos diretos e indiretos suportados pelo Município em função das diferentes prestações tributárias, o custo da atividade pública local, o benefício auferido pelo particular, o desincentivo à prática de atos ou atividades, o custo social suportado pelo Município e a simplificação da tabela das taxas.
 
@@ -272,7 +274,7 @@ e) Em caso de desistência do pedido previsto na alínea b) e caso tenha existid
 
 f) Nos casos em que venha a existir reformulação do pedido relativo ao artigo 9.º, alterando os fatores de dimensão ou tempo, resultando da mesma uma alteração da taxa final a pagar, o acerto respetivo será efetuado no âmbito do pagamento do diferencial do total da taxa ou seja no momento referido na subalínea ii) da alínea b) deste número.
 
-5 - Nos casos de autoliquidação, os interessados poderão proceder ao depósito dos montantes das taxas devidas à ordem do Município de Tábua, na instituição bancária Caixa Geral de Depósitos, conta n.º 0798000023630.
+5 - Nos casos de autoliquidação, os interessados poderão proceder ao depósito dos montantes das taxas devidas à ordem do Município de Tábua, na instituição bancária Caixa Geral de Depósitos, conta n.º [número].
 
 ###### Artigo 6.º — Procedimento
 
@@ -838,7 +840,7 @@ Pedidos e serviços administrativos diversos prestados no âmbito de qualquer op
 
 QUADRO XXIX
 
-Biblioteca João Brandão
+Biblioteca [nome]
 
 (Ver documento original)
 

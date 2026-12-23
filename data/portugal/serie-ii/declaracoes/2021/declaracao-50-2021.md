@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:164715836:por
 title: Declaração n.º 50/2021
 short_title: null
-summary: Alteração do plano de pormenor do Sítio da Má Vontade e Pontes de Marchil por adaptação ao POOC Vilamoura - Vila
-  Real de Santo António
+summary: Alteração do plano de pormenor do Sítio da [nome] por adaptação ao POOC Vilamoura - Vila Real de Santo António
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,13 +108,13 @@ validation:
 
 # Declaração n.º 50/2021
 
-Alteração do plano de pormenor do Sítio da Má Vontade e Pontes de Marchil por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António
+Alteração do plano de pormenor do Sítio da [nome] por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António
 
-Rogério Conceição Bacalhau Coelho, Presidente da Câmara Municipal de Faro, torna público que, na reunião de câmara de 19 de abril de 2021, no cumprimento do disposto no artigo 121.º do do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua actual redacção, foi deliberado declarar a aprovação da alteração do plano de pormenor do Sítio da Má Vontade e Pontes de Marchil por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António.
+Rogério Conceição Bacalhau Coelho, Presidente da Câmara Municipal de Faro, torna público que, na reunião de câmara de 19 de abril de 2021, no cumprimento do disposto no artigo 121.º do do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, na sua actual redacção, foi deliberado declarar a aprovação da alteração do plano de pormenor do Sítio da [nome] por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António.
 
 Mais torna público que a declaração foi transmitida à Assembleia Municipal de Faro e à Comissão de Coordenação e Desenvolvimento Regional do Algarve, nos termos do artigo 121.º acima mencionado.
 
-Assim, para efeito da alínea k) do n.º 4 do artigo 191.º do supra referido decreto-lei, é publicada a presente declaração, a deliberação da câmara municipal e a alteração do regulamento e planta de condicionantes do plano de pormenor do Sítio da Má Vontade e Pontes de Marchil por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António.
+Assim, para efeito da alínea k) do n.º 4 do artigo 191.º do supra referido decreto-lei, é publicada a presente declaração, a deliberação da câmara municipal e a alteração do regulamento e planta de condicionantes do plano de pormenor do Sítio da [nome] por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António.
 
 Para efeitos do disposto no artigo 94.º e no n.º 2 do artigo 193.º do Regime Jurídico dos Instrumentos de Gestão Territorial, os elementos que integram a alteração do plano de pormenor, podem ser consultados no Departamento de Infraestruturas e Urbanismo da Câmara Municipal de Faro, no Largo da S. Francisco, n.º 39, 8000-142 Faro, e, em suporte digital, no sítio eletrónico do município em www.cm-faro.pt, e no sitio electrónico do Sistema Nacional de Informação Territorial (SNIT) da Direção-Geral do Território.
 
@@ -121,11 +122,11 @@ Para efeitos do disposto no artigo 94.º e no n.º 2 do artigo 193.º do Regime 
 
 Proposta n.º 149/2021/CM
 
-"Alteração ao Plano de Pormenor do Sítio da Má Vontade e Pontes de Marchil por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António"
+"Alteração ao Plano de Pormenor do Sítio da [nome] por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António"
 
 Considerando que:
 
-O Plano de Pormenor do Sítio da Má Vontade e Pontes de Marchil, adiante designado PPSMVPM, foi divulgado pelo [Aviso n.º 14575/2013](https://diariodarepublica.pt/dr/detalhe/aviso/14575-2013-2965679), de 1 de novembro, publicado na 2.ª série do Diário da República n.º 229, de 26 de novembro de 2013, com as alterações da [Declaração n.º 216/2014](https://diariodarepublica.pt/dr/detalhe/declaracao/216-2014-63456855), de 28 de outubro, publicada na 2.ª série do Diário da República n.º 238, de 10 de dezembro de 2014;
+O Plano de Pormenor do Sítio da [nome], adiante designado PPSMVPM, foi divulgado pelo [Aviso n.º 14575/2013](https://diariodarepublica.pt/dr/detalhe/aviso/14575-2013-2965679), de 1 de novembro, publicado na 2.ª série do Diário da República n.º 229, de 26 de novembro de 2013, com as alterações da [Declaração n.º 216/2014](https://diariodarepublica.pt/dr/detalhe/declaracao/216-2014-63456855), de 28 de outubro, publicada na 2.ª série do Diário da República n.º 238, de 10 de dezembro de 2014;
 
 A área de intervenção do PPSMVPM encontra-se parcialmente abrangida pela área de intervenção do POOC, aprovado pela [Resolução do Conselho de Ministros n.º 103/2005](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2005-234096), de 5 de junho, publicada na 1.ª série - B do Diário da República n.º 121, de 27 de junho de 2005, alterado pela [Resolução do Conselho de Ministros n.º 65/2016](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/65-2016-75554999), de 8 de junho, publicada na 1.ª série do Diário da República n.º 201, de 19 de outubro de 2016;
 
@@ -151,11 +152,11 @@ Tenho a honra de propor que a Câmara Municipal delibere:
 
 Paços do Município, 14 de abril de 2021. - A Vereadora das Infraestruturas e Urbanismo, Arq.ª Sophie Matias.
 
-Alteração ao Plano de Pormenor do Sítio da Má Vontade e Pontes de Marchil por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António
+Alteração ao Plano de Pormenor do Sítio da [nome] por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento procede à alteração do plano de pormenor do Sítio da Má Vontade e Pontes de Marchil, adiante designado PPSMVPM, por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António, adiante designado POOC, e adota as regras do POOC para o uso do solo na área de intervenção do PPSMVPM abrangida pelo limite daquele plano especial, identificado na planta de condicionantes.
+O presente regulamento procede à alteração do plano de pormenor do Sítio da [nome], adiante designado PPSMVPM, por adaptação ao plano de ordenamento da orla costeira Vilamoura - Vila Real de Santo António, adiante designado POOC, e adota as regras do POOC para o uso do solo na área de intervenção do PPSMVPM abrangida pelo limite daquele plano especial, identificado na planta de condicionantes.
 
 ###### Artigo 2.º — Conteúdo documental
 

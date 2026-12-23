@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,25 +90,25 @@ validation:
 
 Na sequência do concurso interno geral de âmbito sub-regional de provimento de 10lugares de assistente/assistente graduado de clínica geral da carreira médica de clínica geral, conforme [Aviso (extracto) n.º 871/2008](https://diariodarepublica.pt/dr/detalhe/aviso-extracto/871-2008-787870) (2.ª série), publicado no Diário da República n.º 7, 2.ª série de 10-01-2008 e por deliberação de 30 de Dezembro de 2008, do Conselho Directivo da Administração Regional de Saúde do Centro, IP:
 
-Carla Sofia Rodrigues Serra, Assistente de Clínica Geral com colocação no quadro de pessoal do Centro de Saúde da Pampilhosa da Serra, nomeada na categoria de Assistente de Clínica Geral no Centro de Saúde de Góis;
+[nome], Assistente de Clínica Geral com colocação no quadro de pessoal do Centro de Saúde da Pampilhosa da Serra, nomeada na categoria de Assistente de Clínica Geral no Centro de Saúde de Góis;
 
-Margarida Marques dos Santos Fonseca, Assistente de Clínica Geral do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo/Sub-Região de Saúde de Setúbal Centro de Saúde do Seixal, nomeada na categoria de Assistente de Clínica Geral no Centro de Saúde de Oliveira do Hospital;
+[nome], Assistente de Clínica Geral do quadro de pessoal da Administração Regional de Saúde de Lisboa e Vale do Tejo/Sub-Região de Saúde de Setúbal Centro de Saúde do Seixal, nomeada na categoria de Assistente de Clínica Geral no Centro de Saúde de Oliveira do Hospital;
 
-Carlos Alberto Ribeiro Viçoso, Assistente eventual no Centro de Saúde de Mira em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Arganil;
+[nome], Assistente eventual no Centro de Saúde de Mira em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Arganil;
 
-Estela Kan da Silva Loureiro, Assistente eventual no Centro de Saúde de Mira, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Arganil;
+[nome], Assistente eventual no Centro de Saúde de Mira, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Arganil;
 
-Paula Alexandra Santos Serafim, Assistente eventual da Sub-Região de Saúde de Leiria - Centro de Saúde das Caldas da Rainha, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
+[nome], Assistente eventual da Sub-Região de Saúde de Leiria - Centro de Saúde das Caldas da Rainha, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Oliveira do Hospital;
 
-Filomena Cristina dos Santos Cuco, Assistente eventual no Centro de Saúde de Cantanhede, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para Centro de Saúde de Oliveira do Hospital;
+[nome], Assistente eventual no Centro de Saúde de Cantanhede, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para Centro de Saúde de Oliveira do Hospital;
 
-Paula Maria Vasques Braga da Cruz, Assistente eventual no Centro de Saúde de Pampilhosa da Serra, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Pampilhosa da Serra;
+[nome], Assistente eventual no Centro de Saúde de Pampilhosa da Serra, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Pampilhosa da Serra;
 
-Teresa Paula Lopes Sousa de Santis, assistente eventual no Centro de Saúde da Figueira da Foz, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Pampilhosa da Serra;
+[nome], assistente eventual no Centro de Saúde da Figueira da Foz, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Pampilhosa da Serra;
 
-Carla Maria dos Santos Silva, assistente eventual no Centro de Saúde de Condeixa-a-Nova, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua;
+[nome], assistente eventual no Centro de Saúde de Condeixa-a-Nova, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua;
 
-Raquel Fonseca Ferreira, assistente eventual no Centro de Saúde de Cantanhede, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua.
+[nome], assistente eventual no Centro de Saúde de Cantanhede, em regime de Contrato Administrativo de Provimento, celebrado Contrato de Trabalho, por tempo indeterminado, na mesma categoria, para o Centro de Saúde de Tábua.
 
 (Não carece de fiscalização prévia do T.C.)
 

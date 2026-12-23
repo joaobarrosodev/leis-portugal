@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -124,7 +126,7 @@ O Cabeleireiro Social da Estrela consiste na implementação de um serviço de c
 
 ###### Artigo 3.º — Processo de admissão
 
-1 - Os utentes interessados em usufruir dos serviços de cabeleireiro devem através da linha SOS Estrela agendar um Atendimento Social na Junta de Freguesia de Estrela.
+1 - Os utentes interessados em usufruir dos serviços de cabeleireiro devem através da linha [nome] agendar um Atendimento Social na Junta de Freguesia de Estrela.
 
 2 - Preenchimento da ficha de inscrição, pelo próprio, ou pelo técnico de referência da entidade que o apoia de forma regular, anexando à mesma, no ato da inscrição a cópia dos seguintes documentos:
 
@@ -146,7 +148,7 @@ O Cabeleireiro Social irá funcionar nas instalações da Junta de Freguesia de 
 
 ###### Artigo 5.º — Funcionamento
 
-1 - Após a informação ao utente de que o seu pedido de inscrição foi validado, este poderá agendar uma sessão, utilizando a linha SOS Estrela, específica para o efeito;
+1 - Após a informação ao utente de que o seu pedido de inscrição foi validado, este poderá agendar uma sessão, utilizando a linha [nome], específica para o efeito;
 
 2 - Só poderá usufruir do CSE quem se encontra efetivamente inscrito.
 

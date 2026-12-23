@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2784143:por
 title: Regulamento n.º 261/2012
 short_title: null
-summary: Regulamento dos auditórios municipais - Cine Granadeiro e Cineteatro Grandolense
+summary: Regulamento dos auditórios municipais - [nome]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,27 +96,27 @@ validation:
 
 # Regulamento n.º 261/2012
 
-Carlos Vicente Morais Beato, Presidente da Câmara Municipal de Grândola, torna público que, por deliberação tomada em reunião ordinária da Câmara Municipal realizada em 3 de maio de 2012, e aprovação da Assembleia Municipal, em sua sessão de 22 de junho de 2012, depois de ter sido submetido a inquérito público através de publicação efetuada no Diário da República, 2.ª série, n.º 46, de 5 de março de 2012, foi aprovado o Regulamento dos Auditórios Municipais - Cine Granadeiro e Cineteatro Grandolense.
+Carlos Vicente Morais Beato, Presidente da Câmara Municipal de Grândola, torna público que, por deliberação tomada em reunião ordinária da Câmara Municipal realizada em 3 de maio de 2012, e aprovação da Assembleia Municipal, em sua sessão de 22 de junho de 2012, depois de ter sido submetido a inquérito público através de publicação efetuada no Diário da República, 2.ª série, n.º 46, de 5 de março de 2012, foi aprovado o Regulamento dos Auditórios Municipais - [nome].
 
 O referido Regulamento entrará em vigor 15 dias após a sua publicação no Diário da República.
 
 3 de julho de 2012. - O Presidente da Câmara, Carlos Beato.
 
-Regulamento dos Auditórios Municipais Cine Granadeiro e Cineteatro Grandolense
+Regulamento dos Auditórios Municipais [nome]
 
 Preâmbulo
 
-A construção, recuperação ou beneficiação de equipamentos culturais destinados a promover a criação, difusão e fruição culturais sob todas as formas, numa perspetiva de pluralismo de expressões, de continuidade e sustentação, constitui uma das principais e mais importantes medidas de serviço público municipal na área da cultura. Nesse sentido, o investimento da Câmara Municipal de Grândola na recuperação e modernização do Cine Granadeiro e do Cineteatro Grandolense cumpriram uma dupla função. Por um lado, salvaguardar e valorizar o património arquitetónico e cultural e por outro, dotar o concelho de Grândola e a sua população de duas infraestruturas culturais destinadas à difusão e à fruição de atividades de âmbito sociocultural, com o objetivo de contribuir para um maior acesso, envolvimento e participação da população no desenvolvimento cultural do concelho. Estes equipamentos constituem recursos estratégicos de promoção do desenvolvimento cultural do concelho, ao serviço dos agentes socioculturais concelhios, mas também de outras entidades e estruturas de criação e difusão cultural regionais ou nacionais que contribuam para uma programação estruturada e diversificada de conformação da oferta e da procura cultural, para uma melhoria das condições de acesso da população aos bens e eventos culturais, numa perspetiva de mobilização, formação e diversificação de públicos. O presente regulamento destina-se a estabelecer um conjunto de princípios e regras a que deve obedecer a cedência, utilização e funcionamento destes equipamentos culturais, tendo em vista a sua correta e racional gestão. Assim, nos termos do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, do preceituado na alínea a) do n.º 7 do artigo 64.º e na alínea a) do n.º 2 do artigo 53.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, a Câmara Municipal de Grândola elaborou o presente regulamento para posterior apreciação e eventual aprovação da Assembleia Municipal, após o cumprimento do disposto pelos artigos 117.º e 118.º do Código do Procedimento Administrativo.
+A construção, recuperação ou beneficiação de equipamentos culturais destinados a promover a criação, difusão e fruição culturais sob todas as formas, numa perspetiva de pluralismo de expressões, de continuidade e sustentação, constitui uma das principais e mais importantes medidas de serviço público municipal na área da cultura. Nesse sentido, o investimento da Câmara Municipal de Grândola na recuperação e modernização do [nome] cumpriram uma dupla função. Por um lado, salvaguardar e valorizar o património arquitetónico e cultural e por outro, dotar o concelho de Grândola e a sua população de duas infraestruturas culturais destinadas à difusão e à fruição de atividades de âmbito sociocultural, com o objetivo de contribuir para um maior acesso, envolvimento e participação da população no desenvolvimento cultural do concelho. Estes equipamentos constituem recursos estratégicos de promoção do desenvolvimento cultural do concelho, ao serviço dos agentes socioculturais concelhios, mas também de outras entidades e estruturas de criação e difusão cultural regionais ou nacionais que contribuam para uma programação estruturada e diversificada de conformação da oferta e da procura cultural, para uma melhoria das condições de acesso da população aos bens e eventos culturais, numa perspetiva de mobilização, formação e diversificação de públicos. O presente regulamento destina-se a estabelecer um conjunto de princípios e regras a que deve obedecer a cedência, utilização e funcionamento destes equipamentos culturais, tendo em vista a sua correta e racional gestão. Assim, nos termos do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, do preceituado na alínea a) do n.º 7 do artigo 64.º e na alínea a) do n.º 2 do artigo 53.º, ambos da [Lei n.º 169/99](https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886), de 18 de setembro, na redação dada pela [Lei n.º 5-A/2002](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), de 11 de janeiro, a Câmara Municipal de Grândola elaborou o presente regulamento para posterior apreciação e eventual aprovação da Assembleia Municipal, após o cumprimento do disposto pelos artigos 117.º e 118.º do Código do Procedimento Administrativo.
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento visa estabelecer as regras de cedência, utilização e funcionamento dos equipamentos culturais municipais - Cine Granadeiro e Cineteatro Grandolense.
+O presente regulamento visa estabelecer as regras de cedência, utilização e funcionamento dos equipamentos culturais municipais - [nome].
 
 ###### Artigo 2.º — Âmbito de Aplicação
 
-O Cine Granadeiro e o Cineteatro Grandolense - adiante designados por Auditórios, são equipamentos da Câmara Municipal de Grândola destinados à realização de atividades de difusão cultural das mais diversas formas de expressão artística, cinema, música, teatro, dança, bem como a qualquer outro tipo de iniciativas de caráter sociocultural, técnico-científico e cívico, nomeadamente conferências, congressos, seminários, promovidos pela Câmara Municipal e por outras entidades públicas ou privadas de âmbito local, regional ou nacional, nas condições constantes do presente regulamento.
+O [nome] e o Cineteatro Grandolense - adiante designados por Auditórios, são equipamentos da Câmara Municipal de Grândola destinados à realização de atividades de difusão cultural das mais diversas formas de expressão artística, cinema, música, teatro, dança, bem como a qualquer outro tipo de iniciativas de caráter sociocultural, técnico-científico e cívico, nomeadamente conferências, congressos, seminários, promovidos pela Câmara Municipal e por outras entidades públicas ou privadas de âmbito local, regional ou nacional, nas condições constantes do presente regulamento.
 
 ###### Artigo 3.º — Gestão
 

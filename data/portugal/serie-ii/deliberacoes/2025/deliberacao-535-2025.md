@@ -4,7 +4,7 @@ id: pt:dre:914557635:por
 title: Deliberação n.º 535/2025
 short_title: null
 summary: Delegação da assinatura da correspondência e do expediente no coordenador da Coordenação Nacional da Transplantação,
-  médico Nuno Daniel Gaibino da Silva.
+  médico [nome].
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Por deliberação do Conselho Diretivo do Instituto Português do Sangue e da Transplantação, IP de 17 de março de 2025:
 
-Nos termos do disposto no n.º 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, é delegado no Coordenador da Coordenação Nacional da Transplantação, Médico, Nuno Daniel Gaibino da Silva, a competência para a assinatura da correspondência e do expediente necessário à mera instrução dos processos que lhe estão atribuídos pela Deliberação n.º 012/D/2024, com efeitos a 19/8/2024, ficando ratificados todos os atos praticados.
+Nos termos do disposto no n.º 4 do artigo 9.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na atual redação, é delegado no Coordenador da Coordenação Nacional da Transplantação, Médico, [nome], a competência para a assinatura da correspondência e do expediente necessário à mera instrução dos processos que lhe estão atribuídos pela Deliberação n.º 012/D/2024, com efeitos a 19/8/2024, ficando ratificados todos os atos praticados.
 
 24 de março de 2025. - A Presidente do Conselho Diretivo, Maria Antónia Escoval.
 

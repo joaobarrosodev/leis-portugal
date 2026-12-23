@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Deliberação n.º 1210/2000
 
-Deliberação n.º 1210/2000. - A comissão executiva delega na directora do Centro Nacional de Formação de Formadores, licenciada Maria Cristina Fernandes Rodrigues, sem prejuízo do direito de avocação, competência para:
+Deliberação n.º 1210/2000. - A comissão executiva delega na directora do Centro Nacional de Formação de Formadores, licenciada [nome], sem prejuízo do direito de avocação, competência para:
 
 a) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços, em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e confederações patronais ou sindicais;
 

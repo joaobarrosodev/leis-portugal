@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -133,7 +135,7 @@ b) A melhor média do ano letivo anterior.
 
 ###### Artigo 5.º — Processo de Seleção
 
-1 - A seleção dos alunos para atribuição dos Prémios de Mérito Escolar e de Excelência é efetuada sob proposta da Direção do Agrupamento de Escolas Padre José Agostinho Rodrigues e da Direção da Escola Profissional de Desenvolvimento Rural de Alter do Chão, a remeter à Junta de Freguesia.
+1 - A seleção dos alunos para atribuição dos Prémios de Mérito Escolar e de Excelência é efetuada sob proposta da Direção do Agrupamento de Escolas [nome] da Escola Profissional de Desenvolvimento Rural de Alter do Chão, a remeter à Junta de Freguesia.
 
 2 - As propostas são objeto de análise e decisão pelo Executivo da Junta de Freguesia.
 

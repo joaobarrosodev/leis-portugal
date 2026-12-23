@@ -4,7 +4,7 @@ id: pt:dre:916745390:por
 title: Declaração de Retificação n.º 439/2025/2
 short_title: null
 summary: Retifica o Despacho n.º 4794-A/2025, de 22 de abril, que subdelega poderes no diretor do Centro Jurídico do Estado,
-  Joaquim Pedro Formigal Cardoso da Costa.
+  [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 19569/2025/2](https://diari
 
 Onde se lê:
 
-«a) António Emanuel Silva Goncalves Pereira Lírio, docente do quadro do Agrupamento de Escolas Marco de Canavezes, do grupo de recrutamento 520;»
+«a) [nome], docente do quadro do Agrupamento de Escolas Marco de Canavezes, do grupo de recrutamento 520;»
 
 deve ler-se:
 
-«a) António Emanuel Silva Gonçalves Pereira Lírio, docente do quadro do Agrupamento de Escolas Carmen Miranda, Marco de Canavezes, do grupo de recrutamento 520;»
+«a) [nome], docente do quadro do Agrupamento de Escolas [nome], Marco de Canavezes, do grupo de recrutamento 520;»
 
 5 de agosto de 2025. - O Diretor, António Carvalho de Sousa.
 

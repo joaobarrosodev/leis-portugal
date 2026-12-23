@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração de Retificação n.º 653/2025/2
 
-No [Aviso n.º 17005/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/17005-2025-924356477), de 10 de julho, publicado no Diário da República, 2.ª série, n.º 131, de 10 de julho de 2025, «Designação dos cargos de subdiretor e adjuntos do diretor do Agrupamento de Escolas de Vila Flor», onde se lê «Adjunta do Diretor - Ana Maria dos Santos Pires» deve ler-se «Adjunta do Diretor - Ana Cristina dos Santos Pires».
+No [Aviso n.º 17005/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/17005-2025-924356477), de 10 de julho, publicado no Diário da República, 2.ª série, n.º 131, de 10 de julho de 2025, «Designação dos cargos de subdiretor e adjuntos do diretor do Agrupamento de Escolas de Vila Flor», onde se lê «Adjunta do Diretor - [nome]» deve ler-se «Adjunta do Diretor - [nome]».
 
 11 de julho de 2025. - O Diretor do Agrupamento de Escolas de Vila Flor, Bragança, António Alberto Sousa Oliveira.
 

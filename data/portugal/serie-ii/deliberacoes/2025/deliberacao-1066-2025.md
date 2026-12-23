@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 1066/2025
 
-Nos termos e para os efeitos da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, ao abrigo do previsto no artigo 14.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, por deliberação do Conselho Diretivo, de 9 de julho de 2025, foi nomeada Técnica Superior Diretora, Maria da Conceição Gonçalves Costa Bonito, técnica superior das áreas de diagnóstico e terapêutica especialista, profissão de análises clínicas e saúde pública, em regime de comissão de serviço, por um período de 3 anos, renovável por iguais períodos, com efeitos à data da deliberação.
+Nos termos e para os efeitos da alínea c) do n.º 1 do artigo 4.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, torna-se público que, ao abrigo do previsto no artigo 14.º do [Decreto-Lei n.º 111/2017](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190), de 31 de agosto, por deliberação do Conselho Diretivo, de 9 de julho de 2025, foi nomeada Técnica Superior Diretora, [nome], técnica superior das áreas de diagnóstico e terapêutica especialista, profissão de análises clínicas e saúde pública, em regime de comissão de serviço, por um período de 3 anos, renovável por iguais períodos, com efeitos à data da deliberação.
 
 19 de agosto de 2025. - A Vogal do Conselho Diretivo, Cristina Abreu Santos.
 

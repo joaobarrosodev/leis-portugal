@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1611652:por
 title: Portaria n.º 626/2011
 short_title: null
-summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado José Carlos Lopes
+summary: Concessão da medalha da defesa nacional, de 2.ª classe, ao licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ validation:
 
 # Portaria n.º 626/2011
 
-O Dr. José Carlos Lopes, qualificado magistrado do Ministério Público, exerceu sempre com competência e dedicação as funções de auditor jurídico do Ministério da Defesa Nacional.
+O Dr. [nome], qualificado magistrado do Ministério Público, exerceu sempre com competência e dedicação as funções de auditor jurídico do Ministério da Defesa Nacional.
 
-Neste momento em que cesso funções como Ministro da Defesa Nacional, não poderia deixar de dar o meu louvor público pelo nível intelectual e saber jurídico revelados pelo Dr. José Carlos Lopes sempre que foi chamado a pronunciar-se ou a dar pareceres sobre as mais variadas matérias do direito aplicado à defesa nacional, contribuindo para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
+Neste momento em que cesso funções como Ministro da Defesa Nacional, não poderia deixar de dar o meu louvor público pelo nível intelectual e saber jurídico revelados pelo Dr. [nome] sempre que foi chamado a pronunciar-se ou a dar pareceres sobre as mais variadas matérias do direito aplicado à defesa nacional, contribuindo para a eficiência, prestígio e cumprimento da missão do Ministério da Defesa Nacional.
 
-Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Dr. José Carlos Lopes.
+Assim, nos termos da competência que me é conferida pelo n.º 3 do artigo 34.º, atento o disposto no artigo 25.º, na alínea a) do n.º 1 do artigo 26.º e no n.º 2 do artigo 27.º, todos do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, concedo a medalha da defesa nacional, de 2.ª classe, ao Dr. [nome].
 
 16 de Junho de 2011. - O Ministro da Defesa Nacional, Augusto Ernesto Santos Silva.
 

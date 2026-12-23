@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -104,7 +106,7 @@ Edital n.º 98/2006 (2.ª série) - AP. - 1 - O Dr. José Agostinho Gomes Correi
 
 3 - Para constar e devidos efeitos se torna público este edital e outros de igual teor, que vão ser afixados nos locais de estilo nas respectivas freguesias do município de Moimenta da Beira.
 
-E eu, Maria Lourdes Lourenço, técnica de 1.ª classe desta Câmara Municipal, o subscrevo.
+E eu, [nome], técnica de 1.ª classe desta Câmara Municipal, o subscrevo.
 
 25 de Janeiro de 2006. - Pelo Presidente da Câmara, (Assinatura ilegível.)
 

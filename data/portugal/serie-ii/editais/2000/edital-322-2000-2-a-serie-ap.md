@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Edital n.º 322/2000 (2.ª série) - AP
 
-Edital n.º 322/2000 (2.ª série) - AP. -João António Grave Costa, presidente da Junta de Freguesia supra:
+Edital n.º 322/2000 (2.ª série) - AP. -[nome], presidente da Junta de Freguesia supra:
 
 Torna público o Regulamento de Liquidação de Taxas, com as alterações introduzidas pela Junta de Freguesia em reunião ordinária do dia 31 de Março de 2000, e aprovadas pela Assembleia de Freguesia em sessão ordinária do dia 30 de Junho de 2000, que a seguir se transcreve.
 

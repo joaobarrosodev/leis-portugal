@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,9 +92,9 @@ Deliberação n.º 540/2005. - Por deliberação de 15 de Junho de 2004, o conse
 
 Vanticon, Comprimido Revestido, 40 mg, concedida em 1 de Julho de 1999, consubstanciada na autorização com os registos n.os 2951580 e 2951689;
 
-Vanticon, Comprimido Revestido, 20 mg, concedida em 1 de Julho de 1999, consubstanciada na autorização com os registos n.os 2951283, 2951382 e 2951481;
+Vanticon, Comprimido Revestido, 20 mg, concedida em 1 de Julho de 1999, consubstanciada na autorização com os registos n.os 2951283, 2951382 e [número];
 
-e cujo titular é a Astra Alpha Produtos Farmacêuticos, Lda.
+e cujo titular é a [nome], Lda.
 
 No entanto, a referida deliberação revelou-se incorrecta no que concerne aos números dos registos.
 

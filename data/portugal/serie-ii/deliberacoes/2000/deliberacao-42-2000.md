@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,4 +90,4 @@ A titular da AIM vem solicitar o seu cancelamento, uma vez que deixou de comerci
 
 Assim, a pedido da sociedade MEDIBIAL - Produtos Médicos e Farmacêuticos, S. A., e ao abrigo da alínea b) do n.º 2 do artigo 140.º do CPA, o conselho de administração do INFARMED delibera revogar a AIM do medicamento Gastridina, comprimidos dispersíveis, na apresentação em embalagens de 60 unidades, com a dosagem de 150 mg, consubstanciado no registo n.º 9549279, e anular o respectivo registo no INFARMED.
 
-20 de Dezembro de 1999. - O Conselho de Administração: o Presidente, J. A. Aranda da Silva. - Os Vogais, Rui Santos Ivo - Maria Armanda Miranda.
+20 de Dezembro de 1999. - O Conselho de Administração: o Presidente, [nome]. - Os Vogais, Rui Santos Ivo - [nome].

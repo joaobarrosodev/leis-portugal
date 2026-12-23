@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 3387/2005 - AP. - Por deliberação do conselho de administração de 7 de Setembro de 2005:
 
-Adelina de Sousa Monteiro Ferreira, Albertina Pinheiro Alves da Silva, Ana Paula Gomes Pereira, Anabela Baía Soares Silva, António Ferreira Teixeira, Aurora da Silva Ferreira, Carminda Augusta Conceição Moura, Carolina Maria Alves Ferreira Ribeiro, Cidália do Carmo Rodrigues Moura, Edna Maria Santos Ferreira, Eduardo José Rodrigues Carvalho, Eugénia Maria Vieira Alves, Eulália da Conceição Gomes Marques Oliveira, Fernanda Maria Oliveira Aguiar Magalhães, Filomena Maria Moreira da Silva, José Rafael Mendes Ribeiro, Linda Rosa Pereira Bessa, Lucinda de Jesus Rodrigues Teixeira, Manuel António Mendes Branco, Maria Alice Ferreira da Silva, Maria do Carmo Morais Cardoso, Maria do Carmo Teixeira, Maria da Conceição Silva Canedo Fonseca, Maria Emília Ferreira Ribeiro, Maria de Fátima Oliveira Martins Silva, Maria Isaura Pereira Bessa Andrade, Maria Júlia Coelho da Silva, Maria Madalena Kilberg Mendes dos Santos, Maria Madalena Rodrigo da Rocha, Maria Madalena Santos Pereira Amaral, Maria Manuela da Silva Alves, Maria Nazaré Valente Santiago, Maria Rosa Vieira das Neves Coelho, Olinda da Silva Correia Melo Crista, Pedro Miguel Ventura Frade, Rosa Branca Ferreira da Silva, Sandra Mónica Fonseca Madureira Costa, Serafim Manuel Carvalho Mota, Susana Cristina Pereira Lima, Susana de Jesus Nunes Saraiva, Susana Manuela Teixeira Pinto Martins, Verónica Alexandra Castro Silva Gouveia e Vitorino Vieira da Rocha, auxiliares de acção médica - nomeados definitivamente, precedendo concurso, auxiliares de acção médica principais, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], [nome], auxiliares de acção médica - nomeados definitivamente, precedendo concurso, auxiliares de acção médica principais, do quadro de pessoal deste Hospital. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 15 de Setembro de 2005. - O Vogal Executivo, Nuno Valença Ferreira.

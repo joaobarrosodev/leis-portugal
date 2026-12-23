@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,30 +108,20 @@ Renovação da Nomeação da Coordenadora do Observatório das Migrações - OM
 
 O Conselho Diretivo do Alto Comissariado para as Migrações, I. P., ao abrigo do disposto nos artigos 4.º e 5.º do [Decreto-Lei n.º 31/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2014-572382), de 27 de fevereiro, do artigo 21.º, n.º 1, alínea h) da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478) de 15 de janeiro na sua versão atualizada, e do n.º 2 do artigo 1.º da Portaria n.º 227/2015 de 3 de agosto, através da [Deliberação n.º 1243/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/1243-2016-75113096) publicada no Diário da República, na 2.ª série, n.º 151 de 08/08/2016, deliberou a criação da equipa de investigação e monitorização designada como Equipa de projeto para o Observatório das Migrações (OM).
 
-Atendendo à alteração do n.º 3 do artigo 3.º do Regulamento do Observatório das Migrações (OM) aprovado por Despacho da Senhora Secretária de Estado para a Cidadania e Igualdade, de 31 de maio de 2017, que estabelece que o/a respetivo Coordenador/a é designado/a por Despacho da Alta-Comissária pelo período de três anos, renovável por iguais períodos, deliberou o Conselho Diretivo do Alto Comissariado, I. P., através da [Deliberação n.º 660/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/660-2017-107677379), publicado no Diário da República na 2.ª série, n.º 133 de 12/07/2017, proceder à Nomeação da Coordenadora do Observatório das Migrações, Catarina Andreia dos Reis Oliveira, na dependência hierárquica do Alto-Comissário para as Migrações.
+Atendendo à alteração do n.º 3 do artigo 3.º do Regulamento do Observatório das Migrações (OM) aprovado por Despacho da Senhora Secretária de Estado para a Cidadania e Igualdade, de 31 de maio de 2017, que estabelece que o/a respetivo Coordenador/a é designado/a por Despacho da Alta-Comissária pelo período de três anos, renovável por iguais períodos, deliberou o Conselho Diretivo do Alto Comissariado, I. P., através da [Deliberação n.º 660/2017](https://diariodarepublica.pt/dr/detalhe/deliberacao/660-2017-107677379), publicado no Diário da República na 2.ª série, n.º 133 de 12/07/2017, proceder à Nomeação da Coordenadora do Observatório das Migrações, [nome], na dependência hierárquica do Alto-Comissário para as Migrações.
 
 Assim, o Conselho Diretivo do Alto Comissariado para as Migrações, IP delibera:
 
-1 - Proceder à renovação da Nomeação da Coordenadora do Observatório das Migrações, Catarina Andreia dos Reis Oliveira, na dependência hierárquica da Alta-Comissária para as Migrações, por reunir as condições previstas no Regulamento do Observatório das Migrações, designadamente do ponto de vista profissional e académico;
+1 - Proceder à renovação da Nomeação da Coordenadora do Observatório das Migrações, [nome], na dependência hierárquica da Alta-Comissária para as Migrações, por reunir as condições previstas no Regulamento do Observatório das Migrações, designadamente do ponto de vista profissional e académico;
 
 2 - A Coordenadora do Observatório das Migrações, durante o período de designação, persistirá com o estatuto remuneratório equiparado a diretor, cargo de direção intermédia de 1.º grau, nos termos do previsto no n.º 3, do artigo 6.º e do n.º 1 do artigo 2.º, ambos anexos à Portaria n.º 227/2015 de 3 de agosto e previsto no artigo 7.º do Regulamento do Observatório das Migrações aprovado pela Senhora Secretária de Estado para a Cidadania e Igualdade;
 
 3 - Mais deliberou o Conselho Diretivo, que a renovação da Nomeação da Coordenadora do Observatório das Migrações, se faz pelo período de 3 anos, com efeitos a 1 de junho de 2023.
 
-30 de maio de 2023. - A Alta Comissária para as Migrações, Sónia Pereira.
+30 de maio de 2023. - A Alta Comissária para as Migrações, [nome].
 
 ## ANEXO — Nota curricular da Coordenadora do Observatório das Migrações
 
-Catarina Reis de Oliveira tem doutoramento em sociologia pelo ISCTE - Instituto Universitário de Lisboa, mestrado em Estatística e Gestão de Informação do Instituto Superior de Estatística e Gestão de Informação da UNL, licenciatura em Sociologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa (UNL) e tem estudos pós-graduados da Universidade de Amesterdão, onde foi investigadora visitante do IMES (Institute for Migration and Ethnic Studies).
-
-Catarina é desde 2016 a diretora científica do Observatório das Migrações, assumindo desde 2005 a coordenação executiva deste Observatório (antes Observatório da Imigração) e do Centro de Documentação do Alto Comissariado para as Migrações. Entre 2005 e 2016 foi a Coordenadora do Gabinete de Estudos e Relações Internacionais do Alto Comissariado para as Migrações (antes ACIDI e ACIME).
-
-Trabalha na sistematização e análise de informação estatística e administrativa acerca dos estrangeiros residentes em Portugal desde 2006, tendo em 2014 lançado a Coleção Imigração em Números do OM, que coordena e é autora. Em 2018 e 2019 integrou o Grupo de Trabalho Censos 2021 - Questões "Étnico-Raciais", criado através do [Despacho n.º 7363/2018](https://diariodarepublica.pt/dr/detalhe/despacho/7363-2018-115894984) com o objetivo de produzir recomendações no âmbito da recolha de dados sobre a composição étnico-racial da população em Portugal. É membro suplente do Conselho Superior de Estatística em representação da Presidência do Conselho de Ministros desde 1 de abril de 2019.
-
-Em 2000 recebeu o prémio de investigação da Fundação Calouste Gulbenkian na área científica Multiculturalismo e etnicidade na sociedade contemporânea e foi-lhe concedida a Bolsa de Mérito da Universidade Nova de Lisboa.
-
-Desde 2018 é Professora Auxiliar Convidada do ISCSP da Universidade de Lisboa. Entre 2001 e 2005 Catarina foi docente da licenciatura de Sociologia na Universidade Nova de Lisboa e da Pós-Graduação em Migrações, Minorias Étnicas e Transnacionalismo na mesma instituição.
-
-Catarina tem vindo a publicar extensamente acerca da integração dos imigrantes, nomeadamente acerca dos contributos da imigração para Portugal, sendo autora de vários capítulos de livros nacionais e internacionais, de artigos em Revistas Científicas e de livros. É desde 2005 a coordenadora editorial das várias linhas editoriais do Observatório e desde 2016 também a sua diretora científica, nomeadamente Coleção de Estudos, Coleção de Teses, Coleção Comunidades e Revista Migrações. Tem também coordenado e participado em inúmeros projetos internacionais de investigação comparada na vertente da integração dos imigrantes, tendo entre 2004 e 2008 coordenado a Rede Europeia Ethnic Minority Entrepreneurs.
+[…]
 
 316768519

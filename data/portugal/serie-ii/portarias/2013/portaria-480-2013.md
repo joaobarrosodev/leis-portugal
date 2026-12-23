@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,15 +102,15 @@ Quadro de Oficiais PILAV
 
 Alferes, os:
 
-ASPOFG PILAV 135315 C Marco António Gonçalves Moreira - AFA
+ASPOFG PILAV [número] C [nome] - AFA
 
-ASPOFG PILAV 135332 C Sérgio Pinto da Silva - AFA
+ASPOFG PILAV [número] C [nome] - AFA
 
-ASPOFG PILAV 135346 C Francisco de Oliveira Reis - AFA
+ASPOFG PILAV [número] C [nome] - AFA
 
-ASPOFG PILAV 135352 H Filipe Dias Fernandes - AFA
+ASPOFG PILAV [número] H [nome] - AFA
 
-ASPOFG PILAV 135359 E Tiago Luís Alves Pereira - AFA
+ASPOFG PILAV [número] E [nome] - AFA
 
 Contam a antiguidade e os efeitos administrativos desde 1 de outubro de 2012.
 

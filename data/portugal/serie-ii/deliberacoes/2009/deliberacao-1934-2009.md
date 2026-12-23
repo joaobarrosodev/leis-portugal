@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Deliberação n.º 1934/2009
 
-Por despacho de 30 de Junho de 2009, do Director do Agrupamento Vertical de Escolas Ordem de Sant'Iago, foi nomeado o subdirector do Agrupamento em comissão de serviço, nos termos do n.º 5 do artigo 21.º e do n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o professor António Alberto Pereira da Costa, com efeitos a 30 de Junho de 2009, por um período de 4 anos.
+Por despacho de 30 de Junho de 2009, do Director do Agrupamento Vertical de Escolas Ordem de Sant'Iago, foi nomeado o subdirector do Agrupamento em comissão de serviço, nos termos do n.º 5 do artigo 21.º e do n.º 2 do artigo 24.º do [Decreto-Lei n.º 75/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2008-249866) de 22 de Abril, o professor [nome], com efeitos a 30 de Junho de 2009, por um período de 4 anos.
 
 30 de Junho de 2009. - O Director, Pedro Miguel Pereira Florêncio.
 

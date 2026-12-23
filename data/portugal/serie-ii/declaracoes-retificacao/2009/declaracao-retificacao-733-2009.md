@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,11 +93,11 @@ Por ter sido publicado com inexactidão, solicita-se a rectificação do [Despac
 
 Onde se lê:
 
-"... Doutora Cândida Fernanda Antunes Ribeiro, Professora Associada ..."
+"... Doutora [nome], Professora Associada ..."
 
 Deve ler-se:
 
-"... Doutora Cândida Fernanda Antunes Ribeiro, Professora Auxiliar ..."
+"... Doutora [nome], Professora Auxiliar ..."
 
 mantendo-se o restante inalterável.
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ O Conselho Directivo do INRB, I. P., reunido em 30/08/2011, deliberou:
 
 Por urgente conveniência de serviço e nos termos do disposto nos n.os 1 a 3 do artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de Janeiro, com a redacção dada pelas Leis n.os [51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de Agosto, e [64-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), de 31 de Dezembro, nomear, em regime de substituição:
 
-Dr. Jorge Manuel Firmino Pousadas - Director do Gabinete de Gestão de Sistemas de Informação
+Dr. [nome] - Director do Gabinete de Gestão de Sistemas de Informação
 
 2 - O referido Coordenador depende hierárquica e funcionalmente do Conselho Directivo do INRB, I. P.
 

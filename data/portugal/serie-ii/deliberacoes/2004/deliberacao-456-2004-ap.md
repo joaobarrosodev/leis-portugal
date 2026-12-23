@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 456/2004 - AP. - Por deliberação de 15 de Janeiro de 2004 do conselho de administração do Hospital do Conde de Bracial:
 
-Susana Maria Garlito Sanches - promovida, após concurso interno de acesso, a enfermeira especialista em saúde comunitária, 1.º escalão, do quadro de pessoal do Hospital do Conde de Bracial, produzindo a aceitação efeitos à data da deliberação em 15 de Janeiro de 2004, nos termos da alínea a) do n.º 2 do artigo 128.º, em conjugação com o disposto no n.º 1 do artigo 127.º, do Código do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - promovida, após concurso interno de acesso, a enfermeira especialista em saúde comunitária, 1.º escalão, do quadro de pessoal do Hospital do Conde de Bracial, produzindo a aceitação efeitos à data da deliberação em 15 de Janeiro de 2004, nos termos da alínea a) do n.º 2 do artigo 128.º, em conjugação com o disposto no n.º 1 do artigo 127.º, do Código do Procedimento Administrativo. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 29 de Janeiro de 2004. - O Presidente do Conselho de Administração, Luís Duarte.

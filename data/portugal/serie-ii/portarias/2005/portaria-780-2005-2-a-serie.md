@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,13 +102,13 @@ Quadro de oficiais MED:
 
 Coronel:
 
-TCOR MED ADCN 048235-J, Francisco Manuel Nunes Vinagre, ESSM.
+TCOR MED ADCN [número], [nome], ESSM.
 
-TCOR MED ADCN 048234-L, Guilherme António Baptista de Ornelas Bruges, IASFA.
+TCOR MED ADCN [número], [nome], IASFA.
 
-TCOR MED Q 057383-D, Bento António de Lencastre de Albuquerque Charrua, HFA.
+TCOR MED Q [número], [nome], HFA.
 
-Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR MED 020994-F, Francisco da Conceição Oliveira, verificada em 9 de Maio de 2005.
+Os dois primeiros oficiais mantêm-se na situação de adido em comissão normal, ao abrigo do artigo 191.º do EMFAR, e o terceiro ocupa a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do COR MED [número], [nome], verificada em 9 de Maio de 2005.
 
 Contam a antiguidade e os efeitos administrativos desde 9 de Maio de 2005.
 

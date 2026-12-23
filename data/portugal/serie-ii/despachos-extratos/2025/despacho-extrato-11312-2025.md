@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:936587089:por
 title: Despacho (extrato) n.º 11312/2025
 short_title: null
-summary: Aprova a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira.
+summary: Aprova a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola [nome].
 jurisdiction: portugal
 territory: null
 document_type: despacho-extrato
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -76,7 +78,7 @@ relationships:
 - type: amends
   target: pt:numero:aviso:12907/2014
   label: Altera, a partir de 26 de setembro de 2025, os artigos 55.º e 56.º do Regulamento Definitivo do Aproveitamento Hidroagrícola
-    do Mira, aprovado pelo Aviso n.º 12907/2014, de 19 de novembro, Diário da República n.º 224/2014, Série II
+    [nome], aprovado pelo Aviso n.º 12907/2014, de 19 de novembro, Diário da República n.º 224/2014, Série II
   source: null
   date: '2014-11-19'
 - type: cites
@@ -121,23 +123,23 @@ validation:
 
 # Despacho (extrato) n.º 11312/2025
 
-Aprova a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira
+Aprova a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola [nome]
 
-Alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira
+Alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola [nome]
 
 Preâmbulo
 
-O Aproveitamento Hidroagrícola do Mira, é uma obra de aproveitamento de águas do domínio público para o regadio dos prédios ou parcelas de prédios incluídos na área beneficiada e descritos no respetivo cadastro, através de infraestruturas de armazenamento, de elevação e distribuição de água para rega, enxugo e proteção contra os ventos. Assegura ainda o fornecimento de água para atividades não agrícolas, designadamente abastecimento público e indústria, desde que devidamente licenciadas, e possui ainda a valência de produção de energia hidroelétrica através da central da Bugalheira.
+O Aproveitamento Hidroagrícola [nome], é uma obra de aproveitamento de águas do domínio público para o regadio dos prédios ou parcelas de prédios incluídos na área beneficiada e descritos no respetivo cadastro, através de infraestruturas de armazenamento, de elevação e distribuição de água para rega, enxugo e proteção contra os ventos. Assegura ainda o fornecimento de água para atividades não agrícolas, designadamente abastecimento público e indústria, desde que devidamente licenciadas, e possui ainda a valência de produção de energia hidroelétrica através da central da Bugalheira.
 
-Através da publicação do [Aviso n.º 12907/2014](https://diariodarepublica.pt/dr/detalhe/aviso/12907-2014-58930559), de 11 de novembro, no Diário da República, n.º 224/2014, 2.ª série, de 19 de novembro, por despacho de 23 de outubro de 2014, de sua Ex.ª a Sr.ª Ministra da Agricultura e do Mar, foi aprovado o Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira.
+Através da publicação do [Aviso n.º 12907/2014](https://diariodarepublica.pt/dr/detalhe/aviso/12907-2014-58930559), de 11 de novembro, no Diário da República, n.º 224/2014, 2.ª série, de 19 de novembro, por despacho de 23 de outubro de 2014, de sua Ex.ª a Sr.ª Ministra da Agricultura e do Mar, foi aprovado o Regulamento Definitivo do Aproveitamento Hidroagrícola [nome].
 
 Neste momento, considerou-se ser necessário e oportuno efetuar pequenos ajustes ao mesmo, que esta alteração visa implementar.
 
-Nesta conformidade, nos termos do n.º 1, do artigo 65.º do Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira, em harmonia com as normas sobre esta matéria constantes do Regime Jurídico das Obras de Aproveitamento Hidroagrícola (RJOAH), aprovado pelo [Decreto-Lei n.º 269/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1982-394557), de 10 de julho, alterado e republicado pelo [Decreto-Lei n.º 86/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), de 6 de abril, e pelo [Decreto-Lei n.º 169/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2005-147612), de 26 de setembro, do Contrato de Concessão para a Gestão do Aproveitamento Hidroagrícola, e do [Decreto Regulamentar n.º 84/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-1982-378517), de 4 de Novembro, que estabelece o Regulamento das Associações de Beneficiários, é aprovada a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira, nos termos seguintes:
+Nesta conformidade, nos termos do n.º 1, do artigo 65.º do Regulamento Definitivo do Aproveitamento Hidroagrícola [nome], em harmonia com as normas sobre esta matéria constantes do Regime Jurídico das Obras de Aproveitamento Hidroagrícola (RJOAH), aprovado pelo [Decreto-Lei n.º 269/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1982-394557), de 10 de julho, alterado e republicado pelo [Decreto-Lei n.º 86/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2002-303136), de 6 de abril, e pelo [Decreto-Lei n.º 169/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2005-147612), de 26 de setembro, do Contrato de Concessão para a Gestão do Aproveitamento Hidroagrícola, e do [Decreto Regulamentar n.º 84/82](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-1982-378517), de 4 de Novembro, que estabelece o Regulamento das Associações de Beneficiários, é aprovada a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola [nome], nos termos seguintes:
 
 ###### Artigo 1.º — Alteração
 
-São alterados os artigos 55.º e 56.º do Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira, que passam a ter a seguinte redação:
+São alterados os artigos 55.º e 56.º do Regulamento Definitivo do Aproveitamento Hidroagrícola [nome], que passam a ter a seguinte redação:
 
 «Artigo 55.º
 
@@ -169,7 +171,7 @@ Artigo 56.º
 
 3 - […]»
 
-Assim, ao abrigo do disposto no n.º 2, do artigo 20.º e na alínea a), do Artigo 55.º do [Decreto-Lei n.º 269/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1982-394557), de 10 de julho, na sua redação atual, e da competência delegada prevista na alínea d), do n.º 1, do Despacho n.º 9994/2025, de 21 de agosto de 2025, publicado no Diário da República, 2.ª série, n.º 160/2025, de 21 de agosto, aprovo a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola do Mira, cuja publicitação será efetuada no sítio eletrónico da Direção-Geral de Agricultura e Desenvolvimento Rural.
+Assim, ao abrigo do disposto no n.º 2, do artigo 20.º e na alínea a), do Artigo 55.º do [Decreto-Lei n.º 269/82](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-1982-394557), de 10 de julho, na sua redação atual, e da competência delegada prevista na alínea d), do n.º 1, do Despacho n.º 9994/2025, de 21 de agosto de 2025, publicado no Diário da República, 2.ª série, n.º 160/2025, de 21 de agosto, aprovo a primeira alteração ao Regulamento Definitivo do Aproveitamento Hidroagrícola [nome], cuja publicitação será efetuada no sítio eletrónico da Direção-Geral de Agricultura e Desenvolvimento Rural.
 
 A presente alteração entra em vigor no dia imediato ao da sua publicação no Diário da República.
 

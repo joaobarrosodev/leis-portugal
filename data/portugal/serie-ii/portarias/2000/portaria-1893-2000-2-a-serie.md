@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1893/2000 (2.ª série)
 
-Portaria n.º 1893/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior do Exército exonerar, a contar de 28 de Setembro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o 06739386, capitão Hélder Machado Guerreiro, do cargo "SC-2223 (Ex C-4320)" Transportation & General Repair Officer no Quartel-General Regional Sul do Atlântico.
+Portaria n.º 1893/2000 (2.ª série). - Mandam o Chefe do Estado-Maior-General das Forças Armadas, o Chefe do Estado-Maior da Armada e o Chefe do Estado-Maior do Exército exonerar, a contar de 28 de Setembro de 2000, nos termos do artigo 3.º do [Decreto-Lei n.º 377/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-1975-336537), de 18 de Julho, o [número], capitão [nome], do cargo "SC-2223 (Ex C-4320)" Transportation & General Repair Officer no Quartel-General Regional Sul do Atlântico.
 
 24 de Novembro de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Manuel José Alvarenga de Sousa Santos, general. - O Chefe do Estado-Maior da Armada, Nuno Gonçalo Vieira Matias, almirante. - O Chefe do Estado-Maior do Exército, António Eduardo Queiroz Martins Barrento, general.

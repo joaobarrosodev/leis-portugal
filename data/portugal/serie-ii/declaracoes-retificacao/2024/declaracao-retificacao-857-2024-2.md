@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ validation:
 
 Retificação do [Aviso n.º 21654/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21654-2024-889313107), publicado no Diário da República, 2.ª série, n.º 189, de 30 de setembro de 2024
 
-Por ter sido publicado com inexatidão o [Aviso n.º 21654/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21654-2024-889313107), no Diário da República, 2.ª série, n.º 189, de 30 de setembro de 2024, retifica-se que onde se lê "Dulce Jesus Lopes Roseira, Elsa Margarida Nunes Gomes da Silva e Rita Isabel Vassalo dos Santos" deve ler-se "Elsa Margarida Nunes Gomes da Silva e Rita Isabel Vassalo dos Santos".
+Por ter sido publicado com inexatidão o [Aviso n.º 21654/2024/2](https://diariodarepublica.pt/dr/detalhe/aviso/21654-2024-889313107), no Diário da República, 2.ª série, n.º 189, de 30 de setembro de 2024, retifica-se que onde se lê "[nome], [nome]" deve ler-se "[nome]".
 
 7 de outubro de 2024. - A Chefe de Divisão de Gestão de Pessoas, Maria Margarida Ribes.
 

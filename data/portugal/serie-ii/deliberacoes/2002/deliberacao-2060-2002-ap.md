@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 2060/2002 - AP. - Por deliberação do conselho de administração de 26 de Setembro de 2002:
 
-Maria José Rodrigues Seno, Maria Teresa Trindade dos Santos e Pedro Nuno Melo Pessoa, assistentes de ortopedia - autorizada a passagem a assistente graduado, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, conforme consta do aviso n.º 7893/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 144, de 25 de Junho de 2002, com efeitos reportados a 22 de Fevereiro de 2002, data da publicação da primeira lista de classificação final da presente área profissional, conforme o aviso n.º 2611/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 45, de 22 de Fevereiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], [nome], assistentes de ortopedia - autorizada a passagem a assistente graduado, após concurso de habilitação ao grau de consultor da carreira médica hospitalar, conforme consta do aviso n.º 7893/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 144, de 25 de Junho de 2002, com efeitos reportados a 22 de Fevereiro de 2002, data da publicação da primeira lista de classificação final da presente área profissional, conforme o aviso n.º 2611/2002 (2.ª série), publicado no Diário da República, 2.ª série, n.º 45, de 22 de Fevereiro de 2002. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 30 de Setembro de 2002. - O Director, Alfredo Lacerda Cabral.

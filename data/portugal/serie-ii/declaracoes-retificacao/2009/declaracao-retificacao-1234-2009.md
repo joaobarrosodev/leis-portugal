@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,11 +89,11 @@ Declaração de rectificação n.º 1234/2009
 
 Para os devidos efeitos se rectifica a deliberação (extracto) n.º 1271/2009, inserida no Diário da República, 2.ª série, n.º 86, de 5 de Maio, onde se lê:
 
-«António Francisco de Mendonça Lucas, Técnico Principal, TDT (área de Saúde Ambiental) - no escalão 1, índice 195»
+«[nome], Técnico Principal, TDT (área de Saúde Ambiental) - no escalão 1, índice 195»
 
 deve ler-se:
 
-«António Francisco de Mendonça Lucas, Técnico Especialista de 1.ª Classe, TDT (área de Saúde Ambiental) - no escalão 1, índice 195.»
+«[nome], Técnico Especialista de 1.ª Classe, TDT (área de Saúde Ambiental) - no escalão 1, índice 195.»
 
 5 de Maio de 2009. - O Presidente do Conselho Directivo, João Pedro Pimentel.
 

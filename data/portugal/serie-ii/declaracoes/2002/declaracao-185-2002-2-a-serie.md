@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -187,9 +189,9 @@ Aos 25 dias do mês de Junho de 2001, pelas 21 horas e 55 minutos, no Cine-Teatr
 
 5) Proposta de alteração ao Plano Director Municipal de Palmela, A-6, em Venda do Alcaide, em nome de AUTAL, S. A.,/processo I - 6/91;
 
-6) Proposta de alteração ao Plano Director Municipal de Palmela, A-7, em Barra Cheia, freguesia de Quinta do Anjo, em nome de José Luís Faísco Lourenço/processo E-529/98;
+6) Proposta de alteração ao Plano Director Municipal de Palmela, A-7, em Barra Cheia, freguesia de Quinta do Anjo, em nome de [nome]/processo E-529/98;
 
-7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS 8, em Poços, freguesia de Quinta do Anjo, em nome de Algifa, Álvaro Gil & Filha, Lda. (processo A-68/93) e Companhia Nacional de Carnes, Lda. (processo l-1/95);
+7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS 8, em Poços, freguesia de Quinta do Anjo, em nome de Algifa, [nome] & Filha, Lda. (processo A-68/93) e Companhia Nacional de Carnes, Lda. (processo l-1/95);
 
 8) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS 11, em Poços, freguesia de Palmela, em nome de QUALIPRO (processo E-107/89);
 
@@ -205,13 +207,13 @@ Aos 25 dias do mês de Junho de 2001, pelas 21 horas e 55 minutos, no Cine-Teatr
 
 Não havendo mais intervenções, o Sr. Presidente da Mesa submete a proposta à votação, tendo sido aprovada por maioria, com oito abstenções do PS e PSD. Aprovado em minuta.
 
-6) Proposta de alteração ao Plano Director Municipal de Palmela, A-7, em Barra Cheia, freguesia de Quinta do Anjo, em nome de José Luís Faísco Lourenço/processo E-529/98.
+6) Proposta de alteração ao Plano Director Municipal de Palmela, A-7, em Barra Cheia, freguesia de Quinta do Anjo, em nome de [nome]/processo E-529/98.
 
 [...]
 
 Não havendo intervenções, o Sr. Presidente da Mesa submete a proposta à votação, tendo sido aprovada por maioria, com oito abstenções do PS e PSD. Aprovado em minuta.
 
-7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS 8, em Poços, freguesia de Quinta do Anjo, em nome de Algifa, Álvaro Gil & Filha, Lda. (processo A-68/93) e Companhia Nacional de Carnes, Lda. (processo I-1/95).
+7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS 8, em Poços, freguesia de Quinta do Anjo, em nome de Algifa, [nome] & Filha, Lda. (processo A-68/93) e Companhia Nacional de Carnes, Lda. (processo I-1/95).
 
 [...]
 
@@ -241,13 +243,13 @@ Aos 25 dias do mês de Setembro de 2001, pelas 21 horas e 50 minutos, no Cine-Te
 
 3) Contribuição autárquica - taxa a aplicar em 2002;
 
-4) Acordo celebrado entre a Câmara Municipal de Palmela e a Produits Chimiques du Portugal SAPEC, S. A. - requerente: Sapec Imobiliária, S. A. - local: Rua dos Lusíadas, Quinta do Anjo - processo L-40/92;
+4) Acordo celebrado entre a Câmara Municipal de Palmela e a [nome] du Portugal SAPEC, S. A. - requerente: Sapec Imobiliária, S. A. - local: Rua dos Lusíadas, Quinta do Anjo - processo L-40/92;
 
 5) Tabela municipal de taxas.
 
 6) Classificação do edifício do antigo Hospital da Santa Casa da Misericórdia e edifício contíguo como de interesse municipal;
 
-7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS -12, em Quinta da Chapeleira, freguesia de Quinta do Anjo, em nome de Olegário Gomes dos Santos (processo AD-447/98);
+7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS -12, em Quinta da Chapeleira, freguesia de Quinta do Anjo, em nome de [nome] (processo AD-447/98);
 
 8) Proposta de alteração ao Plano Director Municipal de Palmela, AS 9, em Pinhal das Formas, freguesia de Quinta do Anjo (processo I-5101), em nome de CODIMETAL, S. A.;
 
@@ -259,7 +261,7 @@ Aos 25 dias do mês de Setembro de 2001, pelas 21 horas e 50 minutos, no Cine-Te
 
 [...]
 
-7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS - 12, em Quinta da Chapeleira, freguesia de Quinta do Anjo, em nome de Olegário Gomes dos Santos (processo AD-447/98).
+7) Proposta de alteração sujeita a regime simplificado ao Plano Director Municipal de Palmela, AS - 12, em Quinta da Chapeleira, freguesia de Quinta do Anjo, em nome de [nome] (processo AD-447/98).
 
 [...]
 

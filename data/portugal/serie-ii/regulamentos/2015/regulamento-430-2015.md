@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1137,7 +1139,7 @@ c) Estacionamento proibido na berma poente, exceto entre a Rua Infante de Sagres
 
 d) Estacionamento proibido na berma nascente entre a Rua da Fonte Santa e a Rua José Maria Pinela;
 
-e) Parque reservado a veículo pesado de instrução, a tardoz do edifício do Hotel D. Nuno;
+e) Parque reservado a veículo pesado de instrução, a tardoz do edifício do Hotel [nome];
 
 f) Estacionamento reservado para veículos portadores de dístico de deficientes, frente ao n.º 6;
 
@@ -1177,7 +1179,7 @@ a) Paragem obrigatória na confluência com a Rua do Rio da Figueira;
 
 b) Estacionamento proibido na raquete de inversão de marcha.
 
-86 - Via de acesso ao Rio da Figueira e Piscinas Municipais:
+86 - Via de acesso ao Rio da [nome]:
 
 a) Paragem obrigatória na confluência com a Rua das Nogueiras;
 
@@ -1219,7 +1221,7 @@ c) Perda de prioridade na confluência com a Rua da Fonte Santa, para todos os v
 
 91 - Rua de acesso à Vista Alegre:
 
-Paragem obrigatória na confluência com a Rua Alberto Perninha (Estrada Nacional n.º 120).
+Paragem obrigatória na confluência com a Rua Alberto Perninha (Estrada [morada]).
 
 92 - Rua do Canal:
 
@@ -1237,7 +1239,7 @@ b) Estacionamento proibido na berma poente.
 
 a) Paragem obrigatória na confluência com a Rua Cidade de Beja;
 
-b) Sentido obrigatório giratório com perda de prioridade na entrada da rotunda na confluência com a Estrada Regional n.º 261;
+b) Sentido obrigatório giratório com perda de prioridade na entrada da rotunda na confluência com a Estrada [morada];
 
 c) Estacionamento proibido fora dos recortes a isso destinados.
 
@@ -1345,7 +1347,7 @@ b) Estacionamento proibido na berma nascente.
 
 Paragem obrigatória na confluência com a Rua da Bela Vista.
 
-112 - Via de ligação entre a Estrada Nacional n.º 120 e a Estrada das Cumeadas:
+112 - Via de ligação entre a Estrada [morada] e a Estrada das Cumeadas:
 
 a) Trânsito proibido no sentido poente-nascente;
 
@@ -1531,7 +1533,7 @@ Paragem obrigatória na confluência com a Rua da Quinta Velha.
 
 a) Paragem obrigatória na confluência com a Rua Francisco José do Ó;
 
-b) Paragem obrigatória na confluência com a Estrada Regional n.º 261;
+b) Paragem obrigatória na confluência com a Estrada [morada];
 
 c) Estacionamento proibido em ambas as bermas.
 
@@ -1617,15 +1619,15 @@ a) Paragem obrigatória nas confluências com a Rua das Azenhas;
 
 b) Estacionamento proibido fora dos recortes a isso destinados.
 
-151 - Rua Alberto Perninha (Estrada Nacional n.º 120):
+151 - Rua Alberto Perninha (Estrada [morada]):
 
-a) Sentido obrigatório giratório com perda de prioridade na entrada da rotunda com a Av. D. Nuno Alvares Pereira e a Estrada Regional n.º 261;
+a) Sentido obrigatório giratório com perda de prioridade na entrada da rotunda com a Av. D. Nuno Alvares Pereira e a Estrada [morada];
 
 b) Estacionamento proibido fora dos recortes a isso destinados.
 
-152 - Estrada Regional n.º 261:
+152 - Estrada [morada]:
 
-a) Sentido obrigatório giratório com perda de prioridade na entrada da rotunda na confluência com a Av. D. Nuno Alvares Pereira e a Rua Alberto Perninha (Estrada Nacional n.º 120);
+a) Sentido obrigatório giratório com perda de prioridade na entrada da rotunda na confluência com a Av. D. Nuno Alvares Pereira e a Rua Alberto Perninha (Estrada [morada]);
 
 b) Sentido obrigatório giratório com perda de prioridade à entrada da rotunda na confluência com a Estrada das Ruínas de Miróbriga.
 

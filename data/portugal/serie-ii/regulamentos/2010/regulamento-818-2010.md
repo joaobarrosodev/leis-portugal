@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2748610:por
 title: Regulamento n.º 818/2010
 short_title: null
-summary: Regulamento para Atribuição do Título de Especialista na Escola Superior de Enfermagem Dr. José Timóteo Montalvão
-  Machado (ESEDJTMM) Chaves
+summary: Regulamento para Atribuição do Título de Especialista na Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM) Chaves
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -95,23 +96,23 @@ validation:
 
 # Regulamento n.º 818/2010
 
-Regulamento para Atribuição do Título de Especialista na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Regulamento para Atribuição do Título de Especialista na Escola Superior de Enfermagem Dr. [nome]
 
 Nos termos do artigo 48.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de Setembro que aprovou o regime jurídico das instituições de ensino superior, no âmbito do ensino superior politécnico é conferido o título de especialista, o qual comprova a qualidade e a especial relevância do currículo profissional numa determinada área para o exercício de funções docentes no ensino superior politécnico.
 
-De acordo com o referido artigo, conjugado com a alínea d) do n.º 5 do artigo 9.º da mesma lei, as condições de atribuição do título de especialista foram reguladas pelo [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492) de 31 de Agosto, importando, agora estabelecer, regras específicas que regulem a atribuição do título de especialista pela Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves, enquanto entidade instrutora do processo.
+De acordo com o referido artigo, conjugado com a alínea d) do n.º 5 do artigo 9.º da mesma lei, as condições de atribuição do título de especialista foram reguladas pelo [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492) de 31 de Agosto, importando, agora estabelecer, regras específicas que regulem a atribuição do título de especialista pela Escola Superior de Enfermagem Dr. [nome], enquanto entidade instrutora do processo.
 
-Assim, ao abrigo da alínea o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de Setembro e alíneas j) e k) do n.º 1 do artigo 15.º dos Estatutos da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado de Chaves (ESEDJTMM), é aprovado o Regulamento para atribuição do título de especialista na ESEDJTMM.
+Assim, ao abrigo da alínea o) do n.º 1 do artigo 92.º da [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de Setembro e alíneas j) e k) do n.º 1 do artigo 15.º dos Estatutos da Escola Superior de Enfermagem Dr. [nome] (ESEDJTMM), é aprovado o Regulamento para atribuição do título de especialista na ESEDJTMM.
 
 ###### Artigo 1.º — Objecto e âmbito
 
-1 - O Presente Regulamento titula as normas jurídicas aplicáveis ao procedimento de atribuição do título de especialista na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+1 - O Presente Regulamento titula as normas jurídicas aplicáveis ao procedimento de atribuição do título de especialista na Escola Superior de Enfermagem Dr. [nome].
 
-2 - O presente regulamento é aplicável a todos os pedidos deduzidos perante o órgão legal estatutariamente competente da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, nos termos previstos no [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492) de 31 de Agosto.
+2 - O presente regulamento é aplicável a todos os pedidos deduzidos perante o órgão legal estatutariamente competente da Escola Superior de Enfermagem Dr. [nome], nos termos previstos no [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492) de 31 de Agosto.
 
 ###### Artigo 2.º — Fontes
 
-O procedimento administrativo de atribuição do título de especialista na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado rege-se pela lei e pelo Código de Procedimento Administrativo, especialmente por este regulamento e pelas normas legais, regulamentares e estatutárias aplicáveis aos estabelecimentos de Ensino Superior Politécnico e à Escola.
+O procedimento administrativo de atribuição do título de especialista na Escola Superior de Enfermagem Dr. [nome] rege-se pela lei e pelo Código de Procedimento Administrativo, especialmente por este regulamento e pelas normas legais, regulamentares e estatutárias aplicáveis aos estabelecimentos de Ensino Superior Politécnico e à Escola.
 
 ###### Artigo 3.º
 
@@ -119,13 +120,13 @@ O procedimento administrativo de atribuição do título de especialista na Esco
 
 1 - O título de especialista comprova a qualidade e a especial relevância do currículo profissional numa determinada área para os efeitos previstos no número seguinte.
 
-2 - O título de especialista releva para efeitos da composição do corpo docente da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado e para a carreira docente do ensino superior politécnico, não sendo confundível com, nem se substituindo, aos títulos atribuídos pelas associações públicas profissionais.
+2 - O título de especialista releva para efeitos da composição do corpo docente da Escola Superior de Enfermagem Dr. [nome] e para a carreira docente do ensino superior politécnico, não sendo confundível com, nem se substituindo, aos títulos atribuídos pelas associações públicas profissionais.
 
 ###### Artigo 4.º — Atribuição do título de Especialista
 
-1 - A Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado atribui o título de especialista na área em que ministra formação, mediante aprovação em provas públicas a realizar pelos candidatos que as requeiram, nos termos e condições definidas na lei e no presente Regulamento.
+1 - A Escola Superior de Enfermagem Dr. [nome] atribui o título de especialista na área em que ministra formação, mediante aprovação em provas públicas a realizar pelos candidatos que as requeiram, nos termos e condições definidas na lei e no presente Regulamento.
 
-2 - A Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado pode, ainda, atribuir o título de especialista no âmbito de consórcios com outras instituições de que faça parte, desde que essas instituições ministrem formação na área do título, nas condições e termos que estiverem fixados pelo consórcio.
+2 - A Escola Superior de Enfermagem Dr. [nome] pode, ainda, atribuir o título de especialista no âmbito de consórcios com outras instituições de que faça parte, desde que essas instituições ministrem formação na área do título, nas condições e termos que estiverem fixados pelo consórcio.
 
 ###### Artigo 5.º — Provas
 
@@ -137,11 +138,11 @@ b) Pela apresentação, apreciação crítica e discussão de um trabalho de nat
 
 ###### Artigo 6.º — Certificado
 
-1 - O título de especialista é titulado por certificado emitido pela Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, de acordo com modelo-tipo aprovado pelo seu Presidente, sempre que aquele seja a entidade instrutora.
+1 - O título de especialista é titulado por certificado emitido pela Escola Superior de Enfermagem Dr. [nome], de acordo com modelo-tipo aprovado pelo seu Presidente, sempre que aquele seja a entidade instrutora.
 
 2 - O certificado referido no número anterior mencionará, obrigatoriamente, as restantes instituições que conferem o título.
 
-3 - No caso da atribuição do título de especialista no âmbito de consórcios a que a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado pertença, a certificação é efectuada de acordo com as normas vigentes no consórcio.
+3 - No caso da atribuição do título de especialista no âmbito de consórcios a que a Escola Superior de Enfermagem Dr. [nome] pertença, a certificação é efectuada de acordo com as normas vigentes no consórcio.
 
 ###### Artigo 7.º — Condições de admissão às provas
 
@@ -153,11 +154,11 @@ b) Deter um currículo profissional de qualidade e relevância comprovada para o
 
 ###### Artigo 8.º — Área das provas
 
-As provas podem ser requeridas numa das áreas definidas na Classificação Nacional das Áreas de Educação e Formação previstas na [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de Março ou outra área, desde que, em ambos os casos, correspondam à área de formação ministrada na Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado ou no consórcio de que esta faça parte.
+As provas podem ser requeridas numa das áreas definidas na Classificação Nacional das Áreas de Educação e Formação previstas na [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de Março ou outra área, desde que, em ambos os casos, correspondam à área de formação ministrada na Escola Superior de Enfermagem Dr. [nome] ou no consórcio de que esta faça parte.
 
 ###### Artigo 9.º — Instrução do Pedido
 
-1 - Os candidatos à realização das provas de atribuição do título de especialista devem apresentar um requerimento nesse sentido, de acordo com o modelo constante no Anexo I ao presente regulamento, dirigido ao Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+1 - Os candidatos à realização das provas de atribuição do título de especialista devem apresentar um requerimento nesse sentido, de acordo com o modelo constante no Anexo I ao presente regulamento, dirigido ao Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome].
 
 2 - O requerimento referido no artigo anterior deve indicar a área de realização das provas e ser acompanhado de um exemplar dos seguintes elementos:
 
@@ -169,13 +170,13 @@ c) Obras mencionadas no currículo que o candidato considere relevante apresenta
 
 3 - Dos elementos a que se referem as alíneas a) e b) do número anterior é ainda entregue um exemplar em formato digital.
 
-4 - O requerimento é indeferido liminarmente, por despacho do Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, sempre que o candidato não satisfaça a condição a que se refere a alínea a), do artigo 7.º
+4 - O requerimento é indeferido liminarmente, por despacho do Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome], sempre que o candidato não satisfaça a condição a que se refere a alínea a), do artigo 7.º
 
 5 - A decisão final a que se refere o número anterior está condicionada a audiência prévia de interessados, aplicando-se com as necessárias adaptações, o disposto no Código do Procedimento Administrativo.
 
 ###### Artigo 10.º — Instituição Instrutora
 
-1 - Sempre que seja requerida a realização de provas, a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado constitui-se como instituição instrutora e associa-se a outros dois Institutos, ou a duas escolas não integradas em Institutos, que ministrem formação na área de atribuição do título ou em áreas afins, nos termos definidos no artigo 4.º do [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492), de 31 de Agosto.
+1 - Sempre que seja requerida a realização de provas, a Escola Superior de Enfermagem Dr. [nome] constitui-se como instituição instrutora e associa-se a outros dois Institutos, ou a duas escolas não integradas em Institutos, que ministrem formação na área de atribuição do título ou em áreas afins, nos termos definidos no artigo 4.º do [Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492), de 31 de Agosto.
 
 2 - No caso de pedidos que se enquadrem no disposto no n.º 2, do artigo 3.º, do presente Regulamento a entidade instrutora é constituída nos termos que estiverem fixados no âmbito do consórcio.
 
@@ -187,7 +188,7 @@ a) Dez por cento do valor no acto da entrega do requerimento de candidatura;
 
 b) O valor restante, 48 horas após notificação da composição do júri ao candidato.
 
-2 - No caso da atribuição do título de especialista ocorrer no âmbito de um consórcio a que a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado pertença, os emolumentos são pagos no valor, termos e condições definidos pelo consórcio.
+2 - No caso da atribuição do título de especialista ocorrer no âmbito de um consórcio a que a Escola Superior de Enfermagem Dr. [nome] pertença, os emolumentos são pagos no valor, termos e condições definidos pelo consórcio.
 
 3 - Nos casos em que o requerimento seja indeferido liminarmente ou se verifique a não admissão às provas nos termos do disposto no n.º 4, do artigo 9.º e artigo 15.º, do presente Regulamento, haverá lugar à devolução ao candidato dos emolumentos que este tiver pago, com excepção do valor referido na alínea a) do n.º 1, do presente artigo, o qual, em caso algum, será devolvido.
 
@@ -195,7 +196,7 @@ b) O valor restante, 48 horas após notificação da composição do júri ao ca
 
 1 - O júri das provas é constituído:
 
-a) Pelo Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, no caso de pedidos em que o Instituto é entidade instrutora ou pelo Presidente do consórcio, nos casos, que se enquadrem no n.º 2, do art. 40, do presente Regulamento, que preside;
+a) Pelo Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome], no caso de pedidos em que o Instituto é entidade instrutora ou pelo Presidente do consórcio, nos casos, que se enquadrem no n.º 2, do art. 40, do presente Regulamento, que preside;
 
 b) Por cinco vogais.
 
@@ -205,13 +206,13 @@ a) Dois vogais devem exercer a profissão na área para que são prestadas prova
 
 b) Três vogais devem ser professores, investigadores ou especialistas de reconhecido mérito, nacionais ou estrangeiros, docentes em áreas do conhecimento relevantes para o exercício na área para que são requeridas as provas.
 
-3 - Nos pedidos em que a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado seja entidade instrutora, os vogais são propostos pelo Presidente do Conselho de Direcção ou pelo Conselho Técnico-científico das Unidades Orgânicas das instituições envolvidas, sem prejuízo de os vogais a que se refere a alínea a) do número anterior serem preferencialmente indicados por organismos profissionais, antepondo as associações públicas profissionais, quando existam.
+3 - Nos pedidos em que a Escola Superior de Enfermagem Dr. [nome] seja entidade instrutora, os vogais são propostos pelo Presidente do Conselho de Direcção ou pelo Conselho Técnico-científico das Unidades Orgânicas das instituições envolvidas, sem prejuízo de os vogais a que se refere a alínea a) do número anterior serem preferencialmente indicados por organismos profissionais, antepondo as associações públicas profissionais, quando existam.
 
-4 - Nas situações em que o título é conferido no âmbito de consórcio a que a Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado pertença os vogais são indicados nos termos acordados no consórcio.
+4 - Nas situações em que o título é conferido no âmbito de consórcio a que a Escola Superior de Enfermagem Dr. [nome] pertença os vogais são indicados nos termos acordados no consórcio.
 
 ###### Artigo 13.º — Nomeação do júri
 
-1 - O júri das provas é nomeado pelo Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado ou pelo Presidente do consórcio a que a Escola pertença, se for esse o caso, nos 30 dias úteis subsequentes à recepção do requerimento de candidatura.
+1 - O júri das provas é nomeado pelo Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome] ou pelo Presidente do consórcio a que a Escola pertença, se for esse o caso, nos 30 dias úteis subsequentes à recepção do requerimento de candidatura.
 
 2 - O despacho de nomeação do júri é, no prazo máximo de cinco dias úteis, notificado ao candidato e aos membros, neste caso acompanhado de cópia dos documentos a que se refere o n.º 2, do artigo 9.º, a qual pode ser em formato digital.
 
@@ -269,7 +270,7 @@ b) Se o trabalho apresentado se insere na área para que foram requeridas as pro
 
 ###### Artigo 18.º — Divulgação
 
-A nomeação do júri, o resultado da apreciação preliminar e o resultado das provas públicas são obrigatoriamente divulgados no sítio da Internet da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, nos casos em que é a entidade instrutora, ou do consórcio a que a Escola pertença, no caso do disposto no n.º 2, do artigo 4.º, do presente Regulamento.
+A nomeação do júri, o resultado da apreciação preliminar e o resultado das provas públicas são obrigatoriamente divulgados no sítio da Internet da Escola Superior de Enfermagem Dr. [nome], nos casos em que é a entidade instrutora, ou do consórcio a que a Escola pertença, no caso do disposto no n.º 2, do artigo 4.º, do presente Regulamento.
 
 ###### Artigo 19.º — Línguas estrangeiras
 
@@ -283,15 +284,15 @@ a) De um exemplar em papel e em formato digital na Biblioteca Nacional;
 
 b) De um exemplar em formato digital no Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais do Ministério da Ciência, Tecnologia e Ensino Superior.
 
-2 - O depósito é da responsabilidade da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado, quando entidade instrutora, ou do consórcio, se for esse o caso.
+2 - O depósito é da responsabilidade da Escola Superior de Enfermagem Dr. [nome], quando entidade instrutora, ou do consórcio, se for esse o caso.
 
 ###### Artigo 21.º — Casos Omissos e dúvidas de interpretação
 
-Compete ao Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado clarificar as dúvidas suscitadas no presente Regulamento.
+Compete ao Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome] clarificar as dúvidas suscitadas no presente Regulamento.
 
 ###### Artigo 22.º — Alterações
 
-1 - O presente Regulamento pode ser alterado pelo Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+1 - O presente Regulamento pode ser alterado pelo Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome].
 
 2 - O Regulamento, com as alterações inscritas no lugar próprio, é objecto de nova publicação.
 
@@ -299,7 +300,7 @@ Compete ao Presidente do Conselho de Direcção da Escola Superior de Enfermagem
 
 1 - O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no Diário da República.
 
-2 - O Regulamento será publicitado no sítio da internet da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado.
+2 - O Regulamento será publicitado no sítio da internet da Escola Superior de Enfermagem Dr. [nome].
 
 Chaves, 12 de Outubro de 2010. - A Presidente do Conselho de Direcção, Isabel Seixas.
 
@@ -309,7 +310,7 @@ Requerimento para realização de provas para atribuição do título de especia
 
 ([Decreto-Lei n.º 206/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2009-488492), de 31 de Agosto)
 
-Exm.ª Senhora Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. José Timóteo Montalvão Machado
+Exm.ª Senhora Presidente do Conselho de Direcção da Escola Superior de Enfermagem Dr. [nome]
 
 1 - Identificação Pessoal:
 

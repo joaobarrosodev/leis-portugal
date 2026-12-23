@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -430,7 +432,7 @@ ___
 
 O Presidente da Junta de Freguesia,
 
-(Paulo Tarsício de Gouveia Rodrigues Alves)
+([nome])
 
 Licença de prestação de serviços de restauração e bebidas de caráter não sedentário
 
@@ -446,7 +448,7 @@ ___
 
 O Presidente da Junta de Freguesia,
 
-(Paulo Tarsício de Gouveia Rodrigues Alves)
+([nome])
 
 Licença de venda ambulante de caráter não sedentário, móvel ou não
 
@@ -462,6 +464,6 @@ ___
 
 O Presidente da Junta de Freguesia,
 
-(Paulo Tarsício de Gouveia Rodrigues Alves)
+([nome])
 
 318961431

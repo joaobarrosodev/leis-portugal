@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181459065:por
 title: Portaria n.º 434/2022
 short_title: null
-summary: Nomeação do Comodoro José Rafael Ferreira de Oliveira Rodrigues Pinto para o cargo de chefe do Departamento Marítimo
-  dos Açores
+summary: Nomeação do [nome] para o cargo de chefe do Departamento Marítimo dos Açores
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,8 +90,8 @@ validation:
 
 ###### Artigo único
 
-Ao abrigo do disposto no n.º 3, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o 26085 Comodoro José Rafael Ferreira de Oliveira Rodrigues Pinto para o cargo de Chefe do Departamento Marítimo dos Açores, com efeitos a 24 de março de 2022, em substituição do 23782 Comodoro Nuno Miguel Pereira de Matos Machado da Silva que fica exonerado do referido cargo naquela data.
+Ao abrigo do disposto no n.º 3, do artigo 18.º, do [Decreto-Lei n.º 44/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979), de 2 de março, na sua redação atual, manda o Almirante Autoridade Marítima Nacional nomear o [número] [nome] para o cargo de Chefe do Departamento Marítimo dos Açores, com efeitos a 24 de março de 2022, em substituição do [número] [nome] que fica exonerado do referido cargo naquela data.
 
-21-03-2022. - O Almirante Autoridade Marítima Nacional, Henrique Eduardo Passaláqua de Gouveia e Melo, Almirante
+21-03-2022. - O Almirante Autoridade Marítima Nacional, [nome], Almirante
 
 315152113

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,6 +89,6 @@ validation:
 
 # Portaria n.º 1460/2000 (2.ª série)
 
-Portaria n.º 1460/2000 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 21.º, n.º 1, 26.º, alínea a), e 53.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos, com palma, o cabo-adjunto RC CMD para Élio Jaime Cristina Inácio.
+Portaria n.º 1460/2000 (2.ª série). - Manda o Chefe do Estado-Maior-General das Forças Armadas, nos termos dos artigos 21.º, n.º 1, 26.º, alínea a), e 53.º do Regulamento da Medalha Militar, aprovado pelo [Decreto n.º 566/71](https://diariodarepublica.pt/dr/detalhe/decreto/566-1971-632376), de 20 de Dezembro, condecorar com a medalha de cobre de serviços distintos, com palma, o cabo-adjunto RC CMD para [nome].
 
 21 de Agosto de 2000. - O Chefe do Estado-Maior-General das Forças Armadas, Gabriel Augusto do Espírito Santo, general.

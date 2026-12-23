@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,11 +114,11 @@ Quadro de oficiais PA:
 
 Major:
 
-CAP PA ADCN 033974-B, António Fernando Martins da Cunha, IASFA.
+CAP PA ADCN [número], [nome], IASFA.
 
-CAP PA Q 032100-B, José Manuel Coelho Gomes da Silva, EMFA.
+CAP PA Q [número], [nome], EMFA.
 
-O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 192.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ PA 020262-C, José Manuel Ventura da Silva, verificada em 7 de Março de 2003.
+O primeiro destes oficiais mantém-se na situação de adido em comissão normal, ao abrigo do artigo 192.º do EMFAR, e o segundo preenche a vaga em aberto no respectivo quadro especial pela passagem à situação de adido em comissão normal do MAJ PA [número], [nome], verificada em 7 de Março de 2003.
 
 Contam a antiguidade e os efeitos administrativos desde 7 de Março de 2003.
 

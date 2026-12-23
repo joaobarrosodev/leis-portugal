@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 943/2001 - AP. - Por despacho do conselho de administração do Hospital de São José de Fafe de 24 de Setembro de 1999:
 
-Isabel Cristina Pires Simões Marques - nomeada, definitivamente, técnica principal da carreira de técnico e diagnóstico e terapêutica do quadro de pessoal deste Hospital, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome] - nomeada, definitivamente, técnica principal da carreira de técnico e diagnóstico e terapêutica do quadro de pessoal deste Hospital, aprovado pela [Portaria n.º 872/92](https://diariodarepublica.pt/dr/detalhe/portaria/872-1992-234905), de 8 de Setembro. O prazo de aceitação é de 20 dias a contar da data da presente publicação no Diário da República. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Abril de 2001. - O Presidente, José Alberto Oliveira Castro Peixoto.

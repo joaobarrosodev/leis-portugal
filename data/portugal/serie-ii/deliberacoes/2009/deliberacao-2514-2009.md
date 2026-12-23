@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -114,7 +116,7 @@ c) Que para o procedimento necessário à concretização do investimento atrás
 
 d) Ao abrigo do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro se convide quatro entidades distintas para a apresentação de propostas, nomeadamente:
 
-Ramos Catarino, S. A.;
+[nome], S. A.;
 
 OBRECOL - Obras e Construções, S. A.;
 

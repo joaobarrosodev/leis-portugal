@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,13 +94,13 @@ Besodina B12 Forte, solução injectável associação, consubstanciada na autor
 
 Besodina B12 Fortíssimo, solução injectável associação, consubstanciada na autorização com o registo n.º 9944710;
 
-Cê-Rutil, comprimido 500 mg+30 mg, consubstanciada na autorização com o registo n.º 9953612;
+Cê-Rutil, comprimido 500 mg+30 mg, consubstanciada na autorização com o registo n.º [número];
 
-Cê-Rutil Forte, comprimido 1000 mg+30 mg, consubstanciada na autorização com o registo n.º 9953604;
+[nome], comprimido 1000 mg+30 mg, consubstanciada na autorização com o registo n.º [número];
 
-Tiroidina Unitas, comprimido 100 mg, consubstanciada na autorização com os registos n.os 9887422 e 9887406;
+[nome], comprimido 100 mg, consubstanciada na autorização com os registos n.os [número] e [número];
 
-Tiroidina Unitas, comprimido 200 mg, consubstanciada na autorização com os registos n.os 9887430 e 9887414;
+[nome], comprimido 200 mg, consubstanciada na autorização com os registos n.os [número] e [número];
 
 requereu ao INFARMED a revogação dos mesmos.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -115,7 +117,7 @@ Procede-se no presente ACEP à adoção do regime semanal do período normal de 
 
 O ACEP dispõe ainda de um conjunto de normas que regulamenta a matéria da segurança, higiene e saúde no trabalho.
 
-Assim, entre a União de Freguesias de Mafamude e Vilar do Paraíso, representado pelo Presidente da Junta, João Paulo Correia, o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL, fica estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP.
+Assim, entre a União de Freguesias de Mafamude e Vilar do Paraíso, representado pelo Presidente da Junta, João Paulo Correia, o Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins, representado por [nome], na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e) dos Estatutos do STAL, fica estabelecido o presente Acordo Coletivo de Empregador Público, também designado ACEP.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -627,7 +629,7 @@ Pela Associação Sindical Subscritora:
 
 Pelo STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins:
 
-João Avelino de Oliveira Pereira e Eduardo da Rocha Ferreira, na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
+[nome], na qualidade de membros da Direção Nacional e mandatários nos termos conjugados dos artigos 48.º e 45.º, n.º 2, alínea e), dos Estatutos do STAL.
 
 Depositado em 7 de julho de 2016, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 223/2016, a fl. 35 do livro n.º 2.
 

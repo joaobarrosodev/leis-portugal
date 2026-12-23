@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:860450449:por
 title: Deliberação n.º 471/2024
 short_title: null
-summary: Nomeação em regime de substituição da licenciada Cristina Maria Ferreira de Carvalho Mogadouro Teixeira como coordenadora
-  da unidade de apoio ao reagrupamento familiar.
+summary: Nomeação em regime de substituição da licenciada [nome] como coordenadora da unidade de apoio ao reagrupamento familiar.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -99,9 +100,9 @@ Com a entrada em vigor da Orgânica e dos Estatutos da Agência para a Integraç
 
 Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 15 de dezembro de 2023, ao abrigo do disposto no n.º 2 do artigo 5.º do Anexo ao [Decreto-Lei n.º 41/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448), de 2 de junho de 2023, conjugado com alínea a), do n.º 1, do artigo 21.º, da [Lei n.º 3/2004](https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478), de 15 de janeiro, com as suas sucessivas alterações, delibera:
 
-1 - Proceder à nomeação, em regime de substituição, da licenciada Cristina Maria Ferreira de Carvalho
+1 - Proceder à nomeação, em regime de substituição, da licenciada [nome]
 
-Mogadouro Teixeira, como Coordenadora da Unidade de Apoio ao Reagrupamento Familiar (UARF), do Centro de Competências Jurídicas das Migrações, do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P.
+[nome], como Coordenadora da Unidade de Apoio ao Reagrupamento Familiar (UARF), do Centro de Competências Jurídicas das Migrações, do Departamento de Procedimentos Administrativos e Qualidade, da AIMA, I. P.
 
 2 - Face à natureza, complexidade e tecnicidade das funções a desempenhar, é atribuído à Coordenadora da Unidade de Apoio ao Reagrupamento Familiar (UARF), o cargo de dirigente intermédio de 3.º grau.
 
@@ -113,38 +114,6 @@ Mogadouro Teixeira, como Coordenadora da Unidade de Apoio ao Reagrupamento Famil
 
 Nota curricular
 
-1 - Dados pessoais:
-
-Cristina Maria Ferreira de Carvalho Mogadouro Teixeira
-
-Nascida a [data]. Natural de Luanda - Angola
-
-2 - Habilitações Académicas:
-
-2012 - Licenciatura em Direito pela Universidade Católica Portuguesa.
-
-3 - Experiência Profissional:
-
-Categoria profissional: Técnica Superior
-
-De setembro 2021 até à presente data profere decisões (parecer favorável e desfavorável) de todo e qualquer tipo de visto no Núcleo de Vistos.
-
-[Louvor n.º 527/2021](https://diariodarepublica.pt/dr/detalhe/louvor/527-2021-172630530) de 30 de setembro de 2021 do Senhor Diretor Nacional do Serviço de Estrangeiros e Fronteiras.
-
-Exerceu funções de coordenadora (2018 a 2021) nas unidades de instrução de processos e de gestão de processos na DRN.
-
-Entre 2007 e 2018, desempenhou funções de Coordenadora de grupos de atendimentos na Loja do Cidadão do Porto e no Cnai do Porto.
-
-Por despacho superior foi-lhe atribuída subdelegação de competências para a prática dos atos no âmbito de proferir decisões sobre prorrogações de permanência, renovações de autorização de residência e concessões.
-
-Por despacho conjunto do Presidente do IPJ e do Diretor Geral do SEF, de 2 de dezembro de 2006 foi transferida para o quadro de pessoal do SEF, sendo integrada na carreira de apoio à fiscalização.
-
-Foi formadora do módulo “Ser Voluntário no EURO 2004”, no período de 9 de Fevereiro de 2004 a 19 de abril de 2004.
-
-Foi membro representante do IPJ, nas Comissões de Proteção de Menores em Vila do Conde, Paços de Ferreira, Maia, Póvoa de Varzim e Baião, nos programas de “Luta contra a Pobreza” e “Ser Criança”.
-
-Em setembro de 1999 foi nomeada Coordenadora do IPJ, na Loja do Cidadão do Porto.
-
-Iniciou o exercício de funções na Administração Pública em 1989, no Instituto Português da Juventude - como Técnica Profissional de 2.ª classe.
+[…]
 
 317536933

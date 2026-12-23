@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 192/2004 - AP. - Por deliberação de 31 de Dezembro de 2003 do conselho de administração Regional de Saúde do Norte:
 
-Rui Manuel Lopes da Silveira - autorizada a renovação do contrato de trabalho a termo certo, como motorista para o Projecto Autoestima, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a partir de 6 de Novembro de 2003.
+[nome] - autorizada a renovação do contrato de trabalho a termo certo, como motorista para o Projecto Autoestima, pelo período de três meses, em trinta e cinco horas semanais, sendo remunerado pelo escalão 1, com efeitos a partir de 6 de Novembro de 2003.
 
 7 de Janeiro de 2004. - Pelo Conselho de Administração, o Vogal, José R. Rodrigues.

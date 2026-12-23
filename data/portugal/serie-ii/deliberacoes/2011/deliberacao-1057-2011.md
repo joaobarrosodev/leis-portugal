@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2314739:por
 title: Deliberação n.º 1057/2011
 short_title: null
-summary: Renovação da comissão de serviço do Procurador-Geral-Adjunto, licenciado João Manuel Cabral Tavares
+summary: Renovação da comissão de serviço do Procurador-Geral-Adjunto, licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,7 +91,7 @@ Deliberação do Conselho Superior do Ministério Público de 8 de Abril de 2011
 
 Renovada por mais três anos, a comissão de serviço, que vem exercendo o seguinte magistrado:
 
-Licenciado João Manuel Cabral Tavares - Procurador-Geral Adjunto nos Supremos Tribunais, com efeitos a partir de 13/05/2011. Isento de fiscalização prévia do Tribunal de Contas.
+Licenciado [nome] - Procurador-Geral Adjunto nos Supremos Tribunais, com efeitos a partir de 13/05/2011. Isento de fiscalização prévia do Tribunal de Contas.
 
 11 de Abril de 2011. - O Secretário da Procuradoria-Geral da República, Carlos José de Sousa Mendes.
 

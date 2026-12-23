@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,9 +86,9 @@ validation:
 
 Deliberação n.º 1195/2000 - AP. - Por deliberação do conselho de administração de 7 de Junho de 2000:
 
-Ana Paula Fernandes - nomeada enfermeira especialista em enfermagem de saúde infantil e pediátrica, do quadro de pessoal deste Hospital, precedendo concurso interno geral de ingresso, escalão 1, índice 147, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
+[nome] - nomeada enfermeira especialista em enfermagem de saúde infantil e pediátrica, do quadro de pessoal deste Hospital, precedendo concurso interno geral de ingresso, escalão 1, índice 147, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
 
-Helena Paula Saraiva Moreira - nomeada, precedendo concurso, asistente de pediatria médica do quadro médico deste Hospital, escalão 1, índice 120, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
+[nome] - nomeada, precedendo concurso, asistente de pediatria médica do quadro médico deste Hospital, escalão 1, índice 120, ficando exonerada da situação anterior, com efeitos à data da assinatura do termo de aceitação de nomeação.
 
 (Isentos de fiscalização prévia do Tribunal de Contas.)
 

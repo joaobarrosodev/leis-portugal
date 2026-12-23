@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração n.º 23/2016
 
-Para os devidos efeitos se declara que o Doutor Hélder Jorge Pinheiro Pita, Professor Coordenador, tomou posse, com efeitos a partir de 15.03.2016, como Presidente do Instituto Superior de Engenharia de Lisboa (ISEL), Unidade Orgânica do Instituto Politécnico de Lisboa, em regime de suplência, nos termos do artigo 42.º do Código do Procedimento Administrativo, conjugado com os artigos 18.º e 20.º dos Estatutos do ISEL, [Despacho n.º 5576/2010](https://diariodarepublica.pt/dr/detalhe/despacho/5576-2010-2670739), por impedimento do Presidente eleito do ISEL, por este ter sido empossado em 14.03.2016 no cargo de Presidente do Instituto Politécnico de Lisboa, para o qual foi eleito.
+Para os devidos efeitos se declara que o Doutor [nome], Professor Coordenador, tomou posse, com efeitos a partir de 15.03.2016, como Presidente do Instituto Superior de Engenharia de Lisboa (ISEL), Unidade Orgânica do Instituto Politécnico de Lisboa, em regime de suplência, nos termos do artigo 42.º do Código do Procedimento Administrativo, conjugado com os artigos 18.º e 20.º dos Estatutos do ISEL, [Despacho n.º 5576/2010](https://diariodarepublica.pt/dr/detalhe/despacho/5576-2010-2670739), por impedimento do Presidente eleito do ISEL, por este ter sido empossado em 14.03.2016 no cargo de Presidente do Instituto Politécnico de Lisboa, para o qual foi eleito.
 
 22 de março de 2016. - O Administrador do IPL, António José Carvalho Marques.
 

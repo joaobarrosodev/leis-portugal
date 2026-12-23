@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,19 +94,19 @@ Onde se lê:
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal na Universidade de Évora.
+Doutor [nome], Professor Coordenador Principal na Universidade de Évora.
 
-Doutora Maria Antónia Fernandes Caeiro Chora, Professora Coordenadora na Universidade de Évora.
+Doutora [nome], Professora Coordenadora na Universidade de Évora.
 
-Doutora Ana Lúcia Caeiro Ramos, Professora Coordenadora do Instituto Politécnico de Setúbal.
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Setúbal.
 
-Doutora Maria Isabel Bica de Carvalho Costa, Professora Coordenadora do Instituto Politécnico de Viseu.
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Viseu.
 
-Doutor António José Mota Casa Nova, Professor Coordenador do Instituto Politécnico de Portalegre.
+Doutor [nome], Professor Coordenador do Instituto Politécnico de Portalegre.
 
-Doutora Maria Augusta Gomes Alves Ferreira, Professora Coordenadora da Universidade do Algarve.
+Doutora [nome], Professora Coordenadora da Universidade do Algarve.
 
-Doutora Paula Manuela Jorge Diogo, Professora Coordenadora da Universidade de Lisboa.»
+Doutora [nome], Professora Coordenadora da Universidade de Lisboa.»
 
 deve ler-se:
 
@@ -114,17 +116,17 @@ deve ler-se:
 
 Vogais:
 
-Doutor Manuel José Lopes, Professor Coordenador Principal na Universidade de Évora.
+Doutor [nome], Professor Coordenador Principal na Universidade de Évora.
 
-Doutora Maria Antónia Fernandes Caeiro Chora, Professora Coordenadora na Universidade de Évora.
+Doutora [nome], Professora Coordenadora na Universidade de Évora.
 
-Doutora Ana Lúcia Caeiro Ramos, Professora Coordenadora do Instituto Politécnico de Setúbal.
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Setúbal.
 
-Doutora Maria Isabel Bica de Carvalho Costa, Professora Coordenadora do Instituto Politécnico de Viseu.
+Doutora [nome], Professora Coordenadora do Instituto Politécnico de Viseu.
 
-Doutor António José Mota Casa Nova, Professor Coordenador do Instituto Politécnico de Portalegre.
+Doutor [nome], Professor Coordenador do Instituto Politécnico de Portalegre.
 
-Doutora Maria Augusta Gomes Alves Ferreira, Professora Coordenadora da Universidade do Algarve.»
+Doutora [nome], Professora Coordenadora da Universidade do Algarve.»
 
 09/09/2026. - O Administrador da Universidade de Évora, José Biléu Ventura.
 

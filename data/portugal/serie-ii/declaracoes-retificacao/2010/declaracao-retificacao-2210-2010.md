@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:3283790:por
 title: Declaração de Rectificação n.º 2210/2010
 short_title: null
-summary: Rectifica o Regulamento das Paisagens Protegidas Locais da Rocha da Pena e da Fonte Benémola
+summary: Rectifica o Regulamento das Paisagens Protegidas Locais da [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,17 +86,17 @@ validation:
 
 Declaração de rectificação n.º 2210/2010
 
-No Diário da República, 2.ª série, n.º 202, de 18 de Outubro de 2010, a p. 51 454, foi publicado o Regulamento das Paisagens Protegidas Locais da Rocha da Pena e da Fonte Benémola, no qual constam os anexos i e ii referente às cartas com os limites das áreas protegidas.
+No Diário da República, 2.ª série, n.º 202, de 18 de Outubro de 2010, a p. 51 454, foi publicado o Regulamento das Paisagens Protegidas Locais da [nome], no qual constam os anexos i e ii referente às cartas com os limites das áreas protegidas.
 
-Procede-se à publicação dos anexos i e ii do Regulamento das Paisagens Protegidas Locais da Rocha da Pena e da Fonte Benémola que por lapso não foram publicados e que fazem parte integrante do referido Regulamento.
+Procede-se à publicação dos anexos i e ii do Regulamento das Paisagens Protegidas Locais da [nome] que por lapso não foram publicados e que fazem parte integrante do referido Regulamento.
 
 22 de Outubro de 2010. - O Presidente da Câmara, Sebastião Francisco Seruca Emídio.
 
-## ANEXO I — Paisagem protegida local da Rocha da Pena
+## ANEXO I — Paisagem protegida local da [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/10/211000000/5419254192.pdf)
 
-## ANEXO II — Paisagem protegida local da Fonte Benémola
+## ANEXO II — Paisagem protegida local da Fonte [nome]
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2010/10/211000000/5419254192.pdf)
 

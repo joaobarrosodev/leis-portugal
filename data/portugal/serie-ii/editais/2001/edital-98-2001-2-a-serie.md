@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -156,18 +158,18 @@ b) Currículo profissional detalhado, assinado e datado.
 
 11 - O júri do concurso tem a seguinte constituição:
 
-Presidente - Dr.ª Maria de Jesus Rodrigues Caldeireiro, técnica superior de 2.ª classe estagiária da Escola Superior Agrária deste Instituto Politécnico.
+Presidente - Dr.ª [nome], técnica superior de 2.ª classe estagiária da Escola Superior Agrária deste Instituto Politécnico.
 
 Vogais efectivos:
 
-Dr.ª Clarisse do Céu Pais, operadora de sistemas de 1.ª classe da Escola Superior Agrária deste Instituto Politécnico.
+Dr.ª [nome], operadora de sistemas de 1.ª classe da Escola Superior Agrária deste Instituto Politécnico.
 
-Engenheira Maria Alzira Soares da Costa, técnica superior de 2.ª classe estagiária da Escola Superior Agrária deste Instituto Politécnico.
+Engenheira [nome], técnica superior de 2.ª classe estagiária da Escola Superior Agrária deste Instituto Politécnico.
 
 Vogais suplentes:
 
-Engenheiro Ângelo Daniel Saraiva Morais, técnico de 1.ª classe da Escola Superior Agrária deste Instituto Politécnico.
+Engenheiro [nome], técnico de 1.ª classe da Escola Superior Agrária deste Instituto Politécnico.
 
-Engenheira técnica Alzira Maria Afonso Parreiras, técnica de 2.ª classe da Escola Superior Agrária deste Instituto Politécnico.
+Engenheira técnica [nome], técnica de 2.ª classe da Escola Superior Agrária deste Instituto Politécnico.
 
 24 de Janeiro de 2001. - O Presidente, Dionísio Afonso Gonçalves.

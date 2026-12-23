@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 205/2013
 
-A história da Quinta da Companhia está intimamente associada à história do mosteiro beneditino de São Salvador de Paço de Sousa desde finais do século XVI, quando o Cardeal D. Henrique, administrador do cenóbio, cedeu à Companhia de Jesus a renda da mesa abacial, mas não a posse das instalações, o que obrigou os jesuítas a construir uma casa em terrenos adjacentes. Esta propriedade constitui o núcleo da atual Casa e Quinta da Companhia, adquirida por particulares a partir de finais de Oitocentos, e sucessivamente reformada entre os séculos XIX e XX.
+A história da Quinta da Companhia está intimamente associada à história do mosteiro beneditino de São Salvador de Paço de Sousa desde finais do século XVI, quando o [nome], administrador do cenóbio, cedeu à Companhia de Jesus a renda da mesa abacial, mas não a posse das instalações, o que obrigou os jesuítas a construir uma casa em terrenos adjacentes. Esta propriedade constitui o núcleo da atual Casa e Quinta da Companhia, adquirida por particulares a partir de finais de Oitocentos, e sucessivamente reformada entre os séculos XIX e XX.
 
 O conjunto edificado constitui um bom exemplar de arquitetura civil barroca e oitocentista de caráter erudito, com casa apalaçada cuja feição atual, incluindo os interiores de gosto neoclássico, resulta já das alterações efetuadas no século XIX. A Quinta, incluindo o monumental portal armoriado e a alameda de acesso, desenvolve-se em torna da casa, integrando diversos espaços ajardinados e mata com árvores centenárias. A capela conservou a depuração da traça maneirista original, constituindo juntamente com o antigo celeiro o testemunho mais autêntico das vivências jesuítas. Do seu recheio destaca-se o retábulo-mor de talha dourada, enquadrável no proto-barroco seiscentista, bem como o teto de caixotões, dourado e policromado.
 

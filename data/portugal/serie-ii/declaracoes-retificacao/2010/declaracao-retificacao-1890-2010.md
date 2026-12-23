@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -85,7 +87,7 @@ validation:
 
 Declaração de rectificação n.º 1890/2010
 
-Por ter saído com inexactidão, porque em falta o anexo do edital do mestrado em Educação de Adultos e Desenvolvimento Local, n.º 809/2010, inserto no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010, com a data de 29 de Julho de 2010, de João Benjamim Rodrigues Pereira, vice-presidente, substituto legal do presidente, rectifica-se que onde se lê «19.1 - Os professores Cooperantes e Supervisores de estágio que colaborem com regularidade com a ESEC beneficiam de uma redução de 5 % (cinco por cento) no valor global da propina.» deverá ler-se:
+Por ter saído com inexactidão, porque em falta o anexo do edital do mestrado em Educação de Adultos e Desenvolvimento Local, n.º 809/2010, inserto no Diário da República, 2.ª série, n.º 154, de 10 de Agosto de 2010, com a data de 29 de Julho de 2010, de [nome], vice-presidente, substituto legal do presidente, rectifica-se que onde se lê «19.1 - Os professores Cooperantes e Supervisores de estágio que colaborem com regularidade com a ESEC beneficiam de uma redução de 5 % (cinco por cento) no valor global da propina.» deverá ler-se:
 
 19.1 - Os professores cooperantes e supervisores de estágio que colaborem com regularidade com a ESEC beneficiam de uma redução de 5 % no valor global da propina.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -198,11 +200,11 @@ Aeroporto de Lisboa,
 
 P-1700-007 Lisboa
 
-Fax-210406661 e 218553628,
+Fax-[número] e [número],
 
 Telefones - 218553346 e 218553342,
 
-E-mail: lppt.com.nof@nav.pt
+E-mail: [número]
 
 3 - Em resposta às notificações referidas no número anterior, a NAV Portugal, E. P. E., indica as medidas a adoptar pelas entidades organizadoras de actividades pirotécnicas.
 
@@ -282,7 +284,7 @@ O presente regulamento entra em vigor no dia seguinte ao da sua publicação.
 
 ## ANEXO I — (a que se refere o n.º 1 do artigo 3.º e o n.º 3 do artigo 4.º)
 
-Freguesias e localidades situadas na área de protecção para o lançamento de artigos pirotécnicos no Aeroporto de Lisboa, Aeroporto do Porto, Aeroporto de Faro, Aeródromo Municipal de Cascais, Aeródromo Municipal de Évora, Aeródromo Municipal de Portimão, Aeroporto da Madeira, Aeroporto de Porto Santo, Aeroporto de Santa Maria, Aeroporto de Ponta Delgada, Aeroporto da Horta e Aeródromo das Flores
+Freguesias e localidades situadas na área de protecção para o lançamento de artigos pirotécnicos no Aeroporto de Lisboa, Aeroporto do Porto, Aeroporto de Faro, Aeródromo Municipal de Cascais, Aeródromo Municipal de Évora, Aeródromo Municipal de Portimão, Aeroporto da Madeira, Aeroporto de Porto Santo, Aeroporto de Santa Maria, Aeroporto de Ponta Delgada, Aeroporto da [nome]
 
 1 - Aeroporto de Lisboa
 

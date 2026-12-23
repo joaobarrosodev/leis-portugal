@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Considerando que:
 
 No âmbito dos mecanismos de transição previstos na [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663),de 27 de Fevereiro, a Freguesia de Pampilhosa da Serra procedeu à redenominação da carreira de integração do seu funcionário, notificando -o em conformidade;
 
-O funcionário Leonel Barata Brás Duarte, de Setembro de 2005 a Maio de 2008 esteve posicionado na carreira de Auxiliar e Assistente Administrativo. Em Junho de 2008, ingressou no quadro desta Freguesia na categoria de Auxiliar Técnico de Educação, exercendo funções administrativas, havendo por isso transitado para a categoria de Assistente Operacional da carreira geral de Assistente Operacional, por força do disposto na alínea b) do n.º 1 do artigo. 100.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, bem como do artigo 7.º, do Decreto -Lei n.º 121/2008, de 11 de Julho e do Mapa VI que lhe é anexo.
+O funcionário [nome], de Setembro de 2005 a Maio de 2008 esteve posicionado na carreira de Auxiliar e Assistente Administrativo. Em Junho de 2008, ingressou no quadro desta Freguesia na categoria de Auxiliar Técnico de Educação, exercendo funções administrativas, havendo por isso transitado para a categoria de Assistente Operacional da carreira geral de Assistente Operacional, por força do disposto na alínea b) do n.º 1 do artigo. 100.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, bem como do artigo 7.º, do Decreto -Lei n.º 121/2008, de 11 de Julho e do Mapa VI que lhe é anexo.
 
 Contudo, sentindo-se numa carreira desadequada com essa decisão de transição, o mesmo trabalhador veio alegar que exerce predominantemente funções de carácter administrativo, o que, em seu entender, deveria determinar a sua integração na categoria de assistente técnico da carreira geral de assistente técnico.
 

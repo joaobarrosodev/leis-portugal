@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1365/2004. - Por deliberação do conselho de administração deste Hospital de 27 de Outubro de 2004:
 
-Dr. Luís Manuel Rodrigo Gonçalves, chefe de serviço de oftalmologia do quadro de pessoal deste Hospital - nomeado director de serviço de oftalmologia, ao abrigo do disposto no n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e nos artigos 29.º e seguintes do regulamento interno deste Hospital, com efeitos a partir de 1 de Novembro de 2004, inclusive.
+Dr. [nome], chefe de serviço de oftalmologia do quadro de pessoal deste Hospital - nomeado director de serviço de oftalmologia, ao abrigo do disposto no n.º 2 do artigo 41.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e nos artigos 29.º e seguintes do regulamento interno deste Hospital, com efeitos a partir de 1 de Novembro de 2004, inclusive.
 
 2 de Novembro de 2004. - Pelo Conselho de Administração, a Administradora, Cristina Carvalho.

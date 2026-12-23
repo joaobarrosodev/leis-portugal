@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -1477,7 +1479,7 @@ Morada: Edifício D. Afonso Henriques, Avenida de São Gonçalo, n.º 682, 4810-
 
 Telecópia: 253 520 779
 
-Telefone: 253 520 770
+Telefone: [número]
 
 E-mail: geral@aguasdoave.pt
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,22 +86,22 @@ validation:
 
 Deliberação n.º 564/2003. - Por deliberação de 9 de Janeiro de 2003 do conselho de administração:
 
-Sandra Cristina Severino Mesquita Ferreira, enfermeira do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2003.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2003.
 
-Ana Helena Gomes Ventura Santos Martins, enfermeira graduada do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2003.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 1 de Janeiro de 2003.
 
 Por deliberação de 13 de Fevereiro de 2003 do conselho de administração:
 
-Fernanda Maria Mendonça Azevedo Silva, enfermeira-chefe do quadro de pessoal deste Centro - autorizada a prorrogação do horário
+[nome], enfermeira-chefe do quadro de pessoal deste Centro - autorizada a prorrogação do horário
 
 acrescido, quarenta e duas horas semanais, a partir de 15 de Janeiro de 2003.
 
 Por deliberação de 27 de Fevereiro de 2003 do conselho de administração:
 
-Alexandra Sofia Conceição Martins, enfermeira graduada do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 3 de Março de 2003.
+[nome], enfermeira graduada do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 3 de Março de 2003.
 
-Maria Elisabete Pires Gaspar, enfermeira do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 3 de Março de 2003.
+[nome], enfermeira do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 3 de Março de 2003.
 
-Nuno Miguel Pombo Rodrigues Lopes, enfermeiro graduado do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 3 de Março de 2003.
+[nome], enfermeiro graduado do quadro de pessoal deste Centro - autorizada a prorrogação do horário acrescido, quarenta e duas horas semanais, a partir de 3 de Março de 2003.
 
 25 de Março de 2003. - A Administradora Executiva, Teresa Delgado.

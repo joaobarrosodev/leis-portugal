@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -98,7 +100,7 @@ I - Disposições Gerais:
 
 2) O prazo para o envio dos requerimentos eletrónicos inicia-se no dia 4 de junho de 2025 e termina às 17 horas (hora de Portugal Continental) do dia 11 de junho de 2025.
 
-3) O prazo do envio dos requerimentos de desistência termina no dia 12 de junho de 2025, devendo os mesmos ser apresentados através do e-mail Movmagistrados@Pgr.pt.
+3) O prazo do envio dos requerimentos de desistência termina no dia 12 de junho de 2025, devendo os mesmos ser apresentados através do e-mail [número].
 
 4) A antiguidade dos magistrados do Ministério Público, para efeitos de movimento, conta-se desde a data de ingresso no Centro de Estudos Judiciários (artigo 195.º, n.º 1, do EMP) e é a prevista na lista elaborada, anualmente, pelo CSMP, nos termos do artigo 199.º do Estatuto do Ministério Público e reformulada nos termos do disposto no artigo 285.º n.º 3 do mesmo diploma legal e artigo 8.º, n.º 3, do RMMMP.
 
@@ -422,7 +424,7 @@ IX - Impedimentos e fatores pessoais:
 
 1) Os impedimentos previstos no artigo 109.º e os fatores de ordem pessoal e familiares previstos, nomeadamente, no artigo 153.º, n.º 1, ambos do Estatuto do Ministério Público, devem ser assinalados, de forma sucinta, nos quadros próprios do requerimento eletrónico.
 
-2) O envio dos documentos comprovativos dos referidos fatores de ordem pessoal e familiares referidos em 1) deverá ser efetuado para o e-mail Movmagistrados@Pgr.pt
+2) O envio dos documentos comprovativos dos referidos fatores de ordem pessoal e familiares referidos em 1) deverá ser efetuado para o e-mail [número]
 
 3) Os magistrados do Ministério Público que requeiram o seu destacamento, por fatores de ordem pessoal e familiares, terão que concorrer a título de efetivo para os lugares onde pretendem ser destacados ou lugares até 50 km daqueles, caso contrário o requerido poderá não ser atendido pelo CSMP.
 

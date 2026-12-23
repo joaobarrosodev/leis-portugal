@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,27 +92,27 @@ validation:
 
 Por ter saído com inexatidão o [Aviso (extrato) n.º 13287/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso-extrato/13287-2026-1128499222), publicado no Diário da República, 2.ª série, n.º 105, de 1 de junho de 2026, retifica-se que onde se lê:
 
-«[...] Presidente - Patrícia Alexandra de Sousa Castanheira Dinis, docente do grupo 550.
+«[...] Presidente - [nome], docente do grupo 550.
 
-1.º Vogal efetivo - Elsa Teodora dos Santos Francisco, docente do grupo 550 que substituirá o Presidente nas suas ausências e impedimentos;
+1.º Vogal efetivo - [nome], docente do grupo 550 que substituirá o Presidente nas suas ausências e impedimentos;
 
-2.º Vogal efetivo - Paula Cristina Basílio dos Santos, docente do grupo 550;
+2.º Vogal efetivo - [nome], docente do grupo 550;
 
-1.º Vogal suplente - Marta Isabel Chainho Gonçalves, adjunta da direção;
+1.º Vogal suplente - [nome], adjunta da direção;
 
-2.º Vogal suplente - Liliana dos Prazeres dos Santos Silva, adjunta da direção»
+2.º Vogal suplente - [nome], adjunta da direção»
 
 deve ler-se:
 
-«[...] Presidente - Patrícia Alexandra de Sousa Castanheira Dinis, docente do grupo 550.
+«[...] Presidente - [nome], docente do grupo 550.
 
-1.º vogal efetivo - Elsa Maria de Matos Candeias, docente do grupo 550, que substituirá o presidente nas suas ausências e impedimentos;
+1.º vogal efetivo - [nome], docente do grupo 550, que substituirá o presidente nas suas ausências e impedimentos;
 
-2.º vogal efetivo - Paula Cristina Poço dos Santos, docente do grupo 550;
+2.º vogal efetivo - [nome], docente do grupo 550;
 
-1.º vogal suplente - Marta Isabel Chainho Gonçalves, adjunta da direção;
+1.º vogal suplente - [nome], adjunta da direção;
 
-2.º vogal suplente - Liliana dos Prazeres dos Santos Silva, adjunta da direção».
+2.º vogal suplente - [nome], adjunta da direção».
 
 6 de julho de 2026. - A Diretora, Maria Alice Guilherme Faria Simões.
 

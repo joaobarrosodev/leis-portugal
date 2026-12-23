@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -563,7 +565,7 @@ Descrição:
 
 Placa em alumínio extra-duro, espessura de 2 cm, lacado, com baixo relevo e pintado, aplicado em suporte isolado ou diretamente sobre superfícies;
 
-Tipografia Oficial ALMADA/CMA: NEUE PLAK TEXT BOLD E NEUE PLAK TEXT LIGHT BY MONOTYPE;
+Tipografia Oficial ALMADA/CMA: [nome];
 
 Fixação com parafuso cinza/metalizado, com cabeça oval (de acordo com a superfície a perfurar), até 5 mm.
 

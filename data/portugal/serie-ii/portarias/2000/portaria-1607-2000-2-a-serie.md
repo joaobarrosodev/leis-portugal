@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ Assim:
 
 Manda o Governo, pelo Secretário de Estado do Tesouro e das Finanças, o seguinte:
 
-1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Câmara Municipal de Setúbal da parcela de terreno com a área de 224 m2, que faz parte do prédio onde se encontra implantada a Escola Secundária do Bocage, daquela cidade, o qual está inscrito na matriz predial urbana, em nome do Estado, sob o artigo 1064, da freguesia de São Julião, concelho de Setúbal e registado na Conservatória do Registo Predial, a seu favor, com a inscrição n.º 33 556, a fl. 130 v.º do livro G-49, e a descrição n.º 18 717, a fl. 138 v.º do livro B-63.
+1.º Autorizar, nos termos do artigo 1.º do [Decreto-Lei n.º 97/70](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1970-228665), de 13 de Março, a cessão, a título definitivo, à Câmara Municipal de Setúbal da parcela de terreno com a área de 224 m2, que faz parte do prédio onde se encontra implantada a Escola Secundária do Bocage, daquela cidade, o qual está inscrito na matriz predial urbana, em nome do Estado, sob o artigo [número], da freguesia de São Julião, concelho de Setúbal e registado na Conservatória do Registo Predial, a seu favor, com a inscrição n.º 33 556, a fl. 130 v.º do livro G-49, e a descrição n.º 18 717, a fl. 138 v.º do livro B-63.
 
 2.º Reconhecer o interesse público da cessão, uma vez que a parcela em causa se destina à construção da via rápida Brancanes-Cascalheira (1.º troço - 2.ª fase).
 

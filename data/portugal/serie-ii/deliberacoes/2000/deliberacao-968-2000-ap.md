@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 968/2000 - AP. - Por deliberação do conselho de administração de 11 de Fevereiro de 2000:
 
-Alice Maria Tarrafa Torres Fonseca, assistente de cirurgia geral, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Março de 2000.
+[nome], assistente de cirurgia geral, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Março de 2000.
 
-Raquel Maria Pereira Pinto de Oliveira Dias, assistente de cirurgia geral, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Março de 2000.
+[nome], assistente de cirurgia geral, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Março de 2000.
 
 Por deliberação do conselho de administração de 3 de Março de 2000:
 
-Maria Manuela Lourenço Lopes, assistente de pneumologia, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Março de 2000.
+[nome], assistente de pneumologia, com o regime de trabalho de dedicação exclusiva de 35 horas - autorizada a praticar o regime de trabalho de dedicação exclusiva de 42 horas, com efeitos a 1 de Março de 2000.
 
 (Não carecem de visto do Tribunal de Contas.)
 

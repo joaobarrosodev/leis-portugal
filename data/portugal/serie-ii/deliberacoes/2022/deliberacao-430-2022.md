@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:181568400:por
 title: Deliberação n.º 430/2022
 short_title: null
-summary: Nomeação em regime de substituição do licenciado João Miguel Pinheiro de Almeida Costa no cargo de coordenador da
-  Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho
+summary: Nomeação em regime de substituição do licenciado [nome] no cargo de coordenador da Unidade de Regime Jurídico de
+  Emprego e das Relações Coletivas de Trabalho
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,7 +107,7 @@ Com a vacatura do cargo de Coordenador da Unidade de Regime Jurídico e das Rela
 
 Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P., na reunião de 24 de março, deliberou:
 
-1 - Nomear em regime de substituição o licenciado João Miguel Pinheiro de Almeida Costa no cargo de Coordenador da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
+1 - Nomear em regime de substituição o licenciado [nome] no cargo de Coordenador da Unidade de Regime Jurídico de Emprego e das Relações Coletivas de Trabalho da Administração Central do Sistema de Saúde, I. P., que possui experiência profissional e formação relacionadas com a atividade a desenvolver, evidenciadas na nota curricular em anexo.
 
 2 - A presente nomeação produz efeitos a 25 de março de 2022.
 
@@ -113,32 +115,6 @@ Assim, o Conselho Diretivo da Administração Central do Sistema de Saúde, I. P
 
 ## ANEXO — Nota curricular
 
-I - Dados pessoais:
-
-Nome: João Miguel Pinheiro de Almeida Costa.
-
-Data de nascimento: [data].
-
-II - Habilitações académicas:
-
-Licenciado em Direito (2010), pela Faculdade de Direito da Universidade de Lisboa.
-
-Pós-graduação em Direito e Segurança (2012), pela NOVA School of Law (correspondente à parte letiva do Mestrado em Direito e Segurança) e frequenta atualmente o Mestrado em Administração Pública, do ISCTE-IUL.
-
-III - Percurso profissional:
-
-Desde setembro de 2019, inspetor (da carreira especial de inspeção) da Inspeção-Geral do Ministério do Trabalho, Solidariedade e Segurança Social.
-
-De setembro de 2018 a setembro 2019, técnico superior (jurista) na Direção-Geral da Administração e Emprego Público (DGAEP).
-
-Entre 2015 e 2018, técnico superior (jurista) do Alto Comissariado para as Migrações, IP, no Gabinete de Recursos Humanos.
-
-De 2004 e 2015, assistente técnico na Administração Regional de Saúde de Lisboa e Vale do Tejo, IP (ARSLVT, IP), designadamente na conferência de faturação de Meios Auxiliares de Diagnóstico e de farmácias da Região de Lisboa e Vale do Tejo (entre 2004 e 2007), assessoria jurídica no Gabinete de Recursos Humanos da ARSLVT, IP (entre 2007 e 2009), assessoria jurídica em recursos humanos, nomeadamente em Direito do Trabalho, Direito do Trabalho da Função Pública, Direito Administrativo, Segurança Social, em apoio à direção nos Agrupamentos de Centros de Saúde (ACES) da Grande Lisboa III - Lisboa Central (entre 2009 e 20012), e no ACES de Lisboa Ocidental e Oeiras (entre 2012 e 2015).
-
-IV - Atividades profissionais a destacar:
-
-Representante do Ministério das Finanças e da Administração Pública em processos de negociação e contratação coletiva, nas áreas da Saúde, da Administração Interna e da Agricultura.
-
-Membro efetivo, na qualidade de representante do Ministério das Finanças na Comissão de Avaliação Bipartida do Ministério da Ciência, Tecnologia e Ensino Superior (PREVPAP).
+[…]
 
 315160595

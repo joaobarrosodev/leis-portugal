@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,18 +95,18 @@ validation:
 
 Por ter saído com inexatidão na [Declaração de Retificação n.º 551/2023](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/551-2023-216323663), publicada no Diário da República, 2.ª série, n.º 147, de 31 de julho de 2023, a p. 49, retifica-se que onde se lê:
 
-«9353610 João Pedro Fernandes Jorge (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de março de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante do abate ao quadro permanente do 9303907 Cabo L Cláudio Daniel Petinga Nobre. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9803610 Cabo L Marco António dos Santos Pereira Miguel.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 31 de março de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com a alínea b) do n.º 1 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, nessa data, resultante do abate ao quadro permanente do [número] Cabo L [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo L [nome].»
 
 deve ler-se:
 
-«9353610 João Pedro Fernandes Jorge (no quadro)
+«[número] [nome] (no quadro)
 
-que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de abril de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, em 31 de março de 2023, resultante do abate ao quadro permanente do 9303907 Cabo L Cláudio Daniel Petinga Nobre. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do 9803610 Cabo L Marco António dos Santos Pereira Miguel.»
+que satisfaz as condições gerais e especiais de promoção fixadas, respetivamente, nos artigos 58.º e 251.º do mencionado Estatuto, a contar de 30 de abril de 2023, data a partir da qual lhe conta a respetiva antiguidade, de acordo com o n.º 2 do artigo 176.º e para efeitos do n.º 2 do artigo 72.º, ambos daquele Estatuto, em consequência da vacatura ocorrida, em 31 de março de 2023, resultante do abate ao quadro permanente do [número] Cabo L [nome]. Esta praça, uma vez promovida, deverá ser colocada na lista de antiguidade do seu posto e classe à esquerda do [número] Cabo L [nome].»
 
 Com a delegação de competência conferida no ponto 16), da alínea a), do n.º 1, do [Despacho n.º 4513/2023](https://diariodarepublica.pt/dr/detalhe/despacho/4513-2023-211748607), de 21 de março, do Diretor de Pessoal, publicado no Diário da República, 2.ª série n.º 74, de 14 de abril de 2023.
 
-1 de agosto de 2023. - O Chefe da Repartição de Situações e Efetivos, Adelino Manuel Costa Cabral, Capitão-de-Mar-e-Guerra.
+1 de agosto de 2023. - O Chefe da Repartição de Situações e Efetivos, [nome], Capitão-de-Mar-e-Guerra.
 
 316745117

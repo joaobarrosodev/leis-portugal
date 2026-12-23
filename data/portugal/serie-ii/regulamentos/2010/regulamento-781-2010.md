@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -282,17 +284,17 @@ h) Não reunir, cumulativamente, os requisitos previstos no artigo 7.º do prese
 
 1 - O júri será composto pelos seguintes elementos:
 
-Presidente de Júri: Vice - Presidente da Câmara Municipal de Vila do Bispo - Dra. Rute Silva;
+Presidente de Júri: Vice - Presidente da Câmara Municipal de Vila do Bispo - Dra. [nome];
 
-1.º Vogal efectivo: Chefe da Divisão da Área Social e Educação, Dra. Carma Saraiva;
+1.º Vogal efectivo: Chefe da Divisão da Área Social e Educação, Dra. [nome];
 
-2.º Vogal efectivo: técnica superior da área de Sociologia, Dra. Carla Barão;
+2.º Vogal efectivo: técnica superior da área de Sociologia, Dra. [nome];
 
 Suplentes:
 
 1.º Vogal suplente: Vereadora, Dra. Anabela Martins;
 
-2.º Vogal suplente: técnica superior Jurista; Dra. Vanda Santos.
+2.º Vogal suplente: técnica superior Jurista; Dra. [nome].
 
 2 - Ao júri compete realizar todas as operações do processo, designadamente a selecção das candidaturas, a apreciação das reclamações apresentadas, a realização do sorteio, etc.
 

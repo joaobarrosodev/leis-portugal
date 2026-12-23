@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,8 +90,8 @@ validation:
 
 Delegação de competências
 
-Nos termos do n.º 2 do artigo 34.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Leiria, homologados pelo Despacho n.º 5/97, publicado no Diário da República, 2.ª série, n.º 66, de 19 de Março de 1997, com a alteração homologada pelo Despacho n.º 22741/2001, publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho Directivo da Escola Superior de Tecnologia e Gestão de Leiria, reunido em 5 de Dezembro de 2008, deliberou, por unanimidade, delegar no actual Vice-Presidente deste Conselho, Professor Doutor Paulo Alexandre Lopes Fernandes, a competência para aplicação do regime de prescrições previsto no artigo 40.º do Regulamento Geral da Formação Graduada e Pós-Graduada no Instituto Politécnico e Regimes Aplicáveis a Estudantes em Situações Especiais, na redacção última do [Despacho n.º 23771/2008](https://diariodarepublica.pt/dr/detalhe/despacho/23771-2008-2592455), publicado no Diário da República, n.º 182, de 19 de Setembro.
+Nos termos do n.º 2 do artigo 34.º dos Estatutos da Escola Superior de Tecnologia e Gestão de Leiria, homologados pelo Despacho n.º 5/97, publicado no Diário da República, 2.ª série, n.º 66, de 19 de Março de 1997, com a alteração homologada pelo Despacho n.º 22741/2001, publicado no Diário da República, 2.ª série, n.º 259, de 8 de Novembro de 2001, e dos artigos 35.º a 41.º do Código do Procedimento Administrativo, o Conselho Directivo da Escola Superior de Tecnologia e Gestão de Leiria, reunido em 5 de Dezembro de 2008, deliberou, por unanimidade, delegar no actual Vice-Presidente deste Conselho, Professor Doutor [nome], a competência para aplicação do regime de prescrições previsto no artigo 40.º do Regulamento Geral da Formação Graduada e Pós-Graduada no Instituto Politécnico e Regimes Aplicáveis a Estudantes em Situações Especiais, na redacção última do [Despacho n.º 23771/2008](https://diariodarepublica.pt/dr/detalhe/despacho/23771-2008-2592455), publicado no Diário da República, n.º 182, de 19 de Setembro.
 
 O presente despacho produz efeitos com a sua publicação no Diário da República, considerando-se ratificados todos os actos praticados pelo Vice-Presidente do Conselho Directivo na matéria delegada, desde 5 de Dezembro de 2008.
 
-5 de Dezembro de 2008. - O Conselho Directivo: Carlos Fernando Couceiro de Sousa Neves, presidente - Alzira Maria Ascensão Marques, vice-presidente - Maria Dulce Rosário Correia, representante do pessoal não docente - Nélson Rodrigo de Jesus Ribeiro de Matos Ferreira, representante dos estudantes.
+5 de Dezembro de 2008. - O Conselho Directivo: Carlos Fernando Couceiro de Sousa Neves, presidente - Alzira Maria Ascensão Marques, vice-presidente - [nome], representante do pessoal não docente - [nome], representante dos estudantes.

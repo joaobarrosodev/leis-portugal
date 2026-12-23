@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:940847888:por
 title: Deliberação n.º 1324/2025
 short_title: null
-summary: Designa Eugénia Maria Lucas Ribeiro para exercer funções de consultora na estrutura de missão Programa Temático Inovação
-  e Transição Digital ― COMPETE 2030.
+summary: Designa [nome] para exercer funções de consultora na estrutura de missão Programa Temático Inovação e Transição Digital
+  ― COMPETE 2030.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -107,7 +109,7 @@ Considerando ainda que o Mapa II da [Resolução do Conselho de Ministros n.º 1
 
 Nestes termos e em conformidade com o disposto no artigo 14.º e no n.º 4 do artigo 13.º, ambos do [Decreto-Lei n.º 5/2023](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2023-206478423), de 25 de janeiro, na redação atual, na alínea d) do n.º 17 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, na sua redação atual, e na alínea a) do n.º 1 do artigo 9.º da Lei Geral do Trabalho em Funções Públicas (LTFP), em cumprimento dos limites definidos nos n.os16 e 19 da [Resolução do Conselho de Ministros n.º 14/2023](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/14-2023-207272802), de 10 de fevereiro, alterada pela [Resolução do Conselho de Ministros n.º 83/2024](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2024-870515826), de 2 de julho, é designada em regime de comissão de serviço, como consultora do COMPETE 2030, por evidenciar a experiência profissional, competência técnica, aptidão e formação adequada para o perfil pretendido, pelo período de 2 anos eventualmente renováveis por períodos de igual duração e até ao encerramento do programa, conforme nota curricular em anexo:
 
-Eugénia Maria Lucas Ribeiro, na área jurídica, com o nível remuneratório 58 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 1 de maio de 2025.
+[nome], na área jurídica, com o nível remuneratório 58 da Tabela Remuneratória Única (TRU), aprovada pela [Portaria n.º 1553-C/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1553-c-2008-243732), de 31 de dezembro, na sua versão atualizada, com efeitos a partir de 1 de maio de 2025.
 
 A presente deliberação deve ser objeto de divulgação no Diário da República.
 
@@ -115,42 +117,8 @@ Deliberada pela Comissão Diretiva, em reunião datada de 24 de abril de 2025,
 
 4 de outubro de 2025. - A Presidente da Comissão Diretiva, Maria Alexandra dos Santos Vilela.
 
-## ANEXO — Nota curricular de Eugénia Maria Lucas Ribeiro
+## ANEXO — Nota curricular de [nome]
 
-1 - Dados pessoais
-
-Nome: Eugénia Maria Lucas Ribeiro;
-
-Data de Nascimento: [data].
-
-2 - Habilitações académicas e profissionais
-
-2024 - Frequência de Pós-graduação em Justiça Administrativa, CEDIPRE, Centro de Estudos de Direito Público e Regulação, Faculdade de Direito da Universidade de Coimbra;
-
-2009 - Pós-graduação em Direito do Emprego Público, CEDIPRE, Centro de Estudos de Direito Público e Regulação, Faculdade de Direito da Universidade de Coimbra;
-
-2006 - Pós-graduação em Administração Pública-Gestão Pública, Universidade do Minho;
-
-2004 - Pós-graduação em Ciências Jurídico-Administrativas, IX Curso, Faculdade de Direito da Universidade de Lisboa;
-
-2000 - Pós-graduação em Direito da Medicina (4.º curso), Faculdade de Direito da Universidade de Coimbra; 1997 - Licenciatura em Direito, Faculdade de Direito da Universidade de Lisboa.
-
-3 - Atividade Profissional
-
-Desde 1.03.2025 - Técnica Superior na Unidade Jurídica, Contencioso e Regulamentação do PITD - COMPETE 20230;
-
-De 1.08.2023 a 28.02.2025 - Coordenadora de Equipa de Projeto da Unidade Jurídica do PITD - COMPETE 2030;
-
-De 23.09.2022 a 31.07.2023 - Técnica Superior, Jurista, Programa Operacional Competitividade e Internacionalização (POCI/COMPETE 2020)/Programa Temático Inovação e Transição Digital (PITD/COMPETE 2030);
-
-De 25.10.2019 a 22.09.2022 - Chefe de Gabinete do Presidente do Instituto Politécnico de Leiria;
-
-De 05.04.2004 a 24.10.2019 - Administradora do Instituto Politécnico de Leiria;
-
-De 19.07.1999 a 04.04.2004 - Técnica Superior, Jurista, Instituto Politécnico de Leiria;
-
-De 12.1998 a 18.07.1999 - Colaboradora no Gabinete de Reconversão do Casal Ventoso, Câmara Municipal de Lisboa;
-
-De 1998-1999 - Tradutora, da língua inglesa, nas áreas Jurídica e de Ciências Sociais, regime freelance.
+[…]
 
 319650125

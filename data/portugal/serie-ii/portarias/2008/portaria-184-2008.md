@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2305756:por
 title: Portaria n.º 184/2008
 short_title: null
-summary: Promoção ao posto de Tenente-Coronel do Major de Infantaria nº 1876006 - Paulo António Pereira Soares (GNR)
+summary: Promoção ao posto de Tenente-Coronel do Major de Infantaria nº [número] - [nome] (GNR)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,8 +84,8 @@ validation:
 
 # Portaria n.º 184/2008
 
-Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo Decreto-Lei número 265/93 de 31 de Julho, promover por antiguidade ao posto de Tenente-Coronel, em conformidade com o previsto na alínea e) do artigo 198º do mesmo Estatuto, o Major de Infantaria (1876006) - Paulo António Pereira Soares (Adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116º e 204º do mencionado Estatuto, a contar de 10 de Abril de 2007, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 125º do EMGNR, mantendo-se na situação de adido ao quadro ao abrigo do número 1 do artigo 105º, não ocupando vaga nos termos do número 11 da alínea c) do artigo 97º, ambos do EMGNR, aplicável por força do disposto na alínea b) do número 1 do artigo 9º, artigo 11º e número 3 do artigo 12º do Dec-Lei 230/93 de 26 de Junho.
+Manda o Governo da República Portuguesa, pelo Ministro da Administração Interna, ao abrigo da alínea b) do artigo 212º do Estatuto dos Militares da Guarda Nacional Republicana (EMGNR), aprovado pelo Decreto-Lei número 265/93 de 31 de Julho, promover por antiguidade ao posto de Tenente-Coronel, em conformidade com o previsto na alínea e) do artigo 198º do mesmo Estatuto, o Major de Infantaria ([número]) - [nome] (Adido ao quadro), que satisfaz as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 116º e 204º do mencionado Estatuto, a contar de 10 de Abril de 2007, data a partir da qual conta a respectiva antiguidade e lhe são devidos os vencimentos do novo posto, de acordo com a alínea b) do número 1 do artigo 125º do EMGNR, mantendo-se na situação de adido ao quadro ao abrigo do número 1 do artigo 105º, não ocupando vaga nos termos do número 11 da alínea c) do artigo 97º, ambos do EMGNR, aplicável por força do disposto na alínea b) do número 1 do artigo 9º, artigo 11º e número 3 do artigo 12º do Dec-Lei 230/93 de 26 de Junho.
 
-Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do Tenente-Coronel de Infantaria (1870186) - João Jorge dos Santos Pereira.
+Este oficial, uma vez promovido, deverá ser colocado na lista de antiguidade do seu posto e quadro à esquerda do Tenente-Coronel de Infantaria ([número]) - [nome].
 
 28 de Dezembro de 2007. - O Ministro da Administração Interna, Rui Carlos Pereira.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 968/2001 - AP. - Por deliberação do conselho de administração do Hospital de Santa Marta de 10 de Abril de 2001:
 
-Ana Cristina Mergulhão de Brito Rebelo, técnica de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido (quarenta e duas horas semanais), pelo período de seis meses, a partir de 12 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica de farmácia do quadro do Hospital de Santa Marta - autorizada a prorrogação do regime de horário acrescido (quarenta e duas horas semanais), pelo período de seis meses, a partir de 12 de Março de 2001. (Não carece de fiscalização prévia do Tribunal de Contas.)
 
 18 de Abril de 2001. - A Administradora-Delegada, Isabel Pinto Monteiro.

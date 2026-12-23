@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:3228887:por
 title: Declaração n.º 351/2008
 short_title: null
-summary: Existência de processo disciplinar pendente e dedução de acusação, soldado reformado n.º 1850501 - Gil António Rodrigues
-  de Carvalho, adstrito à CCS da Brigada n.º 4
+summary: Existência de processo disciplinar pendente e dedução de acusação, soldado reformado n.º [número] - [nome], adstrito
+  à CCS da Brigada n.º 4
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 351/2008
 
-Nos termos do n.º s 4 e 5 do artigo 98.º, da [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro (Diploma que aprova o Regulamento de Disciplina da Guarda Nacional Republicana), faz-se saber a Gil António Rodrigues Carvalho, Soldado Reformado n.º 1850501, da GNR, que se encontra pendente contra si Processo Disciplinar e que foi deduzida Acusação em 08 de Setembro de 2008.
+Nos termos do n.º s 4 e 5 do artigo 98.º, da [Lei n.º 145/99](https://diariodarepublica.pt/dr/detalhe/lei/145-1999-581620), de 1 de Setembro (Diploma que aprova o Regulamento de Disciplina da Guarda Nacional Republicana), faz-se saber a [nome], Soldado Reformado n.º 1850501, da GNR, que se encontra pendente contra si Processo Disciplinar e que foi deduzida Acusação em 08 de Setembro de 2008.
 
 Assim, deve apresentar a sua defesa no prazo de 45 (quarenta e cinco) dias a contar da publicação do presente aviso, de acordo com o n.º 2 do artigo 99.º do diploma supracitado.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -278,7 +280,7 @@ c) Ocupação da via pública em espaços administrados pela freguesia;
 
 d) Utilização de instalações;
 
-e) Mercados Municipais e de Levante de Seixal, Torre da Marinha, Pinhal de Frades, Aldeia de Paio Pires e Casal do Marco;
+e) Mercados Municipais e de Levante de Seixal, Torre da Marinha, Pinhal de Frades, [nome];
 
 f) Cemitérios Paroquiais de Arrentela e Aldeia de Paio Pires e Cemitério Municipal do Seixal;
 

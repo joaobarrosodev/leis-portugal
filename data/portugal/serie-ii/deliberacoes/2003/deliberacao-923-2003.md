@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ validation:
 
 Deliberação n.º 923/2003. - Por deliberação do conselho de administração deste Centro de 24 de Abril de 2003:
 
-Fernando Eugénio Santos Gomes, chefe de serviço de anestesiologia do quadro de pessoal do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A. - nomeado, em comissão de serviço, director do serviço de anestesiologia, nos termos do artigo 40.º e seguintes do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e no enquadramento legal definido no n.º 2 do artigo 17.º do [Decreto-Lei n.º 276/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2002-438213), de 9 de Dezembro, com efeitos a partir de 24 de Abril de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], chefe de serviço de anestesiologia do quadro de pessoal do Instituto Português de Oncologia Francisco Gentil - Centro Regional de Oncologia de Coimbra, S. A. - nomeado, em comissão de serviço, director do serviço de anestesiologia, nos termos do artigo 40.º e seguintes do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 6 de Março, e no enquadramento legal definido no n.º 2 do artigo 17.º do [Decreto-Lei n.º 276/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2002-438213), de 9 de Dezembro, com efeitos a partir de 24 de Abril de 2003. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 27 de Maio de 2003. - O Administrador Hospitalar, Carlos Gante.

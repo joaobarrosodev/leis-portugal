@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -89,29 +91,29 @@ validation:
 
 Por portaria de 03 de Outubro de 2011 de S. Ex.ª o Chefe do Estado-Maior do Exército, após Despacho de 03 de Outubro de 2011 de S. Ex.ª o Secretário de Estado Adjunto e da Defesa Nacional exarado sobre Oficio da DGPRM, ingressaram no Quadro Permanente da Arma de artilharia no posto de alferes, nos termos do artigo 213.º e da alínea c) do n.º 1 do artigo 68.º ambos do EMFAR, os seguintes militares:
 
-Aspirante, 19228005, Jorge Emanuel Alves do Nascimento, 14,68
+Aspirante, [número], [nome], 14,68
 
-Aspirante, 12974404, Carina Sofia Rodrigues Carvalho, 13,67
+Aspirante, [número], [nome], 13,67
 
-Aspirante, 18714505, Fábio Samuel Espiguinha Marmelo, 13,46
+Aspirante, [número], [nome], 13,46
 
-Aspirante, 08763504, Ruben Alexandre Filipe da Silva Branco, 13,25
+Aspirante, [número], [nome], 13,25
 
-Aspirante, 19958502, Marco Alexandre Santos Leite, 13,04
+Aspirante, [número], [nome], 13,04
 
-Aspirante, 12036704, Mário Jorge Pinheiro Carrasco, 12,89
+Aspirante, [número], [nome], 12,89
 
-Aspirante, 03639803, Hugo Miguel Martins Castro, 12,88
+Aspirante, [número], [nome], 12,88
 
-Aspirante, 18470104, Jaime Augusto Vidigal da Silva Balão Emerenciano, 12,84
+Aspirante, [número], [nome], 12,84
 
-Aspirante, 06744304, João Pedro Damas Alves, 12,81
+Aspirante, [número], [nome], 12,81
 
-Aspirante, 07817404, Helder Manuel Godinho da Silveira Santiago, 12,67
+Aspirante, [número], [nome], 12,67
 
-Aspirante, 10942806, Gabriel Filipe Sargento dos Santos, 12,65
+Aspirante, [número], [nome], 12,65
 
-Aspirante, 11288805, Ivo Pinto Teixeira Pires, 12,63
+Aspirante, [número], [nome], 12,63
 
 Estes oficiais contam a antiguidade no novo posto desde 01 de Outubro de 2011, data a partir da qual lhes são devidos os respectivos vencimentos, ficando integrados na primeira posição da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de Outubro.
 

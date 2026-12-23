@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,6 +90,6 @@ validation:
 
 Deliberação n.º 1184/2005. - Por deliberação do conselho de administração do Centro Hospitalar da Cova da Beira, S. A., de 26 de Julho de 2005:
 
-Fátima de Jesus dos Santos Milheiro, enfermeira do nível I, em contrato administrativo de provimento neste Centro Hospitalar - autorizada a licença sem vencimento nos períodos de 26 de Julho a 2 de Agosto, de 8 a 16 de Agosto e de 1 a 16 de Setembro de 2005, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], enfermeira do nível I, em contrato administrativo de provimento neste Centro Hospitalar - autorizada a licença sem vencimento nos períodos de 26 de Julho a 2 de Agosto, de 8 a 16 de Agosto e de 1 a 16 de Setembro de 2005, ao abrigo do artigo 74.º do [Decreto-Lei n.º 100/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777), de 31 de Março. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 17 de Agosto de 2005. - A Directora de Divisão de Recursos Humanos, Orminda Sucena.

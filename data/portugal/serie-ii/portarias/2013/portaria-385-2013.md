@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,7 +105,7 @@ validation:
 
 # Portaria n.º 385/2013
 
-A Avenida da Liberdade, artéria principal de Lisboa, é o resultado da primeira estratégia urbanística rigorosa após o plano da reconstrução pombalina, correspondendo a um dos eixos fundamentais do programa de extensão da cidade delineado no último quartel do século XIX e em grande medida atribuível ao Engenheiro Ressano Garcia, tendo permitido o prolongamento da área metropolitana para norte.
+A Avenida da Liberdade, artéria principal de Lisboa, é o resultado da primeira estratégia urbanística rigorosa após o plano da reconstrução pombalina, correspondendo a um dos eixos fundamentais do programa de extensão da cidade delineado no último quartel do século XIX e em grande medida atribuível ao Engenheiro [nome], tendo permitido o prolongamento da área metropolitana para norte.
 
 A Avenida teve a sua génese no Passeio Público setecentista, reconfigurado, no século XIX, ao gosto romântico, e até então o mais elegante jardim da cidade, correspondendo a destruição deste ao desejo de inaugurar na capital um largo boulevard à francesa, referencial comum dos planos de extensão das cidades europeias de oitocentos e epicentro da nova sociabilidade burguesa.
 
@@ -111,7 +113,7 @@ O projeto, aprovado entre 1877 e 1879 e inaugurado em 1886, incluiu os troços d
 
 Os cerca de 90 metros de largura por 1270 de comprimento da Avenida articulam-se em troços de diferentes dimensões, em função das artérias que a entrecortam transversalmente, encontrando-se as três ruas paralelas separadas por largos passeios pedonais arborizados pontuados por fontes, estátuas e monumentos. Encaixada num amplo vale entre o monte de São Roque e o monte de Santana, ligando a zona mais baixa da cidade às colinas que a ladeiam, possui luminosidade e ambiente únicos, acrescidos das magníficas perspetivas sobre as encostas em anfiteatro e sobre o rio Tejo.
 
-Embora os edifícios que a ladeiam, logo a partir da Praça dos Restauradores, se tenham construído em múltiplas etapas e em diversos estilos, as suas tipologias foram naturalmente condicionadas pela lógica de quarteirão do traçado urbano e pela sua relação com as colinas da cidade, cuja transformação assume aqui valor identitário. Do conjunto merecem particular destaque os imóveis à altura das aspirações iniciais, cujos exemplos maiores serão o Hotel Avenida Palace, de José Luís Monteiro, o Cinema Tivoli, de Raul Lino, o Hotel Vitória, de Cassiano Branco, o Cinema São Jorge, de Fernando Silva, ou o edifício do Diário de Notícias, de Pardal Monteiro, para além de diversos prédios de rendimento e palacetes, incluindo os Palácios Foz e Conceição e Silva.
+Embora os edifícios que a ladeiam, logo a partir da Praça dos Restauradores, se tenham construído em múltiplas etapas e em diversos estilos, as suas tipologias foram naturalmente condicionadas pela lógica de quarteirão do traçado urbano e pela sua relação com as colinas da cidade, cuja transformação assume aqui valor identitário. Do conjunto merecem particular destaque os imóveis à altura das aspirações iniciais, cujos exemplos maiores serão o Hotel Avenida Palace, de [nome], o Cinema Tivoli, de [nome], o [nome], de [nome], o Cinema São Jorge, de [nome], ou o edifício do Diário de Notícias, de [nome], para além de diversos prédios de rendimento e palacetes, incluindo os [nome].
 
 A Avenida da Liberdade representa a um só tempo a rutura entre a cidade romântica e a cidade progressista e liberal, e a continuidade do plano iluminista da Baixa, conservando a vocação de espaço de lazer do antigo Passeio Público nas faixas centrais ajardinadas e arborizadas que oferecem o palco lisboeta por excelência para festividades e manifestações públicas. Assim se fundem nela a dimensão metropolitana e a dimensão humana, tornando ainda hoje possível a convivência entre a circulação automóvel própria de um eixo viário principal e a manutenção do hábito do passeio a pé, numa zona com características cenográficas e monumentais notáveis, reforçadas pelo comércio de prestígio, hotéis, teatros e edifícios históricos aí presentes.
 

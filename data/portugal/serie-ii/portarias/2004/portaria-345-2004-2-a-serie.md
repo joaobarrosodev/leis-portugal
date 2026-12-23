@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,12 +84,12 @@ validation:
 
 # Portaria n.º 345/2004 (2.ª série)
 
-Portaria n.º 345/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os primeiros-tenentes da classe de administração naval, graduados em capitão-tenente (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduados em capitão-tenente, ocupando respectivamente as vacaturas resultantes da promoção ao posto imediato do 390377, capitão-tenente da classe de administração naval Luís Filipe Fernandes Rebelo, em 25 de Junho de 2001, e do 157077, capitão-tenente da classe de administração naval António Inácio Gonçalves Covita, em 29 de Outubro de 2001, ficando colocados no 1.º escalão do novo posto:
+Portaria n.º 345/2004 (2.ª série). - Manda o almirante Chefe do Estado-Maior da Armada, ao abrigo da alínea c) do n.º 1 do artigo 68.º do Estatuto dos Militares das Forças Armadas (EMFAR), promover por escolha ao posto de capitão-tenente, em conformidade com o previsto na alínea c) do artigo 216.º do EMFAR, os primeiros-tenentes da classe de administração naval, graduados em capitão-tenente (no quadro), que satisfazem as condições gerais e especiais de promoção fixadas, respectivamente, nos artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto, de acordo com a alínea d) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º, ambos do mesmo Estatuto, conforme previsto no n.º 3 do artigo 62.º do EMFAR, deixando de estar graduados em capitão-tenente, ocupando respectivamente as vacaturas resultantes da promoção ao posto imediato do [número], capitão-tenente da classe de administração naval [nome], em 25 de Junho de 2001, e do [número], capitão-tenente da classe de administração naval [nome], em 29 de Outubro de 2001, ficando colocados no 1.º escalão do novo posto:
 
-24187, Jorge Manuel Nogueira Paiva.
+[número], [nome].
 
-24287, Carlos Manuel Pereira Mendes.
+[número], [nome].
 
-Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ficar colocados na lista de antiguidade do seu posto e classe respectivamente à esquerda do 26286, capitão-tenente da classe de administração naval Carlos Manuel Cardoso da Silva, e à direita do 26786, capitão-tenente da classe de administração naval Paulo Filipe da Graça Barreiro.
+Estes oficiais, uma vez promovidos, e tal como vão ordenados, deverão ficar colocados na lista de antiguidade do seu posto e classe respectivamente à esquerda do [número], capitão-tenente da classe de administração naval [nome], e à direita do [número], capitão-tenente da classe de administração naval [nome].
 
 17 de Março de 2004. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

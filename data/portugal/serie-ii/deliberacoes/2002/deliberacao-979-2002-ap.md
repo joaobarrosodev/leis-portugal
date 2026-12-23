@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 979/2002 - AP. - Por deliberação de 29 de Janeiro de 2002 do conselho de administração deste Hospital:
 
-Teresa de Jesus Pinheiro Fernandes, enfermeira do serviço da consulta externa I - autorizada a concessão de horário acrescido de quarenta e duas horas semanais, no período de 1 de Fevereiro a 30 de Junho de 2002.
+[nome], enfermeira do serviço da consulta externa I - autorizada a concessão de horário acrescido de quarenta e duas horas semanais, no período de 1 de Fevereiro a 30 de Junho de 2002.
 
 13 de Março de 2002. - O Administrador-Delegado, Luís Gonzaga Machado Ferreira.

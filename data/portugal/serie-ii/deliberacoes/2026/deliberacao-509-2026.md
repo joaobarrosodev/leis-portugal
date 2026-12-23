@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,17 +93,17 @@ Ao abrigo da [Resolução do Conselho de Ministros n.º 1/2022](https://diarioda
 
 1 - Designar o Grupo Operacional Institucional para a Prevenção da Violência no Setor da Saúde do ICAD, I. P., pelo período de um ano, renovável por iguais períodos, com a seguinte composição:
 
-Esther Casado Gonzalez, Assistente Graduada Hospitalar, área de Psiquiatria, na Unidade de Desabituação das Taipas;
+[nome], Assistente Graduada Hospitalar, área de Psiquiatria, na Unidade de Desabituação das Taipas;
 
-Liliana Marisa Gomes Ferreira, do Centro de Respostas Integradas do Porto Oriental;
+[nome], do Centro de Respostas Integradas do Porto Oriental;
 
-Sandra Isabel da Cruz Caixeirinho, Coordenadora do Centro de Respostas Integradas do Algarve;
+[nome], Coordenadora do Centro de Respostas Integradas do Algarve;
 
-Maria Margarida Amaral Machado do Rego, Coordenadora do Gabinete de Coordenação da Intervenção em Dissuasão;
+[nome], Coordenadora do Gabinete de Coordenação da Intervenção em Dissuasão;
 
-Teresa Maria Fernandes Poças Costa, Coordenadora da Unidade de Controlo e Auditoria Interna.
+[nome], Coordenadora da Unidade de Controlo e Auditoria Interna.
 
-2 - Designar, de entre os membros do grupo, a Enfermeira Liliana Marisa Gomes Ferreira, como Ponto Focal Institucional do PAPVSS no ICAD, I. P.
+2 - Designar, de entre os membros do grupo, a Enfermeira [nome], como Ponto Focal Institucional do PAPVSS no ICAD, I. P.
 
 3 - A presente deliberação produz efeitos na data da sua assinatura.
 

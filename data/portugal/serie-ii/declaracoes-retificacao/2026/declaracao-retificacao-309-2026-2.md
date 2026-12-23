@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,41 +88,41 @@ Por ter sido publicado com inexatidão o Despacho n.º 6918/2025, no Diário da 
 
 Onde se lê:
 
-«Presidente de júri (por delegação de competências do Presidente deste Instituto): Doutora Maria Margarida Ferreira Correia de Oliveira, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.
+«Presidente de júri (por delegação de competências do Presidente deste Instituto): Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.
 
 Vogais Efetivos:
 
-Doutora Ana Maria Gomes de Sousa Neves, Professora Coordenadora Aposentada, da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
+Doutora [nome], Professora Coordenadora Aposentada, da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo a Sr.ª Presidente de júri em caso de ausência e impedimentos;
 
-Doutor Luís Filipe Castanheira Narciso, Professor Associado da Faculdade de Ciências, da Universidade de Lisboa;
+Doutor [nome], Professor Associado da Faculdade de Ciências, da Universidade de Lisboa;
 
-Doutor Amílcar António Teiga Teixeira, Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
+Doutor [nome], Professor Coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
 
-Doutora Ana Margarida Paulino Violante Pombo, Professora Coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
+Doutora [nome], Professora Coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
 
 Vogais Suplentes:
 
-Doutora Maria Teresa Marques Ferreira, Professora Catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa;
+Doutora [nome], Professora Catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa;
 
-Doutora Marília Oliveira Inácio Henriques, Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.»
+Doutora [nome], Professora Coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.»
 
 deve ler-se:
 
-«Presidente de júri (por delegação de competências do presidente deste Instituto): Doutora Marília Oliveira Inácio Henriques, professora coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.
+«Presidente de júri (por delegação de competências do presidente deste Instituto): Doutora [nome], professora coordenadora da Escola Superior Agrária, do Instituto Politécnico de Santarém.
 
 Vogais efetivos:
 
-Doutora Ana Maria Gomes de Sousa Neves, professora coordenadora aposentada, da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo a presidente de júri em caso de ausência e impedimentos;
+Doutora [nome], professora coordenadora aposentada, da Escola Superior Agrária do Instituto Politécnico de Santarém, substituindo a presidente de júri em caso de ausência e impedimentos;
 
-Doutor Luís Filipe Castanheira Narciso, professor associado da Faculdade de Ciências, da Universidade de Lisboa;
+Doutor [nome], professor associado da Faculdade de Ciências, da Universidade de Lisboa;
 
-Doutor Amílcar António Teiga Teixeira, professor coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
+Doutor [nome], professor coordenador da Escola Superior Agrária, do Instituto Politécnico de Bragança;
 
-Doutora Ana Margarida Paulino Violante Pombo, professora coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
+Doutora [nome], professora coordenadora da Escola Superior de Turismo e Tecnologia do Mar, do Instituto Politécnico de Leiria.
 
 Vogais suplentes:
 
-Doutora Maria Teresa Marques Ferreira, professora catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa;»
+Doutora [nome], professora catedrática do Instituto Superior de Agronomia, da Universidade de Lisboa;»
 
 13 de abril de 2026. - O Presidente do Instituto Politécnico de Santarém, Prof. Doutor João Miguel Raimundo Peres Moutão.
 

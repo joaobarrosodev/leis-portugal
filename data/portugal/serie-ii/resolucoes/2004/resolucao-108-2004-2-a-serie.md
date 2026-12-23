@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,23 +103,23 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 1 - Designar como representantes efectivos do Governo no Conselho Económico e Social:
 
-a) O licenciado Manuel José de Carvalho Ribeiro da Costa, em substituição da licenciada Alda Caetano de Carvalho;
+a) O licenciado [nome], em substituição da licenciada [nome];
 
-b) O licenciado Rui Tomás Vilaça de Castro Feijó, em substituição do Prof. Doutor Paulo José Jubilado Soares de Pinho;
+b) O licenciado [nome], em substituição do Prof. [nome];
 
-c) A licenciada Maria da Conceição Vaz Barroso Carloto Caldeira, em substituição da licenciada Marina Maria Peliz Ribeiro Antoine Collot;
+c) A licenciada [nome], em substituição da licenciada [nome];
 
-d) O licenciado Manuel Lobo Antunes, em substituição do embaixador João Pedro de Silveira Carvalho.
+d) O licenciado [nome], em substituição do embaixador [nome].
 
 2 - Designar como representantes suplentes do Governo no Conselho Económico e Social:
 
-a) O licenciado Francisco Brito Onofre, em substituição do licenciado Fernando Maria Lopes Chau;
+a) O licenciado [nome], em substituição do licenciado [nome];
 
-b) O licenciado Nuno Jorge Martins Pião de Souza e Silva, em substituição do licenciado Rui Tomás Vilaça de Castro Feijó;
+b) O licenciado [nome], em substituição do licenciado [nome];
 
-c) O Prof. Doutor Mário Guerreiro Silva Ferreira, em substituição do licenciado Eugénio Barata;
+c) O Prof. [nome], em substituição do licenciado [nome];
 
-d) A licenciada Maria João Leão Cota Dias da Silveira Botelho, em substituição do embaixador José Tadeu Soares.
+d) A licenciada [nome], em substituição do embaixador [nome].
 
 3 - A presente resolução produz efeitos a partir do dia 20 de Outubro de 2004.
 

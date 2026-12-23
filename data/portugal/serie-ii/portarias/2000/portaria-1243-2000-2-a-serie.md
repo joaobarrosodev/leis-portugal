@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,7 +96,7 @@ validation:
 
 # Portaria n.º 1243/2000 (2.ª série)
 
-Portaria n.º 1243/2000 (2.ª série). - Considerando que, em 8 de Novembro de 1999, o licenciado António Manuel de Jesus Rodrigues perfez um total de seis anos de exercício efectivo de funções em cargo dirigente do quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo;
+Portaria n.º 1243/2000 (2.ª série). - Considerando que, em 8 de Novembro de 1999, o licenciado [nome] perfez um total de seis anos de exercício efectivo de funções em cargo dirigente do quadro de pessoal do Centro Regional de Segurança Social de Lisboa e Vale do Tejo;
 
 Considerando que o funcionário reúne os requisitos legais para o provimento na categoria de assessor principal da carreira técnica superior e requereu a criação do respectivo lugar:
 

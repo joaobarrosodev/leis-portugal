@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1134502:por
 title: Portaria n.º 711/2012
 short_title: null
-summary: Concede a medalha de Vasco da Gama, ao capitão-de-mar-e-guerra RES, João Francisco Franco Facada
+summary: Concede a medalha de Vasco da Gama, ao capitão-de-mar-e-guerra RES, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,9 +94,9 @@ validation:
 
 O [Despacho n.º 26/2012](https://diariodarepublica.pt/dr/detalhe/despacho/26-2012-2263864), de 12 de abril, do Almirante Chefe do Estado-Maior da Armada, publicado na Ordem da Armada 1.ª série n.º 18, de 2 de maio, aprovou o regulamento do prémio "Vasco da Gama", o qual se destina a galardoar anualmente, no âmbito da Escola Naval, o elemento do Corpo Docente que, no final de cada ano letivo, tenha desenvolvido, quer no âmbito das suas atividades académicas quer nas de investigação científica, um trabalho considerado como relevante e de elevado mérito.
 
-O júri, nomeado nos termos do regulamento do prémio "Vasco da Gama" aprovado pelo despacho supramencionado, deliberou propor a atribuição do prémio "Vasco da Gama" ao 817373, capitão-de-mar-e-guerra RES João Francisco Franco Facada, conforme ata de 9 de novembro de 2012.
+O júri, nomeado nos termos do regulamento do prémio "Vasco da Gama" aprovado pelo despacho supramencionado, deliberou propor a atribuição do prémio "Vasco da Gama" ao [número], capitão-de-mar-e-guerra RES [nome], conforme ata de 9 de novembro de 2012.
 
-Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818) de 11 de junho de 1969, e em conformidade com a decisão do júri da Escola Naval, conceder a Medalha "Vasco da Gama" ao capitão-de-mar-e-guerra RES João Francisco Franco Facada.
+Assim, manda o Chefe do Estado-Maior da Armada, nos termos do artigo 3.º do [Decreto n.º 49052](https://diariodarepublica.pt/dr/detalhe/decreto/49052-1969-200818) de 11 de junho de 1969, e em conformidade com a decisão do júri da Escola Naval, conceder a Medalha "Vasco da Gama" ao capitão-de-mar-e-guerra RES [nome].
 
 14 de novembro de 2012. - O Chefe do Estado-Maior da Armada, José Carlos Torrado Saldanha Lopes, almirante.
 

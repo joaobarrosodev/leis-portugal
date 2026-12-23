@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -91,7 +93,7 @@ Adenda ao regulamento interno respeitante às provas destinadas a avaliar a capa
 
 O presente Regulamento disciplina a realização das provas previstas no [Decreto-Lei n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), de 21 de Março, destinadas a avaliar a capacidade para a frequência dos cursos da Escola Superior de Artes Decorativas (ESAD), dos maiores de 23 anos que não disponham das necessárias habilitações académicas.
 
-Nos termos do artigo 15.º do referido Decreto-Lei, este Regulamento, aprovado pelo conselho científico da ESAD reunido a 11 de Maio de 2006 e a 14 de Novembro de 2007, e aplicável às admissões para o ano lectivo de 2006-2007 e seguintes, será divulgado no sítio na Internet da FRESS/ESAD e da Direcção-Geral do Ensino Superior, e publicado no Diário da República, 2.ª série.
+Nos termos do artigo 15.º do referido Decreto-Lei, este Regulamento, aprovado pelo conselho científico da ESAD reunido a 11 de Maio de 2006 e a 14 de Novembro de 2007, e aplicável às admissões para o ano lectivo de 2006-2007 e seguintes, será divulgado no sítio na Internet da FRESS/[nome] do Ensino Superior, e publicado no Diário da República, 2.ª série.
 
 1 - As provas para admissão dos maiores de 23 anos que não disponham das necessárias habilitações académicas, na Licenciatura em Artes Decorativas - ramo Design de Interiores e Património em Artes Decorativas Portuguesas (Despacho 2314/2007, de 23 de Janeiro), constarão obrigatoriamente de uma entrevista com um júri, de um teste de desenho de representação e de um comentário a um texto.
 

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1089/2000 - AP. - Por deliberação do conselho de administração do Instituto Português de Oncologia de Francisco Gentil, Centro Regional do Porto, de 25 de Maio de 2000, no uso das competências delegadas:
 
-Iracema Maria da Silva Lopes Romero - nomeada, definitivamente, precedida de concurso, no lugar de assistente de patologia clínica, do serviço de bacterologia, da carreira médica hospitalar, do quadro de pessoal deste Centro. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
+[nome] - nomeada, definitivamente, precedida de concurso, no lugar de assistente de patologia clínica, do serviço de bacterologia, da carreira médica hospitalar, do quadro de pessoal deste Centro. (Não carece de declaração de conformidade por parte do Tribunal de Contas.)
 
 29 de Maio de 2000. - O Administrador-Delegado, Manuel Andrade.

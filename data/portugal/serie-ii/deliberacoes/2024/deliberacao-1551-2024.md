@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:898378185:por
 title: Deliberação n.º 1551/2024
 short_title: null
-summary: Determina a exoneração de Cláudia Maria Rascão da Silva Branco e de Pedro Emanuel Ventura Alexandre dos cargos de
-  diretora clínica para a área dos cuidados de saúde hospitalares e de vogal executivo, respetivamente, do conselho de administração
-  da Unidade Local de Saúde de Lisboa Ocidental, E. P. E.
+summary: Determina a exoneração de [nome] dos cargos de diretora clínica para a área dos cuidados de saúde hospitalares e
+  de vogal executivo, respetivamente, do conselho de administração da Unidade Local de Saúde de Lisboa Ocidental, E. P. E.
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -27,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,12 +145,12 @@ Delibera:
 
 1 - Exonerar os seguintes membros do Conselho de Administração da Unidade Local de Saúde de Lisboa Ocidental, E. P. E. (ULSLO):
 
-a) Diretora Clínica para a área dos Cuidados de Saúde Hospitalares - Cláudia Maria Rascão da Silva Branco;
+a) Diretora Clínica para a área dos Cuidados de Saúde Hospitalares - [nome];
 
-b) Vogal executivo - Pedro Emanuel Ventura Alexandre.
+b) Vogal executivo - [nome].
 
 2 - Estabelecer que a presente Deliberação produz efeitos na data da sua assinatura.
 
-5 de setembro de 2024. - O Diretor Executivo do Serviço Nacional de Saúde, António Gandra d’Almeida. - O Conselho de Gestão: Ana Correia Oliveira - Ana Rangel - Helena Farinha.
+5 de setembro de 2024. - O Diretor Executivo do Serviço Nacional de Saúde, António Gandra d’Almeida. - O Conselho de Gestão: [nome] - [nome] - [nome].
 
 318380783

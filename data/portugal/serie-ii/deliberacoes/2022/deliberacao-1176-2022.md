@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ validation:
 
 Delegação de Competências do Conselho de Gestão na Administradora dos Serviços de Ação Social
 
-Considerando a homologação da eleição do Presidente do Instituto Politécnico de Leiria (Politécnico de Leiria), por [Despacho n.º 10581/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10581-2022-200477380), de 22 de agosto, de Sua Excelência, a Senhora Ministra da Ciência, Tecnologia e Ensino Superior, publicado na 2.ª série do Diário da República, n.º 168, de 31 de agosto de 2022, a tomada de posse do Presidente do Politécnico de Leiria, Professor Carlos Manuel da Silva Rabadão e consequentemente:
+Considerando a homologação da eleição do Presidente do Instituto Politécnico de Leiria (Politécnico de Leiria), por [Despacho n.º 10581/2022](https://diariodarepublica.pt/dr/detalhe/despacho/10581-2022-200477380), de 22 de agosto, de Sua Excelência, a Senhora Ministra da Ciência, Tecnologia e Ensino Superior, publicado na 2.ª série do Diário da República, n.º 168, de 31 de agosto de 2022, a tomada de posse do Presidente do Politécnico de Leiria, Professor [nome] e consequentemente:
 
 A aprovação da nova composição do Conselho de Gestão, efetuada pelo [Despacho n.º 224/2022](https://diariodarepublica.pt/dr/detalhe/despacho/224-2022-177203804), de 22 de setembro;
 
@@ -136,7 +138,7 @@ As normas constantes dos artigos 44.º a 50.º do CPA,
 
 O Conselho de Gestão do Politécnico de Leiria, reunido em 6 de outubro de 2022, delibera:
 
-1 - Delegar na Administradora dos Serviços de Ação Social, Paula Marisa Lopes Gomes, as seguintes competências:
+1 - Delegar na Administradora dos Serviços de Ação Social, [nome], as seguintes competências:
 
 1.1 - No âmbito da gestão patrimonial:
 

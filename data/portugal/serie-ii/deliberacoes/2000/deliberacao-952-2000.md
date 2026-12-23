@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 952/2000. - Por despacho do Secretário de Estado da Segurança Social de 5 de Julho de 2000:
 
-Antónia Palmira Mira Serrano Ricardo e Maria Balbina Lampreia Guerreiro Vicente Quirino, assistentes administrativas especialistas do quadro do Centro Regional de Segurança Social do Alentejo - nomeadas, por urgente conveniência de serviço, chefes de secção em regime de substituição. (Não carece fiscalização prévia do Tribunal de Contas.)
+[nome], assistentes administrativas especialistas do quadro do Centro Regional de Segurança Social do Alentejo - nomeadas, por urgente conveniência de serviço, chefes de secção em regime de substituição. (Não carece fiscalização prévia do Tribunal de Contas.)
 
 12 de Julho de 2000. - O Vogal do Conselho Directivo, Carlos Silva Barbas.

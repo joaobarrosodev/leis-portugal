@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,44 +88,44 @@ Portaria n.º 1348/2003 (2.ª série). - Manda o almirante Chefe do Estado-Maior
 
 Classe de marinha:
 
-21796, GMAR Artur Jorge Martins Dias Marques.
+[número], GMAR [nome].
 
-20597, GMAR Pedro Miguel Godinho de Almeida e Silva.
+[número], GMAR [nome].
 
-21097, GMAR João Frederico Vasconcelos Beleza Vaz.
+[número], GMAR [nome].
 
-20196, GMAR Luís Carlos Brandão Marques.
+[número], GMAR [nome].
 
-20297, GMAR Vânia Filipa Guerreiro de Carvalho.
+[número], GMAR [nome].
 
-21696, GMAR Paulo Alexandre Claro Lourenço.
+[número], GMAR [nome].
 
-22797, GMAR Rogério Mendes Valente.
+[número], GMAR [nome].
 
 Classe de fuzileiros:
 
-6800893, GMAR FZ António Manuel Noro.
+[número], GMAR FZ [nome].
 
 Classe de engenheiros navais:
 
-20596, GMAR EN-MEC Ricardo Filipe Pereira Batista.
+[número], GMAR EN-MEC [nome].
 
-20097, GMAR EN-MEC Miguel Jacinto Morais.
+[número], GMAR EN-MEC [nome].
 
-22796, GMAR EN-MEC António Miguel Lopes de Oliveira.
+[número], GMAR EN-MEC [nome].
 
-22696, GMAR EN-AEL Nuno Manuel Sobral Boavista.
+[número], [nome].
 
-21296, GMAR EN-MEC Pedro Alexandre Pereira de Almeida.
+[número], GMAR EN-MEC [nome].
 
-22097, GMAR EN-MEC Pedro Túlio Loução dos Santos Sobral.
+[número], GMAR EN-MEC [nome].
 
-20497, GMAR EN-MEC Nuno Diogo Germino Pinheiro de Almeida Tavares.
+[número], GMAR EN-MEC [nome].
 
 Satisfazem as condições gerais e especiais de promoção a que se referem respectivamente os artigos 56.º e 227.º do mencionado Estatuto, a contar de 1 de Outubro de 2003, data a partir da qual lhes conta a respectiva antiguidade e lhes são devidos os vencimentos do novo posto de acordo com a alínea a) do n.º 1 do artigo 175.º e para efeitos do n.º 2 do artigo 68.º ambos do mesmo Estatuto, ficando colocados no 1.º escalão do novo posto.
 
 Estes oficiais, uma vez promovidos, deverão ser colocados na lista de antiguidade do seu posto e classe, pela seguinte ordem:
 
-Na classe de marinha à esquerda do 20496, segundo-tenente Pedro Luís Fernandes da Palma; na classe de fuzileiros à esquerda do 22196, segundo-tenente Filipe da Rocha Rei; e na classe de engenheiros navais à esquerda do 21595, segundo-tenente Ricardo Filipe dos Santos Martins.
+Na classe de marinha à esquerda do [número], segundo-tenente [nome]; na classe de fuzileiros à esquerda do [número], segundo-tenente [nome]; e na classe de engenheiros navais à esquerda do [número], segundo-tenente [nome].
 
 15 de Outubro de 2003. - O Chefe do Estado-Maior da Armada, Francisco António Torres Vidal Abreu, almirante.

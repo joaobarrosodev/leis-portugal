@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ No Tribunal Judicial de Braga, 4.º Juízo Cível, em 13 de Junho de 2010, pelas
 
 Por ter sido omitido o número de processo no anúncio n.º 6725/2010, publicado no Diário da República, 2.ª série, n.º 137, de 16 de Julho de 2010, informa-se que o número de processo é 3276/10.1TBBRG.
 
-19 de Julho de 2010. - O Juiz de Direito, Pedro Miguel Silva Rodrigues. - O Oficial de Justiça, Liliana M. A. S. S. Fernandes.
+19 de Julho de 2010. - O Juiz de Direito, [nome]. - O Oficial de Justiça, [nome].
 
 303503771

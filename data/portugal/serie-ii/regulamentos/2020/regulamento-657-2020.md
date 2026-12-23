@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -102,7 +104,7 @@ Nos termos da alínea x) do artigo 49.º e do n.º 2 do artigo 26.º, ambos dos 
 
 Preâmbulo
 
-A Imprensa da Universidade de Coimbra é uma Instituição com uma história que honra a nossa Universidade, a cujo serviço esteve desde finais do século xviii até meados da década de trinta do século xx, vendo retomada a sua atividade na viragem para o novo século. Tem data de 9 de janeiro de 1790 o alvará régio que confirma o seu primeiro regimento. E tem data de 30 de junho de 1934 o decreto-lei do Estado Novo (Decreto-Lei n.º 24.124, regulamentado pelo Decreto-Lei n.º 24.440, de 29 de agosto de 1934) que extinguiu a Imprensa da Universidade de Coimbra, quando era seu Diretor o Doutor Joaquim de Carvalho, prestigiado Professor da Faculdade de Letras.
+A Imprensa da Universidade de Coimbra é uma Instituição com uma história que honra a nossa Universidade, a cujo serviço esteve desde finais do século xviii até meados da década de trinta do século xx, vendo retomada a sua atividade na viragem para o novo século. Tem data de 9 de janeiro de 1790 o alvará régio que confirma o seu primeiro regimento. E tem data de 30 de junho de 1934 o decreto-lei do Estado Novo (Decreto-Lei n.º 24.124, regulamentado pelo Decreto-Lei n.º 24.440, de 29 de agosto de 1934) que extinguiu a Imprensa da Universidade de Coimbra, quando era seu Diretor o Doutor [nome], prestigiado Professor da Faculdade de Letras.
 
 Nos Estatutos elaborados no quadro da Lei de Autonomia das Universidade (n.º 108/88, de 24 de setembro), a Universidade de Coimbra resolveu repor em funcionamento a sua Imprensa da Universidade, cujos objetivos se encontram atualmente definidos no n.º 4 do artigo 26.º dos Estatutos da Universidade de Coimbra.
 

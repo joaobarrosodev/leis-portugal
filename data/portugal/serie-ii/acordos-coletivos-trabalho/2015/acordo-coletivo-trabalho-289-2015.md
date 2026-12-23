@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -120,11 +122,11 @@ Neste sentido, ao abrigo do disposto no artigo 2.º, n.º 2, n.º 3 alínea b), 
 
 Pela entidade empregadora pública:
 
-Cláudio Filipe dos Santos Coroas Rosa, Presidente da Junta de Freguesia de Porto Covo.
+[nome], Presidente da Junta de Freguesia de Porto Covo.
 
 Pelo STAL:
 
-Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional Francisco José Santos Brás, Presidente do Sindicato e António Augusto Pires da Conceição, Tesoureiro do Sindicato, representado por Maria João Martinho Queirós Quaresma, Dirigente Nacional e José Paulo Caetano Gonçalves, Dirigente Nacional.
+Sindicato Nacional dos Trabalhadores da Administração Local e Regional, Empresas Públicas, Concessionárias e Afins - com sede Nacional na Rua D. Luís I, n.º 20 F, 1249-126 Lisboa, contribuinte n.º 500912742, é, neste ato, de acordo com a credencial assinada pelos membros da Direção Nacional [nome], Presidente do Sindicato e [nome], Tesoureiro do Sindicato, representado por [nome], Dirigente Nacional e [nome], Dirigente Nacional.
 
 ### CAPÍTULO I — Área, Âmbito e Vigência
 
@@ -432,15 +434,15 @@ Sines, aos 7 de março de 2014.
 
 Pelo Empregador Público:
 
-Cláudio Filipe dos Santos Coroas Rosa, na qualidade de Presidente da Junta de Freguesia de Porto Covo.
+[nome], na qualidade de Presidente da Junta de Freguesia de Porto Covo.
 
 Pelas Associações Sindicais:
 
 STAL - Sindicato Nacional dos Trabalhadores da Administração Local e Regional, empresas Públicas, Concessionárias e Afins:
 
-Maria João Martinho Queirós Quaresma, na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
+[nome], na qualidade de Membro da Direção Nacional e mandatária nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
 
-José Paulo Caetano Gonçalves, na qualidade de Membro da direção Nacional e mandatário nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
+[nome], na qualidade de Membro da direção Nacional e mandatário nos termos dos artigos 48.º e 45.º, n.º 2 dos Estatutos do STAL.
 
 Depositado em 18 de novembro de 2015, ao abrigo do artigo 368.º da [Lei n.º 35/2014](https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932), de 20 de junho, sob o n.º 288/2015, a fls. 72 do Livro n.º 1.
 

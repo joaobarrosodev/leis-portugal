@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,7 +114,7 @@ Tradicionalmente considerada como o mais antigo templo de Castelo de Vide, a Cap
 
 A fachada principal conserva ainda alguns elementos da edificação primitiva, incluindo o portal em arco redondo, de tipologia românica. Das muitas alterações sofridas pela capela ao longo dos séculos resultaram o pequeno portal lateral, em arco quebrado, possivelmente do século XIV, a abóbada de nervuras gótica que cobre a capela-mor e a importante campanha decorativa de finais de Setecentos, da qual resultaram o retábulo proto-barroco e os azulejos azuis e brancos da capela-mor, datados de 1695 e atribuídos a Gabriel dei Barco.
 
-A Capela de São Salvador do Mundo constitui um testemunho privilegiado da antiguidade e riqueza do património edificado em Castelo de Vide, nela se destacando a sucessão de elementos de diversas cronologias em bom estado de conservação, bem como a relevância artística de alguns destes. É o caso dos azulejos anteriormente referidos, que incluem uma frente de altar inspirada numa gravura executada a partir de tela, entretanto desaparecida, de Nicolas Poussin, confirmando a importância e a influência exercida pela pintura barroca francesa no nosso país ao tempo do reinado de D. Pedro.
+A Capela de São Salvador do Mundo constitui um testemunho privilegiado da antiguidade e riqueza do património edificado em Castelo de Vide, nela se destacando a sucessão de elementos de diversas cronologias em bom estado de conservação, bem como a relevância artística de alguns destes. É o caso dos azulejos anteriormente referidos, que incluem uma frente de altar inspirada numa gravura executada a partir de tela, entretanto desaparecida, de [nome], confirmando a importância e a influência exercida pela pintura barroca francesa no nosso país ao tempo do reinado de [nome].
 
 A classificação da Capela de São Salvador do Mundo reflete os critérios constantes do artigo 17.º da [Lei n.º 107/2001](https://diariodarepublica.pt/dr/detalhe/lei/107-2001-629790), de 8 de setembro, relativos ao caráter matricial do bem, ao seu interesse como testemunho simbólico e religioso, ao seu valor estético, técnico e material intrínseco e à sua conceção arquitetónica e paisagística.
 

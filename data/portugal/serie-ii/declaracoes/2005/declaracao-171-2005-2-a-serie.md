@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 171/2005 (2.ª série)
 
-Declaração n.º 171/2005 (2.ª série). - Tendo sido atribuída à Secretaria-Geral do Ministério das Finanças a gestão do pessoal da extinta Auditoria Jurídica do ex-Ministério do Planeamento, nos termos do [Decreto-Lei n.º 196/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2002-647503), de 25 de Setembro, e existindo no referido quadro de pessoal, aprovado pelo [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessor principal da carreira de consultor jurídico, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura na sequência de autorização de passagem à situação de licença sem vencimento de longa duração do respectivo titular, João António Romão Pereira Reis.
+Declaração n.º 171/2005 (2.ª série). - Tendo sido atribuída à Secretaria-Geral do Ministério das Finanças a gestão do pessoal da extinta Auditoria Jurídica do ex-Ministério do Planeamento, nos termos do [Decreto-Lei n.º 196/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2002-647503), de 25 de Setembro, e existindo no referido quadro de pessoal, aprovado pelo [Decreto-Lei n.º 272/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1991-681593), de 7 de Agosto, um lugar de assessor principal da carreira de consultor jurídico, a extinguir quando vagar, declara-se a sua extinção, em virtude de ter ocorrido a sua vacatura na sequência de autorização de passagem à situação de licença sem vencimento de longa duração do respectivo titular, [nome].
 
 20 de Julho de 2005. - O Secretário-Geral, João Inácio Simões de Almeida.

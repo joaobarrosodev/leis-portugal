@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,13 +86,13 @@ validation:
 
 Deliberação n.º 969/2000 - AP. - Por deliberação do conselho de administração de 21 de Março de 2000:
 
-João Carlos Henriques Figueiredo Alves, auxiliar de acção médica do quadro de pessoal deste Hospital - nomeado, em comissão de serviço, assistente adminsitrativo, do quadro de pessoal do mesmo Hospital, por urgente conveniência de serviço, com efeitos a 1 de Abril de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], auxiliar de acção médica do quadro de pessoal deste Hospital - nomeado, em comissão de serviço, assistente adminsitrativo, do quadro de pessoal do mesmo Hospital, por urgente conveniência de serviço, com efeitos a 1 de Abril de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
 
-Cláudio Alexandre Nóbrega Andrade, auxiliar de apoio e vigilância do quadro de pessoal deste Hospital - nomeado, em comissão de serviço, assistente administrativo, do quadro de pessoal do mesmo Hospital, por urgente conveniência de serviço, com efeitos a 1 de Abril de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], auxiliar de apoio e vigilância do quadro de pessoal deste Hospital - nomeado, em comissão de serviço, assistente administrativo, do quadro de pessoal do mesmo Hospital, por urgente conveniência de serviço, com efeitos a 1 de Abril de 2000, precedendo concurso, ficando exonerado da categoria anterior a partir da data de aceitação do novo lugar.
 
 Por deliberação do conselho de administração de 31 de Março de 2000:
 
-Maria de Fátima Marques Soares, auxiliar de acção educativa do quadro distrital de vinculação de Coimbra do Ministério da Educação - nomeada, em comissão de serviço, assistente administrativa, por urgente conveniência de serviço, com efeitos a 1 de Maio de 2000, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
+[nome], auxiliar de acção educativa do quadro distrital de vinculação de Coimbra do Ministério da Educação - nomeada, em comissão de serviço, assistente administrativa, por urgente conveniência de serviço, com efeitos a 1 de Maio de 2000, precedendo concurso, ficando exonerada da categoria anterior a partir da data de aceitação do novo lugar.
 
 (Não carecem de visto do Tribunal de Contas.)
 

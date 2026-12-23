@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ Modernização do Parque Escolar - [Decreto-Lei n.º 34/2009](https://diariodare
 
 Nos termos do n.º 1 do artigo 2.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534), de 6 de Fevereiro, torna-se público que a Câmara Municipal de Castro Verde na sua reunião realizada no dia 1/04/2009, deliberou, no âmbito do Plano de Relançamento da Economia Europeia consagrado através do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, considerar a construção da EB1/JI na Rua da Esteva em Castro Verde (Centro Escolar n.º 2), como uma acção integrada no eixo prioritário da "Modernização do Parque Escolar" e estabelecer a prioridade deste investimento, nos termos do n.º 5 do artigo 1.º do referido diploma, com vista a seguir-se o procedimento por ajuste Directo, consignado no seu artigo 5.º
 
-Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária, realizada dia 13/05/2009, ratificar a decisão tomada pelo Exmo. Senhor Presidente no que respeita ao convite realizado às seguintes entidades: RS&AT- Ricardo Santelmo & Albino Teixeira, Arquitectos Lda.; Carlos Prata, Arquitecto; MVCC, Camilo Cortesão & Associados, Arquitectos Lda.
+Nos termos definidos no artigo 6.º de tal diploma legal deliberou-se em reunião ordinária, realizada dia 13/05/2009, ratificar a decisão tomada pelo Exmo. Senhor Presidente no que respeita ao convite realizado às seguintes entidades: RS&AT- [nome] & [nome], [nome].; [nome], Arquitecto; MVCC, [nome] & Associados, [nome].
 
 18 de Maio de 2009. - O Presidente da Câmara, Francisco José Caldeira Duarte.
 

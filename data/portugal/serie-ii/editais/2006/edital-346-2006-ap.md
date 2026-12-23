@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ d)) "Feirante" o agente da actividade de feirante que seja titular de cartão de
 
 Serão organizadas anualmente na área do município de Castro Verde as seguintes feiras:
 
-a) Feira do Pau Roxo, que terá lugar em Castro Verde no dia 20 de Janeiro;
+a) Feira do [nome], que terá lugar em Castro Verde no dia 20 de Janeiro;
 
 b) Feira de São Marcos, que terá lugar em São Marcos da Atabueira no dia 25 de Abril;
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,13 +108,13 @@ validation:
 
 Regulamento específico do concurso especial - Condições de acesso e de ingresso dos titulares das ofertas formativas de dupla certificação de nível secundário e cursos artísticos especializados
 
-Nos termos dos Estatutos da Escola Superior de Educação João de Deus aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo 16.º-A do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16.07 na redação que lhe foi dada pelo [Decreto-Lei n.º 11/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733) de 2 de abril, a Direção da Escola ouvido o Conselho Técnico-Científico em 14.04.2020, que deu parecer favorável, aprovou o presente regulamento, pelo que vem a Associação de Jardins-Escolas João de Deus, Entidade Instituidora da Escola Superior de Educação João de Deus, promover a publicação na 2.ª série do Diário da República, do Regulamento Específico do concurso especial - Condições de Acesso e de Ingresso dos Titulares das Ofertas Formativas de Dupla Certificação de Nível Secundário e Cursos Artísticos Especializados.
+Nos termos dos Estatutos da Escola Superior de Educação [nome] aprovados por Despacho de sua Excelência o Ministro da Ciência, Tecnologia e Ensino Superior datado de 27 de julho de 2009 e do RGIES aprovado pela [Lei n.º 62/2007](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339) de 10 de setembro, e ainda nos termos e para os efeitos do artigo 16.º-A do [Decreto-Lei n.º 113/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010) de 16.07 na redação que lhe foi dada pelo [Decreto-Lei n.º 11/2020](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733) de 2 de abril, a Direção da Escola ouvido o Conselho Técnico-Científico em 14.04.2020, que deu parecer favorável, aprovou o presente regulamento, pelo que vem a Associação de Jardins-Escolas [nome], Entidade Instituidora da Escola Superior de Educação [nome], promover a publicação na 2.ª série do Diário da República, do Regulamento Específico do concurso especial - Condições de Acesso e de Ingresso dos Titulares das Ofertas Formativas de Dupla Certificação de Nível Secundário e Cursos Artísticos Especializados.
 
-7 de agosto de 2020. - O Presidente da Direção da Associação de Escolas João de Deus - Entidade Instituidora da Escola Superior de Educação João de Deus, Prof. Doutor António de Deus Ramos Ponces de Carvalho.
+7 de agosto de 2020. - O Presidente da Direção da Associação de Escolas [nome] - Entidade Instituidora da Escola Superior de Educação [nome], Prof. Doutor António de Deus Ramos Ponces de Carvalho.
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento tem como objeto estabelecer o regime de acesso e ingresso na Licenciatura em Educação Básica da Escola Superior de Educação João de Deus (ESEJD) por estudantes titulares dos cursos de dupla certificação de nível secundário e cursos artísticos especializados.
+O presente regulamento tem como objeto estabelecer o regime de acesso e ingresso na Licenciatura em Educação Básica da Escola Superior de Educação [nome] (ESEJD) por estudantes titulares dos cursos de dupla certificação de nível secundário e cursos artísticos especializados.
 
 ###### Artigo 2.º — Âmbito
 
@@ -274,7 +276,7 @@ e) Outros serviços solicitados.
 
 ###### Artigo 18.º — Parecer do Conselho Técnico-Científico
 
-Consultado para o efeito, o Conselho Técnico-Científico da Escola Superior de Educação João de Deus deu parecer favorável a este Regulamento.
+Consultado para o efeito, o Conselho Técnico-Científico da Escola Superior de Educação [nome] deu parecer favorável a este Regulamento.
 
 ###### Artigo 19.º — Entrada em vigor
 

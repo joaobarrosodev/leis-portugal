@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -119,7 +121,7 @@ Considerando que as praias da Conceição, da Duquesa e da Ribeira são, nos ter
 
 Considerando a incompatibilidade entre a fruição balnear das praias abrangidas pela prova, o estacionamento das embarcações e o normal decurso da prova, uma vez que a forte afluência de embarcações, o seu estacionamento nas praias e as outras actividades associadas à prova podem pôr em risco a segurança das pessoas;
 
-Considerando que, nos termos do Plano de Ordenamento da Orla Costeira Cidadela-Forte de São Julião da Barra (POOC Cidadela-Forte de São Julião da Barra), aprovado pela [Resolução do Conselho de Ministros n.º 123/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/123-1998-240050), de 24 de Setembro, as praias da Conceição e da Duquesa foram classificadas como praias urbanas com uso intensivo, tipo I, e a praia da Ribeira como praia de uso restrito, tipo V;
+Considerando que, nos termos do Plano de Ordenamento da Orla Costeira Cidadela-Forte de São Julião da Barra (POOC Cidadela-Forte de São Julião da Barra), aprovado pela [Resolução do Conselho de Ministros n.º 123/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/123-1998-240050), de 24 de Setembro, as praias da [nome] foram classificadas como praias urbanas com uso intensivo, tipo I, e a praia da Ribeira como praia de uso restrito, tipo V;
 
 Considerando que, nos termos da alínea a) do artigo 48.º do Regulamento do POOC Cidadela-Forte de São Julião da Barra, se prevê a possibilidade de as entidades competentes declararem, temporariamente, o uso suspenso das praias marítimas sempre que ocorram circunstâncias que ponham em causa a segurança dos utentes;
 

@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -138,7 +140,7 @@ Nos termos do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublic
 
 ###### Artigo 1.º
 
-É autorizada a Secretaria-Geral do Ministério da Administração Interna, a assumir os encargos relativos à reabilitação do Posto Territorial da Guarda Nacional Republicana de Vila Verde, prédio urbano inscrito na matriz predial sob o artigo 550 e descrito na Conservatória do Registo Predial de Vila Verde sob o n.º 1357, até ao montante máximo de (euro) 723.856, ao qual acresce IVA à taxa legal em vigor.
+É autorizada a Secretaria-Geral do Ministério da Administração Interna, a assumir os encargos relativos à reabilitação do Posto Territorial da Guarda Nacional Republicana de Vila Verde, prédio urbano inscrito na matriz predial sob o artigo [número] e descrito na Conservatória do Registo Predial de Vila Verde sob o n.º [número], até ao montante máximo de (euro) 723.856, ao qual acresce IVA à taxa legal em vigor.
 
 ###### Artigo 2.º
 

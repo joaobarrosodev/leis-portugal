@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1180100615:por
 title: Regulamento n.º 1338/2026
 short_title: null
-summary: Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de João Antão.
+summary: Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de [nome].
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Regulamento n.º 1338/2026
 
-Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de João Antão
+Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de [nome]
 
 Índice
 
@@ -180,7 +182,7 @@ Anexo V - Tabela de limites máximos por modalidade de apoio
 
 Preâmbulo
 
-A Freguesia de João Antão, freguesia do concelho da Guarda, sita na zona nascente do distrito da Guarda, no exercício do poder regulamentar constitucionalmente reconhecido às autarquias locais, aprova o presente Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo.
+A Freguesia de [nome], freguesia do concelho da Guarda, sita na zona nascente do distrito da Guarda, no exercício do poder regulamentar constitucionalmente reconhecido às autarquias locais, aprova o presente Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo.
 
 O presente instrumento visa disciplinar a atribuição de apoios de natureza social, comunitária, cultural, recreativa, desportiva e de interesse público local, assegurando a sua conformidade com os princípios da legalidade, igualdade, imparcialidade, transparência, boa administração, proporcionalidade e utilização responsável dos recursos públicos.
 
@@ -192,7 +194,7 @@ O presente regulamento observa ainda o regime jurídico da proteção de dados p
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente Regulamento estabelece as regras de atribuição de apoios pela Junta de Freguesia de João Antão a pessoas singulares, agregados familiares, associações, instituições sociais sem fins lucrativos e demais entidades elegíveis, nos termos nele previstos.
+1 - O presente Regulamento estabelece as regras de atribuição de apoios pela Junta de Freguesia de [nome] a pessoas singulares, agregados familiares, associações, instituições sociais sem fins lucrativos e demais entidades elegíveis, nos termos nele previstos.
 
 2 - Os apoios podem revestir natureza financeira, material, logística, técnica ou outra, desde que devidamente enquadrada no orçamento da Freguesia e no interesse público local.
 
@@ -200,7 +202,7 @@ O presente regulamento observa ainda o regime jurídico da proteção de dados p
 
 O presente Regulamento visa:
 
-a) Apoiar a comunidade e as famílias residentes na Freguesia de João Antão em situações de necessidade social, fragilidade económica, emergência ou especial relevância comunitária;
+a) Apoiar a comunidade e as famílias residentes na Freguesia de [nome] em situações de necessidade social, fragilidade económica, emergência ou especial relevância comunitária;
 
 b) Promover a natalidade, a fixação de população e a melhoria das condições de vida dos agregados familiares;
 
@@ -222,15 +224,15 @@ e) Garantir que a atribuição de apoios ocorre com critérios objetivos, transp
 
 1 - Podem beneficiar dos apoios previstos no presente Regulamento:
 
-a) Pessoas singulares residentes na Freguesia de João Antão;
+a) Pessoas singulares residentes na Freguesia de [nome];
 
-b) Agregados familiares com ligação efetiva à Freguesia de João Antão;
+b) Agregados familiares com ligação efetiva à Freguesia de [nome];
 
-c) Associações e coletividades com atividade relevante na Freguesia de João Antão;
+c) Associações e coletividades com atividade relevante na Freguesia de [nome];
 
-d) Instituições sociais sem fins lucrativos que prestem atividade útil à população da Freguesia de João Antão;
+d) Instituições sociais sem fins lucrativos que prestem atividade útil à população da Freguesia de [nome];
 
-e) Bombeiros voluntários que sirvam a área geográfica da Freguesia de João Antão;
+e) Bombeiros voluntários que sirvam a área geográfica da Freguesia de [nome];
 
 f) Outras entidades, desde que a sua colaboração se revele de interesse público local.
 
@@ -238,7 +240,7 @@ f) Outras entidades, desde que a sua colaboração se revele de interesse públi
 
 ###### Artigo 5.º — Ligação à Freguesia
 
-1 - Para efeitos do presente Regulamento, considera-se existir ligação efetiva à Freguesia de João Antão quando o requerente ou beneficiário demonstre, designadamente, uma das seguintes conexões:
+1 - Para efeitos do presente Regulamento, considera-se existir ligação efetiva à Freguesia de [nome] quando o requerente ou beneficiário demonstre, designadamente, uma das seguintes conexões:
 
 a) Residência habitual;
 
@@ -256,7 +258,7 @@ g) Existência de agregado familiar residente;
 
 h) Participação relevante e continuada na vida comunitária local.
 
-2 - A Junta de Freguesia de João Antão pode exigir prova documental bastante da ligação invocada.
+2 - A Junta de Freguesia de [nome] pode exigir prova documental bastante da ligação invocada.
 
 ### CAPÍTULO II — FUNDO E DOTAÇÃO ORÇAMENTAL
 
@@ -264,15 +266,15 @@ h) Participação relevante e continuada na vida comunitária local.
 
 1 - É criado o Fundo de Apoio à Comunidade, adiante designado por Fundo, destinado a suportar os encargos decorrentes dos apoios previstos no presente Regulamento.
 
-2 - O Fundo é financiado por dotação inscrita no orçamento da Freguesia de João Antão, sem prejuízo de receitas legalmente admissíveis, doações, comparticipações, protocolos ou outras fontes compatíveis com a lei.
+2 - O Fundo é financiado por dotação inscrita no orçamento da Freguesia de [nome], sem prejuízo de receitas legalmente admissíveis, doações, comparticipações, protocolos ou outras fontes compatíveis com a lei.
 
 3 - A gestão do Fundo obedece a critérios de rigor orçamental, rastreabilidade financeira e afetação exclusiva aos fins definidos no presente Regulamento.
 
 ###### Artigo 7.º — Dotação orçamental anual
 
-1 - A atribuição de apoios está sempre dependente da existência de dotação inscrita em rubrica adequada do orçamento da Freguesia de João Antão.
+1 - A atribuição de apoios está sempre dependente da existência de dotação inscrita em rubrica adequada do orçamento da Freguesia de [nome].
 
-2 - A dotação anual é proposta pela Junta de Freguesia de João Antão e aprovada nos termos legais aplicáveis ao orçamento e às alterações orçamentais.
+2 - A dotação anual é proposta pela Junta de Freguesia de [nome] e aprovada nos termos legais aplicáveis ao orçamento e às alterações orçamentais.
 
 3 - A falta de dotação disponível obsta à concessão do apoio, sem que daí resulte qualquer direito subjetivo à sua atribuição.
 
@@ -286,7 +288,7 @@ h) Participação relevante e continuada na vida comunitária local.
 
 ###### Artigo 9.º — Apresentação do pedido
 
-1 - O pedido de apoio é apresentado em formulário próprio, aprovado pela Junta de Freguesia de João Antão, acompanhado dos documentos exigidos para cada modalidade de apoio.
+1 - O pedido de apoio é apresentado em formulário próprio, aprovado pela Junta de Freguesia de [nome], acompanhado dos documentos exigidos para cada modalidade de apoio.
 
 2 - O requerimento deve conter a identificação completa do requerente, a exposição da situação concreta, a indicação do apoio pretendido e a documentação comprovativa relevante.
 
@@ -298,19 +300,19 @@ h) Participação relevante e continuada na vida comunitária local.
 
 a) Documento de identificação;
 
-b) Comprovativo de morada ou de ligação à Freguesia de João Antão;
+b) Comprovativo de morada ou de ligação à Freguesia de [nome];
 
 c) Comprovativos de rendimentos e encargos, quando aplicável;
 
-d) Declaração de inexistência de dívida à Freguesia de João Antão, se exigível;
+d) Declaração de inexistência de dívida à Freguesia de [nome], se exigível;
 
 e) Outros elementos específicos da modalidade de apoio requerida.
 
-2 - A Junta de Freguesia de João Antão pode dispensar documentos cuja obtenção oficiosa seja possível ou cuja exigência se revele desproporcionada.
+2 - A Junta de Freguesia de [nome] pode dispensar documentos cuja obtenção oficiosa seja possível ou cuja exigência se revele desproporcionada.
 
 ###### Artigo 11.º — Avaliação técnica
 
-1 - Recebido o pedido, os serviços procedem à sua análise técnica, verificando a elegibilidade, a suficiência documental, a ligação à Freguesia de João Antão, a necessidade social ou o interesse público local e a disponibilidade orçamental.
+1 - Recebido o pedido, os serviços procedem à sua análise técnica, verificando a elegibilidade, a suficiência documental, a ligação à Freguesia de [nome], a necessidade social ou o interesse público local e a disponibilidade orçamental.
 
 2 - Quando necessário, pode ser realizada visita domiciliária, entrevista, pedido de esclarecimentos ou articulação com outras entidades públicas, sempre com respeito pela proteção de dados pessoais.
 
@@ -318,11 +320,11 @@ e) Outros elementos específicos da modalidade de apoio requerida.
 
 ###### Artigo 12.º — Deliberação do Executivo
 
-1 - Compete à Junta de Freguesia de João Antão deliberar sobre a concessão, recusa, redução ou suspensão dos apoios.
+1 - Compete à Junta de Freguesia de [nome] deliberar sobre a concessão, recusa, redução ou suspensão dos apoios.
 
 2 - A deliberação deve ser fundamentada e conformar-se com a informação técnica e com os critérios do presente Regulamento.
 
-3 - A atribuição do apoio não depende de direito adquirido, salvo quando resulte de compromisso válido e eficaz assumido pela Freguesia de João Antão nos termos da lei.
+3 - A atribuição do apoio não depende de direito adquirido, salvo quando resulte de compromisso válido e eficaz assumido pela Freguesia de [nome] nos termos da lei.
 
 ### CAPÍTULO IV — MODALIDADES DE APOIO
 
@@ -332,19 +334,19 @@ e) Outros elementos específicos da modalidade de apoio requerida.
 
 2 - O apoio pode assumir a forma de ajuda monetária, entrega de bens, comparticipação pontual, apoio logístico ou encaminhamento social.
 
-3 - O montante e a duração do apoio são fixados caso a caso, dentro dos limites aprovados pela Junta de Freguesia de João Antão.
+3 - O montante e a duração do apoio são fixados caso a caso, dentro dos limites aprovados pela Junta de Freguesia de [nome].
 
 ###### Artigo 14.º — Apoio à natalidade
 
-1 - A Freguesia de João Antão pode conceder apoio à natalidade a agregados familiares com recém-nascidos ou crianças adotadas, nos termos definidos em regulamento interno específico ou nas normas do presente Regulamento.
+1 - A Freguesia de [nome] pode conceder apoio à natalidade a agregados familiares com recém-nascidos ou crianças adotadas, nos termos definidos em regulamento interno específico ou nas normas do presente Regulamento.
 
 2 - O apoio pode consistir em comparticipação financeira, oferta em espécie ou medida equivalente de incentivo à fixação familiar.
 
-3 - A elegibilidade depende da residência ou ligação efetiva à Freguesia de João Antão e do cumprimento dos demais critérios definidos pela Junta de Freguesia de João Antão.
+3 - A elegibilidade depende da residência ou ligação efetiva à Freguesia de [nome] e do cumprimento dos demais critérios definidos pela Junta de Freguesia de [nome].
 
 ###### Artigo 15.º — Apoio ao movimento associativo cultural
 
-1 - Podem ser apoiadas associações e coletividades que desenvolvam atividade cultural relevante para a Freguesia de João Antão.
+1 - Podem ser apoiadas associações e coletividades que desenvolvam atividade cultural relevante para a Freguesia de [nome].
 
 2 - O apoio depende da apresentação de plano de atividades, orçamento, relatório de atividade anterior e demonstração de interesse público local.
 
@@ -352,7 +354,7 @@ e) Outros elementos específicos da modalidade de apoio requerida.
 
 ###### Artigo 16.º — Apoio ao movimento associativo recreativo e desportivo
 
-1 - Podem ser apoiadas entidades que promovam atividades recreativas ou desportivas de interesse para a população da Freguesia de João Antão.
+1 - Podem ser apoiadas entidades que promovam atividades recreativas ou desportivas de interesse para a população da Freguesia de [nome].
 
 2 - O apoio pode abranger comparticipação em eventos, aquisição de material, transporte, utilização de espaços ou outras formas compatíveis com a lei.
 
@@ -360,15 +362,15 @@ e) Outros elementos específicos da modalidade de apoio requerida.
 
 ###### Artigo 17.º — Apoio a instituições sociais sem fins lucrativos
 
-1 - Podem ser concedidos apoios a instituições sociais sem fins lucrativos que desenvolvam atividade social relevante na área da Freguesia de João Antão ou em benefício dos seus residentes.
+1 - Podem ser concedidos apoios a instituições sociais sem fins lucrativos que desenvolvam atividade social relevante na área da Freguesia de [nome] ou em benefício dos seus residentes.
 
 2 - A atribuição do apoio depende da demonstração de utilidade social, sustentabilidade da intervenção e complementaridade com as respostas públicas existentes.
 
-3 - A Freguesia de João Antão pode celebrar protocolos de colaboração, quando tal se revele adequado e legalmente admissível.
+3 - A Freguesia de [nome] pode celebrar protocolos de colaboração, quando tal se revele adequado e legalmente admissível.
 
 ###### Artigo 18.º — Apoio à corporação de bombeiros voluntários
 
-1 - Podem ser apoiados a corporação de bombeiros voluntários que sirvam a área geográfica da Freguesia de João Antão, designadamente através de comparticipação financeira, apoio logístico ou outro apoio institucional.
+1 - Podem ser apoiados a corporação de bombeiros voluntários que sirvam a área geográfica da Freguesia de [nome], designadamente através de comparticipação financeira, apoio logístico ou outro apoio institucional.
 
 2 - O apoio deve atender à importância do serviço prestado à população, à capacidade orçamental da Freguesia e ao interesse público local.
 
@@ -388,7 +390,7 @@ e) Outros elementos específicos da modalidade de apoio requerida.
 
 1 - Na apreciação dos pedidos são ponderados, designadamente:
 
-a) A ligação efetiva à Freguesia de João Antão;
+a) A ligação efetiva à Freguesia de [nome];
 
 b) A necessidade social ou o interesse público local;
 
@@ -410,7 +412,7 @@ f) A regularidade de atividade e utilidade comunitária, quando se trate de asso
 
 3 - No caso de apoios atribuídos a agregados familiares, o apoio anual ao agregado familiar não pode exceder 300 euros, salvo situação de emergência social devidamente fundamentada e aprovada pela Junta de Freguesia.
 
-4 - O apoio a conceder à instalação de fossa séptica nos fogos que não possuem rede de saneamento público, situados nas anexas, nas quintas e nos locais isolados da Freguesia de João Antão é fixado em 500 euros, acumulável com outros apoios concedidos no mesmo ano civil.
+4 - O apoio a conceder à instalação de fossa séptica nos fogos que não possuem rede de saneamento público, situados nas anexas, nas quintas e nos locais isolados da Freguesia de [nome] é fixado em 500 euros, acumulável com outros apoios concedidos no mesmo ano civil.
 
 4.1 - A fossa séptica tem que obedecer à legislação de acordo com o regulamento 1042/2024 de 12 de setembro, da APAL-SIM.
 
@@ -428,13 +430,13 @@ f) A regularidade de atividade e utilidade comunitária, quando se trate de asso
 
 ###### Artigo 22.º — Fiscalização da utilização dos apoios
 
-1 - A Freguesia de João Antão pode fiscalizar a correta aplicação dos apoios concedidos, exigindo a apresentação dos comprovativos considerados adequados à natureza do apoio.
+1 - A Freguesia de [nome] pode fiscalizar a correta aplicação dos apoios concedidos, exigindo a apresentação dos comprovativos considerados adequados à natureza do apoio.
 
 2 - Sempre que o apoio seja atribuído a pessoa singular ou agregado familiar, pode ser exigida declaração de afetação do apoio à finalidade aprovada.
 
 3 - Quando o apoio seja atribuído a entidade coletiva, esta deve apresentar relatório simples de execução e, quando aplicável, documentos justificativos da despesa.
 
-4 - A Freguesia de João Antão pode promover verificações documentais ou no local, sempre com respeito pela proteção de dados pessoais e pelo princípio da proporcionalidade.
+4 - A Freguesia de [nome] pode promover verificações documentais ou no local, sempre com respeito pela proteção de dados pessoais e pelo princípio da proporcionalidade.
 
 ###### Artigo 23.º — Prestação de contas
 
@@ -456,13 +458,13 @@ d) Cessação da situação que justificou o apoio, quando tal seja relevante;
 
 e) Ocultação de factos determinantes da decisão.
 
-2 - A restituição é exigida por notificação fundamentada da Junta de Freguesia de João Antão, com indicação do prazo de pagamento e dos meios de reação administrativa ou judicial legalmente admissíveis.
+2 - A restituição é exigida por notificação fundamentada da Junta de Freguesia de [nome], com indicação do prazo de pagamento e dos meios de reação administrativa ou judicial legalmente admissíveis.
 
 ### CAPÍTULO VII — PROTEÇÃO DE DADOS, IMPEDIMENTOS E PUBLICITAÇÃO
 
 ###### Artigo 25.º — Proteção de dados pessoais
 
-1 - O tratamento de dados pessoais no âmbito do presente Regulamento é efetuado pela Freguesia de João Antão na qualidade de responsável pelo tratamento, nos termos do RGPD e da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982).
+1 - O tratamento de dados pessoais no âmbito do presente Regulamento é efetuado pela Freguesia de [nome] na qualidade de responsável pelo tratamento, nos termos do RGPD e da [Lei n.º 58/2019](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982).
 
 2 - Os dados apenas podem ser tratados para efeitos de instrução, decisão, fiscalização, execução e prestação de contas dos apoios, com acesso limitado às pessoas estritamente necessárias.
 
@@ -480,7 +482,7 @@ e) Ocultação de factos determinantes da decisão.
 
 ###### Artigo 27.º — Publicitação dos apoios atribuídos
 
-1 - A Freguesia de João Antão publicita, nos termos legalmente admissíveis, a lista dos apoios atribuídos, com indicação da modalidade, finalidade e montante, sem prejuízo da proteção de dados pessoais e da reserva de informação sensível.
+1 - A Freguesia de [nome] publicita, nos termos legalmente admissíveis, a lista dos apoios atribuídos, com indicação da modalidade, finalidade e montante, sem prejuízo da proteção de dados pessoais e da reserva de informação sensível.
 
 2 - A publicitação deve salvaguardar a dignidade dos beneficiários e limitar-se ao estritamente necessário para efeitos de transparência e controlo público.
 
@@ -490,19 +492,19 @@ e) Ocultação de factos determinantes da decisão.
 
 ###### Artigo 28.º — Formulários
 
-1 - Os pedidos de apoio são apresentados em formulário próprio, aprovado pela Junta de Freguesia de João Antão e disponível nos serviços e no sítio institucional, se existente.
+1 - Os pedidos de apoio são apresentados em formulário próprio, aprovado pela Junta de Freguesia de [nome] e disponível nos serviços e no sítio institucional, se existente.
 
-2 - A Junta de Freguesia de João Antão pode aprovar formulários específicos por modalidade de apoio.
+2 - A Junta de Freguesia de [nome] pode aprovar formulários específicos por modalidade de apoio.
 
 ###### Artigo 29.º — Delegação e execução
 
-1 - Sem prejuízo da competência deliberativa da Junta de Freguesia de João Antão, a instrução dos processos pode ser cometida aos serviços ou a trabalhador designado para o efeito.
+1 - Sem prejuízo da competência deliberativa da Junta de Freguesia de [nome], a instrução dos processos pode ser cometida aos serviços ou a trabalhador designado para o efeito.
 
-2 - A execução administrativa do presente Regulamento cabe aos serviços da Freguesia de João Antão, sob coordenação do Presidente da Junta de Freguesia de João Antão.
+2 - A execução administrativa do presente Regulamento cabe aos serviços da Freguesia de [nome], sob coordenação do Presidente da Junta de Freguesia de [nome].
 
 ###### Artigo 30.º — Dúvidas e omissões
 
-As dúvidas e omissões suscitadas pela aplicação do presente Regulamento são resolvidas pela Junta de Freguesia de João Antão, com observância da lei aplicável e dos princípios gerais de direito.
+As dúvidas e omissões suscitadas pela aplicação do presente Regulamento são resolvidas pela Junta de Freguesia de [nome], com observância da lei aplicável e dos princípios gerais de direito.
 
 ###### Artigo 31.º — Entrada em vigor
 
@@ -510,9 +512,9 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicitação n
 
 ## ANEXO I — Formulário de candidatura
 
-Ex.mo Senhor Presidente da Junta de Freguesia de João Antão
+Ex.mo Senhor Presidente da Junta de Freguesia de [nome]
 
-Eu, abaixo assinado(a), [nome completo], portador(a) do documento de identificação n.º [ ], residente em [morada], venho requerer a atribuição de apoio ao abrigo do Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de João Antão.
+Eu, abaixo assinado(a), [nome completo], portador(a) do documento de identificação n.º [ ], residente em [morada], venho requerer a atribuição de apoio ao abrigo do Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de [nome].
 
 1 - Identificação do requerente
 
@@ -568,7 +570,7 @@ Assinatura:
 
 ## ANEXO II — Declaração de ligação à Freguesia e de situação económica/familiar
 
-Eu, [nome], declaro, sob compromisso de honra, que mantenho ligação efetiva à Freguesia de João Antão, através de:
+Eu, [nome], declaro, sob compromisso de honra, que mantenho ligação efetiva à Freguesia de [nome], através de:
 
 [ ] Residência habitual
 
@@ -596,7 +598,7 @@ Assinatura:
 
 Entre:
 
-A Junta de Freguesia de João Antão, representada por [nome e cargo], adiante designada por Primeiro Outorgante; e
+A Junta de Freguesia de [nome], representada por [nome e cargo], adiante designada por Primeiro Outorgante; e
 
 [nome da entidade], pessoa coletiva n.º [ ], com sede em [ ], representada por [ ], adiante designada por Segundo Outorgante.
 
@@ -606,7 +608,7 @@ Cláusula 1.ª
 
 Objeto
 
-O presente protocolo regula a atribuição de um apoio no âmbito do Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de João Antão.
+O presente protocolo regula a atribuição de um apoio no âmbito do Regulamento de Apoio à Comunidade, às Famílias e ao Movimento Associativo da Freguesia de [nome].
 
 Cláusula 2.ª
 

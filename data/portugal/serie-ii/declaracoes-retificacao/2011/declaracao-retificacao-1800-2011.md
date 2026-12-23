@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,19 +88,19 @@ Declaração de rectificação n.º 1800/2011
 
 Por ter saído com inexactidão o despacho n.º 15113/2011, publicado no Diário da República, 2.ª série, n.º 214, de 8 de Novembro de 2011, relativo à composição da equipa reitoral da Universidade de Lisboa, rectifica-se que onde se lê:
 
-«1 - Nomeio como vice-reitores da Universidade de Lisboa as seguintes individualidades que, para além das tarefas que lhes vierem a ser atribuídas, assumirão a coordenação das áreas estratégicas a seguir identificadas: Prof. Doutor João José Ramos Paz Barroso, área estratégica de Ciências Sociais [...]»
+«1 - Nomeio como vice-reitores da Universidade de Lisboa as seguintes individualidades que, para além das tarefas que lhes vierem a ser atribuídas, assumirão a coordenação das áreas estratégicas a seguir identificadas: Prof. [nome], área estratégica de Ciências Sociais [...]»
 
 e
 
-«8 - Cessam funções como presidentes dos conselhos de coordenação das áreas estratégicas, com estatuto equiparado a vice-reitor, os seguintes professores: [...] Prof. Doutor João José Ramos Paz Barroso, área estratégica de Ciências Sociais.»
+«8 - Cessam funções como presidentes dos conselhos de coordenação das áreas estratégicas, com estatuto equiparado a vice-reitor, os seguintes professores: [...] Prof. [nome], área estratégica de Ciências Sociais.»
 
 deve ler-se:
 
-«1 - Nomeio como vice-reitores da Universidade de Lisboa as seguintes individualidades que, para além das tarefas que lhes vierem a ser atribuídas, assumirão a coordenação das áreas estratégicas a seguir identificadas: Prof. Doutor José João Ramos Paz Barroso, área estratégica de Ciências Sociais[...]»
+«1 - Nomeio como vice-reitores da Universidade de Lisboa as seguintes individualidades que, para além das tarefas que lhes vierem a ser atribuídas, assumirão a coordenação das áreas estratégicas a seguir identificadas: Prof. [nome], área estratégica de Ciências Sociais[...]»
 
 e
 
-«8 - Cessam funções como presidentes dos conselhos de coordenação das áreas estratégicas, com estatuto equiparado a vice-reitor, os seguintes professores: [...] Prof. Doutor José João Ramos Paz Barroso, área estratégica de Ciências Sociais.»
+«8 - Cessam funções como presidentes dos conselhos de coordenação das áreas estratégicas, com estatuto equiparado a vice-reitor, os seguintes professores: [...] Prof. [nome], área estratégica de Ciências Sociais.»
 
 15 de Novembro de 2011. - O Reitor, António Sampaio da Nóvoa.
 

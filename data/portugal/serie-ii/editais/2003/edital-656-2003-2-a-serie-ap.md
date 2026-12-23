@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -82,7 +84,7 @@ validation:
 
 # Edital n.º 656/2003 (2.ª série) - AP
 
-Edital n.º 656/2003 (2.ª série) - AP. - Carlos Manuel Paiva Anselmo, presidente da Junta de Freguesia da Ribeira Seca:
+Edital n.º 656/2003 (2.ª série) - AP. - [nome], presidente da Junta de Freguesia da Ribeira Seca:
 
 Faz saber que, por deliberação de 15 de Julho de 2003 e de acordo com o regulamento do cemitério em vigor nesta freguesia, torna público que para efeitos de reclamação da posse das sepulturas e jazigos que abaixo se enumeram, os titulares têm um prazo de 60 dias, conforme o estipulado no referido regulamento no seu artigo 34.º para fazerem prova da titularidade dos mesmos.
 

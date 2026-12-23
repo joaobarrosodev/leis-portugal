@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ c) À luz do disposto no n.º 6 do artigo 11.º do [Decreto-Lei n.º 127/2012](h
 
 d) Conforme estabelece o n.º 7 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2012-178845), de 21 de junho, na sua atual redação, o exercício da competência delegada nos termos do n.º 6 deve observar, com as devidas adaptações, o disposto nos n.os1 e 2 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho, e revestir a forma de deliberação sujeita a publicação no Diário da República;
 
-e) O Despacho conjunto n.º 7198/2024, de 11 de junho, do Ministro de Estado e das Finanças, Joaquim José Miranda Sarmento, e do Ministro da Educação, Ciência e Inovação, Fernando Manuel de Almeida Alexandre, publicado na 2.ª série do Diário da República, n.º 126, de 2 de julho de 2024, delega nos órgãos de direção das instituições de ensino superior públicas, incluindo as de natureza fundacional, tuteladas pelo membro do Governo responsável pela área da ciência, tecnologia e ensino superior, que não possuam pagamentos em atraso, a competência prevista no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
+e) O Despacho conjunto n.º 7198/2024, de 11 de junho, do Ministro de Estado e das Finanças, Joaquim José Miranda Sarmento, e do Ministro da Educação, Ciência e Inovação, [nome], publicado na 2.ª série do Diário da República, n.º 126, de 2 de julho de 2024, delega nos órgãos de direção das instituições de ensino superior públicas, incluindo as de natureza fundacional, tuteladas pelo membro do Governo responsável pela área da ciência, tecnologia e ensino superior, que não possuam pagamentos em atraso, a competência prevista no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de junho;
 
 f) Urge proceder à repartição plurianual dos encargos financeiros decorrentes do referido processo de contratação para o ano económico de 2026;
 
@@ -126,7 +128,7 @@ a) Em 2025 a quantia de 91.125,00 € (noventa e um mil cento e vinte e cinco eu
 
 Lote 1 - Computadores de Secretária SFF: 0,00 € (zero euros);
 
-Lote 2 - Computadores Tower: 0,00 € (zero euros);
+Lote 2 - Computadores [nome]: 0,00 € (zero euros);
 
 Lote 3 - Computadores All-in-one: 23.527,00 € (vinte e três mil quinhentos e vinte e sete), ao qual acresce o IVA, à taxa legal em vigor;
 
@@ -158,15 +160,15 @@ Lote 16 - Monitores Interativos: 8.690,00 € (oito mil seiscentos e noventa eur
 
 Lote 17 - Impressoras: 0,00 € (zero euros);
 
-Lote 18 - Docking Stations: 0,00 € (zero euros);
+Lote 18 - [nome]: 0,00 € (zero euros);
 
 Lote 19 - Hubs e Conversores: 0,00 € (zero euros);
 
 Lote 20 - Webcams: 0,00 € (zero euros);
 
-Lote 21 - Headsets Intra Aurais: 0,00 € (zero euros);
+Lote 21 - [nome]: 0,00 € (zero euros);
 
-Lote 22 - Headsets Supra Aurais: 0,00 € (zero euros);
+Lote 22 - [nome]: 0,00 € (zero euros);
 
 Lote 23 - UPS: 0,00 € (zero euros);
 
@@ -204,7 +206,7 @@ Lote 39 - Carregadores de Portátil: 0,00 € (zero euros);
 
 Lote 40 - Destruidores de Discos: 0,00 € (zero euros);
 
-Lote 41 - Workstations Tower: 0,00 € (zero euros);
+Lote 41 - [nome]: 0,00 € (zero euros);
 
 Lote 42 - Memórias: 0,00 € (zero euros);
 
@@ -216,7 +218,7 @@ b) Em 2026 a quantia de 458.209,00 € (quatrocentos e cinquenta e oito mil duze
 
 Lote 1 - Computadores de Secretária SFF: 103.176,00 € (cento e três mil e cento e setenta e seis euros), ao qual acresce o IVA, à taxa legal em vigor;
 
-Lote 2 - Computadores Tower: 9.425,00 € (nove mil quatrocentos e vinte e cinco euros), ao qual acresce o IVA, à taxa legal em vigor;
+Lote 2 - Computadores [nome]: 9.425,00 € (nove mil quatrocentos e vinte e cinco euros), ao qual acresce o IVA, à taxa legal em vigor;
 
 Lote 3 - Computadores All-in-one: 1.894,00 € (mil oitocentos e noventa e quatro euros), ao qual acresce o IVA, à taxa legal em vigor;
 
@@ -248,15 +250,15 @@ Lote 16 - Monitores Interativos: 7.490,00 € (sete mil quatrocentos e noventa e
 
 Lote 17 - Impressoras: 306,00 € (trezentos e seis euros), ao qual acresce o IVA, à taxa legal em vigor;
 
-Lote 18 - Docking Stations: 3.999,00 € (três mil novecentos e noventa e nove euros), ao qual acresce o IVA, à taxa legal em vigor;
+Lote 18 - [nome]: 3.999,00 € (três mil novecentos e noventa e nove euros), ao qual acresce o IVA, à taxa legal em vigor;
 
 Lote 19 - Hubs e Conversores: 971,00 € (novecentos e setenta e um euros), ao qual acresce o IVA, à taxa legal em vigor;
 
 Lote 20 - Webcams: 2.727,00 € (dois mil setecentos e vinte e sete euros), ao qual acresce o IVA, à taxa legal em vigor;
 
-Lote 21 - Headsets Intra Aurais: 291,00 € (duzentos e noventa e um euros), ao qual acresce o IVA, à taxa legal em vigor;
+Lote 21 - [nome]: 291,00 € (duzentos e noventa e um euros), ao qual acresce o IVA, à taxa legal em vigor;
 
-Lote 22 - Headsets Supra Aurais: 2.382,00 € (dois mil trezentos e oitenta e dois euros), ao qual acresce o IVA, à taxa legal em vigor;
+Lote 22 - [nome]: 2.382,00 € (dois mil trezentos e oitenta e dois euros), ao qual acresce o IVA, à taxa legal em vigor;
 
 Lote 23 - UPS: 4.017,00 € (quatro mil e dezassete euros), ao qual acresce o IVA, à taxa legal em vigor;
 
@@ -294,7 +296,7 @@ Lote 39 - Carregadores de Portátil: 160,00 € (cento e sessenta euros), ao qua
 
 Lote 40 - Destruidores de Discos: 8.000,00 € (oito mil euros), ao qual acresce o IVA, à taxa legal em vigor;
 
-Lote 41 - Workstations Tower: 2.274,00 € (dois mil duzentos e setenta e quatro euros), ao qual acresce o IVA, à taxa legal em vigor;
+Lote 41 - [nome]: 2.274,00 € (dois mil duzentos e setenta e quatro euros), ao qual acresce o IVA, à taxa legal em vigor;
 
 Lote 42 - Memórias: 514,00 € (quinhentos e catorze euros), ao qual acresce o IVA, à taxa legal em vigor;
 

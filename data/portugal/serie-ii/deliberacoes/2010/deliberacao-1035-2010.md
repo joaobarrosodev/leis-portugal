@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1245362:por
 title: Deliberação n.º 1035/2010
 short_title: null
-summary: Concedida licença sem retribuição a Maria Cristina de Oliveira Moreno, assistente técnica
+summary: Concedida licença sem retribuição a [nome], assistente técnica
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 1035/2010
 
-Por deliberação de 30 de Abril 2010 do conselho directivo do Instituto Financeiro para o Desenvolvimento Regional, foi concedida a Maria Cristina de Oliveira Moreno, assistente técnica do mapa de pessoal deste organismo, licença sem retribuição pela duração de um ano, ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com início a 1 de Maio de 2010.
+Por deliberação de 30 de Abril 2010 do conselho directivo do Instituto Financeiro para o Desenvolvimento Regional, foi concedida a [nome], assistente técnica do mapa de pessoal deste organismo, licença sem retribuição pela duração de um ano, ao abrigo do n.º 1 do artigo 234.º da [Lei n.º 59/2008](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), de 11 de Setembro, com início a 1 de Maio de 2010.
 
 7 de Junho de 2010. - O Presidente do Conselho Directivo, José Santos Soeiro.
 

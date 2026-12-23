@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:982046:por
 title: Portaria n.º 808/2007
 short_title: null
-summary: Promoção ao posto de CAP do TEN TMAEQ (059558-G) José Emanuel Camarate França dos Santos
+summary: Promoção ao posto de CAP do TEN TMAEQ ([número]) [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,11 +102,11 @@ Capitão:
 
 Quadro de oficiais TMAEQ:
 
-TEN TMAEQ (059558-G) José Emanuel Camarate França dos Santos, BA 1.
+TEN TMAEQ ([número]) [nome], BA 1.
 
 Conta a antiguidade e os efeitos administrativos desde 1 de Outubro de 2006.
 
-Fica colocado na respectiva lista de antiguidade à direita do CAP TMAEQ (045078-C) Manuel Noval Baptista.
+Fica colocado na respectiva lista de antiguidade à direita do CAP TMAEQ ([número]) [nome].
 
 É integrado no escalão 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 12.º do [Decreto-Lei n.º 328/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415), de 18 de Agosto.
 

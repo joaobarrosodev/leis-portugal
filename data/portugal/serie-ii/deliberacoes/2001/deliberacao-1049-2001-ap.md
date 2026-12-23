@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1049/2001 - AP. - Por deliberação de 3 de Maio de 2001 do conselho de administração do Centro Regional de Lisboa do Instituto Português de Oncologia de Francisco Gentil:
 
-Luís Manuel Quaresma Brito Reis - nomeado definitivamente, em resultado de concurso, assessor principal da carreira técnica superior do regime geral do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
+[nome] - nomeado definitivamente, em resultado de concurso, assessor principal da carreira técnica superior do regime geral do quadro deste Centro, ficando exonerado da categoria anterior a partir da data da aceitação da nomeação na nova categoria.
 
 4 de Maio de 2001. - O Director de Serviços de Gestão de Recursos Humanos, Dionísio Guerreiro.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,7 +89,7 @@ validation:
 
 # Declaração n.º 21/2016
 
-Torna-se publico que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 2016. fevereiro. 29, sob proposta da Câmara Municipal, deliberou declarar a Utilidade Publica e atribuir o carácter de Urgência com a consequente autorização de posse administrativa imediata, à expropriação de uma parcela de terreno delimitada e identificada na planta anexa, a qual se destina à implementação da obra de construção da "CONCORDANCIA ENTRE A RUA DA ZONA INDUSTRIAL E A RUA ROTA DOS MÓVEIS, EM LORDELO". A parcela a expropriar é propriedade de Luzia Isabel Leão Moreira, António Paulo Leão Moreira e Adercílio Américo Leão Moreira, situa-se na freguesia de Lordelo, Lugar da Ferrugenta, no Concelho de Paredes, a destacar de um prédio de maiores dimensões, estando inscrita na Matriz Predial Rústica sob o artigo mil e oitenta e oito (um, zero, oito, oito), e inscrita e descrita na Conservatória do Registo Predial de Paredes através do registo dois mil oitocentos e oitenta e sete (dois, oito, oito, sete), com a área a expropriar de 867 m2 - oitocentos e sessenta e sete metros quadrados (expropriação parcial).
+Torna-se publico que a Assembleia Municipal de Paredes, por deliberação tomada em sua sessão ordinária acontecida em 2016. fevereiro. 29, sob proposta da Câmara Municipal, deliberou declarar a Utilidade Publica e atribuir o carácter de Urgência com a consequente autorização de posse administrativa imediata, à expropriação de uma parcela de terreno delimitada e identificada na planta anexa, a qual se destina à implementação da obra de construção da "CONCORDANCIA ENTRE A RUA DA ZONA INDUSTRIAL E A RUA ROTA DOS MÓVEIS, EM LORDELO". A parcela a expropriar é propriedade de [nome], [nome], situa-se na freguesia de Lordelo, Lugar da Ferrugenta, no Concelho de Paredes, a destacar de um prédio de maiores dimensões, estando inscrita na Matriz Predial Rústica sob o artigo mil e oitenta e oito (um, zero, oito, oito), e inscrita e descrita na Conservatória do Registo Predial de Paredes através do registo dois mil oitocentos e oitenta e sete (dois, oito, oito, sete), com a área a expropriar de 867 m2 - oitocentos e sessenta e sete metros quadrados (expropriação parcial).
 
 A habilitação da autarquia para requerer a declaração de utilidade pública e urgência da expropriação resulta, designadamente, do teor conjugado das alíneas c), m) e n) do n.º 2 do artigo 23.º bem como da alínea vv) do n.º 1 do artigo 33.º ambos da Lei n.º 75/ 2013 de 12 de setembro, como também do expresso no capítulo V da Lei 2110 de 19 de agosto de 1961, e ainda do teor dos n.os 2 e 3 do artigo 14.º, do n.º 1 do artigo 15.º e do n.º 1 do artigo 19.º do Código das Expropriações em vigor ([Lei n.º 168/99](https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885) de 18 de setembro), fundamentando-se finalmente nos restantes justificativos, de facto e de direito, integrantes do concernente processo administrativo.
 

@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 O Plenário do Conselho Científico do INSA I. P., tendo procedido à revisão do Regulamento Interno publicado em Diário da República, 2.ª série, n.º 149, de 4 de agosto de 2009, nos termos do n.º 9 do artigo 8.º do [Decreto-Lei n.º 27/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2012-543721), de 8 de fevereiro, aprovou, na reunião Plenária do Conselho Científico de 12/04/2016, o seguinte Regulamento Interno (RI):
 
-Regulamento Interno do Conselho Científico do Instituto Nacional de Saúde Doutor Ricardo Jorge, INSA I. P.
+Regulamento Interno do Conselho Científico do Instituto Nacional de Saúde Doutor Ricardo [nome], INSA I. P.
 
 ### CAPÍTULO I — Definição, constituição e competências
 
@@ -160,7 +162,7 @@ p) Dar parecer sobre os pedidos de dispensa de prestação de serviço na instit
 
 q) Assumir, transitoriamente, as competências do Conselho Responsável pelas Atividades de Formação, previstas no revogado DL 219/92 de 15 de outubro, nos termos do artigo 62.º do DL 124/99;
 
-r) Pronunciar-se, quando solicitado, sobre todas as questões relevantes para a atividade científica e técnica do INSA I. P., nomeadamente os regulamentos das Bolsas Ricardo Jorge e do acolhimento de estagiários e outros colaboradores científicos, sobre a gestão de ciência e tecnologia e infraestruturas.
+r) Pronunciar-se, quando solicitado, sobre todas as questões relevantes para a atividade científica e técnica do INSA I. P., nomeadamente os regulamentos das Bolsas [nome] e do acolhimento de estagiários e outros colaboradores científicos, sobre a gestão de ciência e tecnologia e infraestruturas.
 
 ### CAPÍTULO II — Composição e funcionamento
 
@@ -292,6 +294,6 @@ Os casos omissos serão resolvidos pela Comissão Coordenadora do Conselho Cient
 
 O presente Regulamento entra em vigor no dia seguinte ao da sua publicação.
 
-5 de maio de 2017. - O Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., Fernando de Almeida.
+5 de maio de 2017. - O Presidente do Conselho Diretivo do Instituto Nacional de Saúde Doutor Ricardo [nome], I. P., Fernando de Almeida.
 
 310554562

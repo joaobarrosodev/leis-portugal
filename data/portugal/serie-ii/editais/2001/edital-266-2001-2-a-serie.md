@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -144,6 +146,6 @@ IV - Em cumprimento da alínea h) do artigo 9.º da Constituição, a Administra
 
 E para constar se lavrou o presente edital, que vai ser afixado nos lugares de estilo.
 
-E eu, Arnaldo António Gomes de Azevedo, director dos Serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
+E eu, [nome], director dos Serviços de Pessoal e Expediente da Reitoria e Serviços Centrais da Universidade do Porto, o subscrevi.
 
 30 de Março de 2001. - O Reitor, José Ângelo da Mota Novais Barbosa.

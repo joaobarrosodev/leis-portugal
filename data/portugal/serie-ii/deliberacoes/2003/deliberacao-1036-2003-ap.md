@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1036/2003 - AP. - Por deliberação de 2 de Julho de 2003 do conselho de administração da Administração Regional de Saúde do Centro:
 
-André Cláudio Simão Brás - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de enfermeiro, por período de três meses, com início em 7 de Julho de 2003, para o Centro de Saúde de Pampilhosa da Serra. (Isento de fiscalização do Tribunal de Contas.)
+[nome] - autorizada a celebração do contrato de trabalho a termo certo, para a categoria de enfermeiro, por período de três meses, com início em 7 de Julho de 2003, para o Centro de Saúde de Pampilhosa da Serra. (Isento de fiscalização do Tribunal de Contas.)
 
 15 de Julho de 2003. - Pelo Coordenador, a Directora de Serviços, Adelaide Maria Carvalho China.

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 Portaria n.º 666/2002 (2.ª série). - Por portaria de 20 de Março de 2002 do general Chefe do Estado-Maior do Exército, foi reconstituída a carreira do militar nos diferentes postos, por se encontrar abrangido pelo artigo 1.º e pela alínea b) do artigo 2.º, ambos da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto, conjugado com a redacção dada pela [Declaração de Rectificação n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2000-622305), de 7 de Novembro, o:
 
-COR ADMIL (REF) 52157111, António César Limão Gatta.
+COR ADMIL (REF) [número], [nome].
 
 Com a aplicação da citada lei compete-lhe a correcção da antiguidade conforme se indica:
 
@@ -109,7 +111,7 @@ Tenente-coronel, com a antiguidade de 13 de Julho de 1963;
 
 Coronel, com a antiguidade de 22 de Julho de 1968.
 
-Fica intercalado na escala de antiguidade do seu serviço à esquerda do então coronel de administração militar 51295411, Eduardo Fernandes e à direita do coronel de administração militar 52156811, João Eduardo de Miranda Relvas.
+Fica intercalado na escala de antiguidade do seu serviço à esquerda do então coronel de administração militar [número], [nome] e à direita do coronel de administração militar [número], [nome].
 
 Transitou para a situação de reserva desde 1 de Julho de 1975. Regressou à efectividade do serviço de 31 de Março de 1988 a 14 de Maio de 1989, data desde quando foi desligado da efectividade do serviço, através da passagem à situação de reforma. Considerando a antiguidade no posto de coronel (22 de Julho de 1968), tem direito à remuneração pelo seu posto, com 4+AC diuturnidades. Os efeitos financeiros da presente correcção produzem-se em conformidade com o estabelecido no artigo 4.º da [Lei n.º 15/2000](https://diariodarepublica.pt/dr/detalhe/lei/15-2000-336150), de 8 de Agosto.
 

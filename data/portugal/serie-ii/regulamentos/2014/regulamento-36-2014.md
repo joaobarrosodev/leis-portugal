@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -131,7 +133,7 @@ O referido regulamento entrará em vigor 15 dias após a data da publicação do
 
 Para constar se lavrou o presente Edital e outros de igual teor que vão ser afixados nos lugares públicos do costume.
 
-E eu, Francisco José Caipirra Covas, Chefe da Divisão de Administração Municipal, o subscrevo.
+E eu, [nome], Chefe da Divisão de Administração Municipal, o subscrevo.
 
 6 de janeiro de 2014. - O Presidente da Câmara Municipal, Manuel Luís da Rosa Narra.
 

@@ -5,8 +5,7 @@ title: Deliberação n.º 154/2008
 short_title: null
 summary: O conselho directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do Decreto-Lei n.º 213/2007, de 29
   de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido nos n.os 1 e 2
-  do artigo 35.º do Código do Procedimento Administrativo, delibera delegar competências no licenciado Pedro Miguel Marques
-  Fontes
+  do artigo 35.º do Código do Procedimento Administrativo, delibera delegar competências no licenciado [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -29,7 +28,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,7 +93,7 @@ validation:
 
 Delegação de competências do conselho directivo do Instituto do Emprego e Formação Profissional, I. P., no director da Assessoria de Sistemas de Informação
 
-O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências no licenciado Pedro Miguel Marques Fontes para, no âmbito das atribuições que incumbem à Assessoria de Sistemas de Informação que dirige:
+O Conselho Directivo, nos termos e ao abrigo do disposto no n.º 3 do artigo 6.º do [Decreto-Lei n.º 213/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2007-638534), de 29 de Maio, que aprovou a orgânica do Instituto do Emprego e Formação Profissional, I. P., e do estabelecido no n.º 1 e n.º 2 do artigo 35.º do Código do Procedimento Administrativo e sem prejuízo do direito de avocação, delibera delegar competências no licenciado [nome] para, no âmbito das atribuições que incumbem à Assessoria de Sistemas de Informação que dirige:
 
 a) Assinar a correspondência e expediente necessários ao bom funcionamento dos serviços, em actos de gestão corrente, cumprindo as normas legais e de relacionamento interinstitucional, com excepção da correspondência e demais documentos destinados aos órgãos de soberania e respectivos titulares, às entidades e organismos internacionais, ao Provedor de Justiça, aos tribunais e às confederações patronais e sindicais;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -93,7 +95,7 @@ validation:
 
 # Declaração de rectificação n.º 118/2009
 
-Por ter saído com inexactidão o [Despacho n.º 30411/2008](https://diariodarepublica.pt/dr/detalhe/despacho/30411-2008-2962995), da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 25 de Novembro, e mediante declaração da entidade emitente, rectifica-se que, na Sinopse Curricular de José Aníbal Fernandes Soares, onde se lê:
+Por ter saído com inexactidão o [Despacho n.º 30411/2008](https://diariodarepublica.pt/dr/detalhe/despacho/30411-2008-2962995), da Ministra da Saúde, publicado no Diário da República, 2.ª série, n.º 229, de 25 de Novembro, e mediante declaração da entidade emitente, rectifica-se que, na Sinopse Curricular de [nome], onde se lê:
 
 "Responsável pela implementação e desenvolvimento da Unidade de Cirurgia Ambulatória do HJJF, desde 2001 até Janeiro de 2005"
 

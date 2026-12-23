@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,11 +98,11 @@ validation:
 
 # Portaria n.º 260/2010
 
-O conjunto de elementos que constitui a antiga Real Fábrica de Atanados da Vila de Povos, ou Quinta da Fábrica, representa um importante testemunho de uma época específica da história nacional, ao relacionar-se directamente com a política de industrialização levada a cabo pelo Rei D. João V, no decorrer do século xviii.
+O conjunto de elementos que constitui a antiga Real Fábrica de Atanados da Vila de Povos, ou Quinta da Fábrica, representa um importante testemunho de uma época específica da história nacional, ao relacionar-se directamente com a política de industrialização levada a cabo pelo Rei [nome] V, no decorrer do século xviii.
 
 Situada em Povos, junto a Vila Franca de Xira, na encosta do monte por onde passa o ribeiro de Povos, a Quinta da Fábrica, destaca-se quer pelo património construído que por si só representa quer pela delimitação geográfica e paisagística, numa inter-relação muito particular que a actividade manufactureira/industrial estabelece com o meio ambiente agrícola/rural em que se insere.
 
-Criada em 1729 por João Mendes de Faria Barbosa e Fagundes, a Real Fábrica de Atanados da Vila de Povos manteve intensa actividade até finais do século xviii, passando depois por diferentes fases de laboração até meados da década de 40 do século xx; representa assim sem dúvida um documento crucial na história da indústria em Portugal, pelo seu carácter de pioneira unidade fabril de curtumes no País, face à invasão do mercado português pelos couros curtidos em Inglaterra.
+Criada em 1729 por [nome], a Real Fábrica de Atanados da Vila de Povos manteve intensa actividade até finais do século xviii, passando depois por diferentes fases de laboração até meados da década de 40 do século xx; representa assim sem dúvida um documento crucial na história da indústria em Portugal, pelo seu carácter de pioneira unidade fabril de curtumes no País, face à invasão do mercado português pelos couros curtidos em Inglaterra.
 
 Trata-se de um conjunto de grande interesse patrimonial e paisagístico, subdividindo-se no núcleo habitacional, de construção setecentista, um grande edifício de planta em U irregular com capela integrada, possui ainda, contígua e mais elevada, a casa-torre, a que se seguem outros edifícios: habitações para artesãos e as estruturas ligadas à produção de curtumes, área agrícola, com apoio directo - fornecimento de matérias-primas - à actividade desenvolvida e os jardins.
 

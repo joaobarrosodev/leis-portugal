@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de Retificação n.º 635/2026/2
 
-Por ter saído com inexatidão o [Aviso n.º 13910/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/13910-2026-1129893257) (Diário da República, 2.ª série, n.º 108, de 5 de junho de 2026), retifica-se que a publicação referente a «Maria José Mendonça Nunes Rodrigues, Assistente Técnica» não deve ser considerada sob o título «Economia e Coesão Territorial» mas sim sob «Região Autónoma da Madeira» e a publicação referente a «Victor Manuel Silveira Santos, Assistente Operacional» não deve ser considerada sob o título «Educação, Ciência e Inovação» mas sim sob «Região Autónoma dos Açores».
+Por ter saído com inexatidão o [Aviso n.º 13910/2026/2](https://diariodarepublica.pt/dr/detalhe/aviso/13910-2026-1129893257) (Diário da República, 2.ª série, n.º 108, de 5 de junho de 2026), retifica-se que a publicação referente a «[nome], Assistente Técnica» não deve ser considerada sob o título «Economia e Coesão Territorial» mas sim sob «Região Autónoma da Madeira» e a publicação referente a «[nome], Assistente Operacional» não deve ser considerada sob o título «Educação, Ciência e Inovação» mas sim sob «Região Autónoma dos Açores».
 
 2026-06-30. - O Diretor Central, Vasco Sérgio Costa.
 

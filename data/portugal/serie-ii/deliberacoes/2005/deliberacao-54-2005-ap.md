@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -94,173 +96,173 @@ Deliberação n.º 54/2005 - AP. - Por deliberação de sessão de 1 de Abril de
 
 Assistente administrativo:
 
-Ana Cláudia Reis Duarte - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Ana Cristina Borges Teixeira de Vasconcelos - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Anabela Pereira de Oliveira - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Ângelo Letras Duarte - 15 de Abril de 2004.
+[nome] - 15 de Abril de 2004.
 
-Carla Cristina Palmeiro Barros - 21 de Abril de 2004.
+[nome] - 21 de Abril de 2004.
 
-Dina Susana Rocha Cardoso - 15 de Abril de 2004.
+[nome] - 15 de Abril de 2004.
 
-Hugo Alexandre Lourenço David Casacas Silva - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Isaura Luísa Piçarra Barata - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Márcia Fonseca da Conceição - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Maria Jacinta David Pinheiro - 21 de Abril de 2004.
+[nome] - 21 de Abril de 2004.
 
-Marina Alexandra Campos Morais Parente - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Marisa Alexandra Ferreira Pereira - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Marta Sofia Fernandes Borges - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Ricardo José Pousadas Lourenço - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Sandra Luísa Duarte Milheiro - 21 de Abril de 2004.
+[nome] - 21 de Abril de 2004.
 
-Severa Mendes Nogueira - 3 de Maio de 2004.
+Severa [nome] - 3 de Maio de 2004.
 
-Sónia Alexandra Cordeiro - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Sónia Raquel Teixeira Correia Raposo - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Soraia Mendes Nogueira - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Zenaida Neves Soares - 22 de Abril de 2004.
+[nome] - 22 de Abril de 2004.
 
 Enfermeiro nível I:
 
-Eva Nadir Moura Figueiredo - 5 de Abril de 2004.
+[nome] - 5 de Abril de 2004.
 
-Maria de los Angeles Pecina Lopez - 30 de Abril de 2004.
+[nome] de los [nome] - 30 de Abril de 2004.
 
-Maria Zita Amaral dos Santos Simões - 5 de Abril de 2004.
+[nome] - 5 de Abril de 2004.
 
 Motorista de pesados:
 
-Carlos Manuel do Carmo Rodrigues - 13 de Abril de 2004.
+[nome] - 13 de Abril de 2004.
 
-Pedro Miguel Borges Firme - 13 de Abril de 2004.
+[nome] - 13 de Abril de 2004.
 
-Vítor Manuel Ribeiro - 5 de Abril de 2004.
+[nome] - 5 de Abril de 2004.
 
 Auxiliar de apoio e vigilância:
 
-Ana Isabel Carvalhinho - 28 de Abril de 2004.
+[nome] - 28 de Abril de 2004.
 
-Andreia Mónica Carvalho Alves - 20 de Abril de 2004.
+[nome] - 20 de Abril de 2004.
 
-Bruno Miguel Gonçalves Bimba - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Cidália Maria Máximo Garcia Pinto - 12 de Abril de 2004.
+[nome] - 12 de Abril de 2004.
 
-Graciete Maria Nunes Caetano - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-João Carlos Sanches Duarte - 16 de Abril de 2004.
+[nome] - 16 de Abril de 2004.
 
-José António Cardoso Vieira - 19 de Abril de 2004.
+[nome] - 19 de Abril de 2004.
 
-Lucinda de Jesus Romão Miguel Marques - 12 de Abril de 2004.
+[nome] - 12 de Abril de 2004.
 
-Luís Miguel Ferraz das Neves - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Maria da Graça Marques Figueiredo Amado - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Maria Helena dos Santos Graça Pancadas - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Nuno Miguel Rodrigues Marques - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Paulo Joaquim Afonso Pereira - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Ricardo Manuel Miguel Ribeiro - 8 de Abril de 2004.
+[nome] - 8 de Abril de 2004.
 
-Rosa Maria da Costa Amaral - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Sandra Isabel Barreira Meias Figueira Olho Azul - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Valter Alexandre Marques da Silva Tainha - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
 Auxiliar de acção médica:
 
-Ana Cristina Dias Aguiar Rodrigues Alves - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Ana Rita Pereira da Silva - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Andreia Sofia Oliveira Chagas - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Anita Pinto Brunhoso - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Bernardo Gomes Monteiro - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Carla Maria Santos Tavares - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Carminda Maria Batista Chagas - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Cidália Albuquerque Pereira Carvalho Jesus Geraldes - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Conceição Rosário Costa Pires Duarte Caraça - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Dalila Isabel Alves Basílio Oliveira - 7 de Abril de 2004.
+[nome] - 7 de Abril de 2004.
 
-Deolinda Maria Brito Magro Afonso - 5 de Abril de 2004.
+[nome] - 5 de Abril de 2004.
 
-Fernando José de Carvalho Rodrigues - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Florbela de Oliveira Marques - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Hugo Rafael Pastor José - 13 de Abril de 2004.
+[nome] - 13 de Abril de 2004.
 
-Isabel Maria Simão Banha Alves - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Jaime Miguel Sousa Sabino - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-João André de Medeiros Ricardo - 5 de Abril de 2004.
+[nome] - 5 de Abril de 2004.
 
-João Manuel Pinto de Lima - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Lacerda Souza Batista - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Leonor Maria Lima Fernandes - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Luís Filipe de Oliveira Nascimento - [data].
+[nome] - [data].
 
-Luís Miguel Fonseca Marques - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Manuel José Coelho Bernardo - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Maria Antónia da Quinta Soeiro - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Maria de Lurdes Rodrigues de Almeida Pinto - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Maria do Amparo Ilhéu Simões de Almeida - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Maria Fernanda Ascensão Duarte - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Maria Helena Carvalhais Ferreira - 26 de Abril de 2004.
+[nome] - 26 de Abril de 2004.
 
-Maria Irene Polide da Mata - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Maria João Rodrigues Pereira Ferreira Esteves Rueda - 20 de Abril de 2004.
+[nome] - 20 de Abril de 2004.
 
-Maria José Barata - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Maria Pedro Ferreira Nazaré Neto - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Marina Rute Pereira Sá Braz - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
-Nuno Alexandre Ferreira Bragança - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Nuno Alexandre Martins Menier Monteiro - 3 de Maio de 2004.
+[nome] - 3 de Maio de 2004.
 
-Telmo Fábio Rodrigues Costa - 27 de Abril de 2004.
+[nome] - 27 de Abril de 2004.
 
-Tiago Filipe Gomes da Silva - 30 de Abril de 2004.
+[nome] - 30 de Abril de 2004.
 
 (Não carece de fiscalização prévia do Tribunal de Contas.)
 

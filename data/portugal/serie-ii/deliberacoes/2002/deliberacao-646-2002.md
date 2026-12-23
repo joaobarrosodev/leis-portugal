@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 646/2002
 
-Deliberação n.º 646/2002. - A empresa Novartis Farma - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Diovand, cápsula dura, 160 mg, consubstanciada na autorização com os registos n.os 3252889, 2481489, 3252285, 3252483, 3252681 e 3253085, concedida em 12 de Dezembro de 1996.
+Deliberação n.º 646/2002. - A empresa [nome] - Produtos Farmacêuticos, S. A., é titular da autorização de introdução no mercado (AIM) do medicamento Diovand, cápsula dura, 160 mg, consubstanciada na autorização com os registos n.os 3252889, 2481489, 3252285, 3252483, 3252681 e 3253085, concedida em 12 de Dezembro de 1996.
 
 As AIM dos medicamentos de uso humano têm uma validade de cinco anos, podendo ser renovadas por iguais períodos a pedido do seu titular pelo menos 90 dias antes do termo da autorização.
 

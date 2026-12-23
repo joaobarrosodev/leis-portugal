@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -92,6 +94,6 @@ Associação Académica da Guarda - Euro 12 900;
 
 Associação de Estudantes dos Países Africanos de Língua Oficial Portuguesa da Guarda - Euro 350;
 
-Associação Cultural Copituna d'Oppidana - Euro 2100.
+Associação Cultural [nome] - Euro 2100.
 
 12 de Setembro de 2007. - O Presidente, Jorge Manuel Monteiro Mendes.

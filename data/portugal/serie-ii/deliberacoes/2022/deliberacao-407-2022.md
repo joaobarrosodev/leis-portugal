@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:181453943:por
 title: Deliberação n.º 407/2022
 short_title: null
-summary: Renomeação para coordenadora regional de Saúde Mental da Dr.ª Maria do Carmo Rosa da Cruz
+summary: Renomeação para coordenadora regional de Saúde Mental da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -88,7 +90,7 @@ validation:
 
 Considerando que o [Decreto-Lei n.º 113/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2021-175865938), de 14 de dezembro, estabelece os princípios gerais e as regras da organização e funcionamento dos serviços de saúde mental e o seu artigo 13.º, determina que as Administrações Regionais de Saúde devem assegurar a implementação e acompanhamento do Plano Regional para a Saúde Mental e, consequentemente, nomeação de um coordenador que "seja detentor de formação e trabalho" naquela especialidade.
 
-O Conselho Diretivo, deliberou, em reunião datada de 17.02.2022, nos termos da alínea a) do referido artigo 13.º, face ao parecer favorável do Coordenador Nacional das Políticas de Saúde Mental, renomear pelo período de 3 (três) anos, em analogia com o n.º 4 do artigo 9.º do decreto-lei em apreço, como Coordenadora Regional de Saúde Mental, a Dr.ª Maria do Carmo Rosa da Cruz, assistente hospitalar graduada de Psiquiatria, Diretora do Serviço de Psiquiatria do Centro Hospitalar Universitário do Algarve, EPE - Unidade de Portimão, detentora de experiência, aptidão e competência técnica para o exercício das funções, com efeitos a 3 de janeiro de 2022.
+O Conselho Diretivo, deliberou, em reunião datada de 17.02.2022, nos termos da alínea a) do referido artigo 13.º, face ao parecer favorável do Coordenador Nacional das Políticas de Saúde Mental, renomear pelo período de 3 (três) anos, em analogia com o n.º 4 do artigo 9.º do decreto-lei em apreço, como Coordenadora Regional de Saúde Mental, a Dr.ª [nome], assistente hospitalar graduada de Psiquiatria, Diretora do Serviço de Psiquiatria do Centro Hospitalar Universitário do Algarve, EPE - Unidade de Portimão, detentora de experiência, aptidão e competência técnica para o exercício das funções, com efeitos a 3 de janeiro de 2022.
 
 14 de março de 2022. - A Vogal do Conselho Diretivo da Administração Regional de Saúde do Algarve, I. P., Josélia Maria Gomes Mestre Gonçalves.
 

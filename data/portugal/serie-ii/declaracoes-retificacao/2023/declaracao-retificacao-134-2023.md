@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,49 +98,49 @@ Assim, no ponto «VIII - Júri do concurso» do Edital, onde se lê:
 
 «VIII - Júri do concurso:
 
-Presidente: Doutor Carlos Manuel da Silva Robalo Cordeiro, Professor Catedrático e Diretor da Faculdade de Medicina da Universidade de Coimbra.
+Presidente: Doutor [nome], Professor Catedrático e Diretor da Faculdade de Medicina da Universidade de Coimbra.
 
 Vogais:
 
-José Alexandre de Gusmão Rueff Tavares, Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
+[nome], Professor Catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
 
-José Carlos Lemos Machado, Professor Catedrático da Faculdade de Medicina da Universidade do Porto;
+[nome], Professor Catedrático da Faculdade de Medicina da Universidade do Porto;
 
-Maria Manuela de Medeiros Lima, Professora Catedrática da Universidade dos Açores;
+[nome], Professora Catedrática da Universidade dos Açores;
 
-Manuel António Rodrigues Teixeira, Investigador Coordenador da carreira de investigação científica no Instituto Português de Oncologia do Porto Francisco Gentil;
+[nome], Investigador Coordenador da carreira de investigação científica no Instituto Português de Oncologia do Porto Francisco Gentil;
 
-Manuel Bicho, Professor Catedrático Aposentado da Faculdade de Medicina da Universidade do Porto;
+[nome], Professor Catedrático Aposentado da Faculdade de Medicina da Universidade do Porto;
 
-Fernando de Jesus Regateiro, Professor Catedrático Jubilado da Faculdade de Medicina da Universidade de Coimbra;
+[nome], Professor Catedrático Jubilado da Faculdade de Medicina da Universidade de Coimbra;
 
-Jorge Manuel Tavares Lopes Andrade Saraiva, Diretor do Serviço de Genética Médica do Centro Hospitalar e Universitário de Coimbra, E. P. E.;
+[nome], Diretor do Serviço de Genética Médica do Centro Hospitalar e Universitário de Coimbra, E. P. E.;
 
-Isabel Maria Marques Carreira, Professora Catedrática da Faculdade de Medicina da Universidade de Coimbra.»
+[nome], Professora Catedrática da Faculdade de Medicina da Universidade de Coimbra.»
 
 deve ler-se:
 
 «VIII - Júri do concurso:
 
-Presidente: Doutor Carlos Manuel da Silva Robalo Cordeiro, professor catedrático e diretor da Faculdade de Medicina da Universidade de Coimbra.
+Presidente: Doutor [nome], professor catedrático e diretor da Faculdade de Medicina da Universidade de Coimbra.
 
 Vogais:
 
-José Alexandre de Gusmão Rueff Tavares, professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
+[nome], professor catedrático da Faculdade de Ciências Médicas da Universidade Nova de Lisboa;
 
-José Carlos Lemos Machado, professor catedrático da Faculdade de Medicina da Universidade do Porto;
+[nome], professor catedrático da Faculdade de Medicina da Universidade do Porto;
 
-Maria Manuela de Medeiros Lima, professora catedrática da Universidade dos Açores;
+[nome], professora catedrática da Universidade dos Açores;
 
-Manuel António Rodrigues Teixeira, investigador coordenador da carreira de investigação científica no Instituto Português de Oncologia do Porto Francisco Gentil;
+[nome], investigador coordenador da carreira de investigação científica no Instituto Português de Oncologia do Porto Francisco Gentil;
 
-Manuel Bicho, professor catedrático aposentado da Faculdade de Medicina da Universidade de Lisboa;
+[nome], professor catedrático aposentado da Faculdade de Medicina da Universidade de Lisboa;
 
-Fernando de Jesus Regateiro, professor catedrático jubilado da Faculdade de Medicina da Universidade de Coimbra;
+[nome], professor catedrático jubilado da Faculdade de Medicina da Universidade de Coimbra;
 
-Jorge Manuel Tavares Lopes Andrade Saraiva, diretor do Serviço de Genética Médica do Centro Hospitalar e Universitário de Coimbra, E. P. E.;
+[nome], diretor do Serviço de Genética Médica do Centro Hospitalar e Universitário de Coimbra, E. P. E.;
 
-Isabel Maria Marques Carreira, professora catedrática da Faculdade de Medicina da Universidade de Coimbra.»
+[nome], professora catedrática da Faculdade de Medicina da Universidade de Coimbra.»
 
 8 de fevereiro de 2023. - A Diretora do Serviço de Gestão de Recursos Humanos, Maria Helena Matos.
 

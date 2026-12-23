@@ -4,7 +4,7 @@ id: pt:dre:944249533:por
 title: Declaração de Retificação n.º 1018/2025/2
 short_title: null
 summary: Retifica o Despacho n.º 12609/2025, de 28 de outubro, que designa, em regime de substituição, em cargo de direção
-  intermédia de 1.º grau, no cargo de diretora de serviços de Gestão e Planeamento, a mestre Natália Maria Artur Viseu.
+  intermédia de 1.º grau, no cargo de diretora de serviços de Gestão e Planeamento, a mestre [nome].
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -87,19 +89,19 @@ validation:
 
 # Declaração de Retificação n.º 1018/2025/2
 
-Por ter sido publicado com inexatidão o Despacho n.º 12609/2025, de 28 de outubro, que designa, em regime de substituição, em cargo de direção intermédia de 1.º grau, no cargo de diretora de serviços de Gestão e Planeamento, a mestre Natália Maria Artur Viseu, publicado no Diário da República, 2.ª série, n.º 208, de 28 de outubro de 2025, procede-se à sua retificação, nos seguintes termos:
+Por ter sido publicado com inexatidão o Despacho n.º 12609/2025, de 28 de outubro, que designa, em regime de substituição, em cargo de direção intermédia de 1.º grau, no cargo de diretora de serviços de Gestão e Planeamento, a mestre [nome], publicado no Diário da República, 2.ª série, n.º 208, de 28 de outubro de 2025, procede-se à sua retificação, nos seguintes termos:
 
 Onde se lê:
 
-«1 - Designo, em regime de substituição, nos termos das normas conjugadas dos artigos 2.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, para o exercício de cargo de direção intermédia de 1.º grau, no cargo de Diretora de Serviços de Gestão e Planeamento, a mestre Natália Maria Artur Viseu.
+«1 - Designo, em regime de substituição, nos termos das normas conjugadas dos artigos 2.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, para o exercício de cargo de direção intermédia de 1.º grau, no cargo de Diretora de Serviços de Gestão e Planeamento, a mestre [nome].
 
 2 - O presente despacho produz efeitos a 1 de outubro de 2025.»
 
 deve ler-se:
 
-«1 - Designo, em regime de substituição, nos termos das normas conjugadas dos artigos 2.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, para o exercício de cargo de direção intermédia de 1.º grau, no cargo de Diretora de Serviços de Gestão e Planeamento, a mestre Natália Maria Artur Viseu.
+«1 - Designo, em regime de substituição, nos termos das normas conjugadas dos artigos 2.º e 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, na sua redação atual, para o exercício de cargo de direção intermédia de 1.º grau, no cargo de Diretora de Serviços de Gestão e Planeamento, a mestre [nome].
 
-2 - A mestre Natália Maria Artur Viseu opta pela remuneração base devida na situação jurídico-funcional de origem, nos termos do n.º 1 do artigo 154.º da LTFP.
+2 - A mestre [nome] opta pela remuneração base devida na situação jurídico-funcional de origem, nos termos do n.º 1 do artigo 154.º da LTFP.
 
 3 - O presente despacho produz efeitos a 1 de outubro de 2025.»
 

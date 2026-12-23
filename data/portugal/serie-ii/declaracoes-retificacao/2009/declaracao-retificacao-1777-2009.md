@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Declaração de rectificação n.º 1777/2009
 
-Por ter saído com inexactidão no Diário da República, 2.ª série n.º 126 de 2 de Julho de 2008 o [Despacho n.º 14934/2009](https://diariodarepublica.pt/dr/detalhe/despacho/14934-2009-1450152), relativo a nomeação para o cargo de Adjunta, rectifica-se onde se lê "Ana Paula das Dores Mestre Azedo" deve ler-se Ana Paula das Dores Mestre Azevedo.
+Por ter saído com inexactidão no Diário da República, 2.ª série n.º 126 de 2 de Julho de 2008 o [Despacho n.º 14934/2009](https://diariodarepublica.pt/dr/detalhe/despacho/14934-2009-1450152), relativo a nomeação para o cargo de Adjunta, rectifica-se onde se lê "[nome]" deve ler-se [nome].
 
 17 de Julho de 2009. - O Director, Joaquim Inácio Godinho Cabecinha.
 

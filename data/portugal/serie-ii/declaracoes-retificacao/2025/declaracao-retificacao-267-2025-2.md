@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Para os devidos efeitos, torna-se público que por ter sido publicado com inexat
 
 Onde se lê:
 
-«Cláudia Raquel da Rocha Pereira, Contrato de Trabalho em Funções Públicas por tempo Indeterminado, Técnico Superior, 15 valores»
+«[nome], Contrato de Trabalho em Funções Públicas por tempo Indeterminado, Técnico Superior, 15 valores»
 
 deve ler-se:
 
-«Cláudia Raquel da Rocha Pereira, contrato de trabalho em funções públicas por tempo indeterminado, técnico superior, 17 valores»
+«[nome], contrato de trabalho em funções públicas por tempo indeterminado, técnico superior, 17 valores»
 
 11 de março de 2025. - A Vereadora do Pelouro de Administração, Finanças e Modernização Administrativa, Sónia Azevedo, Dr.ª
 

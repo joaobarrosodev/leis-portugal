@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,6 +88,6 @@ Deliberação n.º 2311/2005 - AP. - Por deliberação do conselho de administra
 
 Sede da SRS de Bragança:
 
-Ana Denise Fernandes Morais, técnica superior de 2.ª classe, psicologia) - início em 7 de Julho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
+[nome], técnica superior de 2.ª classe, psicologia) - início em 7 de Julho de 2004. (Isento de fiscalização prévia do Tribunal de Contas.)
 
 25 de Maio de 2005. - O Coordenador, A. Manuel Subtil.

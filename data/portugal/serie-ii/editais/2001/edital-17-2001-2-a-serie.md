@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -166,17 +168,17 @@ Será atribuída maior ponderação à formação académica e profissional em S
 
 12 - O júri terá a seguinte composição:
 
-Presidente - Maria Margarida Varandas Prendi Beirão Belo, professora-coordenadora da Escola Superior de Enfermagem de Francisco Gentil.
+Presidente - [nome], professora-coordenadora da Escola Superior de Enfermagem de Francisco Gentil.
 
-1.º vogal - Maria Isabel Oliveira Flores Dias Leonardo, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+1.º vogal - [nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
-2.º vogal - Maria Isabel Costa e Silva, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+2.º vogal - [nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
 Vogais suplentes:
 
-Maria Cecília Pereira Serrão, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
-Maria do Carmo Ribeiro da Fonseca, professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
+[nome], professora-adjunta da Escola Superior de Enfermagem de Francisco Gentil.
 
 O 1.º vogal substitui a presidente nas suas faltas e impedimentos.
 

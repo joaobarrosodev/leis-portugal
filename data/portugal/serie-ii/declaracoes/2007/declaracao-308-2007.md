@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1490714:por
 title: Declaração n.º 308/2007
 short_title: null
-summary: Interesse deste organismo do Estado no conteúdo funcional do funcionário Nuno Miguel da Costa Ribeiro e Silva
+summary: Interesse deste organismo do Estado no conteúdo funcional do funcionário [nome]
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,6 +92,6 @@ validation:
 
 # Declaração n.º 308/2007
 
-Por existir plena adequação entre o plano de estudo do mestrado em Administração Pública ministrado na Universidade do Minho e o conteúdo funcional da carreira técnica superior do quadro de pessoal não dirigente da Direcção-Geral de Viação, tendo em conta as tarefas e responsabilidades inerentes ao exercício de funções pelo mestre Nuno Miguel da Costa Ribeiro e Silva, técnico superior de 1.ª classe da carreira de técnico superior de nomeação definitiva no mesmo quadro de pessoal, é expressamente reconhecido o interesse deste organismo do Estado no conteúdo funcional do respectivo grau académico, obtido em 3 de Outubro de 2006 com a defesa da tese intitulada "A cooperação das câmaras municipais nas associações de municípios: O caso do distrito de Braga", nos termos e para os efeitos previstos no n.º 3 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, aditado pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
+Por existir plena adequação entre o plano de estudo do mestrado em Administração Pública ministrado na Universidade do Minho e o conteúdo funcional da carreira técnica superior do quadro de pessoal não dirigente da Direcção-Geral de Viação, tendo em conta as tarefas e responsabilidades inerentes ao exercício de funções pelo mestre [nome], técnico superior de 1.ª classe da carreira de técnico superior de nomeação definitiva no mesmo quadro de pessoal, é expressamente reconhecido o interesse deste organismo do Estado no conteúdo funcional do respectivo grau académico, obtido em 3 de Outubro de 2006 com a defesa da tese intitulada "A cooperação das câmaras municipais nas associações de municípios: O caso do distrito de Braga", nos termos e para os efeitos previstos no n.º 3 do artigo 4.º do [Decreto-Lei n.º 404-A/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-a-1998-197076), de 18 de Dezembro, aditado pela [Lei n.º 44/99](https://diariodarepublica.pt/dr/detalhe/lei/44-1999-308514), de 11 de Junho.
 
 9 de Agosto de 2007. - O Subdirector-Geral, Carlos Mosqueira.

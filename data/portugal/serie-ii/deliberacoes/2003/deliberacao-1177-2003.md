@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,7 +110,7 @@ validation:
 
 Deliberação n.º 1177/2003. - O conselho de direcção dos Serviços Sociais da Guarda Nacional Republicana, em sua sessão de 28 de Abril de 2003, deliberou:
 
-a) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e nos termos da alínea d) do n.º 1 do artigo 9.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 8 de Julho, no presidente, tenente-general Carlos Manuel Mourato Nunes, com a faculdade de subdelegar no vice-presidente, competências para decidir e autorizar:
+a) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e nos termos da alínea d) do n.º 1 do artigo 9.º do Estatuto dos Serviços Sociais da Guarda Nacional Republicana, aprovado pelo [Decreto-Lei n.º 262/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1999-374995), de 8 de Julho, no presidente, tenente-general [nome], com a faculdade de subdelegar no vice-presidente, competências para decidir e autorizar:
 
 1 - Em matéria de administração do pessoal:
 
@@ -146,7 +148,7 @@ a) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Proced
 
 b) Subdelegar no mesmo presidente do conselho de direcção a competência delegada pelo Ministro da Administração Interna no conselho de direcção dos SSGNR para autorizar despesas com empreitadas e aquisição de bens e serviços até ao montante de Euro300 000.
 
-c) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e nos termos da alínea a) do artigo 10.º do Estatuto, no vice-presidente, coronel de infantaria João Amorim Esteves, com a faculdade de subdelegar nos chefes de repartição, competências para:
+c) Delegar, ao abrigo do disposto nos artigos 35.º a 41.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 442/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-1991-316935), de 15 de Novembro, e nos termos da alínea a) do artigo 10.º do Estatuto, no vice-presidente, coronel de infantaria [nome], com a faculdade de subdelegar nos chefes de repartição, competências para:
 
 1) Despachar os processos relativos às prestações sociais, designadamente subsídios, mútuos e demais modalidades de protecção social previstas no artigo 44.º do Estatuto, bem como todo o expediente relativo aos serviços, autorizando as despesas inerentes àquelas prestações e as despesas correntes inerentes ao funcionamento dos serviços, outorgando os respectivos contratos ou escrituras, ou nomeando para o efeito um representante;
 

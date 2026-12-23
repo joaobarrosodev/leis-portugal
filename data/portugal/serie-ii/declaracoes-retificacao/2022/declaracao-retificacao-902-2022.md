@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por se ter verificado um lapso no [Aviso n.º 19247/2022](https://diariodarepubl
 
 Onde se lê:
 
-«Teresa Alexandra Serrão Batista, na carreira/categoria de técnico superior (intervenção social), posicionada na 2.ª posição remuneratória, com efeitos a partir de 14 de dezembro de 2022.»
+«[nome], na carreira/categoria de técnico superior (intervenção social), posicionada na 2.ª posição remuneratória, com efeitos a partir de 14 de dezembro de 2022.»
 
 deve ler-se:
 
-«Teresa Alexandra Serrão Batista, na carreira/categoria de técnico superior (intervenção social), posicionada na 2.ª posição remuneratória, com efeitos a partir de 14 de dezembro de 2021.»
+«[nome], na carreira/categoria de técnico superior (intervenção social), posicionada na 2.ª posição remuneratória, com efeitos a partir de 14 de dezembro de 2021.»
 
 10 de outubro de 2022. - A Diretora do Departamento de Gestão de Recursos Humanos, Elsa Viegas.
 

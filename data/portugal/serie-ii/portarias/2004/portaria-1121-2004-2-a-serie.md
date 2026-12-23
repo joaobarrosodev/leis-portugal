@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Portaria n.º 1121/2004 (2.ª série)
 
-Portaria n.º 1121/2004 (2.ª série). - Louvo o coronel-pára-quedista NIM 51413611, Nuno António Bravo Mira Vaz, pela forma leal e dedicada com que tem vindo a exercer as funções de assessor de estudos no Instituto da Defesa Nacional (IDN) ao longo de 15 anos.
+Portaria n.º 1121/2004 (2.ª série). - Louvo o coronel-pára-quedista NIM [número], [nome], pela forma leal e dedicada com que tem vindo a exercer as funções de assessor de estudos no Instituto da Defesa Nacional (IDN) ao longo de 15 anos.
 
 Militar dotado de vincada personalidade, possuidor de grande experiência profissional, demonstrou no desempenho das suas funções no IDN as suas reconhecidas qualidades pessoais e espírito de missão e de bem servir.
 
@@ -100,12 +102,12 @@ A sua actividade tem-se estendido igualmente a um empenhado apoio ao curso de De
 
 Ainda em período de difícil transição assegurou a responsabilidade pela actividade editorial do IDN, o que executou com a sua proverbial dedicação e competência.
 
-Neste âmbito, e pela importância de que de reveste, é de relevar que o coronel Mira Vaz tem assumido também a organização e coordenação do trabalho de grupo conjunto de todo o curso de Defesa Nacional que, cada ano, tem vindo a realizar-se num local diverso do País, fora de Lisboa e do Porto.
+Neste âmbito, e pela importância de que de reveste, é de relevar que o coronel [nome] tem assumido também a organização e coordenação do trabalho de grupo conjunto de todo o curso de Defesa Nacional que, cada ano, tem vindo a realizar-se num local diverso do País, fora de Lisboa e do Porto.
 
-Pelas distintas qualidades profissionais e humanas evidenciadas, de que se destacam a cultura, a formação institucional e a honestidade intelectual e a frontalidade, é justo que os serviços prestados pelo coronel Mira Vaz sejam inteiramente reconhecidos e considerados relevantes e de muito elevado mérito.
+Pelas distintas qualidades profissionais e humanas evidenciadas, de que se destacam a cultura, a formação institucional e a honestidade intelectual e a frontalidade, é justo que os serviços prestados pelo coronel [nome] sejam inteiramente reconhecidos e considerados relevantes e de muito elevado mérito.
 
 Assim:
 
-Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel Nuno António Bravo Mira Vaz.
+Atento o presente louvor, manda o Governo, pelo Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, ao abrigo do artigo 34.º, do artigo 13.º, da alínea a) do n.º 1 do artigo 16.º e do artigo 18.º do Regulamento da Medalha Militar e das Medalhas Comemorativas das Forças Armadas, aprovado pelo [Decreto-Lei n.º 316/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2002-404743), de 27 de Dezembro, condecorar com a medalha de prata de serviços distintos o coronel [nome].
 
 6 de Outubro de 2004. - O Ministro de Estado, da Defesa Nacional e dos Assuntos do Mar, Paulo Sacadura Cabral Portas.

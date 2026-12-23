@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -319,7 +321,7 @@ a) Cópia da acta da assembleia geral na qual se deliberou a apresentação do p
 
 b) Memória descritiva das actividades do requerente, incluindo, nomeadamente, a sua localização, a descrição das instalações e dos meios técnicos e administrativos relativos, nomeadamente, à armazenagem, acondicionamento e comercialização dos produtos e capacidade técnica de utilização, bem como a indicação do volume de produção comercializada;
 
-c) Cópia de credencial emitida pelo Instituto António Sérgio do Sector Cooperativo (INSCOOP), certificado de natureza agrícola para as cooperativas, ou alvará de reconhecimento para as sociedades de agricultura de grupo (SAG) e para os agrupamentos complementares de empresas agrícolas (ACEA);
+c) Cópia de credencial emitida pelo Instituto António [nome] (INSCOOP), certificado de natureza agrícola para as cooperativas, ou alvará de reconhecimento para as sociedades de agricultura de grupo (SAG) e para os agrupamentos complementares de empresas agrícolas (ACEA);
 
 d) Cópia da escritura de constituição ou dos estatutos publicados e do regulamento interno, se houver, bem como todas as respectivas alterações;
 

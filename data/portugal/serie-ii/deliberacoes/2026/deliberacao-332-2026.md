@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,14 +102,14 @@ Atendendo a que alguns vogais da comissão executiva solicitaram a cessação do
 
 Assim, ao abrigo do disposto no n.º 1 do artigo 4.º do Regulamento da CATS, aprovado pela [Deliberação n.º 662/2016](https://diariodarepublica.pt/dr/detalhe/deliberacao/662-2016-74125825), publicada no Diário da República, 2.ª série, n.º 72, de 13 de abril de 2016, e alterada pela [Deliberação n.º 1248/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/1248-2022-203507051), publicada no Diário da República, 2.ª série, n.º 221, de 16 de novembro, o Conselho Diretivo do INFARMED, l. P., delibera o seguinte:
 
-1 - São designados, para integrar a comissão executiva nomeada através da [Deliberação n.º 110/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/110-2023-206563020), de 26 de janeiro, na qualidade de vogais os Dr. Fábio Manuel Cardoso Borges e a Dr.ª Ana Isabel de Morais Vicente Duarte.
+1 - São designados, para integrar a comissão executiva nomeada através da [Deliberação n.º 110/2023](https://diariodarepublica.pt/dr/detalhe/deliberacao/110-2023-206563020), de 26 de janeiro, na qualidade de vogais os Dr. [nome] e a Dr.ª [nome].
 
-2 - Na atual composição da Comissão Executiva, o Prof. Doutor Julian Alejandro Perelman, assume as funções de vogal e a A Dr.ª Sofia de Figueiredo Jorge Cid Torres, as de Vice-Presidente.
+2 - Na atual composição da Comissão Executiva, o Prof. [nome], assume as funções de vogal e a A Dr.ª [nome], as de Vice-Presidente.
 
-3 - Cessam funções, com efeitos a 31 de março de 2025, como vogais da Comissão Executiva a Prof. Doutora Diana de Aguiar Dias de Sousa Cardoso e o Dr. Pedro Rafael Saramago Gonçalves e com efeitos a partir da data de assinatura da presente deliberação, a Dra. Catarina Viegas Dias Munhá Fernandes.
+3 - Cessam funções, com efeitos a 31 de março de 2025, como vogais da Comissão Executiva a Prof. [nome] e o Dr. [nome] e com efeitos a partir da data de assinatura da presente deliberação, a Dra. [nome].
 
 4 - Sem prejuízo do disposto no número anterior a presente Deliberação produz efeitos a partir da data da sua assinatura.
 
-9 de março de 2026. - O Presidente do Conselho Diretivo Dr. Rui Santos Ivo.
+9 de março de 2026. - O Presidente do Conselho Diretivo Dr. [nome].
 
 319975270

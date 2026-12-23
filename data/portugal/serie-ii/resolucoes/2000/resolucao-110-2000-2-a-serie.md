@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -101,6 +103,6 @@ As competências descritas obrigam a que o conselho consultivo seja composto por
 
 Assim:
 
-Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear para o conselho consultivo do Instituto de Gestão do Crédito Público o Prof. Doutor Ernâni Rodrigues Lopes, o Prof. Doutor José António Ferreira Machado, o Prof. Doutor João Luís Correia Duque e a Dr.ª Teodora Pereira Cardoso.
+Nos termos da alínea e) do artigo 199.º da Constituição, o Conselho de Ministros resolve nomear para o conselho consultivo do Instituto de Gestão do Crédito Público o Prof. [nome], o Prof. [nome], o Prof. [nome] e a Dr.ª [nome].
 
 7 de Julho de 2000. - O Primeiro-Ministro, António Manuel de Oliveira Guterres.

@@ -34,7 +34,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -219,7 +221,7 @@ f) Da promoção da solidariedade económica e social, do correcto ordenamento d
 
 ###### Artigo 7.º — Regulamento técnico
 
-As Normas de Projecto e Obra de Infra-estruturas Municipais de Abastecimento de Águas e de Drenagem de Águas Residuais, adiante designadas por normas técnicas, a que devem obedecer a concepção, o projecto, a construção e exploração do Sistema Público, bem como as respectivas normas de higiene e segurança, são as aprovadas nos termos da legislação em vigor.
+[nome] e de Drenagem de Águas Residuais, adiante designadas por normas técnicas, a que devem obedecer a concepção, o projecto, a construção e exploração do Sistema Público, bem como as respectivas normas de higiene e segurança, são as aprovadas nos termos da legislação em vigor.
 
 ###### Artigo 8.º — Deveres da entidade gestora
 

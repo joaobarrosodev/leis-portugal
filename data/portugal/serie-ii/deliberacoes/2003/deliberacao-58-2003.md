@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 # Deliberação n.º 58/2003
 
-Deliberação n.º 58/2003. - De acordo com o artigo 6.º do [Decreto-Lei n.º 408/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1998-186752), de 21 de Dezembro, e ao abrigo do artigo 35.º do Código do Procedimento Administrativo, conjugado com as disposições constantes dos artigos 27.º, 28.º e 29.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a direcção do Instituto do Cinema, Audiovisual e Multimédia, na sua reunião ordinária de 12 de Dezembro de 2002, deliberou delegar na directora do Departamento Administrativo e Financeiro, Maria Filomena Allen Serras Pereira Furtado, as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
+Deliberação n.º 58/2003. - De acordo com o artigo 6.º do [Decreto-Lei n.º 408/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1998-186752), de 21 de Dezembro, e ao abrigo do artigo 35.º do Código do Procedimento Administrativo, conjugado com as disposições constantes dos artigos 27.º, 28.º e 29.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho, a direcção do Instituto do Cinema, Audiovisual e Multimédia, na sua reunião ordinária de 12 de Dezembro de 2002, deliberou delegar na directora do Departamento Administrativo e Financeiro, [nome], as competências que a seguir se descrevem, sem prejuízo das que lhe estão cometidas por lei:
 
 1 - O despacho, tendo em conta os condicionalismos legais, do abono de vencimento de exercício perdido, por motivo de doença, bem como o de funções em situação que dê lugar à reversão do vencimento do exercício e o respectivo processamento.
 
@@ -102,4 +104,4 @@ Deliberação n.º 58/2003. - De acordo com o artigo 6.º do [Decreto-Lei n.º 4
 
 5 - Assinatura do expediente corrente no âmbito do respectivo Departamento, incluindo a correspondência para o exterior relacionada com a competência daquele.
 
-12 de Dezembro de 2002. - A Direcção: Elísio Oliveira - José Pedro Ribeiro - Maria Teresa Simões Loureiro.
+12 de Dezembro de 2002. - A Direcção: [nome] - [nome] - [nome].

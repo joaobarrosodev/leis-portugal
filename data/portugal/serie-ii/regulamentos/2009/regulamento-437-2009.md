@@ -35,7 +35,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -178,7 +180,7 @@ e) Estratos Sociais Desfavorecidos: todos aqueles que possuam economia precária
 
 f) Obras de Conservação e Beneficiação: obras destinadas a manter uma edificação nas condições habitabilidade básica e indispensável, designadamente as obras de beneficiação, reparação ou limpeza.
 
-g) Barreiras Arquitectónicas: qualquer obstáculo que limita ou impede o acesso, a liberdade de movimento e a circulação com segurança das pessoas.
+g) [nome]: qualquer obstáculo que limita ou impede o acesso, a liberdade de movimento e a circulação com segurança das pessoas.
 
 h) Erradicação das barreiras arquitectónicas e obras de melhoramento de condições de segurança e conforto de indivíduos portadores de deficiência física-motora: são todas as obras que se demonstrem necessárias à readaptação do espaço no sentido de o adequar à habitabilidade do portador de deficiência motora, entre as quais, a construção de rampas, a adequação da disposição das loiças nas casas de banho ou a sua implantação, colocação de materiais protectores em portas e ombreiras, colocação de plataformas e cadeiras elevatórias em escadas, alteração e adaptação de mobiliário de cozinha, alargamento e adequação de espaços físicos, colocação de materiais destinados a utilização por parte dos indivíduos portadores de deficiência física-motora, ou outros que se considerem necessários.
 
@@ -538,7 +540,7 @@ Tipologia da habitação: ... n.º de Salas: ... n.º de W.C: ...
 
 N.º de outras divisões: ...
 
-Sim Não
+[nome]
 
 Casa degradada [] []
 

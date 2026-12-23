@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:880806:por
 title: Portaria n.º 457/2013
 short_title: null
-summary: Promoção ao posto imediato do MAJ TOCART Victor Amaro
+summary: Promoção ao posto imediato do [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -108,9 +110,9 @@ Quadro de Oficiais TOCART
 
 Tenente-coronel:
 
-MAJ TOCART Q 039585-E Victor Dias Amaro - BA4
+MAJ TOCART Q [número] [nome] - BA4
 
-Ocupa a vaga deixada em aberto pela passagem à situação de adido em comissão normal do TCOR 049976-F Desidério Marques Antunes Ferreira ocorrida em 15 de outubro de 2012 e que ocupava, transitoriamente e nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga deixada em aberto pela passagem à situação de reserva do COR TOCART 045101-A Rui Alberto Gama Barbosa, ocorrida em 1 de outubro de 2012.
+Ocupa a vaga deixada em aberto pela passagem à situação de adido em comissão normal do TCOR [número] [nome] ocorrida em 15 de outubro de 2012 e que ocupava, transitoriamente e nos termos do n.º 5 do artigo 165.º do EMFAR, a vaga deixada em aberto pela passagem à situação de reserva do COR TOCART [número] [nome], ocorrida em 1 de outubro de 2012.
 
 Conta a antiguidade desde 15 de outubro de 2012.
 
@@ -118,6 +120,6 @@ Produz efeitos remuneratórios no dia seguinte ao da publicação da presente po
 
 É integrado na posição 1 da estrutura remuneratória do novo posto, nos termos do n.º 1 do artigo 8.º do [Decreto-Lei n.º 296/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439), de 14 de outubro.
 
-24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, José Manuel Pinheiro Serôdio Fernandes, TGEN/PILAV.
+24 de junho de 2013. - Por delegação do Chefe do Estado-Maior da Força Aérea, o Comandante, [nome], TGEN/PILAV.
 
 207068971

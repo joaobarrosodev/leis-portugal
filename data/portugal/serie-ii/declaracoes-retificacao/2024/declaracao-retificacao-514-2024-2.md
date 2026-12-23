@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,11 +92,11 @@ Por ter sido publicado com inexatidão o [Aviso n.º 16727/2023](https://diariod
 
 Onde se lê:
 
-"Miguel Filipe Duarte Fernandes (1586), Coordenador Técnico, Posição Remuneratória 1.ª"
+"[nome] (1586), Coordenador Técnico, Posição Remuneratória 1.ª"
 
 deve ler-se:
 
-"Miguel Filipe Duarte Fernandes (1586), Encarregado Geral Operacional, Posição Remuneratória 1.ª"
+"[nome] (1586), Encarregado Geral Operacional, Posição Remuneratória 1.ª"
 
 11 de junho de 2024. - A Vice-Presidente e Vereadora do Pelouro dos Recursos Humanos, Dr.ª Maria do Sameiro Macedo Araújo.
 

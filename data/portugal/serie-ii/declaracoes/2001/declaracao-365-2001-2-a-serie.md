@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -72,13 +74,13 @@ subjects:
 relationships:
 - type: amended_by
   target: pt:dre:3174357:por
-  label: Confirmado o estatuto de utilidade pública da Fundação Ilídio Pinho, pelo DESP.1915/2013.01.02.2013.SEPCM-PCM, DR.IIS
-    [23] de 01.02.2013
+  label: Confirmado o estatuto de utilidade pública da Fundação [nome], pelo DESP.1915/2013.01.02.2013.SEPCM-PCM, DR.IIS [23]
+    de 01.02.2013
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/1915-2013-3174357
   date: '2013-02-01'
 - type: amended_by
   target: pt:dre:123256252:por
-  label: Renovado, com efeitos desde 01.02.2018, o estatuto de utilidade pública da Fundação Ilídio Pinho atribuído pelo presente
+  label: Renovado, com efeitos desde 01.02.2018, o estatuto de utilidade pública da Fundação [nome] atribuído pelo presente
     diploma e confirmado pelo Desp 1915/2013 de 01-fev, pelo(a) Despacho n.º 6473/2019 - Diário da República n.º 136/2019,
     Série II de 2019-07-18
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/despacho/6473-2019-123256252
@@ -105,7 +107,7 @@ validation:
 
 Declaração n.º 365/2001 (2.ª série). - Nos termos do artigo 3.º do [Decreto-Lei n.º 460/77](https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832), de 7 de Novembro, o Primeiro-Ministro declarou de utilidade pública, por despacho de 20 de Novembro de 2001:
 
-Fundação Ilídio Pinho, com sede no Porto;
+Fundação [nome], com sede no Porto;
 
 Sociedade Portuguesa de Nefrologia, com sede em Lisboa.
 

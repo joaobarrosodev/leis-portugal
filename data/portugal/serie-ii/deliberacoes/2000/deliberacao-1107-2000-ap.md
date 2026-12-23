@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,10 +88,10 @@ Deliberação n.º 1107/2000 - AP. - Por despacho do Secretário de Estado dos R
 
 Renovados os contratos de trabalho a termo certo, por um período de três meses, como auxiliares de acção médica:
 
-Liliana Manuela Nunes Pinto - com efeitos a 18 de Janeiro de 2000.
+[nome] - com efeitos a 18 de Janeiro de 2000.
 
-Paula Sofia Leal Dias - com efeitos a 10 de Fevereiro de 2000.
+[nome] - com efeitos a 10 de Fevereiro de 2000.
 
-Rosa Fernanda Pereira Silva - com efeitos a 8 de Fevereiro de 2000.
+[nome] - com efeitos a 8 de Fevereiro de 2000.
 
 5 de Junho de 2000. - O Administrador-Delegado, Carlos Alberto Silva.

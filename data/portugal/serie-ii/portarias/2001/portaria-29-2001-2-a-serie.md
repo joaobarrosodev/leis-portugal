@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -106,7 +108,7 @@ validation:
 
 # Portaria n.º 29/2001 (2.ª série)
 
-Portaria n.º 29/2001 (2.ª série). - Considerando que o inspector principal do quadro da Inspecção-Geral da Educação Amadeu Augusto Menezes, diplomado com o curso de Estudos Superiores Especializados, com equiparação ao grau de licenciatura por força do disposto no n.º 6 do artigo 13.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, cessou, em 1 de Setembro de 2000, o exercício do cargo de director de serviços do Gabinete de Acompanhamento Técnico-Inspectivo da Delegação Regional do Norte da Inspecção-Geral da Educação;
+Portaria n.º 29/2001 (2.ª série). - Considerando que o inspector principal do quadro da Inspecção-Geral da Educação [nome], diplomado com o curso de Estudos Superiores Especializados, com equiparação ao grau de licenciatura por força do disposto no n.º 6 do artigo 13.º da [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro, cessou, em 1 de Setembro de 2000, o exercício do cargo de director de serviços do Gabinete de Acompanhamento Técnico-Inspectivo da Delegação Regional do Norte da Inspecção-Geral da Educação;
 
 Considerando o disposto na alínea a) do n.º 2 e nos n.os 6 e 8 do artigo 32.º da [Lei n.º 49/99](https://diariodarepublica.pt/dr/detalhe/lei/49-1999-391578), de 22 de Junho:
 

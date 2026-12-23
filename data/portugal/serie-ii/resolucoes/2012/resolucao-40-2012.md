@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -90,7 +92,7 @@ validation:
 
 O Programa Relativo à Aquisição de Viaturas Blindadas de Rodas 8 x 8 destinadas ao Exército e à Marinha integra, como contrato nuclear, o contrato que tem por objeto o fabrico e o fornecimento ao Estado Português de 260 viaturas blindadas de rodas 8 x 8 (VBR), das quais 240 são destinadas ao Exército Português e 20 à Marinha Portuguesa, bem como a realização das ações de formação e o fabrico e fornecimento do equipamento de apoio, ferramentas, sobressalentes, documentação e a prestação dos serviços de apoio previstos nesse contrato.
 
-No âmbito do referido Programa, em 15 de fevereiro de 2005, foi celebrado contrato de fornecimento entre o Estado Português e o Fornecedor Steyr-Daimler-PuchSpezialfahrzeugGmbH(General DynamicsEuropean Land Systems-SteyrGmbH), doravante designado por Fornecedor.
+No âmbito do referido Programa, em 15 de fevereiro de 2005, foi celebrado contrato de fornecimento entre o Estado Português e o Fornecedor Steyr-Daimler-PuchSpezialfahrzeugGmbH(General [nome]), doravante designado por Fornecedor.
 
 Sucede, porém, que se tem verificado uma evidente incapacidade, por parte do Fornecedor, em cumprir os compromissos e as obrigações assumidas, o que tem provocado sucessivas tomadas de posição por parte do Estado, compelindo o Fornecedor ao cumprimento das obrigações contratualizadas.
 
@@ -110,7 +112,7 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Delegar no Ministro da Defesa Nacional, com faculdade de subdelegação, a competência para adotar todas as medidas previstas na lei e no contrato de fornecimento de viaturas blindadas de rodas 8 x 8, necessárias a fazer valer os direitos do Estado Português face aos incumprimentos contratuais do Fornecedor Steyr-Daimler-PuchSpezialfahrzeugGmbH (General DynamicsEuropean Land Systems-SteyrGmbH), doravante designado por Fornecedor, nomeadamente:
+1 - Delegar no Ministro da Defesa Nacional, com faculdade de subdelegação, a competência para adotar todas as medidas previstas na lei e no contrato de fornecimento de viaturas blindadas de rodas 8 x 8, necessárias a fazer valer os direitos do Estado Português face aos incumprimentos contratuais do Fornecedor Steyr-Daimler-PuchSpezialfahrzeugGmbH (General [nome]), doravante designado por Fornecedor, nomeadamente:
 
 a) Resolver, nos termos da lei, por incumprimento definitivo do Fornecedor, o contrato de fornecimento relativo às viaturas em mora, quando não entregues no derradeiro prazo fixado para o efeito em interpelações enviadas pelo Estado Português ao Fornecedor;
 

@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -111,37 +113,37 @@ Tendo em consideração a informação n.º 49/2009/DOU/O.M. de 14 de Dezembro d
 
 Para o efeito são designados os Membros do Júri do procedimento:
 
-Dr. Carlos Alexandre Henriques Saldanha;
+Dr. [nome];
 
-Eng. Rui Manuel Branco Carneiro e Arq. José Manuel Pernão Nunes;
+Eng. [nome]. [nome];
 
 Membros Suplentes:
 
-Eng. Joaquim Baptista da Conceição Barbas;
+Eng. [nome];
 
-Arq.ª Elina Maria Chaves Santana Magarça.
+Arq.ª [nome].
 
-A Câmara deliberou, por maioria, com a abstenção dos senhores vereadores Ana Golaio e Hermenegildo Rodrigues, nos termos da alínea a) do n.º 1 e 5 do artigo 1.º do Decreto-Lei 34/2009 de 5 de Fevereiro, estabelecer como prioridade, de acordo com a fundamentação exarada na proposta apresentada pelo senhor presidente, no âmbito do eixo prioritário "Modernização do parque escolar" a elaboração do projecto de execução para construção do centro escolar de Campo Maior;
+A Câmara deliberou, por maioria, com a abstenção dos senhores vereadores [nome], nos termos da alínea a) do n.º 1 e 5 do artigo 1.º do Decreto-Lei 34/2009 de 5 de Fevereiro, estabelecer como prioridade, de acordo com a fundamentação exarada na proposta apresentada pelo senhor presidente, no âmbito do eixo prioritário "Modernização do parque escolar" a elaboração do projecto de execução para construção do centro escolar de Campo Maior;
 
-Mais foi deliberado, por maioria, com a abstenção dos senhores vereadores Ana Golaio e Hermenegildo Rodrigues, proceder à abertura do procedimento, por ajuste directo, nos termos do n.º 2 do artigo 1.º e n.º 2 do artigo 5.º, ambos do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, Para aquisição de serviços para a elaboração do projecto de execução para construção do centro escolar de Campo Maior, cujo preço contratual não deve exceder 200.000,00 (duzentos mil euros), acrescido do IVA, á taxa legal em vigor, a satisfazer pela dotação orçamental, conforme declaração de cabimento anexa, da contabilidade e para um prazo de execução não superior a 90 dias.
+Mais foi deliberado, por maioria, com a abstenção dos senhores vereadores [nome], proceder à abertura do procedimento, por ajuste directo, nos termos do n.º 2 do artigo 1.º e n.º 2 do artigo 5.º, ambos do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, Para aquisição de serviços para a elaboração do projecto de execução para construção do centro escolar de Campo Maior, cujo preço contratual não deve exceder 200.000,00 (duzentos mil euros), acrescido do IVA, á taxa legal em vigor, a satisfazer pela dotação orçamental, conforme declaração de cabimento anexa, da contabilidade e para um prazo de execução não superior a 90 dias.
 
-Foi ainda, deliberado por maioria, com a abstenção dos senhores vereadores Ana Golaio e Hermenegildo Rodrigues, nos termos do artigo 67.º do Decreto-Lei 18/2008 de 29 de Janeiro (CCP), designar como júri para a condução do procedimento, os seguintes membros:
+Foi ainda, deliberado por maioria, com a abstenção dos senhores vereadores [nome], nos termos do artigo 67.º do Decreto-Lei 18/2008 de 29 de Janeiro (CCP), designar como júri para a condução do procedimento, os seguintes membros:
 
-Dr. Carlos Alexandre Henriques Saldanha; (presidente);
+Dr. [nome]; (presidente);
 
-Eng. Rui Manuel Branco Carneiro; (1.º vogal efectivo);
+Eng. [nome]; (1.º vogal efectivo);
 
-Arq. José Manuel Pernão Nunes; (2.º vogal efectivo);
+Arq. [nome]; (2.º vogal efectivo);
 
-Eng. Joaquim da Conceição Baptista Barbas; (vogal suplente);
+Eng. [nome]; (vogal suplente);
 
-Arq. Elina Maria Chaves Santana Magarça (vogal suplente);
+Arq. [nome] (vogal suplente);
 
-Foi também deliberado, por maioria, com a abstenção dos senhores vereadores Ana Golaio e Hermenegildo Rodrigues, nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, convidar as seguintes entidades: A. Cordeiro, Projectos e Construções, Lda., e Fungi Steel, Serviços De Engenharia Unipessoal, Lda., ambos com sede em Grândola e Invento, Engenharia Sistemas, Lda., com sede em Santiago do Cacém, a apresentarem as suas propostas;
+Foi também deliberado, por maioria, com a abstenção dos senhores vereadores [nome], nos termos do n.º 1 do artigo 6.º do [Decreto-Lei n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2009-601534) de 6 de Fevereiro, convidar as seguintes entidades: [nome], Projectos e Construções, Lda., e [nome], Serviços De Engenharia Unipessoal, Lda., ambos com sede em Grândola e Invento, Engenharia Sistemas, Lda., com sede em Santiago do Cacém, a apresentarem as suas propostas;
 
-Por fim, foi deliberado por maioria, com a abstenção dos senhores vereadores Ana Golaio e Hermenegildo Rodrigues, aprovar o programa do procedimento, convite e caderno de encargos, apresentado pelos serviços técnicos, nos termos da alínea a) do 1 e 2 do artigo 40.º do Decreto-Lei 18/ 2008 de 29 de Janeiro (CCP), documento que fica apenso á presente acta, fazendo parte integrante da mesma.
+Por fim, foi deliberado por maioria, com a abstenção dos senhores vereadores [nome], aprovar o programa do procedimento, convite e caderno de encargos, apresentado pelos serviços técnicos, nos termos da alínea a) do 1 e 2 do artigo 40.º do Decreto-Lei 18/ 2008 de 29 de Janeiro (CCP), documento que fica apenso á presente acta, fazendo parte integrante da mesma.
 
-Os senhores vereadores Ana Golaio e Hermenegildo Rodrigues usaram da palavra e informaram o senhor presidente que apesar de concordarem com a construção do centro escolar, uma vez que era uma das obras constantes do seu programa eleitoral, abstêm-se, relativamente ao procedimento do mesmo.
+Os senhores vereadores [nome] usaram da palavra e informaram o senhor presidente que apesar de concordarem com a construção do centro escolar, uma vez que era uma das obras constantes do seu programa eleitoral, abstêm-se, relativamente ao procedimento do mesmo.
 
 Secretaria da Câmara Municipal, aos vinte e nove dias do mês de Dezembro do ano dois mil e nove. - Presidente da Câmara Municipal, Ricardo Miguel Furtado Pinheiro.
 

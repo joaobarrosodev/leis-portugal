@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -105,25 +107,25 @@ Onde se lê:
 
 «12 - Composição do júri: de acordo com o artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401):
 
-Presidente - Ana Maria Nobre Varges Salvado.
+Presidente - [nome].
 
 Vogais efectivos:
 
-1.º Fernando Augusto Gomes Assunção Moreira - técnica superior.
+1.º [nome] - técnica superior.
 
-2.º Maria Antónia Begucho Moreira [...]»
+2.º [nome] [...]»
 
 deve ler-se:
 
 «12 - Composição do júri: de acordo com o artigo 21.º da [Portaria n.º 83-A/2009](https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401):
 
-Presidente - Ana Maria Vargues Nobre Salvado.
+Presidente - [nome].
 
 Vogais efectivos:
 
-1.º Fernando Augusto Gomes Assunção - técnico superior.
+1.º [nome] - técnico superior.
 
-2.º Maria Antónia Rico Begucho Jorge Moreira [...]»
+2.º [nome] [...]»
 
 Onde se lê:
 

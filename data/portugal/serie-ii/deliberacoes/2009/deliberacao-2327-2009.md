@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,11 +88,11 @@ Por deliberação do Conselho de Administração da Unidade Local de Saúde do B
 
 Autorizadas as colocações no Centro de Saúde de Beja das candidatas admitidas e classificadas a seguir indicadas tendo precedido concurso interno geral de âmbito Sub-Regional para provimento de 12 lugares de Assistente, da Carreira Médica de Clínica Geral dos Quadros dos Centros de Saúde de Almodôvar (1), Beja (3), Mértola (1), Moura (1), Odemira (5) e Ourique (1) da extinta Sub-Região de Saúde de Beja, com efeitos à data da presente publicação:
 
-Maria Cristina Milheiro de Mira Galvão
+[nome]
 
-Maria Carina de Freitas
+[nome]
 
-Maria Madalena Perdízio Seita Valente
+[nome]
 
 (Não carece de fiscalização prévia do Tribunal de Contas)
 

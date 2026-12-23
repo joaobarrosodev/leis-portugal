@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -100,6 +102,6 @@ Deliberação n.º 931/2005. - Deliberação sobre revogação de alvará da Rá
 
 5 - Face ao que antecede, a Alta Autoridade para a Comunicação Social, tendo em conta o disposto na alínea a) do artigo 70.º da [Lei n.º 4/2001](https://diariodarepublica.pt/dr/detalhe/lei/4-2001-386239), de 23 de Fevereiro, e com os fundamentos da deliberação de 30 de Março de 2005, delibera revogar o alvará de que é titular a Rádio Piranha, C. R. L., para o exercício da actividade de radiodifusão no concelho de Santarém, na frequência 92,7 MHz.
 
-Esta deliberação foi aprovada por unanimidade com votos de José Garibaldi (relator), Armando Torres Paulo, Sebastião Lima Rego, João Amaral, Manuela Matos, Carlos Veiga Pereira e José Manuel Mendes.
+Esta deliberação foi aprovada por unanimidade com votos de [nome] (relator), [nome], [nome], [nome], [nome], [nome].
 
 22 de Junho de 2005. - O Presidente, Armando Torres Paulo.

@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -112,9 +114,9 @@ validation:
 
 IV alteração do Plano Diretor Municipal de Salvaterra de Magos
 
-Hélder Manuel Esménio, Presidente da Câmara Municipal (CM) de Salvaterra de Magos, no uso das competências conferidas pelas alíneas b) e t), do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (redação atual), em cumprimento e para os efeitos do disposto no artigo 56.º, do referido Anexo I, torna público, para os efeitos do disposto na alínea f) do n.º 4 do artigo 191.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Assembleia Municipal (AM) de Salvaterra de Magos, na sua sessão ordinária de 28 de junho de 2018, deliberou aprovar por unanimidade, a "4.ª alteração ao Plano Diretor Municipal (PDM) de Salvaterra de Magos em simultâneo com a alteração à planta da RAN e da REN", mediante proposta da Câmara Municipal aprovada por unanimidade em reunião ordinária da CM do dia 20 de junho de 2018.
+Hélder Manuel Esménio, Presidente da Câmara Municipal (CM) de Salvaterra de Magos, no uso das competências conferidas pelas alíneas b) e t), do n.º 1 do artigo 35.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro (redação atual), em cumprimento e para os efeitos do disposto no artigo 56.º, do referido Anexo I, torna público, para os efeitos do disposto na alínea f) do n.º 4 do artigo 191.º do Regime Jurídico dos Instrumentos de Gestão Territorial (RJIGT), aprovado pelo [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, que a Assembleia Municipal (AM) de Salvaterra de Magos, na sua sessão ordinária de 28 de junho de 2018, deliberou aprovar por unanimidade, a "4.ª alteração ao Plano Diretor Municipal (PDM) de Salvaterra de Magos em simultâneo com a alteração à planta da [nome]", mediante proposta da Câmara Municipal aprovada por unanimidade em reunião ordinária da CM do dia 20 de junho de 2018.
 
-A presente alteração introduz no regulamento do PDM nova redação aos artigos 13.º, 24.º, 34.º, 35.º, 39.º, 44.º, 49.º, 57.º, 58.º-C, 63.º, 65.º 67.º, 68.º, 78.º, 87.º É alterada e republicada a Planta de ordenamento do PDM F.1.10 - Planta de ordenamento - AU Foros de Salvaterra Oeste; Foros de Salvaterra Este (N.), AU Califórnia; AU Vale Queimado; AU Marinhais (SW.), à escala de 1:10 000, a Planta de ordenamento F.1.1 e a Planta de Condicionantes F.2.1 - Servidões, restrições de utilidade pública, RAN e REN, ambas na escala de 1:25 000.
+A presente alteração introduz no regulamento do PDM nova redação aos artigos 13.º, 24.º, 34.º, 35.º, 39.º, 44.º, 49.º, 57.º, 58.º-C, 63.º, 65.º 67.º, 68.º, 78.º, 87.º É alterada e republicada a Planta de ordenamento do PDM F.1.10 - Planta de ordenamento - AU Foros de Salvaterra Oeste; Foros de Salvaterra Este (N.), AU Califórnia; AU Vale Queimado; AU Marinhais (SW.), à escala de 1:10 000, a Planta de ordenamento F.1.1 e a Planta de Condicionantes F.2.1 - Servidões, restrições de utilidade pública, [nome], ambas na escala de 1:25 000.
 
 É aditado ao regulamento do PDM o artigo 58.º-D e artigo 58.º-E.
 
@@ -124,13 +126,13 @@ Anexa-se ao presente aviso a deliberação com excerto da ata da AM, os artigos 
 
 Deliberação
 
-Francisco Caneira Madelino, Presidente da Assembleia Municipal do Município de Salvaterra de Magos, certifica para os devidos e legais efeitos, que da minuta da ata da sessão ordinária da Assembleia Municipal realizada a 28 de junho de 2018, relativamente ao ponto "7. 4.ª alteração ao PDM de Salvaterra de Magos em simultâneo com a alteração à planta da RAN e da REN - proposta final - para deliberação", a Assembleia Municipal deliberou por unanimidade, ao abrigo da alínea h) do n.º 1 do artigo 25.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, com posteriores alterações e do n.º 1 do artigo 90.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, aprovar a versão final da proposta de plano de IV alteração ao Plano Diretor Municipal de Salvaterra de Magos (em simultâneo com a alteração à RAN e REN. O senhor Deputado Nuno Antão não se encontrava presente no momento da votação. Por ser verdade passo a presente certidão que assino e autentico com o selo branco em uso neste Município.
+Francisco Caneira Madelino, Presidente da Assembleia Municipal do Município de Salvaterra de Magos, certifica para os devidos e legais efeitos, que da minuta da ata da sessão ordinária da Assembleia Municipal realizada a 28 de junho de 2018, relativamente ao ponto "7. 4.ª alteração ao PDM de Salvaterra de Magos em simultâneo com a alteração à planta da [nome] - proposta final - para deliberação", a Assembleia Municipal deliberou por unanimidade, ao abrigo da alínea h) do n.º 1 do artigo 25.º do anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, com posteriores alterações e do n.º 1 do artigo 90.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio, aprovar a versão final da proposta de plano de IV alteração ao Plano Diretor Municipal de Salvaterra de Magos (em simultâneo com a alteração à [nome]. O senhor [nome] não se encontrava presente no momento da votação. Por ser verdade passo a presente certidão que assino e autentico com o selo branco em uso neste Município.
 
 2 de julho de 2018. - O Presidente da Assembleia Municipal, Francisco Caneira Madelino.
 
 ###### Artigo 1.º — Alterações ao regulamento do PDM
 
-A presente alteração introduz no PDMSM nova redação aos artigos 13.º, 24.º, 34.º, 35.º, 39.º, 44.º, 49.º, 57.º, 58.º-C, 63.º, 65.º 67.º, 68.º, 78.º, 87.º É alterada e republicada a Planta de ordenamento do PDM F.1.10 - Planta de ordenamento - AU Foros de Salvaterra Oeste; Foros de Salvaterra Este (N.), AU Califórnia; AU Vale Queimado; AU Marinhais (SW.), à escala de 1:10 000, a Planta de ordenamento F.1.1 e a Planta de Condicionantes F.2.1 - Servidões, restrições de utilidade pública, RAN e REN, ambas na escala de 1:25 000.
+A presente alteração introduz no PDMSM nova redação aos artigos 13.º, 24.º, 34.º, 35.º, 39.º, 44.º, 49.º, 57.º, 58.º-C, 63.º, 65.º 67.º, 68.º, 78.º, 87.º É alterada e republicada a Planta de ordenamento do PDM F.1.10 - Planta de ordenamento - AU Foros de Salvaterra Oeste; Foros de Salvaterra Este (N.), AU Califórnia; AU Vale Queimado; AU Marinhais (SW.), à escala de 1:10 000, a Planta de ordenamento F.1.1 e a Planta de Condicionantes F.2.1 - Servidões, restrições de utilidade pública, [nome], ambas na escala de 1:25 000.
 
 ###### Artigo 2.º — Aditamento ao Regulamento do PDM
 
@@ -196,7 +198,7 @@ f) A alínea a) deste número pode não ser cumprida no caso de legalização de
 
 a) A parcela de terreno deve ter área igual ou superior a 1 ha e não deve estar condicionada por regime, servidão ou restrição que o contrarie, designadamente REN, regime hídrico, regime jurídico das obras de aproveitamento hidroagrícola. Na zona das Gatinheiras/Coitadinha, permutada com Benavente, admite-se a área mínima da parcela de 0,50 ha, se já constituída e registada como prédio autónomo à data da publicação do PDM de Benavente no Diário da República, 1.ª série-B, n.º 282, de 7 de dezembro de 1995;
 
-b) Quando localizada em áreas agrícolas da RAN e de Aproveitamento Hidroagrícola, devem ainda observar-se os correspondentes regimes jurídicos.
+b) Quando localizada em áreas agrícolas da [nome], devem ainda observar-se os correspondentes regimes jurídicos.
 
 c) [...];
 
@@ -218,7 +220,7 @@ l) [...];
 
 m) As alíneas a), c), d) e l) deste número podem não ser cumpridas no caso de legalização de edificações anteriores à entrada em vigor do PDMSM. Na zona das Gatinheiras/Coitadinha admite-se o não cumprimento destas alíneas, no caso de legalização de edificações anteriores à entrada em vigor do PDM de Benavente. Nas outras edificações de interesse público municipal, reconhecidas como tal pela Câmara Municipal, desde que fundamentado e que não coloque em causa o âmbito das diretrizes do PROT-OVT, também se poderá admitir o não cumprimento destas alíneas.
 
-5 - Relativamente ao edificado existente, é permitida a sua ampliação, no quadro da demais legislação existente, nomeadamente REN e RAN, exceto em áreas de AH onde não é permitida, nos seguintes termos:
+5 - Relativamente ao edificado existente, é permitida a sua ampliação, no quadro da demais legislação existente, nomeadamente [nome], exceto em áreas de AH onde não é permitida, nos seguintes termos:
 
 a) [...];
 
@@ -422,11 +424,11 @@ Ribeira de Cortes;
 
 Ribeira do Vale do Tijolo;
 
-Ribeira do Sobral de Pedro Galego;
+Ribeira do [nome];
 
 Ribeira da Lagoa das Eiras;
 
-Vala do Paúl de Magos;
+[nome];
 
 Ribeira de Muge;
 
@@ -490,13 +492,13 @@ Restrição de Reserva Ecológica Nacional
 
 2.6 - (Não ratificado.)
 
-2.7 - A cartografia a utilizar para efeitos de operações de uso, ocupação e transformação do solo, corresponde à cartografia publicada no Diário da República designada Planta da REN Alterada - A. 8 e à Carta 2 (Rev. 04) - Proposta Final da Reserva Ecológica Nacional, por ecossistema, na área do POA de Magos (janeiro 2007). Os limites constantes da Planta da REN (A.8) alterada, prevalecem sobre a planta da REN A.8.2, que serve para identificar a tipologia de REN.
+2.7 - A cartografia a utilizar para efeitos de operações de uso, ocupação e transformação do solo, corresponde à cartografia publicada no Diário da República designada Planta da [nome] - A. 8 e à Carta 2 (Rev. 04) - Proposta Final da Reserva Ecológica Nacional, por ecossistema, na área do POA de Magos (janeiro 2007). Os limites constantes da Planta da REN (A.8) alterada, prevalecem sobre a planta da REN A.8.2, que serve para identificar a tipologia de REN.
 
 Artigo 68.º
 
 Restrição de Reserva Agrícola Nacional e de Aproveitamento Hidroagrícola
 
-1 - Reserva Agrícola Nacional, do concelho de Salvaterra de Magos, nela se incluindo os Aproveitamentos Hidroagrícolas do Vale do Sorraia e Paúl de Magos, aprovada pela [Portaria n.º 535/94](https://diariodarepublica.pt/dr/detalhe/portaria/535-1994-290663), de 8 de julho.
+1 - Reserva Agrícola Nacional, do concelho de Salvaterra de Magos, nela se incluindo os Aproveitamentos Hidroagrícolas do Vale do [nome], aprovada pela [Portaria n.º 535/94](https://diariodarepublica.pt/dr/detalhe/portaria/535-1994-290663), de 8 de julho.
 
 2 - Aplicam-se as disposições do Regime Jurídico da Reserva Agrícola Nacional, do Regime Jurídico das Obras de Aproveitamento Hidroagrícola e, no âmbito do PDM, as estabelecidas para a categoria de espaço área agrícola da RAN, artigos 32.º a 34.º, e para a categoria de espaço-canal de infraestruturas, n.º 5 do artigo 44.º e artigo 49.º
 

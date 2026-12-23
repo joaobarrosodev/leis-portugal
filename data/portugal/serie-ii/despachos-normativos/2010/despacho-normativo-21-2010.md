@@ -36,7 +36,9 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -690,7 +692,7 @@ b) Personalidades convidadas para se pronunciarem sobre assuntos da sua especial
 
 1 - A eleição dos representantes dos professores e investigadores é efectuada por escola e por unidade orgânica de investigação, a existirem, nos termos do disposto nos números seguintes.
 
-2 - O número de representantes dos professores e investigadores a eleger por cada escola é proporcional ao número de docentes ETI em relação ao número total de docentes ETI do IPCA a 31 de Dezembro do ano civil anterior.
+2 - O número de representantes dos professores e investigadores a eleger por cada escola é proporcional ao número de docentes ETI em relação ao número total de docentes [nome] a 31 de Dezembro do ano civil anterior.
 
 3 - Têm capacidade eleitoral activa e passiva, em cada escola, os professores e investigadores, de carreira e convidados a tempo integral, afectos à respectiva escola em exercício efectivo de funções no IPCA.
 

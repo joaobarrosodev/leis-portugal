@@ -5,7 +5,7 @@ title: Declaração de Retificação n.º 62/2023
 short_title: null
 summary: Retifica o Aviso n.º 24322/2022, de 30 de dezembro de 2022, da Presidência do Conselho de Ministros, que autoriza
   a consolidação definitiva da mobilidade na carreira e categoria especial não revista de especialista de informática da trabalhadora
-  Isabel Cristina Guerreiro Gomes no mapa de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros
+  [nome] no mapa de pessoal da Secretaria-Geral da Presidência do Conselho de Ministros
 jurisdiction: portugal
 territory: null
 document_type: declaracao-retificacao
@@ -27,7 +27,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original

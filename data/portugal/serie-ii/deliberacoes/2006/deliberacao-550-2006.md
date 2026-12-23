@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ validation:
 
 # Deliberação n.º 550/2006
 
-Deliberação n.º 550/2006. - A firma Alpharma ApS, titular da autorização de introdução do mercado (AIM) dos medicamentos Ondansetron Alpharma 2 mg/ml Solução Injectável, concedida em 27 de Outubro de 2004, consubstanciada na autorização com o registo n.º 5230180, Ondansetron Alpharma 8 mg Comprimidos, concedida em 27 de Outubro de 2004, consubstanciada na autorização com os registos n.os 5230289 e 5230388, requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 27 de Março de 2006.
+Deliberação n.º 550/2006. - A firma Alpharma ApS, titular da autorização de introdução do mercado (AIM) dos medicamentos [nome] 2 mg/ml Solução Injectável, concedida em 27 de Outubro de 2004, consubstanciada na autorização com o registo n.º [número], [nome] 8 mg Comprimidos, concedida em 27 de Outubro de 2004, consubstanciada na autorização com os registos n.os [número] e 5230388, requereu ao INFARMED a revogação dos mesmos, conforme ofícios de 27 de Março de 2006.
 
 Ao abrigo da alínea b) do n.º 2 do artigo 140.º do Código do Procedimento Administrativo, o conselho de administração do INFARMED delibera revogar as AIM dos medicamentos supramencionados e anular os respectivos registos no INFARMED.
 

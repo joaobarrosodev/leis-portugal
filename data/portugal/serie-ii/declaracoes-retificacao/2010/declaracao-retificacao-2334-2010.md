@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -86,7 +88,7 @@ Declaração de rectificação n.º 2334/2010
 
 Para os devidos efeitos se declara que o despacho n.º 16 902/2010, publicado no Diário da República, 2.ª série, n.º 217, de 9 de Novembro de 2010, saiu com a seguinte inexactidão, que assim se rectifica:
 
-No n.º 1.4, onde se lê «XVII) Licenciado Lino Paulo Pereira de Carvalho, Conservador da Conservatória do Registo Civil da Amadora» deve ler-se «XVII) Licenciado Lino Paulo Coelho de Carvalho, conservador da Conservatória do Registo Civil da Amadora».
+No n.º 1.4, onde se lê «XVII) Licenciado [nome], Conservador da Conservatória do Registo Civil da Amadora» deve ler-se «XVII) Licenciado [nome], conservador da Conservatória do Registo Civil da Amadora».
 
 9 de Novembro de 2010. - O Presidente, António Luís Pereira Figueiredo.
 

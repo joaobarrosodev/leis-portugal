@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -96,35 +98,35 @@ Quadro de Oficiais PILAV
 
 ALF GRAD TEN, o:
 
-TEN NAV 125844 D Luís Filipe Coelho Rodrigues da Silva BA5 10MAR07
+TEN NAV [número] D [nome] BA5 10MAR07
 
 ALF, o:
 
-ALFG PILAV 130694 E Jorge Manuel Teixeira Bernardes BA5 07ABR07
+ALFG PILAV [número] E [nome] BA5 07ABR07
 
 ALF GRAD TEN, o:
 
-TEN NAV 128156 K Frederico Alexandre Gomes de Sousa BA6 07ABR07
+TEN NAV [número] K [nome] BA6 07ABR07
 
-ALFG PILAV 130775 E Rui Pedro de Sousa Silva BA6 28ABR07
+ALFG PILAV [número] E [nome] BA6 28ABR07
 
-ALFG PILAV 130703 H João Filipe Rocha Teixeira BA11 09JUN07
+ALFG PILAV [número] H [nome] BA11 09JUN07
 
-ALFG PILAV 130701 A José Ricardo Tomé Ribeiro BA1 28JUL07
+ALFG PILAV [número] A [nome] BA1 28JUL07
 
-ALFG PILAV 129868 C Nuno Miguel Afonso Louro BA11 09JUN07
+ALFG PILAV [número] C [nome] BA11 09JUN07
 
-ALFG PILAV 130700 C Bruna Abigaíl Fernandes Oliveira BA6 18AGO07
+ALFG PILAV [número] C [nome] BA6 18AGO07
 
-ALFG PILAV 130759 C Gonçalo Bernardo Barreiro Duarte BA11 18AGO07
+ALFG PILAV [número] C [nome] BA11 18AGO07
 
-ALFG PILAV 130777 A João Miguel Afonso Quarenta BA6 28JUL07
+ALFG PILAV [número] A [nome] BA6 28JUL07
 
-ALFG PILAV 130776 C Francisco Lírio Gomes Peres BA11 18AGO07
+ALFG PILAV [número] C [nome] BA11 18AGO07
 
 ALF, os:
 
-ALFG PILAV 130727 E Robert Borges Teixeira BA6 18AGO07
+ALFG PILAV [número] E [nome] BA6 18AGO07
 
 Contam a antiguidade e os efeitos administrativos desde 01OUT06.
 

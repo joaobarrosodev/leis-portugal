@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1349/2000. - Por deliberação do conselho directivo deste Centro Regional de 26 de Setembro de 2000:
 
-Mónica Maria Pinto Coelho Norte - autorizada a rescisão do contrato de avença que mantinha com esta instituição desde 9 de Janeiro de 1997, como técnica de 2.ª classe, a seu pedido, com efeitos a 24 de Setembro de 2000.
+[nome] - autorizada a rescisão do contrato de avença que mantinha com esta instituição desde 9 de Janeiro de 1997, como técnica de 2.ª classe, a seu pedido, com efeitos a 24 de Setembro de 2000.
 
 23 de Outubro de 2000. - Pelo Conselho Directivo, o Vogal, Jorge Manuel do Nascimento Botelho.

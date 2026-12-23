@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -84,6 +86,6 @@ validation:
 
 Deliberação n.º 1226/2005 - AP. - Por deliberação do conselho de administração da Administração Regional de Saúde do Centro de 8 de Março de 2005:
 
-Ana Carina Teixeira Cardoso, técnica de 2.ª classe de ortóptica, em regime de contrato de trabalho a termo certo, no Centro de Saúde de Viseu n.º 1 - autorizada a renovação do respectivo contrapor mais três meses, com efeitos a partir de 15 de Fevereiro de 2005.
+[nome], técnica de 2.ª classe de ortóptica, em regime de contrato de trabalho a termo certo, no Centro de Saúde de Viseu n.º 1 - autorizada a renovação do respectivo contrapor mais três meses, com efeitos a partir de 15 de Fevereiro de 2005.
 
 18 de Março de 2005. - O Coordenador, José Manuel Henriques Mota de Faria.

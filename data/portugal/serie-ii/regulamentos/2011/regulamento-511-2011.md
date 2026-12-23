@@ -25,7 +25,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -470,7 +472,7 @@ b) Ortofotomapas - cobertura fotográfica 2007:
 
 (ii) Formato A3 - (euro) 16,50;
 
-c) Plantas de zonamento e de ordenamento do Plano Director Municipal e respectivas plantas de REN e RAN e outras condicionantes, assim como dos Planos Especiais de Ordenamento de Território, Planos de Urbanização e Planos de Pormenor:
+c) Plantas de zonamento e de ordenamento do Plano Director Municipal e respectivas plantas de [nome] e outras condicionantes, assim como dos Planos Especiais de Ordenamento de Território, Planos de Urbanização e Planos de Pormenor:
 
 (i) Formato A4 - (euro) 14,97;
 
@@ -722,7 +724,7 @@ Foi a partir desses valores que se determinou o custo unitário desses equipamen
 
 Os dados utilizados neste trabalho, constituídos, fundamentalmente, por mapas com a discriminação dos investimentos realizados, foram fornecidos pelas Divisões de Águas e Ambiente, da Zona Ocidental.
 
-Para facilitar o trabalho, e tornear a dificuldade que seria calcular um indicador mais abrangente, compreendendo a totalidade do concelho - o que seria recomendável, mas que, com a informação disponível, se nos afigura pouco viável tendo em conta a diversidade de situações e a dispersão temporal dos empreendimentos já realizados - optou-se por eleger uma amostra de investimentos e fogos, que se considerou ilustrativa, para este efeito, da actual realidade da autarquia. A escolha recaiu num conjunto de aglomerados populacionais, recentemente construídos, situados nas zonas de Alfarim, Caixas, Aldeia do Meco e Zambujal, referidos em anexo.
+Para facilitar o trabalho, e tornear a dificuldade que seria calcular um indicador mais abrangente, compreendendo a totalidade do concelho - o que seria recomendável, mas que, com a informação disponível, se nos afigura pouco viável tendo em conta a diversidade de situações e a dispersão temporal dos empreendimentos já realizados - optou-se por eleger uma amostra de investimentos e fogos, que se considerou ilustrativa, para este efeito, da actual realidade da autarquia. A escolha recaiu num conjunto de aglomerados populacionais, recentemente construídos, situados nas zonas de Alfarim, Caixas, [nome], referidos em anexo.
 
 Convencionou-se que o índice adequado para traduzir a relação "n.º de ramais/fogos", seria a unidade, por ser este o valor que resulta da análise dos aglomerados que serviram de referência a este trabalho.
 
@@ -930,7 +932,7 @@ Sendo:
 
 5 - A taxa T, referida em 2, terá, conforme a localização dos terrenos indicada no mapa anexo ao presente Regulamento, os seguintes valores:
 
-Zona 1 - Concha de Sesimbra - (euro) 43,01;
+Zona 1 - [nome] - (euro) 43,01;
 
 Zona 2 - Quinta do Peru, Alfarim, Costa de Sesimbra, Lagoa e Mata de Sesimbra - (euro) 40,96;
 
@@ -1032,7 +1034,7 @@ O valor da área em excesso (Vae) será abatido das restantes taxas a pagar e, s
 
 14 - Quando o loteamento por impossibilidade fundamentada não puder respeitar os parâmetros referidos no artigo 4.º relativamente ao estacionamento há lugar a uma compensação ao município equivalente a (euro) 2500 por cada lugar em falta, aplicando -se o seguinte factor multiplicativo consoante as zonas definidas na planta anexa:
 
-Zona 1 - Concha de Sesimbra - 1,3;
+Zona 1 - [nome] - 1,3;
 
 Zona 2 - Quinta do Peru, Alfarim, Costa de Sesimbra, Lagoa e Mata de Sesimbra - 1,2;
 
@@ -1380,7 +1382,7 @@ b) Ortofotomapas - cobertura fotográfica 2007:
 
 (ii) Formato A3 - (euro) 16,50;
 
-c) Plantas de zonamento e de ordenamento do Plano Director Municipal e respectivas plantas de REN e RAN e outras condicionantes, assim como dos Planos Especiais de Ordenamento de Território, Planos de Urbanização e Planos de Pormenor:
+c) Plantas de zonamento e de ordenamento do Plano Director Municipal e respectivas plantas de [nome] e outras condicionantes, assim como dos Planos Especiais de Ordenamento de Território, Planos de Urbanização e Planos de Pormenor:
 
 (i) Formato A4 - (euro) 14,97;
 

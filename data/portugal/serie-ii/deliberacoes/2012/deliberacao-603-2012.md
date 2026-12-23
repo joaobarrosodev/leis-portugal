@@ -4,7 +4,7 @@ id: pt:dre:2597693:por
 title: Deliberação n.º 603/2012
 short_title: null
 summary: Nomeação em regime de substituição para o cargo de direção intermédia de 2.º grau da Administração Pública do licenciado
-  Pedro Filipe Cardoso Nerra
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: deliberacao
@@ -26,7 +26,9 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
+  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
 language: por
 version:
   kind: original
@@ -103,33 +105,17 @@ validation:
 
 2 - Considerando a natural morosidade das formalidades e diligências para a promoção e realização do procedimento concursal para recrutamento e provimento do cargo dirigente em apreço, e atenta a natureza das competências ao mesmo cometidas;
 
-3 - Considerando que o licenciado Pedro Filipe Cardoso Nerra apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de diretor da unidade de assuntos financeiros;
+3 - Considerando que o licenciado [nome] apresenta o perfil de competências, experiência e conhecimentos adequados para o desempenho do cargo de diretor da unidade de assuntos financeiros;
 
 4 - O Conselho Diretivo deliberou em 5 de janeiro de 2012, o seguinte:
 
-a) Nomear o licenciado Pedro Filipe Cardoso Nerra, diretor da unidade de assuntos financeiros, cargo de direção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de dezembro,
+a) Nomear o licenciado [nome], diretor da unidade de assuntos financeiros, cargo de direção intermédia de 2.º grau da Administração Pública, conforme o disposto no n.º 5 do artigo 41.º dos estatutos da Casa Pia de Lisboa, I. P., aprovados pela [Portaria n.º 1637-A/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1637-a-2007-529218), de 31 de dezembro,
 
 b) A presente nomeação é feita em regime de substituição, nos termos e para os efeitos previstos no artigo 27.º da [Lei n.º 2/2004](https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476), de 15 de janeiro, com as alterações introduzidas pela [Lei n.º 51/2005](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), de 30 de agosto, alterada e republicada pela [Lei n.º 64/2011](https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045), de 22 de dezembro, e produz efeitos a 26 de dezembro de 2011.
 
 Nota Curricular
 
-Pedro Filipe Cardoso Nerra
-
-Formação académica e profissional:
-
-Licenciatura em Contabilidade e Administração - Auditoria do Instituto Superior de Contabilidade e Administração de Lisboa com onze valores.
-
-Percurso profissional:
-
-2008-2011 - Nomeado como diretor da unidade de assuntos financeiros da Casa Pia de Lisboa, I. P., desempenhando de várias funções de gestão intermédia, nomeadamente organização, coordenação e avaliação, no âmbito do SIADAP, dos recursos humanos da unidade de assuntos financeiros. Nomeado para a comissão paritária do acordo de cooperação existente entre o Instituto de Emprego e Formação Profissional (IEFP) e a Casa Pia de Lisboa (CPL).
-
-2004-2008 - Prestador de Serviços (Contrato de Avença) à Casa Pia de Lisboa, na divisão de contabilidade e património, designadamente elaboração de orçamentos e apresentação dos mapas financeiros de projetos, com cofinanciamento europeu, ou de projetos com outras entidades a nível nacional. Colaboração no encerramento e apresentação dos mapas finais das contas de gerência. Controle e análise da contabilidade financeira, de custos e orçamental. Nomeado para área financeira do projeto R.I.S. implementado pela Casa Pia de Lisboa, I. P.
-
-2002-2003 - Estágio na área financeira da empresa Minafim Consultores e Associados, Lda., desempenhando funções de reporte ao diretor financeiro, efetivando a contabilidade das diversas empresas externas e do grupo e preparação da informação financeira para a respetiva análise.
-
-Formação profissional:
-
-Diversas ações de formação nas áreas da contabilidade financeira/orçamental, de gestão e de informática. Frequência e finalização do Programa de Formação em Gestão Pública (FORGEP).
+[…]
 
 19 de abril de 2012. - O Diretor de Serviços Partilhados, Álvaro Eduardo da Costa Amaral.
 
